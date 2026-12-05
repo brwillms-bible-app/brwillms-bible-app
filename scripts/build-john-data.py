@@ -215,7 +215,7 @@ E = "Life of Jesus"
 CARDS = [
     # characters
     ("char-jesus", "Jesus", "character", "the-lamb-of-god", "John 1:29-34", "The Word made flesh. John the Baptist calls Him the Lamb of God, and His friends come to believe He is the Son of God.", "jesus",
-     {"keyMoment": "John the Baptist points to Jesus: “Look, the Lamb of God, who takes away the sin of the world!” (John 1:29).", "portrait": "/art/portraits/jesus.jpg", "portraitPosition": "50% 30%"}),
+     {"keyMoment": "John the Baptist points to Jesus: “Look, the Lamb of God, who takes away the sin of the world!” (John 1:29).", "portrait": "/art/portraits/jesus.jpg", "portraitPosition": "50% 12%"}),
     ("char-john-baptist", "John the Baptist", "character", "the-lamb-of-god", "John 1:19-34", "Sent by God to prepare the way. He baptizes at the Jordan and points everyone to Jesus.", "john_baptist", {"keyMoment": "“I am a voice of one calling in the wilderness” (John 1:23)."}),
     ("char-andrew", "Andrew", "character", "come-and-see", "John 1:35-42", "One of the first to follow Jesus, who runs to tell his brother Simon, “We have found the Messiah”.", "andrew", {}),
     ("char-peter", "Simon Peter", "character", "come-and-see", "John 1:40-42", "Andrew's brother. Jesus gives him a new name, Cephas, which means rock.", "peter", {}),

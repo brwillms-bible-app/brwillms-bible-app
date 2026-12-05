@@ -115,7 +115,7 @@ describe("second-pass Genesis journeys", () => {
   it("filters close-up journeys so long-haul lines stay on the region map", () => {
     const entries = getBookIndex("genesis")!.overviewRouteIds.map((id) => ({ id, route: routes[id] }));
     expect(routesVisibleOnMap(entries, "canaan").map((r) => r.id)).toEqual(["beersheba-to-moriah", "sodom-to-zoar"]);
-    expect(routesVisibleOnMap(entries, "egypt").map((r) => r.id)).toEqual(["beersheba-to-goshen"]);
+    expect(routesVisibleOnMap(entries, "egypt").map((r) => r.id)).toEqual([]);
     expect(routesVisibleOnMap(entries, "ancient-near-east")).toHaveLength(7);
   });
 });
@@ -124,7 +124,7 @@ describe("Genesis map switcher", () => {
   it("offers Region, Canaan, and Egypt on the Genesis hub and shares the switcher with other books", () => {
     const book = getRawBookIndex("genesis")!;
     expect(book.overviewMapIds).toEqual(["ancient-near-east", "canaan", "egypt"]);
-    expect(getRawBookIndex("john")?.overviewMapIds).toEqual(["john-land", "john-galilee", "john-jerusalem"]);
+    expect(getRawBookIndex("john")?.overviewMapIds).toEqual(["john-land", "john-galilee", "john-samaria", "john-jerusalem"]);
     expect(OVERVIEW_MAP_LABELS["ancient-near-east"]).toBe("Region");
     const hub = src("src/components/book/JourneyOverviewMap.tsx");
     expect(hub).toContain("map-switcher");

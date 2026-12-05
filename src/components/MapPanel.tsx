@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import type { MapInfo, MapRegion } from "@/lib/content";
 import { maps, routes } from "@/lib/content";
-import { overviewRouteColor, routesVisibleOnMap } from "@/lib/mapRoutes";
+import { overviewRouteColor, routesDrawnOnMap } from "@/lib/mapRoutes";
 import { MapCanvas } from "./MapCanvas";
 import { JourneyListenButton } from "./JourneyListenButton";
 import { markersWithScenes } from "@/lib/placeScenes";
@@ -93,10 +93,11 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
   // context maps keep routes on their own cards so lines are not drawn twice.
   const visibleRoutes =
     activeId === "egypt"
-      ? routesVisibleOnMap(
+      ? routesDrawnOnMap(
           Object.entries(routes).map(([id, route]) => ({ id, route })),
           activeId,
-        ).filter((entry) => entry.route.overviewMapIds?.includes(activeId) && (entry.route.path?.length ?? 0) > 1)
+          activeMap.places,
+        ).filter((entry) => (entry.route.path?.length ?? 0) > 1)
       : [];
   const routePaths = visibleRoutes.map((entry, index) => ({
     id: entry.id,

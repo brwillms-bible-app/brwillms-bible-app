@@ -640,6 +640,46 @@
         }
       ]
     },
+    "john-samaria": {
+      "title": "Samaria and Jacob's Well",
+      "context": "John 4 happens in Samaria: Jesus stops at Jacob's well near Sychar, the land Jacob gave to Joseph, and the woman points to Mount Gerizim as the mountain where her people worship (John 4:5-6, 4:20). Locations are approximate.",
+      "center": [
+        35.272,
+        32.208
+      ],
+      "zoom": 12.4,
+      "focusPlaces": [
+        "Sychar and Jacob's well",
+        "Mount Gerizim",
+        "Shechem"
+      ],
+      "places": [
+        {
+          "name": "Sychar and Jacob's well",
+          "lng": 35.285,
+          "lat": 32.21,
+          "x": 72,
+          "y": 42,
+          "note": "Jesus sits by the well and talks with a Samaritan woman (John 4:5-6)"
+        },
+        {
+          "name": "Mount Gerizim",
+          "lng": 35.26,
+          "lat": 32.199,
+          "x": 28,
+          "y": 68,
+          "note": "The woman says her people worship on this mountain (John 4:20)"
+        },
+        {
+          "name": "Shechem",
+          "lng": 35.281,
+          "lat": 32.213,
+          "x": 64,
+          "y": 34,
+          "note": "The well is near the plot of ground Jacob gave to Joseph, close to Shechem (John 4:5)"
+        }
+      ]
+    },
     "john-jerusalem": {
       "title": "Jerusalem and Bethany",
       "context": "John 7–20 happens mostly in and around Jerusalem: the temple courts at the feasts, the Pool of Siloam, Bethany less than two miles away (11:18), the garden across the Kidron Valley (18:1), the Praetorium, Golgotha, and the nearby garden tomb. Several sites are traditional or approximate.",
@@ -1056,8 +1096,7 @@
         ]
       ],
       "overviewMapIds": [
-        "john-land",
-        "john-galilee"
+        "john-land"
       ]
     },
     "bethany-to-jerusalem": {
@@ -1202,8 +1241,7 @@
       "title": "Jacob's Journey: Beersheba to Egypt",
       "context": "Jacob offers sacrifices at Beersheba, then takes his family down to Egypt and comes to Goshen. This line shows an approximate route, not an exact historical path.",
       "overviewMapIds": [
-        "ancient-near-east",
-        "egypt"
+        "ancient-near-east"
       ],
       "stops": [
         {

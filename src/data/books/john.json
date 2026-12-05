@@ -66,6 +66,13 @@
       "mapId": "john-galilee"
     },
     {
+      "id": "john-samaria",
+      "kind": "map",
+      "title": "Samaria and Jacob's Well",
+      "blurb": "Jacob's well near Sychar, where Jesus talks with a Samaritan woman.",
+      "mapId": "john-samaria"
+    },
+    {
       "id": "john-jerusalem",
       "kind": "map",
       "title": "Jerusalem and Bethany",
@@ -232,7 +239,7 @@
       "thumbnail": "/art/john-the-woman-at-the-well.jpg",
       "status": "built",
       "palette": "gospels",
-      "mapId": "john-land",
+      "mapId": "john-samaria",
       "mapRouteId": "judea-to-galilee",
       "places": [
         "sychar"
@@ -253,7 +260,7 @@
       "thumbnail": "/art/john-fields-ripe-for-harvest.jpg",
       "status": "built",
       "palette": "gospels",
-      "mapId": "john-land",
+      "mapId": "john-samaria",
       "places": [
         "sychar"
       ]
@@ -1396,6 +1403,7 @@
   "overviewMapIds": [
     "john-land",
     "john-galilee",
+    "john-samaria",
     "john-jerusalem"
   ]
 }

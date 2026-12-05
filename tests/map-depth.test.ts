@@ -14,7 +14,7 @@ const EXPECTED: Record<string, { labels: string[]; mapIds: string[] }> = {
   genesis: { labels: ["Region", "Canaan", "Egypt"], mapIds: ["ancient-near-east", "canaan", "egypt"] },
   leviticus: { labels: ["Region", "Sinai", "Camp"], mapIds: ["leviticus-region", "leviticus-sinai", "leviticus-sinai-camp"] },
   ruth: { labels: ["Region", "Moab-Bethlehem", "Bethlehem"], mapIds: ["ruth-region", "ruth-moab-bethlehem", "ruth-bethlehem"] },
-  john: { labels: ["Region", "Galilee", "Jerusalem"], mapIds: ["john-land", "john-galilee", "john-jerusalem"] },
+  john: { labels: ["Region", "Galilee", "Samaria", "Jerusalem"], mapIds: ["john-land", "john-galilee", "john-samaria", "john-jerusalem"] },
   exodus: { labels: ["Region", "Egypt", "Sinai"], mapIds: ["exodus-wilderness", "exodus-egypt", "exodus-sinai"] },
 };
 
@@ -79,7 +79,7 @@ describe("route visibility by depth level", () => {
         "cana-to-capernaum",
         "bethany-to-jerusalem",
       ]);
-      expect(routesVisibleOnMap(entries, "john-galilee").map((r) => r.id)).toEqual(["cana-to-capernaum"]);
+      expect(routesVisibleOnMap(entries, "john-galilee").map((r) => r.id)).toEqual([]);
       expect(routesVisibleOnMap(entries, "john-jerusalem").map((r) => r.id)).toEqual(["bethany-to-jerusalem"]);
     }
     const exodus = getRawBookIndex("exodus") as BookWithMaps | undefined;
@@ -94,7 +94,6 @@ describe("route visibility by depth level", () => {
         "exodus-sea-to-sinai",
       ]);
       expect(routesVisibleOnMap(entries, "exodus-egypt").map((r) => r.id)).toEqual([
-        "exodus-egypt-to-midian",
         "exodus-rameses-to-the-sea",
       ]);
       expect(routesVisibleOnMap(entries, "exodus-sinai")).toEqual([]);

@@ -98,10 +98,11 @@ describe("Genesis media and Egypt close-up journey", () => {
     expect(media).toContain("table-of-nations");
   });
 
-  it("lists Beersheba to Goshen on the Egypt close-up and keeps Beersheba off that map's pins", () => {
-    expect(routes["beersheba-to-goshen"].overviewMapIds).toEqual(expect.arrayContaining(["ancient-near-east", "egypt"]));
+  it("keeps Beersheba to Goshen on the wide Near East map, not the Egypt close-up", () => {
+    expect(routes["beersheba-to-goshen"].overviewMapIds).toEqual(["ancient-near-east"]);
+    expect(routes["beersheba-to-goshen"].overviewMapIds).not.toContain("egypt");
     expect(src("src/components/MapPanel.tsx")).toContain("visibleRoutes");
-    expect(src("src/components/MapPanel.tsx")).toContain("journeys:");
+    expect(src("src/components/MapPanel.tsx")).toContain("routesDrawnOnMap");
     const egypt = maps["egypt"].places;
     const beersheba = routes["beersheba-to-goshen"].stops.find((stop) => stop.name === "Beersheba")!;
     const goshen = routes["beersheba-to-goshen"].stops.find((stop) => /Goshen/i.test(stop.name))!;

@@ -176,7 +176,7 @@ describe("journey Listen control", () => {
     }
     // Genesis 4–10 narration (including the Table of Nations map) waits for Barry's OK on credits.
     // The new Canaan close-up map also waits; Phase 1 does not add listen audio.
-    const awaitingNarration = new Set(["table-of-nations", "canaan", "egypt", "primeval-near-east", "john-land", "john-galilee", "john-jerusalem"]);
+    const awaitingNarration = new Set(["table-of-nations", "canaan", "egypt", "primeval-near-east", "john-land", "john-galilee", "john-samaria", "john-jerusalem"]);
     for (const [id, map] of Object.entries(mapsData.maps)) {
       if (!map.context?.trim()) continue;
       if (awaitingNarration.has(id)) {

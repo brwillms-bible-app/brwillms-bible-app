@@ -134,7 +134,7 @@ describe("7. Continue resumes the last scene, chapter, or plan day", () => {
     expect(isResumeHref("/book/john/1")).toBe(true);
     expect(isResumeHref("/read/mark/1")).toBe(true);
     expect(resumeHref({ sceneId: "the-word-became-flesh", at: 1, href: "/scene/the-word-became-flesh" })).toBe(
-      "/scene/the-word-became-flesh",
+      "/book/john/1#v1", // legacy scene record resumes in the chapter reader
     );
     expect(src("src/components/MainNav.tsx")).toContain("continueTabHref");
     const store = new Map<string, string>();

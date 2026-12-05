@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Chapter-first resume (Option B). Kept in its own file so it does not collide
+   with friday-fixes.css (the play control bar branch edits that one).
+   ========================================================================== */
+
+/* "View the scene: <title>" chip, under the chapter title. A normal in-flow link: it never sits on art or text. */
+.scene-chip-slot {
+  min-height: 44px;
+  margin: 8px 0 0;
+  display: flex;
+  align-items: flex-start;
+}
+.scene-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 16px 8px 12px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  text-decoration: none;
+}
+.scene-chip span { min-width: 0; overflow-wrap: anywhere; }
+.scene-chip-icon { flex: 0 0 auto; }
+.scene-chip:hover { filter: brightness(0.97); }
+
+/* Landing on a verse from a resume link (#vN): mark that verse like the read-along does, with no fade on its neighbours. */
+.chapter-page .speech-verses li[id^="v"]:target,
+.chapter-page .scripture-verses li[id^="v"]:target {
+  background: var(--highlight-verse);
+  box-shadow: inset 4px 0 0 var(--accent, #c9a24a);
+  border-radius: 8px;
+  padding: 2px 8px 2px 10px;
+  margin-left: -4px;
+  margin-right: -4px;
+}
+.chapter-page .speech-verses li[id^="v"]:target .speech-red-letter { color: var(--lord-on-highlight); }

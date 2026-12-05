@@ -14,6 +14,8 @@ import { speakerSegmentsForChapter } from "@/lib/scenes/narrationScripts";
 import { bsbBookChapter, bsbTextNotes, bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 import { chapterHasBuiltScene, ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
+import { ChapterSceneChip } from "@/components/book/ChapterSceneChip";
+import { scenesForChapter } from "@/lib/resumeChapter";
 
 export const dynamic = "force-dynamic";
 
@@ -59,6 +61,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         <h1>
           {book.name} {n}
         </h1>
+        <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />
         {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
         <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />
       </header>

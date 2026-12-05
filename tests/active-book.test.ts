@@ -52,7 +52,7 @@ describe("active book selection", () => {
     const book = resolveActiveBook({ lastSceneId: laterGenesis });
     expect(book.slug).toBe("genesis");
     expect(book.ctaLabel).toBe("Continue the story");
-    expect(book.ctaHref).toBe(`/scene/${laterGenesis}`);
+    expect(book.ctaHref).toBe("/book/genesis/32#v1"); // resume stays in the reader, never the scene page
     expect(book.slides.some((slide) => slide.id === laterGenesis)).toBe(true);
   });
 

@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { readLastScene } from "@/lib/continueProgress";
+import { chapterResumeHref } from "@/lib/resumeChapter";
 import {
   LISTEN_RESUME_EVENT,
   LISTEN_RESUME_PLAY_EVENT,
@@ -30,6 +32,10 @@ export function ContinueListeningBar({ here, hidden }: { here?: string; hidden?:
   }, []);
   if (hidden || !resume || resume.dismissed) return null;
   const samePage = here ? resume.href.split("#")[0] === here : false;
+  // Open lands in the chapter reader at the verse, never the scene page.
+  const sceneOf = /^\/scene\/([A-Za-z0-9-]+)/.exec(resume.href)?.[1];
+  const lastRead = sceneOf ? readLastScene() : null;
+  const openHref = chapterResumeHref(resume.href, lastRead && lastRead.sceneId === sceneOf ? lastRead.verse : undefined);
   if (here && !samePage) return null;
   return (
     <div className="continue-listening" role="region" aria-label="Continue listening" data-testid="continue-listening">
@@ -49,7 +55,7 @@ export function ContinueListeningBar({ here, hidden }: { here?: string; hidden?:
           ▶ Play
         </button>
       ) : (
-        <Link href={resume.href} className="hub-btn primary continue-listening-play" data-testid="continue-listening-open">
+        <Link href={openHref} className="hub-btn primary continue-listening-play" data-testid="continue-listening-open">
           ▶ Open
         </Link>
       )}

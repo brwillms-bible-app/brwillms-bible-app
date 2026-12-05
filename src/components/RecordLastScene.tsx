@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { bookSlugForSceneId } from "@/lib/activeBook";
 import { writeLastPosition, writeLastScene } from "@/lib/continueProgress";
+import { chapterHrefForScene } from "@/lib/resumeChapter";
 import { recordRecentBook } from "@/lib/recentBooks";
 
 function verseFromHash(): number | undefined {
@@ -64,9 +65,12 @@ export function RecordLastScene({
     if (!href && !sceneId) return;
 
     const persist = (verse?: number) => {
+      // Resume is chapter-first: a scene the reader is in is saved as its chapter at the verse
+      // (the scene id stays for progress and the Continue card), never as the scene page itself.
+      const chapter = sceneId && !hrefProp ? chapterHrefForScene(sceneId, verse) : null;
       writeLastPosition({
         sceneId,
-        href: verse ? `${href}#v${verse}` : href,
+        href: chapter ?? (verse ? `${href}#v${verse}` : href),
         verse,
       });
     };

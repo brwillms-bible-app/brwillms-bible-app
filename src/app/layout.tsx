@@ -4,6 +4,7 @@ import Link from "next/link";
 import { MainNav } from "@/components/MainNav";
 import "./globals.css";
 import "./friday-fixes.css";
+import "./resume-option-b.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { VerseOfTheDay } from "@/components/VerseOfTheDay";

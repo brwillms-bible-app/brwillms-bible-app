@@ -289,6 +289,33 @@ export function sceneForCard(
   return scenes.find((scene) => scene.id === card.sceneId);
 }
 
+function sceneById(scenes: BookSceneEntry[], id: string | null | undefined): BookSceneEntry | undefined {
+  if (!id) return undefined;
+  return scenes.find((scene) => scene.id === id);
+}
+
+/** Exodus promise cards unlock here, where God speaks, not on the book's first scene. */
+export const EXODUS_PROMISE_UNLOCK_SCENE_ID = "exodus-the-burning-bush";
+
+/**
+ * Scene the reader must finish to earn this card.
+ * Promise cards unlock from the book's first scene; Exodus uses the burning bush.
+ * The card's `sceneId` still names the scene where the promise is spoken.
+ */
+export function unlockSceneIdFor(
+  card: CollectionCard,
+  scenes: BookSceneEntry[] = scenesForBook(card.bookId),
+): string | null {
+  if (card.type === "promise") {
+    const book = bookSlugForCard(card) ?? card.bookId;
+    if (book === "exodus") return EXODUS_PROMISE_UNLOCK_SCENE_ID;
+    // Always use this book's own scenes. Callers sometimes pass a mixed all-books list.
+    const bookScenes = scenesForBook(book);
+    return bookScenes[0]?.id ?? card.sceneId;
+  }
+  return card.sceneId;
+}
+
 /** A card can be earned only when its scene exists and is built (playable). */
 export function isCardUnlockable(
   card: CollectionCard,
@@ -296,7 +323,12 @@ export function isCardUnlockable(
 ): boolean {
   if (card.comingSoon) return false;
   const scene = sceneForCard(card, scenes);
-  return Boolean(scene && scene.status === "built");
+  if (!(scene && scene.status === "built")) return false;
+  const unlockId = unlockSceneIdFor(card, scenes);
+  if (!unlockId) return false;
+  if (unlockId === card.sceneId) return true;
+  const unlockScene = sceneById(scenes, unlockId);
+  return Boolean(unlockScene && unlockScene.status === "built");
 }
 
 export function isCardComingSoon(
@@ -315,7 +347,8 @@ export function isCardUnlocked(
   scenes: BookSceneEntry[] = scenesForBook(card.bookId),
 ): boolean {
   if (!isCardUnlockable(card, scenes) || !card.sceneId) return false;
-  return completedSceneIds.includes(card.sceneId);
+  const unlockId = unlockSceneIdFor(card, scenes);
+  return Boolean(unlockId && completedSceneIds.includes(unlockId));
 }
 
 export type CardState = "unlocked" | "locked" | "coming-soon";
@@ -333,6 +366,14 @@ export function cardsForScene(sceneId: string, bookId: string): CollectionCard[]
   return cardsForBook(bookId).filter((card) => card.sceneId === sceneId);
 }
 
+/** Cards earned by finishing this scene, including promise cards that unlock here. */
+export function cardsUnlockingOnScene(sceneId: string, bookId: string): CollectionCard[] {
+  const scenes = scenesForBook(bookId);
+  return cardsForBook(bookId).filter(
+    (card) => isCardUnlockable(card, scenes) && unlockSceneIdFor(card, scenes) === sceneId,
+  );
+}
+
 /** Cards that become earned when a scene is first marked complete. */
 export function cardsUnlockedByCompletingScene(
   sceneId: string,
@@ -340,8 +381,7 @@ export function cardsUnlockedByCompletingScene(
   bookId: string,
 ): CollectionCard[] {
   if (completedSceneIds.includes(sceneId)) return [];
-  const scenes = scenesForBook(bookId);
-  return cardsForScene(sceneId, bookId).filter((card) => isCardUnlockable(card, scenes));
+  return cardsUnlockingOnScene(sceneId, bookId);
 }
 
 export function completeScene(
@@ -536,6 +576,10 @@ export function unlockTarget(
   scenes: BookSceneEntry[] = scenesForBook(card.bookId),
 ): UnlockTarget {
   if (card.comingSoon) return { kind: "coming-soon" };
+  const unlockScene = sceneById(scenes, unlockSceneIdFor(card, scenes));
+  if (unlockScene && unlockScene.status === "built") {
+    return { kind: "route", href: `/scene/${unlockScene.id}`, label: unlockScene.title, via: "scene" };
+  }
   const scene = sceneForCard(card, scenes);
   if (scene && scene.status === "built") {
     return { kind: "route", href: `/scene/${scene.id}`, label: scene.title, via: "scene" };

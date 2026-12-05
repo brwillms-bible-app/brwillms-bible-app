@@ -73,8 +73,11 @@ describe("unlock reveal demo helpers", () => {
     expect(people.map((card) => card.id)).toContain("char-adam");
     const fall = cardsForUnlockRevealDemo("genesis", "the-fall");
     expect(fall.map((card) => card.id)).toEqual(
-      expect.arrayContaining(["moment-the-fruit-is-taken", "promise-the-first-promise"]),
+      expect.arrayContaining(["moment-the-fruit-is-taken"]),
     );
+    expect(fall.map((card) => card.id)).not.toContain("promise-the-first-promise");
+    const dayOne = cardsForUnlockRevealDemo("genesis", "creation-light");
+    expect(dayOne.map((card) => card.id)).toContain("promise-the-first-promise");
     const flood = cardsForUnlockRevealDemo("genesis", "the-flood");
     expect(flood.map((card) => card.id).sort()).toEqual(["moment-the-flood", "moment-two-by-two"]);
     expect(cardsForUnlockRevealDemo("genesis", "joseph-to-egypt").map((card) => card.id).sort()).toEqual(["char-joseph", "moment-joseph-to-egypt"]);

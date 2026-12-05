@@ -7,6 +7,7 @@ import {
   cardState,
   cardsForBook,
   cardsForScene,
+  cardsUnlockingOnScene,
   cardsUnlockedByCompletingScene,
   characterCards,
   cardsForCollectionFilter,
@@ -103,7 +104,7 @@ describe("Genesis collection cards", () => {
   });
 
   it("unlocks cards only after a built scene is completed", () => {
-    const first = cardsForScene("creation-light", bookId);
+    const first = cardsUnlockingOnScene("creation-light", bookId);
     expect(first.length).toBeGreaterThan(0);
     expect(first.every((c) => isCardUnlockable(c))).toBe(true);
     expect(first.every((c) => !isCardUnlocked(c, []))).toBe(true);
@@ -124,13 +125,15 @@ describe("Genesis collection cards", () => {
     const after = completeScene([], "abram-in-egypt", "genesis");
     expect(after.newlyUnlocked.map((c) => c.id)).not.toContain("char-pharaoh");
     expect(later.every((c) => cardState(c, ["abram-in-egypt"]) === "coming-soon")).toBe(true);
-    // The Genesis 50:20 promise now unlocks on meant-for-good, not joseph-to-egypt.
+    // Promise cards unlock from the book's first scene (5 Dec 2026), not the later story scene.
     const promise = cardsForBook(bookId).find((c) => c.id === "promise-meant-for-good")!;
     expect(isCardUnlockable(promise)).toBe(true);
     const egypt = completeScene([], "joseph-to-egypt", "genesis");
     expect(egypt.newlyUnlocked.map((c) => c.id)).not.toContain("promise-meant-for-good");
     const good = completeScene([], "meant-for-good", "genesis");
-    expect(good.newlyUnlocked.map((c) => c.id)).toContain("promise-meant-for-good");
+    expect(good.newlyUnlocked.map((c) => c.id)).not.toContain("promise-meant-for-good");
+    const firstScene = completeScene([], "creation-light", "genesis");
+    expect(firstScene.newlyUnlocked.map((c) => c.id)).toContain("promise-meant-for-good");
   });
 
   it("leaves later built-scene cards locked in the demo mixed state", () => {
@@ -180,7 +183,7 @@ describe("collection progress persistence", () => {
     expect(hook).toContain("visibilitychange");
     expect(hook).toContain(String.raw`demo === "unlock-some"`);
     expect(hook).toContain("mergeCompletedSceneIds");
-    expect(scene).toContain("recordCompletedScenes(sceneIds)");
+    expect(scene).toContain("recordCompletedScenes([sceneId])");
     expect(collection).toContain("recordCompletedScenes(sceneIds)");
     expect(collection).toContain("Reset preview collection");
   });

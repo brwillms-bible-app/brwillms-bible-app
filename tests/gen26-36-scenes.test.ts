@@ -132,7 +132,9 @@ describe("Genesis 26–36 scenes", () => {
       expect(cards.map((c) => c.id).sort(), id).toEqual([...EXPECTED_CARDS[id]].sort());
       expect(cards.every((c) => isCardUnlockable(c) && !c.comingSoon)).toBe(true);
       const result = completeScene(completed, id, "genesis");
-      expect(result.newlyUnlocked.map((c) => c.id).sort()).toEqual([...EXPECTED_CARDS[id]].sort());
+      expect(result.newlyUnlocked.map((c) => c.id).sort()).toEqual(
+        EXPECTED_CARDS[id].filter((cid) => !cid.startsWith("promise-")).sort(),
+      );
       completed = result.completedSceneIds;
       for (const card of cards) {
         const front = cardFrontVisual(card);
@@ -141,7 +143,7 @@ describe("Genesis 26–36 scenes", () => {
       }
     }
     const counts = collectionCounts(visibleCardsForBook("genesis"), completed);
-    expect(counts).toMatchObject({ earned: 72, collectible: 91, comingSoon: 0, total: 91 });
+    expect(counts).toMatchObject({ earned: 73, collectible: 91, comingSoon: 0, total: 91 });
   });
 
   it("computes dashboard totals from data when Genesis 1–50 is complete", () => {

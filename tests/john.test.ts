@@ -429,8 +429,11 @@ describe("John cards and Journey characters", () => {
     expect(read("src/components/collection/CollectionClient.tsx")).toContain('bookId = "all"');
     const done = completeScene([], "the-woman-at-the-well", "john");
     expect(done.newlyUnlocked.map((c) => c.id)).toEqual(
-      expect.arrayContaining(["char-samaritan-woman", "promise-living-water", "place-jacobs-well"]),
+      expect.arrayContaining(["char-samaritan-woman", "place-jacobs-well"]),
     );
+    expect(done.newlyUnlocked.map((c) => c.id)).not.toContain("promise-living-water");
+    const first = completeScene([], "the-word-became-flesh", "john");
+    expect(first.newlyUnlocked.map((c) => c.id)).toContain("promise-living-water");
     expect(getRawBookIndex("john")!.cast.find((p) => p.id === "jesus")?.sceneIds.length).toBeGreaterThan(5);
   });
 });

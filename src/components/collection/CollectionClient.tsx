@@ -10,6 +10,7 @@ import {
   preferCollectionBook,
   sceneForCard,
   scenesForBook,
+  unlockSceneIdFor,
   visibleCardsForBook,
   type CollectionCard,
 } from "@/lib/cards";
@@ -110,7 +111,7 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
 
   useEffect(() => {
     if (!revealDemo.active) return;
-    const sceneIds = demoCards.map((card) => card.sceneId).filter((id): id is string => Boolean(id));
+    const sceneIds = [...new Set(demoCards.map((card) => unlockSceneIdFor(card)).filter((id): id is string => Boolean(id)))];
     if (sceneIds.length > 0) recordCompletedScenes(sceneIds);
     setDemoReveal(true);
   }, [revealDemo.active, demoCards, recordCompletedScenes]);

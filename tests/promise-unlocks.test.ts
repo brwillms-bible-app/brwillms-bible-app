@@ -1,0 +1,88 @@
+import { describe, expect, it } from "vitest";
+import {
+  EXODUS_PROMISE_UNLOCK_SCENE_ID,
+  allCollectionCards,
+  cardsForScene,
+  cardsUnlockingOnScene,
+  completeScene,
+  isCardUnlockable,
+  isCardUnlocked,
+  scenesForBook,
+  unlockSceneIdFor,
+  unlockTarget,
+  type CollectionCard,
+} from "@/lib/cards";
+
+const FIRST_SCENE: Record<string, string> = {
+  genesis: "creation-light",
+  john: "the-word-became-flesh",
+  leviticus: "called-from-the-tent",
+  ruth: "to-moab",
+};
+
+function promises(): CollectionCard[] {
+  return allCollectionCards().filter((card) => card.type === "promise");
+}
+
+describe("promise card unlocks (5 Dec 2026 decision)", () => {
+  it("keeps all 46 promise cards visible and unlockable", () => {
+    const cards = promises();
+    expect(cards).toHaveLength(46);
+    expect(cards.every((card) => isCardUnlockable(card))).toBe(true);
+    expect(cards.every((card) => !isCardUnlocked(card, []))).toBe(true);
+  });
+
+  it("unlocks promise cards from the book's first scene, and Exodus from the burning bush", () => {
+    const byBook = new Map<string, CollectionCard[]>();
+    for (const card of promises()) {
+      const list = byBook.get(card.bookId) ?? [];
+      list.push(card);
+      byBook.set(card.bookId, list);
+    }
+
+    for (const [bookId, cards] of byBook) {
+      const expected = bookId === "exodus" ? EXODUS_PROMISE_UNLOCK_SCENE_ID : FIRST_SCENE[bookId];
+      expect(expected, bookId).toBeDefined();
+      expect(scenesForBook(bookId)[0]?.id, bookId).toBe(
+        bookId === "exodus" ? "exodus-israel-in-egypt" : expected,
+      );
+      for (const card of cards) {
+        expect(unlockSceneIdFor(card), card.id).toBe(expected);
+        expect(isCardUnlocked(card, [expected]), card.id).toBe(true);
+        const target = unlockTarget(card);
+        expect(target.kind, card.id).toBe("route");
+        if (target.kind === "route") {
+          expect(target.href, card.id).toBe(`/scene/${expected}`);
+        }
+      }
+
+      const unlocked = completeScene([], expected!, bookId).newlyUnlocked.map((card) => card.id);
+      for (const card of cards) {
+        expect(unlocked, card.id).toContain(card.id);
+      }
+    }
+  });
+
+  it("does not wait for the later story scene, and keeps that scene as the card's story home", () => {
+    const later = promises().filter((card) => card.sceneId && card.sceneId !== unlockSceneIdFor(card));
+    expect(later.length).toBeGreaterThan(0);
+    for (const card of later) {
+      expect(isCardUnlocked(card, [card.sceneId!]), card.id).toBe(false);
+      expect(completeScene([], card.sceneId!, card.bookId).newlyUnlocked.map((c) => c.id)).not.toContain(
+        card.id,
+      );
+      expect(cardsForScene(card.sceneId!, card.bookId).map((c) => c.id)).toContain(card.id);
+      expect(cardsUnlockingOnScene(card.sceneId!, card.bookId).map((c) => c.id)).not.toContain(card.id);
+    }
+
+    expect(completeScene([], "meant-for-good", "genesis").newlyUnlocked.map((c) => c.id)).not.toContain(
+      "promise-meant-for-good",
+    );
+    expect(
+      completeScene([], "creation-light", "genesis").newlyUnlocked.map((c) => c.id),
+    ).toContain("promise-meant-for-good");
+    expect(
+      completeScene([], "exodus-israel-in-egypt", "exodus").newlyUnlocked.map((c) => c.id),
+    ).not.toContain("promise-i-am-who-i-am");
+  });
+});

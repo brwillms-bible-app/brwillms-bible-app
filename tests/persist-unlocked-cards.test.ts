@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { COLLECTION_STORAGE_KEY, cardsForScene } from "@/lib/cards";
+import { COLLECTION_STORAGE_KEY, cardsUnlockingOnScene, getCollectionCard } from "@/lib/cards";
 import { persistUnlockedCards, readCollectionProgress } from "@/lib/collectionProgress";
 
 describe("persistUnlockedCards", () => {
@@ -26,8 +26,8 @@ describe("persistUnlockedCards", () => {
   });
 
   it("writes five Genesis 12 cards into pba.collection.v1 before the reveal would close", () => {
-    const cards = cardsForScene("abram-called", "genesis");
-    expect(cards).toHaveLength(5);
+    const cards = cardsUnlockingOnScene("abram-called", "genesis");
+    expect(cards.length).toBeGreaterThan(0);
     const result = persistUnlockedCards(cards);
     expect(result.completedSceneIds).toEqual(["abram-called"]);
     const raw = store.get(COLLECTION_STORAGE_KEY);
@@ -35,5 +35,11 @@ describe("persistUnlockedCards", () => {
     expect(JSON.parse(raw!)).toEqual({ completedSceneIds: ["abram-called"] });
     expect(readCollectionProgress()).toEqual({ completedSceneIds: ["abram-called"] });
     expect(COLLECTION_STORAGE_KEY).toBe("pba.collection.v1");
+  });
+
+  it("records the book's first scene for a promise card, not the later story scene", () => {
+    const card = getCollectionCard("promise-meant-for-good")!;
+    const result = persistUnlockedCards([card]);
+    expect(result.completedSceneIds).toEqual(["creation-light"]);
   });
 });

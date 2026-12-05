@@ -1,6 +1,6 @@
 "use client";
 
-import { COLLECTION_STORAGE_KEY } from "@/lib/cards";
+import { COLLECTION_STORAGE_KEY, unlockSceneIdFor, type CollectionCard } from "@/lib/cards";
 
 export interface CollectionProgress {
   completedSceneIds: string[];
@@ -27,8 +27,14 @@ export function mergeCompletedSceneIds(
   return next;
 }
 
-export function sceneIdsForCards(cards: { sceneId?: string | null }[]): string[] {
-  return mergeCompletedSceneIds([], cards.map((card) => card.sceneId ?? ""));
+export function sceneIdsForCards(cards: Array<{ sceneId?: string | null } & Partial<CollectionCard>>): string[] {
+  return mergeCompletedSceneIds(
+    [],
+    cards.map((card) => {
+      if (card.type === "promise") return unlockSceneIdFor(card as CollectionCard) ?? card.sceneId ?? "";
+      return card.sceneId ?? "";
+    }),
+  );
 }
 
 function notifyProgressChange(): void {
@@ -79,7 +85,7 @@ export function clearCollectionProgress(): void {
 }
 
 /** Merge scene ids for earned cards into pba.collection.v1 before the reveal closes. */
-export function persistUnlockedCards(cards: { sceneId?: string | null }[]): CollectionProgress {
+export function persistUnlockedCards(cards: Array<{ sceneId?: string | null } & Partial<CollectionCard>>): CollectionProgress {
   const current = readCollectionProgress();
   const next = { completedSceneIds: mergeCompletedSceneIds(current.completedSceneIds, sceneIdsForCards(cards)) };
   writeCollectionProgress(next);

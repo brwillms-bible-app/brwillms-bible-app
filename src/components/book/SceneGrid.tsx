@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { BookSceneEntry } from "@/lib/books";
 import { SceneStatusPills } from "@/components/SceneStatusCard";
 import { useSceneProgress } from "@/components/useSceneProgress";
+import { useLastReadScene } from "@/components/useLastReadScene";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
 import { readableTextHref } from "@/lib/plainReading";
 import { useCollectionProgress } from "@/components/collection/useCollectionProgress";
@@ -23,6 +24,7 @@ export function SceneGrid({
 }) {
   const highlight = highlightedIds ? new Set(highlightedIds) : null;
   const genesisProgress = useSceneProgress();
+  const lastRead = useLastReadScene();
   const bookProgress = useCollectionProgress(bookSlug);
   const isGenesis = bookSlug === "genesis";
   const ready = isGenesis ? genesisProgress.ready : bookProgress.ready;
@@ -53,6 +55,7 @@ export function SceneGrid({
           const emphasized = highlight?.has(scene.id);
           const done = ready && choice.earnedSceneIds.includes(scene.id);
           const next = ready && choice.nextSceneId === scene.id;
+          const last = lastRead.ready && scene.status === "built" && lastRead.sceneId === scene.id;
           const img = (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -65,7 +68,7 @@ export function SceneGrid({
               {img}
               <div className="hub-card-body">
                 {scene.status === "built" ? (
-                  <SceneStatusPills done={done} next={next} />
+                  <SceneStatusPills done={done} next={next} last={last} />
                 ) : (
                   <span className="pill status-chip soon">Coming soon</span>
                 )}
@@ -77,7 +80,7 @@ export function SceneGrid({
               </div>
             </>
           );
-          const className = `hub-card${emphasized ? " highlighted" : ""}${done ? " is-done" : ""}${next ? " is-next" : ""}`;
+          const className = `hub-card${emphasized ? " highlighted" : ""}${done ? " is-done" : ""}${next ? " is-next" : ""}${last ? " is-last-read" : ""}`;
           const chapter = Number((scene.canonicalRef ?? scene.reference ?? "").match(/(\d+)/)?.[1] ?? 0);
           const textHref = scene.status === "coming-soon" ? readableTextHref(bookSlug, chapter || 1) : undefined;
           return (

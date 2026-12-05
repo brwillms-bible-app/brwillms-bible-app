@@ -56,7 +56,7 @@ describe("official BSB Genesis 1–3", () => {
     expect(chapter).toContain("`${hub}/${prev}`");
     expect(chapter).toContain("ScripturePane");
     expect(fs.readFileSync(path.join(root, "src/components/scripture/ScripturePane.tsx"), "utf8")).toContain("BsbPublicDomainNote");
-    expect(hub).toContain("GenesisCarousel");
+    expect(hub).toContain("BookHubClient");
     expect(chapter).toContain("bundledBookBySlug");
     expect(provider).toContain('name: "Berean Standard Bible"');
     expect(provider).not.toMatch(/\(stub\)/);

@@ -108,7 +108,7 @@ describe("active book selection", () => {
 });
 
 describe("home story focus wiring", () => {
-  it("puts the active book, Start/Continue, and that book's carousel above the collapsed OT summaries", () => {
+  it("puts the active book, Start/Continue, and Start/Continue above the collapsed OT summaries", () => {
     const home = src("src/app/page.tsx");
     const focus = src("src/components/HomeStoryFocus.tsx");
     const combined = `${home}\n${focus}`;
@@ -116,8 +116,7 @@ describe("home story focus wiring", () => {
     expect(home.indexOf("<HomeStoryFocus")).toBeLessThan(home.indexOf("<OtBookSynopses"));
     expect(focus).toContain("<HomeDashboard");
     expect(focus).toContain("<ContinueCard");
-    expect(focus).toContain("<GenesisCarousel");
-    expect(focus).toContain("book.slides");
+    expect(focus).not.toContain("<GenesisCarousel");
     expect(focus).toContain("book.ctaLabel");
     expect(focus).toContain('data-testid="home-active-book"');
     expect(focus).toContain('data-testid="home-start-the-story"');

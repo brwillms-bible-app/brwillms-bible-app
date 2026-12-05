@@ -92,7 +92,7 @@ describe("Book Media section", () => {
     const hub = page.indexOf("<BookHubClient");
     const media = page.indexOf("<MediaSection");
     expect(glance).toBeGreaterThan(-1);
-    expect(glance).toBeLessThan(page.indexOf("<GenesisCarousel"));
+    expect(glance).toBeLessThan(page.indexOf("<BookIntroCard"));
     expect(media).toBeGreaterThan(hub);
   });
 });

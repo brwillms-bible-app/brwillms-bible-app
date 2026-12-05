@@ -57,15 +57,15 @@ describe("per-book hub conformance", () => {
     expect(verses!.map((v) => v.text).join(" ")).toBe(g!.keyVerse.text);
   });
 
-  it("places Glance above the carousel and Media below the hub", () => {
+  it("places Glance above the intro card and Media below the hub (no scene picker)", () => {
     const page = src("src/app/book/[slug]/page.tsx");
     const glance = page.indexOf("<BookGlance");
-    const carousel = page.indexOf("<GenesisCarousel");
+    const intro = page.indexOf("<BookIntroCard");
     const hub = page.indexOf("<BookHubClient");
     const media = page.indexOf("<MediaSection");
     expect(glance).toBeGreaterThan(-1);
-    expect(carousel).toBeGreaterThan(glance);
-    expect(hub).toBeGreaterThan(carousel);
+    expect(intro).toBeGreaterThan(glance);
+    expect(hub).toBeGreaterThan(intro);
     expect(media).toBeGreaterThan(hub);
   });
 

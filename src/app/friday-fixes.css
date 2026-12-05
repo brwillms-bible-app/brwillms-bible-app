@@ -210,7 +210,8 @@ html[data-home] .topbar { grid-template-areas: ". nav gear"; }
 .scene-next-ribbon { display: none !important; }
 .scene-status-pills { display: inline-flex; flex-wrap: wrap; gap: 6px; margin: 0 0 4px; }
 .scene-read-pill,
-.scene-next-pill {
+.scene-next-pill,
+.scene-last-pill {
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -225,6 +226,13 @@ html[data-home] .topbar { grid-template-areas: ". nav gear"; }
 .scene-next-pill { background: var(--accent2, #2f6f6a); color: #fffcf6; border: 1px solid transparent; }
 html[data-theme="night"] .scene-read-pill,
 html[data-palette="night"] .scene-read-pill { color: #9dc0be; border-color: #9dc0be; background: transparent; }
+/* "Last read": the scene the reader opened most recently, marked in the list (gold, with a teal card edge). */
+.scene-last-pill { background: #f6e7b8; color: #5c4410; border: 1px solid #c9a24a; }
+.scene-last-pill > span { font-size: 0.6rem; }
+html[data-theme="night"] .scene-last-pill,
+html[data-palette="night"] .scene-last-pill { background: transparent; color: #e6c978; border-color: #c9a24a; }
+.hub-card.is-last-read,
+.scene-card.is-last-read { border-color: var(--accent2, #2f6f6a); box-shadow: 0 5px 0 var(--accent2, #2f6f6a); }
 .scene-card-status { display: block; padding: 0 12px 10px; }
 .scene-card-status:empty { display: none; }
 .scene-card { position: relative; }
@@ -232,13 +240,11 @@ html[data-palette="night"] .scene-read-pill { color: #9dc0be; border-color: #9dc
 .hub-card:hover,
 .hub-card-link:hover { transform: none; }
 .scene-card,
-.hub-card,
-.genesis-carousel-card { transition: transform 0.12s ease, box-shadow 0.12s ease; }
+.hub-card { transition: transform 0.12s ease, box-shadow 0.12s ease; }
 .scene-card:active,
-.hub-card:active,
-.genesis-carousel-card:active { transform: scale(0.985); box-shadow: 0 2px 0 var(--shadow); }
+.hub-card:active { transform: scale(0.985); box-shadow: 0 2px 0 var(--shadow); }
 @media (prefers-reduced-motion: reduce) {
-  .scene-card:active, .hub-card:active, .genesis-carousel-card:active { transform: none; }
+  .scene-card:active, .hub-card:active { transform: none; }
 }
 
 /* ---------- Trading cards: no labels on art; full-size cards get a band above the art ---------- */

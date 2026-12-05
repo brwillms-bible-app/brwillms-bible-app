@@ -9,7 +9,6 @@ import { TodayReadingCard } from "@/components/plans/TodayReadingCard";
 import { useReadingPlan } from "@/components/plans/useReadingPlan";
 import { bookSlug, displayBookName } from "@/lib/readingPlans";
 import { readableTextHref } from "@/lib/plainReading";
-import { GenesisCarousel } from "@/components/GenesisCarousel";
 import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
 import { BrowseAllScenes } from "@/components/BrowseAllScenes";
 import {
@@ -213,9 +212,7 @@ export function HomeStoryFocus({
         >
           <CarouselBookLabel book={book} style={labelStyle} />
           <RecentBooksNav currentSlug={book.slug} recent={recent} />
-          {book.hasScenes ? (
-            <GenesisCarousel key={book.slug} slides={book.slides} label={`${book.name} scenes`} />
-          ) : book.hasChapterReader ? (
+          {book.hasScenes ? null : book.hasChapterReader ? (
             <p className="home-book-coming" data-testid="home-book-chapters">
               {book.name} can be read by chapter. Listen appears on a chapter only after it has been
               recorded

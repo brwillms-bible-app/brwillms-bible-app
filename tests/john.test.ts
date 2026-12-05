@@ -505,9 +505,9 @@ describe("Home and hub support for John", () => {
     expect(read("src/components/NtBookSynopses.tsx")).toContain("useState(false)");
   });
 
-  it("gives the John hub a carousel and John-specific labels", () => {
+  it("gives the John hub John-specific labels (the scene picker is gone; the list below is the way in)", () => {
     const hub = read("src/app/book/[slug]/page.tsx");
-    expect(hub).toContain("builtScenesInStoryOrder(book)");
+    expect(hub).not.toContain("GenesisCarousel");
     const client = read("src/components/book/BookHubClient.tsx");
     expect(client).toContain("scopeLabelForBook(book.slug)");
     expect(scopeLabelForBook("john")).toBe(JOHN_SCOPE_LABEL);

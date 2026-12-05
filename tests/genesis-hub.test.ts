@@ -168,8 +168,9 @@ describe("Genesis hub wiring", () => {
     const hubClient = src("src/components/book/BookHubClient.tsx");
     expect(page).toMatch(/getBookIndex\(slug\)/);
     expect(hubClient).toContain("ContinueCard");
-    expect(page).toContain("GenesisCarousel");
-    expect(src("src/app/page.tsx") + src("src/components/HomeStoryFocus.tsx")).toContain("GenesisCarousel");
+    expect(page).toContain("BookHubClient");
+    expect(page).not.toContain("GenesisCarousel");
+    expect(src("src/app/page.tsx") + src("src/components/HomeStoryFocus.tsx")).not.toContain("GenesisCarousel");
     expect(home).toMatch(/\{book\}/);
     expect(home).not.toMatch(/See all of \{book\}/);
     expect(home).toMatch(/hubHrefForBook/);

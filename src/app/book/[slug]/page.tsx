@@ -4,9 +4,6 @@ import { maps, routes } from "@/lib/content";
 import { BookHubClient } from "@/components/book/BookHubClient";
 import { BookIntroCard } from "@/components/BookIntroCard";
 import { SetPalette } from "@/components/SetPalette";
-import { GenesisCarousel } from "@/components/GenesisCarousel";
-import { bookCarouselSlides } from "@/lib/genesisCarousel";
-import { builtScenesInStoryOrder } from "@/lib/books";
 import { paletteForBookSlug } from "@/lib/palette";
 import { BookGlance } from "@/components/book/BookGlance";
 import { MediaSection } from "@/components/book/MediaSection";
@@ -41,21 +38,6 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
         <div className="hub-hero-body">
           <BookGlance glance={book.glance} bookSlug={book.slug} intro={intro} />
           <p className="hub-focus">{intro.focus}</p>
-          {book.slug === "genesis" ? (
-            <GenesisCarousel />
-          ) : (
-            <GenesisCarousel
-              label={`${book.name} scenes`}
-              slides={bookCarouselSlides(
-                builtScenesInStoryOrder(book).map((s) => ({
-                  id: s.id,
-                  title: s.title,
-                  passage: s.reference,
-                  image: s.thumbnail,
-                })),
-              )}
-            />
-          )}
           <BookIntroCard name={book.name} intro={intro} />
         </div>
       </header>

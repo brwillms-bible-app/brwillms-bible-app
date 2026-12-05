@@ -54,6 +54,9 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
   const foundAudio = !isPreview && scene && provider.id !== "esv" ? findSceneAudio(scene.passage) : undefined;
   // The old single-voice John 21 voice test is not scene narration (Jesus' voice is still Barry's call).
   const audio = foundAudio && !foundAudio.entry.id.endsWith("-voice-test") ? foundAudio : undefined;
+  // Luke scene pages: chapters 1-12 reuse the existing recordings; chapters 13-24 are text-only with no Listen control
+  // and no "coming" note, because no recordings are planned yet (audio is decoupled from the web work).
+  const noListen = bookSlug === "luke" && !audio;
   // Scenes without a recording still mark who speaks (Genesis 4–10 scripts) so the LORD's words show in bold blue.
   const speechClip = audio && "clip" in audio ? audio.clip : undefined;
   const speechSegments =
@@ -114,6 +117,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
           passage={scene!.passage}
           image={scene!.image || undefined}
           textOnly={textOnly}
+          noListen={noListen}
           title={scene!.title}
           duration={scene!.duration}
           provider={provider}

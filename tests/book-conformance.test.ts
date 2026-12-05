@@ -108,7 +108,8 @@ describe("per-book hub conformance", () => {
     const built = book.scenes.filter((s) => s.status === "built");
     for (const scene of built) {
       // Text-only books: no art file yet; the scene page renders the coded "Art coming" slot.
-      if (book.textOnly && !scene.thumbnail) continue;
+      // Luke scene pages have no paintings yet either (John coexist model, art pass later).
+      if ((book.textOnly || book.slug === "luke") && !scene.thumbnail) continue;
       expect(scene.thumbnail, scene.id).toBeTruthy();
       const file = path.join(root, "public", scene.thumbnail.replace(/^\//, ""));
       expect(fs.existsSync(file), `${book.slug} ${scene.id} ${scene.thumbnail}`).toBe(true);

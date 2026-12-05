@@ -56,6 +56,8 @@ interface Props {
   image?: string;
   /** Text-only book: no narration audio exists, so the Listen control is replaced by a quiet note. */
   textOnly?: boolean;
+  /** No recording exists for this scene and none is promised: render no Listen control and no audio placeholder. */
+  noListen?: boolean;
   title: string;
   duration: number;
   provider: ProviderInfo;
@@ -109,6 +111,7 @@ export function ScenePlayer({
   passage,
   image,
   textOnly = false,
+  noListen = false,
   title,
   duration,
   provider,
@@ -455,7 +458,7 @@ export function ScenePlayer({
           </div>
         )}
         <div className="art-controls" data-testid="art-controls">
-          {textOnly && !hasNarration ? (
+          {noListen && !hasNarration ? null : textOnly && !hasNarration ? (
             <p className="fineprint scene-text-only-note" data-testid="scene-text-only">Read along below. Narration for this book is coming later.</p>
           ) : (
           <button

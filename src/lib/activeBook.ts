@@ -107,11 +107,17 @@ function ctaForBook(
   // Chapter pages stay available via startChapterHref. Home opens a scene or readable text, not audio.
   const firstScene = book.scenes[0];
   const textHref = readableTextHref(book.slug, 1);
-  const startHref = firstScene ? `/scene/${firstScene.id}` : (textHref ?? `/book/${book.slug}/1`);
+  // Luke keeps its home CTA on the chapter reader (chapters 1-12 have chapter recordings) even now that it has scene pages.
+  const startHref =
+    book.slug === "luke"
+      ? `/book/luke/1`
+      : firstScene
+        ? `/scene/${firstScene.id}`
+        : (textHref ?? `/book/${book.slug}/1`);
   const startLabel =
     book.slug === "genesis"
       ? "Begin with Genesis"
-      : firstScene
+      : firstScene && book.slug !== "luke"
         ? "Open the first scene"
         : `Begin with ${book.name}`;
   const ids = new Set(book.scenes.map((scene) => scene.id));

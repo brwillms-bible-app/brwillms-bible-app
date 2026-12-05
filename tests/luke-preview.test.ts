@@ -14,6 +14,10 @@ import {
 import { DIVINE_SPEAKERS, lukeScriptForChapter, speakerSegmentsForChapter } from "@/lib/scenes/narrationScripts";
 import { findChapterAudio, findAudioEntry, staticSpeechFile } from "@/lib/speech/audioMap";
 import { reconstructBsbText } from "@/lib/speech/segments";
+import { findSceneAudio } from "@/lib/speech/chapterClip";
+import { getScene } from "@/lib/content";
+import { sceneTeaching } from "@/lib/sceneTeaching";
+import { isPlayableSceneInV1Nav } from "@/lib/v1Scope";
 
 const root = path.join(__dirname, "..");
 const publicAudio = path.join(root, "public/audio");
@@ -74,7 +78,8 @@ describe("Luke private preview: official BSB text and listen on chapters 1–12 
     const luke = resolveActiveBook({ focusedBookId: "luke" });
     expect(luke.slug).toBe("luke");
     expect(luke.hasChapterReader).toBe(true);
-    expect(luke.hasScenes).toBe(false);
+    // Luke now has scene pages (John coexist model), but the home CTA still opens the chapter reader.
+    expect(luke.hasScenes).toBe(true);
     expect(luke.ctaHref).toBe("/book/luke/1");
     expect(luke.hubHref).toBe("/book/luke");
     expect(getBookIndex("luke")?.name).toBe("Luke");
@@ -88,5 +93,65 @@ describe("Luke private preview: official BSB text and listen on chapters 1–12 
     const first = findAudioEntry("Luke 1:1-4");
     expect(first?.entry.kind).toBe("tts-segments");
     expect("file" in (first?.entry ?? {}) && staticSpeechFile(first!.entry)).toBe("/audio/luke-theophilus.m4a");
+  });
+});
+
+describe("Luke scene pages (John coexist model): audio reuse for 1–12, text only for 13–24", () => {
+  const lukeIndex = JSON.parse(fs.readFileSync(path.join(root, "src/data/books/luke.json"), "utf8")) as {
+    scenes: { id: string; reference: string; status: string; thumbnail: string }[];
+  };
+  const chapterOf = (ref: string) => Number(/^Luke (\d+):/.exec(ref)![1]);
+
+  it("adds all 83 scenes from the Luke narration scripts, in order, beside the chapter reader", () => {
+    const scripts = JSON.parse(fs.readFileSync(path.join(root, "src/data/narration-scripts/luke.json"), "utf8")) as {
+      scenes: { sceneId: string; passage: string }[];
+    };
+    expect(lukeIndex.scenes).toHaveLength(83);
+    expect(lukeIndex.scenes.map((s) => [s.id, s.reference])).toEqual(scripts.scenes.map((s) => [s.sceneId, s.passage]));
+    expect(lukeIndex.scenes.every((s) => s.status === "built")).toBe(true);
+    for (const s of lukeIndex.scenes) expect(getScene(s.id)?.book, s.id).toBe("Luke");
+    expect(fs.readFileSync(path.join(root, "src/components/book/BookHubClient.tsx"), "utf8")).toContain("ChapterIndex");
+  });
+
+  it("gives every Luke scene teaching: synopsis, Why it matters, and 5W+H", () => {
+    for (const s of lukeIndex.scenes) {
+      const t = sceneTeaching("luke", s.id);
+      expect(t, s.id).toBeDefined();
+      for (const field of ["synopsis", "whyItMatters", "when", "what", "why", "how"] as const) expect(t![field], `${s.id} ${field}`).toBeTruthy();
+      expect(t!.who.length, s.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("reuses the 45 existing scene recordings for chapters 1–12 without splitting or re-timing", () => {
+    const early = lukeIndex.scenes.filter((s) => chapterOf(s.reference) <= 12);
+    expect(early).toHaveLength(45);
+    for (const s of early) {
+      const found = findSceneAudio(s.reference);
+      expect(found, s.id).toBeDefined();
+      const file = staticSpeechFile(found!.entry);
+      expect(file, s.id).toBe(`/audio/${s.id}.m4a`);
+      expect(fs.existsSync(path.join(root, "public", file!)), file).toBe(true);
+    }
+  });
+
+  it("has no audio at all for chapters 13–24: no files, no lookups, no Listen control, no 'coming' note", () => {
+    const late = lukeIndex.scenes.filter((s) => chapterOf(s.reference) >= 13);
+    expect(late).toHaveLength(38);
+    for (const s of late) {
+      expect(findSceneAudio(s.reference), s.id).toBeUndefined();
+      expect(fs.existsSync(path.join(publicAudio, `${s.id}.m4a`)), s.id).toBe(false);
+    }
+    const page = fs.readFileSync(path.join(root, "src/app/scene/[id]/page.tsx"), "utf8");
+    expect(page).toContain('const noListen = bookSlug === "luke" && !audio;');
+    expect(page).toContain("noListen={noListen}");
+    const player = fs.readFileSync(path.join(root, "src/components/ScenePlayer.tsx"), "utf8");
+    expect(player).toContain("{noListen && !hasNarration ? null :");
+    expect((getBookIndex("luke") as { textOnly?: boolean } | undefined)?.textOnly).not.toBe(true);
+  });
+
+  it("keeps the hidden shepherds-angels scene out of navigation (it overlaps luke-nativity)", () => {
+    expect(isPlayableSceneInV1Nav({ id: "shepherds-angels" })).toBe(false);
+    expect(isPlayableSceneInV1Nav({ id: "luke-nativity" })).toBe(true);
+    expect(lukeIndex.scenes.some((s) => s.id === "shepherds-angels")).toBe(false);
   });
 });

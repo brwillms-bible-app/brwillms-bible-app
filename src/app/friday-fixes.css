@@ -729,6 +729,16 @@ html[data-theme="night"] .reader-bar { --reader-gold: #c9a24a; }
   border-color: var(--accent2, #2f6f6a);
 }
 html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510; }
+.reader-bar[data-status="buffering"] .reader-bar-label,
+.reader-bar[data-status="retrying"] .reader-bar-label { color: var(--text-secondary, var(--muted)); }
+.reader-bar[data-status="failed"] { border-color: #e5484d; }
+.reader-bar[data-status="failed"] .reader-bar-icon { color: #e5484d; animation: none; }
+@keyframes reader-bar-spin { to { transform: rotate(360deg); } }
+.reader-bar-spin { animation: reader-bar-spin 800ms linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .reader-bar-spin { animation: none; }
+}
+
 @keyframes reader-bar-enter {
   from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: translateY(0); }

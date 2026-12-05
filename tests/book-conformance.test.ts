@@ -36,7 +36,7 @@ describe("per-book hub conformance", () => {
   const books = enabledBooks();
 
   it("lists the illustrated books that are currently enabled", () => {
-    expect(books.map((b) => b.slug)).toEqual(["genesis", "john", "luke", "exodus", "leviticus", "ruth"]);
+    expect(books.map((b) => b.slug)).toEqual(["genesis", "john", "luke", "exodus", "leviticus", "numbers", "deuteronomy", "joshua", "judges", "ruth", "1-samuel", "2-samuel", "1-kings"]);
   });
 
   it.each(books.map((b) => [b.slug, b] as const))("%s glance is present and follows the template", (_slug, book) => {
@@ -100,13 +100,15 @@ describe("per-book hub conformance", () => {
     expect(hub).not.toContain('aria-label="Genesis maps"');
     expect(hub).toContain("switcherLabel");
     const withSwitcher = books.filter((b) => (b.overviewMapIds?.length ?? 0) > 1);
-    expect(withSwitcher.map((b) => b.slug)).toEqual(["genesis", "john", "exodus", "leviticus", "ruth"]);
+    expect(withSwitcher.map((b) => b.slug)).toEqual(["genesis", "john", "exodus", "leviticus", "numbers", "ruth"]);
   });
 
   it.each(books.map((b) => [b.slug, b] as const))("%s built scenes are 16:9 and cards are 5:7 with a known bookId", async (_slug, book) => {
     const sharp = (await import("sharp")).default;
     const built = book.scenes.filter((s) => s.status === "built");
     for (const scene of built) {
+      // Text-only books: no art file yet; the scene page renders the coded "Art coming" slot.
+      if (book.textOnly && !scene.thumbnail) continue;
       expect(scene.thumbnail, scene.id).toBeTruthy();
       const file = path.join(root, "public", scene.thumbnail.replace(/^\//, ""));
       expect(fs.existsSync(file), `${book.slug} ${scene.id} ${scene.thumbnail}`).toBe(true);
@@ -161,7 +163,7 @@ describe("per-book hub conformance", () => {
       const data = JSON.parse(fs.readFileSync(file, "utf8")) as { scenes?: { segments?: { speaker?: string }[] }[] };
       return data.scenes ?? [];
     });
-    if (DEFERRED_EMPTY_SCRIPTS.has(book.slug)) {
+    if (DEFERRED_EMPTY_SCRIPTS.has(book.slug) || book.textOnly) {
       expect(scenes, `${book.slug} LORD scripts still deferred`).toEqual([]);
       return;
     }

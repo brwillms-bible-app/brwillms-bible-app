@@ -13,14 +13,14 @@ describe("Emmaus branding", () => {
     expect(layout).toContain('applicationName: "Emmaus"');
     expect(layout).toContain('default: "Emmaus"');
     expect(layout).toContain('template: "%s · Emmaus"');
-    expect(layout).toContain('description: "A Journey with God"');
-    expect(layout).not.toContain("A Walk with God");
+    expect(layout).toContain('description: "A Walk with God"');
+    expect(layout).not.toContain("A Journey with God");
     expect(layout).toContain('siteName: "Emmaus"');
     expect(layout).toMatch(/openGraph:[\s\S]*title: "Emmaus"/);
     expect(layout).toMatch(/twitter:[\s\S]*title: "Emmaus"/);
     expect(layout).toContain('className="logo-name">Emmaus<');
-    expect(layout).toContain('className="logo-tagline">A Journey with God<');
-    expect(layout).toContain('aria-label="Emmaus, A Journey with God"');
+    expect(layout).toContain('className="logo-tagline">A Walk with God<');
+    expect(layout).toContain('aria-label="Emmaus, A Walk with God"');
     expect(layout).not.toMatch(OLD_NAME);
   });
 
@@ -29,7 +29,7 @@ describe("Emmaus branding", () => {
     const collection = srcText("src/app/collection/page.tsx");
     const collectionHero = srcText("src/components/collection/CollectionHero.tsx");
     expect(home).toContain('<h1 className="hero-brand">Emmaus</h1>');
-    expect(home).toContain('className="hero-tagline">A Journey with God<');
+    expect(home).toContain('className="hero-tagline">A Walk with God<');
     expect(home).toContain('className="hero-explore">Explore the Bible, one picture at a time');
     expect(home).not.toMatch(/<h1>\s*Explore the Bible/);
     expect(home).not.toMatch(/<h1[^>]*>Explore/);
@@ -86,7 +86,7 @@ describe("Emmaus branding", () => {
     // Logo stays Emmaus; Genesis is not a header brand label.
     const header = layout.slice(layout.indexOf("<header"), layout.indexOf("</header>"));
     expect(header).toContain('className="logo-name">Emmaus<');
-    expect(header).toContain('className="logo-tagline">A Journey with God<');
+    expect(header).toContain('className="logo-tagline">A Walk with God<');
     expect(header).not.toMatch(/>\s*Genesis\s*</);
   });
 
@@ -126,7 +126,7 @@ describe("Emmaus branding", () => {
     const manifest = srcText("src/app/manifest.ts");
     expect(manifest).toContain('name: "Emmaus"');
     expect(manifest).toContain('short_name: "Emmaus"');
-    expect(manifest).toContain('description: "A Journey with God"');
+    expect(manifest).toContain('description: "A Walk with God"');
     expect(manifest).toContain('start_url: "/"');
     expect(manifest).toContain('display: "standalone"');
     expect(manifest).not.toMatch(OLD_NAME);

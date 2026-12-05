@@ -1,6 +1,16 @@
 import john from "@/data/scene-teaching/john.json";
+import exodus from "@/data/scene-teaching/exodus.json";
+import leviticus from "@/data/scene-teaching/leviticus.json";
+import numbers from "@/data/scene-teaching/numbers.json";
+import deuteronomy from "@/data/scene-teaching/deuteronomy.json";
+import ruth from "@/data/scene-teaching/ruth.json";
+import joshua from "@/data/scene-teaching/joshua.json";
+import firstKings from "@/data/scene-teaching/1-kings.json";
+import secondSamuel from "@/data/scene-teaching/2-samuel.json";
+import firstSamuel from "@/data/scene-teaching/1-samuel.json";
+import judges from "@/data/scene-teaching/judges.json";
 
-/** Our own words (commentary), never Scripture. Shown only for books Barry has approved (John first). */
+/** Our own words (commentary), never Scripture. Generated for OT books by scripts/books/build-teaching.py. */
 export interface SceneTeaching {
   synopsis: string;
   whyItMatters: string;
@@ -15,6 +25,16 @@ export interface SceneTeaching {
 
 const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
   john: (john as { scenes: Record<string, SceneTeaching> }).scenes,
+  exodus: (exodus as { scenes: Record<string, SceneTeaching> }).scenes,
+  leviticus: (leviticus as { scenes: Record<string, SceneTeaching> }).scenes,
+  numbers: (numbers as { scenes: Record<string, SceneTeaching> }).scenes,
+  deuteronomy: (deuteronomy as { scenes: Record<string, SceneTeaching> }).scenes,
+  ruth: (ruth as { scenes: Record<string, SceneTeaching> }).scenes,
+  joshua: (joshua as { scenes: Record<string, SceneTeaching> }).scenes,
+  "1-kings": (firstKings as { scenes: Record<string, SceneTeaching> }).scenes,
+  "2-samuel": (secondSamuel as { scenes: Record<string, SceneTeaching> }).scenes,
+  "1-samuel": (firstSamuel as { scenes: Record<string, SceneTeaching> }).scenes,
+  "judges": (judges as { scenes: Record<string, SceneTeaching> }).scenes,
 };
 
 /** Books whose scenes show the new synopsis, "Why it matters", and recap sections. */

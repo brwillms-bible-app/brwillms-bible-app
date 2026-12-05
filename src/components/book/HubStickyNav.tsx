@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type MouseEvent } from "react";
-import { activeHubSectionId, hubActivationLineY } from "@/lib/hubNavState";
+import { hubActivationLineY, resolveHubSectionId } from "@/lib/hubNavState";
 
 export const HUB_SECTIONS = [
   { id: "story-grid", label: "Scenes" },
@@ -79,7 +79,7 @@ export function HubStickyNav({
         const el = document.getElementById(s.id);
         if (el) sections.push({ id: s.id, top: el.getBoundingClientRect().top });
       }
-      const next = activeHubSectionId({
+      const next = resolveHubSectionId({
         sections,
         lineY: hubActivationLineY(window.innerHeight),
         currentId: activeRef.current,

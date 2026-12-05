@@ -5372,3 +5372,220 @@ html[data-theme="night"] .plan-day-list {
   width: 100%;
   max-width: 24rem;
 }
+
+
+/* ---------- My Album Explore (maps, timeline, portraits, genealogy) ---------- */
+.album-explore { margin: 0 0 2rem; }
+.album-explore-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 1.25rem;
+}
+.album-explore-nav .chip { min-height: 44px; }
+.album-explore-heading {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.45rem;
+  margin: 0 0 0.5rem;
+  color: var(--text, var(--ink));
+}
+.album-explore-lede { max-width: 70ch; margin: 0 0 1.1rem; }
+.album-explore-doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 12px;
+}
+.album-explore-door {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-height: 44px;
+  text-align: left;
+  padding: 16px;
+  border-radius: 16px;
+  border: 2px solid var(--border-strong, var(--border));
+  background: var(--panel, var(--card, #fff8ea));
+  color: var(--text, var(--ink));
+  cursor: pointer;
+  font: inherit;
+}
+.album-explore-door:hover,
+.album-explore-door:focus-visible {
+  border-color: var(--soft-border, #2f6f6a);
+}
+.album-explore-door:focus { outline: none; }
+.album-explore-door:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 2px;
+}
+.album-explore-door strong {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.2rem;
+  color: var(--text, var(--ink));
+}
+.album-explore-door-count {
+  font-weight: 700;
+  color: var(--accent, var(--soft-border, #2f6f6a));
+}
+.album-maps-layout {
+  display: grid;
+  gap: 20px;
+}
+@media (min-width: 900px) {
+  .album-maps-layout {
+    grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+.album-map-list,
+.album-map-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.album-map-book { margin: 0 0 16px; }
+.album-map-book-title {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.15rem;
+  margin: 0 0 8px;
+}
+.album-map-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+  text-align: left;
+  margin: 0 0 8px;
+  padding: 12px 14px;
+  min-height: 44px;
+  border-radius: 14px;
+  border: 2px solid var(--border, #c9b896);
+  background: var(--panel, var(--card, #fff8ea));
+  color: var(--text, var(--ink));
+  cursor: pointer;
+  font: inherit;
+}
+.album-map-item.is-active {
+  border-color: var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+}
+.album-map-item:focus { outline: none; }
+.album-map-item:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 2px;
+}
+.album-map-stage {
+  min-width: 0;
+}
+.album-map-stage-title {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+}
+.album-portrait-shelf { margin: 0 0 28px; }
+.album-portrait-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.album-portrait-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.album-portrait-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+.album-portrait-open:focus { outline: none; }
+.album-portrait-open:focus-visible .album-portrait-frame {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 3px;
+}
+.album-portrait-frame {
+  display: block;
+  aspect-ratio: 1;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--soft, #f2e2c1);
+  border: 2px solid var(--border, #c9b896);
+}
+.album-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.album-portrait-frame .card-silhouette {
+  width: 100%;
+  height: 100%;
+}
+.album-portrait-caption {
+  margin: 0;
+  font-weight: 700;
+  color: var(--text, var(--ink));
+}
+.album-portrait-meta {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--text-secondary, var(--muted));
+  font-size: 0.92rem;
+}
+.album-genealogy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+.album-genealogy-item h3 {
+  font-family: Georgia, "Palatino Linotype", serif;
+  margin: 0 0 4px;
+}
+.album-genealogy-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center top;
+  border-radius: 16px;
+  background: var(--soft, #f2e2c1);
+  margin: 10px 0;
+}
+.bible-timeline-page.is-embedded {
+  margin: 0;
+  padding: 0;
+}
+html[data-palette="night"] .album-explore-door,
+html[data-theme="night"] .album-explore-door,
+html[data-palette="night"] .album-map-item,
+html[data-theme="night"] .album-map-item,
+html[data-palette="night"] .album-portrait-frame,
+html[data-theme="night"] .album-portrait-frame,
+html[data-palette="night"] .album-genealogy-art,
+html[data-theme="night"] .album-genealogy-art {
+  background: var(--panel, #1c241c);
+  border-color: var(--border, #3d4a3d);
+}
+html[data-palette="night"] .album-map-item.is-active,
+html[data-theme="night"] .album-map-item.is-active {
+  background: var(--soft, #243024);
+  border-color: var(--soft-border, #c9a24a);
+}

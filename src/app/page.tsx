@@ -21,7 +21,7 @@ export default async function Home({
     <div className="home">
       <section className="hero">
         <h1 className="hero-brand">Emmaus</h1>
-        <p className="hero-tagline">A Walk with God</p>
+        <p className="hero-tagline">A Journey with God</p>
         <p className="hero-explore">Explore the Bible, one picture at a time</p>
         <Link href="/timeline" className="hub-btn secondary home-timeline-link" data-testid="home-timeline-link">
           Bible timeline

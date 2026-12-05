@@ -75,9 +75,9 @@ describe("Walking through [Book] heading", () => {
     const layout = src("src/app/layout.tsx");
     const header = layout.slice(layout.indexOf("<header"), layout.indexOf("</header>"));
     expect(header).toContain('className="logo-name">Emmaus<');
-    expect(header).toContain('className="logo-tagline">A Walk with God<');
+    expect(header).toContain('className="logo-tagline">A Journey with God<');
     expect(header).toContain("<HeaderWalkingThrough");
-    expect(header.indexOf('className="logo-tagline">A Walk with God<')).toBeLessThan(
+    expect(header.indexOf('className="logo-tagline">A Journey with God<')).toBeLessThan(
       header.indexOf("<HeaderWalkingThrough"),
     );
     expect(header).toContain('className="brand"');
@@ -132,9 +132,8 @@ describe("Journey tagline leftovers", () => {
   it("does not keep the old tagline in UI, metadata, or the readme", () => {
     const files = ["src/app/layout.tsx", "src/app/page.tsx", "README.md"];
     for (const rel of files) {
-      // Barry's decided tagline is "A Walk with God" (Nov 21-22); "A Journey with God" is the retired one.
-      expect(src(rel)).not.toContain("A Journey with God");
-      expect(src(rel)).not.toMatch(/a journey with God/i);
+      expect(src(rel)).not.toContain("A Walk with God");
+      expect(src(rel)).not.toMatch(/a walk with God/i);
     }
   });
 });

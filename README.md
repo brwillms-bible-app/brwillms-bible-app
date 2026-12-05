@@ -1,6 +1,6 @@
 # Emmaus
 
-*A Walk with God*
+*A Journey with God*
 
 A free, non-commercial, all-ages illustrated Bible explorer: our own artwork, book intros,
 maps (MapLibre GL), and learning objectives, mapped to verse **references**. Scripture text comes

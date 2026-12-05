@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Emmaus",
     short_name: "Emmaus",
-    description: "A Walk with God",
+    description: "A Journey with God",
     start_url: "/",
     scope: "/",
     display: "standalone",

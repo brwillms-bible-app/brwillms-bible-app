@@ -14,7 +14,7 @@ describe("Table of Nations is one interactive map", () => {
   it("draws the map with MapCanvas, shaded areas, and the thirteen pins from maps.json", () => {
     expect(nations).toContain("<MapCanvas");
     expect(nations).toContain("areas={areas}");
-    expect(nations).toContain("prominentPlaces=");
+    expect(nations).toContain("placePills");
     expect(nations).toContain('data-testid="nations-map"');
     expect(maps["table-of-nations"].places).toHaveLength(13);
     for (const place of maps["table-of-nations"].places) expect(place.note, place.name).toBeTruthy();
@@ -46,12 +46,18 @@ describe("Table of Nations is one interactive map", () => {
     for (const region of GENESIS_10_REGIONS) expect(region.outline.length).toBeGreaterThanOrEqual(3);
   });
 
-  it("highlights exactly the focus places and leaves the other pins quiet but named", () => {
-    expect(maps["table-of-nations"].focusPlaces).toHaveLength(3);
+  it("gives every place a rust pin and a bordered tappable pill, and no pill look on background names", () => {
     const canvas = src("src/components/MapCanvas.tsx");
-    expect(canvas).toContain("prominentPlaces");
-    expect(canvas).toContain('lab.classList.add("is-quiet")');
-    expect(src("src/app/globals.css")).toMatch(/\.map-label\.is-quiet/);
+    const css = src("src/app/globals.css");
+    expect(canvas).toContain("placePills");
+    expect(canvas).toContain('lab.className = "map-region-label map-place-pill"');
+    expect(canvas).toContain("marker.togglePopup()");
+    // The pill reuses the region-pill look; pins keep the default rust color (no per-family pin colors).
+    expect(canvas).not.toContain('setProperty("--pin"');
+    expect(css).toMatch(/\.map-place-pill\s*\{[^}]*pointer-events:\s*auto/);
+    // Area names stay plain, non-interactive lettering.
+    expect(canvas).toContain('el.className = "map-area-label"');
+    expect(css).toMatch(/\.map-area-label\s*\{[^}]*pointer-events:\s*none/);
   });
 });
 

@@ -11,7 +11,6 @@ import { MapLegend } from "@/components/MapLegend";
 const NATIONS_MAP_ID = "table-of-nations";
 
 /** The pin data tags each place with its family, e.g. "Javan (Japheth)". On the map the family is the shading, so names stay plain. */
-const familyOf = (name: string) => name.match(/\((Japheth|Ham|Shem)\)$/)?.[1];
 const plainName = (name: string) => name.replace(/\s*\((Japheth|Ham|Shem)\)$/, "");
 
 /**
@@ -34,11 +33,9 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
   );
   const markers = useMemo(() => {
     if (!map) return [];
-    const colorOf = new Map(GENESIS_10_REGIONS.map((region) => [region.son, region.color]));
-    const plain = map.places.map((place) => ({ ...place, name: plainName(place.name), color: colorOf.get(familyOf(place.name) ?? "") }));
+    const plain = map.places.map((place) => ({ ...place, name: plainName(place.name) }));
     return markersWithScenes(plain, bookSlug);
   }, [map, bookSlug]);
-  const prominentPlaces = useMemo(() => map?.focusPlaces?.map(plainName), [map]);
 
   return (
     <section className="card map nations-map" data-testid="nations-map" aria-labelledby="nations-map-heading">
@@ -47,7 +44,7 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
         <MapCanvas
           markers={markers}
           areas={areas}
-          prominentPlaces={prominentPlaces}
+          placePills
           crowded
           center={map.center}
           zoom={map.zoom}

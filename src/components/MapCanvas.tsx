@@ -82,8 +82,6 @@ export interface MapMarker {
   lng: number;
   lat: number;
   kind?: "start" | "end" | "stop";
-  /** Optional pin color (for example a family color); the default pin color is used when omitted. */
-  color?: string;
   /** Short note shown in the pin popup, e.g. "Boats came from here (John 6:23)". */
   note?: string;
   /** Related scenes listed in the pin popup. Omitted pins keep the plain note popup. */
@@ -111,10 +109,10 @@ interface Props {
    */
   areas?: MapArea[];
   /**
-   * On a crowded map, the 2-3 pins named here get the full name card. Every other pin still shows its
-   * name, but small and quiet (no card), so nothing is hidden and only a few labels stand out.
+   * Every place gets a bordered, tappable pill (the same style as the region pills, such as Egypt or
+   * Hill Country) next to its rust pin. Tapping the pill opens the same card as tapping the pin.
    */
-  prominentPlaces?: string[];
+  placePills?: boolean;
   /**
    * Crowded maps (many pins close together): pins get a slightly smaller tap area and are kept at least this
    * many pixels apart, so tapping the center of one pin always opens that pin and not its neighbor.
@@ -162,7 +160,7 @@ function collapseAttribution(container: HTMLElement) {
 }
 
 /** MapLibre GL JS map with markers and one or more dashed route lines. */
-export function MapCanvas({ markers, path, paths, regions, areas, prominentPlaces, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
+export function MapCanvas({ markers, path, paths, regions, areas, placePills, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const popupLayer = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
@@ -418,7 +416,6 @@ export function MapCanvas({ markers, path, paths, regions, areas, prominentPlace
           const el = document.createElement("button");
           el.type = "button";
           el.className = `map-pin ${p.kind ?? ""}${crowded ? " is-compact" : ""}`;
-          if (p.color) el.style.setProperty("--pin", p.color);
           el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name);
           el.setAttribute("aria-expanded", "false");
           el.title = p.note ? `${p.name}: ${p.note}` : p.name;
@@ -436,13 +433,24 @@ export function MapCanvas({ markers, path, paths, regions, areas, prominentPlace
           if (openPlace && !openedMarker && p.name === openPlace) {
             openedMarker = { marker: marker as unknown as NonNullable<typeof openedMarker>["marker"], pin, el, lng: p.lng, lat: p.lat };
           }
-          const lab = document.createElement("div");
+          const lab = document.createElement(placePills ? "button" : "div");
           lab.className = "map-label";
           lab.textContent = shortMapLabel(p.name);
           lab.setAttribute("aria-hidden", "true");
           lab.style.pointerEvents = "none";
           lab.style.visibility = "visible";
-          if (prominentPlaces?.length && !prominentPlaces.includes(p.name)) lab.classList.add("is-quiet");
+          if (placePills) {
+            // A real pill: same look as the region pills, tappable, but the pin stays the one keyboard/screen-reader control.
+            lab.className = "map-region-label map-place-pill";
+            (lab as HTMLButtonElement).type = "button";
+            lab.tabIndex = -1;
+            lab.style.pointerEvents = "auto";
+            lab.addEventListener("click", (event) => {
+              event.preventDefault();
+              event.stopPropagation();
+              if (popup) marker.togglePopup();
+            });
+          }
           if (popup) {
             popup.on("open", () => selectPlaced(marker));
             popup.on("close", () => setLabelSelected(lab, el, false));

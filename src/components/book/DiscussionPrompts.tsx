@@ -52,9 +52,8 @@ export function DiscussionPrompts({
       </div>
       {open && (
         <div id="hub-discuss-body">
-          <p className="pill draft-pill">Draft content</p>
           <p className="muted">
-            These short prompts are a first draft for talking about the story. They are not a quiz.
+            These short prompts are for talking about the story. They are not a quiz.
           </p>
           {objectives.length > 0 && (
             <div className="discuss-objectives">
@@ -69,7 +68,7 @@ export function DiscussionPrompts({
           {bookLevel.map((p) => (
             <blockquote key={p.id} className="discuss-prompt">
               <p>{p.prompt}</p>
-              <footer>Book-level prompt · draft</footer>
+              <footer>Book-level prompt</footer>
             </blockquote>
           ))}
           {perScene.map((p) => {
@@ -90,8 +89,7 @@ export function DiscussionPrompts({
                         {scene.title} ({scene.reference}) · coming soon
                       </>
                     )
-                  ) : null}{" "}
-                  · draft
+                  ) : null}
                 </footer>
               </blockquote>
             );

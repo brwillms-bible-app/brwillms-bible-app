@@ -11,7 +11,6 @@ import { ChapterScripture } from "@/components/ChapterScripture";
 import { RecordLastScene } from "@/components/RecordLastScene";
 import { StoryStepNav } from "@/components/StoryStepNav";
 import { PlanReadingEnd } from "@/components/plans/PlanReadingEnd";
-import { finishedChapterLabel } from "@/lib/readingPlans";
 import { findChapterAudio, staticSpeechFile } from "@/lib/speech/audioMap";
 import { speakerSegmentsForChapter } from "@/lib/scenes/narrationScripts";
 import { bsbBookChapter, bsbTextNotes, bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
@@ -93,7 +92,6 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         ariaLabel="Chapter"
         prev={prev ? { href: `${hub}/${prev}`, label: `${book.name} ${prev}` } : undefined}
         next={next ? { href: `${hub}/${next}`, label: `${book.name} ${next}` } : undefined}
-        finishedLabel={next ? finishedChapterLabel(book.name, n) : undefined}
       />
     </div>
   );

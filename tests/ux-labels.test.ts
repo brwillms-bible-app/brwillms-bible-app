@@ -212,10 +212,11 @@ describe("label confirmations from the review list", () => {
     expect(reveal).toContain("View My Album");
   });
 
-  it("places Finished Book n above the chapter-end Next", () => {
+  it("keeps Finished Book n as the plan-flow label, not above the chapter buttons", () => {
     expect(finishedChapterLabel("John", 2)).toBe("Finished John 2");
-    expect(src("src/app/book/[slug]/[chapter]/page.tsx")).toContain("finishedChapterLabel");
-    expect(src("src/components/StoryStepNav.tsx")).toContain("finishedLabel");
+    expect(src("src/components/plans/PlanReadingEnd.tsx")).toContain("finishedChapterLabel");
+    expect(src("src/app/book/[slug]/[chapter]/page.tsx")).not.toContain("finishedChapterLabel");
+    expect(src("src/components/StoryStepNav.tsx")).not.toContain("finishedLabel");
   });
 });
 

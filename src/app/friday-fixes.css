@@ -151,13 +151,9 @@ html[data-home] .topbar { grid-template-areas: ". nav gear"; }
   .scene-page .story-step-nav { gap: 4px; }
 }
 
-/* Previous / Next line up at the same height; the finished note sits above them. */
+/* Previous / Next line up at the same height. */
 .story-step-row { align-items: stretch; }
 .story-step-forward { justify-content: flex-end; }
-.story-step-finished {
-  text-align: center;
-  width: 100%;
-}
 @media (max-width: 860px) {
   .chapter-page .story-step-nav {
     position: fixed;

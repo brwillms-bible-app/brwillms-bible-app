@@ -35,6 +35,7 @@ export const OVERVIEW_MAP_LABELS: Record<string, string> = {
   "ruth-bethlehem": "Bethlehem",
   "john-land": "Region",
   "john-galilee": "Galilee",
+  "john-samaria": "Samaria",
   "john-jerusalem": "Jerusalem",
   "exodus-wilderness": "Region",
   "exodus-egypt": "Egypt",
@@ -75,6 +76,9 @@ export function routesVisibleOnMap<T extends { id: string; route: { overviewMapI
   });
 }
 
+/** Padding, in degrees, when testing whether a drawn route stays inside a map's place box. */
+export const MAP_ROUTE_BOUNDS_PAD_DEG = 0.5;
+
 /** True when a stop sits inside (or just beside) a map's own places, in degrees. */
 export function stopFitsMapPlaces(
   stop: { lng: number; lat: number },
@@ -90,4 +94,38 @@ export function stopFitsMapPlaces(
     stop.lat >= Math.min(...lats) - pad &&
     stop.lat <= Math.max(...lats) + pad
   );
+}
+
+/** Path vertices, or stop coordinates when a route has no drawn path. */
+export function routeCoordinates(route: {
+  path?: [number, number][];
+  stops?: { lng: number; lat: number }[];
+}): [number, number][] {
+  if (route.path && route.path.length > 0) return route.path;
+  return (route.stops ?? []).map((stop) => [stop.lng, stop.lat]);
+}
+
+/** True when every route vertex sits inside the map's place box (plus a small pad). */
+export function routeFitsMapPlaces(
+  route: { path?: [number, number][]; stops?: { lng: number; lat: number }[] },
+  places: { lng: number; lat: number }[],
+  pad = MAP_ROUTE_BOUNDS_PAD_DEG,
+): boolean {
+  const points = routeCoordinates(route);
+  if (points.length === 0 || places.length === 0) return true;
+  return points.every(([lng, lat]) => stopFitsMapPlaces({ lng, lat }, places, pad));
+}
+
+/**
+ * Routes to draw on a place map: listed for that map, and every path point fits
+ * the map's places so the line cannot run off the close-up (e.g. Beersheba to
+ * Goshen on the Egypt close-up).
+ */
+export function routesDrawnOnMap<
+  T extends {
+    id: string;
+    route: { overviewMapIds?: string[]; path?: [number, number][]; stops?: { lng: number; lat: number }[] };
+  },
+>(routes: T[], mapId: string, places: { lng: number; lat: number }[], pad = MAP_ROUTE_BOUNDS_PAD_DEG): T[] {
+  return routesVisibleOnMap(routes, mapId).filter((entry) => routeFitsMapPlaces(entry.route, places, pad));
 }

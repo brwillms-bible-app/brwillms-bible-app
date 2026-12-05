@@ -36,12 +36,10 @@ export const CLOSEUP_BASEMAP_LABEL = /^(label_|poi_|highway-name|highway-shield|
 /** Region overviews keep major country names but drop cities, POIs, shields, and small countries (e.g. Kuwait). */
 export const OVERVIEW_BASEMAP_LABEL = /^(label_village|label_town|label_city|label_city_capital|label_other|label_state|poi_r|poi_transit|highway-shield|road_shield|label_country_3)/;
 
-function thinBasemapLabels(map: import("maplibre-gl").Map, tight: boolean, hasRegions: boolean) {
-
-  // Close-ups always drop basemap place names. Region overviews (today, only the
-  // Ancient Near East map) also drop cities and small-country labels such as Kuwait.
-  // Other overviews keep the style unchanged.
-  if (!tight && !hasRegions) return;
+function thinBasemapLabels(map: import("maplibre-gl").Map, tight: boolean) {
+  // Close-ups drop basemap place/POI/road names. Every region overview (not only
+  // maps with region chips) drops cities, towns, POIs, and small-country labels
+  // so those names are not mistaken for always-on pin labels (e.g. John).
   const pattern = tight ? CLOSEUP_BASEMAP_LABEL : OVERVIEW_BASEMAP_LABEL;
   for (const layer of map.getStyle()?.layers ?? []) {
     if (layer.type !== "symbol" || !pattern.test(layer.id)) continue;
@@ -194,7 +192,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         const keepCollapsed = () => collapseAttribution(m.getContainer());
         // Collapse on first load only so a tap can still expand the credit list.
         m.on("load", keepCollapsed);
-        const applyBasemap = () => thinBasemapLabels(m, tight, Boolean(regions?.length));
+        const applyBasemap = () => thinBasemapLabels(m, tight);
         m.on("load", applyBasemap);
         if (m.loaded()) applyBasemap();
         keepCollapsed();

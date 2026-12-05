@@ -83,7 +83,7 @@ describe("Book Media section", () => {
 
   it("Genesis and John carry their existing maps in Media", () => {
     expect(getBookIndex("genesis")?.media?.some((m) => m.mapId === "ancient-near-east")).toBe(true);
-    expect(getBookIndex("john")?.media?.map((m) => m.mapId)).toEqual(["john-land", "john-galilee", "john-jerusalem"]);
+    expect(getBookIndex("john")?.media?.map((m) => m.mapId)).toEqual(["john-land", "john-galilee", "john-samaria", "john-jerusalem"]);
   });
 
   it("the book page renders the glance above the scenes and Media below them", () => {

@@ -11,7 +11,7 @@ import {
   levelListPhrase,
   overviewMapsForBook,
   overviewRoutePaths,
-  routesVisibleOnMap,
+  routesDrawnOnMap,
   type BookOverviewMaps,
 } from "@/lib/mapRoutes";
 import { scenesForPlaceFromList } from "@/lib/placeScenes";
@@ -52,8 +52,8 @@ export function JourneyOverviewMap({
   const showingCloseUp = Boolean(closeUpId && closeUpId !== defaultId);
 
   const visibleRoutes = useMemo(
-    () => (activeId ? routesVisibleOnMap(routes, activeId) : routes),
-    [routes, activeId],
+    () => (activeId ? routesDrawnOnMap(routes, activeId, activeMap.places) : routes),
+    [routes, activeId, activeMap],
   );
   // Color journeys from the full list so a close-up keeps the same swatch as the region map.
   const allPaths = overviewRoutePaths(routes);

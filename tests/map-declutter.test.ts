@@ -172,6 +172,8 @@ describe("map canvas wiring", () => {
     expect(canvas).toContain("MAP_ROUTE_PADDING");
     expect(canvas).toContain("regionPaddingForSize");
     expect(canvas).toContain("thinBasemapLabels");
+    expect(canvas).not.toMatch(/if \(!tight && !hasRegions\) return/);
+    expect(canvas).toContain("always-on pin labels");
     expect(canvas).toContain("controlObstacles");
     expect(canvas).toContain("CLOSEUP_BASEMAP_LABEL");
     expect(canvas).toContain("label_country_3");

@@ -560,17 +560,19 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
   text-align: right;
 }
 
-/* First-scene prev/next: when only one side exists, do not reserve an empty column. */
+/* First or last chapter/scene: no empty column; the lone button spans the row evenly. */
 .story-step-row.is-single {
   grid-template-columns: 1fr;
 }
-.story-step-row.is-single .story-step-forward {
-  justify-self: end;
-  width: min(100%, 20rem);
-}
+.story-step-row.is-single .story-step-forward,
 .story-step-row.is-single .story-step-prev {
-  justify-self: start;
-  width: min(100%, 20rem);
+  justify-self: stretch;
+  width: 100%;
+  max-width: none;
+}
+.story-step-row.is-single .story-step-forward {
+  align-items: stretch;
+  justify-content: stretch;
 }
 
 /* Image lightbox: portaled full-viewport, reflows in landscape, close is a corner control. */

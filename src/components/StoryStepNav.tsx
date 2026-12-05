@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChapterNavNote } from "@/components/ChapterNavNote";
 
 export interface StoryStepLink {
   href: string;
@@ -7,8 +8,9 @@ export interface StoryStepLink {
 }
 
 /**
- * Previous and Next on one row, equal size, kept to their sides when the other
- * is missing (no stretching). The quieter Back link sits below, centered.
+ * Previous and Next on one row, equal size. When only one side exists, the
+ * lone button spans the full row evenly (first or last chapter/scene).
+ * The quieter Back link sits below, centered.
  * Shared by scene pages and Genesis chapter pages.
  */
 export function StoryStepNav({
@@ -34,11 +36,7 @@ export function StoryStepNav({
   return (
     <nav className={["story-step-nav", className].filter(Boolean).join(" ")} aria-label={ariaLabel} data-testid={testId}>
       {/* The finished note sits above the row so Previous and Next stay the same height and line up. */}
-      {next && finishedLabel ? (
-        <p className="story-step-finished" data-testid="finished-chapter">
-          {finishedLabel}
-        </p>
-      ) : null}
+      {next && finishedLabel ? <ChapterNavNote finishedLabel={finishedLabel} /> : null}
       {prev || next ? (
       <div className={`story-step-row${prev && next ? "" : " is-single"}`}>
         {prev ? (

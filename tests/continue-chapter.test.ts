@@ -108,12 +108,14 @@ describe("chapter-end Next and Finished note", () => {
     expect(chapterForwardLabel("Genesis", 2)).toBe("Genesis 2 →");
 
     const nav = src("src/components/StoryStepNav.tsx");
+    const note = src("src/components/ChapterNavNote.tsx");
     const chapter = src("src/app/book/[slug]/[chapter]/page.tsx");
     const read = src("src/app/read/[slug]/[chapter]/page.tsx");
     const plan = src("src/components/plans/PlanReadingEnd.tsx");
     const css = src("src/app/globals.css");
     expect(nav).toContain("finishedLabel");
-    expect(nav).toContain('data-testid="finished-chapter"');
+    expect(nav).toContain("ChapterNavNote");
+    expect(note).toContain('data-testid="finished-chapter"');
     expect(chapter).toContain("finishedChapterLabel(book.name, n)");
     expect(chapter).toContain("n < book.lastChapter ? n + 1 : undefined");
     expect(read).toContain("finishedChapterLabel");

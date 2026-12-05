@@ -215,14 +215,16 @@ describe("Genesis hub wiring", () => {
 });
 
 describe("cross-reference affordance", () => {
-  it("renders the Genesis hub cast as flippable trading cards and keeps scene filters", () => {
+  it("renders the Genesis hub cast as flippable trading cards without a scene dropdown", () => {
     const src = fs.readFileSync(path.join(root, "src/components/book/CastList.tsx"), "utf8");
     const xref = fs.readFileSync(path.join(root, "src/components/book/XrefDisclosure.tsx"), "utf8");
     const css = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");
     expect(src).toContain("TradingCard");
-    expect(src).toContain("cast-scene-filter");
-    expect(src).toContain("Filter by scene");
+    expect(src).not.toContain("cast-scene-filter");
+    expect(src).not.toContain("Filter by scene");
+    expect(src).not.toMatch(/First seen in/);
     expect(src).not.toMatch(/<details className="cast-item">/);
+    expect(src).not.toMatch(/<select/);
     expect(xref).toContain("aria-expanded");
     expect(xref).toContain("xref-chevron");
     expect(css).toContain(".trade-card");

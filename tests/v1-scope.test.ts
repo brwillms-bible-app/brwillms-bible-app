@@ -145,6 +145,8 @@ describe("Emmaus Genesis 1–50 scope (v1 Genesis 1–3 plus 4–10 plus 11–25
     const base = [...V1_SCENE_IDS, ...JOHN_SCENE_IDS];
     expect(home.slice(0, base.length).map((s) => s.id)).toEqual(base);
     const otIds = new Set(OT_REGISTRY.flatMap((b) => (b.scenes as { scenes: { id: string }[] }).scenes.map((s) => s.id)));
+    // Luke scene pages (John coexist model) also follow Genesis and John.
+    for (const s of home) if (s.book === "Luke") otIds.add(s.id);
     expect(home.slice(base.length).every((s) => otIds.has(s.id))).toBe(true);
     expect(v1HomeScenesByBook().map((g) => g.book).slice(0, 2)).toEqual(["Genesis", "John"]);
     expect(scenes.map((s) => s.id)).toEqual(expect.arrayContaining([...V1_HIDDEN_NAV_SCENE_IDS]));

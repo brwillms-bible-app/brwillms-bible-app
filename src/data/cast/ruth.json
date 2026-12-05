@@ -15,7 +15,18 @@
         "at-the-threshing-floor",
         "at-the-town-gate",
         "obed-is-born"
-      ]
+      ],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "the_lord",
+      "name": "The LORD",
+      "role": "God, who quietly provides for Naomi and Ruth through famine, harvest, and a kind kinsman. Shown only as light.",
+      "firstAppearance": "Ruth 1:6",
+      "sceneIds": [
+        "ruths-vow"
+      ],
+      "cardId": "char-the_lord"
     },
     {
       "id": "elimelech",

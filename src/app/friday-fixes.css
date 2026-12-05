@@ -646,6 +646,31 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
   font-size: 0.78rem;
 }
 
+/* Text-only books: coded "Art coming" placeholder in the 16:9 scene-art slot (no image file). */
+.scene-art-coming {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  border-radius: inherit;
+  background:
+    linear-gradient(color-mix(in srgb, var(--accent, #2f6f6a) 12%, transparent), color-mix(in srgb, var(--accent, #2f6f6a) 6%, transparent)),
+    linear-gradient(#fbf4e1, #f2e2c1);
+  pointer-events: none;
+}
+.scene-art-coming .card-art-coming-frame { border-color: #c9a24a; }
+.art-frame-static { cursor: default; }
+.hub-card-art-coming { border-radius: 0; }
+.scene-text-only-note { margin: 8px 0 0; }
+html[data-palette="night"] .scene-art-coming,
+html[data-theme="night"] .scene-art-coming {
+  background:
+    linear-gradient(color-mix(in srgb, var(--accent, #6fb3ad) 16%, transparent), color-mix(in srgb, var(--accent, #6fb3ad) 8%, transparent)),
+    linear-gradient(#2a241c, #1f1a14);
+}
+html[data-palette="night"] .scene-art-coming .card-art-coming-label,
+html[data-theme="night"] .scene-art-coming .card-art-coming-label { color: #e8d9b8; }
+
 /* ---------- Chapter reader: stationary play bar + fixed-viewport reading window ----------
    The bar (play/pause + 1x/1.25x/1.5x/2x) sits above the text and never moves. On screens at least 560px tall the
    reader is a fixed viewport: the page does not scroll, only .reader-scroll does, so the bar and the reading window keep
@@ -832,3 +857,4 @@ html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510
     max-width: 42rem;
   }
 }
+

@@ -138,8 +138,8 @@ describe("John book and scenes", () => {
       expect(scene.passage).toBe(passage);
       expect(scene.palette).toBe("gospels");
       expect(scene.image).toBe(`/art/john-${id}.jpg`);
-      expect(exists(scene.image), scene.image).toBe(true);
-      const meta = await sharp(path.join(root, "public", scene.image)).metadata();
+      expect(exists(scene.image ?? ""), scene.image).toBe(true);
+      const meta = await sharp(path.join(root, "public", scene.image ?? "")).metadata();
       expect([meta.width, meta.height]).toEqual([1280, 720]);
       expect(isPlayableSceneInV1Nav({ id })).toBe(true);
       expect(reflectionPromptFor(id)?.prompt.length).toBeGreaterThan(10);

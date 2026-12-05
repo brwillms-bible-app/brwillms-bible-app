@@ -1,4 +1,153 @@
 {
-  "_note": "Deuteronomy roster in our own words.",
-  "people": []
+  "_note": "Deuteronomy roster in our own words. References only; no Scripture text. Seven people and groups, matching the seven character cards, plus the shared narrator and God cards (the same card ids as Genesis, not copies). God is shown only as light, cloud, fire, or a voice.",
+  "people": [
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "A friendly guide who walks with you through Moses' farewell words on the plains of Moab.",
+      "firstAppearance": "Deuteronomy 1:1-8",
+      "sceneIds": [
+        "words-of-moses"
+      ],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "the_lord",
+      "name": "The LORD",
+      "role": "Shown only as light, cloud, fire, or a voice.",
+      "firstAppearance": "Deuteronomy 1:1-8",
+      "sceneIds": [
+        "words-of-moses",
+        "leaders-and-spies",
+        "og-king-of-bashan",
+        "a-voice-from-the-fire",
+        "do-not-forget",
+        "the-ten-words-retold",
+        "hear-o-israel",
+        "a-holy-people",
+        "not-on-bread-alone",
+        "not-your-righteousness",
+        "the-second-tablets",
+        "a-blessing-and-a-curse",
+        "one-place-of-worship",
+        "if-a-prophet-arises",
+        "you-are-children-of-the-lord",
+        "judges-and-the-king",
+        "a-prophet-like-moses",
+        "when-you-go-to-war",
+        "firstfruits-and-the-tithe",
+        "gerizim-and-ebal",
+        "the-covenant-in-moab",
+        "choose-life",
+        "joshua-commissioned",
+        "the-song-of-moses",
+        "see-now-that-i-am-he"
+      ],
+      "alsoCalled": [
+        "God",
+        "I AM"
+      ],
+      "cardId": "char-the_lord"
+    },
+    {
+      "id": "moses",
+      "name": "Moses",
+      "role": "The servant of the LORD who speaks his farewell words to Israel on the plains of Moab.",
+      "firstAppearance": "Deuteronomy 1:1-8",
+      "sceneIds": [
+        "words-of-moses",
+        "leaders-and-spies",
+        "joshua-commissioned",
+        "the-death-of-moses",
+        "the-wilderness-road",
+        "og-king-of-bashan",
+        "a-voice-from-the-fire",
+        "do-not-forget",
+        "cities-of-refuge-in-the-east",
+        "the-ten-words-retold",
+        "hear-o-israel",
+        "a-holy-people",
+        "not-on-bread-alone",
+        "not-your-righteousness",
+        "the-second-tablets",
+        "a-blessing-and-a-curse",
+        "one-place-of-worship",
+        "if-a-prophet-arises",
+        "you-are-children-of-the-lord",
+        "release-and-the-poor",
+        "deuteronomy-the-appointed-feasts",
+        "judges-and-the-king",
+        "a-prophet-like-moses",
+        "deuteronomy-cities-of-refuge",
+        "when-you-go-to-war",
+        "laws-for-life-in-the-land",
+        "justice-in-the-gates",
+        "deuteronomy-the-brothers-duty-and-amalek",
+        "firstfruits-and-the-tithe",
+        "gerizim-and-ebal",
+        "if-you-will-not-obey",
+        "the-covenant-in-moab",
+        "choose-life",
+        "the-song-of-moses",
+        "see-now-that-i-am-he",
+        "moses-blesses-israel"
+      ]
+    },
+    {
+      "id": "joshua",
+      "name": "Joshua",
+      "role": "Moses' assistant, called to be strong and courageous and to lead Israel into the land.",
+      "firstAppearance": "Deuteronomy 1:38",
+      "sceneIds": [
+        "og-king-of-bashan",
+        "joshua-commissioned",
+        "the-death-of-moses"
+      ]
+    },
+    {
+      "id": "caleb",
+      "name": "Caleb",
+      "role": "The spy who followed the LORD fully and will see the land his feet walked on.",
+      "firstAppearance": "Deuteronomy 1:36",
+      "sceneIds": [
+        "leaders-and-spies"
+      ]
+    },
+    {
+      "id": "aaron",
+      "name": "Aaron",
+      "role": "Moses' brother, the first high priest, remembered in the recap of the second tablets.",
+      "firstAppearance": "Deuteronomy 10:6",
+      "sceneIds": [
+        "the-second-tablets"
+      ]
+    },
+    {
+      "id": "levitical_priests",
+      "name": "The Levitical Priests",
+      "role": "The priests, the sons of Levi, who carry the ark and keep the written law for Israel.",
+      "firstAppearance": "Deuteronomy 31:9",
+      "sceneIds": [
+        "joshua-commissioned"
+      ]
+    },
+    {
+      "id": "elders_of_israel",
+      "name": "The Elders of Israel",
+      "role": "The older leaders of the tribes, who stand with Moses to charge the people to keep the commandments.",
+      "firstAppearance": "Deuteronomy 27:1",
+      "sceneIds": [
+        "gerizim-and-ebal"
+      ]
+    },
+    {
+      "id": "new_generation",
+      "name": "The New Generation",
+      "role": "The children of the wilderness years, now grown, who will go in and possess the land.",
+      "firstAppearance": "Deuteronomy 1:39",
+      "sceneIds": [
+        "words-of-moses"
+      ]
+    }
+  ]
 }

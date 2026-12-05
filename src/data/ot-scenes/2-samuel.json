@@ -1,4 +1,165 @@
 {
-  "_note": "Playable 2 Samuel scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
-  "scenes": []
+  "_note": "Playable 2 Samuel scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "scenes": [
+    {
+      "id": "2-samuel-david-mourns-saul-and-jonathan",
+      "book": "2 Samuel",
+      "title": "David Mourns Saul and Jonathan",
+      "passage": "2 Samuel 1:1-27",
+      "duration": 216,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-david-king-of-judah",
+      "book": "2 Samuel",
+      "title": "David King of Judah",
+      "passage": "2 Samuel 2:1-11",
+      "duration": 88,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-abner-and-joab",
+      "book": "2 Samuel",
+      "title": "Abner and Joab",
+      "passage": "2 Samuel 3:1-39",
+      "duration": 312,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-the-murder-of-ish-bosheth",
+      "book": "2 Samuel",
+      "title": "The Murder of Ish-bosheth",
+      "passage": "2 Samuel 4:1-12",
+      "duration": 96,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-king-over-all-israel",
+      "book": "2 Samuel",
+      "title": "King over All Israel",
+      "passage": "2 Samuel 5:1-25",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-the-ark-comes-to-jerusalem",
+      "book": "2 Samuel",
+      "title": "The Ark Comes to Jerusalem",
+      "passage": "2 Samuel 6:1-23",
+      "duration": 184,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-gods-covenant-with-david",
+      "book": "2 Samuel",
+      "title": "God's Covenant with David",
+      "passage": "2 Samuel 7:1-29",
+      "duration": 232,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-kindness-to-mephibosheth",
+      "book": "2 Samuel",
+      "title": "Kindness to Mephibosheth",
+      "passage": "2 Samuel 9:1-13",
+      "duration": 104,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-david-and-bathsheba",
+      "book": "2 Samuel",
+      "title": "David and Bathsheba",
+      "passage": "2 Samuel 11:1-27",
+      "duration": 216,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-nathan-rebukes-david",
+      "book": "2 Samuel",
+      "title": "Nathan Rebukes David",
+      "passage": "2 Samuel 12:1-25",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-amnon-and-tamar",
+      "book": "2 Samuel",
+      "title": "Amnon and Tamar",
+      "passage": "2 Samuel 13:1-39",
+      "duration": 312,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-absalom-returns",
+      "book": "2 Samuel",
+      "title": "Absalom Returns",
+      "passage": "2 Samuel 14:1-33",
+      "duration": 264,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-absaloms-conspiracy",
+      "book": "2 Samuel",
+      "title": "Absalom's Conspiracy",
+      "passage": "2 Samuel 15:1-37",
+      "duration": 296,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-shimei-curses-david",
+      "book": "2 Samuel",
+      "title": "Shimei Curses David",
+      "passage": "2 Samuel 16:1-23",
+      "duration": 184,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-hushai-and-ahithophel",
+      "book": "2 Samuel",
+      "title": "Hushai and Ahithophel",
+      "passage": "2 Samuel 17:1-29",
+      "duration": 232,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-the-death-of-absalom",
+      "book": "2 Samuel",
+      "title": "The Death of Absalom",
+      "passage": "2 Samuel 18:1-33",
+      "duration": 264,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-david-returns-to-jerusalem",
+      "book": "2 Samuel",
+      "title": "David Returns to Jerusalem",
+      "passage": "2 Samuel 19:1-43",
+      "duration": 344,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-rizpah-and-the-gibeonites",
+      "book": "2 Samuel",
+      "title": "Rizpah and the Gibeonites",
+      "passage": "2 Samuel 21:1-14",
+      "duration": 112,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-davids-song-of-deliverance",
+      "book": "2 Samuel",
+      "title": "David's Song of Deliverance",
+      "passage": "2 Samuel 22:1-51",
+      "duration": 408,
+      "palette": "clay"
+    },
+    {
+      "id": "2-samuel-the-census-and-the-threshing-floor",
+      "book": "2 Samuel",
+      "title": "The Census and the Threshing Floor",
+      "passage": "2 Samuel 24:1-25",
+      "duration": 200,
+      "palette": "clay"
+    }
+  ]
 }

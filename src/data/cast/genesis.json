@@ -2,6 +2,16 @@
   "_note": "Genesis roster in our own words. firstAppearance is a BSB verse label, not stored Scripture. sceneIds list every hub scene a person appears in (not only first appearance). Pharaoh's first appearance is Genesis 12:15, which is after the built abram-called scene (12:1–9).",
   "people": [
     {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "A friendly modern guide who walks with you through the story, starting at the very first verse.",
+      "firstAppearance": "Genesis 1:1",
+      "sceneIds": [
+        "creation-light"
+      ],
+      "cardId": "char-narrator"
+    },
+    {
       "id": "the_lord",
       "name": "The LORD",
       "alsoCalled": [
@@ -51,7 +61,8 @@
         "covenant-at-mizpah",
         "return-to-bethel",
         "abimelech-and-abraham"
-      ]
+      ],
+      "cardId": "char-the_lord"
     },
     {
       "id": "adam",

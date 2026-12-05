@@ -1,5 +1,5 @@
 {
-  "_note": "Intro portraits for Luke's Book at a Glance Who pills. These cards are used by the glance overlay and are not part of the collection shelf. Jesus, Mary, and John the Baptist reuse existing John portraits. The rest are new 5:7 portraits generated for this preview.",
+  "_note": "Portraits for Luke's Book at a Glance Who pills and the Who's in this book cast list. These intro portraits are shown revealed (revealed: true) because Luke has no earnable scenes yet, and they are not part of the My Album shelf. Jesus, Mary, and John the Baptist reuse existing John portraits; Satan reuses the Genesis serpent card art (Satan is shown only as a serpent). The rest are 5:7 portraits generated for this preview.",
   "bookId": "luke",
   "bookName": "Luke",
   "cards": [
@@ -14,7 +14,9 @@
       "era": "Life of Jesus",
       "characterId": "jesus",
       "portrait": "/art/portraits/jesus.jpg",
-      "portraitPosition": "50% 12%"
+      "portraitPosition": "50% 12%",
+      "revealed": true,
+      "keyMoment": "He is laid in a manger, and an angel tells shepherds that a Savior has been born (Luke 2:11-12)."
     },
     {
       "id": "char-mary-luke",
@@ -27,7 +29,9 @@
       "era": "Life of Jesus",
       "characterId": "mary",
       "portrait": "/art/vignettes/char-mary.jpg",
-      "portraitPosition": "50% 28%"
+      "portraitPosition": "50% 28%",
+      "revealed": true,
+      "keyMoment": "Gabriel tells Mary she will bear the Son of the Most High, and she accepts, calling herself the Lord's servant (Luke 1:26-38)."
     },
     {
       "id": "char-zechariah",
@@ -40,7 +44,9 @@
       "era": "Life of Jesus",
       "characterId": "zechariah",
       "portrait": "/art/vignettes/luke/char-zechariah.jpg",
-      "portraitPosition": "50% 28%"
+      "portraitPosition": "50% 28%",
+      "revealed": true,
+      "keyMoment": "An angel tells Zechariah that his wife Elizabeth will bear a son named John (Luke 1:11-13)."
     },
     {
       "id": "char-elizabeth",
@@ -53,7 +59,9 @@
       "era": "Life of Jesus",
       "characterId": "elizabeth",
       "portrait": "/art/vignettes/luke/char-elizabeth.jpg",
-      "portraitPosition": "50% 28%"
+      "portraitPosition": "50% 28%",
+      "revealed": true,
+      "keyMoment": "Elizabeth greets Mary as the mother of her Lord, and the baby leaps in her womb (Luke 1:41-45)."
     },
     {
       "id": "char-john-baptist-luke",
@@ -66,7 +74,9 @@
       "era": "Life of Jesus",
       "characterId": "john_baptist",
       "portrait": "/art/vignettes/char-john-baptist.jpg",
-      "portraitPosition": "50% 40%"
+      "portraitPosition": "50% 40%",
+      "revealed": true,
+      "keyMoment": "John goes through the Jordan region calling people to repent and prepare the way (Luke 3:2-6)."
     },
     {
       "id": "char-the-shepherds",
@@ -79,7 +89,9 @@
       "era": "Life of Jesus",
       "characterId": "the_shepherds",
       "portrait": "/art/vignettes/luke/char-the-shepherds.jpg",
-      "portraitPosition": "50% 35%"
+      "portraitPosition": "50% 35%",
+      "revealed": true,
+      "keyMoment": "They hear the angels' news, hurry to Bethlehem, and find the child in a manger (Luke 2:8-20)."
     },
     {
       "id": "char-the-disciples-luke",
@@ -92,7 +104,9 @@
       "era": "Life of Jesus",
       "characterId": "the_disciples",
       "portrait": "/art/vignettes/luke/char-the-disciples.jpg",
-      "portraitPosition": "50% 35%"
+      "portraitPosition": "50% 35%",
+      "revealed": true,
+      "keyMoment": "After a night of prayer, Jesus chooses twelve of His disciples and names them apostles (Luke 6:12-16)."
     },
     {
       "id": "char-zacchaeus",
@@ -105,7 +119,9 @@
       "era": "Life of Jesus",
       "characterId": "zacchaeus",
       "portrait": "/art/vignettes/luke/char-zacchaeus.jpg",
-      "portraitPosition": "50% 28%"
+      "portraitPosition": "50% 28%",
+      "revealed": true,
+      "keyMoment": "Jesus calls Zacchaeus down from the sycamore tree and stays at his house (Luke 19:5-6)."
     },
     {
       "id": "char-cleopas",
@@ -118,7 +134,24 @@
       "era": "Life of Jesus",
       "characterId": "cleopas",
       "portrait": "/art/vignettes/luke/char-cleopas.jpg",
-      "portraitPosition": "50% 28%"
+      "portraitPosition": "50% 28%",
+      "revealed": true,
+      "keyMoment": "He walks to Emmaus with the risen Jesus and recognizes Him when He breaks the bread (Luke 24:30-31)."
+    },
+    {
+      "id": "char-satan-luke",
+      "title": "Satan (the serpent)",
+      "type": "character",
+      "bookId": "luke",
+      "sceneId": null,
+      "passageRef": "Luke 4:1-13",
+      "blurb": "The enemy who tests Jesus in the wilderness. In this app Satan is shown only as the serpent from the garden.",
+      "keyMoment": "After forty days without food, Jesus answers each temptation with Scripture, and the devil leaves Him for a time (Luke 4:1-13).",
+      "era": "Life of Jesus",
+      "characterId": "satan",
+      "portrait": "/art/vignettes/char-satan.jpg",
+      "portraitPosition": "50% 50%",
+      "revealed": true
     }
   ]
 }

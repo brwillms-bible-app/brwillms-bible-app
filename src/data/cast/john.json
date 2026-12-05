@@ -3,6 +3,26 @@
   "bookId": "john",
   "people": [
     {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "Your friendly guide through the Gospel of John, walking with you from the Word in the beginning to the risen Jesus.",
+      "firstAppearance": "John 1:1",
+      "sceneIds": [
+        "the-word-became-flesh"
+      ],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "the_lord",
+      "name": "God the Father",
+      "role": "God the Father, who sends His Son because He loves the world. Shown only as light or a voice from heaven.",
+      "firstAppearance": "John 1:1-18",
+      "sceneIds": [
+        "the-word-became-flesh"
+      ],
+      "cardId": "char-the_lord"
+    },
+    {
       "id": "jesus",
       "name": "Jesus",
       "role": "The Word who was with God and was God, who became flesh and lived among us. John's book is written so we may believe in Him.",

@@ -1,3 +1,4 @@
+import lukeIndex from "@/data/books/luke.json";
 import type { BookIndex, BookSceneEntry, CastPerson, DiscussionPrompt, TimelinePeriod } from "@/lib/books";
 import type { CollectionCard } from "@/lib/cards";
 import type { Scene } from "@/lib/content";
@@ -361,7 +362,11 @@ const OT_SCENE_IDS: string[] = OT_REGISTRY.flatMap((b) =>
 const OT_CARD_IDS: string[] = OT_REGISTRY.flatMap((b) => (b.cards as { cards: { id: string }[] }).cards.map((c) => c.id));
 
 const V1_CARD_ID_SET = new Set<string>([...V1_CARD_IDS, ...JOHN_CARD_IDS, ...OT_CARD_IDS]);
-const V1_SCENE_ID_SET = new Set<string>([...V1_SCENE_IDS, ...JOHN_SCENE_IDS, ...OT_SCENE_IDS]);
+/** Luke scene pages (John's coexist model): every built scene in books/luke.json, beside the chapter reader. */
+const LUKE_SCENE_IDS: string[] = (lukeIndex as { scenes: { id: string; status: string }[] }).scenes
+  .filter((sc) => sc.status === "built")
+  .map((sc) => sc.id);
+const V1_SCENE_ID_SET = new Set<string>([...V1_SCENE_IDS, ...JOHN_SCENE_IDS, ...OT_SCENE_IDS, ...LUKE_SCENE_IDS]);
 const V1_HIDDEN_NAV_SET = new Set<string>(V1_HIDDEN_NAV_SCENE_IDS);
 
 /** Chapter numbers mentioned in a Genesis passage label such as "Genesis 2:9, 2:16-17" or "Genesis 6–9". */
@@ -460,6 +465,9 @@ const BOOK_FEATURED: Record<string, string> = {
   john: "the-word-became-flesh",
 };
 
+/** Books whose cast list is intro portraits only (no scenes to filter by). */
+const INTRO_ONLY_CAST_BOOKS = new Set(["luke"]);
+
 export function applyV1ScopeToBook(book: BookIndex): BookIndex {
   const scenes = visibleBookScenes(book.scenes);
   const sceneIds = new Set(scenes.map((scene) => scene.id));
@@ -471,8 +479,14 @@ export function applyV1ScopeToBook(book: BookIndex): BookIndex {
   const discussions: DiscussionPrompt[] = book.discussions.filter(
     (prompt) => !prompt.sceneId || sceneIds.has(prompt.sceneId),
   );
+  // Luke has no earnable scenes yet, so its roster (intro portraits, sceneIds: []) is kept as is.
+  const keepSceneLessCast = INTRO_ONLY_CAST_BOOKS.has(book.slug);
   const cast: CastPerson[] = book.cast
-    .filter((person) => person.sceneIds.some((id) => sceneIds.has(id)))
+    .filter((person) =>
+      keepSceneLessCast && person.sceneIds.length === 0
+        ? true
+        : person.sceneIds.some((id) => sceneIds.has(id)),
+    )
     .map((person) => ({
       ...person,
       sceneIds: person.sceneIds.filter((id) => sceneIds.has(id)),

@@ -90,7 +90,7 @@ describe("Genesis 11–25 scenes", () => {
       expect(scene!.image).toBe(want.image);
       expect(scene!.palette).toBe(id === "tower-of-babel" || id === "shem-line" ? "eden" : "clay");
       expect(scene!.visual).toBe("visual" in want ? want.visual : undefined);
-      expect(fs.existsSync(path.join(root, "public", scene!.image)), scene!.image).toBe(true);
+      expect(fs.existsSync(path.join(root, "public", scene!.image ?? "")), scene!.image).toBe(true);
       const entry = raw.scenes.find((s) => s.id === id)!;
       expect(entry.status).toBe("built");
       expect(entry.reference).toBe(want.passage);

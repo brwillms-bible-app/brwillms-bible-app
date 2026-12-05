@@ -10,7 +10,7 @@ export interface Scene {
   book: string;
   title: string;
   passage: string;
-  image: string;
+  image?: string;
   duration: number;
   mapId?: string;
   /** Key into objectives.json */

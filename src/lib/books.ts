@@ -26,6 +26,7 @@ export interface BookSceneEntry {
   mapId?: string;
   /** Canonical place keys used to link map pins to this scene. */
   places?: string[];
+  /** Empty for text-only scenes whose painting has not been made yet. */
   thumbnail: string;
   status: BookSceneStatus;
   objectiveId?: string;
@@ -47,6 +48,8 @@ export interface CastPerson {
   firstAppearance: string;
   firstAppearanceNote?: string;
   sceneIds: string[];
+  /** Shared album card to show for this person (same card id everywhere; never a per-book copy). */
+  cardId?: string;
 }
 
 export interface TimelinePeriod {
@@ -102,6 +105,8 @@ export interface BookIndex {
   media?: BookMediaItem[];
   /** OT registry books: hidden until true. Genesis and John omit it. */
   enabled?: boolean;
+  /** Text-only book: no narration audio yet; scenes show the coded "Art coming" slot until art exists. */
+  textOnly?: boolean;
   intro: BookIntro;
   cast: CastPerson[];
   periods: TimelinePeriod[];
@@ -228,7 +233,7 @@ export function sceneNavigation(sceneId: string): SceneNav {
           palette: (s as Scene & { palette?: AppPalette }).palette ?? "clay",
           timelineId: "",
           castIds: [],
-          thumbnail: s.image,
+          thumbnail: s.image ?? "",
           status: "built",
         }
       : undefined;

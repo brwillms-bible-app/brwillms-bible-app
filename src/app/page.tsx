@@ -55,7 +55,7 @@ export default async function Home({
               {scenes.map((s) => (
                 <SceneStatusCard key={s.id} href={`/scene/${s.id}`} sceneId={s.id} className="scene-card">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={s.image} alt={s.title} loading="lazy" decoding="async" />
+                  {s.image ? <img src={s.image} alt={s.title} loading="lazy" decoding="async" /> : null}
                   <div>
                     <strong>{s.title}</strong>
                     <span>{s.passage}</span>

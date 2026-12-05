@@ -298,6 +298,14 @@ function sceneById(scenes: BookSceneEntry[], id: string | null | undefined): Boo
 export const EXODUS_PROMISE_UNLOCK_SCENE_ID = "exodus-the-burning-bush";
 
 /**
+ * Books whose promise cards unlock somewhere other than the book's first scene.
+ * Every other book (including books added later) uses its first scene.
+ */
+export const PROMISE_UNLOCK_SCENE_OVERRIDES: Readonly<Record<string, string>> = {
+  exodus: EXODUS_PROMISE_UNLOCK_SCENE_ID,
+};
+
+/**
  * Scene the reader must finish to earn this card.
  * Promise cards unlock from the book's first scene; Exodus uses the burning bush.
  * The card's `sceneId` still names the scene where the promise is spoken.
@@ -308,7 +316,8 @@ export function unlockSceneIdFor(
 ): string | null {
   if (card.type === "promise") {
     const book = bookSlugForCard(card) ?? card.bookId;
-    if (book === "exodus") return EXODUS_PROMISE_UNLOCK_SCENE_ID;
+    const override = PROMISE_UNLOCK_SCENE_OVERRIDES[book];
+    if (override) return override;
     // Always use this book's own scenes. Callers sometimes pass a mixed all-books list.
     const bookScenes = scenesForBook(book);
     return bookScenes[0]?.id ?? card.sceneId;

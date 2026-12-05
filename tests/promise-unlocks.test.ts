@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   EXODUS_PROMISE_UNLOCK_SCENE_ID,
+  PROMISE_UNLOCK_SCENE_OVERRIDES,
   allCollectionCards,
   cardsForScene,
   cardsUnlockingOnScene,
@@ -116,5 +117,28 @@ describe("promise card unlocks (5 Dec 2026 decision)", () => {
     const first = promises().find((card) => card.id === "promise-the-first-promise")!;
     expect(first.sceneId).toBe("the-fall");
     expect(unlockSceneIdFor(first)).toBe("creation-light");
+  });
+
+  it("covers every book currently in the app, with the first scene built", () => {
+    const counts: Record<string, number> = {};
+    for (const card of promises()) counts[card.bookId] = (counts[card.bookId] ?? 0) + 1;
+    expect(counts).toEqual({ genesis: 8, exodus: 18, leviticus: 3, ruth: 1, john: 16 });
+    for (const bookId of Object.keys(counts)) {
+      const scenes = scenesForBook(bookId);
+      expect(scenes.length, bookId).toBeGreaterThan(0);
+      expect(scenes[0].status, bookId).toBe("built");
+      const unlockId = bookId === "exodus" ? EXODUS_PROMISE_UNLOCK_SCENE_ID : scenes[0].id;
+      expect(scenes.find((scene) => scene.id === unlockId)?.status, bookId).toBe("built");
+    }
+  });
+
+  it("books not yet in the app have no promise cards, so none show locked or unlockable", () => {
+    for (const bookId of ["numbers", "deuteronomy", "joshua", "judges", "1-samuel", "2-samuel", "1-kings", "luke"]) {
+      expect(promises().filter((card) => card.bookId === bookId), bookId).toHaveLength(0);
+    }
+  });
+
+  it("uses an override only for Exodus", () => {
+    expect(PROMISE_UNLOCK_SCENE_OVERRIDES).toEqual({ exodus: "exodus-the-burning-bush" });
   });
 });

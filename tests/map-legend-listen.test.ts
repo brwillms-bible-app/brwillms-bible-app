@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { buildMapLegendSpeech, pickEnglishVoice } from "@/lib/mapLegendSpeech";
+import { buildMapLegendSpeech } from "@/lib/mapLegendSpeech";
 import { maps, routes } from "@/lib/content";
 import { GENESIS_10_REGIONS } from "@/lib/scenes/genesisExtras";
 
@@ -110,39 +110,23 @@ describe("buildMapLegendSpeech", () => {
   });
 });
 
-describe("pickEnglishVoice", () => {
-  it("prefers a local en-US voice", () => {
-    const picked = pickEnglishVoice([
-      { lang: "fr-FR", name: "French", localService: true },
-      { lang: "en-GB", name: "British", localService: true },
-      { lang: "en-US", name: "Samantha", localService: true },
-    ]);
-    expect(picked?.name).toBe("Samantha");
-  });
-});
-
-describe("map legend Listen button is wired on every Genesis map surface", () => {
-  it("keeps the shared button behind the required aria-label and 44px target", () => {
-    const button = src("src/components/MapLegendListenButton.tsx");
-    const css = src("src/app/globals.css");
-    expect(button).toContain('aria-label="Listen to map legend"');
-    expect(button).toContain('data-testid="map-legend-listen"');
-    expect(button).toContain("speechSynthesis");
-    expect(button).not.toContain("/api/speech");
-    expect(css).toMatch(/\.map-legend-listen\s*\{[^}]*min-width:\s*44px/);
-    expect(css).toMatch(/\.map-legend-listen\s*\{[^}]*min-height:\s*44px/);
+describe("map legends have no computer-voice speaker", () => {
+  it("MapLegend no longer renders the speaker button", () => {
+    const legend = src("src/components/MapLegend.tsx");
+    expect(legend).not.toContain("<MapLegendListenButton");
+    expect(legend).not.toContain("map-legend-listen");
   });
 
-  it("pauses other audio and stops when the map unmounts", () => {
-    const exclusive = src("src/lib/speech/audioExclusive.ts");
-    const button = src("src/components/MapLegendListenButton.tsx");
-    expect(exclusive).toContain('"legend"');
-    expect(button).toContain('onOtherAudioStart("legend"');
-    expect(button).toContain('announceAudioStart("legend")');
-    expect(button).toContain("speechSynthesis.cancel");
+  it("no map legend code uses the browser speech synthesis voice", () => {
+    for (const rel of ["src/components/MapLegend.tsx", "src/components/MapLegendListenButton.tsx", "src/lib/mapLegendSpeech.ts"]) {
+      expect(src(rel), rel).not.toMatch(/speechSynthesis|SpeechSynthesisUtterance/);
+    }
+    // The placeholder renders nothing until a recorded (Roger) legend exists.
+    expect(src("src/components/MapLegendListenButton.tsx")).toContain("return null");
+    expect(src("src/components/MapLegendListenButton.tsx")).not.toContain('data-testid="map-legend-listen"');
   });
 
-  it("places the button on the overview, panel, journey, nations, and place-pill maps", () => {
+  it("keeps the shared legend on the overview, panel, journey, nations, and place-pill maps", () => {
     expect(src("src/components/book/JourneyOverviewMap.tsx")).toContain("<MapLegend");
     expect(src("src/components/MapPanel.tsx")).toContain("<MapLegend");
     expect(src("src/components/RouteMapCard.tsx")).toContain("<MapLegend");

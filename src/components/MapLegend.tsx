@@ -1,10 +1,13 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { MapLegendListenButton } from "./MapLegendListenButton";
-import { buildMapLegendSpeech, type MapLegendSpeechInput } from "@/lib/mapLegendSpeech";
+import type { MapLegendSpeechInput } from "@/lib/mapLegendSpeech";
 
-/** Shared map legend heading with an unobtrusive Listen button. */
+/**
+ * Shared map legend heading. The browser text-to-speech speaker that used to sit beside the
+ * heading was removed (no computer voice in the app). `speech` is kept so callers don't change and
+ * so a Roger-recorded legend can be wired back in through MapLegendListenButton later.
+ */
 export function MapLegend({
   title = "Legend",
   speech,
@@ -18,13 +21,12 @@ export function MapLegend({
   className?: string;
   headingLevel?: "h3" | "h2" | "p";
 }) {
-  const text = buildMapLegendSpeech(speech);
+  void speech;
   const Heading = headingLevel;
   return (
     <div className={className} data-testid="map-legend">
       <div className="map-legend-heading">
         <Heading>{title}</Heading>
-        <MapLegendListenButton text={text} enabled={Boolean(text)} />
       </div>
       {children}
     </div>

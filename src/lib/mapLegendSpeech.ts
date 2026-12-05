@@ -83,18 +83,3 @@ export function buildMapLegendSpeech(input: MapLegendSpeechInput): string {
 
   return joinSpeech(parts);
 }
-
-export function mapLegendSpeechSupported(): boolean {
-  return typeof window !== "undefined" && typeof window.speechSynthesis !== "undefined";
-}
-
-/** Prefer a local English voice; fall back to any English voice. */
-export function pickEnglishVoice(voices: Array<{ lang: string; name: string; localService?: boolean }>): (typeof voices)[number] | undefined {
-  const english = voices.filter((voice) => /^en\b/i.test(voice.lang));
-  return (
-    english.find((voice) => voice.localService && /en-US/i.test(voice.lang)) ??
-    english.find((voice) => voice.localService) ??
-    english.find((voice) => /en-US/i.test(voice.lang)) ??
-    english[0]
-  );
-}

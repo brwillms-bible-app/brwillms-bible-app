@@ -86,17 +86,9 @@ describe("compliance guards", () => {
     // Verbatim Scripture text is exempt (BSB packs, verse-of-the-day pool, narration scripts):
     // e.g. "stripes" in Isaiah 53:5 and "stripe for stripe" in Exodus 21:25 would otherwise match /stripe/.
     const scriptureData = /(?:^|[\\/])(?:bsb-[^\\/]*|votd-verses|narration-scripts[\\/][^\\/]+)\.json$/;
-    // Map legend Listen uses the browser Web Speech API only (no cloud TTS, no audio files).
-    const mapLegendSpeech = /(?:^|[\\/])(?:MapLegendListenButton\.tsx|mapLegendSpeech\.ts)$/;
-    const monetization = /\bstripe\b|adsbygoogle|paypal|subscribe now/i;
     for (const f of srcFiles) {
       if (scriptureData.test(f)) continue;
       const code = fs.readFileSync(f, "utf8");
-      if (mapLegendSpeech.test(f)) {
-        expect(code, f).not.toMatch(monetization);
-        expect(code, f).not.toMatch(/elevenlabs|\/api\/speech/i);
-        continue;
-      }
       expect(code, f).not.toMatch(/speechSynthesis|SpeechSynthesisUtterance|\bstripe\b|adsbygoogle|paypal|subscribe now/i);
     }
   });

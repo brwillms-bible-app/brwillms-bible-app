@@ -167,7 +167,8 @@ describe("map canvas wiring", () => {
     const canvas = src("src/components/MapCanvas.tsx");
     expect(canvas).toContain("shortMapLabel");
     expect(canvas).toContain("shortRegionLabel");
-    expect(canvas).toContain("placeCenteredBoxes");
+    expect(canvas).toContain("placeLabels");
+    expect(canvas).toContain("PIN_HIT_RADIUS");
     expect(canvas).toContain("MAP_REGION_PADDING");
     expect(canvas).toContain("MAP_ROUTE_PADDING");
     expect(canvas).toContain("regionPaddingForSize");

@@ -19,6 +19,8 @@ export interface LabelRect {
 
 /** Visible pin dots are 16px; centers closer than this read as one stacked pin. */
 export const PIN_MIN_DISTANCE = 26;
+/** Half of the 44px `.map-pin` / `.map-place-pill` tap target. Pills must stay outside this. */
+export const PIN_HIT_RADIUS = 22;
 /** Default label sits this far below the pin center (MapLibre "top" anchor offset). */
 export const LABEL_GAP = 10;
 

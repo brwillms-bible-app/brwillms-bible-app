@@ -12,7 +12,8 @@ describe("map pin hit targets", () => {
     expect(css).toMatch(/\.map-pin\s*\{[^}]*height:\s*44px/);
     expect(css).toMatch(/\.map-pin::after\s*\{[^}]*width:\s*16px/);
     expect(css).toMatch(/\.map-pin::after\s*\{[^}]*pointer-events:\s*none/);
-    expect(css).toMatch(/\.map-label\s*\{[^}]*pointer-events:\s*none/);
+    expect(css).toMatch(/\.map-place-pill \.map-label[^}]*pointer-events:\s*none/);
+    expect(css).toMatch(/\.map-place-pill, \.map-region\s*\{[^}]*min-width:\s*44px/);
   });
 
   it("keeps existing map behavior hooks and raises the active pin above labels", () => {
@@ -22,7 +23,8 @@ describe("map pin hit targets", () => {
     expect(canvas).toMatch(/map-label/);
     expect(canvas).toMatch(/pointerdown/);
     expect(canvas).toMatch(/mouseenter/);
-    expect(canvas).toMatch(/lab.style.pointerEvents = "none"/);
+    expect(canvas).toMatch(/map-place-pill/);
+    expect(canvas).toContain("mergeRegionsIntoPlaces");
   });
 });
 
@@ -61,7 +63,7 @@ describe("map popup stacking and region labels", () => {
     expect(canvas).toContain('className = "map-marker"');
     expect(canvas).toMatch(/Marker\(\{ element: pin/);
     expect(canvas).toMatch(/Marker\(\{ element: label/);
-    expect(canvas).toMatch(/Marker\(\{ element: regionMarker/);
+    expect(canvas).toContain('pill.className = "map-place-pill"');
     expect(canvas).toContain("popupHost.appendChild(node)");
     const markerRule = css.match(/\.map-marker\s*\{([^}]*)\}/);
     expect(markerRule).toBeTruthy();
@@ -74,9 +76,10 @@ describe("map popup stacking and region labels", () => {
   });
 
   it("renders the Hill Country of Canaan as a 44px keyboard-accessible region control", () => {
-    expect(css).toMatch(/\.map-region\s*\{[^}]*min-width:\s*44px/);
-    expect(css).toMatch(/\.map-region\s*\{[^}]*min-height:\s*44px/);
-    expect(canvas).toContain('className = "map-region"');
+    expect(css).toMatch(/\.map-place-pill, \.map-region\s*\{[^}]*min-width:\s*44px/);
+    expect(css).toMatch(/\.map-place-pill, \.map-region\s*\{[^}]*min-height:\s*44px/);
+    expect(canvas).toContain('className = "map-place-pill"');
+    expect(canvas).toContain("mergeRegionsIntoPlaces");
     expect(canvas).toContain('el.type = "button"');
     expect(canvas).toContain("onOpenRegion");
     expect(canvas).toContain("Open the close-up map");

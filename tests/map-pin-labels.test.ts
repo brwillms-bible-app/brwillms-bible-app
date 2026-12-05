@@ -65,7 +65,8 @@ describe("map pin label standard", () => {
 
   it("keeps each pin's name available to screen readers", () => {
     const canvas = src("src/components/MapCanvas.tsx");
-    expect(canvas).toContain('el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name)');
+    expect(canvas).toContain('el.setAttribute("aria-label", aria.trim())');
+    expect(canvas).toContain('pill.setAttribute("aria-label", aria.trim())');
     expect(canvas).toContain('el.setAttribute("aria-expanded", "false")');
     expect(canvas).toContain('lab.setAttribute("aria-hidden", "true")');
     expect(src("src/components/MapPanel.tsx")).toContain("aria-label={p.name}");

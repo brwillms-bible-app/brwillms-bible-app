@@ -527,15 +527,14 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
   aspect-ratio: auto;
 }
 
-/* Empty hidden sticky nav should not leave a parchment band. */
-.hub-sticky-nav.is-hidden {
-  height: 0;
-  padding-top: 0;
-  padding-bottom: 0;
-  margin: 0;
-  overflow: hidden;
-  border: 0;
-  min-height: 0;
+/* Hidden sticky nav: keep its height so hiding never changes page layout.
+   Collapsing it to height 0 shrank the page by one bar height under the reader's finger;
+   scroll anchoring then moved scrollY back by the same amount, which un-hid the bar,
+   which grew the page again: a hide/show loop on every frame (the "Full" flicker).
+   The parchment band is hidden by clearing the stack's own background instead. */
+.hub-sticky-stack:has(> .hub-sticky-nav.is-hidden) {
+  background: transparent;
+  box-shadow: none;
 }
 
 /* Book hub: 4 tabs (Timeline was removed), centered; clear content above the bar. */

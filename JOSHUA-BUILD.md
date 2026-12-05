@@ -20,7 +20,7 @@ Local branch `joshua-build` in `/workspace/emmaus-joshua`, off production `360f5
 
 ## New scenes
 
-12 Thirty-One Kings (12:1-24) · 13 The Land That Remains (13:1-33) · 15 Judah's Inheritance and Acsah's Springs (15:1-63) · 16 The Sons of Joseph (16:1-10) · 17 The Daughters of Zelophehad (17:1-18) · 19 The Last Allotments (19:1-51)
+12 Thirty-One Kings (12:1-24) · 13 The Land That Remains (13:1-33) · 15 Judah's Inheritance and Acsah's Springs (15:1-63) · 16 The Sons of Joseph (16:1-10) · 17 The Daughters of Zelophehad (17:1-18) · 19 The Last Allotments (18:11-19:51, includes Benjamin)
 
 ## How the hard scenes were drawn
 

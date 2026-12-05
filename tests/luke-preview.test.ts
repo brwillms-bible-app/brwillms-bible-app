@@ -145,7 +145,10 @@ describe("Luke scene pages (John coexist model): audio reuse for 1–12, text on
     expect(page).toContain('const noListen = bookSlug === "luke" && !audio;');
     expect(page).toContain("noListen={noListen}");
     const player = fs.readFileSync(path.join(root, "src/components/ScenePlayer.tsx"), "utf8");
-    expect(player).toContain("{noListen && !hasNarration ? null :");
+    expect(player).toContain("const listenHidden = (noListen || textOnly) && !hasNarration;");
+    expect(player).toContain("{listenHidden && noListen ? null :");
+    // No "Tap Listen" hints where there is no Listen control.
+    expect(player).toContain("settings.ambientSounds && ambientType && !listenHidden");
     expect((getBookIndex("luke") as { textOnly?: boolean } | undefined)?.textOnly).not.toBe(true);
   });
 

@@ -188,6 +188,8 @@ export function ScenePlayer({
   useEffect(() => onOtherAudioStart("verses", () => speechRef.current?.pause()), []);
 
   const hasNarration = Boolean(settings.narration && (speechFile || mappedSpeechRef));
+  /** No Listen control on this page (text-only book, or a Luke 13-24 scene): never tell the reader to tap Listen. */
+  const listenHidden = (noListen || textOnly) && !hasNarration;
 
   const start = async () => {
     if (state.status === "loading") return;
@@ -458,7 +460,7 @@ export function ScenePlayer({
           </div>
         )}
         <div className="art-controls" data-testid="art-controls">
-          {noListen && !hasNarration ? null : textOnly && !hasNarration ? (
+          {listenHidden && noListen ? null : listenHidden ? (
             <p className="fineprint scene-text-only-note" data-testid="scene-text-only">Read along below. Narration for this book is coming later.</p>
           ) : (
           <button
@@ -503,7 +505,7 @@ export function ScenePlayer({
 
         <div className="scripture card" data-testid="scripture">
           <h2 className="sr-only">Reading: {data?.reference ?? passage}</h2>
-          {settings.ambientSounds && ambientType ? (
+          {settings.ambientSounds && ambientType && !listenHidden ? (
             <p className="fineprint" data-testid="ambient-status" data-ambient-type={ambientType} data-ambient-unlocked={ambientUnlocked ? "true" : "false"}>
               {ambientUnlocked
                 ? `A quiet ${AMBIENT_TYPE_LABEL[ambientType]} atmosphere is playing. It gets softer while the story is read.`
@@ -545,7 +547,7 @@ export function ScenePlayer({
               onContextMenu={(e) => e.preventDefault()}
             />
           ) : null}
-          {state.status === "idle" && !verses && (
+          {state.status === "idle" && !verses && !listenHidden && (
             <p className="muted">Tap Listen to start the story.</p>
           )}
           {state.status === "loading" && <p className="muted">Loading {passage}…</p>}

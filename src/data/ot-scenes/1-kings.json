@@ -1,4 +1,173 @@
 {
-  "_note": "Playable 1 Kings scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
-  "scenes": []
+  "_note": "Playable 1 Kings scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "scenes": [
+    {
+      "id": "1-kings-solomon-is-made-king",
+      "book": "1 Kings",
+      "title": "Solomon Is Made King",
+      "passage": "1 Kings 1:1-53",
+      "duration": 424,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-davids-charge-to-solomon",
+      "book": "1 Kings",
+      "title": "David's Charge to Solomon",
+      "passage": "1 Kings 2:1-12",
+      "duration": 96,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-solomon-secures-the-throne",
+      "book": "1 Kings",
+      "title": "Solomon Secures the Throne",
+      "passage": "1 Kings 2:13-46",
+      "duration": 272,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-solomon-asks-for-wisdom",
+      "book": "1 Kings",
+      "title": "Solomon Asks for Wisdom",
+      "passage": "1 Kings 3:1-15",
+      "duration": 120,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-the-wise-ruling",
+      "book": "1 Kings",
+      "title": "The Wise Ruling",
+      "passage": "1 Kings 3:16-28",
+      "duration": 104,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-solomons-wisdom-and-splendor",
+      "book": "1 Kings",
+      "title": "Solomon's Wisdom and Splendor",
+      "passage": "1 Kings 4:20-34",
+      "duration": 120,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-building-the-temple",
+      "book": "1 Kings",
+      "title": "Building the Temple",
+      "passage": "1 Kings 6:1-38",
+      "duration": 304,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-the-glory-fills-the-temple",
+      "book": "1 Kings",
+      "title": "The Glory Fills the Temple",
+      "passage": "1 Kings 8:1-21",
+      "duration": 168,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-solomons-prayer-of-dedication",
+      "book": "1 Kings",
+      "title": "Solomon's Prayer of Dedication",
+      "passage": "1 Kings 8:22-66",
+      "duration": 360,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-the-lord-appears-to-solomon-again",
+      "book": "1 Kings",
+      "title": "The LORD Appears to Solomon Again",
+      "passage": "1 Kings 9:1-9",
+      "duration": 72,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-the-queen-of-sheba",
+      "book": "1 Kings",
+      "title": "The Queen of Sheba",
+      "passage": "1 Kings 10:1-13",
+      "duration": 104,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-solomons-heart-turns",
+      "book": "1 Kings",
+      "title": "Solomon's Heart Turns",
+      "passage": "1 Kings 11:1-43",
+      "duration": 344,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-the-kingdom-divides",
+      "book": "1 Kings",
+      "title": "The Kingdom Divides",
+      "passage": "1 Kings 12:1-24",
+      "duration": 192,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-jeroboams-golden-calves",
+      "book": "1 Kings",
+      "title": "Jeroboam's Golden Calves",
+      "passage": "1 Kings 12:25-33",
+      "duration": 72,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-elijah-and-the-ravens",
+      "book": "1 Kings",
+      "title": "Elijah and the Ravens",
+      "passage": "1 Kings 17:1-7",
+      "duration": 56,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-the-widow-of-zarephath",
+      "book": "1 Kings",
+      "title": "The Widow of Zarephath",
+      "passage": "1 Kings 17:8-24",
+      "duration": 136,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-elijah-on-mount-carmel",
+      "book": "1 Kings",
+      "title": "Elijah on Mount Carmel",
+      "passage": "1 Kings 18:1-46",
+      "duration": 368,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-the-gentle-whisper",
+      "book": "1 Kings",
+      "title": "The Gentle Whisper",
+      "passage": "1 Kings 19:1-18",
+      "duration": 144,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-elisha-is-called",
+      "book": "1 Kings",
+      "title": "Elisha Is Called",
+      "passage": "1 Kings 19:19-21",
+      "duration": 30,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-naboths-vineyard",
+      "book": "1 Kings",
+      "title": "Naboth's Vineyard",
+      "passage": "1 Kings 21:1-29",
+      "duration": 232,
+      "palette": "clay"
+    },
+    {
+      "id": "1-kings-micaiah-and-ahabs-death",
+      "book": "1 Kings",
+      "title": "Micaiah and Ahab's Death",
+      "passage": "1 Kings 22:1-40",
+      "duration": 320,
+      "palette": "clay"
+    }
+  ]
 }

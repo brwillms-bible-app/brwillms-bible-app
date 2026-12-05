@@ -1,4 +1,613 @@
 {
   "_note": "Playable Numbers scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
-  "scenes": []
+  "scenes": [
+    {
+      "id": "the-census-at-sinai",
+      "book": "Numbers",
+      "title": "The Census at Sinai",
+      "passage": "Numbers 1:1-46",
+      "image": "/art/numbers/the-census-at-sinai.jpg",
+      "duration": 310,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "levites-set-apart",
+      "book": "Numbers",
+      "title": "The Levites Are Set Apart",
+      "passage": "Numbers 1:47-54",
+      "image": "/art/numbers/levites-set-apart.jpg",
+      "duration": 65,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-camp-of-israel",
+      "book": "Numbers",
+      "title": "The Camp of Israel",
+      "passage": "Numbers 2:1-34",
+      "image": "/art/numbers/the-camp-of-israel.jpg",
+      "duration": 191,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-levites-at-sinai",
+      "book": "Numbers",
+      "title": "The Levites at Sinai",
+      "passage": "Numbers 3:1-39",
+      "image": "/art/numbers/the-levites-at-sinai.jpg",
+      "duration": 296,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-firstborn-redeemed",
+      "book": "Numbers",
+      "title": "The Firstborn Redeemed",
+      "passage": "Numbers 3:40-51",
+      "image": "/art/numbers/the-firstborn-redeemed.jpg",
+      "duration": 86,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "duties-of-the-levites",
+      "book": "Numbers",
+      "title": "Duties of the Levites",
+      "passage": "Numbers 4:1-33",
+      "image": "/art/numbers/duties-of-the-levites.jpg",
+      "duration": 297,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-levite-workforce",
+      "book": "Numbers",
+      "title": "The Levite Workforce",
+      "passage": "Numbers 4:34-49",
+      "image": "/art/numbers/the-levite-workforce.jpg",
+      "duration": 97,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "put-out-of-the-camp",
+      "book": "Numbers",
+      "title": "Put Out of the Camp",
+      "passage": "Numbers 5:1-10",
+      "image": "/art/numbers/put-out-of-the-camp.jpg",
+      "duration": 76,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-test-of-unfaithfulness",
+      "book": "Numbers",
+      "title": "The Test of Unfaithfulness",
+      "passage": "Numbers 5:11-31",
+      "image": "/art/numbers/the-test-of-unfaithfulness.jpg",
+      "duration": 211,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-nazirite-vow",
+      "book": "Numbers",
+      "title": "The Nazirite Vow",
+      "passage": "Numbers 6:1-21",
+      "image": "/art/numbers/the-nazirite-vow.jpg",
+      "duration": 216,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-aaronic-blessing",
+      "book": "Numbers",
+      "title": "The Aaronic Blessing",
+      "passage": "Numbers 6:22-27",
+      "image": "/art/numbers/the-aaronic-blessing.jpg",
+      "duration": 30,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "wagons-for-the-tabernacle",
+      "book": "Numbers",
+      "title": "Wagons for the Tabernacle",
+      "passage": "Numbers 7:1-9",
+      "image": "/art/numbers/wagons-for-the-tabernacle.jpg",
+      "duration": 72,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-leaders-offerings-days-1-6",
+      "book": "Numbers",
+      "title": "The Leaders' Offerings, Days 1–6",
+      "passage": "Numbers 7:10-47",
+      "image": "/art/numbers/the-leaders-offerings-days-1-6.jpg",
+      "duration": 263,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-leaders-offerings-days-7-12",
+      "book": "Numbers",
+      "title": "The Leaders' Offerings, Days 7–12",
+      "passage": "Numbers 7:48-89",
+      "image": "/art/numbers/the-leaders-offerings-days-7-12.jpg",
+      "duration": 324,
+      "mapId": "numbers-sinai-camp",
+      "palette": "night"
+    },
+    {
+      "id": "the-lampstand-and-the-levites",
+      "book": "Numbers",
+      "title": "The Lampstand and the Levites",
+      "passage": "Numbers 8:1-26",
+      "image": "/art/numbers/the-lampstand-and-the-levites.jpg",
+      "duration": 226,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-second-passover",
+      "book": "Numbers",
+      "title": "The Second Passover",
+      "passage": "Numbers 9:1-14",
+      "image": "/art/numbers/the-second-passover.jpg",
+      "duration": 131,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-cloud-over-the-tabernacle",
+      "book": "Numbers",
+      "title": "The Cloud over the Tabernacle",
+      "passage": "Numbers 9:15-23",
+      "image": "/art/numbers/the-cloud-over-the-tabernacle.jpg",
+      "duration": 94,
+      "mapId": "numbers-sinai-camp",
+      "palette": "night"
+    },
+    {
+      "id": "the-silver-trumpets",
+      "book": "Numbers",
+      "title": "The Silver Trumpets",
+      "passage": "Numbers 10:1-10",
+      "image": "/art/numbers/the-silver-trumpets.jpg",
+      "duration": 81,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "israel-sets-out",
+      "book": "Numbers",
+      "title": "Israel Sets Out from Sinai",
+      "passage": "Numbers 10:11-36",
+      "image": "/art/numbers/israel-sets-out.jpg",
+      "duration": 183,
+      "mapId": "numbers-wilderness",
+      "palette": "clay",
+      "mapRoute": "numbers-departure-from-sinai"
+    },
+    {
+      "id": "fire-at-taberah",
+      "book": "Numbers",
+      "title": "Fire at Taberah",
+      "passage": "Numbers 11:1-15",
+      "image": "/art/numbers/fire-at-taberah.jpg",
+      "duration": 126,
+      "mapId": "numbers-wilderness",
+      "palette": "night"
+    },
+    {
+      "id": "the-seventy-and-the-quail",
+      "book": "Numbers",
+      "title": "The Seventy Elders and the Quail",
+      "passage": "Numbers 11:16-35",
+      "image": "/art/numbers/the-seventy-and-the-quail.jpg",
+      "duration": 206,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "miriam-and-aaron",
+      "book": "Numbers",
+      "title": "Miriam and Aaron Speak against Moses",
+      "passage": "Numbers 12:1-16",
+      "image": "/art/numbers/miriam-and-aaron.jpg",
+      "duration": 124,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "the-twelve-spies",
+      "book": "Numbers",
+      "title": "The Twelve Spies",
+      "passage": "Numbers 13:1-33",
+      "image": "/art/numbers/the-twelve-spies.jpg",
+      "duration": 229,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "the-people-rebel",
+      "book": "Numbers",
+      "title": "The People Rebel",
+      "passage": "Numbers 14:1-19",
+      "image": "/art/numbers/the-people-rebel.jpg",
+      "duration": 183,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "forty-years-decreed",
+      "book": "Numbers",
+      "title": "Forty Years Decreed",
+      "passage": "Numbers 14:20-45",
+      "image": "/art/numbers/forty-years-decreed.jpg",
+      "duration": 218,
+      "mapId": "numbers-wilderness",
+      "palette": "clay",
+      "mapRoute": "numbers-forty-years"
+    },
+    {
+      "id": "offerings-and-unintentional-sin",
+      "book": "Numbers",
+      "title": "Offerings and Unintentional Sin",
+      "passage": "Numbers 15:1-31",
+      "image": "/art/numbers/offerings-and-unintentional-sin.jpg",
+      "duration": 262,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "the-sabbath-and-the-tassels",
+      "book": "Numbers",
+      "title": "The Sabbath-Breaker and the Tassels",
+      "passage": "Numbers 15:32-41",
+      "image": "/art/numbers/the-sabbath-and-the-tassels.jpg",
+      "duration": 76,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "korahs-rebellion",
+      "book": "Numbers",
+      "title": "Korah's Rebellion",
+      "passage": "Numbers 16:1-35",
+      "image": "/art/numbers/korahs-rebellion.jpg",
+      "duration": 306,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "aaron-stands-between",
+      "book": "Numbers",
+      "title": "Aaron Stands Between",
+      "passage": "Numbers 16:36-50",
+      "image": "/art/numbers/aaron-stands-between.jpg",
+      "duration": 131,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "aarons-staff-buds",
+      "book": "Numbers",
+      "title": "Aaron's Staff Buds",
+      "passage": "Numbers 17:1-13",
+      "image": "/art/numbers/aarons-staff-buds.jpg",
+      "duration": 98,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-priests-share",
+      "book": "Numbers",
+      "title": "The Priests' Share",
+      "passage": "Numbers 18:1-20",
+      "image": "/art/numbers/the-priests-share.jpg",
+      "duration": 229,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-levites-tithe",
+      "book": "Numbers",
+      "title": "The Levites' Tithe",
+      "passage": "Numbers 18:21-32",
+      "image": "/art/numbers/the-levites-tithe.jpg",
+      "duration": 115,
+      "mapId": "numbers-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-red-heifer",
+      "book": "Numbers",
+      "title": "The Red Heifer",
+      "passage": "Numbers 19:1-22",
+      "image": "/art/numbers/the-red-heifer.jpg",
+      "duration": 237,
+      "mapId": "numbers-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "water-at-meribah",
+      "book": "Numbers",
+      "title": "Water at Meribah",
+      "passage": "Numbers 20:1-13",
+      "image": "/art/numbers/water-at-meribah.jpg",
+      "duration": 117,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "edom-refuses-passage",
+      "book": "Numbers",
+      "title": "Edom Refuses Passage",
+      "passage": "Numbers 20:14-21",
+      "image": "/art/numbers/edom-refuses-passage.jpg",
+      "duration": 79,
+      "mapId": "numbers-transjordan",
+      "palette": "clay",
+      "mapRoute": "numbers-around-edom"
+    },
+    {
+      "id": "aaron-dies",
+      "book": "Numbers",
+      "title": "Aaron Dies on Mount Hor",
+      "passage": "Numbers 20:22-29",
+      "image": "/art/numbers/aaron-dies.jpg",
+      "duration": 61,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "the-bronze-serpent",
+      "book": "Numbers",
+      "title": "The Bronze Serpent",
+      "passage": "Numbers 21:1-9",
+      "image": "/art/numbers/the-bronze-serpent.jpg",
+      "duration": 87,
+      "mapId": "numbers-transjordan",
+      "palette": "clay",
+      "mapRoute": "numbers-around-edom"
+    },
+    {
+      "id": "the-song-of-the-well",
+      "book": "Numbers",
+      "title": "The Song of the Well",
+      "passage": "Numbers 21:10-20",
+      "image": "/art/numbers/the-song-of-the-well.jpg",
+      "duration": 74,
+      "mapId": "numbers-transjordan",
+      "palette": "clay",
+      "mapRoute": "numbers-around-edom"
+    },
+    {
+      "id": "sihon-and-og",
+      "book": "Numbers",
+      "title": "Sihon and Og",
+      "passage": "Numbers 21:21-35",
+      "image": "/art/numbers/sihon-and-og.jpg",
+      "duration": 133,
+      "mapId": "numbers-transjordan",
+      "palette": "clay",
+      "mapRoute": "numbers-transjordan-campaign"
+    },
+    {
+      "id": "balak-summons-balaam",
+      "book": "Numbers",
+      "title": "Balak Summons Balaam",
+      "passage": "Numbers 22:1-21",
+      "image": "/art/numbers/balak-summons-balaam.jpg",
+      "duration": 183,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "balaams-donkey",
+      "book": "Numbers",
+      "title": "Balaam's Donkey",
+      "passage": "Numbers 22:22-41",
+      "image": "/art/numbers/balaams-donkey.jpg",
+      "duration": 186,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "balaams-first-oracles",
+      "book": "Numbers",
+      "title": "Balaam's First Oracles",
+      "passage": "Numbers 23:1-30",
+      "image": "/art/numbers/balaams-first-oracles.jpg",
+      "duration": 238,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "a-star-out-of-jacob",
+      "book": "Numbers",
+      "title": "A Star out of Jacob",
+      "passage": "Numbers 24:1-25",
+      "image": "/art/numbers/a-star-out-of-jacob.jpg",
+      "duration": 204,
+      "mapId": "numbers-transjordan",
+      "palette": "night"
+    },
+    {
+      "id": "baal-of-peor",
+      "book": "Numbers",
+      "title": "Baal of Peor",
+      "passage": "Numbers 25:1-18",
+      "image": "/art/numbers/baal-of-peor.jpg",
+      "duration": 140,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "the-second-census",
+      "book": "Numbers",
+      "title": "The Second Census",
+      "passage": "Numbers 26:1-51",
+      "image": "/art/numbers/the-second-census.jpg",
+      "duration": 329,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "the-old-generation-is-gone",
+      "book": "Numbers",
+      "title": "The Old Generation Is Gone",
+      "passage": "Numbers 26:52-65",
+      "image": "/art/numbers/the-old-generation-is-gone.jpg",
+      "duration": 117,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "the-daughters-of-zelophehad",
+      "book": "Numbers",
+      "title": "The Daughters of Zelophehad",
+      "passage": "Numbers 27:1-11",
+      "image": "/art/numbers/the-daughters-of-zelophehad.jpg",
+      "duration": 95,
+      "mapId": "numbers-promised-land",
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-is-appointed",
+      "book": "Numbers",
+      "title": "Joshua Is Appointed",
+      "passage": "Numbers 27:12-23",
+      "image": "/art/numbers/joshua-is-appointed.jpg",
+      "duration": 98,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "the-appointed-offerings",
+      "book": "Numbers",
+      "title": "The Appointed Offerings",
+      "passage": "Numbers 28:1-31",
+      "image": "/art/numbers/the-appointed-offerings.jpg",
+      "duration": 249,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "offerings-for-the-feasts",
+      "book": "Numbers",
+      "title": "Offerings for the Feasts",
+      "passage": "Numbers 29:1-40",
+      "image": "/art/numbers/offerings-for-the-feasts.jpg",
+      "duration": 329,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "vows",
+      "book": "Numbers",
+      "title": "Vows",
+      "passage": "Numbers 30:1-16",
+      "image": "/art/numbers/vows.jpg",
+      "duration": 142,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "war-with-midian",
+      "book": "Numbers",
+      "title": "War with Midian",
+      "passage": "Numbers 31:1-24",
+      "image": "/art/numbers/war-with-midian.jpg",
+      "duration": 184,
+      "mapId": "numbers-transjordan",
+      "palette": "clay",
+      "mapRoute": "numbers-midian-raid"
+    },
+    {
+      "id": "the-spoils-of-midian",
+      "book": "Numbers",
+      "title": "The Spoils of Midian",
+      "passage": "Numbers 31:25-54",
+      "image": "/art/numbers/the-spoils-of-midian.jpg",
+      "duration": 170,
+      "mapId": "numbers-transjordan",
+      "palette": "clay"
+    },
+    {
+      "id": "reuben-and-gad",
+      "book": "Numbers",
+      "title": "Reuben and Gad's Request",
+      "passage": "Numbers 32:1-27",
+      "image": "/art/numbers/reuben-and-gad.jpg",
+      "duration": 228,
+      "mapId": "numbers-promised-land",
+      "palette": "clay"
+    },
+    {
+      "id": "settled-east-of-the-jordan",
+      "book": "Numbers",
+      "title": "Settled East of the Jordan",
+      "passage": "Numbers 32:28-42",
+      "image": "/art/numbers/settled-east-of-the-jordan.jpg",
+      "duration": 111,
+      "mapId": "numbers-promised-land",
+      "palette": "clay"
+    },
+    {
+      "id": "stages-in-the-wilderness",
+      "book": "Numbers",
+      "title": "The Stages in the Wilderness",
+      "passage": "Numbers 33:1-49",
+      "image": "/art/numbers/stages-in-the-wilderness.jpg",
+      "duration": 247,
+      "mapId": "numbers-wilderness",
+      "palette": "clay",
+      "mapRoute": "numbers-the-stages"
+    },
+    {
+      "id": "drive-out-the-inhabitants",
+      "book": "Numbers",
+      "title": "Drive Out the Inhabitants",
+      "passage": "Numbers 33:50-56",
+      "image": "/art/numbers/drive-out-the-inhabitants.jpg",
+      "duration": 63,
+      "mapId": "numbers-promised-land",
+      "palette": "clay"
+    },
+    {
+      "id": "boundaries-of-the-land",
+      "book": "Numbers",
+      "title": "The Boundaries of the Land",
+      "passage": "Numbers 34:1-29",
+      "image": "/art/numbers/boundaries-of-the-land.jpg",
+      "duration": 167,
+      "mapId": "numbers-promised-land",
+      "palette": "clay"
+    },
+    {
+      "id": "cities-of-refuge",
+      "book": "Numbers",
+      "title": "Cities of Refuge",
+      "passage": "Numbers 35:1-34",
+      "image": "/art/numbers/cities-of-refuge.jpg",
+      "duration": 300,
+      "mapId": "numbers-promised-land",
+      "palette": "clay"
+    },
+    {
+      "id": "zelophehads-daughters-marry",
+      "book": "Numbers",
+      "title": "Zelophehad's Daughters Marry",
+      "passage": "Numbers 36:1-13",
+      "image": "/art/numbers/zelophehads-daughters-marry.jpg",
+      "duration": 134,
+      "mapId": "numbers-promised-land",
+      "palette": "clay"
+    }
+  ]
 }

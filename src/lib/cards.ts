@@ -293,13 +293,24 @@ export function sceneForCard(
   return scenes.find((scene) => scene.id === card.sceneId);
 }
 
+/** Use the card's own book scenes when the current page's list doesn't include its scene (shared narrator/God cards). */
+export function scenesForEvaluatingCard(
+  card: CollectionCard,
+  scenes?: BookSceneEntry[],
+): BookSceneEntry[] {
+  const pageScenes = scenes ?? scenesForBook(card.bookId);
+  if (card.sceneId && pageScenes.some((scene) => scene.id === card.sceneId)) return pageScenes;
+  const home = scenesForBook(card.bookId);
+  return home.length > 0 ? home : pageScenes;
+}
+
 /** A card can be earned only when its scene exists and is built (playable). */
 export function isCardUnlockable(
   card: CollectionCard,
   scenes: BookSceneEntry[] = scenesForBook(card.bookId),
 ): boolean {
   if (card.comingSoon) return false;
-  const scene = sceneForCard(card, scenes);
+  const scene = sceneForCard(card, scenesForEvaluatingCard(card, scenes));
   return Boolean(scene && scene.status === "built");
 }
 
@@ -309,7 +320,7 @@ export function isCardComingSoon(
 ): boolean {
   if (card.comingSoon) return true;
   if (!card.sceneId) return true;
-  const scene = sceneForCard(card, scenes);
+  const scene = sceneForCard(card, scenesForEvaluatingCard(card, scenes));
   return !scene || scene.status === "coming-soon";
 }
 
@@ -330,8 +341,9 @@ export function cardState(
   scenes: BookSceneEntry[] = scenesForBook(card.bookId),
 ): CardState {
   if (card.revealed) return "unlocked";
-  if (isCardComingSoon(card, scenes) || !isCardUnlockable(card, scenes)) return "coming-soon";
-  return isCardUnlocked(card, completedSceneIds, scenes) ? "unlocked" : "locked";
+  const resolved = scenesForEvaluatingCard(card, scenes);
+  if (isCardComingSoon(card, resolved) || !isCardUnlockable(card, resolved)) return "coming-soon";
+  return isCardUnlocked(card, completedSceneIds, resolved) ? "unlocked" : "locked";
 }
 
 export function cardsForScene(sceneId: string, bookId: string): CollectionCard[] {
@@ -443,13 +455,47 @@ export function bookSlugForCard(card: Pick<CollectionCard, "bookId" | "passageRe
   return undefined;
 }
 
-/** Character cards tagged to a Journey book. My Collection should not use this filter. */
+/** One narrator card and one God card, reused on every book's Who's in this book list. */
+export const SHARED_CAST_CARD_IDS = {
+  narrator: "char-narrator",
+  the_lord: "char-the_lord",
+} as const;
+
+export function sharedCastCardId(personId: string, cardId?: string): string | undefined {
+  if (cardId) return cardId;
+  if (personId === "narrator" || personId === "the_lord") return SHARED_CAST_CARD_IDS[personId];
+  return undefined;
+}
+
+/** Resolve a roster person to a card. Narrator and God always use the single shared cards. */
+export function cardForCastPerson(
+  person: { id: string; cardId?: string },
+  bookCards: CollectionCard[],
+): CollectionCard | undefined {
+  const sharedId = sharedCastCardId(person.id, person.cardId);
+  if (sharedId) return getCollectionCard(sharedId) ?? bookCards.find((card) => card.id === sharedId);
+  return bookCards.find((card) => card.characterId === person.id);
+}
+
+/** Character cards tagged to a Journey book, plus the shared narrator and God cards when the roster references them. My Collection should not use this filter. */
 export function characterCardsForJourney(
   bookId: string,
   cards: CollectionCard[] = allCollectionCards(),
 ): CollectionCard[] {
   const slug = bookSlugFromName(bookId);
-  return cards.filter((card) => card.type === "character" && bookSlugForCard(card) === slug);
+  const bookCards = cards.filter((card) => card.type === "character" && bookSlugForCard(card) === slug);
+  const people = getRawBookIndex(slug)?.cast ?? [];
+  const seen = new Set(bookCards.map((card) => card.id));
+  const shared: CollectionCard[] = [];
+  for (const person of people) {
+    const sharedId = sharedCastCardId(person.id, person.cardId);
+    if (!sharedId || seen.has(sharedId)) continue;
+    const card = getCollectionCard(sharedId) ?? cards.find((c) => c.id === sharedId);
+    if (!card || card.type !== "character") continue;
+    shared.push(card);
+    seen.add(card.id);
+  }
+  return [...shared, ...bookCards.filter((card) => !shared.some((s) => s.id === card.id))];
 }
 
 

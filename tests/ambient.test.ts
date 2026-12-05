@@ -14,6 +14,12 @@ import {
 } from "@/lib/ambient";
 import { DEFAULT_SETTINGS, parseAppSettings } from "@/lib/appSettings";
 import { scenes } from "@/lib/content";
+import { OT_REGISTRY } from "@/lib/otRegistry";
+
+// Text-only books have no Listen control, so they carry no atmosphere bed yet.
+const TEXT_ONLY_SCENE_IDS = new Set(
+  OT_REGISTRY.filter((b) => (b.index as { textOnly?: boolean }).textOnly).flatMap((b) => (b.scenes as { scenes: { id: string }[] }).scenes.map((s) => s.id)),
+);
 
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
@@ -37,7 +43,7 @@ describe("ambient textures", () => {
 
   it("tags every Genesis and John scene, plus the bundled Luke Nativity scene", () => {
     expect(scenes.length).toBeGreaterThan(100);
-    const missing = scenes.filter((scene) => !ambientTypeForScene(scene.id));
+    const missing = scenes.filter((scene) => !TEXT_ONLY_SCENE_IDS.has(scene.id) && !ambientTypeForScene(scene.id));
     expect(missing.map((scene) => scene.id)).toEqual([]);
     expect(ambientTypeForScene("unknown-scene")).toBeNull();
     expect(ambientTypeForScene(undefined)).toBeNull();

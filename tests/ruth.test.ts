@@ -27,8 +27,6 @@ const SCENE_IDS = [
 ] as const;
 
 const CARD_IDS = [
-  "char-narrator-ruth",
-  "char-the_lord-ruth",
   "char-naomi",
   "char-ruth",
   "char-boaz",

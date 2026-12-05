@@ -4,34 +4,6 @@
   "bookName": "Ruth",
   "cards": [
     {
-      "id": "char-narrator-ruth",
-      "title": "Narrator guide",
-      "type": "character",
-      "bookId": "ruth",
-      "sceneId": "to-moab",
-      "passageRef": "Ruth 1:1",
-      "blurb": "Your friendly guide through Ruth, a story of loss, loyal love, and a child who carries the family line forward.",
-      "keyMoment": "He begins in the days when the judges ruled, when a famine sends one family to Moab (Ruth 1:1).",
-      "characterId": "narrator",
-      "era": "Guide",
-      "portrait": "/art/vignettes/char-narrator.jpg",
-      "portraitPosition": "50% 16%"
-    },
-    {
-      "id": "char-the_lord-ruth",
-      "title": "The LORD",
-      "type": "character",
-      "bookId": "ruth",
-      "sceneId": "ruths-vow",
-      "passageRef": "Ruth 1:6",
-      "blurb": "God, who quietly provides for Naomi and Ruth through famine, harvest, and a kind kinsman. Shown only as light.",
-      "keyMoment": "Naomi hears that the LORD has come to the aid of His people by giving them food (Ruth 1:6).",
-      "characterId": "the_lord",
-      "era": "Conquest and judges",
-      "portrait": "/art/vignettes/char-the_lord.jpg",
-      "portraitPosition": "50% 50%"
-    },
-    {
       "id": "char-naomi",
       "title": "Naomi",
       "type": "character",

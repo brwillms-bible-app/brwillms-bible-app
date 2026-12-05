@@ -1,4 +1,221 @@
 {
-  "_note": "Playable 1 Samuel scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
-  "scenes": []
+  "_note": "Playable 1 Samuel scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "scenes": [
+    {
+      "id": "1-samuel-hannahs-prayer",
+      "book": "1 Samuel",
+      "title": "Hannah's Prayer",
+      "passage": "1 Samuel 1:1-28",
+      "duration": 224,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-hannahs-song",
+      "book": "1 Samuel",
+      "title": "Hannah's Song",
+      "passage": "1 Samuel 2:1-11",
+      "duration": 88,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-elis-wicked-sons",
+      "book": "1 Samuel",
+      "title": "Eli's Wicked Sons",
+      "passage": "1 Samuel 2:12-36",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-the-lord-calls-samuel",
+      "book": "1 Samuel",
+      "title": "The LORD Calls Samuel",
+      "passage": "1 Samuel 3:1-21",
+      "duration": 168,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-the-ark-is-captured",
+      "book": "1 Samuel",
+      "title": "The Ark Is Captured",
+      "passage": "1 Samuel 4:1-22",
+      "duration": 176,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-the-ark-among-the-philistines",
+      "book": "1 Samuel",
+      "title": "The Ark among the Philistines",
+      "passage": "1 Samuel 5:1-6:21",
+      "duration": 264,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-ebenezer",
+      "book": "1 Samuel",
+      "title": "Ebenezer",
+      "passage": "1 Samuel 7:1-17",
+      "duration": 136,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-israel-asks-for-a-king",
+      "book": "1 Samuel",
+      "title": "Israel Asks for a King",
+      "passage": "1 Samuel 8:1-22",
+      "duration": 176,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-saul-is-anointed",
+      "book": "1 Samuel",
+      "title": "Saul Is Anointed",
+      "passage": "1 Samuel 9:1-10:16",
+      "duration": 344,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-saul-becomes-king",
+      "book": "1 Samuel",
+      "title": "Saul Becomes King",
+      "passage": "1 Samuel 10:17-11:15",
+      "duration": 208,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-samuels-farewell",
+      "book": "1 Samuel",
+      "title": "Samuel's Farewell",
+      "passage": "1 Samuel 12:1-25",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-sauls-unlawful-sacrifice",
+      "book": "1 Samuel",
+      "title": "Saul's Unlawful Sacrifice",
+      "passage": "1 Samuel 13:1-23",
+      "duration": 184,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-jonathans-bold-attack",
+      "book": "1 Samuel",
+      "title": "Jonathan's Bold Attack",
+      "passage": "1 Samuel 14:1-23",
+      "duration": 184,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-saul-is-rejected",
+      "book": "1 Samuel",
+      "title": "Saul Is Rejected",
+      "passage": "1 Samuel 15:1-35",
+      "duration": 280,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-is-anointed",
+      "book": "1 Samuel",
+      "title": "David Is Anointed",
+      "passage": "1 Samuel 16:1-13",
+      "duration": 104,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-plays-for-saul",
+      "book": "1 Samuel",
+      "title": "David Plays for Saul",
+      "passage": "1 Samuel 16:14-23",
+      "duration": 80,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-and-goliath",
+      "book": "1 Samuel",
+      "title": "David and Goliath",
+      "passage": "1 Samuel 17:1-58",
+      "duration": 464,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-and-jonathan",
+      "book": "1 Samuel",
+      "title": "David and Jonathan",
+      "passage": "1 Samuel 18:1-30",
+      "duration": 240,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-saul-tries-to-kill-david",
+      "book": "1 Samuel",
+      "title": "Saul Tries to Kill David",
+      "passage": "1 Samuel 19:1-24",
+      "duration": 192,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-jonathans-arrows",
+      "book": "1 Samuel",
+      "title": "Jonathan's Arrows",
+      "passage": "1 Samuel 20:1-42",
+      "duration": 336,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-at-nob",
+      "book": "1 Samuel",
+      "title": "David at Nob",
+      "passage": "1 Samuel 21:1-22:23",
+      "duration": 304,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-spares-saul-in-the-cave",
+      "book": "1 Samuel",
+      "title": "David Spares Saul in the Cave",
+      "passage": "1 Samuel 24:1-22",
+      "duration": 176,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-abigail",
+      "book": "1 Samuel",
+      "title": "Abigail",
+      "passage": "1 Samuel 25:1-44",
+      "duration": 352,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-spares-saul-again",
+      "book": "1 Samuel",
+      "title": "David Spares Saul Again",
+      "passage": "1 Samuel 26:1-25",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-saul-and-the-medium",
+      "book": "1 Samuel",
+      "title": "Saul and the Medium",
+      "passage": "1 Samuel 28:1-25",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-david-at-ziklag",
+      "book": "1 Samuel",
+      "title": "David at Ziklag",
+      "passage": "1 Samuel 30:1-31",
+      "duration": 248,
+      "palette": "clay"
+    },
+    {
+      "id": "1-samuel-the-death-of-saul",
+      "book": "1 Samuel",
+      "title": "The Death of Saul",
+      "passage": "1 Samuel 31:1-13",
+      "duration": 104,
+      "palette": "clay"
+    }
+  ]
 }

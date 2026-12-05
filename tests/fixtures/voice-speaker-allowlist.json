@@ -213,6 +213,18 @@
         "zacchaeus",
         "zechariah"
       ]
+    },
+    {
+      "id": "numbers-unreviewed",
+      "status": "unreviewed",
+      "reason": "Numbers speakers with no role in src/data/voices.json yet; they fall back to the narrator voice. No Numbers audio has been recorded. Needs Barry's review before any recording.",
+      "speakers": [
+        "balaam",
+        "balak",
+        "hobab",
+        "speaker",
+        "the_donkey"
+      ]
     }
   ],
   "distinctFrom": {
@@ -228,6 +240,7 @@
     "martha_and_mary": "mary / martha: cast and card id only, never a script speaker",
     "israel": "old_jacob: see genesis-joseph-story-principals",
     "pharaoh-exodus": "pharaoh: the Exodus Pharaoh's cast id; never a script speaker (Exodus scripts use pharaoh / pharaoh_and_officials)",
-    "pharaoh-joseph": "genesis_pharaoh: the Joseph-story Pharaoh's cast and card id; never a script speaker. The Genesis 37-50 scripts use the speaker id pharaoh, which resolves to the Abram-Pharaoh role (Roger), see ROLES_WITHOUT_OWN_VOICE in tests/voice-speakers.test.ts"
+    "pharaoh-joseph": "genesis_pharaoh: the Joseph-story Pharaoh's cast and card id; never a script speaker. The Genesis 37-50 scripts use the speaker id pharaoh, which resolves to the Abram-Pharaoh role (Roger), see ROLES_WITHOUT_OWN_VOICE in tests/voice-speakers.test.ts",
+    "the-angel-of-the-lord": "the_lord: the angel of the LORD in Judges is a cast id for a text-only book (no script speaker yet); whether His lines use the LORD's voice is Barry's call before any recording"
   }
 }

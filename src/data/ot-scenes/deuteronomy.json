@@ -1,4 +1,365 @@
 {
-  "_note": "Playable Deuteronomy scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
-  "scenes": []
+  "_note": "Playable Deuteronomy scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "scenes": [
+    {
+      "id": "words-of-moses",
+      "book": "Deuteronomy",
+      "title": "The Words Moses Spoke",
+      "passage": "Deuteronomy 1:1-8",
+      "duration": 64,
+      "palette": "clay",
+      "image": "/art/deuteronomy/words-of-moses.jpg",
+      "mapId": "deuteronomy-wilderness-to-moab"
+    },
+    {
+      "id": "leaders-and-spies",
+      "book": "Deuteronomy",
+      "title": "Leaders and Spies",
+      "passage": "Deuteronomy 1:9-46",
+      "duration": 304,
+      "palette": "clay",
+      "mapId": "deuteronomy-wilderness-to-moab",
+      "mapRoute": "deuteronomy-horeb-to-kadesh",
+      "image": "/art/deuteronomy/leaders-and-spies.jpg"
+    },
+    {
+      "id": "the-wilderness-road",
+      "book": "Deuteronomy",
+      "title": "The Wilderness Road",
+      "passage": "Deuteronomy 2:1-37",
+      "duration": 296,
+      "palette": "clay",
+      "mapId": "deuteronomy-wilderness-to-moab",
+      "mapRoute": "deuteronomy-wilderness-to-moab",
+      "image": "/art/deuteronomy/the-wilderness-road.jpg"
+    },
+    {
+      "id": "og-king-of-bashan",
+      "book": "Deuteronomy",
+      "title": "Og King of Bashan",
+      "passage": "Deuteronomy 3:1-29",
+      "duration": 232,
+      "palette": "clay",
+      "image": "/art/deuteronomy/og-king-of-bashan.jpg",
+      "mapId": "deuteronomy-wilderness-to-moab"
+    },
+    {
+      "id": "a-voice-from-the-fire",
+      "book": "Deuteronomy",
+      "title": "A Voice from the Fire",
+      "passage": "Deuteronomy 4:1-24",
+      "duration": 192,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/a-voice-from-the-fire.jpg"
+    },
+    {
+      "id": "do-not-forget",
+      "book": "Deuteronomy",
+      "title": "Do Not Forget",
+      "passage": "Deuteronomy 4:25-40",
+      "duration": 128,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/do-not-forget.jpg"
+    },
+    {
+      "id": "cities-of-refuge-in-the-east",
+      "book": "Deuteronomy",
+      "title": "Cities of Refuge in the East",
+      "passage": "Deuteronomy 4:41-49",
+      "duration": 72,
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land",
+      "image": "/art/deuteronomy/cities-of-refuge-in-the-east.jpg"
+    },
+    {
+      "id": "the-ten-words-retold",
+      "book": "Deuteronomy",
+      "title": "The Ten Words Retold",
+      "passage": "Deuteronomy 5:1-33",
+      "duration": 264,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/the-ten-words-retold.jpg"
+    },
+    {
+      "id": "hear-o-israel",
+      "book": "Deuteronomy",
+      "title": "Hear, O Israel",
+      "passage": "Deuteronomy 6:1-25",
+      "duration": 200,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/hear-o-israel.jpg"
+    },
+    {
+      "id": "a-holy-people",
+      "book": "Deuteronomy",
+      "title": "A Holy People",
+      "passage": "Deuteronomy 7:1-26",
+      "duration": 208,
+      "palette": "clay",
+      "image": "/art/deuteronomy/a-holy-people.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "not-on-bread-alone",
+      "book": "Deuteronomy",
+      "title": "Not on Bread Alone",
+      "passage": "Deuteronomy 8:1-20",
+      "duration": 160,
+      "palette": "clay",
+      "image": "/art/deuteronomy/not-on-bread-alone.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "not-your-righteousness",
+      "book": "Deuteronomy",
+      "title": "Not Your Righteousness",
+      "passage": "Deuteronomy 9:1-29",
+      "duration": 232,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/not-your-righteousness.jpg"
+    },
+    {
+      "id": "the-second-tablets",
+      "book": "Deuteronomy",
+      "title": "The Second Tablets",
+      "passage": "Deuteronomy 10:1-22",
+      "duration": 176,
+      "palette": "clay",
+      "image": "/art/deuteronomy/the-second-tablets.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "a-blessing-and-a-curse",
+      "book": "Deuteronomy",
+      "title": "A Blessing and a Curse",
+      "passage": "Deuteronomy 11:1-32",
+      "duration": 256,
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land",
+      "image": "/art/deuteronomy/a-blessing-and-a-curse.jpg"
+    },
+    {
+      "id": "one-place-of-worship",
+      "book": "Deuteronomy",
+      "title": "One Place of Worship",
+      "passage": "Deuteronomy 12:1-32",
+      "duration": 256,
+      "palette": "clay",
+      "image": "/art/deuteronomy/one-place-of-worship.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "if-a-prophet-arises",
+      "book": "Deuteronomy",
+      "title": "If a Prophet Arises",
+      "passage": "Deuteronomy 13:1-18",
+      "duration": 144,
+      "palette": "clay",
+      "image": "/art/deuteronomy/if-a-prophet-arises.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "you-are-children-of-the-lord",
+      "book": "Deuteronomy",
+      "title": "You Are Children of the LORD",
+      "passage": "Deuteronomy 14:1-21",
+      "duration": 168,
+      "palette": "clay",
+      "image": "/art/deuteronomy/you-are-children-of-the-lord.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "release-and-the-poor",
+      "book": "Deuteronomy",
+      "title": "Release and the Poor",
+      "passage": "Deuteronomy 14:22-15:23",
+      "duration": 248,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/release-and-the-poor.jpg"
+    },
+    {
+      "id": "deuteronomy-the-appointed-feasts",
+      "book": "Deuteronomy",
+      "title": "The Appointed Feasts",
+      "passage": "Deuteronomy 16:1-17",
+      "duration": 136,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/deuteronomy-the-appointed-feasts.jpg"
+    },
+    {
+      "id": "judges-and-the-king",
+      "book": "Deuteronomy",
+      "title": "Judges and the King",
+      "passage": "Deuteronomy 16:18-17:20",
+      "duration": 200,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/judges-and-the-king.jpg"
+    },
+    {
+      "id": "a-prophet-like-moses",
+      "book": "Deuteronomy",
+      "title": "A Prophet like Moses",
+      "passage": "Deuteronomy 18:1-22",
+      "duration": 176,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/a-prophet-like-moses.jpg"
+    },
+    {
+      "id": "deuteronomy-cities-of-refuge",
+      "book": "Deuteronomy",
+      "title": "Cities of Refuge",
+      "passage": "Deuteronomy 19:1-21",
+      "duration": 168,
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land",
+      "image": "/art/deuteronomy/deuteronomy-cities-of-refuge.jpg"
+    },
+    {
+      "id": "when-you-go-to-war",
+      "book": "Deuteronomy",
+      "title": "When You Go to War",
+      "passage": "Deuteronomy 20:1-20",
+      "duration": 160,
+      "palette": "clay",
+      "image": "/art/deuteronomy/when-you-go-to-war.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "laws-for-life-in-the-land",
+      "book": "Deuteronomy",
+      "title": "Laws for Life in the Land",
+      "passage": "Deuteronomy 21:1-23:25",
+      "duration": 624,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "justice-in-the-gates",
+      "book": "Deuteronomy",
+      "title": "Justice in the Gates",
+      "passage": "Deuteronomy 24:1-22",
+      "duration": 176,
+      "palette": "clay",
+      "image": "/art/deuteronomy/justice-in-the-gates.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "deuteronomy-the-brothers-duty-and-amalek",
+      "book": "Deuteronomy",
+      "title": "A Brother's Duty and Amalek",
+      "passage": "Deuteronomy 25:1-19",
+      "duration": 152,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "firstfruits-and-the-tithe",
+      "book": "Deuteronomy",
+      "title": "Firstfruits and the Tithe",
+      "passage": "Deuteronomy 26:1-19",
+      "duration": 152,
+      "palette": "clay",
+      "image": "/art/deuteronomy/firstfruits-and-the-tithe.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "gerizim-and-ebal",
+      "book": "Deuteronomy",
+      "title": "Gerizim and Ebal",
+      "passage": "Deuteronomy 27:1-28:14",
+      "duration": 320,
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land",
+      "image": "/art/deuteronomy/gerizim-and-ebal.jpg"
+    },
+    {
+      "id": "if-you-will-not-obey",
+      "book": "Deuteronomy",
+      "title": "If You Will Not Obey",
+      "passage": "Deuteronomy 28:15-68",
+      "duration": 432,
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land",
+      "image": "/art/deuteronomy/if-you-will-not-obey.jpg"
+    },
+    {
+      "id": "the-covenant-in-moab",
+      "book": "Deuteronomy",
+      "title": "The Covenant in Moab",
+      "passage": "Deuteronomy 29:1-29",
+      "duration": 232,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/the-covenant-in-moab.jpg"
+    },
+    {
+      "id": "choose-life",
+      "book": "Deuteronomy",
+      "title": "Choose Life",
+      "passage": "Deuteronomy 30:1-20",
+      "duration": 160,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/choose-life.jpg"
+    },
+    {
+      "id": "joshua-commissioned",
+      "book": "Deuteronomy",
+      "title": "Joshua Commissioned",
+      "passage": "Deuteronomy 31:1-29",
+      "duration": 232,
+      "palette": "clay",
+      "image": "/art/deuteronomy/joshua-commissioned.jpg",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "the-song-of-moses",
+      "book": "Deuteronomy",
+      "title": "The Song of Moses",
+      "passage": "Deuteronomy 31:30-32:25",
+      "duration": 208,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/the-song-of-moses.jpg"
+    },
+    {
+      "id": "see-now-that-i-am-he",
+      "book": "Deuteronomy",
+      "title": "See Now That I Am He",
+      "passage": "Deuteronomy 32:26-52",
+      "duration": 216,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/see-now-that-i-am-he.jpg"
+    },
+    {
+      "id": "moses-blesses-israel",
+      "book": "Deuteronomy",
+      "title": "Moses Blesses Israel",
+      "passage": "Deuteronomy 33:1-29",
+      "duration": 232,
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab",
+      "image": "/art/deuteronomy/moses-blesses-israel.jpg"
+    },
+    {
+      "id": "the-death-of-moses",
+      "book": "Deuteronomy",
+      "title": "The Death of Moses",
+      "passage": "Deuteronomy 34:1-12",
+      "duration": 96,
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land",
+      "image": "/art/deuteronomy/the-death-of-moses.jpg"
+    }
+  ]
 }

@@ -6,8 +6,9 @@ import { bookCarouselSlides, genesisCarouselSlides } from "@/lib/genesisCarousel
 import { V1_SCENE_IDS } from "@/lib/v1Scope";
 import { OT_REGISTRY, OT_REGISTRY_ALL } from "@/lib/otRegistry";
 // Branch-agnostic: each book branch enables its own OT book, so the "no scenes yet" example is the first disabled one.
+// Once every registered OT book is enabled there is no "no scenes yet" example left; those cases are skipped.
 const EMPTY_OT = OT_REGISTRY_ALL.find((b) => !OT_REGISTRY.some((e) => e.slug === b.slug))!;
-const EMPTY_OT_NAME = (EMPTY_OT.index as { name: string }).name;
+const EMPTY_OT_NAME = EMPTY_OT ? (EMPTY_OT.index as { name: string }).name : "";
 
 
 const root = path.resolve(__dirname, "..");
@@ -86,7 +87,7 @@ describe("active book selection", () => {
   });
 
 
-  it("lets an explicit focus override last-scene, including an OT book with no scenes yet", () => {
+  it.skipIf(!EMPTY_OT)("lets an explicit focus override last-scene, including an OT book with no scenes yet", () => {
     const seeded = resolveActiveBook({
       lastSceneId: laterGenesis,
       focusedBookId: EMPTY_OT.slug,

@@ -190,7 +190,7 @@ describe("honest-preview Genesis 1–50", () => {
       expect(cards.map((c) => c.id).sort(), id).toEqual([...ids].sort());
       expect(cards.every((c) => isCardUnlockable(c))).toBe(true);
       const scene = getScene(id)!;
-      expect(fs.existsSync(path.join(root, "public", scene.image)), scene.image).toBe(true);
+      expect(fs.existsSync(path.join(root, "public", scene.image ?? "")), scene.image).toBe(true);
     }
     const book = getBookIndex("genesis")!;
     expect(book.scenes.find((s) => s.id === "joseph-to-egypt")?.status).toBe("built");

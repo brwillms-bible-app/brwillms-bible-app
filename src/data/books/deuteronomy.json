@@ -1,27 +1,705 @@
 {
-  "_note": "Deuteronomy book index. STUB from the shared OT scaffolding: enabled=false hides the book everywhere until its book agent fills scenes, cards, BSB text and flips enabled to true.",
+  "_note": "Deuteronomy book index. Art restored Dec 4, 2026 (34 illustrated scenes; ch. 21-23 and 25 stay text-only per FLAGS).",
   "id": "deuteronomy",
   "slug": "deuteronomy",
   "name": "Deuteronomy",
-  "subtitle": "Deuteronomy",
+  "subtitle": "Moses' Last Words",
   "introKey": "Deuteronomy",
-  "enabled": false,
+  "enabled": true,
   "castFile": "src/data/cast/deuteronomy.json",
   "timelineIds": [
     "exodus"
   ],
-  "overviewRouteIds": [],
+  "overviewRouteIds": [
+    "deuteronomy-horeb-to-kadesh",
+    "deuteronomy-wilderness-to-moab"
+  ],
   "defaultPalette": "clay",
   "intro": {
     "testament": "Old Testament",
-    "author": "",
-    "written": "",
-    "focus": "",
-    "objectives": [],
+    "author": "Traditionally Moses, giving Israel's last words before they enter the land.",
+    "written": "Traditionally around the 1400s BC (some scholars date it later); copied by scribes and preserved in the Hebrew Scriptures.",
+    "focus": "On the plains of Moab, Moses reminds a new generation what the LORD has done and what He asks. He calls them to love the LORD with all their heart, to remember, and to choose life.",
+    "objectives": [
+      "Remember what the LORD has done.",
+      "Love the LORD your God with all your heart.",
+      "Obedience brings blessing; turning away brings judgment.",
+      "God promised a prophet like Moses."
+    ],
     "color": "#c9a24a",
     "palette": "clay"
   },
-  "scenes": [],
+  "scenes": [
+    {
+      "id": "words-of-moses",
+      "title": "The Words Moses Spoke",
+      "reference": "Deuteronomy 1:1-8",
+      "canonicalRef": "DEU.1.1-DEU.1.8",
+      "order": 1,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/words-of-moses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-wilderness-to-moab"
+    },
+    {
+      "id": "leaders-and-spies",
+      "title": "Leaders and Spies",
+      "reference": "Deuteronomy 1:9-46",
+      "canonicalRef": "DEU.1.9-DEU.1.46",
+      "order": 2,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord",
+        "caleb"
+      ],
+      "thumbnail": "/art/deuteronomy/leaders-and-spies.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-wilderness-to-moab"
+    },
+    {
+      "id": "the-wilderness-road",
+      "title": "The Wilderness Road",
+      "reference": "Deuteronomy 2:1-37",
+      "canonicalRef": "DEU.2.1-DEU.2.37",
+      "order": 3,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/the-wilderness-road.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-wilderness-to-moab"
+    },
+    {
+      "id": "og-king-of-bashan",
+      "title": "Og King of Bashan",
+      "reference": "Deuteronomy 3:1-29",
+      "canonicalRef": "DEU.3.1-DEU.3.29",
+      "order": 4,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord",
+        "joshua"
+      ],
+      "thumbnail": "/art/deuteronomy/og-king-of-bashan.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-wilderness-to-moab"
+    },
+    {
+      "id": "a-voice-from-the-fire",
+      "title": "A Voice from the Fire",
+      "reference": "Deuteronomy 4:1-24",
+      "canonicalRef": "DEU.4.1-DEU.4.24",
+      "order": 5,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/a-voice-from-the-fire.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "do-not-forget",
+      "title": "Do Not Forget",
+      "reference": "Deuteronomy 4:25-40",
+      "canonicalRef": "DEU.4.25-DEU.4.40",
+      "order": 6,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/do-not-forget.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "cities-of-refuge-in-the-east",
+      "title": "Cities of Refuge in the East",
+      "reference": "Deuteronomy 4:41-49",
+      "canonicalRef": "DEU.4.41-DEU.4.49",
+      "order": 7,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/cities-of-refuge-in-the-east.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land"
+    },
+    {
+      "id": "the-ten-words-retold",
+      "title": "The Ten Words Retold",
+      "reference": "Deuteronomy 5:1-33",
+      "canonicalRef": "DEU.5.1-DEU.5.33",
+      "order": 8,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/the-ten-words-retold.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "hear-o-israel",
+      "title": "Hear, O Israel",
+      "reference": "Deuteronomy 6:1-25",
+      "canonicalRef": "DEU.6.1-DEU.6.25",
+      "order": 9,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/hear-o-israel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "a-holy-people",
+      "title": "A Holy People",
+      "reference": "Deuteronomy 7:1-26",
+      "canonicalRef": "DEU.7.1-DEU.7.26",
+      "order": 10,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/a-holy-people.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "not-on-bread-alone",
+      "title": "Not on Bread Alone",
+      "reference": "Deuteronomy 8:1-20",
+      "canonicalRef": "DEU.8.1-DEU.8.20",
+      "order": 11,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/not-on-bread-alone.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "not-your-righteousness",
+      "title": "Not Your Righteousness",
+      "reference": "Deuteronomy 9:1-29",
+      "canonicalRef": "DEU.9.1-DEU.9.29",
+      "order": 12,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/not-your-righteousness.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "the-second-tablets",
+      "title": "The Second Tablets",
+      "reference": "Deuteronomy 10:1-22",
+      "canonicalRef": "DEU.10.1-DEU.10.22",
+      "order": 13,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord",
+        "aaron"
+      ],
+      "thumbnail": "/art/deuteronomy/the-second-tablets.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "a-blessing-and-a-curse",
+      "title": "A Blessing and a Curse",
+      "reference": "Deuteronomy 11:1-32",
+      "canonicalRef": "DEU.11.1-DEU.11.32",
+      "order": 14,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/a-blessing-and-a-curse.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land"
+    },
+    {
+      "id": "one-place-of-worship",
+      "title": "One Place of Worship",
+      "reference": "Deuteronomy 12:1-32",
+      "canonicalRef": "DEU.12.1-DEU.12.32",
+      "order": 15,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/one-place-of-worship.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "if-a-prophet-arises",
+      "title": "If a Prophet Arises",
+      "reference": "Deuteronomy 13:1-18",
+      "canonicalRef": "DEU.13.1-DEU.13.18",
+      "order": 16,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/if-a-prophet-arises.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "you-are-children-of-the-lord",
+      "title": "You Are Children of the LORD",
+      "reference": "Deuteronomy 14:1-21",
+      "canonicalRef": "DEU.14.1-DEU.14.21",
+      "order": 17,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/you-are-children-of-the-lord.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "release-and-the-poor",
+      "title": "Release and the Poor",
+      "reference": "Deuteronomy 14:22-15:23",
+      "canonicalRef": "DEU.14.22-DEU.15.23",
+      "order": 18,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/release-and-the-poor.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "deuteronomy-the-appointed-feasts",
+      "title": "The Appointed Feasts",
+      "reference": "Deuteronomy 16:1-17",
+      "canonicalRef": "DEU.16.1-DEU.16.17",
+      "order": 19,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/deuteronomy-the-appointed-feasts.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "judges-and-the-king",
+      "title": "Judges and the King",
+      "reference": "Deuteronomy 16:18-17:20",
+      "canonicalRef": "DEU.16.18-DEU.17.20",
+      "order": 20,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/judges-and-the-king.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "a-prophet-like-moses",
+      "title": "A Prophet like Moses",
+      "reference": "Deuteronomy 18:1-22",
+      "canonicalRef": "DEU.18.1-DEU.18.22",
+      "order": 21,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/a-prophet-like-moses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "deuteronomy-cities-of-refuge",
+      "title": "Cities of Refuge",
+      "reference": "Deuteronomy 19:1-21",
+      "canonicalRef": "DEU.19.1-DEU.19.21",
+      "order": 22,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/deuteronomy-cities-of-refuge.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land"
+    },
+    {
+      "id": "when-you-go-to-war",
+      "title": "When You Go to War",
+      "reference": "Deuteronomy 20:1-20",
+      "canonicalRef": "DEU.20.1-DEU.20.20",
+      "order": 23,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/when-you-go-to-war.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "laws-for-life-in-the-land",
+      "title": "Laws for Life in the Land",
+      "reference": "Deuteronomy 21:1-23:25",
+      "canonicalRef": "DEU.21.1-DEU.23.25",
+      "order": 24,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "justice-in-the-gates",
+      "title": "Justice in the Gates",
+      "reference": "Deuteronomy 24:1-22",
+      "canonicalRef": "DEU.24.1-DEU.24.22",
+      "order": 25,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/justice-in-the-gates.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "deuteronomy-the-brothers-duty-and-amalek",
+      "title": "A Brother's Duty and Amalek",
+      "reference": "Deuteronomy 25:1-19",
+      "canonicalRef": "DEU.25.1-DEU.25.19",
+      "order": 26,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "firstfruits-and-the-tithe",
+      "title": "Firstfruits and the Tithe",
+      "reference": "Deuteronomy 26:1-19",
+      "canonicalRef": "DEU.26.1-DEU.26.19",
+      "order": 27,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/firstfruits-and-the-tithe.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "gerizim-and-ebal",
+      "title": "Gerizim and Ebal",
+      "reference": "Deuteronomy 27:1-28:14",
+      "canonicalRef": "DEU.27.1-DEU.28.14",
+      "order": 28,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/gerizim-and-ebal.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land"
+    },
+    {
+      "id": "if-you-will-not-obey",
+      "title": "If You Will Not Obey",
+      "reference": "Deuteronomy 28:15-68",
+      "canonicalRef": "DEU.28.15-DEU.28.68",
+      "order": 29,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/if-you-will-not-obey.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land"
+    },
+    {
+      "id": "the-covenant-in-moab",
+      "title": "The Covenant in Moab",
+      "reference": "Deuteronomy 29:1-29",
+      "canonicalRef": "DEU.29.1-DEU.29.29",
+      "order": 30,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/the-covenant-in-moab.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "choose-life",
+      "title": "Choose Life",
+      "reference": "Deuteronomy 30:1-20",
+      "canonicalRef": "DEU.30.1-DEU.30.20",
+      "order": 31,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/choose-life.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "joshua-commissioned",
+      "title": "Joshua Commissioned",
+      "reference": "Deuteronomy 31:1-29",
+      "canonicalRef": "DEU.31.1-DEU.31.29",
+      "order": 32,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord",
+        "joshua"
+      ],
+      "thumbnail": "/art/deuteronomy/joshua-commissioned.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "the-song-of-moses",
+      "title": "The Song of Moses",
+      "reference": "Deuteronomy 31:30-32:25",
+      "canonicalRef": "DEU.31.30-DEU.32.25",
+      "order": 33,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/the-song-of-moses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "see-now-that-i-am-he",
+      "title": "See Now That I Am He",
+      "reference": "Deuteronomy 32:26-52",
+      "canonicalRef": "DEU.32.26-DEU.32.52",
+      "order": 34,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "the_lord"
+      ],
+      "thumbnail": "/art/deuteronomy/see-now-that-i-am-he.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "moses-blesses-israel",
+      "title": "Moses Blesses Israel",
+      "reference": "Deuteronomy 33:1-29",
+      "canonicalRef": "DEU.33.1-DEU.33.29",
+      "order": 35,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/deuteronomy/moses-blesses-israel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "the-death-of-moses",
+      "title": "The Death of Moses",
+      "reference": "Deuteronomy 34:1-12",
+      "canonicalRef": "DEU.34.1-DEU.34.12",
+      "order": 36,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "joshua"
+      ],
+      "thumbnail": "/art/deuteronomy/the-death-of-moses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "deuteronomy-view-of-the-land"
+    }
+  ],
   "discussions": [],
-  "media": []
+  "media": [
+    {
+      "id": "deuteronomy-map-wilderness",
+      "kind": "map",
+      "title": "From Horeb to the Plains of Moab",
+      "blurb": "The journey Moses retells, from Horeb to Kadesh-barnea and on to the plains east of the Jordan. Sites are approximate.",
+      "mapId": "deuteronomy-wilderness-to-moab",
+      "routeIds": [
+        "deuteronomy-horeb-to-kadesh",
+        "deuteronomy-wilderness-to-moab"
+      ]
+    },
+    {
+      "id": "deuteronomy-map-plains",
+      "kind": "map",
+      "title": "The Plains of Moab",
+      "blurb": "Mount Nebo, Heshbon, and Jericho across the river, where Moses spoke and died (Deuteronomy 1:1-5; 34).",
+      "mapId": "deuteronomy-plains-of-moab"
+    },
+    {
+      "id": "deuteronomy-map-land",
+      "kind": "map",
+      "title": "Gerizim, Ebal, and the Land Moses Saw",
+      "blurb": "Shechem between the mountains of blessing and curse, Jericho, and Hebron (Deuteronomy 11; 27; 34).",
+      "mapId": "deuteronomy-view-of-the-land"
+    },
+    {
+      "id": "deuteronomy-timeline",
+      "kind": "timeline",
+      "title": "The Fortieth Year",
+      "blurb": "Deuteronomy is set on the plains of Moab in the fortieth year after the exodus. Dates are approximate."
+    }
+  ],
+  "textOnly": true,
+  "featuredSceneId": "hear-o-israel",
+  "glance": {
+    "title": "Deuteronomy, Moses' Farewell",
+    "tagline": "Where Israel is called to remember and choose life.",
+    "why": "Deuteronomy retells the law for a new generation and calls Israel to love the LORD before they enter the land.",
+    "who": [
+      "Moses",
+      "Joshua",
+      "Caleb",
+      "The Levitical priests"
+    ],
+    "what": "In the fortieth year, east of the Jordan, Moses retells the journey, repeats the Ten Commandments, gives laws for life in the land, sets blessing and curse before Israel, commissions Joshua, sings a song, blesses the tribes, and dies on Mount Nebo.",
+    "where": [
+      "Plains of Moab",
+      "Mount Horeb",
+      "Mount Nebo"
+    ],
+    "when": "The fortieth year after the Exodus, just before Israel crossed the Jordan. Dates are approximate.",
+    "keyVerse": {
+      "ref": "Deuteronomy 6:5",
+      "text": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength."
+    },
+    "journey": "Moses cannot enter the land, but he points Israel forward to the LORD's faithfulness and to a prophet like himself who is still to come."
+  },
+  "overviewMapIds": [
+    "deuteronomy-wilderness-to-moab",
+    "deuteronomy-plains-of-moab",
+    "deuteronomy-view-of-the-land"
+  ],
+  "mapId": "deuteronomy-wilderness-to-moab"
 }

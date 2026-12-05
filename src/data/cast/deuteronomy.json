@@ -1,6 +1,54 @@
 {
-  "_note": "Deuteronomy roster in our own words. References only; no Scripture text. Seven people and groups, matching the seven character cards from restore-deuteronomy-art.",
+  "_note": "Deuteronomy roster in our own words. References only; no Scripture text. Seven people and groups, matching the seven character cards, plus the shared narrator and God cards (the same card ids as Genesis, not copies). God is shown only as light, cloud, fire, or a voice.",
   "people": [
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "A friendly guide who walks with you through Moses' farewell words on the plains of Moab.",
+      "firstAppearance": "Deuteronomy 1:1-8",
+      "sceneIds": [
+        "words-of-moses"
+      ],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "the_lord",
+      "name": "The LORD",
+      "role": "Shown only as light, cloud, fire, or a voice.",
+      "firstAppearance": "Deuteronomy 1:1-8",
+      "sceneIds": [
+        "words-of-moses",
+        "leaders-and-spies",
+        "og-king-of-bashan",
+        "a-voice-from-the-fire",
+        "do-not-forget",
+        "the-ten-words-retold",
+        "hear-o-israel",
+        "a-holy-people",
+        "not-on-bread-alone",
+        "not-your-righteousness",
+        "the-second-tablets",
+        "a-blessing-and-a-curse",
+        "one-place-of-worship",
+        "if-a-prophet-arises",
+        "you-are-children-of-the-lord",
+        "judges-and-the-king",
+        "a-prophet-like-moses",
+        "when-you-go-to-war",
+        "firstfruits-and-the-tithe",
+        "gerizim-and-ebal",
+        "the-covenant-in-moab",
+        "choose-life",
+        "joshua-commissioned",
+        "the-song-of-moses",
+        "see-now-that-i-am-he"
+      ],
+      "alsoCalled": [
+        "God",
+        "I AM"
+      ],
+      "cardId": "char-the_lord"
+    },
     {
       "id": "moses",
       "name": "Moses",
@@ -10,7 +58,39 @@
         "words-of-moses",
         "leaders-and-spies",
         "joshua-commissioned",
-        "the-death-of-moses"
+        "the-death-of-moses",
+        "the-wilderness-road",
+        "og-king-of-bashan",
+        "a-voice-from-the-fire",
+        "do-not-forget",
+        "cities-of-refuge-in-the-east",
+        "the-ten-words-retold",
+        "hear-o-israel",
+        "a-holy-people",
+        "not-on-bread-alone",
+        "not-your-righteousness",
+        "the-second-tablets",
+        "a-blessing-and-a-curse",
+        "one-place-of-worship",
+        "if-a-prophet-arises",
+        "you-are-children-of-the-lord",
+        "release-and-the-poor",
+        "deuteronomy-the-appointed-feasts",
+        "judges-and-the-king",
+        "a-prophet-like-moses",
+        "deuteronomy-cities-of-refuge",
+        "when-you-go-to-war",
+        "laws-for-life-in-the-land",
+        "justice-in-the-gates",
+        "deuteronomy-the-brothers-duty-and-amalek",
+        "firstfruits-and-the-tithe",
+        "gerizim-and-ebal",
+        "if-you-will-not-obey",
+        "the-covenant-in-moab",
+        "choose-life",
+        "the-song-of-moses",
+        "see-now-that-i-am-he",
+        "moses-blesses-israel"
       ]
     },
     {

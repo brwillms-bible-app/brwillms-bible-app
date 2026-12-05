@@ -1,3 +1,4 @@
+import lukeIndex from "@/data/books/luke.json";
 import type { BookIndex, BookSceneEntry, CastPerson, DiscussionPrompt, TimelinePeriod } from "@/lib/books";
 import type { CollectionCard } from "@/lib/cards";
 import type { Scene } from "@/lib/content";
@@ -234,8 +235,6 @@ export const V1_PRIMEVAL_CAPTION =
 
 /** John cards and scenes (first New Testament arc). V1_* lists stay Genesis-only. */
 export const JOHN_CARD_IDS = [
-  "char-narrator-john",
-  "char-the_lord-john",
   "char-jesus",
   "char-john-baptist",
   "char-andrew",
@@ -363,7 +362,11 @@ const OT_SCENE_IDS: string[] = OT_REGISTRY.flatMap((b) =>
 const OT_CARD_IDS: string[] = OT_REGISTRY.flatMap((b) => (b.cards as { cards: { id: string }[] }).cards.map((c) => c.id));
 
 const V1_CARD_ID_SET = new Set<string>([...V1_CARD_IDS, ...JOHN_CARD_IDS, ...OT_CARD_IDS]);
-const V1_SCENE_ID_SET = new Set<string>([...V1_SCENE_IDS, ...JOHN_SCENE_IDS, ...OT_SCENE_IDS]);
+/** Luke scene pages (John's coexist model): every built scene in books/luke.json, beside the chapter reader. */
+const LUKE_SCENE_IDS: string[] = (lukeIndex as { scenes: { id: string; status: string }[] }).scenes
+  .filter((sc) => sc.status === "built")
+  .map((sc) => sc.id);
+const V1_SCENE_ID_SET = new Set<string>([...V1_SCENE_IDS, ...JOHN_SCENE_IDS, ...OT_SCENE_IDS, ...LUKE_SCENE_IDS]);
 const V1_HIDDEN_NAV_SET = new Set<string>(V1_HIDDEN_NAV_SCENE_IDS);
 
 /** Chapter numbers mentioned in a Genesis passage label such as "Genesis 2:9, 2:16-17" or "Genesis 6–9". */

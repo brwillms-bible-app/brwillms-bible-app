@@ -10,8 +10,8 @@ import { getRawBookIndex } from "@/lib/books";
 
 const pub = (p: string) => existsSync(join(process.cwd(), "public", p));
 
-describe("Deuteronomy cast data (dormant until the book is enabled)", () => {
-  const cards = (deutCards as { cards: CollectionCard[] }).cards;
+describe("Deuteronomy cast data (enabled on this preview)", () => {
+  const cards = (deutCards as { cards: CollectionCard[] }).cards.filter((c) => c.type === "character");
   const people = (deutCast as { people: { id: string }[] }).people;
   it("has the seven character cards, each with art on disk and a matching roster entry", () => {
     expect(cards.map((c) => c.id)).toEqual([
@@ -23,11 +23,17 @@ describe("Deuteronomy cast data (dormant until the book is enabled)", () => {
       expect(pub(c.portrait!)).toBe(true);
       expect(people.some((p) => p.id === c.characterId)).toBe(true);
     }
-    expect(people).toHaveLength(7);
+    expect(people.filter((p) => p.id !== "narrator" && p.id !== "the_lord")).toHaveLength(7);
+    expect(people).toHaveLength(9);
   });
-  it("does not show up in the app while the book stays disabled", () => {
-    expect(getRawBookIndex("deuteronomy")).toBeUndefined();
-    expect(cardsForBook("deuteronomy")).toEqual([]);
+  it("is enabled with the seven character cards available on the journey", () => {
+    const book = getRawBookIndex("deuteronomy");
+    expect(book).toBeTruthy();
+    expect(book!.enabled).toBe(true);
+    expect(book!.scenes).toHaveLength(36);
+    expect(cardsForBook("deuteronomy").filter((c) => c.type === "character")).toHaveLength(7);
+    expect(characterCardsForJourney("deuteronomy").filter((c) => !["char-narrator", "char-the_lord"].includes(c.id))).toHaveLength(7);
+    expect(characterCardsForJourney("deuteronomy").map((c) => c.id).slice(0, 2)).toEqual(["char-narrator", "char-the_lord"]);
   });
 });
 
@@ -44,8 +50,12 @@ describe("Luke cast list", () => {
   });
   it("roster ids match the card character ids and the journey picks them all", () => {
     const people = (lukeCast as { people: { id: string }[] }).people;
-    expect(people.map((p) => p.id).sort()).toEqual(cards.map((c) => c.characterId!).sort());
-    expect(characterCardsForJourney("luke")).toHaveLength(10);
+    const localIds = people.map((p) => p.id).filter((id) => id !== "narrator" && id !== "the_lord").sort();
+    expect(localIds).toEqual(cards.map((c) => c.characterId!).sort());
+    expect(people.some((p) => p.id === "narrator")).toBe(true);
+    expect(people.some((p) => p.id === "the_lord")).toBe(true);
+    expect(characterCardsForJourney("luke").filter((c) => !['char-narrator', 'char-the_lord'].includes(c.id))).toHaveLength(10);
+    expect(characterCardsForJourney("luke").map((c) => c.id).slice(0, 2)).toEqual(["char-narrator", "char-the_lord"]);
   });
   it("stays out of My Album", () => {
     expect(visibleCardsForBook("luke")).toEqual([]);
@@ -56,6 +66,7 @@ describe("Luke cast list", () => {
 describe("Luke hub roster survives the v1 scope filter", () => {
   it("getBookIndex('luke') keeps all ten people", async () => {
     const { getBookIndex } = await import("@/lib/books");
-    expect(getBookIndex("luke")!.cast).toHaveLength(10);
+    expect(getBookIndex("luke")!.cast).toHaveLength(12);
+    expect(getBookIndex("luke")!.cast.filter((p) => p.id === "narrator" || p.id === "the_lord")).toHaveLength(2);
   });
 });

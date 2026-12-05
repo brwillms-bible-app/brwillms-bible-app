@@ -3,9 +3,11 @@
 import { Suspense, useMemo } from "react";
 import type { BookSceneEntry, CastPerson } from "@/lib/books";
 import {
+  cardForCastPerson,
   cardState,
   characterCardsForJourney,
   sceneForCard,
+  scenesForEvaluatingCard,
   type CollectionCard,
 } from "@/lib/cards";
 import { TradingCard } from "@/components/collection/TradingCard";
@@ -13,7 +15,7 @@ import { useCollectionProgress } from "@/components/collection/useCollectionProg
 import Link from "next/link";
 
 function personCard(person: CastPerson, cards: CollectionCard[]): CollectionCard | undefined {
-  return cards.find((card) => card.characterId === person.id);
+  return cardForCastPerson(person, cards);
 }
 
 function CastTradingInner({
@@ -61,7 +63,7 @@ function CastTradingInner({
             const narrator = cards.find((card) => card.characterId === "narrator");
             if (!narrator) return null;
             const state = cardState(narrator, completedSceneIds, scenes);
-            const scene = sceneForCard(narrator, scenes);
+            const scene = sceneForCard(narrator, scenesForEvaluatingCard(narrator, scenes));
             return (
               <li key={narrator.id}>
                 <TradingCard
@@ -80,7 +82,7 @@ function CastTradingInner({
             const card = personCard(person, cards);
             if (!card) return null;
             const state = cardState(card, completedSceneIds, scenes);
-            const scene = sceneForCard(card, scenes) ?? sceneById.get(person.sceneIds[0] ?? "");
+            const scene = sceneForCard(card, scenesForEvaluatingCard(card, scenes)) ?? (person.cardId ? undefined : sceneById.get(person.sceneIds[0] ?? ""));
             return (
               <li key={person.id}>
                 <TradingCard

@@ -1,6 +1,26 @@
 {
-  "_note": "Luke cast list, in our own words. References only; no Scripture text. Ten people and groups matching the ten Luke portrait cards. Scene ids are empty because Luke has no earnable scenes in this release.",
+  "_note": "Luke cast list, in our own words. References only; no Scripture text. Ten people and groups matching the ten Luke portrait cards, plus the shared narrator and God cards (the same card ids as Genesis, not copies). Scene ids are empty because Luke has no earnable scenes in this release, except that narrator and God are earned by finishing Genesis Day One.",
   "people": [
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "A friendly guide who walks with you through Luke's careful account of Jesus.",
+      "firstAppearance": "Luke 1:1",
+      "sceneIds": [],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "the_lord",
+      "name": "The LORD",
+      "role": "God, who sends His Son and speaks from heaven. Shown only as light, cloud, or a voice.",
+      "firstAppearance": "Luke 3:21-22",
+      "sceneIds": [],
+      "alsoCalled": [
+        "God",
+        "God the Father"
+      ],
+      "cardId": "char-the_lord"
+    },
     {
       "id": "jesus",
       "name": "Jesus",

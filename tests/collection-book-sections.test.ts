@@ -14,7 +14,8 @@ import { OT_REGISTRY } from "@/lib/otRegistry";
 
 const root = path.resolve(__dirname, "..");
 // Branch-agnostic: each book branch enables its own OT book, so check whichever are enabled here.
-const ENABLED_OT = OT_REGISTRY.map((b) => b.slug);
+// Text-only scaffolds have no cards until their art pass.
+const ENABLED_OT = OT_REGISTRY.filter((b) => !(b.index as { textOnly?: boolean }).textOnly).map((b) => b.slug);
 const ruthOn = ENABLED_OT.includes("ruth");
 const exodusOn = ENABLED_OT.includes("exodus");
 const enabledOt = ENABLED_OT;
@@ -65,11 +66,11 @@ describe("collection book sections", () => {
     }
     if (ruthOn) {
       expect(groups.find((g) => g.slug === "ruth")!.label).toBe("Ruth 1–4");
-      expect(groups.find((g) => g.slug === "ruth")!.cards).toHaveLength(15);
+      expect(groups.find((g) => g.slug === "ruth")!.cards).toHaveLength(13);
     }
     if (exodusOn) {
       expect(groups.find((g) => g.slug === "exodus")!.label).toBe("Exodus 1–40");
-      expect(groups.find((g) => g.slug === "exodus")!.cards).toHaveLength(84);
+      expect(groups.find((g) => g.slug === "exodus")!.cards).toHaveLength(82);
     }
   });
 

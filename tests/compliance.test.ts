@@ -28,7 +28,8 @@ describe("compliance guards", () => {
       for (const k of Object.keys(s)) expect(allowed.has(k), `unexpected key ${k}`).toBe(true);
       expect(validatePassageRequest(s.passage).ok, s.passage).toBe(true);
       expect(s.duration).toBeGreaterThan(0);
-      expect(fs.existsSync(path.join(root, "public", s.image)), s.image).toBe(true);
+      // Scenes without art (Luke scene pages, text-only books) omit image and show the coded "Art coming" slot.
+      if (s.image) expect(fs.existsSync(path.join(root, "public", s.image)), s.image).toBe(true);
       const sc = s as { objectiveId?: string; mapRoute?: string };
       if (sc.objectiveId) expect(objectives[sc.objectiveId], sc.objectiveId).toBeTruthy();
       if (sc.mapRoute) expect(routes[sc.mapRoute], sc.mapRoute).toBeTruthy();

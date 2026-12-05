@@ -1,27 +1,1632 @@
 {
-  "_note": "Numbers book index. STUB from the shared OT scaffolding: enabled=false hides the book everywhere until its book agent fills scenes, cards, BSB text and flips enabled to true.",
   "id": "numbers",
   "slug": "numbers",
   "name": "Numbers",
-  "subtitle": "Numbers",
+  "subtitle": "The Book of the Wilderness",
   "introKey": "Numbers",
   "enabled": false,
   "castFile": "src/data/cast/numbers.json",
   "timelineIds": [
     "exodus"
   ],
-  "overviewRouteIds": [],
+  "mapId": "numbers-wilderness",
+  "overviewMapIds": [
+    "numbers-wilderness",
+    "numbers-sinai-camp",
+    "numbers-transjordan",
+    "numbers-promised-land"
+  ],
+  "overviewRouteIds": [
+    "numbers-departure-from-sinai",
+    "numbers-forty-years",
+    "numbers-around-edom",
+    "numbers-transjordan-campaign",
+    "numbers-the-stages",
+    "numbers-midian-raid"
+  ],
+  "featuredSceneId": "the-bronze-serpent",
   "defaultPalette": "clay",
   "intro": {
     "testament": "Old Testament",
-    "author": "",
-    "written": "",
-    "focus": "",
-    "objectives": [],
+    "author": "Traditionally Moses. The book presents the LORD speaking to Moses in the wilderness.",
+    "written": "Set from the second year after Israel left Egypt to the plains of Moab, about forty years later. Exact dates are debated and approximate.",
+    "focus": "The LORD leads Israel through the wilderness and stays with them even when they grumble and turn away. He remains faithful, and a new generation is made ready to enter the land.",
+    "objectives": [
+      "The LORD stays with His people even when they grumble and turn away.",
+      "Unbelief has a cost, and a new generation is prepared to trust Him.",
+      "God keeps His promises and will bring His people into the land.",
+      "The LORD's blessing and the hope of a coming star point beyond the wilderness."
+    ],
     "color": "#c9a24a",
     "palette": "clay"
   },
-  "scenes": [],
-  "discussions": [],
-  "media": []
+  "glance": {
+    "title": "Numbers, the Book of the Wilderness",
+    "tagline": "Where a new generation is made ready for the land.",
+    "why": "Numbers tells how the LORD leads Israel through the wilderness and readies a new generation for the land.",
+    "who": [
+      "Moses",
+      "Aaron",
+      "Miriam",
+      "Joshua",
+      "Caleb",
+      "Eleazar",
+      "Phinehas",
+      "Balaam"
+    ],
+    "what": "At Sinai the LORD numbers Israel, sets the tribes around the tent, and leads them out under the cloud. In the wilderness the people rebel, a generation falls, and a new generation is prepared on the plains of Moab to enter the land.",
+    "where": [
+      "Wilderness of Sinai",
+      "Kadesh-barnea",
+      "Mount Hor",
+      "The plains of Moab",
+      "Heshbon",
+      "The land of Canaan"
+    ],
+    "when": "From the second year after Israel left Egypt, through forty years in the wilderness, to the plains of Moab. Dates for the exodus are debated and approximate.",
+    "keyVerse": {
+      "ref": "Numbers 23:19",
+      "text": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill?"
+    },
+    "journey": "The LORD stays with His people in the wilderness and prepares a new generation to enter the land. The bronze serpent and the star out of Jacob point ahead to Jesus, who is lifted up so that whoever looks to Him may live."
+  },
+  "media": [
+    {
+      "id": "numbers-map-wilderness",
+      "kind": "map",
+      "title": "The Wilderness Route",
+      "blurb": "From Sinai to Kadesh, through the years of wandering, and on to the plains of Moab. Sites are approximate.",
+      "mapId": "numbers-wilderness",
+      "routeIds": [
+        "numbers-departure-from-sinai",
+        "numbers-forty-years",
+        "numbers-the-stages"
+      ]
+    },
+    {
+      "id": "numbers-map-sinai-camp",
+      "kind": "map",
+      "title": "The Camp at Sinai",
+      "blurb": "The Tent of Meeting, Mount Sinai, and the Wilderness of Sinai, where Israel is camped for the census (Numbers 1–2).",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "numbers-map-transjordan",
+      "kind": "map",
+      "title": "South and Transjordan",
+      "blurb": "The way around Edom, the campaign against Sihon and Og, the plains of Moab, and Midian.",
+      "mapId": "numbers-transjordan",
+      "routeIds": [
+        "numbers-around-edom",
+        "numbers-transjordan-campaign",
+        "numbers-midian-raid"
+      ]
+    },
+    {
+      "id": "numbers-map-promised-land",
+      "kind": "map",
+      "title": "The Land Promised, Not Yet Entered",
+      "blurb": "The land of Canaan as promised, with Jericho across the Jordan and Hebron, which the spies reached. The land is not yet entered.",
+      "mapId": "numbers-promised-land"
+    },
+    {
+      "id": "numbers-timeline",
+      "kind": "timeline",
+      "title": "The Wilderness Years",
+      "blurb": "Numbers is set from the second year after the exodus to the plains of Moab. Dates are approximate."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "the-census-at-sinai",
+      "title": "The Census at Sinai",
+      "reference": "Numbers 1:1-46",
+      "canonicalRef": "NUM.1.1-NUM.1.46",
+      "order": 1,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/the-census-at-sinai.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "levites-set-apart",
+      "title": "The Levites Are Set Apart",
+      "reference": "Numbers 1:47-54",
+      "canonicalRef": "NUM.1.47-NUM.1.54",
+      "order": 2,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/levites-set-apart.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-camp-of-israel",
+      "title": "The Camp of Israel",
+      "reference": "Numbers 2:1-34",
+      "canonicalRef": "NUM.2.1-NUM.2.34",
+      "order": 3,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/the-camp-of-israel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-levites-at-sinai",
+      "title": "The Levites at Sinai",
+      "reference": "Numbers 3:1-39",
+      "canonicalRef": "NUM.3.1-NUM.3.39",
+      "order": 4,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/the-levites-at-sinai.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-firstborn-redeemed",
+      "title": "The Firstborn Redeemed",
+      "reference": "Numbers 3:40-51",
+      "canonicalRef": "NUM.3.40-NUM.3.51",
+      "order": 5,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/the-firstborn-redeemed.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "duties-of-the-levites",
+      "title": "Duties of the Levites",
+      "reference": "Numbers 4:1-33",
+      "canonicalRef": "NUM.4.1-NUM.4.33",
+      "order": 6,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/duties-of-the-levites.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-levite-workforce",
+      "title": "The Levite Workforce",
+      "reference": "Numbers 4:34-49",
+      "canonicalRef": "NUM.4.34-NUM.4.49",
+      "order": 7,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/the-levite-workforce.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "put-out-of-the-camp",
+      "title": "Put Out of the Camp",
+      "reference": "Numbers 5:1-10",
+      "canonicalRef": "NUM.5.1-NUM.5.10",
+      "order": 8,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/put-out-of-the-camp.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-test-of-unfaithfulness",
+      "title": "The Test of Unfaithfulness",
+      "reference": "Numbers 5:11-31",
+      "canonicalRef": "NUM.5.11-NUM.5.31",
+      "order": 9,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-test-of-unfaithfulness.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-nazirite-vow",
+      "title": "The Nazirite Vow",
+      "reference": "Numbers 6:1-21",
+      "canonicalRef": "NUM.6.1-NUM.6.21",
+      "order": 10,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-nazirite-vow.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-aaronic-blessing",
+      "title": "The Aaronic Blessing",
+      "reference": "Numbers 6:22-27",
+      "canonicalRef": "NUM.6.22-NUM.6.27",
+      "order": 11,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/the-aaronic-blessing.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "wagons-for-the-tabernacle",
+      "title": "Wagons for the Tabernacle",
+      "reference": "Numbers 7:1-9",
+      "canonicalRef": "NUM.7.1-NUM.7.9",
+      "order": 12,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/wagons-for-the-tabernacle.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-leaders-offerings-days-1-6",
+      "title": "The Leaders' Offerings, Days 1–6",
+      "reference": "Numbers 7:10-47",
+      "canonicalRef": "NUM.7.10-NUM.7.47",
+      "order": 13,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-leaders-offerings-days-1-6.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-leaders-offerings-days-7-12",
+      "title": "The Leaders' Offerings, Days 7–12",
+      "reference": "Numbers 7:48-89",
+      "canonicalRef": "NUM.7.48-NUM.7.89",
+      "order": 14,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-leaders-offerings-days-7-12.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-lampstand-and-the-levites",
+      "title": "The Lampstand and the Levites",
+      "reference": "Numbers 8:1-26",
+      "canonicalRef": "NUM.8.1-NUM.8.26",
+      "order": 15,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/the-lampstand-and-the-levites.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-second-passover",
+      "title": "The Second Passover",
+      "reference": "Numbers 9:1-14",
+      "canonicalRef": "NUM.9.1-NUM.9.14",
+      "order": 16,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-second-passover.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-cloud-over-the-tabernacle",
+      "title": "The Cloud over the Tabernacle",
+      "reference": "Numbers 9:15-23",
+      "canonicalRef": "NUM.9.15-NUM.9.23",
+      "order": 17,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-cloud-over-the-tabernacle.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-silver-trumpets",
+      "title": "The Silver Trumpets",
+      "reference": "Numbers 10:1-10",
+      "canonicalRef": "NUM.10.1-NUM.10.10",
+      "order": 18,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-silver-trumpets.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "israel-sets-out",
+      "title": "Israel Sets Out from Sinai",
+      "reference": "Numbers 10:11-36",
+      "canonicalRef": "NUM.10.11-NUM.10.36",
+      "order": 19,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "hobab"
+      ],
+      "thumbnail": "/art/numbers/israel-sets-out.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness",
+      "mapRouteId": "numbers-departure-from-sinai"
+    },
+    {
+      "id": "fire-at-taberah",
+      "title": "Fire at Taberah",
+      "reference": "Numbers 11:1-15",
+      "canonicalRef": "NUM.11.1-NUM.11.15",
+      "order": 20,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/fire-at-taberah.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "the-seventy-and-the-quail",
+      "title": "The Seventy Elders and the Quail",
+      "reference": "Numbers 11:16-35",
+      "canonicalRef": "NUM.11.16-NUM.11.35",
+      "order": 21,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-seventy-and-the-quail.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "miriam-and-aaron",
+      "title": "Miriam and Aaron Speak against Moses",
+      "reference": "Numbers 12:1-16",
+      "canonicalRef": "NUM.12.1-NUM.12.16",
+      "order": 22,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "miriam"
+      ],
+      "thumbnail": "/art/numbers/miriam-and-aaron.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "the-twelve-spies",
+      "title": "The Twelve Spies",
+      "reference": "Numbers 13:1-33",
+      "canonicalRef": "NUM.13.1-NUM.13.33",
+      "order": 23,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "joshua",
+        "caleb"
+      ],
+      "thumbnail": "/art/numbers/the-twelve-spies.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "the-people-rebel",
+      "title": "The People Rebel",
+      "reference": "Numbers 14:1-19",
+      "canonicalRef": "NUM.14.1-NUM.14.19",
+      "order": 24,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "joshua",
+        "caleb"
+      ],
+      "thumbnail": "/art/numbers/the-people-rebel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "forty-years-decreed",
+      "title": "Forty Years Decreed",
+      "reference": "Numbers 14:20-45",
+      "canonicalRef": "NUM.14.20-NUM.14.45",
+      "order": 25,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "joshua",
+        "caleb"
+      ],
+      "thumbnail": "/art/numbers/forty-years-decreed.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness",
+      "mapRouteId": "numbers-forty-years"
+    },
+    {
+      "id": "offerings-and-unintentional-sin",
+      "title": "Offerings and Unintentional Sin",
+      "reference": "Numbers 15:1-31",
+      "canonicalRef": "NUM.15.1-NUM.15.31",
+      "order": 26,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/offerings-and-unintentional-sin.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "the-sabbath-and-the-tassels",
+      "title": "The Sabbath-Breaker and the Tassels",
+      "reference": "Numbers 15:32-41",
+      "canonicalRef": "NUM.15.32-NUM.15.41",
+      "order": 27,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-sabbath-and-the-tassels.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "korahs-rebellion",
+      "title": "Korah's Rebellion",
+      "reference": "Numbers 16:1-35",
+      "canonicalRef": "NUM.16.1-NUM.16.35",
+      "order": 28,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "korah"
+      ],
+      "thumbnail": "/art/numbers/korahs-rebellion.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "aaron-stands-between",
+      "title": "Aaron Stands Between",
+      "reference": "Numbers 16:36-50",
+      "canonicalRef": "NUM.16.36-NUM.16.50",
+      "order": 29,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/aaron-stands-between.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "aarons-staff-buds",
+      "title": "Aaron's Staff Buds",
+      "reference": "Numbers 17:1-13",
+      "canonicalRef": "NUM.17.1-NUM.17.13",
+      "order": 30,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/aarons-staff-buds.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-priests-share",
+      "title": "The Priests' Share",
+      "reference": "Numbers 18:1-20",
+      "canonicalRef": "NUM.18.1-NUM.18.20",
+      "order": 31,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/the-priests-share.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-levites-tithe",
+      "title": "The Levites' Tithe",
+      "reference": "Numbers 18:21-32",
+      "canonicalRef": "NUM.18.21-NUM.18.32",
+      "order": 32,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-levites-tithe.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-sinai-camp"
+    },
+    {
+      "id": "the-red-heifer",
+      "title": "The Red Heifer",
+      "reference": "Numbers 19:1-22",
+      "canonicalRef": "NUM.19.1-NUM.19.22",
+      "order": 33,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/the-red-heifer.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness"
+    },
+    {
+      "id": "water-at-meribah",
+      "title": "Water at Meribah",
+      "reference": "Numbers 20:1-13",
+      "canonicalRef": "NUM.20.1-NUM.20.13",
+      "order": 34,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/numbers/water-at-meribah.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "edom-refuses-passage",
+      "title": "Edom Refuses Passage",
+      "reference": "Numbers 20:14-21",
+      "canonicalRef": "NUM.20.14-NUM.20.21",
+      "order": 35,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/edom-refuses-passage.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan",
+      "mapRouteId": "numbers-around-edom"
+    },
+    {
+      "id": "aaron-dies",
+      "title": "Aaron Dies on Mount Hor",
+      "reference": "Numbers 20:22-29",
+      "canonicalRef": "NUM.20.22-NUM.20.29",
+      "order": 36,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/aaron-dies.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "the-bronze-serpent",
+      "title": "The Bronze Serpent",
+      "reference": "Numbers 21:1-9",
+      "canonicalRef": "NUM.21.1-NUM.21.9",
+      "order": 37,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-bronze-serpent.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan",
+      "mapRouteId": "numbers-around-edom"
+    },
+    {
+      "id": "the-song-of-the-well",
+      "title": "The Song of the Well",
+      "reference": "Numbers 21:10-20",
+      "canonicalRef": "NUM.21.10-NUM.21.20",
+      "order": 38,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-song-of-the-well.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan",
+      "mapRouteId": "numbers-around-edom"
+    },
+    {
+      "id": "sihon-and-og",
+      "title": "Sihon and Og",
+      "reference": "Numbers 21:21-35",
+      "canonicalRef": "NUM.21.21-NUM.21.35",
+      "order": 39,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/sihon-and-og.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan",
+      "mapRouteId": "numbers-transjordan-campaign"
+    },
+    {
+      "id": "balak-summons-balaam",
+      "title": "Balak Summons Balaam",
+      "reference": "Numbers 22:1-21",
+      "canonicalRef": "NUM.22.1-NUM.22.21",
+      "order": 40,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "balaam",
+        "balak"
+      ],
+      "thumbnail": "/art/numbers/balak-summons-balaam.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "balaams-donkey",
+      "title": "Balaam's Donkey",
+      "reference": "Numbers 22:22-41",
+      "canonicalRef": "NUM.22.22-NUM.22.41",
+      "order": 41,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "balaam"
+      ],
+      "thumbnail": "/art/numbers/balaams-donkey.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "balaams-first-oracles",
+      "title": "Balaam's First Oracles",
+      "reference": "Numbers 23:1-30",
+      "canonicalRef": "NUM.23.1-NUM.23.30",
+      "order": 42,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "balaam",
+        "balak"
+      ],
+      "thumbnail": "/art/numbers/balaams-first-oracles.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "a-star-out-of-jacob",
+      "title": "A Star out of Jacob",
+      "reference": "Numbers 24:1-25",
+      "canonicalRef": "NUM.24.1-NUM.24.25",
+      "order": 43,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "balaam",
+        "balak"
+      ],
+      "thumbnail": "/art/numbers/a-star-out-of-jacob.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "baal-of-peor",
+      "title": "Baal of Peor",
+      "reference": "Numbers 25:1-18",
+      "canonicalRef": "NUM.25.1-NUM.25.18",
+      "order": 44,
+      "era": "To the plains of Moab",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "phinehas",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/baal-of-peor.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "the-second-census",
+      "title": "The Second Census",
+      "reference": "Numbers 26:1-51",
+      "canonicalRef": "NUM.26.1-NUM.26.51",
+      "order": 45,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/the-second-census.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "the-old-generation-is-gone",
+      "title": "The Old Generation Is Gone",
+      "reference": "Numbers 26:52-65",
+      "canonicalRef": "NUM.26.52-NUM.26.65",
+      "order": 46,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "eleazar",
+        "joshua",
+        "caleb"
+      ],
+      "thumbnail": "/art/numbers/the-old-generation-is-gone.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "the-daughters-of-zelophehad",
+      "title": "The Daughters of Zelophehad",
+      "reference": "Numbers 27:1-11",
+      "canonicalRef": "NUM.27.1-NUM.27.11",
+      "order": 47,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "eleazar",
+        "daughters-of-zelophehad"
+      ],
+      "thumbnail": "/art/numbers/the-daughters-of-zelophehad.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-promised-land"
+    },
+    {
+      "id": "joshua-is-appointed",
+      "title": "Joshua Is Appointed",
+      "reference": "Numbers 27:12-23",
+      "canonicalRef": "NUM.27.12-NUM.27.23",
+      "order": 48,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "joshua",
+        "eleazar"
+      ],
+      "thumbnail": "/art/numbers/joshua-is-appointed.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "the-appointed-offerings",
+      "title": "The Appointed Offerings",
+      "reference": "Numbers 28:1-31",
+      "canonicalRef": "NUM.28.1-NUM.28.31",
+      "order": 49,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/the-appointed-offerings.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "offerings-for-the-feasts",
+      "title": "Offerings for the Feasts",
+      "reference": "Numbers 29:1-40",
+      "canonicalRef": "NUM.29.1-NUM.29.40",
+      "order": 50,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/offerings-for-the-feasts.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "vows",
+      "title": "Vows",
+      "reference": "Numbers 30:1-16",
+      "canonicalRef": "NUM.30.1-NUM.30.16",
+      "order": 51,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/vows.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "war-with-midian",
+      "title": "War with Midian",
+      "reference": "Numbers 31:1-24",
+      "canonicalRef": "NUM.31.1-NUM.31.24",
+      "order": 52,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "eleazar",
+        "phinehas"
+      ],
+      "thumbnail": "/art/numbers/war-with-midian.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan",
+      "mapRouteId": "numbers-midian-raid"
+    },
+    {
+      "id": "the-spoils-of-midian",
+      "title": "The Spoils of Midian",
+      "reference": "Numbers 31:25-54",
+      "canonicalRef": "NUM.31.25-NUM.31.54",
+      "order": 53,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "eleazar",
+        "phinehas"
+      ],
+      "thumbnail": "/art/numbers/the-spoils-of-midian.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-transjordan"
+    },
+    {
+      "id": "reuben-and-gad",
+      "title": "Reuben and Gad's Request",
+      "reference": "Numbers 32:1-27",
+      "canonicalRef": "NUM.32.1-NUM.32.27",
+      "order": 54,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/reuben-and-gad.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-promised-land"
+    },
+    {
+      "id": "settled-east-of-the-jordan",
+      "title": "Settled East of the Jordan",
+      "reference": "Numbers 32:28-42",
+      "canonicalRef": "NUM.32.28-NUM.32.42",
+      "order": 55,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "eleazar",
+        "joshua"
+      ],
+      "thumbnail": "/art/numbers/settled-east-of-the-jordan.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-promised-land"
+    },
+    {
+      "id": "stages-in-the-wilderness",
+      "title": "The Stages in the Wilderness",
+      "reference": "Numbers 33:1-49",
+      "canonicalRef": "NUM.33.1-NUM.33.49",
+      "order": 56,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/stages-in-the-wilderness.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-wilderness",
+      "mapRouteId": "numbers-the-stages"
+    },
+    {
+      "id": "drive-out-the-inhabitants",
+      "title": "Drive Out the Inhabitants",
+      "reference": "Numbers 33:50-56",
+      "canonicalRef": "NUM.33.50-NUM.33.56",
+      "order": 57,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/drive-out-the-inhabitants.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-promised-land"
+    },
+    {
+      "id": "boundaries-of-the-land",
+      "title": "The Boundaries of the Land",
+      "reference": "Numbers 34:1-29",
+      "canonicalRef": "NUM.34.1-NUM.34.29",
+      "order": 58,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/boundaries-of-the-land.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-promised-land"
+    },
+    {
+      "id": "cities-of-refuge",
+      "title": "Cities of Refuge",
+      "reference": "Numbers 35:1-34",
+      "canonicalRef": "NUM.35.1-NUM.35.34",
+      "order": 59,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/numbers/cities-of-refuge.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-promised-land"
+    },
+    {
+      "id": "zelophehads-daughters-marry",
+      "title": "Zelophehad's Daughters Marry",
+      "reference": "Numbers 36:1-13",
+      "canonicalRef": "NUM.36.1-NUM.36.13",
+      "order": 60,
+      "era": "A new generation",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "daughters-of-zelophehad"
+      ],
+      "thumbnail": "/art/numbers/zelophehads-daughters-marry.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "numbers-promised-land"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-numbers",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Numbers the LORD stays with His people even when they grumble and turn away. When have you needed to know that God does not leave?"
+    },
+    {
+      "id": "q-the-census-at-sinai",
+      "draft": true,
+      "prompt": "The LORD numbers every person in the camp by name. What does it mean to you that God sees and counts His people?",
+      "sceneId": "the-census-at-sinai"
+    },
+    {
+      "id": "q-levites-set-apart",
+      "draft": true,
+      "prompt": "In \"The Levites Are Set Apart,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "levites-set-apart"
+    },
+    {
+      "id": "q-the-camp-of-israel",
+      "draft": true,
+      "prompt": "Each tribe has its place around the tent. Where do you feel you belong in the life of God's people?",
+      "sceneId": "the-camp-of-israel"
+    },
+    {
+      "id": "q-the-levites-at-sinai",
+      "draft": true,
+      "prompt": "In \"The Levites at Sinai,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-levites-at-sinai"
+    },
+    {
+      "id": "q-the-firstborn-redeemed",
+      "draft": true,
+      "prompt": "In \"The Firstborn Redeemed,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-firstborn-redeemed"
+    },
+    {
+      "id": "q-duties-of-the-levites",
+      "draft": true,
+      "prompt": "In \"Duties of the Levites,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "duties-of-the-levites"
+    },
+    {
+      "id": "q-the-levite-workforce",
+      "draft": true,
+      "prompt": "In \"The Levite Workforce,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-levite-workforce"
+    },
+    {
+      "id": "q-put-out-of-the-camp",
+      "draft": true,
+      "prompt": "In \"Put Out of the Camp,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "put-out-of-the-camp"
+    },
+    {
+      "id": "q-the-test-of-unfaithfulness",
+      "draft": true,
+      "prompt": "In \"The Test of Unfaithfulness,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-test-of-unfaithfulness"
+    },
+    {
+      "id": "q-the-nazirite-vow",
+      "draft": true,
+      "prompt": "In \"The Nazirite Vow,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-nazirite-vow"
+    },
+    {
+      "id": "q-the-aaronic-blessing",
+      "draft": true,
+      "prompt": "The LORD tells Aaron to bless the people and put His name on them. Whose blessing has stayed with you?",
+      "sceneId": "the-aaronic-blessing"
+    },
+    {
+      "id": "q-wagons-for-the-tabernacle",
+      "draft": true,
+      "prompt": "In \"Wagons for the Tabernacle,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "wagons-for-the-tabernacle"
+    },
+    {
+      "id": "q-the-leaders-offerings-days-1-6",
+      "draft": true,
+      "prompt": "In \"The Leaders' Offerings, Days 1–6,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-leaders-offerings-days-1-6"
+    },
+    {
+      "id": "q-the-leaders-offerings-days-7-12",
+      "draft": true,
+      "prompt": "In \"The Leaders' Offerings, Days 7–12,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-leaders-offerings-days-7-12"
+    },
+    {
+      "id": "q-the-lampstand-and-the-levites",
+      "draft": true,
+      "prompt": "In \"The Lampstand and the Levites,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-lampstand-and-the-levites"
+    },
+    {
+      "id": "q-the-second-passover",
+      "draft": true,
+      "prompt": "In \"The Second Passover,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-second-passover"
+    },
+    {
+      "id": "q-the-cloud-over-the-tabernacle",
+      "draft": true,
+      "prompt": "Israel moves only when the cloud lifts. When has waiting on God been hard for you?",
+      "sceneId": "the-cloud-over-the-tabernacle"
+    },
+    {
+      "id": "q-the-silver-trumpets",
+      "draft": true,
+      "prompt": "In \"The Silver Trumpets,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-silver-trumpets"
+    },
+    {
+      "id": "q-israel-sets-out",
+      "draft": true,
+      "prompt": "The people leave Sinai and follow the cloud into the unknown. What helps you take a first step when the road is new?",
+      "sceneId": "israel-sets-out"
+    },
+    {
+      "id": "q-fire-at-taberah",
+      "draft": true,
+      "prompt": "The people complain, and Moses prays. When have you brought a hard feeling to God instead of letting it spread?",
+      "sceneId": "fire-at-taberah"
+    },
+    {
+      "id": "q-the-seventy-and-the-quail",
+      "draft": true,
+      "prompt": "In \"The Seventy Elders and the Quail,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-seventy-and-the-quail"
+    },
+    {
+      "id": "q-miriam-and-aaron",
+      "draft": true,
+      "prompt": "Miriam is shut out, then received back, and the camp waits for her. How do you wait for someone who needs to be restored?",
+      "sceneId": "miriam-and-aaron"
+    },
+    {
+      "id": "q-the-twelve-spies",
+      "draft": true,
+      "prompt": "Joshua and Caleb see the same land as the others, but they trust the LORD. What helps you trust when others are afraid?",
+      "sceneId": "the-twelve-spies"
+    },
+    {
+      "id": "q-the-people-rebel",
+      "draft": true,
+      "prompt": "Moses asks the LORD to pardon the people. When have you stood in the gap for someone else?",
+      "sceneId": "the-people-rebel"
+    },
+    {
+      "id": "q-forty-years-decreed",
+      "draft": true,
+      "prompt": "In \"Forty Years Decreed,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "forty-years-decreed"
+    },
+    {
+      "id": "q-offerings-and-unintentional-sin",
+      "draft": true,
+      "prompt": "In \"Offerings and Unintentional Sin,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "offerings-and-unintentional-sin"
+    },
+    {
+      "id": "q-the-sabbath-and-the-tassels",
+      "draft": true,
+      "prompt": "In \"The Sabbath-Breaker and the Tassels,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-sabbath-and-the-tassels"
+    },
+    {
+      "id": "q-korahs-rebellion",
+      "draft": true,
+      "prompt": "Korah claims that everyone is holy and no leader is needed. How do you tell pride from a real concern?",
+      "sceneId": "korahs-rebellion"
+    },
+    {
+      "id": "q-aaron-stands-between",
+      "draft": true,
+      "prompt": "Aaron runs into the assembly and stands between the living and the dead. Where is God asking you to stand for someone?",
+      "sceneId": "aaron-stands-between"
+    },
+    {
+      "id": "q-aarons-staff-buds",
+      "draft": true,
+      "prompt": "In \"Aaron's Staff Buds,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "aarons-staff-buds"
+    },
+    {
+      "id": "q-the-priests-share",
+      "draft": true,
+      "prompt": "In \"The Priests' Share,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-priests-share"
+    },
+    {
+      "id": "q-the-levites-tithe",
+      "draft": true,
+      "prompt": "In \"The Levites' Tithe,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-levites-tithe"
+    },
+    {
+      "id": "q-the-red-heifer",
+      "draft": true,
+      "prompt": "In \"The Red Heifer,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-red-heifer"
+    },
+    {
+      "id": "q-water-at-meribah",
+      "draft": true,
+      "prompt": "Moses strikes the rock and fails to honor the LORD as holy. When has frustration made it hard for you to trust God?",
+      "sceneId": "water-at-meribah"
+    },
+    {
+      "id": "q-edom-refuses-passage",
+      "draft": true,
+      "prompt": "In \"Edom Refuses Passage,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "edom-refuses-passage"
+    },
+    {
+      "id": "q-aaron-dies",
+      "draft": true,
+      "prompt": "Aaron's garments pass to Eleazar, and the people weep. How do you honor someone when a season of leadership ends?",
+      "sceneId": "aaron-dies"
+    },
+    {
+      "id": "q-the-bronze-serpent",
+      "draft": true,
+      "prompt": "The people look at the bronze serpent and live. What does it mean for you to look to God for life?",
+      "sceneId": "the-bronze-serpent"
+    },
+    {
+      "id": "q-the-song-of-the-well",
+      "draft": true,
+      "prompt": "In \"The Song of the Well,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-song-of-the-well"
+    },
+    {
+      "id": "q-sihon-and-og",
+      "draft": true,
+      "prompt": "In \"Sihon and Og,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "sihon-and-og"
+    },
+    {
+      "id": "q-balak-summons-balaam",
+      "draft": true,
+      "prompt": "In \"Balak Summons Balaam,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "balak-summons-balaam"
+    },
+    {
+      "id": "q-balaams-donkey",
+      "draft": true,
+      "prompt": "The donkey sees what Balaam cannot. When has God used something unexpected to get your attention?",
+      "sceneId": "balaams-donkey"
+    },
+    {
+      "id": "q-balaams-first-oracles",
+      "draft": true,
+      "prompt": "In \"Balaam's First Oracles,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "balaams-first-oracles"
+    },
+    {
+      "id": "q-a-star-out-of-jacob",
+      "draft": true,
+      "prompt": "Balaam sees a star coming forth from Jacob, but not yet. What hope are you waiting for?",
+      "sceneId": "a-star-out-of-jacob"
+    },
+    {
+      "id": "q-baal-of-peor",
+      "draft": true,
+      "prompt": "Phinehas is zealous for the LORD, and God grants him a covenant of peace. What does holy courage look like in your life?",
+      "sceneId": "baal-of-peor"
+    },
+    {
+      "id": "q-the-second-census",
+      "draft": true,
+      "prompt": "In \"The Second Census,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-second-census"
+    },
+    {
+      "id": "q-the-old-generation-is-gone",
+      "draft": true,
+      "prompt": "In \"The Old Generation Is Gone,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-old-generation-is-gone"
+    },
+    {
+      "id": "q-the-daughters-of-zelophehad",
+      "draft": true,
+      "prompt": "Five sisters come forward so their father's name will not be lost, and the LORD says they are right. When have you needed to speak up for what is fair?",
+      "sceneId": "the-daughters-of-zelophehad"
+    },
+    {
+      "id": "q-joshua-is-appointed",
+      "draft": true,
+      "prompt": "Moses lays his hands on Joshua so the people will listen. Whom are you helping to take the next step?",
+      "sceneId": "joshua-is-appointed"
+    },
+    {
+      "id": "q-the-appointed-offerings",
+      "draft": true,
+      "prompt": "In \"The Appointed Offerings,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-appointed-offerings"
+    },
+    {
+      "id": "q-offerings-for-the-feasts",
+      "draft": true,
+      "prompt": "In \"Offerings for the Feasts,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "offerings-for-the-feasts"
+    },
+    {
+      "id": "q-vows",
+      "draft": true,
+      "prompt": "In \"Vows,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "vows"
+    },
+    {
+      "id": "q-war-with-midian",
+      "draft": true,
+      "prompt": "In \"War with Midian,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "war-with-midian"
+    },
+    {
+      "id": "q-the-spoils-of-midian",
+      "draft": true,
+      "prompt": "In \"The Spoils of Midian,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "the-spoils-of-midian"
+    },
+    {
+      "id": "q-reuben-and-gad",
+      "draft": true,
+      "prompt": "In \"Reuben and Gad's Request,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "reuben-and-gad"
+    },
+    {
+      "id": "q-settled-east-of-the-jordan",
+      "draft": true,
+      "prompt": "In \"Settled East of the Jordan,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "settled-east-of-the-jordan"
+    },
+    {
+      "id": "q-stages-in-the-wilderness",
+      "draft": true,
+      "prompt": "In \"The Stages in the Wilderness,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "stages-in-the-wilderness"
+    },
+    {
+      "id": "q-drive-out-the-inhabitants",
+      "draft": true,
+      "prompt": "In \"Drive Out the Inhabitants,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "drive-out-the-inhabitants"
+    },
+    {
+      "id": "q-boundaries-of-the-land",
+      "draft": true,
+      "prompt": "In \"The Boundaries of the Land,\" the story keeps moving through the wilderness. What is one thing this scene shows you about the LORD?",
+      "sceneId": "boundaries-of-the-land"
+    },
+    {
+      "id": "q-cities-of-refuge",
+      "draft": true,
+      "prompt": "Cities of refuge are given so that someone may flee and live. Where have you found a safe place in a hard time?",
+      "sceneId": "cities-of-refuge"
+    },
+    {
+      "id": "q-zelophehads-daughters-marry",
+      "draft": true,
+      "prompt": "The daughters keep their share in the land within their tribe. How do you hold a gift carefully so it can be passed on?",
+      "sceneId": "zelophehads-daughters-marry"
+    }
+  ]
 }

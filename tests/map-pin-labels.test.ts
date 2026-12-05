@@ -6,7 +6,11 @@ import { mapPinHasPopupContent, mapPinPopupTexts, mapPopupDuplicatesPlaceName } 
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => readFileSync(path.join(root, rel), "utf8");
 
-function loadMapFiles(): { file: string; maps: Record<string, { title?: string; places?: { name: string; note?: string }[]; regions?: { name: string; note?: string }[] }>; routes: Record<string, { title?: string; stops?: { name: string; note?: string }[] }> }[] {
+function loadMapFiles(): {
+  file: string;
+  maps: Record<string, { title?: string; places?: { name: string; note?: string }[]; regions?: { name: string; note?: string }[] }>;
+  routes: Record<string, { title?: string; stops?: { name: string; note?: string }[] }>;
+}[] {
   const files = [
     "src/data/maps.json",
     ...readdirSync(path.join(root, "src/data/maps"))
@@ -23,16 +27,17 @@ function loadMapFiles(): { file: string; maps: Record<string, { title?: string; 
 }
 
 describe("map pin label standard", () => {
-  it("hides pin labels by default and shows only the selected label", () => {
+  it("shows every pin name by default and does not hide labels until a tap", () => {
     const canvas = src("src/components/MapCanvas.tsx");
     const css = src("src/app/friday-fixes.css");
-    expect(css).toMatch(/\.map-label\s*\{[^}]*visibility:\s*hidden/);
-    expect(css).toMatch(/\.map-label\.is-selected\s*\{[^}]*visibility:\s*visible/);
-    expect(canvas).toContain('lab.style.visibility = "hidden"');
+    expect(css).not.toMatch(/\.map-label\s*\{[^}]*visibility:\s*hidden/);
+    expect(css).not.toMatch(/\.map-label\.is-selected\s*\{[^}]*visibility:\s*visible/);
     expect(canvas).toContain('lab.className = "map-label"');
+    expect(canvas).toContain('lab.style.visibility = "visible"');
     expect(canvas).toContain('lab.setAttribute("aria-hidden", "true")');
     expect(canvas).toContain("setLabelSelected");
-    expect(canvas).toMatch(/visibility = selected \? "visible" : "hidden"/);
+    expect(canvas).not.toMatch(/visibility = selected \? "visible" : "hidden"/);
+    expect(canvas).not.toMatch(/lab\.style\.visibility = "hidden"/);
   });
 
   it("never puts the place name in the popup, so tapping a pin cannot show the name twice", () => {
@@ -58,7 +63,7 @@ describe("map pin label standard", () => {
     expect(mapPopupDuplicatesPlaceName("Bethel", ["Abraham built an altar at Bethel"])).toBe(false);
   });
 
-  it("keeps each pin's name available to screen readers while the visible label is hidden", () => {
+  it("keeps each pin's name available to screen readers", () => {
     const canvas = src("src/components/MapCanvas.tsx");
     expect(canvas).toContain('el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name)');
     expect(canvas).toContain('el.setAttribute("aria-expanded", "false")');
@@ -67,25 +72,24 @@ describe("map pin label standard", () => {
     expect(src("src/components/MapPanel.tsx")).toContain('data-testid="map-fallback"');
   });
 
-  it("hides names on the SVG fallback until a pin is tapped", () => {
+  it("shows names on the SVG fallback without a tap", () => {
     const panel = src("src/components/MapPanel.tsx");
     expect(panel).toContain("function MapFallbackSvg");
-    expect(panel).toContain("selected === p.name");
     expect(panel).toContain("map-fallback-label");
-    // No always-visible place-name <text> outside the selected branch.
-    expect(panel).not.toMatch(/visiblePlaces\.map\(\(p\) => \([\s\S]*<text[\s\S]*\{p\.name\}/);
+    expect(panel).toContain("{p.name}");
+    expect(panel).not.toContain("selected === p.name");
   });
 
-  it("has no per-map override that shows labels by default", () => {
+  it("has no per-map override that hides labels by default", () => {
     const files = loadMapFiles();
     for (const { file, maps } of files) {
       const raw = src(file);
-      expect(raw).not.toMatch(/showLabels|show-labels|alwaysShowLabels|labelsVisible/);
+      expect(raw).not.toMatch(/showLabels|show-labels|alwaysShowLabels|labelsVisible|hideLabels/);
       for (const map of Object.values(maps)) {
         expect(map).not.toHaveProperty("showLabels");
+        expect(map).not.toHaveProperty("hideLabels");
       }
     }
-    expect(src("src/components/MapCanvas.tsx")).not.toMatch(/showLabels/);
   });
 
   it("would not duplicate a place name if every map and route used the shared popup helper", () => {

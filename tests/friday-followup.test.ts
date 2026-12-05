@@ -25,9 +25,10 @@ describe("Friday follow-up fixes", () => {
     expect(css).toMatch(/\.glance-overlay-card-list li\s*\{[^}]*width:\s*min\(260px, 86vw\)/);
   });
 
-  it("hides map pin labels until a pin is selected", () => {
+  it("shows map pin labels by default and reserves is-selected for the open popup", () => {
     const canvas = src("src/components/MapCanvas.tsx");
-    expect(canvas).toContain('lab.style.visibility = "hidden"');
+    expect(canvas).toContain('lab.style.visibility = "visible"');
+    expect(canvas).not.toContain('lab.style.visibility = "hidden"');
     expect(canvas).toContain("is-selected");
     expect(canvas).toContain("dataset.selected");
   });

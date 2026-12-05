@@ -621,8 +621,7 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
 }
 
 /* Pin labels stay hidden until a pin is selected (data-selected=1). */
-.map-label { visibility: hidden; }
-.map-label.is-selected { visibility: visible; }
+/* Pin names stay visible on every pin; tap opens the description popup. */
 
 /* Book at a Glance: two-line author credit (background commentary, not Scripture). */
 .book-glance .glance-author {

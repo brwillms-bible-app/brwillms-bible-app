@@ -41,7 +41,7 @@ describe("hub overview maps draw every journey route", () => {
   it("JourneyOverviewMap passes every route to MapCanvas and shows a color swatch in the legend", () => {
     const map = src("src/components/book/JourneyOverviewMap.tsx");
     expect(map).not.toMatch(/routes\[0\]\?\.route\.path/);
-    expect(map).toContain("overviewRoutePaths(routes)");
+    expect(map).toContain("overviewRoutePaths(visibleRoutes)");
     expect(map).toContain("paths={paths}");
     expect(map).toContain("hub-map-swatch");
     expect(map).toContain("Each colored line is a journey in the legend.");

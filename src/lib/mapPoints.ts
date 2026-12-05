@@ -96,3 +96,38 @@ export function preferredPlacesForScene(sceneId: string): string[] | undefined {
   if (places && places.length > 0) return places.slice(0, MAX_LABELED_MAP_POINTS);
   return undefined;
 }
+
+/** Copy start/end kinds from journey stops onto matching map places (Goshen gets the gold end pin). */
+export function applyRouteStopKinds<P extends { name: string; kind?: "start" | "end" | "stop" }>(
+  places: P[],
+  routeList: { route: { stops?: { name: string; kind?: "start" | "end" | "stop" }[] } }[],
+): P[] {
+  return places.map((place) => {
+    let kind = place.kind;
+    for (const { route } of routeList) {
+      for (const stop of route.stops ?? []) {
+        if (stop.kind && placeNamesMatch(place.name, stop.name)) kind = stop.kind;
+      }
+    }
+    return kind === place.kind ? place : { ...place, kind };
+  });
+}
+
+/** Add a drawn route's start/end pins when those places are on the map but were not selected. */
+export function includeDrawnRoutePlaces<P extends { name: string }>(
+  selected: P[],
+  catalog: P[],
+  routeList: { route: { stops?: { name: string; kind?: string }[] } }[],
+): P[] {
+  const extra: P[] = [];
+  const present = (name: string, list: P[]) => list.some((place) => placeNamesMatch(place.name, name));
+  for (const { route } of routeList) {
+    for (const stop of route.stops ?? []) {
+      if (stop.kind !== "start" && stop.kind !== "end") continue;
+      if (present(stop.name, selected) || present(stop.name, extra)) continue;
+      const match = catalog.find((place) => placeNamesMatch(place.name, stop.name));
+      if (match) extra.push(match);
+    }
+  }
+  return extra.length ? [...selected, ...extra] : selected;
+}

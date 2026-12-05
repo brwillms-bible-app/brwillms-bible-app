@@ -10,12 +10,13 @@ import {
   OVERVIEW_MAP_LABELS,
   levelListPhrase,
   overviewMapsForBook,
+  overviewRouteColor,
   overviewRoutePaths,
   routesDrawnOnMap,
   type BookOverviewMaps,
 } from "@/lib/mapRoutes";
 import { scenesForPlaceFromList } from "@/lib/placeScenes";
-import { selectMapPlaces } from "@/lib/mapPoints";
+import { applyRouteStopKinds, selectMapPlaces } from "@/lib/mapPoints";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
 import { MapLegend } from "@/components/MapLegend";
 
@@ -56,17 +57,23 @@ export function JourneyOverviewMap({
     [routes, activeId, activeMap],
   );
   // Color journeys from the full list so a close-up keeps the same swatch as the region map.
-  const allPaths = overviewRoutePaths(routes);
-  const colorById = new Map(allPaths.map((path) => [path.id, path.color]));
-  const paths = allPaths.filter((path) => visibleRoutes.some((route) => route.id === path.id));
+  const colorById = new Map(routes.map((entry, index) => [entry.id, overviewRouteColor(index)]));
+  const paths = overviewRoutePaths(visibleRoutes).map((path) => ({
+    ...path,
+    color: colorById.get(path.id) ?? path.color,
+  }));
 
   const visiblePlaces = useMemo(
     () => selectMapPlaces(activeMap.places, { focus: activeMap.focusPlaces }),
     [activeMap],
   );
   const markers = useMemo(
-    () => visiblePlaces.map((m) => ({ ...m, scenes: scenesForPlaceFromList(m.name, scenes) })),
-    [visiblePlaces, scenes],
+    () =>
+      applyRouteStopKinds(visiblePlaces, visibleRoutes).map((m) => ({
+        ...m,
+        scenes: scenesForPlaceFromList(m.name, scenes),
+      })),
+    [visiblePlaces, visibleRoutes, scenes],
   );
 
   const fallback = (

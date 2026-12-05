@@ -98,9 +98,8 @@ describe("Genesis media and Egypt close-up journey", () => {
     expect(media).toContain("table-of-nations");
   });
 
-  it("keeps Beersheba to Goshen on the wide Near East map, not the Egypt close-up", () => {
-    expect(routes["beersheba-to-goshen"].overviewMapIds).toEqual(["ancient-near-east"]);
-    expect(routes["beersheba-to-goshen"].overviewMapIds).not.toContain("egypt");
+  it("lists Beersheba to Goshen on the wide Near East map and the Egypt close-up", () => {
+    expect(routes["beersheba-to-goshen"].overviewMapIds).toEqual(["ancient-near-east", "egypt"]);
     expect(src("src/components/MapPanel.tsx")).toContain("visibleRoutes");
     expect(src("src/components/MapPanel.tsx")).toContain("routesDrawnOnMap");
     const egypt = maps["egypt"].places;

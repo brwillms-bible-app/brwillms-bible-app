@@ -116,16 +116,133 @@ export function routeFitsMapPlaces(
   return points.every(([lng, lat]) => stopFitsMapPlaces({ lng, lat }, places, pad));
 }
 
+export type MapPlaceBounds = {
+  minLng: number;
+  maxLng: number;
+  minLat: number;
+  maxLat: number;
+};
+
+/** Inclusive place box, expanded by `pad` degrees on every side. */
+export function placesBounds(places: { lng: number; lat: number }[], pad = MAP_ROUTE_BOUNDS_PAD_DEG): MapPlaceBounds {
+  const lngs = places.map((place) => place.lng);
+  const lats = places.map((place) => place.lat);
+  return {
+    minLng: Math.min(...lngs) - pad,
+    maxLng: Math.max(...lngs) + pad,
+    minLat: Math.min(...lats) - pad,
+    maxLat: Math.max(...lats) + pad,
+  };
+}
+
+function pointFitsBounds(lng: number, lat: number, box: MapPlaceBounds, epsilon = 1e-9): boolean {
+  return (
+    lng >= box.minLng - epsilon &&
+    lng <= box.maxLng + epsilon &&
+    lat >= box.minLat - epsilon &&
+    lat <= box.maxLat + epsilon
+  );
+}
+
+function nearlySame(a: [number, number], b: [number, number], epsilon = 1e-9): boolean {
+  return Math.abs(a[0] - b[0]) < epsilon && Math.abs(a[1] - b[1]) < epsilon;
+}
+
 /**
- * Routes to draw on a place map: listed for that map, and every path point fits
- * the map's places so the line cannot run off the close-up (e.g. Beersheba to
- * Goshen on the Egypt close-up).
+ * Point where the segment `from` → `to` first enters `box` (Liang–Barsky).
+ * `to` is expected to lie inside the box.
+ */
+export function segmentEnterPoint(
+  from: [number, number],
+  to: [number, number],
+  box: MapPlaceBounds,
+): [number, number] | null {
+  const [x0, y0] = from;
+  const [x1, y1] = to;
+  const dx = x1 - x0;
+  const dy = y1 - y0;
+  let t0 = 0;
+  let t1 = 1;
+  const clips: [number, number][] = [
+    [-dx, x0 - box.minLng],
+    [dx, box.maxLng - x0],
+    [-dy, y0 - box.minLat],
+    [dy, box.maxLat - y0],
+  ];
+  for (const [p, q] of clips) {
+    if (p === 0) {
+      if (q < 0) return null;
+      continue;
+    }
+    const t = q / p;
+    if (p < 0) {
+      if (t > t1) return null;
+      if (t > t0) t0 = t;
+    } else {
+      if (t < t0) return null;
+      if (t < t1) t1 = t;
+    }
+  }
+  const t = pointFitsBounds(x0, y0, box) ? 0 : t0;
+  return [x0 + t * dx, y0 + t * dy];
+}
+
+/**
+ * Keep the in-bounds suffix of a path that ends inside the map, starting at the
+ * boundary crossing so a long-haul journey can finish on a close-up (e.g. Jacob
+ * arriving at Goshen) without drawing the off-map approach.
+ */
+export function clipPathToMapPlaces(
+  path: [number, number][],
+  places: { lng: number; lat: number }[],
+  pad = MAP_ROUTE_BOUNDS_PAD_DEG,
+): [number, number][] {
+  if (path.length === 0 || places.length === 0) return path;
+  const box = placesBounds(places, pad);
+  const last = path[path.length - 1]!;
+  if (!pointFitsBounds(last[0], last[1], box)) return [];
+  let i = path.length - 1;
+  while (i > 0 && pointFitsBounds(path[i - 1]![0], path[i - 1]![1], box)) i -= 1;
+  const suffix = path.slice(i) as [number, number][];
+  if (i === 0) return suffix;
+  const enter = segmentEnterPoint(path[i - 1]!, path[i]!, box);
+  if (enter && !nearlySame(enter, suffix[0]!)) return [enter, ...suffix];
+  return suffix;
+}
+
+/** Destination of a journey: the end stop, else the last stop, else the last path point. */
+export function routeDestination(route: {
+  path?: [number, number][];
+  stops?: { lng: number; lat: number; kind?: string }[];
+}): { lng: number; lat: number } | null {
+  const endStop = route.stops?.find((stop) => stop.kind === "end") ?? route.stops?.at(-1);
+  if (endStop) return { lng: endStop.lng, lat: endStop.lat };
+  const last = route.path?.at(-1);
+  return last ? { lng: last[0], lat: last[1] } : null;
+}
+
+/**
+ * Routes to draw on a place map: listed for that map, and either the full path
+ * fits the place box, or the destination fits and the path is clipped to the
+ * in-bounds suffix that ends there (so a close-up can show arrival at Goshen
+ * without a line running off the east edge toward Beersheba).
  */
 export function routesDrawnOnMap<
   T extends {
     id: string;
-    route: { overviewMapIds?: string[]; path?: [number, number][]; stops?: { lng: number; lat: number }[] };
+    route: {
+      overviewMapIds?: string[];
+      path?: [number, number][];
+      stops?: { lng: number; lat: number; kind?: string }[];
+    };
   },
 >(routes: T[], mapId: string, places: { lng: number; lat: number }[], pad = MAP_ROUTE_BOUNDS_PAD_DEG): T[] {
-  return routesVisibleOnMap(routes, mapId).filter((entry) => routeFitsMapPlaces(entry.route, places, pad));
+  return routesVisibleOnMap(routes, mapId).flatMap((entry) => {
+    if (routeFitsMapPlaces(entry.route, places, pad)) return [entry];
+    const end = routeDestination(entry.route);
+    if (!end || !stopFitsMapPlaces(end, places, pad)) return [];
+    const clipped = clipPathToMapPlaces(routeCoordinates(entry.route), places, pad);
+    if (clipped.length < 2) return [];
+    return [{ ...entry, route: { ...entry.route, path: clipped } }];
+  });
 }

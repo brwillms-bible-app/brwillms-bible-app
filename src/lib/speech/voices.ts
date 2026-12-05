@@ -11,10 +11,22 @@ export interface RoleVoiceConfig {
 
 interface VoicesFile {
   _note: string;
+  aliases?: Record<string, string>;
   roles: Record<string, RoleVoiceConfig>;
 }
 
 export const voiceRoles = (voicesData as VoicesFile).roles;
+
+/** Speaker id -> role id for speakers that mean an existing role under another name (see voices.json "aliases"). */
+export const voiceAliases: Record<string, string> = Object.fromEntries(
+  Object.entries((voicesData as VoicesFile).aliases ?? {}).filter(([key]) => key !== "_note"),
+);
+
+/** The role a speaker id resolves to: the id itself when it is a role, else its alias, else the id unchanged. */
+export function canonicalRole(speaker: string): string {
+  if (Object.prototype.hasOwnProperty.call(voiceRoles, speaker)) return speaker;
+  return voiceAliases[speaker] ?? speaker;
+}
 
 export const NARRATOR_VOICE_ENV = "ELEVENLABS_VOICE_NARRATOR";
 
@@ -23,7 +35,7 @@ export const NARRATOR_VOICE_ENV = "ELEVENLABS_VOICE_NARRATOR";
  * Unknown roles fall back to the narrator env only.
  */
 export function voiceEnvChain(role: string): string[] {
-  const cfg = voiceRoles[role];
+  const cfg = voiceRoles[canonicalRole(role)];
   const chain: string[] = [];
   const add = (name: string) => {
     if (name && !chain.includes(name)) chain.push(name);

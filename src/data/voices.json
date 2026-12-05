@@ -1,5 +1,10 @@
 {
-  "_note": "Maps speaker roles to ElevenLabs voices. defaultVoiceId values are public voice IDs (not secrets) and may be overridden by the matching env var. The API key is never stored here — only ELEVENLABS_API_KEY on the server. Resolution for a role: env var if set, else that role's defaultVoiceId, then each fallback the same way, ending at the narrator (Roger).",
+  "_note": "Maps speaker roles to ElevenLabs voices. defaultVoiceId values are public voice IDs (not secrets) and may be overridden by the matching env var. The API key is never stored here — only ELEVENLABS_API_KEY on the server. Resolution for a role: env var if set, else that role's defaultVoiceId, then each fallback the same way, ending at the narrator (Roger). The Joseph-story locked cast (young/governor Joseph, young/old Jacob, Judah, and Joseph’s Pharaoh) is listed below; Michael C. Vincent voices young Jacob in Genesis 25–36; Michael Moody voices Jacob/Israel from Genesis 37. Abram’s Pharaoh stays the existing empty pharaoh role and is not Harrison Gale. Gospel roles for the Luke 1–12 preview use the finalized Emmaus Gospel cast (Martha = Juliet, centurion = Philip, Luke 2:49 = child_jesus / Valf). Voice IDs are public, not secrets.",
+  "aliases": {
+    "_note": "Speaker ids used in scripts, audio data, cast and cards that mean an existing role here. Resolution applies the alias first, so the speaker gets that role's voice instead of silently falling back to the narrator (Roger). Only add an entry when the speaker really is that role.",
+    "john_baptist": "john_the_baptist",
+    "abraham": "abram"
+  },
   "roles": {
     "narrator": {
       "voiceEnv": "ELEVENLABS_VOICE_NARRATOR",
@@ -12,8 +17,8 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "hfqsl1OMbiWsgPpht3el",
-      "cast": "Kai — Jesus, and the default divine voice for the LORD"
+      "defaultVoiceId": "RexqLjNzkCjWogguKyff",
+      "cast": "Bradley — Jesus (ElevenLabs community library voice; must be added to the account's voices before generation)"
     },
     "the_lord": {
       "voiceEnv": "ELEVENLABS_VOICE_GOD",
@@ -21,8 +26,32 @@
         "ELEVENLABS_VOICE_JESUS",
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "",
-      "cast": "The LORD. Optional dedicated God voice (ELEVENLABS_VOICE_GOD); otherwise Kai, then Roger"
+      "defaultVoiceId": "pqHfZKP75CvOlQylNhV4",
+      "cast": "Bill — the LORD. Optional ELEVENLABS_VOICE_GOD override; otherwise Bill, then Bradley (the jesus role), then Roger"
+    },
+    "satan": {
+      "voiceEnv": "ELEVENLABS_VOICE_SATAN",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "N2lVS1w4EtoT3dr4eOWO",
+      "cast": "Callum: Satan, appearing only as the serpent"
+    },
+    "adam": {
+      "voiceEnv": "ELEVENLABS_VOICE_ADAM",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "cjVigY5qzO86Huf0OWal",
+      "cast": "Eric — Adam (the man)"
+    },
+    "eve": {
+      "voiceEnv": "ELEVENLABS_VOICE_EVE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "cast": "Bella — Eve (the woman)"
     },
     "peter": {
       "voiceEnv": "ELEVENLABS_VOICE_PETER",
@@ -39,7 +68,7 @@
         "ELEVENLABS_VOICE_NARRATOR"
       ],
       "defaultVoiceId": "",
-      "cast": "Abram. Optional ELEVENLABS_VOICE_ABRAM; otherwise Brian, then Roger. No spoken lines in Genesis 12:1-9."
+      "cast": "Abram/Abraham. Optional ELEVENLABS_VOICE_ABRAM; otherwise Brian, then Roger. Genesis 12:10–20 narration was recorded with Brian for both Abram and Abraham."
     },
     "pharaoh": {
       "voiceEnv": "ELEVENLABS_VOICE_PHARAOH",
@@ -48,6 +77,150 @@
       ],
       "defaultVoiceId": "",
       "cast": "Pharaoh. Optional; otherwise Roger. No spoken lines in Genesis 12:1-9."
+    },
+    "young_joseph": {
+      "voiceEnv": "ELEVENLABS_VOICE_YOUNG_JOSEPH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "rU18Fk3uSDhmg5Xh41o4",
+      "cast": "Ryan Kurk — young Joseph (Genesis 37–40, including Joseph in prison)"
+    },
+    "governor_joseph": {
+      "voiceEnv": "ELEVENLABS_VOICE_GOVERNOR_JOSEPH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "wWWn96OtTHu1sn8SRGEr",
+      "cast": "Hale — Joseph as governor (Genesis 41–50)"
+    },
+    "young_jacob": {
+      "voiceEnv": "ELEVENLABS_VOICE_YOUNG_JACOB",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "uju3wxzG5OhpWcoi3SMy",
+      "cast": "Michael C. Vincent — young Jacob (Genesis 25–36), recorded 2026-11-21"
+    },
+    "old_jacob": {
+      "voiceEnv": "ELEVENLABS_VOICE_OLD_JACOB",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "PerZoH0r6nxBZXCoIPpv",
+      "cast": "Michael Moody — older Jacob (Genesis 37–50)"
+    },
+    "judah": {
+      "voiceEnv": "ELEVENLABS_VOICE_JUDAH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "EkK5I93UQWFDigLMpZcX",
+      "cast": "James — Judah (Genesis 37–50)"
+    },
+    "genesis_pharaoh": {
+      "voiceEnv": "ELEVENLABS_VOICE_GENESIS_PHARAOH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "fCxG8OHm4STbIsWe4aT9",
+      "cast": "Harrison Gale — Pharaoh in Joseph’s story (Genesis 41–50). Not Abram’s Pharaoh and not the Exodus Pharaoh."
+    },
+    "voice_from_heaven": {
+      "voiceEnv": "ELEVENLABS_VOICE_THE_LORD",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "pqHfZKP75CvOlQylNhV4",
+      "cast": "Bill — wise, mature, balanced (the Father / voice from heaven)"
+    },
+    "john_the_baptist": {
+      "voiceEnv": "ELEVENLABS_VOICE_JOHN_THE_BAPTIST",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "Enon49nSds4wDZZqnHN1",
+      "cast": "Frank Esten — Young Preacher"
+    },
+    "mary": {
+      "voiceEnv": "ELEVENLABS_VOICE_MARY",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "LtYRTlMfWU5Q6Me90AIR",
+      "cast": "Lily D — Clear, Calm, Expressive"
+    },
+    "mary_older": {
+      "voiceEnv": "ELEVENLABS_VOICE_MARY_OLDER",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "8fwYhwfiWkLjR4FKLHSQ",
+      "cast": "Elise Hart — Warm, Clear & Engaging"
+    },
+    "pilate": {
+      "voiceEnv": "ELEVENLABS_VOICE_PILATE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "Dg1lUQiSAGVHkoQMG3QX",
+      "cast": "Jerry B. — Premium Luxury Commercial"
+    },
+    "herod": {
+      "voiceEnv": "ELEVENLABS_VOICE_HEROD",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "zYcjlYFOd3taleS0gkk3",
+      "cast": "Edward — Loud, Confident and Cocky (Herod Antipas)"
+    },
+    "pharisee": {
+      "voiceEnv": "ELEVENLABS_VOICE_PHARISEE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "gPiEpcKoaZywgOzc0Zn9",
+      "cast": "Odom — Authoritative, Clear, Warm"
+    },
+    "crowd": {
+      "voiceEnv": "ELEVENLABS_VOICE_CROWD",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "snODv2VnG1inLn1Ba0dk",
+      "cast": "Jeremy — Friendly Guy Next Door"
+    },
+    "centurion": {
+      "voiceEnv": "ELEVENLABS_VOICE_CENTURION",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "exurTFaGNF2gnRcPNH8I",
+      "cast": "Philip — Quiet Authority"
+    },
+    "martha": {
+      "voiceEnv": "ELEVENLABS_VOICE_MARTHA",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "tsbhFO2bJJJOVV5mYQis",
+      "cast": "Juliet — Warm, Approachable and Friendly"
+    },
+    "mary_magdalene": {
+      "voiceEnv": "ELEVENLABS_VOICE_MARY_MAGDALENE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "QzgYVYSNBgksoEWDkpKt",
+      "cast": "Amanda Beans — Kind, Quirky and Hearfelt"
+    },
+    "child_jesus": {
+      "voiceEnv": "ELEVENLABS_VOICE_CHILD_JESUS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "nNXPmxHfg9PtGzFxr9Zd",
+      "cast": "Valf — Young & Energetic (Luke 2:49 only; never Bradley)"
     }
   }
 }

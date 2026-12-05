@@ -7,7 +7,7 @@ export default function CopyrightPage() {
       <h2>Scripture</h2>
       <p>
         By default this site uses the <strong>Berean Standard Bible (BSB)</strong>, which has been dedicated to the
-        public domain (BereanBible.com). The current build ships a stub with Genesis 12:1-9 only.
+        public domain (BereanBible.com). The current build ships the official BSB text for Genesis 1–50, including earlier excerpts now covered by the full chapter bundles. The King James Version, World English Bible, and American Standard Version are bundled for Genesis 1–50, also public domain.
       </p>
       <h3>When the optional ESV provider is enabled</h3>
       <EsvNotice />
@@ -33,6 +33,63 @@ export default function CopyrightPage() {
       <p>
         Illustrations, book introductions, map panels, and timing cues are original works of this project and are kept
         separate from the ESV text.
+      </p>
+      <h2>Ambient sounds</h2>
+      <p>
+        Optional looping atmosphere beds on scene pages are adapted from recordings released under
+        Creative Commons Zero (CC0, public domain dedication). Attribution is not required, but we
+        record the sources here. Each file was taken from the public Freesound HQ preview (the
+        original WAV/FLAC download requires a Freesound account) and transcoded to a short mono AAC
+        loop for this app. License verified on the Freesound page on 22 November 2026:
+      </p>
+      <ul>
+        <li>
+          Desert and wilderness: &ldquo;Looping Gentle Wind Ambience on an Open Desert Plain&rdquo; by{" "}
+          <a href="https://freesound.org/people/dhallcomposer/sounds/697217/" target="_blank" rel="noopener noreferrer">
+            dhallcomposer
+          </a>{" "}
+          — <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>
+        </li>
+        <li>
+          Sea: &ldquo;Calm ocean waves&rdquo; by{" "}
+          <a href="https://freesound.org/people/SamsterBirdies/sounds/578524/" target="_blank" rel="noopener noreferrer">
+            SamsterBirdies
+          </a>{" "}
+          — <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>
+        </li>
+        <li>
+          City: &ldquo;Seamless City Loop&rdquo; by{" "}
+          <a href="https://freesound.org/people/qubodup/sounds/223093/" target="_blank" rel="noopener noreferrer">
+            qubodup
+          </a>
+          , based on a CC0 window recording by jmbphilmes —{" "}
+          <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>
+        </li>
+        <li>
+          Garden: &ldquo;Perfect SongBirds (Seamlessly Loopable)&rdquo; by{" "}
+          <a href="https://freesound.org/people/DreamSavvyr/sounds/781115/" target="_blank" rel="noopener noreferrer">
+            DreamSavvyr
+          </a>{" "}
+          — <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>
+        </li>
+        <li>
+          Night: &ldquo;Outdoors_Night_CricketsLoop&rdquo; by{" "}
+          <a href="https://freesound.org/people/MrFossy/sounds/521843/" target="_blank" rel="noopener noreferrer">
+            MrFossy
+          </a>{" "}
+          — <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>
+        </li>
+        <li>
+          River: &ldquo;Relaxing river stream running water seamless loop&rdquo; by{" "}
+          <a href="https://freesound.org/people/steaq/sounds/548767/" target="_blank" rel="noopener noreferrer">
+            steaq
+          </a>{" "}
+          — <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>
+        </li>
+      </ul>
+      <p>
+        Atmosphere audio is off until you tap Listen, or turn Ambient sounds on
+        in Settings (iPhones and iPads block sound that starts by itself). It never uses ElevenLabs.
       </p>
       <h2>Non-commercial</h2>
       <p>This site is free for everyone. It has no paywalls, subscriptions, advertising, sponsorships, or donation requests.</p>

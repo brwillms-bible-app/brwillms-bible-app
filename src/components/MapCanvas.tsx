@@ -2,50 +2,171 @@
 
 import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
+import type { MapRegion } from "@/lib/content";
+import { placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
 export const MAP_STYLE_URL = process.env.NEXT_PUBLIC_MAP_STYLE_URL || "https://tiles.openfreemap.org/styles/liberty";
+
+/** Camera padding keeps pins and labels out of the compact attribution corner (bottom-right). */
+export const MAP_CAMERA_PADDING = { top: 48, bottom: 80, left: 56, right: 80 };
+/** Extra room on region overviews so chips and edge pins (Egypt/Memphis) are not clipped. */
+export const MAP_REGION_PADDING = { top: 56, bottom: 96, left: 108, right: 96 };
+/** On a narrow column, use less padding so the map does not zoom out into a tight cluster. */
+export const MAP_REGION_PADDING_NARROW = { top: 36, bottom: 56, left: 64, right: 60 };
+/** Route maps need a little extra side room so the end-of-line label (e.g. Goshen) is not clipped. */
+export const MAP_ROUTE_PADDING = { top: 48, bottom: 80, left: 88, right: 88 };
+
+export function regionPaddingForSize(width: number) {
+  return width > 0 && width < 500 ? MAP_REGION_PADDING_NARROW : MAP_REGION_PADDING;
+}
+/** Close-up maps fit their pins snugly: room for the zoom buttons (top-right) and labels under pins. */
+export const MAP_TIGHT_PADDING = { top: 36, bottom: 52, left: 44, right: 60 };
+/** Close-up maps zoom in as far as this while still showing every pin. */
+export const MAP_TIGHT_MAX_ZOOM = 14;
+/** Pill overlays center on one place at this zoom (or the map's own zoom if tighter). */
+export const MAP_PLACE_FOCUS_ZOOM = 9.5;
+/** Popup must sit above pins, labels, route lines, and attribution. */
+export const MAP_POPUP_Z_INDEX = 30;
+/** Raised pins stay below the popup. */
+export const MAP_PIN_Z_MAX = 8;
+/** Close-up maps hide basemap place/POI/road names so our short labels stay readable. */
+export const CLOSEUP_BASEMAP_LABEL = /^(label_|poi_|highway-name|highway-shield|road_shield|airport)/;
+/** Region overviews keep major country names but drop cities, POIs, shields, and small countries (e.g. Kuwait). */
+export const OVERVIEW_BASEMAP_LABEL = /^(label_village|label_town|label_city|label_city_capital|label_other|label_state|poi_r|poi_transit|highway-shield|road_shield|label_country_3)/;
+
+function thinBasemapLabels(map: import("maplibre-gl").Map, tight: boolean, hasRegions: boolean) {
+
+  // Close-ups always drop basemap place names. Region overviews (today, only the
+  // Ancient Near East map) also drop cities and small-country labels such as Kuwait.
+  // Other overviews keep the style unchanged.
+  if (!tight && !hasRegions) return;
+  const pattern = tight ? CLOSEUP_BASEMAP_LABEL : OVERVIEW_BASEMAP_LABEL;
+  for (const layer of map.getStyle()?.layers ?? []) {
+    if (layer.type !== "symbol" || !pattern.test(layer.id)) continue;
+    // Keep water names on close-ups; they rarely collide with our pins and help orientation.
+    if (tight && /water|ocean|sea|lake|river/.test(layer.id)) continue;
+    map.setLayoutProperty(layer.id, "visibility", "none");
+  }
+}
+
+
+/** Screen-space boxes for MapLibre controls so labels stay out from under them. */
+function controlObstacles(map: { getContainer: () => HTMLElement }, canvas: HTMLElement): { left: number; top: number; right: number; bottom: number }[] {
+  const origin = canvas.getBoundingClientRect();
+  const boxes: { left: number; top: number; right: number; bottom: number }[] = [];
+  for (const sel of [".maplibregl-ctrl-top-right", ".maplibregl-ctrl-bottom-right", ".maplibregl-ctrl-top-left", ".maplibregl-ctrl-bottom-left"]) {
+    const el = map.getContainer().querySelector(sel);
+    if (!el) continue;
+    const r = el.getBoundingClientRect();
+    if (r.width < 4 || r.height < 4) continue;
+    boxes.push({
+      left: r.left - origin.left - 4,
+      top: r.top - origin.top - 4,
+      right: r.right - origin.left + 4,
+      bottom: r.bottom - origin.top + 4,
+    });
+  }
+  return boxes;
+}
+
+export interface MapPlaceScene {
+  id: string;
+  title: string;
+}
 
 export interface MapMarker {
   name: string;
   lng: number;
   lat: number;
   kind?: "start" | "end" | "stop";
+  /** Short note shown in the pin popup, e.g. "Boats came from here (John 6:23)". */
+  note?: string;
+  /** Related scenes listed in the pin popup. Omitted pins keep the plain note popup. */
+  scenes?: MapPlaceScene[];
+}
+
+/** A named, colored polyline drawn on the map (hub overviews may pass several). */
+export interface MapRoutePath {
+  id: string;
+  color: string;
+  coordinates: [number, number][];
 }
 
 interface Props {
   markers: MapMarker[];
-  /** Optional route polyline as [lng, lat] pairs. */
+  /** Optional single route polyline as [lng, lat] pairs (scene journey cards). */
   path?: [number, number][];
+  /** Optional colored polylines; when present, each journey is drawn in its own color. */
+  paths?: MapRoutePath[];
+  /** Optional tappable region labels (e.g. Hill Country of Canaan). */
+  regions?: MapRegion[];
+  /** Called when the reader asks to open a region's close-up map. */
+  onOpenRegion?: (region: MapRegion) => void;
   center?: [number, number];
   zoom?: number;
   height?: number;
   label: string;
   /** Rendered if WebGL or the tile style cannot load. */
   fallback: React.ReactNode;
+  /** When set, open this pin's popup after the map loads and center on it. */
+  openPlace?: string;
+  /** When two or more names are given, fit those pins together instead of opening one popup. */
+  openPlaces?: string[];
+  /**
+   * "tight" (close-up maps): fit the camera to the pins with small padding and zoom in up to
+   * MAP_TIGHT_MAX_ZOOM. "default" keeps the region-overview framing (routes included, capped at `zoom`).
+   */
+  fit?: "default" | "tight";
+  /**
+   * Extra points the camera should keep in view (usually every place on this map), so a lone pin
+   * such as the Sea of Galilee is framed with its shoreline towns instead of open water.
+   */
+  frame?: [number, number][];
 }
 
-/** MapLibre GL JS map with markers and an optional dashed route line. */
-export function MapCanvas({ markers, path, center, zoom, height = 320, label, fallback }: Props) {
+const DEFAULT_ROUTE_COLOR = "#a5502e";
+
+function routesToDraw(path?: [number, number][], paths?: MapRoutePath[]): MapRoutePath[] {
+  if (paths && paths.length > 0) return paths.filter((route) => route.coordinates.length > 1);
+  if (path && path.length > 1) {
+    return [{ id: "route", color: DEFAULT_ROUTE_COLOR, coordinates: path }];
+  }
+  return [];
+}
+
+function collapseAttribution(container: HTMLElement) {
+  const el = container.querySelector(".maplibregl-ctrl-attrib");
+  if (!el) return;
+  el.classList.add("maplibregl-compact");
+  el.classList.remove("maplibregl-compact-show");
+}
+
+/** MapLibre GL JS map with markers and one or more dashed route lines. */
+export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
   const container = useRef<HTMLDivElement>(null);
+  const popupLayer = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     if (!container.current) return;
+    const popupHost = popupLayer.current;
     let instance: import("maplibre-gl").Map | undefined;
     let cancelled = false;
+    let resizeObserver: ResizeObserver | undefined;
     import("maplibre-gl")
       .then((maplibregl) => {
         if (cancelled || !container.current) return;
+        const root = container.current;
         maplibregl.setWorkerUrl("/vendor/maplibre/maplibre-gl-worker.mjs");
         let m: import("maplibre-gl").Map;
         try {
           m = new maplibregl.Map({
-            container: container.current,
+            container: root,
             style: MAP_STYLE_URL,
             center: center ?? [markers[0].lng, markers[0].lat],
             zoom: zoom ?? 5,
-            attributionControl: { compact: true },
+            attributionControl: false,
             cooperativeGestures: true,
           });
         } catch {
@@ -53,59 +174,387 @@ export function MapCanvas({ markers, path, center, zoom, height = 320, label, fa
           return;
         }
         instance = m;
+        resizeObserver = new ResizeObserver(() => {
+          if (!cancelled) m.resize();
+        });
+        resizeObserver.observe(root);
+        m.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
         m.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+        const tight = fit === "tight";
+        const drawn = routesToDraw(path, paths);
+        const frameWidth = root.clientWidth;
+        const padding = tight
+          ? MAP_TIGHT_PADDING
+          : regions?.length
+            ? regionPaddingForSize(frameWidth)
+            : drawn.length
+              ? MAP_ROUTE_PADDING
+              : MAP_CAMERA_PADDING;
+        const keepCollapsed = () => collapseAttribution(m.getContainer());
+        // Collapse on first load only so a tap can still expand the credit list.
+        m.on("load", keepCollapsed);
+        const applyBasemap = () => thinBasemapLabels(m, tight, Boolean(regions?.length));
+        m.on("load", applyBasemap);
+        if (m.loaded()) applyBasemap();
+        keepCollapsed();
         m.on("error", (e) => {
           if (!m.isStyleLoaded() && /style|fetch/i.test(String(e?.error?.message ?? ""))) setFailed(true);
         });
-        if (path && path.length > 1) {
-          const bounds = path.reduce(
-            (b, p) => b.extend(p),
-            new maplibregl.LngLatBounds(path[0], path[0]),
-          );
-          m.fitBounds(bounds, { padding: { top: 40, bottom: 60, left: 60, right: 60 }, duration: 0 });
+
+        const focusNames = (openPlaces?.length ? openPlaces : openPlace ? [openPlace] : []).filter(Boolean);
+        const focusPoints = markers
+          .filter((p) => focusNames.includes(p.name))
+          .map((p) => [p.lng, p.lat] as [number, number]);
+        const pinPoints = [
+          ...markers.map((p) => [p.lng, p.lat] as [number, number]),
+          ...(regions ?? []).map((r) => [r.lng, r.lat] as [number, number]),
+        ];
+        // Close-ups frame their own pins; route lines may run off the edge toward other places.
+        // A combined glance pill fits only the named pins.
+        const points: [number, number][] =
+          focusPoints.length >= 2 ? focusPoints
+          : tight && pinPoints.length >= 1 ? [...pinPoints, ...(frame ?? [])]
+          : [...drawn.flatMap((route) => route.coordinates), ...pinPoints, ...(frame ?? [])];
+        const applyCamera = () => {
+          if (points.length >= 1) {
+            const bounds = points.reduce(
+              (b, p) => b.extend(p),
+              new maplibregl.LngLatBounds(points[0], points[0]),
+            );
+            m.fitBounds(bounds, {
+              padding,
+              duration: 0,
+              maxZoom: tight ? (points.length > 1 ? MAP_TIGHT_MAX_ZOOM : Math.max(zoom ?? 0, 10)) : zoom ?? 7.5,
+            });
+          }
+          keepCollapsed();
+        };
+        if (focusPoints.length !== 1) {
+          if (m.loaded()) applyCamera();
+          else m.once("load", applyCamera);
+        }
+
+        if (drawn.length > 0) {
           m.on("load", () => {
-            m.addSource("route", {
-              type: "geojson",
-              data: { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: path } },
-            });
-            m.addLayer({
-              id: "route-casing",
-              type: "line",
-              source: "route",
-              layout: { "line-cap": "round", "line-join": "round" },
-              paint: { "line-color": "#ffffff", "line-width": 7, "line-opacity": 0.9 },
-            });
-            m.addLayer({
-              id: "route",
-              type: "line",
-              source: "route",
-              layout: { "line-cap": "round", "line-join": "round" },
-              paint: { "line-color": "#d9822b", "line-width": 4, "line-dasharray": [1.5, 1.5] },
-            });
+            for (const route of drawn) {
+              const sourceId = `route-${route.id}`;
+              if (m.getSource(sourceId)) continue;
+              m.addSource(sourceId, {
+                type: "geojson",
+                data: {
+                  type: "Feature",
+                  properties: {},
+                  geometry: { type: "LineString", coordinates: route.coordinates },
+                },
+              });
+              m.addLayer({
+                id: `${sourceId}-casing`,
+                type: "line",
+                source: sourceId,
+                layout: { "line-cap": "round", "line-join": "round" },
+                paint: { "line-color": "#ffffff", "line-width": 7, "line-opacity": 0.9 },
+              });
+              m.addLayer({
+                id: sourceId,
+                type: "line",
+                source: sourceId,
+                layout: { "line-cap": "round", "line-join": "round" },
+                paint: { "line-color": route.color, "line-width": 4, "line-dasharray": [1.5, 1.5] },
+              });
+            }
           });
         }
+        // Pins stay above labels, but never above the popup (MAP_PIN_Z_MAX < MAP_POPUP_Z_INDEX).
+        // MapLibre only toggles the popup when the click target is the pin or region element.
+        let pinZ = 2;
+        const raisePin = (el: HTMLElement) => {
+          pinZ = Math.min(pinZ + 1, MAP_PIN_Z_MAX);
+          el.style.zIndex = String(pinZ);
+        };
+        /** MapLibre applies transform on this wrapper; our styles stay on the inner node. */
+        const wrapMarker = (inner: HTMLElement) => {
+          const wrap = document.createElement("div");
+          wrap.className = "map-marker";
+          // MapLibre may set tabindex=0 on this wrapper; keep it out of the tab order.
+          // The labeled inner button (or non-interactive label) remains the only control.
+          wrap.tabIndex = -1;
+          wrap.appendChild(inner);
+          return wrap;
+        };
+        const makePopup = (
+          title: string,
+          note?: string,
+          action?: { label: string; onClick: () => void },
+          scenes?: MapPlaceScene[],
+        ) => {
+          const popup = new maplibregl.Popup({ offset: 24, className: "map-popup", maxWidth: "220px" });
+          popup.on("open", () => {
+            const node = popup.getElement();
+            if (!node) return;
+            node.style.setProperty("z-index", String(MAP_POPUP_Z_INDEX), "important");
+            // Host popups on the unclipped layer so they can sit above pins and the legend.
+            if (popupHost && node.parentElement !== popupHost) popupHost.appendChild(node);
+          });
+          const box = document.createElement("div");
+          if (note) {
+            const text = document.createElement("p");
+            text.className = "map-popup-text";
+            text.textContent = note;
+            box.appendChild(text);
+          } else if (!(scenes && scenes.length > 0)) {
+            const text = document.createElement("p");
+            text.className = "map-popup-text";
+            text.textContent = title;
+            box.appendChild(text);
+          }
+          if (scenes && scenes.length > 0) {
+            const heading = document.createElement("p");
+            heading.className = "map-popup-heading";
+            heading.textContent = "Scenes";
+            box.appendChild(heading);
+            const list = document.createElement("ul");
+            list.className = "map-pin-popup-scenes";
+            const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+            list.setAttribute("data-testid", `map-pin-scenes-${slug}`);
+            for (const scene of scenes) {
+              const item = document.createElement("li");
+              const link = document.createElement("a");
+              link.href = `/scene/${encodeURIComponent(scene.id)}`;
+              link.textContent = scene.title;
+              item.appendChild(link);
+              list.appendChild(item);
+            }
+            box.appendChild(list);
+          }
+          if (action) {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "map-popup-action";
+            btn.textContent = action.label;
+            btn.addEventListener("click", (event) => {
+              event.preventDefault();
+              event.stopPropagation();
+              action.onClick();
+            });
+            box.appendChild(btn);
+          }
+          return popup.setDOMContent(box);
+        };
+        const placed: {
+          marker: import("maplibre-gl").Marker;
+          labelMarker: import("maplibre-gl").Marker;
+          labelEl: HTMLElement;
+          lng: number;
+          lat: number;
+        }[] = [];
+        let openedMarker: { marker: { togglePopup: () => void; getPopup: () => { isOpen: () => boolean; addTo: (map: object) => void } | null }; pin: HTMLElement; el: HTMLElement; lng: number; lat: number } | undefined;
         for (const p of markers) {
-          const el = document.createElement("div");
+          const el = document.createElement("button");
+          el.type = "button";
           el.className = `map-pin ${p.kind ?? ""}`;
-          el.title = p.name;
-          new maplibregl.Marker({ element: el })
+          el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name);
+          el.title = p.note ? `${p.name}: ${p.note}` : p.name;
+          const pin = wrapMarker(el);
+          pin.style.zIndex = "2";
+          el.addEventListener("pointerdown", () => raisePin(pin));
+          el.addEventListener("mouseenter", () => raisePin(pin));
+          el.addEventListener("focus", () => raisePin(pin));
+          const popup = makePopup(p.name, p.note, undefined, p.scenes);
+          const marker = new maplibregl.Marker({ element: pin })
             .setLngLat([p.lng, p.lat])
-            .setPopup(new maplibregl.Popup({ offset: 14 }).setText(p.name))
+            .setPopup(popup)
             .addTo(m);
+          pin.tabIndex = -1;
+          if (openPlace && !openedMarker && p.name === openPlace) {
+            openedMarker = { marker: marker as unknown as NonNullable<typeof openedMarker>["marker"], pin, el, lng: p.lng, lat: p.lat };
+          }
           const lab = document.createElement("div");
           lab.className = "map-label";
-          lab.textContent = p.name;
-          new maplibregl.Marker({ element: lab, anchor: "top", offset: [0, 10] }).setLngLat([p.lng, p.lat]).addTo(m);
+          lab.textContent = shortMapLabel(p.name);
+          lab.title = p.name;
+          lab.style.pointerEvents = "none";
+          lab.style.visibility = "hidden";
+          popup.on("open", () => {
+            for (const item of placed) {
+              const selected = item.marker === marker;
+              item.labelEl.dataset.selected = selected ? "1" : "";
+              item.labelEl.classList.toggle("is-selected", selected);
+              item.labelEl.style.visibility = selected ? "visible" : "hidden";
+            }
+          });
+          popup.on("close", () => {
+            lab.dataset.selected = "";
+            lab.classList.remove("is-selected");
+            lab.style.visibility = "hidden";
+          });
+          const label = wrapMarker(lab);
+          label.style.zIndex = "1";
+          const labelMarker = new maplibregl.Marker({ element: label, anchor: "top", offset: [0, 10] }).setLngLat([p.lng, p.lat]).addTo(m);
+          label.tabIndex = -1;
+          placed.push({ marker, labelMarker, labelEl: lab, lng: p.lng, lat: p.lat });
+        }
+        const regionMarks: {
+          marker: import("maplibre-gl").Marker;
+          chip: HTMLElement;
+          lng: number;
+          lat: number;
+        }[] = [];
+        for (const region of regions ?? []) {
+          const el = document.createElement("button");
+          el.type = "button";
+          el.className = "map-region";
+          const actionLabel = region.openMapId ? "Open the close-up map" : "Zoom to this region";
+          const aria = region.note
+            ? `${region.name}: ${region.note}. ${actionLabel}.`
+            : `${region.name}. ${actionLabel}.`;
+          el.setAttribute("aria-label", aria);
+          el.title = region.name;
+          const chip = document.createElement("span");
+          chip.className = "map-region-label";
+          chip.textContent = shortRegionLabel(region.name);
+          chip.style.pointerEvents = "none";
+          el.appendChild(chip);
+          const regionMarker = wrapMarker(el);
+          regionMarker.style.zIndex = "2";
+          el.addEventListener("pointerdown", () => raisePin(regionMarker));
+          el.addEventListener("mouseenter", () => raisePin(regionMarker));
+          el.addEventListener("focus", () => raisePin(regionMarker));
+          const popup = makePopup(region.name, region.note, {
+            label: actionLabel,
+            onClick: () => {
+              if (region.openMapId && onOpenRegion) {
+                onOpenRegion(region);
+                return;
+              }
+              m.easeTo({
+                center: [region.lng, region.lat],
+                zoom: region.zoom ?? Math.max(m.getZoom(), 8),
+                duration: 600,
+              });
+            },
+          });
+          const marker = new maplibregl.Marker({ element: regionMarker, anchor: "center" })
+            .setLngLat([region.lng, region.lat])
+            .setPopup(popup)
+            .addTo(m);
+          regionMarker.tabIndex = -1;
+          regionMarks.push({ marker, chip, lng: region.lng, lat: region.lat });
+        }
+        // Nudge pins that land on top of each other, move region chips off the pins,
+        // and place labels so they do not cover chips, pins, or each other.
+        const declutter = () => {
+          if (cancelled || (placed.length === 0 && regionMarks.length === 0)) return;
+          const canvas = m.getCanvas();
+          const frame = { width: canvas.clientWidth, height: canvas.clientHeight };
+          const screen = placed.map((item) => m.project([item.lng, item.lat]));
+          const pinOffsets = spreadPinsFully(screen.map((pt) => ({ x: pt.x, y: pt.y })));
+          const finalPins = screen.map((pt, i) => ({ x: pt.x + pinOffsets[i][0], y: pt.y + pinOffsets[i][1] }));
+          placed.forEach((item, i) => item.marker.setOffset(pinOffsets[i]));
+          const pinRects = finalPins.map((pt) => ({ left: pt.x - 10, top: pt.y - 10, right: pt.x + 10, bottom: pt.y + 10 }));
+          const regionCenters = regionMarks.map((item) => {
+            const pt = m.project([item.lng, item.lat]);
+            return { x: pt.x, y: pt.y };
+          });
+          const regionOffsets = placeCenteredBoxes(
+            regionCenters,
+            regionMarks.map((item) => ({ width: item.chip.offsetWidth || 96, height: item.chip.offsetHeight || 28 })),
+            [...pinRects, ...controlObstacles(m, canvas)],
+            frame,
+          );
+          regionMarks.forEach((item, i) => item.marker.setOffset(regionOffsets[i]));
+          const regionRects = regionCenters.map((center, i) => {
+            const [dx, dy] = regionOffsets[i];
+            const w = regionMarks[i].chip.offsetWidth || 96;
+            const h = regionMarks[i].chip.offsetHeight || 28;
+            return {
+              left: center.x + dx - w / 2,
+              top: center.y + dy - h / 2,
+              right: center.x + dx + w / 2,
+              bottom: center.y + dy + h / 2,
+            };
+          });
+          const reserved = [...regionRects, ...controlObstacles(m, canvas)];
+          const labelOffsets = placeLabels(
+            finalPins,
+            placed.map((item) => ({ width: item.labelEl.offsetWidth || 60, height: item.labelEl.offsetHeight || 18 })),
+            undefined,
+            frame,
+            reserved,
+          );
+          placed.forEach((item, i) => {
+            const offset = labelOffsets[i];
+            // Labels stay hidden until the pin is opened. Offsets are kept ready for that tap.
+            const selected = item.labelEl.dataset.selected === "1";
+            item.labelEl.style.visibility = selected ? "visible" : "hidden";
+            item.labelMarker.setOffset(
+              offset ? [pinOffsets[i][0] + offset[0], pinOffsets[i][1] + offset[1]] : pinOffsets[i],
+            );
+          });
+        };
+        m.on("moveend", declutter);
+        m.on("resize", declutter);
+        m.on("load", declutter);
+        window.setTimeout(declutter, 0);
+        if (openedMarker) {
+          const focus = openedMarker;
+          raisePin(focus.pin);
+          const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          const openPopup = () => {
+            // Clicking the pin uses the same MapLibre handler as a user tap, which is more
+            // reliable here than togglePopup before the worker finishes loading.
+            focus.el.click();
+            const popup = focus.marker.getPopup();
+            if (popup && !popup.isOpen()) popup.addTo(m);
+          };
+          const reveal = () => {
+            m.resize();
+            if (frame && frame.length >= 2) {
+              // Show the place among its neighbors (never a close-up of open water), then open its card.
+              const b = [...frame, [focus.lng, focus.lat] as [number, number]].reduce(
+                (acc, p) => acc.extend(p),
+                new maplibregl.LngLatBounds([focus.lng, focus.lat], [focus.lng, focus.lat]),
+              );
+              m.fitBounds(b, { padding, duration: reduce ? 0 : 600, maxZoom: tight ? MAP_TIGHT_MAX_ZOOM : zoom ?? 9 });
+              openPopup();
+              window.setTimeout(openPopup, reduce ? 0 : 700);
+              return;
+            }
+            m.easeTo({
+              center: [focus.lng, focus.lat],
+              zoom: tight ? Math.max(zoom ?? 0, MAP_PLACE_FOCUS_ZOOM) : Math.max(zoom ?? m.getZoom(), 7),
+              duration: reduce ? 0 : 600,
+              padding,
+              essential: true,
+            });
+            openPopup();
+            window.setTimeout(openPopup, reduce ? 0 : 700);
+          };
+          const start = () => {
+            if (m.loaded()) reveal();
+            else m.once("load", reveal);
+          };
+          start();
+          // If the style or worker is slow, 'load' may not fire in time; still open the pin.
+          window.setTimeout(() => {
+            if (!focus.marker.getPopup()?.isOpen()) reveal();
+          }, 1200);
         }
       })
       .catch(() => setFailed(true));
     return () => {
       cancelled = true;
+      resizeObserver?.disconnect();
+      popupHost?.replaceChildren();
       instance?.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   if (failed) return <>{fallback}</>;
-  return <div ref={container} className="map-canvas" style={{ height }} aria-label={label} role="region" />;
+  return (
+    <div className="map-frame" style={{ height }} aria-label={label} role="region">
+      <div ref={container} className="map-canvas" />
+      <div ref={popupLayer} className="map-popup-layer" />
+    </div>
+  );
 }

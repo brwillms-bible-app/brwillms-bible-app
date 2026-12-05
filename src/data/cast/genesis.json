@@ -1,0 +1,526 @@
+{
+  "_note": "Genesis roster in our own words. firstAppearance is a BSB verse label, not stored Scripture. sceneIds list every hub scene a person appears in (not only first appearance). Pharaoh's first appearance is Genesis 12:15, which is after the built abram-called scene (12:1–9).",
+  "people": [
+    {
+      "id": "the_lord",
+      "name": "The LORD",
+      "alsoCalled": [
+        "God",
+        "the LORD God"
+      ],
+      "role": "Creates the world, stays with people when they fail, and calls Abram with a promise to bless the nations.",
+      "firstAppearance": "Genesis 2:4",
+      "firstAppearanceNote": "Genesis 1 speaks of “God.” The name “the LORD God” first appears at Genesis 2:4.",
+      "sceneIds": [
+        "creation-light",
+        "creation-sky-sea-land",
+        "creation-sun-stars-animals",
+        "creation-people",
+        "garden-of-eden",
+        "the-fall",
+        "east-of-eden",
+        "cain-and-abel",
+        "building-the-ark",
+        "the-flood",
+        "dove-and-altar",
+        "rainbow-covenant",
+        "tower-of-babel",
+        "abram-called",
+        "covenant-promise",
+        "binding-of-isaac",
+        "jacob-wrestles",
+        "joseph-to-egypt",
+        "ur-to-haran",
+        "abram-in-egypt",
+        "abram-lot-separate",
+        "melchizedek-blesses",
+        "hagar-god-who-sees",
+        "a-new-name",
+        "promise-of-isaac",
+        "visitors-at-the-tent",
+        "lot-flees-sodom",
+        "the-promised-son",
+        "burial-at-machpelah",
+        "rebekah-at-the-well",
+        "abrahams-rest",
+        "two-brothers",
+        "the-promise-renewed",
+        "isaac-and-the-wells",
+        "the-dream-at-bethel",
+        "jacob-leaves-laban",
+        "covenant-at-mizpah",
+        "return-to-bethel",
+        "abimelech-and-abraham"
+      ]
+    },
+    {
+      "id": "adam",
+      "name": "Adam",
+      "role": "The first man, made in God's image, who lives in the garden and later faces the fall.",
+      "firstAppearance": "Genesis 2:19",
+      "firstAppearanceNote": "Genesis 1:26–27 tells of humankind being made; the name Adam is given in chapter 2.",
+      "sceneIds": [
+        "creation-people",
+        "garden-of-eden",
+        "the-fall",
+        "east-of-eden",
+        "cain-and-abel",
+        "adam-to-noah"
+      ]
+    },
+    {
+      "id": "eve",
+      "name": "Eve",
+      "role": "The first woman, made in God's image, who lives in the garden and later faces the fall.",
+      "firstAppearance": "Genesis 3:20",
+      "firstAppearanceNote": "She is first called “the woman” in Genesis 2; the name Eve appears at 3:20.",
+      "sceneIds": [
+        "creation-people",
+        "garden-of-eden",
+        "the-fall",
+        "east-of-eden",
+        "cain-and-abel"
+      ]
+    },
+    {
+      "id": "satan",
+      "name": "Satan (the serpent)",
+      "alsoCalled": [
+        "the serpent",
+        "the devil"
+      ],
+      "role": "The serpent who speaks with Eve in the garden and leads the first man and woman to disobey God.",
+      "firstAppearance": "Genesis 3:1",
+      "firstAppearanceNote": "BSB Genesis 3 calls him “the serpent”; identified as Satan per BSB Revelation 20:2 and 12:9 (“that ancient serpent… the devil and Satan”) and Christian tradition.",
+      "sceneIds": [
+        "the-fall"
+      ]
+    },
+    {
+      "id": "cain",
+      "name": "Cain",
+      "role": "Adam and Eve's firstborn son, a farmer. Jealous of his brother, he kills Abel, yet the LORD still protects him with a mark.",
+      "firstAppearance": "Genesis 4:1",
+      "sceneIds": [
+        "cain-and-abel"
+      ]
+    },
+    {
+      "id": "abel",
+      "name": "Abel",
+      "role": "Adam and Eve's second son, a shepherd, who brings the LORD the best of his flock.",
+      "firstAppearance": "Genesis 4:2",
+      "sceneIds": [
+        "cain-and-abel"
+      ]
+    },
+    {
+      "id": "enoch",
+      "name": "Enoch",
+      "role": "A man in Seth's family line who walked with God, until God took him away.",
+      "firstAppearance": "Genesis 5:18",
+      "firstAppearanceNote": "A different Enoch, Cain's son, is named in Genesis 4:17.",
+      "sceneIds": [
+        "adam-to-noah"
+      ]
+    },
+    {
+      "id": "noah",
+      "name": "Noah",
+      "role": "The man God saves through the flood, with whom God makes a promise afterward.",
+      "firstAppearance": "Genesis 5:29",
+      "sceneIds": [
+        "adam-to-noah",
+        "building-the-ark",
+        "the-flood",
+        "dove-and-altar",
+        "rainbow-covenant",
+        "table-of-nations",
+        "noahs-drunkenness"
+      ]
+    },
+    {
+      "id": "terah",
+      "name": "Terah",
+      "role": "Abram's father, who leads the family from Ur and dies in Haran.",
+      "firstAppearance": "Genesis 11:24",
+      "firstAppearanceNote": "He is not named in Genesis 12. Genesis 12:1 alludes to him as “your father's household.”",
+      "sceneIds": [
+        "tower-of-babel",
+        "shem-line",
+        "ur-to-haran"
+      ]
+    },
+    {
+      "id": "abram",
+      "name": "Abram",
+      "alsoCalled": [
+        "Abraham"
+      ],
+      "role": "The man called to leave Haran and walk toward a land God will show him.",
+      "firstAppearance": "Genesis 11:26",
+      "sceneIds": [
+        "abram-called",
+        "covenant-promise",
+        "binding-of-isaac",
+        "ur-to-haran",
+        "abram-in-egypt",
+        "abram-lot-separate",
+        "melchizedek-blesses",
+        "hagar-god-who-sees",
+        "a-new-name",
+        "promise-of-isaac",
+        "visitors-at-the-tent",
+        "the-promised-son",
+        "burial-at-machpelah",
+        "rebekah-at-the-well",
+        "abrahams-rest",
+        "abimelech-and-abraham"
+      ]
+    },
+    {
+      "id": "sarai",
+      "name": "Sarai",
+      "alsoCalled": [
+        "Sarah"
+      ],
+      "role": "Abram's wife, who travels with him toward the land God promised.",
+      "firstAppearance": "Genesis 11:29",
+      "sceneIds": [
+        "abram-called",
+        "covenant-promise",
+        "ur-to-haran",
+        "abram-in-egypt",
+        "hagar-god-who-sees",
+        "promise-of-isaac",
+        "visitors-at-the-tent",
+        "the-promised-son",
+        "burial-at-machpelah",
+        "abimelech-and-abraham"
+      ]
+    },
+    {
+      "id": "lot",
+      "name": "Lot",
+      "role": "Abram's nephew, who goes with him from Haran toward Canaan.",
+      "firstAppearance": "Genesis 11:27",
+      "sceneIds": [
+        "abram-called",
+        "ur-to-haran",
+        "abram-lot-separate",
+        "lot-flees-sodom",
+        "the-mob-at-lots-door",
+        "lot-in-the-cave"
+      ]
+    },
+    {
+      "id": "pharaoh",
+      "name": "Pharaoh",
+      "role": "The king of Egypt who appears in Abram's later sojourn, after Genesis 12:9.",
+      "firstAppearance": "Genesis 12:15",
+      "firstAppearanceNote": "The built scene “Abram's Big Journey” ends at Genesis 12:9, so this first appearance has no built scene yet.",
+      "sceneIds": []
+    },
+    {
+      "id": "isaac",
+      "name": "Isaac",
+      "role": "The promised son of Abraham and Sarah, through whom the family line continues.",
+      "firstAppearance": "Genesis 17:19",
+      "firstAppearanceNote": "He is promised earlier; he is named in Genesis 17:19 and born in Genesis 21.",
+      "sceneIds": [
+        "covenant-promise",
+        "binding-of-isaac",
+        "promise-of-isaac",
+        "the-promised-son",
+        "rebekah-goes-to-isaac",
+        "abrahams-rest",
+        "two-brothers",
+        "the-promise-renewed",
+        "isaac-and-the-wells",
+        "the-stolen-blessing",
+        "jacob-flees",
+        "jacobs-twelve-sons",
+        "isaac-and-rebekah-at-gerar"
+      ]
+    },
+    {
+      "id": "rebekah",
+      "name": "Rebekah",
+      "role": "Isaac's wife and the mother of Esau and Jacob.",
+      "firstAppearance": "Genesis 24:15",
+      "firstAppearanceNote": "None of the twelve hub scenes yet covers Genesis 24, so she appears in the book list only.",
+      "sceneIds": [
+        "rebekah-at-the-well",
+        "rebekah-goes-to-isaac",
+        "two-brothers",
+        "the-stolen-blessing",
+        "jacob-flees",
+        "isaac-and-rebekah-at-gerar"
+      ]
+    },
+    {
+      "id": "esau",
+      "name": "Esau",
+      "role": "Isaac and Rebekah's older son, and Jacob's brother.",
+      "firstAppearance": "Genesis 25:25",
+      "sceneIds": [
+        "jacob-wrestles",
+        "two-brothers",
+        "the-stolen-blessing",
+        "jacob-flees",
+        "brothers-reconcile",
+        "jacobs-twelve-sons",
+        "esaus-line"
+      ]
+    },
+    {
+      "id": "jacob",
+      "name": "Jacob",
+      "alsoCalled": [
+        "Israel"
+      ],
+      "role": "Isaac and Rebekah's younger son, who wrestles with God and becomes Israel.",
+      "firstAppearance": "Genesis 25:26",
+      "sceneIds": [
+        "jacob-wrestles",
+        "joseph-to-egypt",
+        "the-stolen-blessing",
+        "jacob-flees",
+        "the-dream-at-bethel",
+        "rachel-at-the-well",
+        "sons-in-paddan-aram",
+        "jacobs-flocks",
+        "jacob-leaves-laban",
+        "covenant-at-mizpah",
+        "brothers-reconcile",
+        "return-to-bethel",
+        "rachel-and-benjamin",
+        "jacobs-twelve-sons",
+        "it-was-leah",
+        "dinah-and-shechem",
+        "reuben-and-bilhah",
+        "brothers-in-egypt",
+        "benjamin-goes-down",
+        "joseph-reveals-himself",
+        "jacob-goes-to-egypt",
+        "jacob-before-pharaoh",
+        "ephraim-and-manasseh",
+        "jacobs-blessing",
+        "joseph-buries-jacob"
+      ]
+    },
+    {
+      "id": "joseph",
+      "name": "Joseph",
+      "role": "Jacob's son, sold into Egypt, through whom God preserves the family.",
+      "firstAppearance": "Genesis 30:24",
+      "sceneIds": [
+        "joseph-to-egypt",
+        "joseph-and-potiphars-wife",
+        "sons-in-paddan-aram",
+        "joseph-in-prison",
+        "pharaohs-dreams",
+        "joseph-over-egypt",
+        "brothers-in-egypt",
+        "benjamin-goes-down",
+        "the-silver-cup",
+        "joseph-reveals-himself",
+        "jacob-goes-to-egypt",
+        "jacob-before-pharaoh",
+        "ephraim-and-manasseh",
+        "jacobs-blessing",
+        "joseph-buries-jacob",
+        "meant-for-good"
+      ]
+    },
+    {
+      "id": "hagar",
+      "name": "Hagar",
+      "role": "Sarai's maidservant, who meets the LORD at a desert spring and learns that God sees her.",
+      "firstAppearance": "Genesis 16:1",
+      "sceneIds": [
+        "hagar-god-who-sees",
+        "the-promised-son"
+      ]
+    },
+    {
+      "id": "laban",
+      "name": "Laban",
+      "role": "Rebekah’s brother in Haran, and the father of Leah and Rachel.",
+      "firstAppearance": "Genesis 24:29",
+      "firstAppearanceNote": "He first appears when Abraham’s servant meets Rebekah’s family. He becomes central when Jacob lives in his household.",
+      "sceneIds": [
+        "rachel-at-the-well",
+        "jacobs-flocks",
+        "jacob-leaves-laban",
+        "covenant-at-mizpah",
+        "it-was-leah"
+      ]
+    },
+    {
+      "id": "rachel",
+      "name": "Rachel",
+      "role": "Laban’s younger daughter, a shepherd, whom Jacob loves and later marries.",
+      "firstAppearance": "Genesis 29:9",
+      "sceneIds": [
+        "rachel-at-the-well",
+        "sons-in-paddan-aram",
+        "jacob-leaves-laban",
+        "covenant-at-mizpah",
+        "brothers-reconcile",
+        "rachel-and-benjamin"
+      ]
+    },
+    {
+      "id": "leah",
+      "name": "Leah",
+      "role": "Laban’s older daughter, Jacob’s first wife, and the mother of six of his sons.",
+      "firstAppearance": "Genesis 29:16",
+      "sceneIds": [
+        "rachel-at-the-well",
+        "sons-in-paddan-aram",
+        "jacob-leaves-laban",
+        "brothers-reconcile",
+        "it-was-leah"
+      ]
+    },
+    {
+      "id": "abimelech",
+      "name": "Abimelech",
+      "role": "King of Gerar who takes Sarah, is warned by God, and later deals with Isaac in the same region.",
+      "firstAppearance": "Genesis 20:2",
+      "sceneIds": [
+        "abimelech-and-abraham",
+        "isaac-and-rebekah-at-gerar",
+        "isaac-and-the-wells"
+      ]
+    },
+    {
+      "id": "dinah",
+      "name": "Dinah",
+      "role": "Jacob and Leah’s daughter. After she is violated at Shechem, her brothers avenge her and leave the city in ruin.",
+      "firstAppearance": "Genesis 30:21",
+      "sceneIds": [
+        "dinah-and-shechem"
+      ],
+      "firstAppearanceNote": "She is named at her birth in Genesis 30:21; her story is told in Genesis 34."
+    },
+    {
+      "id": "reuben",
+      "name": "Reuben",
+      "role": "Jacob and Leah’s firstborn. Israel later hears that Reuben has slept with Bilhah.",
+      "firstAppearance": "Genesis 29:32",
+      "sceneIds": [
+        "sons-in-paddan-aram",
+        "reuben-and-bilhah",
+        "jacobs-twelve-sons",
+        "joseph-to-egypt",
+        "brothers-in-egypt",
+        "jacobs-blessing"
+      ]
+    },
+    {
+      "id": "judah",
+      "name": "Judah",
+      "role": "Jacob and Leah’s son, who gives Tamar his seal, cord, and staff, and later admits she is more righteous than he is.",
+      "firstAppearance": "Genesis 29:35",
+      "sceneIds": [
+        "sons-in-paddan-aram",
+        "jacobs-twelve-sons",
+        "joseph-to-egypt",
+        "judah-and-tamar",
+        "brothers-in-egypt",
+        "benjamin-goes-down",
+        "the-silver-cup",
+        "joseph-reveals-himself",
+        "jacobs-blessing",
+        "joseph-buries-jacob",
+        "meant-for-good"
+      ]
+    },
+    {
+      "id": "tamar",
+      "name": "Tamar",
+      "role": "Judah’s daughter-in-law, who keeps his seal, cord, and staff and is named more righteous than Judah.",
+      "firstAppearance": "Genesis 38:6",
+      "sceneIds": [
+        "judah-and-tamar"
+      ]
+    },
+    {
+      "id": "pharaoh-joseph",
+      "name": "Pharaoh",
+      "alsoCalled": "Pharaoh of Joseph’s day",
+      "role": "King of Egypt who dreams of famine and sets Joseph over the land.",
+      "firstAppearance": "Genesis 41:1",
+      "sceneIds": [
+        "pharaohs-dreams",
+        "joseph-over-egypt",
+        "joseph-reveals-himself",
+        "jacob-before-pharaoh"
+      ]
+    },
+    {
+      "id": "cupbearer",
+      "name": "The cupbearer",
+      "role": "Pharaoh’s chief cupbearer, who tells Joseph his dream in prison and later remembers him.",
+      "firstAppearance": "Genesis 40:1",
+      "sceneIds": [
+        "joseph-in-prison",
+        "pharaohs-dreams"
+      ]
+    },
+    {
+      "id": "baker",
+      "name": "The baker",
+      "role": "Pharaoh’s chief baker, who dreams in prison and hears Joseph’s hard interpretation.",
+      "firstAppearance": "Genesis 40:1",
+      "sceneIds": [
+        "joseph-in-prison"
+      ]
+    },
+    {
+      "id": "asenath",
+      "name": "Asenath",
+      "role": "Daughter of Potiphera, priest of On, given to Joseph as his wife.",
+      "firstAppearance": "Genesis 41:45",
+      "sceneIds": [
+        "joseph-over-egypt"
+      ]
+    },
+    {
+      "id": "benjamin",
+      "name": "Benjamin",
+      "role": "Rachel’s younger son and Joseph’s full brother.",
+      "firstAppearance": "Genesis 35:18",
+      "sceneIds": [
+        "rachel-and-benjamin",
+        "benjamin-goes-down",
+        "the-silver-cup",
+        "joseph-reveals-himself",
+        "jacobs-blessing",
+        "meant-for-good"
+      ]
+    },
+    {
+      "id": "manasseh",
+      "name": "Manasseh",
+      "role": "Joseph’s firstborn son, named for forgetting hardship.",
+      "firstAppearance": "Genesis 41:51",
+      "sceneIds": [
+        "joseph-over-egypt",
+        "ephraim-and-manasseh"
+      ]
+    },
+    {
+      "id": "ephraim",
+      "name": "Ephraim",
+      "role": "Joseph’s second son, named for fruitfulness; Jacob sets him before Manasseh.",
+      "firstAppearance": "Genesis 41:52",
+      "sceneIds": [
+        "joseph-over-egypt",
+        "ephraim-and-manasseh"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "id": "ruth",
+  "slug": "ruth",
+  "name": "Ruth",
+  "subtitle": "A Story of Kindness",
+  "introKey": "Ruth",
+  "castFile": "src/data/cast/ruth.json",
+  "timelineIds": [
+    "conquest-judges"
+  ],
+  "mapId": "ruth-region",
+  "overviewRouteIds": [
+    "ruth-moab-to-bethlehem"
+  ],
+  "featuredSceneId": "ruths-vow",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "Ruth, a Story of Kindness",
+    "tagline": "Where loyal love finds a home.",
+    "why": "Ruth tells how the LORD's kindness gives two widows a future, and brings Ruth into Israel's family.",
+    "who": [
+      "Elimelech",
+      "Naomi",
+      "Ruth",
+      "Orpah",
+      "Boaz",
+      "Obed"
+    ],
+    "what": "When famine drives Naomi's family to Moab, she later returns to Bethlehem empty, and Ruth will not leave her. Ruth gleans in the field of Boaz, who redeems the family, and their son Obed becomes the grandfather of David.",
+    "where": [
+      "The fields of Moab",
+      "Bethlehem",
+      "Boaz's field",
+      "The threshing floor",
+      "The town gate"
+    ],
+    "when": "In the days when the judges ruled, before Israel had a king. The exact years are not given, and any dates are approximate.",
+    "keyVerse": {
+      "ref": "Ruth 1:16",
+      "text": "But Ruth replied: “Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God."
+    },
+    "journey": "Ruth's story carries the promise forward. Her great-grandson is David, and from David's family the story will one day reach Jesus."
+  },
+  "media": [
+    {
+      "id": "ruth-map-moab-bethlehem",
+      "kind": "map",
+      "title": "Moab and Bethlehem",
+      "blurb": "The road home from the fields of Moab to Bethlehem in Judah, with the Dead Sea between the two lands.",
+      "mapId": "ruth-moab-bethlehem",
+      "routeIds": [
+        "ruth-moab-to-bethlehem"
+      ]
+    },
+    {
+      "id": "ruth-map-bethlehem",
+      "kind": "map",
+      "title": "Around Bethlehem",
+      "blurb": "The town, the harvest field, the threshing floor, and the gate where Boaz redeemed Ruth.",
+      "mapId": "ruth-bethlehem"
+    },
+    {
+      "id": "ruth-timeline",
+      "kind": "timeline",
+      "title": "Ruth's Time",
+      "blurb": "Ruth is set in the days when the judges ruled, before Israel had a king. Dates are approximate."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "to-moab",
+      "title": "To Moab",
+      "reference": "Ruth 1:1-5",
+      "canonicalRef": "RUT.1.1-RUT.1.5",
+      "order": 1,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "elimelech",
+        "naomi"
+      ],
+      "thumbnail": "/art/ruth-to-moab.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ruth-moab-bethlehem",
+      "mapRouteId": "ruth-moab-to-bethlehem"
+    },
+    {
+      "id": "ruths-vow",
+      "title": "Ruth's Vow",
+      "reference": "Ruth 1:6-18",
+      "canonicalRef": "RUT.1.6-RUT.1.18",
+      "order": 2,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "naomi",
+        "orpah",
+        "ruth"
+      ],
+      "thumbnail": "/art/ruth-ruths-vow.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ruth-moab-bethlehem",
+      "mapRouteId": "ruth-moab-to-bethlehem"
+    },
+    {
+      "id": "return-to-bethlehem",
+      "title": "Return to Bethlehem",
+      "reference": "Ruth 1:19-22",
+      "canonicalRef": "RUT.1.19-RUT.1.22",
+      "order": 3,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "naomi",
+        "ruth"
+      ],
+      "thumbnail": "/art/ruth-return-to-bethlehem.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ruth-bethlehem"
+    },
+    {
+      "id": "ruth-gleans",
+      "title": "Ruth Gleans",
+      "reference": "Ruth 2:1-13",
+      "canonicalRef": "RUT.2.1-RUT.2.13",
+      "order": 4,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "naomi",
+        "boaz",
+        "ruth",
+        "servant"
+      ],
+      "thumbnail": "/art/ruth-ruth-gleans.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ruth-bethlehem"
+    },
+    {
+      "id": "boazs-kindness",
+      "title": "Boaz's Kindness",
+      "reference": "Ruth 2:14-23",
+      "canonicalRef": "RUT.2.14-RUT.2.23",
+      "order": 5,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "boaz",
+        "ruth",
+        "naomi"
+      ],
+      "thumbnail": "/art/ruth-boazs-kindness.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ruth-bethlehem"
+    },
+    {
+      "id": "at-the-threshing-floor",
+      "title": "At the Threshing Floor",
+      "reference": "Ruth 3:1-18",
+      "canonicalRef": "RUT.3.1-RUT.3.18",
+      "order": 6,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "naomi",
+        "ruth",
+        "boaz"
+      ],
+      "thumbnail": "/art/ruth-at-the-threshing-floor.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "ruth-bethlehem"
+    },
+    {
+      "id": "at-the-town-gate",
+      "title": "At the Town Gate",
+      "reference": "Ruth 4:1-12",
+      "canonicalRef": "RUT.4.1-RUT.4.12",
+      "order": 7,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "boaz",
+        "kinsman",
+        "elders"
+      ],
+      "thumbnail": "/art/ruth-at-the-town-gate.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ruth-bethlehem"
+    },
+    {
+      "id": "obed-is-born",
+      "title": "Obed Is Born",
+      "reference": "Ruth 4:13-22",
+      "canonicalRef": "RUT.4.13-RUT.4.22",
+      "order": 8,
+      "era": "Conquest and judges",
+      "timelineId": "conquest-judges",
+      "castIds": [
+        "narrator",
+        "boaz",
+        "ruth",
+        "naomi",
+        "obed"
+      ],
+      "thumbnail": "/art/ruth-obed-is-born.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ruth-bethlehem"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-a-story-of-kindness",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Ruth stays with Naomi when going home would have been easier. When has someone stayed with you, or when have you chosen to stay?"
+    },
+    {
+      "id": "scene-to-moab",
+      "draft": true,
+      "sceneId": "to-moab",
+      "prompt": "Famine drives a family far from home, and three deaths leave Naomi empty. What do you notice about grief that is told honestly, without spectacle?"
+    },
+    {
+      "id": "scene-ruths-vow",
+      "draft": true,
+      "sceneId": "ruths-vow",
+      "prompt": "Orpah kisses Naomi goodbye, and Ruth clings to her. What does Ruth's vow tell you about loyalty, and about the God she is choosing?"
+    },
+    {
+      "id": "scene-return-to-bethlehem",
+      "draft": true,
+      "sceneId": "return-to-bethlehem",
+      "prompt": "The town is stirred, and Naomi says she went away full and came back empty. How can a person feel empty and still be on the edge of a new harvest?"
+    },
+    {
+      "id": "scene-ruth-gleans",
+      "draft": true,
+      "sceneId": "ruth-gleans",
+      "prompt": "Ruth goes out to glean, and Boaz speaks kindly to a foreign woman in his field. What does welcome look like when someone is far from home?"
+    },
+    {
+      "id": "scene-boazs-kindness",
+      "draft": true,
+      "sceneId": "boazs-kindness",
+      "prompt": "Boaz makes room at the meal and leaves extra grain for Ruth. How can ordinary kindness become a shelter for someone in need?"
+    },
+    {
+      "id": "scene-at-the-threshing-floor",
+      "draft": true,
+      "sceneId": "at-the-threshing-floor",
+      "prompt": "At night Ruth asks Boaz to spread the corner of his garment over her as a kinsman-redeemer. How does Boaz protect her name, and what does that kind of honor look like?"
+    },
+    {
+      "id": "scene-at-the-town-gate",
+      "draft": true,
+      "sceneId": "at-the-town-gate",
+      "prompt": "The nearer kinsman steps back, and Boaz redeems the land and Ruth before witnesses. Why does it matter that this is done in the open, at the gate?"
+    },
+    {
+      "id": "scene-obed-is-born",
+      "draft": true,
+      "sceneId": "obed-is-born",
+      "prompt": "The women place the child in Naomi's arms and bless the LORD for a redeemer. How does this ending change the emptiness Naomi named when she first came home?"
+    }
+  ],
+  "enabled": true,
+  "_note": "Ruth book index. enabled=true: eight scenes, glance card, and Media maps are ready for preview.",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Unknown. The book is set in the days of the judges.",
+    "written": "The exact date is not known. The story takes place before Israel had a king.",
+    "focus": "In hard times, Ruth stays with Naomi and finds shelter under the wings of the LORD. God kindly provides a family and a future, and Ruth becomes part of the line of King David.",
+    "objectives": [
+      "Loyal love can stay even when the road is hard.",
+      "The LORD watches over the widow and the outsider.",
+      "Kindness is not wasted; God can turn emptiness into a future.",
+      "Ruth, a woman from Moab, is drawn into the family from which David will come."
+    ],
+    "color": "#c9a36a",
+    "palette": "clay"
+  },
+  "overviewMapIds": [
+    "ruth-region",
+    "ruth-moab-bethlehem",
+    "ruth-bethlehem"
+  ]
+}

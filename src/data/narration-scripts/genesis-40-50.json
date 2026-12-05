@@ -1,0 +1,2183 @@
+{
+  "_note": "Speaker-marked BSB narration scripts for Genesis 40–50, built by scripts/build-narration-scripts-40-50.py from src/data/bsb-genesis-40-50.json. John-style segments include a chapter field. Not wired to audio.json and never sent to ElevenLabs until voices are cast and Barry approves character counts. Segment text is official BSB wording with outer quotes removed only.",
+  "translation": "bsb",
+  "scenes": [
+    {
+      "sceneId": "joseph-in-prison",
+      "passage": "Genesis 40:1-23",
+      "speakers": [
+        "narrator",
+        "joseph",
+        "officials",
+        "cupbearer",
+        "baker"
+      ],
+      "characters": {
+        "total": 2680,
+        "narrator": 1392,
+        "joseph": 778,
+        "officials": 57,
+        "cupbearer": 261,
+        "baker": 192
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "1-7",
+          "quoted": false,
+          "text": "Some time later, the king’s cupbearer and baker offended their master, the king of Egypt. Pharaoh was angry with his two officers, the chief cupbearer and the chief baker, and imprisoned them in the house of the captain of the guard, the same prison where Joseph was confined. The captain of the guard assigned them to Joseph, and he became their personal attendant. After they had been in custody for some time, both of these men—the Egyptian king’s cupbearer and baker, who were being held in the prison—had a dream on the same night, and each dream had its own meaning. When Joseph came to them in the morning, he saw that they were distraught. So he asked the officials of Pharaoh who were in custody with him in his master’s house,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 40,
+          "verses": "7",
+          "quoted": true,
+          "text": "Why are your faces so downcast today?"
+        },
+        {
+          "speaker": "officials",
+          "chapter": 40,
+          "verses": "8",
+          "quoted": true,
+          "text": "We both had dreams,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "8",
+          "quoted": false,
+          "text": "they replied,"
+        },
+        {
+          "speaker": "officials",
+          "chapter": 40,
+          "verses": "8",
+          "quoted": true,
+          "text": "but there is no one to interpret them."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "8",
+          "quoted": false,
+          "text": "Then Joseph said to them,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 40,
+          "verses": "8",
+          "quoted": true,
+          "text": "Don’t interpretations belong to God? Tell me your dreams."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "9",
+          "quoted": false,
+          "text": "So the chief cupbearer told Joseph his dream:"
+        },
+        {
+          "speaker": "cupbearer",
+          "chapter": 40,
+          "verses": "9-11",
+          "quoted": true,
+          "text": "In my dream there was a vine before me, and on the vine were three branches. As it budded, its blossoms opened and its clusters ripened into grapes. Pharaoh’s cup was in my hand, and I took the grapes, squeezed them into his cup, and placed the cup in his hand."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "12",
+          "quoted": false,
+          "text": "Joseph replied,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 40,
+          "verses": "12-15",
+          "quoted": true,
+          "text": "This is the interpretation: The three branches are three days. Within three days Pharaoh will lift up your head and restore your position. You will put Pharaoh’s cup in his hand, just as you did when you were his cupbearer. But when it goes well for you, please remember me and show me kindness by mentioning me to Pharaoh, that he might bring me out of this prison. For I was kidnapped from the land of the Hebrews, and even here I have done nothing for which they should have put me in this dungeon."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "16",
+          "quoted": false,
+          "text": "When the chief baker saw that the interpretation was favorable, he said to Joseph,"
+        },
+        {
+          "speaker": "baker",
+          "chapter": 40,
+          "verses": "16-17",
+          "quoted": true,
+          "text": "I too had a dream: There were three baskets of white bread on my head. In the top basket were all sorts of baked goods for Pharaoh, but the birds were eating them out of the basket on my head."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "18",
+          "quoted": false,
+          "text": "Joseph replied,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 40,
+          "verses": "18-19",
+          "quoted": true,
+          "text": "This is the interpretation: The three baskets are three days. Within three days Pharaoh will lift off your head and hang you on a tree. Then the birds will eat the flesh of your body."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 40,
+          "verses": "20-23",
+          "quoted": false,
+          "text": "On the third day, which was Pharaoh’s birthday, he held a feast for all his officials, and in their presence he lifted up the heads of the chief cupbearer and the chief baker. Pharaoh restored the chief cupbearer to his position, so that he once again placed the cup in Pharaoh’s hand. But Pharaoh hanged the chief baker, just as Joseph had described to them in his interpretation. The chief cupbearer, however, did not remember Joseph; he forgot all about him."
+        }
+      ]
+    },
+    {
+      "sceneId": "pharaohs-dreams",
+      "passage": "Genesis 41:1-36",
+      "speakers": [
+        "narrator",
+        "cupbearer",
+        "pharaoh",
+        "joseph"
+      ],
+      "characters": {
+        "total": 4170,
+        "narrator": 1178,
+        "cupbearer": 488,
+        "pharaoh": 931,
+        "joseph": 1573
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "1-9",
+          "quoted": false,
+          "text": "After two full years had passed, Pharaoh had a dream: He was standing beside the Nile, when seven cows, sleek and well-fed, came up from the river and began to graze among the reeds. After them, seven other cows, sickly and thin, came up from the Nile and stood beside the well-fed cows on the bank of the river. And the cows that were sickly and thin devoured the seven sleek, well-fed cows. Then Pharaoh woke up, but he fell back asleep and dreamed a second time: Seven heads of grain, plump and ripe, came up on one stalk. After them, seven other heads of grain sprouted, thin and scorched by the east wind. And the thin heads of grain swallowed up the seven plump, ripe ones. Then Pharaoh awoke and realized it was a dream. In the morning his spirit was troubled, so he summoned all the magicians and wise men of Egypt. Pharaoh told them his dreams, but no one could interpret them for him. Then the chief cupbearer said to Pharaoh,"
+        },
+        {
+          "speaker": "cupbearer",
+          "chapter": 41,
+          "verses": "9-13",
+          "quoted": true,
+          "text": "Today I recall my failures. Pharaoh was once angry with his servants, and he put me and the chief baker in the custody of the captain of the guard. One night both the chief baker and I had dreams, and each dream had its own meaning. Now a young Hebrew was there with us, a servant of the captain of the guard. We told him our dreams and he interpreted them for us individually. And it happened to us just as he had interpreted: I was restored to my position, and the other man was hanged."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "14-15",
+          "quoted": false,
+          "text": "So Pharaoh sent for Joseph, who was quickly brought out of the dungeon. After he had shaved and changed his clothes, he went in before Pharaoh. Pharaoh said to Joseph,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 41,
+          "verses": "15",
+          "quoted": true,
+          "text": "I had a dream, and no one can interpret it. But I have heard it said of you that when you hear a dream you can interpret it."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 41,
+          "verses": "16",
+          "quoted": true,
+          "text": "I myself cannot do it,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "16",
+          "quoted": false,
+          "text": "Joseph replied,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 41,
+          "verses": "16",
+          "quoted": true,
+          "text": "but God will give Pharaoh a sound answer."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "17",
+          "quoted": false,
+          "text": "Then Pharaoh said to Joseph:"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 41,
+          "verses": "17-24",
+          "quoted": true,
+          "text": "In my dream I was standing on the bank of the Nile, when seven cows, well-fed and sleek, came up from the river and began to graze among the reeds. After them, seven other cows—sickly, ugly, and thin—came up. I have never seen such ugly cows in all the land of Egypt! Then the thin, ugly cows devoured the seven well-fed cows that were there first. When they had devoured them, however, no one could tell that they had done so; their appearance was as ugly as it had been before. Then I awoke. In my dream I also saw seven heads of grain, plump and ripe, growing on a single stalk. After them, seven other heads of grain sprouted—withered, thin, and scorched by the east wind. And the thin heads of grain swallowed the seven plump ones. I told this dream to the magicians, but no one could explain it to me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "25",
+          "quoted": false,
+          "text": "At this, Joseph said to Pharaoh,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 41,
+          "verses": "25-36",
+          "quoted": true,
+          "text": "The dreams of Pharaoh are one and the same. God has revealed to Pharaoh what He is about to do. The seven good cows are seven years, and the seven ripe heads of grain are seven years. The dreams have the same meaning. Moreover, the seven thin, ugly cows that came up after them are seven years, and so are the seven worthless heads of grain scorched by the east wind—they are seven years of famine. It is just as I said to Pharaoh: God has shown Pharaoh what He is about to do. Behold, seven years of great abundance are coming throughout the land of Egypt, but seven years of famine will follow them. Then all the abundance in the land of Egypt will be forgotten, and the famine will devastate the land. The abundance in the land will not be remembered, since the famine that follows it will be so severe. Moreover, because the dream was given to Pharaoh in two versions, the matter has been decreed by God, and He will carry it out shortly. Now, therefore, Pharaoh should look for a discerning and wise man and set him over the land of Egypt. Let Pharaoh take action and appoint commissioners over the land to take a fifth of the harvest of Egypt during the seven years of abundance. Under the authority of Pharaoh, let them collect all the excess food from these good years, that they may come and lay up the grain to be preserved as food in the cities. This food will be a reserve for the land during the seven years of famine to come upon the land of Egypt. Then the country will not perish in the famine."
+        }
+      ]
+    },
+    {
+      "sceneId": "joseph-over-egypt",
+      "passage": "Genesis 41:37-57",
+      "speakers": [
+        "narrator",
+        "pharaoh",
+        "heralds",
+        "joseph"
+      ],
+      "characters": {
+        "total": 2593,
+        "narrator": 1971,
+        "pharaoh": 486,
+        "heralds": 13,
+        "joseph": 123
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "37-38",
+          "quoted": false,
+          "text": "This proposal pleased Pharaoh and all his officials. So Pharaoh asked them,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 41,
+          "verses": "38",
+          "quoted": true,
+          "text": "Can we find anyone like this man, in whom the Spirit of God abides?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "39",
+          "quoted": false,
+          "text": "Then Pharaoh said to Joseph,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 41,
+          "verses": "39-40",
+          "quoted": true,
+          "text": "Since God has made all this known to you, there is no one as discerning and wise as you. You shall be in charge of my house, and all my people are to obey your commands. Only with regard to the throne will I be greater than you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "41",
+          "quoted": false,
+          "text": "Pharaoh also told Joseph,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 41,
+          "verses": "41",
+          "quoted": true,
+          "text": "I hereby place you over all the land of Egypt."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "42-43",
+          "quoted": false,
+          "text": "Then Pharaoh removed the signet ring from his finger, put it on Joseph’s finger, clothed him in garments of fine linen, and placed a gold chain around his neck. He had Joseph ride in his second chariot, with men calling out before him,"
+        },
+        {
+          "speaker": "heralds",
+          "chapter": 41,
+          "verses": "43",
+          "quoted": true,
+          "text": "Bow the knee!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "43-44",
+          "quoted": false,
+          "text": "So he placed him over all the land of Egypt. And Pharaoh declared to Joseph,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 41,
+          "verses": "44",
+          "quoted": true,
+          "text": "I am Pharaoh, but without your permission, no one in all the land of Egypt shall lift his hand or foot."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "45-51",
+          "quoted": false,
+          "text": "Pharaoh gave Joseph the name Zaphenath-paneah, and he gave him Asenath daughter of Potiphera, priest of On, to be his wife. And Joseph took charge of all the land of Egypt. Now Joseph was thirty years old when he entered the service of Pharaoh king of Egypt. And Joseph left Pharaoh’s presence and traveled throughout the land of Egypt. During the seven years of abundance, the land brought forth bountifully. During those seven years, Joseph collected all the excess food in the land of Egypt and stored it in the cities. In every city he laid up the food from the fields around it. So Joseph stored up grain in such abundance, like the sand of the sea, that he stopped keeping track of it; for it was beyond measure. Before the years of famine arrived, two sons were born to Joseph by Asenath daughter of Potiphera, priest of On. Joseph named the firstborn Manasseh, saying,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 41,
+          "verses": "51",
+          "quoted": true,
+          "text": "God has made me forget all my hardship and all my father’s household."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "52",
+          "quoted": false,
+          "text": "And the second son he named Ephraim, saying,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 41,
+          "verses": "52",
+          "quoted": true,
+          "text": "God has made me fruitful in the land of my affliction."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "53-55",
+          "quoted": false,
+          "text": "When the seven years of abundance in the land of Egypt came to an end, the seven years of famine began, just as Joseph had said. And although there was famine in every country, there was food throughout the land of Egypt. When extreme hunger came to all the land of Egypt and the people cried out to Pharaoh for food, he told all the Egyptians,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 41,
+          "verses": "55",
+          "quoted": true,
+          "text": "Go to Joseph and do whatever he tells you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 41,
+          "verses": "56-57",
+          "quoted": false,
+          "text": "When the famine had spread over all the land, Joseph opened up all the storehouses and sold grain to the Egyptians; for the famine was severe in the land of Egypt. And every nation came to Joseph in Egypt to buy grain, because the famine was severe over all the earth."
+        }
+      ]
+    },
+    {
+      "sceneId": "brothers-in-egypt",
+      "passage": "Genesis 42:1-38",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "joseph",
+        "brothers",
+        "reuben",
+        "brother"
+      ],
+      "characters": {
+        "total": 4716,
+        "narrator": 2050,
+        "jacob": 503,
+        "joseph": 778,
+        "brothers": 1126,
+        "reuben": 209,
+        "brother": 50
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "1",
+          "quoted": false,
+          "text": "When Jacob learned that there was grain in Egypt, he said to his sons,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 42,
+          "verses": "1",
+          "quoted": true,
+          "text": "Why are you staring at one another?"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 42,
+          "verses": "2",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "2",
+          "quoted": false,
+          "text": "he added,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 42,
+          "verses": "2",
+          "quoted": true,
+          "text": "I have heard that there is grain in Egypt. Go down there and buy some for us, so that we may live and not die."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "3-4",
+          "quoted": false,
+          "text": "So ten of Joseph’s brothers went down to buy grain from Egypt. But Jacob did not send Joseph’s brother Benjamin with his brothers, for he said,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 42,
+          "verses": "4",
+          "quoted": true,
+          "text": "I am afraid that harm might befall him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "5-7",
+          "quoted": false,
+          "text": "So the sons of Israel were among those who came to buy grain, since the famine had also spread to the land of Canaan. Now Joseph was the ruler of the land; he was the one who sold grain to all its people. So when his brothers arrived, they bowed down before him with their faces to the ground. And when Joseph saw his brothers, he recognized them, but he treated them as strangers and spoke harshly to them."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 42,
+          "verses": "7",
+          "quoted": true,
+          "text": "Where have you come from?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "7",
+          "quoted": false,
+          "text": "he asked."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "7",
+          "quoted": true,
+          "text": "From the land of Canaan,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "7",
+          "quoted": false,
+          "text": "they replied."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "7",
+          "quoted": true,
+          "text": "We are here to buy food."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "8-9",
+          "quoted": false,
+          "text": "Although Joseph recognized his brothers, they did not recognize him. Joseph remembered his dreams about them and said,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 42,
+          "verses": "9",
+          "quoted": true,
+          "text": "You are spies! You have come to see if our land is vulnerable."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "10",
+          "quoted": true,
+          "text": "Not so, my lord,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "10",
+          "quoted": false,
+          "text": "they replied."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "10-11",
+          "quoted": true,
+          "text": "Your servants have come to buy food. We are all sons of one man. Your servants are honest men, not spies."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 42,
+          "verses": "12",
+          "quoted": true,
+          "text": "No,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "12",
+          "quoted": false,
+          "text": "he told them."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 42,
+          "verses": "12",
+          "quoted": true,
+          "text": "You have come to see if our land is vulnerable."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "13",
+          "quoted": false,
+          "text": "But they answered,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "13",
+          "quoted": true,
+          "text": "Your servants are twelve brothers, the sons of one man in the land of Canaan. The youngest is now with our father, and one is no more."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "14",
+          "quoted": false,
+          "text": "Then Joseph declared,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 42,
+          "verses": "14-16",
+          "quoted": true,
+          "text": "Just as I said, you are spies! And this is how you will be tested: As surely as Pharaoh lives, you shall not leave this place unless your youngest brother comes here. Send one of your number to get your brother; the rest of you will be confined so that the truth of your words may be tested. If they are untrue, then as surely as Pharaoh lives, you are spies!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "17-18",
+          "quoted": false,
+          "text": "So Joseph imprisoned them for three days, and on the third day he said to them,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 42,
+          "verses": "18-20",
+          "quoted": true,
+          "text": "I fear God. So do this and you will live: If you are honest, leave one of your brothers in custody while the rest of you go and take back grain to relieve the hunger of your households. Then bring your youngest brother to me so that your words can be verified, that you may not die."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "20-21",
+          "quoted": false,
+          "text": "And to this they consented. Then they said to one another,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "21",
+          "quoted": true,
+          "text": "Surely we are being punished because of our brother. We saw his anguish when he pleaded with us, but we would not listen. That is why this distress has come upon us."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "22",
+          "quoted": false,
+          "text": "And Reuben responded,"
+        },
+        {
+          "speaker": "reuben",
+          "chapter": 42,
+          "verses": "22",
+          "quoted": true,
+          "text": "Didn’t I tell you not to sin against the boy? But you would not listen. Now we must account for his blood!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "23-27",
+          "quoted": false,
+          "text": "They did not realize that Joseph understood them, since there was an interpreter between them. And he turned away from them and wept. When he turned back and spoke to them, he took Simeon from them and had him bound before their eyes. Then Joseph gave orders to fill their bags with grain, to return each man’s silver to his sack, and to give them provisions for their journey. This order was carried out, and they loaded the grain on their donkeys and departed. At the place where they lodged for the night, one of them opened his sack to get feed for his donkey, and he saw his silver in the mouth of the sack."
+        },
+        {
+          "speaker": "brother",
+          "chapter": 42,
+          "verses": "28",
+          "quoted": true,
+          "text": "My silver has been returned!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "28",
+          "quoted": false,
+          "text": "he said to his brothers."
+        },
+        {
+          "speaker": "brother",
+          "chapter": 42,
+          "verses": "28",
+          "quoted": true,
+          "text": "It is here in my sack."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "28",
+          "quoted": false,
+          "text": "Their hearts sank, and trembling, they turned to one another and said,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "28",
+          "quoted": true,
+          "text": "What is this that God has done to us?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "29",
+          "quoted": false,
+          "text": "When they reached their father Jacob in the land of Canaan, they described to him all that had happened to them:"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 42,
+          "verses": "30-34",
+          "quoted": true,
+          "text": "The man who is lord of the land spoke harshly to us and accused us of spying on the country. But we told him, ‘We are honest men, not spies. We are twelve brothers, sons of one father. One is no more, and the youngest is now with our father in the land of Canaan.’ Then the man who is lord of the land said to us, ‘This is how I will know whether you are honest: Leave one brother with me, take food to relieve the hunger of your households, and go. But bring your youngest brother back to me so I will know that you are not spies but honest men. Then I will give your brother back to you, and you can trade in the land.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "35-36",
+          "quoted": false,
+          "text": "As they began emptying their sacks, there in each man’s sack was his bag of silver! And when they and their father saw the bags of silver, they were dismayed. Their father Jacob said to them,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 42,
+          "verses": "36",
+          "quoted": true,
+          "text": "You have deprived me of my sons. Joseph is gone and Simeon is no more. Now you want to take Benjamin. Everything is going against me!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "37",
+          "quoted": false,
+          "text": "Then Reuben said to his father,"
+        },
+        {
+          "speaker": "reuben",
+          "chapter": 42,
+          "verses": "37",
+          "quoted": true,
+          "text": "You may kill my two sons if I fail to bring him back to you. Put him in my care, and I will return him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 42,
+          "verses": "38",
+          "quoted": false,
+          "text": "But Jacob replied,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 42,
+          "verses": "38",
+          "quoted": true,
+          "text": "My son will not go down there with you, for his brother is dead, and he alone is left. If any harm comes to him on your journey, you will bring my gray hair down to Sheol in sorrow."
+        }
+      ]
+    },
+    {
+      "sceneId": "benjamin-goes-down",
+      "passage": "Genesis 43:1-34",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "judah",
+        "brothers",
+        "joseph",
+        "steward"
+      ],
+      "characters": {
+        "total": 4592,
+        "narrator": 2020,
+        "jacob": 683,
+        "judah": 653,
+        "brothers": 833,
+        "joseph": 271,
+        "steward": 132
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Now the famine was still severe in the land. So when Jacob’s sons had eaten all the grain they had brought from Egypt, their father said to them,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 43,
+          "verses": "2",
+          "quoted": true,
+          "text": "Go back and buy us a little more food."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "3",
+          "quoted": false,
+          "text": "But Judah replied,"
+        },
+        {
+          "speaker": "judah",
+          "chapter": 43,
+          "verses": "3-5",
+          "quoted": true,
+          "text": "The man solemnly warned us, ‘You will not see my face again unless your brother is with you.’ If you will send our brother with us, we will go down and buy food for you. But if you will not send him, we will not go; for the man told us, ‘You will not see my face again unless your brother is with you.’"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 43,
+          "verses": "6",
+          "quoted": true,
+          "text": "Why did you bring this trouble upon me?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "6",
+          "quoted": false,
+          "text": "Israel asked."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 43,
+          "verses": "6",
+          "quoted": true,
+          "text": "Why did you tell the man you had another brother?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "7",
+          "quoted": false,
+          "text": "They replied,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 43,
+          "verses": "7",
+          "quoted": true,
+          "text": "The man questioned us in detail about ourselves and our family: ‘Is your father still alive? Do you have another brother?’ And we answered him accordingly. How could we possibly know that he would say, ‘Bring your brother here’?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "8",
+          "quoted": false,
+          "text": "And Judah said to his father Israel,"
+        },
+        {
+          "speaker": "judah",
+          "chapter": 43,
+          "verses": "8-10",
+          "quoted": true,
+          "text": "Send the boy with me, and we will go at once, so that we may live and not die—neither we, nor you, nor our children. I will guarantee his safety. You may hold me personally responsible. If I do not bring him back and set him before you, then may I bear the guilt before you all my life. If we had not delayed, we could have come and gone twice by now."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "11",
+          "quoted": false,
+          "text": "Then their father Israel said to them,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 43,
+          "verses": "11-14",
+          "quoted": true,
+          "text": "If it must be so, then do this: Put some of the best products of the land in your packs and carry them down as a gift for the man—a little balm and a little honey, spices and myrrh, pistachios and almonds. Take double the silver with you so that you may return the silver that was put back into the mouths of your sacks. Perhaps it was a mistake. Take your brother as well, and return to the man at once. May God Almighty grant you mercy before the man, that he may release your other brother along with Benjamin. As for me, if I am bereaved, I am bereaved."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "15-16",
+          "quoted": false,
+          "text": "So the men took these gifts, along with double the amount of silver, and Benjamin as well. Then they hurried down to Egypt and stood before Joseph. When Joseph saw Benjamin with his brothers, he said to the steward of his house,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 43,
+          "verses": "16",
+          "quoted": true,
+          "text": "Take these men to my house. Slaughter an animal and prepare it, for they shall dine with me at noon."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "17-18",
+          "quoted": false,
+          "text": "The man did as Joseph had commanded and took the brothers to Joseph’s house. But the brothers were frightened that they had been taken to Joseph’s house."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 43,
+          "verses": "18",
+          "quoted": true,
+          "text": "We have been brought here because of the silver that was returned in our bags the first time,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "18",
+          "quoted": false,
+          "text": "they said."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 43,
+          "verses": "18",
+          "quoted": true,
+          "text": "They intend to overpower us and take us as slaves, along with our donkeys."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "19",
+          "quoted": false,
+          "text": "So they approached Joseph’s steward and spoke to him at the entrance to the house."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 43,
+          "verses": "20",
+          "quoted": true,
+          "text": "Please, sir,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "20",
+          "quoted": false,
+          "text": "they said,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 43,
+          "verses": "20-22",
+          "quoted": true,
+          "text": "we really did come down here the first time to buy food. But when we came to the place we lodged for the night, we opened our sacks and, behold, each of us found his silver in the mouth of his sack! It was the full amount of our silver, and we have brought it back with us. We have brought additional silver with us to buy food. We do not know who put our silver in our sacks."
+        },
+        {
+          "speaker": "steward",
+          "chapter": 43,
+          "verses": "23",
+          "quoted": true,
+          "text": "It is fine,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "23",
+          "quoted": false,
+          "text": "said the steward."
+        },
+        {
+          "speaker": "steward",
+          "chapter": 43,
+          "verses": "23",
+          "quoted": true,
+          "text": "Do not be afraid. Your God, the God of your father, gave you the treasure that was in your sacks. I received your silver."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "23-27",
+          "quoted": false,
+          "text": "Then he brought Simeon out to them. And the steward took the men into Joseph’s house, gave them water to wash their feet, and provided food for their donkeys. Since the brothers had been told that they were going to eat a meal there, they prepared their gift for Joseph’s arrival at noon. When Joseph came home, they presented him with the gifts they had brought, and they bowed to the ground before him. He asked if they were well, and then he asked,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 43,
+          "verses": "27",
+          "quoted": true,
+          "text": "How is your elderly father you told me about? Is he still alive?"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 43,
+          "verses": "28",
+          "quoted": true,
+          "text": "Your servant our father is well,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "28",
+          "quoted": false,
+          "text": "they answered."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 43,
+          "verses": "28",
+          "quoted": true,
+          "text": "He is still alive."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "28-29",
+          "quoted": false,
+          "text": "And they bowed down to honor him. When Joseph looked up and saw his brother Benjamin, his own mother’s son, he asked,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 43,
+          "verses": "29",
+          "quoted": true,
+          "text": "Is this your youngest brother, the one you told me about?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "29",
+          "quoted": false,
+          "text": "Then he declared,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 43,
+          "verses": "29",
+          "quoted": true,
+          "text": "May God be gracious to you, my son."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "30-31",
+          "quoted": false,
+          "text": "Joseph hurried out because he was moved to tears for his brother, and he went to a private room to weep. Then he washed his face and came back out. Regaining his composure, he said,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 43,
+          "verses": "31",
+          "quoted": true,
+          "text": "Serve the meal."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "32-34",
+          "quoted": false,
+          "text": "They separately served Joseph, his brothers, and the Egyptians. They ate separately because the Egyptians would not eat with the Hebrews, since that was detestable to them. They were seated before Joseph in order by age, from the firstborn to the youngest, and the men looked at one another in astonishment. When the portions were served to them from Joseph’s table, Benjamin’s portion was five times larger than any of the others. So they feasted and drank freely with Joseph."
+        }
+      ]
+    },
+    {
+      "sceneId": "the-silver-cup",
+      "passage": "Genesis 44:1-34",
+      "speakers": [
+        "narrator",
+        "joseph",
+        "brothers",
+        "steward",
+        "judah"
+      ],
+      "characters": {
+        "total": 3990,
+        "narrator": 771,
+        "joseph": 635,
+        "brothers": 345,
+        "steward": 115,
+        "judah": 2124
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then Joseph instructed his steward:"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 44,
+          "verses": "1-2",
+          "quoted": true,
+          "text": "Fill the men’s sacks with as much food as they can carry, and put each one’s silver in the mouth of his sack. Put my cup, the silver one, in the mouth of the youngest one’s sack, along with the silver for his grain."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "2-4",
+          "quoted": false,
+          "text": "So the steward did as Joseph had instructed. At daybreak, the men were sent on their way with their donkeys. They had not gone far from the city when Joseph told his steward,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 44,
+          "verses": "4-5",
+          "quoted": true,
+          "text": "Pursue the men at once, and when you overtake them, ask, ‘Why have you repaid good with evil? Is this not the cup my master drinks from and uses for divination? What you have done is wicked!’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "6",
+          "quoted": false,
+          "text": "When the steward overtook them, he relayed these words to them."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 44,
+          "verses": "7",
+          "quoted": true,
+          "text": "Why does my lord say these things?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "7",
+          "quoted": false,
+          "text": "they asked."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 44,
+          "verses": "7-9",
+          "quoted": true,
+          "text": "Your servants could not possibly do such a thing. We even brought back to you from the land of Canaan the silver we found in the mouths of our sacks. Why would we steal silver or gold from your master’s house? If any of your servants is found to have it, he must die, and the rest will become slaves of my lord."
+        },
+        {
+          "speaker": "steward",
+          "chapter": 44,
+          "verses": "10",
+          "quoted": true,
+          "text": "As you say,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "10",
+          "quoted": false,
+          "text": "replied the steward."
+        },
+        {
+          "speaker": "steward",
+          "chapter": 44,
+          "verses": "10",
+          "quoted": true,
+          "text": "But only the one who is found with the cup will be my slave, and the rest of you shall be free of blame."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "11-14",
+          "quoted": false,
+          "text": "So each one quickly lowered his sack to the ground and opened it. The steward searched, beginning with the oldest and ending with the youngest—and the cup was found in Benjamin’s sack. Then they all tore their clothes, loaded their donkeys, and returned to the city. When Judah and his brothers arrived at Joseph’s house, he was still there, and they fell to the ground before him."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 44,
+          "verses": "15",
+          "quoted": true,
+          "text": "What is this deed you have done?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "15",
+          "quoted": false,
+          "text": "Joseph declared."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 44,
+          "verses": "15",
+          "quoted": true,
+          "text": "Do you not know that a man like me can surely divine the truth?"
+        },
+        {
+          "speaker": "judah",
+          "chapter": 44,
+          "verses": "16",
+          "quoted": true,
+          "text": "What can we say to my lord?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "16",
+          "quoted": false,
+          "text": "Judah replied."
+        },
+        {
+          "speaker": "judah",
+          "chapter": 44,
+          "verses": "16",
+          "quoted": true,
+          "text": "How can we plead? How can we justify ourselves? God has exposed the iniquity of your servants. We are now my lord’s slaves—both we and the one who was found with the cup."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "17",
+          "quoted": false,
+          "text": "But Joseph replied,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 44,
+          "verses": "17",
+          "quoted": true,
+          "text": "Far be it from me to do this. The man who was found with the cup will be my slave. The rest of you may return to your father in peace."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 44,
+          "verses": "18",
+          "quoted": false,
+          "text": "Then Judah approached Joseph and said,"
+        },
+        {
+          "speaker": "judah",
+          "chapter": 44,
+          "verses": "18-34",
+          "quoted": true,
+          "text": "Sir, please let your servant speak personally to my lord. Do not be angry with your servant, for you are equal to Pharaoh himself. My lord asked his servants, ‘Do you have a father or a brother?’ And we answered, ‘We have an elderly father and a younger brother, the child of his old age. The boy’s brother is dead. He is the only one of his mother’s sons left, and his father loves him.’ Then you told your servants, ‘Bring him down to me so that I can see him for myself.’ So we said to my lord, ‘The boy cannot leave his father. If he were to leave, his father would die.’ But you said to your servants, ‘Unless your younger brother comes down with you, you will not see my face again.’ Now when we returned to your servant my father, we relayed your words to him. Then our father said, ‘Go back and buy us some food.’ But we answered, ‘We cannot go down there unless our younger brother goes with us. So if our younger brother is not with us, we cannot see the man.’ And your servant my father said to us, ‘You know that my wife bore me two sons. When one of them was gone, I said: “Surely he has been torn to pieces.” And I have not seen him since. Now if you also take this one from me and harm comes to him, you will bring my gray hair down to Sheol in sorrow.’ So if the boy is not with us when I return to your servant, and if my father, whose life is wrapped up in the boy’s life, sees that the boy is not with us, he will die. Then your servants will have brought the gray hair of your servant our father down to Sheol in sorrow. Indeed, your servant guaranteed the boy’s safety to my father, saying, ‘If I do not return him to you, I will bear the guilt before you, my father, all my life.’ Now please let your servant stay here as my lord’s slave in place of the boy. Let him return with his brothers. For how can I go back to my father without the boy? I could not bear to see the misery that would overwhelm him."
+        }
+      ]
+    },
+    {
+      "sceneId": "joseph-reveals-himself",
+      "passage": "Genesis 45:1-28",
+      "speakers": [
+        "narrator",
+        "joseph",
+        "pharaoh",
+        "brothers",
+        "jacob"
+      ],
+      "characters": {
+        "total": 3594,
+        "narrator": 1628,
+        "joseph": 1356,
+        "pharaoh": 474,
+        "brothers": 65,
+        "jacob": 71
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then Joseph could no longer control himself before all his attendants, and he cried out,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 45,
+          "verses": "1",
+          "quoted": true,
+          "text": "Send everyone away from me!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "So none of them were with Joseph when he made himself known to his brothers. But he wept so loudly that the Egyptians heard him, and Pharaoh’s household soon heard of it. Joseph said to his brothers,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 45,
+          "verses": "3",
+          "quoted": true,
+          "text": "I am Joseph! Is my father still alive?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "3-4",
+          "quoted": false,
+          "text": "But they were unable to answer him, because they were terrified in his presence. Then Joseph said to his brothers,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 45,
+          "verses": "4",
+          "quoted": true,
+          "text": "Please come near me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "4",
+          "quoted": false,
+          "text": "And they did so."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 45,
+          "verses": "4",
+          "quoted": true,
+          "text": "I am Joseph, your brother,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "4",
+          "quoted": false,
+          "text": "he said,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 45,
+          "verses": "4-13",
+          "quoted": true,
+          "text": "the one you sold into Egypt! And now, do not be distressed or angry with yourselves that you sold me into this place, because it was to save lives that God sent me before you. For the famine has covered the land these two years, and there will be five more years without plowing or harvesting. God sent me before you to preserve you as a remnant on the earth and to save your lives by a great deliverance. Therefore it was not you who sent me here, but God, who has made me a father to Pharaoh—lord of all his household and ruler over all the land of Egypt. Now return quickly to my father and tell him, ‘This is what your son Joseph says: God has made me lord of all Egypt. Come down to me without delay. You shall settle in the land of Goshen and be near me—you and your children and grandchildren, your flocks and herds, and everything you own. And there I will provide for you, because there will be five more years of famine. Otherwise, you and your household and everything you own will come to destitution.’ Behold! You and my brother Benjamin can see that I, Joseph, am the one speaking with you. Tell my father about all my splendor in Egypt and everything you have seen. And bring my father down here quickly."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "14-17",
+          "quoted": false,
+          "text": "Then Joseph threw his arms around his brother Benjamin and wept, and Benjamin wept as they embraced. Joseph kissed each of his brothers as he wept over them. And afterward his brothers talked with him. When the news reached Pharaoh’s house that Joseph’s brothers had come, Pharaoh and his servants were pleased. Pharaoh said to Joseph,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 45,
+          "verses": "17-20",
+          "quoted": true,
+          "text": "Tell your brothers, ‘Do as follows: Load your animals and return to the land of Canaan. Then bring your father and your families and return to me. I will give you the best of the land of Egypt, and you shall eat from the fat of the land.’ You are also directed to tell them: ‘Take wagons from the land of Egypt for your young children and your wives, and bring your father and come back. But pay no regard to your belongings, for the best of all the land of Egypt is yours.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "21-24",
+          "quoted": false,
+          "text": "So the sons of Israel did as they were told. Joseph gave them wagons as Pharaoh had instructed, and he also gave them provisions for their journey. He gave new garments to each of them, but to Benjamin he gave three hundred shekels of silver and five sets of clothes. And he sent to his father the following: ten donkeys loaded with the best of Egypt, and ten female donkeys loaded with grain and bread and provisions for his father’s journey. Then Joseph sent his brothers on their way, and as they were leaving, he said to them,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 45,
+          "verses": "24",
+          "quoted": true,
+          "text": "Do not quarrel on the way!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "25",
+          "quoted": false,
+          "text": "So the brothers went up out of Egypt and came to their father Jacob in the land of Canaan."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 45,
+          "verses": "26",
+          "quoted": true,
+          "text": "Joseph is still alive,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "26",
+          "quoted": false,
+          "text": "they said,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 45,
+          "verses": "26",
+          "quoted": true,
+          "text": "and he is ruler over all the land of Egypt!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "26-27",
+          "quoted": false,
+          "text": "But Jacob was stunned, for he did not believe them. However, when they relayed all that Joseph had told them, and when he saw the wagons that Joseph had sent to carry him back, the spirit of their father Jacob was revived."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 45,
+          "verses": "28",
+          "quoted": true,
+          "text": "Enough!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 45,
+          "verses": "28",
+          "quoted": false,
+          "text": "declared Israel."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 45,
+          "verses": "28",
+          "quoted": true,
+          "text": "My son Joseph is still alive! I will go to see him before I die."
+        }
+      ]
+    },
+    {
+      "sceneId": "jacob-goes-to-egypt",
+      "passage": "Genesis 46:1-34",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "jacob",
+        "joseph"
+      ],
+      "characters": {
+        "total": 3538,
+        "narrator": 2702,
+        "the_lord": 243,
+        "jacob": 94,
+        "joseph": 499
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 46,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "So Israel set out with all that he had, and when he came to Beersheba, he offered sacrifices to the God of his father Isaac. And that night God spoke to Israel in a vision:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 46,
+          "verses": "2",
+          "quoted": true,
+          "text": "Jacob, Jacob!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 46,
+          "verses": "2",
+          "quoted": false,
+          "text": "He said."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 46,
+          "verses": "2",
+          "quoted": true,
+          "text": "Here I am,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 46,
+          "verses": "2",
+          "quoted": false,
+          "text": "replied Jacob."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 46,
+          "verses": "3",
+          "quoted": true,
+          "text": "I am God,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 46,
+          "verses": "3",
+          "quoted": false,
+          "text": "He said,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 46,
+          "verses": "3-4",
+          "quoted": true,
+          "text": "the God of your father. Do not be afraid to go down to Egypt, for I will make you into a great nation there. I will go down with you to Egypt, and I will surely bring you back. And Joseph’s own hands will close your eyes."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 46,
+          "verses": "5-30",
+          "quoted": false,
+          "text": "Then Jacob departed from Beersheba, and the sons of Israel took their father Jacob in the wagons Pharaoh had sent to carry him, along with their children and wives. They also took the livestock and possessions they had acquired in the land of Canaan, and Jacob and all his offspring went to Egypt. Jacob took with him to Egypt his sons and grandsons, and his daughters and granddaughters—all his offspring. Now these are the names of the sons of Israel (Jacob and his descendants) who went to Egypt: Reuben, Jacob’s firstborn. The sons of Reuben: Hanoch, Pallu, Hezron, and Carmi. The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul the son of a Canaanite woman. The sons of Levi: Gershon, Kohath, and Merari. The sons of Judah: Er, Onan, Shelah, Perez, and Zerah; but Er and Onan died in the land of Canaan. The sons of Perez: Hezron and Hamul. The sons of Issachar: Tola, Puvah, Job, and Shimron. The sons of Zebulun: Sered, Elon, and Jahleel. These are the sons of Leah born to Jacob in Paddan-aram, in addition to his daughter Dinah. The total number of sons and daughters was thirty-three. The sons of Gad: Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi, and Areli. The children of Asher: Imnah, Ishvah, Ishvi, Beriah, and their sister Serah. The sons of Beriah: Heber and Malchiel. These are the sons of Jacob born to Zilpah—whom Laban gave to his daughter Leah—sixteen in all. The sons of Jacob’s wife Rachel: Joseph and Benjamin. Manasseh and Ephraim were born to Joseph in the land of Egypt by Asenath daughter of Potiphera, priest of On. The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, and Ard. These are the sons of Rachel born to Jacob—fourteen in all. The son of Dan: Hushim. The sons of Naphtali: Jahzeel, Guni, Jezer, and Shillem. These are the sons of Jacob born to Bilhah, whom Laban gave to his daughter Rachel—seven in all. All those belonging to Jacob who came to Egypt—his direct descendants, besides the wives of Jacob’s sons—numbered sixty-six persons. And with the two sons who had been born to Joseph in Egypt, the members of Jacob’s family who went to Egypt were seventy in all. Now Jacob had sent Judah ahead of him to Joseph to get directions to Goshen. When Jacob’s family arrived in the land of Goshen, Joseph prepared his chariot and went there to meet his father Israel. Joseph presented himself to him, embraced him, and wept profusely. Then Israel said to Joseph,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 46,
+          "verses": "30",
+          "quoted": true,
+          "text": "Finally I can die, now that I have seen your face and know that you are still alive!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 46,
+          "verses": "31",
+          "quoted": false,
+          "text": "Joseph said to his brothers and to his father’s household,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 46,
+          "verses": "31-34",
+          "quoted": true,
+          "text": "I will go up and inform Pharaoh: ‘My brothers and my father’s household from the land of Canaan have come to me. The men are shepherds; they raise livestock, and they have brought their flocks and herds and all that they own.’ When Pharaoh summons you and asks, ‘What is your occupation?’ you are to say, ‘Your servants have raised livestock ever since our youth—both we and our fathers.’ Then you will be allowed to settle in the land of Goshen, since all shepherds are detestable to the Egyptians."
+        }
+      ]
+    },
+    {
+      "sceneId": "jacob-before-pharaoh",
+      "passage": "Genesis 47:1-31",
+      "speakers": [
+        "narrator",
+        "joseph",
+        "pharaoh",
+        "brothers",
+        "jacob",
+        "egyptians"
+      ],
+      "characters": {
+        "total": 4565,
+        "narrator": 2468,
+        "joseph": 541,
+        "pharaoh": 326,
+        "brothers": 281,
+        "jacob": 364,
+        "egyptians": 585
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "1",
+          "quoted": false,
+          "text": "So Joseph went and told Pharaoh:"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 47,
+          "verses": "1",
+          "quoted": true,
+          "text": "My father and my brothers, with their flocks and herds and all they own, have come from the land of Canaan and are now in Goshen."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "2",
+          "quoted": false,
+          "text": "And he chose five of his brothers and presented them before Pharaoh."
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 47,
+          "verses": "3",
+          "quoted": true,
+          "text": "What is your occupation?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "3",
+          "quoted": false,
+          "text": "Pharaoh asked Joseph’s brothers."
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 47,
+          "verses": "3",
+          "quoted": true,
+          "text": "Your servants are shepherds,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "3",
+          "quoted": false,
+          "text": "they replied,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 47,
+          "verses": "3",
+          "quoted": true,
+          "text": "both we and our fathers."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "4",
+          "quoted": false,
+          "text": "Then they said to Pharaoh,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 47,
+          "verses": "4",
+          "quoted": true,
+          "text": "We have come to live in the land for a time, because there is no pasture for the flocks of your servants, since the famine in the land of Canaan has been severe. So now, please allow your servants to settle in the land of Goshen."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "5",
+          "quoted": false,
+          "text": "Pharaoh said to Joseph,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 47,
+          "verses": "5-6",
+          "quoted": true,
+          "text": "Now that your father and brothers have come to you, the land of Egypt is before you; settle your father and brothers in the best part of the land. They may dwell in the land of Goshen. And if you know of any talented men among them, put them in charge of my own livestock."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "7",
+          "quoted": false,
+          "text": "Then Joseph brought in his father Jacob and presented him before Pharaoh, and Jacob blessed Pharaoh."
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 47,
+          "verses": "8",
+          "quoted": true,
+          "text": "How many years have you lived?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "8",
+          "quoted": false,
+          "text": "Pharaoh asked."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 47,
+          "verses": "9",
+          "quoted": true,
+          "text": "My travels have lasted 130 years,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "9",
+          "quoted": false,
+          "text": "Jacob replied."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 47,
+          "verses": "9",
+          "quoted": true,
+          "text": "My years have been few and hard, and they have not matched the years of the travels of my fathers."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "10-15",
+          "quoted": false,
+          "text": "Then Jacob blessed Pharaoh and departed from his presence. So Joseph settled his father and brothers in the land of Egypt and gave them property in the best part of the land, the district of Rameses, as Pharaoh had commanded. Joseph also provided his father and brothers and all his father’s household with food for their families. There was no food, however, in all that region, because the famine was so severe; the lands of Egypt and Canaan had been exhausted by the famine. Joseph collected all the money to be found in the land of Egypt and the land of Canaan in exchange for the grain they were buying, and he brought it into Pharaoh’s palace. When the money from the lands of Egypt and Canaan was gone, all the Egyptians came to Joseph and said,"
+        },
+        {
+          "speaker": "egyptians",
+          "chapter": 47,
+          "verses": "15",
+          "quoted": true,
+          "text": "Give us food. Why should we die before your eyes? For our funds have run out!"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 47,
+          "verses": "16",
+          "quoted": true,
+          "text": "Then bring me your livestock,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "16",
+          "quoted": false,
+          "text": "said Joseph."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 47,
+          "verses": "16",
+          "quoted": true,
+          "text": "Since the money is gone, I will sell you food in exchange for your livestock."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "17-18",
+          "quoted": false,
+          "text": "So they brought their livestock to Joseph, and he gave them food in exchange for their horses, their flocks and herds, and their donkeys. Throughout that year he provided them with food in exchange for all their livestock. When that year was over, they came to him the second year and said,"
+        },
+        {
+          "speaker": "egyptians",
+          "chapter": 47,
+          "verses": "18-19",
+          "quoted": true,
+          "text": "We cannot hide from our lord that our money is gone and all our livestock belongs to you. There is nothing left for our lord except our bodies and our land. Why should we perish before your eyes—we and our land as well? Purchase us and our land in exchange for food. Then we, along with our land, will be slaves to Pharaoh. Give us seed that we may live and not die, and that the land may not become desolate."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "20-23",
+          "quoted": false,
+          "text": "So Joseph acquired for Pharaoh all the land in Egypt; the Egyptians, one and all, sold their fields because the famine was so severe upon them. The land became Pharaoh’s, and Joseph reduced the people to servitude from one end of Egypt to the other. However, he did not acquire the priests’ portion of the land, for it had been given to them by Pharaoh. They ate the rations that Pharaoh supplied; so they did not sell their land. Then Joseph said to the people,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 47,
+          "verses": "23-24",
+          "quoted": true,
+          "text": "Now that I have acquired you and your land for Pharaoh this day, here is seed for you to sow in the land. At harvest time, you are to give a fifth of it to Pharaoh, and four-fifths will be yours as seed for the field and food for yourselves and your households and children."
+        },
+        {
+          "speaker": "egyptians",
+          "chapter": 47,
+          "verses": "25",
+          "quoted": true,
+          "text": "You have saved our lives,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "25",
+          "quoted": false,
+          "text": "they said."
+        },
+        {
+          "speaker": "egyptians",
+          "chapter": 47,
+          "verses": "25",
+          "quoted": true,
+          "text": "We have found favor in our lord’s eyes, and we will be Pharaoh’s servants."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "26-29",
+          "quoted": false,
+          "text": "So Joseph established a law that a fifth of the produce belongs to Pharaoh, and it is in effect in the land of Egypt to this day. Only the priests’ land does not belong to Pharaoh. Now the Israelites settled in the land of Egypt, in the region of Goshen. They acquired property there and became fruitful and increased greatly in number. And Jacob lived in the land of Egypt seventeen years, and the length of his life was 147 years. When the time drew near for Israel to die, he called his son Joseph and said to him,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 47,
+          "verses": "29-30",
+          "quoted": true,
+          "text": "If I have found favor in your eyes, put your hand under my thigh and promise to show me kindness and faithfulness. Do not bury me in Egypt, but when I lie down with my fathers, carry me out of Egypt and bury me with them."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "30",
+          "quoted": false,
+          "text": "Joseph answered,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 47,
+          "verses": "30",
+          "quoted": true,
+          "text": "I will do as you have requested."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 47,
+          "verses": "31",
+          "quoted": true,
+          "text": "Swear to me,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "31",
+          "quoted": false,
+          "text": "Jacob said. So Joseph swore to him, and Israel bowed in worship at the head of his bed."
+        }
+      ]
+    },
+    {
+      "sceneId": "ephraim-and-manasseh",
+      "passage": "Genesis 48:1-22",
+      "speakers": [
+        "narrator",
+        "messenger",
+        "jacob",
+        "joseph"
+      ],
+      "characters": {
+        "total": 3148,
+        "narrator": 1230,
+        "messenger": 51,
+        "jacob": 1741,
+        "joseph": 126
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "1",
+          "quoted": false,
+          "text": "Some time later Joseph was told,"
+        },
+        {
+          "speaker": "messenger",
+          "chapter": 48,
+          "verses": "1",
+          "quoted": true,
+          "text": "Your father is ill."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "So he set out with his two sons, Manasseh and Ephraim. When Jacob was told,"
+        },
+        {
+          "speaker": "messenger",
+          "chapter": 48,
+          "verses": "2",
+          "quoted": true,
+          "text": "Your son Joseph has come to you,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "2-3",
+          "quoted": false,
+          "text": "Israel rallied his strength and sat up in bed. Jacob said to Joseph,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "3-7",
+          "quoted": true,
+          "text": "God Almighty appeared to me at Luz in the land of Canaan, and there He blessed me and told me, ‘Behold, I will make you fruitful and multiply you; I will make you a multitude of peoples, and will give this land to your descendants after you as an everlasting possession.’ And now your two sons born to you in Egypt before I came to you here shall be reckoned as mine; Ephraim and Manasseh shall be mine, just as Reuben and Simeon are mine. Any children born to you after them shall be yours, and they shall be called by the names of their brothers in the territory they inherit. Now as for me, when I was returning from Paddan, to my sorrow Rachel died along the way in the land of Canaan, some distance from Ephrath. So I buried her there beside the road to Ephrath"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "7-8",
+          "quoted": false,
+          "text": "(that is, Bethlehem). When Israel saw the sons of Joseph, he asked,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "8",
+          "quoted": true,
+          "text": "Who are these?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "9",
+          "quoted": false,
+          "text": "Joseph said to his father,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 48,
+          "verses": "9",
+          "quoted": true,
+          "text": "They are the sons God has given me in this place."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "9",
+          "quoted": false,
+          "text": "So Jacob said,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "9",
+          "quoted": true,
+          "text": "Please bring them to me, that I may bless them."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "10",
+          "quoted": false,
+          "text": "Now Israel’s eyesight was poor because of old age; he could hardly see. Joseph brought his sons to him, and his father kissed them and embraced them."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "11",
+          "quoted": true,
+          "text": "I never expected to see your face again,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "11",
+          "quoted": false,
+          "text": "Israel said to Joseph,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "11",
+          "quoted": true,
+          "text": "but now God has let me see your children as well."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "12-15",
+          "quoted": false,
+          "text": "Then Joseph removed his sons from his father’s knees and bowed facedown. And Joseph took both of them—with Ephraim in his right hand toward Israel’s left hand, and Manasseh in his left hand toward Israel’s right hand—and brought them close to him. But Israel stretched out his right hand and put it on the head of Ephraim, the younger; and crossing his hands, he put his left on Manasseh’s head, although Manasseh was the firstborn. Then he blessed Joseph and said:"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "15-16",
+          "quoted": true,
+          "text": "May the God before whom my fathers Abraham and Isaac walked, the God who has been my shepherd all my life to this day, the angel who has redeemed me from all harm—may He bless these boys. And may they be called by my name and the names of my fathers Abraham and Isaac, and may they grow into a multitude upon the earth."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "17",
+          "quoted": false,
+          "text": "When Joseph saw that his father had placed his right hand on Ephraim’s head, he was displeased and took his father’s hand to move it from Ephraim’s head to Manasseh’s."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 48,
+          "verses": "18",
+          "quoted": true,
+          "text": "Not so, my father!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "18",
+          "quoted": false,
+          "text": "Joseph said."
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 48,
+          "verses": "18",
+          "quoted": true,
+          "text": "This one is the firstborn; put your right hand on his head."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "19",
+          "quoted": false,
+          "text": "But his father refused."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "19",
+          "quoted": true,
+          "text": "I know, my son, I know!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "19",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "19",
+          "quoted": true,
+          "text": "He too shall become a people, and he too shall be great; nevertheless, his younger brother shall be greater than he, and his offspring shall become a multitude of nations."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "20",
+          "quoted": false,
+          "text": "So that day Jacob blessed them and said:"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "20",
+          "quoted": true,
+          "text": "By you shall Israel pronounce this blessing: ‘May God make you like Ephraim and Manasseh.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 48,
+          "verses": "20-21",
+          "quoted": false,
+          "text": "So he put Ephraim before Manasseh. Then Israel said to Joseph,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 48,
+          "verses": "21-22",
+          "quoted": true,
+          "text": "Look, I am about to die, but God will be with you and bring you back to the land of your fathers. And to you, as one who is above your brothers, I give the ridge of land that I took from the Amorites with my sword and bow."
+        }
+      ]
+    },
+    {
+      "sceneId": "jacobs-blessing",
+      "passage": "Genesis 49:1-33",
+      "speakers": [
+        "narrator",
+        "jacob"
+      ],
+      "characters": {
+        "total": 3659,
+        "narrator": 361,
+        "jacob": 3298
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 49,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then Jacob called for his sons and said,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 49,
+          "verses": "1-27",
+          "quoted": true,
+          "text": "Gather around so that I can tell you what will happen to you in the days to come: Come together and listen, O sons of Jacob; listen to your father Israel. Reuben, you are my firstborn, my might, and the beginning of my strength, excelling in honor, excelling in power. Uncontrolled as the waters, you will no longer excel, because you went up to your father’s bed, onto my couch, and defiled it. Simeon and Levi are brothers; their swords are weapons of violence. May I never enter their council; may I never join their assembly. For they kill men in their anger, and hamstring oxen on a whim. Cursed be their anger, for it is strong, and their wrath, for it is cruel! I will disperse them in Jacob and scatter them in Israel. Judah, your brothers shall praise you. Your hand shall be on the necks of your enemies; your father’s sons shall bow down to you. Judah is a young lion—my son, you return from the prey. Like a lion he crouches and lies down; like a lioness, who dares to rouse him? The scepter will not depart from Judah, nor the staff from between his feet, until Shiloh comes and the allegiance of the nations is his. He ties his donkey to the vine, his colt to the choicest branch. He washes his garments in wine, his robes in the blood of grapes. His eyes are darker than wine, and his teeth are whiter than milk. Zebulun shall dwell by the seashore and become a harbor for ships; his border shall extend to Sidon. Issachar is a strong donkey, lying down between the sheepfolds. He saw that his resting place was good and that his land was pleasant, so he bent his shoulder to the burden and submitted to labor as a servant. Dan shall provide justice for his people as one of the tribes of Israel. He will be a snake by the road, a viper in the path that bites the horse’s heels so that its rider tumbles backward. I await Your salvation, O LORD. Gad will be attacked by raiders, but he will attack their heels. Asher’s food will be rich; he shall provide royal delicacies. Naphtali is a doe set free that bears beautiful fawns. Joseph is a fruitful vine—a fruitful vine by a spring, whose branches scale the wall. The archers attacked him with bitterness; they aimed at him in hostility. Yet he steadied his bow, and his strong arms were tempered by the hands of the Mighty One of Jacob, in the name of the Shepherd, the Rock of Israel, by the God of your father who helps you, and by the Almighty who blesses you, with blessings of the heavens above, with blessings of the depths below, with blessings of the breasts and womb. The blessings of your father have surpassed the blessings of the ancient mountains and the bounty of the everlasting hills. May they rest on the head of Joseph, on the brow of the prince of his brothers. Benjamin is a ravenous wolf; in the morning he devours the prey, in the evening he divides the plunder."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 49,
+          "verses": "28-29",
+          "quoted": false,
+          "text": "These are the tribes of Israel, twelve in all, and this was what their father said to them. He blessed them, and he blessed each one with a suitable blessing. Then Jacob instructed them,"
+        },
+        {
+          "speaker": "jacob",
+          "chapter": 49,
+          "verses": "29-32",
+          "quoted": true,
+          "text": "I am about to be gathered to my people. Bury me with my fathers in the cave in the field of Ephron the Hittite. The cave is in the field of Machpelah near Mamre, in the land of Canaan. This is the field Abraham purchased from Ephron the Hittite as a burial site. There Abraham and his wife Sarah are buried, there Isaac and his wife Rebekah are buried, and there I buried Leah. The field and the cave that is in it were purchased from the Hittites."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 49,
+          "verses": "33",
+          "quoted": false,
+          "text": "When Jacob had finished instructing his sons, he pulled his feet into the bed and breathed his last, and he was gathered to his people."
+        }
+      ]
+    },
+    {
+      "sceneId": "joseph-buries-jacob",
+      "passage": "Genesis 50:1-14",
+      "speakers": [
+        "narrator",
+        "joseph",
+        "pharaoh",
+        "canaanites"
+      ],
+      "characters": {
+        "total": 1766,
+        "narrator": 1404,
+        "joseph": 252,
+        "pharaoh": 55,
+        "canaanites": 55
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "1-4",
+          "quoted": false,
+          "text": "Then Joseph fell upon his father’s face, wept over him, and kissed him. And Joseph directed the physicians in his service to embalm his father Israel. So they embalmed him, taking the forty days required to complete the embalming. And the Egyptians mourned for him seventy days. When the days of mourning had passed, Joseph said to Pharaoh’s court,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 50,
+          "verses": "4-5",
+          "quoted": true,
+          "text": "If I have found favor in your eyes, please tell Pharaoh that my father made me swear an oath when he said, ‘I am about to die. You must bury me in the tomb that I dug for myself in the land of Canaan.’ Now let me go and bury my father, and then return."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "6",
+          "quoted": false,
+          "text": "Pharaoh replied,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 50,
+          "verses": "6",
+          "quoted": true,
+          "text": "Go up and bury your father, as he made you swear to do."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "7-11",
+          "quoted": false,
+          "text": "Then Joseph went to bury his father, and all the servants of Pharaoh accompanied him—the elders of Pharaoh’s household and all the elders of the land of Egypt— along with all of Joseph’s household, and his brothers, and his father’s household. Only their children and flocks and herds were left in Goshen. Chariots and horsemen alike went up with him, and it was an exceedingly large procession. When they reached the threshing floor of Atad, which is across the Jordan, they lamented and wailed loudly, and Joseph mourned for his father seven days. When the Canaanites of the land saw the mourning at the threshing floor of Atad, they said,"
+        },
+        {
+          "speaker": "canaanites",
+          "chapter": 50,
+          "verses": "11",
+          "quoted": true,
+          "text": "This is a solemn ceremony of mourning by the Egyptians."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "11-14",
+          "quoted": false,
+          "text": "Thus the place across the Jordan is called Abel-mizraim. So Jacob’s sons did as he had charged them. They carried him to the land of Canaan and buried him in the cave at Machpelah in the field near Mamre, which Abraham had purchased from Ephron the Hittite as a burial site. After Joseph had buried his father, he returned to Egypt with his brothers and all who had gone with him to bury his father."
+        }
+      ]
+    },
+    {
+      "sceneId": "meant-for-good",
+      "passage": "Genesis 50:15-26",
+      "speakers": [
+        "narrator",
+        "brothers",
+        "joseph"
+      ],
+      "characters": {
+        "total": 1566,
+        "narrator": 694,
+        "brothers": 380,
+        "joseph": 492
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "15",
+          "quoted": false,
+          "text": "When Joseph’s brothers saw that their father was dead, they said,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 50,
+          "verses": "15",
+          "quoted": true,
+          "text": "What if Joseph bears a grudge? Then he will surely repay us for all the evil that we did to him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "16",
+          "quoted": false,
+          "text": "So they sent word to Joseph, saying,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 50,
+          "verses": "16-17",
+          "quoted": true,
+          "text": "Before he died, your father commanded, ‘This is what you are to say to Joseph: I beg you, please forgive the transgression and sin of your brothers, for they did you wrong.’ So now, Joseph, please forgive the transgression of the servants of the God of your father."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "17-18",
+          "quoted": false,
+          "text": "When their message came to him, Joseph wept. His brothers also came to him, bowed down before him, and said,"
+        },
+        {
+          "speaker": "brothers",
+          "chapter": 50,
+          "verses": "18",
+          "quoted": true,
+          "text": "We are your slaves!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "19",
+          "quoted": false,
+          "text": "But Joseph replied,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 50,
+          "verses": "19-21",
+          "quoted": true,
+          "text": "Do not be afraid. Am I in the place of God? As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people. Therefore do not be afraid. I will provide for you and your little ones."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "21-24",
+          "quoted": false,
+          "text": "So Joseph reassured his brothers and spoke kindly to them. Now Joseph and his father’s household remained in Egypt, and Joseph lived to the age of 110. He saw Ephraim’s sons to the third generation, and indeed the sons of Machir son of Manasseh were brought up on Joseph’s knees. Then Joseph said to his brothers,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 50,
+          "verses": "24",
+          "quoted": true,
+          "text": "I am about to die, but God will surely visit you and bring you up from this land to the land He promised on oath to Abraham, Isaac, and Jacob."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "25",
+          "quoted": false,
+          "text": "And Joseph made the sons of Israel take an oath and said,"
+        },
+        {
+          "speaker": "joseph",
+          "chapter": 50,
+          "verses": "25",
+          "quoted": true,
+          "text": "God will surely attend to you, and then you must carry my bones up from this place."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 50,
+          "verses": "26",
+          "quoted": false,
+          "text": "So Joseph died at the age of 110. And they embalmed his body and placed it in a coffin in Egypt."
+        }
+      ]
+    }
+  ]
+}

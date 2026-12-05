@@ -1,0 +1,2421 @@
+{
+  "_note": "Speaker-marked BSB narration scripts for Genesis 11–25, built by scripts/build-narration-scripts.py from src/data/bsb-genesis-11-25.json. Not wired to audio.json and never sent to ElevenLabs until Barry approves the character counts. Segment text is what the Genesis 3 pipeline would send (outer quotes removed).",
+  "translation": "bsb",
+  "scenes": [
+    {
+      "sceneId": "tower-of-babel",
+      "passage": "Genesis 11:1-9",
+      "speakers": [
+        "narrator",
+        "people_of_babel",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1086,
+        "narrator": 644,
+        "people_of_babel": 221,
+        "the_lord": 221
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Now the whole world had one language and a common form of speech. And as people journeyed eastward, they found a plain in the land of Shinar and settled there. And they said to one another,"
+        },
+        {
+          "speaker": "people_of_babel",
+          "verses": "3",
+          "quoted": true,
+          "text": "Come, let us make bricks and bake them thoroughly."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "3",
+          "quoted": false,
+          "text": "So they used brick instead of stone, and tar instead of mortar."
+        },
+        {
+          "speaker": "people_of_babel",
+          "verses": "4",
+          "quoted": true,
+          "text": "Come,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4",
+          "quoted": false,
+          "text": "they said,"
+        },
+        {
+          "speaker": "people_of_babel",
+          "verses": "4",
+          "quoted": true,
+          "text": "let us build for ourselves a city with a tower that reaches to the heavens, that we may make a name for ourselves and not be scattered over the face of all the earth."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5-6",
+          "quoted": false,
+          "text": "Then the LORD came down to see the city and the tower that the sons of men were building. And the LORD said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "6-7",
+          "quoted": true,
+          "text": "If they have begun to do this as one people speaking the same language, then nothing they devise will be beyond them. Come, let Us go down and confuse their language, so that they will not understand one another’s speech."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-9",
+          "quoted": false,
+          "text": "So the LORD scattered them from there over the face of all the earth, and they stopped building the city. That is why it is called Babel, for there the LORD confused the language of the whole world, and from that place the LORD scattered them over the face of all the earth."
+        }
+      ]
+    },
+    {
+      "sceneId": "shem-line",
+      "passage": "Genesis 11:10-26",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 1424,
+        "narrator": 1424
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "10-26",
+          "quoted": false,
+          "text": "This is the account of Shem. Two years after the flood, when Shem was 100 years old, he became the father of Arphaxad. And after he had become the father of Arphaxad, Shem lived 500 years and had other sons and daughters. When Arphaxad was 35 years old, he became the father of Shelah. And after he had become the father of Shelah, Arphaxad lived 403 years and had other sons and daughters. When Shelah was 30 years old, he became the father of Eber. And after he had become the father of Eber, Shelah lived 403 years and had other sons and daughters. When Eber was 34 years old, he became the father of Peleg. And after he had become the father of Peleg, Eber lived 430 years and had other sons and daughters. When Peleg was 30 years old, he became the father of Reu. And after he had become the father of Reu, Peleg lived 209 years and had other sons and daughters. When Reu was 32 years old, he became the father of Serug. And after he had become the father of Serug, Reu lived 207 years and had other sons and daughters. When Serug was 30 years old, he became the father of Nahor. And after he had become the father of Nahor, Serug lived 200 years and had other sons and daughters. When Nahor was 29 years old, he became the father of Terah. And after he had become the father of Terah, Nahor lived 119 years and had other sons and daughters. When Terah was 70 years old, he became the father of Abram, Nahor, and Haran."
+        }
+      ]
+    },
+    {
+      "sceneId": "ur-to-haran",
+      "passage": "Genesis 11:27-32",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 712,
+        "narrator": 712
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "27-32",
+          "quoted": false,
+          "text": "This is the account of Terah. Terah became the father of Abram, Nahor, and Haran. And Haran became the father of Lot. During his father Terah’s lifetime, Haran died in his native land, in Ur of the Chaldeans. And Abram and Nahor took wives for themselves. Abram’s wife was named Sarai, and Nahor’s wife was named Milcah; she was the daughter of Haran, who was the father of both Milcah and Iscah. But Sarai was barren; she had no children. And Terah took his son Abram, his grandson Lot son of Haran, and his daughter-in-law Sarai the wife of Abram, and they set out from Ur of the Chaldeans for the land of Canaan. But when they arrived in Haran, they settled there. Terah lived 205 years, and he died in Haran."
+        }
+      ]
+    },
+    {
+      "sceneId": "abram-in-egypt",
+      "passage": "Genesis 12:10-20",
+      "speakers": [
+        "narrator",
+        "abram",
+        "pharaoh"
+      ],
+      "characters": {
+        "total": 1226,
+        "narrator": 766,
+        "abram": 279,
+        "pharaoh": 181
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "10-11",
+          "quoted": false,
+          "text": "Now there was a famine in the land. So Abram went down to Egypt to live there for a while because the famine was severe. As he was about to enter Egypt, he said to his wife Sarai,"
+        },
+        {
+          "speaker": "abram",
+          "verses": "11-13",
+          "quoted": true,
+          "text": "Look, I know that you are a beautiful woman, and when the Egyptians see you, they will say, ‘This is his wife.’ Then they will kill me but will let you live. Please say you are my sister, so that I will be treated well for your sake, and on account of you my life will be spared."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-18",
+          "quoted": false,
+          "text": "So when Abram entered Egypt, the Egyptians saw that the woman was very beautiful. When Pharaoh’s officials saw Sarai, they commended her to him, and she was taken into the palace of Pharaoh. He treated Abram well on her account, and Abram acquired sheep and cattle, male and female donkeys, menservants and maidservants, and camels. The LORD, however, afflicted Pharaoh and his household with severe plagues because of Abram’s wife Sarai. So Pharaoh summoned Abram and asked,"
+        },
+        {
+          "speaker": "pharaoh",
+          "verses": "18-19",
+          "quoted": true,
+          "text": "What have you done to me? Why didn’t you tell me she was your wife? Why did you say, ‘She is my sister,’ so that I took her as my wife? Now then, here is your wife. Take her and go!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20",
+          "quoted": false,
+          "text": "Then Pharaoh gave his men orders concerning Abram, and they sent him away with his wife and all his possessions."
+        }
+      ]
+    },
+    {
+      "sceneId": "abram-lot-separate",
+      "passage": "Genesis 13:1-18",
+      "speakers": [
+        "narrator",
+        "abram",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 2182,
+        "narrator": 1486,
+        "abram": 281,
+        "the_lord": 415
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-8",
+          "quoted": false,
+          "text": "So Abram went up out of Egypt into the Negev—he and his wife and all his possessions—and Lot was with him. And Abram had become extremely wealthy in livestock and silver and gold. From the Negev he journeyed from place to place toward Bethel, until he came to the place between Bethel and Ai where his tent had formerly been pitched, to the site where he had built the altar. And there Abram called on the name of the LORD. Now Lot, who was traveling with Abram, also had flocks and herds and tents. But the land was unable to support both of them while they stayed together, for they had so many possessions that they were unable to coexist. And there was discord between the herdsmen of Abram and the herdsmen of Lot. At that time the Canaanites and the Perizzites were also living in the land. So Abram said to Lot,"
+        },
+        {
+          "speaker": "abram",
+          "verses": "8-9",
+          "quoted": true,
+          "text": "Please let there be no contention between you and me, or between your herdsmen and my herdsmen. After all, we are kinsmen. Is not the whole land before you? Now separate yourself from me. If you go to the left, I will go to the right; if you go to the right, I will go to the left."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10-14",
+          "quoted": false,
+          "text": "And Lot looked out and saw that the whole plain of the Jordan, all the way to Zoar, was well watered like the garden of the LORD, like the land of Egypt. (This was before the LORD destroyed Sodom and Gomorrah.) So Lot chose the whole plain of the Jordan for himself and set out toward the east. And Abram and Lot parted company. Abram lived in the land of Canaan, but Lot settled in the cities of the plain and pitched his tent toward Sodom. But the men of Sodom were wicked, sinning greatly against the LORD. After Lot had departed, the LORD said to Abram,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "14-17",
+          "quoted": true,
+          "text": "Now lift up your eyes from the place where you are, and look to the north and south and east and west, for all the land that you see, I will give to you and your offspring forever. I will make your offspring like the dust of the earth, so that if one could count the dust of the earth, then your offspring could be counted. Get up and walk around the land, through its length and breadth, for I will give it to you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18",
+          "quoted": false,
+          "text": "So Abram moved his tent and went to live near the Oaks of Mamre at Hebron, where he built an altar to the LORD."
+        }
+      ]
+    },
+    {
+      "sceneId": "melchizedek-blesses",
+      "passage": "Genesis 14:1-24",
+      "speakers": [
+        "narrator",
+        "abram",
+        "king_of_sodom",
+        "melchizedek"
+      ],
+      "characters": {
+        "total": 3151,
+        "narrator": 2594,
+        "abram": 365,
+        "king_of_sodom": 52,
+        "melchizedek": 140
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-19",
+          "quoted": false,
+          "text": "In those days Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim went to war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela (that is, Zoar). The latter five came as allies to the Valley of Siddim (that is, the Salt Sea). For twelve years they had been subject to Chedorlaomer, but in the thirteenth year they rebelled. In the fourteenth year, Chedorlaomer and the kings allied with him went out and defeated the Rephaites in Ashteroth-karnaim, the Zuzites in Ham, the Emites in Shaveh-kiriathaim, and the Horites in the area of Mount Seir, as far as El-paran, which is near the desert. Then they turned back to invade En-mishpat (that is, Kadesh), and they conquered the whole territory of the Amalekites, as well as the Amorites who lived in Hazazon-tamar. Then the king of Sodom, the king of Gomorrah, the king of Admah, the king of Zeboiim, and the king of Bela (that is, Zoar) marched out and arrayed themselves for battle in the Valley of Siddim against Chedorlaomer king of Elam, Tidal king of Goiim, Amraphel king of Shinar, and Arioch king of Ellasar—four kings against five. Now the Valley of Siddim was full of tar pits, and as the kings of Sodom and Gomorrah fled, some men fell into the pits, but the survivors fled to the hill country. The four kings seized all the goods of Sodom and Gomorrah and all their food, and they went on their way. They also carried off Abram’s nephew Lot and his possessions, since Lot was living in Sodom. Then an escapee came and reported this to Abram the Hebrew. Now Abram was living near the Oaks of Mamre the Amorite, a brother of Eshcol and Aner, all of whom were bound by treaty to Abram. And when Abram heard that his relative had been captured, he mobilized the 318 trained men born in his household, and they set out in pursuit as far as Dan. During the night, Abram divided his forces and routed Chedorlaomer’s army, pursuing them as far as Hobah, north of Damascus. He retrieved all the goods, as well as his relative Lot and his possessions, together with the women and the rest of the people. After Abram returned from defeating Chedorlaomer and the kings allied with him, the king of Sodom went out to meet him in the Valley of Shaveh (that is, the King’s Valley). Then Melchizedek king of Salem brought out bread and wine—since he was priest of God Most High— and he blessed Abram and said:"
+        },
+        {
+          "speaker": "melchizedek",
+          "verses": "19-20",
+          "quoted": true,
+          "text": "Blessed be Abram by God Most High, Creator of heaven and earth, and blessed be God Most High, who has delivered your enemies into your hand."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20-21",
+          "quoted": false,
+          "text": "Then Abram gave Melchizedek a tenth of everything. The king of Sodom said to Abram,"
+        },
+        {
+          "speaker": "king_of_sodom",
+          "verses": "21",
+          "quoted": true,
+          "text": "Give me the people, but take the goods for yourself."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22",
+          "quoted": false,
+          "text": "But Abram replied to the king of Sodom,"
+        },
+        {
+          "speaker": "abram",
+          "verses": "22-24",
+          "quoted": true,
+          "text": "I have raised my hand to the LORD God Most High, Creator of heaven and earth, that I will not accept even a thread, or a strap of a sandal, or anything that belongs to you, lest you should say, ‘I have made Abram rich.’ I will accept nothing but what my men have eaten and the share for the men who went with me—Aner, Eshcol, and Mamre. They may take their portion."
+        }
+      ]
+    },
+    {
+      "sceneId": "covenant-promise",
+      "passage": "Genesis 15:1-21",
+      "speakers": [
+        "narrator",
+        "abram",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 2269,
+        "narrator": 917,
+        "abram": 241,
+        "the_lord": 1111
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "After these events, the word of the LORD came to Abram in a vision:"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "1",
+          "quoted": true,
+          "text": "Do not be afraid, Abram. I am your shield, your very great reward."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2",
+          "quoted": false,
+          "text": "But Abram replied,"
+        },
+        {
+          "speaker": "abram",
+          "verses": "2",
+          "quoted": true,
+          "text": "O Lord GOD, what can You give me, since I remain childless, and the heir of my house is Eliezer of Damascus?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "3",
+          "quoted": false,
+          "text": "Abram continued,"
+        },
+        {
+          "speaker": "abram",
+          "verses": "3",
+          "quoted": true,
+          "text": "Behold, You have given me no offspring, so a servant in my household will be my heir."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4",
+          "quoted": false,
+          "text": "Then the word of the LORD came to Abram, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "4",
+          "quoted": true,
+          "text": "This one will not be your heir, but one who comes from your own body will be your heir."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "And the LORD took him outside and said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "5",
+          "quoted": true,
+          "text": "Now look to the heavens and count the stars, if you are able."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "Then He told him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "5",
+          "quoted": true,
+          "text": "So shall your offspring be."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6-7",
+          "quoted": false,
+          "text": "Abram believed the LORD, and it was credited to him as righteousness. The LORD also told him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "7",
+          "quoted": true,
+          "text": "I am the LORD, who brought you out of Ur of the Chaldeans to give you this land to possess."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "But Abram replied,"
+        },
+        {
+          "speaker": "abram",
+          "verses": "8",
+          "quoted": true,
+          "text": "Lord GOD, how can I know that I will possess it?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "And the LORD said to him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "9",
+          "quoted": true,
+          "text": "Bring Me a heifer, a goat, and a ram, each three years old, along with a turtledove and a young pigeon."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10-13",
+          "quoted": false,
+          "text": "So Abram brought all these to Him, split each of them down the middle, and laid the halves opposite each other. The birds, however, he did not cut in half. And the birds of prey descended on the carcasses, but Abram drove them away. As the sun was setting, Abram fell into a deep sleep, and suddenly great terror and darkness overwhelmed him. Then the LORD said to Abram,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "13-16",
+          "quoted": true,
+          "text": "Know for certain that your descendants will be strangers in a land that is not their own, and they will be enslaved and mistreated four hundred years. But I will judge the nation they serve as slaves, and afterward they will depart with many possessions. You, however, will go to your fathers in peace and be buried at a ripe old age. In the fourth generation your descendants will return here, for the iniquity of the Amorites is not yet complete."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17-18",
+          "quoted": false,
+          "text": "When the sun had set and darkness had fallen, behold, a smoking firepot and a flaming torch appeared and passed between the halves of the carcasses. On that day the LORD made a covenant with Abram, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "18-21",
+          "quoted": true,
+          "text": "To your descendants I have given this land—from the river of Egypt to the great River Euphrates— the land of the Kenites, Kenizzites, Kadmonites, Hittites, Perizzites, Rephaites, Amorites, Canaanites, Girgashites, and Jebusites."
+        }
+      ]
+    },
+    {
+      "sceneId": "hagar-god-who-sees",
+      "passage": "Genesis 16:1-16",
+      "speakers": [
+        "narrator",
+        "abram",
+        "hagar",
+        "sarai",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 2025,
+        "narrator": 1042,
+        "abram": 66,
+        "hagar": 106,
+        "sarai": 319,
+        "the_lord": 492
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Now Abram’s wife Sarai had borne him no children, but she had an Egyptian maidservant named Hagar. So Sarai said to Abram,"
+        },
+        {
+          "speaker": "sarai",
+          "verses": "2",
+          "quoted": true,
+          "text": "Look now, the LORD has prevented me from bearing children. Please go to my maidservant; perhaps I can build a family by her."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2-5",
+          "quoted": false,
+          "text": "And Abram listened to the voice of Sarai. So after he had lived in Canaan for ten years, his wife Sarai took her Egyptian maidservant Hagar and gave her to Abram to be his wife. And he slept with Hagar, and she conceived. But when Hagar realized that she was pregnant, she began to despise her mistress. Then Sarai said to Abram,"
+        },
+        {
+          "speaker": "sarai",
+          "verses": "5",
+          "quoted": true,
+          "text": "May the wrong done to me be upon you! I delivered my servant into your arms, and ever since she saw that she was pregnant, she has treated me with contempt. May the LORD judge between you and me."
+        },
+        {
+          "speaker": "abram",
+          "verses": "6",
+          "quoted": true,
+          "text": "Here,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "said Abram,"
+        },
+        {
+          "speaker": "abram",
+          "verses": "6",
+          "quoted": true,
+          "text": "your servant is in your hands. Do whatever you want with her."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6-7",
+          "quoted": false,
+          "text": "Then Sarai treated Hagar so harshly that she fled from her. Now the angel of the LORD found Hagar by a spring of water in the desert—the spring along the road to Shur."
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "8",
+          "quoted": true,
+          "text": "Hagar, servant of Sarai,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "he said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "8",
+          "quoted": true,
+          "text": "where have you come from, and where are you going?"
+        },
+        {
+          "speaker": "hagar",
+          "verses": "8",
+          "quoted": true,
+          "text": "I am running away from my mistress Sarai,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-9",
+          "quoted": false,
+          "text": "she replied. So the angel of the LORD told her,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "9",
+          "quoted": true,
+          "text": "Return to your mistress and submit to her authority."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10",
+          "quoted": false,
+          "text": "Then the angel added,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "10",
+          "quoted": true,
+          "text": "I will greatly multiply your offspring so that they will be too numerous to count."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11",
+          "quoted": false,
+          "text": "The angel of the LORD proceeded:"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "11-12",
+          "quoted": true,
+          "text": "Behold, you have conceived and will bear a son. And you shall name him Ishmael, for the LORD has heard your cry of affliction. He will be a wild donkey of a man, and his hand will be against everyone, and everyone’s hand against him; he will live in hostility toward all his brothers."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13",
+          "quoted": false,
+          "text": "So Hagar gave this name to the LORD who had spoken to her:"
+        },
+        {
+          "speaker": "hagar",
+          "verses": "13",
+          "quoted": true,
+          "text": "You are the God who sees me,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13",
+          "quoted": false,
+          "text": "for she said,"
+        },
+        {
+          "speaker": "hagar",
+          "verses": "13",
+          "quoted": true,
+          "text": "Here I have seen the One who sees me!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-16",
+          "quoted": false,
+          "text": "Therefore the well was called Beer-lahai-roi. It is located between Kadesh and Bered. And Hagar bore Abram a son, and Abram gave the name Ishmael to the son she had borne. Abram was eighty-six years old when Hagar bore Ishmael to him."
+        }
+      ]
+    },
+    {
+      "sceneId": "a-new-name",
+      "passage": "Genesis 17:1-14",
+      "speakers": [
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1643,
+        "narrator": 143,
+        "the_lord": 1500
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "When Abram was ninety-nine years old, the LORD appeared to him and said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "1-2",
+          "quoted": true,
+          "text": "I am God Almighty. Walk before Me and be blameless. I will establish My covenant between Me and you, and I will multiply you exceedingly."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "3",
+          "quoted": false,
+          "text": "Then Abram fell facedown, and God said to him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "4-8",
+          "quoted": true,
+          "text": "As for Me, this is My covenant with you: You will be the father of many nations. No longer will you be called Abram, but your name will be Abraham, for I have made you a father of many nations. I will make you exceedingly fruitful; I will make nations of you, and kings will descend from you. I will establish My covenant as an everlasting covenant between Me and you and your descendants after you, to be your God and the God of your descendants after you. And to you and your descendants I will give the land where you are residing—all the land of Canaan—as an eternal possession; and I will be their God."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "God also said to Abraham,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "9-14",
+          "quoted": true,
+          "text": "You must keep My covenant—you and your descendants in the generations after you. This is My covenant with you and your descendants after you, which you are to keep: Every male among you must be circumcised. You are to circumcise the flesh of your foreskin, and this will be a sign of the covenant between Me and you. Generation after generation, every male must be circumcised when he is eight days old, including those born in your household and those purchased from a foreigner—even those who are not your offspring. Whether they are born in your household or purchased, they must be circumcised. My covenant in your flesh will be an everlasting covenant. But if any male is not circumcised, he will be cut off from his people; he has broken My covenant."
+        }
+      ]
+    },
+    {
+      "sceneId": "promise-of-isaac",
+      "passage": "Genesis 17:15-27",
+      "speakers": [
+        "the_lord",
+        "abraham"
+      ],
+      "characters": {
+        "total": 1541,
+        "narrator": 698,
+        "the_lord": 698,
+        "abraham": 145
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "15",
+          "quoted": false,
+          "text": "Then God said to Abraham,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "15-16",
+          "quoted": true,
+          "text": "As for Sarai your wife, do not call her Sarai, for her name is to be Sarah. And I will bless her and will surely give you a son by her. I will bless her, and she will be the mother of nations; kings of peoples will descend from her."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17",
+          "quoted": false,
+          "text": "Abraham fell facedown. Then he laughed and said to himself,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "17",
+          "quoted": true,
+          "text": "Can a child be born to a man who is a hundred years old? Can Sarah give birth at the age of ninety?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18",
+          "quoted": false,
+          "text": "And Abraham said to God,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "18",
+          "quoted": true,
+          "text": "O that Ishmael might live under Your blessing!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19",
+          "quoted": false,
+          "text": "But God replied,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "19-21",
+          "quoted": true,
+          "text": "Your wife Sarah will indeed bear you a son, and you are to name him Isaac. I will establish My covenant with him as an everlasting covenant for his descendants after him. As for Ishmael, I have heard you, and I will surely bless him; I will make him fruitful and multiply him greatly. He will become the father of twelve rulers, and I will make him into a great nation. But I will establish My covenant with Isaac, whom Sarah will bear to you at this time next year."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22-27",
+          "quoted": false,
+          "text": "When He had finished speaking with Abraham, God went up from him. On that very day Abraham took his son Ishmael and all those born in his household or purchased with his money—every male among the members of Abraham’s household—and he circumcised them, just as God had told him. So Abraham was ninety-nine years old when he was circumcised, and his son Ishmael was thirteen; Abraham and his son Ishmael were circumcised on the same day. And all the men of Abraham’s household—both servants born in his household and those purchased from foreigners—were circumcised with him."
+        }
+      ]
+    },
+    {
+      "sceneId": "visitors-at-the-tent",
+      "passage": "Genesis 18:1-33",
+      "speakers": [
+        "narrator",
+        "abraham",
+        "sarah",
+        "the_lord",
+        "the_visitors"
+      ],
+      "characters": {
+        "total": 4190,
+        "narrator": 1536,
+        "abraham": 1300,
+        "sarah": 88,
+        "the_lord": 1209,
+        "the_visitors": 57
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Then the LORD appeared to Abraham by the Oaks of Mamre in the heat of the day, while he was sitting at the entrance of his tent. And Abraham looked up and saw three men standing nearby. When he saw them, he ran from the entrance of his tent to meet them and bowed low to the ground."
+        },
+        {
+          "speaker": "abraham",
+          "verses": "3",
+          "quoted": true,
+          "text": "My lord,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "3",
+          "quoted": false,
+          "text": "said Abraham,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "3-5",
+          "quoted": true,
+          "text": "if I have found favor in your sight, please do not pass your servant by. Let a little water be brought, that you may wash your feet and rest yourselves under the tree. And I will bring a bit of bread so that you may refresh yourselves. This is why you have passed your servant’s way. After that, you may continue on your way."
+        },
+        {
+          "speaker": "the_visitors",
+          "verses": "5",
+          "quoted": true,
+          "text": "Yes,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "they replied,"
+        },
+        {
+          "speaker": "the_visitors",
+          "verses": "5",
+          "quoted": true,
+          "text": "you may do as you have said."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "So Abraham hurried into the tent and said to Sarah,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "6",
+          "quoted": true,
+          "text": "Quick! Prepare three seahs of fine flour, knead it, and bake some bread."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7-8",
+          "quoted": false,
+          "text": "Meanwhile, Abraham ran to the herd, selected a tender and choice calf, and gave it to a servant, who hurried to prepare it. Then Abraham brought curds and milk and the calf that had been prepared, and he set them before the men and stood by them under the tree as they ate."
+        },
+        {
+          "speaker": "the_visitors",
+          "verses": "9",
+          "quoted": true,
+          "text": "Where is your wife Sarah?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "they asked."
+        },
+        {
+          "speaker": "abraham",
+          "verses": "9",
+          "quoted": true,
+          "text": "There, in the tent,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9-10",
+          "quoted": false,
+          "text": "he replied. Then the LORD said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "10",
+          "quoted": true,
+          "text": "I will surely return to you at this time next year, and your wife Sarah will have a son!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10-12",
+          "quoted": false,
+          "text": "Now Sarah was behind him, listening at the entrance to the tent. And Abraham and Sarah were already old and well along in years; Sarah had passed the age of childbearing. So she laughed to herself, saying,"
+        },
+        {
+          "speaker": "sarah",
+          "verses": "12",
+          "quoted": true,
+          "text": "After I am worn out and my master is old, will I now have this pleasure?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13",
+          "quoted": false,
+          "text": "And the LORD asked Abraham,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "13-14",
+          "quoted": true,
+          "text": "Why did Sarah laugh and say, ‘Can I really bear a child when I am old?’ Is anything too difficult for the LORD? At the appointed time I will return to you—in about a year—and Sarah will have a son."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "15",
+          "quoted": false,
+          "text": "But Sarah was afraid, so she denied it and said,"
+        },
+        {
+          "speaker": "sarah",
+          "verses": "15",
+          "quoted": true,
+          "text": "I did not laugh."
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "15",
+          "quoted": true,
+          "text": "No,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "15",
+          "quoted": false,
+          "text": "replied the LORD,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "15",
+          "quoted": true,
+          "text": "but you did laugh."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-17",
+          "quoted": false,
+          "text": "When the men got up to leave, they looked out over Sodom, and Abraham walked along with them to see them off. And the LORD said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "17-19",
+          "quoted": true,
+          "text": "Shall I hide from Abraham what I am about to do? Abraham will surely become a great and powerful nation, and through him all the nations of the earth will be blessed. For I have chosen him, so that he will command his children and his household after him to keep the way of the LORD by doing what is right and just, in order that the LORD may bring upon Abraham what He has promised."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20",
+          "quoted": false,
+          "text": "Then the LORD said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "20-21",
+          "quoted": true,
+          "text": "The outcry against Sodom and Gomorrah is great. Because their sin is so grievous, I will go down to see if their actions fully justify the outcry that has reached Me. If not, I will find out."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22-23",
+          "quoted": false,
+          "text": "And the two men turned away and went toward Sodom, but Abraham remained standing before the LORD. Abraham stepped forward and said,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "23-25",
+          "quoted": true,
+          "text": "Will You really sweep away the righteous with the wicked? What if there are fifty righteous ones in the city? Will You really sweep it away and not spare the place for the sake of the fifty righteous ones who are there? Far be it from You to do such a thing—to kill the righteous with the wicked, so that the righteous and the wicked are treated alike. Far be it from You! Will not the Judge of all the earth do what is right?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "26",
+          "quoted": false,
+          "text": "So the LORD replied,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "26",
+          "quoted": true,
+          "text": "If I find fifty righteous ones within the city of Sodom, on their account I will spare the whole place."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27",
+          "quoted": false,
+          "text": "Then Abraham answered,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "27-28",
+          "quoted": true,
+          "text": "Now that I have ventured to speak to the Lord—though I am but dust and ashes— suppose the fifty righteous ones lack five. Will You destroy the whole city for the lack of five?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "28",
+          "quoted": false,
+          "text": "He replied,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "28",
+          "quoted": true,
+          "text": "If I find forty-five there, I will not destroy it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "29",
+          "quoted": false,
+          "text": "Once again Abraham spoke to the LORD,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "29",
+          "quoted": true,
+          "text": "Suppose forty are found there?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "29",
+          "quoted": false,
+          "text": "He answered,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "29",
+          "quoted": true,
+          "text": "On account of the forty, I will not do it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "30",
+          "quoted": false,
+          "text": "Then Abraham said,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "30",
+          "quoted": true,
+          "text": "May the Lord not be angry, but let me speak further. Suppose thirty are found there?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "30",
+          "quoted": false,
+          "text": "He replied,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "30",
+          "quoted": true,
+          "text": "If I find thirty there, I will not do it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "And Abraham said,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "31",
+          "quoted": true,
+          "text": "Now that I have ventured to speak to the Lord, suppose twenty are found there?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "He answered,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "31",
+          "quoted": true,
+          "text": "On account of the twenty, I will not destroy it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32",
+          "quoted": false,
+          "text": "Finally, Abraham said,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "32",
+          "quoted": true,
+          "text": "May the Lord not be angry, but let me speak once more. Suppose ten are found there?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32",
+          "quoted": false,
+          "text": "And He answered,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "32",
+          "quoted": true,
+          "text": "On account of the ten, I will not destroy it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "33",
+          "quoted": false,
+          "text": "When the LORD had finished speaking with Abraham, He departed, and Abraham returned home."
+        }
+      ]
+    },
+    {
+      "sceneId": "the-mob-at-lots-door",
+      "passage": "Genesis 19:1-11",
+      "speakers": [
+        "lot",
+        "the_angels",
+        "men_of_the_city"
+      ],
+      "characters": {
+        "total": 1511,
+        "narrator": 840,
+        "lot": 401,
+        "the_angels": 41,
+        "men_of_the_city": 229
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Now the two angels arrived at Sodom in the evening, and Lot was sitting in the gateway of the city. When Lot saw them, he got up to meet them, bowed facedown, and said,"
+        },
+        {
+          "speaker": "lot",
+          "verses": "2",
+          "quoted": true,
+          "text": "My lords, please turn aside into the house of your servant; wash your feet and spend the night. Then you can rise early and go on your way."
+        },
+        {
+          "speaker": "the_angels",
+          "verses": "2",
+          "quoted": true,
+          "text": "No,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2",
+          "quoted": false,
+          "text": "they answered,"
+        },
+        {
+          "speaker": "the_angels",
+          "verses": "2",
+          "quoted": true,
+          "text": "we will spend the night in the square."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "3-5",
+          "quoted": false,
+          "text": "But Lot insisted so strongly that they followed him into his house. He prepared a feast for them and baked unleavened bread, and they ate. Before they had gone to bed, all the men of the city of Sodom, both young and old, surrounded the house. They called out to Lot, saying,"
+        },
+        {
+          "speaker": "men_of_the_city",
+          "verses": "5",
+          "quoted": true,
+          "text": "Where are the men who came to you tonight? Send them out to us so we can have relations with them!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "Lot went outside to meet them, shutting the door behind him."
+        },
+        {
+          "speaker": "lot",
+          "verses": "7",
+          "quoted": true,
+          "text": "Please, my brothers,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "he pleaded,"
+        },
+        {
+          "speaker": "lot",
+          "verses": "7-8",
+          "quoted": true,
+          "text": "don’t do such a wicked thing! Look, I have two daughters who have never slept with a man. Let me bring them to you, and you can do to them as you please. But do not do anything to these men, for they have come under the protection of my roof."
+        },
+        {
+          "speaker": "men_of_the_city",
+          "verses": "9",
+          "quoted": true,
+          "text": "Get out of the way!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "they replied. And they declared,"
+        },
+        {
+          "speaker": "men_of_the_city",
+          "verses": "9",
+          "quoted": true,
+          "text": "This one came here as a foreigner, and he is already acting like a judge! Now we will treat you worse than them."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9-11",
+          "quoted": false,
+          "text": "And they pressed in on Lot and moved in to break down the door. But the men inside reached out, pulled Lot into the house with them, and shut the door. And they struck the men at the entrance, young and old, with blindness, so that they wearied themselves trying to find the door."
+        }
+      ]
+    },
+    {
+      "sceneId": "lot-flees-sodom",
+      "passage": "Genesis 19:12-29",
+      "speakers": [
+        "narrator",
+        "lot",
+        "the_angels"
+      ],
+      "characters": {
+        "total": 2400,
+        "narrator": 1293,
+        "lot": 433,
+        "the_angels": 674
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "12",
+          "quoted": false,
+          "text": "Then the two men said to Lot,"
+        },
+        {
+          "speaker": "the_angels",
+          "verses": "12-13",
+          "quoted": true,
+          "text": "Do you have anyone else here—a son-in-law, your sons or daughters, or anyone else in the city who belongs to you? Get them out of here, because we are about to destroy this place. For the outcry to the LORD against its people is so great that He has sent us to destroy it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14",
+          "quoted": false,
+          "text": "So Lot went out and spoke to the sons-in-law who were pledged in marriage to his daughters."
+        },
+        {
+          "speaker": "lot",
+          "verses": "14",
+          "quoted": true,
+          "text": "Get up,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "lot",
+          "verses": "14",
+          "quoted": true,
+          "text": "Get out of this place, for the LORD is about to destroy the city!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-15",
+          "quoted": false,
+          "text": "But his sons-in-law thought he was joking. At daybreak the angels hurried Lot along, saying,"
+        },
+        {
+          "speaker": "the_angels",
+          "verses": "15",
+          "quoted": true,
+          "text": "Get up! Take your wife and your two daughters who are here, or you will be swept away in the punishment of the city."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-17",
+          "quoted": false,
+          "text": "But when Lot hesitated, the men grabbed his hand and the hands of his wife and his two daughters. And they led them safely out of the city, because of the LORD’s compassion for them. As soon as the men had brought them out, one of them said,"
+        },
+        {
+          "speaker": "the_angels",
+          "verses": "17",
+          "quoted": true,
+          "text": "Run for your lives! Do not look back, and do not stop anywhere on the plain! Flee to the mountains, or you will be swept away!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18",
+          "quoted": false,
+          "text": "But Lot replied,"
+        },
+        {
+          "speaker": "lot",
+          "verses": "18-20",
+          "quoted": true,
+          "text": "No, my lords, please! Your servant has indeed found favor in your sight, and you have shown me great kindness by sparing my life. But I cannot run to the mountains; the disaster will overtake me, and I will die. Look, there is a town nearby where I can flee, and it is a small place. Please let me flee there—is it not a small place? Then my life will be saved."
+        },
+        {
+          "speaker": "the_angels",
+          "verses": "21",
+          "quoted": true,
+          "text": "Very well,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "21",
+          "quoted": false,
+          "text": "he answered,"
+        },
+        {
+          "speaker": "the_angels",
+          "verses": "21-22",
+          "quoted": true,
+          "text": "I will grant this request as well, and will not demolish the town you indicate. Hurry! Run there quickly, for I cannot do anything until you reach it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22-29",
+          "quoted": false,
+          "text": "That is why the town was called Zoar. And by the time the sun had risen over the land, Lot had reached Zoar. Then the LORD rained down sulfur and fire on Sodom and Gomorrah—from the LORD out of the heavens. Thus He destroyed these cities and the entire plain, including all the inhabitants of the cities and everything that grew on the ground. But Lot’s wife looked back, and she became a pillar of salt. Early the next morning, Abraham got up and returned to the place where he had stood before the LORD. He looked down toward Sodom and Gomorrah and all the land of the plain, and he saw the smoke rising from the land like smoke from a furnace. So when God destroyed the cities of the plain, He remembered Abraham, and He brought Lot out of the catastrophe that destroyed the cities where he had lived."
+        }
+      ]
+    },
+    {
+      "sceneId": "lot-in-the-cave",
+      "passage": "Genesis 19:30-38",
+      "speakers": [
+        "first_daughter"
+      ],
+      "characters": {
+        "total": 1193,
+        "narrator": 836,
+        "first_daughter": 357
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "30-31",
+          "quoted": false,
+          "text": "Lot and his two daughters left Zoar and settled in the mountains—for he was afraid to stay in Zoar—where they lived in a cave. One day the older daughter said to the younger,"
+        },
+        {
+          "speaker": "first_daughter",
+          "verses": "31-32",
+          "quoted": true,
+          "text": "Our father is old, and there is no man in the land to sleep with us, as is the custom over all the earth. Come, let us get our father drunk with wine so we can sleep with him and preserve his line."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "33-34",
+          "quoted": false,
+          "text": "So that night they got their father drunk with wine, and the firstborn went in and slept with her father; he was not aware when she lay down or when she got up. The next day the older daughter said to the younger,"
+        },
+        {
+          "speaker": "first_daughter",
+          "verses": "34",
+          "quoted": true,
+          "text": "Look, I slept with my father last night. Let us get him drunk with wine again tonight so you can go in and sleep with him and we can preserve our father’s line."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "35-38",
+          "quoted": false,
+          "text": "So again that night they got their father drunk with wine, and the younger daughter went in and slept with him; he was not aware when she lay down or when she got up. Thus both of Lot’s daughters became pregnant by their father. The older daughter gave birth to a son and named him Moab. He is the father of the Moabites of today. The younger daughter also gave birth to a son, and she named him Ben-ammi. He is the father of the Ammonites of today."
+        }
+      ]
+    },
+    {
+      "sceneId": "abimelech-and-abraham",
+      "passage": "Genesis 20:1-18",
+      "speakers": [
+        "abraham",
+        "the_lord",
+        "abimelech"
+      ],
+      "characters": {
+        "total": 2467,
+        "narrator": 1013,
+        "abraham": 409,
+        "the_lord": 415,
+        "abimelech": 630
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Now Abraham journeyed from there to the region of the Negev and settled between Kadesh and Shur. While he was staying in Gerar, Abraham said of his wife Sarah,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "2",
+          "quoted": true,
+          "text": "She is my sister."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2-3",
+          "quoted": false,
+          "text": "So Abimelech king of Gerar had Sarah brought to him. One night, however, God came to Abimelech in a dream and told him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "3",
+          "quoted": true,
+          "text": "You are as good as dead because of the woman you have taken, for she is a married woman."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4",
+          "quoted": false,
+          "text": "Now Abimelech had not gone near her, so he replied,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "4-5",
+          "quoted": true,
+          "text": "Lord, would You destroy a nation even though it is innocent? Didn’t Abraham tell me, ‘She is my sister’? And she herself said, ‘He is my brother.’ I have done this in the integrity of my heart and the innocence of my hands."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "Then God said to Abimelech in the dream,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "6-7",
+          "quoted": true,
+          "text": "Yes, I know that you did this with a clear conscience, and so I have kept you from sinning against Me. That is why I did not let you touch her. Now return the man’s wife, for he is a prophet; he will pray for you and you will live. But if you do not restore her, be aware that you will surely die—you and all who belong to you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-9",
+          "quoted": false,
+          "text": "Early the next morning Abimelech got up and summoned all his servants; and when he described to them all that had happened, the men were terrified. Then Abimelech called Abraham and asked,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "9",
+          "quoted": true,
+          "text": "What have you done to us? How have I sinned against you, that you have brought such tremendous guilt upon me and my kingdom? You have done things to me that should not be done."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10",
+          "quoted": false,
+          "text": "Abimelech also asked Abraham,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "10",
+          "quoted": true,
+          "text": "What prompted you to do such a thing?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11",
+          "quoted": false,
+          "text": "Abraham replied,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "11-13",
+          "quoted": true,
+          "text": "I thought to myself, ‘Surely there is no fear of God in this place. They will kill me on account of my wife.’ Besides, she really is my sister, the daughter of my father—though not the daughter of my mother—and she became my wife. So when God had me journey from my father’s house, I said to Sarah, ‘This is how you can show your loyalty to me: Wherever we go, say of me, “He is my brother.”’"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-15",
+          "quoted": false,
+          "text": "So Abimelech brought sheep and cattle, menservants and maidservants, and he gave them to Abraham and restored his wife Sarah to him. And Abimelech said,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "15",
+          "quoted": true,
+          "text": "Look, my land is before you. Settle wherever you please."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16",
+          "quoted": false,
+          "text": "And he said to Sarah,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "16",
+          "quoted": true,
+          "text": "See, I am giving your brother a thousand pieces of silver. It is your vindication before all who are with you; you are completely cleared."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17-18",
+          "quoted": false,
+          "text": "Then Abraham prayed to God, and God healed Abimelech and his wife and his maidservants, so that they could again bear children— for on account of Abraham’s wife Sarah, the LORD had completely closed all the wombs in Abimelech’s household."
+        }
+      ]
+    },
+    {
+      "sceneId": "the-promised-son",
+      "passage": "Genesis 21:1-34",
+      "speakers": [
+        "sarah",
+        "the_lord",
+        "hagar",
+        "abimelech",
+        "abraham"
+      ],
+      "characters": {
+        "total": 3602,
+        "narrator": 2375,
+        "sarah": 291,
+        "the_lord": 421,
+        "hagar": 35,
+        "abimelech": 383,
+        "abraham": 97
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-6",
+          "quoted": false,
+          "text": "Now the LORD attended to Sarah as He had said, and the LORD did for Sarah what He had promised. So Sarah conceived and bore a son to Abraham in his old age, at the very time God had promised. And Abraham gave the name Isaac to the son Sarah bore to him. When his son Isaac was eight days old, Abraham circumcised him, as God had commanded him. Abraham was a hundred years old when his son Isaac was born to him. Then Sarah said,"
+        },
+        {
+          "speaker": "sarah",
+          "verses": "6",
+          "quoted": true,
+          "text": "God has made me laugh, and everyone who hears of this will laugh with me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "She added,"
+        },
+        {
+          "speaker": "sarah",
+          "verses": "7",
+          "quoted": true,
+          "text": "Who would have told Abraham that Sarah would nurse children? Yet I have borne him a son in his old age."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-10",
+          "quoted": false,
+          "text": "So the child grew and was weaned, and Abraham held a great feast on the day Isaac was weaned. But Sarah saw that the son whom Hagar the Egyptian had borne to Abraham was mocking her son, and she said to Abraham,"
+        },
+        {
+          "speaker": "sarah",
+          "verses": "10",
+          "quoted": true,
+          "text": "Expel the slave woman and her son, for the slave woman’s son will never share in the inheritance with my son Isaac!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11-12",
+          "quoted": false,
+          "text": "Now this matter distressed Abraham greatly because it concerned his son Ishmael. But God said to Abraham,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "12-13",
+          "quoted": true,
+          "text": "Do not be distressed about the boy and your maidservant. Listen to everything that Sarah tells you, for through Isaac your offspring will be reckoned. But I will also make a nation of the slave woman’s son, because he is your offspring."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-16",
+          "quoted": false,
+          "text": "Early in the morning, Abraham got up, took bread and a skin of water, put them on Hagar’s shoulders, and sent her away with the boy. She left and wandered in the Wilderness of Beersheba. When the water in the skin was gone, she left the boy under one of the bushes. Then she went off and sat down nearby, about a bowshot away, for she said,"
+        },
+        {
+          "speaker": "hagar",
+          "verses": "16",
+          "quoted": true,
+          "text": "I cannot bear to watch the boy die!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-17",
+          "quoted": false,
+          "text": "And as she sat nearby, she lifted up her voice and wept. Then God heard the voice of the boy, and the angel of God called to Hagar from heaven,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "17-18",
+          "quoted": true,
+          "text": "What is wrong, Hagar? Do not be afraid, for God has heard the voice of the boy where he lies. Get up, lift up the boy, and take him by the hand, for I will make him into a great nation."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19-22",
+          "quoted": false,
+          "text": "Then God opened her eyes, and she saw a well of water. So she went and filled the skin with water and gave the boy a drink. And God was with the boy, and he grew up and settled in the wilderness and became a great archer. And while he was dwelling in the Wilderness of Paran, his mother got a wife for him from the land of Egypt. At that time Abimelech and Phicol the commander of his army said to Abraham,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "22-23",
+          "quoted": true,
+          "text": "God is with you in all that you do. Now, therefore, swear to me here before God that you will not deal falsely with me or my children or descendants. Show to me and to the country in which you reside the same kindness that I have shown to you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "24",
+          "quoted": false,
+          "text": "And Abraham replied,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "24",
+          "quoted": true,
+          "text": "I swear it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25-26",
+          "quoted": false,
+          "text": "But when Abraham complained to Abimelech about a well that Abimelech’s servants had seized, Abimelech replied,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "26",
+          "quoted": true,
+          "text": "I do not know who has done this. You did not tell me, so I have not heard about it until today."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27-29",
+          "quoted": false,
+          "text": "So Abraham brought sheep and cattle and gave them to Abimelech, and the two men made a covenant. Abraham separated seven ewe lambs from the flock, and Abimelech asked him,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "29",
+          "quoted": true,
+          "text": "Why have you set apart these seven ewe lambs?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "30",
+          "quoted": false,
+          "text": "He replied,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "30",
+          "quoted": true,
+          "text": "You are to accept the seven ewe lambs from my hand as my witness that I dug this well."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31-34",
+          "quoted": false,
+          "text": "So that place was called Beersheba, because it was there that the two of them swore an oath. After they had made the covenant at Beersheba, Abimelech and Phicol the commander of his army got up and returned to the land of the Philistines. And Abraham planted a tamarisk tree in Beersheba, and there he called upon the name of the LORD, the Eternal God. And Abraham resided in the land of the Philistines for a long time."
+        }
+      ]
+    },
+    {
+      "sceneId": "binding-of-isaac",
+      "passage": "Genesis 22:1-24",
+      "speakers": [
+        "the_lord",
+        "abraham",
+        "isaac",
+        "messenger"
+      ],
+      "characters": {
+        "total": 2865,
+        "narrator": 1703,
+        "the_lord": 713,
+        "abraham": 205,
+        "isaac": 86,
+        "messenger": 158
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "Some time later God tested Abraham and said to him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "1",
+          "quoted": true,
+          "text": "Abraham!"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "1",
+          "quoted": true,
+          "text": "Here I am,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "he answered."
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "2",
+          "quoted": true,
+          "text": "Take your son,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2",
+          "quoted": false,
+          "text": "God said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "2",
+          "quoted": true,
+          "text": "your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "3-4",
+          "quoted": false,
+          "text": "So Abraham got up early the next morning, saddled his donkey, and took along two of his servants and his son Isaac. He split the wood for a burnt offering and set out for the place God had designated. On the third day Abraham looked up and saw the place in the distance."
+        },
+        {
+          "speaker": "abraham",
+          "verses": "5",
+          "quoted": true,
+          "text": "Stay here with the donkey,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "Abraham told his servants."
+        },
+        {
+          "speaker": "abraham",
+          "verses": "5",
+          "quoted": true,
+          "text": "The boy and I will go over there to worship, and then we will return to you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6-7",
+          "quoted": false,
+          "text": "Abraham took the wood for the burnt offering and placed it on his son Isaac. He himself carried the fire and the sacrificial knife, and the two of them walked on together. Then Isaac said to his father Abraham,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "7",
+          "quoted": true,
+          "text": "My father!"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "7",
+          "quoted": true,
+          "text": "Here I am, my son,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "he replied."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "7",
+          "quoted": true,
+          "text": "The fire and the wood are here,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "said Isaac,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "7",
+          "quoted": true,
+          "text": "but where is the lamb for the burnt offering?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "Abraham answered,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "8",
+          "quoted": true,
+          "text": "God Himself will provide the lamb for the burnt offering, my son."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-11",
+          "quoted": false,
+          "text": "And the two walked on together. When they arrived at the place God had designated, Abraham built the altar there and arranged the wood. He bound his son Isaac and placed him on the altar, atop the wood. Then Abraham reached out his hand and took the knife to slaughter his son. Just then the angel of the LORD called out to him from heaven,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "11",
+          "quoted": true,
+          "text": "Abraham, Abraham!"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "11",
+          "quoted": true,
+          "text": "Here I am,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11",
+          "quoted": false,
+          "text": "he replied."
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "12",
+          "quoted": true,
+          "text": "Do not lay a hand on the boy or do anything to him,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "12",
+          "quoted": false,
+          "text": "said the angel,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "12",
+          "quoted": true,
+          "text": "for now I know that you fear God, since you have not withheld your only son from me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13-16",
+          "quoted": false,
+          "text": "Then Abraham looked up and saw behind him a ram in a thicket, caught by its horns. So he went and took the ram and offered it as a burnt offering in place of his son. And Abraham called that place The LORD Will Provide. So to this day it is said, “On the mountain of the LORD it will be provided.” And the angel of the LORD called to Abraham from heaven a second time, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "16-18",
+          "quoted": true,
+          "text": "By Myself I have sworn, declares the LORD, that because you have done this and have not withheld your only son, I will surely bless you, and I will multiply your descendants like the stars in the sky and the sand on the seashore. Your descendants will possess the gates of their enemies. And through your offspring all nations of the earth will be blessed, because you have obeyed My voice."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19-20",
+          "quoted": false,
+          "text": "Abraham went back to his servants, and they got up and set out together for Beersheba. And Abraham settled in Beersheba. Some time later, Abraham was told,"
+        },
+        {
+          "speaker": "messenger",
+          "verses": "20-22",
+          "quoted": true,
+          "text": "Milcah has also borne sons to your brother Nahor: Uz the firstborn, his brother Buz, Kemuel (the father of Aram), Chesed, Hazo, Pildash, Jidlaph, and Bethuel."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "23-24",
+          "quoted": false,
+          "text": "And Bethuel became the father of Rebekah. Milcah bore these eight sons to Abraham’s brother Nahor. Moreover, Nahor’s concubine, whose name was Reumah, bore Tebah, Gaham, Tahash, and Maacah."
+        }
+      ]
+    },
+    {
+      "sceneId": "burial-at-machpelah",
+      "passage": "Genesis 23:1-20",
+      "speakers": [
+        "narrator",
+        "abraham",
+        "ephron",
+        "hittites"
+      ],
+      "characters": {
+        "total": 2194,
+        "narrator": 1264,
+        "abraham": 502,
+        "ephron": 275,
+        "hittites": 153
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Now Sarah lived to be 127 years old. She died in Kiriath-arba (that is, Hebron) in the land of Canaan, and Abraham went out to mourn and to weep for her. Then Abraham got up from beside his dead wife and said to the Hittites,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "4",
+          "quoted": true,
+          "text": "I am a foreigner and an outsider among you. Give me a burial site among you so that I can bury my dead."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "The Hittites replied to Abraham,"
+        },
+        {
+          "speaker": "hittites",
+          "verses": "6",
+          "quoted": true,
+          "text": "Listen to us, sir. You are God’s chosen one among us. Bury your dead in the finest of our tombs. None of us will withhold his tomb for burying your dead."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "Then Abraham rose and bowed down before the people of the land, the Hittites."
+        },
+        {
+          "speaker": "abraham",
+          "verses": "8",
+          "quoted": true,
+          "text": "If you are willing for me to bury my dead,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "he said to them,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "8-9",
+          "quoted": true,
+          "text": "listen to me, and approach Ephron son of Zohar on my behalf to sell me the cave of Machpelah that belongs to him; it is at the end of his field. Let him sell it to me in your presence for full price, so that I may have a burial site."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10",
+          "quoted": false,
+          "text": "Now Ephron was sitting among the sons of Heth. So in the presence of all the Hittites who had come to the gate of his city, Ephron the Hittite answered Abraham,"
+        },
+        {
+          "speaker": "ephron",
+          "verses": "11",
+          "quoted": true,
+          "text": "No, my lord. Listen to me. I give you the field, and I give you the cave that is in it. I give it to you in the presence of my people. Bury your dead."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "12-13",
+          "quoted": false,
+          "text": "Again Abraham bowed down before the people of the land and said to Ephron in their presence,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "13",
+          "quoted": true,
+          "text": "If you will please listen to me, I will pay you the price of the field. Accept it from me, so that I may bury my dead there."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14",
+          "quoted": false,
+          "text": "Ephron answered Abraham,"
+        },
+        {
+          "speaker": "ephron",
+          "verses": "15",
+          "quoted": true,
+          "text": "Listen to me, my lord. The land is worth four hundred shekels of silver, but what is that between you and me? Bury your dead."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-20",
+          "quoted": false,
+          "text": "Abraham agreed to Ephron’s terms and weighed out for him the price he had named in the hearing of the Hittites: four hundred shekels of silver, according to the standard of the merchants. So Ephron’s field at Machpelah near Mamre, the cave that was in it, and all the trees within the boundaries of the field were deeded over to Abraham’s possession in the presence of all the Hittites who had come to the gate of his city. After this, Abraham buried his wife Sarah in the cave of the field at Machpelah near Mamre (that is, Hebron) in the land of Canaan. So the field and its cave were deeded by the Hittites to Abraham as a burial site."
+        }
+      ]
+    },
+    {
+      "sceneId": "rebekah-at-the-well",
+      "passage": "Genesis 24:1-28",
+      "speakers": [
+        "narrator",
+        "abraham",
+        "rebekah",
+        "servant"
+      ],
+      "characters": {
+        "total": 3588,
+        "narrator": 1662,
+        "abraham": 727,
+        "rebekah": 235,
+        "servant": 964
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "By now Abraham was old and well along in years, and the LORD had blessed him in every way. So Abraham instructed the chief servant of his household, who managed all he owned,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "2-4",
+          "quoted": true,
+          "text": "Place your hand under my thigh, and I will have you swear by the LORD, the God of heaven and the God of earth, that you will not take a wife for my son from the daughters of the Canaanites among whom I am dwelling, but will go to my country and my kindred to take a wife for my son Isaac."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "The servant asked him,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "5",
+          "quoted": true,
+          "text": "What if the woman is unwilling to follow me to this land? Shall I then take your son back to the land from which you came?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "Abraham replied,"
+        },
+        {
+          "speaker": "abraham",
+          "verses": "6-8",
+          "quoted": true,
+          "text": "Make sure that you do not take my son back there. The LORD, the God of heaven, who brought me from my father’s house and my native land, who spoke to me and promised me on oath, saying, ‘To your offspring I will give this land’—He will send His angel before you so that you can take a wife for my son from there. And if the woman is unwilling to follow you, then you are released from this oath of mine. Only do not take my son back there."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9-11",
+          "quoted": false,
+          "text": "So the servant placed his hand under the thigh of his master Abraham and swore an oath to him concerning this matter. Then the servant took ten of his master’s camels and departed with all manner of good things from his master in hand. And he set out for Nahor’s hometown in Aram-naharaim. As evening approached, he made the camels kneel down near the well outside the town at the time when the women went out to draw water."
+        },
+        {
+          "speaker": "servant",
+          "verses": "12",
+          "quoted": true,
+          "text": "O LORD, God of my master Abraham,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "12",
+          "quoted": false,
+          "text": "he prayed,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "12-14",
+          "quoted": true,
+          "text": "please grant me success today, and show kindness to my master Abraham. Here I am, standing beside the spring, and the daughters of the townspeople are coming out to draw water. Now may it happen that the girl to whom I say, ‘Please let down your jar that I may drink,’ and who responds, ‘Drink, and I will water your camels as well’—let her be the one You have appointed for Your servant Isaac. By this I will know that You have shown kindness to my master."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "15-17",
+          "quoted": false,
+          "text": "Before the servant had finished praying, Rebekah came out with her jar on her shoulder. She was the daughter of Bethuel son of Milcah, the wife of Abraham’s brother Nahor. Now the girl was very beautiful, a virgin who had not had relations with any man. She went down to the spring, filled her jar, and came up again. So the servant ran to meet her and said,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "17",
+          "quoted": true,
+          "text": "Please let me have a little water from your jar."
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "18",
+          "quoted": true,
+          "text": "Drink, my lord,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18-19",
+          "quoted": false,
+          "text": "she replied, and she quickly lowered her jar to her hands and gave him a drink. After she had given him a drink, she said,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "19",
+          "quoted": true,
+          "text": "I will also draw water for your camels, until they have had enough to drink."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20-22",
+          "quoted": false,
+          "text": "And she quickly emptied her jar into the trough and ran back to the well to draw water, until she had drawn water for all his camels. Meanwhile, the man watched her silently to see whether or not the LORD had made his journey a success. And after the camels had finished drinking, he took out a gold ring weighing a beka, and two gold bracelets for her wrists weighing ten shekels."
+        },
+        {
+          "speaker": "servant",
+          "verses": "23",
+          "quoted": true,
+          "text": "Whose daughter are you?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "23",
+          "quoted": false,
+          "text": "he asked."
+        },
+        {
+          "speaker": "servant",
+          "verses": "23",
+          "quoted": true,
+          "text": "Please tell me, is there room in your father’s house for us to spend the night?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "24",
+          "quoted": false,
+          "text": "She replied,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "24",
+          "quoted": true,
+          "text": "I am the daughter of Bethuel, the son that Milcah bore to Nahor."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25",
+          "quoted": false,
+          "text": "Then she added,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "25",
+          "quoted": true,
+          "text": "We have plenty of straw and feed, as well as a place for you to spend the night."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "26-27",
+          "quoted": false,
+          "text": "Then the man bowed down and worshiped the LORD, saying,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "27",
+          "quoted": true,
+          "text": "Blessed be the LORD, the God of my master Abraham, who has not withheld His kindness and faithfulness from my master. As for me, the LORD has led me on the journey to the house of my master’s relatives."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "28",
+          "quoted": false,
+          "text": "The girl ran and told her mother’s household about these things."
+        }
+      ]
+    },
+    {
+      "sceneId": "rebekah-goes-to-isaac",
+      "passage": "Genesis 24:29-67",
+      "speakers": [
+        "narrator",
+        "family",
+        "laban",
+        "rebekah",
+        "servant"
+      ],
+      "characters": {
+        "total": 4817,
+        "narrator": 1800,
+        "family": 256,
+        "laban": 339,
+        "rebekah": 57,
+        "servant": 2365
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "29-30",
+          "quoted": false,
+          "text": "Now Rebekah had a brother named Laban, and he rushed out to the man at the spring. As soon as he saw the ring, and the bracelets on his sister’s wrists, and heard Rebekah’s words,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "30",
+          "quoted": true,
+          "text": "The man said this to me,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "30",
+          "quoted": false,
+          "text": "he went and found the man standing by the camels near the spring."
+        },
+        {
+          "speaker": "laban",
+          "verses": "31",
+          "quoted": true,
+          "text": "Come, you who are blessed by the LORD,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "said Laban."
+        },
+        {
+          "speaker": "laban",
+          "verses": "31",
+          "quoted": true,
+          "text": "Why are you standing out here? I have prepared the house and a place for the camels."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32-33",
+          "quoted": false,
+          "text": "So the man came to the house, and the camels were unloaded. Straw and feed were brought to the camels, and water to wash his feet and the feet of his companions. Then a meal was set before the man, but he said,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "33",
+          "quoted": true,
+          "text": "I will not eat until I have told you what I came to say."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "33",
+          "quoted": false,
+          "text": "So Laban said,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "33",
+          "quoted": true,
+          "text": "Please speak."
+        },
+        {
+          "speaker": "servant",
+          "verses": "34",
+          "quoted": true,
+          "text": "I am Abraham’s servant,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "34",
+          "quoted": false,
+          "text": "he replied."
+        },
+        {
+          "speaker": "servant",
+          "verses": "35-49",
+          "quoted": true,
+          "text": "The LORD has greatly blessed my master, and he has become rich. He has given him sheep and cattle, silver and gold, menservants and maidservants, camels and donkeys. My master’s wife Sarah has borne him a son in her old age, and my master has given him everything he owns. My master made me swear an oath and said, ‘You shall not take a wife for my son from the daughters of the Canaanites in whose land I dwell, but you shall go to my father’s house and to my kindred to take a wife for my son.’ Then I asked my master, ‘What if the woman will not come back with me?’ And he told me, ‘The LORD, before whom I have walked, will send His angel with you and make your journey a success, so that you may take a wife for my son from my kindred and from my father’s house. And when you go to my kindred, if they refuse to give her to you, then you will be released from my oath.’ So when I came to the spring today, I prayed: O LORD, God of my master Abraham, if only You would make my journey a success! Here I am, standing beside this spring. Now if a maiden comes out to draw water and I say to her, ‘Please let me drink a little water from your jar,’ and she replies, ‘Drink, and I will draw water for your camels as well,’ may she be the woman the LORD has appointed for my master’s son. And before I had finished praying in my heart, there was Rebekah coming out with her jar on her shoulder, and she went down to the spring and drew water. So I said to her, ‘Please give me a drink.’ She quickly lowered her jar from her shoulder and said, ‘Drink, and I will water your camels as well.’ So I drank, and she also watered the camels. Then I asked her, ‘Whose daughter are you?’ She replied, ‘The daughter of Bethuel son of Nahor, whom Milcah bore to him.’ So I put the ring on her nose and the bracelets on her wrists. Then I bowed down and worshiped the LORD; and I blessed the LORD, the God of my master Abraham, who led me on the right road to take the granddaughter of my master’s brother for his son. Now if you will show kindness and faithfulness to my master, tell me; but if not, let me know, so that I may go elsewhere."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "50",
+          "quoted": false,
+          "text": "Laban and Bethuel answered,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "50-51",
+          "quoted": true,
+          "text": "This is from the LORD; we have no choice in the matter. Rebekah is here before you. Take her and go, and let her become the wife of your master’s son, just as the LORD has decreed."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "52-54",
+          "quoted": false,
+          "text": "When Abraham’s servant heard their words, he bowed down to the ground before the LORD. Then he brought out jewels of silver and gold, and articles of clothing, and he gave them to Rebekah. He also gave precious gifts to her brother and her mother. Then he and the men with him ate and drank and spent the night there. When they got up the next morning, he said,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "54",
+          "quoted": true,
+          "text": "Send me on my way to my master."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "55",
+          "quoted": false,
+          "text": "But her brother and mother said,"
+        },
+        {
+          "speaker": "family",
+          "verses": "55",
+          "quoted": true,
+          "text": "Let the girl remain with us ten days or so. After that, she may go."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "56",
+          "quoted": false,
+          "text": "But he replied,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "56",
+          "quoted": true,
+          "text": "Do not delay me, since the LORD has made my journey a success. Send me on my way so that I may go to my master."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "57",
+          "quoted": false,
+          "text": "So they said,"
+        },
+        {
+          "speaker": "family",
+          "verses": "57",
+          "quoted": true,
+          "text": "We will call the girl and ask her opinion."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "58",
+          "quoted": false,
+          "text": "They called Rebekah and asked her,"
+        },
+        {
+          "speaker": "family",
+          "verses": "58",
+          "quoted": true,
+          "text": "Will you go with this man?"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "58",
+          "quoted": true,
+          "text": "I will go,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "58-60",
+          "quoted": false,
+          "text": "she replied. So they sent their sister Rebekah on her way, along with her nurse and Abraham’s servant and his men. And they blessed Rebekah and said to her,"
+        },
+        {
+          "speaker": "family",
+          "verses": "60",
+          "quoted": true,
+          "text": "Our sister, may you become the mother of thousands upon thousands. May your offspring possess the gates of their enemies."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "61-65",
+          "quoted": false,
+          "text": "Then Rebekah and her servant girls got ready, mounted the camels, and followed the man. So the servant took Rebekah and left. Now Isaac had just returned from Beer-lahai-roi, for he was living in the Negev. Early in the evening, Isaac went out to the field to meditate, and looking up, he saw the camels approaching. And when Rebekah looked up and saw Isaac, she got down from her camel and asked the servant,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "65",
+          "quoted": true,
+          "text": "Who is that man in the field coming to meet us?"
+        },
+        {
+          "speaker": "servant",
+          "verses": "65",
+          "quoted": true,
+          "text": "It is my master,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "65-67",
+          "quoted": false,
+          "text": "the servant answered. So she took her veil and covered herself. Then the servant told Isaac all that he had done. And Isaac brought her into the tent of his mother Sarah and took Rebekah as his wife. And Isaac loved her and was comforted after his mother’s death."
+        }
+      ]
+    },
+    {
+      "sceneId": "abrahams-rest",
+      "passage": "Genesis 25:1-18",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 1684,
+        "narrator": 1684
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-18",
+          "quoted": false,
+          "text": "Now Abraham had taken another wife, named Keturah, and she bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. Jokshan was the father of Sheba and Dedan. And the sons of Dedan were the Asshurites, the Letushites, and the Leummites. The sons of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All these were descendants of Keturah. Abraham left everything he owned to Isaac. But while he was still alive, Abraham gave gifts to the sons of his concubines and sent them away from his son Isaac to the land of the east. Abraham lived a total of 175 years. And at a ripe old age he breathed his last and died, old and contented, and was gathered to his people. His sons Isaac and Ishmael buried him in the cave of Machpelah near Mamre, in the field of Ephron son of Zohar the Hittite. This was the field that Abraham had bought from the Hittites. Abraham was buried there with his wife Sarah. After Abraham’s death, God blessed his son Isaac, who lived near Beer-lahai-roi. This is the account of Abraham’s son Ishmael, whom Hagar the Egyptian, Sarah’s maidservant, bore to Abraham. These are the names of the sons of Ishmael in the order of their birth: Nebaioth the firstborn of Ishmael, then Kedar, Adbeel, Mibsam, Mishma, Dumah, Massa, Hadad, Tema, Jetur, Naphish, and Kedemah. These were the sons of Ishmael, and these were their names by their villages and encampments—twelve princes of their tribes. Ishmael lived a total of 137 years. Then he breathed his last and died, and was gathered to his people. Ishmael’s descendants settled from Havilah to Shur, which is near the border of Egypt as you go toward Asshur. And they lived in hostility toward all their brothers."
+        }
+      ]
+    },
+    {
+      "sceneId": "two-brothers",
+      "passage": "Genesis 25:19-34",
+      "speakers": [
+        "narrator",
+        "esau",
+        "jacob",
+        "rebekah",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1710,
+        "narrator": 1361,
+        "esau": 111,
+        "jacob": 48,
+        "rebekah": 28,
+        "the_lord": 162
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "19-22",
+          "quoted": false,
+          "text": "This is the account of Abraham’s son Isaac. Abraham became the father of Isaac, and Isaac was forty years old when he married Rebekah, the daughter of Bethuel the Aramean from Paddan-aram and the sister of Laban the Aramean. Later, Isaac prayed to the LORD on behalf of his wife, because she was barren. And the LORD heard his prayer, and his wife Rebekah conceived. But the children inside her struggled with each other, and she said,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "22",
+          "quoted": true,
+          "text": "Why is this happening to me?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22-23",
+          "quoted": false,
+          "text": "So Rebekah went to inquire of the LORD, and He declared to her:"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "23",
+          "quoted": true,
+          "text": "Two nations are in your womb, and two peoples from within you will be separated; one people will be stronger than the other, and the older will serve the younger."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "24-30",
+          "quoted": false,
+          "text": "When her time came to give birth, there were indeed twins in her womb. The first one came out red, covered with hair like a fur coat; so they named him Esau. After this, his brother came out grasping Esau’s heel; so he was named Jacob. And Isaac was sixty years old when the twins were born. When the boys grew up, Esau became a skillful hunter, a man of the field, while Jacob was a quiet man who stayed at home. Because Isaac had a taste for wild game, he loved Esau; but Rebekah loved Jacob. One day, while Jacob was cooking some stew, Esau came in from the field and was famished. He said to Jacob,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "30",
+          "quoted": true,
+          "text": "Let me eat some of that red stew, for I am famished."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "30",
+          "quoted": false,
+          "text": "(That is why he was also called Edom.)"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "31",
+          "quoted": true,
+          "text": "First sell me your birthright,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "Jacob replied."
+        },
+        {
+          "speaker": "esau",
+          "verses": "32",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32",
+          "quoted": false,
+          "text": "said Esau,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "32",
+          "quoted": true,
+          "text": "I am about to die, so what good is a birthright to me?"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "33",
+          "quoted": true,
+          "text": "Swear to me first,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "33-34",
+          "quoted": false,
+          "text": "Jacob said. So Esau swore to Jacob and sold him the birthright. Then Jacob gave some bread and lentil stew to Esau, who ate and drank and then got up and went away. Thus Esau despised his birthright."
+        }
+      ]
+    }
+  ]
+}

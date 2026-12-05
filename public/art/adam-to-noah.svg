@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Family tree from Adam to Noah, Genesis 5">
+<defs>
+  <linearGradient id="dusk" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c27a"/><stop offset="0.45" stop-color="#d9c9a0"/><stop offset="1" stop-color="#7fa6a0"/>
+  </linearGradient>
+  <linearGradient id="parch" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f3e6cc"/><stop offset="1" stop-color="#e6d5b0"/>
+  </linearGradient>
+  <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#3b2f25" stop-opacity="0.28"/>
+  </radialGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#fff3c4" stop-opacity="0.95"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#parch)"/>
+<rect width="1280" height="150" fill="url(#dusk)" opacity="0.85"/>
+<path d="M0 130 C 180 95, 330 120, 470 104 S 800 80, 960 110 S 1180 96, 1280 112 L1280 170 L0 170 Z" fill="#8c9a6b" opacity="0.55"/>
+<path d="M0 150 C 220 126, 420 150, 640 134 S 1040 128, 1280 146 L1280 186 L0 186 Z" fill="#6f7f56" opacity="0.5"/>
+<text x="64" y="76" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="46" font-weight="700" fill="#3b2f25">Adam to Noah</text>
+<text x="66" y="112" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="24" fill="#3b2f25" opacity="0.8">Genesis 5 · ten generations · years lived</text>
+<path d="M150 300 L1130 300 C 1250 300, 1250 500, 1130 500 L150 500" fill="none" stroke="#8c9a6b" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+<path d="M150 300 L1130 300 C 1250 300, 1250 500, 1130 500 L150 500" fill="none" stroke="#6f7f56" stroke-width="3" stroke-dasharray="2 22" stroke-linecap="round"/>
+<circle cx="150" cy="300" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="150" cy="300" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="150" y="296" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Adam</text>
+<text x="150" y="330" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">930 yrs</text>
+<circle cx="395" cy="300" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="395" cy="300" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="395" y="296" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Seth</text>
+<text x="395" y="330" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">912 yrs</text>
+<circle cx="640" cy="300" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="640" cy="300" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="640" y="296" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Enosh</text>
+<text x="640" y="330" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">905 yrs</text>
+<circle cx="885" cy="300" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="885" cy="300" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="885" y="296" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Kenan</text>
+<text x="885" y="330" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">910 yrs</text>
+<circle cx="1130" cy="300" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="1130" cy="300" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="1130" y="296" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="24" font-weight="700" fill="#3b2f25">Mahalalel</text>
+<text x="1130" y="330" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">895 yrs</text>
+<circle cx="1130" cy="500" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="1130" cy="500" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="1130" y="496" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Jared</text>
+<text x="1130" y="530" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">962 yrs</text>
+<circle cx="885" cy="500" r="108" fill="url(#glow)"/>
+<circle cx="885" cy="500" r="70" fill="#fbf4e1" stroke="#2f6f6a" stroke-width="7"/>
+<circle cx="885" cy="500" r="60" fill="none" stroke="#2f6f6a" stroke-width="1.5" opacity="0.6"/>
+<text x="885" y="496" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Enoch</text>
+<text x="885" y="530" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">365 yrs</text>
+<text x="885" y="596" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="20" font-style="italic" fill="#2f6f6a">walked with God</text>
+<circle cx="640" cy="500" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="640" cy="500" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="640" y="496" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="24" font-weight="700" fill="#3b2f25">Methuselah</text>
+<text x="640" y="530" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">969 yrs</text>
+<circle cx="395" cy="500" r="70" fill="#fbf4e1" stroke="#c9a24a" stroke-width="7"/>
+<circle cx="395" cy="500" r="60" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity="0.6"/>
+<text x="395" y="496" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Lamech</text>
+<text x="395" y="530" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">777 yrs</text>
+<circle cx="150" cy="500" r="70" fill="#fbf4e1" stroke="#a5502e" stroke-width="7"/>
+<circle cx="150" cy="500" r="60" fill="none" stroke="#a5502e" stroke-width="1.5" opacity="0.6"/>
+<text x="150" y="496" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="30" font-weight="700" fill="#3b2f25">Noah</text>
+<text x="150" y="530" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="22" fill="#6e5e4c">sons at 500</text>
+<path d="M150 570 C 150 605, 110 600, 110 628" fill="none" stroke="#8c9a6b" stroke-width="6" stroke-linecap="round"/>
+<rect x="36" y="628" width="148" height="52" rx="26" fill="#fbf4e1" stroke="#c9a24a" stroke-width="4"/>
+<text x="110" y="663" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="25" font-weight="700" fill="#3b2f25">Shem</text>
+<path d="M150 570 C 150 605, 285 600, 285 628" fill="none" stroke="#8c9a6b" stroke-width="6" stroke-linecap="round"/>
+<rect x="211" y="628" width="148" height="52" rx="26" fill="#fbf4e1" stroke="#c9a24a" stroke-width="4"/>
+<text x="285" y="663" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="25" font-weight="700" fill="#3b2f25">Ham</text>
+<path d="M150 570 C 150 605, 460 600, 460 628" fill="none" stroke="#8c9a6b" stroke-width="6" stroke-linecap="round"/>
+<rect x="386" y="628" width="148" height="52" rx="26" fill="#fbf4e1" stroke="#c9a24a" stroke-width="4"/>
+<text x="460" y="663" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="25" font-weight="700" fill="#3b2f25">Japheth</text>
+<text x="1216" y="700" text-anchor="end" font-family="Georgia, 'Palatino Linotype', Palatino, serif" font-size="18" fill="#6e5e4c">Ages from the Berean Standard Bible, Genesis 5</text>
+<rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

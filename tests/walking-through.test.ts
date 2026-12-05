@@ -1,0 +1,139 @@
+import { describe, expect, it } from "vitest";
+import fs from "node:fs";
+import path from "node:path";
+import { getRawBookIndex, walkingThroughTitle, type BookIndex } from "@/lib/books";
+
+const root = path.resolve(__dirname, "..");
+const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
+
+function bookDataFiles(): { slug: string; name: string }[] {
+  const dir = path.join(root, "src/data/books");
+  return fs
+    .readdirSync(dir)
+    .filter((name) => name.endsWith(".json"))
+    .map((file) => {
+      const data = JSON.parse(fs.readFileSync(path.join(dir, file), "utf8")) as {
+        slug: string;
+        name: string;
+      };
+      return { slug: data.slug, name: data.name };
+    });
+}
+
+describe("Walking through [Book] heading", () => {
+  it("builds the heading from each book's display name in book data", () => {
+    const books = bookDataFiles();
+    expect(books.map((b) => b.slug).sort()).toEqual(
+      [
+        "genesis",
+        "exodus",
+        "leviticus",
+        "numbers",
+        "deuteronomy",
+        "joshua",
+        "judges",
+        "ruth",
+        "1-samuel",
+        "2-samuel",
+        "1-kings",
+        "john",
+        "luke",
+      ].sort(),
+    );
+    for (const book of books) {
+      expect(walkingThroughTitle(book.name)).toBe(`Walking through ${book.name}`);
+    }
+    expect(walkingThroughTitle("Genesis")).toBe("Walking through Genesis");
+    expect(walkingThroughTitle("John")).toBe("Walking through John");
+    expect(walkingThroughTitle("Exodus")).toBe("Walking through Exodus");
+    expect(walkingThroughTitle("Luke")).toBe("Walking through Luke");
+    expect(walkingThroughTitle("1 Kings")).toBe("Walking through 1 Kings");
+  });
+
+  it("uses only the book name, with no chapter number", () => {
+    expect(walkingThroughTitle("Genesis")).not.toMatch(/Chapter/);
+    const helper = src("src/lib/walkingThrough.ts");
+    expect(helper).toContain("Walking through ${bookName}");
+    expect(helper).not.toMatch(/chapter/i);
+    const component = src("src/components/book/WalkingThrough.tsx");
+    expect(component).toContain("walkingThroughTitle(bookName)");
+    expect(component).not.toMatch(/Chapter \${/);
+    expect(component).not.toMatch(/Chapter \{/);
+  });
+
+  it("uses live book names on indexed hubs so new books pick the heading up automatically", () => {
+    const indexed = ["genesis", "exodus", "leviticus", "ruth", "john", "luke"]
+      .map((slug) => getRawBookIndex(slug))
+      .filter((b): b is BookIndex => Boolean(b));
+    expect(indexed).toHaveLength(6);
+    for (const book of indexed) {
+      expect(walkingThroughTitle(book.name)).toBe(`Walking through ${book.name}`);
+    }
+  });
+
+  it("places the line under the Emmaus tagline in the site header, not in the at-a-glance box", () => {
+    const layout = src("src/app/layout.tsx");
+    const header = layout.slice(layout.indexOf("<header"), layout.indexOf("</header>"));
+    expect(header).toContain('className="logo-name">Emmaus<');
+    expect(header).toContain('className="logo-tagline">A Journey with God<');
+    expect(header).toContain("<HeaderWalkingThrough");
+    expect(header.indexOf('className="logo-tagline">A Journey with God<')).toBeLessThan(
+      header.indexOf("<HeaderWalkingThrough"),
+    );
+    expect(header).toContain('className="brand"');
+    expect(header.indexOf('className="brand"')).toBeLessThan(header.indexOf('className="logo"'));
+
+    const hub = src("src/app/book/[slug]/page.tsx");
+    const chapter = src("src/app/book/[slug]/[chapter]/page.tsx");
+    expect(hub).toContain("<SetWalkingThrough bookName={book.name} />");
+    expect(chapter).toContain("<SetWalkingThrough bookName={index.name} />");
+    expect(hub).not.toContain("WalkingThroughHeading");
+    expect(chapter).not.toContain("WalkingThroughHeading");
+    expect(hub.slice(hub.indexOf("hub-hero-band"), hub.indexOf("BookGlance"))).not.toContain(
+      "WalkingThrough",
+    );
+    expect(hub.slice(hub.indexOf("BookGlance"))).not.toContain("WalkingThroughHeading");
+    expect(chapter).not.toMatch(/WalkingThroughHeading|logo-walking/);
+  });
+
+  it("does not show the line on non-book pages", () => {
+    expect(src("src/app/page.tsx")).not.toContain("SetWalkingThrough");
+    expect(src("src/app/collection/page.tsx")).not.toContain("SetWalkingThrough");
+    expect(src("src/app/quizzes/page.tsx")).not.toContain("SetWalkingThrough");
+    expect(src("src/app/scene/[id]/page.tsx")).not.toContain("SetWalkingThrough");
+  });
+
+  it("styles the header line large enough to read, including night mode", () => {
+    const css = src("src/app/globals.css");
+    expect(css).toMatch(/\.topbar \.logo-walking \{[\s\S]*?font-family: var\(--font-emmaus-display\)/);
+    expect(css).toMatch(/\.topbar \.logo-walking \{[\s\S]*?font-size: clamp\(0\.98rem, 0\.27vw \+ 0\.93rem, 1\.15rem\)/);
+    expect(css).toMatch(/\.topbar \.logo-walking \{[\s\S]*?font-style: italic/);
+    expect(css).toMatch(/\.topbar \.logo-walking \{[\s\S]*?opacity: 0\.92/);
+    expect(css).toMatch(/\.topbar \.logo-walking \{[\s\S]*?text-transform: none/);
+    expect(css).toMatch(
+      /html\[data-palette="night"\] \.topbar \.logo-walking,\s*html\[data-theme="night"\] \.topbar \.logo-walking \{[\s\S]*?color: #ecd9a6/,
+    );
+  });
+});
+
+describe("Journey tagline leftovers", () => {
+  it("leaves scripture and reflection 'walk with God' wording unchanged", () => {
+    const genesis = src("src/data/books/genesis.json");
+    const reflections = src("src/data/reflections/genesis.json");
+    const leviticus = src("src/data/books/leviticus.json");
+    expect(genesis).toContain(
+      "Enoch walked with God. What do you think it looks like to walk with God every day?",
+    );
+    expect(reflections).toContain("Abraham’s long walk with God");
+    expect(leviticus).toContain("who makes a way for us to walk with God.");
+    expect(leviticus).toContain("Where do you most want to walk with God?");
+  });
+
+  it("does not keep the old tagline in UI, metadata, or the readme", () => {
+    const files = ["src/app/layout.tsx", "src/app/page.tsx", "README.md"];
+    for (const rel of files) {
+      expect(src(rel)).not.toContain("A Walk with God");
+      expect(src(rel)).not.toMatch(/a walk with God/i);
+    }
+  });
+});

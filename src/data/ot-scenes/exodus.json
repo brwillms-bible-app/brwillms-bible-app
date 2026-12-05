@@ -1,0 +1,638 @@
+{
+  "_note": "Playable Exodus scene rows (scenes.json shape).",
+  "scenes": [
+    {
+      "id": "exodus-israel-in-egypt",
+      "book": "Exodus",
+      "title": "Israel in Egypt",
+      "passage": "Exodus 1:1-22",
+      "image": "/art/exodus/exodus-israel-in-egypt.jpg",
+      "duration": 146,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-birth-of-moses",
+      "book": "Exodus",
+      "title": "The Birth of Moses",
+      "passage": "Exodus 2:1-10",
+      "image": "/art/exodus/exodus-the-birth-of-moses.jpg",
+      "duration": 85,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-moses-flees-to-midian",
+      "book": "Exodus",
+      "title": "Moses Flees to Midian",
+      "passage": "Exodus 2:11-25",
+      "image": "/art/exodus/exodus-moses-flees-to-midian.jpg",
+      "duration": 119,
+      "mapId": "exodus-egypt",
+      "palette": "clay",
+      "mapRoute": "exodus-egypt-to-midian"
+    },
+    {
+      "id": "exodus-the-burning-bush",
+      "book": "Exodus",
+      "title": "The Burning Bush",
+      "passage": "Exodus 3:1-22",
+      "image": "/art/exodus/exodus-the-burning-bush.jpg",
+      "duration": 233,
+      "mapId": "exodus-sinai",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-signs-for-moses",
+      "book": "Exodus",
+      "title": "Signs for Moses",
+      "passage": "Exodus 4:1-17",
+      "image": "/art/exodus/exodus-signs-for-moses.jpg",
+      "duration": 147,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-moses-returns-to-egypt",
+      "book": "Exodus",
+      "title": "Moses Returns to Egypt",
+      "passage": "Exodus 4:18-31",
+      "image": "/art/exodus/exodus-moses-returns-to-egypt.jpg",
+      "duration": 116,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-bricks-without-straw",
+      "book": "Exodus",
+      "title": "Bricks without Straw",
+      "passage": "Exodus 5:1-23",
+      "image": "/art/exodus/exodus-bricks-without-straw.jpg",
+      "duration": 193,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-i-am-the-lord",
+      "book": "Exodus",
+      "title": "I Am the LORD",
+      "passage": "Exodus 6:1-13",
+      "image": "/art/exodus/exodus-i-am-the-lord.jpg",
+      "duration": 111,
+      "mapId": "exodus-egypt",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-family-of-moses-and-aaron",
+      "book": "Exodus",
+      "title": "The Family of Moses and Aaron",
+      "passage": "Exodus 6:14-30",
+      "image": "/art/exodus/exodus-the-family-of-moses-and-aaron.jpg",
+      "duration": 114,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-aaron-before-pharaoh",
+      "book": "Exodus",
+      "title": "Aaron before Pharaoh",
+      "passage": "Exodus 7:1-13",
+      "image": "/art/exodus/exodus-aaron-before-pharaoh.jpg",
+      "duration": 98,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-nile-turned-to-blood",
+      "book": "Exodus",
+      "title": "The Nile Turned to Blood",
+      "passage": "Exodus 7:14-25",
+      "image": "/art/exodus/exodus-the-nile-turned-to-blood.jpg",
+      "duration": 120,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-plague-of-frogs",
+      "book": "Exodus",
+      "title": "The Plague of Frogs",
+      "passage": "Exodus 8:1-15",
+      "image": "/art/exodus/exodus-the-plague-of-frogs.jpg",
+      "duration": 130,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-gnats-and-flies",
+      "book": "Exodus",
+      "title": "Gnats and Flies",
+      "passage": "Exodus 8:16-32",
+      "image": "/art/exodus/exodus-gnats-and-flies.jpg",
+      "duration": 174,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-livestock-and-boils",
+      "book": "Exodus",
+      "title": "Livestock and Boils",
+      "passage": "Exodus 9:1-12",
+      "image": "/art/exodus/exodus-livestock-and-boils.jpg",
+      "duration": 100,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-plague-of-hail",
+      "book": "Exodus",
+      "title": "The Plague of Hail",
+      "passage": "Exodus 9:13-35",
+      "image": "/art/exodus/exodus-the-plague-of-hail.jpg",
+      "duration": 208,
+      "mapId": "exodus-egypt",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-plague-of-locusts",
+      "book": "Exodus",
+      "title": "The Plague of Locusts",
+      "passage": "Exodus 10:1-20",
+      "image": "/art/exodus/exodus-the-plague-of-locusts.jpg",
+      "duration": 203,
+      "mapId": "exodus-egypt",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-plague-of-darkness",
+      "book": "Exodus",
+      "title": "The Plague of Darkness",
+      "passage": "Exodus 10:21-29",
+      "image": "/art/exodus/exodus-the-plague-of-darkness.jpg",
+      "duration": 72,
+      "mapId": "exodus-egypt",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-final-plague-announced",
+      "book": "Exodus",
+      "title": "The Final Plague Announced",
+      "passage": "Exodus 11:1-10",
+      "image": "/art/exodus/exodus-the-final-plague-announced.jpg",
+      "duration": 100,
+      "mapId": "exodus-egypt",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-passover",
+      "book": "Exodus",
+      "title": "The Passover",
+      "passage": "Exodus 12:1-28",
+      "image": "/art/exodus/exodus-the-passover.jpg",
+      "duration": 263,
+      "mapId": "exodus-egypt",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-exodus",
+      "book": "Exodus",
+      "title": "The Exodus",
+      "passage": "Exodus 12:29-42",
+      "image": "/art/exodus/exodus-the-exodus.jpg",
+      "duration": 131,
+      "mapId": "exodus-wilderness",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-passover-statute",
+      "book": "Exodus",
+      "title": "The Passover Statute",
+      "passage": "Exodus 12:43-51",
+      "image": "/art/exodus/exodus-the-passover-statute.jpg",
+      "duration": 64,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-consecrate-the-firstborn",
+      "book": "Exodus",
+      "title": "Consecrate the Firstborn",
+      "passage": "Exodus 13:1-16",
+      "image": "/art/exodus/exodus-consecrate-the-firstborn.jpg",
+      "duration": 148,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-pillars-of-cloud-and-fire",
+      "book": "Exodus",
+      "title": "The Pillars of Cloud and Fire",
+      "passage": "Exodus 13:17-22",
+      "image": "/art/exodus/exodus-the-pillars-of-cloud-and-fire.jpg",
+      "duration": 61,
+      "mapId": "exodus-wilderness",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-pursued-to-the-sea",
+      "book": "Exodus",
+      "title": "Pursued to the Sea",
+      "passage": "Exodus 14:1-14",
+      "image": "/art/exodus/exodus-pursued-to-the-sea.jpg",
+      "duration": 126,
+      "mapId": "exodus-wilderness",
+      "palette": "clay",
+      "mapRoute": "exodus-rameses-to-the-sea"
+    },
+    {
+      "id": "exodus-through-the-sea",
+      "book": "Exodus",
+      "title": "Through the Sea",
+      "passage": "Exodus 14:15-31",
+      "image": "/art/exodus/exodus-through-the-sea.jpg",
+      "duration": 162,
+      "mapId": "exodus-wilderness",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-song-of-the-sea",
+      "book": "Exodus",
+      "title": "The Song of the Sea",
+      "passage": "Exodus 15:1-21",
+      "image": "/art/exodus/exodus-the-song-of-the-sea.jpg",
+      "duration": 165,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-waters-of-marah",
+      "book": "Exodus",
+      "title": "The Waters of Marah",
+      "passage": "Exodus 15:22-27",
+      "image": "/art/exodus/exodus-the-waters-of-marah.jpg",
+      "duration": 63,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-manna-and-quail",
+      "book": "Exodus",
+      "title": "Manna and Quail",
+      "passage": "Exodus 16:1-36",
+      "image": "/art/exodus/exodus-manna-and-quail.jpg",
+      "duration": 316,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-water-from-the-rock",
+      "book": "Exodus",
+      "title": "Water from the Rock",
+      "passage": "Exodus 17:1-7",
+      "image": "/art/exodus/exodus-water-from-the-rock.jpg",
+      "duration": 73,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-amalek-defeated",
+      "book": "Exodus",
+      "title": "Amalek Defeated",
+      "passage": "Exodus 17:8-16",
+      "image": "/art/exodus/exodus-amalek-defeated.jpg",
+      "duration": 71,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-jethros-counsel",
+      "book": "Exodus",
+      "title": "Jethro’s Counsel",
+      "passage": "Exodus 18:1-27",
+      "image": "/art/exodus/exodus-jethros-counsel.jpg",
+      "duration": 240,
+      "mapId": "exodus-wilderness",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-at-mount-sinai",
+      "book": "Exodus",
+      "title": "At Mount Sinai",
+      "passage": "Exodus 19:1-25",
+      "image": "/art/exodus/exodus-at-mount-sinai.jpg",
+      "duration": 226,
+      "mapId": "exodus-sinai",
+      "palette": "night",
+      "mapRoute": "exodus-sea-to-sinai"
+    },
+    {
+      "id": "exodus-the-ten-commandments",
+      "book": "Exodus",
+      "title": "The Ten Commandments",
+      "passage": "Exodus 20:1-21",
+      "image": "/art/exodus/exodus-the-ten-commandments.jpg",
+      "duration": 143,
+      "mapId": "exodus-sinai",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-altar-of-earth",
+      "book": "Exodus",
+      "title": "The Altar of Earth",
+      "passage": "Exodus 20:22-26",
+      "image": "/art/exodus/exodus-the-altar-of-earth.jpg",
+      "duration": 47,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-ordinances-for-israel",
+      "book": "Exodus",
+      "title": "Ordinances for Israel",
+      "passage": "Exodus 21:1-36",
+      "image": "/art/exodus/exodus-ordinances-for-israel.jpg",
+      "duration": 283,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-laws-of-restitution",
+      "book": "Exodus",
+      "title": "Laws of Restitution",
+      "passage": "Exodus 22:1-31",
+      "image": "/art/exodus/exodus-laws-of-restitution.jpg",
+      "duration": 257,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-justice-and-the-feasts",
+      "book": "Exodus",
+      "title": "Justice and the Feasts",
+      "passage": "Exodus 23:1-33",
+      "image": "/art/exodus/exodus-justice-and-the-feasts.jpg",
+      "duration": 274,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-covenant-confirmed",
+      "book": "Exodus",
+      "title": "The Covenant Confirmed",
+      "passage": "Exodus 24:1-18",
+      "image": "/art/exodus/exodus-the-covenant-confirmed.jpg",
+      "duration": 153,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-offerings-for-the-sanctuary",
+      "book": "Exodus",
+      "title": "Offerings for the Sanctuary",
+      "passage": "Exodus 25:1-40",
+      "image": "/art/exodus/exodus-offerings-for-the-sanctuary.jpg",
+      "duration": 253,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-tabernacle",
+      "book": "Exodus",
+      "title": "The Tabernacle",
+      "passage": "Exodus 26:1-37",
+      "image": "/art/exodus/exodus-the-tabernacle.jpg",
+      "duration": 255,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-altar-and-the-courtyard",
+      "book": "Exodus",
+      "title": "The Altar and the Courtyard",
+      "passage": "Exodus 27:1-21",
+      "image": "/art/exodus/exodus-the-altar-and-the-courtyard.jpg",
+      "duration": 171,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-ephod-and-breastpiece",
+      "book": "Exodus",
+      "title": "The Ephod and the Breastpiece",
+      "passage": "Exodus 28:1-30",
+      "image": "/art/exodus/exodus-the-ephod-and-breastpiece.jpg",
+      "duration": 247,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-robe-and-the-plate",
+      "book": "Exodus",
+      "title": "The Robe and the Plate",
+      "passage": "Exodus 28:31-43",
+      "image": "/art/exodus/exodus-the-robe-and-the-plate.jpg",
+      "duration": 110,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-consecration-of-the-priests",
+      "book": "Exodus",
+      "title": "The Consecration of the Priests",
+      "passage": "Exodus 29:1-28",
+      "image": "/art/exodus/exodus-the-consecration-of-the-priests.jpg",
+      "duration": 238,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-daily-offerings",
+      "book": "Exodus",
+      "title": "The Daily Offerings",
+      "passage": "Exodus 29:29-46",
+      "image": "/art/exodus/exodus-the-daily-offerings.jpg",
+      "duration": 149,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-incense-altar-and-the-oil",
+      "book": "Exodus",
+      "title": "The Incense Altar and the Oil",
+      "passage": "Exodus 30:1-38",
+      "image": "/art/exodus/exodus-the-incense-altar-and-the-oil.jpg",
+      "duration": 280,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-bezalel-and-the-sabbath",
+      "book": "Exodus",
+      "title": "Bezalel and the Sabbath",
+      "passage": "Exodus 31:1-18",
+      "image": "/art/exodus/exodus-bezalel-and-the-sabbath.jpg",
+      "duration": 140,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-golden-calf",
+      "book": "Exodus",
+      "title": "The Golden Calf",
+      "passage": "Exodus 32:1-14",
+      "image": "/art/exodus/exodus-the-golden-calf.jpg",
+      "duration": 152,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-moses-breaks-the-tablets",
+      "book": "Exodus",
+      "title": "Moses Breaks the Tablets",
+      "passage": "Exodus 32:15-35",
+      "image": "/art/exodus/exodus-moses-breaks-the-tablets.jpg",
+      "duration": 184,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-tent-of-meeting",
+      "book": "Exodus",
+      "title": "The Tent of Meeting",
+      "passage": "Exodus 33:1-11",
+      "image": "/art/exodus/exodus-the-tent-of-meeting.jpg",
+      "duration": 114,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-show-me-your-glory",
+      "book": "Exodus",
+      "title": "Show Me Your Glory",
+      "passage": "Exodus 33:12-23",
+      "image": "/art/exodus/exodus-show-me-your-glory.jpg",
+      "duration": 98,
+      "mapId": "exodus-sinai",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-new-tablets",
+      "book": "Exodus",
+      "title": "The New Tablets",
+      "passage": "Exodus 34:1-28",
+      "image": "/art/exodus/exodus-the-new-tablets.jpg",
+      "duration": 277,
+      "mapId": "exodus-sinai",
+      "palette": "night"
+    },
+    {
+      "id": "exodus-the-shining-face-of-moses",
+      "book": "Exodus",
+      "title": "The Shining Face of Moses",
+      "passage": "Exodus 34:29-35",
+      "image": "/art/exodus/exodus-the-shining-face-of-moses.jpg",
+      "duration": 63,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-offerings-for-the-tabernacle",
+      "book": "Exodus",
+      "title": "Offerings for the Tabernacle",
+      "passage": "Exodus 35:1-29",
+      "image": "/art/exodus/exodus-offerings-for-the-tabernacle.jpg",
+      "duration": 213,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-bezalel-and-oholiab",
+      "book": "Exodus",
+      "title": "Bezalel and Oholiab",
+      "passage": "Exodus 35:30-35",
+      "image": "/art/exodus/exodus-bezalel-and-oholiab.jpg",
+      "duration": 47,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-more-than-enough",
+      "book": "Exodus",
+      "title": "More than Enough",
+      "passage": "Exodus 36:1-7",
+      "image": "/art/exodus/exodus-more-than-enough.jpg",
+      "duration": 70,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-making-the-tabernacle",
+      "book": "Exodus",
+      "title": "Making the Tabernacle",
+      "passage": "Exodus 36:8-38",
+      "image": "/art/exodus/exodus-making-the-tabernacle.jpg",
+      "duration": 207,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-ark-table-and-lampstand",
+      "book": "Exodus",
+      "title": "The Ark, the Table, and the Lampstand",
+      "passage": "Exodus 37:1-29",
+      "image": "/art/exodus/exodus-the-ark-table-and-lampstand.jpg",
+      "duration": 192,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-altar-basin-and-courtyard",
+      "book": "Exodus",
+      "title": "The Altar, the Basin, and the Courtyard",
+      "passage": "Exodus 38:1-31",
+      "image": "/art/exodus/exodus-the-altar-basin-and-courtyard.jpg",
+      "duration": 253,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-holy-garments-made",
+      "book": "Exodus",
+      "title": "The Holy Garments Made",
+      "passage": "Exodus 39:1-21",
+      "image": "/art/exodus/exodus-the-holy-garments-made.jpg",
+      "duration": 179,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-work-completed",
+      "book": "Exodus",
+      "title": "The Work Completed",
+      "passage": "Exodus 39:22-43",
+      "image": "/art/exodus/exodus-the-work-completed.jpg",
+      "duration": 162,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-tabernacle-set-up",
+      "book": "Exodus",
+      "title": "The Tabernacle Set Up",
+      "passage": "Exodus 40:1-33",
+      "image": "/art/exodus/exodus-the-tabernacle-set-up.jpg",
+      "duration": 220,
+      "mapId": "exodus-sinai",
+      "palette": "clay"
+    },
+    {
+      "id": "exodus-the-glory-fills-the-tabernacle",
+      "book": "Exodus",
+      "title": "The Glory Fills the Tabernacle",
+      "passage": "Exodus 40:34-38",
+      "image": "/art/exodus/exodus-the-glory-fills-the-tabernacle.jpg",
+      "duration": 45,
+      "mapId": "exodus-sinai",
+      "palette": "night"
+    }
+  ]
+}

@@ -4,8 +4,9 @@ import type { ParsedPassage } from "@/lib/bible/reference";
  * Pluggable Scripture provider. The app talks only to /api/passage, which picks the active
  * provider from the SCRIPTURE_PROVIDER env var (default "bsb").
  *
- *  - "bsb": Berean Standard Bible STUB (public domain). Ships Genesis 12:1-9 only; other
- *           references return clearly marked placeholder text. Audio: "coming soon".
+ *  - "bsb": Berean Standard Bible (public domain). Ships official Genesis 1:1–10:32 plus
+ *           the earlier Genesis 12:1-9 excerpt. Other references return clearly marked
+ *           placeholder text. Audio: "coming soon".
  *  - "esv": Crossway ESV API (optional). Live-only, never cached, strict request limits,
  *           mandatory copyright notice. Requires ESV_API_KEY on the server.
  *

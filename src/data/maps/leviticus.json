@@ -1,0 +1,227 @@
+{
+  "_note": "Leviticus map panels and routes. Coordinates follow the Exodus Sinai traditional sites (Jebel Musa / er-Raha plain) so the two books can be reconciled at integration. Locations are approximate; traditional sites in the southern Sinai are shown, and other locations are proposed.",
+  "maps": {
+    "leviticus-sinai-camp": {
+      "title": "The Camp at Mount Sinai",
+      "context": "The whole book of Leviticus is set while Israel is camped before Mount Sinai (Leviticus 27:34). Traditional sites in the southern Sinai are shown; other locations are proposed. Dates and the exact mountain are debated.",
+      "center": [
+        33.95,
+        28.58
+      ],
+      "zoom": 10.4,
+      "focusPlaces": [
+        "Mount Sinai",
+        "The camp of Israel",
+        "The Tent of Meeting"
+      ],
+      "places": [
+        {
+          "name": "Mount Sinai",
+          "lng": 33.975,
+          "lat": 28.539,
+          "note": "Cloud, fire, and the voice of the LORD",
+          "x": 88.0,
+          "y": 88.0
+        },
+        {
+          "name": "The camp of Israel",
+          "lng": 33.96,
+          "lat": 28.565,
+          "note": "Israel camped in front of the mountain",
+          "x": 59.5,
+          "y": 48.4
+        },
+        {
+          "name": "The Tent of Meeting",
+          "lng": 33.955,
+          "lat": 28.575,
+          "note": "In the midst of the camp, where the LORD called to Moses",
+          "x": 50.0,
+          "y": 33.2
+        },
+        {
+          "name": "The altar at the entrance",
+          "lng": 33.958,
+          "lat": 28.572,
+          "note": "Offerings are brought to the entrance of the tent",
+          "x": 56.0,
+          "y": 40.0
+        },
+        {
+          "name": "Outside the camp",
+          "lng": 33.93,
+          "lat": 28.6,
+          "note": "The scapegoat and the assembly for the blasphemer",
+          "x": 22.0,
+          "y": 16.0
+        }
+      ]
+    },
+    "leviticus-region": {
+      "title": "From Egypt to Canaan, around Sinai",
+      "context": "The whole book of Leviticus is set while Israel is camped before Mount Sinai (Leviticus 27:34). This wider view shows the traditional southern Sinai in its setting, with Egypt to the west, Midian to the east, and southern Canaan to the north. Traditional sites are shown; the exact mountain is debated, and other locations are proposed.",
+      "center": [
+        33.4,
+        29.7
+      ],
+      "zoom": 5.8,
+      "focusPlaces": [
+        "Egypt (Memphis)",
+        "Mount Sinai",
+        "Beersheba"
+      ],
+      "places": [
+        {
+          "name": "Egypt (Memphis)",
+          "lng": 31.25,
+          "lat": 29.85,
+          "note": "An old royal city of Egypt, west of Sinai."
+        },
+        {
+          "name": "Goshen (eastern Delta)",
+          "lng": 31.85,
+          "lat": 30.62,
+          "note": "Where Israel had lived in Egypt before the exodus."
+        },
+        {
+          "name": "Red Sea (Yam Suph, possible area)",
+          "lng": 32.55,
+          "lat": 30.2,
+          "note": "The sea Israel crossed (Exodus 14); the exact place is debated."
+        },
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.35,
+          "lat": 28.95,
+          "note": "The wilderness around the mountain where Israel camped."
+        },
+        {
+          "name": "Mount Sinai",
+          "lng": 33.975,
+          "lat": 28.539,
+          "note": "Traditional site (Jebel Musa). The LORD called to Moses here (Leviticus 27:34)."
+        },
+        {
+          "name": "Midian",
+          "lng": 35.1,
+          "lat": 28.4,
+          "note": "East of the Gulf of Aqaba, where Moses had lived with Jethro."
+        },
+        {
+          "name": "Beersheba",
+          "lng": 34.78,
+          "lat": 31.25,
+          "note": "A southern town in Canaan, north of the wilderness."
+        }
+      ]
+    },
+    "leviticus-sinai": {
+      "title": "The Wilderness of Sinai",
+      "context": "Israel camped before Mount Sinai for the whole book of Leviticus. Traditional sites in the southern Sinai are shown, including the plain in front of the mountain. Other locations are proposed, and the exact mountain is debated.",
+      "center": [
+        33.85,
+        28.7
+      ],
+      "zoom": 8.3,
+      "focusPlaces": [
+        "Mount Sinai",
+        "The camp of Israel",
+        "Wilderness of Sinai"
+      ],
+      "places": [
+        {
+          "name": "Mount Sinai",
+          "lng": 33.975,
+          "lat": 28.539,
+          "note": "Cloud, fire, and the voice of the LORD. Traditional site (Jebel Musa)."
+        },
+        {
+          "name": "The camp of Israel",
+          "lng": 33.96,
+          "lat": 28.565,
+          "note": "Israel camped in front of the mountain."
+        },
+        {
+          "name": "The Tent of Meeting",
+          "lng": 33.955,
+          "lat": 28.575,
+          "note": "In the midst of the camp, where the LORD called to Moses."
+        },
+        {
+          "name": "Rephidim (traditional site)",
+          "lng": 33.62,
+          "lat": 28.7,
+          "note": "The last camp before Sinai in Exodus. Approximate."
+        },
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.35,
+          "lat": 28.95,
+          "note": "The surrounding wilderness."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "leviticus-the-scapegoat": {
+      "title": "The Scapegoat into the Wilderness",
+      "context": "On the Day of Atonement a live goat is led from the Tent of Meeting, out through the camp, and into the wilderness (Leviticus 16:21-22). The line is schematic, not an exact path.",
+      "stops": [
+        {
+          "name": "The Tent of Meeting",
+          "lng": 33.955,
+          "lat": 28.575,
+          "kind": "start"
+        },
+        {
+          "name": "The altar at the entrance",
+          "lng": 33.958,
+          "lat": 28.572,
+          "kind": "stop"
+        },
+        {
+          "name": "Outside the camp",
+          "lng": 33.93,
+          "lat": 28.6,
+          "kind": "stop"
+        },
+        {
+          "name": "The wilderness",
+          "lng": 33.9,
+          "lat": 28.64,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          33.955,
+          28.575
+        ],
+        [
+          33.958,
+          28.572
+        ],
+        [
+          33.945,
+          28.585
+        ],
+        [
+          33.93,
+          28.6
+        ],
+        [
+          33.915,
+          28.62
+        ],
+        [
+          33.9,
+          28.64
+        ]
+      ],
+      "overviewMapIds": [
+        "leviticus-sinai",
+        "leviticus-sinai-camp"
+      ]
+    }
+  }
+}

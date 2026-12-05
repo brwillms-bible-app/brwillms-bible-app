@@ -1,0 +1,166 @@
+{
+  "_note": "Playable Leviticus scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
+  "scenes": [
+    {
+      "id": "called-from-the-tent",
+      "book": "Leviticus",
+      "title": "Called from the Tent",
+      "passage": "Leviticus 1:1-17",
+      "image": "/art/leviticus-called-from-the-tent.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "grain-and-fellowship",
+      "book": "Leviticus",
+      "title": "Grain and Fellowship Offerings",
+      "passage": "Leviticus 2:1-3:17",
+      "image": "/art/leviticus-grain-and-fellowship.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "sin-guilt-and-portions",
+      "book": "Leviticus",
+      "title": "Sin, Guilt, and the Priests' Portion",
+      "passage": "Leviticus 4:1-7:38",
+      "image": "/art/leviticus-sin-guilt-and-portions.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "aaron-is-consecrated",
+      "book": "Leviticus",
+      "title": "Aaron Is Consecrated",
+      "passage": "Leviticus 8:1-36",
+      "image": "/art/leviticus-aaron-is-consecrated.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "fire-from-the-lord",
+      "book": "Leviticus",
+      "title": "Fire from the LORD",
+      "passage": "Leviticus 9:1-24",
+      "image": "/art/leviticus-fire-from-the-lord.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "nadab-and-abihu",
+      "book": "Leviticus",
+      "title": "Nadab and Abihu",
+      "passage": "Leviticus 10:1-20",
+      "image": "/art/leviticus-nadab-and-abihu.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "clean-and-unclean",
+      "book": "Leviticus",
+      "title": "Clean and Unclean",
+      "passage": "Leviticus 11:1-12:8",
+      "image": "/art/leviticus-clean-and-unclean.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-leper-cleansed",
+      "book": "Leviticus",
+      "title": "The Leper Cleansed",
+      "passage": "Leviticus 13:1-15:33",
+      "image": "/art/leviticus-the-leper-cleansed.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-day-of-atonement",
+      "book": "Leviticus",
+      "title": "The Day of Atonement",
+      "passage": "Leviticus 16:1-34",
+      "image": "/art/leviticus-the-day-of-atonement.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay",
+      "mapRoute": "leviticus-the-scapegoat"
+    },
+    {
+      "id": "the-life-is-in-the-blood",
+      "book": "Leviticus",
+      "title": "The Life Is in the Blood",
+      "passage": "Leviticus 17:1-16",
+      "image": "/art/leviticus-the-life-is-in-the-blood.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "be-holy",
+      "book": "Leviticus",
+      "title": "Be Holy",
+      "passage": "Leviticus 18:1-20:27",
+      "image": "/art/leviticus-be-holy.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "priests-and-holy-things",
+      "book": "Leviticus",
+      "title": "Priests and Holy Things",
+      "passage": "Leviticus 21:1-22:33",
+      "image": "/art/leviticus-priests-and-holy-things.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-appointed-feasts",
+      "book": "Leviticus",
+      "title": "The Appointed Feasts",
+      "passage": "Leviticus 23:1-44",
+      "image": "/art/leviticus-the-appointed-feasts.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-blasphemer",
+      "book": "Leviticus",
+      "title": "The Blasphemer",
+      "passage": "Leviticus 24:1-23",
+      "image": "/art/leviticus-the-blasphemer.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "the-year-of-jubilee",
+      "book": "Leviticus",
+      "title": "The Year of Jubilee",
+      "passage": "Leviticus 25:1-55",
+      "image": "/art/leviticus-the-year-of-jubilee.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    },
+    {
+      "id": "blessings-and-warnings",
+      "book": "Leviticus",
+      "title": "Blessings and Warnings",
+      "passage": "Leviticus 26:1-27:34",
+      "image": "/art/leviticus-blessings-and-warnings.jpg",
+      "duration": 60,
+      "mapId": "leviticus-sinai-camp",
+      "palette": "clay"
+    }
+  ]
+}

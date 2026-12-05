@@ -1,0 +1,27 @@
+{
+  "_note": "Judges book index. STUB from the shared OT scaffolding: enabled=false hides the book everywhere until its book agent fills scenes, cards, BSB text and flips enabled to true.",
+  "id": "judges",
+  "slug": "judges",
+  "name": "Judges",
+  "subtitle": "Judges",
+  "introKey": "Judges",
+  "enabled": false,
+  "castFile": "src/data/cast/judges.json",
+  "timelineIds": [
+    "conquest-judges"
+  ],
+  "overviewRouteIds": [],
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "",
+    "written": "",
+    "focus": "",
+    "objectives": [],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "scenes": [],
+  "discussions": [],
+  "media": []
+}

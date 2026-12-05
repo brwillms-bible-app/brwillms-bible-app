@@ -1,0 +1,71 @@
+{
+  "_note": "Shared biblical-era spine. Dates are approximate and never presented as settled fact. Book hubs point at these ids rather than hardcoding years.",
+  "periods": [
+    {
+      "id": "primeval",
+      "label": "Primeval story",
+      "order": 1,
+      "caption": "Creation, the fall, the flood, and Babel (Genesis 1–11)."
+    },
+    {
+      "id": "patriarchs",
+      "label": "Patriarchs",
+      "order": 2,
+      "caption": "God's promises to Abraham, Isaac, and Jacob."
+    },
+    {
+      "id": "egypt-sojourn",
+      "label": "Egypt",
+      "order": 3,
+      "caption": "Joseph in Egypt, leading toward the Exodus."
+    },
+    {
+      "id": "exodus",
+      "label": "Egypt and the Exodus",
+      "order": 4,
+      "caption": "God delivers Israel from Egypt."
+    },
+    {
+      "id": "conquest-judges",
+      "label": "Conquest and judges",
+      "order": 5,
+      "caption": "Israel in the land before the kings."
+    },
+    {
+      "id": "united-kingdom",
+      "label": "United kingdom",
+      "order": 6,
+      "caption": "Saul, David, and Solomon."
+    },
+    {
+      "id": "divided-kingdom",
+      "label": "Divided kingdom",
+      "order": 7,
+      "caption": "Israel in the north, Judah in the south."
+    },
+    {
+      "id": "exile",
+      "label": "Exile",
+      "order": 8,
+      "caption": "The fall of Samaria and of Jerusalem."
+    },
+    {
+      "id": "return",
+      "label": "Return",
+      "order": 9,
+      "caption": "The community back in the land after Cyrus."
+    },
+    {
+      "id": "life-of-jesus",
+      "label": "Life of Jesus",
+      "order": 10,
+      "caption": "The Gospels."
+    },
+    {
+      "id": "early-church",
+      "label": "Early church",
+      "order": 11,
+      "caption": "Acts and the first churches."
+    }
+  ]
+}

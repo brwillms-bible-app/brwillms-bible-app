@@ -1,0 +1,17 @@
+{
+  "_note": "Genesis 5 family line from Adam to Noah. Ages are numbers stated in the bundled BSB text (src/data/bsb-genesis-4-10.json); tests check each one against that text. No Scripture text is stored here.",
+  "passage": "Genesis 5:1-32",
+  "line": [
+    { "name": "Adam", "fatherAt": 130, "lifespan": 930, "refs": "Genesis 5:3-5", "child": "Seth" },
+    { "name": "Seth", "fatherAt": 105, "lifespan": 912, "refs": "Genesis 5:6-8", "child": "Enosh" },
+    { "name": "Enosh", "fatherAt": 90, "lifespan": 905, "refs": "Genesis 5:9-11", "child": "Kenan" },
+    { "name": "Kenan", "fatherAt": 70, "lifespan": 910, "refs": "Genesis 5:12-14", "child": "Mahalalel" },
+    { "name": "Mahalalel", "fatherAt": 65, "lifespan": 895, "refs": "Genesis 5:15-17", "child": "Jared" },
+    { "name": "Jared", "fatherAt": 162, "lifespan": 962, "refs": "Genesis 5:18-20", "child": "Enoch" },
+    { "name": "Enoch", "fatherAt": 65, "lifespan": 365, "refs": "Genesis 5:21-24", "child": "Methuselah", "walkedWithGod": true, "note": "Walked with God, and then he was no more, because God took him away." },
+    { "name": "Methuselah", "fatherAt": 187, "lifespan": 969, "refs": "Genesis 5:25-27", "child": "Lamech", "note": "The longest life in the Bible." },
+    { "name": "Lamech", "fatherAt": 182, "lifespan": 777, "refs": "Genesis 5:28-31", "child": "Noah", "note": "Named his son Noah, hoping he would bring comfort." },
+    { "name": "Noah", "fatherAt": 500, "refs": "Genesis 5:32", "note": "After he was 500 years old, he became the father of Shem, Ham, and Japheth." }
+  ],
+  "sons": ["Shem", "Ham", "Japheth"]
+}

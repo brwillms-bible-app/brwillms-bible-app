@@ -1,0 +1,125 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { isRedLetterSpeaker, type LaidOutVerse } from "@/lib/speech/sync";
+import { JESUS_SPEAKER, jesusRunStartAt, jesusRunStarts } from "@/lib/speech/jesusMark";
+import { JesusMark } from "@/components/scripture/JesusMark";
+import { useReadAlongFollow } from "./useReadAlongFollow";
+import {
+  ACTIVE_VERSE_ANNOUNCE_MS,
+  activeVerseLabel,
+  verseAnnounceDelay,
+} from "@/lib/activeVerseAnnounce";
+
+interface Props {
+  verses: LaidOutVerse[];
+  /** Currently playing verse number, or -1 when nothing is highlighted. */
+  activeVerse: number;
+  redLetterSpeakers?: readonly string[];
+  /** When false, auto-follow does not scroll (paused or no audio). */
+  playing?: boolean;
+  /** Book and chapter, e.g. "John 1", used to announce "John 1:14" rather than the verse text. */
+  verseReferencePrefix?: string;
+}
+
+function useThrottledVerseAnnouncement(activeVerse: number, prefix?: string): string {
+  const [text, setText] = useState("");
+  const lastAt = useRef(0);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    if (activeVerse <= 0) return;
+    const msg = activeVerseLabel(prefix, activeVerse);
+    if (!msg) return;
+    const wait = verseAnnounceDelay(lastAt.current, Date.now(), ACTIVE_VERSE_ANNOUNCE_MS);
+    const fire = () => {
+      lastAt.current = Date.now();
+      setText(msg);
+    };
+    if (wait === 0) {
+      fire();
+      return;
+    }
+    timer.current = setTimeout(fire, wait);
+    return () => {
+      if (timer.current) clearTimeout(timer.current);
+    };
+  }, [activeVerse, prefix]);
+
+  return text;
+}
+
+export function SyncedSpeechPassage({
+  verses,
+  activeVerse,
+  redLetterSpeakers,
+  playing = false,
+  verseReferencePrefix,
+}: Props) {
+  const { activeRef, following, resume } = useReadAlongFollow(activeVerse, playing);
+  const showFollowPill = !following && (playing || activeVerse > 0);
+  const markJesus = isRedLetterSpeaker(JESUS_SPEAKER, redLetterSpeakers);
+  const jesusStarts = markJesus ? jesusRunStarts(verses) : new Map();
+  const announcement = useThrottledVerseAnnouncement(activeVerse, verseReferencePrefix);
+
+  return (
+    <>
+      <p className="sr-only" aria-live="polite" aria-atomic="true" data-testid="active-verse-live">
+        {announcement}
+      </p>
+      <ol
+        className="verses speech-verses"
+        data-testid="synced-passage"
+        data-active-verse={activeVerse}
+        data-following={following ? "true" : "false"}
+      >
+        {verses.map((v) => {
+          const isActive = activeVerse === v.number;
+          return (
+            <li
+              key={v.number}
+              id={`v${v.number}`}
+              value={v.number}
+              data-verse={v.number}
+              ref={isActive ? activeRef : undefined}
+              className={isActive ? "speech-verse-active" : undefined}
+              aria-current={isActive ? "true" : undefined}
+            >
+              <sup>{v.number}</sup>{" "}
+              {v.parts.map((part, i) => {
+                const classes = [
+                  isActive ? "speech-seg-active" : "",
+                  isRedLetterSpeaker(part.speaker, redLetterSpeakers) ? "speech-red-letter" : "",
+                ]
+                  .filter(Boolean)
+                  .join(" ");
+                const runStart = markJesus ? jesusRunStartAt(jesusStarts, v.number, i) : undefined;
+                return (
+                  <span
+                    key={i}
+                    data-speaker={part.speaker}
+                    data-speech-segment={part.segmentIndex}
+                    className={classes || undefined}
+                  >
+                    {runStart ? <JesusMark first={runStart.first} /> : null}
+                    {part.text}
+                  </span>
+                );
+              })}
+            </li>
+          );
+        })}
+      </ol>
+      {showFollowPill ? (
+        <button
+          type="button"
+          className="follow-along-pill"
+          data-testid="follow-along"
+          onClick={resume}
+        >
+          Follow along
+        </button>
+      ) : null}
+    </>
+  );
+}

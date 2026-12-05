@@ -23,7 +23,7 @@ describe("compliance guards", () => {
   });
 
   it("scenes contain only references/artwork/timing — no text fields", () => {
-    const allowed = new Set(["id", "book", "title", "passage", "image", "duration", "mapId", "objectiveId", "mapRoute"]);
+    const allowed = new Set(["id", "book", "title", "passage", "image", "duration", "mapId", "objectiveId", "mapRoute", "palette", "visual"]);
     for (const s of scenes.scenes) {
       for (const k of Object.keys(s)) expect(allowed.has(k), `unexpected key ${k}`).toBe(true);
       expect(validatePassageRequest(s.passage).ok, s.passage).toBe(true);
@@ -35,9 +35,39 @@ describe("compliance guards", () => {
     }
   });
 
-  it("no client-side persistence APIs or service workers anywhere in src", () => {
+  it("no client-side persistence APIs or service workers anywhere in src except collection and reflection progress", () => {
+    const allowed = new Set([
+      path.join(root, "src/lib/collectionProgress.ts"),
+      path.join(root, "src/lib/continueProgress.ts"),
+      path.join(root, "src/lib/appSettings.ts"),
+      path.join(root, "src/lib/cards.ts"),
+      path.join(root, "src/components/collection/useCollectionProgress.ts"),
+      path.join(root, "src/lib/reflectionStorage.ts"),
+      // Narration minutes for the home dashboard (pba.listening.v1), device-only like collection progress.
+      path.join(root, "src/lib/listeningProgress.ts"),
+      path.join(root, "src/lib/resetProgress.ts"),
+      path.join(root, "src/lib/favorites.ts"),
+      path.join(root, "src/lib/verseOfTheDay.ts"),
+      // Recently viewed books on home (pba.recentBooks.v1): book ids and timestamps only.
+      path.join(root, "src/lib/recentBooks.ts"),
+      // Reading-plan choice and day checks (pba.readingPlan.v1), device-only like other progress.
+      path.join(root, "src/lib/readingPlans/progress.ts"),
+      // Scene audio speed (pba.playbackSpeed.v1), per-scene journal (pba.sceneJournal.v1),
+      // and Add to Home Screen visit/dismiss flags — device-only like other progress.
+      path.join(root, "src/lib/playbackSpeed.ts"),
+      path.join(root, "src/lib/sceneJournal.ts"),
+      path.join(root, "src/lib/addToHomeScreen.ts"),
+      // Anonymous analytics (pba.analytics.v1): first-seen date and sent-once flags only; off unless flagged.
+      path.join(root, "src/lib/analytics.ts"),
+      // Continue listening (pba.listenResume.v1): one page path, label, and seconds — device-only.
+      path.join(root, "src/lib/listenResume.ts"),
+    ]);
     for (const f of srcFiles) {
       const code = fs.readFileSync(f, "utf8");
+      if (allowed.has(f)) {
+        expect(code, f).not.toMatch(/sessionStorage|indexedDB|caches\.open|serviceWorker/);
+        continue;
+      }
       expect(code, f).not.toMatch(/localStorage|sessionStorage|indexedDB|caches\.open|serviceWorker/);
     }
     expect(fs.readdirSync(path.join(root, "public")).some((f) => /sw\.js|service-worker/.test(f))).toBe(false);
@@ -53,9 +83,21 @@ describe("compliance guards", () => {
   });
 
   it("no TTS / speech synthesis and no monetization hooks", () => {
+    // Verbatim Scripture text is exempt (BSB packs, verse-of-the-day pool, narration scripts):
+    // e.g. "stripes" in Isaiah 53:5 and "stripe for stripe" in Exodus 21:25 would otherwise match /stripe/.
+    const scriptureData = /(?:^|[\\/])(?:bsb-[^\\/]*|votd-verses|narration-scripts[\\/][^\\/]+)\.json$/;
+    // Map legend Listen uses the browser Web Speech API only (no cloud TTS, no audio files).
+    const mapLegendSpeech = /(?:^|[\\/])(?:MapLegendListenButton\.tsx|mapLegendSpeech\.ts)$/;
+    const monetization = /\bstripe\b|adsbygoogle|paypal|subscribe now/i;
     for (const f of srcFiles) {
+      if (scriptureData.test(f)) continue;
       const code = fs.readFileSync(f, "utf8");
-      expect(code, f).not.toMatch(/speechSynthesis|SpeechSynthesisUtterance|stripe|adsbygoogle|paypal|subscribe now/i);
+      if (mapLegendSpeech.test(f)) {
+        expect(code, f).not.toMatch(monetization);
+        expect(code, f).not.toMatch(/elevenlabs|\/api\/speech/i);
+        continue;
+      }
+      expect(code, f).not.toMatch(/speechSynthesis|SpeechSynthesisUtterance|\bstripe\b|adsbygoogle|paypal|subscribe now/i);
     }
   });
 
@@ -80,13 +122,23 @@ describe("compliance guards", () => {
     expect(r.path[r.path.length - 1]).toEqual([35.28, 32.21]);
   });
 
-  it("the only bundled Scripture is the public-domain BSB stub (no ESV)", () => {
+  it("bundled Scripture is public-domain BSB only (no ESV)", () => {
     const stubDir = path.join(root, "src/data/bsb-stub");
     for (const f of fs.readdirSync(stubDir)) {
       const j = JSON.parse(fs.readFileSync(path.join(stubDir, f), "utf8"));
       expect(j._note).toMatch(/public domain/i);
       expect(j._note).toMatch(/NOT ESV/);
     }
+    const official = JSON.parse(fs.readFileSync(path.join(root, "src/data/bsb-genesis-1-3.json"), "utf8"));
+    expect(official._note).toMatch(/public domain/i);
+    expect(official._note).toMatch(/NOT ESV/);
+    expect(official._source).toBe("https://bereanbible.com/bsb.txt");
+    const votd = JSON.parse(fs.readFileSync(path.join(root, "src/data/votd-verses.json"), "utf8"));
+    expect(votd._note).toMatch(/public domain/i);
+    expect(votd._note).toMatch(/NOT ESV/);
+    expect(votd._source).toBe("https://bereanbible.com/bsb.txt");
+    expect(votd.translation).toBe("BSB");
+    expect(votd.verses.length).toBeGreaterThanOrEqual(365);
   });
 
   it(".env files are gitignored and .env.example has no value", () => {
@@ -98,6 +150,9 @@ describe("compliance guards", () => {
     expect(example).toMatch(/^ELEVENLABS_VOICE_JESUS=$/m);
     expect(example).toMatch(/^ELEVENLABS_VOICE_PETER=$/m);
     expect(example).toMatch(/^ELEVENLABS_VOICE_GOD=$/m);
+    expect(example).toMatch(/^ELEVENLABS_VOICE_SATAN=$/m);
+    expect(example).toMatch(/^ELEVENLABS_VOICE_ADAM=$/m);
+    expect(example).toMatch(/^ELEVENLABS_VOICE_EVE=$/m);
     expect(example).toMatch(/^ELEVENLABS_VOICE_ABRAM=$/m);
     expect(example).toMatch(/^ELEVENLABS_VOICE_PHARAOH=$/m);
   });

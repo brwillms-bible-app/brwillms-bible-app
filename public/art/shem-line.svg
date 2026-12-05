@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Family tree from Shem to Terah, Genesis 11">
+<defs>
+  <linearGradient id="dusk" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e9c27a"/><stop offset="0.45" stop-color="#d9c9a0"/><stop offset="1" stop-color="#7fa6a0"/>
+  </linearGradient>
+  <linearGradient id="parch" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f3e6cc"/><stop offset="1" stop-color="#e6d5b0"/>
+  </linearGradient>
+  <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#3b2f25" stop-opacity="0.28"/>
+  </radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#parch)"/>
+<rect width="1280" height="720" fill="url(#dusk)" opacity="0.35"/>
+<rect width="1280" height="720" fill="url(#vig)"/>
+<text x="640" y="70" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#4a3b2c">Shem&apos;s Line</text>
+<text x="640" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#6b5a45">Genesis 11:10–26</text>
+<g>
+  <circle cx="120" cy="200" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="120" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Shem</text>
+</g>
+<path d="M156,200 C176,200 190,280 250,280" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="250" cy="280" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="250" y="286" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Arphaxad</text>
+</g>
+<path d="M286,280 C306,280 320,200 380,200" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="380" cy="200" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="380" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Shelah</text>
+</g>
+<path d="M416,200 C436,200 450,280 510,280" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="510" cy="280" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="510" y="286" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Eber</text>
+</g>
+<path d="M546,280 C566,280 580,200 640,200" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="640" cy="200" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="640" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Peleg</text>
+</g>
+<path d="M676,200 C696,200 710,280 770,280" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="770" cy="280" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="770" y="286" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Reu</text>
+</g>
+<path d="M806,280 C826,280 840,200 900,200" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="900" cy="200" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="900" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Serug</text>
+</g>
+<path d="M936,200 C956,200 970,280 1030,280" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="1030" cy="280" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="1030" y="286" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Nahor</text>
+</g>
+<path d="M1066,280 C1086,280 1100,200 1160,200" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+<g>
+  <circle cx="1160" cy="200" r="36" fill="#f7eedc" stroke="#8a6a3b" stroke-width="2"/>
+  <text x="1160" y="206" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#4a3b2c">Terah</text>
+</g>
+<rect x="860" y="532" width="110" height="44" rx="8" fill="#e8d7b0" stroke="#8a6a3b"/>
+<text x="915" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#4a3b2c">Abram</text>
+<rect x="990" y="532" width="110" height="44" rx="8" fill="#e8d7b0" stroke="#8a6a3b"/>
+<text x="1045" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#4a3b2c">Nahor</text>
+<rect x="1120" y="532" width="110" height="44" rx="8" fill="#e8d7b0" stroke="#8a6a3b"/>
+<text x="1175" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#4a3b2c">Haran</text>
+<path d="M1160,200 C 900,300 900,400 915,532" fill="none" stroke="#8a6a3b" stroke-width="2"/>
+</svg>

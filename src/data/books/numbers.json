@@ -1,0 +1,27 @@
+{
+  "_note": "Numbers book index. STUB from the shared OT scaffolding: enabled=false hides the book everywhere until its book agent fills scenes, cards, BSB text and flips enabled to true.",
+  "id": "numbers",
+  "slug": "numbers",
+  "name": "Numbers",
+  "subtitle": "Numbers",
+  "introKey": "Numbers",
+  "enabled": false,
+  "castFile": "src/data/cast/numbers.json",
+  "timelineIds": [
+    "exodus"
+  ],
+  "overviewRouteIds": [],
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "",
+    "written": "",
+    "focus": "",
+    "objectives": [],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "scenes": [],
+  "discussions": [],
+  "media": []
+}

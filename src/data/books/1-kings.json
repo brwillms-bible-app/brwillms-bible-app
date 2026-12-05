@@ -1,0 +1,27 @@
+{
+  "_note": "1 Kings book index. STUB from the shared OT scaffolding: enabled=false hides the book everywhere until its book agent fills scenes, cards, BSB text and flips enabled to true.",
+  "id": "1-kings",
+  "slug": "1-kings",
+  "name": "1 Kings",
+  "subtitle": "1 Kings",
+  "introKey": "1 Kings",
+  "enabled": false,
+  "castFile": "src/data/cast/1-kings.json",
+  "timelineIds": [
+    "united-kingdom"
+  ],
+  "overviewRouteIds": [],
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "",
+    "written": "",
+    "focus": "",
+    "objectives": [],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "scenes": [],
+  "discussions": [],
+  "media": []
+}

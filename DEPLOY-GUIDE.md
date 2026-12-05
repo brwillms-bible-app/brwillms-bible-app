@@ -137,3 +137,22 @@ To switch back, change `SCRIPTURE_PROVIDER` to `bsb` (or delete it) and redeploy
 ## Updating the site later
 
 Any time you change files on GitHub (for example **Add file → Upload files** to replace artwork), Vercel **automatically rebuilds and republishes** the site within a few minutes. There's nothing to click in Vercel.
+
+## Private preview deploys (maintainers)
+
+Deploy previews **from source** so Vercel builds them remotely:
+
+```bash
+vercel deploy --yes          # preview only; never add --prod
+scripts/smoke-preview.sh https://<new-preview>.vercel.app
+```
+
+Do **not** use `vercel build` + `vercel deploy --prebuilt` for this app. Next.js
+groups every page into one shared function and writes the other page functions
+(`index.func`, `scene/[id].func`, `book/[slug].func`, `collection.func`, …) as
+symlinks to `_not-found.func`. On the Nov 21, 2026 unlock-reveal preview those
+symlinked functions never made it into the uploaded deployment, so every URL,
+including `/` and every `/scene/...` link, fell through to the app's
+"Scene not found" page with a 404. A source deploy builds the functions
+remotely and does not have this problem. Always run the smoke check before
+sharing a preview link.

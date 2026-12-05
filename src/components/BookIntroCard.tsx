@@ -1,10 +1,19 @@
+import Link from "next/link";
 import type { BookIntro } from "@/lib/content";
 
-export function BookIntroCard({ name, intro }: { name: string; intro?: BookIntro }) {
+export function BookIntroCard({
+  name,
+  intro,
+  hubHref,
+}: {
+  name: string;
+  intro?: BookIntro;
+  hubHref?: string;
+}) {
   if (!intro) return null;
   return (
-    <section className="card intro" style={{ borderColor: intro.color }}>
-      <div className="intro-head" style={{ background: intro.color }}>
+    <section className="card intro">
+      <div className="intro-head">
         <span className="pill">{intro.testament}</span>
         <h3>{name}</h3>
       </div>
@@ -22,6 +31,13 @@ export function BookIntroCard({ name, intro }: { name: string; intro?: BookIntro
           <li key={o}>{o}</li>
         ))}
       </ul>
+      {hubHref && (
+        <p className="intro-hub-link">
+          <Link href={hubHref} className="hub-link">
+            {name}
+          </Link>
+        </p>
+      )}
       <p className="fineprint">Book intro written by our team (not Scripture text).</p>
     </section>
   );

@@ -1,0 +1,27 @@
+{
+  "_note": "1 Samuel book index. STUB from the shared OT scaffolding: enabled=false hides the book everywhere until its book agent fills scenes, cards, BSB text and flips enabled to true.",
+  "id": "1-samuel",
+  "slug": "1-samuel",
+  "name": "1 Samuel",
+  "subtitle": "1 Samuel",
+  "introKey": "1 Samuel",
+  "enabled": false,
+  "castFile": "src/data/cast/1-samuel.json",
+  "timelineIds": [
+    "united-kingdom"
+  ],
+  "overviewRouteIds": [],
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "",
+    "written": "",
+    "focus": "",
+    "objectives": [],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "scenes": [],
+  "discussions": [],
+  "media": []
+}

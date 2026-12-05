@@ -1,0 +1,698 @@
+{
+  "_note": "Speaker-marked BSB narration scripts for Genesis 37–39. Not wired to audio.json and never sent to ElevenLabs until Barry approves the character counts. Segment text is what the Genesis 3 pipeline would send (outer quotes removed).",
+  "book": "Genesis",
+  "scenes": [
+    {
+      "sceneId": "joseph-to-egypt",
+      "passage": "Genesis 37:1-36",
+      "speakers": [
+        "joseph",
+        "brothers",
+        "jacob",
+        "israel",
+        "man",
+        "reuben",
+        "judah"
+      ],
+      "characters": {
+        "total": 4421,
+        "narrator": 2861,
+        "joseph": 377,
+        "brothers": 309,
+        "jacob": 267,
+        "israel": 177,
+        "man": 94,
+        "reuben": 159,
+        "judah": 177
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-6",
+          "quoted": false,
+          "text": "Now Jacob lived in the land where his father had resided, the land of Canaan. This is the account of Jacob. When Joseph was seventeen years old, he was tending the flock with his brothers, the sons of his father’s wives Bilhah and Zilpah, and he brought their father a bad report about them. Now Israel loved Joseph more than his other sons, because Joseph had been born to him in his old age; so he made him a robe of many colors. When Joseph’s brothers saw that their father loved him more than any of them, they hated him and could not speak a kind word to him. Then Joseph had a dream, and when he told it to his brothers, they hated him even more. He said to them,"
+        },
+        {
+          "speaker": "joseph",
+          "verses": "6-7",
+          "quoted": true,
+          "text": "Listen to this dream I had: We were binding sheaves of grain in the field, and suddenly my sheaf rose and stood upright, while your sheaves gathered around and bowed down to mine."
+        },
+        {
+          "speaker": "brothers",
+          "verses": "8",
+          "quoted": true,
+          "text": "Do you intend to reign over us?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "his brothers asked."
+        },
+        {
+          "speaker": "brothers",
+          "verses": "8",
+          "quoted": true,
+          "text": "Will you actually rule us?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-9",
+          "quoted": false,
+          "text": "So they hated him even more because of his dream and his statements. Then Joseph had another dream and told it to his brothers."
+        },
+        {
+          "speaker": "joseph",
+          "verses": "9",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "he said,"
+        },
+        {
+          "speaker": "joseph",
+          "verses": "9",
+          "quoted": true,
+          "text": "I had another dream, and this time the sun and moon and eleven stars were bowing down to me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10",
+          "quoted": false,
+          "text": "He told his father and brothers, but his father rebuked him and said,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "10",
+          "quoted": true,
+          "text": "What is this dream that you have had? Will your mother and brothers and I actually come and bow down to the ground before you?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11-13",
+          "quoted": false,
+          "text": "And his brothers were jealous of him, but his father kept in mind what he had said. Some time later, Joseph’s brothers had gone to pasture their father’s flocks near Shechem. Israel said to him,"
+        },
+        {
+          "speaker": "israel",
+          "verses": "13",
+          "quoted": true,
+          "text": "Are not your brothers pasturing the flocks at Shechem? Get ready; I am sending you to them."
+        },
+        {
+          "speaker": "joseph",
+          "verses": "13",
+          "quoted": true,
+          "text": "I am ready,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13-14",
+          "quoted": false,
+          "text": "Joseph replied. Then Israel told him,"
+        },
+        {
+          "speaker": "israel",
+          "verses": "14",
+          "quoted": true,
+          "text": "Go now and see how your brothers and the flocks are faring, and bring word back to me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-15",
+          "quoted": false,
+          "text": "So he sent him off from the Valley of Hebron. And when Joseph arrived in Shechem, a man found him wandering in the field and asked,"
+        },
+        {
+          "speaker": "man",
+          "verses": "15",
+          "quoted": true,
+          "text": "What are you looking for?"
+        },
+        {
+          "speaker": "joseph",
+          "verses": "16",
+          "quoted": true,
+          "text": "I am looking for my brothers,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16",
+          "quoted": false,
+          "text": "Joseph replied."
+        },
+        {
+          "speaker": "joseph",
+          "verses": "16",
+          "quoted": true,
+          "text": "Can you please tell me where they are pasturing their flocks?"
+        },
+        {
+          "speaker": "man",
+          "verses": "17",
+          "quoted": true,
+          "text": "They have moved on from here,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17",
+          "quoted": false,
+          "text": "the man answered."
+        },
+        {
+          "speaker": "man",
+          "verses": "17",
+          "quoted": true,
+          "text": "I heard them say, ‘Let us go to Dothan.’"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17-18",
+          "quoted": false,
+          "text": "So Joseph set out after his brothers and found them at Dothan. Now Joseph’s brothers saw him in the distance, and before he arrived, they plotted to kill him."
+        },
+        {
+          "speaker": "brothers",
+          "verses": "19",
+          "quoted": true,
+          "text": "Here comes that dreamer!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19",
+          "quoted": false,
+          "text": "they said to one another."
+        },
+        {
+          "speaker": "brothers",
+          "verses": "20",
+          "quoted": true,
+          "text": "Come now, let us kill him and throw him into one of the pits. We can say that a vicious animal has devoured him. Then we shall see what becomes of his dreams!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "21",
+          "quoted": false,
+          "text": "When Reuben heard this, he tried to rescue Joseph from their hands."
+        },
+        {
+          "speaker": "reuben",
+          "verses": "21",
+          "quoted": true,
+          "text": "Let us not take his life,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "21",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "reuben",
+          "verses": "22",
+          "quoted": true,
+          "text": "Do not shed his blood. Throw him into this pit in the wilderness, but do not lay a hand on him."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22-26",
+          "quoted": false,
+          "text": "Reuben said this so that he could rescue Joseph from their hands and return him to his father. So when Joseph came to his brothers, they stripped him of his robe—the robe of many colors he was wearing— and they took him and threw him into the pit. Now the pit was empty, with no water in it. And as they sat down to eat a meal, they looked up and saw a caravan of Ishmaelites coming from Gilead. Their camels were carrying spices, balm, and myrrh on their way down to Egypt. Then Judah said to his brothers,"
+        },
+        {
+          "speaker": "judah",
+          "verses": "26-27",
+          "quoted": true,
+          "text": "What profit will we gain if we kill our brother and cover up his blood? Come, let us sell him to the Ishmaelites and not lay a hand on him; for he is our brother, our own flesh."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27-30",
+          "quoted": false,
+          "text": "And they agreed. So when the Midianite traders passed by, his brothers pulled Joseph out of the pit and sold him for twenty shekels of silver to the Ishmaelites, who took him to Egypt. When Reuben returned to the pit and saw that Joseph was not there, he tore his clothes, returned to his brothers, and said,"
+        },
+        {
+          "speaker": "reuben",
+          "verses": "30",
+          "quoted": true,
+          "text": "The boy is gone! What am I going to do?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31-32",
+          "quoted": false,
+          "text": "Then they took Joseph’s robe, slaughtered a young goat, and dipped the robe in its blood. They sent the robe of many colors to their father and said,"
+        },
+        {
+          "speaker": "brothers",
+          "verses": "32",
+          "quoted": true,
+          "text": "We found this. Examine it to see whether it is your son’s robe or not."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "33",
+          "quoted": false,
+          "text": "His father recognized it and said,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "33",
+          "quoted": true,
+          "text": "It is my son’s robe! A vicious animal has devoured him. Joseph has surely been torn to pieces!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "34-35",
+          "quoted": false,
+          "text": "Then Jacob tore his clothes, put sackcloth around his waist, and mourned for his son many days. All his sons and daughters tried to comfort him, but he refused to be comforted."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "35",
+          "quoted": true,
+          "text": "No,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "35",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "35",
+          "quoted": true,
+          "text": "I will go down to Sheol mourning for my son."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "35-36",
+          "quoted": false,
+          "text": "So his father wept for him. Meanwhile, the Midianites sold Joseph in Egypt to Potiphar, an officer of Pharaoh and captain of the guard."
+        }
+      ]
+    },
+    {
+      "sceneId": "judah-and-tamar",
+      "passage": "Genesis 38:1-30",
+      "speakers": [
+        "judah",
+        "messenger",
+        "tamar",
+        "servant",
+        "men_of_the_place",
+        "someone",
+        "midwife"
+      ],
+      "characters": {
+        "total": 3934,
+        "narrator": 2708,
+        "judah": 567,
+        "messenger": 60,
+        "tamar": 270,
+        "servant": 168,
+        "men_of_the_place": 35,
+        "someone": 76,
+        "midwife": 50
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-8",
+          "quoted": false,
+          "text": "About that time, Judah left his brothers and settled near a man named Hirah, an Adullamite. There Judah saw the daughter of a Canaanite man named Shua, and he took her as a wife and slept with her. So she conceived and gave birth to a son, and Judah named him Er. Again she conceived and gave birth to a son, and she named him Onan. Then she gave birth to another son and named him Shelah; it was at Chezib that she gave birth to him. Now Judah acquired a wife for Er, his firstborn, and her name was Tamar. But Er, Judah’s firstborn, was wicked in the sight of the LORD; so the LORD put him to death. Then Judah said to Onan,"
+        },
+        {
+          "speaker": "judah",
+          "verses": "8",
+          "quoted": true,
+          "text": "Sleep with your brother’s wife. Perform your duty as her brother-in-law and raise up offspring for your brother."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9-11",
+          "quoted": false,
+          "text": "But Onan knew that the offspring would not belong to him; so whenever he would sleep with his brother’s wife, he would spill his seed on the ground so that he would not produce offspring for his brother. What he did was wicked in the sight of the LORD, so He put Onan to death as well. Then Judah said to his daughter-in-law Tamar,"
+        },
+        {
+          "speaker": "judah",
+          "verses": "11",
+          "quoted": true,
+          "text": "Live as a widow in your father’s house until my son Shelah grows up."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11",
+          "quoted": false,
+          "text": "For he thought,"
+        },
+        {
+          "speaker": "judah",
+          "verses": "11",
+          "quoted": true,
+          "text": "He may die too, like his brothers."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11-13",
+          "quoted": false,
+          "text": "So Tamar went to live in her father’s house. After a long time Judah’s wife, the daughter of Shua, died. When Judah had finished mourning, he and his friend Hirah the Adullamite went up to his sheepshearers at Timnah. When Tamar was told,"
+        },
+        {
+          "speaker": "messenger",
+          "verses": "13",
+          "quoted": true,
+          "text": "Your father-in-law is going up to Timnah to shear his sheep,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-16",
+          "quoted": false,
+          "text": "she removed her widow’s garments, covered her face with a veil to disguise herself, and sat at the entrance to Enaim, which is on the way to Timnah. For she saw that although Shelah had grown up, she had not been given to him as a wife. When Judah saw her, he thought she was a prostitute because she had covered her face. Not realizing that she was his daughter-in-law, he went over to her and said,"
+        },
+        {
+          "speaker": "judah",
+          "verses": "16",
+          "quoted": true,
+          "text": "Come now, let me sleep with you."
+        },
+        {
+          "speaker": "tamar",
+          "verses": "16",
+          "quoted": true,
+          "text": "What will you give me for sleeping with you?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16",
+          "quoted": false,
+          "text": "she inquired."
+        },
+        {
+          "speaker": "judah",
+          "verses": "17",
+          "quoted": true,
+          "text": "I will send you a young goat from my flock,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17",
+          "quoted": false,
+          "text": "Judah answered. But she replied,"
+        },
+        {
+          "speaker": "tamar",
+          "verses": "17",
+          "quoted": true,
+          "text": "Only if you leave me something as a pledge until you send it."
+        },
+        {
+          "speaker": "judah",
+          "verses": "18",
+          "quoted": true,
+          "text": "What pledge should I give you?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18",
+          "quoted": false,
+          "text": "he asked. She answered,"
+        },
+        {
+          "speaker": "tamar",
+          "verses": "18",
+          "quoted": true,
+          "text": "Your seal and your cord, and the staff in your hand."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18-21",
+          "quoted": false,
+          "text": "So he gave them to her and slept with her, and she became pregnant by him. Then Tamar got up and departed. And she removed her veil and put on her widow’s garments again. Now when Judah sent his friend Hirah the Adullamite with the young goat to collect the items he had left with the woman, he could not find her. He asked the men of that place,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "21",
+          "quoted": true,
+          "text": "Where is the shrine prostitute who was beside the road at Enaim?"
+        },
+        {
+          "speaker": "men_of_the_place",
+          "verses": "21",
+          "quoted": true,
+          "text": "No shrine prostitute has been here,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "21-22",
+          "quoted": false,
+          "text": "they answered. So Hirah returned to Judah and said,"
+        },
+        {
+          "speaker": "servant",
+          "verses": "22",
+          "quoted": true,
+          "text": "I could not find her, and furthermore, the men of that place said, ‘No shrine prostitute has been here.’"
+        },
+        {
+          "speaker": "judah",
+          "verses": "23",
+          "quoted": true,
+          "text": "Let her keep the items,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "23",
+          "quoted": false,
+          "text": "Judah replied."
+        },
+        {
+          "speaker": "judah",
+          "verses": "23",
+          "quoted": true,
+          "text": "Otherwise we will become a laughingstock. After all, I did send her this young goat, but you could not find her."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "24",
+          "quoted": false,
+          "text": "About three months later, Judah was told,"
+        },
+        {
+          "speaker": "someone",
+          "verses": "24",
+          "quoted": true,
+          "text": "Your daughter-in-law Tamar has prostituted herself, and now she is pregnant."
+        },
+        {
+          "speaker": "judah",
+          "verses": "24",
+          "quoted": true,
+          "text": "Bring her out!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "24",
+          "quoted": false,
+          "text": "Judah replied."
+        },
+        {
+          "speaker": "judah",
+          "verses": "24",
+          "quoted": true,
+          "text": "Let her be burned to death!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25",
+          "quoted": false,
+          "text": "As she was being brought out, Tamar sent a message to her father-in-law:"
+        },
+        {
+          "speaker": "tamar",
+          "verses": "25",
+          "quoted": true,
+          "text": "I am pregnant by the man to whom these items belong."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25",
+          "quoted": false,
+          "text": "And she added,"
+        },
+        {
+          "speaker": "tamar",
+          "verses": "25",
+          "quoted": true,
+          "text": "Please examine them. Whose seal and cord and staff are these?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "26",
+          "quoted": false,
+          "text": "Judah recognized the items and said,"
+        },
+        {
+          "speaker": "judah",
+          "verses": "26",
+          "quoted": true,
+          "text": "She is more righteous than I, since I did not give her to my son Shelah."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "26-28",
+          "quoted": false,
+          "text": "And he did not have relations with her again. When the time came for Tamar to give birth, there were twins in her womb. And as she was giving birth, one of them put out his hand; so the midwife took a scarlet thread and tied it around his wrist."
+        },
+        {
+          "speaker": "midwife",
+          "verses": "28",
+          "quoted": true,
+          "text": "This one came out first,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "28-29",
+          "quoted": false,
+          "text": "she announced. But when he pulled his hand back and his brother came out, she said,"
+        },
+        {
+          "speaker": "midwife",
+          "verses": "29",
+          "quoted": true,
+          "text": "You have broken out first!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "29-30",
+          "quoted": false,
+          "text": "So he was named Perez. Then his brother came out with the scarlet thread around his wrist, and he was named Zerah."
+        }
+      ]
+    },
+    {
+      "sceneId": "joseph-and-potiphars-wife",
+      "passage": "Genesis 39:1-23",
+      "speakers": [
+        "potiphars_wife",
+        "joseph"
+      ],
+      "characters": {
+        "total": 2928,
+        "narrator": 2192,
+        "potiphars_wife": 433,
+        "joseph": 303
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-7",
+          "quoted": false,
+          "text": "Meanwhile, Joseph had been taken down to Egypt, where an Egyptian named Potiphar, an officer of Pharaoh and captain of the guard, bought him from the Ishmaelites who had taken him there. And the LORD was with Joseph, and he became a successful man, serving in the household of his Egyptian master. When his master saw that the LORD was with him and made him prosper in all he did, Joseph found favor in his sight and became his personal attendant. Potiphar put him in charge of his household and entrusted him with everything he owned. From the time that he put Joseph in charge of his household and all he owned, the LORD blessed the Egyptian’s household on account of him. The LORD’s blessing was on everything he owned, both in his house and in his field. So Potiphar left all that he owned in Joseph’s care; he did not concern himself with anything except the food he ate. Now Joseph was well-built and handsome, and after some time his master’s wife cast her eyes upon Joseph and said,"
+        },
+        {
+          "speaker": "potiphars_wife",
+          "verses": "7",
+          "quoted": true,
+          "text": "Sleep with me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "But he refused."
+        },
+        {
+          "speaker": "joseph",
+          "verses": "8",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "he said to his master’s wife,"
+        },
+        {
+          "speaker": "joseph",
+          "verses": "8-9",
+          "quoted": true,
+          "text": "with me here, my master does not concern himself with anything in his house, and he has entrusted everything he owns to my care. No one in this house is greater than I am. He has withheld nothing from me except you, because you are his wife. So how could I do such a great evil and sin against God?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10-12",
+          "quoted": false,
+          "text": "Although Potiphar’s wife spoke to Joseph day after day, he refused to go to bed with her or even be near her. One day, however, Joseph went into the house to attend to his work, and not a single household servant was inside. She grabbed Joseph by his cloak and said,"
+        },
+        {
+          "speaker": "potiphars_wife",
+          "verses": "12",
+          "quoted": true,
+          "text": "Sleep with me!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "12-14",
+          "quoted": false,
+          "text": "But leaving his cloak in her hand, he escaped and ran outside. When she saw that he had left his cloak in her hand and had run out of the house, she called her household servants."
+        },
+        {
+          "speaker": "potiphars_wife",
+          "verses": "14",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14",
+          "quoted": false,
+          "text": "she said,"
+        },
+        {
+          "speaker": "potiphars_wife",
+          "verses": "14-15",
+          "quoted": true,
+          "text": "this Hebrew has been brought to us to make sport of us. He came to me so he could sleep with me, but I screamed as loud as I could. When he heard me scream for help, he left his cloak beside me and ran out of the house."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-17",
+          "quoted": false,
+          "text": "So Potiphar’s wife kept Joseph’s cloak beside her until his master came home. Then she told him the same story:"
+        },
+        {
+          "speaker": "potiphars_wife",
+          "verses": "17-18",
+          "quoted": true,
+          "text": "The Hebrew slave you brought us came to me to make sport of me, but when I screamed for help, he left his cloak beside me and ran out of the house."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19",
+          "quoted": false,
+          "text": "When his master heard the story his wife told him, saying,"
+        },
+        {
+          "speaker": "potiphars_wife",
+          "verses": "19",
+          "quoted": true,
+          "text": "This is what your slave did to me,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19-23",
+          "quoted": false,
+          "text": "he burned with anger. So Joseph’s master took him and had him thrown into the prison where the king’s prisoners were confined. While Joseph was there in the prison, the LORD was with him and extended kindness to him, granting him favor in the eyes of the prison warden. And the warden put all the prisoners under Joseph’s care, so that he was responsible for all that was done in the prison. The warden did not concern himself with anything under Joseph’s care, because the LORD was with Joseph and gave him success in whatever he did."
+        }
+      ]
+    }
+  ]
+}

@@ -1,32 +1,95 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Cormorant_Garamond } from "next/font/google";
 import Link from "next/link";
+import { MainNav } from "@/components/MainNav";
 import "./globals.css";
+import "./friday-fixes.css";
+import { SettingsMenu } from "@/components/SettingsMenu";
+import { ResetToast } from "@/components/ResetToast";
+import { VerseOfTheDay } from "@/components/VerseOfTheDay";
+import { ApplySettings } from "@/components/ApplySettings";
+import { HomeChrome } from "@/components/HomeChrome";
+import { SetPalette } from "@/components/SetPalette";
+import { DEFAULT_PALETTE } from "@/lib/palette";
 import { EsvNotice } from "@/components/EsvNotice";
+import { AnalyticsRoot } from "@/components/analytics/AnalyticsRoot";
+import { ResumeLaunch } from "@/components/ResumeLaunch";
+import { ReviewTour } from "@/components/ReviewTour";
+import { HeaderWalkingThrough, WalkingThroughProvider } from "@/components/book/WalkingThrough";
 import { getActiveProvider } from "@/lib/scripture/registry";
+
+const displaySerif = Cormorant_Garamond({
+  weight: "600",
+  style: ["normal", "italic"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-emmaus-display",
+});
 
 // Provider (bsb | esv) is chosen by server env at request time.
 export const dynamic = "force-dynamic";
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  // Lets env(safe-area-inset-*) report the iPhone status bar and home indicator, so we can keep content clear of them.
+  viewportFit: "cover",
+};
+
 export const metadata: Metadata = {
-  title: "Picture Bible Adventures",
-  description: "A free, non-commercial illustrated audio-visual Bible explorer. The base text is the public-domain Berean Standard Bible.",
+  applicationName: "Emmaus",
+  title: {
+    default: "Emmaus",
+    template: "%s · Emmaus",
+  },
+  description: "A Journey with God",
+  openGraph: {
+    siteName: "Emmaus",
+    title: "Emmaus",
+    description: "A Journey with God",
+  },
+  twitter: {
+    card: "summary",
+    title: "Emmaus",
+    description: "A Journey with God",
+  },
+  appleWebApp: {
+    capable: true,
+    title: "Emmaus",
+    statusBarStyle: "default",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const provider = getActiveProvider();
   return (
-    <html lang="en">
+    <html lang="en" data-palette="clay" className={displaySerif.variable}>
       <body>
+        <a href="#main-content" className="skip-link" data-testid="skip-to-content">
+          Skip to content
+        </a>
+        <AnalyticsRoot />
+        <ResumeLaunch />
+        <ReviewTour />
+        <SetPalette palette={DEFAULT_PALETTE} />
+        <ApplySettings />
+        <ResetToast />
+        <VerseOfTheDay />
+        <HomeChrome />
+        <WalkingThroughProvider>
         <header className="topbar">
-          <Link href="/" className="logo">
-            📜 Picture Bible Adventures
-          </Link>
-          <nav>
-            <Link href="/">Scenes</Link>
-            <Link href="/copyright">Copyright</Link>
-          </nav>
+          <div className="brand">
+            <Link href="/" className="logo" aria-label="Emmaus, A Journey with God">
+              <span className="logo-name">Emmaus</span>
+              <span className="logo-tagline">A Journey with God</span>
+            </Link>
+            <HeaderWalkingThrough />
+          </div>
+          <MainNav />
+          <SettingsMenu />
         </header>
-        <main>{children}</main>
+        <main id="main-content" tabIndex={-1}>{children}</main>
+        </WalkingThroughProvider>
         <footer className="footer">
           {provider.id === "esv" ? (
             <>
@@ -42,8 +105,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
           )}
           <p className="fineprint">
-            Free forever: no ads, no subscriptions, no paywalls, no donation requests.{" "}
-            <Link href="/copyright">Copyright details</Link>.
+            Free forever: no ads, no subscriptions, no paywalls, no donation requests.
+          </p>
+          <p className="fineprint footer-copyright">
+            © Emmaus · <Link href="/copyright">Copyright &amp; Terms</Link>
           </p>
         </footer>
       </body>

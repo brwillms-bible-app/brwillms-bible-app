@@ -1,0 +1,121 @@
+{
+  "_note": "Cast for the Book of Ruth. Roles are our own words and contain no ESV text. Anything in curly quotes is word-for-word BSB.",
+  "people": [
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "Tells the story of two widows, a kind kinsman, and the child who carries the family line forward.",
+      "firstAppearance": "Ruth 1:1",
+      "sceneIds": [
+        "to-moab",
+        "ruths-vow",
+        "return-to-bethlehem",
+        "ruth-gleans",
+        "boazs-kindness",
+        "at-the-threshing-floor",
+        "at-the-town-gate",
+        "obed-is-born"
+      ]
+    },
+    {
+      "id": "elimelech",
+      "name": "Elimelech",
+      "role": "Naomi's husband, an Ephrathite from Bethlehem, who takes his family to Moab in a famine and later dies there.",
+      "firstAppearance": "Ruth 1:2",
+      "sceneIds": [
+        "to-moab"
+      ]
+    },
+    {
+      "id": "naomi",
+      "name": "Naomi",
+      "role": "An older widow from Bethlehem. Grief marks her return, and joy meets her again when Obed is placed in her arms.",
+      "firstAppearance": "Ruth 1:2",
+      "sceneIds": [
+        "to-moab",
+        "ruths-vow",
+        "return-to-bethlehem",
+        "ruth-gleans",
+        "boazs-kindness",
+        "at-the-threshing-floor",
+        "obed-is-born"
+      ],
+      "alsoCalled": [
+        "Mara"
+      ]
+    },
+    {
+      "id": "orpah",
+      "name": "Orpah",
+      "role": "A Moabite daughter-in-law who weeps with Naomi, kisses her goodbye, and returns to her own people.",
+      "firstAppearance": "Ruth 1:4",
+      "sceneIds": [
+        "ruths-vow"
+      ]
+    },
+    {
+      "id": "ruth",
+      "name": "Ruth",
+      "role": "A Moabite woman who clings to Naomi and to the LORD, gleans in the fields, and becomes the wife of Boaz.",
+      "firstAppearance": "Ruth 1:4",
+      "sceneIds": [
+        "ruths-vow",
+        "return-to-bethlehem",
+        "ruth-gleans",
+        "boazs-kindness",
+        "at-the-threshing-floor",
+        "obed-is-born"
+      ]
+    },
+    {
+      "id": "boaz",
+      "name": "Boaz",
+      "role": "A man of standing from Elimelech's family — older than Ruth, kind, and careful of her name. He redeems the land and takes Ruth as his wife.",
+      "firstAppearance": "Ruth 2:1",
+      "sceneIds": [
+        "ruth-gleans",
+        "boazs-kindness",
+        "at-the-threshing-floor",
+        "at-the-town-gate",
+        "obed-is-born"
+      ]
+    },
+    {
+      "id": "servant",
+      "name": "Servant in charge of the reapers",
+      "role": "The overseer in Boaz's field who tells Boaz who the young Moabite woman is.",
+      "firstAppearance": "Ruth 2:5-6",
+      "sceneIds": [
+        "ruth-gleans"
+      ]
+    },
+    {
+      "id": "kinsman",
+      "name": "The nearer kinsman",
+      "role": "A closer relative than Boaz, who at first agrees to redeem the land, then steps back when Ruth is part of the duty.",
+      "firstAppearance": "Ruth 4:1",
+      "sceneIds": [
+        "at-the-town-gate"
+      ],
+      "firstAppearanceNote": "The book does not give his name."
+    },
+    {
+      "id": "elders",
+      "name": "The elders of the town",
+      "role": "The witnesses at the gate who hear Boaz redeem the land and Ruth, and who speak a blessing over the house.",
+      "firstAppearance": "Ruth 4:2",
+      "sceneIds": [
+        "at-the-town-gate"
+      ]
+    },
+    {
+      "id": "obed",
+      "name": "Obed",
+      "role": "The son of Boaz and Ruth, laid in Naomi's arms. He becomes the father of Jesse and the grandfather of David.",
+      "firstAppearance": "Ruth 4:13",
+      "sceneIds": [
+        "obed-is-born"
+      ]
+    }
+  ]
+}

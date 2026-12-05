@@ -1,0 +1,493 @@
+{
+  "id": "leviticus",
+  "slug": "leviticus",
+  "name": "Leviticus",
+  "subtitle": "A Holy God Dwells with His People",
+  "introKey": "Leviticus",
+  "enabled": true,
+  "castFile": "src/data/cast/leviticus.json",
+  "timelineIds": [
+    "exodus"
+  ],
+  "mapId": "leviticus-region",
+  "overviewRouteIds": [
+    "leviticus-the-scapegoat"
+  ],
+  "featuredSceneId": "the-day-of-atonement",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Traditionally Moses. The book presents the LORD speaking to Moses from the Tent of Meeting.",
+    "written": "Set at Mount Sinai after the exodus, while Israel is still camped at the mountain. Exact dates are debated and approximate.",
+    "focus": "The LORD is holy, and He shows His people how to live close to Him. He provides a way for sins to be forgiven and teaches them to treat one another with justice and care.",
+    "objectives": [
+      "A holy God wants to dwell among His people.",
+      "Offerings and the Day of Atonement make a way for sin to be covered.",
+      "Holiness is lived out in worship and in care for a neighbor.",
+      "The feasts and the year of Jubilee teach rest, memory, and release."
+    ],
+    "color": "#c49a5a",
+    "palette": "clay"
+  },
+  "glance": {
+    "title": "Leviticus, the Book of Holiness",
+    "tagline": "Where a holy God makes a way to dwell with His people.",
+    "why": "Leviticus shows how a holy God makes a way for His people to live near Him and treat one another justly.",
+    "who": [
+      "Moses",
+      "Aaron",
+      "Nadab",
+      "Abihu",
+      "Eleazar",
+      "Ithamar"
+    ],
+    "what": "From the Tent of Meeting the LORD tells Moses how Israel is to bring offerings, and He consecrates Aaron and his sons as priests. After a solemn warning, He gives the Day of Atonement, the call to be holy, the appointed feasts, the year of Jubilee, and blessings for those who walk with Him.",
+    "where": [
+      "Mount Sinai",
+      "The camp of Israel",
+      "The Tent of Meeting",
+      "The altar at the entrance",
+      "Outside the camp"
+    ],
+    "when": "While Israel is camped at Mount Sinai after the exodus, about a year after leaving Egypt. Exact dates are debated and approximate.",
+    "keyVerse": {
+      "ref": "Leviticus 26:12",
+      "text": "I will walk among you and be your God, and you will be My people."
+    },
+    "journey": "Leviticus shows that the LORD wants to walk among His people, and that He provides a way for sin to be covered. The offerings and the Day of Atonement point ahead to Jesus, who makes a way for us to walk with God."
+  },
+  "media": [
+    {
+      "id": "leviticus-map-sinai-camp",
+      "kind": "map",
+      "title": "The Camp at Mount Sinai",
+      "blurb": "The whole book stays at the mountain: the camp, the Tent of Meeting, the altar at the entrance, and the ground outside the camp.",
+      "mapId": "leviticus-sinai-camp",
+      "routeIds": [
+        "leviticus-the-scapegoat"
+      ]
+    },
+    {
+      "id": "leviticus-timeline",
+      "kind": "timeline",
+      "title": "At Sinai",
+      "blurb": "Leviticus is set while Israel is still camped at Mount Sinai after the exodus. Dates are approximate."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "called-from-the-tent",
+      "title": "Called from the Tent",
+      "reference": "Leviticus 1:1-17",
+      "canonicalRef": "LEV.1.1-LEV.1.17",
+      "order": 1,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/leviticus-called-from-the-tent.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "grain-and-fellowship",
+      "title": "Grain and Fellowship Offerings",
+      "reference": "Leviticus 2:1-3:17",
+      "canonicalRef": "LEV.2.1-LEV.3.17",
+      "order": 2,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/leviticus-grain-and-fellowship.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "sin-guilt-and-portions",
+      "title": "Sin, Guilt, and the Priests' Portion",
+      "reference": "Leviticus 4:1-7:38",
+      "canonicalRef": "LEV.4.1-LEV.7.38",
+      "order": 3,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/leviticus-sin-guilt-and-portions.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "aaron-is-consecrated",
+      "title": "Aaron Is Consecrated",
+      "reference": "Leviticus 8:1-36",
+      "canonicalRef": "LEV.8.1-LEV.8.36",
+      "order": 4,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "moses",
+        "aaron",
+        "nadab",
+        "abihu",
+        "eleazar",
+        "ithamar"
+      ],
+      "thumbnail": "/art/leviticus-aaron-is-consecrated.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "fire-from-the-lord",
+      "title": "Fire from the LORD",
+      "reference": "Leviticus 9:1-24",
+      "canonicalRef": "LEV.9.1-LEV.9.24",
+      "order": 5,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/leviticus-fire-from-the-lord.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "nadab-and-abihu",
+      "title": "Nadab and Abihu",
+      "reference": "Leviticus 10:1-20",
+      "canonicalRef": "LEV.10.1-LEV.10.20",
+      "order": 6,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron",
+        "nadab",
+        "abihu",
+        "eleazar",
+        "ithamar"
+      ],
+      "thumbnail": "/art/leviticus-nadab-and-abihu.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "clean-and-unclean",
+      "title": "Clean and Unclean",
+      "reference": "Leviticus 11:1-12:8",
+      "canonicalRef": "LEV.11.1-LEV.12.8",
+      "order": 7,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/leviticus-clean-and-unclean.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "the-leper-cleansed",
+      "title": "The Leper Cleansed",
+      "reference": "Leviticus 13:1-15:33",
+      "canonicalRef": "LEV.13.1-LEV.15.33",
+      "order": 8,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/leviticus-the-leper-cleansed.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "the-day-of-atonement",
+      "title": "The Day of Atonement",
+      "reference": "Leviticus 16:1-34",
+      "canonicalRef": "LEV.16.1-LEV.16.34",
+      "order": 9,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/leviticus-the-day-of-atonement.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp",
+      "mapRouteId": "leviticus-the-scapegoat"
+    },
+    {
+      "id": "the-life-is-in-the-blood",
+      "title": "The Life Is in the Blood",
+      "reference": "Leviticus 17:1-16",
+      "canonicalRef": "LEV.17.1-LEV.17.16",
+      "order": 10,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/leviticus-the-life-is-in-the-blood.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "be-holy",
+      "title": "Be Holy",
+      "reference": "Leviticus 18:1-20:27",
+      "canonicalRef": "LEV.18.1-LEV.20.27",
+      "order": 11,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/leviticus-be-holy.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "priests-and-holy-things",
+      "title": "Priests and Holy Things",
+      "reference": "Leviticus 21:1-22:33",
+      "canonicalRef": "LEV.21.1-LEV.22.33",
+      "order": 12,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/leviticus-priests-and-holy-things.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "the-appointed-feasts",
+      "title": "The Appointed Feasts",
+      "reference": "Leviticus 23:1-44",
+      "canonicalRef": "LEV.23.1-LEV.23.44",
+      "order": 13,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/leviticus-the-appointed-feasts.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "the-blasphemer",
+      "title": "The Blasphemer",
+      "reference": "Leviticus 24:1-23",
+      "canonicalRef": "LEV.24.1-LEV.24.23",
+      "order": 14,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/leviticus-the-blasphemer.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "the-year-of-jubilee",
+      "title": "The Year of Jubilee",
+      "reference": "Leviticus 25:1-55",
+      "canonicalRef": "LEV.25.1-LEV.25.55",
+      "order": 15,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/leviticus-the-year-of-jubilee.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    },
+    {
+      "id": "blessings-and-warnings",
+      "title": "Blessings and Warnings",
+      "reference": "Leviticus 26:1-27:34",
+      "canonicalRef": "LEV.26.1-LEV.27.34",
+      "order": 16,
+      "era": "At Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "narrator",
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/leviticus-blessings-and-warnings.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "leviticus-sinai-camp"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-a-holy-god-dwells",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Leviticus is about a holy God making a way to live near His people. When have you felt invited to come close to God?"
+    },
+    {
+      "id": "q-called-from-the-tent",
+      "draft": true,
+      "prompt": "The LORD calls to Moses from the Tent of Meeting and begins to teach Israel how to come near. When have you felt invited to come close to God?",
+      "sceneId": "called-from-the-tent"
+    },
+    {
+      "id": "q-grain-and-fellowship",
+      "draft": true,
+      "prompt": "Grain and fellowship offerings are gifts of thanks and shared peace. What is one way you like to give thanks?",
+      "sceneId": "grain-and-fellowship"
+    },
+    {
+      "id": "q-sin-guilt-and-portions",
+      "draft": true,
+      "prompt": "The LORD provides a way for sins and guilt to be covered, and He also makes a portion for the priests. How does it feel to know there is a way back after a wrong?",
+      "sceneId": "sin-guilt-and-portions"
+    },
+    {
+      "id": "q-aaron-is-consecrated",
+      "draft": true,
+      "prompt": "Moses sets Aaron and his sons apart with oil and holy garments, and they remain at the tent for seven days. When have you been asked to take on a new responsibility?",
+      "sceneId": "aaron-is-consecrated"
+    },
+    {
+      "id": "q-fire-from-the-lord",
+      "draft": true,
+      "prompt": "The glory of the LORD appears, and fire comes out and consumes the offering. The people shout for joy and fall facedown. When has wonder made you stop and be still?",
+      "sceneId": "fire-from-the-lord"
+    },
+    {
+      "id": "q-nadab-and-abihu",
+      "draft": true,
+      "prompt": "Nadab and Abihu bring unauthorized fire, and Aaron is silent. Eleazar and Ithamar remain to serve. What helps you stay careful when you come near holy things?",
+      "sceneId": "nadab-and-abihu"
+    },
+    {
+      "id": "q-clean-and-unclean",
+      "draft": true,
+      "prompt": "The LORD teaches Israel how to tell clean from unclean in daily life. What everyday habit helps you remember that God is holy?",
+      "sceneId": "clean-and-unclean"
+    },
+    {
+      "id": "q-the-leper-cleansed",
+      "draft": true,
+      "prompt": "A person once shut out is brought back with birds, living water, and oil. When have you seen someone welcomed back into a community?",
+      "sceneId": "the-leper-cleansed"
+    },
+    {
+      "id": "q-the-day-of-atonement",
+      "draft": true,
+      "prompt": "Once a year Aaron enters the most holy place with incense, and one goat is sent toward the wilderness. What does it mean to you that God provides a way for sins to be carried away?",
+      "sceneId": "the-day-of-atonement"
+    },
+    {
+      "id": "q-the-life-is-in-the-blood",
+      "draft": true,
+      "prompt": "The life of the flesh is in the blood, and it is given for atonement. How do you treat life as a gift that belongs to God?",
+      "sceneId": "the-life-is-in-the-blood"
+    },
+    {
+      "id": "q-be-holy",
+      "draft": true,
+      "prompt": "The LORD calls His people to be holy, to leave the edges of the field for the poor, and to love their neighbor as themselves. Who is a neighbor you can care for this week?",
+      "sceneId": "be-holy"
+    },
+    {
+      "id": "q-priests-and-holy-things",
+      "draft": true,
+      "prompt": "The priests are to treat holy things with care, and every person in the family still belongs. How can you treat something sacred with respect without pushing people away?",
+      "sceneId": "priests-and-holy-things"
+    },
+    {
+      "id": "q-the-appointed-feasts",
+      "draft": true,
+      "prompt": "The LORD sets apart Sabbaths and feasts, including a week of living in booths. Which holy day or family gathering helps you remember God's care?",
+      "sceneId": "the-appointed-feasts"
+    },
+    {
+      "id": "q-the-blasphemer",
+      "draft": true,
+      "prompt": "The lamp is to burn and the bread is to be set before the LORD. A hard judgment is given outside the camp. How do you hold together reverence for God's name and care for people?",
+      "sceneId": "the-blasphemer"
+    },
+    {
+      "id": "q-the-year-of-jubilee",
+      "draft": true,
+      "prompt": "In the fiftieth year, liberty is proclaimed, land rests, and people return home. What would a year of release and rest look like in your life?",
+      "sceneId": "the-year-of-jubilee"
+    },
+    {
+      "id": "q-blessings-and-warnings",
+      "draft": true,
+      "prompt": "The LORD promises to walk among His people if they walk with Him, and He also warns them not to turn away. Where do you most want to walk with God?",
+      "sceneId": "blessings-and-warnings"
+    }
+  ],
+  "overviewMapIds": [
+    "leviticus-region",
+    "leviticus-sinai",
+    "leviticus-sinai-camp"
+  ]
+}

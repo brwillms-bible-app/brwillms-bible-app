@@ -9,34 +9,293 @@
         32.5
       ],
       "zoom": 4,
+      "focusPlaces": [
+        "Ur",
+        "Canaan",
+        "Egypt (Memphis)"
+      ],
       "places": [
         {
           "name": "Ur",
           "lng": 46.1,
           "lat": 30.96,
           "x": 82,
-          "y": 70
+          "y": 70,
+          "note": "Where Terah's family sets out toward Canaan (Genesis 11:31)"
         },
         {
           "name": "Haran",
           "lng": 39.03,
           "lat": 36.87,
           "x": 58,
-          "y": 22
+          "y": 22,
+          "note": "Where Terah's family settles, and Abram later leaves for Canaan (Genesis 11:31-12:5)"
         },
         {
           "name": "Canaan",
           "lng": 35.28,
           "lat": 32.21,
           "x": 32,
-          "y": 48
+          "y": 48,
+          "note": "Where Abram first arrives, and the LORD promises the land to his offspring (Genesis 12:5-7)"
         },
         {
           "name": "Egypt (Memphis)",
           "lng": 31.25,
           "lat": 29.85,
           "x": 14,
-          "y": 78
+          "y": 78,
+          "note": "Where Abram sojourns in a famine, and later Joseph's family settles (Genesis 12:10, 46:6)"
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.24,
+          "lat": 31.93,
+          "x": 31,
+          "y": 54,
+          "note": "Where Jacob dreamed of a ladder to heaven (Genesis 28:10-19)"
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.1,
+          "lat": 31.53,
+          "x": 30,
+          "y": 58,
+          "note": "Where Abraham settles near the Oaks of Mamre, and Sarah is buried (Genesis 13:18, 23:19)"
+        },
+        {
+          "name": "Beersheba",
+          "lng": 34.78,
+          "lat": 31.25,
+          "x": 28,
+          "y": 62,
+          "note": "Where Abraham and Abimelech swear an oath (Genesis 21:31-33)"
+        },
+        {
+          "name": "Peniel",
+          "lng": 35.7,
+          "lat": 32.18,
+          "x": 36,
+          "y": 50,
+          "note": "Where Jacob wrestled and saw God face to face (Genesis 32:24-30)"
+        },
+        {
+          "name": "Mizpah (Gilead)",
+          "lng": 35.85,
+          "lat": 32.4,
+          "x": 38,
+          "y": 46,
+          "note": "Where Jacob and Laban make a covenant by a witness mound (Genesis 31:44-49)"
+        }
+      ],
+      "regions": [
+        {
+          "id": "canaan",
+          "name": "Hill Country of Canaan",
+          "lng": 35.15,
+          "lat": 31.7,
+          "note": "The hill country where Abram settled after the LORD promised the land to his offspring (Genesis 12:5-7)",
+          "openMapId": "canaan"
+        },
+        {
+          "id": "egypt",
+          "name": "Egypt",
+          "lng": 30.7,
+          "lat": 30.35,
+          "note": "The land where Joseph served Pharaoh, and later settled his family in Goshen (Genesis 39:1, 47:27)",
+          "openMapId": "egypt"
+        }
+      ]
+    },
+    "canaan": {
+      "title": "The Hill Country of Canaan",
+      "context": "Abraham, Isaac, and Jacob lived in the hill country of Canaan, from Shechem down to Beersheba, with the Jordan Valley, Gilead, and the Dead Sea close by. Several sites are traditional or approximate.",
+      "center": [
+        35.25,
+        31.75
+      ],
+      "zoom": 8.2,
+      "focusPlaces": [
+        "Shechem",
+        "Hebron / Mamre",
+        "Beersheba"
+      ],
+      "places": [
+        {
+          "name": "Dothan",
+          "lng": 35.237,
+          "lat": 32.414,
+          "x": 50,
+          "y": 21,
+          "note": "Joseph found his brothers pasturing the flocks here (Genesis 37:17)"
+        },
+        {
+          "name": "Mizpah (Gilead)",
+          "lng": 35.85,
+          "lat": 32.4,
+          "x": 79,
+          "y": 21,
+          "note": "Jacob and Laban made a covenant here (Genesis 31:44-49)"
+        },
+        {
+          "name": "Shechem",
+          "lng": 35.28,
+          "lat": 32.21,
+          "x": 52,
+          "y": 29,
+          "note": "Abram built an altar at the oak of Moreh, and Jacob later camped here (Genesis 12:6-7, 33:18)"
+        },
+        {
+          "name": "Peniel / Jabbok",
+          "lng": 35.7,
+          "lat": 32.18,
+          "x": 72,
+          "y": 30,
+          "note": "Jacob wrestled at the ford of the Jabbok and named the place Peniel (Genesis 32:22-30)"
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.24,
+          "lat": 31.93,
+          "x": 50,
+          "y": 41,
+          "note": "Jacob dreamed of a ladder here and later returned to build an altar (Genesis 28:10-19, 35:1-7)"
+        },
+        {
+          "name": "Ai (traditional site)",
+          "lng": 35.27,
+          "lat": 31.92,
+          "x": 52,
+          "y": 41,
+          "note": "Abram pitched his tent with Bethel on the west and Ai on the east (Genesis 12:8, 13:3)"
+        },
+        {
+          "name": "Salem / Moriah (traditional site)",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 50,
+          "y": 47,
+          "note": "Melchizedek was king of Salem, and Moriah is the traditional site of Abraham's offering (Genesis 14:18, 22:2)"
+        },
+        {
+          "name": "Bethlehem / Ephrath",
+          "lng": 35.2,
+          "lat": 31.705,
+          "x": 49,
+          "y": 50,
+          "note": "Rachel was buried on the way to Ephrath, that is Bethlehem (Genesis 35:19)"
+        },
+        {
+          "name": "Adullam",
+          "lng": 35.002,
+          "lat": 31.65,
+          "x": 39,
+          "y": 52,
+          "note": "Judah went down from his brothers and stayed near Adullam (Genesis 38:1)"
+        },
+        {
+          "name": "Hebron / Mamre",
+          "lng": 35.1,
+          "lat": 31.53,
+          "x": 44,
+          "y": 57,
+          "note": "Abraham settled by the oaks of Mamre, and Sarah was buried at the cave of Machpelah here (Genesis 13:18, 23:19)"
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.48,
+          "lat": 31.5,
+          "x": 62,
+          "y": 59,
+          "note": "Also called the Salt Sea, by the Valley of Siddim (Genesis 14:3)"
+        },
+        {
+          "name": "Gerar",
+          "lng": 34.61,
+          "lat": 31.38,
+          "x": 21,
+          "y": 64,
+          "note": "Abraham and Isaac both stayed in this Philistine town (Genesis 20:1, 26:1)"
+        },
+        {
+          "name": "Beersheba",
+          "lng": 34.78,
+          "lat": 31.25,
+          "x": 29,
+          "y": 69,
+          "note": "Abraham and Isaac both made covenants here, and the well was named Beersheba (Genesis 21:31, 26:33)"
+        },
+        {
+          "name": "Sodom (approximate site)",
+          "lng": 35.45,
+          "lat": 31.2,
+          "x": 60,
+          "y": 71,
+          "note": "Lot settled near Sodom, one of the cities of the plain, at an approximate site (Genesis 13:12)"
+        },
+        {
+          "name": "Zoar (approximate site)",
+          "lng": 35.5,
+          "lat": 31.05,
+          "x": 63,
+          "y": 77,
+          "note": "Lot fled to this small town, which was called Zoar, at an approximate site (Genesis 19:22-23)"
+        },
+        {
+          "name": "Beer-lahai-roi (approximate site)",
+          "lng": 34.8,
+          "lat": 31.0,
+          "x": 30,
+          "y": 79,
+          "note": "Named \"the Well of the Living One who sees me,\" between Kadesh and Bered (Genesis 16:14)"
+        }
+      ]
+    },
+    "egypt": {
+      "title": "Egypt in the Time of Joseph",
+      "context": "Joseph served in Egypt, from Potiphar's house to Pharaoh's court, and later settled his family in Goshen in the eastern Nile Delta. Places are traditional or approximate.",
+      "center": [
+        31.5,
+        30.35
+      ],
+      "zoom": 7.8,
+      "focusPlaces": [
+        "Goshen / Rameses (approximate site)",
+        "On (Heliopolis, traditional site)",
+        "Memphis (traditional site)"
+      ],
+      "places": [
+        {
+          "name": "Goshen / Rameses (approximate site)",
+          "lng": 31.84,
+          "lat": 30.8,
+          "x": 76,
+          "y": 22,
+          "note": "Joseph settled his family in Goshen, in the best part of the land, the district of Rameses (Genesis 47:11, 47:27)"
+        },
+        {
+          "name": "On (Heliopolis, traditional site)",
+          "lng": 31.32,
+          "lat": 30.13,
+          "x": 30,
+          "y": 64,
+          "note": "Pharaoh gave Joseph Asenath, daughter of Potiphera, priest of On, as his wife (Genesis 41:45)"
+        },
+        {
+          "name": "The Nile",
+          "lng": 31.17,
+          "lat": 29.95,
+          "x": 16,
+          "y": 75,
+          "note": "Pharaoh dreamed he was standing beside the Nile (Genesis 41:1)"
+        },
+        {
+          "name": "Memphis (traditional site)",
+          "lng": 31.25,
+          "lat": 29.85,
+          "x": 23,
+          "y": 81,
+          "note": "Joseph was sold to Potiphar, an officer of Pharaoh, at this traditional capital (Genesis 39:1)"
         }
       ]
     },
@@ -48,6 +307,11 @@
         32.3
       ],
       "zoom": 7.4,
+      "focusPlaces": [
+        "Sea of Galilee",
+        "Nazareth",
+        "Jerusalem"
+      ],
       "places": [
         {
           "name": "Sea of Galilee",
@@ -87,6 +351,11 @@
         31.68
       ],
       "zoom": 9.3,
+      "focusPlaces": [
+        "Jerusalem",
+        "Bethlehem",
+        "Shepherds' fields"
+      ],
       "places": [
         {
           "name": "Jerusalem",
@@ -117,24 +386,397 @@
           "y": 55
         }
       ]
+    },
+    "table-of-nations": {
+      "title": "The Table of Nations",
+      "context": "Genesis 10 lists the families of Noah's sons after the flood. Japheth's families spread north and west, Ham's south and west into Egypt, Cush, and Canaan, and Shem's east toward Elam, Asshur, and Aram. Places are traditional and approximate.",
+      "center": [
+        38.5,
+        31.0
+      ],
+      "zoom": 3.6,
+      "focusPlaces": [
+        "Javan (Japheth)",
+        "Canaan (Ham)",
+        "Aram (Shem)"
+      ],
+      "places": [
+        {
+          "name": "Javan (Japheth)",
+          "lng": 27.3,
+          "lat": 38.4,
+          "x": 30,
+          "y": 26,
+          "note": "A son of Japheth, from whose line the maritime peoples spread out (Genesis 10:2, 10:4-5)"
+        },
+        {
+          "name": "Gomer (Japheth)",
+          "lng": 35.3,
+          "lat": 38.9,
+          "x": 51,
+          "y": 25,
+          "note": "A son of Japheth, and the father of Ashkenaz, Riphath, and Togarmah (Genesis 10:2-3)"
+        },
+        {
+          "name": "Magog (Japheth)",
+          "lng": 44.6,
+          "lat": 42.3,
+          "x": 75,
+          "y": 15,
+          "note": "A son of Japheth, named among the families that spread out after the flood (Genesis 10:2)"
+        },
+        {
+          "name": "Madai (Japheth)",
+          "lng": 48.5,
+          "lat": 35.6,
+          "x": 86,
+          "y": 34,
+          "note": "A son of Japheth, named among the families that spread out after the flood (Genesis 10:2)"
+        },
+        {
+          "name": "Canaan (Ham)",
+          "lng": 35.0,
+          "lat": 31.7,
+          "x": 50,
+          "y": 45,
+          "note": "A son of Ham, whose clans settled the land of Canaan (Genesis 10:15-19)"
+        },
+        {
+          "name": "Mizraim (Egypt) (Ham)",
+          "lng": 31.2,
+          "lat": 27.6,
+          "x": 40,
+          "y": 57,
+          "note": "A son of Ham, the ancestor of the Egyptian peoples (Genesis 10:6, 10:13-14)"
+        },
+        {
+          "name": "Put (Ham)",
+          "lng": 22.5,
+          "lat": 30.6,
+          "x": 17,
+          "y": 48,
+          "note": "A son of Ham, listed with Cush, Mizraim, and Canaan (Genesis 10:6)"
+        },
+        {
+          "name": "Cush (Ham)",
+          "lng": 33.0,
+          "lat": 18.8,
+          "x": 45,
+          "y": 82,
+          "note": "A son of Ham, and the father of Nimrod (Genesis 10:6-8)"
+        },
+        {
+          "name": "Babylon (Shinar) (Ham)",
+          "lng": 44.4,
+          "lat": 32.5,
+          "x": 75,
+          "y": 43,
+          "note": "Where Nimrod's kingdom began, in the land of Shinar (Genesis 10:8-10)"
+        },
+        {
+          "name": "Aram (Shem)",
+          "lng": 37.6,
+          "lat": 34.9,
+          "x": 57,
+          "y": 36,
+          "note": "A son of Shem, and the father of Uz, Hul, Gether, and Mash (Genesis 10:22-23)"
+        },
+        {
+          "name": "Asshur (Shem)",
+          "lng": 43.3,
+          "lat": 35.5,
+          "x": 72,
+          "y": 35,
+          "note": "A son of Shem, listed with Elam, Arphaxad, Lud, and Aram (Genesis 10:22)"
+        },
+        {
+          "name": "Elam (Shem)",
+          "lng": 48.3,
+          "lat": 32.2,
+          "x": 85,
+          "y": 44,
+          "note": "A son of Shem, listed first among Shem's sons (Genesis 10:22)"
+        },
+        {
+          "name": "Joktan's clans (Shem)",
+          "lng": 45.0,
+          "lat": 20.0,
+          "x": 76,
+          "y": 78,
+          "note": "Families of Joktan, who settled from Mesha to Sephar in the eastern hill country (Genesis 10:25-30)"
+        }
+      ]
+    },
+    "john-land": {
+      "title": "Galilee, Samaria, and Judea",
+      "context": "Jesus' travels in John: the Jordan, Cana and Capernaum in Galilee, Jacob's well in Samaria, and the temple in Jerusalem. Cana and Bethany beyond the Jordan are traditional or possible sites.",
+      "center": [
+        35.4,
+        32.25
+      ],
+      "zoom": 7.6,
+      "focusPlaces": [
+        "Sea of Galilee",
+        "Sychar and Jacob's well",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Sea of Galilee",
+          "lng": 35.59,
+          "lat": 32.82,
+          "x": 64,
+          "y": 20
+        },
+        {
+          "name": "Capernaum",
+          "lng": 35.575,
+          "lat": 32.88,
+          "x": 62,
+          "y": 14
+        },
+        {
+          "name": "Cana (traditional site)",
+          "lng": 35.34,
+          "lat": 32.75,
+          "x": 47,
+          "y": 22
+        },
+        {
+          "name": "Nazareth",
+          "lng": 35.3,
+          "lat": 32.7,
+          "x": 44,
+          "y": 27
+        },
+        {
+          "name": "Sychar and Jacob's well",
+          "lng": 35.285,
+          "lat": 32.21,
+          "x": 45,
+          "y": 50
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 44,
+          "y": 72
+        },
+        {
+          "name": "Bethany beyond the Jordan (possible site)",
+          "lng": 35.55,
+          "lat": 31.84,
+          "x": 64,
+          "y": 68
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.57,
+          "lat": 32.3,
+          "x": 66,
+          "y": 45
+        },
+        {
+          "name": "Tiberias",
+          "lng": 35.53,
+          "lat": 32.79,
+          "x": 58,
+          "y": 24,
+          "note": "Boats came from here (John 6:23)"
+        }
+      ]
+    },
+    "john-galilee": {
+      "title": "The Sea of Galilee (Sea of Tiberias)",
+      "context": "John 6 happens around the Sea of Galilee, which John also calls the Sea of Tiberias (6:1, 21:1). The crowd eats the bread on a hillside by the shore, the disciples row toward Capernaum at night, and the next day boats from Tiberias land near the place where the people had eaten (6:23). After the resurrection, Jesus meets the disciples again on this shore (21:1-14). Locations are approximate.",
+      "center": [
+        35.57,
+        32.83
+      ],
+      "zoom": 10.2,
+      "focusPlaces": [
+        "Capernaum",
+        "Bethsaida (possible site)",
+        "Hillside where the crowd ate (traditional site)"
+      ],
+      "places": [
+        {
+          "name": "Tiberias",
+          "lng": 35.53,
+          "lat": 32.79,
+          "x": 34,
+          "y": 58,
+          "note": "Boats came from here (John 6:23)"
+        },
+        {
+          "name": "Capernaum",
+          "lng": 35.575,
+          "lat": 32.88,
+          "x": 50,
+          "y": 22,
+          "note": "The disciples row here; Jesus teaches in the synagogue (John 6:17, 6:59)"
+        },
+        {
+          "name": "Bethsaida (possible site)",
+          "lng": 35.63,
+          "lat": 32.91,
+          "x": 70,
+          "y": 16
+        },
+        {
+          "name": "Hillside where the crowd ate (traditional site)",
+          "lng": 35.548,
+          "lat": 32.872,
+          "x": 40,
+          "y": 30
+        },
+        {
+          "name": "Sea of Galilee",
+          "lng": 35.59,
+          "lat": 32.82,
+          "x": 56,
+          "y": 48
+        }
+      ]
+    },
+    "john-jerusalem": {
+      "title": "Jerusalem and Bethany",
+      "context": "John 7–20 happens mostly in and around Jerusalem: the temple courts at the feasts, the Pool of Siloam, Bethany less than two miles away (11:18), the garden across the Kidron Valley (18:1), the Praetorium, Golgotha, and the nearby garden tomb. Several sites are traditional or approximate.",
+      "center": [
+        35.24,
+        31.775
+      ],
+      "zoom": 13.2,
+      "focusPlaces": [
+        "Temple courts",
+        "Bethany",
+        "Golgotha (traditional site)"
+      ],
+      "places": [
+        {
+          "name": "Temple courts",
+          "lng": 35.2354,
+          "lat": 31.7781,
+          "x": 52,
+          "y": 40
+        },
+        {
+          "name": "Pool of Siloam",
+          "lng": 35.2353,
+          "lat": 31.7706,
+          "x": 52,
+          "y": 70,
+          "note": "The blind man washed here (John 9:7)"
+        },
+        {
+          "name": "Pool of Bethesda",
+          "lng": 35.2357,
+          "lat": 31.7815,
+          "x": 53,
+          "y": 28
+        },
+        {
+          "name": "Kidron Valley",
+          "lng": 35.2385,
+          "lat": 31.776,
+          "x": 60,
+          "y": 48
+        },
+        {
+          "name": "Garden across the Kidron (traditional site)",
+          "lng": 35.2398,
+          "lat": 31.7794,
+          "x": 64,
+          "y": 36,
+          "note": "Jesus is arrested here (John 18:1-12)"
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.2441,
+          "lat": 31.7784,
+          "x": 74,
+          "y": 38
+        },
+        {
+          "name": "Bethany",
+          "lng": 35.2617,
+          "lat": 31.7714,
+          "x": 92,
+          "y": 62,
+          "note": "Home of Martha, Mary, and Lazarus (John 11:1, 11:18)"
+        },
+        {
+          "name": "Praetorium (possible site)",
+          "lng": 35.2297,
+          "lat": 31.7765,
+          "x": 36,
+          "y": 50
+        },
+        {
+          "name": "Golgotha (traditional site)",
+          "lng": 35.2296,
+          "lat": 31.7785,
+          "x": 34,
+          "y": 38,
+          "note": "The Place of the Skull (John 19:17)"
+        },
+        {
+          "name": "Garden tomb (traditional site)",
+          "lng": 35.2293,
+          "lat": 31.7781,
+          "x": 32,
+          "y": 41,
+          "note": "A new tomb in a garden nearby (John 19:41-42)"
+        }
+      ]
+    },
+    "primeval-near-east": {
+      "title": "Eden and the Mountains of Ararat",
+      "context": "Genesis opens in a garden in the east, and after the flood the ark comes to rest on the mountains of Ararat. The exact sites are unknown; these pins mark traditional, approximate regions.",
+      "center": [
+        45.5,
+        35.0
+      ],
+      "zoom": 5,
+      "places": [
+        {
+          "name": "Garden of Eden (traditional, uncertain site)",
+          "lng": 45.8,
+          "lat": 32.2,
+          "x": 72,
+          "y": 62,
+          "note": "The exact site is unknown; this pin marks a traditional, uncertain region in Mesopotamia, near the Tigris and Euphrates (Genesis 2:8-14)"
+        },
+        {
+          "name": "Mountains of Ararat (traditional site)",
+          "lng": 44.298,
+          "lat": 39.702,
+          "x": 64,
+          "y": 18,
+          "note": "The exact peak is unknown; this pin marks the traditional Mount Ararat in eastern Anatolia (Genesis 8:4)"
+        }
+      ]
     }
   },
   "routes": {
     "haran-to-shechem": {
       "title": "Abram's Journey: Haran to Canaan",
-      "context": "Abram leaves Haran in the north and travels roughly 400 miles (650 km) south to Shechem in the land of Canaan, then on toward Bethel and the Negev. The line is an approximate path for kids, not an exact historical route.",
+      "context": "Abram leaves Haran in the north and travels roughly 400 miles (650 km) south to Shechem in the land of Canaan, then on toward Bethel and the Negev. This line shows an approximate route, not an exact historical path.",
       "stops": [
         {
           "name": "Haran",
           "lng": 39.03,
           "lat": 36.87,
-          "kind": "start"
+          "kind": "start",
+          "note": "Where Terah's family settles, and Abram later leaves for Canaan (Genesis 11:31-12:5)"
         },
         {
           "name": "Shechem (Canaan)",
           "lng": 35.28,
           "lat": 32.21,
-          "kind": "end"
+          "kind": "end",
+          "note": "Where Abram comes to the oak of Moreh and builds an altar (Genesis 12:6-7)"
         }
       ],
       "path": [
@@ -161,6 +803,448 @@
         [
           35.28,
           32.21
+        ]
+      ],
+      "overviewMapIds": [
+        "ancient-near-east"
+      ]
+    },
+    "ur-to-haran": {
+      "title": "Terah's Journey: Ur to Haran",
+      "context": "Terah takes his family from Ur toward Canaan and settles in Haran, a journey of several hundred miles up the Fertile Crescent. This line shows an approximate route, not an exact historical path.",
+      "stops": [
+        {
+          "name": "Ur",
+          "lng": 46.1,
+          "lat": 30.96,
+          "kind": "start",
+          "note": "Where Terah's family sets out toward Canaan (Genesis 11:31)"
+        },
+        {
+          "name": "Haran",
+          "lng": 39.03,
+          "lat": 36.87,
+          "kind": "end",
+          "note": "Where Terah's family settles, and Abram later leaves for Canaan (Genesis 11:31-12:5)"
+        }
+      ],
+      "path": [
+        [
+          46.1,
+          30.96
+        ],
+        [
+          44.4,
+          32.2
+        ],
+        [
+          43.0,
+          33.4
+        ],
+        [
+          41.2,
+          34.8
+        ],
+        [
+          40.0,
+          36.0
+        ],
+        [
+          39.03,
+          36.87
+        ]
+      ],
+      "overviewMapIds": [
+        "ancient-near-east"
+      ]
+    },
+    "beersheba-to-haran": {
+      "title": "Jacob's Flight: Beersheba to Haran",
+      "context": "Jacob leaves Beersheba in the south and travels the long road north toward Haran in Paddan-aram, where his mother’s family lives. This line shows an approximate route, not an exact historical path.",
+      "stops": [
+        {
+          "name": "Beersheba",
+          "lng": 34.78,
+          "lat": 31.25,
+          "kind": "start",
+          "note": "Where Abraham and Abimelech swear an oath (Genesis 21:31-33)"
+        },
+        {
+          "name": "Haran",
+          "lng": 39.03,
+          "lat": 36.87,
+          "kind": "end",
+          "note": "Where Terah's family settles, and Abram later leaves for Canaan (Genesis 11:31-12:5)"
+        }
+      ],
+      "path": [
+        [
+          34.78,
+          31.25
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.8,
+          33.0
+        ],
+        [
+          36.3,
+          34.0
+        ],
+        [
+          36.9,
+          35.0
+        ],
+        [
+          37.6,
+          36.0
+        ],
+        [
+          39.03,
+          36.87
+        ]
+      ],
+      "overviewMapIds": [
+        "ancient-near-east"
+      ]
+    },
+    "haran-to-peniel": {
+      "title": "Jacob's Return: Haran toward Peniel",
+      "context": "Years later Jacob leaves Haran with his family and flocks, travels toward Gilead, makes a covenant at Mizpah, and comes to the ford of the Jabbok near Peniel. This line shows an approximate route, not an exact historical path.",
+      "stops": [
+        {
+          "name": "Haran",
+          "lng": 39.03,
+          "lat": 36.87,
+          "kind": "start",
+          "note": "Where Terah's family settles, and Abram later leaves for Canaan (Genesis 11:31-12:5)"
+        },
+        {
+          "name": "Mizpah (Gilead)",
+          "lng": 35.85,
+          "lat": 32.4,
+          "kind": "via",
+          "note": "Where Jacob and Laban make a covenant by a witness mound (Genesis 31:44-49)"
+        },
+        {
+          "name": "Peniel",
+          "lng": 35.7,
+          "lat": 32.18,
+          "kind": "end",
+          "note": "Where Jacob wrestled and saw God face to face (Genesis 32:24-30)"
+        }
+      ],
+      "path": [
+        [
+          39.03,
+          36.87
+        ],
+        [
+          37.6,
+          36.0
+        ],
+        [
+          36.9,
+          35.0
+        ],
+        [
+          36.3,
+          33.8
+        ],
+        [
+          35.85,
+          32.4
+        ],
+        [
+          35.7,
+          32.18
+        ]
+      ],
+      "overviewMapIds": [
+        "ancient-near-east"
+      ]
+    },
+    "judea-to-galilee": {
+      "title": "Judea to Galilee, through Samaria",
+      "context": "Jesus leaves Judea for Galilee and has to pass through Samaria, stopping at Jacob's well near Sychar (John 4:3-6). This line shows an approximate route, not an exact historical path.",
+      "stops": [
+        {
+          "name": "Judea",
+          "lng": 35.25,
+          "lat": 31.8,
+          "kind": "start"
+        },
+        {
+          "name": "Sychar (Jacob's well)",
+          "lng": 35.285,
+          "lat": 32.21,
+          "kind": "via"
+        },
+        {
+          "name": "Cana",
+          "lng": 35.34,
+          "lat": 32.75,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          35.25,
+          31.8
+        ],
+        [
+          35.27,
+          32.0
+        ],
+        [
+          35.285,
+          32.21
+        ],
+        [
+          35.3,
+          32.45
+        ],
+        [
+          35.34,
+          32.75
+        ]
+      ],
+      "overviewMapIds": [
+        "john-land"
+      ]
+    },
+    "cana-to-capernaum": {
+      "title": "Cana to Capernaum",
+      "context": "The royal official walks from Cana back down to Capernaum by the Sea of Galilee, and his servants meet him on the road (John 4:46-53). Approximate route.",
+      "stops": [
+        {
+          "name": "Cana",
+          "lng": 35.34,
+          "lat": 32.75,
+          "kind": "start"
+        },
+        {
+          "name": "Capernaum",
+          "lng": 35.575,
+          "lat": 32.88,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          35.34,
+          32.75
+        ],
+        [
+          35.42,
+          32.8
+        ],
+        [
+          35.5,
+          32.84
+        ],
+        [
+          35.575,
+          32.88
+        ]
+      ],
+      "overviewMapIds": [
+        "john-land",
+        "john-galilee"
+      ]
+    },
+    "bethany-to-jerusalem": {
+      "title": "Bethany to Jerusalem",
+      "context": "Six days before the Passover Jesus is in Bethany (John 12:1); the next day the crowd meets Him with palm branches as He comes into Jerusalem (12:12-15). Approximate route over the Mount of Olives.",
+      "stops": [
+        {
+          "name": "Bethany",
+          "lng": 35.2617,
+          "lat": 31.7714,
+          "kind": "start"
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.2441,
+          "lat": 31.7784,
+          "kind": "via"
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.2354,
+          "lat": 31.7781,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          35.2617,
+          31.7714
+        ],
+        [
+          35.252,
+          31.7745
+        ],
+        [
+          35.2441,
+          31.7784
+        ],
+        [
+          35.2385,
+          31.778
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "overviewMapIds": [
+        "john-land",
+        "john-jerusalem"
+      ]
+    },
+    "beersheba-to-moriah": {
+      "title": "Abraham's Journey: Beersheba to Moriah",
+      "context": "Abraham goes from Beersheba to the land of Moriah to offer Isaac, a three-day journey. The mountain is the traditional site near Salem. This line shows an approximate route, not an exact historical path.",
+      "overviewMapIds": [
+        "ancient-near-east",
+        "canaan"
+      ],
+      "stops": [
+        {
+          "name": "Beersheba",
+          "lng": 34.78,
+          "lat": 31.25,
+          "kind": "start",
+          "note": "Where Abraham settled, and from where he set out for the land of Moriah (Genesis 22:3, 22:19)"
+        },
+        {
+          "name": "Moriah (traditional site)",
+          "lng": 35.235,
+          "lat": 31.778,
+          "kind": "end",
+          "note": "The land of Moriah, the traditional site of Abraham's offering (Genesis 22:2)"
+        }
+      ],
+      "path": [
+        [
+          34.78,
+          31.25
+        ],
+        [
+          34.95,
+          31.4
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          35.18,
+          31.65
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ]
+    },
+    "sodom-to-zoar": {
+      "title": "Lot Flees: Sodom to Zoar",
+      "context": "Lot flees to the small town of Zoar as the cities of the plain are destroyed. The sites are approximate. This line shows an approximate route, not an exact historical path.",
+      "overviewMapIds": [
+        "ancient-near-east",
+        "canaan"
+      ],
+      "stops": [
+        {
+          "name": "Sodom (approximate site)",
+          "lng": 35.45,
+          "lat": 31.2,
+          "kind": "start",
+          "note": "Lot fled from here as the cities of the plain were destroyed (Genesis 19:15-17)"
+        },
+        {
+          "name": "Zoar (approximate site)",
+          "lng": 35.5,
+          "lat": 31.05,
+          "kind": "end",
+          "note": "Lot reached this small town as the sun rose (Genesis 19:22-23)"
+        }
+      ],
+      "path": [
+        [
+          35.45,
+          31.2
+        ],
+        [
+          35.47,
+          31.14
+        ],
+        [
+          35.5,
+          31.08
+        ],
+        [
+          35.5,
+          31.05
+        ]
+      ]
+    },
+    "beersheba-to-goshen": {
+      "title": "Jacob's Journey: Beersheba to Egypt",
+      "context": "Jacob offers sacrifices at Beersheba, then takes his family down to Egypt and comes to Goshen. This line shows an approximate route, not an exact historical path.",
+      "overviewMapIds": [
+        "ancient-near-east",
+        "egypt"
+      ],
+      "stops": [
+        {
+          "name": "Beersheba",
+          "lng": 34.78,
+          "lat": 31.25,
+          "kind": "start",
+          "note": "Jacob offered sacrifices here, and God told him not to be afraid to go down to Egypt (Genesis 46:1-4)"
+        },
+        {
+          "name": "Goshen (approximate site)",
+          "lng": 31.84,
+          "lat": 30.8,
+          "kind": "end",
+          "note": "Judah went ahead to Joseph, and Jacob's family arrived in the land of Goshen (Genesis 46:28)"
+        }
+      ],
+      "path": [
+        [
+          34.78,
+          31.25
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          34.0,
+          30.95
+        ],
+        [
+          33.4,
+          30.85
+        ],
+        [
+          32.6,
+          30.8
+        ],
+        [
+          31.84,
+          30.8
         ]
       ]
     }

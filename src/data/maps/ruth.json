@@ -1,0 +1,235 @@
+{
+  "_note": "Ruth map panels and routes (same shape as src/data/maps.json). Merged into content.maps / content.routes. Ids are prefixed with ruth-.",
+  "maps": {
+    "ruth-moab-bethlehem": {
+      "title": "Moab and Bethlehem",
+      "context": "The fields of Moab lie east of the Dead Sea, and Bethlehem sits in the hill country of Judah to the west. The line on this map is an approximate road home, not an exact historical path — travelers would have gone around the sea, often crossing the Jordan near Jericho.",
+      "center": [
+        35.48,
+        31.62
+      ],
+      "zoom": 8.8,
+      "focusPlaces": [
+        "Fields of Moab",
+        "Jordan crossing (near Jericho)",
+        "Bethlehem"
+      ],
+      "places": [
+        {
+          "name": "Bethlehem",
+          "lng": 35.2,
+          "lat": 31.705,
+          "x": 28,
+          "y": 48,
+          "note": "Home of Elimelech and Naomi, in Judah."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 32,
+          "y": 36
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.47,
+          "lat": 31.5,
+          "x": 58,
+          "y": 62
+        },
+        {
+          "name": "Jordan crossing (near Jericho)",
+          "lng": 35.55,
+          "lat": 31.86,
+          "x": 62,
+          "y": 22,
+          "note": "A likely crossing on the road between Moab and Judah. Approximate."
+        },
+        {
+          "name": "Fields of Moab",
+          "lng": 35.75,
+          "lat": 31.45,
+          "x": 84,
+          "y": 70,
+          "note": "The land where Naomi's family lived about ten years. The pin marks the region, not a precise town."
+        }
+      ]
+    },
+    "ruth-bethlehem": {
+      "title": "Around Bethlehem",
+      "context": "Bethlehem was a small town about six miles south of Jerusalem. In the days of the judges, Naomi returned here with Ruth, and Ruth gleaned in the fields nearby. It later became King David's hometown.",
+      "center": [
+        35.3,
+        31.68
+      ],
+      "zoom": 9.3,
+      "focusPlaces": [
+        "Bethlehem",
+        "Boaz's field",
+        "Town gate"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 52,
+          "y": 34
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.2,
+          "lat": 31.705,
+          "x": 46,
+          "y": 62
+        },
+        {
+          "name": "Town gate",
+          "lng": 35.198,
+          "lat": 31.707,
+          "x": 44,
+          "y": 58,
+          "note": "Where Boaz sat and redeemed the land and Ruth (Ruth 4)."
+        },
+        {
+          "name": "Boaz's field",
+          "lng": 35.225,
+          "lat": 31.698,
+          "x": 58,
+          "y": 74,
+          "note": "The barley field where Ruth gleaned (Ruth 2). Approximate place, not an exact plot."
+        },
+        {
+          "name": "Threshing floor",
+          "lng": 35.21,
+          "lat": 31.712,
+          "x": 51,
+          "y": 56,
+          "note": "A high place near the town, where grain was winnowed at night (Ruth 3). Approximate place."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.48,
+          "lat": 31.55,
+          "x": 84,
+          "y": 55
+        }
+      ]
+    },
+    "ruth-region": {
+      "title": "Judah, Moab, and the Dead Sea",
+      "context": "In the days of the judges, Elimelech's family left Bethlehem in Judah for the fields of Moab, east of the Dead Sea, and Naomi later came home with Ruth (Ruth 1). This wider view shows both lands and the sea between them. Locations are approximate.",
+      "center": [
+        35.45,
+        31.55
+      ],
+      "zoom": 7.2,
+      "focusPlaces": [
+        "Fields of Moab",
+        "Jordan crossing (near Jericho)",
+        "Bethlehem"
+      ],
+      "places": [
+        {
+          "name": "Bethlehem",
+          "lng": 35.2,
+          "lat": 31.705,
+          "note": "Home of Elimelech and Naomi, in the hill country of Judah."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.1,
+          "lat": 31.53,
+          "note": "A chief town in the hill country of Judah, south of Bethlehem."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.47,
+          "lat": 31.5
+        },
+        {
+          "name": "Jordan crossing (near Jericho)",
+          "lng": 35.55,
+          "lat": 31.86,
+          "note": "A likely crossing on the road between Moab and Judah. Approximate."
+        },
+        {
+          "name": "Fields of Moab",
+          "lng": 35.75,
+          "lat": 31.45,
+          "note": "The land east of the Dead Sea where Naomi's family lived about ten years. The pin marks the region, not an exact town."
+        },
+        {
+          "name": "Mediterranean Sea",
+          "lng": 34.7,
+          "lat": 31.8
+        }
+      ]
+    }
+  },
+  "routes": {
+    "ruth-moab-to-bethlehem": {
+      "title": "Moab to Bethlehem",
+      "context": "Naomi and Ruth leave the fields of Moab and return to Bethlehem in Judah. This line shows an approximate route around the north end of the Dead Sea, not an exact historical path.",
+      "stops": [
+        {
+          "name": "Fields of Moab",
+          "lng": 35.75,
+          "lat": 31.45,
+          "kind": "start"
+        },
+        {
+          "name": "Jordan crossing (near Jericho)",
+          "lng": 35.55,
+          "lat": 31.86,
+          "kind": "stop"
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.2,
+          "lat": 31.705,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          35.75,
+          31.45
+        ],
+        [
+          35.7,
+          31.62
+        ],
+        [
+          35.65,
+          31.78
+        ],
+        [
+          35.55,
+          31.86
+        ],
+        [
+          35.4,
+          31.84
+        ],
+        [
+          35.3,
+          31.78
+        ],
+        [
+          35.2,
+          31.705
+        ]
+      ],
+      "overviewMapIds": [
+        "ruth-region",
+        "ruth-moab-bethlehem"
+      ]
+    }
+  }
+}

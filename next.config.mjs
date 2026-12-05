@@ -2,6 +2,9 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  outputFileTracingIncludes: {
+    "/read/[slug]/[chapter]": ["./data/bsb-official.txt"],
+  },
   async headers() {
     return [
       {

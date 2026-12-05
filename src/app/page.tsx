@@ -1,53 +1,71 @@
 import Link from "next/link";
-import { bookIntros, scenes, scenesByBook } from "@/lib/content";
+import { bookIntros } from "@/lib/content";
+import { v1HomeScenesByBook } from "@/lib/v1Scope";
+import { hubHrefForBook } from "@/lib/books";
 import { BookIntroCard } from "@/components/BookIntroCard";
+import { HomeStoryFocus } from "@/components/HomeStoryFocus";
+import { SceneStatusCard } from "@/components/SceneStatusCard";
+import { OtBookSynopses } from "@/components/OtBookSynopses";
+import { NtBookSynopses } from "@/components/NtBookSynopses";
+import { parseCarouselLabelStyle } from "@/lib/carouselLabel";
 
-export default function Home() {
-  const featured = scenes.find((s) => s.id === "abram-called");
+export default async function Home({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const params = await searchParams;
+  const raw = params.label;
+  const labelStyle = parseCarouselLabelStyle(Array.isArray(raw) ? raw[0] : raw);
   return (
     <div className="home">
       <section className="hero">
-        <h1>Explore the Bible, one picture at a time ✨</h1>
-        <p>
-          Pick a scene to see the artwork, read the passage, and listen to the audio — all streamed live.
-        </p>
-        <p>
-          The base text is the Berean Standard Bible, which is in the public domain. The ESV is an optional later
-          route, under Crossway&apos;s non-commercial terms.
-        </p>
-      </section>
-      {featured && (
-        <Link href={`/scene/${featured.id}`} className="featured" data-testid="featured-scene">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={featured.image} alt={`Illustration: ${featured.title}`} />
-          <div>
-            <span className="pill">⭐ Start here · {featured.passage}</span>
-            <h2>{featured.title}</h2>
-            <p>God calls Abram to leave Haran and travel to a new land. Follow his journey on the map!</p>
-            <span className="go">▶ Open the scene</span>
-          </div>
+        <h1 className="hero-brand">Emmaus</h1>
+        <p className="hero-tagline">A Journey with God</p>
+        <p className="hero-explore">Explore the Bible, one picture at a time</p>
+        <Link href="/timeline" className="hub-btn secondary home-timeline-link" data-testid="home-timeline-link">
+          Bible timeline
         </Link>
-      )}
-      {scenesByBook().map(({ book, scenes }) => (
+      </section>
+      <HomeStoryFocus labelStyle={labelStyle}>
+      <OtBookSynopses />
+      <NtBookSynopses />
+      <div id="home-scenes" className="home-scenes">
+      {v1HomeScenesByBook().map(({ book, scenes }) => (
         <section key={book} className="book-row">
           <div className="scenes">
-            <h2>{book}</h2>
+            <div className="book-row-head">
+              <h2>
+                {hubHrefForBook(book) ? (
+                  <Link href={hubHrefForBook(book)!} className="hub-link">
+                    {book}
+                  </Link>
+                ) : (
+                  book
+                )}
+              </h2>
+            </div>
             <div className="grid">
               {scenes.map((s) => (
-                <Link key={s.id} href={`/scene/${s.id}`} className="scene-card">
+                <SceneStatusCard key={s.id} href={`/scene/${s.id}`} sceneId={s.id} className="scene-card">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={s.image} alt="" />
+                  <img src={s.image} alt={s.title} loading="lazy" decoding="async" />
                   <div>
                     <strong>{s.title}</strong>
                     <span>{s.passage}</span>
                   </div>
-                </Link>
+                </SceneStatusCard>
               ))}
             </div>
           </div>
-          <BookIntroCard name={book} intro={bookIntros[book]} />
+          <BookIntroCard name={book} intro={bookIntros[book]} hubHref={hubHrefForBook(book)} />
         </section>
       ))}
+      </div>
+      <p className="fineprint home-source-note">
+        The base text is the Berean Standard Bible, which is in the public domain.
+      </p>
+      </HomeStoryFocus>
     </div>
   );
 }

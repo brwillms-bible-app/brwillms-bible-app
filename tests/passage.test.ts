@@ -17,7 +17,7 @@ describe("/api/passage (provider-agnostic proxy)", () => {
     vi.unstubAllGlobals();
   });
 
-  it("defaults to the BSB stub: Genesis 12:1-9 with no key and no network", async () => {
+  it("serves official bundled BSB for Genesis 12:1-9 with no key and no network", async () => {
     vi.stubEnv("SCRIPTURE_PROVIDER", "");
     vi.stubEnv("ESV_API_KEY", "");
     const fetchSpy = vi.fn();
@@ -28,22 +28,48 @@ describe("/api/passage (provider-agnostic proxy)", () => {
     const body = await res.json();
     expect(body.provider.id).toBe("bsb");
     expect(body.provider.notice).toBeUndefined();
-    expect(body.stub).toBe(true);
+    expect(body.stub).toBe(false);
     expect(body.reference).toBe("Genesis 12:1-9");
     expect(body.verses).toHaveLength(9);
     expect(body.verses[0].number).toBe(1);
     expect(body.verses[0].text).toMatch(/Abram/);
     expect(body.verses.some((v: { text: string }) => v.text.includes("Placeholder"))).toBe(false);
-    expect(body.audio).toEqual({ url: null, comingSoon: true });
     expect(fetchSpy).not.toHaveBeenCalled();
   });
 
-  it("BSB stub marks references outside Genesis 12:1-9 as placeholders", async () => {
-    const body = await (await handlePassageRequest(req("John 1:1-2"))).json();
+  it("serves official BSB Genesis 1–3 without placeholders or a stub badge", async () => {
+    const res = await handlePassageRequest(req("Genesis 1:1-5"));
+    expect(res.status).toBe(200);
+    const body = await res.json();
+    expect(body.provider.id).toBe("bsb");
+    expect(body.provider.name).toBe("Berean Standard Bible");
+    expect(body.provider.name).not.toMatch(/\(stub\)/i);
+    expect(body.stub).toBe(false);
+    expect(body.verses).toHaveLength(5);
+    expect(body.verses[0]).toEqual({
+      number: 1,
+      text: "In the beginning God created the heavens and the earth.",
+    });
+    expect(body.verses.some((v: { text: string }) => v.text.includes("Placeholder"))).toBe(false);
+  });
+
+  it("BSB still marks references outside the bundled Genesis, John, and Luke excerpts as placeholders", async () => {
+    const body = await (await handlePassageRequest(req("Mark 1:1-2"))).json();
     expect(body.verses).toEqual([
-      { number: 1, text: "[Placeholder — BSB text for John 1:1 coming soon]" },
-      { number: 2, text: "[Placeholder — BSB text for John 1:2 coming soon]" },
+      { number: 1, text: "[Placeholder — BSB text for Mark 1:1 coming soon]" },
+      { number: 2, text: "[Placeholder — BSB text for Mark 1:2 coming soon]" },
     ]);
+    expect(body.stub).toBe(true);
+  });
+
+  it("serves official BSB Luke 2:8-9 without placeholders", async () => {
+    const body = await (await handlePassageRequest(req("Luke 2:8-9"))).json();
+    expect(body.provider.id).toBe("bsb");
+    expect(body.stub).toBe(false);
+    expect(body.verses).toHaveLength(2);
+    expect(body.verses[0].number).toBe(8);
+    expect(body.verses.some((v: { text: string }) => v.text.includes("Placeholder"))).toBe(false);
+    expect(body.verses[0].text).toMatch(/shepherds/i);
   });
 
   it("applies the request limits to every provider", async () => {
@@ -81,5 +107,41 @@ describe("/api/passage (provider-agnostic proxy)", () => {
     expect(body.audio.url).toBe("/api/esv/audio?ref=Genesis%2012%3A1-9");
     expect(res.headers.get("cache-control")).toContain("no-store");
     expect(String((fetchSpy.mock.calls[0] as unknown[])[0])).toContain("q=01012001-01012009");
+  });
+
+  it("serves bundled KJV Genesis 1–3 when translation=kjv, with no network", async () => {
+    vi.stubEnv("SCRIPTURE_PROVIDER", "bsb");
+    const fetchSpy = vi.fn();
+    vi.stubGlobal("fetch", fetchSpy);
+    const res = await handlePassageRequest(
+      new Request("http://x/api/passage?ref=Genesis%201%3A1-5&translation=kjv"),
+    );
+    expect(res.status).toBe(200);
+    expect(res.headers.get("cache-control")).toContain("no-store");
+    const body = await res.json();
+    expect(body.provider.id).toBe("kjv");
+    expect(body.stub).toBe(false);
+    expect(body.verses).toHaveLength(5);
+    expect(body.verses[0].text).toMatch(/In the beginning God created the heaven/);
+    expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
+  it("lets translation=esv select the ESV provider even when the server default is BSB", async () => {
+    vi.stubEnv("SCRIPTURE_PROVIDER", "bsb");
+    vi.stubEnv("ESV_API_KEY", SECRET);
+    const fetchSpy = vi.fn(
+      async () =>
+        new Response(JSON.stringify({ canonical: "Genesis 1:1–5", passages: ["[1] ...(ESV)"] }), { status: 200 }),
+    );
+    vi.stubGlobal("fetch", fetchSpy);
+    const res = await handlePassageRequest(
+      new Request("http://x/api/passage?ref=Genesis%201%3A1-5&translation=esv"),
+    );
+    expect(res.status).toBe(200);
+    const body = await res.json();
+    expect(body.provider.id).toBe("esv");
+    expect(body.provider.notice).toBe(ESV_NOTICE);
+    expect(res.headers.get("cache-control")).toContain("no-store");
+    expect(fetchSpy).toHaveBeenCalled();
   });
 });

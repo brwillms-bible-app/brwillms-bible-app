@@ -1,0 +1,2331 @@
+{
+  "_note": "Speaker-marked BSB narration scripts for Genesis 26–36, including previously omitted ranges. Not wired to audio.json and never sent to ElevenLabs until Barry approves the character counts. Segment text is what the Genesis 3 pipeline would send (outer quotes removed).",
+  "translation": "bsb",
+  "scenes": [
+    {
+      "sceneId": "the-promise-renewed",
+      "passage": "Genesis 26:1-5",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 729,
+        "narrator": 199,
+        "the_lord": 530
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Now there was another famine in the land, subsequent to the one that had occurred in Abraham’s time. And Isaac went to Abimelech king of the Philistines at Gerar. The LORD appeared to Isaac and said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "2-5",
+          "quoted": true,
+          "text": "Do not go down to Egypt. Settle in the land where I tell you. Stay in this land as a foreigner, and I will be with you and bless you. For I will give all these lands to you and your offspring, and I will confirm the oath that I swore to your father Abraham. I will make your descendants as numerous as the stars in the sky, and I will give them all these lands, and through your offspring all nations of the earth will be blessed, because Abraham listened to My voice and kept My charge, My commandments, My statutes, and My laws."
+        }
+      ]
+    },
+    {
+      "sceneId": "isaac-and-rebekah-at-gerar",
+      "passage": "Genesis 26:6-11",
+      "speakers": [
+        "isaac",
+        "abimelech"
+      ],
+      "characters": {
+        "total": 835,
+        "narrator": 408,
+        "isaac": 166,
+        "abimelech": 261
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "6-7",
+          "quoted": false,
+          "text": "So Isaac settled in Gerar. But when the men of that place asked about his wife, he said,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "7",
+          "quoted": true,
+          "text": "She is my sister."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "For he was afraid to say,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "7",
+          "quoted": true,
+          "text": "She is my wife,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "since he thought to himself,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "7",
+          "quoted": true,
+          "text": "The men of this place will kill me on account of Rebekah, because she is so beautiful."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-9",
+          "quoted": false,
+          "text": "When Isaac had been there a long time, Abimelech king of the Philistines looked down from the window and was surprised to see Isaac caressing his wife Rebekah. Abimelech sent for Isaac and said,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "9",
+          "quoted": true,
+          "text": "So she is really your wife! How could you say, ‘She is my sister’?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "Isaac replied,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "9",
+          "quoted": true,
+          "text": "Because I thought I might die on account of her."
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "10",
+          "quoted": true,
+          "text": "What is this you have done to us?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10",
+          "quoted": false,
+          "text": "asked Abimelech."
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "10",
+          "quoted": true,
+          "text": "One of the people could easily have slept with your wife, and you would have brought guilt upon us."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11",
+          "quoted": false,
+          "text": "So Abimelech warned all the people, saying,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "11",
+          "quoted": true,
+          "text": "Whoever harms this man or his wife will surely be put to death."
+        }
+      ]
+    },
+    {
+      "sceneId": "isaac-and-the-wells",
+      "passage": "Genesis 26:12-35",
+      "speakers": [
+        "abimelech",
+        "herdsmen_of_gerar",
+        "isaac",
+        "the_lord",
+        "servants"
+      ],
+      "characters": {
+        "total": 2672,
+        "narrator": 1987,
+        "abimelech": 362,
+        "herdsmen_of_gerar": 18,
+        "isaac": 129,
+        "the_lord": 156,
+        "servants": 20
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "12-16",
+          "quoted": false,
+          "text": "Now Isaac sowed seed in the land, and that very year he reaped a hundredfold. And the LORD blessed him, and he became richer and richer, until he was exceedingly wealthy. He owned so many flocks and herds and servants that the Philistines envied him. So the Philistines took dirt and stopped up all the wells that his father’s servants had dug in the days of his father Abraham. Then Abimelech said to Isaac,"
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "16",
+          "quoted": true,
+          "text": "Depart from us, for you are much too powerful for us."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17-20",
+          "quoted": false,
+          "text": "So Isaac left that place and encamped in the Valley of Gerar and settled there. Isaac reopened the wells that had been dug in the days of his father Abraham, which the Philistines had stopped up after Abraham died. And he gave these wells the same names his father had given them. Then Isaac’s servants dug in the valley and found a well of fresh water there. But the herdsmen of Gerar quarreled with Isaac’s herdsmen and said,"
+        },
+        {
+          "speaker": "herdsmen_of_gerar",
+          "verses": "20",
+          "quoted": true,
+          "text": "The water is ours!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20-22",
+          "quoted": false,
+          "text": "So he named the well Esek, because they contended with him. Then they dug another well and quarreled over that one also; so he named it Sitnah. He moved on from there and dug another well, and they did not quarrel over it. He named it Rehoboth and said,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "22",
+          "quoted": true,
+          "text": "At last the LORD has made room for us, and we will be fruitful in the land."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "23-24",
+          "quoted": false,
+          "text": "From there Isaac went up to Beersheba, and that night the LORD appeared to him and said,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "24",
+          "quoted": true,
+          "text": "I am the God of your father Abraham. Do not be afraid, for I am with you. I will bless you and multiply your descendants for the sake of My servant Abraham."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25-26",
+          "quoted": false,
+          "text": "So Isaac built an altar there and called on the name of the LORD, and he pitched his tent there. His servants also dug a well there. Later, Abimelech came to Isaac from Gerar, with Ahuzzath his adviser and Phicol the commander of his army."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "27",
+          "quoted": true,
+          "text": "Why have you come to me?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27",
+          "quoted": false,
+          "text": "Isaac asked them."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "27",
+          "quoted": true,
+          "text": "You hated me and sent me away."
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "28",
+          "quoted": true,
+          "text": "We can plainly see that the LORD has been with you,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "28",
+          "quoted": false,
+          "text": "they replied."
+        },
+        {
+          "speaker": "abimelech",
+          "verses": "28-29",
+          "quoted": true,
+          "text": "We recommend that there should now be an oath between us and you. Let us make a covenant with you that you will not harm us, just as we have not harmed you but have done only good to you, sending you on your way in peace. And now you are blessed by the LORD."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "30-32",
+          "quoted": false,
+          "text": "So Isaac prepared a feast for them, and they ate and drank. And they got up early the next morning and swore an oath to each other. Then Isaac sent them on their way, and they left him in peace. On that same day, Isaac’s servants came and told him about the well they had dug."
+        },
+        {
+          "speaker": "servants",
+          "verses": "32",
+          "quoted": true,
+          "text": "We have found water!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32-35",
+          "quoted": false,
+          "text": "they told him. So he called it Shibah, and to this day the name of the city is Beersheba. When Esau was forty years old, he took as his wives Judith daughter of Beeri the Hittite and Basemath daughter of Elon the Hittite. And they brought grief to Isaac and Rebekah."
+        }
+      ]
+    },
+    {
+      "sceneId": "the-stolen-blessing",
+      "passage": "Genesis 27:1-40",
+      "speakers": [
+        "narrator",
+        "esau",
+        "isaac",
+        "jacob",
+        "rebekah"
+      ],
+      "characters": {
+        "total": 4688,
+        "narrator": 1818,
+        "esau": 357,
+        "isaac": 1608,
+        "jacob": 378,
+        "rebekah": 527
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "When Isaac was old and his eyes were so weak that he could no longer see, he called his older son Esau and said to him,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "1",
+          "quoted": true,
+          "text": "My son."
+        },
+        {
+          "speaker": "esau",
+          "verses": "1",
+          "quoted": true,
+          "text": "Here I am,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "Esau replied."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "2",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2",
+          "quoted": false,
+          "text": "said Isaac,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "2-4",
+          "quoted": true,
+          "text": "I am now old, and I do not know the day of my death. Take your weapons—your quiver and bow—and go out into the field to hunt some game for me. Then prepare a tasty dish that I love and bring it to me to eat, so that I may bless you before I die."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5-6",
+          "quoted": false,
+          "text": "Now Rebekah was listening to what Isaac told his son Esau. So when Esau went into the field to hunt game and bring it back, Rebekah said to her son Jacob,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "6-10",
+          "quoted": true,
+          "text": "Behold, I overheard your father saying to your brother Esau, ‘Bring me some game and prepare me a tasty dish to eat, so that I may bless you in the presence of the LORD before I die.’ Now, my son, listen to my voice and do exactly as I tell you. Go out to the flock and bring me two choice young goats, so that I can make them into a tasty dish for your father—the kind he loves. Then take it to your father to eat, so that he may bless you before he dies."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11",
+          "quoted": false,
+          "text": "Jacob answered his mother Rebekah,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "11-12",
+          "quoted": true,
+          "text": "Look, my brother Esau is a hairy man, but I am smooth-skinned. What if my father touches me? Then I would be revealed to him as a deceiver, and I would bring upon myself a curse rather than a blessing."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13",
+          "quoted": false,
+          "text": "His mother replied,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "13",
+          "quoted": true,
+          "text": "Your curse be on me, my son. Just obey my voice and go get them for me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-18",
+          "quoted": false,
+          "text": "So Jacob went and got two goats and brought them to his mother, who made the tasty food his father loved. And Rebekah took the finest clothes in the house that belonged to her older son Esau, and she put them on her younger son Jacob. She also put the skins of the young goats on his hands and on the smooth part of his neck. Then she handed her son Jacob the tasty food and bread she had made. So Jacob went to his father and said,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "18",
+          "quoted": true,
+          "text": "My father."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "18",
+          "quoted": true,
+          "text": "Here I am!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18",
+          "quoted": false,
+          "text": "he answered."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "18",
+          "quoted": true,
+          "text": "Which one are you, my son?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19",
+          "quoted": false,
+          "text": "Jacob said to his father,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "19",
+          "quoted": true,
+          "text": "I am Esau, your firstborn. I have done as you told me. Please sit up and eat some of my game, so that you may bless me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20",
+          "quoted": false,
+          "text": "But Isaac asked his son,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "20",
+          "quoted": true,
+          "text": "How did you ever find it so quickly, my son?"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "20",
+          "quoted": true,
+          "text": "Because the LORD your God brought it to me,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20-21",
+          "quoted": false,
+          "text": "he replied. Then Isaac said to Jacob,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "21",
+          "quoted": true,
+          "text": "Please come closer so I can touch you, my son. Are you really my son Esau, or not?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22",
+          "quoted": false,
+          "text": "So Jacob came close to his father Isaac, who touched him and said,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "22",
+          "quoted": true,
+          "text": "The voice is the voice of Jacob, but the hands are the hands of Esau."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "23-24",
+          "quoted": false,
+          "text": "Isaac did not recognize him, because his hands were hairy like those of his brother Esau; so he blessed him. Again he asked,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "24",
+          "quoted": true,
+          "text": "Are you really my son Esau?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "24",
+          "quoted": false,
+          "text": "And he replied,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "24",
+          "quoted": true,
+          "text": "I am."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "25",
+          "quoted": true,
+          "text": "Serve me,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25",
+          "quoted": false,
+          "text": "said Isaac,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "25",
+          "quoted": true,
+          "text": "and let me eat some of my son’s game, so that I may bless you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25-26",
+          "quoted": false,
+          "text": "Jacob brought it to him, and he ate; then he brought him wine, and he drank. Then his father Isaac said to him,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "26",
+          "quoted": true,
+          "text": "Please come near and kiss me, my son."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27",
+          "quoted": false,
+          "text": "So he came near and kissed him. When Isaac smelled his clothing, he blessed him and said:"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "27-29",
+          "quoted": true,
+          "text": "Ah, the smell of my son is like the smell of a field that the LORD has blessed. May God give to you the dew of heaven and the richness of the earth—an abundance of grain and new wine. May peoples serve you and nations bow down to you. May you be the master of your brothers, and may the sons of your mother bow down to you. May those who curse you be cursed, and those who bless you be blessed."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "30-31",
+          "quoted": false,
+          "text": "As soon as Isaac had finished blessing him and Jacob had left his father’s presence, his brother Esau returned from the hunt. He too made some tasty food, brought it to his father, and said to him,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "31",
+          "quoted": true,
+          "text": "My father, sit up and eat of your son’s game, so that you may bless me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32",
+          "quoted": false,
+          "text": "But his father Isaac replied,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "32",
+          "quoted": true,
+          "text": "Who are you?"
+        },
+        {
+          "speaker": "esau",
+          "verses": "32",
+          "quoted": true,
+          "text": "I am Esau, your firstborn son,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32-33",
+          "quoted": false,
+          "text": "he answered. Isaac began to tremble violently and said,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "33",
+          "quoted": true,
+          "text": "Who was it, then, who hunted the game and brought it to me? Before you came in, I ate it all and blessed him—and indeed, he will be blessed!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "34",
+          "quoted": false,
+          "text": "When Esau heard his father’s words, he let out a loud and bitter cry and said to his father,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "34",
+          "quoted": true,
+          "text": "Bless me too, O my father!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "35",
+          "quoted": false,
+          "text": "But Isaac replied,"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "35",
+          "quoted": true,
+          "text": "Your brother came deceitfully and took your blessing."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "36",
+          "quoted": false,
+          "text": "So Esau declared,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "36",
+          "quoted": true,
+          "text": "Is he not rightly named Jacob? For he has cheated me twice. He took my birthright, and now he has taken my blessing."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "36",
+          "quoted": false,
+          "text": "Then he asked,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "36",
+          "quoted": true,
+          "text": "Haven’t you saved a blessing for me?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "37",
+          "quoted": false,
+          "text": "But Isaac answered Esau:"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "37",
+          "quoted": true,
+          "text": "Look, I have made him your master and given him all his relatives as servants; I have sustained him with grain and new wine. What is left that I can do for you, my son?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "38",
+          "quoted": false,
+          "text": "Esau said to his father,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "38",
+          "quoted": true,
+          "text": "Do you have only one blessing, my father? Bless me too, O my father!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "38-39",
+          "quoted": false,
+          "text": "Then Esau wept aloud. His father Isaac answered him:"
+        },
+        {
+          "speaker": "isaac",
+          "verses": "39-40",
+          "quoted": true,
+          "text": "Behold, your dwelling place shall be away from the richness of the land, away from the dew of heaven above. You shall live by the sword and serve your brother. But when you rebel, you will tear his yoke from your neck."
+        }
+      ]
+    },
+    {
+      "sceneId": "jacob-flees",
+      "passage": "Genesis 27:41-28:9",
+      "speakers": [
+        "narrator",
+        "esau",
+        "isaac",
+        "rebekah"
+      ],
+      "characters": {
+        "total": 1933,
+        "narrator": 870,
+        "esau": 82,
+        "isaac": 466,
+        "rebekah": 515
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "41",
+          "quoted": false,
+          "text": "Esau held a grudge against Jacob because of the blessing his father had given him. And Esau said in his heart,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "41",
+          "quoted": true,
+          "text": "The days of mourning for my father are at hand; then I will kill my brother Jacob."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "42",
+          "quoted": false,
+          "text": "When the words of her older son Esau were relayed to Rebekah, she sent for her younger son Jacob and told him,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "42-45",
+          "quoted": true,
+          "text": "Look, your brother Esau is consoling himself by plotting to kill you. So now, my son, obey my voice and flee at once to my brother Laban in Haran. Stay with him for a while, until your brother’s fury subsides— until your brother’s rage against you wanes and he forgets what you have done to him. Then I will send for you and bring you back from there. Why should I lose both of you in one day?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "46",
+          "quoted": false,
+          "text": "Then Rebekah said to Isaac,"
+        },
+        {
+          "speaker": "rebekah",
+          "verses": "46",
+          "quoted": true,
+          "text": "I am weary of my life because of these Hittite women. If Jacob takes a Hittite wife from among them, what good is my life?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "So Isaac called for Jacob and blessed him."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "1",
+          "quoted": true,
+          "text": "Do not take a wife from the Canaanite women,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "he commanded."
+        },
+        {
+          "speaker": "isaac",
+          "verses": "2-4",
+          "quoted": true,
+          "text": "Go at once to Paddan-aram, to the house of your mother’s father Bethuel, and take a wife from among the daughters of Laban, your mother’s brother. May God Almighty bless you and make you fruitful and multiply you, so that you may become a company of peoples. And may He give the blessing of Abraham to you and your descendants, so that you may possess the land where you dwell as a foreigner, the land God gave to Abraham."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5-9",
+          "quoted": false,
+          "text": "So Isaac sent Jacob to Paddan-aram, to Laban son of Bethuel the Aramean, the brother of Rebekah, who was the mother of Jacob and Esau. Now Esau learned that Isaac had blessed Jacob and sent him to Paddan-aram to take a wife there, commanding him, “Do not marry a Canaanite woman,” and that Jacob had obeyed his father and mother and gone to Paddan-aram. And seeing that his father Isaac disapproved of the Canaanite women, Esau went to Ishmael and married Mahalath, the sister of Nebaioth and daughter of Abraham’s son Ishmael, in addition to the wives he already had."
+        }
+      ]
+    },
+    {
+      "sceneId": "the-dream-at-bethel",
+      "passage": "Genesis 28:10-22",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1716,
+        "narrator": 734,
+        "jacob": 477,
+        "the_lord": 505
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "10-13",
+          "quoted": false,
+          "text": "Meanwhile Jacob left Beersheba and set out for Haran. On reaching a certain place, he spent the night there because the sun had set. And taking one of the stones from that place, he put it under his head and lay down to sleep. And Jacob had a dream about a ladder that rested on the earth with its top reaching up to heaven, and God’s angels were going up and down the ladder. And there at the top the LORD was standing and saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "13-15",
+          "quoted": true,
+          "text": "I am the LORD, the God of your father Abraham and the God of Isaac. I will give you and your descendants the land on which you now lie. Your descendants will be like the dust of the earth, and you will spread out to the west and east and north and south. All the families of the earth will be blessed through you and your offspring. Look, I am with you, and I will watch over you wherever you go, and I will bring you back to this land. For I will not leave you until I have done what I have promised you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16",
+          "quoted": false,
+          "text": "When Jacob woke up, he said,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "16",
+          "quoted": true,
+          "text": "Surely the LORD is in this place, and I was unaware of it."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17",
+          "quoted": false,
+          "text": "And he was afraid and said,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "17",
+          "quoted": true,
+          "text": "How awesome is this place! This is none other than the house of God; this is the gate of heaven!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18-20",
+          "quoted": false,
+          "text": "Early the next morning, Jacob took the stone that he had placed under his head, and he set it up as a pillar. He poured oil on top of it, and he called that place Bethel, though previously the city had been named Luz. Then Jacob made a vow, saying,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "20-22",
+          "quoted": true,
+          "text": "If God will be with me and watch over me on this journey, and if He will provide me with food to eat and clothes to wear, so that I may return safely to my father’s house, then the LORD will be my God. And this stone I have set up as a pillar will be God’s house, and of all that You give me I will surely give You a tenth."
+        }
+      ]
+    },
+    {
+      "sceneId": "rachel-at-the-well",
+      "passage": "Genesis 29:1-20",
+      "speakers": [
+        "jacob",
+        "shepherds",
+        "laban"
+      ],
+      "characters": {
+        "total": 2265,
+        "narrator": 1571,
+        "jacob": 267,
+        "shepherds": 227,
+        "laban": 200
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Jacob resumed his journey and came to the land of the people of the east. He looked and saw a well in the field, and near it lay three flocks of sheep, because the sheep were watered from this well. And a large stone covered the mouth of the well. When all the flocks had been gathered there, the shepherds would roll away the stone from the mouth of the well and water the sheep. Then they would return the stone to its place over the mouth of the well."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "4",
+          "quoted": true,
+          "text": "My brothers,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4",
+          "quoted": false,
+          "text": "Jacob asked the shepherds,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "4",
+          "quoted": true,
+          "text": "where are you from?"
+        },
+        {
+          "speaker": "shepherds",
+          "verses": "4",
+          "quoted": true,
+          "text": "We are from Haran,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4",
+          "quoted": false,
+          "text": "they answered."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "5",
+          "quoted": true,
+          "text": "Do you know Laban the grandson of Nahor?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "Jacob asked."
+        },
+        {
+          "speaker": "shepherds",
+          "verses": "5",
+          "quoted": true,
+          "text": "We know him,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "they replied."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "6",
+          "quoted": true,
+          "text": "Is he well?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "Jacob inquired."
+        },
+        {
+          "speaker": "shepherds",
+          "verses": "6",
+          "quoted": true,
+          "text": "Yes,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "they answered,"
+        },
+        {
+          "speaker": "shepherds",
+          "verses": "6",
+          "quoted": true,
+          "text": "and here comes his daughter Rachel with his sheep."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "7",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7",
+          "quoted": false,
+          "text": "said Jacob,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "7",
+          "quoted": true,
+          "text": "it is still broad daylight; it is not yet time to gather the livestock. Water the sheep and take them back to pasture."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "But they replied,"
+        },
+        {
+          "speaker": "shepherds",
+          "verses": "8",
+          "quoted": true,
+          "text": "We cannot, until all the flocks have been gathered and the stone has been rolled away from the mouth of the well. Then we will water the sheep."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9-14",
+          "quoted": false,
+          "text": "While he was still speaking with them, Rachel arrived with her father’s sheep, for she was a shepherdess. As soon as Jacob saw Rachel, the daughter of his mother’s brother Laban, with Laban’s sheep, he went up and rolled the stone away from the mouth of the well and watered his uncle’s sheep. Then Jacob kissed Rachel and wept aloud. He told Rachel that he was Rebekah’s son, a relative of her father, and she ran and told her father. When Laban heard the news about his sister’s son Jacob, he ran out to meet him. He embraced him and kissed him and brought him to his home, where Jacob told him all that had happened. Then Laban declared,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "14",
+          "quoted": true,
+          "text": "You are indeed my own flesh and blood."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14-15",
+          "quoted": false,
+          "text": "After Jacob had stayed with him a month, Laban said to him,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "15",
+          "quoted": true,
+          "text": "Just because you are my relative, should you work for nothing? Tell me what your wages should be."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-18",
+          "quoted": false,
+          "text": "Now Laban had two daughters; the older was named Leah, and the younger was named Rachel. Leah had weak eyes, but Rachel was shapely and beautiful. Since Jacob loved Rachel, he answered,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "18",
+          "quoted": true,
+          "text": "I will serve you seven years for your younger daughter Rachel."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19",
+          "quoted": false,
+          "text": "Laban replied,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "19",
+          "quoted": true,
+          "text": "Better that I give her to you than to another. Stay here with me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20",
+          "quoted": false,
+          "text": "So Jacob served seven years for Rachel, yet it seemed but a few days because of his love for her."
+        }
+      ]
+    },
+    {
+      "sceneId": "it-was-leah",
+      "passage": "Genesis 29:21-30",
+      "speakers": [
+        "jacob",
+        "laban"
+      ],
+      "characters": {
+        "total": 1013,
+        "narrator": 655,
+        "jacob": 162,
+        "laban": 196
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "21",
+          "quoted": false,
+          "text": "Finally Jacob said to Laban,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "21",
+          "quoted": true,
+          "text": "Grant me my wife, for my time is complete, and I want to sleep with her."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "22-25",
+          "quoted": false,
+          "text": "So Laban invited all the men of that place and prepared a feast. But when evening came, Laban took his daughter Leah and gave her to Jacob, and he slept with her. And Laban gave his servant girl Zilpah to his daughter Leah as her maidservant. When morning came, there was Leah!"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "25",
+          "quoted": true,
+          "text": "What have you done to me?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25",
+          "quoted": false,
+          "text": "Jacob said to Laban."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "25",
+          "quoted": true,
+          "text": "Wasn’t it for Rachel that I served you? Why have you deceived me?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "26",
+          "quoted": false,
+          "text": "Laban replied,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "26-27",
+          "quoted": true,
+          "text": "It is not our custom here to give the younger daughter in marriage before the older. Finish this week’s celebration, and we will give you the younger one in return for another seven years of work."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "28-30",
+          "quoted": false,
+          "text": "And Jacob did just that. He finished the week’s celebration, and Laban gave him his daughter Rachel as his wife. Laban also gave his servant girl Bilhah to his daughter Rachel as her maidservant. Jacob slept with Rachel as well, and indeed, he loved Rachel more than Leah. So he worked for Laban another seven years."
+        }
+      ]
+    },
+    {
+      "sceneId": "sons-in-paddan-aram",
+      "passage": "Genesis 29:31-30:24",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "leah",
+        "rachel"
+      ],
+      "characters": {
+        "total": 3039,
+        "narrator": 1856,
+        "jacob": 61,
+        "leah": 731,
+        "rachel": 391
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "31-32",
+          "quoted": false,
+          "text": "When the LORD saw that Leah was unloved, He opened her womb; but Rachel was barren. And Leah conceived and gave birth to a son, and she named him Reuben, for she said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "32",
+          "quoted": true,
+          "text": "The LORD has seen my affliction. Surely my husband will love me now."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "33",
+          "quoted": false,
+          "text": "Again she conceived and gave birth to a son, and she said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "33",
+          "quoted": true,
+          "text": "Because the LORD has heard that I am unloved, He has given me this son as well."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "33-34",
+          "quoted": false,
+          "text": "So she named him Simeon. Once again Leah conceived and gave birth to a son, and she said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "34",
+          "quoted": true,
+          "text": "Now at last my husband will become attached to me, because I have borne him three sons."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "34-35",
+          "quoted": false,
+          "text": "So he was named Levi. And once more she conceived and gave birth to a son and said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "35",
+          "quoted": true,
+          "text": "This time I will praise the LORD."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "35",
+          "quoted": false,
+          "text": "So she named him Judah. Then Leah stopped having children."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "When Rachel saw that she was not bearing any children for Jacob, she envied her sister."
+        },
+        {
+          "speaker": "rachel",
+          "verses": "1",
+          "quoted": true,
+          "text": "Give me children, or I will die!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "she said to Jacob. Jacob became angry with Rachel and said,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "2",
+          "quoted": true,
+          "text": "Am I in the place of God, who has withheld children from you?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "3",
+          "quoted": false,
+          "text": "Then she said,"
+        },
+        {
+          "speaker": "rachel",
+          "verses": "3",
+          "quoted": true,
+          "text": "Here is my maidservant Bilhah. Sleep with her, that she may bear children for me, so that through her I too can build a family."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4-6",
+          "quoted": false,
+          "text": "So Rachel gave Jacob her servant Bilhah as a wife, and he slept with her, and Bilhah conceived and bore him a son. Then Rachel said,"
+        },
+        {
+          "speaker": "rachel",
+          "verses": "6",
+          "quoted": true,
+          "text": "God has vindicated me; He has heard my plea and given me a son."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6-8",
+          "quoted": false,
+          "text": "So she named him Dan. And Rachel’s servant Bilhah conceived again and bore Jacob a second son. Then Rachel said,"
+        },
+        {
+          "speaker": "rachel",
+          "verses": "8",
+          "quoted": true,
+          "text": "In my great struggles, I have wrestled with my sister and won."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8-11",
+          "quoted": false,
+          "text": "So she named him Naphtali. When Leah saw that she had stopped having children, she gave her servant Zilpah to Jacob as a wife. And Leah’s servant Zilpah bore Jacob a son. Then Leah said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "11",
+          "quoted": true,
+          "text": "How fortunate!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11-13",
+          "quoted": false,
+          "text": "So she named him Gad. When Leah’s servant Zilpah bore Jacob a second son, Leah said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "13",
+          "quoted": true,
+          "text": "How happy I am! For the women call me happy."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13-14",
+          "quoted": false,
+          "text": "So she named him Asher. Now during the wheat harvest, Reuben went out and found some mandrakes in the field. When he brought them to his mother, Rachel begged Leah,"
+        },
+        {
+          "speaker": "rachel",
+          "verses": "14",
+          "quoted": true,
+          "text": "Please give me some of your son’s mandrakes."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "15",
+          "quoted": false,
+          "text": "But Leah replied,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "15",
+          "quoted": true,
+          "text": "Is it not enough that you have taken away my husband? Now you want to take my son’s mandrakes as well?"
+        },
+        {
+          "speaker": "leah",
+          "verses": "15",
+          "quoted": true,
+          "text": "Very well,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "15",
+          "quoted": false,
+          "text": "said Rachel,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "15",
+          "quoted": true,
+          "text": "he may sleep with you tonight in exchange for your son’s mandrakes."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16",
+          "quoted": false,
+          "text": "When Jacob came in from the field that evening, Leah went out to meet him and said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "16",
+          "quoted": true,
+          "text": "You must come with me, for I have hired you with my son’s mandrakes."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-18",
+          "quoted": false,
+          "text": "So he slept with her that night. And God listened to Leah, and she conceived and bore a fifth son to Jacob. Then Leah said,"
+        },
+        {
+          "speaker": "leah",
+          "verses": "18",
+          "quoted": true,
+          "text": "God has rewarded me for giving my maidservant to my husband."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18-19",
+          "quoted": false,
+          "text": "So she named him Issachar. Again Leah conceived and bore a sixth son to Jacob."
+        },
+        {
+          "speaker": "leah",
+          "verses": "20",
+          "quoted": true,
+          "text": "God has given me a good gift,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20",
+          "quoted": false,
+          "text": "she said."
+        },
+        {
+          "speaker": "leah",
+          "verses": "20",
+          "quoted": true,
+          "text": "This time my husband will honor me, because I have borne him six sons."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20-23",
+          "quoted": false,
+          "text": "And she named him Zebulun. After that, Leah gave birth to a daughter and named her Dinah. Then God remembered Rachel. He listened to her and opened her womb, and she conceived and gave birth to a son."
+        },
+        {
+          "speaker": "rachel",
+          "verses": "23",
+          "quoted": true,
+          "text": "God has taken away my shame,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "23-24",
+          "quoted": false,
+          "text": "she said. She named him Joseph, and said,"
+        },
+        {
+          "speaker": "rachel",
+          "verses": "24",
+          "quoted": true,
+          "text": "May the LORD add to me another son."
+        }
+      ]
+    },
+    {
+      "sceneId": "jacobs-flocks",
+      "passage": "Genesis 30:25-43",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "laban"
+      ],
+      "characters": {
+        "total": 2661,
+        "narrator": 1486,
+        "jacob": 962,
+        "laban": 213
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "25",
+          "quoted": false,
+          "text": "Now after Rachel had given birth to Joseph, Jacob said to Laban,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "25-26",
+          "quoted": true,
+          "text": "Send me on my way so I can return to my homeland. Give me my wives and children for whom I have served you, that I may go on my way. You know how hard I have worked for you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27",
+          "quoted": false,
+          "text": "But Laban replied,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "27",
+          "quoted": true,
+          "text": "If I have found favor in your eyes, please stay. I have learned by divination that the LORD has blessed me because of you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "28",
+          "quoted": false,
+          "text": "And he added,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "28",
+          "quoted": true,
+          "text": "Name your wages, and I will pay them."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "29",
+          "quoted": false,
+          "text": "Then Jacob answered,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "29-30",
+          "quoted": true,
+          "text": "You know how I have served you and how your livestock have thrived under my care. Indeed, you had very little before my arrival, but now your wealth has increased many times over. The LORD has blessed you wherever I set foot. But now, when may I also provide for my own household?"
+        },
+        {
+          "speaker": "laban",
+          "verses": "31",
+          "quoted": true,
+          "text": "What can I give you?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "Laban asked."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "31",
+          "quoted": true,
+          "text": "You do not need to give me anything,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "Jacob replied."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "31-33",
+          "quoted": true,
+          "text": "If you do this one thing for me, I will keep on shepherding and keeping your flocks. Let me go through all your flocks today and remove from them every speckled or spotted sheep, every dark-colored lamb, and every spotted or speckled goat. These will be my wages. So my honesty will testify for me when you come to check on my wages in the future. If I have any goats that are not speckled or spotted, or any lambs that are not dark-colored, they will be considered stolen."
+        },
+        {
+          "speaker": "laban",
+          "verses": "34",
+          "quoted": true,
+          "text": "Agreed,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "34",
+          "quoted": false,
+          "text": "said Laban."
+        },
+        {
+          "speaker": "laban",
+          "verses": "34",
+          "quoted": true,
+          "text": "Let it be as you have said."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "35-43",
+          "quoted": false,
+          "text": "That very day Laban removed all the streaked or spotted male goats and every speckled or spotted female goat—every one that had any white on it—and every dark-colored lamb, and he placed them under the care of his sons. Then he put a three-day journey between himself and Jacob, while Jacob was shepherding the rest of Laban’s flocks. Jacob, however, took fresh branches of poplar, almond, and plane trees, and peeled the bark, exposing the white inner wood of the branches. Then he set the peeled branches in the watering troughs in front of the flocks coming in to drink. So when the flocks were in heat and came to drink, they mated in front of the branches. And they bore young that were streaked or speckled or spotted. Jacob set apart the young, but made the rest face the streaked dark-colored sheep in Laban’s flocks. Then he set his own stock apart and did not put them with Laban’s animals. Whenever the stronger females of the flock were in heat, Jacob would place the branches in the troughs, in full view of the animals, so that they would breed in front of the branches. But if the animals were weak, he did not set out the branches. So the weaker animals went to Laban and the stronger ones to Jacob. Thus Jacob became exceedingly prosperous. He owned large flocks, maidservants and menservants, and camels and donkeys."
+        }
+      ]
+    },
+    {
+      "sceneId": "jacob-leaves-laban",
+      "passage": "Genesis 31:1-21",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "labans_sons",
+        "rachel_and_leah",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 2343,
+        "narrator": 783,
+        "jacob": 1062,
+        "labans_sons": 103,
+        "rachel_and_leah": 315,
+        "the_lord": 80
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "Now Jacob heard that Laban’s sons were saying,"
+        },
+        {
+          "speaker": "labans_sons",
+          "verses": "1",
+          "quoted": true,
+          "text": "Jacob has taken away all that belonged to our father and built all this wealth at our father’s expense."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2-3",
+          "quoted": false,
+          "text": "And Jacob saw from the countenance of Laban that his attitude toward him had changed. Then the LORD said to Jacob,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "3",
+          "quoted": true,
+          "text": "Go back to the land of your fathers and to your kindred, and I will be with you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4-5",
+          "quoted": false,
+          "text": "So Jacob sent word and called Rachel and Leah to the field where his flocks were, and he told them,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "5-13",
+          "quoted": true,
+          "text": "I can see from your father’s countenance that his attitude toward me has changed; but the God of my father has been with me. You know that I have served your father with all my strength. And although he has cheated me and changed my wages ten times, God has not allowed him to harm me. If he said, ‘The speckled will be your wages,’ then the whole flock bore speckled offspring. If he said, ‘The streaked will be your wages,’ then the whole flock bore streaked offspring. Thus God has taken away your father’s livestock and given them to me. When the flocks were breeding, I saw in a dream that the streaked, spotted, and speckled males were mating with the females. In that dream the angel of God said to me, ‘Jacob!’ And I replied, ‘Here I am.’ ‘Look up,’ he said, ‘and see that all the males that are mating with the flock are streaked, spotted, or speckled; for I have seen all that Laban has done to you. I am the God of Bethel, where you anointed the pillar and made a solemn vow to Me. Now get up, leave this land at once, and return to your native land.’"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14",
+          "quoted": false,
+          "text": "And Rachel and Leah replied,"
+        },
+        {
+          "speaker": "rachel_and_leah",
+          "verses": "14-16",
+          "quoted": true,
+          "text": "Do we have any portion or inheritance left in our father’s house? Are we not regarded by him as outsiders? Not only has he sold us, but he has certainly squandered what was paid for us. Surely all the wealth that God has taken away from our father belongs to us and to our children. So do whatever God has told you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17-21",
+          "quoted": false,
+          "text": "Then Jacob got up and put his children and his wives on camels, and he drove all his livestock before him, along with all the possessions he had acquired in Paddan-aram, to go to his father Isaac in the land in Canaan. Now while Laban was out shearing his sheep, Rachel stole her father’s household idols. Moreover, Jacob deceived Laban the Aramean by not telling him that he was running away. So he fled with all his possessions, crossed the Euphrates, and headed for the hill country of Gilead."
+        }
+      ]
+    },
+    {
+      "sceneId": "covenant-at-mizpah",
+      "passage": "Genesis 31:22-55",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "laban",
+        "rachel",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 4508,
+        "narrator": 1652,
+        "jacob": 1236,
+        "laban": 1478,
+        "rachel": 82,
+        "the_lord": 60
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "22-24",
+          "quoted": false,
+          "text": "On the third day Laban was informed that Jacob had fled. So he took his relatives with him, pursued Jacob for seven days, and overtook him in the hill country of Gilead. But that night God came to Laban the Aramean in a dream and warned him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "24",
+          "quoted": true,
+          "text": "Be careful not to say anything to Jacob, either good or bad."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "25-26",
+          "quoted": false,
+          "text": "Now Jacob had pitched his tent in the hill country of Gilead when Laban overtook him, and Laban and his relatives camped there as well. Then Laban said to Jacob,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "26-30",
+          "quoted": true,
+          "text": "What have you done? You have deceived me and carried off my daughters like captives of war! Why did you run away secretly and deceive me, without even telling me? I would have sent you away with joy and singing, with tambourines and harps. But you did not even let me kiss my grandchildren and my daughters goodbye. Now you have done a foolish thing. I have power to do you great harm, but last night the God of your father said to me, ‘Be careful not to say anything to Jacob, either good or bad.’ Now you have gone off because you long for your father’s house. But why have you stolen my gods?"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "31",
+          "quoted": true,
+          "text": "I was afraid,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "Jacob answered,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "31-32",
+          "quoted": true,
+          "text": "for I thought you would take your daughters from me by force. If you find your gods with anyone here, he shall not live! In the presence of our relatives, see for yourself if anything is yours, and take it back."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "32-35",
+          "quoted": false,
+          "text": "For Jacob did not know that Rachel had stolen the idols. So Laban went into Jacob’s tent, then Leah’s tent, and then the tents of the two maidservants, but he found nothing. Then he left Leah’s tent and entered Rachel’s tent. Now Rachel had taken Laban’s household idols, put them in the saddlebag of her camel, and was sitting on them. And Laban searched everything in the tent but found nothing. Rachel said to her father,"
+        },
+        {
+          "speaker": "rachel",
+          "verses": "35",
+          "quoted": true,
+          "text": "Sir, do not be angry that I cannot stand up before you; for I am having my period."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "35-36",
+          "quoted": false,
+          "text": "So Laban searched but could not find the household idols. Then Jacob became incensed and challenged Laban."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "36",
+          "quoted": true,
+          "text": "What is my crime?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "36",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "36-42",
+          "quoted": true,
+          "text": "For what sin of mine have you so hotly pursued me? You have searched all my goods! Have you found anything that belongs to you? Put it here before my brothers and yours, that they may judge between the two of us. I have been with you for twenty years now. Your sheep and goats have not miscarried, nor have I eaten the rams of your flock. I did not bring you anything torn by wild beasts; I bore the loss myself. And you demanded payment from me for what was stolen by day or night. As it was, the heat consumed me by day and the frost by night, and sleep fled from my eyes. Thus for twenty years I have served in your household—fourteen years for your two daughters and six years for your flocks—and you have changed my wages ten times! If the God of my father, the God of Abraham and the Fear of Isaac, had not been with me, surely by now you would have sent me away empty-handed. But God has seen my affliction and the toil of my hands, and last night He rendered judgment."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "43",
+          "quoted": false,
+          "text": "But Laban answered Jacob,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "43-44",
+          "quoted": true,
+          "text": "These daughters are my daughters, these sons are my sons, and these flocks are my flocks! Everything you see is mine! Yet what can I do today about these daughters of mine or the children they have borne? Come now, let us make a covenant, you and I, and let it serve as a witness between you and me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "45-46",
+          "quoted": false,
+          "text": "So Jacob picked out a stone and set it up as a pillar, and he said to his relatives,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "46",
+          "quoted": true,
+          "text": "Gather some stones."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "46-48",
+          "quoted": false,
+          "text": "So they took stones and made a mound, and there by the mound they ate. Laban called it Jegar-sahadutha, and Jacob called it Galeed. Then Laban declared,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "48",
+          "quoted": true,
+          "text": "This mound is a witness between you and me this day."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "48-49",
+          "quoted": false,
+          "text": "Therefore the place was called Galeed. It was also called Mizpah, because Laban said,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "49-50",
+          "quoted": true,
+          "text": "May the LORD keep watch between you and me when we are absent from each other. If you mistreat my daughters or take other wives, although no one is with us, remember that God is a witness between you and me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "51",
+          "quoted": false,
+          "text": "Laban also said to Jacob,"
+        },
+        {
+          "speaker": "laban",
+          "verses": "51-53",
+          "quoted": true,
+          "text": "Here is the mound, and here is the pillar I have set up between you and me. This mound is a witness, and this pillar is a witness, that I will not go past this mound to harm you, and you will not go past this mound and pillar to harm me. May the God of Abraham and the God of Nahor, the God of their father, judge between us."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "53-55",
+          "quoted": false,
+          "text": "So Jacob swore by the Fear of his father Isaac. Then Jacob offered a sacrifice on the mountain and invited his relatives to eat a meal. And after they had eaten, they spent the night on the mountain. Early the next morning, Laban got up and kissed his grandchildren and daughters and blessed them. Then he left to return home."
+        }
+      ]
+    },
+    {
+      "sceneId": "jacob-wrestles",
+      "passage": "Genesis 32:1-32",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "messengers",
+        "the_man"
+      ],
+      "characters": {
+        "total": 3726,
+        "narrator": 1796,
+        "jacob": 1643,
+        "messengers": 96,
+        "the_man": 191
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Jacob also went on his way, and the angels of God met him. When Jacob saw them, he said,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "2",
+          "quoted": true,
+          "text": "This is the camp of God."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2-4",
+          "quoted": false,
+          "text": "So he named that place Mahanaim. Jacob sent messengers ahead of him to his brother Esau in the land of Seir, the country of Edom. He instructed them,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "4-5",
+          "quoted": true,
+          "text": "You are to say to my master Esau, ‘Your servant Jacob says: I have been staying with Laban and have remained there until now. I have oxen, donkeys, flocks, menservants, and maidservants. I have sent this message to inform my master, so that I may find favor in your sight.’"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6",
+          "quoted": false,
+          "text": "When the messengers returned to Jacob, they said,"
+        },
+        {
+          "speaker": "messengers",
+          "verses": "6",
+          "quoted": true,
+          "text": "We went to your brother Esau, and now he is coming to meet you—he and four hundred men with him."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "7-8",
+          "quoted": false,
+          "text": "In great fear and distress, Jacob divided his people into two camps, as well as the flocks and herds and camels. He thought,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "8",
+          "quoted": true,
+          "text": "If Esau comes and attacks one camp, then the other camp can escape."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "Then Jacob declared,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "9-12",
+          "quoted": true,
+          "text": "O God of my father Abraham, God of my father Isaac, the LORD who told me, ‘Go back to your country and to your kindred, and I will make you prosper,’ I am unworthy of all the kindness and faithfulness You have shown Your servant. Indeed, with only my staff I came across the Jordan, but now I have become two camps. Please deliver me from the hand of my brother Esau, for I am afraid that he may come and attack me and the mothers and children with me. But You have said, ‘I will surely make you prosper, and I will make your offspring like the sand of the sea, too numerous to count.’"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13-16",
+          "quoted": false,
+          "text": "Jacob spent the night there, and from what he had brought with him, he selected a gift for his brother Esau: 200 female goats, 20 male goats, 200 ewes, 20 rams, 30 milk camels with their young, 40 cows, 10 bulls, 20 female donkeys, and 10 male donkeys. He entrusted them to his servants in separate herds and told them,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "16",
+          "quoted": true,
+          "text": "Go on ahead of me, and keep some distance between the herds."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "17",
+          "quoted": false,
+          "text": "He instructed the one in the lead,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "17-18",
+          "quoted": true,
+          "text": "When my brother Esau meets you and asks, ‘To whom do you belong, where are you going, and whose animals are these before you?’ then you are to say, ‘They belong to your servant Jacob. They are a gift, sent to my lord Esau. And behold, Jacob is behind us.’"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "19",
+          "quoted": false,
+          "text": "He also instructed the second, the third, and all those following behind the herds:"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "19-20",
+          "quoted": true,
+          "text": "When you meet Esau, you are to say the same thing to him. You are also to say, ‘Look, your servant Jacob is right behind us.’"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "20",
+          "quoted": false,
+          "text": "For he thought,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "20",
+          "quoted": true,
+          "text": "I will appease Esau with the gift that is going before me. After that I can face him, and perhaps he will accept me."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "21-26",
+          "quoted": false,
+          "text": "So Jacob’s gifts went on before him, while he spent the night in the camp. During the night Jacob got up and took his two wives, his two maidservants, and his eleven sons, and crossed the ford of the Jabbok. He took them and sent them across the stream, along with all his possessions. So Jacob was left all alone, and there a man wrestled with him until daybreak. When the man saw that he could not overpower Jacob, he struck the socket of Jacob’s hip and dislocated it as they wrestled. Then the man said,"
+        },
+        {
+          "speaker": "the_man",
+          "verses": "26",
+          "quoted": true,
+          "text": "Let me go, for it is daybreak."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "26",
+          "quoted": false,
+          "text": "But Jacob replied,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "26",
+          "quoted": true,
+          "text": "I will not let you go unless you bless me."
+        },
+        {
+          "speaker": "the_man",
+          "verses": "27",
+          "quoted": true,
+          "text": "What is your name?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27",
+          "quoted": false,
+          "text": "the man asked."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "27",
+          "quoted": true,
+          "text": "Jacob,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "27-28",
+          "quoted": false,
+          "text": "he replied. Then the man said,"
+        },
+        {
+          "speaker": "the_man",
+          "verses": "28",
+          "quoted": true,
+          "text": "Your name will no longer be Jacob, but Israel, because you have struggled with God and with men, and you have prevailed."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "29",
+          "quoted": false,
+          "text": "And Jacob requested,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "29",
+          "quoted": true,
+          "text": "Please tell me your name."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "29",
+          "quoted": false,
+          "text": "But he replied,"
+        },
+        {
+          "speaker": "the_man",
+          "verses": "29",
+          "quoted": true,
+          "text": "Why do you ask my name?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "29-30",
+          "quoted": false,
+          "text": "Then he blessed Jacob there. So Jacob named the place Peniel, saying,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "30",
+          "quoted": true,
+          "text": "Indeed, I have seen God face to face, and yet my life was spared."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31-32",
+          "quoted": false,
+          "text": "The sun rose above him as he passed by Penuel, and he was limping because of his hip. Therefore to this day the Israelites do not eat the tendon attached to the socket of the hip, because the socket of Jacob’s hip was struck near that tendon."
+        }
+      ]
+    },
+    {
+      "sceneId": "brothers-reconcile",
+      "passage": "Genesis 33:1-20",
+      "speakers": [
+        "narrator",
+        "esau",
+        "jacob"
+      ],
+      "characters": {
+        "total": 2423,
+        "narrator": 1405,
+        "esau": 229,
+        "jacob": 789
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-5",
+          "quoted": false,
+          "text": "Now Jacob looked up and saw Esau coming toward him with four hundred men. So he divided the children among Leah, Rachel, and the two maidservants. He put the maidservants and their children in front, Leah and her children next, and Rachel and Joseph at the rear. But Jacob himself went on ahead and bowed to the ground seven times as he approached his brother. Esau, however, ran to him and embraced him, threw his arms around his neck, and kissed him. And they both wept. When Esau looked up and saw the women and children, he asked,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "5",
+          "quoted": true,
+          "text": "Who are these with you?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5",
+          "quoted": false,
+          "text": "Jacob answered,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "5",
+          "quoted": true,
+          "text": "These are the children God has graciously given your servant."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "6-7",
+          "quoted": false,
+          "text": "Then the maidservants and their children approached and bowed down. Leah and her children also approached and bowed down, and then Joseph and Rachel approached and bowed down."
+        },
+        {
+          "speaker": "esau",
+          "verses": "8",
+          "quoted": true,
+          "text": "What do you mean by sending this whole company to meet me?"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "asked Esau."
+        },
+        {
+          "speaker": "jacob",
+          "verses": "8",
+          "quoted": true,
+          "text": "To find favor in your sight, my lord,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "8",
+          "quoted": false,
+          "text": "Jacob answered."
+        },
+        {
+          "speaker": "esau",
+          "verses": "9",
+          "quoted": true,
+          "text": "I already have plenty, my brother,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "9",
+          "quoted": false,
+          "text": "Esau replied."
+        },
+        {
+          "speaker": "esau",
+          "verses": "9",
+          "quoted": true,
+          "text": "Keep what belongs to you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10",
+          "quoted": false,
+          "text": "But Jacob insisted,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "10-11",
+          "quoted": true,
+          "text": "No, please! If I have found favor in your sight, then receive this gift from my hand. For indeed, I have seen your face, and it is like seeing the face of God, since you have received me favorably. Please accept my gift that was brought to you, because God has been gracious to me and I have all I need."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11-12",
+          "quoted": false,
+          "text": "So Jacob pressed him until he accepted. Then Esau said,"
+        },
+        {
+          "speaker": "esau",
+          "verses": "12",
+          "quoted": true,
+          "text": "Let us be on our way, and I will go ahead of you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13",
+          "quoted": false,
+          "text": "But Jacob replied,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "13-14",
+          "quoted": true,
+          "text": "My lord knows that the children are frail, and I must care for sheep and cattle that are nursing their young. If they are driven hard for even a day, all the animals will die. Please let my lord go ahead of his servant. I will continue on slowly, at a comfortable pace for the livestock and children, until I come to my lord at Seir."
+        },
+        {
+          "speaker": "esau",
+          "verses": "15",
+          "quoted": true,
+          "text": "Let me leave some of my people with you,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "15",
+          "quoted": false,
+          "text": "Esau said. But Jacob replied,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "15",
+          "quoted": true,
+          "text": "Why do that? Let me find favor in the sight of my lord."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "16-20",
+          "quoted": false,
+          "text": "So that day Esau started on his way back to Seir, but Jacob went on to Succoth, where he built a house for himself and shelters for his livestock; that is why the place was called Succoth. After Jacob had come from Paddan-aram, he arrived safely at the city of Shechem in the land of Canaan, and he camped just outside the city. And the plot of ground where he pitched his tent, he purchased from the sons of Hamor, Shechem’s father, for a hundred pieces of silver. There he set up an altar and called it El-Elohe-Israel."
+        }
+      ]
+    },
+    {
+      "sceneId": "dinah-and-shechem",
+      "passage": "Genesis 34:1-31",
+      "speakers": [
+        "shechem",
+        "hamor",
+        "sons_of_jacob",
+        "jacob"
+      ],
+      "characters": {
+        "total": 3663,
+        "narrator": 2077,
+        "shechem": 200,
+        "hamor": 719,
+        "sons_of_jacob": 454,
+        "jacob": 213
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-4",
+          "quoted": false,
+          "text": "Now Dinah, the daughter Leah had borne to Jacob, went out to visit the daughters of the land. When Shechem son of Hamor the Hivite, the prince of the region, saw her, he took her and lay with her by force. And his soul was drawn to Dinah, the daughter of Jacob. He loved the young girl and spoke to her tenderly. So Shechem told his father Hamor,"
+        },
+        {
+          "speaker": "shechem",
+          "verses": "4",
+          "quoted": true,
+          "text": "Get me this girl as a wife."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "5-8",
+          "quoted": false,
+          "text": "Jacob heard that Shechem had defiled his daughter Dinah, but since his sons were with his livestock in the field, he remained silent about it until they returned. Meanwhile, Shechem’s father Hamor came to speak with Jacob. When Jacob’s sons heard what had happened, they returned from the field. They were filled with grief and fury, because Shechem had committed an outrage in Israel by lying with Jacob’s daughter—a thing that should not be done. But Hamor said to them,"
+        },
+        {
+          "speaker": "hamor",
+          "verses": "8-10",
+          "quoted": true,
+          "text": "My son Shechem longs for your daughter. Please give her to him as his wife. Intermarry with us; give us your daughters and take our daughters for yourselves. You may settle among us, and the land will be open to you. Live here, move about freely, and acquire your own property."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "11",
+          "quoted": false,
+          "text": "Then Shechem said to Dinah’s father and brothers,"
+        },
+        {
+          "speaker": "shechem",
+          "verses": "11-12",
+          "quoted": true,
+          "text": "Grant me this favor, and I will give you whatever you ask. Demand a high dowry and an expensive gift, and I will give you whatever you ask. Only give me the girl as my wife!"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13",
+          "quoted": false,
+          "text": "But because Shechem had defiled their sister Dinah, Jacob’s sons answered him and his father Hamor deceitfully."
+        },
+        {
+          "speaker": "sons_of_jacob",
+          "verses": "14",
+          "quoted": true,
+          "text": "We cannot do such a thing,"
+        },
+        {
+          "speaker": "narrator",
+          "verses": "14",
+          "quoted": false,
+          "text": "they said."
+        },
+        {
+          "speaker": "sons_of_jacob",
+          "verses": "14-17",
+          "quoted": true,
+          "text": "To give our sister to an uncircumcised man would be a disgrace to us. We will consent to this on one condition, that you become circumcised like us—every one of your males. Then we will give you our daughters and take your daughters for ourselves. We will dwell among you and become one people. But if you will not agree to be circumcised, then we will take our sister and go."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18-20",
+          "quoted": false,
+          "text": "Their offer seemed good to Hamor and his son Shechem. The young man, who was the most respected of all his father’s household, did not hesitate to fulfill this request, because he was delighted with Jacob’s daughter. So Hamor and his son Shechem went to the gate of their city and addressed the men of their city:"
+        },
+        {
+          "speaker": "hamor",
+          "verses": "21-23",
+          "quoted": true,
+          "text": "These men are at peace with us. Let them live and trade in our land; indeed, it is large enough for them. Let us take their daughters in marriage and give our daughters to them. But only on this condition will the men agree to dwell with us and be one people: if all our men are circumcised as they are. Will not their livestock, their possessions, and all their animals become ours? Only let us consent to them, and they will dwell among us."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "24-30",
+          "quoted": false,
+          "text": "All the men who went out of the city gate listened to Hamor and his son Shechem, and every male of the city was circumcised. Three days later, while they were still in pain, two of Jacob’s sons (Dinah’s brothers Simeon and Levi) took their swords, went into the unsuspecting city, and slaughtered every male. They killed Hamor and his son Shechem with their swords, took Dinah out of Shechem’s house, and went away. Jacob’s other sons came upon the slaughter and looted the city, because their sister had been defiled. They took their flocks and herds and donkeys, and everything else in the city or in the field. They carried off all their possessions and women and children, and they plundered everything in their houses. Then Jacob said to Simeon and Levi,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "30",
+          "quoted": true,
+          "text": "You have brought trouble upon me by making me a stench to the Canaanites and Perizzites, the people of this land. We are few in number; if they unite against me and attack me, I and my household will be destroyed."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "31",
+          "quoted": false,
+          "text": "But they replied,"
+        },
+        {
+          "speaker": "sons_of_jacob",
+          "verses": "31",
+          "quoted": true,
+          "text": "Should he have treated our sister like a prostitute?"
+        }
+      ]
+    },
+    {
+      "sceneId": "return-to-bethel",
+      "passage": "Genesis 35:1-15",
+      "speakers": [
+        "narrator",
+        "jacob",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1799,
+        "narrator": 1074,
+        "jacob": 244,
+        "the_lord": 481
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1",
+          "quoted": false,
+          "text": "Then God said to Jacob,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "1",
+          "quoted": true,
+          "text": "Arise, go up to Bethel, and settle there. Build an altar there to the God who appeared to you when you fled from your brother Esau."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "2",
+          "quoted": false,
+          "text": "So Jacob told his household and all who were with him,"
+        },
+        {
+          "speaker": "jacob",
+          "verses": "2-3",
+          "quoted": true,
+          "text": "Get rid of the foreign gods that are among you. Purify yourselves and change your garments. Then let us arise and go to Bethel. I will build an altar there to God, who answered me in my day of distress. He has been with me wherever I have gone."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "4-10",
+          "quoted": false,
+          "text": "So they gave Jacob all their foreign gods and all their earrings, and Jacob buried them under the oak near Shechem. As they set out, a terror from God fell over the surrounding cities, so that they did not pursue Jacob’s sons. So Jacob and everyone with him arrived in Luz (that is, Bethel) in the land of Canaan. There Jacob built an altar, and he called that place El-bethel, because it was there that God had revealed Himself to Jacob as he fled from his brother. Now Deborah, Rebekah’s nurse, died and was buried under the oak below Bethel. So Jacob named it Allon-bacuth. After Jacob had returned from Paddan-aram, God appeared to him again and blessed him. And God said to him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "10",
+          "quoted": true,
+          "text": "Though your name is Jacob, you will no longer be called Jacob. Instead, your name will be Israel."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "10-11",
+          "quoted": false,
+          "text": "So God named him Israel. And God told him,"
+        },
+        {
+          "speaker": "the_lord",
+          "verses": "11-12",
+          "quoted": true,
+          "text": "I am God Almighty. Be fruitful and multiply. A nation—even a company of nations—shall come from you, and kings shall descend from you. The land that I gave to Abraham and Isaac I will give to you, and I will give this land to your descendants after you."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "13-15",
+          "quoted": false,
+          "text": "Then God went up from the place where He had spoken with him. So Jacob set up a pillar in the place where God had spoken with him—a stone marker—and he poured out a drink offering on it and anointed it with oil. Jacob called the place where God had spoken with him Bethel."
+        }
+      ]
+    },
+    {
+      "sceneId": "rachel-and-benjamin",
+      "passage": "Genesis 35:16-21",
+      "speakers": [
+        "narrator",
+        "midwife"
+      ],
+      "characters": {
+        "total": 557,
+        "narrator": 508,
+        "midwife": 49
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "16-17",
+          "quoted": false,
+          "text": "Later, they set out from Bethel, and while they were still some distance from Ephrath, Rachel began to give birth, and her labor was difficult. During her severe labor, the midwife said to her,"
+        },
+        {
+          "speaker": "midwife",
+          "verses": "17",
+          "quoted": true,
+          "text": "Do not be afraid, for you are having another son."
+        },
+        {
+          "speaker": "narrator",
+          "verses": "18-21",
+          "quoted": false,
+          "text": "And with her last breath—for she was dying—she named him Ben-oni. But his father called him Benjamin. So Rachel died and was buried on the way to Ephrath (that is, Bethlehem). Jacob set up a pillar on her grave; it marks Rachel’s tomb to this day. Israel again set out and pitched his tent beyond the Tower of Eder."
+        }
+      ]
+    },
+    {
+      "sceneId": "reuben-and-bilhah",
+      "passage": "Genesis 35:22",
+      "speakers": [],
+      "characters": {
+        "total": 150,
+        "narrator": 150
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "22",
+          "quoted": false,
+          "text": "While Israel was living in that region, Reuben went in and slept with his father’s concubine Bilhah, and Israel heard about it. Jacob had twelve sons:"
+        }
+      ]
+    },
+    {
+      "sceneId": "jacobs-twelve-sons",
+      "passage": "Genesis 35:23-29",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 607,
+        "narrator": 607
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "23-29",
+          "quoted": false,
+          "text": "The sons of Leah were Reuben the firstborn of Jacob, Simeon, Levi, Judah, Issachar, and Zebulun. The sons of Rachel were Joseph and Benjamin. The sons of Rachel’s maidservant Bilhah were Dan and Naphtali. And the sons of Leah’s maidservant Zilpah were Gad and Asher. These are the sons of Jacob, who were born to him in Paddan-aram. Jacob returned to his father Isaac at Mamre, near Kiriath-arba (that is, Hebron), where Abraham and Isaac had stayed. And Isaac lived 180 years. Then he breathed his last and died and was gathered to his people, old and full of years. And his sons Esau and Jacob buried him."
+        }
+      ]
+    },
+    {
+      "sceneId": "esaus-line",
+      "passage": "Genesis 36:1-43",
+      "speakers": [],
+      "characters": {
+        "total": 4244,
+        "narrator": 4244
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "verses": "1-43",
+          "quoted": false,
+          "text": "This is the account of Esau (that is, Edom). Esau took his wives from the daughters of Canaan: Adah daughter of Elon the Hittite, Oholibamah daughter of Anah and granddaughter of Zibeon the Hivite, and Basemath daughter of Ishmael and sister of Nebaioth. And Adah bore Eliphaz to Esau, Basemath gave birth to Reuel, and Oholibamah gave birth to Jeush, Jalam, and Korah. These were the sons of Esau, who were born to him in the land of Canaan. Later, Esau took his wives and sons and daughters and all the people of his household, along with his livestock, all his other animals, and all the property he had acquired in Canaan, and he moved to a land far away from his brother Jacob. For their possessions were too great for them to dwell together; the land where they stayed could not support them because of their livestock. So Esau (that is, Edom) settled in the area of Mount Seir. This is the account of Esau, the father of the Edomites, in the area of Mount Seir. These are the names of Esau’s sons: Eliphaz son of Esau’s wife Adah, and Reuel son of Esau’s wife Basemath. The sons of Eliphaz were Teman, Omar, Zepho, Gatam, and Kenaz. Additionally, Timna, a concubine of Esau’s son Eliphaz, gave birth to Amalek. These are the grandsons of Esau’s wife Adah. These are the sons of Reuel: Nahath, Zerah, Shammah, and Mizzah. They are the grandsons of Esau’s wife Basemath. These are the sons of Esau’s wife Oholibamah (daughter of Anah and granddaughter of Zibeon) whom she bore to Esau: Jeush, Jalam, and Korah. These are the chiefs among the sons of Esau. The sons of Eliphaz the firstborn of Esau: Chiefs Teman, Omar, Zepho, Kenaz, Korah, Gatam, and Amalek. They are the chiefs of Eliphaz in the land of Edom, and they are the grandsons of Adah. These are the sons of Esau’s son Reuel: Chiefs Nahath, Zerah, Shammah, and Mizzah. They are the chiefs descended from Reuel in the land of Edom, and they are the grandsons of Esau’s wife Basemath. These are the sons of Esau’s wife Oholibamah: Chiefs Jeush, Jalam, and Korah. They are the chiefs descended from Esau’s wife Oholibamah, the daughter of Anah. All these are the sons of Esau (that is, Edom), and they were their chiefs. These are the sons of Seir the Horite, who were living in the land: Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan. They are the chiefs of the Horites, the descendants of Seir in the land of Edom. The sons of Lotan were Hori and Hemam. Timna was Lotan’s sister. These are the sons of Shobal: Alvan, Manahath, Ebal, Shepho, and Onam. These are the sons of Zibeon: Aiah and Anah. (This is the Anah who found the hot springs in the wilderness as he was pasturing the donkeys of his father Zibeon.) These are the children of Anah: Dishon and Oholibamah daughter of Anah. These are the sons of Dishon: Hemdan, Eshban, Ithran, and Cheran. These are the sons of Ezer: Bilhan, Zaavan, and Akan. These are the sons of Dishan: Uz and Aran. These are the chiefs of the Horites: Chiefs Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan. They are the chiefs of the Horites, according to their divisions in the land of Seir. These are the kings who reigned in the land of Edom before any king reigned over the Israelites: Bela son of Beor reigned in Edom; the name of his city was Dinhabah. When Bela died, Jobab son of Zerah from Bozrah reigned in his place. When Jobab died, Husham from the land of the Temanites reigned in his place. When Husham died, Hadad son of Bedad, who defeated Midian in the country of Moab, reigned in his place. And the name of his city was Avith. When Hadad died, Samlah from Masrekah reigned in his place. When Samlah died, Shaul from Rehoboth on the Euphrates reigned in his place. When Shaul died, Baal-hanan son of Achbor reigned in his place. When Baal-hanan son of Achbor died, Hadad reigned in his place. His city was named Pau, and his wife’s name was Mehetabel daughter of Matred, the daughter of Me-zahab. These are the names of Esau’s chiefs, according to their families and regions, by their names: Chiefs Timna, Alvah, Jetheth, Oholibamah, Elah, Pinon, Kenaz, Teman, Mibzar, Magdiel, and Iram. These were the chiefs of Edom, according to their settlements in the land they possessed. Esau was the father of the Edomites."
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,32 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { bookIntros, getScene, maps, objectives, routes, scenes } from "@/lib/content";
+import { bookIntros, getScene, maps, objectives, routes } from "@/lib/content";
+import { findBookScene, hubHrefForBook, sceneNavigation } from "@/lib/books";
+import { SceneCompletion } from "@/components/collection/SceneCompletion";
+import { SetPalette } from "@/components/SetPalette";
+import { DEFAULT_PALETTE, paletteForBookScene, paletteForScene } from "@/lib/palette";
 import { getActiveProvider, providerInfo } from "@/lib/scripture/registry";
 import { ScenePlayer } from "@/components/ScenePlayer";
 import { BookIntroCard } from "@/components/BookIntroCard";
 import { MapPanel } from "@/components/MapPanel";
-import { findAudioEntry } from "@/lib/speech/audioMap";
+import { preferredPlacesForScene } from "@/lib/mapPoints";
+import { ScenePinNav } from "@/components/book/ScenePinNav";
+import { sceneTeaching } from "@/lib/sceneTeaching";
+import { SceneRecap, SceneSynopsis, SceneWhyItMatters } from "@/components/scene/SceneTeaching";
+import { BackButton } from "@/components/BackButton";
+import { RecordLastScene } from "@/components/RecordLastScene";
+import { staticJourneyFile, staticMapFile, staticSpeechFile } from "@/lib/speech/audioMap";
+import { findSceneAudio } from "@/lib/speech/chapterClip";
+import {
+  bsbTextNotesForPassage,
+  chapterNumberFromPassage,
+  versesForPassageLabel,
+} from "@/lib/scripture/bsbGenesis";
+import { FamilyTree, type TreeKind } from "@/components/scene/FamilyTree";
+import { BsbTextNotes } from "@/components/scripture/BsbTextNote";
+import { NationsMap } from "@/components/scene/NationsMap";
+import { continueChapterCta } from "@/lib/readingPlans";
+import { DIVINE_SPEAKERS, narrationScriptSegments } from "@/lib/scenes/narrationScripts";
 
 // Rendered per request so the active provider reflects the live server env.
 export const dynamic = "force-dynamic";
@@ -13,41 +34,141 @@ export const dynamic = "force-dynamic";
 export default async function ScenePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const scene = getScene(id);
-  if (!scene) notFound();
-  const idx = scenes.findIndex((s) => s.id === scene.id);
-  const prev = scenes[idx - 1];
-  const next = scenes[idx + 1];
+  const bookScene = findBookScene(id);
+  if (!scene && !bookScene) notFound();
+  const isPreview = !scene || bookScene?.entry.status === "coming-soon";
+  const title = scene?.title ?? bookScene!.entry.title;
+  const passage = scene?.passage ?? bookScene!.entry.reference;
+  const image = scene?.image ?? bookScene!.entry.thumbnail;
+  const bookName = scene?.book ?? bookScene!.book.name;
+  const nav = sceneNavigation(id);
+  const prev = nav.prev;
+  const next = nav.next;
+  const bookSlug = nav.hub?.slug ?? bookScene?.book.slug ?? "genesis";
+  const teaching = sceneTeaching(bookSlug, id);
+  const hubHref = nav.hub ? `/book/${nav.hub.slug}` : hubHrefForBook(bookName);
   // Only secret-free provider info crosses to the client.
   const provider = providerInfo(getActiveProvider());
+  const foundAudio = !isPreview && scene && provider.id !== "esv" ? findSceneAudio(scene.passage) : undefined;
+  // The old single-voice John 21 voice test is not scene narration (Jesus' voice is still Barry's call).
+  const audio = foundAudio && !foundAudio.entry.id.endsWith("-voice-test") ? foundAudio : undefined;
+  // Scenes without a recording still mark who speaks (Genesis 4–10 scripts) so the LORD's words show in bold blue.
+  const speechClip = audio && "clip" in audio ? audio.clip : undefined;
+  const speechSegments =
+    speechClip?.segments ??
+    (audio?.entry.kind === "tts-segments"
+      ? audio.entry.segments
+      : !audio && scene
+        ? narrationScriptSegments(scene.id)
+        : undefined);
+
+  const palette = scene
+    ? paletteForScene(scene)
+    : bookScene
+      ? paletteForBookScene(bookScene.entry)
+      : DEFAULT_PALETTE;
+  const scriptureVerses = versesForPassageLabel(passage);
+  const chapterNum = chapterNumberFromPassage(passage);
+  const continueChapter = continueChapterCta({
+    passageRef: passage,
+    book: bookName,
+    chapter: chapterNum,
+  });
+  const fullChapterHref = continueChapter?.kind === "read-the-rest" ? continueChapter.href : undefined;
+  const sceneEndsChapter = continueChapter?.kind === "chapter-end";
 
   return (
     <div className="scene-page">
+      <RecordLastScene sceneId={id} />
+      <SetPalette palette={palette} />
       <div className="scene-head">
-        <Link href="/" className="back">
-          ← All scenes
-        </Link>
-        <h1>{scene.title}</h1>
-        <span className="pill">{scene.passage}</span>
+        {hubHref && nav.hub ? (
+          <BackButton href={hubHref} label={nav.hub.name} />
+        ) : (
+          <BackButton href="/" label="Home" />
+        )}
+        <h1>{title}</h1>
+        <p className="scene-ref" data-testid="scene-ref">{passage}</p>
+        <BsbTextNotes notes={bsbTextNotesForPassage(passage)} />
       </div>
-      <ScenePlayer
-        key={scene.id}
-        passage={scene.passage}
-        image={scene.image}
-        title={scene.title}
-        duration={scene.duration}
-        provider={provider}
-        objective={scene.objectiveId ? objectives[scene.objectiveId] : undefined}
-        route={scene.mapRoute ? routes[scene.mapRoute] : undefined}
-        speechRef={provider.id !== "esv" ? findAudioEntry(scene.passage)?.mapped.display : undefined}
-      />
-      <div className="side-by-side">
-        <BookIntroCard name={scene.book} intro={bookIntros[scene.book]} />
-        <MapPanel map={scene.mapId ? maps[scene.mapId] : undefined} />
+      <ScenePinNav prev={prev} next={next} />
+      <div className="scene-layout">
+      {isPreview ? (
+        <div className="preview-soon" data-testid="story-coming-soon">
+          <div className="art-frame" data-testid="scene-art">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={image} alt={`Illustration: ${title}`} />
+          </div>
+          <p className="banner warn">Story coming soon.</p>
+        </div>
+      ) : (
+        <ScenePlayer
+          key={scene!.id}
+          sceneId={scene!.id}
+          passage={scene!.passage}
+          image={scene!.image}
+          title={scene!.title}
+          duration={scene!.duration}
+          provider={provider}
+          objective={scene!.objectiveId ? objectives[scene!.objectiveId] : undefined}
+          route={scene!.mapRoute ? routes[scene!.mapRoute] : undefined}
+          speechRef={audio?.mapped.display}
+          speechFile={audio ? staticSpeechFile(audio.entry) : undefined}
+          speechSegments={speechSegments}
+          speechClip={speechClip ? { startRatio: speechClip.startRatio, endRatio: speechClip.endRatio, segmentRatios: speechClip.segmentRatios } : undefined}
+          mapRouteId={scene!.mapRoute}
+          journeyFile={scene!.mapRoute ? staticJourneyFile(scene!.mapRoute) : undefined}
+          redLetterSpeakers={DIVINE_SPEAKERS}
+          initialVerses={scriptureVerses?.map((v) => ({ number: v.verse, text: v.text }))}
+          continueChapter={continueChapter ?? undefined}
+          fullChapterHref={fullChapterHref}
+          sceneEndsChapter={sceneEndsChapter}
+          bookName={bookName}
+          bookSlug={bookSlug}
+          intro={teaching ? <SceneSynopsis text={teaching.synopsis} /> : undefined}
+          afterReading={
+            teaching ? (
+              <>
+                <SceneWhyItMatters text={teaching.whyItMatters} />
+                <SceneRecap teaching={teaching} bookSlug={bookSlug} sceneId={id} />
+              </>
+            ) : undefined
+          }
+          chapter={chapterNum}
+        />
+      )}
+      {!isPreview && scene?.visual ? (
+        <div className="scene-visual">
+          {scene.visual === "family-tree" ? (
+            <FamilyTree
+              tree={
+                (
+                  {
+                    "shem-line": "shem-line",
+                    "jacobs-twelve-sons": "jacobs-sons",
+                    "esaus-line": "esaus-line",
+                    "adam-to-noah": "adam-to-noah",
+                  } as Record<string, TreeKind>
+                )[scene.id] ?? "adam-to-noah"
+              }
+            />
+          ) : (
+            <NationsMap />
+          )}
+        </div>
+      ) : null}
+      {!isPreview && scene && (
+        <>
+          <SceneCompletion sceneId={scene.id} sceneTitle={scene.title} bookId={bookSlug} />
+          <div className="side-by-side">
+            {scene.mapId && scene.mapId !== "table-of-nations" ? (
+              <MapPanel map={maps[scene.mapId]} mapId={scene.mapId} listenSrc={staticMapFile(scene.mapId)} preferredPlaces={preferredPlacesForScene(id)} bookSlug={bookSlug} />
+            ) : null}
+          </div>
+        </>
+      )}
       </div>
-      <nav className="scene-nav">
-        {prev ? <Link href={`/scene/${prev.id}`}>← {prev.title}</Link> : <span />}
-        {next ? <Link href={`/scene/${next.id}`}>{next.title} →</Link> : <span />}
-      </nav>
+
     </div>
   );
 }

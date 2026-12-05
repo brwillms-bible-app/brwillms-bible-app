@@ -3,11 +3,11 @@ import { BOOKS, bookTotalVerses, findBook } from "@/lib/bible/books";
 import { checkLimits, maxVersesForBook, parseReference, validatePassageRequest } from "@/lib/bible/reference";
 
 describe("book data", () => {
-  it("has 66 books with ESV versification", () => {
+  it("has 66 books with BSB versification", () => {
     expect(BOOKS).toHaveLength(66);
     expect(bookTotalVerses(findBook("Genesis")!)).toBe(1533);
-    expect(bookTotalVerses(findBook("3 John")!)).toBe(15);
-    expect(findBook("Revelation")!.chapterVerses[11]).toBe(18);
+    expect(bookTotalVerses(findBook("3 John")!)).toBe(14);
+    expect(findBook("Revelation")!.chapterVerses[11]).toBe(17);
     expect(findBook("jn")!.name).toBe("John");
     expect(findBook("Psalms")!.name).toBe("Psalm");
     expect(findBook("I John")!.name).toBe("1 John");

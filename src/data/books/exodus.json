@@ -1,0 +1,1221 @@
+{
+  "_note": "Exodus book index (Exodus agent). Scenes follow the 63-scene narration plan in /workspace/ot-scripts/exodus-scenes.md. Scenes without a painting yet stay coming-soon.",
+  "id": "exodus",
+  "slug": "exodus",
+  "name": "Exodus",
+  "subtitle": "Out of Egypt",
+  "introKey": "Exodus",
+  "enabled": true,
+  "castFile": "src/data/cast/exodus.json",
+  "timelineIds": [
+    "exodus"
+  ],
+  "overviewRouteIds": [
+    "exodus-egypt-to-midian",
+    "exodus-rameses-to-the-sea",
+    "exodus-sea-to-sinai"
+  ],
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Traditionally Moses",
+    "written": "Traditionally around 1440–1400 BC; many scholars favor a later date (approximate)",
+    "focus": "The LORD hears His people crying in Egypt and sets them free with a mighty hand. He leads them through the sea, gives them His good commands at Sinai, and comes to dwell among them.",
+    "objectives": [
+      "The LORD sees suffering and keeps His promises.",
+      "God rescues His people before He gives them His law.",
+      "God forgives and stays with people who fail Him.",
+      "God wants to live among His people."
+    ],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "scenes": [
+    {
+      "id": "exodus-israel-in-egypt",
+      "title": "Israel in Egypt",
+      "reference": "Exodus 1:1-22",
+      "canonicalRef": "EXO.1.1-EXO.1.22",
+      "order": 1,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "pharaoh-exodus",
+        "shiphrah-and-puah"
+      ],
+      "thumbnail": "/art/exodus/exodus-israel-in-egypt.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-birth-of-moses",
+      "title": "The Birth of Moses",
+      "reference": "Exodus 2:1-10",
+      "canonicalRef": "EXO.2.1-EXO.2.10",
+      "order": 2,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "miriam",
+        "pharaohs-daughter"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-birth-of-moses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-moses-flees-to-midian",
+      "title": "Moses Flees to Midian",
+      "reference": "Exodus 2:11-25",
+      "canonicalRef": "EXO.2.11-EXO.2.25",
+      "order": 3,
+      "era": "Midian",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "zipporah",
+        "jethro"
+      ],
+      "thumbnail": "/art/exodus/exodus-moses-flees-to-midian.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt",
+      "mapRouteId": "exodus-egypt-to-midian"
+    },
+    {
+      "id": "exodus-the-burning-bush",
+      "title": "The Burning Bush",
+      "reference": "Exodus 3:1-22",
+      "canonicalRef": "EXO.3.1-EXO.3.22",
+      "order": 4,
+      "era": "Midian",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-burning-bush.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-signs-for-moses",
+      "title": "Signs for Moses",
+      "reference": "Exodus 4:1-17",
+      "canonicalRef": "EXO.4.1-EXO.4.17",
+      "order": 5,
+      "era": "Midian",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-signs-for-moses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-moses-returns-to-egypt",
+      "title": "Moses Returns to Egypt",
+      "reference": "Exodus 4:18-31",
+      "canonicalRef": "EXO.4.18-EXO.4.31",
+      "order": 6,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "zipporah"
+      ],
+      "thumbnail": "/art/exodus/exodus-moses-returns-to-egypt.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-bricks-without-straw",
+      "title": "Bricks without Straw",
+      "reference": "Exodus 5:1-23",
+      "canonicalRef": "EXO.5.1-EXO.5.23",
+      "order": 7,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-bricks-without-straw.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-i-am-the-lord",
+      "title": "I Am the LORD",
+      "reference": "Exodus 6:1-13",
+      "canonicalRef": "EXO.6.1-EXO.6.13",
+      "order": 8,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-i-am-the-lord.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-family-of-moses-and-aaron",
+      "title": "The Family of Moses and Aaron",
+      "reference": "Exodus 6:14-30",
+      "canonicalRef": "EXO.6.14-EXO.6.30",
+      "order": 9,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "miriam"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-family-of-moses-and-aaron.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-aaron-before-pharaoh",
+      "title": "Aaron before Pharaoh",
+      "reference": "Exodus 7:1-13",
+      "canonicalRef": "EXO.7.1-EXO.7.13",
+      "order": 10,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-aaron-before-pharaoh.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-nile-turned-to-blood",
+      "title": "The Nile Turned to Blood",
+      "reference": "Exodus 7:14-25",
+      "canonicalRef": "EXO.7.14-EXO.7.25",
+      "order": 11,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-nile-turned-to-blood.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-plague-of-frogs",
+      "title": "The Plague of Frogs",
+      "reference": "Exodus 8:1-15",
+      "canonicalRef": "EXO.8.1-EXO.8.15",
+      "order": 12,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-plague-of-frogs.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-gnats-and-flies",
+      "title": "Gnats and Flies",
+      "reference": "Exodus 8:16-32",
+      "canonicalRef": "EXO.8.16-EXO.8.32",
+      "order": 13,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-gnats-and-flies.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-livestock-and-boils",
+      "title": "Livestock and Boils",
+      "reference": "Exodus 9:1-12",
+      "canonicalRef": "EXO.9.1-EXO.9.12",
+      "order": 14,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-livestock-and-boils.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-plague-of-hail",
+      "title": "The Plague of Hail",
+      "reference": "Exodus 9:13-35",
+      "canonicalRef": "EXO.9.13-EXO.9.35",
+      "order": 15,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-plague-of-hail.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-plague-of-locusts",
+      "title": "The Plague of Locusts",
+      "reference": "Exodus 10:1-20",
+      "canonicalRef": "EXO.10.1-EXO.10.20",
+      "order": 16,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-plague-of-locusts.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-plague-of-darkness",
+      "title": "The Plague of Darkness",
+      "reference": "Exodus 10:21-29",
+      "canonicalRef": "EXO.10.21-EXO.10.29",
+      "order": 17,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-plague-of-darkness.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-final-plague-announced",
+      "title": "The Final Plague Announced",
+      "reference": "Exodus 11:1-10",
+      "canonicalRef": "EXO.11.1-EXO.11.10",
+      "order": 18,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-final-plague-announced.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-passover",
+      "title": "The Passover",
+      "reference": "Exodus 12:1-28",
+      "canonicalRef": "EXO.12.1-EXO.12.28",
+      "order": 19,
+      "era": "Egypt",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-passover.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-egypt"
+    },
+    {
+      "id": "exodus-the-exodus",
+      "title": "The Exodus",
+      "reference": "Exodus 12:29-42",
+      "canonicalRef": "EXO.12.29-EXO.12.42",
+      "order": 20,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-exodus.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-the-passover-statute",
+      "title": "The Passover Statute",
+      "reference": "Exodus 12:43-51",
+      "canonicalRef": "EXO.12.43-EXO.12.51",
+      "order": 21,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-passover-statute.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-consecrate-the-firstborn",
+      "title": "Consecrate the Firstborn",
+      "reference": "Exodus 13:1-16",
+      "canonicalRef": "EXO.13.1-EXO.13.16",
+      "order": 22,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-consecrate-the-firstborn.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-the-pillars-of-cloud-and-fire",
+      "title": "The Pillars of Cloud and Fire",
+      "reference": "Exodus 13:17-22",
+      "canonicalRef": "EXO.13.17-EXO.13.22",
+      "order": 23,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-pillars-of-cloud-and-fire.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-pursued-to-the-sea",
+      "title": "Pursued to the Sea",
+      "reference": "Exodus 14:1-14",
+      "canonicalRef": "EXO.14.1-EXO.14.14",
+      "order": 24,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "pharaoh-exodus"
+      ],
+      "thumbnail": "/art/exodus/exodus-pursued-to-the-sea.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness",
+      "mapRouteId": "exodus-rameses-to-the-sea"
+    },
+    {
+      "id": "exodus-through-the-sea",
+      "title": "Through the Sea",
+      "reference": "Exodus 14:15-31",
+      "canonicalRef": "EXO.14.15-EXO.14.31",
+      "order": 25,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-through-the-sea.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-the-song-of-the-sea",
+      "title": "The Song of the Sea",
+      "reference": "Exodus 15:1-21",
+      "canonicalRef": "EXO.15.1-EXO.15.21",
+      "order": 26,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "miriam",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-song-of-the-sea.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-the-waters-of-marah",
+      "title": "The Waters of Marah",
+      "reference": "Exodus 15:22-27",
+      "canonicalRef": "EXO.15.22-EXO.15.27",
+      "order": 27,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-waters-of-marah.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-manna-and-quail",
+      "title": "Manna and Quail",
+      "reference": "Exodus 16:1-36",
+      "canonicalRef": "EXO.16.1-EXO.16.36",
+      "order": 28,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-manna-and-quail.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-water-from-the-rock",
+      "title": "Water from the Rock",
+      "reference": "Exodus 17:1-7",
+      "canonicalRef": "EXO.17.1-EXO.17.7",
+      "order": 29,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-water-from-the-rock.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-amalek-defeated",
+      "title": "Amalek Defeated",
+      "reference": "Exodus 17:8-16",
+      "canonicalRef": "EXO.17.8-EXO.17.16",
+      "order": 30,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron",
+        "joshua",
+        "hur"
+      ],
+      "thumbnail": "/art/exodus/exodus-amalek-defeated.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-jethros-counsel",
+      "title": "Jethro’s Counsel",
+      "reference": "Exodus 18:1-27",
+      "canonicalRef": "EXO.18.1-EXO.18.27",
+      "order": 31,
+      "era": "Wilderness",
+      "timelineId": "exodus",
+      "castIds": [
+        "jethro",
+        "moses",
+        "zipporah"
+      ],
+      "thumbnail": "/art/exodus/exodus-jethros-counsel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-wilderness"
+    },
+    {
+      "id": "exodus-at-mount-sinai",
+      "title": "At Mount Sinai",
+      "reference": "Exodus 19:1-25",
+      "canonicalRef": "EXO.19.1-EXO.19.25",
+      "order": 32,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-at-mount-sinai.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-sinai",
+      "mapRouteId": "exodus-sea-to-sinai"
+    },
+    {
+      "id": "exodus-the-ten-commandments",
+      "title": "The Ten Commandments",
+      "reference": "Exodus 20:1-21",
+      "canonicalRef": "EXO.20.1-EXO.20.21",
+      "order": 33,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-ten-commandments.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-altar-of-earth",
+      "title": "The Altar of Earth",
+      "reference": "Exodus 20:22-26",
+      "canonicalRef": "EXO.20.22-EXO.20.26",
+      "order": 34,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-altar-of-earth.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-ordinances-for-israel",
+      "title": "Ordinances for Israel",
+      "reference": "Exodus 21:1-36",
+      "canonicalRef": "EXO.21.1-EXO.21.36",
+      "order": 35,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-ordinances-for-israel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-laws-of-restitution",
+      "title": "Laws of Restitution",
+      "reference": "Exodus 22:1-31",
+      "canonicalRef": "EXO.22.1-EXO.22.31",
+      "order": 36,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-laws-of-restitution.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-justice-and-the-feasts",
+      "title": "Justice and the Feasts",
+      "reference": "Exodus 23:1-33",
+      "canonicalRef": "EXO.23.1-EXO.23.33",
+      "order": 37,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-justice-and-the-feasts.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-covenant-confirmed",
+      "title": "The Covenant Confirmed",
+      "reference": "Exodus 24:1-18",
+      "canonicalRef": "EXO.24.1-EXO.24.18",
+      "order": 38,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses",
+        "aaron",
+        "joshua"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-covenant-confirmed.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-offerings-for-the-sanctuary",
+      "title": "Offerings for the Sanctuary",
+      "reference": "Exodus 25:1-40",
+      "canonicalRef": "EXO.25.1-EXO.25.40",
+      "order": 39,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-offerings-for-the-sanctuary.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-tabernacle",
+      "title": "The Tabernacle",
+      "reference": "Exodus 26:1-37",
+      "canonicalRef": "EXO.26.1-EXO.26.37",
+      "order": 40,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-tabernacle.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-altar-and-the-courtyard",
+      "title": "The Altar and the Courtyard",
+      "reference": "Exodus 27:1-21",
+      "canonicalRef": "EXO.27.1-EXO.27.21",
+      "order": 41,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-altar-and-the-courtyard.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-ephod-and-breastpiece",
+      "title": "The Ephod and the Breastpiece",
+      "reference": "Exodus 28:1-30",
+      "canonicalRef": "EXO.28.1-EXO.28.30",
+      "order": 42,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "aaron",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-ephod-and-breastpiece.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-robe-and-the-plate",
+      "title": "The Robe and the Plate",
+      "reference": "Exodus 28:31-43",
+      "canonicalRef": "EXO.28.31-EXO.28.43",
+      "order": 43,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-robe-and-the-plate.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-consecration-of-the-priests",
+      "title": "The Consecration of the Priests",
+      "reference": "Exodus 29:1-28",
+      "canonicalRef": "EXO.29.1-EXO.29.28",
+      "order": 44,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-consecration-of-the-priests.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-daily-offerings",
+      "title": "The Daily Offerings",
+      "reference": "Exodus 29:29-46",
+      "canonicalRef": "EXO.29.29-EXO.29.46",
+      "order": 45,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-daily-offerings.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-incense-altar-and-the-oil",
+      "title": "The Incense Altar and the Oil",
+      "reference": "Exodus 30:1-38",
+      "canonicalRef": "EXO.30.1-EXO.30.38",
+      "order": 46,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-incense-altar-and-the-oil.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-bezalel-and-the-sabbath",
+      "title": "Bezalel and the Sabbath",
+      "reference": "Exodus 31:1-18",
+      "canonicalRef": "EXO.31.1-EXO.31.18",
+      "order": 47,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "bezalel",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-bezalel-and-the-sabbath.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-golden-calf",
+      "title": "The Golden Calf",
+      "reference": "Exodus 32:1-14",
+      "canonicalRef": "EXO.32.1-EXO.32.14",
+      "order": 48,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-golden-calf.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-moses-breaks-the-tablets",
+      "title": "Moses Breaks the Tablets",
+      "reference": "Exodus 32:15-35",
+      "canonicalRef": "EXO.32.15-EXO.32.35",
+      "order": 49,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "joshua"
+      ],
+      "thumbnail": "/art/exodus/exodus-moses-breaks-the-tablets.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-tent-of-meeting",
+      "title": "The Tent of Meeting",
+      "reference": "Exodus 33:1-11",
+      "canonicalRef": "EXO.33.1-EXO.33.11",
+      "order": 50,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses",
+        "joshua"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-tent-of-meeting.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-show-me-your-glory",
+      "title": "Show Me Your Glory",
+      "reference": "Exodus 33:12-23",
+      "canonicalRef": "EXO.33.12-EXO.33.23",
+      "order": 51,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-show-me-your-glory.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-new-tablets",
+      "title": "The New Tablets",
+      "reference": "Exodus 34:1-28",
+      "canonicalRef": "EXO.34.1-EXO.34.28",
+      "order": 52,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-new-tablets.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-shining-face-of-moses",
+      "title": "The Shining Face of Moses",
+      "reference": "Exodus 34:29-35",
+      "canonicalRef": "EXO.34.29-EXO.34.35",
+      "order": 53,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-shining-face-of-moses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-offerings-for-the-tabernacle",
+      "title": "Offerings for the Tabernacle",
+      "reference": "Exodus 35:1-29",
+      "canonicalRef": "EXO.35.1-EXO.35.29",
+      "order": 54,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-offerings-for-the-tabernacle.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-bezalel-and-oholiab",
+      "title": "Bezalel and Oholiab",
+      "reference": "Exodus 35:30-35",
+      "canonicalRef": "EXO.35.30-EXO.35.35",
+      "order": 55,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "bezalel",
+        "oholiab"
+      ],
+      "thumbnail": "/art/exodus/exodus-bezalel-and-oholiab.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-more-than-enough",
+      "title": "More than Enough",
+      "reference": "Exodus 36:1-7",
+      "canonicalRef": "EXO.36.1-EXO.36.7",
+      "order": 56,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "bezalel"
+      ],
+      "thumbnail": "/art/exodus/exodus-more-than-enough.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-making-the-tabernacle",
+      "title": "Making the Tabernacle",
+      "reference": "Exodus 36:8-38",
+      "canonicalRef": "EXO.36.8-EXO.36.38",
+      "order": 57,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "bezalel"
+      ],
+      "thumbnail": "/art/exodus/exodus-making-the-tabernacle.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-ark-table-and-lampstand",
+      "title": "The Ark, the Table, and the Lampstand",
+      "reference": "Exodus 37:1-29",
+      "canonicalRef": "EXO.37.1-EXO.37.29",
+      "order": 58,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "bezalel"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-ark-table-and-lampstand.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-altar-basin-and-courtyard",
+      "title": "The Altar, the Basin, and the Courtyard",
+      "reference": "Exodus 38:1-31",
+      "canonicalRef": "EXO.38.1-EXO.38.31",
+      "order": 59,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "bezalel"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-altar-basin-and-courtyard.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-holy-garments-made",
+      "title": "The Holy Garments Made",
+      "reference": "Exodus 39:1-21",
+      "canonicalRef": "EXO.39.1-EXO.39.21",
+      "order": 60,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "bezalel",
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-holy-garments-made.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-work-completed",
+      "title": "The Work Completed",
+      "reference": "Exodus 39:22-43",
+      "canonicalRef": "EXO.39.22-EXO.39.43",
+      "order": 61,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-work-completed.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-tabernacle-set-up",
+      "title": "The Tabernacle Set Up",
+      "reference": "Exodus 40:1-33",
+      "canonicalRef": "EXO.40.1-EXO.40.33",
+      "order": 62,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "moses",
+        "aaron"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-tabernacle-set-up.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-the-glory-fills-the-tabernacle",
+      "title": "The Glory Fills the Tabernacle",
+      "reference": "Exodus 40:34-38",
+      "canonicalRef": "EXO.40.34-EXO.40.38",
+      "order": 63,
+      "era": "Sinai",
+      "timelineId": "exodus",
+      "castIds": [
+        "the_lord",
+        "moses"
+      ],
+      "thumbnail": "/art/exodus/exodus-the-glory-fills-the-tabernacle.jpg",
+      "status": "built",
+      "palette": "night",
+      "mapId": "exodus-sinai"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-exodus",
+      "draft": true,
+      "prompt": "Exodus begins with God hearing His people's groaning. When have you needed to know that God hears you?",
+      "scope": "book"
+    },
+    {
+      "id": "q-exodus-burning-bush",
+      "draft": true,
+      "prompt": "Moses had many reasons he thought he could not go. What makes you hesitate when God calls?",
+      "sceneId": "exodus-the-burning-bush"
+    },
+    {
+      "id": "q-exodus-passover",
+      "draft": true,
+      "prompt": "The Passover was kept every year so children would ask what it means. What helps you remember what God has done?",
+      "sceneId": "exodus-the-passover"
+    },
+    {
+      "id": "q-exodus-sea",
+      "draft": true,
+      "prompt": "Israel was told to stand firm and watch the LORD fight for them. Where do you need to stand still and trust?",
+      "sceneId": "exodus-pursued-to-the-sea"
+    },
+    {
+      "id": "q-exodus-manna",
+      "draft": true,
+      "prompt": "Manna came one day at a time. What would it look like to trust God for just today?",
+      "sceneId": "exodus-manna-and-quail"
+    },
+    {
+      "id": "q-exodus-calf",
+      "draft": true,
+      "prompt": "The people grew tired of waiting and made a god they could see. What do you reach for when God seems slow?",
+      "sceneId": "exodus-the-golden-calf"
+    },
+    {
+      "id": "q-exodus-glory",
+      "draft": true,
+      "prompt": "Exodus ends with God's glory filling the tent in the middle of the camp. What does it mean to you that God wants to live among His people?",
+      "sceneId": "exodus-the-glory-fills-the-tabernacle"
+    }
+  ],
+  "media": [
+    {
+      "id": "exodus-egypt",
+      "kind": "map",
+      "title": "Egypt and Goshen",
+      "blurb": "Where Israel lived and labored, and where the plagues fell.",
+      "mapId": "exodus-egypt",
+      "routeIds": [
+        "exodus-egypt-to-midian"
+      ]
+    },
+    {
+      "id": "exodus-wilderness",
+      "kind": "map",
+      "title": "From Egypt to Sinai",
+      "blurb": "The road out: Rameses, the sea, Marah, Elim, the Wilderness of Sin, Rephidim, and the mountain of God.",
+      "mapId": "exodus-wilderness",
+      "routeIds": [
+        "exodus-rameses-to-the-sea",
+        "exodus-sea-to-sinai"
+      ]
+    },
+    {
+      "id": "exodus-sinai",
+      "kind": "map",
+      "title": "The Camp at Mount Sinai",
+      "blurb": "The camp before the mountain, the tent of meeting, and the tabernacle.",
+      "mapId": "exodus-sinai"
+    },
+    {
+      "id": "exodus-timeline",
+      "kind": "timeline",
+      "title": "Exodus Timeline",
+      "blurb": "Egypt and the Exodus on the Emmaus timeline. Dates are approximate."
+    }
+  ],
+  "mapId": "exodus-wilderness",
+  "featuredSceneId": "exodus-the-burning-bush",
+  "glance": {
+    "title": "Exodus, the Road Out of Egypt",
+    "tagline": "The LORD hears, rescues, and comes to live among His people.",
+    "why": "Exodus shows the LORD rescuing His people from slavery, binding them to Himself at Sinai, and coming to dwell among them.",
+    "who": [
+      "Moses",
+      "Aaron",
+      "Miriam",
+      "Pharaoh",
+      "Jethro and Zipporah",
+      "Joshua",
+      "Bezalel"
+    ],
+    "what": "God hears Israel's cry in Egypt, calls Moses at the burning bush, and brings His people out through plagues, the Passover, and the parted sea. At Mount Sinai He gives His law, forgives the golden calf, and fills the finished tabernacle with His glory.",
+    "where": [
+      "Goshen (eastern Delta)",
+      "Midian",
+      "Red Sea crossing (Yam Suph, possible area)",
+      "Wilderness of Sin",
+      "Rephidim",
+      "Mount Sinai"
+    ],
+    "when": "Right after Genesis, about four centuries after Joseph. The exodus is often dated to the 15th or the 13th century BC; scholars debate which, so dates are approximate.",
+    "keyVerse": {
+      "ref": "Exodus 20:2",
+      "text": "“I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery."
+    },
+    "journey": "The Passover lamb and the God who tents among His people point ahead to Jesus, the Lamb of God who came to dwell with us. On the road to Emmaus, He begins with Moses to explain it all."
+  },
+  "overviewMapIds": [
+    "exodus-wilderness",
+    "exodus-egypt",
+    "exodus-sinai"
+  ]
+}

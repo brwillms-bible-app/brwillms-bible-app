@@ -1,0 +1,2059 @@
+{
+  "id": "genesis",
+  "slug": "genesis",
+  "name": "Genesis",
+  "subtitle": "Beginnings",
+  "introKey": "Genesis",
+  "castFile": "src/data/cast/genesis.json",
+  "timelineIds": [
+    "primeval",
+    "patriarchs",
+    "egypt-sojourn"
+  ],
+  "mapId": "ancient-near-east",
+  "overviewRouteIds": [
+    "ur-to-haran",
+    "haran-to-shechem",
+    "beersheba-to-haran",
+    "haran-to-peniel",
+    "beersheba-to-moriah",
+    "sodom-to-zoar",
+    "beersheba-to-goshen"
+  ],
+  "overviewMapIds": [
+    "ancient-near-east",
+    "canaan",
+    "egypt"
+  ],
+  "featuredSceneId": "abram-called",
+  "glance": {
+    "title": "Genesis, the Book of Beginnings",
+    "tagline": "Where every road in the story starts.",
+    "why": "Genesis shows how God made a good world, how it broke, and how He began to mend it through the promise He made to one family.",
+    "who": [
+      "Adam and Eve",
+      "Noah",
+      "Abraham and Sarah",
+      "Isaac and Rebekah",
+      "Jacob (Israel)",
+      "Joseph"
+    ],
+    "what": "It moves from creation and the fall, through the flood and Babel, to God's call to Abraham. Then it follows the promise as it passes to Isaac, then to Jacob, and finally to Joseph, who brings his family through famine into Egypt.",
+    "where": [
+      "Eden",
+      "Ararat",
+      "Ur and Haran",
+      "Canaan (Bethel, Hebron, Beersheba)",
+      "Egypt"
+    ],
+    "when": "From the beginning of time to the age of the patriarchs. Dates for Abraham's era are approximate and debated, roughly the early second millennium BC.",
+    "keyVerse": {
+      "ref": "Genesis 1:1",
+      "text": "In the beginning God created the heavens and the earth."
+    },
+    "journey": "Genesis starts your walk with Emmaus. The promise you meet here, that through Abraham all the families of the earth will be blessed, is the thread you'll follow all the way to the road to Emmaus."
+  },
+  "media": [
+    {
+      "id": "genesis-ancient-near-east",
+      "kind": "map",
+      "title": "The Ancient Near East",
+      "blurb": "Ur, Haran, Canaan, and Egypt: the lands the patriarchs walked, with their journeys traced.",
+      "mapId": "ancient-near-east",
+      "routeIds": [
+        "ur-to-haran",
+        "haran-to-shechem",
+        "beersheba-to-haran",
+        "haran-to-peniel"
+      ]
+    },
+    {
+      "id": "genesis-eden-ararat",
+      "kind": "map",
+      "title": "Eden and the Mountains of Ararat",
+      "blurb": "Traditional, approximate regions for Eden and the mountains of Ararat. The exact sites are unknown.",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "genesis-table-of-nations",
+      "kind": "map",
+      "title": "The Table of Nations",
+      "blurb": "Where the families of Noah's sons spread after the flood (Genesis 10).",
+      "mapId": "table-of-nations"
+    },
+    {
+      "id": "genesis-timeline",
+      "kind": "timeline",
+      "title": "Genesis Timeline",
+      "blurb": "The eras of Genesis, from creation to Joseph in Egypt. Dates are approximate."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "creation-light",
+      "title": "Day One: Light Shines",
+      "reference": "Genesis 1:1-5",
+      "canonicalRef": "GEN.1.1-GEN.1.5",
+      "order": 1,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord"
+      ],
+      "thumbnail": "/art/creation-light.jpg",
+      "status": "built",
+      "mapId": "primeval-near-east",
+      "palette": "night"
+    },
+    {
+      "id": "creation-sky-sea-land",
+      "title": "Sky, Sea, and Land",
+      "reference": "Genesis 1:6-13",
+      "canonicalRef": "GEN.1.6-GEN.1.13",
+      "order": 2,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord"
+      ],
+      "thumbnail": "/art/creation-land.jpg",
+      "status": "built",
+      "mapId": "primeval-near-east",
+      "palette": "eden"
+    },
+    {
+      "id": "creation-sun-stars-animals",
+      "title": "Sun, Stars, and Creatures",
+      "reference": "Genesis 1:14-25",
+      "canonicalRef": "GEN.1.14-GEN.1.25",
+      "order": 3,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord"
+      ],
+      "thumbnail": "/art/creation-animals.jpg",
+      "status": "built",
+      "mapId": "primeval-near-east",
+      "palette": "eden"
+    },
+    {
+      "id": "creation-people",
+      "title": "People Made in God's Image",
+      "reference": "Genesis 1:26-31",
+      "canonicalRef": "GEN.1.26-GEN.1.31",
+      "order": 4,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "adam",
+        "eve"
+      ],
+      "thumbnail": "/art/creation-people.jpg",
+      "status": "built",
+      "mapId": "primeval-near-east",
+      "palette": "eden"
+    },
+    {
+      "id": "garden-of-eden",
+      "title": "The Garden of Eden",
+      "reference": "Genesis 2:1-25",
+      "canonicalRef": "GEN.2.1-GEN.2.25",
+      "order": 5,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "adam",
+        "eve"
+      ],
+      "thumbnail": "/art/garden-of-eden.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "the-fall",
+      "title": "The Fall",
+      "reference": "Genesis 3:1-22",
+      "canonicalRef": "GEN.3.1-GEN.3.22",
+      "order": 6,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "adam",
+        "eve",
+        "satan"
+      ],
+      "thumbnail": "/art/the-fall.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "east-of-eden",
+      "title": "East of Eden",
+      "reference": "Genesis 3:23-24",
+      "canonicalRef": "GEN.3.23-GEN.3.24",
+      "order": 7,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "adam",
+        "eve"
+      ],
+      "thumbnail": "/art/east-of-eden.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "cain-and-abel",
+      "title": "Cain and Abel",
+      "reference": "Genesis 4:1-26",
+      "canonicalRef": "GEN.4.1-GEN.4.26",
+      "order": 8,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "adam",
+        "eve",
+        "cain",
+        "abel"
+      ],
+      "thumbnail": "/art/cain-and-abel.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "adam-to-noah",
+      "title": "Adam to Noah",
+      "reference": "Genesis 5:1-32",
+      "canonicalRef": "GEN.5.1-GEN.5.32",
+      "order": 9,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "adam",
+        "enoch",
+        "noah"
+      ],
+      "thumbnail": "/art/adam-to-noah.svg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "building-the-ark",
+      "title": "Building the Ark",
+      "reference": "Genesis 6:1-22",
+      "canonicalRef": "GEN.6.1-GEN.6.22",
+      "order": 10,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "noah"
+      ],
+      "thumbnail": "/art/building-the-ark.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "the-flood",
+      "title": "The Flood",
+      "reference": "Genesis 7:1-24",
+      "canonicalRef": "GEN.7.1-GEN.7.24",
+      "order": 11,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "noah"
+      ],
+      "thumbnail": "/art/the-flood.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "dove-and-altar",
+      "title": "The Dove and the Altar",
+      "reference": "Genesis 8:1-22",
+      "canonicalRef": "GEN.8.1-GEN.8.22",
+      "order": 12,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "noah"
+      ],
+      "thumbnail": "/art/dove-and-altar.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "rainbow-covenant",
+      "title": "The Rainbow Promise",
+      "reference": "Genesis 9:1-17",
+      "canonicalRef": "GEN.9.1-GEN.9.17",
+      "order": 13,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord",
+        "noah"
+      ],
+      "thumbnail": "/art/rainbow-covenant.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "primeval-near-east"
+    },
+    {
+      "id": "noahs-drunkenness",
+      "title": "Noah's Drunkenness",
+      "reference": "Genesis 9:18-29",
+      "canonicalRef": "GEN.9.18-GEN.9.29",
+      "order": 14,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "noah"
+      ],
+      "thumbnail": "/art/noahs-drunkenness.jpg",
+      "status": "built",
+      "palette": "eden"
+    },
+    {
+      "id": "table-of-nations",
+      "title": "The Table of Nations",
+      "reference": "Genesis 10:1-32",
+      "canonicalRef": "GEN.10.1-GEN.10.32",
+      "order": 15,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "noah"
+      ],
+      "thumbnail": "/art/table-of-nations.svg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "table-of-nations"
+    },
+    {
+      "id": "tower-of-babel",
+      "title": "The Tower of Babel",
+      "reference": "Genesis 11:1-9",
+      "canonicalRef": "GEN.11.1-GEN.11.9",
+      "order": 16,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "the_lord"
+      ],
+      "thumbnail": "/art/tower-of-babel.jpg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "ancient-near-east"
+    },
+    {
+      "id": "shem-line",
+      "title": "Shem's Line",
+      "reference": "Genesis 11:10-26",
+      "canonicalRef": "GEN.11.10-GEN.11.26",
+      "order": 17,
+      "era": "Primeval",
+      "timelineId": "primeval",
+      "castIds": [
+        "terah"
+      ],
+      "thumbnail": "/art/shem-line.svg",
+      "status": "built",
+      "palette": "eden",
+      "mapId": "ancient-near-east"
+    },
+    {
+      "id": "ur-to-haran",
+      "title": "From Ur to Haran",
+      "reference": "Genesis 11:27-32",
+      "canonicalRef": "GEN.11.27-GEN.11.32",
+      "order": 18,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "terah",
+        "abram",
+        "sarai",
+        "lot"
+      ],
+      "thumbnail": "/art/ur-to-haran.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "mapRouteId": "ur-to-haran",
+      "places": [
+        "ur",
+        "haran"
+      ]
+    },
+    {
+      "id": "abram-called",
+      "title": "Abram's Big Journey",
+      "reference": "Genesis 12:1-9",
+      "canonicalRef": "GEN.12.1-GEN.12.9",
+      "order": 19,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "sarai",
+        "lot"
+      ],
+      "thumbnail": "/art/genesis-12.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "mapRouteId": "haran-to-shechem",
+      "objectiveId": "gen12-trust-obey",
+      "places": [
+        "haran",
+        "shechem",
+        "canaan"
+      ]
+    },
+    {
+      "id": "abram-in-egypt",
+      "title": "Abram in Egypt",
+      "reference": "Genesis 12:10-20",
+      "canonicalRef": "GEN.12.10-GEN.12.20",
+      "order": 20,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "sarai"
+      ],
+      "thumbnail": "/art/abram-in-egypt.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "places": [
+        "memphis"
+      ]
+    },
+    {
+      "id": "abram-lot-separate",
+      "title": "Abram and Lot Separate",
+      "reference": "Genesis 13:1-18",
+      "canonicalRef": "GEN.13.1-GEN.13.18",
+      "order": 21,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "lot"
+      ],
+      "thumbnail": "/art/abram-lot-separate.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "shechem",
+        "bethel",
+        "hebron",
+        "sodom"
+      ]
+    },
+    {
+      "id": "melchizedek-blesses",
+      "title": "Melchizedek Blesses Abram",
+      "reference": "Genesis 14:1-24",
+      "canonicalRef": "GEN.14.1-GEN.14.24",
+      "order": 22,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram"
+      ],
+      "thumbnail": "/art/melchizedek-blesses.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "salem-moriah",
+        "dead-sea"
+      ]
+    },
+    {
+      "id": "covenant-promise",
+      "title": "The Covenant Under the Stars",
+      "reference": "Genesis 15:1-21",
+      "canonicalRef": "GEN.15.1-GEN.15.21",
+      "order": 23,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram"
+      ],
+      "thumbnail": "/art/covenant-promise.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "hagar-god-who-sees",
+      "title": "Hagar and the God Who Sees",
+      "reference": "Genesis 16:1-16",
+      "canonicalRef": "GEN.16.1-GEN.16.16",
+      "order": 24,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "sarai",
+        "hagar"
+      ],
+      "thumbnail": "/art/hagar-god-who-sees.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "beer-lahai-roi"
+      ]
+    },
+    {
+      "id": "a-new-name",
+      "title": "A New Name",
+      "reference": "Genesis 17:1-14",
+      "canonicalRef": "GEN.17.1-GEN.17.14",
+      "order": 25,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram"
+      ],
+      "thumbnail": "/art/a-new-name.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "promise-of-isaac",
+      "title": "The Promise of Isaac",
+      "reference": "Genesis 17:15-27",
+      "canonicalRef": "GEN.17.15-GEN.17.27",
+      "order": 26,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "sarai",
+        "isaac"
+      ],
+      "thumbnail": "/art/promise-of-isaac.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "visitors-at-the-tent",
+      "title": "Visitors at the Tent",
+      "reference": "Genesis 18:1-33",
+      "canonicalRef": "GEN.18.1-GEN.18.33",
+      "order": 27,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "sarai"
+      ],
+      "thumbnail": "/art/visitors-at-the-tent.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "the-mob-at-lots-door",
+      "title": "The Mob at Lot's Door",
+      "reference": "Genesis 19:1-11",
+      "canonicalRef": "GEN.19.1-GEN.19.11",
+      "order": 28,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "lot"
+      ],
+      "thumbnail": "/art/the-mob-at-lots-door.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "sodom"
+      ]
+    },
+    {
+      "id": "lot-flees-sodom",
+      "title": "Lot Flees Sodom",
+      "reference": "Genesis 19:12-29",
+      "canonicalRef": "GEN.19.12-GEN.19.29",
+      "order": 29,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "lot"
+      ],
+      "thumbnail": "/art/lot-flees-sodom.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "mapRouteId": "sodom-to-zoar",
+      "places": [
+        "sodom",
+        "zoar"
+      ]
+    },
+    {
+      "id": "lot-in-the-cave",
+      "title": "Lot in the Cave",
+      "reference": "Genesis 19:30-38",
+      "canonicalRef": "GEN.19.30-GEN.19.38",
+      "order": 30,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "lot"
+      ],
+      "thumbnail": "/art/lot-in-the-cave.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "zoar"
+      ]
+    },
+    {
+      "id": "abimelech-and-abraham",
+      "title": "Abimelech and Abraham",
+      "reference": "Genesis 20:1-18",
+      "canonicalRef": "GEN.20.1-GEN.20.18",
+      "order": 31,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "sarai",
+        "abimelech"
+      ],
+      "thumbnail": "/art/abimelech-and-abraham.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "gerar"
+      ]
+    },
+    {
+      "id": "the-promised-son",
+      "title": "The Promised Son",
+      "reference": "Genesis 21:1-34",
+      "canonicalRef": "GEN.21.1-GEN.21.34",
+      "order": 32,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "sarai",
+        "isaac",
+        "hagar"
+      ],
+      "thumbnail": "/art/the-promised-son.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "beersheba"
+      ]
+    },
+    {
+      "id": "binding-of-isaac",
+      "title": "The LORD Will Provide",
+      "reference": "Genesis 22:1-24",
+      "canonicalRef": "GEN.22.1-GEN.22.24",
+      "order": 33,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "abram",
+        "isaac"
+      ],
+      "thumbnail": "/art/binding-of-isaac.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "mapRouteId": "beersheba-to-moriah",
+      "places": [
+        "beersheba",
+        "salem-moriah"
+      ]
+    },
+    {
+      "id": "burial-at-machpelah",
+      "title": "A Burial Place at Machpelah",
+      "reference": "Genesis 23:1-20",
+      "canonicalRef": "GEN.23.1-GEN.23.20",
+      "order": 34,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "abram"
+      ],
+      "thumbnail": "/art/burial-at-machpelah.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "rebekah-at-the-well",
+      "title": "Rebekah at the Well",
+      "reference": "Genesis 24:1-28",
+      "canonicalRef": "GEN.24.1-GEN.24.28",
+      "order": 35,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "abram",
+        "rebekah"
+      ],
+      "thumbnail": "/art/rebekah-at-the-well.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "places": [
+        "haran"
+      ]
+    },
+    {
+      "id": "rebekah-goes-to-isaac",
+      "title": "Rebekah Goes to Isaac",
+      "reference": "Genesis 24:29-67",
+      "canonicalRef": "GEN.24.29-GEN.24.67",
+      "order": 36,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "isaac",
+        "rebekah"
+      ],
+      "thumbnail": "/art/rebekah-goes-to-isaac.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "places": [
+        "beer-lahai-roi",
+        "beersheba"
+      ]
+    },
+    {
+      "id": "abrahams-rest",
+      "title": "Abraham's Rest",
+      "reference": "Genesis 25:1-18",
+      "canonicalRef": "GEN.25.1-GEN.25.18",
+      "order": 37,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "abram",
+        "isaac"
+      ],
+      "thumbnail": "/art/abrahams-rest.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "two-brothers",
+      "title": "Two Brothers",
+      "reference": "Genesis 25:19-34",
+      "canonicalRef": "GEN.25.19-GEN.25.34",
+      "order": 38,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "isaac",
+        "rebekah",
+        "esau"
+      ],
+      "thumbnail": "/art/two-brothers.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "beersheba"
+      ]
+    },
+    {
+      "id": "the-promise-renewed",
+      "title": "The Promise Renewed",
+      "reference": "Genesis 26:1-5",
+      "canonicalRef": "GEN.26.1-GEN.26.5",
+      "order": 39,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "isaac"
+      ],
+      "thumbnail": "/art/the-promise-renewed.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "gerar"
+      ]
+    },
+    {
+      "id": "isaac-and-rebekah-at-gerar",
+      "title": "Isaac and Rebekah at Gerar",
+      "reference": "Genesis 26:6-11",
+      "canonicalRef": "GEN.26.6-GEN.26.11",
+      "order": 40,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "isaac",
+        "rebekah",
+        "abimelech"
+      ],
+      "thumbnail": "/art/isaac-and-rebekah-at-gerar.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "gerar"
+      ]
+    },
+    {
+      "id": "isaac-and-the-wells",
+      "title": "Isaac and the Wells",
+      "reference": "Genesis 26:12-35",
+      "canonicalRef": "GEN.26.12-GEN.26.35",
+      "order": 41,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "isaac"
+      ],
+      "thumbnail": "/art/isaac-and-the-wells.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "gerar",
+        "beersheba"
+      ]
+    },
+    {
+      "id": "the-stolen-blessing",
+      "title": "The Stolen Blessing",
+      "reference": "Genesis 27:1-40",
+      "canonicalRef": "GEN.27.1-GEN.27.40",
+      "order": 42,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "isaac",
+        "rebekah",
+        "jacob",
+        "esau"
+      ],
+      "thumbnail": "/art/the-stolen-blessing.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "beersheba"
+      ]
+    },
+    {
+      "id": "jacob-flees",
+      "title": "Jacob Flees",
+      "reference": "Genesis 27:41-28:9",
+      "canonicalRef": "GEN.27.41-GEN.28.9",
+      "order": 43,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "isaac",
+        "rebekah",
+        "jacob",
+        "esau"
+      ],
+      "thumbnail": "/art/jacob-flees.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "mapRouteId": "beersheba-to-haran",
+      "places": [
+        "beersheba",
+        "haran"
+      ]
+    },
+    {
+      "id": "the-dream-at-bethel",
+      "title": "The Dream at Bethel",
+      "reference": "Genesis 28:10-22",
+      "canonicalRef": "GEN.28.10-GEN.28.22",
+      "order": 44,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "jacob"
+      ],
+      "thumbnail": "/art/the-dream-at-bethel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "bethel"
+      ]
+    },
+    {
+      "id": "rachel-at-the-well",
+      "title": "Rachel at the Well",
+      "reference": "Genesis 29:1-20",
+      "canonicalRef": "GEN.29.1-GEN.29.20",
+      "order": 45,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "rachel",
+        "leah",
+        "laban"
+      ],
+      "thumbnail": "/art/rachel-at-the-well.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "places": [
+        "haran"
+      ]
+    },
+    {
+      "id": "it-was-leah",
+      "title": "It Was Leah",
+      "reference": "Genesis 29:21-30",
+      "canonicalRef": "GEN.29.21-GEN.29.30",
+      "order": 46,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "leah",
+        "laban"
+      ],
+      "thumbnail": "/art/it-was-leah.jpg",
+      "status": "built",
+      "palette": "clay",
+      "places": [
+        "haran"
+      ]
+    },
+    {
+      "id": "sons-in-paddan-aram",
+      "title": "Sons in Paddan-Aram",
+      "reference": "Genesis 29:31-30:24",
+      "canonicalRef": "GEN.29.31-GEN.30.24",
+      "order": 47,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "rachel",
+        "leah"
+      ],
+      "thumbnail": "/art/sons-in-paddan-aram.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "places": [
+        "haran"
+      ]
+    },
+    {
+      "id": "jacobs-flocks",
+      "title": "Jacob's Flocks",
+      "reference": "Genesis 30:25-43",
+      "canonicalRef": "GEN.30.25-GEN.30.43",
+      "order": 48,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "laban"
+      ],
+      "thumbnail": "/art/jacobs-flocks.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "places": [
+        "haran"
+      ]
+    },
+    {
+      "id": "jacob-leaves-laban",
+      "title": "Jacob Leaves Laban",
+      "reference": "Genesis 31:1-21",
+      "canonicalRef": "GEN.31.1-GEN.31.21",
+      "order": 49,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "jacob",
+        "rachel",
+        "leah",
+        "laban"
+      ],
+      "thumbnail": "/art/jacob-leaves-laban.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "mapRouteId": "haran-to-peniel",
+      "places": [
+        "haran"
+      ]
+    },
+    {
+      "id": "covenant-at-mizpah",
+      "title": "The Covenant at Mizpah",
+      "reference": "Genesis 31:22-55",
+      "canonicalRef": "GEN.31.22-GEN.31.55",
+      "order": 50,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "jacob",
+        "laban",
+        "rachel"
+      ],
+      "thumbnail": "/art/covenant-at-mizpah.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "mizpah"
+      ]
+    },
+    {
+      "id": "jacob-wrestles",
+      "title": "Wrestling at Peniel",
+      "reference": "Genesis 32:1-32",
+      "canonicalRef": "GEN.32.1-GEN.32.32",
+      "order": 51,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "esau"
+      ],
+      "thumbnail": "/art/jacob-wrestles.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "peniel"
+      ]
+    },
+    {
+      "id": "brothers-reconcile",
+      "title": "Brothers Reconcile",
+      "reference": "Genesis 33:1-20",
+      "canonicalRef": "GEN.33.1-GEN.33.20",
+      "order": 52,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "esau",
+        "rachel",
+        "leah"
+      ],
+      "thumbnail": "/art/brothers-reconcile.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "shechem"
+      ]
+    },
+    {
+      "id": "dinah-and-shechem",
+      "title": "Dinah and Shechem",
+      "reference": "Genesis 34:1-31",
+      "canonicalRef": "GEN.34.1-GEN.34.31",
+      "order": 53,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "dinah"
+      ],
+      "thumbnail": "/art/dinah-and-shechem.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "shechem"
+      ]
+    },
+    {
+      "id": "return-to-bethel",
+      "title": "Return to Bethel",
+      "reference": "Genesis 35:1-15",
+      "canonicalRef": "GEN.35.1-GEN.35.15",
+      "order": 54,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "the_lord",
+        "jacob"
+      ],
+      "thumbnail": "/art/return-to-bethel.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "bethel"
+      ]
+    },
+    {
+      "id": "rachel-and-benjamin",
+      "title": "Rachel and Benjamin",
+      "reference": "Genesis 35:16-21",
+      "canonicalRef": "GEN.35.16-GEN.35.21",
+      "order": 55,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "rachel"
+      ],
+      "thumbnail": "/art/rachel-and-benjamin.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "bethlehem"
+      ]
+    },
+    {
+      "id": "reuben-and-bilhah",
+      "title": "Reuben and Bilhah",
+      "reference": "Genesis 35:22",
+      "canonicalRef": "GEN.35.22-GEN.35.22",
+      "order": 56,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "reuben"
+      ],
+      "thumbnail": "/art/reuben-and-bilhah.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "jacobs-twelve-sons",
+      "title": "Jacob's Twelve Sons",
+      "reference": "Genesis 35:23-29",
+      "canonicalRef": "GEN.35.23-GEN.35.29",
+      "order": 57,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "jacob",
+        "isaac",
+        "esau"
+      ],
+      "thumbnail": "/art/jacobs-twelve-sons.svg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron"
+      ]
+    },
+    {
+      "id": "esaus-line",
+      "title": "Esau's Line",
+      "reference": "Genesis 36:1-43",
+      "canonicalRef": "GEN.36.1-GEN.36.43",
+      "order": 58,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "esau"
+      ],
+      "thumbnail": "/art/esaus-line.svg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east"
+    },
+    {
+      "id": "joseph-to-egypt",
+      "title": "Joseph Going to Egypt",
+      "reference": "Genesis 37:1-36",
+      "canonicalRef": "GEN.37.1-GEN.37.36",
+      "order": 59,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "the_lord",
+        "jacob",
+        "joseph"
+      ],
+      "thumbnail": "/art/joseph-to-egypt.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "hebron",
+        "dothan"
+      ]
+    },
+    {
+      "id": "judah-and-tamar",
+      "title": "Judah and Tamar",
+      "reference": "Genesis 38:1-30",
+      "canonicalRef": "GEN.38.1-GEN.38.30",
+      "order": 60,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "judah",
+        "tamar"
+      ],
+      "thumbnail": "/art/judah-and-tamar.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "canaan",
+      "places": [
+        "adullam"
+      ]
+    },
+    {
+      "id": "joseph-and-potiphars-wife",
+      "title": "Joseph and Potiphar's Wife",
+      "reference": "Genesis 39:1-23",
+      "canonicalRef": "GEN.39.1-GEN.39.23",
+      "order": 61,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph"
+      ],
+      "thumbnail": "/art/joseph-and-potiphars-wife.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "memphis"
+      ]
+    },
+    {
+      "id": "joseph-in-prison",
+      "title": "Joseph in Prison",
+      "reference": "Genesis 40:1-23",
+      "canonicalRef": "GEN.40.1-GEN.40.23",
+      "order": 62,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "cupbearer",
+        "baker"
+      ],
+      "thumbnail": "/art/joseph-in-prison.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "memphis"
+      ]
+    },
+    {
+      "id": "pharaohs-dreams",
+      "title": "Pharaoh's Dreams",
+      "reference": "Genesis 41:1-36",
+      "canonicalRef": "GEN.41.1-GEN.41.36",
+      "order": 63,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "pharaoh-joseph",
+        "cupbearer"
+      ],
+      "thumbnail": "/art/pharaohs-dreams.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "nile",
+        "memphis"
+      ]
+    },
+    {
+      "id": "joseph-over-egypt",
+      "title": "Joseph Over Egypt",
+      "reference": "Genesis 41:37-57",
+      "canonicalRef": "GEN.41.37-GEN.41.57",
+      "order": 64,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "pharaoh-joseph",
+        "asenath"
+      ],
+      "thumbnail": "/art/joseph-over-egypt.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "on",
+        "memphis"
+      ]
+    },
+    {
+      "id": "brothers-in-egypt",
+      "title": "The Brothers in Egypt",
+      "reference": "Genesis 42:1-38",
+      "canonicalRef": "GEN.42.1-GEN.42.38",
+      "order": 65,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "jacob",
+        "reuben",
+        "judah"
+      ],
+      "thumbnail": "/art/brothers-in-egypt.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "memphis",
+        "goshen"
+      ]
+    },
+    {
+      "id": "benjamin-goes-down",
+      "title": "Benjamin Goes Down",
+      "reference": "Genesis 43:1-34",
+      "canonicalRef": "GEN.43.1-GEN.43.34",
+      "order": 66,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "jacob",
+        "judah",
+        "benjamin"
+      ],
+      "thumbnail": "/art/benjamin-goes-down.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "memphis",
+        "goshen"
+      ]
+    },
+    {
+      "id": "the-silver-cup",
+      "title": "The Silver Cup",
+      "reference": "Genesis 44:1-34",
+      "canonicalRef": "GEN.44.1-GEN.44.34",
+      "order": 67,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "judah",
+        "benjamin"
+      ],
+      "thumbnail": "/art/the-silver-cup.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "memphis"
+      ]
+    },
+    {
+      "id": "joseph-reveals-himself",
+      "title": "Joseph Reveals Himself",
+      "reference": "Genesis 45:1-28",
+      "canonicalRef": "GEN.45.1-GEN.45.28",
+      "order": 68,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "judah",
+        "benjamin",
+        "jacob",
+        "pharaoh-joseph"
+      ],
+      "thumbnail": "/art/joseph-reveals-himself.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "memphis"
+      ]
+    },
+    {
+      "id": "jacob-goes-to-egypt",
+      "title": "Jacob Goes to Egypt",
+      "reference": "Genesis 46:1-34",
+      "canonicalRef": "GEN.46.1-GEN.46.34",
+      "order": 69,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "jacob",
+        "joseph",
+        "the_lord"
+      ],
+      "thumbnail": "/art/jacob-goes-to-egypt.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "mapRouteId": "beersheba-to-goshen",
+      "places": [
+        "beersheba",
+        "goshen"
+      ]
+    },
+    {
+      "id": "jacob-before-pharaoh",
+      "title": "Jacob Before Pharaoh",
+      "reference": "Genesis 47:1-31",
+      "canonicalRef": "GEN.47.1-GEN.47.31",
+      "order": 70,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "jacob",
+        "joseph",
+        "pharaoh-joseph"
+      ],
+      "thumbnail": "/art/jacob-before-pharaoh.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "goshen",
+        "memphis"
+      ]
+    },
+    {
+      "id": "ephraim-and-manasseh",
+      "title": "Ephraim and Manasseh",
+      "reference": "Genesis 48:1-22",
+      "canonicalRef": "GEN.48.1-GEN.48.22",
+      "order": 71,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "jacob",
+        "joseph",
+        "ephraim",
+        "manasseh"
+      ],
+      "thumbnail": "/art/ephraim-and-manasseh.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "goshen"
+      ]
+    },
+    {
+      "id": "jacobs-blessing",
+      "title": "Jacob Blesses His Sons",
+      "reference": "Genesis 49:1-33",
+      "canonicalRef": "GEN.49.1-GEN.49.33",
+      "order": 72,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "jacob",
+        "joseph",
+        "judah",
+        "reuben",
+        "benjamin"
+      ],
+      "thumbnail": "/art/jacobs-blessing.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "goshen"
+      ]
+    },
+    {
+      "id": "joseph-buries-jacob",
+      "title": "Burial at Machpelah",
+      "reference": "Genesis 50:1-14",
+      "canonicalRef": "GEN.50.1-GEN.50.14",
+      "order": 73,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "judah"
+      ],
+      "thumbnail": "/art/joseph-buries-jacob.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ancient-near-east",
+      "places": [
+        "goshen",
+        "hebron"
+      ]
+    },
+    {
+      "id": "meant-for-good",
+      "title": "Meant for Good",
+      "reference": "Genesis 50:15-26",
+      "canonicalRef": "GEN.50.15-GEN.50.26",
+      "order": 74,
+      "era": "Egypt",
+      "timelineId": "egypt-sojourn",
+      "castIds": [
+        "joseph",
+        "judah",
+        "benjamin"
+      ],
+      "thumbnail": "/art/meant-for-good.jpg",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "egypt",
+      "places": [
+        "goshen",
+        "memphis"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-beginnings",
+      "draft": true,
+      "prompt": "Genesis is a book of beginnings — of the world, of people, and of God's promise to bless every family on earth. What beginning in your life are you thankful God is part of?",
+      "scope": "book"
+    },
+    {
+      "id": "q-creation-light",
+      "draft": true,
+      "prompt": "God said, “Let there be light,” and light appeared. When has something good shown up after a dark or waiting time?",
+      "sceneId": "creation-light"
+    },
+    {
+      "id": "q-creation-sky",
+      "draft": true,
+      "prompt": "God made sky, sea, and dry land and called them good. What part of God's world do you like to explore?",
+      "sceneId": "creation-sky-sea-land"
+    },
+    {
+      "id": "q-creation-animals",
+      "draft": true,
+      "prompt": "God filled the sky with lights and the earth with living creatures. Which animal or starry night makes you think of God's care?",
+      "sceneId": "creation-sun-stars-animals"
+    },
+    {
+      "id": "q-creation-people",
+      "draft": true,
+      "prompt": "God made people in his image and gave them great worth. How can you treat someone today as someone God made and loves?",
+      "sceneId": "creation-people"
+    },
+    {
+      "id": "q-garden-of-eden",
+      "draft": true,
+      "prompt": "God planted a garden and placed people there to live with him. Where do you feel most at home with God?",
+      "sceneId": "garden-of-eden"
+    },
+    {
+      "id": "q-the-fall",
+      "draft": true,
+      "prompt": "People chose not to trust God, and things broke. When you make a wrong choice, how can you come back to God?",
+      "sceneId": "the-fall"
+    },
+    {
+      "id": "q-east-of-eden",
+      "draft": true,
+      "prompt": "The man and the woman had to leave the garden, but God still made a way for the story to continue. When a door closes, how can you still trust God?",
+      "sceneId": "east-of-eden"
+    },
+    {
+      "id": "q-cain-and-abel",
+      "draft": true,
+      "prompt": "Cain was angry, and the LORD warned him that sin was crouching at his door. What helps you when you feel angry or jealous?",
+      "sceneId": "cain-and-abel"
+    },
+    {
+      "id": "q-adam-to-noah",
+      "draft": true,
+      "prompt": "Enoch walked with God. What do you think it looks like to walk with God every day?",
+      "sceneId": "adam-to-noah"
+    },
+    {
+      "id": "q-building-the-ark",
+      "draft": true,
+      "prompt": "Noah did everything just as God commanded him. When is it hard to keep going with something God asks of you?",
+      "sceneId": "building-the-ark"
+    },
+    {
+      "id": "q-the-flood",
+      "draft": true,
+      "prompt": "God shut Noah's family safely inside the ark. Where do you feel safe when things are scary?",
+      "sceneId": "the-flood"
+    },
+    {
+      "id": "q-dove-and-altar",
+      "draft": true,
+      "prompt": "After the flood, Noah built an altar and thanked God first. What would you thank God for today?",
+      "sceneId": "dove-and-altar"
+    },
+    {
+      "id": "q-rainbow-covenant",
+      "draft": true,
+      "prompt": "God set the rainbow in the clouds as a sign of his promise. What promise of God helps you most?",
+      "sceneId": "rainbow-covenant"
+    },
+    {
+      "id": "q-table-of-nations",
+      "draft": true,
+      "prompt": "Every nation on the map came from one family. What does that say about the people around the world today?",
+      "sceneId": "table-of-nations"
+    },
+    {
+      "id": "q-the-flood",
+      "draft": true,
+      "prompt": "God saved Noah's family and made a promise afterward. What reminder helps you remember that God keeps his word?",
+      "sceneId": "the-flood"
+    },
+    {
+      "id": "q-babel",
+      "draft": true,
+      "prompt": "People tried to make a name for themselves at Babel. What is a better way to use our words and our work?",
+      "sceneId": "tower-of-babel"
+    },
+    {
+      "id": "q-shem-line",
+      "draft": true,
+      "prompt": "God kept a family line from Shem all the way to Abram. How does it feel to know God remembers names and families?",
+      "sceneId": "shem-line"
+    },
+    {
+      "id": "q-ur-to-haran",
+      "draft": true,
+      "prompt": "Terah took his family on a long road and stopped in Haran. When have you had to leave a familiar place?",
+      "sceneId": "ur-to-haran"
+    },
+    {
+      "id": "q-abram-called",
+      "draft": true,
+      "prompt": "Abram left home because he trusted God's promise. What is one step you can take when you cannot see the whole path yet?",
+      "sceneId": "abram-called"
+    },
+    {
+      "id": "q-abram-in-egypt",
+      "draft": true,
+      "prompt": "Abram was afraid and was not honest, but God still protected Sarai. How can we tell the truth even when we are afraid?",
+      "sceneId": "abram-in-egypt"
+    },
+    {
+      "id": "q-abram-lot-separate",
+      "draft": true,
+      "prompt": "Abram let Lot choose first so there would be peace. When is it good to let someone else go first?",
+      "sceneId": "abram-lot-separate"
+    },
+    {
+      "id": "q-melchizedek",
+      "draft": true,
+      "prompt": "Melchizedek blessed Abram and praised God Most High. Who has spoken a kind blessing over you?",
+      "sceneId": "melchizedek-blesses"
+    },
+    {
+      "id": "q-covenant",
+      "draft": true,
+      "prompt": "God promised Abram a family as many as the stars, and God does not forget promises. Which promise of God helps you when you wait?",
+      "sceneId": "covenant-promise"
+    },
+    {
+      "id": "q-hagar",
+      "draft": true,
+      "prompt": "Hagar named the LORD “the God who sees me.” When have you needed to remember that God sees and hears you?",
+      "sceneId": "hagar-god-who-sees"
+    },
+    {
+      "id": "q-a-new-name",
+      "draft": true,
+      "prompt": "God gave Abram a new name and a bigger promise. What new thing might God want to grow in you?",
+      "sceneId": "a-new-name"
+    },
+    {
+      "id": "q-promise-of-isaac",
+      "draft": true,
+      "prompt": "God promised Sarah a son even when it sounded impossible. How can we trust God with something that seems too hard?",
+      "sceneId": "promise-of-isaac"
+    },
+    {
+      "id": "q-visitors",
+      "draft": true,
+      "prompt": "Abraham welcomed travelers, and Sarah laughed at a surprising promise. When has a welcome or a laugh been a gift?",
+      "sceneId": "visitors-at-the-tent"
+    },
+    {
+      "id": "q-lot-flees",
+      "draft": true,
+      "prompt": "Lot’s family was told to leave and not look back. When is it wise to walk toward safety and keep going?",
+      "sceneId": "lot-flees-sodom"
+    },
+    {
+      "id": "q-promised-son",
+      "draft": true,
+      "prompt": "Isaac was born just as God had said. What is one promise you are glad God kept?",
+      "sceneId": "the-promised-son"
+    },
+    {
+      "id": "q-isaac",
+      "draft": true,
+      "prompt": "Abraham trusted God with what he loved most, and God provided. How can we trust God with something that matters to us?",
+      "sceneId": "binding-of-isaac"
+    },
+    {
+      "id": "q-machpelah",
+      "draft": true,
+      "prompt": "Abraham honored Sarah with a burial place. How can we show love and respect when someone we love is gone?",
+      "sceneId": "burial-at-machpelah"
+    },
+    {
+      "id": "q-rebekah-well",
+      "draft": true,
+      "prompt": "Rebekah was kind at the well, even to a stranger and his camels. Where can you offer unexpected kindness this week?",
+      "sceneId": "rebekah-at-the-well"
+    },
+    {
+      "id": "q-rebekah-goes",
+      "draft": true,
+      "prompt": "Rebekah chose to go, and Isaac welcomed her. What helps you say yes to a new path?",
+      "sceneId": "rebekah-goes-to-isaac"
+    },
+    {
+      "id": "q-abrahams-rest",
+      "draft": true,
+      "prompt": "Abraham’s long life ended in peace, and he was gathered to his people. What do you want to be remembered for?",
+      "sceneId": "abrahams-rest"
+    },
+    {
+      "id": "q-two-brothers",
+      "draft": true,
+      "prompt": "Esau sold something precious for a bowl of stew. What is worth more than a quick want?",
+      "sceneId": "two-brothers"
+    },
+    {
+      "id": "q-joseph",
+      "draft": true,
+      "prompt": "Joseph’s brothers sold him, and he was taken down to Egypt. Where have you seen a grievous act that God may still turn toward a larger purpose?",
+      "sceneId": "joseph-to-egypt"
+    },
+    {
+      "id": "q-the-promise-renewed",
+      "draft": true,
+      "prompt": "God tells Isaac to stay in the land and promises to be with him. When has God asked you to stay put and trust him?",
+      "sceneId": "the-promise-renewed"
+    },
+    {
+      "id": "q-isaac-and-the-wells",
+      "draft": true,
+      "prompt": "Isaac keeps digging wells even after others quarrel. How can you keep doing what is right when it is hard?",
+      "sceneId": "isaac-and-the-wells"
+    },
+    {
+      "id": "q-the-stolen-blessing",
+      "draft": true,
+      "prompt": "Jacob and Rebekah tricked Isaac. What is a better way to get something you want than by tricking someone?",
+      "sceneId": "the-stolen-blessing"
+    },
+    {
+      "id": "q-jacob-flees",
+      "draft": true,
+      "prompt": "Jacob has to leave home after the blessing. How can God go with someone who is running away?",
+      "sceneId": "jacob-flees"
+    },
+    {
+      "id": "q-the-dream-at-bethel",
+      "draft": true,
+      "prompt": "Jacob wakes and says, “Surely the LORD is in this place, and I was unaware of it.” Where might God be closer than you thought?",
+      "sceneId": "the-dream-at-bethel"
+    },
+    {
+      "id": "q-rachel-at-the-well",
+      "draft": true,
+      "prompt": "Jacob works seven years for Rachel, and Laban tricks him. How should we treat people who trust us?",
+      "sceneId": "rachel-at-the-well"
+    },
+    {
+      "id": "q-sons-in-paddan-aram",
+      "draft": true,
+      "prompt": "A big family grows, with rivalry and joy mixed together. How can a family make room for everyone?",
+      "sceneId": "sons-in-paddan-aram"
+    },
+    {
+      "id": "q-jacobs-flocks",
+      "draft": true,
+      "prompt": "God provides for Jacob through slow, ordinary work with the flocks. What ordinary work can you do faithfully?",
+      "sceneId": "jacobs-flocks"
+    },
+    {
+      "id": "q-jacob-leaves-laban",
+      "draft": true,
+      "prompt": "God tells Jacob it is time to go home. When is it time to make a hard change?",
+      "sceneId": "jacob-leaves-laban"
+    },
+    {
+      "id": "q-covenant-at-mizpah",
+      "draft": true,
+      "prompt": "Jacob and Laban set up a pile of stones as a promise of peace. What promise helps you live at peace with someone?",
+      "sceneId": "covenant-at-mizpah"
+    },
+    {
+      "id": "q-jacob-wrestles",
+      "draft": true,
+      "prompt": "Jacob holds on through a long, mysterious night and is given a new name, Israel. When have you held on and asked God to bless you?",
+      "sceneId": "jacob-wrestles"
+    },
+    {
+      "id": "q-brothers-reconcile",
+      "draft": true,
+      "prompt": "Esau runs to hug Jacob instead of hurting him. How can you be the first to make peace?",
+      "sceneId": "brothers-reconcile"
+    },
+    {
+      "id": "q-return-to-bethel",
+      "draft": true,
+      "prompt": "Jacob goes back to the place God met him and builds an altar. What is a good way to remember what God has done?",
+      "sceneId": "return-to-bethel"
+    },
+    {
+      "id": "q-rachel-and-benjamin",
+      "draft": true,
+      "prompt": "Rachel dies, and Benjamin is born. How can we be gentle with people who are sad, and still give thanks for a new life?",
+      "sceneId": "rachel-and-benjamin"
+    },
+    {
+      "id": "q-jacobs-twelve-sons",
+      "draft": true,
+      "prompt": "The twelve sons become a people. What does it mean that God keeps a family together over many years?",
+      "sceneId": "jacobs-twelve-sons"
+    },
+    {
+      "id": "q-esaus-line",
+      "draft": true,
+      "prompt": "Esau’s family settles in another land so the brothers have room. How can giving someone space be a kind of peace?",
+      "sceneId": "esaus-line"
+    },
+    {
+      "id": "q-noahs-drunkenness",
+      "draft": true,
+      "prompt": "Noah’s sons covered their father and looked the other way. When have you chosen honor over exposing someone’s shame?",
+      "sceneId": "noahs-drunkenness"
+    },
+    {
+      "id": "q-the-mob-at-lots-door",
+      "draft": true,
+      "prompt": "The men of Sodom pressed against Lot’s door, and the visitors pulled him inside and struck the crowd with blindness. Where do you see God protecting people when a crowd turns violent?",
+      "sceneId": "the-mob-at-lots-door"
+    },
+    {
+      "id": "q-lot-in-the-cave",
+      "draft": true,
+      "prompt": "After the destruction, Lot sits in a cave with the weight of what was lost. How do you sit with grief after a disaster you could not stop?",
+      "sceneId": "lot-in-the-cave"
+    },
+    {
+      "id": "q-abimelech-and-abraham",
+      "draft": true,
+      "prompt": "Abimelech confronted Abraham about Sarah and then returned her. What does it take to tell the truth after a fear-driven lie?",
+      "sceneId": "abimelech-and-abraham"
+    },
+    {
+      "id": "q-isaac-and-rebekah-at-gerar",
+      "draft": true,
+      "prompt": "Isaac repeated his father’s fear, and Abimelech saw them from a window. When has fear tempted you to hide what is true?",
+      "sceneId": "isaac-and-rebekah-at-gerar"
+    },
+    {
+      "id": "q-it-was-leah",
+      "draft": true,
+      "prompt": "In the morning, it was Leah. Jacob confronted Laban about the deception. How do you respond when you realize you have been used?",
+      "sceneId": "it-was-leah"
+    },
+    {
+      "id": "q-dinah-and-shechem",
+      "draft": true,
+      "prompt": "Dinah’s brothers were furious at what was done to their sister, and their revenge left Shechem in ruin. How do you tell the truth about harm without celebrating more harm?",
+      "sceneId": "dinah-and-shechem"
+    },
+    {
+      "id": "q-reuben-and-bilhah",
+      "draft": true,
+      "prompt": "Israel heard what Reuben had done. What does it mean to face a family betrayal honestly?",
+      "sceneId": "reuben-and-bilhah"
+    },
+    {
+      "id": "q-judah-and-tamar",
+      "draft": true,
+      "prompt": "Tamar kept Judah’s seal, cord, and staff, and later Judah said, “She is more righteous than I.” When has someone held you to a promise you tried to avoid?",
+      "sceneId": "judah-and-tamar"
+    },
+    {
+      "id": "q-joseph-and-potiphars-wife",
+      "draft": true,
+      "prompt": "Joseph left his cloak and fled. What does integrity look like when staying would cost you less in the moment?",
+      "sceneId": "joseph-and-potiphars-wife"
+    },
+    {
+      "id": "q-joseph-in-prison",
+      "draft": true,
+      "prompt": "Joseph interprets dreams in prison and asks only to be remembered. What does it cost to wait?",
+      "sceneId": "joseph-in-prison"
+    },
+    {
+      "id": "q-pharaohs-dreams",
+      "draft": true,
+      "prompt": "Joseph says interpretations belong to God, not to him. Where do you still want the credit yourself?",
+      "sceneId": "pharaohs-dreams"
+    },
+    {
+      "id": "q-joseph-over-egypt",
+      "draft": true,
+      "prompt": "Joseph is raised in a day. How do you carry sudden authority without forgetting where you came from?",
+      "sceneId": "joseph-over-egypt"
+    },
+    {
+      "id": "q-brothers-in-egypt",
+      "draft": true,
+      "prompt": "The brothers bow and do not know him. What would you do with power over people who once harmed you?",
+      "sceneId": "brothers-in-egypt"
+    },
+    {
+      "id": "q-benjamin-goes-down",
+      "draft": true,
+      "prompt": "Jacob finally lets Benjamin go. What does it take to loosen a grip you have called love?",
+      "sceneId": "benjamin-goes-down"
+    },
+    {
+      "id": "q-the-silver-cup",
+      "draft": true,
+      "prompt": "Judah offers himself in Benjamin’s place. How is this different from the Judah of chapter 38?",
+      "sceneId": "the-silver-cup"
+    },
+    {
+      "id": "q-joseph-reveals-himself",
+      "draft": true,
+      "prompt": "“I am Joseph.” What happens in you when a hidden story is finally told?",
+      "sceneId": "joseph-reveals-himself"
+    },
+    {
+      "id": "q-jacob-goes-to-egypt",
+      "draft": true,
+      "prompt": "God speaks in a vision at Beersheba: do not be afraid to go down. When have you needed that word?",
+      "sceneId": "jacob-goes-to-egypt"
+    },
+    {
+      "id": "q-jacob-before-pharaoh",
+      "draft": true,
+      "prompt": "The pilgrim blesses the king. What dignity looks like when you stand before power?",
+      "sceneId": "jacob-before-pharaoh"
+    },
+    {
+      "id": "q-ephraim-and-manasseh",
+      "draft": true,
+      "prompt": "Jacob crosses his hands on purpose. When has God chosen a path you would have uncrossed?",
+      "sceneId": "ephraim-and-manasseh"
+    },
+    {
+      "id": "q-jacobs-blessing",
+      "draft": true,
+      "prompt": "Jacob speaks honestly over each son, including the hard words. What would truthful speech cost you?",
+      "sceneId": "jacobs-blessing"
+    },
+    {
+      "id": "q-joseph-buries-jacob",
+      "draft": true,
+      "prompt": "They carry Jacob home to Machpelah. How do you honor a promise after the person is gone?",
+      "sceneId": "joseph-buries-jacob"
+    },
+    {
+      "id": "q-meant-for-good",
+      "draft": true,
+      "prompt": "“As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people.” How do you hold both of those truths?",
+      "sceneId": "meant-for-good"
+    }
+  ],
+  "defaultPalette": "clay"
+}

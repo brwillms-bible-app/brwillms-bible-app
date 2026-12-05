@@ -1,6 +1,6 @@
 // AUTO-GENERATED: verse COUNTS only (numbers), no Scripture text.
-// Source: github.com/oflannabhra/bible.json (book/chapter verse counts), adjusted to ESV versification
-// (3 John has 15 verses; Revelation 12 has 18 verses in the ESV).
+// Source: github.com/oflannabhra/bible.json (book/chapter verse counts), adjusted to BSB versification
+// (3 John has 14 verses; Revelation 12 has 17 verses in the BSB).
 
 export interface BookInfo {
   /** 1-based canonical book number used by the ESV API numeric references (e.g. 43 = John). */
@@ -75,9 +75,9 @@ export const BOOKS: BookInfo[] = [
   { number: 61, name: "2 Peter", aliases: ["2pet", "2pe"], chapterVerses: [21,22,18] },
   { number: 62, name: "1 John", aliases: ["1john", "1jn"], chapterVerses: [10,29,24,21,21] },
   { number: 63, name: "2 John", aliases: ["2john", "2jn"], chapterVerses: [13] },
-  { number: 64, name: "3 John", aliases: ["3john", "3jn"], chapterVerses: [15] },
+  { number: 64, name: "3 John", aliases: ["3john", "3jn"], chapterVerses: [14] },
   { number: 65, name: "Jude", aliases: ["jud"], chapterVerses: [25] },
-  { number: 66, name: "Revelation", aliases: ["rev", "re"], chapterVerses: [20,29,22,11,14,17,17,13,21,11,19,18,18,20,8,21,18,24,21,15,27,21] },
+  { number: 66, name: "Revelation", aliases: ["rev", "re"], chapterVerses: [20,29,22,11,14,17,17,13,21,11,19,17,18,20,8,21,18,24,21,15,27,21] },
 ];
 
 export function bookTotalVerses(book: BookInfo): number {

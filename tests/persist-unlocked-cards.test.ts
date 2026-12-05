@@ -1,0 +1,39 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { COLLECTION_STORAGE_KEY, cardsForScene } from "@/lib/cards";
+import { persistUnlockedCards, readCollectionProgress } from "@/lib/collectionProgress";
+
+describe("persistUnlockedCards", () => {
+  const store = new Map<string, string>();
+
+  beforeEach(() => {
+    store.clear();
+    vi.stubGlobal("window", {
+      localStorage: {
+        getItem: (k: string) => store.get(k) ?? null,
+        setItem: (k: string, v: string) => {
+          store.set(k, v);
+        },
+        removeItem: (k: string) => {
+          store.delete(k);
+        },
+      },
+      dispatchEvent: () => true,
+    });
+  });
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it("writes five Genesis 12 cards into pba.collection.v1 before the reveal would close", () => {
+    const cards = cardsForScene("abram-called", "genesis");
+    expect(cards).toHaveLength(5);
+    const result = persistUnlockedCards(cards);
+    expect(result.completedSceneIds).toEqual(["abram-called"]);
+    const raw = store.get(COLLECTION_STORAGE_KEY);
+    expect(raw).toBeTruthy();
+    expect(JSON.parse(raw!)).toEqual({ completedSceneIds: ["abram-called"] });
+    expect(readCollectionProgress()).toEqual({ completedSceneIds: ["abram-called"] });
+    expect(COLLECTION_STORAGE_KEY).toBe("pba.collection.v1");
+  });
+});

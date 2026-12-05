@@ -1,0 +1,376 @@
+{
+  "_note": "Short, optional reflection prompts for built Genesis scenes. Kid-friendly and open-ended; this file makes no doctrine claims. passageRef values are BSB verse labels only.",
+  "bookId": "genesis",
+  "prompts": [
+    {
+      "sceneId": "creation-light",
+      "passageRef": "Genesis 1:1-5",
+      "prompt": "What stayed with you when light first broke into the dark?"
+    },
+    {
+      "sceneId": "creation-sky-sea-land",
+      "passageRef": "Genesis 1:6-13",
+      "prompt": "What did you notice about the sky, the sea, or the dry land?"
+    },
+    {
+      "sceneId": "creation-sun-stars-animals",
+      "passageRef": "Genesis 1:14-25",
+      "prompt": "Which of the lights or living creatures would you like to look at a little longer?"
+    },
+    {
+      "sceneId": "creation-people",
+      "passageRef": "Genesis 1:26-31",
+      "prompt": "What struck you about the first people in this story?"
+    },
+    {
+      "sceneId": "garden-of-eden",
+      "passageRef": "Genesis 2:1-25",
+      "prompt": "What in the garden would you most like to see or explore?"
+    },
+    {
+      "sceneId": "the-fall",
+      "passageRef": "Genesis 3:1-22",
+      "prompt": "What did you notice about how the LORD God still came looking for the man and the woman?"
+    },
+    {
+      "sceneId": "east-of-eden",
+      "passageRef": "Genesis 3:23-24",
+      "prompt": "How do you think the man and the woman felt as they walked out of the garden?"
+    },
+    {
+      "sceneId": "cain-and-abel",
+      "passageRef": "Genesis 4:1-26",
+      "prompt": "What do you think the LORD wanted Cain to do when he felt angry?"
+    },
+    {
+      "sceneId": "adam-to-noah",
+      "passageRef": "Genesis 5:1-32",
+      "prompt": "Which name in Adam's family line would you like to know more about, and why?"
+    },
+    {
+      "sceneId": "building-the-ark",
+      "passageRef": "Genesis 6:1-22",
+      "prompt": "How do you think Noah felt building something so big before any rain came?"
+    },
+    {
+      "sceneId": "the-flood",
+      "passageRef": "Genesis 7:1-24",
+      "prompt": "What do you notice about how God kept Noah's family and the animals safe?"
+    },
+    {
+      "sceneId": "dove-and-altar",
+      "passageRef": "Genesis 8:1-22",
+      "prompt": "Why do you think the first thing Noah did on dry ground was to worship God?"
+    },
+    {
+      "sceneId": "rainbow-covenant",
+      "passageRef": "Genesis 9:1-17",
+      "prompt": "The next time you see a rainbow, what will you remember about God's promise?"
+    },
+    {
+      "sceneId": "table-of-nations",
+      "passageRef": "Genesis 10:1-32",
+      "prompt": "Which of the nations or places on the map surprised you most?"
+    },
+    {
+      "sceneId": "abram-called",
+      "passageRef": "Genesis 12:1-9",
+      "prompt": "What do you think it felt like for Abram to take that first step?"
+    },
+    {
+      "sceneId": "tower-of-babel",
+      "passageRef": "Genesis 11:1-9",
+      "prompt": "What stayed with you when the one language became many, and the people were scattered?"
+    },
+    {
+      "sceneId": "shem-line",
+      "passageRef": "Genesis 11:10-26",
+      "prompt": "Which name in Shem’s long family line are you glad God remembered?"
+    },
+    {
+      "sceneId": "ur-to-haran",
+      "passageRef": "Genesis 11:27-32",
+      "prompt": "What is it like to leave a familiar city and stop along the way, as Terah’s family did?"
+    },
+    {
+      "sceneId": "abram-in-egypt",
+      "passageRef": "Genesis 12:10-20",
+      "prompt": "When have you seen God protect someone even after a fearful, unwise choice?"
+    },
+    {
+      "sceneId": "abram-lot-separate",
+      "passageRef": "Genesis 13:1-18",
+      "prompt": "What stayed with you when Abram let Lot choose first?"
+    },
+    {
+      "sceneId": "melchizedek-blesses",
+      "passageRef": "Genesis 14:1-24",
+      "prompt": "How did it feel to watch Melchizedek bless Abram in the name of God Most High?"
+    },
+    {
+      "sceneId": "covenant-promise",
+      "passageRef": "Genesis 15:1-21",
+      "prompt": "When you picture Abram looking at the stars, what promise do you want to remember?"
+    },
+    {
+      "sceneId": "hagar-god-who-sees",
+      "passageRef": "Genesis 16:1-16",
+      "prompt": "What does it mean to you that Hagar called the LORD “the God who sees me”?"
+    },
+    {
+      "sceneId": "a-new-name",
+      "passageRef": "Genesis 17:1-14",
+      "prompt": "What new name or new start would you ask God to give?"
+    },
+    {
+      "sceneId": "promise-of-isaac",
+      "passageRef": "Genesis 17:15-27",
+      "prompt": "What promise in this scene do you want to hold onto?"
+    },
+    {
+      "sceneId": "visitors-at-the-tent",
+      "passageRef": "Genesis 18:1-33",
+      "prompt": "What stayed with you about Abraham’s welcome, or about Sarah’s laugh?"
+    },
+    {
+      "sceneId": "lot-flees-sodom",
+      "passageRef": "Genesis 19:12-29",
+      "prompt": "What does it mean to walk away from danger and keep looking forward?"
+    },
+    {
+      "sceneId": "the-promised-son",
+      "passageRef": "Genesis 21:1-34",
+      "prompt": "What joy or comfort stayed with you when Isaac was born, or when God heard Hagar in the wilderness?"
+    },
+    {
+      "sceneId": "binding-of-isaac",
+      "passageRef": "Genesis 22:1-24",
+      "prompt": "What does “The LORD Will Provide” mean to you after this scene?"
+    },
+    {
+      "sceneId": "burial-at-machpelah",
+      "passageRef": "Genesis 23:1-20",
+      "prompt": "How can we honor someone we love when we say goodbye?"
+    },
+    {
+      "sceneId": "rebekah-at-the-well",
+      "passageRef": "Genesis 24:1-28",
+      "prompt": "Where did you notice kindness in Rebekah’s day at the well?"
+    },
+    {
+      "sceneId": "rebekah-goes-to-isaac",
+      "passageRef": "Genesis 24:29-67",
+      "prompt": "What helped Rebekah say “I will go,” and how did Isaac welcome her?"
+    },
+    {
+      "sceneId": "abrahams-rest",
+      "passageRef": "Genesis 25:1-18",
+      "prompt": "What do you want to remember about the end of Abraham’s long walk with God?"
+    },
+    {
+      "sceneId": "two-brothers",
+      "passageRef": "Genesis 25:19-34",
+      "prompt": "What is worth more than a quick want, like Esau’s stew?"
+    },
+    {
+      "sceneId": "the-promise-renewed",
+      "passageRef": "Genesis 26:1-5",
+      "prompt": "God promised to be with Isaac in the land. When do you need that kind of promise?"
+    },
+    {
+      "sceneId": "isaac-and-the-wells",
+      "passageRef": "Genesis 26:12-35",
+      "prompt": "Isaac found room at last and named the place Rehoboth. Where do you need to make room instead of quarrel?"
+    },
+    {
+      "sceneId": "the-stolen-blessing",
+      "passageRef": "Genesis 27:1-40",
+      "prompt": "A blessing got by a trick still hurts the family. What would honest courage have looked like here?"
+    },
+    {
+      "sceneId": "jacob-flees",
+      "passageRef": "Genesis 27:41-28:9",
+      "prompt": "Even on a lonely road, God can go with you. What helps you remember that?"
+    },
+    {
+      "sceneId": "the-dream-at-bethel",
+      "passageRef": "Genesis 28:10-22",
+      "prompt": "“Surely the LORD is in this place, and I was unaware of it.” Where might you have missed that?"
+    },
+    {
+      "sceneId": "rachel-at-the-well",
+      "passageRef": "Genesis 29:1-20",
+      "prompt": "Trust is a gift. How can you be faithful with someone else’s trust?"
+    },
+    {
+      "sceneId": "sons-in-paddan-aram",
+      "passageRef": "Genesis 29:31-30:24",
+      "prompt": "God saw each mother and heard her. Who in your family needs to be seen and heard?"
+    },
+    {
+      "sceneId": "jacobs-flocks",
+      "passageRef": "Genesis 30:25-43",
+      "prompt": "God provided through ordinary work. What work can you do faithfully this week?"
+    },
+    {
+      "sceneId": "jacob-leaves-laban",
+      "passageRef": "Genesis 31:1-21",
+      "prompt": "God said, “I will be with you.” What hard step might that make possible?"
+    },
+    {
+      "sceneId": "covenant-at-mizpah",
+      "passageRef": "Genesis 31:22-55",
+      "prompt": "A pile of stones marked a promise of peace. What could mark peace in your life?"
+    },
+    {
+      "sceneId": "jacob-wrestles",
+      "passageRef": "Genesis 32:1-32",
+      "prompt": "Jacob would not let go until he was blessed. What do you need to bring to God and not let go of?"
+    },
+    {
+      "sceneId": "brothers-reconcile",
+      "passageRef": "Genesis 33:1-20",
+      "prompt": "Esau was the first to embrace. Who could you move toward in peace?"
+    },
+    {
+      "sceneId": "return-to-bethel",
+      "passageRef": "Genesis 35:1-15",
+      "prompt": "Jacob went back to the place God met him. How can you remember what God has already done?"
+    },
+    {
+      "sceneId": "rachel-and-benjamin",
+      "passageRef": "Genesis 35:16-21",
+      "prompt": "Joy and sorrow arrived together on the road. How can you be gentle with both?"
+    },
+    {
+      "sceneId": "jacobs-twelve-sons",
+      "passageRef": "Genesis 35:23-29",
+      "prompt": "God kept this family over many years. What does that tell you about his promises?"
+    },
+    {
+      "sceneId": "esaus-line",
+      "passageRef": "Genesis 36:1-43",
+      "prompt": "Esau’s family found a land of their own. How can giving space be a way of peace?"
+    },
+    {
+      "sceneId": "noahs-drunkenness",
+      "passageRef": "Genesis 9:18-29",
+      "prompt": "What does it look like to cover someone’s shame rather than expose it?"
+    },
+    {
+      "sceneId": "the-mob-at-lots-door",
+      "passageRef": "Genesis 19:1-11",
+      "prompt": "Where do you need courage when a crowd presses in, and where do you need to be pulled to safety?"
+    },
+    {
+      "sceneId": "lot-in-the-cave",
+      "passageRef": "Genesis 19:30-38",
+      "prompt": "How do you live with the aftermath of a judgment you survived?"
+    },
+    {
+      "sceneId": "abimelech-and-abraham",
+      "passageRef": "Genesis 20:1-18",
+      "prompt": "What fear made Abraham hide the truth, and what would honesty have required of him?"
+    },
+    {
+      "sceneId": "isaac-and-rebekah-at-gerar",
+      "passageRef": "Genesis 26:6-11",
+      "prompt": "Isaac walked the same fearful path his father had walked. What family pattern do you want to tell the truth about?"
+    },
+    {
+      "sceneId": "it-was-leah",
+      "passageRef": "Genesis 29:21-30",
+      "prompt": "When morning came, it was Leah. How do you face a betrayal without becoming a deceiver yourself?"
+    },
+    {
+      "sceneId": "dinah-and-shechem",
+      "passageRef": "Genesis 34:1-31",
+      "prompt": "The text does not look away from what was done to Dinah, or from the violence that followed. What do you do with just anger?"
+    },
+    {
+      "sceneId": "reuben-and-bilhah",
+      "passageRef": "Genesis 35:22",
+      "prompt": "Israel heard what Reuben had done. What does honest hearing look like in a family?"
+    },
+    {
+      "sceneId": "joseph-to-egypt",
+      "passageRef": "Genesis 37:1-36",
+      "prompt": "Joseph is sold and taken down to Egypt. Where have you seen a hard road that you could not have chosen?"
+    },
+    {
+      "sceneId": "judah-and-tamar",
+      "passageRef": "Genesis 38:1-30",
+      "prompt": "Judah says Tamar is more righteous than he is. When has someone else’s courage exposed your own failure?"
+    },
+    {
+      "sceneId": "joseph-and-potiphars-wife",
+      "passageRef": "Genesis 39:1-23",
+      "prompt": "Joseph fled and left his cloak behind. What would fleeing look like in a situation that asks you to compromise?"
+    },
+    {
+      "sceneId": "joseph-in-prison",
+      "passageRef": "Genesis 40:1-23",
+      "prompt": "Joseph asks to be remembered, then waits. Where are you still waiting to be seen?"
+    },
+    {
+      "sceneId": "pharaohs-dreams",
+      "passageRef": "Genesis 41:1-36",
+      "prompt": "Joseph says God, not he, will give the answer. Where do you need that humility?"
+    },
+    {
+      "sceneId": "joseph-over-egypt",
+      "passageRef": "Genesis 41:37-57",
+      "prompt": "From prison to power in a day. How will you use authority you did not expect?"
+    },
+    {
+      "sceneId": "brothers-in-egypt",
+      "passageRef": "Genesis 42:1-38",
+      "prompt": "They bow and do not know him. What would you do with that kind of power?"
+    },
+    {
+      "sceneId": "benjamin-goes-down",
+      "passageRef": "Genesis 43:1-34",
+      "prompt": "Jacob lets Benjamin go at last. What grip of fear are you being asked to loosen?"
+    },
+    {
+      "sceneId": "the-silver-cup",
+      "passageRef": "Genesis 44:1-34",
+      "prompt": "Judah offers himself in Benjamin’s place. What would standing in someone’s stead cost you?"
+    },
+    {
+      "sceneId": "joseph-reveals-himself",
+      "passageRef": "Genesis 45:1-28",
+      "prompt": "“I am Joseph.” What hidden story in your life still needs to be told?"
+    },
+    {
+      "sceneId": "jacob-goes-to-egypt",
+      "passageRef": "Genesis 46:1-34",
+      "prompt": "God says, Do not be afraid to go down. When have you needed that kind of word?"
+    },
+    {
+      "sceneId": "jacob-before-pharaoh",
+      "passageRef": "Genesis 47:1-31",
+      "prompt": "The old pilgrim blesses the king. What dignity looks like in front of power?"
+    },
+    {
+      "sceneId": "ephraim-and-manasseh",
+      "passageRef": "Genesis 48:1-22",
+      "prompt": "Jacob crosses his hands on purpose. When has God chosen a path you would uncross?"
+    },
+    {
+      "sceneId": "jacobs-blessing",
+      "passageRef": "Genesis 49:1-33",
+      "prompt": "Jacob speaks honestly over each son. What would truthful speech cost you now?"
+    },
+    {
+      "sceneId": "joseph-buries-jacob",
+      "passageRef": "Genesis 50:1-14",
+      "prompt": "They carry Jacob home. How do you keep a promise after the person is gone?"
+    },
+    {
+      "sceneId": "meant-for-good",
+      "passageRef": "Genesis 50:15-26",
+      "prompt": "They meant evil; God intended good. How do you hold both of those truths at once?"
+    }
+  ]
+}

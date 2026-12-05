@@ -1,0 +1,103 @@
+"use client";
+
+import { useCallback, useEffect, useState } from "react";
+import type { SceneTeaching } from "@/lib/sceneTeaching";
+import { whoTarget, whereTarget } from "@/lib/glanceTargets";
+import { readCollectionProgress } from "@/lib/collectionProgress";
+import { GlanceOverlay, type GlanceOverlayState } from "@/components/book/GlanceOverlay";
+
+/** One or two sentences under the art: what happens in this scene. Our words, not Scripture. */
+export function SceneSynopsis({ text }: { text: string }) {
+  return (
+    <p className="scene-synopsis" data-testid="scene-synopsis">
+      {text}
+    </p>
+  );
+}
+
+/** Short, gentle commentary after the reading, clearly labeled as not Scripture. */
+export function SceneWhyItMatters({ text }: { text: string }) {
+  return (
+    <section className="card scene-why" data-testid="scene-why-it-matters" aria-labelledby="scene-why-heading">
+      <h2 id="scene-why-heading">Why it matters</h2>
+      <p>{text}</p>
+      <p className="fineprint">Commentary by our team, not Scripture text.</p>
+    </section>
+  );
+}
+
+/** Who, What, When, Where, Why, How for THIS scene, as a recap after the teaching. */
+export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTeaching; bookSlug: string; sceneId: string }) {
+  const [overlay, setOverlay] = useState<GlanceOverlayState | null>(null);
+  const [completed, setCompleted] = useState<string[]>([]);
+  useEffect(() => {
+    setCompleted(readCollectionProgress().completedSceneIds);
+  }, [overlay]);
+  const close = useCallback(() => setOverlay(null), []);
+
+  return (
+    <section className="card book-glance scene-recap" data-testid="scene-recap" data-scene={sceneId} aria-labelledby="scene-recap-heading">
+      <h2 id="scene-recap-heading">Explore this scene</h2>
+      <dl className="glance-grid scene-recap-grid">
+        <div className="glance-row" data-testid="recap-who">
+          <dt>Who</dt>
+          <dd>
+            <ul className="glance-chips">
+              {teaching.who.map((name) => (
+                <li key={name}>
+                  <button
+                    type="button"
+                    className="glance-chip"
+                    aria-haspopup="dialog"
+                    onClick={() => setOverlay({ kind: "who", target: whoTarget(bookSlug, name) })}
+                    data-testid={`recap-who-${name}`}
+                  >
+                    {name}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+        <div className="glance-row" data-testid="recap-what">
+          <dt>What</dt>
+          <dd>{teaching.what}</dd>
+        </div>
+        <div className="glance-row" data-testid="recap-when">
+          <dt>When</dt>
+          <dd>{teaching.when}</dd>
+        </div>
+        <div className="glance-row" data-testid="recap-where">
+          <dt>Where</dt>
+          <dd>
+            <ul className="glance-chips">
+              {teaching.where.map((place) => (
+                <li key={place}>
+                  <button
+                    type="button"
+                    className="glance-chip glance-chip-place"
+                    aria-haspopup="dialog"
+                    onClick={() => setOverlay({ kind: "where", target: whereTarget(bookSlug, place) })}
+                    data-testid={`recap-where-${place}`}
+                  >
+                    {place.replace(/\s*\((?:traditional|possible|approximate) site\)/i, "")}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+        <div className="glance-row" data-testid="recap-why">
+          <dt>Why</dt>
+          <dd>{teaching.why}</dd>
+        </div>
+        <div className="glance-row" data-testid="recap-how">
+          <dt>How</dt>
+          <dd>{teaching.how}</dd>
+        </div>
+      </dl>
+      <p className="fineprint">Written by our team as a study aid, not Scripture text.</p>
+      {overlay ? <GlanceOverlay state={overlay} completedSceneIds={completed} onClose={close} /> : null}
+    </section>
+  );
+}

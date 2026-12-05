@@ -1,0 +1,87 @@
+{
+  "_note": "Playable Ruth scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
+  "scenes": [
+    {
+      "id": "to-moab",
+      "book": "Ruth",
+      "title": "To Moab",
+      "passage": "Ruth 1:1-5",
+      "image": "/art/ruth-to-moab.jpg",
+      "duration": 60,
+      "mapId": "ruth-moab-bethlehem",
+      "mapRoute": "ruth-moab-to-bethlehem",
+      "palette": "clay"
+    },
+    {
+      "id": "ruths-vow",
+      "book": "Ruth",
+      "title": "Ruth's Vow",
+      "passage": "Ruth 1:6-18",
+      "image": "/art/ruth-ruths-vow.jpg",
+      "duration": 150,
+      "mapId": "ruth-moab-bethlehem",
+      "mapRoute": "ruth-moab-to-bethlehem",
+      "palette": "clay"
+    },
+    {
+      "id": "return-to-bethlehem",
+      "book": "Ruth",
+      "title": "Return to Bethlehem",
+      "passage": "Ruth 1:19-22",
+      "image": "/art/ruth-return-to-bethlehem.jpg",
+      "duration": 50,
+      "mapId": "ruth-bethlehem",
+      "palette": "clay"
+    },
+    {
+      "id": "ruth-gleans",
+      "book": "Ruth",
+      "title": "Ruth Gleans",
+      "passage": "Ruth 2:1-13",
+      "image": "/art/ruth-ruth-gleans.jpg",
+      "duration": 180,
+      "mapId": "ruth-bethlehem",
+      "palette": "clay"
+    },
+    {
+      "id": "boazs-kindness",
+      "book": "Ruth",
+      "title": "Boaz's Kindness",
+      "passage": "Ruth 2:14-23",
+      "image": "/art/ruth-boazs-kindness.jpg",
+      "duration": 140,
+      "mapId": "ruth-bethlehem",
+      "palette": "clay"
+    },
+    {
+      "id": "at-the-threshing-floor",
+      "book": "Ruth",
+      "title": "At the Threshing Floor",
+      "passage": "Ruth 3:1-18",
+      "image": "/art/ruth-at-the-threshing-floor.jpg",
+      "duration": 210,
+      "mapId": "ruth-bethlehem",
+      "palette": "night"
+    },
+    {
+      "id": "at-the-town-gate",
+      "book": "Ruth",
+      "title": "At the Town Gate",
+      "passage": "Ruth 4:1-12",
+      "image": "/art/ruth-at-the-town-gate.jpg",
+      "duration": 190,
+      "mapId": "ruth-bethlehem",
+      "palette": "clay"
+    },
+    {
+      "id": "obed-is-born",
+      "book": "Ruth",
+      "title": "Obed Is Born",
+      "passage": "Ruth 4:13-22",
+      "image": "/art/ruth-obed-is-born.jpg",
+      "duration": 80,
+      "mapId": "ruth-bethlehem",
+      "palette": "clay"
+    }
+  ]
+}

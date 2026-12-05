@@ -8,11 +8,15 @@ import {
   findAudioEntry,
   isSafeAudioFilePath,
   MAX_TTS_CHARS,
+  staticJourneyFile,
+  staticMapFile,
+  staticSpeechFile,
   type SpeechSegment,
   type TtsAudioEntry,
   type TtsSegmentsEntry,
 } from "./audioMap";
 import { resolveVoice } from "./voices";
+import { routes } from "@/lib/content";
 
 const BSB_CACHE = "public, max-age=3600, s-maxage=86400";
 const TTS_MODEL = "eleven_multilingual_v2";
@@ -78,6 +82,12 @@ async function elevenLabsMpeg(voiceId: string, text: string, key: string): Promi
     return jsonNoStore({ error: "upstream_error", message: "Could not reach the speech service." }, 502);
   }
   if (!upstream.ok) {
+    // Log ElevenLabs' status and error detail (never the key) so failures are diagnosable in Vercel logs.
+    let detail = "";
+    try {
+      detail = (await upstream.text()).slice(0, 500);
+    } catch {}
+    console.error(`[speech] ElevenLabs ${upstream.status} for voice ${voiceId}: ${detail}`);
     return jsonNoStore({ error: "upstream_error", message: "The speech service could not generate audio for this passage." }, 502);
   }
   return new Uint8Array(await upstream.arrayBuffer());
@@ -205,7 +215,7 @@ export async function handleSpeechRequest(req: Request): Promise<Response> {
       return jsonNoStore(
         {
           error: "missing_file",
-          message: `The recording ${file} has not been added yet. Place the John 21 voice-test file at public${file}.`,
+          message: `The recording ${file} has not been added yet. Place the file at public${file}.`,
         },
         404,
       );
@@ -213,8 +223,21 @@ export async function handleSpeechRequest(req: Request): Promise<Response> {
     return Response.redirect(new URL(file, url.origin), 302);
   }
 
-  if (found.entry.kind === "tts-segments") return synthesizeSegments(found.entry);
+  if (found.entry.kind === "tts-segments") {
+    const saved = serveSavedFile(staticSpeechFile(found.entry), url);
+    if (saved) return saved;
+    return synthesizeSegments(found.entry);
+  }
   return synthesizeBsb(found.entry, found.mapped);
+}
+
+/** Redirect to a mapped public recording when it exists on disk. */
+function serveSavedFile(file: string | undefined, url: URL): Response | undefined {
+  if (!file) return undefined;
+  const abs = publicFilePath(file);
+  if (!abs) return jsonNoStore({ error: "invalid_mapping", message: "The mapped audio path is not allowed." }, 500);
+  if (!fs.existsSync(abs)) return undefined;
+  return Response.redirect(new URL(file, url.origin), 302);
 }
 
 /** Re-export parse hook so tests can reuse the cap against the stub text. */
@@ -230,3 +253,56 @@ export function bsbTextLength(ref: string): number | undefined {
 }
 
 export type { SpeechSegment, TtsAudioEntry };
+
+const JOURNEY_ID = /^[a-z0-9-]+$/;
+
+/**
+ * GET /api/speech/journey?route=haran-to-shechem
+ * Synthesizes the authored journey description from maps.json with the narrator
+ * voice. The client may only send a route id — never the text itself.
+ */
+export async function handleJourneySpeechRequest(req: Request): Promise<Response> {
+  const url = new URL(req.url);
+  if (url.searchParams.has("text")) {
+    return jsonNoStore({ error: "invalid_request", message: "Send a route id in `route`, not raw text." }, 400);
+  }
+  const routeId = (url.searchParams.get("route") ?? "").trim();
+  const mapId = (url.searchParams.get("map") ?? "").trim();
+  if (mapId) {
+    if (!JOURNEY_ID.test(mapId)) {
+      return jsonNoStore({ error: "invalid_reference", message: "Send a valid map id in `map`." }, 400);
+    }
+    const saved = serveSavedFile(staticMapFile(mapId), url);
+    if (saved) return saved;
+    return jsonNoStore({ error: "unknown_reference", message: `No saved map description is mapped for ${mapId}.` }, 404);
+  }
+  const id = routeId;
+  if (!JOURNEY_ID.test(id)) {
+    return jsonNoStore({ error: "invalid_reference", message: "Send a valid journey route id in `route`." }, 400);
+  }
+  const saved = serveSavedFile(staticJourneyFile(id), url);
+  if (saved) return saved;
+
+  const route = routes[id];
+  const text = route?.context?.trim() ?? "";
+  if (!text) {
+    return jsonNoStore({ error: "unknown_reference", message: `No journey description is mapped for ${id}.` }, 404);
+  }
+  if (text.length > MAX_TTS_CHARS) {
+    return jsonNoStore({ error: "text_too_long", message: `Journey text is ${text.length} characters; the limit is ${MAX_TTS_CHARS}.` }, 400);
+  }
+
+  const key = envValue("ELEVENLABS_API_KEY");
+  if (!key) return missingKeyResponse();
+  const voice = resolveVoice("narrator");
+  if (!voice.ok) return jsonNoStore({ error: "not_configured", message: voice.error }, 501);
+
+  const audio = await elevenLabsMpeg(voice.voiceId, text, key);
+  if (audio instanceof Response) return audio;
+  return mpegResponse(audio);
+}
+
+export function journeyTextLength(id: string): number | undefined {
+  const text = routes[id]?.context?.trim();
+  return text ? text.length : undefined;
+}

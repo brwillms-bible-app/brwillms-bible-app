@@ -1,0 +1,95 @@
+import Link from "next/link";
+import { BackButton } from "@/components/BackButton";
+import { BsbTextNotes } from "@/components/scripture/BsbTextNote";
+import { notFound } from "next/navigation";
+import { getBookIndex } from "@/lib/books";
+import { SetWalkingThrough } from "@/components/book/WalkingThrough";
+import { ChapterScripture } from "@/components/ChapterScripture";
+import { RecordLastScene } from "@/components/RecordLastScene";
+import { StoryStepNav } from "@/components/StoryStepNav";
+import { PlanReadingEnd } from "@/components/plans/PlanReadingEnd";
+import { finishedChapterLabel } from "@/lib/readingPlans";
+import { findChapterAudio, staticSpeechFile } from "@/lib/speech/audioMap";
+import { speakerSegmentsForChapter } from "@/lib/scenes/narrationScripts";
+import { bsbBookChapter, bsbTextNotes, bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
+import { chapterHasBuiltScene, ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
+import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
+
+export const dynamic = "force-dynamic";
+
+function bundledChapter(slug: string, chapter: string) {
+  const book = bundledBookBySlug(slug);
+  const n = Number(chapter);
+  if (!book || !Number.isInteger(n) || n < 1 || n > book.lastChapter) return undefined;
+  return { book, n };
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string; chapter: string }>;
+}) {
+  const { slug, chapter } = await params;
+  const found = bundledChapter(slug, chapter);
+  if (!found) return { title: "Chapter" };
+  return { title: `${found.book.name} ${found.n}` };
+}
+
+export default async function ChapterPage({ params }: { params: Promise<{ slug: string; chapter: string }> }) {
+  const { slug, chapter } = await params;
+  const index = getBookIndex(slug);
+  const found = bundledChapter(slug, chapter);
+  if (!index || !found) notFound();
+  const { book, n } = found;
+  const verses = bsbBookChapter(book.name, n);
+  if (!verses || verses.length !== book.counts[n]) notFound();
+
+  const prev = n > 1 ? n - 1 : undefined;
+  const next = n < book.lastChapter ? n + 1 : undefined;
+  const chapterAudio = findChapterAudio(book.name, n);
+  const chapterAudioSrc = chapterAudio ? staticSpeechFile(chapterAudio) : undefined;
+  const hub = `/book/${book.slug}`;
+
+  return (
+    <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug}>
+      <RecordLastScene bookSlug={book.slug} chapter={n} />
+      <SetWalkingThrough bookName={index.name} />
+      <BackButton href={hub} label={book.name} />
+      <header className="chapter-head">
+        <h1>
+          {book.name} {n}
+        </h1>
+        {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
+        <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />
+      </header>
+      <ChapterScripture
+        book={book.name}
+        chapter={n}
+        verses={verses}
+        audio={
+          chapterAudio && chapterAudioSrc
+            ? {
+                id: chapterAudio.id,
+                src: chapterAudioSrc,
+                segments: chapterAudio.segments,
+                measuredTimings: chapterAudio.measuredTimings,
+              }
+            : undefined
+        }
+        segments={speakerSegmentsForChapter(
+          n,
+          verses.map((verse) => ({ number: verse.verse, text: verse.text })),
+          book.name,
+        )}
+      />
+      <PlanReadingEnd book={book.name} chapter={n} />
+      <StoryStepNav
+        testId="chapter-nav"
+        ariaLabel="Chapter"
+        prev={prev ? { href: `${hub}/${prev}`, label: `${book.name} ${prev}` } : undefined}
+        next={next ? { href: `${hub}/${next}`, label: `${book.name} ${next}` } : undefined}
+        finishedLabel={next ? finishedChapterLabel(book.name, n) : undefined}
+      />
+    </div>
+  );
+}

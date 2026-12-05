@@ -1,0 +1,282 @@
+{
+  "_note": "Genesis 10 Table of Nations: traditional, approximate regions for the families of Noah's three sons. Locations are approximate and shown for orientation only. No Scripture text is stored here.",
+  "passage": "Genesis 10:1-32",
+  "regions": [
+    {
+      "son": "Japheth",
+      "color": "#2f6f6a",
+      "summary": "To the north and west: the coastlands and peoples around the seas.",
+      "refs": "Genesis 10:2-5",
+      "labelAt": [
+        31.5,
+        40.4
+      ],
+      "outline": [
+        [
+          19,
+          42.5
+        ],
+        [
+          23,
+          37
+        ],
+        [
+          30,
+          35.6
+        ],
+        [
+          36,
+          36.6
+        ],
+        [
+          41,
+          37.9
+        ],
+        [
+          45.5,
+          35.4
+        ],
+        [
+          51,
+          34.4
+        ],
+        [
+          57,
+          36.2
+        ],
+        [
+          60,
+          40
+        ],
+        [
+          57,
+          45.5
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          36,
+          46
+        ],
+        [
+          25,
+          45.5
+        ]
+      ],
+      "peoples": [
+        {
+          "name": "Javan",
+          "refs": "Genesis 10:2, 10:4",
+          "lng": 27.3,
+          "lat": 38.4,
+          "anchor": "end"
+        },
+        {
+          "name": "Gomer",
+          "refs": "Genesis 10:2-3",
+          "lng": 35.3,
+          "lat": 38.9
+        },
+        {
+          "name": "Magog",
+          "refs": "Genesis 10:2",
+          "lng": 44.6,
+          "lat": 42.3
+        },
+        {
+          "name": "Madai",
+          "refs": "Genesis 10:2",
+          "lng": 48.5,
+          "lat": 35.6
+        }
+      ]
+    },
+    {
+      "son": "Ham",
+      "color": "#a5502e",
+      "summary": "To the south and west: Egypt, Cush, Put, and Canaan. Nimrod, from Cush, ruled Babylon in Shinar.",
+      "refs": "Genesis 10:6-20",
+      "labelAt": [
+        25.5,
+        25.0
+      ],
+      "outline": [
+        [
+          11,
+          33
+        ],
+        [
+          20,
+          33.4
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          32,
+          31.6
+        ],
+        [
+          34.6,
+          33.4
+        ],
+        [
+          36.3,
+          33.2
+        ],
+        [
+          36,
+          30
+        ],
+        [
+          38,
+          27
+        ],
+        [
+          40.5,
+          20
+        ],
+        [
+          38.5,
+          15
+        ],
+        [
+          30,
+          15
+        ],
+        [
+          20,
+          16.5
+        ],
+        [
+          11,
+          22
+        ]
+      ],
+      "peoples": [
+        {
+          "name": "Canaan",
+          "refs": "Genesis 10:15-19",
+          "lng": 35.0,
+          "lat": 31.7,
+          "anchor": "end"
+        },
+        {
+          "name": "Mizraim (Egypt)",
+          "refs": "Genesis 10:6, 10:13-14",
+          "lng": 31.2,
+          "lat": 27.6,
+          "anchor": "end"
+        },
+        {
+          "name": "Put",
+          "refs": "Genesis 10:6",
+          "lng": 22.5,
+          "lat": 30.6
+        },
+        {
+          "name": "Cush",
+          "refs": "Genesis 10:6-8",
+          "lng": 33.0,
+          "lat": 18.8
+        },
+        {
+          "name": "Babylon (Shinar)",
+          "refs": "Genesis 10:8-10",
+          "lng": 44.4,
+          "lat": 32.5,
+          "anchor": "end"
+        }
+      ]
+    },
+    {
+      "son": "Shem",
+      "color": "#9a7418",
+      "summary": "To the east: Elam, Asshur, Aram, and the family of Eber, from whom Abram will come.",
+      "refs": "Genesis 10:21-31",
+      "labelAt": [
+        48.0,
+        28.6
+      ],
+      "outline": [
+        [
+          36.8,
+          36.8
+        ],
+        [
+          40.5,
+          37.4
+        ],
+        [
+          44.5,
+          35.6
+        ],
+        [
+          49,
+          33.2
+        ],
+        [
+          54,
+          31
+        ],
+        [
+          59,
+          26
+        ],
+        [
+          57,
+          17.5
+        ],
+        [
+          46,
+          15
+        ],
+        [
+          40.5,
+          17
+        ],
+        [
+          38.6,
+          24
+        ],
+        [
+          37,
+          29
+        ],
+        [
+          36.6,
+          33
+        ]
+      ],
+      "peoples": [
+        {
+          "name": "Aram",
+          "refs": "Genesis 10:22-23",
+          "lng": 37.6,
+          "lat": 34.9
+        },
+        {
+          "name": "Asshur",
+          "refs": "Genesis 10:22",
+          "lng": 43.3,
+          "lat": 35.5
+        },
+        {
+          "name": "Elam",
+          "refs": "Genesis 10:22",
+          "lng": 48.3,
+          "lat": 32.2
+        },
+        {
+          "name": "Joktan's clans",
+          "refs": "Genesis 10:26-30",
+          "lng": 45.0,
+          "lat": 20.0
+        }
+      ]
+    }
+  ]
+}

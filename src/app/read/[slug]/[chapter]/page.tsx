@@ -1,0 +1,64 @@
+import Link from "next/link";
+import { BackButton } from "@/components/BackButton";
+import { notFound } from "next/navigation";
+import { ScripturePane } from "@/components/scripture/ScripturePane";
+import { StoryStepNav } from "@/components/StoryStepNav";
+import { PlanReadingEnd } from "@/components/plans/PlanReadingEnd";
+import { RecordLastScene } from "@/components/RecordLastScene";
+import { officialBsbBookBySlug, officialBsbChapter } from "@/lib/scripture/officialBsb";
+import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
+import { finishedChapterLabel } from "@/lib/readingPlans";
+import { ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
+import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
+
+export const dynamic = "force-dynamic";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string; chapter: string }>;
+}) {
+  const { slug, chapter } = await params;
+  const book = officialBsbBookBySlug(slug);
+  const n = Number(chapter);
+  if (!book || !Number.isInteger(n)) return { title: "Chapter" };
+  return { title: `${displayBookName(book.name)} ${n}` };
+}
+
+export default async function PlainChapterPage({
+  params,
+}: {
+  params: Promise<{ slug: string; chapter: string }>;
+}) {
+  const { slug, chapter } = await params;
+  const book = officialBsbBookBySlug(slug);
+  const n = Number(chapter);
+  if (!book || !Number.isInteger(n) || n < 1 || n > book.lastChapter) notFound();
+  const verses = officialBsbChapter(book.name, n);
+  if (!verses || verses.length === 0) notFound();
+
+  const prev = n > 1 ? n - 1 : undefined;
+  const next = n < book.lastChapter ? n + 1 : undefined;
+  const heading = passageLabel(book.name, n);
+
+  return (
+    <><RecordLastScene bookSlug={book.slug} chapter={n} href={`/read/${book.slug}/${n}`} />
+    <div className="chapter-page read-page" data-testid="plain-chapter-page" data-book={book.slug} data-chapter={n}>
+      <BackButton href="/plans" label="Reading plans" />
+      <header className="chapter-head">
+        <h1>{heading}</h1>
+        <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} />
+      </header>
+      <ScripturePane reference={heading} verses={verses} />
+      <PlanReadingEnd book={book.name} chapter={n} />
+      <StoryStepNav
+        testId="plain-chapter-nav"
+        ariaLabel="Chapter"
+        prev={prev ? { href: `/read/${book.slug}/${prev}`, label: `${displayBookName(book.name)} ${prev}` } : undefined}
+        next={next ? { href: `/read/${book.slug}/${next}`, label: `${displayBookName(book.name)} ${next}` } : undefined}
+        finishedLabel={next ? finishedChapterLabel(displayBookName(book.name), n) : undefined}
+      />
+    </div>
+    </>
+  );
+}

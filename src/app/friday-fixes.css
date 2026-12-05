@@ -1,0 +1,645 @@
+/* ==========================================================================
+   Friday Dec 4 fixes (GB-128). Loaded after globals.css so these win.
+   Rule: nothing is drawn over any painting, anywhere.
+   ========================================================================== */
+
+/* ---------- Safe areas: nothing under the iPhone status bar or home indicator ---------- */
+.topbar {
+  padding-top: calc(10px + env(safe-area-inset-top, 0px));
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+main {
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+
+/* ---------- Top bar: brand | centered tabs | gear in its own space ---------- */
+.topbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-areas: "brand nav gear";
+  align-items: center;
+  column-gap: 12px;
+}
+.topbar .brand { grid-area: brand; }
+.topbar > nav { grid-area: nav; justify-content: center; }
+.settings-menu {
+  grid-area: gear;
+  position: static;
+  justify-self: end;
+  height: auto;
+  padding: 0;
+}
+@media (max-width: 700px) {
+  .topbar {
+    grid-template-columns: 48px minmax(0, 1fr) 48px;
+    grid-template-areas:
+      "brand brand gear"
+      ". nav .";
+    row-gap: 2px;
+    column-gap: 6px;
+    padding-top: calc(8px + env(safe-area-inset-top, 0px));
+    padding-bottom: 6px;
+  }
+  .topbar > nav {
+    width: auto;
+    justify-content: center;
+    gap: 4px 14px;
+  }
+  .topbar nav a { font-size: 0.98rem; }
+  .settings-menu { padding-right: 0; }
+  /* Home hides the small wordmark: tabs centered, gear on the same row in its own column. */
+  html[data-home] .topbar { grid-template-areas: ". nav gear"; }
+}
+html[data-home] .topbar { grid-template-areas: ". nav gear"; }
+
+/* ---------- One back button, at least 44px, clear of the status bar ---------- */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 16px 8px 12px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 1rem;
+  text-decoration: none;
+  align-self: flex-start;
+}
+.back-btn:hover { filter: brightness(0.97); }
+.chapter-page > .back-btn { margin: 4px 0 8px; }
+
+/* ---------- Scene page: art, synopsis, controls, reading, why, recap ---------- */
+.scene-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.scene-head h1 { margin: 8px 0 0; line-height: 1.15; }
+.scene-ref {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.art-frame-wrap { display: flex; flex-direction: column; gap: 10px; }
+/* View image is a normal button below the art now, not a chip on the painting. */
+.art-expand {
+  position: static;
+  box-shadow: none;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+.art-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.art-controls .hub-btn {
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.art-controls .hub-btn { flex: 1 1 0; width: auto; font-size: 1rem; border: 2px solid transparent; }
+.art-controls .art-expand { border-color: var(--soft-border, #2f6f6a); }
+@media (min-width: 861px) { .art-controls .hub-btn { flex: 0 0 auto; min-width: 10rem; } }
+.art-frame .progress { display: none; }
+.scene-synopsis {
+  margin: 4px 0 0;
+  font-size: 1.08rem;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--ink);
+  max-width: 62ch;
+}
+.scene-why,
+.scene-recap {
+  margin-top: 16px;
+}
+.scene-why h2,
+.scene-recap h2 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+.scene-why {
+  border-left: 6px solid var(--accent, #a5502e);
+}
+.scene-why p:not(.fineprint) {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+.scene-recap-grid { margin-top: 4px; }
+.scene-recap.book-glance { margin: 16px 0 0; }
+
+/* The bottom prev/next panel never covers the reading: pad the page by its height. */
+@media (max-width: 860px) {
+  .scene-page { padding-bottom: calc(132px + env(safe-area-inset-bottom, 0px)); }
+  .chapter-page { padding-bottom: calc(150px + env(safe-area-inset-bottom, 0px)); }
+  .scene-page .story-step-nav { gap: 4px; }
+}
+
+/* Previous / Next line up at the same height; the finished note sits above them. */
+.story-step-row { align-items: stretch; }
+.story-step-forward { justify-content: flex-end; }
+.story-step-finished {
+  text-align: center;
+  width: 100%;
+}
+@media (max-width: 860px) {
+  .chapter-page .story-step-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: var(--z-sticky);
+    margin: 0;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+    background: color-mix(in srgb, var(--card) 94%, #fbf4e1);
+    border-top: 2px solid var(--border);
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -4px 12px #3b2f2518;
+  }
+}
+
+/* ---------- Mid widths and portrait desktop monitors (861-1279px wide, e.g. 1080x1920) ---------- */
+@media (min-width: 861px) and (max-width: 1279px) {
+  .scene-layout { max-width: 920px; margin: 0 auto; }
+  .scene-page .stage { grid-template-columns: 1fr; }
+  .scene-page .art-frame { max-height: 42vh; aspect-ratio: 16 / 9; margin: 0 auto; }
+  .scene-page .scene-head { max-width: 920px; margin: 0 auto; }
+  .scene-page .scene-pin-nav { max-width: 920px; margin-left: auto; margin-right: auto; }
+}
+/* Widescreen: art column (sticky) with synopsis/why/recap under it; reading on the right. */
+@media (min-width: 1280px) {
+  .scene-layout .art-frame-wrap { grid-column: 1; grid-row: 1; position: sticky; top: 72px; }
+  .scene-layout .art-frame { position: relative; top: auto; }
+  .scene-layout .scene-synopsis,
+  .scene-layout .scene-why,
+  .scene-layout .scene-recap { grid-column: 1; }
+}
+/* Tall portrait screens (rotated monitors, mouse not touch): one centered column,
+   painting capped so the synopsis, controls and reading show without long scrolling. */
+@media (min-width: 861px) and (max-aspect-ratio: 3/4) {
+  .scene-layout { display: block; max-width: 980px; margin: 0 auto; }
+  .scene-layout .player,
+  .scene-layout .stage { display: flex; flex-direction: column; gap: 14px; }
+  .scene-layout .art-frame-wrap { position: static; }
+  .scene-page .art-frame { max-height: 36vh; width: 100%; aspect-ratio: 16 / 9; }
+  .scene-page .art-frame img { object-fit: cover; }
+  .scene-layout .scripture { max-height: none; overflow: visible; max-width: none; }
+  .scene-page .scene-head,
+  .scene-page .scene-pin-nav { max-width: 980px; margin-left: auto; margin-right: auto; }
+  .scene-layout > .side-by-side { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+}
+
+/* ---------- Scene tiles: no seal on the art, "✓ Read" in the text, no tilt on tap ---------- */
+.scene-done-seal,
+.scene-next-ribbon { display: none !important; }
+.scene-status-pills { display: inline-flex; flex-wrap: wrap; gap: 6px; margin: 0 0 4px; }
+.scene-read-pill,
+.scene-next-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+  line-height: 1.4;
+  width: fit-content;
+}
+.scene-read-pill { background: color-mix(in srgb, var(--accent2, #2f6f6a) 14%, var(--card)); color: var(--accent2, #2f6f6a); border: 1px solid var(--accent2, #2f6f6a); }
+.scene-next-pill { background: var(--accent2, #2f6f6a); color: #fffcf6; border: 1px solid transparent; }
+html[data-theme="night"] .scene-read-pill,
+html[data-palette="night"] .scene-read-pill { color: #9dc0be; border-color: #9dc0be; background: transparent; }
+.scene-card-status { display: block; padding: 0 12px 10px; }
+.scene-card-status:empty { display: none; }
+.scene-card { position: relative; }
+.scene-card:hover,
+.hub-card:hover,
+.hub-card-link:hover { transform: none; }
+.scene-card,
+.hub-card,
+.genesis-carousel-card { transition: transform 0.12s ease, box-shadow 0.12s ease; }
+.scene-card:active,
+.hub-card:active,
+.genesis-carousel-card:active { transform: scale(0.985); box-shadow: 0 2px 0 var(--shadow); }
+@media (prefers-reduced-motion: reduce) {
+  .scene-card:active, .hub-card:active, .genesis-carousel-card:active { transform: none; }
+}
+
+/* ---------- Trading cards: no labels on art; full-size cards get a band above the art ---------- */
+.trade-card .trade-card-art .trade-card-type { display: none; }
+.trade-card-front .trade-card-hit { gap: 0; }
+.trade-card-band {
+  display: block;
+  flex: 0 0 auto;
+  margin: 0 0 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+}
+/* The art flexes, so the name plate always has room: no clipped titles or references, no empty strip. */
+.trade-card-front .trade-card-art {
+  flex: 1 1 auto;
+  aspect-ratio: auto;
+  min-height: 0;
+}
+.trade-card-front .trade-card-plate { flex: 0 0 auto; min-height: 0; }
+.trade-card-title { overflow-wrap: anywhere; }
+.trade-card-front .trade-card-ref {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.trade-card-full .trade-card-title { font-size: 1.05rem; }
+.trade-card-full .trade-card-ref { font-size: 0.8rem; }
+.unlock-seal { display: none !important; }
+
+/* Card-earned popup: a lone card is centered; no empty band under it. */
+.unlock-reveal-row[data-count="1"] {
+  display: flex;
+  justify-content: center;
+}
+.unlock-reveal-row[data-count="1"] > .unlock-reveal-card {
+  width: min(240px, 70vw);
+  margin: 0 auto;
+}
+.unlock-reveal-card .trade-card-face { box-shadow: 0 2px 0 #e6d5b0; }
+
+/* ---------- My Album: All cards / Characters buttons + one grouped Book picker ---------- */
+.collection-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  background: none;
+  padding: 0;
+}
+.collection-filter-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+.collection-book-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  min-width: 0;
+  max-width: 100%;
+}
+.collection-book-picker select {
+  min-height: 44px;
+  max-width: min(18rem, 60vw);
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+}
+
+/* ---------- Whole-Bible timeline ---------- */
+.home-timeline-link { margin-top: 10px; }
+.bible-timeline-page { max-width: 960px; margin: 0 auto; }
+.bible-timeline-page h1 { margin: 12px 0 4px; }
+.bible-timeline { list-style: none; margin: 18px 0 0; padding: 0; position: relative; }
+.bible-timeline::before {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: 8px;
+  bottom: 8px;
+  width: 4px;
+  border-radius: 2px;
+  background: linear-gradient(var(--gold, #c9a24a), var(--accent, #a5502e));
+  opacity: 0.6;
+}
+.bible-era { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 12px; margin: 0 0 16px; position: relative; }
+.bible-era-marker {
+  width: 42px; height: 42px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--card); border: 3px solid var(--gold, #c9a24a);
+  font-weight: 800; color: var(--ink); z-index: 1;
+}
+.bible-era.is-empty .bible-era-marker { border-color: var(--border); color: var(--muted); }
+.bible-era-body h2 { margin: 6px 0 2px; font-size: 1.2rem; }
+.bible-era-caption { margin: 0 0 6px; color: var(--muted); }
+.bible-era-book { margin: 6px 0 10px; }
+.bible-era-book summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 6px; }
+.bible-era-scenes {
+  list-style: none; margin: 6px 0 8px; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 8px;
+}
+.bible-era-scene {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; align-items: center;
+  padding: 6px; border-radius: 12px; background: var(--card); border: 2px solid var(--border);
+  color: var(--ink); text-decoration: none; min-height: 44px;
+}
+.bible-era-scene img { width: 64px; height: 44px; object-fit: cover; border-radius: 8px; display: block; }
+.bible-era-scene span { display: flex; flex-direction: column; min-width: 0; }
+.bible-era-scene strong { font-size: 0.92rem; overflow-wrap: anywhere; }
+.bible-era-scene .muted { font-size: 0.8rem; }
+
+/* ---------- Map popups: readable in light and dark mode, compact so pins stay visible ---------- */
+.map-popup .maplibregl-popup-content,
+.map-popup-layer .maplibregl-popup-content,
+.map-canvas .maplibregl-popup-content {
+  background: #fbf4e1;
+  color: #2b2118;
+  border: 1px solid #c9a24a;
+  border-radius: 12px;
+  padding: 8px 32px 8px 10px;
+  box-shadow: 0 4px 14px #0004;
+  max-width: 200px;
+  font-size: 0.85rem;
+}
+.map-popup .maplibregl-popup-content a,
+.map-popup .map-pin-popup-scenes a { color: #1f5e59; }
+.map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.map-popup.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.map-popup.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip { border-top-color: #fbf4e1; }
+.map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.map-popup.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.map-popup.maplibregl-popup-anchor-top-right .maplibregl-popup-tip { border-bottom-color: #fbf4e1; }
+.map-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: #fbf4e1; }
+.map-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: #fbf4e1; }
+.map-popup .maplibregl-popup-close-button { color: #2b2118; min-width: 32px; min-height: 32px; font-size: 1.2rem; }
+html[data-theme="night"] .map-popup .maplibregl-popup-content,
+html[data-palette="night"] .map-popup .maplibregl-popup-content {
+  background: #1d2540;
+  color: #f3ead8;
+  border-color: #c9a24a;
+}
+html[data-theme="night"] .map-popup .maplibregl-popup-content a,
+html[data-palette="night"] .map-popup .maplibregl-popup-content a { color: #9dc0be; }
+html[data-theme="night"] .map-popup .maplibregl-popup-close-button,
+html[data-palette="night"] .map-popup .maplibregl-popup-close-button { color: #f3ead8; }
+html[data-theme="night"] .map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+html[data-palette="night"] .map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: #1d2540; }
+html[data-theme="night"] .map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+html[data-palette="night"] .map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color: #1d2540; }
+.map-pin-popup-scenes { max-height: 150px; }
+.map-pin-popup-scenes a { min-height: 36px; padding: 4px 0; }
+
+/* ---------- Continue listening bar (in the page flow, never over art or text) ---------- */
+.continue-listening {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 4px 0;
+  padding: 8px 8px 8px 14px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent2, #2f6f6a) 12%, var(--card));
+  border: 2px solid var(--accent2, #2f6f6a);
+  max-width: 640px;
+}
+.continue-listening-text { display: flex; flex-direction: column; min-width: 0; flex: 1 1 auto; }
+.continue-listening-text span { color: var(--muted); font-size: 0.88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.continue-listening-play { min-height: 44px; flex: 0 0 auto; }
+.continue-listening-close {
+  flex: 0 0 auto;
+  min-width: 44px; min-height: 44px;
+  border: 0; border-radius: 50%;
+  background: transparent; color: var(--ink);
+  font-size: 1.4rem; cursor: pointer;
+}
+.home-story-focus > .continue-listening { margin: 0 auto 12px; }
+
+/* Read-along: one page scroll on phones and portrait screens (no box-in-a-box), so the
+   highlighted verse can sit in the upper middle of the screen above the bottom bar. */
+@media (max-width: 1279px), (max-aspect-ratio: 3/4) {
+  .scene-page .scripture-passage-scroll { max-height: none; overflow: visible; }
+  .scene-page .scripture-passage-scroll .plan-reading-end { margin-bottom: 0; }
+}
+.scene-page .speech-verses li { scroll-margin-top: 30vh; }
+
+/* Locked / coming-soon cards: same art box + plate as earned cards; hint wraps instead of clipping. */
+a.trade-card-hit, a.trade-card-hit:hover { text-decoration: none; color: inherit; }
+.trade-card-front .trade-card-art .card-silhouette { height: 100%; min-height: 96px; }
+.trade-card-front .trade-card-ref.trade-card-unlock-hint {
+  display: block;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  font-weight: 600;
+}
+.trade-card-locked-scene {
+  display: block;
+  font-size: 0.72rem;
+  color: #5a4a3c;
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+}
+/* Card plates stay cream in night mode, so their small text stays dark brown. */
+.trade-card-front .trade-card-unlock-hint,
+html[data-theme="night"] .trade-card-front .trade-card-unlock-hint,
+html[data-theme="night"] .trade-card-locked-scene { color: #5a4a3c; opacity: 1; }
+
+/* Hub sticky stack never pokes past the screen edge. */
+
+/* Continue-listening bar keeps its own layout inside chapter/scene players. */
+.continue-listening { box-sizing: border-box; width: 100%; }
+.continue-listening > .hub-btn,
+.continue-listening > a.hub-btn,
+.continue-listening > button.hub-btn {
+  position: static;
+  width: auto;
+  min-width: 0;
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0 16px;
+}
+.continue-listening > .continue-listening-close {
+  position: static;
+  width: 44px;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+.continue-listening-text strong { overflow-wrap: anywhere; }
+
+/* Book hub: the header already says "John · So That You May Believe"; the glance card keeps that title for screen readers only. */
+.book-hub .book-glance .glance-title {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Unlock hint reads as one line of text: "🔒 → Open the scene to unlock". */
+.trade-card-unlock-hint > span { display: inline; }
+
+/* Card-earned popup: the banner never runs under the close button. */
+.unlock-reveal-banner { max-width: calc(100% - 104px); box-sizing: border-box; padding-left: 16px; padding-right: 16px; }
+
+/* Night mode: the hub's period row was a cream strip. */
+html[data-theme="night"] .timeline-period-row {
+  background: color-mix(in srgb, var(--bg, #1b1612) 85%, #2a221b);
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Mid widths + portrait monitors: the painting spans the reading column (it was shrinking to 330px). */
+@media (min-width: 861px) and (max-width: 1279px), (min-width: 861px) and (max-aspect-ratio: 3/4) {
+  .scene-layout .art-frame-wrap { width: 100%; align-self: stretch; }
+  .scene-layout .art-frame { width: 100%; margin: 0 auto; }
+  .scene-layout .art-frame img { width: 100%; height: 100%; object-fit: cover; }
+}
+
+/* Card-earned popup keeps its parchment panel in night mode, so its heading stays dark ink. */
+html[data-theme="night"] .unlock-reveal-heading,
+html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25; }
+
+
+/* ---------- Friday follow-up: empty Who sheets, book tabs, lightbox, map labels, first-scene nav ---------- */
+
+/* Who/Where card sheet: give the trading card a definite width so it cannot collapse to 0×0. */
+.glance-overlay-card-list li {
+  width: min(260px, 86vw);
+  flex: 0 0 auto;
+}
+.glance-overlay-card .trade-card {
+  width: 100%;
+  aspect-ratio: 5 / 7;
+}
+.glance-overlay-card .trade-card-front .trade-card-art {
+  flex: 1 1 auto;
+  min-height: 96px;
+  aspect-ratio: auto;
+}
+
+/* Empty hidden sticky nav should not leave a parchment band. */
+.hub-sticky-nav.is-hidden {
+  height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  min-height: 0;
+}
+
+/* Book hub: 4 tabs (Timeline was removed), centered; clear content above the bar. */
+@media (max-width: 860px) {
+  .hub-bottom-tabs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-content: center;
+    width: 100%;
+    padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px));
+    box-sizing: border-box;
+  }
+  .book-hub {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px) + 16px);
+  }
+  .book-hub .hub-hero {
+    padding-bottom: calc(16px + 64px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+.hub-bible-timeline-link {
+  margin: 8px 0 12px;
+  text-align: right;
+}
+
+/* First-scene prev/next: when only one side exists, do not reserve an empty column. */
+.story-step-row.is-single {
+  grid-template-columns: 1fr;
+}
+.story-step-row.is-single .story-step-forward {
+  justify-self: end;
+  width: min(100%, 20rem);
+}
+.story-step-row.is-single .story-step-prev {
+  justify-self: start;
+  width: min(100%, 20rem);
+}
+
+/* Image lightbox: portaled full-viewport, reflows in landscape, close is a corner control. */
+.image-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(22, 17, 12, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+}
+.image-lightbox img {
+  max-width: 100dvw;
+  max-height: 100dvh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+  background: #000;
+}
+.image-lightbox-close {
+  position: absolute;
+  top: max(8px, env(safe-area-inset-top, 0px));
+  right: max(8px, env(safe-area-inset-right, 0px));
+  z-index: 1;
+  min-width: 44px;
+  min-height: 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+@media (orientation: landscape) {
+  .image-lightbox img {
+    max-width: 100dvw;
+    max-height: 100dvh;
+  }
+}
+
+/* Pin labels stay hidden until a pin is selected (data-selected=1). */
+.map-label { visibility: hidden; }
+.map-label.is-selected { visibility: visible; }
+
+/* Book at a Glance: two-line author credit (background commentary, not Scripture). */
+.book-glance .glance-author {
+  margin: 8px 0 14px;
+  padding: 8px 0 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.book-glance .glance-author-label {
+  margin: 0 0 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted, #6b5b4b);
+}
+.book-glance .glance-author p {
+  margin: 0 0 0.4em;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  font-size: 0.95rem;
+}
+.book-glance .glance-author-note {
+  margin: 0;
+  font-size: 0.78rem;
+}

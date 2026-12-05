@@ -1,0 +1,45 @@
+{
+  "id": "luke",
+  "slug": "luke",
+  "name": "Luke",
+  "subtitle": "A Careful Account for Everyone",
+  "introKey": "Luke",
+  "castFile": "src/data/cast/luke.json",
+  "timelineIds": [
+    "life-of-jesus"
+  ],
+  "overviewRouteIds": [],
+  "defaultPalette": "gospels",
+  "scenes": [],
+  "discussions": [],
+  "glance": {
+    "title": "Luke, a Careful Account for Everyone",
+    "tagline": "Where the Savior comes for everyone.",
+    "why": "Luke gives a careful account of Jesus, showing He came to seek and save the lost, and that the good news is for everyone.",
+    "who": [
+      "Jesus",
+      "Mary",
+      "Zechariah and Elizabeth",
+      "John the Baptist",
+      "The shepherds",
+      "The disciples",
+      "Zacchaeus",
+      "Cleopas"
+    ],
+    "what": "Luke begins with the births of John and of Jesus, then follows Jesus from Nazareth through Galilee as He preaches good news to the poor and seeks the lost. It leads to Jerusalem, the cross, the empty tomb, and the road to Emmaus.",
+    "where": [
+      "Nazareth",
+      "Bethlehem",
+      "Galilee",
+      "Jerusalem and the Temple",
+      "Jericho",
+      "The road to Emmaus"
+    ],
+    "when": "From the births of John and of Jesus under King Herod through Jesus' ministry, death, and resurrection, roughly 6 BC to AD 30 (approximate). Many think Luke wrote around AD 60.",
+    "keyVerse": {
+      "ref": "Luke 2:11",
+      "text": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    },
+    "journey": "Here the promise first given to Abraham is told as good news for all people. The risen Lord who opens the Scriptures on the road to Emmaus is the same One this walk is named for."
+  }
+}

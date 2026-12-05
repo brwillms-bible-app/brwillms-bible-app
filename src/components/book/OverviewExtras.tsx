@@ -146,7 +146,7 @@ export function OverviewExtras({
         <summary>
           <span className="overview-tile-head">
             <strong>Talk about it</strong>
-            <span className="muted"> Family prompts — tap to open</span>
+            <span className="muted"> Tap to open</span>
           </span>
         </summary>
         <DiscussionPrompts

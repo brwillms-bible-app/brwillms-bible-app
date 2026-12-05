@@ -1,4 +1,165 @@
 {
-  "_note": "Playable Judges scene rows (same shape as src/data/scenes.json rows). Merged into content.scenes by src/lib/otRegistry.ts.",
-  "scenes": []
+  "_note": "Playable Judges scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "scenes": [
+    {
+      "id": "judges-the-unfinished-conquest",
+      "book": "Judges",
+      "title": "The Unfinished Conquest",
+      "passage": "Judges 1:1-36",
+      "duration": 288,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-the-angel-at-bokim",
+      "book": "Judges",
+      "title": "The Angel at Bokim",
+      "passage": "Judges 2:1-23",
+      "duration": 184,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-othniel-and-ehud",
+      "book": "Judges",
+      "title": "Othniel and Ehud",
+      "passage": "Judges 3:7-31",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-deborah-and-barak",
+      "book": "Judges",
+      "title": "Deborah and Barak",
+      "passage": "Judges 4:1-24",
+      "duration": 192,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-the-song-of-deborah",
+      "book": "Judges",
+      "title": "The Song of Deborah",
+      "passage": "Judges 5:1-31",
+      "duration": 248,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-gideon-is-called",
+      "book": "Judges",
+      "title": "Gideon Is Called",
+      "passage": "Judges 6:1-24",
+      "duration": 192,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-gideon-and-the-fleece",
+      "book": "Judges",
+      "title": "Gideon and the Fleece",
+      "passage": "Judges 6:25-40",
+      "duration": 128,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-gideons-three-hundred",
+      "book": "Judges",
+      "title": "Gideon's Three Hundred",
+      "passage": "Judges 7:1-25",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-gideons-ephod",
+      "book": "Judges",
+      "title": "Gideon's Ephod",
+      "passage": "Judges 8:1-35",
+      "duration": 280,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-abimelech",
+      "book": "Judges",
+      "title": "Abimelech",
+      "passage": "Judges 9:1-57",
+      "duration": 456,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-jephthah",
+      "book": "Judges",
+      "title": "Jephthah",
+      "passage": "Judges 10:6-12:15",
+      "duration": 544,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-samsons-birth",
+      "book": "Judges",
+      "title": "Samson's Birth",
+      "passage": "Judges 13:1-25",
+      "duration": 200,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-samsons-riddle",
+      "book": "Judges",
+      "title": "Samson's Riddle",
+      "passage": "Judges 14:1-20",
+      "duration": 160,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-samson-fights-the-philistines",
+      "book": "Judges",
+      "title": "Samson Fights the Philistines",
+      "passage": "Judges 15:1-20",
+      "duration": 160,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-samson-and-delilah",
+      "book": "Judges",
+      "title": "Samson and Delilah",
+      "passage": "Judges 16:1-22",
+      "duration": 176,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-samsons-death",
+      "book": "Judges",
+      "title": "Samson's Death",
+      "passage": "Judges 16:23-31",
+      "duration": 72,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-micahs-idol",
+      "book": "Judges",
+      "title": "Micah's Idol",
+      "passage": "Judges 17:1-18:31",
+      "duration": 352,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-the-levites-concubine",
+      "book": "Judges",
+      "title": "The Levite's Concubine",
+      "passage": "Judges 19:1-30",
+      "duration": 240,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-war-against-benjamin",
+      "book": "Judges",
+      "title": "War against Benjamin",
+      "passage": "Judges 20:1-48",
+      "duration": 384,
+      "palette": "clay"
+    },
+    {
+      "id": "judges-wives-for-benjamin",
+      "book": "Judges",
+      "title": "Wives for Benjamin",
+      "passage": "Judges 21:1-25",
+      "duration": 200,
+      "palette": "clay"
+    }
+  ]
 }

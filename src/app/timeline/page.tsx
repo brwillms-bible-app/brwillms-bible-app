@@ -26,7 +26,7 @@ export default function TimelinePage() {
                 <p className="fineprint">Scenes for this era are coming.</p>
               ) : (
                 books.map((book) => (
-                  <details key={book.slug} className="bible-era-book" open={book.scenes.length <= 8}>
+                  <details key={book.slug} className="bible-era-book">
                     <summary>
                       <strong>{book.name}</strong> <span className="muted">· {book.scenes.length} scene{book.scenes.length === 1 ? "" : "s"}</span>
                     </summary>

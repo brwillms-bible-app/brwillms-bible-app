@@ -163,7 +163,7 @@ const FRONT_STILLS: Record<string, { src: string; objectPosition: string }> = {
   "promise-life-from-the-son": { src: "/art/vignettes/promise-life-from-the-son.jpg", objectPosition: "50% 40%" },
   "promise-bread-of-life": { src: "/art/vignettes/promise-bread-of-life.jpg", objectPosition: "50% 40%" },
   "promise-words-of-eternal-life": { src: "/art/vignettes/promise-words-of-eternal-life.jpg", objectPosition: "50% 40%" },
-  "char-jesus": { src: "/art/vignettes/char-jesus.jpg", objectPosition: "50% 30%" },
+  "char-jesus": { src: "/art/vignettes/char-jesus.jpg", objectPosition: "50% 12%" },
   // John 7–21
   "char-man-born-blind": { src: "/art/vignettes/char-man-born-blind.jpg", objectPosition: "50% 40%" },
   "char-martha-and-mary": { src: "/art/vignettes/char-martha-and-mary.jpg", objectPosition: "50% 40%" },

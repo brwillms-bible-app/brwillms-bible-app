@@ -1,5 +1,728 @@
 {
-  "_note": "Numbers map panels and routes (same shape as src/data/maps.json). Merged into content.maps / content.routes.",
-  "maps": {},
-  "routes": {}
+  "_note": "Numbers map panels and routes. Coordinates follow traditional / commonly proposed sites used in the Exodus and Leviticus maps so the books can be reconciled at integration. Locations are approximate; several identifications (the exact Mount Sinai, Kadesh, Mount Hor, and northern boundary markers) are debated.",
+  "maps": {
+    "numbers-sinai-camp": {
+      "title": "Sinai Camp",
+      "context": "Israel is camped in the Wilderness of Sinai, with the Tent of Meeting at the heart of the camp (Numbers 1–2). The traditional southern site of Mount Sinai is shown; the exact mountain is debated.",
+      "center": [
+        33.95,
+        28.58
+      ],
+      "zoom": 11.0,
+      "places": [
+        {
+          "name": "The Tent of Meeting",
+          "lng": 33.955,
+          "lat": 28.575,
+          "note": "In the midst of the camp, where the LORD speaks to Moses.",
+          "x": 50.8,
+          "y": 54.2
+        },
+        {
+          "name": "Mount Sinai",
+          "lng": 33.975,
+          "lat": 28.539,
+          "note": "Traditional southern site (Jebel Musa). The exact mountain is debated.",
+          "x": 54.2,
+          "y": 60.2
+        },
+        {
+          "name": "Judah camp",
+          "lng": 33.972,
+          "lat": 28.59,
+          "note": "Judah, Issachar, and Zebulun camp to the east (Numbers 2).",
+          "x": 53.7,
+          "y": 51.7
+        },
+        {
+          "name": "Reuben camp",
+          "lng": 33.948,
+          "lat": 28.558,
+          "note": "Reuben, Simeon, and Gad camp to the south (Numbers 2).",
+          "x": 49.7,
+          "y": 57.1
+        },
+        {
+          "name": "Ephraim camp",
+          "lng": 33.932,
+          "lat": 28.578,
+          "note": "Ephraim, Manasseh, and Benjamin camp to the west (Numbers 2).",
+          "x": 47.0,
+          "y": 53.7
+        },
+        {
+          "name": "Dan camp",
+          "lng": 33.952,
+          "lat": 28.602,
+          "note": "Dan, Asher, and Naphtali camp to the north (Numbers 2).",
+          "x": 50.3,
+          "y": 49.7
+        },
+        {
+          "name": "The Levites",
+          "lng": 33.955,
+          "lat": 28.57,
+          "note": "The Levites camp around the tabernacle, inside the other tribes.",
+          "x": 50.8,
+          "y": 55.0
+        },
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.85,
+          "lat": 28.65,
+          "note": "Where Israel is camped when the census begins (Numbers 1:1).",
+          "x": 33.2,
+          "y": 41.6
+        }
+      ]
+    },
+    "numbers-wilderness": {
+      "title": "Wilderness Route",
+      "context": "From the Wilderness of Sinai to Kadesh-barnea and on to the plains of Moab. Journey lines follow the Numbers 33 itinerary in outline; intermediate camps are not labeled. Sites are approximate.",
+      "center": [
+        34.4,
+        30.2
+      ],
+      "zoom": 6.0,
+      "places": [
+        {
+          "name": "Rameses",
+          "lng": 31.83,
+          "lat": 30.8,
+          "note": "Where the itinerary of Numbers 33 begins.",
+          "x": 14.9,
+          "y": 37.3
+        },
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.85,
+          "lat": 28.65,
+          "note": "Where Israel is camped when the census begins (Numbers 1:1).",
+          "x": 47.6,
+          "y": 79.3
+        },
+        {
+          "name": "Mount Sinai",
+          "lng": 33.975,
+          "lat": 28.539,
+          "note": "Traditional southern site (Jebel Musa). The exact mountain is debated.",
+          "x": 49.6,
+          "y": 81.5
+        },
+        {
+          "name": "Wilderness of Paran",
+          "lng": 34.3,
+          "lat": 30.1,
+          "note": "From here Moses sends the twelve spies (Numbers 13:3).",
+          "x": 54.8,
+          "y": 51.0
+        },
+        {
+          "name": "Kadesh-barnea",
+          "lng": 34.412,
+          "lat": 30.642,
+          "note": "Traditional site at Ain el-Qudeirat. The exact oasis is debated.",
+          "x": 56.7,
+          "y": 40.4
+        },
+        {
+          "name": "Wilderness of Zin",
+          "lng": 34.7,
+          "lat": 30.45,
+          "note": "The wilderness near Kadesh, on the way toward Edom.",
+          "x": 61.3,
+          "y": 44.1
+        },
+        {
+          "name": "Ezion-geber",
+          "lng": 34.95,
+          "lat": 29.55,
+          "note": "A stage near the Gulf of Aqaba on the wilderness itinerary (Numbers 33:35).",
+          "x": 65.3,
+          "y": 61.7
+        },
+        {
+          "name": "Mount Hor",
+          "lng": 35.407,
+          "lat": 30.317,
+          "note": "Traditional site near Edom (Jebel Haroun). Aaron dies here. The exact peak is debated.",
+          "x": 72.7,
+          "y": 46.7
+        },
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "note": "Israel's camp by the Jordan across from Jericho (Numbers 22:1).",
+          "x": 75.4,
+          "y": 17.4
+        }
+      ],
+      "regions": [
+        {
+          "id": "region-sinai-camp",
+          "name": "The camp at Sinai",
+          "lng": 33.95,
+          "lat": 28.58,
+          "note": "Open a closer look at the tribes around the tent.",
+          "openMapId": "numbers-sinai-camp",
+          "zoom": 8
+        },
+        {
+          "id": "region-transjordan",
+          "name": "South and Transjordan",
+          "lng": 35.5,
+          "lat": 31.2,
+          "note": "Open a closer look at Edom, the campaign, and the plains of Moab.",
+          "openMapId": "numbers-transjordan",
+          "zoom": 7
+        },
+        {
+          "id": "region-promised-land",
+          "name": "The land promised",
+          "lng": 35.2,
+          "lat": 32.2,
+          "note": "Open the boundaries, cities of refuge, and eastern holdings.",
+          "openMapId": "numbers-promised-land",
+          "zoom": 7
+        }
+      ]
+    },
+    "numbers-transjordan": {
+      "title": "South and Transjordan",
+      "context": "Mount Hor, where Aaron dies, the plains of Moab across from Jericho, and Heshbon, city of Sihon. Journey lines sketch the way around Edom, the campaign east of the Jordan, and the raid on Midian. Sites are approximate.",
+      "center": [
+        35.4,
+        31.1
+      ],
+      "zoom": 7.0,
+      "places": [
+        {
+          "name": "Kadesh-barnea",
+          "lng": 34.412,
+          "lat": 30.642,
+          "note": "Traditional site at Ain el-Qudeirat. The exact oasis is debated.",
+          "x": 21.3,
+          "y": 48.5
+        },
+        {
+          "name": "Meribah",
+          "lng": 34.412,
+          "lat": 30.642,
+          "note": "The waters of Meribah at Kadesh, where Moses struck the rock (Numbers 20:13).",
+          "x": 21.3,
+          "y": 48.5
+        },
+        {
+          "name": "Edom",
+          "lng": 35.45,
+          "lat": 30.32,
+          "note": "Edom refuses passage along the king's highway (Numbers 20:18-21).",
+          "x": 54.8,
+          "y": 53.8
+        },
+        {
+          "name": "Mount Hor",
+          "lng": 35.407,
+          "lat": 30.317,
+          "note": "Traditional site near Edom (Jebel Haroun). Aaron dies here. The exact peak is debated.",
+          "x": 53.5,
+          "y": 53.8
+        },
+        {
+          "name": "The Arabah",
+          "lng": 35.15,
+          "lat": 30.7,
+          "note": "The long valley Israel takes on the way around Edom.",
+          "x": 45.2,
+          "y": 47.5
+        },
+        {
+          "name": "Hormah",
+          "lng": 35.13,
+          "lat": 31.28,
+          "note": "Near the Negev; the LORD later gives Canaanites there into Israel's hand (Numbers 21:1-3).",
+          "x": 44.5,
+          "y": 38.0
+        },
+        {
+          "name": "The Arnon",
+          "lng": 35.73,
+          "lat": 31.5,
+          "note": "The boundary river between Moab and the Amorites.",
+          "x": 63.9,
+          "y": 34.4
+        },
+        {
+          "name": "Heshbon",
+          "lng": 35.809,
+          "lat": 31.8,
+          "note": "City of Sihon king of the Amorites (Numbers 21:25-26).",
+          "x": 66.4,
+          "y": 29.4
+        },
+        {
+          "name": "Edrei",
+          "lng": 36.1,
+          "lat": 32.625,
+          "note": "Where Israel meets Og king of Bashan (Numbers 21:33-35).",
+          "x": 75.8,
+          "y": 15.8
+        },
+        {
+          "name": "Bashan",
+          "lng": 35.85,
+          "lat": 32.85,
+          "note": "The land of Og, taken after the victory at Edrei.",
+          "x": 67.8,
+          "y": 12.1
+        },
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "note": "Israel's camp by the Jordan across from Jericho (Numbers 22:1).",
+          "x": 58.7,
+          "y": 29.1
+        },
+        {
+          "name": "Shittim",
+          "lng": 35.57,
+          "lat": 31.85,
+          "note": "Abel-shittim, on the plains of Moab (Numbers 25:1; 33:49).",
+          "x": 58.7,
+          "y": 28.6
+        },
+        {
+          "name": "Peor",
+          "lng": 35.7,
+          "lat": 31.8,
+          "note": "The high place of the Baal of Peor, overlooking the camp.",
+          "x": 62.9,
+          "y": 29.4
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.863,
+          "note": "Across the Jordan from Israel's camp; not yet entered.",
+          "x": 54.7,
+          "y": 28.4
+        },
+        {
+          "name": "Midian",
+          "lng": 35.5,
+          "lat": 28.2,
+          "note": "The land from which Midian comes against Israel; the exact region is broad and debated.",
+          "x": 56.5,
+          "y": 88.7
+        }
+      ]
+    },
+    "numbers-promised-land": {
+      "title": "The Promised Land",
+      "context": "The land of Canaan as promised in Numbers 34, with Jericho across the Jordan and Hebron, which the spies reached (Numbers 13:22). The land is promised, not yet entered. Sites are approximate.",
+      "center": [
+        35.3,
+        32.3
+      ],
+      "zoom": 6.6,
+      "places": [
+        {
+          "name": "The land of Canaan",
+          "lng": 35.1,
+          "lat": 31.8,
+          "note": "The land promised, whose boundaries are given in Numbers 34.",
+          "x": 50.0,
+          "y": 65.5
+        },
+        {
+          "name": "Brook of Egypt",
+          "lng": 33.85,
+          "lat": 31.13,
+          "note": "The southwestern boundary of the land (Numbers 34:5). Site approximate.",
+          "x": 19.1,
+          "y": 80.3
+        },
+        {
+          "name": "The Great Sea",
+          "lng": 34.7,
+          "lat": 32.2,
+          "note": "The Mediterranean, the western boundary (Numbers 34:6).",
+          "x": 40.1,
+          "y": 56.6
+        },
+        {
+          "name": "The Salt Sea",
+          "lng": 35.47,
+          "lat": 31.5,
+          "note": "The Dead Sea, on the eastern and southern border (Numbers 34:3, 12).",
+          "x": 59.1,
+          "y": 72.1
+        },
+        {
+          "name": "Sea of Kinnereth",
+          "lng": 35.58,
+          "lat": 32.81,
+          "note": "The Sea of Galilee, on the eastern boundary (Numbers 34:11).",
+          "x": 61.9,
+          "y": 43.1
+        },
+        {
+          "name": "Mount Hor (northern boundary)",
+          "lng": 36.02,
+          "lat": 33.42,
+          "note": "A northern boundary marker in Numbers 34:7-8. Not the Mount Hor where Aaron died. Site debated.",
+          "x": 72.7,
+          "y": 29.7
+        },
+        {
+          "name": "Lebo-hamath",
+          "lng": 36.4,
+          "lat": 34.2,
+          "note": "Northern extent of the land (Numbers 34:8). Site approximate.",
+          "x": 82.1,
+          "y": 12.4
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.863,
+          "note": "Across the Jordan from Israel's camp; not yet entered.",
+          "x": 58.5,
+          "y": 64.1
+        },
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "note": "Israel's camp by the Jordan across from Jericho (Numbers 22:1).",
+          "x": 61.6,
+          "y": 65.0
+        },
+        {
+          "name": "Heshbon",
+          "lng": 35.809,
+          "lat": 31.8,
+          "note": "City of Sihon king of the Amorites (Numbers 21:25-26).",
+          "x": 67.5,
+          "y": 65.5
+        },
+        {
+          "name": "Jazer",
+          "lng": 35.85,
+          "lat": 31.97,
+          "note": "A town in the land Reuben and Gad ask to settle (Numbers 32:1). Site approximate.",
+          "x": 68.5,
+          "y": 61.7
+        },
+        {
+          "name": "Bashan",
+          "lng": 35.85,
+          "lat": 32.85,
+          "note": "The land of Og, taken after the victory at Edrei.",
+          "x": 68.5,
+          "y": 42.3
+        },
+        {
+          "name": "Kedesh in Galilee",
+          "lng": 35.53,
+          "lat": 33.11,
+          "note": "A city of refuge west of the Jordan (later named in Joshua). Location traditional.",
+          "x": 60.6,
+          "y": 36.5
+        },
+        {
+          "name": "Shechem",
+          "lng": 35.281,
+          "lat": 32.213,
+          "note": "A later city of refuge in the hill country of Ephraim.",
+          "x": 54.5,
+          "y": 56.3
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.099,
+          "lat": 31.533,
+          "note": "A later city of refuge in Judah.",
+          "x": 50.0,
+          "y": 71.4
+        },
+        {
+          "name": "Bezer",
+          "lng": 35.95,
+          "lat": 31.6,
+          "note": "A city of refuge east of the Jordan, in the wilderness of Reuben. Site approximate.",
+          "x": 71.0,
+          "y": 69.9
+        },
+        {
+          "name": "Ramoth-gilead",
+          "lng": 35.85,
+          "lat": 32.33,
+          "note": "A city of refuge in Gilead. Site approximate.",
+          "x": 68.5,
+          "y": 53.8
+        },
+        {
+          "name": "Golan",
+          "lng": 35.78,
+          "lat": 32.8,
+          "note": "A city of refuge in Bashan. Site approximate.",
+          "x": 66.8,
+          "y": 43.4
+        }
+      ]
+    }
+  },
+  "routes": {
+    "numbers-departure-from-sinai": {
+      "title": "Departure from Sinai",
+      "context": "In the second year the cloud lifts and Israel sets out from the Wilderness of Sinai toward the Wilderness of Paran (Numbers 10:11-12). Path approximate.",
+      "stops": [
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.85,
+          "lat": 28.65,
+          "kind": "start"
+        },
+        {
+          "name": "Kadesh-barnea",
+          "lng": 34.412,
+          "lat": 30.642,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          33.85,
+          28.65
+        ],
+        [
+          34.3,
+          30.1
+        ]
+      ],
+      "overviewMapIds": [
+        "numbers-wilderness"
+      ]
+    },
+    "numbers-forty-years": {
+      "title": "Forty Years in the Wilderness",
+      "context": "After the people refuse to enter the land from Kadesh, the LORD decrees forty years of wandering until that generation is gone (Numbers 14:33-34). The line is schematic.",
+      "stops": [
+        {
+          "name": "Kadesh-barnea",
+          "lng": 34.412,
+          "lat": 30.642,
+          "kind": "start"
+        },
+        {
+          "name": "Kadesh-barnea",
+          "lng": 34.412,
+          "lat": 30.642,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          34.412,
+          30.642
+        ],
+        [
+          34.3,
+          30.1
+        ],
+        [
+          34.95,
+          29.55
+        ],
+        [
+          34.7,
+          30.45
+        ],
+        [
+          34.412,
+          30.642
+        ]
+      ],
+      "overviewMapIds": [
+        "numbers-wilderness"
+      ]
+    },
+    "numbers-around-edom": {
+      "title": "The Way around Edom",
+      "context": "Edom refuses passage, so Israel turns away and takes the long road toward the Arabah, Mount Hor, and the bronze-serpent stretch (Numbers 20:21; 21:4). Path approximate.",
+      "stops": [
+        {
+          "name": "Mount Hor",
+          "lng": 35.407,
+          "lat": 30.317,
+          "kind": "start"
+        },
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          34.412,
+          30.642
+        ],
+        [
+          35.407,
+          30.317
+        ],
+        [
+          35.15,
+          30.7
+        ],
+        [
+          35.73,
+          31.5
+        ]
+      ],
+      "overviewMapIds": [
+        "numbers-transjordan"
+      ]
+    },
+    "numbers-transjordan-campaign": {
+      "title": "The Transjordan Campaign",
+      "context": "Israel takes the land of Sihon and of Og, from the Arnon through Heshbon to Edrei in Bashan (Numbers 21:21-35). Path approximate.",
+      "stops": [
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "kind": "start"
+        },
+        {
+          "name": "Heshbon",
+          "lng": 35.809,
+          "lat": 31.8,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          35.73,
+          31.5
+        ],
+        [
+          35.809,
+          31.8
+        ],
+        [
+          36.1,
+          32.625
+        ],
+        [
+          35.85,
+          32.85
+        ]
+      ],
+      "overviewMapIds": [
+        "numbers-transjordan"
+      ]
+    },
+    "numbers-the-stages": {
+      "title": "The Stages in the Wilderness",
+      "context": "Moses records the starting points of their journeys, from Rameses to the plains of Moab (Numbers 33:1-49). Only major stages are drawn; the full list has many more camps. Path approximate.",
+      "stops": [
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.85,
+          "lat": 28.65,
+          "kind": "start"
+        },
+        {
+          "name": "Kadesh-barnea",
+          "lng": 34.412,
+          "lat": 30.642,
+          "kind": "stop"
+        },
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          31.83,
+          30.8
+        ],
+        [
+          33.85,
+          28.65
+        ],
+        [
+          34.3,
+          30.1
+        ],
+        [
+          34.412,
+          30.642
+        ],
+        [
+          34.95,
+          29.55
+        ],
+        [
+          35.407,
+          30.317
+        ],
+        [
+          35.73,
+          31.5
+        ],
+        [
+          35.57,
+          31.82
+        ]
+      ],
+      "overviewMapIds": [
+        "numbers-wilderness"
+      ]
+    },
+    "numbers-midian-raid": {
+      "title": "The Midian Raid",
+      "context": "The LORD sends Israel against Midian, and the people return with spoils to the camp on the plains of Moab (Numbers 31). The line is schematic and is not a battle map.",
+      "stops": [
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "kind": "start"
+        },
+        {
+          "name": "The plains of Moab",
+          "lng": 35.57,
+          "lat": 31.82,
+          "kind": "end"
+        }
+      ],
+      "path": [
+        [
+          35.57,
+          31.82
+        ],
+        [
+          35.5,
+          28.2
+        ],
+        [
+          35.57,
+          31.82
+        ]
+      ],
+      "overviewMapIds": [
+        "numbers-transjordan"
+      ]
+    }
+  }
 }

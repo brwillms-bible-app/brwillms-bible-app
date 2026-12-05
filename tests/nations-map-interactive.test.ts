@@ -60,8 +60,10 @@ describe("Table of Nations is one interactive map", () => {
     const canvas = src("src/components/MapCanvas.tsx");
     const css = src("src/app/globals.css");
     expect(canvas).toContain("pillPlaces");
-    expect(canvas).toContain('lab.className = "map-region-label map-place-pill"');
-    expect(canvas).toContain("marker.togglePopup()");
+    // Merged with the map place standard: focus places use the shared bordered pill, which opens the pin's card.
+    expect(canvas).toContain('pill.className = "map-place-pill"');
+    expect(canvas).toContain("const showPill = !pillPlaces?.length || pillPlaces.includes(p.name)");
+    expect(canvas).toContain("el.click()");
     expect(canvas).toContain('nameEl.className = "map-popup-place"');
     expect(canvas).toContain("keepPopupInFrame");
     expect(canvas).toContain("popupShiftToFit");

@@ -22,6 +22,8 @@ const FIRST_SCENE: Record<string, string> = {
   john: "the-word-became-flesh",
   leviticus: "called-from-the-tent",
   ruth: "to-moab",
+  // Deuteronomy is enabled in the 5 Dec bundle (cast-fixes) and follows the first-scene rule.
+  deuteronomy: "words-of-moses",
 };
 
 function promises(): CollectionCard[] {
@@ -29,9 +31,10 @@ function promises(): CollectionCard[] {
 }
 
 describe("promise card unlocks (5 Dec 2026 decision)", () => {
-  it("keeps all 46 promise cards visible and unlockable", () => {
+  it("keeps all 60 promise cards (the original 46 plus Deuteronomy's 14) visible and unlockable", () => {
     const cards = promises();
-    expect(cards).toHaveLength(46);
+    expect(cards).toHaveLength(60);
+    expect(cards.filter((card) => card.bookId !== "deuteronomy")).toHaveLength(46);
     expect(cards.every((card) => isCardUnlockable(card))).toBe(true);
     expect(cards.every((card) => !isCardUnlocked(card, []))).toBe(true);
   });
@@ -97,6 +100,7 @@ describe("promise card unlocks (5 Dec 2026 decision)", () => {
       john: "The Word Became Flesh",
       leviticus: "Called from the Tent",
       ruth: "To Moab",
+      deuteronomy: "The Words Moses Spoke",
     };
     for (const card of promises()) {
       expect(lockedSceneLabel(card), card.id).toBe(expected[card.bookId]);
@@ -110,7 +114,8 @@ describe("promise card unlocks (5 Dec 2026 decision)", () => {
   it("keeps the locked-hint wording and still opens the story scene after a promise card is earned", () => {
     const cardSrc = fs.readFileSync(path.join(__dirname, "../src/components/collection/TradingCard.tsx"), "utf8");
     const clientSrc = fs.readFileSync(path.join(__dirname, "../src/components/collection/CollectionClient.tsx"), "utf8");
-    expect(cardSrc).toContain("Open the scene to unlock");
+    // Short locked hint approved and live on 5 Dec 2026.
+    expect(cardSrc).toMatch(/🔒 <\/span>\s*Unlock\s*</);
     expect(cardSrc).toContain("{lockedSceneLabel(card)}");
     expect(clientSrc).toContain("function sceneMeta");
     expect(clientSrc).toContain("sceneForCard(card)");
@@ -122,7 +127,7 @@ describe("promise card unlocks (5 Dec 2026 decision)", () => {
   it("covers every book currently in the app, with the first scene built", () => {
     const counts: Record<string, number> = {};
     for (const card of promises()) counts[card.bookId] = (counts[card.bookId] ?? 0) + 1;
-    expect(counts).toEqual({ genesis: 8, exodus: 18, leviticus: 3, ruth: 1, john: 16 });
+    expect(counts).toEqual({ genesis: 8, exodus: 18, leviticus: 3, ruth: 1, john: 16, deuteronomy: 14 });
     for (const bookId of Object.keys(counts)) {
       const scenes = scenesForBook(bookId);
       expect(scenes.length, bookId).toBeGreaterThan(0);
@@ -133,7 +138,7 @@ describe("promise card unlocks (5 Dec 2026 decision)", () => {
   });
 
   it("books not yet in the app have no promise cards, so none show locked or unlockable", () => {
-    for (const bookId of ["numbers", "deuteronomy", "joshua", "judges", "1-samuel", "2-samuel", "1-kings", "luke"]) {
+    for (const bookId of ["numbers", "joshua", "judges", "1-samuel", "2-samuel", "1-kings", "luke"]) {
       expect(promises().filter((card) => card.bookId === bookId), bookId).toHaveLength(0);
     }
   });

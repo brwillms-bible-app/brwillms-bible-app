@@ -538,7 +538,9 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           // Every place gets a pill (map place standard), unless the map names its 2–3 focus pills
           // (Table of Nations); then other pins stay pin-only and their card shows the name.
           const showPill = !pillPlaces?.length || pillPlaces.includes(p.name);
-          const popup = makePopup(p.name, p.note, p.action, p.scenes, !showPill);
+          const popup = showPill
+            ? makePopup(p.name, p.note, p.action, p.scenes)
+            : makePopup(p.name, p.note, p.action, p.scenes, true);
           const marker = new maplibregl.Marker({ element: pin })
             .setLngLat([p.lng, p.lat])
             .addTo(m);

@@ -68,7 +68,6 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
       ) : null}
       <MapLegend
         className="nations-map-legend"
-        showTapNote={false}
         speech={{
           title: "Where Noah's families spread",
           context: "Map of the lands of Japheth to the north, Ham to the south and west, and Shem to the east.",

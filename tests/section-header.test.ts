@@ -20,7 +20,7 @@ describe("shared SectionHeader", () => {
       "src/app/page.tsx",
       "src/app/book/[slug]/page.tsx",
       "src/components/collection/CollectionHero.tsx",
-      "src/app/timeline/page.tsx",
+      "src/components/timeline/BibleTimelineView.tsx",
       "src/components/plans/PlanList.tsx",
       "src/app/quizzes/page.tsx",
       "src/app/book/[slug]/[chapter]/page.tsx",

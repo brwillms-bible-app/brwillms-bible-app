@@ -25,6 +25,7 @@ describe("trading card art is a uniform square", () => {
 
   it("does not change the locked-card unlock wording", () => {
     const tsx = src("src/components/collection/TradingCard.tsx");
-    expect(tsx).toMatch(/Open the scene to unlock/);
+    // Short locked hint approved and live on 5 Dec 2026.
+    expect(tsx).toMatch(/🔒 <\/span>\s*Unlock\s*</);
   });
 });

@@ -90,7 +90,7 @@ describe("heading, skip link, dashboard label, and map tabs", () => {
     expect(map).toContain("wrap.tabIndex = -1");
     expect(map).toContain("pin.tabIndex = -1");
     expect(map).toContain("label.tabIndex = -1");
-    expect(map).toContain("regionMarker.tabIndex = -1");
+    // Regions are merged into place pills (map place standard), which use the label wrapper above.
   });
 });
 

@@ -1303,9 +1303,9 @@ html[data-palette="night"] .pill.stub {
 .nations-map .map-frame { height: clamp(420px, 58vw, 600px) !important; }
 /* Table of Nations: shaded family areas on the interactive map (quiet names under the pins). */
 .map-pin.is-compact { width: 36px; height: 36px; }
-/* Table of Nations place pills: the region-pill look (bordered, tappable), one per place, next to a rust pin. */
-.map-place-pill { display: inline-block; font-family: inherit; font-size: 11px; padding: 4px 8px; min-height: 26px; cursor: pointer; white-space: nowrap; pointer-events: auto; }
-.map-place-pill.is-selected { background: #fbf4e1; color: #3b2f25; border-color: #a5502e; }
+/* Place pills (map place standard; Table of Nations shows only its 2–3 focus pills): the bordered
+   .map-label inside keeps the look, and the 44px wrapper stays tappable. */
+.map-place-pill { pointer-events: auto; }
 .map-area-label { font-family: Georgia, "Palatino Linotype", Palatino, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; white-space: nowrap; text-shadow: 0 0 3px #fbf4e1, 0 0 3px #fbf4e1, 0 0 6px #fbf4e1; pointer-events: none; }
 .nations-map-legend { margin-top: 12px; }
 .nations-map-legend .map-legend-heading { margin-bottom: 8px; }

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SceneArtComing } from "@/components/scene/SceneArtComing";
 import { DivineSpeechLegend } from "@/components/scripture/JesusMark";
 import { passageHasSpeaker } from "@/lib/speech/jesusMark";
 import React, { useEffect, useRef, useState } from "react";
@@ -51,7 +52,10 @@ interface SpeechManifest {
 
 interface Props {
   passage: string;
-  image: string;
+  /** Omitted for text-only scenes with no painting yet: a coded "Art coming" placeholder fills the slot. */
+  image?: string;
+  /** Text-only book: no narration audio exists, so the Listen control is replaced by a quiet note. */
+  textOnly?: boolean;
   title: string;
   duration: number;
   provider: ProviderInfo;
@@ -104,6 +108,7 @@ interface Props {
 export function ScenePlayer({
   passage,
   image,
+  textOnly = false,
   title,
   duration,
   provider,
@@ -432,6 +437,7 @@ export function ScenePlayer({
       <div className="stage">
         <div className="art-frame-wrap">
         {/* Nothing is drawn over the painting: the art is a plain picture; controls sit below it. */}
+        {image ? (
         <button
           type="button"
           className={`art-frame ${playing || data || speechPlaying ? "playing" : ""}`}
@@ -443,7 +449,15 @@ export function ScenePlayer({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={image} alt={`Illustration: ${title}`} />
         </button>
+        ) : (
+          <div className="art-frame art-frame-static" data-testid="scene-art">
+            <SceneArtComing />
+          </div>
+        )}
         <div className="art-controls" data-testid="art-controls">
+          {textOnly && !hasNarration ? (
+            <p className="fineprint scene-text-only-note" data-testid="scene-text-only">Read along below. Narration for this book is coming later.</p>
+          ) : (
           <button
             type="button"
             className="hub-btn primary art-listen"
@@ -460,6 +474,8 @@ export function ScenePlayer({
           >
             {state.status === "loading" ? "Loading…" : speechPlaying || playing ? "⏸ Pause" : "▶ Listen"}
           </button>
+          )}
+          {image ? (
           <button
             type="button"
             className="hub-btn art-expand"
@@ -469,11 +485,12 @@ export function ScenePlayer({
           >
             View image
           </button>
+          ) : null}
         </div>
         {hasNarration && resumeHrefHere ? <ContinueListeningBar here={resumeHrefHere} hidden={speechPlaying} /> : null}
         </div>
         {intro}
-        {expandedArt ? (
+        {expandedArt && image ? (
           <ImageLightbox
             src={image}
             alt={`Illustration: ${title}`}

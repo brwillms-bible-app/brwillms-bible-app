@@ -56,7 +56,7 @@ export function booksWithScenes(catalog?: BookCatalogEntry[]): BookCatalogEntry[
       scenes: scenes.map((scene) => ({
         id: scene.id,
         title: scene.title,
-        image: scene.image,
+        image: scene.image ?? "",
         passage: scene.passage,
       })),
     };

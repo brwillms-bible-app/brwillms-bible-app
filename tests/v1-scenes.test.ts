@@ -49,7 +49,7 @@ describe("Emmaus v1: Garden of Eden, The Fall, East of Eden scenes", () => {
       expect(scene!.passage).toBe(refs[id]);
       expect(scene!.palette).toBe("eden");
       expect(scene!.mapId).toBe("primeval-near-east");
-      expect(fs.existsSync(path.join(root, "public", scene!.image))).toBe(true);
+      expect(fs.existsSync(path.join(root, "public", scene!.image ?? ""))).toBe(true);
       const entry = raw.scenes.find((s) => s.id === id)!;
       expect(entry.status).toBe("built");
       expect(entry.thumbnail).toBe(scene!.image);

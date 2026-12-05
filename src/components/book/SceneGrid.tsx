@@ -1,5 +1,6 @@
 "use client";
 
+import { SceneArtComing } from "@/components/scene/SceneArtComing";
 import Link from "next/link";
 import type { BookSceneEntry } from "@/lib/books";
 import { SceneStatusPills } from "@/components/SceneStatusCard";
@@ -53,12 +54,14 @@ export function SceneGrid({
           const emphasized = highlight?.has(scene.id);
           const done = ready && choice.earnedSceneIds.includes(scene.id);
           const next = ready && choice.nextSceneId === scene.id;
-          const img = (
+          const img = scene.thumbnail ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
               src={scene.thumbnail}
               alt={scene.status === "built" ? `Illustration: ${scene.title}` : `Illustration coming soon: ${scene.title}`}
             />
+          ) : (
+            <SceneArtComing className="hub-card-art-coming" />
           );
           const body = (
             <>

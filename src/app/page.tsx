@@ -21,7 +21,7 @@ export default async function Home({
     <div className="home">
       <section className="hero">
         <h1 className="hero-brand">Emmaus</h1>
-        <p className="hero-tagline">A Journey with God</p>
+        <p className="hero-tagline">A Walk with God</p>
         <p className="hero-explore">Explore the Bible, one picture at a time</p>
         <Link href="/timeline" className="hub-btn secondary home-timeline-link" data-testid="home-timeline-link">
           Bible timeline
@@ -49,7 +49,7 @@ export default async function Home({
               {scenes.map((s) => (
                 <SceneStatusCard key={s.id} href={`/scene/${s.id}`} sceneId={s.id} className="scene-card">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={s.image} alt={s.title} loading="lazy" decoding="async" />
+                  {s.image ? <img src={s.image} alt={s.title} loading="lazy" decoding="async" /> : null}
                   <div>
                     <strong>{s.title}</strong>
                     <span>{s.passage}</span>

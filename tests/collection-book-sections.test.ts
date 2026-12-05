@@ -14,7 +14,8 @@ import { OT_REGISTRY } from "@/lib/otRegistry";
 
 const root = path.resolve(__dirname, "..");
 // Branch-agnostic: each book branch enables its own OT book, so check whichever are enabled here.
-const ENABLED_OT = OT_REGISTRY.map((b) => b.slug);
+// Text-only scaffolds have no cards until their art pass.
+const ENABLED_OT = OT_REGISTRY.filter((b) => !(b.index as { textOnly?: boolean }).textOnly).map((b) => b.slug);
 const ruthOn = ENABLED_OT.includes("ruth");
 const exodusOn = ENABLED_OT.includes("exodus");
 const enabledOt = ENABLED_OT;

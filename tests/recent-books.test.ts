@@ -4,8 +4,9 @@ import path from "node:path";
 import { resolveActiveBook } from "@/lib/activeBook";
 import { OT_REGISTRY, OT_REGISTRY_ALL } from "@/lib/otRegistry";
 // Branch-agnostic: each book branch enables its own OT book, so the "no scenes yet" example is the first disabled one.
+// Once every registered OT book is enabled there is no "no scenes yet" example left; those cases are skipped.
 const EMPTY_OT = OT_REGISTRY_ALL.find((b) => !OT_REGISTRY.some((e) => e.slug === b.slug))!;
-const EMPTY_OT_NAME = (EMPTY_OT.index as { name: string }).name;
+const EMPTY_OT_NAME = EMPTY_OT ? (EMPTY_OT.index as { name: string }).name : "";
 
 import { formalBookTitle, parseCarouselLabelStyle } from "@/lib/carouselLabel";
 import {
@@ -141,7 +142,7 @@ describe("carousel book label options", () => {
 });
 
 describe("focused book from recent or OT overview", () => {
-  it("can make an OT book without scenes the active home book", () => {
+  it.skipIf(!EMPTY_OT)("can make an OT book without scenes the active home book", () => {
     const book = resolveActiveBook({
       lastSceneId: "creation-light",
       focusedBookId: EMPTY_OT.slug,

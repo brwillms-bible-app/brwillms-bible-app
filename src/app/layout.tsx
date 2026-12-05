@@ -42,16 +42,16 @@ export const metadata: Metadata = {
     default: "Emmaus",
     template: "%s · Emmaus",
   },
-  description: "A Journey with God",
+  description: "A Walk with God",
   openGraph: {
     siteName: "Emmaus",
     title: "Emmaus",
-    description: "A Journey with God",
+    description: "A Walk with God",
   },
   twitter: {
     card: "summary",
     title: "Emmaus",
-    description: "A Journey with God",
+    description: "A Walk with God",
   },
   appleWebApp: {
     capable: true,
@@ -79,9 +79,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <WalkingThroughProvider>
         <header className="topbar">
           <div className="brand">
-            <Link href="/" className="logo" aria-label="Emmaus, A Journey with God">
+            <Link href="/" className="logo" aria-label="Emmaus, A Walk with God">
               <span className="logo-name">Emmaus</span>
-              <span className="logo-tagline">A Journey with God</span>
+              <span className="logo-tagline">A Walk with God</span>
             </Link>
             <HeaderWalkingThrough />
           </div>

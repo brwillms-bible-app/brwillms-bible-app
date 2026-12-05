@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { bookIntros, getScene, maps, objectives, routes } from "@/lib/content";
-import { findBookScene, hubHrefForBook, sceneNavigation } from "@/lib/books";
+import { findBookScene, getRawBookIndex, hubHrefForBook, sceneNavigation } from "@/lib/books";
+import { SceneArtComing } from "@/components/scene/SceneArtComing";
 import { SceneCompletion } from "@/components/collection/SceneCompletion";
 import { SetPalette } from "@/components/SetPalette";
 import { DEFAULT_PALETTE, paletteForBookScene, paletteForScene } from "@/lib/palette";
@@ -46,6 +47,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
   const next = nav.next;
   const bookSlug = nav.hub?.slug ?? bookScene?.book.slug ?? "genesis";
   const teaching = sceneTeaching(bookSlug, id);
+  const textOnly = getRawBookIndex(bookSlug)?.textOnly === true;
   const hubHref = nav.hub ? `/book/${nav.hub.slug}` : hubHrefForBook(bookName);
   // Only secret-free provider info crosses to the client.
   const provider = providerInfo(getActiveProvider());
@@ -96,8 +98,12 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
       {isPreview ? (
         <div className="preview-soon" data-testid="story-coming-soon">
           <div className="art-frame" data-testid="scene-art">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={image} alt={`Illustration: ${title}`} />
+            {image ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={image} alt={`Illustration: ${title}`} />
+            ) : (
+              <SceneArtComing />
+            )}
           </div>
           <p className="banner warn">Story coming soon.</p>
         </div>
@@ -106,7 +112,8 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
           key={scene!.id}
           sceneId={scene!.id}
           passage={scene!.passage}
-          image={scene!.image}
+          image={scene!.image || undefined}
+          textOnly={textOnly}
           title={scene!.title}
           duration={scene!.duration}
           provider={provider}

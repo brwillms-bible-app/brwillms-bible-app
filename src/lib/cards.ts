@@ -550,5 +550,5 @@ export function unlockTarget(
 
 export function lockedCardAriaLabel(card: CollectionCard, target: UnlockTarget = unlockTarget(card)): string {
   if (target.kind === "coming-soon") return `${card.title}. Coming soon.`;
-  return `Locked: ${card.title}. Go to ${target.label} to unlock`;
+  return `Unlock: open ${target.label}. ${card.title}`;
 }

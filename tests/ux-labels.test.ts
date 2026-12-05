@@ -79,10 +79,11 @@ describe("UX label fixes", () => {
     expect(scene).not.toMatch(/>\s*Done\s*</);
   });
 
-  it("4. labels a locked album card Open the scene to unlock", () => {
+  it("4. labels a locked album card Unlock", () => {
     const card = src("src/components/collection/TradingCard.tsx");
-    expect(card).toContain("Open the scene to unlock");
-    expect(card).not.toMatch(/🔒 → <\/span>\s*Unlock\s*<\/span>/);
+    expect(card).toMatch(/🔒 <\/span>\s*Unlock\s*<\/span>/);
+    expect(card).not.toContain("Open the scene to unlock");
+    expect(card).not.toContain("🔒 →");
   });
 
   it("5. uses Listen for scene and chapter play, and keeps Pause", () => {

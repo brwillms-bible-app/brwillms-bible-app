@@ -109,8 +109,8 @@ export function TradingCard({
                 <strong className="trade-card-title">{card.title}</strong>
                 <span className="trade-card-locked-scene">{sceneLabel}</span>
                 <span className="trade-card-ref trade-card-unlock-hint">
-                  <span aria-hidden="true">🔒 → </span>
-                  Open the scene to unlock
+                  <span aria-hidden="true">🔒 </span>
+                  Unlock
                 </span>
               </div>
             </Link>

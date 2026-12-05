@@ -1,4 +1,109 @@
 {
-  "_note": "Joshua roster in our own words.",
-  "people": []
+  "_note": "Joshua roster in our own words. References only; no Scripture text. Portraits and art are pending. Dormant until the book is enabled.",
+  "people": [
+    {
+      "id": "joshua",
+      "name": "Joshua",
+      "role": "Moses' assistant who becomes Israel's leader and brings the people into the land.",
+      "firstAppearance": "Joshua 1:1-18",
+      "sceneIds": [
+        "joshua-be-strong-and-courageous",
+        "joshua-crossing-the-jordan",
+        "joshua-twelve-memorial-stones",
+        "joshua-circumcision-at-gilgal",
+        "joshua-commander-of-the-lords-army",
+        "joshua-the-walls-of-jericho",
+        "joshua-achans-sin",
+        "joshua-victory-at-ai",
+        "joshua-covenant-at-mount-ebal",
+        "joshua-the-gibeonite-deception",
+        "joshua-the-sun-stands-still",
+        "joshua-the-land-is-taken",
+        "joshua-calebs-inheritance",
+        "joshua-the-tabernacle-at-shiloh",
+        "joshua-cities-of-refuge",
+        "joshua-not-one-promise-failed",
+        "joshua-the-altar-by-the-jordan",
+        "joshua-joshuas-farewell",
+        "joshua-choose-this-day"
+      ]
+    },
+    {
+      "id": "rahab",
+      "name": "Rahab",
+      "role": "A woman of Jericho who hides the spies because she believes the LORD is God.",
+      "firstAppearance": "Joshua 2:1-24",
+      "sceneIds": [
+        "joshua-rahab-hides-the-spies",
+        "joshua-the-walls-of-jericho"
+      ]
+    },
+    {
+      "id": "the-two-spies",
+      "name": "The two spies",
+      "role": "Men Joshua sends secretly to look over Jericho.",
+      "firstAppearance": "Joshua 2:1-24",
+      "sceneIds": [
+        "joshua-rahab-hides-the-spies"
+      ]
+    },
+    {
+      "id": "the-priests",
+      "name": "The priests",
+      "role": "Levites who carry the ark of the covenant.",
+      "firstAppearance": "Joshua 3:1-17",
+      "sceneIds": [
+        "joshua-crossing-the-jordan",
+        "joshua-twelve-memorial-stones",
+        "joshua-the-walls-of-jericho"
+      ]
+    },
+    {
+      "id": "the-commander-of-the-lords-army",
+      "name": "The commander of the LORD's army",
+      "role": "A heavenly figure who meets Joshua near Jericho.",
+      "firstAppearance": "Joshua 5:13-15",
+      "sceneIds": [
+        "joshua-commander-of-the-lords-army"
+      ]
+    },
+    {
+      "id": "achan",
+      "name": "Achan",
+      "role": "An Israelite who takes forbidden things from Jericho and brings trouble on Israel.",
+      "firstAppearance": "Joshua 7:1-26",
+      "sceneIds": [
+        "joshua-achans-sin"
+      ]
+    },
+    {
+      "id": "the-gibeonites",
+      "name": "The Gibeonites",
+      "role": "Neighbors who trick Israel into a treaty and then serve among them.",
+      "firstAppearance": "Joshua 9:1-27",
+      "sceneIds": [
+        "joshua-the-gibeonite-deception",
+        "joshua-the-sun-stands-still"
+      ]
+    },
+    {
+      "id": "caleb",
+      "name": "Caleb",
+      "role": "One of the faithful spies, who receives Hebron at eighty-five.",
+      "firstAppearance": "Joshua 14:1-15",
+      "sceneIds": [
+        "joshua-calebs-inheritance"
+      ]
+    },
+    {
+      "id": "eleazar",
+      "name": "Eleazar",
+      "role": "The high priest who helps divide the land.",
+      "firstAppearance": "Joshua 14:1-15",
+      "sceneIds": [
+        "joshua-calebs-inheritance",
+        "joshua-not-one-promise-failed"
+      ]
+    }
+  ]
 }

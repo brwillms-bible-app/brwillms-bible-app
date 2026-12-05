@@ -1,6 +1,7 @@
 import john from "@/data/scene-teaching/john.json";
+import joshua from "@/data/scene-teaching/joshua.json";
 
-/** Our own words (commentary), never Scripture. Shown only for books Barry has approved (John first). */
+/** Our own words (commentary), never Scripture. John is live. Joshua is wired and ready, but the book stays disabled until Barry approves a preview. */
 export interface SceneTeaching {
   synopsis: string;
   whyItMatters: string;
@@ -15,6 +16,7 @@ export interface SceneTeaching {
 
 const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
   john: (john as { scenes: Record<string, SceneTeaching> }).scenes,
+  joshua: (joshua as { scenes: Record<string, SceneTeaching> }).scenes,
 };
 
 /** Books whose scenes show the new synopsis, "Why it matters", and recap sections. */

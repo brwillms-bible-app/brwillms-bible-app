@@ -48,6 +48,7 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
           markers={markers}
           areas={areas}
           prominentPlaces={prominentPlaces}
+          crowded
           center={map.center}
           zoom={map.zoom}
           height={380}

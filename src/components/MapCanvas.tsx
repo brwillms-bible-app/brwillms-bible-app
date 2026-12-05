@@ -28,6 +28,8 @@ export const MAP_TIGHT_PADDING = { top: 36, bottom: 52, left: 44, right: 60 };
 export const MAP_TIGHT_MAX_ZOOM = 14;
 /** Pill overlays center on one place at this zoom (or the map's own zoom if tighter). */
 export const MAP_PLACE_FOCUS_ZOOM = 9.5;
+/** Crowded maps keep pins this far apart (the compact tap area is 36px), so neighboring taps never overlap. */
+export const CROWDED_PIN_SPACING = 38;
 /** Popup must sit above pins, labels, route lines, and attribution. */
 export const MAP_POPUP_Z_INDEX = 30;
 /** Raised pins stay below the popup. */
@@ -113,6 +115,11 @@ interface Props {
    * name, but small and quiet (no card), so nothing is hidden and only a few labels stand out.
    */
   prominentPlaces?: string[];
+  /**
+   * Crowded maps (many pins close together): pins get a slightly smaller tap area and are kept at least this
+   * many pixels apart, so tapping the center of one pin always opens that pin and not its neighbor.
+   */
+  crowded?: boolean;
   /** Called when the reader asks to open a region's close-up map. */
   onOpenRegion?: (region: MapRegion) => void;
   center?: [number, number];
@@ -155,7 +162,7 @@ function collapseAttribution(container: HTMLElement) {
 }
 
 /** MapLibre GL JS map with markers and one or more dashed route lines. */
-export function MapCanvas({ markers, path, paths, regions, areas, prominentPlaces, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
+export function MapCanvas({ markers, path, paths, regions, areas, prominentPlaces, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const popupLayer = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
@@ -410,7 +417,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, prominentPlace
         for (const p of markers) {
           const el = document.createElement("button");
           el.type = "button";
-          el.className = `map-pin ${p.kind ?? ""}`;
+          el.className = `map-pin ${p.kind ?? ""}${crowded ? " is-compact" : ""}`;
           if (p.color) el.style.setProperty("--pin", p.color);
           el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name);
           el.setAttribute("aria-expanded", "false");
@@ -519,7 +526,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, prominentPlace
           const canvas = m.getCanvas();
           const frame = { width: canvas.clientWidth, height: canvas.clientHeight };
           const screen = placed.map((item) => m.project([item.lng, item.lat]));
-          const pinOffsets = spreadPinsFully(screen.map((pt) => ({ x: pt.x, y: pt.y })));
+          const pinOffsets = spreadPinsFully(screen.map((pt) => ({ x: pt.x, y: pt.y })), crowded ? CROWDED_PIN_SPACING : undefined);
           const finalPins = screen.map((pt, i) => ({ x: pt.x + pinOffsets[i][0], y: pt.y + pinOffsets[i][1] }));
           placed.forEach((item, i) => item.marker.setOffset(pinOffsets[i]));
           const pinRects = finalPins.map((pt) => ({ left: pt.x - 10, top: pt.y - 10, right: pt.x + 10, bottom: pt.y + 10 }));

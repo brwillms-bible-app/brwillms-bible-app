@@ -55,6 +55,16 @@ describe("Table of Nations is one interactive map", () => {
   });
 });
 
+describe("crowded pins stay individually tappable", () => {
+  it("keeps pins apart and gives each a compact tap area on the Table of Nations", () => {
+    expect(src("src/components/scene/NationsMap.tsx")).toMatch(/^\s*crowded\s*$/m);
+    const canvas = src("src/components/MapCanvas.tsx");
+    expect(canvas).toContain("CROWDED_PIN_SPACING");
+    expect(canvas).toContain("is-compact");
+    expect(src("src/app/globals.css")).toMatch(/\.map-pin\.is-compact\s*\{\s*width:\s*36px/);
+  });
+});
+
 describe("MapCanvas areas layer", () => {
   it("is a generic optional prop, drawn under the basemap names and never tappable", () => {
     const canvas = src("src/components/MapCanvas.tsx");

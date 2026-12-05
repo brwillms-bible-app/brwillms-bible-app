@@ -1301,6 +1301,7 @@ html[data-palette="night"] .pill.stub {
 /* Give the Table of Nations map room: the three lands and thirteen pins need more than the default strip. */
 .nations-map .map-frame { height: clamp(420px, 58vw, 600px) !important; }
 /* Table of Nations: shaded family areas on the interactive map (quiet names under the pins). */
+.map-pin.is-compact { width: 36px; height: 36px; }
 .map-label.is-quiet { font-size: 10.5px; font-weight: 600; background: color-mix(in srgb, var(--card) 78%, transparent); padding: 0 4px; }
 .map-area-label { font-family: Georgia, "Palatino Linotype", Palatino, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; white-space: nowrap; text-shadow: 0 0 3px #fbf4e1, 0 0 3px #fbf4e1, 0 0 6px #fbf4e1; pointer-events: none; }
 .nations-map-legend { margin-top: 12px; }

@@ -1,7 +1,7 @@
 "use client";
 
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { cardsForScene, cardState, type CollectionCard } from "@/lib/cards";
+import { cardsUnlockingOnScene, cardState, type CollectionCard } from "@/lib/cards";
 import { cardsForUnlockRevealDemo } from "@/lib/unlockReveal";
 import {
   DEMO_SHARE_SAMPLE_TEXT,
@@ -30,7 +30,7 @@ function SceneCompletionInner({
   const finishing = useRef(false);
   const cancelReveal = useRef<() => void>(() => {});
   const already = completedSceneIds.includes(sceneId);
-  const related = useMemo(() => cardsForScene(sceneId, bookId), [sceneId, bookId]);
+  const related = useMemo(() => cardsUnlockingOnScene(sceneId, bookId), [sceneId, bookId]);
   const pending = related.filter((card) => cardState(card, completedSceneIds) !== "unlocked");
   const canReflect = Boolean(reflectionPromptFor(sceneId));
 
@@ -73,8 +73,7 @@ function SceneCompletionInner({
     if (!revealDemo.active) return;
     const cards = cardsForUnlockRevealDemo(bookId, sceneId);
     if (cards.length === 0) return;
-    const sceneIds = cards.map((card) => card.sceneId).filter((id): id is string => Boolean(id));
-    recordCompletedScenes(sceneIds);
+    recordCompletedScenes([sceneId]);
     setRevealed(cards);
   }, [revealDemo.active, bookId, sceneId, recordCompletedScenes]);
 

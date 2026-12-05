@@ -77,9 +77,14 @@ describe("Emmaus v1: Garden of Eden, The Fall, East of Eden scenes", () => {
       const cards = cardsForScene(id, "genesis");
       expect(cards.map((c) => c.id).sort()).toEqual([...EXPECTED_CARDS[id]].sort());
       expect(cards.every((c) => isCardUnlockable(c))).toBe(true);
-      expect(cards.every((c) => cardState(c, completed) === "locked")).toBe(true);
+      const earnedHere = cards.filter((c) => !completed.includes(
+        // Promise cards may already be earned from the book's first scene.
+        c.type === "promise" ? "creation-light" : (c.sceneId ?? id),
+      ));
+      // "the-fall" still lists the first-promise card, but that card is already earned on Day One.
+      expect(earnedHere.every((c) => cardState(c, completed) === "locked")).toBe(true);
       const result = completeScene(completed, id, "genesis");
-      expect(result.newlyUnlocked.map((c) => c.id).sort()).toEqual([...EXPECTED_CARDS[id]].sort());
+      expect(result.newlyUnlocked.map((c) => c.id).sort()).toEqual(earnedHere.map((c) => c.id).sort());
       completed = result.completedSceneIds;
       expect(cards.every((c) => cardState(c, completed) === "unlocked")).toBe(true);
       // Every new card shows its painted film-still vignette.
@@ -87,8 +92,8 @@ describe("Emmaus v1: Garden of Eden, The Fall, East of Eden scenes", () => {
     }
     const all = visibleCardsForBook("genesis");
     const counts = collectionCounts(all, completed);
-    // Genesis 1–3 earns 21 of the in-scope cards; later Genesis cards stay locked until played.
-    expect(counts.earned).toBe(21);
+    // Genesis 1–3 earns 27 of the in-scope cards (all eight Genesis promises unlock on Day One).
+    expect(counts.earned).toBe(27);
     expect(counts.comingSoon).toBe(0);
   });
 
@@ -96,11 +101,11 @@ describe("Emmaus v1: Garden of Eden, The Fall, East of Eden scenes", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const four = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 4), listening });
     expect([four.scenesDone, four.scenesTotal, four.cardsTotal]).toEqual([4, V1_SCENE_IDS.length, albumCardCounts([]).total]);
-    expect(four.cardsEarned).toBe(11);
+    expect(four.cardsEarned).toBe(18);
     const garden = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 5), listening });
-    expect([garden.scenesDone, garden.cardsEarned]).toEqual([5, 15]);
+    expect([garden.scenesDone, garden.cardsEarned]).toEqual([5, 22]);
     const v1 = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 7), listening });
-    expect([v1.scenesDone, v1.cardsEarned]).toEqual([7, 21]);
+    expect([v1.scenesDone, v1.cardsEarned]).toEqual([7, 27]);
   });
 
   it("has a reflection prompt for each new scene", () => {

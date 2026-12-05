@@ -1,7 +1,6 @@
 import {
-  cardsForScene,
+  cardsUnlockingOnScene,
   getCollectionCard,
-  isCardUnlockable,
   type CollectionCard,
 } from "@/lib/cards";
 
@@ -58,7 +57,7 @@ export function unlockRevealAnnouncement(cards: { title: string }[]): string {
 /** Cards to show for ?demo=reveal. Collection fallback is a Genesis 1–50 card. Scene pages use that scene's earnable cards. */
 export function cardsForUnlockRevealDemo(bookId: string, sceneId?: string): CollectionCard[] {
   if (sceneId) {
-    const unlockable = cardsForScene(sceneId, bookId).filter((card) => isCardUnlockable(card));
+    const unlockable = cardsUnlockingOnScene(sceneId, bookId);
     if (unlockable.length > 0) return unlockable;
   }
   const fallback = getCollectionCard(DEMO_REVEAL_DEFAULT_CARD_ID);

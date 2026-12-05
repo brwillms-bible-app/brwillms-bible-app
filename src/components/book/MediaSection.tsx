@@ -35,7 +35,7 @@ export function MediaSection({
               <h3>{item.title}</h3>
               <p>{item.blurb}</p>
             </header>
-            {item.kind === "map" && item.mapId === "table-of-nations" ? <NationsMap /> : item.kind === "map" && item.mapId ? <MapPanel map={maps[item.mapId]} mapId={item.mapId} bookSlug={bookSlug} /> : null}
+            {item.kind === "map" && item.mapId === "table-of-nations" ? <NationsMap bookSlug={bookSlug} /> : item.kind === "map" && item.mapId ? <MapPanel map={maps[item.mapId]} mapId={item.mapId} bookSlug={bookSlug} /> : null}
             {item.kind === "map"
               ? (item.routeIds ?? [])
                   .filter((id) => routes[id])

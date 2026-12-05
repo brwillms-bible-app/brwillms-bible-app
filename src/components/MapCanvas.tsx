@@ -5,6 +5,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import type { MapRegion } from "@/lib/content";
 import { placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
 import { mapPinHasPopupContent } from "@/lib/mapPinPopup";
+import { areaCenter, areasToGeoJson, type MapArea } from "@/lib/mapAreas";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
 export const MAP_STYLE_URL = process.env.NEXT_PUBLIC_MAP_STYLE_URL || "https://tiles.openfreemap.org/styles/liberty";
@@ -79,6 +80,8 @@ export interface MapMarker {
   lng: number;
   lat: number;
   kind?: "start" | "end" | "stop";
+  /** Optional pin color (for example a family color); the default pin color is used when omitted. */
+  color?: string;
   /** Short note shown in the pin popup, e.g. "Boats came from here (John 6:23)". */
   note?: string;
   /** Related scenes listed in the pin popup. Omitted pins keep the plain note popup. */
@@ -100,6 +103,16 @@ interface Props {
   paths?: MapRoutePath[];
   /** Optional tappable region labels (e.g. Hill Country of Canaan). */
   regions?: MapRegion[];
+  /**
+   * Optional soft shaded areas drawn under the pins (for example the Genesis 10 lands of Japheth, Ham and
+   * Shem). Not tappable and never drawn over the pins; each area's name is shown subtly in its own color.
+   */
+  areas?: MapArea[];
+  /**
+   * On a crowded map, the 2-3 pins named here get the full name card. Every other pin still shows its
+   * name, but small and quiet (no card), so nothing is hidden and only a few labels stand out.
+   */
+  prominentPlaces?: string[];
   /** Called when the reader asks to open a region's close-up map. */
   onOpenRegion?: (region: MapRegion) => void;
   center?: [number, number];
@@ -142,7 +155,7 @@ function collapseAttribution(container: HTMLElement) {
 }
 
 /** MapLibre GL JS map with markers and one or more dashed route lines. */
-export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
+export function MapCanvas({ markers, path, paths, regions, areas, prominentPlaces, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const popupLayer = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
@@ -209,6 +222,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         const pinPoints = [
           ...markers.map((p) => [p.lng, p.lat] as [number, number]),
           ...(regions ?? []).map((r) => [r.lng, r.lat] as [number, number]),
+          ...(areas ?? []).map((a) => areaCenter(a)),
         ];
         // Close-ups frame their own pins plus any already-clipped in-bounds route
         // (so an arrival line and its end pin stay on screen). A combined glance
@@ -235,6 +249,31 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         if (focusPoints.length !== 1) {
           if (m.loaded()) applyCamera();
           else m.once("load", applyCamera);
+        }
+
+        if (areas?.length) {
+          const addAreas = () => {
+            if (m.getSource("map-areas")) return;
+            m.addSource("map-areas", { type: "geojson", data: areasToGeoJson(areas) });
+            // Under the basemap's own names, so shading never covers labels, pins, or routes.
+            const firstSymbol = m.getStyle()?.layers?.find((layer) => layer.type === "symbol")?.id;
+            m.addLayer(
+              { id: "map-areas-fill", type: "fill", source: "map-areas", paint: { "fill-color": ["get", "color"], "fill-opacity": 0.26 } },
+              firstSymbol,
+            );
+            m.addLayer(
+              {
+                id: "map-areas-line",
+                type: "line",
+                source: "map-areas",
+                layout: { "line-join": "round" },
+                paint: { "line-color": ["get", "color"], "line-width": 1.5, "line-opacity": 0.65, "line-dasharray": [2, 2] },
+              },
+              firstSymbol,
+            );
+          };
+          if (m.isStyleLoaded()) addAreas();
+          else m.once("load", addAreas);
         }
 
         if (drawn.length > 0) {
@@ -352,6 +391,9 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           lab.dataset.selected = selected ? "1" : "";
           lab.classList.toggle("is-selected", selected);
           lab.style.visibility = "visible";
+          // A name revealed by a tap sits above the neighboring pins and names.
+          const labelWrap = lab.parentElement;
+          if (labelWrap) labelWrap.style.zIndex = selected ? String(MAP_PIN_Z_MAX + 1) : "1";
           pinEl.setAttribute("aria-expanded", selected ? "true" : "false");
         };
         const selectPlaced = (marker: import("maplibre-gl").Marker | null) => {
@@ -369,6 +411,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           const el = document.createElement("button");
           el.type = "button";
           el.className = `map-pin ${p.kind ?? ""}`;
+          if (p.color) el.style.setProperty("--pin", p.color);
           el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name);
           el.setAttribute("aria-expanded", "false");
           el.title = p.note ? `${p.name}: ${p.note}` : p.name;
@@ -392,6 +435,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           lab.setAttribute("aria-hidden", "true");
           lab.style.pointerEvents = "none";
           lab.style.visibility = "visible";
+          if (prominentPlaces?.length && !prominentPlaces.includes(p.name)) lab.classList.add("is-quiet");
           if (popup) {
             popup.on("open", () => selectPlaced(marker));
             popup.on("close", () => setLabelSelected(lab, el, false));
@@ -401,6 +445,24 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           const labelMarker = new maplibregl.Marker({ element: label, anchor: "top", offset: [0, 10] }).setLngLat([p.lng, p.lat]).addTo(m);
           label.tabIndex = -1;
           placed.push({ marker, labelMarker, labelEl: lab, el, lng: p.lng, lat: p.lat });
+        }
+
+        // Area names: quiet colored lettering on the shading. Not tappable, below the pins and their names.
+        const areaNames: { el: HTMLElement; lng: number; lat: number }[] = [];
+        for (const area of areas ?? []) {
+          if (!area.name) continue;
+          const el = document.createElement("div");
+          el.className = "map-area-label";
+          el.textContent = area.name;
+          el.style.color = area.color;
+          el.setAttribute("aria-hidden", "true");
+          el.style.pointerEvents = "none";
+          const wrap = wrapMarker(el);
+          wrap.style.zIndex = "0";
+          wrap.style.pointerEvents = "none";
+          const [lng, lat] = areaCenter(area);
+          new maplibregl.Marker({ element: wrap, anchor: "center" }).setLngLat([lng, lat]).addTo(m);
+          areaNames.push({ el, lng, lat });
         }
 
         const regionMarks: {
@@ -483,7 +545,13 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
               bottom: center.y + dy + h / 2,
             };
           });
-          const reserved = [...regionRects, ...controlObstacles(m, canvas)];
+          const areaRects = areaNames.map((item) => {
+            const pt = m.project([item.lng, item.lat]);
+            const w = item.el.offsetWidth || 70;
+            const h = item.el.offsetHeight || 20;
+            return { left: pt.x - w / 2, top: pt.y - h / 2, right: pt.x + w / 2, bottom: pt.y + h / 2 };
+          });
+          const reserved = [...regionRects, ...areaRects, ...controlObstacles(m, canvas)];
           const labelOffsets = placeLabels(
             finalPins,
             placed.map((item) => ({ width: item.labelEl.offsetWidth || 60, height: item.labelEl.offsetHeight || 18 })),

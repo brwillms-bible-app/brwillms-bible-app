@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useId, useState } from "react";
-import { lockedCardAriaLabel, typeLabel, unlockTarget, type CardState, type CollectionCard } from "@/lib/cards";
+import { lockedCardAriaLabel, lockedSceneLabel, typeLabel, unlockTarget, type CardState, type CollectionCard } from "@/lib/cards";
 import { CardFrontArt, CardSilhouette } from "./CardFrontArt";
 
 export function TradingCard({
@@ -34,7 +34,6 @@ export function TradingCard({
   }, [resetNonce]);
   const headingId = useId();
   const canFlip = state === "unlocked";
-  const sceneLabel = sceneTitle ?? card.passageRef;
 
   const flip = () => {
     if (!canFlip) {
@@ -107,7 +106,7 @@ export function TradingCard({
               </div>
               <div className="trade-card-plate">
                 <strong className="trade-card-title">{card.title}</strong>
-                <span className="trade-card-locked-scene">{sceneLabel}</span>
+                <span className="trade-card-locked-scene">{lockedSceneLabel(card)}</span>
                 <span className="trade-card-ref trade-card-unlock-hint">
                   <span aria-hidden="true">🔒 → </span>
                   Open the scene to unlock

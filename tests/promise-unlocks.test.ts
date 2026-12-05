@@ -8,10 +8,13 @@ import {
   isCardUnlockable,
   isCardUnlocked,
   scenesForBook,
+  lockedSceneLabel,
   unlockSceneIdFor,
   unlockTarget,
   type CollectionCard,
 } from "@/lib/cards";
+import fs from "node:fs";
+import path from "node:path";
 
 const FIRST_SCENE: Record<string, string> = {
   genesis: "creation-light",
@@ -84,5 +87,34 @@ describe("promise card unlocks (5 Dec 2026 decision)", () => {
     expect(
       completeScene([], "exodus-israel-in-egypt", "exodus").newlyUnlocked.map((c) => c.id),
     ).not.toContain("promise-i-am-who-i-am");
+  });
+
+  it("names the unlock scene on a locked promise card, and leaves other types on their story scene", () => {
+    const expected: Record<string, string> = {
+      genesis: "Day One: Light Shines",
+      exodus: "The Burning Bush",
+      john: "The Word Became Flesh",
+      leviticus: "Called from the Tent",
+      ruth: "To Moab",
+    };
+    for (const card of promises()) {
+      expect(lockedSceneLabel(card), card.id).toBe(expected[card.bookId]);
+    }
+    const cain = allCollectionCards().find((card) => card.id === "char-cain")!;
+    expect(lockedSceneLabel(cain)).toBe("Cain and Abel");
+    const fruit = allCollectionCards().find((card) => card.id === "moment-the-fruit-is-taken")!;
+    expect(lockedSceneLabel(fruit)).toBe("The Fall");
+  });
+
+  it("keeps the locked-hint wording and still opens the story scene after a promise card is earned", () => {
+    const cardSrc = fs.readFileSync(path.join(__dirname, "../src/components/collection/TradingCard.tsx"), "utf8");
+    const clientSrc = fs.readFileSync(path.join(__dirname, "../src/components/collection/CollectionClient.tsx"), "utf8");
+    expect(cardSrc).toContain("Open the scene to unlock");
+    expect(cardSrc).toContain("{lockedSceneLabel(card)}");
+    expect(clientSrc).toContain("function sceneMeta");
+    expect(clientSrc).toContain("sceneForCard(card)");
+    const first = promises().find((card) => card.id === "promise-the-first-promise")!;
+    expect(first.sceneId).toBe("the-fall");
+    expect(unlockSceneIdFor(first)).toBe("creation-light");
   });
 });

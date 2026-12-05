@@ -596,3 +596,16 @@ export function lockedCardAriaLabel(card: CollectionCard, target: UnlockTarget =
   if (target.kind === "coming-soon") return `${card.title}. Coming soon.`;
   return `Locked: ${card.title}. Go to ${target.label} to unlock`;
 }
+
+/** Scene name on a locked album card. Promise cards name the scene that unlocks them. */
+export function lockedSceneLabel(
+  card: CollectionCard,
+  scenes: BookSceneEntry[] = scenesForBook(card.bookId),
+): string {
+  if (card.type === "promise") {
+    const target = unlockTarget(card, scenes);
+    if (target.kind === "route") return target.label;
+  }
+  const scene = sceneForCard(card, scenes);
+  return scene?.title ?? card.passageRef;
+}

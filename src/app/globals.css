@@ -3155,6 +3155,15 @@ html[data-theme="night"] .dash-meter-fill { background: linear-gradient(90deg, #
 html[data-theme="night"] .dash-links a { background: #16110c; border-color: #3a3026; }
 html[data-theme="night"] .dash-links a:hover { border-color: #9dc0be; }
 
+/* Home dashboard hardcodes clay rust/teal/gold. If Night Sky leaks onto Home
+   (or is used there), retint the stats the same way night mode does. */
+html[data-palette="night"] .dash-eyebrow { color: #9dc0be; }
+html[data-palette="night"] .dash-stat-value { color: #e0b080; }
+html[data-palette="night"] .dash-stat:nth-child(2) .dash-stat-value { color: #9dc0be; }
+html[data-palette="night"] .dash-stat:nth-child(3) .dash-stat-value { color: #c9a24a; }
+html[data-palette="night"] .dash-meter { background: #2a3350; }
+html[data-palette="night"] .dash-meter-fill { background: linear-gradient(90deg, #9dc0be, #c9a24a); }
+
 /* ---------- Phone-style on/off switch (Narration, Night mode) ---------- */
 .settings-switches { display: grid; gap: 4px; }
 .toggle-row {

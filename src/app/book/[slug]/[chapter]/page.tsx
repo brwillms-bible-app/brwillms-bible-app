@@ -3,6 +3,8 @@ import { BackButton } from "@/components/BackButton";
 import { BsbTextNotes } from "@/components/scripture/BsbTextNote";
 import { notFound } from "next/navigation";
 import { getBookIndex } from "@/lib/books";
+import { SetPalette } from "@/components/SetPalette";
+import { paletteForBookSlug } from "@/lib/palette";
 import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { ChapterScripture } from "@/components/ChapterScripture";
 import { RecordLastScene } from "@/components/RecordLastScene";
@@ -52,6 +54,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
 
   return (
     <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug}>
+      <SetPalette palette={paletteForBookSlug(book.slug)} />
       <RecordLastScene bookSlug={book.slug} chapter={n} />
       <SetWalkingThrough bookName={index.name} />
       <BackButton href={hub} label={book.name} />

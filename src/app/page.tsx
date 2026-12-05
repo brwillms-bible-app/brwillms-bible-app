@@ -8,6 +8,8 @@ import { SceneStatusCard } from "@/components/SceneStatusCard";
 import { OtBookSynopses } from "@/components/OtBookSynopses";
 import { NtBookSynopses } from "@/components/NtBookSynopses";
 import { parseCarouselLabelStyle } from "@/lib/carouselLabel";
+import { SetPalette } from "@/components/SetPalette";
+import { DEFAULT_PALETTE } from "@/lib/palette";
 
 export default async function Home({
   searchParams,
@@ -19,6 +21,7 @@ export default async function Home({
   const labelStyle = parseCarouselLabelStyle(Array.isArray(raw) ? raw[0] : raw);
   return (
     <div className="home">
+      <SetPalette palette={DEFAULT_PALETTE} />
       <section className="hero">
         <h1 className="hero-brand">Emmaus</h1>
         <p className="hero-tagline">A Journey with God</p>

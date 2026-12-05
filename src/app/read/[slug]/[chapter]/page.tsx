@@ -10,6 +10,8 @@ import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
 import { finishedChapterLabel } from "@/lib/readingPlans";
 import { ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
+import { SetPalette } from "@/components/SetPalette";
+import { paletteForBookSlug } from "@/lib/palette";
 
 export const dynamic = "force-dynamic";
 
@@ -42,7 +44,8 @@ export default async function PlainChapterPage({
   const heading = passageLabel(book.name, n);
 
   return (
-    <><RecordLastScene bookSlug={book.slug} chapter={n} href={`/read/${book.slug}/${n}`} />
+    <><SetPalette palette={paletteForBookSlug(book.slug)} />
+    <RecordLastScene bookSlug={book.slug} chapter={n} href={`/read/${book.slug}/${n}`} />
     <div className="chapter-page read-page" data-testid="plain-chapter-page" data-book={book.slug} data-chapter={n}>
       <BackButton href="/plans" label="Reading plans" />
       <header className="chapter-head">

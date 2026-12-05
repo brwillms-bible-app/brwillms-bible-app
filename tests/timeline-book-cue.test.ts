@@ -28,9 +28,10 @@ describe("whole-Bible timeline book-row affordance", () => {
     expect(page).not.toMatch(/<h2[^>]*bible-era-book-summary/);
   });
 
-  it("does not change expand, scene, or book-page behavior", () => {
+  it("keeps books collapsed and does not change scene or book-page behavior", () => {
     const page = src("src/components/timeline/BibleTimelineView.tsx");
-    expect(page).toContain("open={book.scenes.length <= 8}");
+    // Books start collapsed (Ruth fix); the row still expands natively on tap.
+    expect(page).not.toContain("open={book.scenes.length");
     expect(page).toContain('href={`/scene/${s.id}`}');
     expect(page).toContain('href={`/book/${book.slug}`}');
     expect(page).toContain("Open {book.name}");

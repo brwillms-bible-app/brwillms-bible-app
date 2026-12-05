@@ -51,7 +51,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
   const hub = `/book/${book.slug}`;
 
   return (
-    <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug}>
+    <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug} data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}>
       <RecordLastScene bookSlug={book.slug} chapter={n} />
       <SetWalkingThrough bookName={index.name} />
       <BackButton href={hub} label={book.name} />

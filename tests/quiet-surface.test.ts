@@ -87,14 +87,16 @@ describe("GB-68 per-scene journal line", () => {
 });
 
 describe("GB-70 playback speed chip", () => {
-  it("cycles 0.75×, 1×, 1.25× and 1.5× with a remembered, named control", () => {
-    expect([...PLAYBACK_SPEEDS]).toEqual([0.75, 1, 1.25, 1.5]);
+  it("cycles 0.75×, 1×, 1.25×, 1.5× and 2× with a remembered, named control", () => {
+    expect([...PLAYBACK_SPEEDS]).toEqual([0.75, 1, 1.25, 1.5, 2]);
     expect(parsePlaybackSpeed("1.25")).toBe(1.25);
-    expect(parsePlaybackSpeed("2")).toBe(1);
+    expect(parsePlaybackSpeed("2")).toBe(2);
+    expect(parsePlaybackSpeed("3")).toBe(1);
     expect(nextPlaybackSpeed(0.75)).toBe(1);
     expect(nextPlaybackSpeed(1)).toBe(1.25);
     expect(nextPlaybackSpeed(1.25)).toBe(1.5);
-    expect(nextPlaybackSpeed(1.5)).toBe(0.75);
+    expect(nextPlaybackSpeed(1.5)).toBe(2);
+    expect(nextPlaybackSpeed(2)).toBe(0.75);
     expect(formatPlaybackSpeed(1)).toBe("1×");
     expect(formatPlaybackSpeed(1.25)).toBe("1.25×");
     expect(playbackSpeedLabel(1)).toBe("Playback speed, 1 times");

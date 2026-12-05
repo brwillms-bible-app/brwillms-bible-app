@@ -4,6 +4,8 @@ import { useEffect } from "react";
 import { bookSlugForSceneId } from "@/lib/activeBook";
 import { writeLastPosition, writeLastScene } from "@/lib/continueProgress";
 import { recordRecentBook } from "@/lib/recentBooks";
+import { containerScrollTopFor, pickVisibleVerse } from "@/lib/speech/readerScroll";
+import { scrollParentOf } from "@/lib/speech/readAlongFollow";
 
 function verseFromHash(): number | undefined {
   const match = /^#v(\d+)$/.exec(window.location.hash);
@@ -17,7 +19,23 @@ function scrollToHashVerse() {
   if (!match) return;
   const verse = match[1];
   const el = document.getElementById(`v${verse}`) ?? document.querySelector(`[data-verse="${verse}"]`);
-  if (el instanceof HTMLElement) el.scrollIntoView({ block: "start", behavior: "auto" });
+  if (!(el instanceof HTMLElement)) return;
+  // Fixed-viewport chapter reader: the text scrolls inside .reader-scroll and the window must not move
+  // (scrollIntoView would also nudge the page on iOS). Place the verse inside that container instead.
+  const parent = scrollParentOf(el);
+  if (parent !== "window" && parent.classList.contains("reader-scroll")) {
+    const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+    const top = containerScrollTopFor({
+      containerTop: parent.getBoundingClientRect().top,
+      containerScrollTop: parent.scrollTop,
+      elementTop: el.getBoundingClientRect().top,
+      margin,
+      max: parent.scrollHeight - parent.clientHeight,
+    });
+    parent.scrollTo({ top, behavior: "auto" });
+    return;
+  }
+  el.scrollIntoView({ block: "start", behavior: "auto" });
 }
 
 function visibleOrActiveVerse(): number | undefined {
@@ -27,22 +45,19 @@ function visibleOrActiveVerse(): number | undefined {
 
   const nodes = Array.from(document.querySelectorAll<HTMLElement>("li[data-verse], li[id^='v']"));
   if (nodes.length === 0) return undefined;
-  const root = nodes[0].closest(".speech-verses");
-  const rootBox = root instanceof HTMLElement ? root.getBoundingClientRect() : { top: 0, height: window.innerHeight };
-  const target = rootBox.top + Math.min(120, Math.max(32, rootBox.height * 0.2));
-  let best: { verse: number; dist: number } | undefined;
-  for (const node of nodes) {
+  // The box the reader is looking through: the reader's own scroll container (fixed-viewport chapter
+  // reader or a scene page's inner scroller), otherwise the window.
+  const scroller = scrollParentOf(nodes[0]);
+  const box =
+    scroller === "window"
+      ? { top: 0, bottom: window.innerHeight }
+      : { top: scroller.getBoundingClientRect().top, bottom: scroller.getBoundingClientRect().bottom };
+  const rows = nodes.map((node) => {
     const raw = node.getAttribute("data-verse") || (node.id.startsWith("v") ? node.id.slice(1) : "");
-    const verse = Number(raw);
-    if (!Number.isInteger(verse) || verse < 1) continue;
-    const box = node.getBoundingClientRect();
-    if (box.bottom < rootBox.top || box.top > (root instanceof HTMLElement ? rootBox.top + rootBox.height : window.innerHeight)) {
-      continue;
-    }
-    const dist = Math.abs(box.top - target);
-    if (!best || dist < best.dist) best = { verse, dist };
-  }
-  return best?.verse;
+    const rect = node.getBoundingClientRect();
+    return { verse: Number(raw), top: rect.top, bottom: rect.bottom };
+  });
+  return pickVisibleVerse(rows, box);
 }
 
 /** Records the open scene or chapter, and the verse in view, in pba.lastScene.v1 so home and relaunch can Continue there. */
@@ -126,7 +141,7 @@ export function RecordLastScene({
     });
     window.addEventListener("scroll", onScrollOrChange, { passive: true });
     window.addEventListener("hashchange", scrollToHashVerse);
-    const port = document.querySelector(".speech-verses");
+    const port = document.querySelector(".reader-scroll") ?? document.querySelector(".speech-verses");
     port?.addEventListener("scroll", onScrollOrChange, { passive: true });
 
     return () => {

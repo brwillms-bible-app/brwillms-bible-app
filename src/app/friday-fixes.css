@@ -650,91 +650,189 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
   font-size: 0.78rem;
 }
 
-/* ---------- Resume listen bar: "Listen from verse N" above the resume verse (chapter reader) ----------
-   Its own reserved row: element above, 24px gap, 44px bar, 16px gap, verse N. Transparent, scrolls with the
-   page (not sticky, not fixed), so it never covers verse text, art or the bottom Previous/Next bar. */
-.chapter-page .speech-verses li.resume-listen-row {
-  list-style: none;
-  margin: 24px 0 16px;
-  padding: 0;
-  color: var(--ink);
-}
-/* Bring the bar, not just the verse, into view when the #vN link scrolls here (24 + 44 + 16 + a little air). */
-.chapter-page .speech-verses li[data-resume-verse] { scroll-margin-top: 104px; }
-.resume-listen-bar {
-  --resume-gold: #a07a1e; /* gold deep enough to read on parchment (3.8:1) */
-  height: 44px;
+/* ---------- Chapter reader: stationary play bar + fixed-viewport reading window ----------
+   The bar (play/pause + 1x/1.25x/1.5x/2x) sits above the text and never moves. On screens at least 560px tall the
+   reader is a fixed viewport: the page does not scroll, only .reader-scroll does, so the bar and the reading window keep
+   the same screen position during read-along. Shorter screens (phone landscape) keep normal page scroll and the bar docks
+   to the top edge instead (sticky). Chapters with no audio are untouched (no data-reader attribute). */
+.reader-bar {
+  --reader-gold: #a07a1e; /* deep enough gold to read on parchment (3.8:1) */
+  display: flex;
+  align-items: center;
+  gap: 6px;
   box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  background: transparent;
-  border: 1px solid var(--accent2, #2f6f6a);
-  border-radius: 12px;
-  animation: resume-bar-enter 300ms ease-out both;
-}
-html[data-theme="night"] .resume-listen-bar { --resume-gold: #c9a24a; }
-.resume-listen-btn {
-  appearance: none;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-  padding: 0 14px 0 8px;
-  border: 0;
-  border-radius: 11px;
-  background: transparent;
+  min-height: 60px;
+  margin: 0 0 12px;
+  padding: 6px 6px 6px 8px;
+  background: var(--panel);
+  border: 2px solid var(--accent2, #2f6f6a);
+  border-radius: 14px;
   color: var(--ink);
+  animation: reader-bar-enter 300ms ease-out both;
+}
+html[data-theme="night"] .reader-bar { --reader-gold: #c9a24a; }
+.reader-bar-play {
+  appearance: none;
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 4px 0 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
   font: inherit;
   text-align: left;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-.resume-listen-btn:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 2px;
-}
-.resume-listen-icon {
+.reader-bar-play:focus-visible,
+.reader-bar-speed:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.reader-bar-icon {
   flex: 0 0 auto;
-  width: 30px;
-  height: 30px;
+  width: 40px;
+  height: 40px;
   display: grid;
   place-items: center;
   border-radius: 50%;
-  color: var(--resume-gold);
-  animation: resume-icon-pulse 800ms ease-out 300ms 1 both;
+  color: var(--reader-gold);
+  animation: reader-icon-pulse 800ms ease-out 300ms 1 both;
 }
-.resume-listen-label {
-  flex: 1 1 auto;
-  min-width: 0;
-  font-size: 0.95rem;
-  font-weight: 700;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.resume-listen-time {
-  flex: 0 0 auto;
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--text-secondary, var(--muted));
+.reader-bar-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.reader-bar-label { font-size: 0.95rem; font-weight: 700; overflow-wrap: anywhere; }
+.reader-bar-sub { font-size: 0.78rem; font-weight: 700; color: var(--text-secondary, var(--muted)); font-variant-numeric: tabular-nums; }
+.reader-bar-speeds { flex: 0 0 auto; display: flex; gap: 2px; }
+.reader-bar-speed {
+  appearance: none;
+  min-width: 34px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 4px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
   font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
-@keyframes resume-bar-enter {
+.reader-bar-speed[aria-pressed="true"] {
+  background: var(--accent2, #2f6f6a);
+  color: var(--panel-input, #fffaf0);
+  border-color: var(--accent2, #2f6f6a);
+}
+html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510; }
+@keyframes reader-bar-enter {
   from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: translateY(0); }
 }
-@keyframes resume-bar-fade {
+@keyframes reader-bar-fade {
   from { opacity: 0; }
   to { opacity: 1; }
 }
 /* One soft gold ring around the play icon, once. */
-@keyframes resume-icon-pulse {
+@keyframes reader-icon-pulse {
   0% { box-shadow: 0 0 0 0 color-mix(in srgb, #c9a24a 60%, transparent); }
   100% { box-shadow: 0 0 0 12px color-mix(in srgb, #c9a24a 0%, transparent); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .resume-listen-bar { animation: resume-bar-fade 300ms ease-out both; }
-  .resume-listen-icon { animation: none; }
+  .reader-bar { animation: reader-bar-fade 300ms ease-out both; }
+  .reader-icon, .reader-bar-icon { animation: none; }
+}
+.reader-footnote { margin: 12px 0 4px; font-size: 0.8rem; color: var(--muted); }
+.reader-scroll:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 8px; }
+
+/* Short screens (phone landscape): the page scrolls as before; the bar docks to the top edge. */
+@media (max-height: 559px) {
+  .reader-bar { position: sticky; top: 0; z-index: var(--z-sticky); }
+  .chapter-page .speech-verses li[id^="v"] { scroll-margin-top: 84px; }
+}
+
+/* Fixed viewport reader (>= 560px tall). */
+@media (min-height: 560px) {
+  html:has(.chapter-page[data-reader="fixed"]) {
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  body:has(.chapter-page[data-reader="fixed"]) {
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  body:has(.chapter-page[data-reader="fixed"]) > .topbar { flex: 0 0 auto; }
+  body:has(.chapter-page[data-reader="fixed"]) > .footer { display: none; }
+  body:has(.chapter-page[data-reader="fixed"]) > main {
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 8px;
+    padding-bottom: 0;
+  }
+  .chapter-page[data-reader="fixed"] {
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 12px;
+  }
+  .chapter-page:where([data-reader="fixed"]) { padding-bottom: 0; }
+  .chapter-page[data-reader="fixed"] > .back-btn { grid-column: 1; grid-row: 1; margin: 0; }
+  .chapter-page[data-reader="fixed"] > .chapter-head { grid-column: 2; grid-row: 1; margin: 0; min-width: 0; }
+  .chapter-page[data-reader="fixed"] > .chapter-head h1 { margin: 0; font-size: 1.4rem; line-height: 1.15; }
+  .chapter-page[data-reader="fixed"] > .scripture-text {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    margin: 8px 0;
+    padding: 12px 14px 10px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 42rem;
+    align-self: stretch;
+  }
+  .chapter-page[data-reader="fixed"] .scripture-text .journey-listen.reader-top-listen { margin: 0; }
+  .chapter-page[data-reader="fixed"] .reader-top-listen .journey-listen-btn,
+  .chapter-page[data-reader="fixed"] .reader-top-listen .playback-speed-chip { display: none; }
+  .chapter-page[data-reader="fixed"] .reader-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    /* Containing block for absolutely-positioned verse helpers (sr-only text), so they are clipped here and never grow the page. */
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-top: 24px;
+    padding-right: 4px;
+  }
+  .chapter-page[data-reader="fixed"] > .story-step-nav {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    position: static;
+    margin: 0;
+    padding: 8px 0 calc(8px + env(safe-area-inset-bottom, 0px));
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    max-width: 42rem;
+  }
 }

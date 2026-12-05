@@ -10,7 +10,7 @@ import {
   type PlaybackSpeed,
 } from "@/lib/playbackSpeed";
 
-export function usePlaybackSpeed(): [PlaybackSpeed, () => void] {
+export function usePlaybackSpeed(): [PlaybackSpeed, () => void, (next: PlaybackSpeed) => void] {
   const [speed, setSpeed] = useState<PlaybackSpeed>(1);
 
   useEffect(() => {
@@ -23,7 +23,12 @@ export function usePlaybackSpeed(): [PlaybackSpeed, () => void] {
     writePlaybackSpeed(next);
   };
 
-  return [speed, cycle];
+  const choose = (next: PlaybackSpeed) => {
+    setSpeed(next);
+    writePlaybackSpeed(next);
+  };
+
+  return [speed, cycle, choose];
 }
 
 export function PlaybackSpeedChip({

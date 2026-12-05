@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import { ChapterNarration } from "@/components/ChapterNarration";
 import { JourneyListenButton } from "@/components/JourneyListenButton";
 import { ScripturePane } from "@/components/scripture/ScripturePane";
@@ -31,7 +32,23 @@ export function ChapterScripture({
   const settings = useAppSettings();
   const reference = `${book} ${chapter}`;
   const speakerSegments = audio?.segments ?? segments;
-  if (audio && audio.measuredTimings && settings.translation === "bsb" && settings.narration) {
+  const hasReaderBar = Boolean(audio && audio.measuredTimings && settings.translation === "bsb" && settings.narration);
+  // The server marks chapters that have audio data-reader="fixed" (so first paint is already the fixed reader).
+  // If narration is off or another translation is chosen there is no bar, so fall back to the normal page.
+  useEffect(() => {
+    const page = document.querySelector(".chapter-page[data-reader]");
+    if (page) page.setAttribute("data-reader", hasReaderBar ? "fixed" : "scroll");
+    if (!hasReaderBar) return;
+    // Fixed reader: the page itself never scrolls. A native #hash jump or focus() can still nudge the viewport of an
+    // overflow:hidden page, so put it back; only the .reader-scroll window moves.
+    const reset = () => {
+      const fixed = document.querySelector('.chapter-page[data-reader="fixed"]');
+      if (fixed && window.scrollY !== 0 && window.matchMedia("(min-height: 560px)").matches) window.scrollTo(0, 0);
+    };
+    window.addEventListener("scroll", reset, { passive: true });
+    return () => window.removeEventListener("scroll", reset);
+  }, [hasReaderBar]);
+  if (hasReaderBar && audio && audio.measuredTimings) {
     return (
       <>
         <ChapterNarration
@@ -43,8 +60,8 @@ export function ChapterScripture({
           segments={audio.segments}
           measuredTimings={audio.measuredTimings}
           redLetterSpeakers={DIVINE_SPEAKERS}
+          footer={<BsbPublicDomainNote />}
         />
-        <BsbPublicDomainNote />
       </>
     );
   }

@@ -20,7 +20,7 @@ import {
 function collectChromeBoxes(): Array<{ top: number; bottom: number }> {
   const boxes: Array<{ top: number; bottom: number }> = [];
   const nodes = document.querySelectorAll(
-    "header, .topbar, .story-step-nav, .scene-pin-nav, .hub-sticky-stack, .scene-listen-top, .journey-listen, .hub-bottom-tabs, .follow-along-pill",
+    "header, .topbar, .story-step-nav, .scene-pin-nav, .reader-bar, .hub-sticky-stack, .scene-listen-top, .journey-listen, .hub-bottom-tabs, .follow-along-pill",
   );
   nodes.forEach((node) => {
     if (!(node instanceof HTMLElement)) return;

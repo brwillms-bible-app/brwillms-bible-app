@@ -486,7 +486,7 @@ html[data-theme="night"] .trade-card-locked-scene { color: #5a4a3c; opacity: 1; 
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 
-/* Unlock hint reads as one line of text: "🔒 → Open the scene to unlock". */
+/* Unlock hint reads as one line of text: "🔒 Unlock". */
 .trade-card-unlock-hint > span { display: inline; }
 
 /* Card-earned popup: the banner never runs under the close button. */

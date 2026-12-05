@@ -48,10 +48,10 @@ describe("tappable locked cards", () => {
     expect(withSource.length).toBeGreaterThan(0);
     expect(comingSoon.length).toBeGreaterThan(0);
     expect(lockedCardAriaLabel(cards.find((c) => c.id === "char-cain")!)).toBe(
-      "Locked: Cain. Go to Cain and Abel to unlock",
+      "Unlock: open Cain and Abel. Cain",
     );
     expect(lockedCardAriaLabel(cards.find((c) => c.id === "char-abel")!)).toBe(
-      "Locked: Abel. Go to Cain and Abel to unlock",
+      "Unlock: open Cain and Abel. Abel",
     );
   });
 
@@ -59,7 +59,7 @@ describe("tappable locked cards", () => {
     const component = fs.readFileSync(path.join(root, "src/components/collection/TradingCard.tsx"), "utf8");
     const client = fs.readFileSync(path.join(root, "src/components/collection/CollectionClient.tsx"), "utf8");
     expect(component).toContain("lockedCardAriaLabel");
-    expect(component).toMatch(/🔒 → <\/span>\s*Open the scene to unlock\s*<\/span>/);
+    expect(component).toMatch(/🔒 <\/span>\s*Unlock\s*<\/span>/);
     expect(component).not.toContain("Unlock in:");
     expect(component).toContain("locked-card-link-");
     expect(component).toContain("coming-soon-card-");

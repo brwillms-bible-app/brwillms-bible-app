@@ -22,18 +22,25 @@ import { cardsForUnlockRevealDemo } from "@/lib/unlockReveal";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { FavoriteVerses } from "@/components/collection/FavoriteVerses";
 import { CollectionFamilyTree } from "@/components/collection/CollectionFamilyTree";
+import { CollectionExplore, type ExploreView } from "@/components/collection/CollectionExplore";
 import { MyReflections } from "./MyReflections";
 import { readAllReflections } from "@/lib/reflectionStorage";
 import { type SavedReflection } from "@/lib/reflections";
 import { readActiveBook } from "@/lib/activeBook";
 import { bookSlug, localDateStamp, readReadingPlan, resolveTodayReading } from "@/lib/readingPlans";
 
-type CollectionSection = "cards" | "favorites" | "family-tree";
+type CollectionSection = "cards" | "favorites" | "family-tree" | "explore";
 
 function sectionFromSearch(raw: string | null): CollectionSection {
-  if (raw === "favorites" || raw === "family-tree") return raw;
+  if (raw === "favorites" || raw === "family-tree" || raw === "explore") return raw;
   return "cards";
 }
+
+function exploreViewFromSearch(raw: string | null): ExploreView {
+  if (raw === "maps" || raw === "timeline" || raw === "portraits" || raw === "genealogy") return raw;
+  return "home";
+}
+
 
 function sceneMeta(card: CollectionCard) {
   const scene = sceneForCard(card);
@@ -94,6 +101,7 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
   const router = useRouter();
   const pathname = usePathname();
   const section = sectionFromSearch(searchParams.get("tab"));
+  const exploreView = exploreViewFromSearch(searchParams.get("view"));
   const { completedSceneIds, ready, reset, recordCompletedScenes, showDevTools, revealDemo } = useCollectionProgress(bookId);
   const cards = useMemo(() => visibleCardsForBook(bookId), [bookId]);
   const scenes = useMemo(() => scenesForBook(bookId), [bookId]);
@@ -159,6 +167,16 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
     const params = new URLSearchParams(searchParams.toString());
     if (next === "cards") params.delete("tab");
     else params.set("tab", next);
+    if (next !== "explore") params.delete("view");
+    const query = params.toString();
+    router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+  };
+
+  const setExploreView = (next: ExploreView) => {
+    const params = new URLSearchParams(searchParams.toString());
+    params.set("tab", "explore");
+    if (next === "home") params.delete("view");
+    else params.set("view", next);
     const query = params.toString();
     router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
   };
@@ -203,6 +221,7 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
           { id: "cards", label: "Cards" },
           { id: "favorites", label: "Favorite verses" },
           { id: "family-tree", label: "Family Tree" },
+          { id: "explore", label: "Explore" },
         ] as const).map((item) => (
           <button
             key={item.id}
@@ -293,6 +312,17 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
       {section === "family-tree" ? (
         <div role="tabpanel" id="collection-panel-family-tree" aria-labelledby="collection-tab-family-tree" data-testid="collection-panel-family-tree">
           <CollectionFamilyTree completedSceneIds={completedSceneIds} />
+        </div>
+      ) : null}
+
+      {section === "explore" ? (
+        <div role="tabpanel" id="collection-panel-explore" aria-labelledby="collection-tab-explore">
+          <CollectionExplore
+            view={exploreView}
+            completedSceneIds={completedSceneIds}
+            onViewChange={setExploreView}
+            onOpenFamilyTree={() => setSection("family-tree")}
+          />
         </div>
       ) : null}
 

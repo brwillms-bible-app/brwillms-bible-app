@@ -462,6 +462,9 @@ const BOOK_FEATURED: Record<string, string> = {
   john: "the-word-became-flesh",
 };
 
+/** Books whose cast list is intro portraits only (no scenes to filter by). */
+const INTRO_ONLY_CAST_BOOKS = new Set(["luke"]);
+
 export function applyV1ScopeToBook(book: BookIndex): BookIndex {
   const scenes = visibleBookScenes(book.scenes);
   const sceneIds = new Set(scenes.map((scene) => scene.id));
@@ -473,8 +476,14 @@ export function applyV1ScopeToBook(book: BookIndex): BookIndex {
   const discussions: DiscussionPrompt[] = book.discussions.filter(
     (prompt) => !prompt.sceneId || sceneIds.has(prompt.sceneId),
   );
+  // Luke has no earnable scenes yet, so its roster (intro portraits, sceneIds: []) is kept as is.
+  const keepSceneLessCast = INTRO_ONLY_CAST_BOOKS.has(book.slug);
   const cast: CastPerson[] = book.cast
-    .filter((person) => person.sceneIds.some((id) => sceneIds.has(id)))
+    .filter((person) =>
+      keepSceneLessCast && person.sceneIds.length === 0
+        ? true
+        : person.sceneIds.some((id) => sceneIds.has(id)),
+    )
     .map((person) => ({
       ...person,
       sceneIds: person.sceneIds.filter((id) => sceneIds.has(id)),

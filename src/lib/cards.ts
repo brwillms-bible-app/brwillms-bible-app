@@ -1,5 +1,6 @@
 import genesisCards from "@/data/cards/genesis.json";
 import johnCards from "@/data/cards/john.json";
+import lukeCards from "@/data/cards/luke.json";
 import { getRawBookIndex, type BookSceneEntry } from "@/lib/books";
 import { COLLECTION_BOOK_ORDER, isCardInV1Scope, scopeLabelForBook } from "@/lib/v1Scope";
 import { findBook } from "@/lib/bible/books";
@@ -30,6 +31,8 @@ export interface CollectionCard {
   /** Optional realistic portrait path. When set, used on the card front. */
   portrait?: string;
   portraitPosition?: string;
+  /** Intro portrait that is always shown revealed (no scene to earn it from), e.g. Luke's cast. */
+  revealed?: boolean;
 }
 
 /** 5:7 painted scene vignettes for card fronts. Cards without a file stay on the Art coming placeholder. */
@@ -227,6 +230,7 @@ interface CardFile {
 const files: Record<string, CardFile> = {
   genesis: genesisCards as CardFile,
   john: johnCards as CardFile,
+  luke: lukeCards as CardFile,
   ...Object.fromEntries(OT_REGISTRY.map((b) => [b.slug, b.cards as CardFile])),
 };
 
@@ -325,6 +329,7 @@ export function cardState(
   completedSceneIds: readonly string[],
   scenes: BookSceneEntry[] = scenesForBook(card.bookId),
 ): CardState {
+  if (card.revealed) return "unlocked";
   if (isCardComingSoon(card, scenes) || !isCardUnlockable(card, scenes)) return "coming-soon";
   return isCardUnlocked(card, completedSceneIds, scenes) ? "unlocked" : "locked";
 }

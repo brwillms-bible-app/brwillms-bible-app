@@ -1,6 +1,105 @@
 {
-  "_note": "Deuteronomy collectible cards. Set `portrait` on a card for its 5:7 front image.",
+  "_note": "Deuteronomy collectible cards. Set `portrait` on a card for its 5:7 front image. The seven character cards come from restore-deuteronomy-art (8517593); the three group cards (Levitical Priests, Elders of Israel, New Generation) carry a characterId so they show in the cast list. Deuteronomy stays hidden until its index sets enabled: true.",
   "bookId": "deuteronomy",
   "bookName": "Deuteronomy",
-  "cards": []
+  "cards": [
+    {
+      "id": "char-moses",
+      "title": "Moses",
+      "type": "character",
+      "bookId": "deuteronomy",
+      "sceneId": "the-death-of-moses",
+      "passageRef": "Deuteronomy 34:5",
+      "blurb": "The servant of the LORD, who speaks these words on the plains of Moab and then views the land he will not enter.",
+      "keyMoment": "So Moses the servant of the LORD died there in the land of Moab, as the LORD had said (Deuteronomy 34:5).",
+      "era": "Plains of Moab",
+      "portrait": "/art/vignettes/exodus/char-moses.jpg",
+      "characterId": "moses",
+      "portraitPosition": "50% 22%"
+    },
+    {
+      "id": "char-joshua",
+      "title": "Joshua",
+      "type": "character",
+      "bookId": "deuteronomy",
+      "sceneId": "joshua-commissioned",
+      "passageRef": "Deuteronomy 31:7",
+      "blurb": "Son of Nun, called to be strong and courageous and to bring Israel into the land after Moses.",
+      "keyMoment": "Moses summons Joshua and tells him, in the sight of all Israel, to be strong and courageous (Deuteronomy 31:7).",
+      "era": "Plains of Moab",
+      "portrait": "/art/vignettes/exodus/char-joshua.jpg",
+      "characterId": "joshua",
+      "portraitPosition": "50% 22%"
+    },
+    {
+      "id": "char-caleb",
+      "title": "Caleb",
+      "type": "character",
+      "bookId": "deuteronomy",
+      "sceneId": "leaders-and-spies",
+      "passageRef": "Deuteronomy 1:36",
+      "blurb": "The spy who followed the LORD fully, and who will see the land his feet walked on.",
+      "keyMoment": "Caleb son of Jephunneh will see it, and I will give him and his descendants the land on which he has set foot, because he followed the LORD wholeheartedly (Deuteronomy 1:36).",
+      "era": "Plains of Moab",
+      "portrait": "/art/vignettes/numbers/char-caleb.jpg",
+      "characterId": "caleb",
+      "portraitPosition": "50% 22%"
+    },
+    {
+      "id": "char-aaron",
+      "title": "Aaron",
+      "type": "character",
+      "bookId": "deuteronomy",
+      "sceneId": "the-second-tablets",
+      "passageRef": "Deuteronomy 10:6",
+      "blurb": "Moses' brother, the first high priest, remembered in the recap of the second tablets.",
+      "keyMoment": "At Moserah Aaron died and was buried, and Eleazar his son succeeded him as priest (Deuteronomy 10:6).",
+      "era": "Plains of Moab",
+      "portrait": "/art/vignettes/exodus/char-aaron.jpg",
+      "characterId": "aaron",
+      "portraitPosition": "50% 22%"
+    },
+    {
+      "id": "char-levitical-priests",
+      "title": "The Levitical Priests",
+      "type": "character",
+      "bookId": "deuteronomy",
+      "sceneId": "joshua-commissioned",
+      "passageRef": "Deuteronomy 31:9",
+      "blurb": "The priests, the sons of Levi, who carry the ark and keep the written law for Israel.",
+      "keyMoment": "So Moses wrote down this law and gave it to the priests, the sons of Levi, who carried the ark of the covenant of the LORD (Deuteronomy 31:9).",
+      "era": "Plains of Moab",
+      "portrait": "/art/vignettes/deuteronomy/char-levitical-priests.jpg",
+      "portraitPosition": "50% 30%",
+      "characterId": "levitical_priests"
+    },
+    {
+      "id": "char-elders-of-israel",
+      "title": "The Elders of Israel",
+      "type": "character",
+      "bookId": "deuteronomy",
+      "sceneId": "gerizim-and-ebal",
+      "passageRef": "Deuteronomy 27:1",
+      "blurb": "The older leaders of the tribes, who stand with Moses to charge the people to keep the commandments.",
+      "keyMoment": "Then Moses and the elders of Israel commanded the people to keep all the commandments he was giving them that day (Deuteronomy 27:1).",
+      "era": "Plains of Moab",
+      "portrait": "/art/vignettes/deuteronomy/char-elders-of-israel.jpg",
+      "portraitPosition": "50% 30%",
+      "characterId": "elders_of_israel"
+    },
+    {
+      "id": "char-new-generation",
+      "title": "The New Generation",
+      "type": "character",
+      "bookId": "deuteronomy",
+      "sceneId": "words-of-moses",
+      "passageRef": "Deuteronomy 1:39",
+      "blurb": "The children of the wilderness years, now grown, who will go in and possess the land.",
+      "keyMoment": "The little ones, who did not yet know good from evil, will enter the land and possess it (Deuteronomy 1:39).",
+      "era": "Plains of Moab",
+      "portrait": "/art/vignettes/deuteronomy/char-new-generation.jpg",
+      "portraitPosition": "50% 30%",
+      "characterId": "new_generation"
+    }
+  ]
 }

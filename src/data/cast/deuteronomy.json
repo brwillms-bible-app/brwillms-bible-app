@@ -1,4 +1,73 @@
 {
-  "_note": "Deuteronomy roster in our own words.",
-  "people": []
+  "_note": "Deuteronomy roster in our own words. References only; no Scripture text. Seven people and groups, matching the seven character cards from restore-deuteronomy-art.",
+  "people": [
+    {
+      "id": "moses",
+      "name": "Moses",
+      "role": "The servant of the LORD who speaks his farewell words to Israel on the plains of Moab.",
+      "firstAppearance": "Deuteronomy 1:1-8",
+      "sceneIds": [
+        "words-of-moses",
+        "leaders-and-spies",
+        "joshua-commissioned",
+        "the-death-of-moses"
+      ]
+    },
+    {
+      "id": "joshua",
+      "name": "Joshua",
+      "role": "Moses' assistant, called to be strong and courageous and to lead Israel into the land.",
+      "firstAppearance": "Deuteronomy 1:38",
+      "sceneIds": [
+        "og-king-of-bashan",
+        "joshua-commissioned",
+        "the-death-of-moses"
+      ]
+    },
+    {
+      "id": "caleb",
+      "name": "Caleb",
+      "role": "The spy who followed the LORD fully and will see the land his feet walked on.",
+      "firstAppearance": "Deuteronomy 1:36",
+      "sceneIds": [
+        "leaders-and-spies"
+      ]
+    },
+    {
+      "id": "aaron",
+      "name": "Aaron",
+      "role": "Moses' brother, the first high priest, remembered in the recap of the second tablets.",
+      "firstAppearance": "Deuteronomy 10:6",
+      "sceneIds": [
+        "the-second-tablets"
+      ]
+    },
+    {
+      "id": "levitical_priests",
+      "name": "The Levitical Priests",
+      "role": "The priests, the sons of Levi, who carry the ark and keep the written law for Israel.",
+      "firstAppearance": "Deuteronomy 31:9",
+      "sceneIds": [
+        "joshua-commissioned"
+      ]
+    },
+    {
+      "id": "elders_of_israel",
+      "name": "The Elders of Israel",
+      "role": "The older leaders of the tribes, who stand with Moses to charge the people to keep the commandments.",
+      "firstAppearance": "Deuteronomy 27:1",
+      "sceneIds": [
+        "gerizim-and-ebal"
+      ]
+    },
+    {
+      "id": "new_generation",
+      "name": "The New Generation",
+      "role": "The children of the wilderness years, now grown, who will go in and possess the land.",
+      "firstAppearance": "Deuteronomy 1:39",
+      "sceneIds": [
+        "words-of-moses"
+      ]
+    }
+  ]
 }

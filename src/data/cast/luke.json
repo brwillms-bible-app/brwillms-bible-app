@@ -1,4 +1,75 @@
 {
-  "_note": "Luke character cards are not part of this audio preview. The Journey hub may say there are no characters for this book yet.",
-  "people": []
+  "_note": "Luke cast list, in our own words. References only; no Scripture text. Ten people and groups matching the ten Luke portrait cards. Scene ids are empty because Luke has no earnable scenes in this release.",
+  "people": [
+    {
+      "id": "jesus",
+      "name": "Jesus",
+      "role": "The Savior born in the city of David, who teaches, heals, dies, and rises again.",
+      "firstAppearance": "Luke 1:31-33",
+      "sceneIds": []
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "role": "The mother of Jesus, who receives the angel's news and treasures these things in her heart.",
+      "firstAppearance": "Luke 1:26-38",
+      "sceneIds": []
+    },
+    {
+      "id": "zechariah",
+      "name": "Zechariah",
+      "role": "An elderly priest, husband of Elizabeth and father of John the Baptist.",
+      "firstAppearance": "Luke 1:5-13",
+      "sceneIds": []
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth",
+      "role": "Zechariah's wife, who conceives in her later years and becomes John's mother.",
+      "firstAppearance": "Luke 1:5-25",
+      "sceneIds": []
+    },
+    {
+      "id": "john_baptist",
+      "name": "John the Baptist",
+      "role": "The son of Zechariah and Elizabeth, who prepares the way of the Lord in the wilderness.",
+      "firstAppearance": "Luke 3:2-3",
+      "sceneIds": []
+    },
+    {
+      "id": "the_shepherds",
+      "name": "The shepherds",
+      "role": "Shepherds near Bethlehem who hear the good news and go to see the child.",
+      "firstAppearance": "Luke 2:8-20",
+      "sceneIds": []
+    },
+    {
+      "id": "the_disciples",
+      "name": "The disciples",
+      "role": "The twelve Jesus named as apostles, who walk with Him toward Jerusalem.",
+      "firstAppearance": "Luke 6:12-16",
+      "sceneIds": []
+    },
+    {
+      "id": "zacchaeus",
+      "name": "Zacchaeus",
+      "role": "A chief tax collector in Jericho who welcomes Jesus into his home.",
+      "firstAppearance": "Luke 19:1-10",
+      "sceneIds": []
+    },
+    {
+      "id": "cleopas",
+      "name": "Cleopas",
+      "role": "One of the two disciples on the road to Emmaus who recognizes the risen Lord.",
+      "firstAppearance": "Luke 24:13-35",
+      "sceneIds": []
+    },
+    {
+      "id": "satan",
+      "name": "Satan (the serpent)",
+      "role": "The devil who tests Jesus in the wilderness. Shown only as the serpent.",
+      "firstAppearance": "Luke 4:1-13",
+      "sceneIds": []
+    }
+  ]
 }

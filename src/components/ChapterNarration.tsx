@@ -1,9 +1,17 @@
 "use client";
 
 import { ContinueListeningBar } from "@/components/ContinueListeningBar";
-import { LISTEN_RESUME_PLAY_EVENT, clearListenResume, saveListenResume, shouldSaveResume } from "@/lib/listenResume";
+import { ResumeListenBar } from "@/components/ResumeListenBar";
+import {
+  LISTEN_RESUME_PLAY_EVENT,
+  clearListenResume,
+  formatResumeTime,
+  saveListenResume,
+  shouldSaveResume,
+} from "@/lib/listenResume";
+import { resumeVerseFromHash, scaledSeekSeconds, verseStartSeconds } from "@/lib/speech/resumeVerse";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { DivineSpeechLegend } from "@/components/scripture/JesusMark";
 import { passageHasSpeaker } from "@/lib/speech/jesusMark";
 import { announceAudioStart, onOtherAudioStart } from "@/lib/speech/audioExclusive";
@@ -61,6 +69,19 @@ export function ChapterNarration({
   const [speed, cycleSpeed] = usePlaybackSpeed();
   const [here, setHere] = useState<string | undefined>(undefined);
   useEffect(() => setHere(window.location.pathname), []);
+  // Resume verse for the inline "Listen from verse N" bar: only from a #vN hash (default: no hash, no bar).
+  const [resumeVerse, setResumeVerse] = useState<number | undefined>(undefined);
+  // True after the bar started playback, so a pause then tap continues instead of jumping back to the verse.
+  const [barStarted, setBarStarted] = useState(false);
+  const [pauseTime, setPauseTime] = useState(0);
+  const verseNumbers = useMemo(() => verses.map((v) => v.number), [verses]);
+  // Layout effect so the reserved row exists before first paint and the hash scroll lands with the bar in view.
+  useLayoutEffect(() => {
+    const read = () => setResumeVerse(resumeVerseFromHash(window.location.hash, verseNumbers));
+    read();
+    window.addEventListener("hashchange", read);
+    return () => window.removeEventListener("hashchange", read);
+  }, [verseNumbers]);
   const saveResume = () => {
     const el = audioRef.current;
     if (!el || typeof window === "undefined") return;
@@ -107,6 +128,8 @@ export function ChapterNarration({
   );
   const segmentTimings = duration > 0 ? scaleTimings(baseTimings, duration) : baseTimings;
   const verseTimings = verseTimingsFromLayout(laidOut, segmentTimings);
+  const baseVerseTimings = useMemo(() => verseTimingsFromLayout(laidOut, baseTimings), [laidOut, baseTimings]);
+  const baseTotal = useMemo(() => baseTimings.reduce((n, row) => n + row.duration, 0), [baseTimings]);
 
   useEffect(() => {
     return () => {
@@ -138,6 +161,7 @@ export function ChapterNarration({
       return;
     }
     setError(null);
+    setBarStarted(false);
     el.src = audioSrc;
     announceAudioStart("verses");
     const attempt = el.play();
@@ -146,6 +170,46 @@ export function ChapterNarration({
       attempt.catch(() => {
         setError("Could not play audio.");
         wakeLock.release();
+      });
+    }
+  };
+
+  /** Inline bar: play the saved chapter recording from the start of the resume verse (same file, same element). */
+  const playFromVerse = (verse: number) => {
+    const el = audioRef.current;
+    if (!el) return;
+    if (!el.paused && el.getAttribute("src")) {
+      el.pause();
+      return;
+    }
+    setError(null);
+    announceAudioStart("verses");
+    if (barStarted && el.getAttribute("src") && el.currentTime > 0) {
+      wakeLock.acquire();
+      void el.play().catch(() => {
+        setError("Could not play audio.");
+        wakeLock.release();
+      });
+      return;
+    }
+    const baseStart = verseStartSeconds(baseVerseTimings, verse);
+    setBarStarted(true);
+    // Set src and play inside the tap handler so iOS Safari allows playback, then seek once the file's length is known.
+    el.src = audioSrc;
+    if (baseStart !== undefined && baseStart > 0) {
+      const seek = () => {
+        el.currentTime = scaledSeekSeconds(baseStart, baseTotal, el.duration);
+      };
+      if (el.readyState >= 1) seek();
+      else el.addEventListener("loadedmetadata", seek, { once: true });
+    }
+    const attempt = el.play();
+    wakeLock.acquire();
+    if (attempt) {
+      attempt.catch(() => {
+        setError("Could not play audio.");
+        wakeLock.release();
+        setBarStarted(false);
       });
     }
   };
@@ -175,7 +239,8 @@ export function ChapterNarration({
             listen.onPlay(e);
             wakeLock.acquire();
           }}
-          onPause={() => {
+          onPause={(e) => {
+            setPauseTime(e.currentTarget.currentTime);
             setPlaying(false);
             setNarrationPlaying("verses", false);
             listen.onPause();
@@ -185,6 +250,7 @@ export function ChapterNarration({
           onEnded={() => {
             if (here) clearListenResume(here);
             listen.onEnded();
+            setBarStarted(false);
             setPlaying(false);
             setNarrationPlaying("verses", false);
             setActiveVerse(-1);
@@ -204,13 +270,33 @@ export function ChapterNarration({
         />
         {error && <div className="banner error">{error}</div>}
       </div>
-      {here ? <ContinueListeningBar here={here} hidden={playing} /> : null}
+      {/* A verse hash wins: with #vN the inline bar is the way in; the stored-time bar only shows without a hash. */}
+      {here ? <ContinueListeningBar here={here} hidden={playing || resumeVerse !== undefined} /> : null}
       <SyncedSpeechPassage
         verses={laidOut}
         activeVerse={activeVerse}
         playing={playing}
         redLetterSpeakers={redLetterSpeakers}
         verseReferencePrefix={`${book} ${chapter}`}
+        resumeRow={
+          resumeVerse !== undefined && verseStartSeconds(baseVerseTimings, resumeVerse) !== undefined
+            ? {
+                verse: resumeVerse,
+                node: (
+                  <ResumeListenBar
+                    verse={resumeVerse}
+                    startLabel={formatResumeTime(
+                      !playing && barStarted ? pauseTime : (verseStartSeconds(verseTimings, resumeVerse) ?? 0),
+                    )}
+                    playing={playing}
+                    resumable={!playing && barStarted}
+                    activeVerse={activeVerse}
+                    onToggle={() => playFromVerse(resumeVerse)}
+                  />
+                ),
+              }
+            : undefined
+        }
       />
       {redLetterSpeakers && redLetterSpeakers.length > 0 && (
         <DivineSpeechLegend

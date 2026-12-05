@@ -275,11 +275,7 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
               role="radio"
               aria-checked={typeFilter === item.id}
               className={`chip${typeFilter === item.id ? " active" : ""}`}
-              onClick={() => {
-                setTypeFilter(item.id);
-                // "All cards" also clears the book picker, as it did before the type chips existed.
-                if (item.id === "all") setBookFilter("");
-              }}
+              onClick={() => setTypeFilter(item.id)}
               data-testid={`collection-filter-${item.id}`}
             >
               {item.label}

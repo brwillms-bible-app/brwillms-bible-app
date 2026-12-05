@@ -9,6 +9,8 @@ import { OtBookSynopses } from "@/components/OtBookSynopses";
 import { NtBookSynopses } from "@/components/NtBookSynopses";
 import { parseCarouselLabelStyle } from "@/lib/carouselLabel";
 import { SectionHeader } from "@/components/SectionHeader";
+import { SetPalette } from "@/components/SetPalette";
+import { DEFAULT_PALETTE } from "@/lib/palette";
 
 export default async function Home({
   searchParams,
@@ -20,6 +22,7 @@ export default async function Home({
   const labelStyle = parseCarouselLabelStyle(Array.isArray(raw) ? raw[0] : raw);
   return (
     <div className="home">
+      <SetPalette palette={DEFAULT_PALETTE} />
       <SectionHeader
         variant="brand"
         title="Emmaus"

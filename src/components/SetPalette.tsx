@@ -16,6 +16,13 @@ function SetPaletteClient({ palette }: { palette: AppPalette }) {
       if (isAppPalette(override)) next = override;
     }
     applyPalette(next);
+    // Layout SetPalette stays mounted with clay and will not re-run on
+    // navigation, so a scene palette would otherwise leak onto Home and
+    // other hubs. Reset to the home key when this page unmounts; the next
+    // page's SetPalette then applies its own key before paint.
+    return () => {
+      applyPalette(DEFAULT_PALETTE);
+    };
   }, [palette]);
   return null;
 }

@@ -205,6 +205,19 @@ html[data-home] .topbar { grid-template-areas: ". nav gear"; }
   .scene-layout > .side-by-side { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 }
 
+/* Rotated monitors: keep Overview and album tiles readable. The landscape
+   1280px / 1600px rules would otherwise pack compact Overview into 8 or 10
+   columns (tiles ~175px on a rotated 1440p screen). Phones and landscape
+   desktops are unchanged: this query does not match them. */
+@media (min-width: 861px) and (max-aspect-ratio: 3/4) {
+  .hub-grid { grid-template-columns: repeat(3, 1fr); }
+  .hub-grid.is-compact { grid-template-columns: repeat(4, 1fr); }
+  .collection-grid,
+  .cast-card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
 /* ---------- Scene tiles: no seal on the art, "✓ Read" in the text, no tilt on tap ---------- */
 .scene-done-seal,
 .scene-next-ribbon { display: none !important; }
@@ -1064,6 +1077,8 @@ html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510
   .reader-dash-map .map-frame,
   .reader-dash-map .maplibregl-map {
     border-radius: 12px;
+    height: 11rem;
+    max-height: 18vh;
   }
   .reader-dash-map-fallback {
     margin: 0;

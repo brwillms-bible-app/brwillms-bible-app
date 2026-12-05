@@ -77,3 +77,23 @@ describe("tall-viewport CSS is scoped so phones and landscape desktops do not ch
     expect(component).not.toMatch(/char-the_lord/);
   });
 });
+
+describe("rotated-monitor hub and album grids stay compact and readable", () => {
+  it("overrides the landscape 8- and 10-column Overview grids only in the portrait query", () => {
+    const start = css.indexOf("Rotated monitors: keep Overview and album tiles readable");
+    expect(start).toBeGreaterThan(-1);
+    const compactCss = css.slice(start, start + 800);
+    expect(compactCss).toContain("@media (min-width: 861px) and (max-aspect-ratio: 3/4)");
+    expect(compactCss).toContain(".hub-grid { grid-template-columns: repeat(3, 1fr); }");
+    expect(compactCss).toContain(".hub-grid.is-compact { grid-template-columns: repeat(4, 1fr); }");
+    expect(compactCss).toContain("minmax(180px, 1fr)");
+    // Landscape widescreen rules in globals.css must stay in place for 1440×900.
+    const globals = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");
+    expect(globals).toContain(".hub-grid.is-compact { grid-template-columns: repeat(8, 1fr); }");
+    expect(globals).toContain(".hub-grid.is-compact { grid-template-columns: repeat(10, 1fr); }");
+  });
+
+  it("keeps dashboard maps short so the side column stays scannable", () => {
+    expect(dashCss).toContain("max-height: 18vh");
+  });
+});

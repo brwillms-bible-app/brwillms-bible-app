@@ -88,6 +88,8 @@ describe("no visible draft labels in the public UI", () => {
     const extras = fs.readFileSync(path.join(root, "src/components/book/OverviewExtras.tsx"), "utf8");
     expect(glance).toContain("Background commentary, not Scripture text.");
     expect(teaching).toContain("Commentary by our team, not Scripture text.");
-    expect(extras).toContain("Family prompts — tap to open");
+    // The Talk about it hint was shortened to "Tap to open" by the book-level phrasing change (51581c6).
+    expect(extras).toContain("<strong>Talk about it</strong>");
+    expect(extras).toContain("Tap to open");
   });
 });

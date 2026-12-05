@@ -1022,16 +1022,13 @@ html[data-theme="night"] .status-chip.built {
 }
 html[data-theme="night"] .status-chip.soon,
 html[data-theme="night"] .pill.stub,
-html[data-theme="night"] .draft-pill,
 html[data-palette="night"] .status-chip.soon,
-html[data-palette="night"] .pill.stub,
-html[data-palette="night"] .draft-pill {
+html[data-palette="night"] .pill.stub {
   background: #3a3026;
   color: #f3ead8;
 }
 html[data-palette="night"] .status-chip.soon,
-html[data-palette="night"] .pill.stub,
-html[data-palette="night"] .draft-pill {
+html[data-palette="night"] .pill.stub {
   background: #2a3350;
 }
 .hub-card.soon { opacity: 0.98; }
@@ -1190,7 +1187,6 @@ html[data-palette="night"] .draft-pill {
 
 .discuss-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .discuss-toggle { font: inherit; font-weight: 700; min-height: 44px; padding: 6px 12px; border-radius: 999px; border: 2px solid var(--soft-border); background: var(--soft); color: var(--ink); cursor: pointer; }
-.draft-pill { background: var(--soon-fg); margin: 8px 0; color: #fff; }
 .discuss-prompt { margin: 12px 0; padding: 12px 14px; background: var(--card); border-left: 4px solid var(--hero-border); border-radius: 0 12px 12px 0; }
 .discuss-prompt footer { color: var(--muted); font-size: 0.85rem; margin-top: 6px; }
 

@@ -7,14 +7,12 @@ import { overviewRouteColor, routesDrawnOnMap } from "@/lib/mapRoutes";
 import { MapCanvas } from "./MapCanvas";
 import { JourneyListenButton } from "./JourneyListenButton";
 import { markersWithScenes } from "@/lib/placeScenes";
-import { selectMapPlaces } from "@/lib/mapPoints";
+import { applyRouteStopKinds, includeDrawnRoutePlaces, selectMapPlaces } from "@/lib/mapPoints";
 import { MapLegend } from "@/components/MapLegend";
 
-/** Offline SVG fallback: place names stay hidden until a pin is tapped, and stay available to screen readers. */
+/** Offline SVG fallback: every pin shows its place name; names stay available to screen readers. */
 function MapFallbackSvg({ title, places }: { title: string; places: { name: string; x: number; y: number }[] }) {
-  const [selected, setSelected] = useState<string | null>(null);
   const names = places.map((place) => place.name).join(", ");
-  const toggle = (name: string) => setSelected((current) => (current === name ? null : name));
   return (
     <svg
       viewBox="0 0 100 100"
@@ -35,33 +33,20 @@ function MapFallbackSvg({ title, places }: { title: string; places: { name: stri
               fill="#a5502e"
               stroke="#fff"
               strokeWidth="0.8"
-              role="button"
-              tabIndex={0}
               aria-label={p.name}
-              aria-expanded={selected === p.name}
-              style={{ cursor: "pointer" }}
-              onClick={() => toggle(p.name)}
-              onKeyDown={(event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                  event.preventDefault();
-                  toggle(p.name);
-                }
-              }}
             />
-            {selected === p.name ? (
-              <text
-                className="map-fallback-label"
-                x={p.x}
-                y={p.y - 4}
-                fontSize="4.2"
-                textAnchor="middle"
-                fill="#2b2b2b"
-                fontWeight="700"
-                aria-hidden="true"
-              >
-                {p.name}
-              </text>
-            ) : null}
+            <text
+              className="map-fallback-label"
+              x={p.x}
+              y={p.y - 4}
+              fontSize="4.2"
+              textAnchor="middle"
+              fill="#2b2b2b"
+              fontWeight="700"
+              aria-hidden="true"
+            >
+              {p.name}
+            </text>
           </g>
         ))}
       </g>
@@ -84,8 +69,6 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
     [activeMap, preferredPlaces],
   );
 
-  const fallback = activeMap ? <MapFallbackSvg title={activeMap.title} places={visiblePlaces} /> : null;
-
   if (!map || !activeMap) return null;
 
   const activeId = closeUpId ?? mapId;
@@ -99,10 +82,12 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
           activeMap.places,
         ).filter((entry) => (entry.route.path?.length ?? 0) > 1)
       : [];
+  const displayPlaces = includeDrawnRoutePlaces(visiblePlaces, activeMap.places, visibleRoutes);
+  const fallback = <MapFallbackSvg title={activeMap.title} places={displayPlaces} />;
   const routePaths = visibleRoutes.map((entry, index) => ({
     id: entry.id,
     color: overviewRouteColor(index),
-    coordinates: entry.route.path,
+    coordinates: entry.route.path!,
   }));
 
   const openRegion = (region: MapRegion) => {
@@ -121,7 +106,7 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
       ) : null}
       <MapCanvas
         key={closeUpId ?? mapId ?? activeMap.title}
-        markers={markersWithScenes(visiblePlaces, bookSlug)}
+        markers={markersWithScenes(applyRouteStopKinds(displayPlaces, visibleRoutes), bookSlug)}
         paths={routePaths}
         regions={activeMap.regions}
         onOpenRegion={openRegion}
@@ -144,7 +129,7 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
           keys: (activeMap.regions ?? [])
             .filter((region) => region.note)
             .map((region) => ({ label: region.name, detail: region.note })),
-          places: visiblePlaces,
+          places: displayPlaces,
         }}
       >
         <p>{activeMap.context}</p>
@@ -157,9 +142,9 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
             ))}
           </ul>
         ) : null}
-        {visiblePlaces.some((p) => p.note) ? (
+        {displayPlaces.some((p) => p.note) ? (
           <ul className="map-place-notes" data-testid="map-place-notes">
-            {visiblePlaces
+            {displayPlaces
               .filter((p) => p.note)
               .map((p) => (
                 <li key={p.name} data-testid={`map-note-${p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>

@@ -5,10 +5,12 @@ import { getScene } from "@/lib/content";
 import { maps, routes } from "@/lib/content";
 import {
   MAP_ROUTE_BOUNDS_PAD_DEG,
+  clipPathToMapPlaces,
   routeFitsMapPlaces,
   routesDrawnOnMap,
   routesVisibleOnMap,
 } from "@/lib/mapRoutes";
+import { applyRouteStopKinds, includeDrawnRoutePlaces } from "@/lib/mapPoints";
 
 const root = path.resolve(__dirname, "..");
 
@@ -49,17 +51,38 @@ describe("route points stay inside the map they are drawn on", () => {
     expect(failures).toEqual([]);
   });
 
-  it("does not draw the Beersheba-to-Goshen path on the Genesis Egypt close-up", () => {
+  it("draws a clipped Beersheba-to-Goshen path that ends at Goshen on the Egypt close-up", () => {
     const entries = Object.entries(routes).map(([id, route]) => ({ id, route }));
-    expect(routesVisibleOnMap(entries, "egypt").map((r) => r.id)).not.toContain("beersheba-to-goshen");
-    expect(routesDrawnOnMap(entries, "egypt", maps.egypt.places).map((r) => r.id)).not.toContain(
-      "beersheba-to-goshen",
-    );
+    expect(routesVisibleOnMap(entries, "egypt").map((r) => r.id)).toContain("beersheba-to-goshen");
+    const drawn = routesDrawnOnMap(entries, "egypt", maps.egypt.places).find((r) => r.id === "beersheba-to-goshen");
+    expect(drawn).toBeTruthy();
+    const path = drawn!.route.path!;
+    expect(path.length).toBeGreaterThanOrEqual(2);
+    const goshen = routes["beersheba-to-goshen"].stops.find((stop) => /Goshen/i.test(stop.name))!;
+    expect(path[path.length - 1]).toEqual([goshen.lng, goshen.lat]);
+    expect(routeFitsMapPlaces({ path }, maps.egypt.places, MAP_ROUTE_BOUNDS_PAD_DEG)).toBe(true);
+    expect(routeFitsMapPlaces(routes["beersheba-to-goshen"], maps.egypt.places)).toBe(false);
+    const clipped = clipPathToMapPlaces(routes["beersheba-to-goshen"].path!, maps.egypt.places);
+    expect(clipped[0]![0]).toBeCloseTo(32.34, 5);
+    expect(clipped[0]![1]).toBeCloseTo(30.8, 5);
     expect(routesDrawnOnMap(entries, "ancient-near-east", maps["ancient-near-east"].places).map((r) => r.id)).toContain(
       "beersheba-to-goshen",
     );
-    expect(routeFitsMapPlaces(routes["beersheba-to-goshen"], maps.egypt.places)).toBe(false);
     expect(routeFitsMapPlaces(routes["beersheba-to-goshen"], maps["ancient-near-east"].places)).toBe(true);
+
+    const marked = applyRouteStopKinds(maps.egypt.places, [drawn!]);
+    const goshenPin = marked.find((place) => /Goshen/i.test(place.name));
+    expect(goshenPin?.kind).toBe("end");
+  });
+
+  it("adds the Goshen end pin when a scene's preferred places omitted it", () => {
+    const preferred = maps.egypt.places.filter((place) => /On|Memphis/.test(place.name));
+    expect(preferred).toHaveLength(2);
+    const entries = Object.entries(routes).map(([id, route]) => ({ id, route }));
+    const drawn = routesDrawnOnMap(entries, "egypt", maps.egypt.places);
+    const placed = includeDrawnRoutePlaces(preferred, maps.egypt.places, drawn);
+    expect(placed.some((place) => /Goshen/i.test(place.name))).toBe(true);
+    expect(applyRouteStopKinds(placed, drawn).find((place) => /Goshen/i.test(place.name))?.kind).toBe("end");
   });
 
   it("does not draw Moses' flight to Midian on the Exodus Egypt close-up", () => {

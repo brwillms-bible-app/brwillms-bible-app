@@ -183,7 +183,9 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         const drawn = routesToDraw(path, paths);
         const frameWidth = root.clientWidth;
         const padding = tight
-          ? MAP_TIGHT_PADDING
+          ? drawn.length
+            ? { top: 48, bottom: 60, left: 52, right: 72 }
+            : MAP_TIGHT_PADDING
           : regions?.length
             ? regionPaddingForSize(frameWidth)
             : drawn.length
@@ -208,11 +210,13 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           ...markers.map((p) => [p.lng, p.lat] as [number, number]),
           ...(regions ?? []).map((r) => [r.lng, r.lat] as [number, number]),
         ];
-        // Close-ups frame their own pins; route lines may run off the edge toward other places.
-        // A combined glance pill fits only the named pins.
+        // Close-ups frame their own pins plus any already-clipped in-bounds route
+        // (so an arrival line and its end pin stay on screen). A combined glance
+        // pill fits only the named pins.
         const points: [number, number][] =
           focusPoints.length >= 2 ? focusPoints
-          : tight && pinPoints.length >= 1 ? [...pinPoints, ...(frame ?? [])]
+          : tight && pinPoints.length >= 1
+            ? [...pinPoints, ...(frame ?? []), ...drawn.flatMap((route) => route.coordinates)]
           : [...drawn.flatMap((route) => route.coordinates), ...pinPoints, ...(frame ?? [])];
         const applyCamera = () => {
           if (points.length >= 1) {
@@ -336,7 +340,6 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           }
           return popup.setDOMContent(box);
         };
-        let ignoreMapClick = false;
         const placed: {
           marker: import("maplibre-gl").Marker;
           labelMarker: import("maplibre-gl").Marker;
@@ -348,7 +351,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         const setLabelSelected = (lab: HTMLElement, pinEl: HTMLElement, selected: boolean) => {
           lab.dataset.selected = selected ? "1" : "";
           lab.classList.toggle("is-selected", selected);
-          lab.style.visibility = selected ? "visible" : "hidden";
+          lab.style.visibility = "visible";
           pinEl.setAttribute("aria-expanded", selected ? "true" : "false");
         };
         const selectPlaced = (marker: import("maplibre-gl").Marker | null) => {
@@ -388,21 +391,10 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           lab.textContent = shortMapLabel(p.name);
           lab.setAttribute("aria-hidden", "true");
           lab.style.pointerEvents = "none";
-          lab.style.visibility = "hidden";
+          lab.style.visibility = "visible";
           if (popup) {
             popup.on("open", () => selectPlaced(marker));
             popup.on("close", () => setLabelSelected(lab, el, false));
-          } else {
-            el.addEventListener("click", (event) => {
-              event.stopPropagation();
-              // MapLibre also emits a map click for marker taps; ignore that one so the label stays open.
-              ignoreMapClick = true;
-              window.setTimeout(() => {
-                ignoreMapClick = false;
-              }, 0);
-              const already = lab.dataset.selected === "1";
-              selectPlaced(already ? null : marker);
-            });
           }
           const label = wrapMarker(lab);
           label.style.zIndex = "1";
@@ -410,13 +402,6 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           label.tabIndex = -1;
           placed.push({ marker, labelMarker, labelEl: lab, el, lng: p.lng, lat: p.lat });
         }
-        m.on("click", (event) => {
-          if (ignoreMapClick) return;
-          const target = (event.originalEvent?.target as HTMLElement | undefined)?.closest?.(".map-pin, .map-region, .map-popup");
-          if (target) return;
-          const labelOnly = placed.filter((item) => !item.marker.getPopup() && item.labelEl.dataset.selected === "1");
-          if (labelOnly.length) selectPlaced(null);
-        });
 
         const regionMarks: {
           marker: import("maplibre-gl").Marker;
@@ -508,11 +493,12 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           );
           placed.forEach((item, i) => {
             const offset = labelOffsets[i];
-            // Labels stay hidden until the pin is opened. Offsets are kept ready for that tap.
-            const selected = item.labelEl.dataset.selected === "1";
-            item.labelEl.style.visibility = selected ? "visible" : "hidden";
+            // Names stay on every pin; offsets nudge labels off pins, chips, and each other.
+            item.labelEl.style.visibility = "visible";
             item.labelMarker.setOffset(
-              offset ? [pinOffsets[i][0] + offset[0], pinOffsets[i][1] + offset[1]] : pinOffsets[i],
+              offset
+                ? [pinOffsets[i][0] + offset[0], pinOffsets[i][1] + offset[1]]
+                : [pinOffsets[i][0], pinOffsets[i][1] + 10],
             );
           });
         };

@@ -123,9 +123,9 @@ function inFrame(r: LabelRect, frame?: { width: number; height: number }, margin
 /**
  * Place each label so it does not cover another label or another pin, and stays inside the map
  * frame when `frame` is given. Tries below, above, right, left and the diagonals, then further
- * rings around the pin. A label with no clear spot is returned as null (hide it; the pin keeps
- * its name in its popup and aria-label). `pins` are final pin centers. Offsets are from the pin
- * center to the label's top-center.
+ * rings around the pin. A label with no clear spot may still get a best-effort offset (names
+ * stay visible); null is reserved for a label that cannot physically fit the frame. `pins` are
+ * final pin centers. Offsets are from the pin center to the label's top-center.
  */
 export function placeLabels(
   pins: ScreenPoint[],
@@ -183,7 +183,7 @@ export function placeLabels(
       return [Math.round(choice[0]), Math.round(choice[1])];
     }
     // Keep the label visible whenever it can physically fit the frame; a tight
-    // placement is better than hiding the name (the pin popup still has the full name).
+    // placement is better than hiding the name (the pin aria-label still has the full name).
     if (frame && (width > frame.width - 2 || height > frame.height - 2)) return null;
     let best: [number, number] | null = null;
     let bestScore = Infinity;

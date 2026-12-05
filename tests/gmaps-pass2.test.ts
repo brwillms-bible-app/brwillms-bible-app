@@ -112,10 +112,10 @@ describe("second-pass Genesis journeys", () => {
     expect(routes["judea-to-galilee"].stops.every((s) => !s.note)).toBe(true);
   });
 
-  it("filters close-up journeys so long-haul lines stay on the region map", () => {
+  it("filters close-up journeys so only routes listed for that map appear", () => {
     const entries = getBookIndex("genesis")!.overviewRouteIds.map((id) => ({ id, route: routes[id] }));
     expect(routesVisibleOnMap(entries, "canaan").map((r) => r.id)).toEqual(["beersheba-to-moriah", "sodom-to-zoar"]);
-    expect(routesVisibleOnMap(entries, "egypt").map((r) => r.id)).toEqual([]);
+    expect(routesVisibleOnMap(entries, "egypt").map((r) => r.id)).toEqual(["beersheba-to-goshen"]);
     expect(routesVisibleOnMap(entries, "ancient-near-east")).toHaveLength(7);
   });
 });

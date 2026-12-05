@@ -1,4 +1,239 @@
 {
-  "_note": "Playable Joshua scene rows (scenes.json shape). Empty until the art pass adds stills; book index scenes are coming-soon and not merged while enabled=false.",
-  "scenes": []
+  "_note": "Playable Joshua scene rows (scenes.json shape), one per scene with a still in public/art/joshua. No narration is recorded; duration is a reading estimate. Not merged while enabled=false.",
+  "scenes": [
+    {
+      "id": "joshua-be-strong-and-courageous",
+      "book": "Joshua",
+      "title": "Be Strong and Courageous",
+      "passage": "Joshua 1:1-18",
+      "image": "/art/joshua/joshua-be-strong-and-courageous.jpg",
+      "duration": 144,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-rahab-hides-the-spies",
+      "book": "Joshua",
+      "title": "Rahab Hides the Spies",
+      "passage": "Joshua 2:1-24",
+      "image": "/art/joshua/joshua-rahab-hides-the-spies.jpg",
+      "duration": 192,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-crossing-the-jordan",
+      "book": "Joshua",
+      "title": "Crossing the Jordan",
+      "passage": "Joshua 3:1-17",
+      "image": "/art/joshua/joshua-crossing-the-jordan.jpg",
+      "duration": 136,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-twelve-memorial-stones",
+      "book": "Joshua",
+      "title": "Twelve Memorial Stones",
+      "passage": "Joshua 4:1-24",
+      "image": "/art/joshua/joshua-twelve-memorial-stones.jpg",
+      "duration": 192,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-circumcision-at-gilgal",
+      "book": "Joshua",
+      "title": "Circumcision at Gilgal",
+      "passage": "Joshua 5:1-12",
+      "image": "/art/joshua/joshua-circumcision-at-gilgal.jpg",
+      "duration": 96,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-commander-of-the-lords-army",
+      "book": "Joshua",
+      "title": "The Commander of the LORD's Army",
+      "passage": "Joshua 5:13-15",
+      "image": "/art/joshua/joshua-commander-of-the-lords-army.jpg",
+      "duration": 30,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-walls-of-jericho",
+      "book": "Joshua",
+      "title": "The Walls of Jericho",
+      "passage": "Joshua 6:1-27",
+      "image": "/art/joshua/joshua-the-walls-of-jericho.jpg",
+      "duration": 216,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-achans-sin",
+      "book": "Joshua",
+      "title": "Achan's Sin",
+      "passage": "Joshua 7:1-26",
+      "image": "/art/joshua/joshua-achans-sin.jpg",
+      "duration": 208,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-victory-at-ai",
+      "book": "Joshua",
+      "title": "Victory at Ai",
+      "passage": "Joshua 8:1-29",
+      "image": "/art/joshua/joshua-victory-at-ai.jpg",
+      "duration": 232,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-covenant-at-mount-ebal",
+      "book": "Joshua",
+      "title": "The Covenant at Mount Ebal",
+      "passage": "Joshua 8:30-35",
+      "image": "/art/joshua/joshua-covenant-at-mount-ebal.jpg",
+      "duration": 48,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-gibeonite-deception",
+      "book": "Joshua",
+      "title": "The Gibeonite Deception",
+      "passage": "Joshua 9:1-27",
+      "image": "/art/joshua/joshua-the-gibeonite-deception.jpg",
+      "duration": 216,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-sun-stands-still",
+      "book": "Joshua",
+      "title": "The Sun Stands Still",
+      "passage": "Joshua 10:1-15",
+      "image": "/art/joshua/joshua-the-sun-stands-still.jpg",
+      "duration": 120,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-land-is-taken",
+      "book": "Joshua",
+      "title": "The Land Is Taken",
+      "passage": "Joshua 10:16-11:23",
+      "image": "/art/joshua/joshua-the-land-is-taken.jpg",
+      "duration": 408,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-thirty-one-kings",
+      "book": "Joshua",
+      "title": "Thirty-One Kings",
+      "passage": "Joshua 12:1-24",
+      "image": "/art/joshua/joshua-thirty-one-kings.jpg",
+      "duration": 192,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-land-that-remains",
+      "book": "Joshua",
+      "title": "The Land That Remains",
+      "passage": "Joshua 13:1-33",
+      "image": "/art/joshua/joshua-the-land-that-remains.jpg",
+      "duration": 264,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-calebs-inheritance",
+      "book": "Joshua",
+      "title": "Caleb's Inheritance",
+      "passage": "Joshua 14:1-15",
+      "image": "/art/joshua/joshua-calebs-inheritance.jpg",
+      "duration": 120,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-judahs-inheritance",
+      "book": "Joshua",
+      "title": "Judah's Inheritance and Acsah's Springs",
+      "passage": "Joshua 15:1-63",
+      "image": "/art/joshua/joshua-judahs-inheritance.jpg",
+      "duration": 504,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-sons-of-joseph",
+      "book": "Joshua",
+      "title": "The Sons of Joseph",
+      "passage": "Joshua 16:1-10",
+      "image": "/art/joshua/joshua-the-sons-of-joseph.jpg",
+      "duration": 80,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-daughters-of-zelophehad",
+      "book": "Joshua",
+      "title": "The Daughters of Zelophehad",
+      "passage": "Joshua 17:1-18",
+      "image": "/art/joshua/joshua-the-daughters-of-zelophehad.jpg",
+      "duration": 144,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-tabernacle-at-shiloh",
+      "book": "Joshua",
+      "title": "The Tabernacle at Shiloh",
+      "passage": "Joshua 18:1-10",
+      "image": "/art/joshua/joshua-the-tabernacle-at-shiloh.jpg",
+      "duration": 80,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-last-allotments",
+      "book": "Joshua",
+      "title": "The Last Allotments",
+      "passage": "Joshua 19:1-51",
+      "image": "/art/joshua/joshua-the-last-allotments.jpg",
+      "duration": 408,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-cities-of-refuge",
+      "book": "Joshua",
+      "title": "Cities of Refuge",
+      "passage": "Joshua 20:1-9",
+      "image": "/art/joshua/joshua-cities-of-refuge.jpg",
+      "duration": 72,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-not-one-promise-failed",
+      "book": "Joshua",
+      "title": "Not One Promise Failed",
+      "passage": "Joshua 21:1-45",
+      "image": "/art/joshua/joshua-not-one-promise-failed.jpg",
+      "duration": 360,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-the-altar-by-the-jordan",
+      "book": "Joshua",
+      "title": "The Altar by the Jordan",
+      "passage": "Joshua 22:1-34",
+      "image": "/art/joshua/joshua-the-altar-by-the-jordan.jpg",
+      "duration": 272,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-joshuas-farewell",
+      "book": "Joshua",
+      "title": "Joshua's Farewell",
+      "passage": "Joshua 23:1-16",
+      "image": "/art/joshua/joshua-joshuas-farewell.jpg",
+      "duration": 128,
+      "palette": "clay"
+    },
+    {
+      "id": "joshua-choose-this-day",
+      "book": "Joshua",
+      "title": "Choose This Day",
+      "passage": "Joshua 24:1-33",
+      "image": "/art/joshua/joshua-choose-this-day.jpg",
+      "duration": 264,
+      "palette": "clay"
+    }
+  ]
 }

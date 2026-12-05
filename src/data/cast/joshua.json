@@ -19,8 +19,12 @@
         "joshua-the-gibeonite-deception",
         "joshua-the-sun-stands-still",
         "joshua-the-land-is-taken",
+        "joshua-thirty-one-kings",
+        "joshua-the-land-that-remains",
         "joshua-calebs-inheritance",
+        "joshua-the-daughters-of-zelophehad",
         "joshua-the-tabernacle-at-shiloh",
+        "joshua-the-last-allotments",
         "joshua-cities-of-refuge",
         "joshua-not-one-promise-failed",
         "joshua-the-altar-by-the-jordan",
@@ -92,7 +96,8 @@
       "role": "One of the faithful spies, who receives Hebron at eighty-five.",
       "firstAppearance": "Joshua 14:1-15",
       "sceneIds": [
-        "joshua-calebs-inheritance"
+        "joshua-calebs-inheritance",
+        "joshua-judahs-inheritance"
       ]
     },
     {
@@ -102,7 +107,65 @@
       "firstAppearance": "Joshua 14:1-15",
       "sceneIds": [
         "joshua-calebs-inheritance",
+        "joshua-the-daughters-of-zelophehad",
+        "joshua-the-last-allotments",
         "joshua-not-one-promise-failed"
+      ]
+    },
+    {
+      "id": "judah",
+      "name": "Judah",
+      "role": "The tribe of Judah, which receives the southern hill country.",
+      "firstAppearance": "Joshua 15:1-63",
+      "sceneIds": [
+        "joshua-judahs-inheritance"
+      ]
+    },
+    {
+      "id": "acsah",
+      "name": "Acsah",
+      "role": "Caleb's daughter, who asks her father for springs of water.",
+      "firstAppearance": "Joshua 15:1-63",
+      "sceneIds": [
+        "joshua-judahs-inheritance"
+      ]
+    },
+    {
+      "id": "othniel",
+      "name": "Othniel",
+      "role": "Caleb's nephew, who captures Debir and marries Acsah.",
+      "firstAppearance": "Joshua 15:1-63",
+      "sceneIds": [
+        "joshua-judahs-inheritance"
+      ]
+    },
+    {
+      "id": "ephraim",
+      "name": "Ephraim",
+      "role": "The tribe of Joseph's younger son, which receives land in the central hills.",
+      "firstAppearance": "Joshua 16:1-10",
+      "sceneIds": [
+        "joshua-the-sons-of-joseph",
+        "joshua-the-daughters-of-zelophehad"
+      ]
+    },
+    {
+      "id": "manasseh",
+      "name": "Manasseh",
+      "role": "The tribe of Joseph's older son, with land on both sides of the Jordan.",
+      "firstAppearance": "Joshua 16:1-10",
+      "sceneIds": [
+        "joshua-the-sons-of-joseph",
+        "joshua-the-daughters-of-zelophehad"
+      ]
+    },
+    {
+      "id": "the-daughters-of-zelophehad",
+      "name": "The daughters of Zelophehad",
+      "role": "Mahlah, Noah, Hoglah, Milcah, and Tirzah, who receive land because their father had no sons.",
+      "firstAppearance": "Joshua 17:1-18",
+      "sceneIds": [
+        "joshua-the-daughters-of-zelophehad"
       ]
     }
   ]

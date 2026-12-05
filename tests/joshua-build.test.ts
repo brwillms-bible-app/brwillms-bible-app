@@ -64,36 +64,64 @@ describe("Joshua book build (disabled until approved)", () => {
     expect(count).toBe(official.size);
   });
 
-  it("lists 20 coming-soon scenes with teaching and a roster, and no playable art yet", () => {
+  it("lists 26 illustrated scenes covering all 24 chapters, with teaching, playable rows and a roster", () => {
     expect(index.name).toBe("Joshua");
     expect(index.subtitle).toBe("Into the Land");
-    expect(index.scenes).toHaveLength(20);
+    expect(index.scenes).toHaveLength(26);
     expect(index.glance.title).toBe("Joshua, a Story of Promises Kept");
     expect(index.glance.why.split(/\s+/).length).toBeLessThanOrEqual(30);
     expect(index.glance.keyVerse.ref).toBe("Joshua 1:9");
     const official = officialJoshuaVerses();
     expect(index.glance.keyVerse.text).toBe(official.get("1:9"));
-    expect(otScenes.scenes).toEqual([]);
     expect(Object.keys(teaching.scenes).sort()).toEqual(index.scenes.map((s) => s.id).sort());
     expect(TEACHING_BOOKS).toContain("joshua");
+    const rows = (otScenes.scenes as { id: string; image: string; book: string; passage: string }[]);
+    expect(rows.map((r) => r.id)).toEqual(index.scenes.map((s) => s.id));
+    const chapters = new Set<number>();
     for (const scene of index.scenes) {
-      expect(scene.status).toBe("coming-soon");
-      expect(scene.thumbnail).toBe("");
-      expect(scene.reference).toMatch(/^Joshua \d+:/);
+      expect(scene.status).toBe("built");
+      expect(scene.thumbnail).toBe(`/art/joshua/${scene.id}.jpg`);
+      expect(fs.existsSync(path.join(root, "public", scene.thumbnail)), scene.thumbnail).toBe(true);
+      const row = rows.find((r) => r.id === scene.id)!;
+      expect(row.image).toBe(scene.thumbnail);
+      expect(row.book).toBe("Joshua");
+      expect(row.passage).toBe(scene.reference);
+      const m = scene.reference.match(/^Joshua (\d+):\d+(?:-(?:(\d+):)?\d+)?$/)!;
+      expect(m, scene.reference).toBeTruthy();
+      for (let c = Number(m[1]); c <= Number(m[2] ?? m[1]); c += 1) chapters.add(c);
       expect(sceneTeaching("joshua", scene.id)?.synopsis.length).toBeGreaterThan(0);
     }
-    expect(cast.people).toHaveLength(9);
-    expect(cast.people.map((p) => p.id)).toEqual([
-      "joshua",
-      "rahab",
-      "the-two-spies",
-      "the-priests",
-      "the-commander-of-the-lords-army",
-      "achan",
-      "the-gibeonites",
-      "caleb",
-      "eleazar",
-    ]);
+    expect([...chapters].sort((a, b) => a - b)).toEqual([...Array(24)].map((_, i) => i + 1));
+    for (const id of [
+      "joshua-thirty-one-kings",
+      "joshua-the-land-that-remains",
+      "joshua-judahs-inheritance",
+      "joshua-the-sons-of-joseph",
+      "joshua-the-daughters-of-zelophehad",
+      "joshua-the-last-allotments",
+    ]) {
+      expect(index.scenes.some((s) => s.id === id), id).toBe(true);
+    }
+    expect(cast.people).toHaveLength(15);
+    for (const person of cast.people) {
+      for (const id of person.sceneIds) expect(index.scenes.some((s) => s.id === id), `${person.id} ${id}`).toBe(true);
+    }
+  });
+
+  it("quotes in the teaching are verbatim BSB and the seven hard-passage drafts are unchanged", () => {
+    const official = officialJoshuaVerses();
+    const all = [...official.values()].join(" ");
+    for (const [id, t] of Object.entries(teaching.scenes)) {
+      const text = [t.synopsis, t.whyItMatters].join(" ");
+      for (const m of text.matchAll(/"([^"]+)"/g)) expect(all.includes(m[1]), `${id}: ${m[1]}`).toBe(true);
+    }
+    expect(teaching.scenes["joshua-the-walls-of-jericho"].synopsis).toContain("killing man and woman, young and old");
+    expect(teaching.scenes["joshua-achans-sin"].synopsis).toContain("stones Achan and his household");
+    expect(teaching.scenes["joshua-victory-at-ai"].synopsis).toContain("twelve thousand");
+    expect(teaching.scenes["joshua-the-land-is-taken"].whyItMatters).toContain("Genesis 15:16");
+    expect(teaching.scenes["joshua-rahab-hides-the-spies"].synopsis).toContain("Rahab hides them on her roof");
+    expect(teaching.scenes["joshua-the-gibeonite-deception"].synopsis).toContain("keep their oath");
+    expect(teaching.scenes["joshua-the-sun-stands-still"].synopsis).toContain("hailstones");
   });
 
   it("has no chapter or scene narration recorded (only the short OT-synopsis clip exists)", () => {

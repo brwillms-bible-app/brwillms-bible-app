@@ -39,11 +39,14 @@ export function ChapterScripture({
     const page = document.querySelector(".chapter-page[data-reader]");
     if (page) page.setAttribute("data-reader", hasReaderBar ? "fixed" : "scroll");
     if (!hasReaderBar) return;
-    // Fixed reader: the page itself never scrolls. A native #hash jump or focus() can still nudge the viewport of an
-    // overflow:hidden page, so put it back; only the .reader-scroll window moves.
+    // Fixed reader: on tall phones, tablets, and desktop the page itself never scrolls (only
+    // .reader-scroll does). A native #hash jump or focus() can still nudge an overflow:hidden
+    // page, so put it back. Shorter phone viewports (see friday-fixes.css) scroll the page, so
+    // do not lock them. Keep this query in sync with that stylesheet.
     const reset = () => {
       const fixed = document.querySelector('.chapter-page[data-reader="fixed"]');
-      if (fixed && window.scrollY !== 0 && window.matchMedia("(min-height: 560px)").matches) window.scrollTo(0, 0);
+      const locksPage = window.matchMedia("(min-height: 800px), (min-height: 560px) and (min-width: 701px)").matches;
+      if (fixed && window.scrollY !== 0 && locksPage) window.scrollTo(0, 0);
     };
     window.addEventListener("scroll", reset, { passive: true });
     return () => window.removeEventListener("scroll", reset);

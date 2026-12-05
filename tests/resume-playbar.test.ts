@@ -154,6 +154,12 @@ describe("fixed-viewport reader wiring", () => {
     const short = block.slice(block.indexOf("@media (max-height: 559px)"), block.indexOf("@media (min-height: 560px)"));
     expect(short).toMatch(/position:\s*sticky/);
   });
+  it("short portrait phones unlock the page so the reading window can grow with the chapter", () => {
+    expect(block).toMatch(/@media \(min-height: 560px\) and \(max-height: 799px\) and \(max-width: 700px\)/);
+    const phone = block.slice(block.indexOf("@media (min-height: 560px) and (max-height: 799px)"));
+    expect(phone).toMatch(/\.reader-scroll \{[^}]*overflow-y:\s*visible/);
+    expect(phone).toMatch(/position:\s*sticky/);
+  });
   it("the bar is opaque and keeps the fade-in with one gold pulse (fade only for reduced motion)", () => {
     expect(block).toContain("reader-bar-enter");
     expect(block).toContain("reader-icon-pulse");
@@ -170,5 +176,6 @@ describe("fixed-viewport reader wiring", () => {
   });
   it("guards the page from scrolling in fixed mode", () => {
     expect(scripture).toContain("window.scrollTo(0, 0)");
+    expect(scripture).toContain("(min-height: 800px), (min-height: 560px) and (min-width: 701px)");
   });
 });

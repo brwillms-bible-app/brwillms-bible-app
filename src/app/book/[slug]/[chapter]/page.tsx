@@ -18,6 +18,8 @@ import { chapterHasBuiltScene, ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plai
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
 import { ChapterSceneChip } from "@/components/book/ChapterSceneChip";
 import { scenesForChapter } from "@/lib/resumeChapter";
+import { chapterReaderDashData } from "@/lib/chapterReaderDash";
+import { ChapterReaderDash } from "@/components/ChapterReaderDash";
 
 export const dynamic = "force-dynamic";
 
@@ -53,6 +55,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
   const chapterAudio = findChapterAudio(book.name, n);
   const chapterAudioSrc = chapterAudio ? staticSpeechFile(chapterAudio) : undefined;
   const hub = `/book/${book.slug}`;
+  const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;
 
   return (
     <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug} data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}>
@@ -87,6 +90,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         )}
       />
       <PlanReadingEnd book={book.name} chapter={n} />
+      {readerDash ? <ChapterReaderDash data={readerDash} /> : null}
       <StoryStepNav
         testId="chapter-nav"
         ariaLabel="Chapter"

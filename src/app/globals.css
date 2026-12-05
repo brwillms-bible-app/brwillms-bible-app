@@ -2401,11 +2401,12 @@ html[data-palette="night"] .pill.stub {
   }
   .hub-bottom-tab { font-size: 0.75rem; padding: 0 4px; width: 100%; min-height: 48px; overflow: visible; line-height: 1.1; }
   .book-hub { padding-bottom: 88px; }
+  /* 80px clears the always-visible sticky toggle (~64px) plus a small gap. */
   #hub-timeline,
   #story-grid,
   #hub-cast,
   #hub-map,
-  #hub-discuss { scroll-margin-top: 64px; scroll-margin-bottom: 80px; }
+  #hub-discuss { scroll-margin-top: 80px; scroll-margin-bottom: 80px; }
 }
 
 /* Scene sticky prev / next / back */

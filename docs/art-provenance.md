@@ -227,7 +227,7 @@ Scene stills (16:9, 1280×720 JPEG):
 
 Diagram images (not paintings), built by `scripts/build-gen5-gen10-svg.py` in the Emmaus palette:
 
-- `public/art/adam-to-noah.svg` — Genesis 5 family tree, ages from the BSB text (`src/data/genesis-5-family-tree.json`).
+- `public/art/adam-to-noah.svg` — Genesis 5 family tree, ages from the BSB text (`src/data/genesis-5-family-tree.json`). Superseded as the scene image by the painting `public/art/adam-to-noah.jpg` (Adam and Noah facing each other across eight generations; Enoch marked by a gentle shaft of light from above). The family-tree list still renders under the scene.
 - `public/art/table-of-nations.svg` — Genesis 10 regions of Japheth, Ham, and Shem (`src/data/genesis-10-nations.json`). Coastlines from Natural Earth 1:50m land and lakes (public domain).
 
 Card fronts (5:7, 857×1200 JPEG), all under `public/art/vignettes/`:
@@ -256,7 +256,8 @@ Existing paintings reused and not regenerated: `tower-of-babel.jpg`, `genesis-12
 
 | File | Scene | Notes |
 | --- | --- | --- |
-| `public/art/shem-line.svg` | `shem-line` | New family-tree thumbnail, same palette as `adam-to-noah.svg`. |
+| `public/art/shem-line.svg` | `shem-line` | Original family-tree thumbnail, now superseded. |
+| `public/art/shem-line.jpg` | `shem-line` | Painting: Shem talking with his descendants on a river road, young Abram in front, Ur behind. |
 | `public/art/ur-to-haran.jpg` | `ur-to-haran` | Terah, Abram, and Sarai leave a ziggurat city with a caravan. |
 | `public/art/abram-in-egypt.jpg` | `abram-in-egypt` | Abram and Sarai walk out of Egypt; distant pylons and river. Modest, no seizure imagery. |
 | `public/art/abram-lot-separate.jpg` | `abram-lot-separate` | Abram offers Lot first choice on a ridge; two camps below. |
@@ -295,8 +296,10 @@ New painted film stills follow the Genesis 12 Abram scene style: warm clay light
 | `public/art/brothers-reconcile.jpg` | `brothers-reconcile` | Jacob and Esau embrace in the open country. |
 | `public/art/return-to-bethel.jpg` | `return-to-bethel` | An altar under a sky of light at Bethel; the LORD as light or cloud. |
 | `public/art/rachel-and-benjamin.jpg` | `rachel-and-benjamin` | A modest memorial pillar on the way to Ephrath; no labor or body is shown. |
-| `public/art/jacobs-twelve-sons.svg` | `jacobs-twelve-sons` | Family-tree thumbnail for the grouped-by-mother list of the twelve sons. |
-| `public/art/esaus-line.svg` | `esaus-line` | Family-tree thumbnail for Esau's wives and sons (Genesis 36:1-19 only). |
+| `public/art/jacobs-twelve-sons.svg` | `jacobs-twelve-sons` | Original family-tree thumbnail, now superseded. |
+| `public/art/jacobs-twelve-sons.jpg` | `jacobs-twelve-sons` | Painting: Jacob with his twelve sons in four groups by mother (Leah six, Rachel two, Bilhah two, Zilpah two). |
+| `public/art/esaus-line.svg` | `esaus-line` | Original family-tree thumbnail, now superseded. |
+| `public/art/esaus-line.jpg` | `esaus-line` | Painting: Esau with his five sons (Eliphaz, Reuel, Jeush, Jalam, Korah) in the red hills of Edom. |
 
 New 5:7 card vignettes: `char-laban.jpg`, `char-rachel.jpg`, `char-leah.jpg`, `moment-the-wells.jpg`, `moment-the-blessing.jpg`, `moment-jacobs-ladder.jpg`, `place-bethel.jpg`, `moment-wrestling-at-peniel.jpg` (a crop of the existing wrestling painting), `promise-israel.jpg`, `moment-brothers-reconcile.jpg`. The existing `char-jacob.jpg` vignette is reused. The leftover `moment-jacob-wrestles` card stays coming-soon in data and aliases to `moment-wrestling-at-peniel`.
 

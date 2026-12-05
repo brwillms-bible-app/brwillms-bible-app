@@ -27,7 +27,7 @@ const read = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 const SCENES = {
   "tower-of-babel": { passage: "Genesis 11:1-9", verses: 9, image: "/art/tower-of-babel.jpg" },
-  "shem-line": { passage: "Genesis 11:10-26", verses: 17, image: "/art/shem-line.svg", visual: "family-tree" },
+  "shem-line": { passage: "Genesis 11:10-26", verses: 17, image: "/art/shem-line.jpg", visual: "family-tree" },
   "ur-to-haran": { passage: "Genesis 11:27-32", verses: 6, image: "/art/ur-to-haran.jpg", mapRoute: "ur-to-haran" },
   "abram-called": { passage: "Genesis 12:1-9", verses: 9, image: "/art/genesis-12.jpg", mapRoute: "haran-to-shechem" },
   "abram-in-egypt": { passage: "Genesis 12:10-20", verses: 11, image: "/art/abram-in-egypt.jpg" },
@@ -237,7 +237,7 @@ describe("Genesis 11–25 scenes", () => {
   it("logs every new Genesis 11–25 image in docs/art-provenance.md", () => {
     const doc = read("docs/art-provenance.md");
     const files = [
-      "shem-line.svg", "ur-to-haran.jpg", "abram-in-egypt.jpg", "abram-lot-separate.jpg",
+      "shem-line.jpg", "ur-to-haran.jpg", "abram-in-egypt.jpg", "abram-lot-separate.jpg",
       "melchizedek-blesses.jpg", "hagar-god-who-sees.jpg", "a-new-name.jpg", "promise-of-isaac.jpg",
       "visitors-at-the-tent.jpg", "lot-flees-sodom.jpg", "the-promised-son.jpg", "burial-at-machpelah.jpg",
       "rebekah-at-the-well.jpg", "rebekah-goes-to-isaac.jpg", "abrahams-rest.jpg", "two-brothers.jpg",

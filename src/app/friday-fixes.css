@@ -836,3 +836,279 @@ html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510
     max-width: 42rem;
   }
 }
+
+/* ---------- Tall / rotated monitors: centered reading column + optional side panels ----------
+   Only when the screen is at least 861px wide AND no wider than 3:4 (a 90-degree-rotated
+   desktop). Phones (max-width 860px) and landscape desktops (wider than 3:4, e.g. 1440×900)
+   are left exactly as they were. */
+.reader-dash,
+.reader-dash-toggle {
+  display: none;
+}
+
+@media (min-width: 861px) and (max-aspect-ratio: 3/4) {
+  .chapter-page[data-reader="fixed"] {
+    margin-inline: auto;
+    width: 100%;
+    max-width: none;
+    justify-content: center;
+    align-items: stretch;
+    column-gap: 24px;
+    grid-template-columns: minmax(20rem, 44rem) minmax(15rem, 22rem);
+    grid-template-areas:
+      "head side"
+      "scripture side"
+      "nav side";
+  }
+  .chapter-page[data-reader="fixed"] > .back-btn {
+    grid-column: auto;
+    grid-row: auto;
+    grid-area: head;
+    justify-self: start;
+    align-self: start;
+    z-index: 1;
+  }
+  .chapter-page[data-reader="fixed"] > .chapter-head {
+    grid-column: auto;
+    grid-row: auto;
+    grid-area: head;
+    text-align: center;
+    padding-inline: 7rem 7rem;
+  }
+  .chapter-page[data-reader="fixed"] > .chapter-head h1 {
+    text-align: center;
+  }
+  .chapter-page[data-reader="fixed"] > .scripture-text {
+    grid-column: auto;
+    grid-row: auto;
+    grid-area: scripture;
+    max-width: none;
+    width: 100%;
+    justify-self: stretch;
+  }
+  .chapter-page[data-reader="fixed"] > .story-step-nav {
+    grid-column: auto;
+    grid-row: auto;
+    grid-area: nav;
+    max-width: none;
+    width: 100%;
+    justify-self: stretch;
+  }
+  .chapter-page[data-reader="fixed"] > .reader-dash-toggle {
+    display: inline-flex;
+    grid-area: head;
+    justify-self: self-end;
+    align-self: start;
+    z-index: 2;
+  }
+  .chapter-page[data-reader="fixed"] > .reader-dash {
+    display: flex;
+    flex-direction: column;
+    grid-area: side;
+    min-height: 0;
+    overflow: auto;
+    gap: 14px;
+    padding-bottom: 8px;
+  }
+  .chapter-page[data-reader="fixed"] > .reader-dash.is-collapsed,
+  .chapter-page[data-reader="fixed"] > .reader-dash[hidden] {
+    display: none;
+  }
+  /* With panels hidden, keep a single centered newspaper column. */
+  .chapter-page[data-reader="fixed"]:has(> .reader-dash[hidden]),
+  .chapter-page[data-reader="fixed"]:has(> .reader-dash.is-collapsed),
+  .chapter-page[data-reader="fixed"]:not(:has(> .reader-dash)) {
+    grid-template-columns: minmax(20rem, 44rem);
+    grid-template-areas:
+      "head"
+      "scripture"
+      "nav";
+  }
+
+  .reader-dash-primary,
+  .reader-dash-secondary {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+  }
+
+  .reader-dash-toggle {
+    appearance: none;
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 2px solid var(--soft-border, #2f6f6a);
+    background: var(--soft, #f2e2c1);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .reader-dash-toggle:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  .reader-dash-panel {
+    background: var(--card, #fbf4e1);
+    border: 2px solid var(--border, #e2d3b3);
+    border-radius: 16px;
+    box-shadow: 0 3px 0 var(--shadow, #d9c9a8);
+    padding: 12px 14px 14px;
+    min-width: 0;
+  }
+  .reader-dash-kicker {
+    margin: 0 0 8px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted, #6b5b4b);
+  }
+  .reader-dash-title {
+    margin: 8px 0 2px;
+    font-size: 1.05rem;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .reader-dash-ref,
+  .reader-dash-status,
+  .reader-dash-progress-label,
+  .reader-dash-progress-note {
+    margin: 0 0 6px;
+    font-size: 0.88rem;
+    color: var(--muted, #6b5b4b);
+  }
+  .reader-dash-art {
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid color-mix(in srgb, var(--gold, #c9a24a) 55%, var(--border, #e2d3b3));
+    aspect-ratio: 16 / 9;
+    background: #1b1612;
+  }
+  .reader-dash-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .reader-dash-link {
+    margin-top: 8px;
+    width: 100%;
+    justify-content: center;
+  }
+  .reader-dash-meter {
+    height: 8px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent2, #2f6f6a) 16%, var(--card, #fbf4e1));
+    overflow: hidden;
+    margin: 4px 0 8px;
+  }
+  .reader-dash-meter > span {
+    display: block;
+    height: 100%;
+    background: var(--accent2, #2f6f6a);
+    border-radius: inherit;
+  }
+  .reader-dash-cast {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .reader-dash-cast li {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 10px;
+    align-items: center;
+    min-height: 40px;
+  }
+  .reader-dash-cast strong {
+    display: block;
+    font-size: 0.95rem;
+  }
+  .reader-dash-face,
+  .reader-dash-initial,
+  .reader-dash-light {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  .reader-dash-initial {
+    display: grid;
+    place-items: center;
+    background: var(--soft, #f2e2c1);
+    border: 2px solid var(--soft-border, #2f6f6a);
+    font-weight: 800;
+    color: var(--ink);
+  }
+  /* The LORD: light only, never a face. */
+  .reader-dash-light {
+    display: block;
+    border: 2px solid var(--gold, #c9a24a);
+    background:
+      radial-gradient(circle at 50% 45%, #fff6d6 0%, #e6c978 42%, #c9a24a 76%, #8a6a1e 100%);
+    box-shadow: 0 0 10px color-mix(in srgb, #c9a24a 45%, transparent);
+  }
+  .reader-dash-map {
+    margin-top: 6px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border, #e2d3b3);
+  }
+  .reader-dash-map .map-frame,
+  .reader-dash-map .maplibregl-map {
+    border-radius: 12px;
+  }
+  .reader-dash-map-fallback {
+    margin: 0;
+    padding: 16px;
+  }
+  .reader-dash-panel .scene-journal {
+    margin: 0;
+  }
+  .reader-dash-panel .scene-journal label {
+    font-size: 0.88rem;
+  }
+}
+
+/* Wider tall screens (rotated 1440p and similar): panels on both sides of the column. */
+@media (min-width: 1280px) and (max-aspect-ratio: 3/4) {
+  .chapter-page[data-reader="fixed"] {
+    align-items: stretch;
+    grid-template-columns: minmax(16rem, 22rem) minmax(22rem, 44rem) minmax(16rem, 22rem);
+    grid-template-areas:
+      "side-a head side-b"
+      "side-a scripture side-b"
+      "side-a nav side-b";
+    column-gap: 28px;
+  }
+  .chapter-page[data-reader="fixed"] > .reader-dash:not([hidden]):not(.is-collapsed) {
+    display: contents;
+  }
+  .chapter-page[data-reader="fixed"] > .reader-dash .reader-dash-primary {
+    grid-area: side-a;
+    min-height: 0;
+    overflow: auto;
+  }
+  .chapter-page[data-reader="fixed"] > .reader-dash .reader-dash-secondary {
+    grid-area: side-b;
+    min-height: 0;
+    overflow: auto;
+  }
+  /* Collapsed / no dash: single centered column, same as the narrower tall rule. */
+  .chapter-page[data-reader="fixed"]:has(> .reader-dash[hidden]),
+  .chapter-page[data-reader="fixed"]:has(> .reader-dash.is-collapsed),
+  .chapter-page[data-reader="fixed"]:not(:has(> .reader-dash)) {
+    grid-template-columns: minmax(22rem, 44rem);
+    grid-template-areas:
+      "head"
+      "scripture"
+      "nav";
+  }
+}

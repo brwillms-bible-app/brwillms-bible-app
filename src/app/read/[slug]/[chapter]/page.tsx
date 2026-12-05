@@ -10,6 +10,7 @@ import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
 import { finishedChapterLabel } from "@/lib/readingPlans";
 import { ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export const dynamic = "force-dynamic";
 
@@ -46,7 +47,7 @@ export default async function PlainChapterPage({
     <div className="chapter-page read-page" data-testid="plain-chapter-page" data-book={book.slug} data-chapter={n}>
       <BackButton href="/plans" label="Reading plans" />
       <header className="chapter-head">
-        <h1>{heading}</h1>
+        <SectionHeader as="div" title={heading} />
         <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} />
       </header>
       <ScripturePane reference={heading} verses={verses} />

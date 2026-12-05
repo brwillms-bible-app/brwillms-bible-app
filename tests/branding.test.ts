@@ -28,9 +28,11 @@ describe("Emmaus branding", () => {
     const home = srcText("src/app/page.tsx");
     const collection = srcText("src/app/collection/page.tsx");
     const collectionHero = srcText("src/components/collection/CollectionHero.tsx");
-    expect(home).toContain('<h1 className="hero-brand">Emmaus</h1>');
-    expect(home).toContain('className="hero-tagline">A Journey with God<');
-    expect(home).toContain('className="hero-explore">Explore the Bible, one picture at a time');
+    expect(home).toContain('<SectionHeader');
+    expect(home).toContain('variant="brand"');
+    expect(home).toContain('title="Emmaus"');
+    expect(home).toContain('subtitle="A Journey with God"');
+    expect(home).toContain('lede="Explore the Bible, one picture at a time"');
     expect(home).not.toMatch(/<h1>\s*Explore the Bible/);
     expect(home).not.toMatch(/<h1[^>]*>Explore/);
     expect(home).not.toMatch(OLD_NAME);
@@ -116,7 +118,7 @@ describe("Emmaus branding", () => {
     expect(fs.existsSync(pagePath)).toBe(true);
     const page = srcText("src/app/quizzes/page.tsx");
     expect(page).toContain('title: "Quizzes"');
-    expect(page).toContain("<h1>Quizzes</h1>");
+    expect(page).toContain('title="Quizzes"');
     expect(page).toContain("Quizzes for each {SCOPE_LABEL} scene are coming soon.");
     expect(page).toContain('href="/book/genesis"');
   });
@@ -137,7 +139,9 @@ describe("Emmaus branding", () => {
   it("gives Emmaus typographic lead over the tagline and Explore line", () => {
     const css = srcText("src/app/globals.css");
     const home = srcText("src/app/page.tsx");
-    expect(home).toContain("<h1 className=\"hero-brand\">Emmaus</h1>");
+    expect(home).toContain("variant=\"brand\"");
+    expect(home).toContain("title=\"Emmaus\"");
+    expect(srcText("src/components/SectionHeader.tsx")).toContain('variant === "brand" ? "hero-brand"');
     expect(css).toMatch(/\.hero-brand \{[\s\S]*?font-size: clamp\(52px, 14vw, 96px\)/);
     expect(css).toMatch(/\.hero-tagline \{[\s\S]*?font-size: clamp\(15\.6px, 4\.2vw, 28\.8px\)/);
     expect(css).toMatch(/\.hero-tagline \{[\s\S]*?font-style: italic/);

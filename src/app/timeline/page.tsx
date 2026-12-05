@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { BackButton } from "@/components/BackButton";
 import { bibleTimeline } from "@/lib/bibleTimeline";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export const metadata: Metadata = { title: "Bible timeline" };
 
@@ -11,8 +12,9 @@ export default function TimelinePage() {
   return (
     <div className="bible-timeline-page" data-testid="bible-timeline">
       <BackButton href="/" label="Home" />
-      <h1>The whole Bible, in order</h1>
-      <p className="muted">From creation to the early church. Eras are in story order; dates are approximate and left out on purpose.</p>
+      <SectionHeader title="The whole Bible, in order">
+        <p className="muted">From creation to the early church. Eras are in story order; dates are approximate and left out on purpose.</p>
+      </SectionHeader>
       <ol className="bible-timeline">
         {eras.map(({ period, books }, i) => (
           <li key={period.id} className={`bible-era${books.length ? "" : " is-empty"}`} data-testid={`era-${period.id}`}>

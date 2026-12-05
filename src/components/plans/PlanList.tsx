@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { READING_PLANS, chooseExplore, choosePlan, clearPathChoice, completedDayNumbers, resolveDayHref } from "@/lib/readingPlans";
 import { useReadingPlan } from "./useReadingPlan";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export function PlanList() {
   const router = useRouter();
@@ -22,14 +23,13 @@ export function PlanList() {
 
   return (
     <div className="plan-page" data-testid="plan-list">
-      <header className="plan-page-head">
-        <p className="plan-choice-eyebrow">Reading plans</p>
-        <h1>Choose a plan, or go on your own</h1>
-        <p className="plan-page-lead">
-          Every plan can be left or changed at any time. There are no streaks and no catch-up guilt — if
-          you miss a day, we simply keep your place.
-        </p>
-      </header>
+      <SectionHeader
+        className="plan-page-head"
+        eyebrow="Reading plans"
+        title="Choose a plan, or go on your own"
+        lede="Every plan can be left or changed at any time. There are no streaks and no catch-up guilt — if you miss a day, we simply keep your place."
+        ledeClassName="plan-page-lead"
+      />
 
       <ul className="plan-card-list">
         {READING_PLANS.map((plan) => {

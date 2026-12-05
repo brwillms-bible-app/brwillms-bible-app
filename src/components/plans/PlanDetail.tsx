@@ -21,6 +21,7 @@ import {
   slicePlanDays,
 } from "@/lib/readingPlans";
 import { useReadingPlan } from "./useReadingPlan";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export function PlanDetail({ planId }: { planId: string }) {
   const router = useRouter();
@@ -53,9 +54,12 @@ export function PlanDetail({ planId }: { planId: string }) {
         <span aria-hidden="true"> / </span>
         <span aria-current="page">{plan.title}</span>
       </nav>
-      <header className="plan-page-head">
-        <p className="plan-choice-eyebrow">Reading plan</p>
-        <h1>{plan.title}</h1>
+      <SectionHeader
+        className="plan-page-head"
+        eyebrow="Reading plan"
+        title={plan.title}
+      />
+      <header className="plan-page-head-rest">
         <p className="plan-card-desc">{plan.description}</p>
         <p className="plan-card-length">{plan.lengthLabel}</p>
         {done > 0 ? (

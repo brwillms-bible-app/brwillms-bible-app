@@ -34,7 +34,7 @@ export interface CollectionCard {
 
 /** 5:7 painted scene vignettes for card fronts. Cards without a file stay on the Art coming placeholder. */
 const FRONT_STILLS: Record<string, { src: string; objectPosition: string }> = {
-  "char-abram": { src: "/art/vignettes/char-abram.jpg", objectPosition: "50% 50%" },
+  "char-abram": { src: "/art/vignettes/char-abram.jpg", objectPosition: "50% 18%" },
   "char-adam": { src: "/art/vignettes/char-adam.jpg", objectPosition: "50% 50%" },
   "char-esau": { src: "/art/vignettes/char-esau.jpg", objectPosition: "50% 50%" },
   "char-eve": { src: "/art/vignettes/char-eve.jpg", objectPosition: "50% 50%" },

@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
+import { READER_BAR_SPEEDS } from "@/lib/playbackSpeed";
+import { boxInViewport, containerScrollTopFor, pickVisibleVerse } from "@/lib/speech/readerScroll";
 import { resumeVerseFromHash, scaledSeekSeconds, verseStartSeconds } from "@/lib/speech/resumeVerse";
 import { findChapterAudio } from "@/lib/speech/audioMap";
 import { bsbBookChapter } from "@/lib/scripture/bsbGenesis";
@@ -67,17 +69,65 @@ describe("seeking to the verse", () => {
   });
 });
 
-describe("wiring", () => {
+describe("reader scroll math (the text scrolls inside .reader-scroll, not the window)", () => {
+  it("scrolls the container so the verse sits just under the top", () => {
+    expect(containerScrollTopFor({ containerTop: 282, containerScrollTop: 0, elementTop: 1330, margin: 24 })).toBe(1024);
+    expect(containerScrollTopFor({ containerTop: 282, containerScrollTop: 500, elementTop: 300, margin: 24 })).toBe(494);
+  });
+  it("clamps to the scrollable range", () => {
+    expect(containerScrollTopFor({ containerTop: 282, containerScrollTop: 0, elementTop: 100, margin: 24 })).toBe(0);
+    expect(containerScrollTopFor({ containerTop: 0, containerScrollTop: 0, elementTop: 9000, max: 4000 })).toBe(4000);
+  });
+  it("picks the verse nearest the upper part of the window", () => {
+    const rows = [
+      { verse: 5, top: -80, bottom: -10 },
+      { verse: 6, top: 60, bottom: 100 },
+      { verse: 7, top: 190, bottom: 260 },
+      { verse: 8, top: 700, bottom: 760 },
+    ];
+    expect(pickVisibleVerse(rows, { top: 0, bottom: 450 })).toBe(6);
+    expect(pickVisibleVerse([], { top: 0, bottom: 450 })).toBeUndefined();
+  });
+  it("the bar-in-viewport check is strict", () => {
+    expect(boxInViewport({ top: 210, bottom: 270, left: 36, right: 354 }, 390, 844)).toBe(true);
+    expect(boxInViewport({ top: -96, bottom: -36, left: 36, right: 354 }, 390, 844)).toBe(false);
+    expect(boxInViewport({ top: 800, bottom: 870, left: 0, right: 390 }, 390, 844)).toBe(false);
+  });
+});
+
+describe("playback speed on the bar", () => {
+  const bar = src("src/components/ReaderPlayBar.tsx");
   const narration = src("src/components/ChapterNarration.tsx");
-  const passage = src("src/components/SyncedSpeechPassage.tsx");
-  const bar = src("src/components/ResumeListenBar.tsx");
+  it("offers exactly 1x, 1.25x, 1.5x and 2x", () => {
+    expect([...READER_BAR_SPEEDS]).toEqual([1, 1.25, 1.5, 2]);
+    expect(bar).toContain("READER_BAR_SPEEDS");
+    expect(bar).toContain("aria-pressed");
+  });
+  it("the choice is applied to the one audio element's playbackRate and persisted", () => {
+    expect(narration).toContain("chooseSpeed");
+    expect(narration).toMatch(/playbackRate\s*=\s*speed/);
+    expect(src("src/components/PlaybackSpeedChip.tsx")).toContain("writePlaybackSpeed");
+    expect(src("src/lib/playbackSpeed.ts")).toContain("localStorage.setItem");
+    expect(src("src/lib/playbackSpeed.ts")).toContain("pba.playbackSpeed.v1");
+  });
+  it("lives on the bar itself, next to play/pause", () => {
+    expect(bar).toContain('data-testid="reader-bar-play"');
+    expect(bar).toContain('data-testid="reader-bar-speeds"');
+  });
+});
+
+describe("fixed-viewport reader wiring", () => {
+  const narration = src("src/components/ChapterNarration.tsx");
+  const scripture = src("src/components/ChapterScripture.tsx");
   const css = src("src/app/friday-fixes.css");
+  const block = css.slice(css.indexOf("Chapter reader: stationary play bar"));
+  const fixed = block.slice(block.indexOf("@media (min-height: 560px)"));
 
   it("the bar lives only in the audio chapter reader, so text-only chapters never get it", () => {
-    expect(narration).toContain("resumeVerseFromHash");
-    expect(narration).toContain("ResumeListenBar");
-    expect(src("src/components/ChapterScripture.tsx")).not.toContain("ResumeListenBar");
-    expect(src("src/app/read/[slug]/[chapter]/page.tsx")).not.toContain("ResumeListenBar");
+    expect(narration).toContain("ReaderPlayBar");
+    expect(scripture).not.toContain("ReaderPlayBar");
+    expect(src("src/app/read/[slug]/[chapter]/page.tsx")).not.toContain("ReaderPlayBar");
+    expect(src("src/app/book/[slug]/[chapter]/page.tsx")).toContain('data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}');
   });
   it("the verse hash wins over a stored Continue listening time", () => {
     expect(narration).toMatch(/hidden=\{playing \|\| resumeVerse !== undefined\}/);
@@ -87,16 +137,38 @@ describe("wiring", () => {
     expect(toggle).toContain("el.src = audioSrc");
     expect(toggle).not.toContain("currentTime");
   });
-  it("shares one audio element and playing state with the top button", () => {
+  it("shares one audio element with the top button", () => {
     expect(narration.match(/<audio/g)?.length).toBe(1);
-    expect(bar).not.toContain("<audio");
+    expect(src("src/components/ReaderPlayBar.tsx")).not.toContain("<audio");
   });
-  it("is an in-flow row, not fixed or sticky", () => {
-    const block = css.slice(css.indexOf("/* ---------- Resume listen bar"));
-    expect(block).toContain("height: 44px");
-    expect(block).toContain("margin: 24px 0 16px");
-    expect(block).not.toMatch(/position:\s*(fixed|sticky)/);
+  it("the text scrolls in a focusable, labelled region while the page does not", () => {
+    expect(narration).toContain('className="reader-scroll"');
+    expect(narration).toContain("tabIndex={0}");
+    expect(narration).toContain('role="region"');
+    expect(fixed).toMatch(/html:has\(\.chapter-page\[data-reader="fixed"\]\)/);
+    expect(fixed).toContain("100dvh");
+    expect(fixed).toMatch(/overflow:\s*hidden/);
+    expect(fixed).toMatch(/\.reader-scroll \{[^}]*overflow-y:\s*auto/);
+  });
+  it("short screens (landscape phones) fall back to a sticky bar and normal page scroll", () => {
+    const short = block.slice(block.indexOf("@media (max-height: 559px)"), block.indexOf("@media (min-height: 560px)"));
+    expect(short).toMatch(/position:\s*sticky/);
+  });
+  it("the bar is opaque and keeps the fade-in with one gold pulse (fade only for reduced motion)", () => {
+    expect(block).toContain("reader-bar-enter");
+    expect(block).toContain("reader-icon-pulse");
     expect(block).toContain("prefers-reduced-motion: reduce");
-    expect(passage).toContain("resume-listen-row");
+    const rule = block.slice(block.indexOf(".reader-bar {"), block.indexOf("}", block.indexOf(".reader-bar {")));
+    expect(rule).toContain("var(--panel)");
+  });
+  it("hash scroll, saved verse and follow all target the container", () => {
+    const rec = src("src/components/RecordLastScene.tsx");
+    expect(rec).toContain("reader-scroll");
+    expect(rec).toContain("containerScrollTopFor");
+    expect(rec).toContain("pickVisibleVerse");
+    expect(src("src/components/useReadAlongFollow.ts")).toContain(".reader-bar");
+  });
+  it("guards the page from scrolling in fixed mode", () => {
+    expect(scripture).toContain("window.scrollTo(0, 0)");
   });
 });

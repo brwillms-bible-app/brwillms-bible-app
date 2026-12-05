@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState } from "react";
 import { isRedLetterSpeaker, type LaidOutVerse } from "@/lib/speech/sync";
 import { JESUS_SPEAKER, jesusRunStartAt, jesusRunStarts } from "@/lib/speech/jesusMark";
 import { JesusMark } from "@/components/scripture/JesusMark";
@@ -20,8 +20,6 @@ interface Props {
   playing?: boolean;
   /** Book and chapter, e.g. "John 1", used to announce "John 1:14" rather than the verse text. */
   verseReferencePrefix?: string;
-  /** Chapter reader only: a reserved row rendered directly above this verse (e.g. the Listen-from-verse bar). */
-  resumeRow?: { verse: number; node: ReactNode };
 }
 
 function useThrottledVerseAnnouncement(activeVerse: number, prefix?: string): string {
@@ -57,7 +55,6 @@ export function SyncedSpeechPassage({
   redLetterSpeakers,
   playing = false,
   verseReferencePrefix,
-  resumeRow,
 }: Props) {
   const { activeRef, following, resume } = useReadAlongFollow(activeVerse, playing);
   const showFollowPill = !following && (playing || activeVerse > 0);
@@ -78,21 +75,14 @@ export function SyncedSpeechPassage({
       >
         {verses.map((v) => {
           const isActive = activeVerse === v.number;
-          const hasRow = resumeRow?.verse === v.number;
           return (
-            <Fragment key={v.number}>
-            {hasRow ? (
-              <li className="resume-listen-row" role="presentation" data-testid="resume-listen-row">
-                {resumeRow.node}
-              </li>
-            ) : null}
             <li
+              key={v.number}
               id={`v${v.number}`}
               value={v.number}
               data-verse={v.number}
               ref={isActive ? activeRef : undefined}
               className={isActive ? "speech-verse-active" : undefined}
-              data-resume-verse={hasRow ? "true" : undefined}
               aria-current={isActive ? "true" : undefined}
             >
               <sup>{v.number}</sup>{" "}
@@ -117,7 +107,6 @@ export function SyncedSpeechPassage({
                 );
               })}
             </li>
-            </Fragment>
           );
         })}
       </ol>

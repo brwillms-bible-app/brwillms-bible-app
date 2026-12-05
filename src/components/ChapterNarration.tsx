@@ -1,7 +1,8 @@
 "use client";
 
 import { ContinueListeningBar } from "@/components/ContinueListeningBar";
-import { ResumeListenBar } from "@/components/ResumeListenBar";
+import Link from "next/link";
+import { ReaderPlayBar } from "@/components/ReaderPlayBar";
 import {
   LISTEN_RESUME_PLAY_EVENT,
   clearListenResume,
@@ -11,7 +12,7 @@ import {
 } from "@/lib/listenResume";
 import { resumeVerseFromHash, scaledSeekSeconds, verseStartSeconds } from "@/lib/speech/resumeVerse";
 
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { DivineSpeechLegend } from "@/components/scripture/JesusMark";
 import { passageHasSpeaker } from "@/lib/speech/jesusMark";
 import { announceAudioStart, onOtherAudioStart } from "@/lib/speech/audioExclusive";
@@ -40,6 +41,8 @@ interface Props {
   segments: SpeechSegment[];
   measuredTimings: { sampleRate: number; frames: number[] };
   redLetterSpeakers?: readonly string[];
+  /** Rendered at the end of the scrolling text (attribution, copyright). */
+  footer?: ReactNode;
 }
 
 /**
@@ -55,6 +58,7 @@ export function ChapterNarration({
   segments,
   measuredTimings,
   redLetterSpeakers,
+  footer,
 }: Props) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
@@ -66,7 +70,7 @@ export function ChapterNarration({
   const listen = useListeningTracker(`chapter:${book.toLowerCase()}-${chapter}`);
   const settings = useAppSettings();
   const wakeLock = useScreenWakeLock(settings.keepScreenOnWhileListening, playing);
-  const [speed, cycleSpeed] = usePlaybackSpeed();
+  const [speed, cycleSpeed, chooseSpeed] = usePlaybackSpeed();
   const [here, setHere] = useState<string | undefined>(undefined);
   useEffect(() => setHere(window.location.pathname), []);
   // Resume verse for the inline "Listen from verse N" bar: only from a #vN hash (default: no hash, no bar).
@@ -175,7 +179,7 @@ export function ChapterNarration({
   };
 
   /** Inline bar: play the saved chapter recording from the start of the resume verse (same file, same element). */
-  const playFromVerse = (verse: number) => {
+  const playFromVerse = (verse: number | undefined) => {
     const el = audioRef.current;
     if (!el) return;
     if (!el.paused && el.getAttribute("src")) {
@@ -192,7 +196,7 @@ export function ChapterNarration({
       });
       return;
     }
-    const baseStart = verseStartSeconds(baseVerseTimings, verse);
+    const baseStart = verse === undefined ? undefined : verseStartSeconds(baseVerseTimings, verse);
     setBarStarted(true);
     // Set src and play inside the tap handler so iOS Safari allows playback, then seek once the file's length is known.
     el.src = audioSrc;
@@ -216,7 +220,7 @@ export function ChapterNarration({
 
   return (
     <section className="scripture-text" data-testid="scripture-text" aria-label={`${book} ${chapter}`}>
-      <div className="journey-listen scene-listen-top">
+      <div className="journey-listen scene-listen-top reader-top-listen">
         <button
           type="button"
           className="journey-listen-btn"
@@ -270,33 +274,37 @@ export function ChapterNarration({
         />
         {error && <div className="banner error">{error}</div>}
       </div>
-      {/* A verse hash wins: with #vN the inline bar is the way in; the stored-time bar only shows without a hash. */}
+      <ReaderPlayBar
+        title={`${book} ${chapter}`}
+        verse={resumeVerse}
+        startLabel={
+          resumeVerse !== undefined || (!playing && barStarted)
+            ? formatResumeTime(
+                !playing && barStarted
+                  ? pauseTime
+                  : resumeVerse !== undefined
+                    ? (verseStartSeconds(verseTimings, resumeVerse) ?? 0)
+                    : 0,
+              )
+            : undefined
+        }
+        playing={playing}
+        resumable={!playing && barStarted}
+        activeVerse={activeVerse}
+        speed={speed}
+        onToggle={() => playFromVerse(resumeVerse)}
+        onSpeed={chooseSpeed}
+      />
+      {/* A verse hash wins: with #vN the bar says "Listen from verse N"; the stored-time bar only shows without a hash. */}
       {here ? <ContinueListeningBar here={here} hidden={playing || resumeVerse !== undefined} /> : null}
+      {/* The reading window. In the fixed-viewport reader this is the only thing that scrolls. */}
+      <div className="reader-scroll" data-testid="reader-scroll" tabIndex={0} role="region" aria-label={`${book} ${chapter} text`}>
       <SyncedSpeechPassage
         verses={laidOut}
         activeVerse={activeVerse}
         playing={playing}
         redLetterSpeakers={redLetterSpeakers}
         verseReferencePrefix={`${book} ${chapter}`}
-        resumeRow={
-          resumeVerse !== undefined && verseStartSeconds(baseVerseTimings, resumeVerse) !== undefined
-            ? {
-                verse: resumeVerse,
-                node: (
-                  <ResumeListenBar
-                    verse={resumeVerse}
-                    startLabel={formatResumeTime(
-                      !playing && barStarted ? pauseTime : (verseStartSeconds(verseTimings, resumeVerse) ?? 0),
-                    )}
-                    playing={playing}
-                    resumable={!playing && barStarted}
-                    activeVerse={activeVerse}
-                    onToggle={() => playFromVerse(resumeVerse)}
-                  />
-                ),
-              }
-            : undefined
-        }
       />
       {redLetterSpeakers && redLetterSpeakers.length > 0 && (
         <DivineSpeechLegend
@@ -304,6 +312,11 @@ export function ChapterNarration({
           hasJesus={passageHasSpeaker(laidOut, "jesus")}
         />
       )}
+      {footer}
+      <p className="reader-footnote">
+        <Link href="/copyright">Copyright &amp; Terms</Link>
+      </p>
+      </div>
     </section>
   );
 }

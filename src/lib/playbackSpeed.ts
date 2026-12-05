@@ -1,4 +1,6 @@
-export const PLAYBACK_SPEEDS = [0.75, 1, 1.25, 1.5] as const;
+export const PLAYBACK_SPEEDS = [0.75, 1, 1.25, 1.5, 2] as const;
+/** The speeds shown as choices on the chapter reader's play bar (0.75× stays on the cycling chip). */
+export const READER_BAR_SPEEDS = [1, 1.25, 1.5, 2] as const;
 export type PlaybackSpeed = (typeof PLAYBACK_SPEEDS)[number];
 export const PLAYBACK_SPEED_KEY = "pba.playbackSpeed.v1";
 export const DEFAULT_PLAYBACK_SPEED: PlaybackSpeed = 1;

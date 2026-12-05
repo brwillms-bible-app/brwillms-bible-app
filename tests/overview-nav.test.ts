@@ -55,8 +55,11 @@ describe("overview mode and sticky navigation", () => {
     const collection = src("src/components/collection/CollectionClient.tsx");
     const css = src("src/app/globals.css");
     expect(collection).toMatch(/collection-filters/);
-    expect(collection).toMatch(/All cards/);
-    expect(collection).toMatch(/Characters/);
+    // The chip labels live in src/lib/albumShelves.ts (ALBUM_TYPE_CHIPS) since the album got type chips.
+    const chips = src("src/lib/albumShelves.ts");
+    expect(collection).toMatch(/ALBUM_TYPE_CHIPS/);
+    expect(chips).toMatch(/All cards/);
+    expect(chips).toMatch(/Characters/);
     expect(css).toMatch(/\.collection-filters/);
     expect(css).toMatch(/position: sticky/);
   });

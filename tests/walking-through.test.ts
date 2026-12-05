@@ -41,19 +41,19 @@ describe("Walking through [Book] heading", () => {
       ].sort(),
     );
     for (const book of books) {
-      expect(walkingThroughTitle(book.name)).toBe(`Walking through ${book.name}`);
+      expect(walkingThroughTitle(book.name)).toBe(`Walking through the book of ${book.name}`);
     }
-    expect(walkingThroughTitle("Genesis")).toBe("Walking through Genesis");
-    expect(walkingThroughTitle("John")).toBe("Walking through John");
-    expect(walkingThroughTitle("Exodus")).toBe("Walking through Exodus");
-    expect(walkingThroughTitle("Luke")).toBe("Walking through Luke");
-    expect(walkingThroughTitle("1 Kings")).toBe("Walking through 1 Kings");
+    expect(walkingThroughTitle("Genesis")).toBe("Walking through the book of Genesis");
+    expect(walkingThroughTitle("John")).toBe("Walking through the book of John");
+    expect(walkingThroughTitle("Exodus")).toBe("Walking through the book of Exodus");
+    expect(walkingThroughTitle("Luke")).toBe("Walking through the book of Luke");
+    expect(walkingThroughTitle("1 Kings")).toBe("Walking through the book of 1 Kings");
   });
 
   it("uses only the book name, with no chapter number", () => {
     expect(walkingThroughTitle("Genesis")).not.toMatch(/Chapter/);
     const helper = src("src/lib/walkingThrough.ts");
-    expect(helper).toContain("Walking through ${bookName}");
+    expect(helper).toContain("Walking through the book of ${bookName}");
     expect(helper).not.toMatch(/chapter/i);
     const component = src("src/components/book/WalkingThrough.tsx");
     expect(component).toContain("walkingThroughTitle(bookName)");
@@ -67,7 +67,7 @@ describe("Walking through [Book] heading", () => {
       .filter((b): b is BookIndex => Boolean(b));
     expect(indexed).toHaveLength(6);
     for (const book of indexed) {
-      expect(walkingThroughTitle(book.name)).toBe(`Walking through ${book.name}`);
+      expect(walkingThroughTitle(book.name)).toBe(`Walking through the book of ${book.name}`);
     }
   });
 

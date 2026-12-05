@@ -1,11 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type MouseEvent } from "react";
-import {
-  activeHubSectionId,
-  hubActivationLineY,
-  hubNavHiddenAfterScroll,
-} from "@/lib/hubNavState";
+import { hubActivationLineY, resolveHubSectionId } from "@/lib/hubNavState";
 
 export const HUB_SECTIONS = [
   { id: "story-grid", label: "Scenes" },
@@ -20,14 +16,14 @@ function prefersReducedMotion() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-export function jumpToHubSection(id: string) {
+export function jumpToHubSection(id: string, opts?: { instant?: boolean }) {
   const el = document.getElementById(id);
   if (!el) return;
   if (el instanceof HTMLDetailsElement) el.open = true;
   const details = el.closest("details");
   if (details) details.open = true;
   el.scrollIntoView({
-    behavior: prefersReducedMotion() ? "auto" : "smooth",
+    behavior: opts?.instant || prefersReducedMotion() ? "auto" : "smooth",
     block: "start",
   });
 }
@@ -36,7 +32,9 @@ export function jumpToHubSection(id: string) {
  * Genesis hub section chips (desktop) and bottom tabs (narrow).
  * Active section is computed from a fixed activation line on rAF-throttled
  * scroll — never from intersecting-entry batches — so exactly one chip
- * is highlighted. Hide/show uses a min delta and does not collapse layout.
+ * is highlighted. The bar stays visible on scroll so the Overview / Full
+ * toggle remains reachable; hide-on-scroll left the pills in the DOM but
+ * untappable (opacity 0, pointer-events none).
  */
 export function HubStickyNav({
   mode,
@@ -46,21 +44,16 @@ export function HubStickyNav({
   onModeChange: (mode: HubViewMode) => void;
 }) {
   const [active, setActive] = useState<string>("story-grid");
-  const [hidden, setHidden] = useState(false);
   const [narrow, setNarrow] = useState(false);
   const activeRef = useRef(active);
-  const hiddenRef = useRef(hidden);
-  const lastYRef = useRef(0);
   const lockedRef = useRef<string | null>(null);
   const settleTimer = useRef<number | null>(null);
   const rafRef = useRef<number | 0>(0);
+  const pendingModeJump = useRef<string | null>(null);
 
   useEffect(() => {
     activeRef.current = active;
   }, [active]);
-  useEffect(() => {
-    hiddenRef.current = hidden;
-  }, [hidden]);
 
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 860px)");
@@ -71,19 +64,14 @@ export function HubStickyNav({
   }, []);
 
   useEffect(() => {
-    lastYRef.current = window.scrollY;
+    const modeSection = pendingModeJump.current;
+    if (modeSection) {
+      pendingModeJump.current = null;
+      jumpToHubSection(modeSection, { instant: true });
+    }
+
     const measure = () => {
       rafRef.current = 0;
-      const y = window.scrollY;
-      const hide = hubNavHiddenAfterScroll({
-        y,
-        lastY: lastYRef.current,
-        hidden: hiddenRef.current,
-        reducedMotion: prefersReducedMotion(),
-      });
-      lastYRef.current = hide.lastY;
-      if (hide.hidden !== hiddenRef.current) setHidden(hide.hidden);
-
       if (lockedRef.current) return;
 
       const sections: { id: string; top: number }[] = [];
@@ -91,7 +79,7 @@ export function HubStickyNav({
         const el = document.getElementById(s.id);
         if (el) sections.push({ id: s.id, top: el.getBoundingClientRect().top });
       }
-      const next = activeHubSectionId({
+      const next = resolveHubSectionId({
         sections,
         lineY: hubActivationLineY(window.innerHeight),
         currentId: activeRef.current,
@@ -131,10 +119,15 @@ export function HubStickyNav({
     }, prefersReducedMotion() ? 50 : 600);
   };
 
+  const changeMode = (next: HubViewMode) => {
+    pendingModeJump.current = activeRef.current;
+    onModeChange(next);
+  };
+
   return (
     <>
       <div
-        className={`hub-sticky-nav${hidden ? " is-hidden" : ""}`}
+        className="hub-sticky-nav"
         data-testid="hub-sticky-nav"
       >
         <div
@@ -147,7 +140,7 @@ export function HubStickyNav({
             type="button"
             className={mode === "overview" ? "is-active" : ""}
             aria-pressed={mode === "overview"}
-            onClick={() => onModeChange("overview")}
+            onClick={() => changeMode("overview")}
           >
             Overview
           </button>
@@ -155,7 +148,7 @@ export function HubStickyNav({
             type="button"
             className={mode === "full" ? "is-active" : ""}
             aria-pressed={mode === "full"}
-            onClick={() => onModeChange("full")}
+            onClick={() => changeMode("full")}
           >
             Full
           </button>

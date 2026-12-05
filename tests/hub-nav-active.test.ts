@@ -6,6 +6,7 @@ import {
   activeHubSectionId,
   hubActivationLineY,
   hubNavHiddenAfterScroll,
+  resolveHubSectionId,
 } from "@/lib/hubNavState";
 
 const root = path.resolve(__dirname, "..");
@@ -52,6 +53,20 @@ describe("hub sticky nav active-section calculation", () => {
     ).toBe("hub-timeline");
   });
 
+
+  it("keeps the current chip when Overview extras sit on one row, and otherwise picks the first in the row", () => {
+    const row = [
+      { id: "story-grid", top: -400 },
+      { id: "hub-cast", top: 120 },
+      { id: "hub-map", top: 120 },
+      { id: "hub-discuss", top: 122 },
+    ];
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: "hub-cast" })).toBe("hub-cast");
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: "hub-map" })).toBe("hub-map");
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: "story-grid" })).toBe("hub-cast");
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: null })).toBe("hub-cast");
+  });
+
   it("ignores tiny scroll deltas when hiding, and stays visible with reduced motion", () => {
     const start = { y: 100, lastY: 90, hidden: false, reducedMotion: false, minDelta: 12, hideAfterY: 80 };
     expect(hubNavHiddenAfterScroll({ ...start, y: 100 })).toEqual({ hidden: false, lastY: 90 });
@@ -80,5 +95,24 @@ describe("hub sticky nav active-section calculation", () => {
     expect(nav).not.toMatch(/IntersectionObserver\(/);
     expect(css).toMatch(/\.hub-sticky-nav\.is-hidden \{[\s\S]*?transform: translateY\(-8px\)/);
     expect(css).not.toMatch(/\.hub-sticky-nav\.is-hidden \{[\s\S]*?max-height:\s*0/);
+  });
+
+  it("keeps the Overview / Full toggle in the sticky nav and does not hide the bar on scroll", () => {
+    const nav = fs.readFileSync(path.join(root, "src/components/book/HubStickyNav.tsx"), "utf8");
+    expect(nav).toContain('data-testid="hub-view-toggle"');
+    expect(nav).toContain("pendingModeJump");
+    expect(nav).toContain("jumpToHubSection(modeSection, { instant: true })");
+    expect(nav).not.toContain("hubNavHiddenAfterScroll");
+    expect(nav).not.toMatch(/is-hidden/);
+    expect(nav).toContain("resolveHubSectionId");
+  });
+});
+
+describe("hub section scroll margin", () => {
+  it("leaves room above section headings for the sticky Overview / Full pills", () => {
+    const css = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");
+    expect(css).toMatch(/#hub-discuss \{[^}]*scroll-margin-top: 132px/);
+    expect(css).toMatch(/scroll-margin-top: 80px/);
+    expect(css).not.toMatch(/#hub-discuss \{ scroll-margin-top: 64px;/);
   });
 });

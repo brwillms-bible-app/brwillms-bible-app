@@ -51,6 +51,33 @@ export function activeHubSectionId(input: {
   return sections[currentIndex].id;
 }
 
+/** Sections whose tops fall within this many pixels are treated as one visual row. */
+export const HUB_SECTION_ROW_PX = 40;
+
+/**
+ * Like activeHubSectionId, but when Cards / Map / Notes share a row (Overview
+ * extras on a wide screen), keep the current highlight if it is in that row,
+ * otherwise pick the first section in the row. That way a mode switch mid-scroll
+ * stays on the section the reader is looking at, not the last tile in the row.
+ */
+export function resolveHubSectionId(input: {
+  sections: readonly HubSectionPos[];
+  lineY: number;
+  currentId?: string | null;
+  hysteresisPx?: number;
+  rowPx?: number;
+}): string | null {
+  const next = activeHubSectionId(input);
+  if (!next) return null;
+  const rowPx = input.rowPx ?? HUB_SECTION_ROW_PX;
+  const nxt = input.sections.find((s) => s.id === next);
+  if (!nxt) return next;
+  const cluster = input.sections.filter((s) => Math.abs(s.top - nxt.top) <= rowPx);
+  if (cluster.length <= 1) return next;
+  if (input.currentId && cluster.some((s) => s.id === input.currentId)) return input.currentId;
+  return cluster[0].id;
+}
+
 /**
  * Hide-on-scroll-down / show-on-scroll-up with a minimum delta so tiny jitters
  * do not toggle the bar. Direction persists until the reader moves at least

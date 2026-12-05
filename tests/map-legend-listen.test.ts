@@ -133,4 +133,20 @@ describe("map legends have no computer-voice speaker", () => {
     expect(src("src/components/scene/NationsMap.tsx")).toContain("<MapLegend");
     expect(src("src/components/book/GlanceOverlay.tsx")).toContain("<MapLegend");
   });
+
+  it("adds the pin-tap note under the heading on pin maps, but not on the Table of Nations", () => {
+    const legend = src("src/components/MapLegend.tsx");
+    expect(legend).toContain("showTapNote = true");
+    expect(legend).toContain("Tap a pin to learn more about that place.");
+    expect(legend).toContain('data-testid="map-legend-note"');
+    expect(src("src/components/scene/NationsMap.tsx")).toContain("showTapNote={false}");
+    for (const rel of [
+      "src/components/book/JourneyOverviewMap.tsx",
+      "src/components/MapPanel.tsx",
+      "src/components/RouteMapCard.tsx",
+      "src/components/book/GlanceOverlay.tsx",
+    ]) {
+      expect(src(rel), rel).not.toContain("showTapNote={false}");
+    }
+  });
 });

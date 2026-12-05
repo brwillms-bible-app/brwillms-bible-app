@@ -850,15 +850,18 @@ html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510
 @media (min-height: 560px) and (max-height: 799px) and (max-width: 700px) {
   html:has(.chapter-page[data-reader="fixed"]) {
     height: auto;
-    overflow: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
     overscroll-behavior: auto;
   }
+  /* Body must not be a second scrollport: overflow:auto on both html and body
+     prevents position:sticky on the play bar from docking while the page scrolls. */
   body:has(.chapter-page[data-reader="fixed"]) {
     height: auto;
     min-height: 100dvh;
     display: flex;
     flex-direction: column;
-    overflow: auto;
+    overflow: visible;
     overscroll-behavior: auto;
   }
   body:has(.chapter-page[data-reader="fixed"]) > main {

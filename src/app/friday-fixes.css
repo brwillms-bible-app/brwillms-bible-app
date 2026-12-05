@@ -258,18 +258,62 @@ html[data-palette="night"] .scene-last-pill { background: transparent; color: #e
   text-transform: uppercase;
   text-align: center;
 }
-/* The art flexes, so the name plate always has room: no clipped titles or references, no empty strip. */
-.trade-card-front .trade-card-art {
-  flex: 1 1 auto;
+/* Uniform card pictures: the art window is a fixed square, and the name plate
+   reserves a consistent height. Previously the plate grew with locked-card
+   scene + unlock-hint wrapping (and long titles), and the art flexed to fill
+   whatever was left — so pictures in the same 5:7 card frame were uneven.
+   The front face is in-flow so the card can grow with the reserved plate
+   without shrinking the portrait window (heads stay visible). The back face
+   still overlays for the flip. */
+.trade-card {
   aspect-ratio: auto;
+}
+.trade-card-inner {
+  height: auto;
+}
+.trade-card-front {
+  position: relative;
+  inset: auto;
+  height: auto;
+  width: 100%;
+}
+.trade-card-front .trade-card-art {
+  flex: 0 0 auto;
+  aspect-ratio: 1 / 1;
+  width: 100%;
   min-height: 0;
 }
-.trade-card-front .trade-card-plate { flex: 0 0 auto; min-height: 0; }
-.trade-card-title { overflow-wrap: anywhere; }
-.trade-card-front .trade-card-ref {
+.trade-card-front .trade-card-plate {
+  flex: 0 0 auto;
+  /* 4 lines: 2-line title + scene/ref + unlock hint. Unlocked cards (2 lines
+     of text) are vertically centered in the same reserved slot. */
+  box-sizing: border-box;
+  height: 6.25rem;
+  min-height: 6.25rem;
+  max-height: 6.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+.trade-card-title {
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.trade-card-front .trade-card-ref,
+.trade-card-front .trade-card-locked-scene {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+/* Full-size cards (detail / reveal) can let the plate grow with the larger type. */
+.trade-card-full .trade-card-front .trade-card-plate {
+  height: auto;
+  max-height: none;
+  min-height: 6.25rem;
 }
 .trade-card-full .trade-card-title { font-size: 1.05rem; }
 .trade-card-full .trade-card-ref { font-size: 0.8rem; }
@@ -433,12 +477,12 @@ html[data-palette="night"] .map-popup.maplibregl-popup-anchor-top .maplibregl-po
 
 /* Locked / coming-soon cards: same art box + plate as earned cards; hint wraps instead of clipping. */
 a.trade-card-hit, a.trade-card-hit:hover { text-decoration: none; color: inherit; }
-.trade-card-front .trade-card-art .card-silhouette { height: 100%; min-height: 96px; }
+.trade-card-front .trade-card-art .card-silhouette { height: 100%; min-height: 0; }
 .trade-card-front .trade-card-ref.trade-card-unlock-hint {
   display: block;
-  white-space: normal;
-  overflow: visible;
-  text-overflow: clip;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   font-weight: 600;
 }
 .trade-card-locked-scene {
@@ -515,12 +559,12 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
 }
 .glance-overlay-card .trade-card {
   width: 100%;
-  aspect-ratio: 5 / 7;
+  aspect-ratio: auto;
 }
 .glance-overlay-card .trade-card-front .trade-card-art {
-  flex: 1 1 auto;
-  min-height: 96px;
-  aspect-ratio: auto;
+  flex: 0 0 auto;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
 }
 
 /* Hidden sticky nav: keep its height so hiding never changes page layout.

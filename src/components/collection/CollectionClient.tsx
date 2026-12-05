@@ -14,8 +14,23 @@ import {
   type CollectionCard,
 } from "@/lib/cards";
 import { useCollectionProgress } from "./useCollectionProgress";
+import type { BookSceneEntry } from "@/lib/books";
 import { TradingCard } from "./TradingCard";
 import { groupForBookPicker } from "@/lib/bookSections";
+import {
+  ALBUM_TYPE_CHIPS,
+  INITIAL_SHELF_STATE,
+  collapseAllShelves,
+  defaultOpenShelfSlug,
+  expandAllShelves,
+  filterCardsByAlbumType,
+  isShelfOpen,
+  shelfCounts,
+  shelfCountText,
+  shelfStateForPickedBook,
+  toggleShelf,
+  type AlbumTypeFilter,
+} from "@/lib/albumShelves";
 import { UnlockReveal } from "./UnlockReveal";
 import { ImageLightbox } from "@/components/ImageLightbox";
 import { cardsForUnlockRevealDemo } from "@/lib/unlockReveal";
@@ -55,6 +70,9 @@ function Shelf({
   headingId,
   cards,
   completedSceneIds,
+  scenes,
+  open,
+  onToggle,
   onOpen,
   onComingSoon,
   resetNonce = 0,
@@ -63,35 +81,67 @@ function Shelf({
   headingId: string;
   cards: CollectionCard[];
   completedSceneIds: readonly string[];
+  scenes: BookSceneEntry[];
+  open: boolean;
+  onToggle: () => void;
   onOpen: (card: CollectionCard) => void;
   onComingSoon: () => void;
   resetNonce?: number;
 }) {
   if (cards.length === 0) return null;
+  const counts = shelfCounts(cards, completedSceneIds, scenes);
+  const panelId = `${headingId}-panel`;
   return (
-    <section className="collection-shelf" aria-labelledby={headingId} data-testid={headingId}>
-      <h2 id={headingId}>{title}</h2>
-      <ul className="collection-grid">
-        {cards.map((card) => {
-          const state = cardState(card, completedSceneIds);
-          const meta = sceneMeta(card);
-          return (
-            <li key={card.id}>
-              <TradingCard
-                card={card}
-                state={state}
-                sceneTitle={meta.title}
-                sceneHref={meta.href}
-                resetNonce={resetNonce}
-                onActivate={() => {
-                  if (state === "unlocked") onOpen(card);
-                }}
-                onComingSoon={onComingSoon}
-              />
-            </li>
-          );
-        })}
-      </ul>
+    <section
+      className={`collection-shelf${open ? " is-open" : " is-collapsed"}`}
+      aria-labelledby={headingId}
+      data-testid={headingId}
+      data-open={open ? "true" : "false"}
+    >
+      <h2 id={headingId}>
+        <button
+          type="button"
+          className="collection-shelf-toggle"
+          aria-expanded={open}
+          aria-controls={panelId}
+          onClick={onToggle}
+          data-testid={`${headingId}-toggle`}
+        >
+          <span className="collection-shelf-label">
+            <span className="collection-shelf-name">{title}</span>
+            <span className="collection-shelf-count" data-testid={`${headingId}-count`}>
+              {" · "}
+              {shelfCountText(counts)}
+            </span>
+          </span>
+          <span className="collection-shelf-chevron" aria-hidden="true" />
+        </button>
+      </h2>
+      <div id={panelId} className="collection-shelf-panel" role="region" aria-labelledby={headingId} hidden={!open}>
+        {open ? (
+          <ul className="collection-grid">
+            {cards.map((card) => {
+              const state = cardState(card, completedSceneIds);
+              const meta = sceneMeta(card);
+              return (
+                <li key={card.id}>
+                  <TradingCard
+                    card={card}
+                    state={state}
+                    sceneTitle={meta.title}
+                    sceneHref={meta.href}
+                    resetNonce={resetNonce}
+                    onActivate={() => {
+                      if (state === "unlocked") onOpen(card);
+                    }}
+                    onComingSoon={onComingSoon}
+                  />
+                </li>
+              );
+            })}
+          </ul>
+        ) : null}
+      </div>
     </section>
   );
 }
@@ -110,7 +160,9 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
   const [selected, setSelected] = useState<CollectionCard | null>(null);
   const [faceResetNonce, setFaceResetNonce] = useState(0);
   const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
-  const [filter, setFilter] = useState<string>("all");
+  const [typeFilter, setTypeFilter] = useState<AlbumTypeFilter>("all");
+  const [bookFilter, setBookFilter] = useState<string>("");
+  const [shelfState, setShelfState] = useState(INITIAL_SHELF_STATE);
   const [comingSoon, setComingSoon] = useState(false);
   const [demoReveal, setDemoReveal] = useState(false);
   const [reflections, setReflections] = useState<SavedReflection[]>([]);
@@ -185,19 +237,11 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
     return <p className="muted">Loading your album…</p>;
   }
 
-  const filters = [
-    { id: "all", label: "All cards" },
-    { id: "characters", label: "Characters" },
-    ...bookGroups.map((group) => ({ id: group.slug, label: group.label })),
-  ];
-  const visibleBookGroups =
-    filter === "all"
-      ? bookGroups
-      : filter === "characters"
-        ? bookGroups
-            .map((group) => ({ ...group, cards: group.cards.filter((card) => card.type === "character") }))
-            .filter((group) => group.cards.length > 0)
-        : bookGroups.filter((group) => group.slug === filter);
+  const visibleBookGroups = (bookFilter ? bookGroups.filter((group) => group.slug === bookFilter) : bookGroups)
+    .map((group) => ({ ...group, cards: filterCardsByAlbumType(group.cards, typeFilter) }))
+    .filter((group) => group.cards.length > 0);
+  // The current book is already first in bookGroups (preferCollectionBook), so the first shelf shown is the one that starts open.
+  const defaultShelf = defaultOpenShelfSlug(visibleBookGroups.map((group) => group.slug));
   const counts = albumCardCounts(completedSceneIds);
 
   const selectedMeta = selected ? sceneMeta(selected) : null;
@@ -243,14 +287,14 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
       <div role="tabpanel" id="collection-panel-cards" aria-labelledby="collection-tab-cards" data-testid="collection-panel-cards">
       <div className="collection-filters" data-testid="collection-filters">
         <div className="collection-filter-buttons" role="radiogroup" aria-label="Show cards">
-          {filters.slice(0, 2).map((item) => (
+          {ALBUM_TYPE_CHIPS.map((item) => (
             <button
               key={item.id}
               type="button"
               role="radio"
-              aria-checked={filter === item.id}
-              className={`chip${filter === item.id ? " active" : ""}`}
-              onClick={() => setFilter(item.id)}
+              aria-checked={typeFilter === item.id}
+              className={`chip${typeFilter === item.id ? " active" : ""}`}
+              onClick={() => setTypeFilter(item.id)}
               data-testid={`collection-filter-${item.id}`}
             >
               {item.label}
@@ -260,8 +304,11 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
         <label className="collection-book-picker">
           <span>Book</span>
           <select
-            value={filter === "all" || filter === "characters" ? "" : filter}
-            onChange={(e) => setFilter(e.target.value || "all")}
+            value={bookFilter}
+            onChange={(e) => {
+              setBookFilter(e.target.value);
+              setShelfState(shelfStateForPickedBook(e.target.value));
+            }}
             data-testid="collection-book-picker"
           >
             <option value="">Choose a book…</option>
@@ -276,7 +323,31 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
             ))}
           </select>
         </label>
+        <div className="collection-shelf-actions" role="group" aria-label="Open or close every book">
+          <button
+            type="button"
+            className="chip"
+            onClick={() => setShelfState(expandAllShelves())}
+            data-testid="collection-expand-all"
+          >
+            Expand all
+          </button>
+          <button
+            type="button"
+            className="chip"
+            onClick={() => setShelfState(collapseAllShelves())}
+            data-testid="collection-collapse-all"
+          >
+            Collapse all
+          </button>
+        </div>
       </div>
+
+      {visibleBookGroups.length === 0 ? (
+        <p className="muted" data-testid="collection-no-shelves">
+          No cards of this kind yet.
+        </p>
+      ) : null}
 
       {visibleBookGroups.map((group) => (
         <Shelf
@@ -285,6 +356,9 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
           headingId={`collection-book-${group.slug}`}
           cards={group.cards}
           completedSceneIds={completedSceneIds}
+          scenes={scenes}
+          open={isShelfOpen(shelfState, group.slug, defaultShelf)}
+          onToggle={() => setShelfState((prev) => toggleShelf(prev, group.slug, defaultShelf))}
           onOpen={setSelected}
           onComingSoon={() => setComingSoon(true)}
           resetNonce={faceResetNonce}

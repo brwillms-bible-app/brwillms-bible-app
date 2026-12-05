@@ -351,8 +351,12 @@ html[data-palette="night"] .scene-last-pill { background: transparent; color: #e
   gap: 10px 14px;
   background: none;
   padding: 0;
+  /* The bar now holds six type chips, the Book picker and Expand/Collapse all. It is taller than before,
+     so it scrolls away with the page instead of floating over the card art. */
+  position: static;
 }
 .collection-filter-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+.collection-shelf-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .collection-book-picker {
   display: inline-flex;
   align-items: center;
@@ -372,6 +376,46 @@ html[data-palette="night"] .scene-last-pill { background: transparent; color: #e
   font: inherit;
   font-weight: 700;
 }
+
+/* ---------- My Album: collapsible book shelves ---------- */
+.collection-shelf { margin: 14px 0; }
+.collection-shelf h2 { margin: 0; }
+.collection-shelf-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 8px 14px;
+  font: inherit;
+  color: var(--ink);
+  text-align: left;
+  background: var(--card);
+  border: 2px solid var(--border-strong, var(--border));
+  border-radius: 14px;
+  cursor: pointer;
+}
+.collection-shelf.is-open .collection-shelf-toggle { border-color: var(--soft-border); background: var(--soft); }
+.collection-shelf-label { min-width: 0; overflow-wrap: anywhere; }
+.collection-shelf-count { font-size: 0.8em; font-weight: 700; color: var(--soft-border); white-space: nowrap; }
+.collection-shelf-chevron {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  margin-right: 4px;
+  border-right: 3px solid var(--soft-border);
+  border-bottom: 3px solid var(--soft-border);
+  transform: rotate(-45deg);
+}
+.collection-shelf.is-open .collection-shelf-chevron { transform: rotate(45deg); margin-top: -4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .collection-shelf-chevron { transition: transform 0.15s ease; }
+}
+.collection-shelf-panel { margin-top: 12px; }
+.collection-shelf-panel[hidden] { display: none; }
 
 /* ---------- Whole-Bible timeline ---------- */
 .home-timeline-link { margin-top: 10px; }

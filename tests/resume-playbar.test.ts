@@ -130,10 +130,10 @@ describe("fixed-viewport reader wiring", () => {
     expect(src("src/app/book/[slug]/[chapter]/page.tsx")).toContain('data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}');
   });
   it("the verse hash wins over a stored Continue listening time", () => {
-    expect(narration).toMatch(/hidden=\{playing \|\| resumeVerse !== undefined\}/);
+    expect(narration).toMatch(/hidden=\{playing \|\| status !== "ok" \|\| resumeVerse !== undefined\}/);
   });
   it("the top Listen button still starts from the chapter start", () => {
-    const toggle = narration.slice(narration.indexOf("const toggle"), narration.indexOf("const playFromVerse"));
+    const toggle = narration.slice(narration.indexOf("const toggle = () => {"), narration.indexOf("const startAtSeconds"));
     expect(toggle).toContain("el.src = audioSrc");
     expect(toggle).not.toContain("currentTime");
   });

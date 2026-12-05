@@ -336,10 +336,10 @@ describe("Option B: wiring and design rules", () => {
   it("the chip reads 'View the scene: <title>', links to the scene and hides without a scene", () => {
     const chip = src("src/components/book/ChapterSceneChip.tsx");
     expect(chip).toContain("View the scene: {scene.title}");
-    expect(chip).toContain("href={`/scene/${scene.id}`}");
-    expect(chip).toContain("{scene ? (");
+    expect(chip).toContain("`/scene/${scene.id}#v${verse}`");
     expect(chip).toContain("if (scenes.length === 0) return null;");
     expect(chip).toContain('addEventListener("hashchange"');
+    expect(chip).toContain("LISTEN_PLACE_EVENT");
   });
 
   it("every resume entry point uses the chapter-first helpers", () => {

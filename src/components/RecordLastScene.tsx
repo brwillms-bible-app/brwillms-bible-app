@@ -2,7 +2,8 @@
 
 import { useEffect } from "react";
 import { bookSlugForSceneId } from "@/lib/activeBook";
-import { writeLastPosition, writeLastScene } from "@/lib/continueProgress";
+import { readLastScene, writeLastPosition } from "@/lib/continueProgress";
+import { carriedVerseForScene } from "@/lib/speech/listenRecovery";
 import { chapterHrefForScene } from "@/lib/resumeChapter";
 import { recordRecentBook } from "@/lib/recentBooks";
 import { containerScrollTopFor, pickVisibleVerse } from "@/lib/speech/readerScroll";
@@ -90,8 +91,22 @@ export function RecordLastScene({
       });
     };
 
-    const initialVerse = verseFromHash();
-    if (sceneId) writeLastScene(sceneId);
+    // Opening a scene from the chapter reader (the "View the scene" chip) must not forget the verse the reader was
+    // on: carry it when it lies inside this scene, instead of resetting to the scene's first verse.
+    let carriedVerse: number | undefined;
+    if (sceneId && !hrefProp && verseFromHash() === undefined) {
+      const prev = readLastScene();
+      carriedVerse = carriedVerseForScene({
+        previousHref: prev?.href,
+        previousVerse: prev?.verse,
+        previousAt: prev?.at,
+        sceneChapterHref: chapterHrefForScene(sceneId),
+        verseInsideScene: (v) => chapterHrefForScene(sceneId, v)?.endsWith(`#v${v}`) === true,
+        now: Date.now(),
+      });
+    }
+    const initialVerse = verseFromHash() ?? carriedVerse;
+    if (sceneId) writeLastPosition({ sceneId, verse: initialVerse });
     persist(initialVerse);
     const bookId = sceneId ? bookSlugForSceneId(sceneId) : bookSlug;
     if (bookId) recordRecentBook(bookId);

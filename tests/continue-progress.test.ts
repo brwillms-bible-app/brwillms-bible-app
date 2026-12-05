@@ -3,7 +3,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { V1_SCENE_IDS } from "@/lib/v1Scope";
 import {
-  RESUME_BOOT_SCRIPT,
   RESUME_WINDOW_MS,
   START_SCENE_ID,
   continueHref,
@@ -14,6 +13,7 @@ import {
   parseLastScene,
   resolveContinueChoice,
   resolveLaunchNavigation,
+  resumeBootScript,
   resumeHref,
   v1SceneSummaries,
 } from "@/lib/continueProgress";
@@ -21,6 +21,7 @@ import {
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 const scenes = v1SceneSummaries();
+const RESUME_BOOT_SCRIPT = resumeBootScript();
 
 describe("continue / next-scene logic", () => {
   it("falls back to Start here: Day One when nothing is stored", () => {
@@ -51,9 +52,10 @@ describe("continue / next-scene logic", () => {
     const choice = resolveContinueChoice({ completedSceneIds: completed, lastSceneId, scenes });
     expect(choice.kind).toBe("continue");
     expect(choice.sceneId).toBe("garden-of-eden");
-    expect(choice.title).toBe("The Garden of Eden");
+    // Resume is chapter-first (Option B): the card opens the chapter reader, not the scene page.
+    expect(choice.title).toBe("Genesis 2");
     expect(choice.nextSceneId).toBe("garden-of-eden");
-    expect(choice.href).toBe("/scene/garden-of-eden");
+    expect(choice.href).toBe("/book/genesis/2#v1");
   });
 
   it("keeps Continue on the last scene and verse even after that scene is earned", () => {
@@ -66,7 +68,7 @@ describe("continue / next-scene logic", () => {
     expect(choice.kind).toBe("continue");
     expect(choice.sceneId).toBe("garden-of-eden");
     expect(choice.verse).toBe(8);
-    expect(choice.href).toBe("/scene/garden-of-eden#v8");
+    expect(choice.href).toBe("/book/genesis/2#v8");
   });
 
   it("points Continue at a non-v1 last scene and verse", () => {
@@ -76,8 +78,8 @@ describe("continue / next-scene logic", () => {
     });
     expect(choice.kind).toBe("continue");
     expect(choice.sceneId).toBe("come-and-see");
-    expect(choice.href).toBe("/scene/come-and-see#v46");
-    expect(choice.title).toBe("Come and See");
+    expect(choice.href).toBe("/book/john/1#v46");
+    expect(choice.title).toBe("John 1");
   });
 
   it("shows the finished state when every v1 scene is earned", () => {
@@ -111,10 +113,11 @@ describe("resume href and launch routing", () => {
   const fresh = { sceneId: "the-fall", at: now - 60_000, verse: 11, href: "/scene/the-fall#v11" };
   const stale = { sceneId: "the-fall", at: now - RESUME_WINDOW_MS - 1, verse: 11, href: "/scene/the-fall#v11" };
 
-  it("builds a scene href that includes the verse hash", () => {
+  it("builds scene hrefs for starting a scene, and chapter hrefs for resuming one", () => {
     expect(continueHref("the-fall", 11)).toBe("/scene/the-fall#v11");
     expect(continueHref("the-fall")).toBe("/scene/the-fall");
-    expect(resumeHref(fresh)).toBe("/scene/the-fall#v11");
+    // A starting-a-scene href is still the scene; a RESUME href is the chapter at the verse.
+    expect(resumeHref(fresh)).toBe("/book/genesis/3#v11");
     expect(isResumeHref("/scene/the-fall#v11")).toBe(true);
     expect(isResumeHref("/book/genesis/12#v4")).toBe(true);
     expect(isResumeHref("https://example.com/scene/the-fall")).toBe(false);
@@ -126,7 +129,7 @@ describe("resume href and launch routing", () => {
   it("reopens the exact verse on a cold home launch within the 4-hour window", () => {
     expect(
       resolveLaunchNavigation({ pathname: "/", referrer: "", origin, standalone: false, last: fresh, now }),
-    ).toEqual({ action: "replace", href: "/scene/the-fall#v11" });
+    ).toEqual({ action: "replace", href: "/book/genesis/3#v11" });
   });
 
   it("stays on home after the window and still leaves the Continue target at that verse", () => {
@@ -134,7 +137,7 @@ describe("resume href and launch routing", () => {
       resolveLaunchNavigation({ pathname: "/", referrer: "", origin, standalone: false, last: stale, now }),
     ).toEqual({ action: "stay" });
     const choice = resolveContinueChoice({ last: stale, scenes });
-    expect(choice.href).toBe("/scene/the-fall#v11");
+    expect(choice.href).toBe("/book/genesis/3#v11");
   });
 
   it("treats a standalone Journey-hub restore as a launch, but lets deep links win", () => {
@@ -157,7 +160,7 @@ describe("resume href and launch routing", () => {
         last: fresh,
         now,
       }),
-    ).toEqual({ action: "replace", href: "/scene/the-fall#v11" });
+    ).toEqual({ action: "replace", href: "/book/genesis/3#v11" });
     expect(
       resolveLaunchNavigation({
         pathname: "/scene/come-and-see",

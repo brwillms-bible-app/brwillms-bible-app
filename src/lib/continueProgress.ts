@@ -1,6 +1,7 @@
 import { findBookScene, getBookIndex, scenesInStoryOrder } from "@/lib/books";
 import { readCollectionProgress } from "@/lib/collectionProgress";
 import { V1_SCENE_IDS } from "@/lib/v1Scope";
+import { chapterHrefForScene, chapterResumeHref, launchSceneTable } from "@/lib/resumeChapter";
 import {
   activePlanFromState,
   hasChosenReadingPath,
@@ -121,9 +122,21 @@ export function continueHref(sceneId: string | null | undefined, verse?: number 
   return n ? `/scene/${sceneId}#v${n}` : `/scene/${sceneId}`;
 }
 
+/**
+ * Where a RESUME lands (Option B): the chapter reader at the verse where the reader stopped,
+ * never the scene page. A saved scene (or an older /scene/... position) is mapped to its chapter.
+ * A scene that cannot be mapped keeps its own href so a resume never dead-ends.
+ * Starting a scene (Start here, Up next) still uses continueHref.
+ */
+export function resumeTargetHref(sceneId: string | null | undefined, verse?: number | null, href?: string | null): string {
+  if (href && isResumeHref(href)) return chapterResumeHref(href, verse);
+  if (!sceneId) return "/";
+  return chapterHrefForScene(sceneId, verse) ?? continueHref(sceneId, verse);
+}
+
 export function resumeHref(last: LastScene): string | null {
-  if (last.href && isResumeHref(last.href)) return last.href;
-  if (last.sceneId) return continueHref(last.sceneId, last.verse);
+  if (last.href && isResumeHref(last.href)) return chapterResumeHref(last.href, last.verse);
+  if (last.sceneId) return resumeTargetHref(last.sceneId, last.verse);
   return null;
 }
 
@@ -174,7 +187,7 @@ export function writeLastPosition(input: {
   const requestedHref = input.href && isResumeHref(input.href) ? input.href : undefined;
   const verse =
     normalizeVerse(input.verse) ?? (prev && sameReadingTarget(prev, sceneId || undefined, requestedHref) ? prev.verse : undefined);
-  const href = requestedHref ?? (sceneId ? continueHref(sceneId, verse, prev && sameReadingTarget(prev, sceneId) ? prev.href : undefined) : undefined);
+  const href = requestedHref ?? (sceneId ? resumeTargetHref(sceneId, verse, prev && sameReadingTarget(prev, sceneId) ? prev.href : undefined) : undefined);
   if (!sceneId && !href) return null;
   const value: LastScene = { sceneId, at: input.at ?? Date.now() };
   if (verse) value.verse = verse;
@@ -263,10 +276,17 @@ export function resolveLaunchNavigation(input: {
   return { action: "replace", href: "/" };
 }
 
-/** Inline boot script: run before paint so a return does not flash the wrong page. */
-export const RESUME_BOOT_SCRIPT = `(function(){try{var W=${RESUME_WINDOW_MS};var K=${JSON.stringify(
-  LAST_SCENE_STORAGE_KEY,
-)};var loc=location;if(/[?&]review=/.test(loc.search||""))return;var path=loc.pathname||"/";var ref=document.referrer||"";var origin=loc.origin;var same=false;if(ref){try{same=new URL(ref).origin===origin;}catch(e){}}if(same)return;var home=path==="/"||path==="";var hub=/^\\/book\\/[A-Za-z0-9_-]+\\/?$/.test(path);var standalone=false;try{standalone=window.matchMedia("(display-mode: standalone)").matches||!!window.navigator.standalone;}catch(e){}if(!(home||(standalone&&hub)))return;var last=null;try{var raw=localStorage.getItem(K);last=raw?JSON.parse(raw):null;}catch(e){last=null;}function okHref(h){if(typeof h!=="string"||h.charAt(0)!=="/"||h.indexOf("//")===0||h.indexOf("\\\\")>=0)return false;var p=h.split("#")[0].split("?")[0];return /^\\/scene\\/[A-Za-z0-9-]+$/.test(p)||/^\\/book\\/[A-Za-z0-9_-]+\\/\\d+$/.test(p)||/^\\/read\\/[A-Za-z0-9_-]+\\/\\d+$/.test(p);}function target(){if(last&&okHref(last.href))return last.href;var id=last&&last.sceneId;if(typeof id!=="string"||!id)return null;var v=last.verse;if(typeof v==="number"&&v>0&&Math.floor(v)===v)return "/scene/"+id+"#v"+v;return "/scene/"+id;}if(last&&typeof last==="object"){var at=typeof last.at==="number"&&isFinite(last.at)?last.at:0;var now=Date.now();if(at>0&&now-at>=0&&now-at<W){var t=target();if(!t)return;var cur=path+(loc.hash||"");if(cur!==t)loc.replace(t);return;}}if(!home)loc.replace("/");}catch(e){}})();`;
+/**
+ * Inline boot script: run before paint so a return does not flash the wrong page. A saved scene
+ * position is mapped to its chapter (table below), so a short-window return lands in the chapter
+ * reader at the verse, never on the scene page. `review=` still bypasses everything.
+ * Built on demand (not at import) so client bundles do not pay for the scene table.
+ */
+export function resumeBootScript(): string {
+  return `(function(){try{var W=${RESUME_WINDOW_MS};var K=${JSON.stringify(
+    LAST_SCENE_STORAGE_KEY,
+  )};var T=${JSON.stringify(launchSceneTable())};var loc=location;if(/[?&]review=/.test(loc.search||""))return;var path=loc.pathname||"/";var ref=document.referrer||"";var origin=loc.origin;var same=false;if(ref){try{same=new URL(ref).origin===origin;}catch(e){}}if(same)return;var home=path==="/"||path==="";var hub=/^\\/book\\/[A-Za-z0-9_-]+\\/?$/.test(path);var standalone=false;try{standalone=window.matchMedia("(display-mode: standalone)").matches||!!window.navigator.standalone;}catch(e){}if(!(home||(standalone&&hub)))return;var last=null;try{var raw=localStorage.getItem(K);last=raw?JSON.parse(raw):null;}catch(e){last=null;}function okHref(h){if(typeof h!=="string"||h.charAt(0)!=="/"||h.indexOf("//")===0||h.indexOf("\\\\")>=0)return false;var p=h.split("#")[0].split("?")[0];return /^\\/scene\\/[A-Za-z0-9-]+$/.test(p)||/^\\/book\\/[A-Za-z0-9_-]+\\/\\d+$/.test(p)||/^\\/read\\/[A-Za-z0-9_-]+\\/\\d+$/.test(p);}function posInt(v){return typeof v==="number"&&v>0&&Math.floor(v)===v;}function chapterOf(id,v){var e=T[id];if(!e)return null;var sc=e[1],sv=e[2],ec=e[3],ev=e[4],ch,vs;if(!posInt(v)){ch=sc;vs=sv;}else if(sc===ec){ch=sc;vs=(v>=sv&&v<=ev)?v:sv;}else if(v>=sv){ch=sc;vs=v;}else if(v<=ev){ch=ec;vs=v;}else{ch=sc;vs=sv;}return (e[0].charAt(0)==="r"?"/read/":"/book/")+e[0].slice(1)+"/"+ch+"#v"+vs;}function target(){if(last&&okHref(last.href)){var m=/^\\/scene\\/([A-Za-z0-9-]+)/.exec(last.href);if(!m)return last.href;var hv=/#v(\\d+)$/.exec(last.href);var c=chapterOf(m[1],posInt(last.verse)?last.verse:(hv?Number(hv[1]):undefined));return c||last.href;}var id=last&&last.sceneId;if(typeof id!=="string"||!id)return null;var v=last.verse;var ch=chapterOf(id,v);if(ch)return ch;if(posInt(v))return "/scene/"+id+"#v"+v;return "/scene/"+id;}if(last&&typeof last==="object"){var at=typeof last.at==="number"&&isFinite(last.at)?last.at:0;var now=Date.now();if(at>0&&now-at>=0&&now-at<W){var t=target();if(!t)return;var cur=path+(loc.hash||"");if(cur!==t)loc.replace(t);return;}}if(!home)loc.replace("/");}catch(e){}})();`;
+}
 
 /** Chapter number span of a scene reference such as "John 7:53-8:11" or "Genesis 23:1-20". */
 export function chapterSpanForReference(reference: string): [number, number] | null {
@@ -320,13 +340,19 @@ export function resolveContinueChoice(input: {
   const pick = (kind: ContinueKind, id: string | null, extra?: Partial<ContinueChoice>): ContinueChoice => {
     const scene = (id ? lastSummary && lastSummary.id === id ? lastSummary : byId.get(id) : undefined) ?? (id ? sceneSummaryForId(id) : null);
     const verse = extra?.verse ?? (id && last && last.sceneId === id ? last.verse : undefined);
-    const href = extra?.href ?? (id ? continueHref(id, verse, last && last.sceneId === id ? last.href : undefined) : undefined);
+    const lastHere = id && last && last.sceneId === id ? last.href : undefined;
+    // A resume opens the chapter at the verse; starting a scene (start / up-next) opens the scene.
+    const href =
+      extra?.href ??
+      (id ? (kind === "continue" ? resumeTargetHref(id, verse, lastHere) : continueHref(id, verse, lastHere)) : undefined);
+    const chapterLabel =
+      kind === "continue" && href && !href.startsWith("/scene/") ? chapterLabelFromHref(href, verse) : null;
     return {
       kind,
       sceneId: scene?.id ?? id,
-      title: extra?.title ?? scene?.title ?? null,
+      title: extra?.title ?? chapterLabel?.title ?? scene?.title ?? null,
       image: extra && "image" in extra ? (extra.image ?? null) : (scene?.image ?? start?.image ?? null),
-      passage: extra?.passage ?? scene?.passage ?? null,
+      passage: extra?.passage ?? (chapterLabel ? chapterLabel.passage : (scene?.passage ?? null)),
       earnedCount,
       total,
       earnedSceneIds,
@@ -344,7 +370,10 @@ export function resolveContinueChoice(input: {
     return pick("continue", lastId ?? null, {
       title: label?.title ?? "Continue reading",
       passage: label ? label.passage : null,
-      href: last.verse ? (last.href.includes("#") ? last.href : `${last.href.split("?")[0]}#v${last.verse}`) : last.href,
+      href: chapterResumeHref(
+        last.verse ? (last.href.includes("#") ? last.href : `${last.href.split("?")[0]}#v${last.verse}`) : last.href,
+        last.verse,
+      ),
       verse: last.verse,
       image: label?.image ?? null,
     });

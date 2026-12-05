@@ -85,7 +85,7 @@ export function ContinueCard({ fallback }: { fallback: SceneSummary }) {
         <span className="pill">{choice.kind === "start" ? `⭐ ${kicker} · ${passage}` : kicker}</span>
         <h2>{title}</h2>
         {choice.kind === "start" ? <p>{START_SCENE_BLURB}</p> : passage && passage !== title ? <p>{passage}</p> : null}
-        <span className="go">▶ Open the scene</span>
+        <span className="go">{choice.kind === "continue" ? "▶ Continue reading" : "▶ Open the scene"}</span>
       </div>
     </Link>
   );

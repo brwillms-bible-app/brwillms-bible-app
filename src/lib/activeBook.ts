@@ -1,6 +1,6 @@
 import { bookIndexByName } from "@/lib/books";
 import { readCollectionProgress } from "@/lib/collectionProgress";
-import { continueHref, readLastScene, type SceneSummary } from "@/lib/continueProgress";
+import { readLastScene, resumeTargetHref, type SceneSummary } from "@/lib/continueProgress";
 import { bookCarouselSlides, type CarouselSlide } from "@/lib/genesisCarousel";
 import { OT_BOOKS } from "@/lib/otBooks";
 import { NT_BOOKS } from "@/lib/ntBooks";
@@ -116,7 +116,7 @@ function ctaForBook(
         : `Begin with ${book.name}`;
   const ids = new Set(book.scenes.map((scene) => scene.id));
   if (lastSceneId && ids.has(lastSceneId)) {
-    return { ctaLabel: "Continue the story", ctaHref: continueHref(lastSceneId, lastVerse) };
+    return { ctaLabel: "Continue the story", ctaHref: resumeTargetHref(lastSceneId, lastVerse) };
   }
   const next = book.scenes.find((scene) => !completedSceneIds.includes(scene.id));
   const earnedInBook = book.scenes.some((scene) => completedSceneIds.includes(scene.id));

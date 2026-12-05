@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ChapterNavNote } from "@/components/ChapterNavNote";
 
 export interface StoryStepLink {
   href: string;
@@ -18,7 +17,6 @@ export function StoryStepNav({
   next,
   backHref,
   backLabel,
-  finishedLabel,
   ariaLabel,
   testId,
   className,
@@ -28,15 +26,12 @@ export function StoryStepNav({
   /** Omit when the page already has its one back button at the top. */
   backHref?: string;
   backLabel?: string;
-  finishedLabel?: string;
   ariaLabel: string;
   testId?: string;
   className?: string;
 }) {
   return (
     <nav className={["story-step-nav", className].filter(Boolean).join(" ")} aria-label={ariaLabel} data-testid={testId}>
-      {/* The finished note sits above the row so Previous and Next stay the same height and line up. */}
-      {next && finishedLabel ? <ChapterNavNote finishedLabel={finishedLabel} /> : null}
       {prev || next ? (
       <div className={`story-step-row${prev && next ? "" : " is-single"}`}>
         {prev ? (

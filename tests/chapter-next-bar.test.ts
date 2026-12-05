@@ -27,22 +27,17 @@ describe("chapter reader bottom bar", () => {
     expect(css).not.toContain("width: min(100%, 20rem)");
   });
 
-  it("says Finished Book n only after the last verse or audio ends, otherwise Next chapter", () => {
-    const note = src("src/components/ChapterNavNote.tsx");
+  it("lets the previous and next chapter buttons stand on their own, with no status line above them", () => {
     const nav = src("src/components/StoryStepNav.tsx");
     const chapter = src("src/app/book/[slug]/[chapter]/page.tsx");
     const read = src("src/app/read/[slug]/[chapter]/page.tsx");
-    expect(nav).toContain("<ChapterNavNote finishedLabel={finishedLabel} />");
-    expect(chapter).toContain("finishedChapterLabel(book.name, n)");
-    expect(read).toContain("finishedChapterLabel");
-    expect(note).toContain('NEXT_CHAPTER_NOTE = "Next chapter"');
-    expect(note).toContain("PLAN_PASSAGE_ENDED_EVENT");
-    expect(note).toContain("LAST_VERSE_SELECTOR");
-    expect(note).toContain("scrollerAtEnd");
-    expect(note).toContain("isNarrationPlaying");
-    expect(note).toContain('data-testid="finished-chapter"');
-    expect(note).toContain("finished ? finishedLabel : NEXT_CHAPTER_NOTE");
-    expect(note).toContain('data-chapter-complete={finished ? "true" : "false"}');
+    expect(nav).not.toContain("ChapterNavNote");
+    expect(nav).not.toContain("finishedLabel");
+    expect(chapter).not.toContain("finishedChapterLabel");
+    expect(chapter).not.toContain("finishedLabel");
+    expect(read).not.toContain("finishedChapterLabel");
+    expect(read).not.toContain("finishedLabel");
+    expect(fs.existsSync(path.join(root, "src/components/ChapterNavNote.tsx"))).toBe(false);
   });
 
   it("pads the chapter page by the fixed bar height plus the safe-area inset", () => {

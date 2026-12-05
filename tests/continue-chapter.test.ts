@@ -99,7 +99,7 @@ describe("chapter-labeled plan actions go to the chapter page", () => {
 });
 
 describe("chapter-end Next and Finished note", () => {
-  it("labels the next chapter as Book n → and places a quiet Finished line above it", () => {
+  it("labels the next chapter as Book n → and keeps the Finished line on plan flows only", () => {
     expect(finishedChapterLabel("John", 1)).toBe("Finished John 1");
     expect(finishedChapterLabel("John", 2)).toBe("Finished John 2");
     expect(chapterForwardLabel("John", 2)).toBe("John 2 →");
@@ -108,17 +108,15 @@ describe("chapter-end Next and Finished note", () => {
     expect(chapterForwardLabel("Genesis", 2)).toBe("Genesis 2 →");
 
     const nav = src("src/components/StoryStepNav.tsx");
-    const note = src("src/components/ChapterNavNote.tsx");
     const chapter = src("src/app/book/[slug]/[chapter]/page.tsx");
     const read = src("src/app/read/[slug]/[chapter]/page.tsx");
     const plan = src("src/components/plans/PlanReadingEnd.tsx");
     const css = src("src/app/globals.css");
-    expect(nav).toContain("finishedLabel");
-    expect(nav).toContain("ChapterNavNote");
-    expect(note).toContain('data-testid="finished-chapter"');
-    expect(chapter).toContain("finishedChapterLabel(book.name, n)");
+    expect(nav).not.toContain("finishedLabel");
+    expect(nav).not.toContain("ChapterNavNote");
+    expect(chapter).not.toContain("finishedChapterLabel");
     expect(chapter).toContain("n < book.lastChapter ? n + 1 : undefined");
-    expect(read).toContain("finishedChapterLabel");
+    expect(read).not.toContain("finishedChapterLabel");
     expect(plan).toContain("finishedChapterLabel");
     expect(plan).toContain("nextIsChapter");
     expect(plan).toContain('data-testid="finished-chapter"');

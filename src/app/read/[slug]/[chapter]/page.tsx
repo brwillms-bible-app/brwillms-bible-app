@@ -7,7 +7,6 @@ import { PlanReadingEnd } from "@/components/plans/PlanReadingEnd";
 import { RecordLastScene } from "@/components/RecordLastScene";
 import { officialBsbBookBySlug, officialBsbChapter } from "@/lib/scripture/officialBsb";
 import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
-import { finishedChapterLabel } from "@/lib/readingPlans";
 import { ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
 import { SectionHeader } from "@/components/SectionHeader";
@@ -60,7 +59,6 @@ export default async function PlainChapterPage({
         ariaLabel="Chapter"
         prev={prev ? { href: `/read/${book.slug}/${prev}`, label: `${displayBookName(book.name)} ${prev}` } : undefined}
         next={next ? { href: `/read/${book.slug}/${next}`, label: `${displayBookName(book.name)} ${next}` } : undefined}
-        finishedLabel={next ? finishedChapterLabel(displayBookName(book.name), n) : undefined}
       />
     </div>
     </>

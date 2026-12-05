@@ -8,7 +8,6 @@ const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 describe("shared previous / next / back navigation", () => {
   it("puts Previous and Next on one row and the Back link below, via one component", () => {
     const nav = src("src/components/StoryStepNav.tsx");
-    const note = src("src/components/ChapterNavNote.tsx");
     const scene = src("src/components/book/ScenePinNav.tsx");
     const chapter = src("src/app/book/[slug]/[chapter]/page.tsx");
     const css = src("src/app/globals.css");
@@ -18,13 +17,11 @@ describe("shared previous / next / back navigation", () => {
     expect(nav).toContain("story-step-row");
     expect(nav).toContain("story-step-prev");
     expect(nav).toContain("story-step-next");
-    expect(nav).toContain("finishedLabel");
-    expect(nav).toContain("ChapterNavNote");
-    expect(note).toContain("story-step-finished");
+    expect(nav).not.toContain("finishedLabel");
+    expect(nav).not.toContain("ChapterNavNote");
     expect(nav).toContain("story-step-back");
     expect(nav).toContain("is-single");
     expect(nav).not.toContain("is-empty");
-    expect(nav.indexOf("ChapterNavNote")).toBeLessThan(nav.indexOf("story-step-row"));
     expect(nav.indexOf("story-step-row")).toBeLessThan(nav.indexOf("story-step-back"));
     expect(css).toMatch(/\.story-step-row \{[\s\S]*?grid-template-columns:\s*1fr 1fr/);
     expect(css).toMatch(/\.story-step-btn \{[\s\S]*?min-height:\s*44px/);

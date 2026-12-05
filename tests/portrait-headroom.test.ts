@@ -35,12 +35,12 @@ describe("character portrait headroom", () => {
     }
   });
 
-  it("leaves Bezalel's work-scene crop alone (his head already sits in the well)", () => {
+  it("gives Bezalel's regenerated work scene room above his hair (50% 12%)", () => {
     const card = getCollectionCard("char-bezalel")!;
     const visual = cardFrontVisual(card);
     expect(visual.kind).toBe("photo");
     if (visual.kind === "photo") {
-      expect(visual.objectPosition).toBe("50% 40%");
+      expect(visual.objectPosition).toBe("50% 12%");
     }
   });
 

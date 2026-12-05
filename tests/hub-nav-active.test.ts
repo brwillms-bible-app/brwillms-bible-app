@@ -81,4 +81,22 @@ describe("hub sticky nav active-section calculation", () => {
     expect(css).toMatch(/\.hub-sticky-nav\.is-hidden \{[\s\S]*?transform: translateY\(-8px\)/);
     expect(css).not.toMatch(/\.hub-sticky-nav\.is-hidden \{[\s\S]*?max-height:\s*0/);
   });
+
+  it("keeps the Overview / Full toggle in the sticky nav and does not hide the bar on scroll", () => {
+    const nav = fs.readFileSync(path.join(root, "src/components/book/HubStickyNav.tsx"), "utf8");
+    expect(nav).toContain('data-testid="hub-view-toggle"');
+    expect(nav).toContain("pendingModeJump");
+    expect(nav).toContain("jumpToHubSection(modeSection, { instant: true })");
+    expect(nav).not.toContain("hubNavHiddenAfterScroll");
+    expect(nav).not.toMatch(/is-hidden/);
+  });
+});
+
+describe("hub section scroll margin", () => {
+  it("leaves room above section headings for the sticky Overview / Full pills", () => {
+    const css = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");
+    expect(css).toMatch(/#hub-discuss \{[^}]*scroll-margin-top: 132px/);
+    expect(css).toMatch(/scroll-margin-top: 80px/);
+    expect(css).not.toMatch(/#hub-discuss \{ scroll-margin-top: 64px;/);
+  });
 });

@@ -27,6 +27,7 @@ import { BsbTextNotes } from "@/components/scripture/BsbTextNote";
 import { NationsMap } from "@/components/scene/NationsMap";
 import { continueChapterCta } from "@/lib/readingPlans";
 import { DIVINE_SPEAKERS, narrationScriptSegments } from "@/lib/scenes/narrationScripts";
+import { SectionHeader } from "@/components/SectionHeader";
 
 // Rendered per request so the active provider reflects the live server env.
 export const dynamic = "force-dynamic";
@@ -87,7 +88,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
         ) : (
           <BackButton href="/" label="Home" />
         )}
-        <h1>{title}</h1>
+        <SectionHeader as="div" title={title} />
         <p className="scene-ref" data-testid="scene-ref">{passage}</p>
         <BsbTextNotes notes={bsbTextNotesForPassage(passage)} />
       </div>

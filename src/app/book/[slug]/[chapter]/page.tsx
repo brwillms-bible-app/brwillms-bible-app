@@ -4,6 +4,7 @@ import { BsbTextNotes } from "@/components/scripture/BsbTextNote";
 import { notFound } from "next/navigation";
 import { getBookIndex } from "@/lib/books";
 import { SetWalkingThrough } from "@/components/book/WalkingThrough";
+import { SectionHeader } from "@/components/SectionHeader";
 import { ChapterScripture } from "@/components/ChapterScripture";
 import { RecordLastScene } from "@/components/RecordLastScene";
 import { StoryStepNav } from "@/components/StoryStepNav";
@@ -56,9 +57,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
       <SetWalkingThrough bookName={index.name} />
       <BackButton href={hub} label={book.name} />
       <header className="chapter-head">
-        <h1>
-          {book.name} {n}
-        </h1>
+        <SectionHeader as="div" title={`${book.name} ${n}`} />
         {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
         <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />
       </header>

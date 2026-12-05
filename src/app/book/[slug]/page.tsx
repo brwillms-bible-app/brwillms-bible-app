@@ -8,6 +8,7 @@ import { paletteForBookSlug } from "@/lib/palette";
 import { BookGlance } from "@/components/book/BookGlance";
 import { MediaSection } from "@/components/book/MediaSection";
 import { SetWalkingThrough } from "@/components/book/WalkingThrough";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export const dynamic = "force-dynamic";
 
@@ -29,12 +30,17 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
     <div className="book-hub" data-testid="book-hub" data-book={book.slug}>
       <SetWalkingThrough bookName={book.name} />
       <SetPalette palette={paletteForBookSlug(book.slug)} />
+      <SectionHeader
+        className="hub-hero-band"
+        eyebrow={(
+          <>
+            <span className="pill">{intro.testament}</span>
+            <span>{book.name}</span>
+          </>
+        )}
+        title={book.subtitle ?? book.name}
+      />
       <header className="hub-hero">
-        <div className="hub-hero-band">
-          <span className="pill">{intro.testament}</span>
-          <p className="hub-kicker">{book.name}</p>
-          <h1>{book.subtitle ?? book.name}</h1>
-        </div>
         <div className="hub-hero-body">
           <BookGlance glance={book.glance} bookSlug={book.slug} intro={intro} />
           <p className="hub-focus">{intro.focus}</p>

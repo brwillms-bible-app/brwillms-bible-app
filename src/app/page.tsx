@@ -8,6 +8,7 @@ import { SceneStatusCard } from "@/components/SceneStatusCard";
 import { OtBookSynopses } from "@/components/OtBookSynopses";
 import { NtBookSynopses } from "@/components/NtBookSynopses";
 import { parseCarouselLabelStyle } from "@/lib/carouselLabel";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export default async function Home({
   searchParams,
@@ -19,14 +20,16 @@ export default async function Home({
   const labelStyle = parseCarouselLabelStyle(Array.isArray(raw) ? raw[0] : raw);
   return (
     <div className="home">
-      <section className="hero">
-        <h1 className="hero-brand">Emmaus</h1>
-        <p className="hero-tagline">A Journey with God</p>
-        <p className="hero-explore">Explore the Bible, one picture at a time</p>
+      <SectionHeader
+        variant="brand"
+        title="Emmaus"
+        subtitle="A Journey with God"
+        lede="Explore the Bible, one picture at a time"
+      >
         <Link href="/timeline" className="hub-btn secondary home-timeline-link" data-testid="home-timeline-link">
           Bible timeline
         </Link>
-      </section>
+      </SectionHeader>
       <HomeStoryFocus labelStyle={labelStyle}>
       <OtBookSynopses />
       <NtBookSynopses />

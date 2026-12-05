@@ -1,15 +1,19 @@
 "use client";
 
 import { useId, useState } from "react";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export function CollectionHero() {
   const [open, setOpen] = useState(false);
   const bodyId = useId();
 
   return (
-    <header className={`collection-hero${open ? " is-open" : " is-collapsed"}`} data-testid="collection-hero">
-      <div className="collection-hero-bar">
-        <h1 className="collection-hero-title">My Album</h1>
+    <SectionHeader
+      className={`collection-hero${open ? " is-open" : " is-collapsed"}`}
+      testId="collection-hero"
+      titleClassName="collection-hero-title"
+      title="My Album"
+      actions={(
         <button
           type="button"
           className="collection-hero-toggle"
@@ -20,7 +24,8 @@ export function CollectionHero() {
         >
           {open ? "Hide introduction" : "About this album"}
         </button>
-      </div>
+      )}
+    >
       <div id={bodyId} className="collection-hero-body" hidden={!open}>
         <p className="hub-kicker">Emmaus</p>
         <p data-testid="collection-intro">
@@ -28,6 +33,6 @@ export function CollectionHero() {
           people and places you have met. Reading is never locked behind a card.
         </p>
       </div>
-    </header>
+    </SectionHeader>
   );
 }

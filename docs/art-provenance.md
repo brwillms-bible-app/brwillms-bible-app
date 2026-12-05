@@ -500,3 +500,14 @@ Existing portraits were reused for Adam, Eve, Abram, Sarai, Isaac, Rebekah, Jeth
 | `vignettes/luke/char-the-disciples.jpg` | The disciples | `char-peter.jpg`, `char-thomas.jpg` | New group portrait; Jesus is not in the frame. |
 | `vignettes/luke/char-zacchaeus.jpg` | Zacchaeus | `char-peter.jpg`, `char-thomas.jpg` | New. Shown beside a sycamore in Jericho, not as a caricature. |
 | `vignettes/luke/char-cleopas.jpg` | Cleopas | `char-peter.jpg`, `char-thomas.jpg` | New. On the road toward a hill village. |
+
+
+## Caleb character card redo (2026-12-05, preview branch `regen-caleb-card`)
+
+Barry approved regenerating the faded Caleb character portrait used by Deuteronomy's `char-caleb` card (the image file is `public/art/vignettes/numbers/char-caleb.jpg`). The previous front was a washed-out caravan scene (luminance stdev about 32.5, saturation about 85), not a standing character sheet like Joshua and Moses (stdev about 52–53, saturation about 105–107).
+
+A new 3:4 portrait was generated with `GenerateImage` in the Emmaus house style and palette (parchment, teal, sage, rust, gold), with style references `vignettes/exodus/char-joshua.jpg`, `vignettes/exodus/char-moses.jpg`, and `vignettes/numbers/char-hobab.jpg`. Caleb is shown as a vigorous older Judahite warrior/spy, still strong, with iron-gray hair and beard, a rust sash, a sage-teal cloak, and a spear. No text and no modern elements. The final 5:7 card front is 857×1200. About 15% of the frame is clear parchment above the hair (about 12% headroom in the 1:1 card well at the existing `50% 22%` position). Contrast and saturation now sit with the neighboring portraits (luminance stdev about 49, saturation about 105). Nothing from this pass went live.
+
+| File | Person | References passed to `GenerateImage` | Notes |
+| --- | --- | --- | --- |
+| `vignettes/numbers/char-caleb.jpg` | Caleb | `exodus/char-joshua.jpg`, `exodus/char-moses.jpg`, `numbers/char-hobab.jpg` | Replaced the faded caravan still with a formal character sheet. No thumbnail or WebP variant existed. |

@@ -75,6 +75,8 @@ function CastTradingInner({
             );
           })()}
           {people.map((person) => {
+            // The narrator card is always shown first (above), so skip a roster entry for it.
+            if (person.id === "narrator") return null;
             const card = personCard(person, cards);
             if (!card) return null;
             const state = cardState(card, completedSceneIds, scenes);

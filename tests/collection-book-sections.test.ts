@@ -65,11 +65,11 @@ describe("collection book sections", () => {
     }
     if (ruthOn) {
       expect(groups.find((g) => g.slug === "ruth")!.label).toBe("Ruth 1–4");
-      expect(groups.find((g) => g.slug === "ruth")!.cards).toHaveLength(13);
+      expect(groups.find((g) => g.slug === "ruth")!.cards).toHaveLength(15);
     }
     if (exodusOn) {
       expect(groups.find((g) => g.slug === "exodus")!.label).toBe("Exodus 1–40");
-      expect(groups.find((g) => g.slug === "exodus")!.cards).toHaveLength(82);
+      expect(groups.find((g) => g.slug === "exodus")!.cards).toHaveLength(84);
     }
   });
 

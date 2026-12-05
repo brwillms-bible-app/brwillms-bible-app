@@ -4,6 +4,34 @@
   "bookName": "Exodus",
   "cards": [
     {
+      "id": "char-narrator-exodus",
+      "title": "Narrator guide",
+      "type": "character",
+      "bookId": "exodus",
+      "sceneId": "exodus-israel-in-egypt",
+      "passageRef": "Exodus 1:1",
+      "blurb": "Your friendly guide through Exodus, from Israel's hard years in Egypt to the cloud filling the tabernacle.",
+      "keyMoment": "He opens the story as Jacob's family has grown into a great people in Egypt (Exodus 1:1-7).",
+      "characterId": "narrator",
+      "era": "Guide",
+      "portrait": "/art/vignettes/char-narrator.jpg",
+      "portraitPosition": "50% 16%"
+    },
+    {
+      "id": "char-the_lord-exodus",
+      "title": "The LORD",
+      "type": "character",
+      "bookId": "exodus",
+      "sceneId": "exodus-the-burning-bush",
+      "passageRef": "Exodus 3:1-22",
+      "blurb": "God, who hears His people's cry, rescues them from Egypt, and comes to dwell among them. Shown only as fire, cloud, light, or a voice.",
+      "keyMoment": "God calls to Moses from the burning bush and tells him His name (Exodus 3:4-15).",
+      "characterId": "the_lord",
+      "era": "Midian",
+      "portrait": "/art/vignettes/char-the_lord.jpg",
+      "portraitPosition": "50% 50%"
+    },
+    {
       "id": "moment-the-midwives-fear-god",
       "title": "The Midwives Fear God",
       "type": "moment",

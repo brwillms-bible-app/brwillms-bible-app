@@ -4,6 +4,34 @@
   "bookName": "John",
   "cards": [
     {
+      "id": "char-narrator-john",
+      "title": "Narrator guide",
+      "type": "character",
+      "bookId": "john",
+      "sceneId": "the-word-became-flesh",
+      "passageRef": "John 1:1",
+      "blurb": "Your friendly guide through the Gospel of John, walking with you from the Word in the beginning to the risen Jesus.",
+      "keyMoment": "He begins where John begins, with the Word who was with God in the beginning (John 1:1).",
+      "characterId": "narrator",
+      "era": "Life of Jesus",
+      "portrait": "/art/vignettes/char-narrator.jpg",
+      "portraitPosition": "50% 16%"
+    },
+    {
+      "id": "char-the_lord-john",
+      "title": "God the Father",
+      "type": "character",
+      "bookId": "john",
+      "sceneId": "the-word-became-flesh",
+      "passageRef": "John 1:1-18",
+      "blurb": "God the Father, who sends His Son because He loves the world. Shown only as light or a voice from heaven.",
+      "keyMoment": "When Jesus prays, Father, glorify Your name, a voice answers from heaven (John 12:28).",
+      "characterId": "the_lord",
+      "era": "Life of Jesus",
+      "portrait": "/art/vignettes/char-the_lord.jpg",
+      "portraitPosition": "50% 50%"
+    },
+    {
       "id": "char-jesus",
       "title": "Jesus",
       "type": "character",

@@ -234,6 +234,8 @@ export const V1_PRIMEVAL_CAPTION =
 
 /** John cards and scenes (first New Testament arc). V1_* lists stay Genesis-only. */
 export const JOHN_CARD_IDS = [
+  "char-narrator-john",
+  "char-the_lord-john",
   "char-jesus",
   "char-john-baptist",
   "char-andrew",

@@ -27,6 +27,8 @@ const SCENE_IDS = [
 ] as const;
 
 const CARD_IDS = [
+  "char-narrator-ruth",
+  "char-the_lord-ruth",
   "char-naomi",
   "char-ruth",
   "char-boaz",
@@ -131,7 +133,7 @@ describe("Ruth text: word-for-word official BSB", () => {
 });
 
 describe("Ruth book wiring", () => {
-  it("registers eight built scenes, thirteen earnable cards, glance data, and the Moab–Bethlehem maps", () => {
+  it("registers eight built scenes, fifteen earnable cards, glance data, and the Moab–Bethlehem maps", () => {
     const raw = getRawBookIndex("ruth");
     const book = getBookIndex("ruth");
     expect(raw).toBeTruthy();

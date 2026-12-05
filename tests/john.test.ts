@@ -368,11 +368,11 @@ describe("Jesus' words: bold blue like the LORD, with a small gold cross and por
 });
 
 describe("John cards and Journey characters", () => {
-  it("has 66 cards, all in scope, each earned in a built John scene, each with art", () => {
+  it("has 68 cards, all in scope, each earned in a built John scene, each with art", () => {
     const cards = cardsForBook("john");
-    expect(cards).toHaveLength(66);
+    expect(cards).toHaveLength(68);
     expect(cards.map((c) => c.id)).toEqual([...JOHN_CARD_IDS]);
-    expect(visibleCardsForBook("john")).toHaveLength(66);
+    expect(visibleCardsForBook("john")).toHaveLength(68);
     for (const card of cards) {
       expect(isCardUnlockable(card), card.id).toBe(true);
       expect(card.era).toBe("Life of Jesus");
@@ -385,7 +385,7 @@ describe("John cards and Journey characters", () => {
     // Every chapter of John earns at least one card.
     const chaptersWithCards = new Set(cards.map((c) => Number(c.passageRef.match(/^John (\d+)/)![1])));
     expect([...chaptersWithCards].sort((a, b) => a - b)).toEqual(Array.from({ length: 21 }, (_, i) => i + 1));
-    expect(cards.filter((c) => c.type === "character")).toHaveLength(18);
+    expect(cards.filter((c) => c.type === "character")).toHaveLength(20);
     expect(cards.filter((c) => c.type === "promise").map((c) => c.id)).toEqual(
       expect.arrayContaining([
         "promise-living-water",

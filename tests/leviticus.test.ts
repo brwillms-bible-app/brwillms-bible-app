@@ -35,6 +35,8 @@ const SCENE_IDS = [
 ] as const;
 
 const CARD_IDS = [
+  "char-narrator-leviticus",
+  "char-the_lord-leviticus",
   "char-moses",
   "char-aaron",
   "char-nadab",
@@ -152,7 +154,7 @@ describe("Leviticus text: word-for-word official BSB", () => {
 });
 
 describe("Leviticus book wiring", () => {
-  it("registers sixteen built scenes, twenty-one earnable cards, glance data, and the Sinai maps", () => {
+  it("registers sixteen built scenes, twenty-three earnable cards, glance data, and the Sinai maps", () => {
     const raw = getRawBookIndex("leviticus");
     const book = getBookIndex("leviticus");
     expect(raw).toBeTruthy();

@@ -4,6 +4,34 @@
   "bookName": "Leviticus",
   "cards": [
     {
+      "id": "char-narrator-leviticus",
+      "title": "Narrator guide",
+      "type": "character",
+      "bookId": "leviticus",
+      "sceneId": "called-from-the-tent",
+      "passageRef": "Leviticus 1:1",
+      "blurb": "Your friendly guide through Leviticus, where the LORD teaches Israel how to come near to Him.",
+      "keyMoment": "He begins as the LORD calls to Moses from the Tent of Meeting (Leviticus 1:1).",
+      "characterId": "narrator",
+      "era": "Guide",
+      "portrait": "/art/vignettes/char-narrator.jpg",
+      "portraitPosition": "50% 16%"
+    },
+    {
+      "id": "char-the_lord-leviticus",
+      "title": "The LORD",
+      "type": "character",
+      "bookId": "leviticus",
+      "sceneId": "called-from-the-tent",
+      "passageRef": "Leviticus 1:1",
+      "blurb": "The holy God who speaks from the Tent of Meeting, provides a way for sin to be covered, and calls His people to be holy.",
+      "keyMoment": "The LORD calls to Moses from the Tent of Meeting and gives the offerings (Leviticus 1:1-2).",
+      "characterId": "the_lord",
+      "era": "At Sinai",
+      "portrait": "/art/vignettes/char-the_lord.jpg",
+      "portraitPosition": "50% 50%"
+    },
+    {
       "id": "char-moses",
       "title": "Moses",
       "type": "character",

@@ -6,6 +6,7 @@ import {
   activeHubSectionId,
   hubActivationLineY,
   hubNavHiddenAfterScroll,
+  resolveHubSectionId,
 } from "@/lib/hubNavState";
 
 const root = path.resolve(__dirname, "..");
@@ -52,6 +53,20 @@ describe("hub sticky nav active-section calculation", () => {
     ).toBe("hub-timeline");
   });
 
+
+  it("keeps the current chip when Overview extras sit on one row, and otherwise picks the first in the row", () => {
+    const row = [
+      { id: "story-grid", top: -400 },
+      { id: "hub-cast", top: 120 },
+      { id: "hub-map", top: 120 },
+      { id: "hub-discuss", top: 122 },
+    ];
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: "hub-cast" })).toBe("hub-cast");
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: "hub-map" })).toBe("hub-map");
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: "story-grid" })).toBe("hub-cast");
+    expect(resolveHubSectionId({ sections: row, lineY: 300, currentId: null })).toBe("hub-cast");
+  });
+
   it("ignores tiny scroll deltas when hiding, and stays visible with reduced motion", () => {
     const start = { y: 100, lastY: 90, hidden: false, reducedMotion: false, minDelta: 12, hideAfterY: 80 };
     expect(hubNavHiddenAfterScroll({ ...start, y: 100 })).toEqual({ hidden: false, lastY: 90 });
@@ -89,6 +104,7 @@ describe("hub sticky nav active-section calculation", () => {
     expect(nav).toContain("jumpToHubSection(modeSection, { instant: true })");
     expect(nav).not.toContain("hubNavHiddenAfterScroll");
     expect(nav).not.toMatch(/is-hidden/);
+    expect(nav).toContain("resolveHubSectionId");
   });
 });
 

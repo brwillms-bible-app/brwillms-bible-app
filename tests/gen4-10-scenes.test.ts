@@ -27,7 +27,7 @@ const read = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 const SCENES = {
   "cain-and-abel": { passage: "Genesis 4:1-26", verses: 26, image: "/art/cain-and-abel.jpg" },
-  "adam-to-noah": { passage: "Genesis 5:1-32", verses: 32, image: "/art/adam-to-noah.svg", visual: "family-tree" },
+  "adam-to-noah": { passage: "Genesis 5:1-32", verses: 32, image: "/art/adam-to-noah.jpg", visual: "family-tree" },
   "building-the-ark": { passage: "Genesis 6:1-22", verses: 22, image: "/art/building-the-ark.jpg" },
   "the-flood": { passage: "Genesis 7:1-24", verses: 24, image: "/art/the-flood.jpg" },
   "dove-and-altar": { passage: "Genesis 8:1-22", verses: 22, image: "/art/dove-and-altar.jpg" },
@@ -250,7 +250,7 @@ describe("Genesis 4–10 scenes", () => {
     const doc = read("docs/art-provenance.md");
     const files = [
       "cain-and-abel.jpg", "building-the-ark.jpg", "dove-and-altar.jpg", "rainbow-covenant.jpg",
-      "adam-to-noah.svg", "table-of-nations.svg", "the-flood.jpg",
+      "adam-to-noah.jpg", "table-of-nations.svg", "the-flood.jpg",
       "char-cain.jpg", "char-abel.jpg", "moment-the-two-offerings.jpg", "moment-the-mark-of-cain.jpg",
       "moment-enoch-walked-with-god.jpg", "place-the-ark.jpg", "moment-two-by-two.jpg",
       "moment-the-dove-and-olive-leaf.jpg", "promise-rainbow.jpg", "place-the-nations.jpg",

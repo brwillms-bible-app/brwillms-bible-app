@@ -43,8 +43,8 @@ const SCENES = {
   "return-to-bethel": { passage: "Genesis 35:1-15", verses: 15, image: "/art/return-to-bethel.jpg" },
   "rachel-and-benjamin": { passage: "Genesis 35:16-21", verses: 6, image: "/art/rachel-and-benjamin.jpg" },
   "reuben-and-bilhah": { passage: "Genesis 35:22", verses: 1, image: "/art/reuben-and-bilhah.jpg" },
-  "jacobs-twelve-sons": { passage: "Genesis 35:23-29", verses: 7, image: "/art/jacobs-twelve-sons.svg", visual: "family-tree" },
-  "esaus-line": { passage: "Genesis 36:1-43", verses: 43, image: "/art/esaus-line.svg", visual: "family-tree" },
+  "jacobs-twelve-sons": { passage: "Genesis 35:23-29", verses: 7, image: "/art/jacobs-twelve-sons.jpg", visual: "family-tree" },
+  "esaus-line": { passage: "Genesis 36:1-43", verses: 43, image: "/art/esaus-line.jpg", visual: "family-tree" },
 } as const;
 type Gen2636Id = keyof typeof SCENES;
 const IDS = Object.keys(SCENES) as Gen2636Id[];
@@ -252,8 +252,8 @@ describe("Genesis 26–36 scenes", () => {
       "brothers-reconcile.jpg",
       "return-to-bethel.jpg",
       "rachel-and-benjamin.jpg",
-      "jacobs-twelve-sons.svg",
-      "esaus-line.svg",
+      "jacobs-twelve-sons.jpg",
+      "esaus-line.jpg",
     ];
     for (const file of files) expect(provenance, file).toContain(file);
     expect(provenance).toContain("jacob-wrestles.jpg");

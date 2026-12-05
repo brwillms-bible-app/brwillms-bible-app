@@ -10,6 +10,70 @@ import { markersWithScenes } from "@/lib/placeScenes";
 import { selectMapPlaces } from "@/lib/mapPoints";
 import { MapLegend } from "@/components/MapLegend";
 
+/** Offline SVG fallback: place names stay hidden until a pin is tapped, and stay available to screen readers. */
+function MapFallbackSvg({ title, places }: { title: string; places: { name: string; x: number; y: number }[] }) {
+  const [selected, setSelected] = useState<string | null>(null);
+  const names = places.map((place) => place.name).join(", ");
+  const toggle = (name: string) => setSelected((current) => (current === name ? null : name));
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      role="group"
+      aria-label={`Map: ${title}. Places: ${names}.`}
+      data-testid="map-fallback"
+    >
+      <rect width="100" height="100" rx="6" fill="#bde7ff" />
+      {/* Inset the land so pins and labels stay out of the compact attribution corner. */}
+      <g transform="translate(2,2) scale(0.82)">
+        <path d="M5 30 Q25 10 50 18 T95 20 L95 95 L5 95 Z" fill="#f3dfa2" stroke="#b08d3c" strokeWidth="1" />
+        {places.map((p) => (
+          <g key={p.name}>
+            <circle
+              cx={p.x}
+              cy={p.y}
+              r="2.6"
+              fill="#a5502e"
+              stroke="#fff"
+              strokeWidth="0.8"
+              role="button"
+              tabIndex={0}
+              aria-label={p.name}
+              aria-expanded={selected === p.name}
+              style={{ cursor: "pointer" }}
+              onClick={() => toggle(p.name)}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  toggle(p.name);
+                }
+              }}
+            />
+            {selected === p.name ? (
+              <text
+                className="map-fallback-label"
+                x={p.x}
+                y={p.y - 4}
+                fontSize="4.2"
+                textAnchor="middle"
+                fill="#2b2b2b"
+                fontWeight="700"
+                aria-hidden="true"
+              >
+                {p.name}
+              </text>
+            ) : null}
+          </g>
+        ))}
+      </g>
+      <a href="https://www.openstreetmap.org/copyright" className="map-fallback-attrib" aria-label="Map data copyright OpenStreetMap contributors, tiles from OpenFreeMap">
+        <circle cx="93.5" cy="93.5" r="5" fill="#fbf4e1" fillOpacity="0.85" stroke="#3b2f25" strokeWidth="0.6" />
+        <text x="93.5" y="95.3" fontSize="6" textAnchor="middle" fill="#3b2f25" fontWeight="700">i</text>
+        <title>Map tiles © OpenFreeMap / OpenStreetMap contributors</title>
+      </a>
+    </svg>
+  );
+}
+
 /** Context map for a scene: MapLibre GL with a simple SVG fallback when WebGL/tiles are unavailable. */
 export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: { map?: MapInfo; listenSrc?: string; mapId?: string; preferredPlaces?: string[]; bookSlug: string }) {
   const [closeUpId, setCloseUpId] = useState<string | null>(null);
@@ -20,31 +84,7 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
     [activeMap, preferredPlaces],
   );
 
-  const fallback = useMemo(() => {
-    if (!activeMap) return null;
-    return (
-      <svg viewBox="0 0 100 100" role="img" aria-label={`Map: ${activeMap.title}`}>
-        <rect width="100" height="100" rx="6" fill="#bde7ff" />
-        {/* Inset the land so pins and labels stay out of the compact attribution corner. */}
-        <g transform="translate(2,2) scale(0.82)">
-          <path d="M5 30 Q25 10 50 18 T95 20 L95 95 L5 95 Z" fill="#f3dfa2" stroke="#b08d3c" strokeWidth="1" />
-          {visiblePlaces.map((p) => (
-            <g key={p.name}>
-              <circle cx={p.x} cy={p.y} r="2.6" fill="#a5502e" stroke="#fff" strokeWidth="0.8" />
-              <text x={p.x} y={p.y - 4} fontSize="4.2" textAnchor="middle" fill="#2b2b2b" fontWeight="700">
-                {p.name}
-              </text>
-            </g>
-          ))}
-        </g>
-        <a href="https://www.openstreetmap.org/copyright" className="map-fallback-attrib" aria-label="Map data copyright OpenStreetMap contributors, tiles from OpenFreeMap">
-          <circle cx="93.5" cy="93.5" r="5" fill="#fbf4e1" fillOpacity="0.85" stroke="#3b2f25" strokeWidth="0.6" />
-          <text x="93.5" y="95.3" fontSize="6" textAnchor="middle" fill="#3b2f25" fontWeight="700">i</text>
-          <title>Map tiles © OpenFreeMap / OpenStreetMap contributors</title>
-        </a>
-      </svg>
-    );
-  }, [activeMap, visiblePlaces]);
+  const fallback = activeMap ? <MapFallbackSvg title={activeMap.title} places={visiblePlaces} /> : null;
 
   if (!map || !activeMap) return null;
 

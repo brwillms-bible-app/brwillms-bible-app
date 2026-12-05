@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MapRegion } from "@/lib/content";
 import { placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
+import { mapPinHasPopupContent } from "@/lib/mapPinPopup";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
 export const MAP_STYLE_URL = process.env.NEXT_PUBLIC_MAP_STYLE_URL || "https://tiles.openfreemap.org/styles/liberty";
@@ -287,6 +288,8 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           action?: { label: string; onClick: () => void },
           scenes?: MapPlaceScene[],
         ) => {
+          // The revealed pin label is the only copy of the place name. Popups hold notes, scenes, or actions.
+          if (!mapPinHasPopupContent({ note, scenes, action })) return null;
           const popup = new maplibregl.Popup({ offset: 24, className: "map-popup", maxWidth: "220px" });
           popup.on("open", () => {
             const node = popup.getElement();
@@ -300,11 +303,6 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
             const text = document.createElement("p");
             text.className = "map-popup-text";
             text.textContent = note;
-            box.appendChild(text);
-          } else if (!(scenes && scenes.length > 0)) {
-            const text = document.createElement("p");
-            text.className = "map-popup-text";
-            text.textContent = title;
             box.appendChild(text);
           }
           if (scenes && scenes.length > 0) {
@@ -340,19 +338,38 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           }
           return popup.setDOMContent(box);
         };
+        let ignoreMapClick = false;
         const placed: {
           marker: import("maplibre-gl").Marker;
           labelMarker: import("maplibre-gl").Marker;
           labelEl: HTMLElement;
+          el: HTMLElement;
           lng: number;
           lat: number;
         }[] = [];
+        const setLabelSelected = (lab: HTMLElement, pinEl: HTMLElement, selected: boolean) => {
+          lab.dataset.selected = selected ? "1" : "";
+          lab.classList.toggle("is-selected", selected);
+          lab.style.visibility = selected ? "visible" : "hidden";
+          pinEl.setAttribute("aria-expanded", selected ? "true" : "false");
+        };
+        const selectPlaced = (marker: import("maplibre-gl").Marker | null) => {
+          for (const item of placed) {
+            const selected = Boolean(marker) && item.marker === marker;
+            setLabelSelected(item.labelEl, item.el, selected);
+            if (!selected) {
+              const other = item.marker.getPopup();
+              if (other?.isOpen()) other.remove();
+            }
+          }
+        };
         let openedMarker: { marker: { togglePopup: () => void; getPopup: () => { isOpen: () => boolean; addTo: (map: object) => void } | null }; pin: HTMLElement; el: HTMLElement; lng: number; lat: number } | undefined;
         for (const p of markers) {
           const el = document.createElement("button");
           el.type = "button";
           el.className = `map-pin ${p.kind ?? ""}`;
           el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name);
+          el.setAttribute("aria-expanded", "false");
           el.title = p.note ? `${p.name}: ${p.note}` : p.name;
           const pin = wrapMarker(el);
           pin.style.zIndex = "2";
@@ -362,8 +379,8 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           const popup = makePopup(p.name, p.note, undefined, p.scenes);
           const marker = new maplibregl.Marker({ element: pin })
             .setLngLat([p.lng, p.lat])
-            .setPopup(popup)
             .addTo(m);
+          if (popup) marker.setPopup(popup);
           pin.tabIndex = -1;
           if (openPlace && !openedMarker && p.name === openPlace) {
             openedMarker = { marker: marker as unknown as NonNullable<typeof openedMarker>["marker"], pin, el, lng: p.lng, lat: p.lat };
@@ -371,28 +388,38 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           const lab = document.createElement("div");
           lab.className = "map-label";
           lab.textContent = shortMapLabel(p.name);
-          lab.title = p.name;
+          lab.setAttribute("aria-hidden", "true");
           lab.style.pointerEvents = "none";
           lab.style.visibility = "hidden";
-          popup.on("open", () => {
-            for (const item of placed) {
-              const selected = item.marker === marker;
-              item.labelEl.dataset.selected = selected ? "1" : "";
-              item.labelEl.classList.toggle("is-selected", selected);
-              item.labelEl.style.visibility = selected ? "visible" : "hidden";
-            }
-          });
-          popup.on("close", () => {
-            lab.dataset.selected = "";
-            lab.classList.remove("is-selected");
-            lab.style.visibility = "hidden";
-          });
+          if (popup) {
+            popup.on("open", () => selectPlaced(marker));
+            popup.on("close", () => setLabelSelected(lab, el, false));
+          } else {
+            el.addEventListener("click", (event) => {
+              event.stopPropagation();
+              // MapLibre also emits a map click for marker taps; ignore that one so the label stays open.
+              ignoreMapClick = true;
+              window.setTimeout(() => {
+                ignoreMapClick = false;
+              }, 0);
+              const already = lab.dataset.selected === "1";
+              selectPlaced(already ? null : marker);
+            });
+          }
           const label = wrapMarker(lab);
           label.style.zIndex = "1";
           const labelMarker = new maplibregl.Marker({ element: label, anchor: "top", offset: [0, 10] }).setLngLat([p.lng, p.lat]).addTo(m);
           label.tabIndex = -1;
-          placed.push({ marker, labelMarker, labelEl: lab, lng: p.lng, lat: p.lat });
+          placed.push({ marker, labelMarker, labelEl: lab, el, lng: p.lng, lat: p.lat });
         }
+        m.on("click", (event) => {
+          if (ignoreMapClick) return;
+          const target = (event.originalEvent?.target as HTMLElement | undefined)?.closest?.(".map-pin, .map-region, .map-popup");
+          if (target) return;
+          const labelOnly = placed.filter((item) => !item.marker.getPopup() && item.labelEl.dataset.selected === "1");
+          if (labelOnly.length) selectPlaced(null);
+        });
+
         const regionMarks: {
           marker: import("maplibre-gl").Marker;
           chip: HTMLElement;
@@ -435,8 +462,8 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           });
           const marker = new maplibregl.Marker({ element: regionMarker, anchor: "center" })
             .setLngLat([region.lng, region.lat])
-            .setPopup(popup)
             .addTo(m);
+          if (popup) marker.setPopup(popup);
           regionMarker.tabIndex = -1;
           regionMarks.push({ marker, chip, lng: region.lng, lat: region.lat });
         }

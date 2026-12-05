@@ -444,7 +444,54 @@ html[data-palette="night"] .scene-last-pill { background: transparent; color: #e
 .bible-era-body h2 { margin: 6px 0 2px; font-size: 1.2rem; }
 .bible-era-caption { margin: 0 0 6px; color: var(--muted); }
 .bible-era-book { margin: 6px 0 10px; }
-.bible-era-book summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 6px; }
+.bible-era-book-summary,
+.bible-era-book summary.bible-era-book-summary {
+  list-style: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--card);
+  border: 2px solid var(--accent2, #2f6f6a);
+  color: var(--ink);
+}
+.bible-era-book-summary::-webkit-details-marker,
+.bible-era-book-summary::marker {
+  display: none;
+  content: none;
+}
+.bible-era-book-label {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  min-width: 0;
+}
+.bible-era-book-chevron {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: var(--accent2, #2f6f6a);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1;
+  transform: rotate(0deg);
+  transition: transform 0.15s ease;
+}
+.bible-era-book[open] .bible-era-book-chevron { transform: rotate(90deg); }
+@media (prefers-reduced-motion: reduce) {
+  .bible-era-book-chevron { transition: none; }
+}
+.bible-era-book-summary:focus { outline: none; }
+.bible-era-book-summary:focus-visible {
+  outline: 3px solid var(--accent2, #2f6f6a);
+  outline-offset: 2px;
+}
 .bible-era-scenes {
   list-style: none; margin: 6px 0 8px; padding: 0;
   display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 8px;

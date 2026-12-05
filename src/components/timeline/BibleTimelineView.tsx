@@ -50,12 +50,12 @@ export function BibleTimelineView({
                 <p className="fineprint">Scenes for this era are coming.</p>
               ) : (
                 books.map((book) => (
-                  <details key={book.slug} className="bible-era-book" open={book.scenes.length <= 8}>
-                    <summary>
-                      <strong>{book.name}</strong>{" "}
-                      <span className="muted">
-                        · {book.scenes.length} scene{book.scenes.length === 1 ? "" : "s"}
+                  <details key={book.slug} className="bible-era-book" open={book.scenes.length <= 8} data-testid={`era-book-${period.id}-${book.slug}`}>
+                    <summary className="bible-era-book-summary">
+                      <span className="bible-era-book-label">
+                        <strong>{book.name}</strong> <span className="muted">· {book.scenes.length} scene{book.scenes.length === 1 ? "" : "s"}</span>
                       </span>
+                      <span className="bible-era-book-chevron" aria-hidden="true">›</span>
                     </summary>
                     <ul className="bible-era-scenes">
                       {book.scenes.map((s) => (

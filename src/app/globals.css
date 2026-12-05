@@ -1397,6 +1397,7 @@ html[data-palette="night"] .pill.stub {
 .map-canvas .maplibregl-canvas { border-radius: 14px; overflow: hidden; }
 /* Fallback if a popup is still attached to the map root. */
 .map-canvas .maplibregl-popup { z-index: 30 !important; }
+.map-popup-place { margin: 0 0 6px; font-weight: 800; font-size: 0.95rem; line-height: 1.25; }
 .map-popup-text { margin: 0; font-weight: 700; font-size: 0.9rem; line-height: 1.35; }
 .map-popup-action { display: inline-block; margin-top: 8px; min-height: 44px; padding: 8px 12px; border: none; border-radius: 999px; background: #2f6f6a; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
 .map-popup-layer .maplibregl-popup-content,

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MapRegion } from "@/lib/content";
-import { placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
+import { PIN_HIT_RADIUS, placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
 import { mapPinHasPopupContent } from "@/lib/mapPinPopup";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
@@ -460,7 +460,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           const pinOffsets = spreadPinsFully(screen.map((pt) => ({ x: pt.x, y: pt.y })));
           const finalPins = screen.map((pt, i) => ({ x: pt.x + pinOffsets[i][0], y: pt.y + pinOffsets[i][1] }));
           placed.forEach((item, i) => item.marker.setOffset(pinOffsets[i]));
-          const pinRects = finalPins.map((pt) => ({ left: pt.x - 10, top: pt.y - 10, right: pt.x + 10, bottom: pt.y + 10 }));
+          const pinRects = finalPins.map((pt) => ({ left: pt.x - PIN_HIT_RADIUS, top: pt.y - PIN_HIT_RADIUS, right: pt.x + PIN_HIT_RADIUS, bottom: pt.y + PIN_HIT_RADIUS }));
           const regionCenters = regionMarks.map((item) => {
             const pt = m.project([item.lng, item.lat]);
             return { x: pt.x, y: pt.y };

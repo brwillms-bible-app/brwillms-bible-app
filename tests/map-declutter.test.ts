@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { PIN_MIN_DISTANCE, placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPins, spreadPinsFully } from "@/lib/mapDeclutter";
+import { PIN_HIT_RADIUS, PIN_MIN_DISTANCE, placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPins, spreadPinsFully } from "@/lib/mapDeclutter";
 
 const src = (p: string) => readFileSync(p, "utf8");
 
@@ -116,6 +116,30 @@ describe("label and chip collision layout", () => {
     expect(80 + dx + 45).toBeLessThanOrEqual(298);
   });
 
+  it("keeps a region chip outside the 44px pin tap target, as on the Ancient Near East map", () => {
+    expect(PIN_HIT_RADIUS).toBe(22);
+    // Canaan pin with the Hill Country chip sitting just below-right, like the live overview at ~390px.
+    const pin = { x: 160, y: 170 };
+    const pinHit = {
+      left: pin.x - PIN_HIT_RADIUS,
+      top: pin.y - PIN_HIT_RADIUS,
+      right: pin.x + PIN_HIT_RADIUS,
+      bottom: pin.y + PIN_HIT_RADIUS,
+    };
+    const center = { x: 186, y: 209 };
+    const box = { width: 88, height: 44 };
+    const [dx, dy] = placeCenteredBoxes([center], [box], [pinHit], { width: 350, height: 280 })[0];
+    const chip = {
+      left: center.x + dx - box.width / 2,
+      top: center.y + dy - box.height / 2,
+      right: center.x + dx + box.width / 2,
+      bottom: center.y + dy + box.height / 2,
+    };
+    const overlaps = chip.left < pinHit.right + 4 && pinHit.left < chip.right + 4 && chip.top < pinHit.bottom + 4 && pinHit.top < chip.bottom + 4;
+    expect(overlaps).toBe(false);
+    expect(dx !== 0 || dy !== 0).toBe(true);
+  });
+
   it("places every short Canaan close-up label in a phone-sized frame", () => {
     const names = [
       "Dothan",
@@ -168,6 +192,7 @@ describe("map canvas wiring", () => {
     expect(canvas).toContain("shortMapLabel");
     expect(canvas).toContain("shortRegionLabel");
     expect(canvas).toContain("placeCenteredBoxes");
+    expect(canvas).toContain("PIN_HIT_RADIUS");
     expect(canvas).toContain("MAP_REGION_PADDING");
     expect(canvas).toContain("MAP_ROUTE_PADDING");
     expect(canvas).toContain("regionPaddingForSize");

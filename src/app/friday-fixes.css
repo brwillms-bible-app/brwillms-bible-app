@@ -649,3 +649,92 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
   margin: 0;
   font-size: 0.78rem;
 }
+
+/* ---------- Resume listen bar: "Listen from verse N" above the resume verse (chapter reader) ----------
+   Its own reserved row: element above, 24px gap, 44px bar, 16px gap, verse N. Transparent, scrolls with the
+   page (not sticky, not fixed), so it never covers verse text, art or the bottom Previous/Next bar. */
+.chapter-page .speech-verses li.resume-listen-row {
+  list-style: none;
+  margin: 24px 0 16px;
+  padding: 0;
+  color: var(--ink);
+}
+/* Bring the bar, not just the verse, into view when the #vN link scrolls here (24 + 44 + 16 + a little air). */
+.chapter-page .speech-verses li[data-resume-verse] { scroll-margin-top: 104px; }
+.resume-listen-bar {
+  --resume-gold: #a07a1e; /* gold deep enough to read on parchment (3.8:1) */
+  height: 44px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--accent2, #2f6f6a);
+  border-radius: 12px;
+  animation: resume-bar-enter 300ms ease-out both;
+}
+html[data-theme="night"] .resume-listen-bar { --resume-gold: #c9a24a; }
+.resume-listen-btn {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 14px 0 8px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.resume-listen-btn:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.resume-listen-icon {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--resume-gold);
+  animation: resume-icon-pulse 800ms ease-out 300ms 1 both;
+}
+.resume-listen-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.resume-listen-time {
+  flex: 0 0 auto;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-secondary, var(--muted));
+  font-variant-numeric: tabular-nums;
+}
+@keyframes resume-bar-enter {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes resume-bar-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* One soft gold ring around the play icon, once. */
+@keyframes resume-icon-pulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, #c9a24a 60%, transparent); }
+  100% { box-shadow: 0 0 0 12px color-mix(in srgb, #c9a24a 0%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .resume-listen-bar { animation: resume-bar-fade 300ms ease-out both; }
+  .resume-listen-icon { animation: none; }
+}

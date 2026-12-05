@@ -134,13 +134,15 @@ describe("map legends have no computer-voice speaker", () => {
     expect(src("src/components/book/GlanceOverlay.tsx")).toContain("<MapLegend");
   });
 
-  it("adds the pin-tap note under the heading on pin maps, but not on the Table of Nations", () => {
+  it("adds the pin-tap note under the heading on every pin map, including the Table of Nations", () => {
     const legend = src("src/components/MapLegend.tsx");
     expect(legend).toContain("showTapNote = true");
     expect(legend).toContain("Tap a pin to learn more about that place.");
     expect(legend).toContain('data-testid="map-legend-note"');
-    expect(src("src/components/scene/NationsMap.tsx")).toContain("showTapNote={false}");
+    // The Table of Nations is an interactive pin map now, so it shows the note too.
+    expect(src("src/components/scene/NationsMap.tsx")).not.toContain("showTapNote={false}");
     for (const rel of [
+      "src/components/scene/NationsMap.tsx",
       "src/components/book/JourneyOverviewMap.tsx",
       "src/components/MapPanel.tsx",
       "src/components/RouteMapCard.tsx",

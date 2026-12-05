@@ -165,7 +165,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
               }
             />
           ) : (
-            <NationsMap />
+            <NationsMap bookSlug={bookSlug} />
           )}
         </div>
       ) : null}

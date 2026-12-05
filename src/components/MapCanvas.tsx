@@ -7,6 +7,8 @@ import { PIN_HIT_RADIUS, placeLabels, shortMapLabel, shortRegionLabel, spreadPin
 import { mapPinHasPopupContent } from "@/lib/mapPinPopup";
 import { MAX_LABELED_MAP_POINTS } from "@/lib/mapPoints";
 import { basemapDuplicateNames, mergeRegionsIntoPlaces } from "@/lib/mapPlaceStandard";
+import { areaCenter, areasToGeoJson, type MapArea } from "@/lib/mapAreas";
+import { popupShiftToFit } from "@/lib/mapPopupFrame";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
 export const MAP_STYLE_URL = process.env.NEXT_PUBLIC_MAP_STYLE_URL || "https://tiles.openfreemap.org/styles/liberty";
@@ -29,6 +31,8 @@ export const MAP_TIGHT_PADDING = { top: 36, bottom: 52, left: 44, right: 60 };
 export const MAP_TIGHT_MAX_ZOOM = 14;
 /** Pill overlays center on one place at this zoom (or the map's own zoom if tighter). */
 export const MAP_PLACE_FOCUS_ZOOM = 9.5;
+/** Crowded maps keep pins this far apart (the compact tap area is 36px), so neighboring taps never overlap. */
+export const CROWDED_PIN_SPACING = 38;
 /** Popup must sit above pins, labels, route lines, and attribution. */
 export const MAP_POPUP_Z_INDEX = 30;
 /** Raised pins stay below the popup. */
@@ -120,6 +124,22 @@ interface Props {
   paths?: MapRoutePath[];
   /** Optional tappable region labels (e.g. Hill Country of Canaan). */
   regions?: MapRegion[];
+  /**
+   * Optional soft shaded areas drawn under the pins (for example the Genesis 10 lands of Japheth, Ham and
+   * Shem). Not tappable and never drawn over the pins; each area's name is shown subtly in its own color.
+   */
+  areas?: MapArea[];
+  /**
+   * Places that get a bordered, tappable pill next to the rust pin (the 2–3 focus names on a crowded
+   * map). Other pins stay tappable and show their name in the card instead. Tapping a pill opens the
+   * same card as tapping the pin.
+   */
+  pillPlaces?: string[];
+  /**
+   * Crowded maps (many pins close together): pins get a slightly smaller tap area and are kept at least this
+   * many pixels apart, so tapping the center of one pin always opens that pin and not its neighbor.
+   */
+  crowded?: boolean;
   /** Called when the reader asks to open a region's close-up map. */
   onOpenRegion?: (region: MapRegion) => void;
   center?: [number, number];
@@ -162,7 +182,7 @@ function collapseAttribution(container: HTMLElement) {
 }
 
 /** MapLibre GL JS map with markers and one or more dashed route lines. */
-export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
+export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const popupLayer = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
@@ -229,6 +249,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         const pinPoints = [
           ...markers.map((p) => [p.lng, p.lat] as [number, number]),
           ...(regions ?? []).map((r) => [r.lng, r.lat] as [number, number]),
+          ...(areas ?? []).map((a) => areaCenter(a)),
         ];
         // Close-ups frame their own pins plus any already-clipped in-bounds route
         // (so an arrival line and its end pin stay on screen). A combined glance
@@ -255,6 +276,31 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         if (focusPoints.length !== 1) {
           if (m.loaded()) applyCamera();
           else m.once("load", applyCamera);
+        }
+
+        if (areas?.length) {
+          const addAreas = () => {
+            if (m.getSource("map-areas")) return;
+            m.addSource("map-areas", { type: "geojson", data: areasToGeoJson(areas) });
+            // Under the basemap's own names, so shading never covers labels, pins, or routes.
+            const firstSymbol = m.getStyle()?.layers?.find((layer) => layer.type === "symbol")?.id;
+            m.addLayer(
+              { id: "map-areas-fill", type: "fill", source: "map-areas", paint: { "fill-color": ["get", "color"], "fill-opacity": 0.26 } },
+              firstSymbol,
+            );
+            m.addLayer(
+              {
+                id: "map-areas-line",
+                type: "line",
+                source: "map-areas",
+                layout: { "line-join": "round" },
+                paint: { "line-color": ["get", "color"], "line-width": 1.5, "line-opacity": 0.65, "line-dasharray": [2, 2] },
+              },
+              firstSymbol,
+            );
+          };
+          if (m.isStyleLoaded()) addAreas();
+          else m.once("load", addAreas);
         }
 
         if (drawn.length > 0) {
@@ -304,23 +350,42 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           wrap.appendChild(inner);
           return wrap;
         };
+        const keepPopupInFrame = (node: HTMLElement) => {
+          const frameEl = popupHost ?? root;
+          const apply = () => {
+            if (cancelled || !node.isConnected) return;
+            node.style.translate = "none";
+            const shift = popupShiftToFit(node.getBoundingClientRect(), frameEl.getBoundingClientRect(), 6);
+            if (shift.dx || shift.dy) node.style.translate = `${shift.dx}px ${shift.dy}px`;
+          };
+          apply();
+          requestAnimationFrame(apply);
+        };
         const makePopup = (
           title: string,
           note?: string,
           action?: { label: string; onClick: () => void },
           scenes?: MapPlaceScene[],
+          showName = false,
         ) => {
-          // The revealed pin label is the only copy of the place name. Popups hold notes, scenes, or actions.
-          if (!mapPinHasPopupContent({ note, scenes, action })) return null;
+          // A visible pill already holds the name. Unlabeled pins put the name in the card instead.
+          if (!mapPinHasPopupContent({ note, scenes, action }) && !showName) return null;
           const popup = new maplibregl.Popup({ offset: 24, className: "map-popup", maxWidth: "220px" });
           popup.on("open", () => {
             const node = popup.getElement();
             if (!node) return;
             node.style.setProperty("z-index", String(MAP_POPUP_Z_INDEX), "important");
-            // Host popups on the unclipped layer so they can sit above pins and the legend.
+            // Host popups on the map-frame layer, then nudge any overflow back inside the frame.
             if (popupHost && node.parentElement !== popupHost) popupHost.appendChild(node);
+            keepPopupInFrame(node);
           });
           const box = document.createElement("div");
+          if (showName) {
+            const nameEl = document.createElement("p");
+            nameEl.className = "map-popup-place";
+            nameEl.textContent = title;
+            box.appendChild(nameEl);
+          }
           if (note) {
             const text = document.createElement("p");
             text.className = "map-popup-text";
@@ -362,24 +427,28 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         };
         const placed: {
           marker: import("maplibre-gl").Marker;
-          labelMarker: import("maplibre-gl").Marker;
-          labelEl: HTMLElement;
+          labelMarker?: import("maplibre-gl").Marker;
+          labelEl?: HTMLElement;
           el: HTMLElement;
-          pill: HTMLElement;
+          pill?: HTMLElement;
           lng: number;
           lat: number;
         }[] = [];
-        const setLabelSelected = (lab: HTMLElement, pinEl: HTMLElement, pill: HTMLElement, selected: boolean) => {
+        const setLabelSelected = (lab: HTMLElement, pinEl: HTMLElement, pill: HTMLElement | undefined, selected: boolean) => {
           lab.dataset.selected = selected ? "1" : "";
           lab.classList.toggle("is-selected", selected);
-          lab.style.visibility = "visible";
+          if (lab !== pinEl) lab.style.visibility = "visible";
+          // A name revealed by a tap sits above the neighboring pins and names.
+          const labelWrap = lab.parentElement;
+          if (labelWrap && lab !== pinEl) labelWrap.style.zIndex = selected ? String(MAP_PIN_Z_MAX + 1) : "1";
           pinEl.setAttribute("aria-expanded", selected ? "true" : "false");
-          pill.setAttribute("aria-expanded", selected ? "true" : "false");
+          pill?.setAttribute("aria-expanded", selected ? "true" : "false");
         };
         const selectPlaced = (marker: import("maplibre-gl").Marker | null) => {
           for (const item of placed) {
             const selected = Boolean(marker) && item.marker === marker;
-            setLabelSelected(item.labelEl, item.el, item.pill, selected);
+            if (item.labelEl) setLabelSelected(item.labelEl, item.el, item.pill, selected);
+            else item.el.setAttribute("aria-expanded", selected ? "true" : "false");
             if (!selected) {
               const other = item.marker.getPopup();
               if (other?.isOpen()) other.remove();
@@ -453,7 +522,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
         for (const p of unified) {
           const el = document.createElement("button");
           el.type = "button";
-          el.className = `map-pin ${p.kind ?? ""}`;
+          el.className = `map-pin ${p.kind ?? ""}${crowded ? " is-compact" : ""}`;
           const aria = [
             p.note ? `${p.name}: ${p.note}` : p.name,
             p.action ? p.action.label : "",
@@ -466,7 +535,10 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           el.addEventListener("pointerdown", () => raisePin(pin));
           el.addEventListener("mouseenter", () => raisePin(pin));
           el.addEventListener("focus", () => raisePin(pin));
-          const popup = makePopup(p.name, p.note, p.action, p.scenes);
+          // Every place gets a pill (map place standard), unless the map names its 2–3 focus pills
+          // (Table of Nations); then other pins stay pin-only and their card shows the name.
+          const showPill = !pillPlaces?.length || pillPlaces.includes(p.name);
+          const popup = makePopup(p.name, p.note, p.action, p.scenes, !showPill);
           const marker = new maplibregl.Marker({ element: pin })
             .setLngLat([p.lng, p.lat])
             .addTo(m);
@@ -475,6 +547,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           if (openPlace && !openedMarker && p.name === openPlace) {
             openedMarker = { marker: marker as unknown as NonNullable<typeof openedMarker>["marker"], pin, el, lng: p.lng, lat: p.lat };
           }
+          if (showPill) {
           const pill = document.createElement("button");
           pill.type = "button";
           pill.className = "map-place-pill";
@@ -504,6 +577,31 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           const labelMarker = new maplibregl.Marker({ element: label, anchor: "top", offset: [0, 10] }).setLngLat([p.lng, p.lat]).addTo(m);
           label.tabIndex = -1;
           placed.push({ marker, labelMarker, labelEl: lab, el, pill, lng: p.lng, lat: p.lat });
+          } else {
+            if (popup) {
+              popup.on("open", () => selectPlaced(marker));
+              popup.on("close", () => el.setAttribute("aria-expanded", "false"));
+            }
+            placed.push({ marker, el, lng: p.lng, lat: p.lat });
+          }
+        }
+
+        // Area names: quiet colored lettering on the shading. Not tappable, below the pins and their names.
+        const areaNames: { el: HTMLElement; lng: number; lat: number }[] = [];
+        for (const area of areas ?? []) {
+          if (!area.name) continue;
+          const el = document.createElement("div");
+          el.className = "map-area-label";
+          el.textContent = area.name;
+          el.style.color = area.color;
+          el.setAttribute("aria-hidden", "true");
+          el.style.pointerEvents = "none";
+          const wrap = wrapMarker(el);
+          wrap.style.zIndex = "0";
+          wrap.style.pointerEvents = "none";
+          const [lng, lat] = areaCenter(area);
+          new maplibregl.Marker({ element: wrap, anchor: "center" }).setLngLat([lng, lat]).addTo(m);
+          areaNames.push({ el, lng, lat });
         }
 
         // Nudge pins that land on top of each other, and place the shared bordered
@@ -513,11 +611,18 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           const canvas = m.getCanvas();
           const frame = { width: canvas.clientWidth, height: canvas.clientHeight };
           const screen = placed.map((item) => m.project([item.lng, item.lat]));
-          const pinOffsets = spreadPinsFully(screen.map((pt) => ({ x: pt.x, y: pt.y })));
+          const pinOffsets = spreadPinsFully(screen.map((pt) => ({ x: pt.x, y: pt.y })), crowded ? CROWDED_PIN_SPACING : undefined);
           const finalPins = screen.map((pt, i) => ({ x: pt.x + pinOffsets[i][0], y: pt.y + pinOffsets[i][1] }));
           placed.forEach((item, i) => item.marker.setOffset(pinOffsets[i]));
+          const areaRects = areaNames.map((item) => {
+            const pt = m.project([item.lng, item.lat]);
+            const w = item.el.offsetWidth || 70;
+            const h = item.el.offsetHeight || 20;
+            return { left: pt.x - w / 2, top: pt.y - h / 2, right: pt.x + w / 2, bottom: pt.y + h / 2 };
+          });
           const reserved = [
             ...controlObstacles(m, canvas),
+            ...areaRects,
             ...finalPins.map((pt) => ({
               left: pt.x - PIN_HIT_RADIUS,
               top: pt.y - PIN_HIT_RADIUS,
@@ -527,12 +632,17 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           ];
           const labelOffsets = placeLabels(
             finalPins,
-            placed.map((item) => ({ width: Math.max(item.labelEl.offsetWidth, item.pill.offsetWidth) || 60, height: Math.max(item.labelEl.offsetHeight, item.pill.offsetHeight) || 18 })),
+            placed.map((item) =>
+              item.labelEl && item.pill
+                ? { width: Math.max(item.labelEl.offsetWidth, item.pill.offsetWidth) || 60, height: Math.max(item.labelEl.offsetHeight, item.pill.offsetHeight) || 18 }
+                : { width: 0, height: 0 },
+            ),
             undefined,
             frame,
             reserved,
           );
           placed.forEach((item, i) => {
+            if (!item.labelEl || !item.labelMarker) return;
             const offset = labelOffsets[i];
             item.labelEl.style.visibility = "visible";
             item.labelMarker.setOffset(
@@ -541,6 +651,12 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
                 : [pinOffsets[i][0], pinOffsets[i][1] + PIN_HIT_RADIUS],
             );
           });
+          // Re-clamp an open card after the camera or pins move, so edge pins stay inside the frame.
+          for (const item of placed) {
+            const open = item.marker.getPopup();
+            const node = open?.isOpen() ? open.getElement() : null;
+            if (node) keepPopupInFrame(node);
+          }
         };
         m.on("moveend", declutter);
         m.on("resize", declutter);

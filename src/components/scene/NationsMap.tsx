@@ -1,19 +1,71 @@
 "use client";
 
+import { useMemo } from "react";
 import { GENESIS_10_REGIONS } from "@/lib/scenes/genesisExtras";
+import { maps } from "@/lib/content";
+import { markersWithScenes } from "@/lib/placeScenes";
+import { selectMapPlaces } from "@/lib/mapPoints";
+import type { MapArea } from "@/lib/mapAreas";
+import { MapCanvas } from "@/components/MapCanvas";
 import { MapLegend } from "@/components/MapLegend";
 
-/** Genesis 10 regions of Shem, Ham, and Japheth, in the map-panel card style. */
-export function NationsMap() {
+const NATIONS_MAP_ID = "table-of-nations";
+
+/** The pin data tags each place with its family, e.g. "Javan (Japheth)". On the map the family is the shading, so names stay plain. */
+const plainName = (name: string) => name.replace(/\s*\((Japheth|Ham|Shem)\)$/, "");
+
+/**
+ * Genesis 10 regions of Shem, Ham, and Japheth, in the map-panel card style: one interactive map
+ * with the three family lands shaded softly and every place a tappable pin. The old painted
+ * map stays only as the offline fallback when the map tiles cannot load.
+ */
+export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
+  const map = maps[NATIONS_MAP_ID];
+  const areas = useMemo<MapArea[]>(
+    () =>
+      GENESIS_10_REGIONS.map((region) => ({
+        id: region.son.toLowerCase(),
+        name: region.son,
+        color: region.color,
+        outline: region.outline,
+        labelAt: region.labelAt,
+      })),
+    [],
+  );
+  const markers = useMemo(() => {
+    if (!map) return [];
+    const plain = map.places.map((place) => ({ ...place, name: plainName(place.name) }));
+    return markersWithScenes(plain, bookSlug);
+  }, [map, bookSlug]);
+  // Same 2–3 visible names as other maps: the focus places, capped by selectMapPlaces.
+  const pillPlaces = useMemo(
+    () => (map ? selectMapPlaces(map.places, { focus: map.focusPlaces }).map((place) => plainName(place.name)) : []),
+    [map],
+  );
+
   return (
     <section className="card map nations-map" data-testid="nations-map" aria-labelledby="nations-map-heading">
       <h3 id="nations-map-heading">🗺️ Where Noah&apos;s families spread</h3>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        className="nations-map-img"
-        src="/art/table-of-nations.svg"
-        alt="Map of the lands of Japheth to the north, Ham to the south and west, and Shem to the east"
-      />
+      {map ? (
+        <MapCanvas
+          markers={markers}
+          areas={areas}
+          pillPlaces={pillPlaces}
+          crowded
+          center={map.center}
+          zoom={map.zoom}
+          height={380}
+          label="Map: the lands of Japheth to the north, Ham to the south and west, and Shem to the east"
+          fallback={
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              className="nations-map-img"
+              src="/art/table-of-nations.svg"
+              alt="Map of the lands of Japheth to the north, Ham to the south and west, and Shem to the east"
+            />
+          }
+        />
+      ) : null}
       <MapLegend
         className="nations-map-legend"
         showTapNote={false}
@@ -40,7 +92,7 @@ export function NationsMap() {
         </ul>
       </MapLegend>
       <p className="fineprint">
-        Regions follow traditional identifications and are approximate. Coastlines: Natural Earth (public domain).
+        Regions follow traditional identifications and are approximate. Map tiles © OpenFreeMap / OpenStreetMap contributors.
       </p>
     </section>
   );

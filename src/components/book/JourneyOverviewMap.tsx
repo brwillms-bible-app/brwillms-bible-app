@@ -184,7 +184,7 @@ export function JourneyOverviewMap({
         )}
         <p className="fineprint">
           {!showingCloseUp && routes.length > 0
-            ? `Each colored line is a journey in the legend.${levelPhrase ? ` Use ${levelPhrase} to switch maps.` : ""}${hasCanaanRegion ? " Or tap the Hill Country of Canaan label to open the close-up map." : ""} `
+            ? `Each colored line is a journey in the legend.${levelPhrase ? ` Use ${levelPhrase} to switch maps.` : ""}${hasCanaanRegion ? " Or tap Canaan to open the close-up map." : ""} `
             : !showingCloseUp
               ? `Place markers show the setting for ${SCOPE_LABEL}. Journey routes from later chapters are hidden in this preview. `
               : levelPhrase

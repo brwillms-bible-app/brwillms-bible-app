@@ -701,9 +701,10 @@ html[data-palette="night"] button.big:disabled {
 .map-marker { /* no position or transform */ }
 .map-pin { width: 44px; height: 44px; padding: 0; border: none; background: transparent; cursor: pointer; position: relative; z-index: 2; font: inherit; color: inherit; }
 .map-pin::after { content: ""; position: absolute; left: 50%; top: 50%; width: 16px; height: 16px; border-radius: 50%; background: var(--pin); border: 3px solid #fff; box-shadow: 0 1px 4px #0006; transform: translate(-50%, -50%); pointer-events: none; box-sizing: border-box; }
-.map-label { font-weight: 700; font-size: 12px; background: var(--card); border-radius: 6px; padding: 1px 5px; pointer-events: none; white-space: nowrap; }
-.map-region { min-width: 44px; min-height: 44px; padding: 4px; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 2; font: inherit; color: inherit; }
-.map-region-label { font-weight: 800; font-size: 11px; line-height: 1.2; max-width: 9.5rem; text-align: center; background: var(--card); color: var(--ink); border: 2px solid #2f6f6a; border-radius: 8px; padding: 4px 7px; box-shadow: 0 1px 4px #0004; pointer-events: none; }
+/* Shared place pill: the same bordered chip for pins and (merged) region close-ups. */
+.map-place-pill, .map-region { min-width: 44px; min-height: 44px; padding: 4px; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 2; font: inherit; color: inherit; }
+.map-label, .map-region-label { font-weight: 800; font-size: 11px; line-height: 1.2; max-width: 9.5rem; text-align: center; background: var(--card); color: var(--ink); border: 2px solid #2f6f6a; border-radius: 8px; padding: 4px 7px; box-shadow: 0 1px 4px #0004; white-space: nowrap; }
+.map-place-pill .map-label, .map-region .map-region-label { pointer-events: none; }
 .scene-nav { display: flex; justify-content: space-between; margin-top: 20px; font-weight: 700; }
 .prose { max-width: 800px; margin: 0 auto; }
 code { background: #0001; padding: 1px 5px; border-radius: 5px; }

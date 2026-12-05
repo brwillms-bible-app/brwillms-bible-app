@@ -3,8 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MapRegion } from "@/lib/content";
-import { placeCenteredBoxes, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
+import { PIN_HIT_RADIUS, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
 import { mapPinHasPopupContent } from "@/lib/mapPinPopup";
+import { MAX_LABELED_MAP_POINTS } from "@/lib/mapPoints";
+import { basemapDuplicateNames, mergeRegionsIntoPlaces } from "@/lib/mapPlaceStandard";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
 export const MAP_STYLE_URL = process.env.NEXT_PUBLIC_MAP_STYLE_URL || "https://tiles.openfreemap.org/styles/liberty";
@@ -46,6 +48,24 @@ function thinBasemapLabels(map: import("maplibre-gl").Map, tight: boolean) {
     // Keep water names on close-ups; they rarely collide with our pins and help orientation.
     if (tight && /water|ocean|sea|lake|river/.test(layer.id)) continue;
     map.setLayoutProperty(layer.id, "visibility", "none");
+  }
+}
+
+/** Hide a basemap country name that already appears as an app pill (e.g. "Egypt"). */
+function muteBasemapDuplicates(map: import("maplibre-gl").Map, names: string[]) {
+  if (names.length === 0) return;
+  const blocked = names.map((name) => name.toLowerCase());
+  const nameExpr = ["downcase", ["to-string", ["coalesce", ["get", "name:en"], ["get", "name"], ""]]];
+  const notDuplicate = ["!", ["in", nameExpr, ["literal", blocked]]];
+  for (const layer of map.getStyle()?.layers ?? []) {
+    if (layer.type !== "symbol" || !/^label_country/.test(layer.id)) continue;
+    try {
+      const current = map.getFilter(layer.id);
+      const next = current ? ["all", current, notDuplicate] : notDuplicate;
+      map.setFilter(layer.id, next as never);
+    } catch {
+      // Leave the tile label; the bordered app pill still reads as the control.
+    }
   }
 }
 
@@ -345,19 +365,21 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           labelMarker: import("maplibre-gl").Marker;
           labelEl: HTMLElement;
           el: HTMLElement;
+          pill: HTMLElement;
           lng: number;
           lat: number;
         }[] = [];
-        const setLabelSelected = (lab: HTMLElement, pinEl: HTMLElement, selected: boolean) => {
+        const setLabelSelected = (lab: HTMLElement, pinEl: HTMLElement, pill: HTMLElement, selected: boolean) => {
           lab.dataset.selected = selected ? "1" : "";
           lab.classList.toggle("is-selected", selected);
           lab.style.visibility = "visible";
           pinEl.setAttribute("aria-expanded", selected ? "true" : "false");
+          pill.setAttribute("aria-expanded", selected ? "true" : "false");
         };
         const selectPlaced = (marker: import("maplibre-gl").Marker | null) => {
           for (const item of placed) {
             const selected = Boolean(marker) && item.marker === marker;
-            setLabelSelected(item.labelEl, item.el, selected);
+            setLabelSelected(item.labelEl, item.el, item.pill, selected);
             if (!selected) {
               const other = item.marker.getPopup();
               if (other?.isOpen()) other.remove();
@@ -365,11 +387,78 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           }
         };
         let openedMarker: { marker: { togglePopup: () => void; getPopup: () => { isOpen: () => boolean; addTo: (map: object) => void } | null }; pin: HTMLElement; el: HTMLElement; lng: number; lat: number } | undefined;
-        for (const p of markers) {
+        const merged = mergeRegionsIntoPlaces(markers, regions ?? [], MAX_LABELED_MAP_POINTS);
+        const unified: {
+          name: string;
+          lng: number;
+          lat: number;
+          kind?: "start" | "end" | "stop";
+          note?: string;
+          scenes?: MapPlaceScene[];
+          action?: { label: string; onClick: () => void };
+        }[] = [
+          ...merged.places.map((place) => ({
+            name: place.name,
+            lng: place.lng,
+            lat: place.lat,
+            kind: place.kind,
+            note: place.note,
+            scenes: place.scenes,
+            action: place.regionAction
+              ? {
+                  label: place.regionAction.label,
+                  onClick: () => {
+                    const region = place.regionAction!.region;
+                    if (region.openMapId && onOpenRegion) {
+                      onOpenRegion(region);
+                      return;
+                    }
+                    m.easeTo({
+                      center: [region.lng, region.lat],
+                      zoom: region.zoom ?? Math.max(m.getZoom(), 8),
+                      duration: 600,
+                    });
+                  },
+                }
+              : undefined,
+          })),
+          ...merged.leftoverRegions.map((region) => ({
+            name: region.name,
+            lng: region.lng,
+            lat: region.lat,
+            note: region.note,
+            action: {
+              label: region.openMapId ? "Open the close-up map" : "Zoom to this region",
+              onClick: () => {
+                if (region.openMapId && onOpenRegion) {
+                  onOpenRegion(region);
+                  return;
+                }
+                m.easeTo({
+                  center: [region.lng, region.lat],
+                  zoom: region.zoom ?? Math.max(m.getZoom(), 8),
+                  duration: 600,
+                });
+              },
+            },
+          })),
+        ];
+        const applyBasemapAndMutes = () => {
+          thinBasemapLabels(m, tight);
+          muteBasemapDuplicates(m, basemapDuplicateNames(unified.map((item) => item.name)));
+        };
+        if (m.loaded()) applyBasemapAndMutes();
+        else m.once("load", applyBasemapAndMutes);
+
+        for (const p of unified) {
           const el = document.createElement("button");
           el.type = "button";
           el.className = `map-pin ${p.kind ?? ""}`;
-          el.setAttribute("aria-label", p.note ? `${p.name}: ${p.note}` : p.name);
+          const aria = [
+            p.note ? `${p.name}: ${p.note}` : p.name,
+            p.action ? p.action.label : "",
+          ].filter(Boolean).join(". ") + (p.action ? "." : "");
+          el.setAttribute("aria-label", aria.trim());
           el.setAttribute("aria-expanded", "false");
           el.title = p.note ? `${p.name}: ${p.note}` : p.name;
           const pin = wrapMarker(el);
@@ -377,7 +466,7 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           el.addEventListener("pointerdown", () => raisePin(pin));
           el.addEventListener("mouseenter", () => raisePin(pin));
           el.addEventListener("focus", () => raisePin(pin));
-          const popup = makePopup(p.name, p.note, undefined, p.scenes);
+          const popup = makePopup(p.name, p.note, p.action, p.scenes);
           const marker = new maplibregl.Marker({ element: pin })
             .setLngLat([p.lng, p.lat])
             .addTo(m);
@@ -386,119 +475,70 @@ export function MapCanvas({ markers, path, paths, regions, onOpenRegion, center,
           if (openPlace && !openedMarker && p.name === openPlace) {
             openedMarker = { marker: marker as unknown as NonNullable<typeof openedMarker>["marker"], pin, el, lng: p.lng, lat: p.lat };
           }
-          const lab = document.createElement("div");
+          const pill = document.createElement("button");
+          pill.type = "button";
+          pill.className = "map-place-pill";
+          pill.setAttribute("aria-label", aria.trim());
+          pill.setAttribute("aria-expanded", "false");
+          pill.title = el.title;
+          const lab = document.createElement("span");
           lab.className = "map-label";
-          lab.textContent = shortMapLabel(p.name);
+          lab.textContent = p.action && !markers.some((place) => place.name === p.name)
+            ? shortRegionLabel(p.name)
+            : shortMapLabel(p.name);
           lab.setAttribute("aria-hidden", "true");
-          lab.style.pointerEvents = "none";
           lab.style.visibility = "visible";
+          pill.appendChild(lab);
+          pill.addEventListener("click", (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            el.click();
+          });
+          pill.addEventListener("pointerdown", () => raisePin(pin));
           if (popup) {
             popup.on("open", () => selectPlaced(marker));
-            popup.on("close", () => setLabelSelected(lab, el, false));
+            popup.on("close", () => setLabelSelected(lab, el, pill, false));
           }
-          const label = wrapMarker(lab);
+          const label = wrapMarker(pill);
           label.style.zIndex = "1";
           const labelMarker = new maplibregl.Marker({ element: label, anchor: "top", offset: [0, 10] }).setLngLat([p.lng, p.lat]).addTo(m);
           label.tabIndex = -1;
-          placed.push({ marker, labelMarker, labelEl: lab, el, lng: p.lng, lat: p.lat });
+          placed.push({ marker, labelMarker, labelEl: lab, el, pill, lng: p.lng, lat: p.lat });
         }
 
-        const regionMarks: {
-          marker: import("maplibre-gl").Marker;
-          chip: HTMLElement;
-          lng: number;
-          lat: number;
-        }[] = [];
-        for (const region of regions ?? []) {
-          const el = document.createElement("button");
-          el.type = "button";
-          el.className = "map-region";
-          const actionLabel = region.openMapId ? "Open the close-up map" : "Zoom to this region";
-          const aria = region.note
-            ? `${region.name}: ${region.note}. ${actionLabel}.`
-            : `${region.name}. ${actionLabel}.`;
-          el.setAttribute("aria-label", aria);
-          el.title = region.name;
-          const chip = document.createElement("span");
-          chip.className = "map-region-label";
-          chip.textContent = shortRegionLabel(region.name);
-          chip.style.pointerEvents = "none";
-          el.appendChild(chip);
-          const regionMarker = wrapMarker(el);
-          regionMarker.style.zIndex = "2";
-          el.addEventListener("pointerdown", () => raisePin(regionMarker));
-          el.addEventListener("mouseenter", () => raisePin(regionMarker));
-          el.addEventListener("focus", () => raisePin(regionMarker));
-          const popup = makePopup(region.name, region.note, {
-            label: actionLabel,
-            onClick: () => {
-              if (region.openMapId && onOpenRegion) {
-                onOpenRegion(region);
-                return;
-              }
-              m.easeTo({
-                center: [region.lng, region.lat],
-                zoom: region.zoom ?? Math.max(m.getZoom(), 8),
-                duration: 600,
-              });
-            },
-          });
-          const marker = new maplibregl.Marker({ element: regionMarker, anchor: "center" })
-            .setLngLat([region.lng, region.lat])
-            .addTo(m);
-          if (popup) marker.setPopup(popup);
-          regionMarker.tabIndex = -1;
-          regionMarks.push({ marker, chip, lng: region.lng, lat: region.lat });
-        }
-        // Nudge pins that land on top of each other, move region chips off the pins,
-        // and place labels so they do not cover chips, pins, or each other.
+        // Nudge pins that land on top of each other, and place the shared bordered
+        // pills so they do not cover pins, each other, or the map controls.
         const declutter = () => {
-          if (cancelled || (placed.length === 0 && regionMarks.length === 0)) return;
+          if (cancelled || placed.length === 0) return;
           const canvas = m.getCanvas();
           const frame = { width: canvas.clientWidth, height: canvas.clientHeight };
           const screen = placed.map((item) => m.project([item.lng, item.lat]));
           const pinOffsets = spreadPinsFully(screen.map((pt) => ({ x: pt.x, y: pt.y })));
           const finalPins = screen.map((pt, i) => ({ x: pt.x + pinOffsets[i][0], y: pt.y + pinOffsets[i][1] }));
           placed.forEach((item, i) => item.marker.setOffset(pinOffsets[i]));
-          const pinRects = finalPins.map((pt) => ({ left: pt.x - 10, top: pt.y - 10, right: pt.x + 10, bottom: pt.y + 10 }));
-          const regionCenters = regionMarks.map((item) => {
-            const pt = m.project([item.lng, item.lat]);
-            return { x: pt.x, y: pt.y };
-          });
-          const regionOffsets = placeCenteredBoxes(
-            regionCenters,
-            regionMarks.map((item) => ({ width: item.chip.offsetWidth || 96, height: item.chip.offsetHeight || 28 })),
-            [...pinRects, ...controlObstacles(m, canvas)],
-            frame,
-          );
-          regionMarks.forEach((item, i) => item.marker.setOffset(regionOffsets[i]));
-          const regionRects = regionCenters.map((center, i) => {
-            const [dx, dy] = regionOffsets[i];
-            const w = regionMarks[i].chip.offsetWidth || 96;
-            const h = regionMarks[i].chip.offsetHeight || 28;
-            return {
-              left: center.x + dx - w / 2,
-              top: center.y + dy - h / 2,
-              right: center.x + dx + w / 2,
-              bottom: center.y + dy + h / 2,
-            };
-          });
-          const reserved = [...regionRects, ...controlObstacles(m, canvas)];
+          const reserved = [
+            ...controlObstacles(m, canvas),
+            ...finalPins.map((pt) => ({
+              left: pt.x - PIN_HIT_RADIUS,
+              top: pt.y - PIN_HIT_RADIUS,
+              right: pt.x + PIN_HIT_RADIUS,
+              bottom: pt.y + PIN_HIT_RADIUS,
+            })),
+          ];
           const labelOffsets = placeLabels(
             finalPins,
-            placed.map((item) => ({ width: item.labelEl.offsetWidth || 60, height: item.labelEl.offsetHeight || 18 })),
+            placed.map((item) => ({ width: Math.max(item.labelEl.offsetWidth, item.pill.offsetWidth) || 60, height: Math.max(item.labelEl.offsetHeight, item.pill.offsetHeight) || 18 })),
             undefined,
             frame,
             reserved,
           );
           placed.forEach((item, i) => {
             const offset = labelOffsets[i];
-            // Names stay on every pin; offsets nudge labels off pins, chips, and each other.
             item.labelEl.style.visibility = "visible";
             item.labelMarker.setOffset(
               offset
                 ? [pinOffsets[i][0] + offset[0], pinOffsets[i][1] + offset[1]]
-                : [pinOffsets[i][0], pinOffsets[i][1] + 10],
+                : [pinOffsets[i][0], pinOffsets[i][1] + PIN_HIT_RADIUS],
             );
           });
         };

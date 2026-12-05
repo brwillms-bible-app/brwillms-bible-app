@@ -151,7 +151,7 @@ describe("pin popups open related scenes", () => {
     const canvas = src("src/components/MapCanvas.tsx");
     expect(canvas).toContain("map-pin-popup-scenes");
     expect(canvas).toContain('link.href = `/scene/${encodeURIComponent(scene.id)}`');
-    expect(canvas).toContain("makePopup(p.name, p.note, undefined, p.scenes)");
+    expect(canvas).toContain("makePopup(p.name, p.note, p.action, p.scenes)");
     expect(canvas).toContain("Open the close-up map");
     expect(canvas).toContain("MAP_POPUP_Z_INDEX = 30");
     expect(canvas).toContain("MAP_PIN_Z_MAX = 8");

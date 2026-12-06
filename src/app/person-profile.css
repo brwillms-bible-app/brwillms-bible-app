@@ -89,6 +89,7 @@ a.person-scene-link:focus-visible { outline: 3px solid var(--accent2); outline-o
 .person-card-status { min-height: 24px; }
 .person-card-status.is-earned { display: flex; align-items: flex-start; gap: 8px; }
 .person-card-status.is-earned svg { flex: 0 0 auto; margin-top: 4px; color: var(--accent2); }
+.person-card-status a.hub-link { display: inline; min-height: 0; }
 .person-card-status a { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 3px; }
 @media (max-width: 360px) {
   .person-head { gap: 12px; padding: 12px; }

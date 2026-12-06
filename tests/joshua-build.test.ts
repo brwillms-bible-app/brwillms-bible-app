@@ -20,9 +20,11 @@ function officialJoshuaVerses(): Map<string, string> {
   return map;
 }
 
-describe("Joshua book build (disabled until approved)", () => {
+describe("Joshua book build (enabled for preview, text-only until narration)", () => {
   const index = load("src/data/books/joshua.json") as {
     enabled: boolean;
+    textOnly?: boolean;
+    discussions?: unknown[];
     name: string;
     subtitle: string;
     scenes: { id: string; status: string; thumbnail: string; reference: string; title: string }[];
@@ -38,12 +40,15 @@ describe("Joshua book build (disabled until approved)", () => {
   const cast = load("src/data/cast/joshua.json") as { people: { id: string; name: string; sceneIds: string[] }[] };
   const otScenes = load("src/data/ot-scenes/joshua.json") as { scenes: unknown[] };
 
-  it("stays behind the disabled flag and is hidden from hubs and the chapter reader", () => {
-    expect(index.enabled).toBe(false);
-    expect(OT_REGISTRY.some((book) => book.slug === "joshua")).toBe(false);
+  it("is enabled on this preview branch, text-only until narration exists, and visible in hubs", () => {
+    expect(index.enabled).toBe(true);
+    expect(index.textOnly).toBe(true);
+    expect(index.discussions ?? []).toEqual([]);
+    expect(OT_REGISTRY.some((book) => book.slug === "joshua")).toBe(true);
     expect(OT_REGISTRY_ALL.some((book) => book.slug === "joshua")).toBe(true);
-    expect(getBookIndex("joshua")).toBeUndefined();
-    expect(getRawBookIndex("joshua")).toBeUndefined();
+    expect(getBookIndex("joshua")?.slug).toBe("joshua");
+    expect(getRawBookIndex("joshua")?.slug).toBe("joshua");
+    expect(getRawBookIndex("joshua")?.textOnly).toBe(true);
   });
 
   it("has all 24 official BSB chapters, verbatim and unaltered", () => {
@@ -135,4 +140,19 @@ describe("Joshua book build (disabled until approved)", () => {
     expect(mentions).toEqual([]);
     expect(fs.existsSync(path.join(root, "public/audio/ot-books/joshua.m4a"))).toBe(true);
   });
+
+  it("hides Listen controls and never surfaces a draft label when there is no narration", () => {
+    const scenePage = read("src/app/scene/[id]/page.tsx");
+    const player = read("src/components/ScenePlayer.tsx");
+    const chapterPage = read("src/app/book/[slug]/[chapter]/page.tsx");
+    expect(scenePage).toContain("getRawBookIndex(bookSlug)?.textOnly === true");
+    expect(player).toContain("Read along below. Narration for this book is coming later.");
+    expect(player).toContain("listenHidden");
+    expect(player.toLowerCase()).not.toContain("draft");
+    expect(chapterPage).toContain("findChapterAudio(book.name, n)");
+    expect(chapterPage).toContain("chapterAudio && chapterAudioSrc");
+    const indexText = read("src/data/books/joshua.json").toLowerCase();
+    expect(indexText).not.toMatch(/"draft"\s*:/);
+  });
+
 });

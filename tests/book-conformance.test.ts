@@ -36,7 +36,7 @@ describe("per-book hub conformance", () => {
   const books = enabledBooks();
 
   it("lists the illustrated books that are currently enabled", () => {
-    expect(books.map((b) => b.slug)).toEqual(["genesis", "john", "luke", "exodus", "leviticus", "deuteronomy", "ruth"]);
+    expect(books.map((b) => b.slug)).toEqual(["genesis", "john", "luke", "exodus", "leviticus", "deuteronomy", "joshua", "ruth"]);
   });
 
   it.each(books.map((b) => [b.slug, b] as const))("%s glance is present and follows the template", (_slug, book) => {

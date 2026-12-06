@@ -41,3 +41,7 @@ God appears only as light or cloud (Joshua 1, 13, Shiloh; the storm in ch. 10). 
 - **No maps or media yet,** so no map labels were added. When maps come: 2–3 labels each, nothing over the art.
 - **No cards, vignettes or portraits yet.**
 - Minor art notes: the commander's sword has a small crossguard, like the Exodus Joshua card. There's a small carved animal figure at the right edge of Caleb's Inheritance. The Jericho soldiers' shields have a sun/star emblem.
+
+## Preview branch (next-bundle-2026-12-06)
+
+Barry approved the scene art on Dec 5, 2026, 6:26 PM America/Chicago. This preview branch merges joshua-build onto preview-bundle-2026-12-05 (4e49bd1) and sets `enabled: true` and `textOnly: true` so Joshua is visible without narration: no Listen/play controls, no draft labels. No maps or media yet, so the hub Media section stays hidden. Audio is still not recorded.

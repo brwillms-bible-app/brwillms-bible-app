@@ -1,11 +1,12 @@
 {
-  "_note": "Joshua book index. Data is filled (24 BSB chapters, 20 scenes, glance, teaching, cast) but enabled=false hides the book everywhere until Barry approves a preview. Scenes with a still are built; scenes without one stay coming-soon. No chapter narration has been recorded yet (no ElevenLabs until credits renew).",
+  "_note": "Joshua book index. Enabled for the next combined preview (next-bundle-2026-12-06). 24 BSB chapters and 26 illustrated scenes. textOnly=true because no chapter or scene narration has been recorded yet (no ElevenLabs until credits renew): the reader and scene pages hide Listen controls and do not show draft labels.",
   "id": "joshua",
   "slug": "joshua",
   "name": "Joshua",
   "subtitle": "Into the Land",
   "introKey": "Joshua",
-  "enabled": false,
+  "enabled": true,
+  "textOnly": true,
   "castFile": "src/data/cast/joshua.json",
   "timelineIds": [
     "conquest-judges"

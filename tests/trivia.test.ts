@@ -4,6 +4,7 @@ import path from "node:path";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import bsbRuth from "@/data/bsb-ruth.json";
+import bsbJohn from "@/data/bsb-john.json";
 import { getRawBookIndex } from "@/lib/books";
 import { OT_REGISTRY_ALL } from "@/lib/otRegistry";
 import { isProgressKey } from "@/lib/resetProgress";
@@ -39,10 +40,15 @@ import { TriviaIntro, TriviaQuestionCard, TriviaQuiz, TriviaResults } from "@/co
 const root = path.resolve(__dirname, "..");
 const src = (p: string) => fs.readFileSync(path.join(root, p), "utf8");
 const ruth = getTriviaSet("ruth") as TriviaSet;
+const john = getTriviaSet("john") as TriviaSet;
 
 type BsbBook = { chapters: { chapter: number; verses: { verse: number; text: string }[] }[] };
-function bsbVerses(chapter: number, from: number, to: number): string {
-  const ch = (bsbRuth as BsbBook).chapters.find((c) => c.chapter === chapter);
+const BSB: Record<string, BsbBook> = {
+  ruth: bsbRuth as BsbBook,
+  john: bsbJohn as BsbBook,
+};
+function bsbVerses(book: BsbBook, chapter: number, from: number, to: number): string {
+  const ch = book.chapters.find((c) => c.chapter === chapter);
   const verses = (ch?.verses ?? []).filter((v) => v.verse >= from && v.verse <= to);
   expect(verses.length).toBe(to - from + 1);
   return verses.map((v) => v.text).join(" ");
@@ -98,7 +104,7 @@ describe("Ruth trivia data", () => {
   it.each(ruth.questions.map((q) => [q.id, q] as const))("%s proof quote is an exact substring of the BSB verse it cites", (_id, q) => {
     const { chapter, verseStart, verseEnd, quote } = q.proof;
     expect(quote.length).toBeGreaterThan(10);
-    expect(bsbVerses(chapter, verseStart, verseEnd)).toContain(quote);
+    expect(bsbVerses(BSB.ruth, chapter, verseStart, verseEnd)).toContain(quote);
     const ref = verseEnd === verseStart ? `Ruth ${chapter}:${verseStart}` : `Ruth ${chapter}:${verseStart}–${verseEnd}`;
     expect(q.reference).toBe(ref);
     expect(q.chapter).toBe(chapter);
@@ -137,13 +143,60 @@ describe("Ruth trivia data", () => {
   });
 });
 
+
+describe("John trivia data", () => {
+  it("has 12–15 questions, each with exactly 3 distinct options and a valid answer", () => {
+    expect(john.book).toBe("John");
+    expect(john.translation).toBe("BSB");
+    expect(john.bsbSource).toBe("bsb-john.json");
+    expect(john.questions.length).toBeGreaterThanOrEqual(12);
+    expect(john.questions.length).toBeLessThanOrEqual(TRIVIA_MAX_QUESTIONS);
+    const ids = new Set<string>();
+    for (const q of john.questions) {
+      expect(ids.has(q.id)).toBe(false);
+      ids.add(q.id);
+      expect(q.options).toHaveLength(TRIVIA_OPTION_COUNT);
+      expect(new Set(q.options).size).toBe(TRIVIA_OPTION_COUNT);
+      expect(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < TRIVIA_OPTION_COUNT).toBe(true);
+      expect(q.why.trim().length).toBeGreaterThan(0);
+    }
+  });
+
+  it.each(john.questions.map((q) => [q.id, q] as const))("%s proof quote is an exact substring of the BSB verse it cites", (_id, q) => {
+    const { chapter, verseStart, verseEnd, quote } = q.proof;
+    expect(quote.length).toBeGreaterThan(10);
+    expect(bsbVerses(BSB.john, chapter, verseStart, verseEnd)).toContain(quote);
+    const ref = verseEnd === verseStart ? `John ${chapter}:${verseStart}` : `John ${chapter}:${verseStart}–${verseEnd}`;
+    expect(q.reference).toBe(ref);
+    expect(q.chapter).toBe(chapter);
+  });
+
+  it("spreads questions across the whole book and spreads the correct answer across positions", () => {
+    const chapters = [...new Set(john.questions.map((q) => q.chapter))].sort((a, b) => a - b);
+    expect(chapters[0]).toBe(1);
+    expect(chapters[chapters.length - 1]).toBe(21);
+    expect(chapters.length).toBeGreaterThanOrEqual(12);
+    const counts = [0, 0, 0];
+    for (const q of john.questions) counts[q.answer] += 1;
+    expect(Math.max(...counts) - Math.min(...counts)).toBeLessThanOrEqual(1);
+  });
+
+  it("does not skip hard passages in the bread of life discourse or Jesus’ I am claim", () => {
+    const refs = new Set(john.questions.map((q) => q.reference));
+    expect(refs.has("John 6:53")).toBe(true);
+    expect(refs.has("John 8:58")).toBe(true);
+  });
+});
+
 describe("trivia button placement", () => {
-  it("shows on the Ruth book page only", () => {
-    expect(triviaSlugs()).toEqual(["ruth"]);
+  it("shows on the Ruth and John book pages only", () => {
+    expect(triviaSlugs()).toEqual(["ruth", "john"]);
     expect(hasTrivia("ruth")).toBe(true);
-    const others = ["genesis", "john", "luke", ...OT_REGISTRY_ALL.map((b) => b.slug)].filter((s) => s !== "ruth");
+    expect(hasTrivia("john")).toBe(true);
+    const others = ["genesis", "luke", ...OT_REGISTRY_ALL.map((b) => b.slug)].filter((s) => s !== "ruth" && s !== "john");
     for (const slug of others) expect(hasTrivia(slug)).toBe(false);
     expect(getRawBookIndex("ruth")).toBeTruthy();
+    expect(getRawBookIndex("john")).toBeTruthy();
 
     const bookPage = src("src/app/book/[slug]/page.tsx");
     expect(bookPage).toContain("{hasTrivia(book.slug) && <TriviaEntry slug={book.slug} />}");
@@ -155,6 +208,10 @@ describe("trivia button placement", () => {
     expect(html).toContain('href="/trivia/ruth"');
     expect(html).toContain("Try the Ruth quiz before you read");
     expect(html).toContain("never locked");
+    const johnHtml = renderToStaticMarkup(createElement(TriviaEntry, { slug: "john" }));
+    expect(johnHtml).toContain('href="/trivia/john"');
+    expect(johnHtml).toContain("Try the John quiz before you read");
+    expect(johnHtml).toContain("never locked");
     expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "genesis" }))).toBe("");
   });
 

@@ -162,13 +162,18 @@ function BookRow({
       <Link
         href={href}
         className={`book-pick-item${current ? " is-current" : ""}`}
-        aria-current={current ? "true" : undefined}
+        aria-current={current ? "page" : undefined}
         data-testid={testId}
         data-built="true"
         onClick={() => onNavigate(book.slug)}
       >
         <span className="book-pick-name">{book.name}</span>
-        {current ? <span className="book-pick-tag is-here">Here</span> : null}
+        {current ? (
+          <span className="book-pick-here" data-testid="book-pick-here">
+            <span className="book-pick-here-mark" aria-hidden="true" />
+            <span className="sr-only">, currently reading this book</span>
+          </span>
+        ) : null}
       </Link>
     </li>
   );
@@ -207,7 +212,7 @@ export function BookPicker({
   // Focus the sheet on open, lock page scroll behind it, and undo both on close.
   useEffect(() => {
     const dialog = dialogRef.current;
-    const current = dialog?.querySelector<HTMLElement>('[aria-current="true"]');
+    const current = dialog?.querySelector<HTMLElement>('[aria-current="page"]');
     const active = dialog?.querySelector<HTMLElement>('[role="tab"][aria-selected="true"]');
     // On wide screens the tabs are hidden, so fall back to the current book, then the dialog itself.
     const target = [active, current].find((el) => el && el.offsetParent !== null) ?? dialog;

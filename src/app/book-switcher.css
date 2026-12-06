@@ -156,6 +156,22 @@ body.book-picker-open { overflow: hidden; }
 a.book-pick-item { cursor: pointer; }
 .book-pick-name { min-width: 0; flex: 0 1 auto; }
 .book-pick-item.is-current { border-color: var(--accent2); box-shadow: inset 0 0 0 1px var(--accent2); }
+.book-pick-here {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  margin-left: 2px;
+}
+.book-pick-here-mark {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent2);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent2) 28%, transparent);
+}
 .book-pick-tag {
   flex: 0 0 auto;
   font-size: 0.66rem;
@@ -164,7 +180,6 @@ a.book-pick-item { cursor: pointer; }
   text-transform: uppercase;
   color: var(--soon-fg, var(--muted));
 }
-.book-pick-tag.is-here { color: var(--accent2); }
 .book-pick-item.is-soon {
   border-style: dashed;
   background: transparent;

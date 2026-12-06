@@ -164,7 +164,10 @@ describe("book switcher: the picker", () => {
 
   it("highlights the current book and shows a Recent row of up to three other built books", () => {
     const html = render({ recentIds: ["genesis", "joshua", "john", "numbers", "ruth", "luke"] });
-    expect(html).toMatch(/aria-current="true"[^>]*data-testid="book-pick-joshua"/);
+    expect(html).toMatch(/aria-current="page"[^>]*data-testid="book-pick-joshua"/);
+    expect(html).toContain('data-testid="book-pick-here"');
+    expect(html).toContain("currently reading this book");
+    expect(html).not.toMatch(/>Here</);
     const recent = html.slice(html.indexOf('data-testid="book-picker-recent"'), html.indexOf('class="book-picker-columns"'));
     expect(anchors(recent)).toEqual(["/book/genesis", "/book/john", "/book/ruth"]);
     expect(recent).not.toContain("joshua");

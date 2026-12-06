@@ -121,6 +121,38 @@ export function countMark(done: number, total: number): ChecklistMark {
   return total > 0 && done >= total ? "done" : "open";
 }
 
+/** Visible header mark for an "In this book" group: a count, or a check once finished. */
+export interface GroupProgressView {
+  done: number;
+  total: number;
+  complete: boolean;
+  /** Short visible count such as "3/4" or "0/1". Hidden when complete. */
+  countText: string;
+  /** Accessible label, e.g. "2 of 4 chapters finished" or "Quiz taken". */
+  label: string;
+}
+
+export function groupProgress(done: number, total: number, incompleteLabel: string, finishedLabel: string): GroupProgressView {
+  const complete = total > 0 && done >= total;
+  return {
+    done,
+    total,
+    complete,
+    countText: `${Math.max(0, done)}/${Math.max(0, total)}`,
+    label: complete ? finishedLabel : incompleteLabel,
+  };
+}
+
+export function finishedChapterCount(keys: readonly string[], slug: string, chapters: readonly number[]): number {
+  const set = new Set(keys);
+  return chapters.filter((n) => set.has(`${slug}:${n}`)).length;
+}
+
+export function openedMapCount(opened: readonly string[], mapIds: readonly string[]): number {
+  const set = new Set(opened);
+  return mapIds.filter((id) => set.has(id)).length;
+}
+
 /** Hash targets that open a checklist group (old book-page anchors keep working). */
 export const LANDING_HASH_GROUPS: Readonly<Record<string, string>> = {
   look: "scenes",

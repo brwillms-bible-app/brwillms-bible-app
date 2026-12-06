@@ -173,11 +173,26 @@ describe("Genesis collection cards", () => {
     }
   });
 
-  it("parses stored progress as scene ids only", () => {
+  it("parses stored progress, keeping optional chapter, map, and timeline fields additive", () => {
     expect(parseProgress({ completedSceneIds: ["creation-light", "creation-light", ""] })).toEqual({
       completedSceneIds: ["creation-light"],
+      completedChapterKeys: [],
+      openedMapIds: [],
+      viewedTimelineBooks: [],
+    });
+    expect(parseProgress({
+      completedSceneIds: ["to-moab"],
+      completedChapterKeys: ["ruth:1", "ruth:1"],
+      openedMapIds: ["ruth-region"],
+      viewedTimelineBooks: ["ruth"],
+    })).toEqual({
+      completedSceneIds: ["to-moab"],
+      completedChapterKeys: ["ruth:1"],
+      openedMapIds: ["ruth-region"],
+      viewedTimelineBooks: ["ruth"],
     });
     expect(parseProgress(null).completedSceneIds).toEqual([]);
+    expect(parseProgress(null).completedChapterKeys).toEqual([]);
   });
 });
 

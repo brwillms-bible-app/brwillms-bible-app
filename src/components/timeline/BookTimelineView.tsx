@@ -3,6 +3,7 @@ import { BackButton } from "@/components/BackButton";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BookTimelineCard } from "@/components/timeline/BookTimelineCard";
 import { bookMapHref, bookTimelineWholeHref, type BookTimeline, type BookTimelineNeighbor } from "@/lib/bookTimeline";
+import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
 
 function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimelineNeighbor }) {
   if (!other) return <span className="book-timeline-neighbor is-none" aria-hidden="true" />;
@@ -34,6 +35,7 @@ export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {
   const { slug, name, heading, blurb, before, after } = timeline;
   return (
     <div className="bible-timeline-page book-timeline-page" data-testid="book-timeline" data-book={slug}>
+      <RecordViewedTimeline slug={slug} />
       <BackButton href={bookMapHref(slug)} label={name} testId="book-timeline-back" />
       <SectionHeader title={heading} testId="book-timeline-header">
         {blurb ? <p className="muted book-timeline-blurb">{blurb}</p> : null}

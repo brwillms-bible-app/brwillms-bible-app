@@ -11,6 +11,9 @@ import {
   bookContinueTarget,
   countMark,
   groupForHash,
+  groupProgress,
+  finishedChapterCount,
+  openedMapCount,
   hasLandingPage,
   landingOrientation,
   learnDoor,
@@ -146,6 +149,7 @@ describe("In this book checklist", () => {
       chapters: Array.from({ length: bundled.lastChapter }, (_, i) => ({ n: i + 1, verses: bundled.counts[i + 1] })),
       scenes: ruth.scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status })),
       people: ruth.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })),
+      mapIds: ["ruth-region", "ruth-moab-bethlehem", "ruth-bethlehem"],
       mapsMeta: "3 maps",
       mapsContent: null,
       timelineMeta: "Ruth's Time",
@@ -165,13 +169,54 @@ describe("In this book checklist", () => {
     expect(html).not.toMatch(/🔒|padlock/i);
   });
 
-  it("uses the quiet open mark, not a completed tick, before anything is read", () => {
-    expect(html).toContain('data-mark="open"');
+  it("shows progress counts on group headers, a finished hint, and no radio-style rings", () => {
+    expect(html).toContain("✓ means finished.");
+    expect(html).toContain("0/4");
+    expect(html).toContain("0/8");
+    expect(html).toContain("0 of 4 chapters finished");
+    expect(html).toContain("0 of 8 scenes read");
+    expect(html).toContain("0 of ");
+    expect(html).toContain("cards earned");
+    expect(html).toContain("0 of 3 maps opened");
+    expect(html).toContain("Timeline not viewed yet");
+    expect(html).toContain("Quiz not taken");
+    expect(html).toContain('data-progress="count"');
+    expect(html).not.toContain('data-progress="done"');
+    expect(html).not.toContain('data-mark="open"');
     expect(html).not.toContain('data-mark="done"');
+    expect(html).not.toContain("landing-mark");
     expect(countMark(0, 8)).toBe("open");
     expect(countMark(3, 8)).toBe("open");
     expect(countMark(8, 8)).toBe("done");
     expect(countMark(0, 0)).toBe("open");
+  });
+
+  it("turns a finished count into a check, and counts chapters and opened maps from stored keys", () => {
+    const mid = groupProgress(3, 4, "3 of 4 chapters finished", "All chapters finished");
+    expect(mid).toEqual({
+      done: 3,
+      total: 4,
+      complete: false,
+      countText: "3/4",
+      label: "3 of 4 chapters finished",
+    });
+    const done = groupProgress(8, 8, "8 of 8 scenes read", "All scenes read");
+    expect(done.complete).toBe(true);
+    expect(done.countText).toBe("8/8");
+    expect(done.label).toBe("All scenes read");
+    const quiz = groupProgress(1, 1, "Quiz not taken", "Quiz taken");
+    expect(quiz.complete).toBe(true);
+    expect(quiz.label).toBe("Quiz taken");
+    expect(finishedChapterCount(["ruth:1", "ruth:2", "ruth:3", "genesis:1"], "ruth", [1, 2, 3, 4])).toBe(3);
+    expect(openedMapCount(["ruth-region", "other"], ["ruth-region", "ruth-moab-bethlehem", "ruth-bethlehem"])).toBe(1);
+  });
+
+  it("has no per-scene rings or read tags in the scene list markup", () => {
+    const checklist = src("src/components/book/landing/LandingChecklist.tsx");
+    expect(checklist).toContain("Next unread scene");
+    expect(checklist).not.toMatch(/Mark mark=\{done \? "done" : "open"\}/);
+    expect(checklist).not.toContain("✓ Read");
+    expect(html).not.toMatch(/landing-scene-link[\s\S]*landing-progress/);
   });
 
   it("unearned cards are teal silhouettes with full-ink names; earned cards show Earned + check", () => {

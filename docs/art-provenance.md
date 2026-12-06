@@ -539,4 +539,14 @@ New standalone 5:7 card fronts (857×1200 JPEG) were painted with `GenerateImage
 | `vignettes/char-ruth.jpg` | Ruth | None (style described in the prompt only). | Young Moabite woman in her early twenties: a rounder, softer face, fuller cheeks, warm olive skin, dark brown hair visible at the brow, a hopeful open expression with a slight smile. Mid-step, three-quarter turn, holding a sheaf of barley in a golden harvest field in morning light. No town, no other people, no dusk sky. |
 | `vignettes/char-naomi.jpg` | Naomi | None (style described in the prompt only). | Older widow in her late fifties or sixties: a long, narrow face, high cheekbones, deep lines, grey-streaked hair, a weary sorrowful distant expression. Seated on a stone bench at Bethlehem's town gate under an overcast sky, leaning on a staff, with the town walls behind her. No crowd, no barley field, no teal dusk sky. |
 
-Orpah (`vignettes/char-orpah.jpg`) still uses the earlier shared dusk-hillside standing composition. It was left unchanged in this pass.
+Orpah (`vignettes/char-orpah.jpg`) still used the earlier shared dusk-hillside standing composition after this pass. Barry then approved a separate Orpah repaint the same afternoon; see the following section.
+
+## Distinct Orpah portrait (2026-12-06, afternoon CT, preview only)
+
+Barry approved repainting Orpah to match the new Ruth and Naomi portraits. The previous `vignettes/char-orpah.jpg` used the same straight-on full-length standing pose, teal-to-orange dusk sky, and rocky hillside as the old Ruth and Naomi sheets, with only a sage scarf and terracotta dress to distinguish her.
+
+A new standalone 5:7 card front (857×1200 JPEG) was painted with `GenerateImage` in the same painterly realistic style and palette (parchment, teal, sage, rust, gold). No existing portraits or scene stills were passed as references. The painting was checked against the new Ruth and Naomi portraits and against `ruth-to-moab.jpg`, `ruth-ruths-vow.jpg`, `ruth-return-to-bethlehem.jpg`, `ruth-ruth-gleans.jpg`, and `ruth-at-the-town-gate.jpg` so it would not reuse those compositions. `portraitPosition` stays `50% 28%`. The filename is unchanged. An Orpah character-ref thumb was added to `public/art/ruth-contact-sheet.jpg`. Nothing in this pass went to production.
+
+| File | Person | References passed to `GenerateImage` | Notes |
+| --- | --- | --- | --- |
+| `vignettes/char-orpah.jpg` | Orpah | None (style described in the prompt only). | Young Moabite widow, about the same age as Ruth, with an angular face, darker heavier brows, narrower eyes, near-black hair, and a tearful farewell expression. She looks back over her shoulder as she walks away at a fork in the road on the Moabite plateau, late-day dusty rose and muted gold light, a stone cairn at the fork. Sage mantle and terracotta robe. Not the old dusk-hillside standing pose, not a barley field, not a town gate. |

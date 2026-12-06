@@ -1,0 +1,294 @@
+{
+  "_note": "Emmaus trivia set. Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-john.json); tests/trivia.test.ts enforces this. Questions and 'why' lines are written by the Emmaus team, not Scripture.",
+  "slug": "john",
+  "book": "John",
+  "translation": "BSB",
+  "bsbSource": "bsb-john.json",
+  "questions": [
+    {
+      "id": "john-01",
+      "chapter": 1,
+      "question": "What does the opening of John say about the Word?",
+      "options": [
+        "The Word was a messenger sent from God.",
+        "The Word was with God, and the Word was God.",
+        "The Word was created by God in the beginning."
+      ],
+      "answer": 1,
+      "reference": "John 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "In the beginning was the Word, and the Word was with God, and the Word was God."
+      },
+      "why": "John does not begin with Jesus’ birth. He begins with the Word who already was, who was with God, and who was God."
+    },
+    {
+      "id": "john-02",
+      "chapter": 2,
+      "question": "How many stone water jars had been set there for the Jewish rites of purification?",
+      "options": [
+        "Six",
+        "Four",
+        "Twelve"
+      ],
+      "answer": 0,
+      "reference": "John 2:6",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "Now six stone water jars had been set there for the Jewish rites of purification."
+      },
+      "why": "The first sign in Cana begins with these six jars. Jesus has them filled with water, and the water becomes wine (2:7–9)."
+    },
+    {
+      "id": "john-03",
+      "chapter": 3,
+      "question": "What did Jesus tell Nicodemus no one can see the kingdom of God unless he is?",
+      "options": [
+        "Baptized in the Jordan.",
+        "Faithful to the law of Moses.",
+        "Born again."
+      ],
+      "answer": 2,
+      "reference": "John 3:3",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "no one can see the kingdom of God unless he is born again."
+      },
+      "why": "Nicodemus comes by night as a teacher of Israel, and Jesus meets him with a demand no learning can meet: he must be born again (3:4–7)."
+    },
+    {
+      "id": "john-04",
+      "chapter": 4,
+      "question": "What did Jesus say He would have given the Samaritan woman if she had asked?",
+      "options": [
+        "Living water.",
+        "A place among His disciples.",
+        "Bread from heaven."
+      ],
+      "answer": 0,
+      "reference": "John 4:10",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "you would have asked Him, and He would have given you living water."
+      },
+      "why": "He asks her for a drink, then offers her something she does not yet understand: living water that He alone can give."
+    },
+    {
+      "id": "john-05",
+      "chapter": 6,
+      "question": "What did Andrew say a boy there had with him?",
+      "options": [
+        "Seven loaves and a few small fish.",
+        "Five barley loaves and two small fish.",
+        "Two barley loaves and five small fish."
+      ],
+      "answer": 1,
+      "reference": "John 6:9",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Here is a boy with five barley loaves and two small fish."
+      },
+      "why": "Andrew doubts it will matter among so many. Jesus feeds the crowd from exactly that: five barley loaves and two small fish (6:10–13)."
+    },
+    {
+      "id": "john-06",
+      "chapter": 6,
+      "question": "Jesus said that unless people do what, they have no life in them?",
+      "options": [
+        "Keep the Sabbath and the feasts of the Jews.",
+        "Wash as the Pharisees prescribed.",
+        "Eat the flesh and drink the blood of the Son of Man."
+      ],
+      "answer": 2,
+      "reference": "John 6:53",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 53,
+        "verseEnd": 53,
+        "quote": "unless you eat the flesh and drink the blood of the Son of Man, you have no life in you."
+      },
+      "why": "Many of His disciples call this a difficult teaching and turn back (6:60, 66). Jesus does not soften it."
+    },
+    {
+      "id": "john-07",
+      "chapter": 8,
+      "question": "What did Jesus declare about Himself in relation to Abraham?",
+      "options": [
+        "Before Abraham was born, I am!",
+        "Abraham has seen My day, and I will see him in the resurrection.",
+        "I am a prophet greater than Abraham."
+      ],
+      "answer": 0,
+      "reference": "John 8:58",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 58,
+        "verseEnd": 58,
+        "quote": "before Abraham was born, I am!"
+      },
+      "why": "He does not say “I was.” He takes the name “I am,” and they pick up stones to throw at Him (8:59)."
+    },
+    {
+      "id": "john-08",
+      "chapter": 10,
+      "question": "What does Jesus say the good shepherd does for the sheep?",
+      "options": [
+        "Leaves the ninety-nine to search for the one that is lost.",
+        "Lays down His life for the sheep.",
+        "Drives the sheep into the fold each night."
+      ],
+      "answer": 1,
+      "reference": "John 10:11",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "I am the good shepherd. The good shepherd lays down His life for the sheep."
+      },
+      "why": "He sets Himself against the hired hand who runs when the wolf comes (10:12–13). The shepherd’s care goes as far as death."
+    },
+    {
+      "id": "john-09",
+      "chapter": 11,
+      "question": "What did Jesus say to Martha about Himself before Lazarus was raised?",
+      "options": [
+        "Your brother will come back to you on the last day alone.",
+        "The dead will hear My voice in the last week.",
+        "I am the resurrection and the life."
+      ],
+      "answer": 2,
+      "reference": "John 11:25",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 25,
+        "verseEnd": 25,
+        "quote": "I am the resurrection and the life. Whoever believes in Me will live, even though he dies."
+      },
+      "why": "Martha already believes in the resurrection at the last day (11:24). Jesus claims that the resurrection is not only a future event; it is a person, standing in front of her."
+    },
+    {
+      "id": "john-10",
+      "chapter": 13,
+      "question": "After pouring water into a basin, what did Jesus begin to do?",
+      "options": [
+        "Wash the disciples’ feet and dry them with the towel that was around Him.",
+        "Baptize the disciples as John had done.",
+        "Anoint the disciples’ heads with oil."
+      ],
+      "answer": 0,
+      "reference": "John 13:5",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "He poured water into a basin and began to wash the disciples’ feet and dry them with the towel that was around Him."
+      },
+      "why": "The Lord and Teacher takes the servant’s place. He then tells them they should wash one another’s feet (13:14)."
+    },
+    {
+      "id": "john-11",
+      "chapter": 14,
+      "question": "How did Jesus describe the way to the Father?",
+      "options": [
+        "Keep the commandments, and the Father will come to you.",
+        "I am the way and the truth and the life. No one comes to the Father except through Me.",
+        "Search the Scriptures, for in them you have the way to the Father."
+      ],
+      "answer": 1,
+      "reference": "John 14:6",
+      "proof": {
+        "chapter": 14,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "I am the way and the truth and the life. No one comes to the Father except through Me."
+      },
+      "why": "Thomas has asked how they can know the way (14:5). Jesus does not point them to a path apart from Himself; He is the way."
+    },
+    {
+      "id": "john-12",
+      "chapter": 18,
+      "question": "When Pilate asked about His kingdom, what did Jesus say?",
+      "options": [
+        "My kingdom will begin when the Romans are driven out of Judea.",
+        "My servants are ready to fight for Me in this city.",
+        "My kingdom is not of this world."
+      ],
+      "answer": 2,
+      "reference": "John 18:36",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 36,
+        "verseEnd": 36,
+        "quote": "My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews."
+      },
+      "why": "Pilate is looking for a political threat. Jesus answers that His kingdom is not of this realm, which is why His servants do not fight to stop the arrest."
+    },
+    {
+      "id": "john-13",
+      "chapter": 19,
+      "question": "After Jesus received the sour wine, what did He say?",
+      "options": [
+        "It is finished.",
+        "My God, My God, why have You forsaken Me?",
+        "Father, into Your hands I commit My spirit."
+      ],
+      "answer": 0,
+      "reference": "John 19:30",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 30,
+        "verseEnd": 30,
+        "quote": "When Jesus had received the sour wine, He said, “It is finished.”"
+      },
+      "why": "John records this as His last word from the cross: the work is complete, and then He yields up His spirit."
+    },
+    {
+      "id": "john-14",
+      "chapter": 20,
+      "question": "When Thomas saw the risen Jesus, how did he reply?",
+      "options": [
+        "Truly this was the Son of God.",
+        "My Lord and my God!",
+        "Lord, I believe; help my unbelief."
+      ],
+      "answer": 1,
+      "reference": "John 20:28",
+      "proof": {
+        "chapter": 20,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "Thomas replied, “My Lord and my God!”"
+      },
+      "why": "Thomas had refused to believe without seeing the wounds (20:25). His confession names Jesus not only as Lord but as God."
+    },
+    {
+      "id": "john-15",
+      "chapter": 21,
+      "question": "After asking Peter a third time, “Do you love Me?”, what did Jesus tell him to do?",
+      "options": [
+        "Feed My lambs.",
+        "Shepherd My sheep.",
+        "Feed My sheep."
+      ],
+      "answer": 2,
+      "reference": "John 21:17",
+      "proof": {
+        "chapter": 21,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "Jesus said to him, “Feed My sheep."
+      },
+      "why": "The first two answers are “Feed My lambs” and “Shepherd My sheep” (21:15–16). The third time, after Peter is deeply hurt, Jesus tells him, “Feed My sheep.”"
+    }
+  ]
+}

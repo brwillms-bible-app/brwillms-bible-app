@@ -8,6 +8,7 @@
  * tests/trivia.test.ts checks every proof quote is an exact substring of that book's BSB text.
  */
 import ruthTrivia from "@/data/trivia/ruth.json";
+import johnTrivia from "@/data/trivia/john.json";
 
 export interface TriviaProof {
   chapter: number;
@@ -42,6 +43,7 @@ export interface TriviaSet {
 
 const SETS: Record<string, TriviaSet> = {
   ruth: ruthTrivia as TriviaSet,
+  john: johnTrivia as TriviaSet,
 };
 
 export const TRIVIA_OPTION_COUNT = 3;

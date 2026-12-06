@@ -13,7 +13,7 @@ import {
 } from "@/lib/trivia";
 
 /**
- * Optional trivia button on a book page (Ruth for now). Its label follows the reader's attempt:
+ * Optional trivia button on a book page when that book has a trivia set. Its label follows the reader's attempt:
  * before reading the first time, after reading on every later visit. It never locks anything.
  */
 export function TriviaEntry({ slug }: { slug: string }) {

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { BookSwitcherTrigger } from "@/components/book/BookSwitcher";
 
 export type SectionHeaderProps = {
   title: ReactNode;
@@ -15,6 +16,8 @@ export type SectionHeaderProps = {
   ledeClassName?: string;
   titleId?: string;
   testId?: string;
+  /** Name of the book this page is about: makes the title a button that opens the book switcher. */
+  bookSwitcher?: string;
   children?: ReactNode;
 };
 
@@ -37,6 +40,7 @@ export function SectionHeader({
   ledeClassName,
   titleId,
   testId,
+  bookSwitcher,
   children,
 }: SectionHeaderProps) {
   const titleClasses = [
@@ -72,7 +76,13 @@ export function SectionHeader({
         <div className="section-header-copy">
           {eyebrow ? <p className="section-header-eyebrow">{eyebrow}</p> : null}
           <h1 id={titleId} className={titleClasses}>
-            {title}
+            {bookSwitcher ? (
+              <BookSwitcherTrigger bookName={bookSwitcher} className="book-switch-title" testId="book-switcher-title">
+                {title}
+              </BookSwitcherTrigger>
+            ) : (
+              title
+            )}
           </h1>
           {subtitle ? <p className={subtitleClasses}>{subtitle}</p> : null}
           {lede ? <p className={ledeClasses}>{lede}</p> : null}

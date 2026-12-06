@@ -100,7 +100,8 @@ describe("Walking through [Book] heading", () => {
     expect(src("src/app/page.tsx")).not.toContain("SetWalkingThrough");
     expect(src("src/app/collection/page.tsx")).not.toContain("SetWalkingThrough");
     expect(src("src/app/quizzes/page.tsx")).not.toContain("SetWalkingThrough");
-    expect(src("src/app/scene/[id]/page.tsx")).not.toContain("SetWalkingThrough");
+    // Scene pages are book pages: they show the line so the book switcher is one tap away (book switcher, Dec 6).
+    expect(src("src/app/scene/[id]/page.tsx")).toContain("SetWalkingThrough");
   });
 
   it("styles the header line large enough to read, including night mode", () => {

@@ -9,6 +9,7 @@ import { officialBsbBookBySlug, officialBsbChapter } from "@/lib/scripture/offic
 import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
 import { ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
+import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
 import { SetPalette } from "@/components/SetPalette";
 import { paletteForBookSlug } from "@/lib/palette";
@@ -45,11 +46,12 @@ export default async function PlainChapterPage({
 
   return (
     <><SetPalette palette={paletteForBookSlug(book.slug)} />
+    <SetWalkingThrough bookName={displayBookName(book.name)} />
     <RecordLastScene bookSlug={book.slug} chapter={n} href={`/read/${book.slug}/${n}`} />
     <div className="chapter-page read-page" data-testid="plain-chapter-page" data-book={book.slug} data-chapter={n}>
       <BackButton href="/plans" label="Reading plans" />
       <header className="chapter-head">
-        <SectionHeader as="div" title={heading} />
+        <SectionHeader as="div" title={heading} bookSwitcher={displayBookName(book.name)} />
         <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} />
       </header>
       <ScripturePane reference={heading} verses={verses} />

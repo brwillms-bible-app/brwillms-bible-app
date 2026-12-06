@@ -1,0 +1,216 @@
+/* ---------- Quick book switcher ----------
+   The book line in the header (and the book title on book, chapter and reader pages) is a button with a
+   small chevron. It opens a sheet of every book: a bottom sheet on phones with an Old / New Testament
+   switch, a two-column dialog (Old beside New) on wide screens. Every color is a theme or palette token,
+   so Night mode wins, and every target is at least 44px. */
+.book-switch-trigger {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 44px;
+  min-width: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  max-width: 100%;
+}
+.book-switch-trigger .book-switch-text { min-width: 0; overflow-wrap: anywhere; }
+.book-switch-chevron {
+  flex: 0 0 auto;
+  width: 0.42em;
+  height: 0.42em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-0.1em) rotate(45deg);
+  opacity: 0.85;
+}
+.book-switch-trigger[aria-expanded="true"] .book-switch-chevron { transform: translateY(0.06em) rotate(225deg); }
+.book-switch-trigger:focus-visible { outline: 3px solid var(--topbar-fg, currentColor); outline-offset: 2px; border-radius: 6px; }
+/* Header line: keep the 44px target without making the slim top bar taller. */
+.topbar .logo-walking .book-switch-trigger { margin-block: -8px; padding-block: 0; }
+.topbar .logo-walking .book-switch-trigger .book-switch-text { text-decoration: underline dotted; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.book-switch-title { font: inherit; color: inherit; }
+.section-header-title .book-switch-trigger { display: inline-flex; }
+.section-header-title .book-switch-chevron { width: 0.3em; height: 0.3em; border-width: 3px; }
+.section-header-title .book-switch-trigger:focus-visible { outline-color: var(--focus, currentColor); }
+
+body.book-picker-open { overflow: hidden; }
+
+.book-picker-root { position: fixed; inset: 0; z-index: var(--z-modal, 70); }
+.book-picker-backdrop { position: absolute; inset: 0; background: rgba(36, 28, 20, 0.58); }
+.book-picker {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  max-height: min(88dvh, 760px);
+  background: var(--card);
+  color: var(--text-reading, var(--ink));
+  border: 3px solid var(--card-border);
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -8px 28px rgba(36, 28, 20, 0.35);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  animation: book-picker-up 0.2s ease-out;
+  outline: none;
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+}
+@keyframes book-picker-up { from { transform: translateY(28px); opacity: 0.4; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .book-picker { animation: none; } }
+
+.book-picker-handle { width: 44px; height: 5px; margin: 9px auto 2px; border-radius: 3px; background: var(--border-strong, var(--card-border)); flex: 0 0 auto; }
+.book-picker-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 2px 10px 0 18px; flex: 0 0 auto; }
+.book-picker-title {
+  margin: 0;
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  line-height: 1.15;
+  color: var(--text-reading, var(--ink));
+}
+.book-picker-here { font-size: 0.95rem; font-weight: 600; font-style: italic; color: var(--muted); }
+.book-picker-close {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--card-border);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--text-reading, var(--ink));
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.book-picker-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  margin: 8px 16px 4px;
+  padding: 3px;
+  border: 2px solid var(--card-border);
+  border-radius: 14px;
+  background: var(--bg-wash, var(--bg));
+  flex: 0 0 auto;
+}
+.book-picker-tab {
+  min-height: 44px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--text-reading, var(--ink));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.book-picker-tab.is-active { background: var(--accent); color: var(--accent-fg); box-shadow: 0 2px 0 var(--accent-shadow, transparent); }
+
+.book-picker-body { overflow-y: auto; padding: 2px 16px 22px; flex: 1 1 auto; min-height: 0; overscroll-behavior: contain; }
+.book-picker-section {
+  margin: 14px 0 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--accent2);
+}
+.book-picker-testament { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
+.book-picker-panel:not(.is-active) { display: none; }
+.book-picker-columns { display: block; }
+
+.book-pick-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.4rem, 1fr)); gap: 8px; }
+.book-pick-grid li { min-width: 0; }
+.book-pick-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 6px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 11px;
+  border: 2px solid var(--card-border);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text-reading, var(--ink));
+  font-size: 0.97rem;
+  font-weight: 700;
+  line-height: 1.15;
+  text-decoration: none;
+  overflow-wrap: break-word;
+}
+a.book-pick-item { cursor: pointer; }
+.book-pick-name { min-width: 0; flex: 0 1 auto; }
+.book-pick-item.is-current { border-color: var(--accent2); box-shadow: inset 0 0 0 1px var(--accent2); }
+.book-pick-tag {
+  flex: 0 0 auto;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--soon-fg, var(--muted));
+}
+.book-pick-tag.is-here { color: var(--accent2); }
+.book-pick-item.is-soon {
+  border-style: dashed;
+  background: transparent;
+  color: var(--soon-fg, var(--muted));
+  font-weight: 600;
+  cursor: default;
+}
+.book-pick-item.is-soon .book-pick-tag { border: 1px solid currentColor; border-radius: 999px; padding: 1px 6px; }
+.book-picker a:focus-visible,
+.book-picker button:focus-visible,
+.book-picker:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+.book-picker:focus:not(:focus-visible) { outline: none; }
+
+/* Wide screens: a centered two-column dialog, Old Testament beside New. */
+@media (min-width: 820px) {
+  .book-picker-root { display: grid; place-items: center; }
+  .book-picker {
+    position: relative;
+    left: auto; right: auto; bottom: auto;
+    width: min(960px, 94vw);
+    max-height: 86dvh;
+    border: 3px solid var(--card-border);
+    border-radius: 22px;
+    box-shadow: 0 18px 50px rgba(36, 28, 20, 0.4);
+    padding-bottom: 0;
+  }
+  .book-picker-handle { display: none; }
+  .book-picker-head { padding: 14px 14px 0 24px; }
+  .book-picker-tabs { display: none; }
+  .book-picker-body { padding: 4px 24px 24px; }
+  .book-picker-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 32px; align-items: start; }
+  .book-picker-panel:not(.is-active) { display: block; }
+  .book-picker-testament {
+    position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal;
+    margin: 6px 0 0;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--card-border);
+    font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+    font-size: 1.3rem;
+    color: var(--text-reading, var(--ink));
+  }
+  .book-pick-grid { grid-template-columns: repeat(auto-fill, minmax(9.6rem, 1fr)); }
+}
+@media (max-width: 380px) {
+  .book-picker-head { padding-left: 14px; }
+  .book-picker-tabs, .book-picker-body { margin-left: 12px; margin-right: 12px; }
+  .book-picker-body { padding-left: 0; padding-right: 0; margin-left: 12px; margin-right: 12px; }
+  .book-pick-item { padding: 8px 9px; font-size: 0.93rem; }
+}

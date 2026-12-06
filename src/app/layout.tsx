@@ -6,6 +6,7 @@ import "./globals.css";
 import "./friday-fixes.css";
 import "./resume-option-b.css";
 import "./home-continue.css";
+import "./book-switcher.css";
 import "./trivia.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
@@ -16,7 +17,8 @@ import { EsvNotice } from "@/components/EsvNotice";
 import { AnalyticsRoot } from "@/components/analytics/AnalyticsRoot";
 import { ResumeLaunch } from "@/components/ResumeLaunch";
 import { ReviewTour } from "@/components/ReviewTour";
-import { HeaderWalkingThrough, WalkingThroughProvider } from "@/components/book/WalkingThrough";
+import { BookSwitcherHost, HeaderWalkingThrough, WalkingThroughProvider } from "@/components/book/WalkingThrough";
+import { switcherGroups } from "@/lib/bookSwitcher";
 import { getActiveProvider } from "@/lib/scripture/registry";
 
 const displaySerif = Cormorant_Garamond({
@@ -63,6 +65,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const provider = getActiveProvider();
+  const bookGroups = switcherGroups();
   return (
     <html lang="en" data-palette="clay" className={displaySerif.variable}>
       <body>
@@ -76,6 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ApplySettings />
         <ResetToast />
         <WalkingThroughProvider>
+        <BookSwitcherHost groups={bookGroups}>
         <header className="topbar">
           <div className="brand">
             <Link href="/" className="logo" aria-label="Emmaus, A Journey with God">
@@ -88,6 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <SettingsMenu />
         </header>
         <main id="main-content" tabIndex={-1}>{children}</main>
+        </BookSwitcherHost>
         </WalkingThroughProvider>
         <footer className="footer">
           {provider.id === "esv" ? (

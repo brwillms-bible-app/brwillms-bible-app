@@ -64,7 +64,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
       <SetWalkingThrough bookName={index.name} />
       <BackButton href={hub} label={book.name} />
       <header className="chapter-head">
-        <SectionHeader as="div" title={`${book.name} ${n}`} />
+        <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
         <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />
         {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
         <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />

@@ -29,6 +29,7 @@ import { BsbTextNotes } from "@/components/scripture/BsbTextNote";
 import { NationsMap } from "@/components/scene/NationsMap";
 import { continueChapterCta } from "@/lib/readingPlans";
 import { DIVINE_SPEAKERS, narrationScriptSegments } from "@/lib/scenes/narrationScripts";
+import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TriviaSectionCard } from "@/components/trivia/TriviaSectionCard";
 
@@ -93,6 +94,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
 
   return (
     <div className="scene-page">
+      <SetWalkingThrough bookName={nav.hub?.name ?? bookName} />
       <RecordLastScene sceneId={id} />
       <SceneScrollReset sceneId={id} />
       <SetPalette palette={palette} />

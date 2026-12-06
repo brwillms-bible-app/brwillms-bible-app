@@ -24,7 +24,7 @@ function slugify(name: string): string {
 }
 
 export function bookNumberForSlug(slug: string): number | undefined {
-  return BOOKS.find((b) => slugify(b.name) === slug || (slug === "psalms" && b.number === 19))?.number;
+  return BOOKS.find((b) => slugify(b.name) === slug || (slug === "psalms" && b.number === 19) || (slug === "song-of-songs" && b.number === 22))?.number;
 }
 
 export interface BookPickerGroup<T> {

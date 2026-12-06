@@ -49,6 +49,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
         className="hub-hero-band"
         eyebrow={<span className="pill">{intro.testament}</span>}
         title={book.name}
+        bookSwitcher={book.name}
         subtitle={book.subtitle}
       />
       <header className="hub-hero">

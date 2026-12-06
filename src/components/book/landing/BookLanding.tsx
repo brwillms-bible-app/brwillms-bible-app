@@ -79,6 +79,7 @@ export function BookLanding({
         className="hub-hero-band"
         eyebrow={<span className="pill">{intro.testament}</span>}
         title={book.name}
+        bookSwitcher={book.name}
         subtitle={book.subtitle}
       />
       {book.glance?.tagline ? <p className="landing-tagline">{book.glance.tagline}</p> : null}

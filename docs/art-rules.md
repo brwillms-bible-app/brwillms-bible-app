@@ -11,17 +11,17 @@ Standing rules for all scene paintings, cards and portraits in the app. These ru
 - The number of people shown matches the passage, and details follow the BSB text. Hard passages are not softened or left out.
 - Maps show 2 or 3 labels.
 
-## Reused character portraits (added Dec 6, 2026)
-A character who appears in another book around the same time period may reuse that character's portrait, so the character doesn't have to be painted twice. Moses and Joshua across Exodus, Numbers and Deuteronomy are examples.
-
-The back of the card must say it is the same person in every book where the portrait appears, so the reader knows they have met this person before.
-
-This covers character portraits only. It does not allow one scene painting to stand in for a different scene, and it does not allow a character from a different era to be reused.
+## Reusing characters and miracles (added Dec 6, 2026; corrected the same day)
+- **Characters and miracles may be reused.** If the same person, or the same miracle, appears in another book from around the same time period, the existing art may be reused instead of painted again. Examples are Moses and Joshua across Exodus, Numbers and Deuteronomy.
+- **The card back must say so.** In every book where reused character or miracle art appears, the back of the card must say it is the same person or miracle, so the reader knows they have seen it before.
+- **Scene paintings are never reused.** Every scene painting must be unique, with no duplicates or near-duplicates, whether in the same book or another one. A scene's own moment, promise and place cards may not simply re-crop that scene's painting.
+- Characters from a different era are not covered by this allowance.
 
 ### Effect on the Dec 6, 2026 art sweep (Deuteronomy and Joshua)
-- The rule doesn't change the Deuteronomy failure count, which stays at 40 images.
-- One Place of Worship (Deut 12) reuses the Genesis 12 painting Abram's Big Journey. That is a scene painting from a different era, not a shared character portrait, so it still fails.
-- The Deuteronomy duplicates are scene paintings reused on that scene's own cards and on other scenes. None of them is a reused character portrait, so they all still fail.
-- The five scenes on one hillside background still fail the unique-background rule.
-- The Deuteronomy cast cards for Moses and Joshua show the Exodus portraits. The rule allows this, but each card back needs the same-person reference, and those references haven't been added yet.
-- Joshua's failures are accuracy problems only, so the rule doesn't affect them.
+- The Deuteronomy failure count stays at 40 images. Every Deuteronomy duplicate is a scene painting, not a character portrait or a miracle.
+- One Place of Worship (Deut 12) is a near-copy of the Genesis 12 painting Abram's Big Journey. It still needs a new painting.
+- The scene paintings reused on other scenes and on their own cards all still need distinct pictures.
+- The five scenes on one hillside background still need their own settings.
+- Joshua Commissioned and The Ten Words Retold (both the scene and its card) still fail accuracy.
+- The Moses and Joshua cast cards reuse the Exodus portraits. That reuse is allowed, but each card back still needs the same-person reference, which hasn't been added yet.
+- Joshua has accuracy failures only, so the reuse rule doesn't affect it.

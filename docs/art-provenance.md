@@ -519,7 +519,7 @@ A new 3:4 portrait was generated with `GenerateImage` in the Emmaus house style 
 
 Barry asked that Simon Peter and Nathanael be clearly separate characters with distinct faces. The production Simon Peter card (`vignettes/char-peter.jpg`) was a 5:7 crop of `john-come-and-see.jpg` (focus 0.52) that showed a youth and a bearded adult beside a fig tree, so the named disciple was unclear. The production Nathanael card had been generated from a crop of that same bearded adult (`ref-maybe-nathanael.jpg`). The two files were not identical and the paths were not swapped, but they shared one face.
 
-New standalone 5:7 card fronts (857×1200 JPEG) were made with `GenerateImage` in the Emmaus film-still style (parchment, teal, sage, rust, gold). The only style reference passed was the earlier fig-tree-only Nathanael crop, which contains no people. The Come and See painting and `ref-maybe-nathanael.jpg` were not used as face references. Candidates were cropped from 3:4 paintings to 5:7. Barry approved these two files on 2026-12-05. Nothing in this pass went to production.
+New standalone 5:7 card fronts (857×1200 JPEG) were made with `GenerateImage` in the Emmaus film-still style (parchment, teal, sage, rust, gold). The only style reference passed was the earlier fig-tree-only Nathanael crop, which contains no people. The Come and See painting and `ref-maybe-nathanael.jpg` were not used as face references. Candidates were cropped from 3:4 paintings to 5:7. Barry approved these two files on 2026-12-05. Shipped to production on its own in release-2026-12-06b. The Ruth and Naomi repaint it was compared against (483168b) is not in that release, so those two portraits are still the old art in production, though the contact sheet's character thumbs already show the new paintings.
 
 | File | Person | References passed to `GenerateImage` | Notes |
 | --- | --- | --- | --- |
@@ -527,3 +527,13 @@ New standalone 5:7 card fronts (857×1200 JPEG) were made with `GenerateImage` i
 | `vignettes/char-nathanael.jpg` | Nathanael | Style only: the fig-tree-only Nathanael crop (no people in the frame). Not `ref-maybe-nathanael.jpg` and not the Come and See painting. | New single-figure portrait, visibly different from Simon Peter: a lean man of about 24 with a narrow face, short light-brown hair, and only a wisp of beard, seated under a fig tree with a scroll (John 1:48). `FRONT_STILLS` focus is `50% 28%` so the tree, face, and scroll stay in the card window. Already a standalone file; the crop-script comment was updated. |
 
 An earlier sitting-under-the-fig-tree Nathanael from the 2026-11-21 art-sweep redo was visually distinct but had been replaced by the Come-and-See-locked portrait. The approved 2026-12-05 Nathanael is a new painting, not that earlier file.
+
+## Distinct Orpah portrait (2026-12-06, afternoon CT, preview only)
+
+Barry approved repainting Orpah to match the new Ruth and Naomi portraits. The previous `vignettes/char-orpah.jpg` used the same straight-on full-length standing pose, teal-to-orange dusk sky, and rocky hillside as the old Ruth and Naomi sheets, with only a sage scarf and terracotta dress to distinguish her.
+
+A new standalone 5:7 card front (857×1200 JPEG) was painted with `GenerateImage` in the same painterly realistic style and palette (parchment, teal, sage, rust, gold). No existing portraits or scene stills were passed as references. The painting was checked against the new Ruth and Naomi portraits and against `ruth-to-moab.jpg`, `ruth-ruths-vow.jpg`, `ruth-return-to-bethlehem.jpg`, `ruth-ruth-gleans.jpg`, and `ruth-at-the-town-gate.jpg` so it would not reuse those compositions. `portraitPosition` stays `50% 28%`. The filename is unchanged. An Orpah character-ref thumb was added to `public/art/ruth-contact-sheet.jpg`. Nothing in this pass went to production.
+
+| File | Person | References passed to `GenerateImage` | Notes |
+| --- | --- | --- | --- |
+| `vignettes/char-orpah.jpg` | Orpah | None (style described in the prompt only). | Young Moabite widow, about the same age as Ruth, with an angular face, darker heavier brows, narrower eyes, near-black hair, and a tearful farewell expression. She looks back over her shoulder as she walks away at a fork in the road on the Moabite plateau, late-day dusty rose and muted gold light, a stone cairn at the fork. Sage mantle and terracotta robe. Not the old dusk-hillside standing pose, not a barley field, not a town gate. |

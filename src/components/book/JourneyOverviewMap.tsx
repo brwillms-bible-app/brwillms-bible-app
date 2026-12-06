@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { MapInfo, MapRegion, MapRoute } from "@/lib/content";
@@ -20,6 +20,7 @@ import { applyRouteStopKinds, selectMapPlaces } from "@/lib/mapPoints";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
 import { MapLegend } from "@/components/MapLegend";
 import { bookTimelineHref, hasBookTimeline } from "@/lib/bookTimeline";
+import { recordOpenedMaps } from "@/lib/collectionProgress";
 
 const MapCanvas = dynamic(() => import("@/components/MapCanvas").then((m) => m.MapCanvas), {
   ssr: false,
@@ -92,6 +93,10 @@ export function JourneyOverviewMap({
   const levelPhrase = levelListPhrase(labels);
   const switcherLabel = `${book?.name ?? "Book"} maps`;
   const hasCanaanRegion = Boolean(activeMap.regions?.some((region) => region.openMapId === "canaan"));
+
+  useEffect(() => {
+    if (activeId) recordOpenedMaps([activeId]);
+  }, [activeId]);
 
   return (
     <section id={embedded ? undefined : "hub-map"} className="hub-section hub-map" aria-labelledby="hub-map-heading">

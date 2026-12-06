@@ -3,6 +3,7 @@ import { BackButton } from "@/components/BackButton";
 import { bibleTimeline } from "@/lib/bibleTimeline";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BookTimelineView } from "@/components/timeline/BookTimelineView";
+import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
 import { bookTimelineHref, type BookTimeline } from "@/lib/bookTimeline";
 
 /**
@@ -31,6 +32,7 @@ export function BibleTimelineView({
       className={`bible-timeline-page${embedded ? " is-embedded" : ""}`}
       data-testid="bible-timeline"
     >
+      {hereSlug ? <RecordViewedTimeline slug={hereSlug} /> : null}
       {embedded ? (
         <>
           <h2 className="album-explore-heading" id="album-timeline-heading">

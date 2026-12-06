@@ -127,6 +127,7 @@ export function BookLanding({
         chapters={chapters}
         scenes={scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status }))}
         people={book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId }))}
+        mapIds={overviewMaps.length ? overviewMaps.map((m) => m.id) : mapItems.map((m) => m.mapId).filter((id): id is string => Boolean(id))}
         mapsMeta={mapsMeta}
         mapsContent={
           <>

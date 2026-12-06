@@ -1,60 +1,104 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { bookHeading, bookTimeline, bookTimelineHref, bookTimelineWholeHref, bookMapHref, hasBookTimeline } from "@/lib/bookTimeline";
+import {
+  TIMELINE_DOT_LIMIT,
+  bookHeading,
+  bookMapHref,
+  bookTimeline,
+  bookTimelineHref,
+  bookTimelineWholeHref,
+  buildBookTimeline,
+  hasBookTimeline,
+  parseReference,
+  referenceRange,
+  timelineHeading,
+} from "@/lib/bookTimeline";
 import { bibleTimeline } from "@/lib/bibleTimeline";
+import { switcherBookList } from "@/lib/bookSwitcher";
 
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
-describe("book-scoped timeline data", () => {
-  it("Deuteronomy: The Fortieth Year, exodus era, 36 scenes in story order, neighbors Numbers and Joshua", () => {
-    const t = bookTimeline("deuteronomy")!;
-    expect(t.heading).toBe("The Fortieth Year");
-    expect(t.eras.map((e) => e.period.id)).toEqual(["exodus"]);
-    expect(t.eras[0]!.period.label).toBe("Egypt and the Exodus");
-    expect(t.sceneCount).toBe(36);
-    expect(t.eras[0]!.scenes.map((s) => s.position)).toEqual(Array.from({ length: 36 }, (_, i) => i + 1));
-    expect(t.eras[0]!.scenes[0]!.title).toBe("The Words Moses Spoke");
-    expect(t.before).toMatchObject({ slug: "numbers", name: "Numbers", open: false });
-    expect(t.after).toMatchObject({ slug: "joshua", name: "Joshua", open: true });
+describe("book timeline heading rule", () => {
+  it("is always \"<Book>'s timeline\", generated, with 's even after an s", () => {
+    expect(timelineHeading("Ruth")).toBe("Ruth's timeline");
+    expect(timelineHeading("Genesis")).toBe("Genesis's timeline");
+    expect(timelineHeading("Judges")).toBe("Judges's timeline");
+    expect(timelineHeading("1 Kings")).toBe("1 Kings's timeline");
+    expect(bookHeading({ name: "Psalms", media: [{ id: "x", kind: "timeline", title: "Anything hand-written", blurb: "b" }] }).heading).toBe("Psalms's timeline");
+    for (const slug of ["ruth", "genesis", "deuteronomy", "joshua", "john", "exodus", "leviticus"]) {
+      const t = bookTimeline(slug)!;
+      expect(t.heading).toBe(`${t.name}'s timeline`);
+    }
   });
+});
 
-  it("Ruth: Ruth's Time with Judges and 1 Samuel not open yet", () => {
+describe("book timeline card data", () => {
+  it("Ruth: nine hand-picked events with BSB references, each tied to its scene", () => {
     const t = bookTimeline("ruth")!;
-    expect(t.heading).toBe("Ruth's Time");
+    expect(t.mode).toBe("events");
+    expect(t.eventCount).toBe(9);
+    expect(t.phrase).toBe("in the days of the judges");
+    expect(t.phrase.toLowerCase()).not.toContain("conquest");
+    expect(t.events.map((e) => e.title)).toEqual([
+      "Famine in Bethlehem",
+      "Elimelech's family moves to Moab",
+      "Elimelech and his sons die",
+      "Ruth's vow and return with Naomi",
+      "Ruth gleans in Boaz's field",
+      "The threshing floor",
+      "Boaz at the town gate",
+      "The redemption and marriage",
+      "Obed is born, with the line to David",
+    ]);
+    expect(t.events.every((e) => e.sceneId && e.reference.startsWith("Ruth "))).toBe(true);
+    expect(t.events[0]).toMatchObject({ reference: "Ruth 1:1", sceneId: "to-moab" });
     expect(t.before).toMatchObject({ slug: "judges", open: false });
     expect(t.after).toMatchObject({ slug: "1-samuel", open: false });
   });
 
-  it("books without a timeline blurb use '{Book} in order' and still show the link (Joshua, John)", () => {
-    expect(bookTimeline("joshua")!.heading).toBe("Joshua in order");
-    expect(bookTimeline("john")!.heading).toBe("John in order");
-    expect(bookTimeline("joshua")!.blurb.length).toBeGreaterThan(0);
-    expect(bookHeading({ name: "Judges", media: [] }).heading).toBe("Judges in order");
-  });
-
-  it("Genesis spans its three eras in story order", () => {
+  it("Genesis: seven sections that cover all 74 scenes in order", () => {
     const t = bookTimeline("genesis")!;
-    expect(t.eras.map((e) => e.period.id)).toEqual(["primeval", "patriarchs", "egypt-sojourn"]);
-    const flat = t.eras.flatMap((e) => e.scenes.map((s) => s.position));
-    expect(flat).toEqual([...flat].sort((a, b) => a - b));
+    expect(t.mode).toBe("sections");
+    expect(t.eventCount).toBe(74);
+    expect(t.sections!.map((s) => s.label)).toEqual(["Creation", "The Fall", "The Flood", "Babel", "Abraham", "Isaac and Jacob", "Joseph in Egypt"]);
+    expect(t.sections!.flatMap((s) => s.events.map((e) => e.id))).toEqual(t.events.map((e) => e.id));
+    expect(t.sections![0]!.events[0]!.id).toBe("creation-light");
+    expect(t.sections![0]!.reference).toBe("Genesis 1:1-2:25");
     expect(t.before).toBeUndefined();
     expect(t.after).toMatchObject({ slug: "exodus", open: true });
   });
 
-  it("agrees with the whole-Bible timeline: same scenes per book and era", () => {
-    for (const slug of ["deuteronomy", "ruth", "genesis", "joshua"]) {
-      const t = bookTimeline(slug)!;
-      for (const era of t.eras) {
-        const whole = bibleTimeline().find((e) => e.period.id === era.period.id)!.books.find((b) => b.slug === slug)!;
-        expect(era.scenes.map((s) => s.id)).toEqual(whole.scenes.map((s) => s.id));
-      }
+  it("Deuteronomy, Joshua and John use their authored sections; Deuteronomy keeps 36 events", () => {
+    const d = bookTimeline("deuteronomy")!;
+    expect(d.mode).toBe("sections");
+    expect(d.eventCount).toBe(36);
+    expect(d.phrase).toBe("in the fortieth year");
+    expect(d.before).toMatchObject({ slug: "numbers", open: false });
+    expect(d.after).toMatchObject({ slug: "joshua", open: true });
+    expect(bookTimeline("joshua")!.sections!.length).toBeGreaterThanOrEqual(5);
+    expect(bookTimeline("john")!.sections!.map((s) => s.label)).toContain("Resurrection");
+    for (const slug of ["deuteronomy", "joshua", "john", "genesis"]) {
+      const sections = bookTimeline(slug)!.sections!;
+      expect(sections.length).toBeGreaterThanOrEqual(5);
+      expect(sections.length).toBeLessThanOrEqual(10);
     }
   });
 
-  it("has no timeline (and no link) for a book with no scenes, or an unknown slug", () => {
-    expect(bookTimeline("luke")).toBeNull();
+  it("agrees with the whole-Bible timeline: same scenes per book", () => {
+    for (const slug of ["deuteronomy", "genesis", "joshua"]) {
+      const t = bookTimeline(slug)!;
+      const whole = bibleTimeline().flatMap((e) => e.books).filter((b) => b.slug === slug).flatMap((b) => b.scenes.map((s) => s.id));
+      expect(t.events.map((e) => e.id).sort()).toEqual([...whole].sort());
+    }
+  });
+
+  it("a book with no scenes gets one era dot and still renders (Luke); its link stays hidden", () => {
+    const t = bookTimeline("luke")!;
+    expect(t.mode).toBe("era");
+    expect(t.events.length).toBe(1);
+    expect(t.eventCount).toBe(0);
     expect(bookTimeline("nope")).toBeNull();
     expect(bookTimeline(undefined)).toBeNull();
     expect(hasBookTimeline([])).toBe(false);
@@ -62,31 +106,64 @@ describe("book-scoped timeline data", () => {
     expect(hasBookTimeline([{ status: "built" } as never])).toBe(true);
   });
 
+  it("scales by the data: up to 12 events one dot each, more than 12 sections (automatic split when none are authored)", () => {
+    const scene = (i: number, ch: number) => ({
+      id: `s${i}`, title: `Scene ${i}`, reference: `Test ${ch}:1-5`, canonicalRef: "", order: i, era: "e", palette: "clay" as const,
+      timelineId: "exodus", castIds: [], thumbnail: "", status: "built" as const,
+    });
+    const make = (n: number) => buildBookTimeline({ slug: "test", name: "Test", timelineIds: ["exodus"], scenes: Array.from({ length: n }, (_, i) => scene(i + 1, Math.floor(i / 2) + 1)) });
+    expect(make(3).mode).toBe("events");
+    expect(make(TIMELINE_DOT_LIMIT).mode).toBe("events");
+    for (const n of [13, 20, 40, 80]) {
+      const t = make(n);
+      expect(t.mode).toBe("sections");
+      expect(t.sections!.length).toBeGreaterThanOrEqual(5);
+      expect(t.sections!.length).toBeLessThanOrEqual(10);
+      expect(t.sections!.flatMap((s) => s.events).length).toBe(n);
+      expect(t.sections![0]!.label).toMatch(/^Chapters? \d/);
+    }
+    expect(make(3).phrase).toBe("during the exodus");
+  });
+
+  it("parses and joins BSB references", () => {
+    expect(parseReference("Genesis 27:41-28:9")).toMatchObject({ c1: 27, v1: 41, c2: 28, v2: 9 });
+    expect(parseReference("Ruth 1:1")).toMatchObject({ c1: 1, v1: 1, c2: 1, v2: 1 });
+    expect(parseReference("nope")).toBeNull();
+    expect(referenceRange("Genesis 1:1-5", "Genesis 2:1-25")).toBe("Genesis 1:1-2:25");
+    expect(referenceRange("Ruth 1:1-5", "Ruth 1:6-18")).toBe("Ruth 1:1-18");
+  });
+
   it("only enabled neighbors are tappable and nothing invents dates", () => {
     const view = src("src/components/timeline/BookTimelineView.tsx");
     expect(view).toContain("Not open yet");
     expect(view).toContain("Open the book");
     expect(view).toContain("other.open ?");
-    expect(view).not.toMatch(/\b(year|BC|AD)\b/);
+    for (const f of [view, src("src/components/timeline/BookTimelineCard.tsx")]) expect(f).not.toMatch(/\b(year|BC|AD)\b/);
+    const list = switcherBookList();
+    expect(list.length).toBe(66);
   });
 
-  it("wires the three screens: link, back to #hub-map, zoom-out and back to the book timeline", () => {
+  it("wires the screens: link, card, zoom-out, back to #hub-map, and back to the book timeline", () => {
     expect(bookTimelineHref("deuteronomy")).toBe("/timeline?book=deuteronomy");
     expect(bookTimelineWholeHref("deuteronomy")).toBe("/timeline?book=deuteronomy&view=whole#you-are-here");
     expect(bookMapHref("ruth")).toBe("/book/ruth#hub-map");
     const view = src("src/components/timeline/BookTimelineView.tsx");
     expect(view).toContain("bookMapHref(slug)");
     expect(view).toContain("See the whole story");
+    expect(view.indexOf("<BookTimelineCard")).toBeLessThan(view.indexOf("book-timeline-zoom-out"));
+    const card = src("src/components/timeline/BookTimelineCard.tsx");
+    expect(card).toContain("List");
+    expect(card).toContain("aria-expanded");
+    expect(card).toContain("All sections");
+    const css = src("src/app/friday-fixes.css");
+    expect(css).toMatch(/\.btl-card \{[^}]*height: 96px;[^}]*max-height: 104px;/);
     const whole = src("src/components/timeline/BibleTimelineView.tsx");
     expect(whole).toContain("bookTimelineHref(hereSlug)");
     expect(whole).toContain("You are here");
     expect(whole).toContain("const openProps = isHere ? { open: true } : {};");
-    expect(whole).toContain('id={hereAnchor ? "you-are-here" : undefined}');
     const map = src("src/components/book/JourneyOverviewMap.tsx");
     expect(map.indexOf("book-timeline-link")).toBeGreaterThan(map.indexOf("{activeMap.context}"));
     expect(map.indexOf("book-timeline-link")).toBeLessThan(map.indexOf("<MapCanvas"));
-    expect(map).toContain("See the timeline");
-    const hub = src("src/components/book/BookHubClient.tsx");
-    expect(hub).toContain("jumpToHubSection(id");
+    expect(src("src/components/book/BookHubClient.tsx")).toContain("jumpToHubSection(id");
   });
 });

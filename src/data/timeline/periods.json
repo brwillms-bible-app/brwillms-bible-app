@@ -1,71 +1,82 @@
 {
-  "_note": "Shared biblical-era spine. Dates are approximate and never presented as settled fact. Book hubs point at these ids rather than hardcoding years.",
+  "_note": "Shared biblical-era spine. Dates are approximate and never presented as settled fact. Book hubs point at these ids rather than hardcoding years. Each period has a short `phrase` (lowercase, reads after \"<Book>'s story · N events\") used by the book timeline card when a book has no timelinePhrase of its own.",
   "periods": [
     {
       "id": "primeval",
       "label": "Primeval story",
       "order": 1,
-      "caption": "Creation, the fall, the flood, and Babel (Genesis 1–11)."
+      "caption": "Creation, the fall, the flood, and Babel (Genesis 1–11).",
+      "phrase": "from creation to Babel"
     },
     {
       "id": "patriarchs",
       "label": "Patriarchs",
       "order": 2,
-      "caption": "God's promises to Abraham, Isaac, and Jacob."
+      "caption": "God's promises to Abraham, Isaac, and Jacob.",
+      "phrase": "in the days of the patriarchs"
     },
     {
       "id": "egypt-sojourn",
       "label": "Egypt",
       "order": 3,
-      "caption": "Joseph in Egypt, leading toward the Exodus."
+      "caption": "Joseph in Egypt, leading toward the Exodus.",
+      "phrase": "while Israel is in Egypt"
     },
     {
       "id": "exodus",
       "label": "Egypt and the Exodus",
       "order": 4,
-      "caption": "God delivers Israel from Egypt."
+      "caption": "God delivers Israel from Egypt.",
+      "phrase": "during the exodus"
     },
     {
       "id": "conquest-judges",
       "label": "Conquest and judges",
       "order": 5,
-      "caption": "Israel in the land before the kings."
+      "caption": "Israel in the land before the kings.",
+      "phrase": "as Israel settles the land"
     },
     {
       "id": "united-kingdom",
       "label": "United kingdom",
       "order": 6,
-      "caption": "Saul, David, and Solomon."
+      "caption": "Saul, David, and Solomon.",
+      "phrase": "in the united kingdom"
     },
     {
       "id": "divided-kingdom",
       "label": "Divided kingdom",
       "order": 7,
-      "caption": "Israel in the north, Judah in the south."
+      "caption": "Israel in the north, Judah in the south.",
+      "phrase": "in the divided kingdom"
     },
     {
       "id": "exile",
       "label": "Exile",
       "order": 8,
-      "caption": "The fall of Samaria and of Jerusalem."
+      "caption": "The fall of Samaria and of Jerusalem.",
+      "phrase": "in the time of exile"
     },
     {
       "id": "return",
       "label": "Return",
       "order": 9,
-      "caption": "The community back in the land after Cyrus."
+      "caption": "The community back in the land after Cyrus.",
+      "phrase": "after the return from exile"
     },
     {
       "id": "life-of-jesus",
       "label": "Life of Jesus",
       "order": 10,
-      "caption": "The Gospels."
+      "caption": "The Gospels.",
+      "phrase": "in the life of Jesus"
     },
     {
       "id": "early-church",
       "label": "Early church",
       "order": 11,
-      "caption": "Acts and the first churches."
+      "caption": "Acts and the first churches.",
+      "phrase": "in the early church"
     }
   ]
 }

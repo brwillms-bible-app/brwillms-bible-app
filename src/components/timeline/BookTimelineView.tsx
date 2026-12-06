@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
 import { SectionHeader } from "@/components/SectionHeader";
+import { BookTimelineCard } from "@/components/timeline/BookTimelineCard";
 import { bookMapHref, bookTimelineWholeHref, type BookTimeline, type BookTimelineNeighbor } from "@/lib/bookTimeline";
 import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
 
@@ -27,11 +28,11 @@ function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimel
 }
 
 /**
- * One book's events in story order, under its era title (periods.json). Reached from the Map section's
- * "See the timeline" link. Same list rows as the whole-Bible timeline; no dates anywhere.
+ * One book's timeline: the heading "<Book>'s timeline", the compact event card, the zoom-out, and the books
+ * on either side. Reached from the Map section's "See the timeline" link. No dates anywhere.
  */
 export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {
-  const { slug, name, heading, blurb, eras, before, after } = timeline;
+  const { slug, name, heading, blurb, before, after } = timeline;
   return (
     <div className="bible-timeline-page book-timeline-page" data-testid="book-timeline" data-book={slug}>
       <RecordViewedTimeline slug={slug} />
@@ -39,12 +40,7 @@ export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {
       <SectionHeader title={heading} testId="book-timeline-header">
         {blurb ? <p className="muted book-timeline-blurb">{blurb}</p> : null}
       </SectionHeader>
-      {eras.length === 1 ? (
-        <p className="book-timeline-era-pill" data-testid={`book-timeline-era-pill-${eras[0]!.period.id}`}>
-          <span className="sr-only">Era: </span>
-          {eras[0]!.period.label}
-        </p>
-      ) : null}
+      <BookTimelineCard timeline={timeline} />
       <Link href={bookTimelineWholeHref(slug)} className="book-timeline-zoom" data-testid="book-timeline-zoom-out">
         See the whole story
       </Link>
@@ -56,36 +52,6 @@ export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {
         </span>
         <Neighbor side="after" other={after} />
       </nav>
-      {eras.map(({ period, scenes }) => (
-        <section key={period.id} className="book-timeline-era" data-testid={`book-timeline-era-${period.id}`}>
-          {eras.length > 1 ? (
-            <>
-              <h2 className="book-timeline-era-title">{period.label}</h2>
-              {period.caption ? <p className="muted book-timeline-era-caption">{period.caption}</p> : null}
-            </>
-          ) : null}
-          <ol className="book-timeline-scenes" start={scenes[0]?.position}>
-            {scenes.map((s) => (
-              <li key={s.id}>
-                <Link href={`/scene/${s.id}`} className="bible-era-scene" data-testid={`book-timeline-scene-${s.id}`}>
-                  {s.thumbnail ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={s.thumbnail} alt="" loading="lazy" decoding="async" />
-                  ) : (
-                    <span className="bible-era-scene-ph" aria-hidden="true" />
-                  )}
-                  <span>
-                    <strong>
-                      {s.position}. {s.title}
-                    </strong>
-                    <span className="muted">{s.reference}</span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </section>
-      ))}
     </div>
   );
 }

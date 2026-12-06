@@ -8,6 +8,72 @@
   "timelineIds": [
     "conquest-judges"
   ],
+  "timelinePhrase": "in the days of the judges",
+  "timelineEvents": [
+    {
+      "id": "famine",
+      "title": "Famine in Bethlehem",
+      "label": "Famine",
+      "reference": "Ruth 1:1",
+      "sceneId": "to-moab"
+    },
+    {
+      "id": "move-to-moab",
+      "title": "Elimelech's family moves to Moab",
+      "label": "To Moab",
+      "reference": "Ruth 1:1-2",
+      "sceneId": "to-moab"
+    },
+    {
+      "id": "deaths",
+      "title": "Elimelech and his sons die",
+      "label": "The deaths",
+      "reference": "Ruth 1:3-5",
+      "sceneId": "to-moab"
+    },
+    {
+      "id": "vow-and-return",
+      "title": "Ruth's vow and return with Naomi",
+      "label": "The return",
+      "reference": "Ruth 1:6-22",
+      "sceneId": "ruths-vow"
+    },
+    {
+      "id": "gleaning",
+      "title": "Ruth gleans in Boaz's field",
+      "label": "Gleaning",
+      "reference": "Ruth 2:1-23",
+      "sceneId": "ruth-gleans"
+    },
+    {
+      "id": "threshing-floor",
+      "title": "The threshing floor",
+      "label": "Threshing floor",
+      "reference": "Ruth 3:1-18",
+      "sceneId": "at-the-threshing-floor"
+    },
+    {
+      "id": "town-gate",
+      "title": "Boaz at the town gate",
+      "label": "The town gate",
+      "reference": "Ruth 4:1-12",
+      "sceneId": "at-the-town-gate"
+    },
+    {
+      "id": "redemption",
+      "title": "The redemption and marriage",
+      "label": "Redemption",
+      "reference": "Ruth 4:9-13",
+      "sceneId": "at-the-town-gate"
+    },
+    {
+      "id": "obed",
+      "title": "Obed is born, with the line to David",
+      "label": "Obed is born",
+      "reference": "Ruth 4:13-22",
+      "sceneId": "obed-is-born"
+    }
+  ],
   "mapId": "ruth-region",
   "overviewRouteIds": [
     "ruth-moab-to-bethlehem"
@@ -62,7 +128,7 @@
     {
       "id": "ruth-timeline",
       "kind": "timeline",
-      "title": "Ruth's Time",
+      "title": "Ruth's timeline",
       "blurb": "Ruth is set in the days when the judges ruled, before Israel had a king. Dates are approximate."
     }
   ],

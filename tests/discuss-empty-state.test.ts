@@ -7,7 +7,7 @@ import { getBookIndex, listBookSlugs } from "@/lib/books";
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
-describe("Notes tab empty state when a book has no discussion prompts", () => {
+describe("Go Deeper empty state when a book has no discussion prompts", () => {
   it("uses one swappable helper for the coming-soon sentence", () => {
     expect(discussionPromptsEmptyMessage("Deuteronomy")).toBe(
       "Discussion prompts for Deuteronomy are coming soon.",
@@ -24,13 +24,13 @@ describe("Notes tab empty state when a book has no discussion prompts", () => {
     expect(discuss).toContain("discussionPromptsEmptyMessage");
   });
 
-  it("skips the Talk about it accordion and Show prompts button when there are no prompts", () => {
+  it("skips the Go Deeper accordion and Show prompts button when there are no prompts", () => {
     const extras = src("src/components/book/OverviewExtras.tsx");
     const discuss = src("src/components/book/DiscussionPrompts.tsx");
     // Books with prompts still get the existing accordion and heading.
-    expect(extras).toContain("<strong>Talk about it</strong>");
+    expect(extras).toContain("<strong>Go Deeper</strong>");
     expect(extras).toContain("Tap to open");
-    expect(discuss).toContain("Talk about it");
+    expect(discuss).toContain("Go Deeper");
     expect(discuss).toContain("Show prompts");
     // The empty path is a non-expandable note, not a details accordion or toggle.
     expect(extras).toContain("overview-notes-empty");
@@ -44,7 +44,7 @@ describe("Notes tab empty state when a book has no discussion prompts", () => {
     expect(emptyFn).not.toContain("<details");
   });
 
-  it("keeps id hub-discuss so the Notes nav still works on books with and without prompts", () => {
+  it("keeps id hub-discuss so the Go Deeper nav still works on books with and without prompts", () => {
     const extras = src("src/components/book/OverviewExtras.tsx");
     const discuss = src("src/components/book/DiscussionPrompts.tsx");
     expect(extras).toMatch(/details id="hub-discuss"/);

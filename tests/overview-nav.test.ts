@@ -22,7 +22,7 @@ describe("overview mode and sticky navigation", () => {
     expect(nav).toContain("Scenes");
     expect(nav).toContain("Cards");
     expect(nav).toContain("Map");
-    expect(nav).toContain("Notes");
+    expect(nav).toContain("Go Deeper");
     expect(nav).toMatch(/hub-bottom-tabs/);
     expect(nav).toMatch(/jumpToHubSection/);
     expect(nav).toMatch(/prefers-reduced-motion/);

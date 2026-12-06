@@ -7,7 +7,7 @@ export const HUB_SECTIONS = [
   { id: "story-grid", label: "Scenes" },
   { id: "hub-cast", label: "Cards" },
   { id: "hub-map", label: "Map" },
-  { id: "hub-discuss", label: "Notes" },
+  { id: "hub-discuss", label: "Go Deeper" },
 ] as const;
 
 export type HubViewMode = "overview" | "full";

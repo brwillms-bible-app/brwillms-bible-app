@@ -146,7 +146,7 @@ export function OverviewExtras({
         <details id="hub-discuss" className="overview-accordion" data-testid="overview-tile-notes">
           <summary>
             <span className="overview-tile-head">
-              <strong>Talk about it</strong>
+              <strong>Go Deeper</strong>
               <span className="muted"> Tap to open</span>
             </span>
           </summary>

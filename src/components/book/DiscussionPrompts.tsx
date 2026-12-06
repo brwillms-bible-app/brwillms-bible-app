@@ -24,7 +24,7 @@ function DiscussionPromptsEmpty({
       id={embedded ? undefined : "hub-discuss"}
       className="hub-section hub-discuss discuss-empty"
       aria-labelledby={hasObjectives ? "hub-discuss-heading" : undefined}
-      aria-label={hasObjectives ? undefined : `Notes for ${bookName}`}
+      aria-label={hasObjectives ? undefined : `Go Deeper for ${bookName}`}
       data-testid="discuss-empty"
     >
       {hasObjectives ? (
@@ -103,7 +103,7 @@ function DiscussionPromptsList({
   return (
     <section id={embedded ? undefined : "hub-discuss"} className="hub-section hub-discuss" aria-labelledby="hub-discuss-heading">
       <div className="discuss-head">
-        <h2 id="hub-discuss-heading">Talk about it</h2>
+        <h2 id="hub-discuss-heading">Go Deeper</h2>
         {!embedded && (
           <button
             type="button"

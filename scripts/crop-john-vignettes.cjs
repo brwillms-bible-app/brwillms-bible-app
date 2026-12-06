@@ -3,8 +3,8 @@ const sharp = require('sharp');
 const M = {
   'char-john-baptist': ['the-lamb-of-god', 0.76],
   'char-andrew': ['come-and-see', 0.06],
-  'char-peter': ['come-and-see', 0.52],
-  // char-nathanael: standalone painting (art-sweep redo), not a crop
+  // char-peter: standalone painting (2026-12-05 distinct fisherman portrait), not a crop
+  // char-nathanael: standalone painting (2026-12-05 distinct fig-tree portrait), not a crop
   'char-mary': ['water-into-wine', 0.93],
   'char-nicodemus': ['nicodemus-at-night', 0.27],
   'char-samaritan-woman': ['the-woman-at-the-well', 0.76],

@@ -514,3 +514,16 @@ A new 3:4 portrait was generated with `GenerateImage` in the Emmaus house style 
 | File | Person | References passed to `GenerateImage` | Notes |
 | --- | --- | --- | --- |
 | `vignettes/numbers/char-caleb.jpg` | Caleb | `exodus/char-joshua.jpg`, `exodus/char-moses.jpg`, `numbers/char-hobab.jpg` | Replaced the faded caravan still with a formal character sheet. No thumbnail or WebP variant existed. |
+
+## Distinct Simon Peter and Nathanael portraits (2026-12-05, evening CT, preview only)
+
+Barry asked that Simon Peter and Nathanael be clearly separate characters with distinct faces. The production Simon Peter card (`vignettes/char-peter.jpg`) was a 5:7 crop of `john-come-and-see.jpg` (focus 0.52) that showed a youth and a bearded adult beside a fig tree, so the named disciple was unclear. The production Nathanael card had been generated from a crop of that same bearded adult (`ref-maybe-nathanael.jpg`). The two files were not identical and the paths were not swapped, but they shared one face.
+
+New standalone 5:7 card fronts (857×1200 JPEG) were made with `GenerateImage` in the Emmaus film-still style (parchment, teal, sage, rust, gold). The only style reference passed was the earlier fig-tree-only Nathanael crop, which contains no people. The Come and See painting and `ref-maybe-nathanael.jpg` were not used as face references. Candidates were cropped from 3:4 paintings to 5:7. Barry approved these two files on 2026-12-05. Nothing in this pass went to production.
+
+| File | Person | References passed to `GenerateImage` | Notes |
+| --- | --- | --- | --- |
+| `vignettes/char-peter.jpg` | Simon Peter | Style only: the fig-tree-only Nathanael crop (no people in the frame). Not the Come and See painting. | New single-figure portrait. A sturdy, sun-weathered Galilean fisherman of about 35 with a broad square face, thick dark curls, and a full short beard, standing in the shallows of the Sea of Galilee with a hemp net and a period fishing boat. `FRONT_STILLS` focus is `50% 16%` so his hair and the boat stay in the card window. Removed from `scripts/crop-john-vignettes.cjs` so a re-run cannot overwrite it. |
+| `vignettes/char-nathanael.jpg` | Nathanael | Style only: the fig-tree-only Nathanael crop (no people in the frame). Not `ref-maybe-nathanael.jpg` and not the Come and See painting. | New single-figure portrait, visibly different from Simon Peter: a lean man of about 24 with a narrow face, short light-brown hair, and only a wisp of beard, seated under a fig tree with a scroll (John 1:48). `FRONT_STILLS` focus is `50% 28%` so the tree, face, and scroll stay in the card window. Already a standalone file; the crop-script comment was updated. |
+
+An earlier sitting-under-the-fig-tree Nathanael from the 2026-11-21 art-sweep redo was visually distinct but had been replaced by the Come-and-See-locked portrait. The approved 2026-12-05 Nathanael is a new painting, not that earlier file.

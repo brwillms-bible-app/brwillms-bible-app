@@ -139,8 +139,8 @@ const FRONT_STILLS: Record<string, { src: string; objectPosition: string }> = {
   // John (char-jesus uses the portrait field)
   "char-john-baptist": { src: "/art/vignettes/char-john-baptist.jpg", objectPosition: "50% 40%" },
   "char-andrew": { src: "/art/vignettes/char-andrew.jpg", objectPosition: "50% 24%" },
-  "char-peter": { src: "/art/vignettes/char-peter.jpg", objectPosition: "50% 40%" },
-  "char-nathanael": { src: "/art/vignettes/char-nathanael.jpg", objectPosition: "50% 23%" },
+  "char-peter": { src: "/art/vignettes/char-peter.jpg", objectPosition: "50% 16%" },
+  "char-nathanael": { src: "/art/vignettes/char-nathanael.jpg", objectPosition: "50% 28%" },
   "char-mary": { src: "/art/vignettes/char-mary.jpg", objectPosition: "50% 40%" },
   "char-nicodemus": { src: "/art/vignettes/char-nicodemus.jpg", objectPosition: "50% 39%" },
   "char-samaritan-woman": { src: "/art/vignettes/char-samaritan-woman.jpg", objectPosition: "50% 40%" },

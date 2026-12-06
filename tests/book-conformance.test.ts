@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { getRawBookIndex, type BookIndex } from "@/lib/books";
+import { getRawBookIndex, timelinePeriods, type BookIndex } from "@/lib/books";
 import { maps, routes } from "@/lib/content";
 import { cardFrontVisual, cardsForBook, collectionSectionForCard, groupCardsByBook } from "@/lib/cards";
-import { OT_REGISTRY } from "@/lib/otRegistry";
+import { OT_REGISTRY, OT_REGISTRY_ALL } from "@/lib/otRegistry";
 import { bundledBookBySlug, versesForPassageLabel } from "@/lib/scripture/bsbGenesis";
 import { DIVINE_SPEAKERS } from "@/lib/scenes/narrationScripts";
 import { findBook } from "@/lib/bible/books";
@@ -198,5 +198,66 @@ describe("per-book hub conformance", () => {
       .sort((a, b) => a - b)
       .map((ch) => meta!.counts[ch]);
     expect(table!.chapterVerses, book.slug).toEqual(list);
+  });
+
+  // Book timeline standard (docs/book-template-timeline.md). The "See the timeline" link is generic UI;
+  // these fields are what it reads, so every enabled book (and every future one) must carry them.
+  describe("book timeline fields", () => {
+    const periodIds = new Set(timelinePeriods.map((p) => p.id));
+    const withScenes = books.filter((b) => b.scenes.length > 0);
+
+    it("covers every enabled book that has scenes (Luke has none yet and is exempt)", () => {
+      expect(books.filter((b) => b.scenes.length === 0).map((b) => b.slug)).toEqual(["luke"]);
+      expect(withScenes.length).toBeGreaterThan(0);
+    });
+
+    it.each(withScenes.map((b) => [b.slug, b] as const))("%s has timelineIds that resolve to periods.json", (_slug, book) => {
+      expect(Array.isArray(book.timelineIds) && book.timelineIds.length > 0, `${book.slug} needs timelineIds`).toBe(true);
+      for (const id of book.timelineIds) expect(periodIds.has(id), `${book.slug} timelineId ${id}`).toBe(true);
+    });
+
+    it.each(withScenes.map((b) => [b.slug, b] as const))("%s scenes all carry order and a matching timelineId, and no dates", (_slug, book) => {
+      const orders = new Set<number>();
+      for (const scene of book.scenes) {
+        expect(Number.isInteger(scene.order) && scene.order > 0, `${book.slug} ${scene.id} order`).toBe(true);
+        expect(orders.has(scene.order), `${book.slug} ${scene.id} duplicate order ${scene.order}`).toBe(false);
+        orders.add(scene.order);
+        expect(book.timelineIds, `${book.slug} ${scene.id} timelineId ${scene.timelineId}`).toContain(scene.timelineId);
+        expect(scene.title && scene.reference && scene.era && scene.status, `${book.slug} ${scene.id} fields`).toBeTruthy();
+        expect(scene as unknown as Record<string, unknown>, `${book.slug} ${scene.id} must not invent dates`).not.toHaveProperty("year");
+        expect(scene as unknown as Record<string, unknown>).not.toHaveProperty("date");
+      }
+    });
+
+    it("holds for registered books that are not enabled yet too (Numbers, Judges, Samuel, Kings): ready when switched on", () => {
+      const ids = new Set(timelinePeriods.map((p) => p.id));
+      for (const entry of OT_REGISTRY_ALL) {
+        const idx = entry.index as { slug: string; timelineIds?: string[]; scenes?: { id: string; order?: number; timelineId?: string }[] };
+        if (!idx.scenes?.length) continue;
+        expect(idx.timelineIds?.length, `${idx.slug} timelineIds`).toBeGreaterThan(0);
+        for (const id of idx.timelineIds!) expect(ids.has(id), `${idx.slug} ${id}`).toBe(true);
+        for (const scene of idx.scenes) {
+          expect(typeof scene.order, `${idx.slug} ${scene.id} order`).toBe("number");
+          expect(idx.timelineIds, `${idx.slug} ${scene.id}`).toContain(scene.timelineId);
+        }
+      }
+    });
+
+    it("renders the Map-section link generically (no per-book code) and hides it with no scenes", () => {
+      const map = src("src/components/book/JourneyOverviewMap.tsx");
+      expect(map).toContain('data-testid="book-timeline-link"');
+      expect(map).toContain("hasBookTimeline(scenes)");
+      expect(map).not.toMatch(/deuteronomy|ruth|genesis|joshua/i);
+      const lib = src("src/lib/bookTimeline.ts");
+      expect(lib).not.toMatch(/["'](deuteronomy|ruth|genesis|joshua|judges)["']/);
+    });
+
+    it("scaffold-book.py writes timelineIds and a default Media timeline item", () => {
+      const py = src("scripts/books/scaffold-book.py");
+      expect(py).toContain('"timelineIds": timeline_ids');
+      expect(py).toContain('"kind": "timeline"');
+      expect(py).toContain('"timelineId": timeline');
+      expect(py).toContain("periods.json");
+    });
   });
 });

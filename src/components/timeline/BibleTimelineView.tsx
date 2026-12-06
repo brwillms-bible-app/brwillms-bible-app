@@ -2,14 +2,30 @@ import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
 import { bibleTimeline } from "@/lib/bibleTimeline";
 import { SectionHeader } from "@/components/SectionHeader";
+import { BookTimelineView } from "@/components/timeline/BookTimelineView";
+import { bookTimelineHref, type BookTimeline } from "@/lib/bookTimeline";
 
+/**
+ * The whole-Bible timeline (every era from periods.json). Two optional book hooks:
+ *  - `book` filters it down to one book's events in story order (the book-scoped timeline);
+ *  - `hereSlug` keeps the full view but expands that book and marks it "You are here" (the zoom-out).
+ */
 export function BibleTimelineView({
   variant = "standalone",
+  book,
+  hereSlug,
+  hereLabel,
 }: {
   variant?: "standalone" | "embedded";
+  book?: BookTimeline;
+  hereSlug?: string;
+  /** Back-button label for the zoom-out (the book timeline's heading). */
+  hereLabel?: string;
 }) {
+  if (book) return <BookTimelineView timeline={book} />;
   const eras = bibleTimeline();
   const embedded = variant === "embedded";
+  let anchored = false;
   return (
     <div
       className={`bible-timeline-page${embedded ? " is-embedded" : ""}`}
@@ -26,7 +42,11 @@ export function BibleTimelineView({
         </>
       ) : (
         <>
-          <BackButton href="/" label="Home" />
+          {hereSlug ? (
+            <BackButton href={bookTimelineHref(hereSlug)} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" />
+          ) : (
+            <BackButton href="/" label="Home" />
+          )}
           <SectionHeader title="The whole Bible, in order">
             <p className="muted">
               From creation to the early church. Eras are in story order; dates are approximate and left out on purpose.
@@ -49,11 +69,22 @@ export function BibleTimelineView({
               {books.length === 0 ? (
                 <p className="fineprint">Scenes for this era are coming.</p>
               ) : (
-                books.map((book) => (
-                  <details key={book.slug} className="bible-era-book" data-testid={`era-book-${period.id}-${book.slug}`}>
+                books.map((book) => {
+                  const isHere = book.slug === hereSlug;
+                  const hereAnchor = isHere && !anchored;
+                  if (hereAnchor) anchored = true;
+                  // Books start collapsed; only the zoom-out opens the reader's own book.
+                  const openProps = isHere ? { open: true } : {};
+                  return (
+                  <details key={book.slug} className="bible-era-book" id={hereAnchor ? "you-are-here" : undefined} data-here={isHere ? "true" : undefined} {...openProps} data-testid={`era-book-${period.id}-${book.slug}`}>
                     <summary className="bible-era-book-summary">
                       <span className="bible-era-book-label">
                         <strong>{book.name}</strong> <span className="muted">· {book.scenes.length} scene{book.scenes.length === 1 ? "" : "s"}</span>
+                        {isHere ? (
+                          <span className="bible-era-here-row">
+                            <span className="bible-era-here" data-testid="timeline-you-are-here">You are here</span>
+                          </span>
+                        ) : null}
                       </span>
                       <span className="bible-era-book-chevron" aria-hidden="true">›</span>
                     </summary>
@@ -77,7 +108,8 @@ export function BibleTimelineView({
                       Open {book.name}
                     </Link>
                   </details>
-                ))
+                  );
+                })
               )}
             </div>
           </li>

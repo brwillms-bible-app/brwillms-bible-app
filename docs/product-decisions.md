@@ -53,3 +53,7 @@ Barry confirmed the spec above on the call and asked for it to be built for ever
 Unlock scenes: Genesis, Day One: Light Shines. Exodus, The Burning Bush. Leviticus, Called from the Tent. Ruth, To Moab. John, The Word Became Flesh.
 
 Existing counts were not trimmed to two per book; see the table above. Ruth is below two (1).
+
+## Book timeline link: standard for every book (Dec 6, 2026)
+
+Barry approved a book-scoped timeline as part of the standard book template. Every book with built scenes gets a "See the timeline" link in its Map section. It opens `/timeline?book=<slug>`: that book's events in story order under its era, with a "See the whole story" zoom-out to the full timeline (the book marked "You are here"). Books that are not built yet (Judges, 1 and 2 Samuel, 1 Kings, and later) get it from their data alone. No dates are shown. Details and the checklist for new books: `docs/book-template-timeline.md`.

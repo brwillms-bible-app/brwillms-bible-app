@@ -8,7 +8,7 @@ import { SceneGrid } from "./SceneGrid";
 import { CastList } from "./CastList";
 import { JourneyOverviewMap } from "./JourneyOverviewMap";
 import { DiscussionPrompts } from "./DiscussionPrompts";
-import { HubStickyNav, type HubViewMode } from "./HubStickyNav";
+import { HUB_SECTIONS, HubStickyNav, jumpToHubSection, type HubViewMode } from "./HubStickyNav";
 import { OverviewExtras } from "./OverviewExtras";
 import { ContinueCard } from "@/components/ContinueCard";
 import { SceneProgressBar } from "@/components/SceneProgressBar";
@@ -38,6 +38,21 @@ export function BookHubClient({
   useEffect(() => {
     document.querySelector(".book-hub")?.setAttribute("data-hub-mode", mode);
   }, [mode]);
+
+  // Coming back from the book timeline lands on /book/<slug>#hub-map: open that section (it is a closed
+  // accordion in Overview) instead of leaving the reader at the top of the page.
+  useEffect(() => {
+    const open = () => {
+      const id = window.location.hash.replace(/^#/, "");
+      if (HUB_SECTIONS.some((s) => s.id === id)) jumpToHubSection(id, { instant: true });
+    };
+    const t = window.setTimeout(open, 0);
+    window.addEventListener("hashchange", open);
+    return () => {
+      window.clearTimeout(t);
+      window.removeEventListener("hashchange", open);
+    };
+  }, []);
 
 
   const routesWithScenes = routes.map((r) => ({

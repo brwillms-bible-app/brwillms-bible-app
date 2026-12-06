@@ -28,7 +28,7 @@ function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimel
 }
 
 /**
- * One book's timeline: the heading "<Book>'s timeline", the compact event card, the zoom-out, and the books
+ * One book's timeline: the generated heading, the compact event card, the zoom-out, and the books
  * on either side. Reached from the Map section's "See the timeline" link. No dates anywhere.
  */
 export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {

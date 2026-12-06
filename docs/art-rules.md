@@ -25,3 +25,14 @@ Standing rules for all scene paintings, cards and portraits in the app. These ru
 - Joshua Commissioned and The Ten Words Retold (both the scene and its card) still fail accuracy.
 - The Moses and Joshua cast cards reuse the Exodus portraits. That reuse is allowed, but each card back still needs the same-person reference, which hasn't been added yet.
 - Joshua has accuracy failures only, so the reuse rule doesn't affect it.
+
+## Research age and appearance first (added Dec 6, 2026)
+
+Before painting or repainting any character portrait, research what the biblical text says or implies about that character's age and appearance:
+
+- Look for direct descriptions, such as "young woman" (na'arah), "old and advanced in years," or "ruddy, with beautiful eyes."
+- Look for indirect clues: life stage (married, widowed, children or grandchildren), years elapsed in the story, how other people address them, and stated ages or lifespans.
+- Check notable Jewish and Christian tradition and mainstream scholarly estimates, and label tradition as tradition.
+- Note any role-based or regional clues to clothing and appearance.
+
+Record a short age-and-appearance note in the character's art brief, with the BSB references. The portrait must match it. Apply this rule to all new character art and to every repaint, and flag existing portraits that conflict with the text for review. Example: Ruth is a young widow of about 25 (Ruth 1:4, 2:5-6, 3:10, 4:13), not a teen. Naomi is a generation older (Ruth 1:12).

@@ -1,0 +1,27 @@
+# Emmaus art rules
+
+Standing rules for all scene paintings, cards and portraits in the app. These rules apply to new art and to art sweeps.
+
+## Core rules
+- God is shown only as light, cloud, fire or a voice. Satan is shown only as a serpent.
+- Use the app palette: parchment, teal, sage, rust and gold.
+- Each scene gets its own distinct picture. One painting must not stand in for two different scenes or cards.
+- Each scene gets a unique background. Different scenes must not share one setting.
+- Poses are active.
+- The number of people shown matches the passage, and details follow the BSB text. Hard passages are not softened or left out.
+- Maps show 2 or 3 labels.
+
+## Reusing characters and miracles (added Dec 6, 2026; corrected the same day)
+- **Characters and miracles may be reused.** If the same person, or the same miracle, appears in another book from around the same time period, the existing art may be reused instead of painted again. Examples are Moses and Joshua across Exodus, Numbers and Deuteronomy.
+- **The card back must say so.** In every book where reused character or miracle art appears, the back of the card must say it is the same person or miracle, so the reader knows they have seen it before.
+- **Scene paintings are never reused.** Every scene painting must be unique, with no duplicates or near-duplicates, whether in the same book or another one. A scene's own moment, promise and place cards may not simply re-crop that scene's painting.
+- Characters from a different era are not covered by this allowance.
+
+### Effect on the Dec 6, 2026 art sweep (Deuteronomy and Joshua)
+- The Deuteronomy failure count stays at 40 images. Every Deuteronomy duplicate is a scene painting, not a character portrait or a miracle.
+- One Place of Worship (Deut 12) is a near-copy of the Genesis 12 painting Abram's Big Journey. It still needs a new painting.
+- The scene paintings reused on other scenes and on their own cards all still need distinct pictures.
+- The five scenes on one hillside background still need their own settings.
+- Joshua Commissioned and The Ten Words Retold (both the scene and its card) still fail accuracy.
+- The Moses and Joshua cast cards reuse the Exodus portraits. That reuse is allowed, but each card back still needs the same-person reference, which hasn't been added yet.
+- Joshua has accuracy failures only, so the reuse rule doesn't affect it.

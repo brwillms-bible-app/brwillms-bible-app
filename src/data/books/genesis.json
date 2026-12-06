@@ -10,6 +10,44 @@
     "patriarchs",
     "egypt-sojourn"
   ],
+  "timelinePhrase": "from creation to Joseph",
+  "timelineSections": [
+    {
+      "id": "creation",
+      "label": "Creation",
+      "fromSceneId": "creation-light"
+    },
+    {
+      "id": "fall",
+      "label": "The Fall",
+      "fromSceneId": "the-fall"
+    },
+    {
+      "id": "flood",
+      "label": "The Flood",
+      "fromSceneId": "building-the-ark"
+    },
+    {
+      "id": "babel",
+      "label": "Babel",
+      "fromSceneId": "table-of-nations"
+    },
+    {
+      "id": "abraham",
+      "label": "Abraham",
+      "fromSceneId": "ur-to-haran"
+    },
+    {
+      "id": "isaac-jacob",
+      "label": "Isaac and Jacob",
+      "fromSceneId": "rebekah-at-the-well"
+    },
+    {
+      "id": "joseph",
+      "label": "Joseph in Egypt",
+      "fromSceneId": "joseph-to-egypt"
+    }
+  ],
   "mapId": "ancient-near-east",
   "overviewRouteIds": [
     "ur-to-haran",
@@ -84,7 +122,7 @@
     {
       "id": "genesis-timeline",
       "kind": "timeline",
-      "title": "Genesis Timeline",
+      "title": "Genesis's timeline",
       "blurb": "The eras of Genesis, from creation to Joseph in Egypt. Dates are approximate."
     }
   ],

@@ -9,6 +9,39 @@
   "timelineIds": [
     "exodus"
   ],
+  "timelinePhrase": "at Sinai",
+  "timelineSections": [
+    {
+      "id": "offerings",
+      "label": "Offerings",
+      "fromSceneId": "called-from-the-tent"
+    },
+    {
+      "id": "priests",
+      "label": "Priests",
+      "fromSceneId": "aaron-is-consecrated"
+    },
+    {
+      "id": "clean",
+      "label": "Clean and unclean",
+      "fromSceneId": "clean-and-unclean"
+    },
+    {
+      "id": "atonement",
+      "label": "Atonement",
+      "fromSceneId": "the-day-of-atonement"
+    },
+    {
+      "id": "holy",
+      "label": "Holy living",
+      "fromSceneId": "be-holy"
+    },
+    {
+      "id": "feasts",
+      "label": "Feasts and Jubilee",
+      "fromSceneId": "the-appointed-feasts"
+    }
+  ],
   "mapId": "leviticus-region",
   "overviewRouteIds": [
     "leviticus-the-scapegoat"
@@ -70,7 +103,7 @@
     {
       "id": "leviticus-timeline",
       "kind": "timeline",
-      "title": "At Sinai",
+      "title": "Leviticus's timeline",
       "blurb": "Leviticus is set while Israel is still camped at Mount Sinai after the exodus. Dates are approximate."
     }
   ],

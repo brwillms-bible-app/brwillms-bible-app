@@ -2,6 +2,17 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { getRawBookIndex, timelinePeriods, type BookIndex } from "@/lib/books";
+import {
+  TIMELINE_DOT_LIMIT,
+  TIMELINE_SECTION_MAX,
+  TIMELINE_SECTION_MIN,
+  buildBookTimeline,
+  bookTimeline,
+  hasBookTimeline,
+  parseReference,
+  timelineHeading,
+  type TimelineSource,
+} from "@/lib/bookTimeline";
 import { maps, routes } from "@/lib/content";
 import { cardFrontVisual, cardsForBook, collectionSectionForCard, groupCardsByBook } from "@/lib/cards";
 import { OT_REGISTRY, OT_REGISTRY_ALL } from "@/lib/otRegistry";
@@ -200,23 +211,25 @@ describe("per-book hub conformance", () => {
     expect(table!.chapterVerses, book.slug).toEqual(list);
   });
 
-  // Book timeline standard (docs/book-template-timeline.md). The "See the timeline" link is generic UI;
-  // these fields are what it reads, so every enabled book (and every future one) must carry them.
-  describe("book timeline fields", () => {
+  // Book timeline standard (docs/book-template-timeline.md). Every book gets the same compact card, built from
+  // its index data, and the heading is always "<Book>'s timeline". These tests fail if any book lacks a valid one.
+  describe("book timeline card", () => {
     const periodIds = new Set(timelinePeriods.map((p) => p.id));
-    const withScenes = books.filter((b) => b.scenes.length > 0);
+    type Source = TimelineSource;
+    const enabledSources: Source[] = books.map((b) => b as Source);
+    const registered: Source[] = OT_REGISTRY_ALL.map((e) => e.index as unknown as Source);
+    const everyBook: Source[] = [...enabledSources, ...registered.filter((r) => !enabledSources.some((b) => b.slug === r.slug))];
+    const named = (list: Source[]) => list.map((b) => [b.slug, b] as const);
 
-    it("covers every enabled book that has scenes (Luke has none yet and is exempt)", () => {
-      expect(books.filter((b) => b.scenes.length === 0).map((b) => b.slug)).toEqual(["luke"]);
-      expect(withScenes.length).toBeGreaterThan(0);
+    it("covers the enabled books and every registered book (Numbers, Judges, Samuel, Kings are ready when switched on)", () => {
+      expect(everyBook.map((b) => b.slug)).toEqual(
+        expect.arrayContaining(["genesis", "john", "luke", "exodus", "leviticus", "deuteronomy", "joshua", "ruth", "numbers", "judges", "1-samuel", "2-samuel", "1-kings"]),
+      );
     });
 
-    it.each(withScenes.map((b) => [b.slug, b] as const))("%s has timelineIds that resolve to periods.json", (_slug, book) => {
+    it.each(named(everyBook))("%s has timelineIds that resolve to periods.json, and scenes with order and a matching timelineId", (_slug, book) => {
       expect(Array.isArray(book.timelineIds) && book.timelineIds.length > 0, `${book.slug} needs timelineIds`).toBe(true);
       for (const id of book.timelineIds) expect(periodIds.has(id), `${book.slug} timelineId ${id}`).toBe(true);
-    });
-
-    it.each(withScenes.map((b) => [b.slug, b] as const))("%s scenes all carry order and a matching timelineId, and no dates", (_slug, book) => {
       const orders = new Set<number>();
       for (const scene of book.scenes) {
         expect(Number.isInteger(scene.order) && scene.order > 0, `${book.slug} ${scene.id} order`).toBe(true);
@@ -229,18 +242,81 @@ describe("per-book hub conformance", () => {
       }
     });
 
-    it("holds for registered books that are not enabled yet too (Numbers, Judges, Samuel, Kings): ready when switched on", () => {
-      const ids = new Set(timelinePeriods.map((p) => p.id));
-      for (const entry of OT_REGISTRY_ALL) {
-        const idx = entry.index as { slug: string; timelineIds?: string[]; scenes?: { id: string; order?: number; timelineId?: string }[] };
-        if (!idx.scenes?.length) continue;
-        expect(idx.timelineIds?.length, `${idx.slug} timelineIds`).toBeGreaterThan(0);
-        for (const id of idx.timelineIds!) expect(ids.has(id), `${idx.slug} ${id}`).toBe(true);
-        for (const scene of idx.scenes) {
-          expect(typeof scene.order, `${idx.slug} ${scene.id} order`).toBe("number");
-          expect(idx.timelineIds, `${idx.slug} ${scene.id}`).toContain(scene.timelineId);
+    it.each(named(everyBook))("%s timeline heading is generated as \"<Book>'s timeline\" and never hand-written", (_slug, book) => {
+      expect(bookTimeline(book.slug)?.heading ?? buildBookTimeline(book).heading).toBe(`${book.name}'s timeline`);
+      expect(buildBookTimeline(book).heading).toBe(timelineHeading(book.name));
+      for (const item of (book.media ?? []).filter((m) => m.kind === "timeline")) {
+        expect(item.title, `${book.slug} media timeline title must be exactly the generated heading`).toBe(`${book.name}'s timeline`);
+      }
+    });
+
+    it.each(named(everyBook))("%s has a valid timeline card (never empty, era phrase is not the era label)", (_slug, book) => {
+      const t = buildBookTimeline(book);
+      expect(t.phrase.length, `${book.slug} needs a timelinePhrase or an era phrase`).toBeGreaterThan(0);
+      expect(t.phrase.length, `${book.slug} phrase must stay short for the 96px card`).toBeLessThanOrEqual(32);
+      for (const p of timelinePeriods) expect(t.phrase.toLowerCase(), `${book.slug} phrase must not be the era label`).not.toBe(p.label.toLowerCase());
+      expect(t.events.length, `${book.slug} must render at least one dot`).toBeGreaterThan(0);
+      for (const e of t.events) {
+        expect(e.id && e.title && e.label, `${book.slug} event fields`).toBeTruthy();
+        expect(e.label.length, `${book.slug} ${e.id} dot label`).toBeLessThanOrEqual(60);
+      }
+      if (t.mode === "era") {
+        expect(book.scenes.filter((s) => s.status === "built").length).toBe(0);
+        expect(t.events.length).toBeLessThanOrEqual(3);
+        expect(t.eventCount).toBe(0);
+        return;
+      }
+      for (const e of t.events) expect(parseReference(e.reference), `${book.slug} ${e.id} needs a BSB reference like "Book 1:1-5"`).not.toBeNull();
+      expect(t.eventCount).toBe(t.events.length);
+      if (t.mode === "events") {
+        expect(t.events.length, `${book.slug} has more than ${TIMELINE_DOT_LIMIT} events; it needs sections`).toBeLessThanOrEqual(TIMELINE_DOT_LIMIT);
+      } else {
+        expect(t.events.length).toBeGreaterThan(TIMELINE_DOT_LIMIT);
+        const secs = t.sections!;
+        expect(secs.length, `${book.slug} sections`).toBeGreaterThanOrEqual(TIMELINE_SECTION_MIN);
+        expect(secs.length, `${book.slug} sections`).toBeLessThanOrEqual(TIMELINE_SECTION_MAX);
+        expect(secs.flatMap((x) => x.events.map((e) => e.id)), `${book.slug} sections cover every event once, in order`).toEqual(t.events.map((e) => e.id));
+        for (const sec of secs) {
+          expect(sec.label.length, `${book.slug} ${sec.id}`).toBeGreaterThan(0);
+          expect(sec.events.length, `${book.slug} ${sec.id}`).toBeGreaterThan(0);
         }
       }
+    });
+
+    it.each(named(everyBook))("%s timelineEvents and timelineSections are well formed", (_slug, book) => {
+      const ids = new Set(book.scenes.map((s) => s.id));
+      const events = book.timelineEvents ?? [];
+      if (events.length) {
+        expect(events.length, `${book.slug} timelineEvents`).toBeLessThanOrEqual(TIMELINE_DOT_LIMIT);
+        expect(new Set(events.map((e) => e.id)).size).toBe(events.length);
+        for (const e of events) {
+          expect(parseReference(e.reference), `${book.slug} ${e.id} reference`).not.toBeNull();
+          if (e.sceneId) expect(ids.has(e.sceneId), `${book.slug} ${e.id} sceneId ${e.sceneId}`).toBe(true);
+        }
+      }
+      const secs = book.timelineSections ?? [];
+      if (secs.length) {
+        expect(secs.length).toBeGreaterThanOrEqual(TIMELINE_SECTION_MIN);
+        expect(secs.length).toBeLessThanOrEqual(TIMELINE_SECTION_MAX);
+        const t = buildBookTimeline(book);
+        expect(t.sections?.map((x) => x.id), `${book.slug} timelineSections must start at the first scene and follow scene order`).toEqual(secs.map((x) => x.id));
+      }
+    });
+
+    it("long enabled books hand-name their sections (no automatic 'Chapters 3-6' labels in the shipped books)", () => {
+      for (const book of enabledSources) {
+        const built = book.scenes.filter((s) => s.status === "built").length;
+        if ((book.timelineEvents?.length ?? 0) === 0 && built > TIMELINE_DOT_LIMIT) {
+          expect(book.timelineSections?.length, `${book.slug} has ${built} scenes and needs timelineSections`).toBeGreaterThanOrEqual(TIMELINE_SECTION_MIN);
+        }
+      }
+    });
+
+    it("Luke has no scenes yet: its card is one era dot and the Map-section link stays hidden", () => {
+      const luke = enabledSources.find((b) => b.slug === "luke")!;
+      expect(luke.scenes.length).toBe(0);
+      expect(buildBookTimeline(luke).mode).toBe("era");
+      expect(hasBookTimeline(luke.scenes)).toBe(false);
     });
 
     it("renders the Map-section link generically (no per-book code) and hides it with no scenes", () => {
@@ -248,16 +324,21 @@ describe("per-book hub conformance", () => {
       expect(map).toContain('data-testid="book-timeline-link"');
       expect(map).toContain("hasBookTimeline(scenes)");
       expect(map).not.toMatch(/deuteronomy|ruth|genesis|joshua/i);
-      const lib = src("src/lib/bookTimeline.ts");
-      expect(lib).not.toMatch(/["'](deuteronomy|ruth|genesis|joshua|judges)["']/);
+      for (const f of ["src/lib/bookTimeline.ts", "src/components/timeline/BookTimelineCard.tsx", "src/components/timeline/BookTimelineView.tsx"]) {
+        expect(src(f), `${f} must not name a book`).not.toMatch(/["'](deuteronomy|ruth|genesis|joshua|judges|john|luke)["']/);
+      }
     });
 
-    it("scaffold-book.py writes timelineIds and a default Media timeline item", () => {
+    it("scaffold-book.py writes timelineIds, the generated heading, and validates the card fields", () => {
       const py = src("scripts/books/scaffold-book.py");
       expect(py).toContain('"timelineIds": timeline_ids');
       expect(py).toContain('"kind": "timeline"');
+      expect(py).toContain("'s timeline");
+      expect(py).not.toContain("in order\"");
       expect(py).toContain('"timelineId": timeline');
       expect(py).toContain("periods.json");
+      expect(py).toContain("timelineSections");
+      expect(py).toContain("timelineEvents");
     });
   });
 });

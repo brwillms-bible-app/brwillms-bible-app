@@ -54,6 +54,6 @@ Unlock scenes: Genesis, Day One: Light Shines. Exodus, The Burning Bush. Levitic
 
 Existing counts were not trimmed to two per book; see the table above. Ruth is below two (1).
 
-## Book timeline link: standard for every book (Dec 6, 2026)
+## Book timeline link and card: standard for every book (Dec 6, 2026)
 
-Barry approved a book-scoped timeline as part of the standard book template. Every book with built scenes gets a "See the timeline" link in its Map section. It opens `/timeline?book=<slug>`: that book's events in story order under its era, with a "See the whole story" zoom-out to the full timeline (the book marked "You are here"). Books that are not built yet (Judges, 1 and 2 Samuel, 1 Kings, and later) get it from their data alone. No dates are shown. Details and the checklist for new books: `docs/book-template-timeline.md`.
+Barry approved a book-scoped timeline as part of the standard book template, then asked for a compact version. Every book with built scenes gets a "See the timeline" link in its Map section. It opens `/timeline?book=<slug>`: the heading "<Book>'s timeline" (generated, never hand-written; 's even after an s), then one 96px card. Short books show one dot per event; long books show 5 to 10 section dots that swap in their events inside the same card; a book with no data shows one era dot. "See the whole story" zooms out to the full timeline with the book marked "You are here". Books not built yet (Judges, 1 and 2 Samuel, 1 Kings, and later) get it from their data alone. No dates are shown. Details and the checklist for new books: `docs/book-template-timeline.md`.

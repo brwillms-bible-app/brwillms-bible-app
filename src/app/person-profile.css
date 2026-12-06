@@ -1,0 +1,86 @@
+/*
+ * Person profile (/person/<book>/<person>). Palette variables only, so light, dark and every book palette work.
+ */
+.person-page { display: flex; flex-direction: column; gap: 18px; max-width: 640px; width: 100%; margin: 0 auto; padding-bottom: 32px; }
+.person-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+}
+.person-portrait {
+  flex: 0 0 auto;
+  display: flex;
+  width: 112px;
+  height: 140px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid var(--hero-border);
+  background: var(--card-img-bg);
+}
+.person-portrait img { width: 100%; height: 100%; object-fit: cover; }
+.person-portrait.is-monogram { font-size: 3.4rem; }
+.person-head-text { min-width: 0; display: grid; gap: 3px; }
+.person-kicker { margin: 0; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent2); }
+.person-name {
+  margin: 0;
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-size: 1.9rem;
+  line-height: 1.12;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.person-also, .person-first { margin: 0; font-size: 0.92rem; color: var(--text-quiet, var(--muted)); }
+.person-section {
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  display: grid;
+  gap: 8px;
+}
+.person-section h2 { margin: 0; font-size: 1.1rem; color: var(--ink); }
+.person-bio { display: grid; gap: 8px; }
+.person-bio p, .person-note, .person-fine, .person-card-status { margin: 0; color: var(--ink); line-height: 1.5; }
+.person-note, .person-fine { color: var(--text-quiet, var(--muted)); font-size: 0.92rem; }
+.person-verse-text {
+  margin: 0;
+  padding: 8px 0 8px 12px;
+  border-left: 4px solid var(--accent2);
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.person-verse-ref { margin: 0; font-weight: 800; color: var(--ink); }
+.person-section .scripture-bsb-note { margin: 0; font-size: 0.8rem; color: var(--text-quiet, var(--muted)); }
+.person-scenes { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.person-scene-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 48px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+}
+a.person-scene-link:hover { background: var(--soft); }
+a.person-scene-link:focus-visible { outline: 3px solid var(--accent2); outline-offset: 1px; }
+.person-scene-title { font-weight: 800; }
+.person-scene-ref { font-size: 0.85rem; color: var(--text-quiet, var(--muted)); }
+.person-more { margin-top: 4px; }
+.person-more > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 700; color: var(--ink); }
+.person-more[open] > summary { margin-bottom: 6px; }
+.person-card-status { display: flex; align-items: flex-start; gap: 8px; min-height: 24px; }
+.person-card-status.is-earned svg { flex: 0 0 auto; margin-top: 4px; color: var(--accent2); }
+.person-card-status a { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 3px; }
+@media (max-width: 360px) {
+  .person-head { flex-direction: column; align-items: flex-start; }
+  .person-portrait { width: 100%; height: 200px; }
+}

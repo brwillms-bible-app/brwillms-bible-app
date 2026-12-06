@@ -36,6 +36,7 @@ const LANDING_FILES = [
   "src/components/book/landing/BookLanding.tsx",
   "src/components/book/landing/LandingDoors.tsx",
   "src/components/book/landing/LandingChecklist.tsx",
+  "src/components/book/landing/LandingPeople.tsx",
   "src/components/book/landing/ReadContinueButton.tsx",
   "src/components/book/landing/useLandingProgress.ts",
 ];
@@ -219,14 +220,14 @@ describe("In this book checklist", () => {
     expect(html).not.toMatch(/landing-scene-link[\s\S]*landing-progress/);
   });
 
-  it("unearned cards are teal silhouettes with full-ink names; earned cards show Earned + check", () => {
+  it("people are tappable rows with portraits or monograms; unearned non-person cards stay teal silhouettes", () => {
     const checklist = src("src/components/book/landing/LandingChecklist.tsx");
-    expect(checklist).toContain("<CardSilhouette />");
-    expect(checklist).toContain("Earned");
     expect(checklist).not.toMatch(/TradingCard|🔒/);
+    const people = src("src/components/book/landing/LandingPeople.tsx");
+    expect(people).toContain("<CardSilhouette />");
+    expect(people).toContain("In album");
     const css = src("src/app/book-landing.css");
-    expect(css).toMatch(/\.landing-card-name \{[^}]*color: var\(--ink\)/);
-    expect(css).toMatch(/\.landing-card-art \.card-silhouette[^{]*\{[^}]*color: var\(--accent2\)/);
+    expect(css).toMatch(/\.landing-other-art \.card-silhouette[^{]*\{[^}]*color: var\(--accent2\)/);
   });
 });
 

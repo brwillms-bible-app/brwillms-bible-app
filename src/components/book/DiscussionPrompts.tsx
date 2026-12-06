@@ -4,6 +4,44 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { BookSceneEntry, DiscussionPrompt } from "@/lib/books";
 
+/** Empty-state copy is pending Barry's approval. Swap only this helper. */
+export function discussionPromptsEmptyMessage(bookName: string): string {
+  return `Discussion prompts for ${bookName} are coming soon.`;
+}
+
+function DiscussionPromptsEmpty({
+  objectives,
+  bookName,
+  embedded = false,
+}: {
+  objectives: string[];
+  bookName: string;
+  embedded?: boolean;
+}) {
+  const hasObjectives = objectives.length > 0;
+  return (
+    <section
+      id={embedded ? undefined : "hub-discuss"}
+      className="hub-section hub-discuss discuss-empty"
+      aria-labelledby={hasObjectives ? "hub-discuss-heading" : undefined}
+      aria-label={hasObjectives ? undefined : `Go Deeper for ${bookName}`}
+      data-testid="discuss-empty"
+    >
+      {hasObjectives ? (
+        <div className="discuss-objectives">
+          <h3 id="hub-discuss-heading">What we learn in {bookName}</h3>
+          <ul>
+            {objectives.map((o) => (
+              <li key={o}>{o}</li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+      <p className="muted">{discussionPromptsEmptyMessage(bookName)}</p>
+    </section>
+  );
+}
+
 export function DiscussionPrompts({
   prompts,
   scenes,
@@ -16,6 +54,34 @@ export function DiscussionPrompts({
   objectives: string[];
   bookName?: string;
   embedded?: boolean;
+}) {
+  if (prompts.length === 0) {
+    return <DiscussionPromptsEmpty objectives={objectives} bookName={bookName} embedded={embedded} />;
+  }
+
+  return (
+    <DiscussionPromptsList
+      prompts={prompts}
+      scenes={scenes}
+      objectives={objectives}
+      bookName={bookName}
+      embedded={embedded}
+    />
+  );
+}
+
+function DiscussionPromptsList({
+  prompts,
+  scenes,
+  objectives,
+  bookName,
+  embedded,
+}: {
+  prompts: DiscussionPrompt[];
+  scenes: BookSceneEntry[];
+  objectives: string[];
+  bookName: string;
+  embedded: boolean;
 }) {
   const [open, setOpen] = useState(!embedded);
   useEffect(() => {
@@ -37,7 +103,7 @@ export function DiscussionPrompts({
   return (
     <section id={embedded ? undefined : "hub-discuss"} className="hub-section hub-discuss" aria-labelledby="hub-discuss-heading">
       <div className="discuss-head">
-        <h2 id="hub-discuss-heading">Talk about it</h2>
+        <h2 id="hub-discuss-heading">Go Deeper</h2>
         {!embedded && (
           <button
             type="button"

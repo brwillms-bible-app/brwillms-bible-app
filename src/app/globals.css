@@ -2339,6 +2339,13 @@ details[data-testid="map-legend"][open] .map-legend-toggle,
 .hub-progress-ring { flex: 0 0 auto; color: var(--ink); }
 .overview-map-thumb { display: flex; }
 .overview-accordion .hub-section { padding: 0 12px 14px; box-shadow: none; border: 0; background: transparent; }
+.overview-notes-empty { padding: 12px 14px 14px; }
+.overview-notes-empty .hub-section { padding: 0; box-shadow: none; border: 0; background: transparent; }
+.discuss-empty .muted { margin: 0; }
+.discuss-empty .discuss-objectives { margin: 0 0 12px; }
+.discuss-empty .discuss-objectives h3 { margin: 0 0 8px; }
+.discuss-empty .discuss-objectives ul { margin: 0; padding-left: 1.2em; }
+
 
 @media (max-width: 860px) {
   .hub-section-chips-desktop { display: none; }

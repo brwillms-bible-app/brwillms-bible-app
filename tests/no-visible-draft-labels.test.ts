@@ -61,7 +61,7 @@ function visibleDraftHits(rel: string, src: string): Hit[] {
 describe("no visible draft labels in the public UI", () => {
   const discuss = fs.readFileSync(path.join(root, "src/components/book/DiscussionPrompts.tsx"), "utf8");
 
-  it("keeps a calm intro and drops every visible draft label in Talk about it", () => {
+  it("keeps a calm intro and drops every visible draft label in Go Deeper", () => {
     expect(discuss).toContain("These short prompts are for talking about the story. They are not a quiz.");
     expect(discuss).toContain("Book-level prompt");
     expect(discuss).not.toMatch(/Draft content/);
@@ -82,14 +82,14 @@ describe("no visible draft labels in the public UI", () => {
     expect(hits, JSON.stringify(hits, null, 2)).toEqual([]);
   });
 
-  it("keeps honest commentary labels and does not touch the Talk about it summary line", () => {
+  it("keeps honest commentary labels and does not touch the Go Deeper summary line", () => {
     const glance = fs.readFileSync(path.join(root, "src/components/book/BookGlance.tsx"), "utf8");
     const teaching = fs.readFileSync(path.join(root, "src/components/scene/SceneTeaching.tsx"), "utf8");
     const extras = fs.readFileSync(path.join(root, "src/components/book/OverviewExtras.tsx"), "utf8");
     expect(glance).toContain("Background commentary, not Scripture text.");
     expect(teaching).toContain("Commentary by our team, not Scripture text.");
-    // The Talk about it hint was shortened to "Tap to open" by the book-level phrasing change (51581c6).
-    expect(extras).toContain("<strong>Talk about it</strong>");
+    // The Go Deeper hint keeps "Tap to open" from the book-level phrasing change (51581c6).
+    expect(extras).toContain("<strong>Go Deeper</strong>");
     expect(extras).toContain("Tap to open");
   });
 });

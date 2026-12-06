@@ -20,6 +20,8 @@ const TARGETS: { name: string; path: string; sel: string }[] = [
   { name: "scene cards", path: "/book/genesis", sel: ".hub-card-link" },
   { name: "sticky prev / back / next", path: "/scene/creation-people", sel: ".scene-pin-nav a" },
   { name: "collection filter chips", path: "/collection?demo=unlock-some", sel: ".collection-filters .chip" },
+  { name: "Ruth trivia button", path: "/book/ruth", sel: ".trivia-entry-btn" },
+  { name: "trivia start / skip", path: "/trivia/ruth", sel: ".trivia-actions .trivia-btn" },
 ];
 
 let started: ChildProcess | undefined;

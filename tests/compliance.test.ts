@@ -62,6 +62,8 @@ describe("compliance guards", () => {
       path.join(root, "src/lib/analytics.ts"),
       // Continue listening (pba.listenResume.v1): one page path, label, and seconds — device-only.
       path.join(root, "src/lib/listenResume.ts"),
+      // Book trivia attempts (pba.trivia.v1): per-book scores, attempt count and lock — device-only.
+      path.join(root, "src/lib/trivia.ts"),
     ]);
     for (const f of srcFiles) {
       const code = fs.readFileSync(f, "utf8");

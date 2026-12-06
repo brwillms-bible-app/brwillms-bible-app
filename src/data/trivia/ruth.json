@@ -1,0 +1,294 @@
+{
+  "_note": "Emmaus trivia set. Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-ruth.json); tests/trivia.test.ts enforces this. Questions and 'why' lines are written by the Emmaus team, not Scripture.",
+  "slug": "ruth",
+  "book": "Ruth",
+  "translation": "BSB",
+  "bsbSource": "bsb-ruth.json",
+  "questions": [
+    {
+      "id": "ruth-01",
+      "chapter": 1,
+      "question": "Because of a famine, Elimelech took his wife and two sons from Bethlehem to live in which land?",
+      "options": [
+        "Moab",
+        "Egypt",
+        "Edom"
+      ],
+      "answer": 0,
+      "reference": "Ruth 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "And a certain man from Bethlehem in Judah, with his wife and two sons, went to reside in the land of Moab."
+      },
+      "why": "Everything in the book grows from this move: a Bethlehem family, driven out by famine, becomes foreign in Moab."
+    },
+    {
+      "id": "ruth-02",
+      "chapter": 1,
+      "question": "When Naomi urged her to go back to Moab, what did Ruth say?",
+      "options": [
+        "Let me stay until the harvest, then I will return to my mother’s house.",
+        "Your people will be my people, and your God will be my God.",
+        "Bless me, my mother, and let me go back to my own people."
+      ],
+      "answer": 1,
+      "reference": "Ruth 1:16",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 16,
+        "verseEnd": 16,
+        "quote": "your people will be my people, and your God will be my God."
+      },
+      "why": "Ruth doesn’t just stay with Naomi; she takes Naomi’s people and Naomi’s God as her own."
+    },
+    {
+      "id": "ruth-03",
+      "chapter": 1,
+      "question": "Back in Bethlehem, Naomi asked to be called Mara. What reason did she give?",
+      "options": [
+        "The women of Bethlehem had turned against her.",
+        "Orpah had left her behind.",
+        "The Almighty had dealt quite bitterly with her."
+      ],
+      "answer": 2,
+      "reference": "Ruth 1:20",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "Call me Mara, because the Almighty has dealt quite bitterly with me."
+      },
+      "why": "She ties the new name to her loss in plain words: “I went away full, but the LORD has brought me back empty” (1:21)."
+    },
+    {
+      "id": "ruth-04",
+      "chapter": 2,
+      "question": "Ruth asked Naomi’s permission to go into the fields to do what?",
+      "options": [
+        "Buy grain from the harvesters.",
+        "Glean heads of grain after the harvesters.",
+        "Ask the elders for a piece of land."
+      ],
+      "answer": 1,
+      "reference": "Ruth 2:2",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Please let me go into the fields and glean heads of grain after someone in whose sight I may find favor."
+      },
+      "why": "Ruth volunteers for it herself: her first act in Bethlehem is hard, exposed work that depends on a stranger’s favor."
+    },
+    {
+      "id": "ruth-05",
+      "chapter": 2,
+      "question": "How did Ruth end up gleaning in Boaz’s field?",
+      "options": [
+        "Naomi sent her there because Boaz was family.",
+        "Boaz invited her after meeting her at the city gate.",
+        "She happened to come to the part of the field that belonged to him."
+      ],
+      "answer": 2,
+      "reference": "Ruth 2:3",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "And she happened to come to the part of the field belonging to Boaz, who was from the clan of Elimelech."
+      },
+      "why": "Ruth didn’t plan it; the text says she just happened to arrive there, and the rest of the book shows God’s hand in that “chance.”"
+    },
+    {
+      "id": "ruth-06",
+      "chapter": 2,
+      "question": "What did Boaz tell Ruth he had ordered his young men to do?",
+      "options": [
+        "Pay her a day’s wage.",
+        "Not touch her.",
+        "Send her home before evening."
+      ],
+      "answer": 1,
+      "reference": "Ruth 2:9",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Indeed, I have ordered the young men not to touch you."
+      },
+      "why": "A foreign woman gleaning alone was exposed; Boaz’s first concern is her safety, and Naomi names the same danger in 2:22."
+    },
+    {
+      "id": "ruth-07",
+      "chapter": 2,
+      "question": "Ruth asked why Boaz had noticed her, a foreigner. What reason did he give?",
+      "options": [
+        "He had been told all she had done for her mother-in-law since her husband’s death.",
+        "Naomi had sent word to him ahead of time.",
+        "Her late husband had once been his servant."
+      ],
+      "answer": 0,
+      "reference": "Ruth 2:11",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "I have been made fully aware of all you have done for your mother-in-law since the death of your husband"
+      },
+      "why": "Ruth’s loyalty to Naomi was known before she ever spoke to him; his kindness answers hers."
+    },
+    {
+      "id": "ruth-08",
+      "chapter": 2,
+      "question": "When Ruth told Naomi whose field she had worked in, how did Naomi describe Boaz?",
+      "options": [
+        "A stranger who owed them nothing.",
+        "The foreman of Elimelech’s harvest.",
+        "A close relative, one of their kinsman-redeemers."
+      ],
+      "answer": 2,
+      "reference": "Ruth 2:20",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "The man is a close relative. He is one of our kinsman-redeemers."
+      },
+      "why": "This is the first time the book uses the word kinsman-redeemer, and that role decides the rest of the story."
+    },
+    {
+      "id": "ruth-09",
+      "chapter": 3,
+      "question": "Naomi told Ruth to go down at night to find Boaz at which place?",
+      "options": [
+        "The town gate.",
+        "His house in Bethlehem.",
+        "The threshing floor."
+      ],
+      "answer": 2,
+      "reference": "Ruth 3:2–3",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 2,
+        "verseEnd": 3,
+        "quote": "tonight he is winnowing barley on the threshing floor. Therefore wash yourself, put on perfume, and wear your best clothes. Go down to the threshing floor"
+      },
+      "why": "Naomi is seeking security for Ruth (3:1), and the plan carries real risk: a woman alone, at night, where the men are working."
+    },
+    {
+      "id": "ruth-10",
+      "chapter": 3,
+      "question": "When Boaz woke at midnight and found Ruth at his feet, what did she ask him to do?",
+      "options": [
+        "Let her glean in his field until the end of the harvest.",
+        "Spread the corner of his garment over her.",
+        "Speak to Naomi on her behalf."
+      ],
+      "answer": 1,
+      "reference": "Ruth 3:9",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Spread the corner of your garment over me, for you are a kinsman-redeemer."
+      },
+      "why": "Ruth names Boaz a kinsman-redeemer and asks him, plainly, to act as one and take her under his protection."
+    },
+    {
+      "id": "ruth-11",
+      "chapter": 3,
+      "question": "Boaz was willing to help Ruth. What complication did he name?",
+      "options": [
+        "There was a redeemer nearer than he.",
+        "Ruth was already promised to another man.",
+        "Naomi had not given her consent."
+      ],
+      "answer": 0,
+      "reference": "Ruth 3:12",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Yes, it is true that I am a kinsman-redeemer, but there is a redeemer nearer than I."
+      },
+      "why": "Boaz won’t step over the nearer man’s claim, but he promises to act if that man won’t (3:13)."
+    },
+    {
+      "id": "ruth-12",
+      "chapter": 3,
+      "question": "Ruth told Naomi what Boaz said as he sent her home with barley. What was it?",
+      "options": [
+        "Do not go back to your mother-in-law empty-handed.",
+        "Share it with the women who gleaned beside you.",
+        "Keep it hidden until morning."
+      ],
+      "answer": 0,
+      "reference": "Ruth 3:17",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "Do not go back to your mother-in-law empty-handed."
+      },
+      "why": "It answers Naomi’s grief from chapter 1: she said she came back empty (1:21), and now she is not left empty-handed."
+    },
+    {
+      "id": "ruth-13",
+      "chapter": 4,
+      "question": "Why did the nearer relative turn down the right to redeem?",
+      "options": [
+        "He would jeopardize his own inheritance.",
+        "He refused to marry a Moabite woman.",
+        "He couldn’t afford the price of the land."
+      ],
+      "answer": 0,
+      "reference": "Ruth 4:6",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "I cannot redeem it myself, or I would jeopardize my own inheritance."
+      },
+      "why": "He gives his own reason, and it’s about protecting his estate, which is what makes Boaz’s willingness to redeem stand out."
+    },
+    {
+      "id": "ruth-14",
+      "chapter": 4,
+      "question": "According to the narrator, what act made a property transaction legally binding in former times in Israel?",
+      "options": [
+        "Sharing a meal at the gate.",
+        "Removing a sandal and giving it to the other party.",
+        "Breaking a clay jar before the elders."
+      ],
+      "answer": 1,
+      "reference": "Ruth 4:7",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "to make any matter legally binding a man would remove his sandal and give it to the other party, and this was a confirmation in Israel."
+      },
+      "why": "The narrator stops to explain the custom so the reader sees the handover is public, witnessed and binding (4:9–10)."
+    },
+    {
+      "id": "ruth-15",
+      "chapter": 4,
+      "question": "The book ends by tracing a family line down to which king of Israel?",
+      "options": [
+        "Saul",
+        "Solomon",
+        "David"
+      ],
+      "answer": 2,
+      "reference": "Ruth 4:22",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 22,
+        "verseEnd": 22,
+        "quote": "Obed was the father of Jesse, and Jesse was the father of David."
+      },
+      "why": "A Moabite widow who came to Bethlehem with nothing is named in the family line of King David (4:17)."
+    }
+  ]
+}

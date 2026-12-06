@@ -9,6 +9,8 @@ import { BookGlance } from "@/components/book/BookGlance";
 import { MediaSection } from "@/components/book/MediaSection";
 import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
+import { TriviaEntry } from "@/components/trivia/TriviaEntry";
+import { hasTrivia } from "@/lib/trivia";
 
 export const dynamic = "force-dynamic";
 
@@ -44,6 +46,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
         <div className="hub-hero-body">
           <BookGlance glance={book.glance} bookSlug={book.slug} intro={intro} />
           <p className="hub-focus">{intro.focus}</p>
+          {hasTrivia(book.slug) && <TriviaEntry slug={book.slug} />}
           <BookIntroCard name={book.name} intro={intro} />
         </div>
       </header>

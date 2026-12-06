@@ -2759,20 +2759,6 @@ html[data-theme="night"] .pill.stub {
 }
 
 
-/* Home only: hide the small header wordmark (the featured brand already leads). Keep the home link for assistive tech; the gear stays top-right. */
-html[data-home] .topbar .brand,
-html[data-home] .topbar .logo {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 /* Scripture type size. M matches the current 1.15rem default. */
 html[data-scripture-size="s"] .scripture-verses,
 html[data-scripture-size="s"] .verses,

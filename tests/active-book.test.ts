@@ -116,7 +116,7 @@ describe("home story focus wiring", () => {
     expect(home.indexOf("<HomeStoryFocus")).toBeGreaterThan(-1);
     expect(home.indexOf("<HomeStoryFocus")).toBeLessThan(home.indexOf("<OtBookSynopses"));
     expect(focus).toContain("<HomeDashboard");
-    expect(focus).toContain("<ContinueCard");
+    expect(focus).toContain("<HomeContinueCard");
     expect(focus).not.toContain("<GenesisCarousel");
     expect(focus).toContain("book.ctaLabel");
     expect(focus).toContain('data-testid="home-active-book"');

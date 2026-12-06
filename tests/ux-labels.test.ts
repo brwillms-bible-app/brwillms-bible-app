@@ -47,13 +47,11 @@ describe("UX label fixes", () => {
     expect(hasResumeTarget()).toBe(true);
     vi.unstubAllGlobals();
 
+    // The Go to section is gone; Home always shows the quiet link row, and Continue is its own card.
     const dash = src("src/components/dashboard/HomeDashboard.tsx");
-    expect(dash).toContain("canResume");
-    expect(dash).toContain("hasResumeTarget");
-    expect(dash).toContain('data-testid="dash-link-continue"');
-    expect(dash).toContain('data-testid="dash-goto"');
-    expect(dash).toContain('data-has-goto={canResume ? "true" : "false"}');
-    expect(dash).toMatch(/\{canResume \? \(\s*<nav className="dash-panel dash-panel-links"/);
+    expect(dash).not.toContain("canResume");
+    expect(dash).not.toContain('data-testid="dash-goto"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('data-testid="home-quick-links"');
   });
 
   it("2. keeps only Read the rest on a plan chapter-a-day scene, and Continue on other partial scenes", () => {
@@ -128,14 +126,13 @@ describe("UX label fixes", () => {
     expect(scene + reveal).not.toContain("View collection");
   });
 
-  it("8. labels the browse-scenes Go tile All pictures", () => {
-    const dash = src("src/components/dashboard/HomeDashboard.tsx");
-    expect(dash).toContain('href="#browse-scenes"');
-    expect(dash).toContain("openBrowseScenesList");
-    expect(dash).toContain('data-testid="dash-link-scenes"');
-    expect(dash).toContain("<strong>All pictures</strong>");
-    expect(dash).not.toContain("<strong>Home</strong>");
-    expect(dash).not.toContain("All {stats.scenesTotal} pictures");
+  it("8. labels the browse-scenes chip Browse scenes", () => {
+    const links = src("src/components/HomeQuickLinks.tsx");
+    expect(links).toContain('href="#browse-scenes"');
+    expect(links).toContain("openBrowseScenesList");
+    expect(links).toContain('data-testid="home-link-browse"');
+    expect(links).toContain("Browse scenes");
+    expect(links).not.toContain("All pictures");
   });
 
   it("9. uses Not now on Home and Settings, and hides install steps once dismissed", () => {

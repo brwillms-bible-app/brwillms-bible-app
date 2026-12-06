@@ -13,6 +13,7 @@ import {
   type SceneSummary,
 } from "@/lib/continueProgress";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
+import { homeContinueView } from "@/lib/homeContinue";
 
 function startView(fallback: SceneSummary): ContinueChoice {
   return {
@@ -29,7 +30,8 @@ function startView(fallback: SceneSummary): ContinueChoice {
   };
 }
 
-export function ContinueCard({ fallback }: { fallback: SceneSummary }) {
+/** The reader's continue choice, kept in sync with progress. Starts as the Start view so SSR and first paint match. */
+export function useContinueChoice(fallback: SceneSummary): ContinueChoice {
   const [choice, setChoice] = useState<ContinueChoice>(() => startView(fallback));
 
   useEffect(() => {
@@ -44,6 +46,46 @@ export function ContinueCard({ fallback }: { fallback: SceneSummary }) {
       window.removeEventListener("storage", sync);
     };
   }, []);
+  return choice;
+}
+
+/**
+ * Home's one Continue card: eyebrow, last place with a small thumbnail, and a single rust button.
+ * Start, Continue and Up next all come from the same continue choice the book hub uses.
+ */
+export function HomeContinueCard({ fallback }: { fallback: SceneSummary }) {
+  const choice = useContinueChoice(fallback);
+  const view = homeContinueView(choice, fallback, (c) => c.href ?? continueHref(c.sceneId ?? fallback.id, c.verse));
+  return (
+    <section
+      className="home-resume"
+      data-testid="continue-card"
+      data-continue-kind={choice.kind}
+      aria-labelledby="home-resume-title"
+    >
+      <p className="home-resume-eyebrow">{view.eyebrow}</p>
+      <div className="home-resume-place">
+        {view.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img className="home-resume-thumb" src={view.image} alt="" loading="eager" decoding="async" />
+        ) : null}
+        <div className="home-resume-text">
+          <h2 id="home-resume-title" className="home-resume-title">
+            {view.title}
+          </h2>
+          {view.passage ? <p className="home-resume-passage">{view.passage}</p> : null}
+          {view.blurb ? <p className="home-resume-blurb">{view.blurb}</p> : null}
+        </div>
+      </div>
+      <Link href={view.href} className="hub-btn primary home-resume-btn" data-testid="continue-card-cta">
+        {view.ctaLabel}
+      </Link>
+    </section>
+  );
+}
+
+export function ContinueCard({ fallback }: { fallback: SceneSummary }) {
+  const choice = useContinueChoice(fallback);
 
   if (choice.kind === "finished") {
     return (

@@ -233,8 +233,10 @@ describe("ContinueCard SSR fallback", () => {
     expect(card).toContain("function startView");
     expect(card).toContain("useState<ContinueChoice>(() => startView(fallback))");
     expect(card).not.toMatch(/useState\([^)]*readContinueChoice/);
-    expect(home).toContain("<ContinueCard");
+    expect(home).toContain("<HomeContinueCard");
     expect(home).toContain("fallback={book.firstScene}");
+    expect(card).toContain("export function HomeContinueCard");
+    expect(card).toContain("export function useContinueChoice");
     expect(hub).toContain("<ContinueCard");
     expect(src("src/app/scene/[id]/page.tsx")).toContain("RecordLastScene");
     expect(src("src/components/RecordLastScene.tsx")).toContain("pba.lastScene.v1");

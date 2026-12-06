@@ -30,7 +30,7 @@ export interface ActiveBook {
   ctaHref: string;
 }
 
-const FALLBACK_FIRST_SCENE: SceneSummary = {
+export const FALLBACK_FIRST_SCENE: SceneSummary = {
   id: "creation-light",
   title: "Day One: Light Shines",
   image: "/art/creation-light.jpg",

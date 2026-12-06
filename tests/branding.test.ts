@@ -24,15 +24,15 @@ describe("Emmaus branding", () => {
     expect(layout).not.toMatch(OLD_NAME);
   });
 
-  it("shows the tagline on the home hero and Emmaus on the collection kicker", () => {
+  it("shows the tagline in the slim top bar, with no second Emmaus hero on Home, and Emmaus on the collection kicker", () => {
     const home = srcText("src/app/page.tsx");
     const collection = srcText("src/app/collection/page.tsx");
     const collectionHero = srcText("src/components/collection/CollectionHero.tsx");
-    expect(home).toContain('<SectionHeader');
-    expect(home).toContain('variant="brand"');
-    expect(home).toContain('title="Emmaus"');
-    expect(home).toContain('subtitle="A Journey with God"');
-    expect(home).toContain('lede="Explore the Bible, one picture at a time"');
+    // The top bar carries Emmaus and the tagline; Home no longer repeats them in a hero block.
+    expect(home).not.toContain("<SectionHeader");
+    expect(home).not.toContain('variant="brand"');
+    expect(home).not.toContain("Explore the Bible, one picture at a time");
+    expect(home).toContain('<h1 className="sr-only">Emmaus, A Journey with God</h1>');
     expect(home).not.toMatch(/<h1>\s*Explore the Bible/);
     expect(home).not.toMatch(/<h1[^>]*>Explore/);
     expect(home).not.toMatch(OLD_NAME);
@@ -136,11 +136,11 @@ describe("Emmaus branding", () => {
     expect(srcText("src/app/layout.tsx")).toContain('title: "Emmaus"');
   });
 
-  it("gives Emmaus typographic lead over the tagline and Explore line", () => {
+  it("gives Emmaus typographic lead over the tagline in the top bar", () => {
     const css = srcText("src/app/globals.css");
     const home = srcText("src/app/page.tsx");
-    expect(home).toContain("variant=\"brand\"");
-    expect(home).toContain("title=\"Emmaus\"");
+    // Home has no brand hero any more; the SectionHeader brand variant stays available but unused there.
+    expect(home).not.toContain("variant=\"brand\"");
     expect(srcText("src/components/SectionHeader.tsx")).toContain('variant === "brand" ? "hero-brand"');
     expect(css).toMatch(/\.hero-brand \{[\s\S]*?font-size: clamp\(52px, 14vw, 96px\)/);
     expect(css).toMatch(/\.hero-tagline \{[\s\S]*?font-size: clamp\(15\.6px, 4\.2vw, 28\.8px\)/);

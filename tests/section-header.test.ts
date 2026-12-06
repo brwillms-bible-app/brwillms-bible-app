@@ -17,7 +17,6 @@ describe("shared SectionHeader", () => {
 
   it("uses the shared header on the main navigation sections and other top-level pages", () => {
     const files = [
-      "src/app/page.tsx",
       "src/app/book/[slug]/page.tsx",
       "src/components/collection/CollectionHero.tsx",
       "src/components/timeline/BibleTimelineView.tsx",
@@ -42,12 +41,12 @@ describe("shared SectionHeader", () => {
     expect(css).toMatch(/\.section-header-subtitle \{[\s\S]*?font-style: italic/);
   });
 
-  it("keeps the Home wordmark as a brand variant of the same component", () => {
+  it("keeps the brand variant in the component, but Home no longer repeats the wordmark in a hero", () => {
     const home = src("src/app/page.tsx");
     const css = src("src/app/globals.css");
-    expect(home).toContain('variant="brand"');
-    expect(home).toContain('title="Emmaus"');
-    expect(home).toContain('subtitle="A Journey with God"');
+    expect(home).not.toContain("SectionHeader");
+    expect(home).not.toContain('variant="brand"');
+    expect(src("src/components/SectionHeader.tsx")).toContain('variant === "brand"');
     expect(css).toMatch(
       /\.section-header\.is-brand \.hero-brand \{[\s\S]*?font-size: clamp\(52px, 14vw, 96px\)/,
     );

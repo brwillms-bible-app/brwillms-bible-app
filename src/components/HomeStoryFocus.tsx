@@ -2,7 +2,10 @@
 
 import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
-import { ContinueCard } from "@/components/ContinueCard";
+import { HomeContinueCard, useContinueChoice } from "@/components/ContinueCard";
+import { HomeQuickLinks } from "@/components/HomeQuickLinks";
+import { HomeVerseCard } from "@/components/HomeVerseCard";
+import { homeTopState } from "@/lib/homeContinue";
 import { ContinueListeningBar } from "@/components/ContinueListeningBar";
 import { FirstVisitChoice } from "@/components/plans/FirstVisitChoice";
 import { TodayReadingCard } from "@/components/plans/TodayReadingCard";
@@ -13,6 +16,7 @@ import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
 import { BrowseAllScenes } from "@/components/BrowseAllScenes";
 import {
   type ActiveBook,
+  FALLBACK_FIRST_SCENE,
   bookNameForSlug,
   readActiveBook,
   resolveActiveBook,
@@ -167,8 +171,11 @@ export function HomeStoryFocus({
   const headingName = planActive && planBook ? displayBookName(planBook) : book.name;
   const headingSlug = planActive && planBook ? bookSlug(planBook) : book.slug;
   const choosing = planReady && todayReading.kind === "choose";
-  const journeyHref = book.hasScenes || book.hasChapterReader ? book.hubHref : "/book/genesis";
   const readHref = readableTextHref(book.slug, 1);
+  const continueChoice = useContinueChoice(book.firstScene ?? FALLBACK_FIRST_SCENE);
+  const topState = homeTopState({ planActive, choiceKind: continueChoice.kind });
+  // The first-visit "how would you like to read?" prompt only appears while there is nothing read yet.
+  const showFirstVisitChoice = choosing && continueChoice.kind === "start";
 
   return (
     <div
@@ -176,39 +183,43 @@ export function HomeStoryFocus({
       data-testid="home-story-focus"
       data-active-book={headingSlug}
       data-plan-active={planActive ? "true" : "false"}
-      data-plan-choice={choosing ? "true" : "false"}
+      data-plan-choice={showFirstVisitChoice ? "true" : "false"}
+      data-top-state={topState}
     >
-      <ContinueListeningBar />
-      {choosing ? <FirstVisitChoice /> : null}
-      {planActive ? <TodayReadingCard /> : null}
-      {!choosing && !planActive ? (
-        <>
-          {book.firstScene ? (
-            <div className="home-continue dash-next" data-testid="home-continue">
-              <ContinueCard fallback={book.firstScene} />
-            </div>
-          ) : book.hasScenes || book.hasChapterReader || readHref ? (
-            <div className="home-active-head">
-              <h2 id="home-active-book-heading" className="home-active-book" data-testid="home-active-book">
-                {headingName}
-              </h2>
-              <Link
-                href={book.hasScenes || book.hasChapterReader ? book.ctaHref : readHref!}
-                className="hub-btn primary home-start-the-story"
-                data-testid="home-start-the-story"
-              >
-                {book.hasScenes || book.hasChapterReader ? book.ctaLabel : `Begin with ${book.name}`}
-              </Link>
-            </div>
-          ) : null}
-        </>
-      ) : null}
-      <HomeDashboard planActive={planActive || choosing} journeyHref={journeyHref} />
+      <div className="home-top">
+        <ContinueListeningBar />
+        {planActive ? (
+          <div className="home-continue" data-testid="home-today">
+            <TodayReadingCard />
+          </div>
+        ) : book.firstScene ? (
+          <div className="home-continue" data-testid="home-continue">
+            <HomeContinueCard fallback={book.firstScene} />
+          </div>
+        ) : book.hasScenes || book.hasChapterReader || readHref ? (
+          <div className="home-active-head">
+            <h2 id="home-active-book-heading" className="home-active-book" data-testid="home-active-book">
+              {headingName}
+            </h2>
+            <Link
+              href={book.hasScenes || book.hasChapterReader ? book.ctaHref : readHref!}
+              className="hub-btn primary home-start-the-story"
+              data-testid="home-start-the-story"
+            >
+              {book.hasScenes || book.hasChapterReader ? book.ctaLabel : `Begin with ${book.name}`}
+            </Link>
+          </div>
+        ) : null}
+        <HomeQuickLinks />
+        {showFirstVisitChoice ? <FirstVisitChoice /> : null}
+        <HomeVerseCard />
+        <HomeDashboard />
+      </div>
       <BrowseAllScenes>
       <div className="home-catalog" data-testid="home-catalog">
         <section
           className={labelStyle === "c" ? "home-genesis home-genesis-integrated" : "home-genesis"}
-          aria-labelledby={choosing || planActive || book.firstScene ? undefined : "home-active-book-heading"}
+          aria-labelledby={planActive || book.firstScene ? undefined : "home-active-book-heading"}
         >
           <CarouselBookLabel book={book} style={labelStyle} />
           <RecentBooksNav currentSlug={book.slug} recent={recent} />

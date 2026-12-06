@@ -5,12 +5,11 @@ import { MainNav } from "@/components/MainNav";
 import "./globals.css";
 import "./friday-fixes.css";
 import "./resume-option-b.css";
+import "./home-continue.css";
 import "./trivia.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
-import { VerseOfTheDay } from "@/components/VerseOfTheDay";
 import { ApplySettings } from "@/components/ApplySettings";
-import { HomeChrome } from "@/components/HomeChrome";
 import { SetPalette } from "@/components/SetPalette";
 import { DEFAULT_PALETTE } from "@/lib/palette";
 import { EsvNotice } from "@/components/EsvNotice";
@@ -76,8 +75,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SetPalette palette={DEFAULT_PALETTE} />
         <ApplySettings />
         <ResetToast />
-        <VerseOfTheDay />
-        <HomeChrome />
         <WalkingThroughProvider>
         <header className="topbar">
           <div className="brand">

@@ -177,16 +177,13 @@ describe("verse of the day", () => {
     expect(body.includes(john.text)).toBe(true);
   });
 
-  it("is an accessible offline popup with a share button and a read-in-context link", () => {
-    const src = fs.readFileSync(path.join(root, "src/components/VerseOfTheDay.tsx"), "utf8");
-    expect(src).toContain('role="dialog"');
+  it("is a small card in the Home page, never a pop-up, with save, share and read-in-context", () => {
+    const src = fs.readFileSync(path.join(root, "src/components/HomeVerseCard.tsx"), "utf8");
+    // Not a dialog: nothing opens over the page or traps focus.
+    for (const modal of ['role="dialog"', "aria-modal", "votd-backdrop", "Escape", "markVotdShown", "Amen", "focus()"]) {
+      expect(src, modal).not.toContain(modal);
+    }
     expect(src).toContain("aria-labelledby");
-    expect(src).toContain("aria-modal");
-    expect(src).toContain('data-testid="votd-close"');
-    expect(src).toContain("Amen");
-    expect(src).toContain("Escape");
-    expect(src).toContain("votd-backdrop");
-    expect(src).toContain("markVotdShown");
     expect(src).toContain("chicagoDateString");
     expect(src).toContain("verseForDate");
     expect(src).toContain('data-testid="votd-share"');
@@ -194,6 +191,7 @@ describe("verse of the day", () => {
     expect(src).toContain("copyTextToClipboard");
     expect(src).toContain("Read in context");
     expect(src).toContain('data-testid="votd-context"');
+    expect(src).toContain("settings.showVerseOfTheDay");
     expect(src).not.toContain("translation=esv");
     expect(src).not.toContain("/api/passage");
     expect(src).not.toMatch(/localStorage\.setItem\([^)]*text/);

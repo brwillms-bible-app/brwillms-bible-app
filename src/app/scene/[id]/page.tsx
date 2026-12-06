@@ -15,6 +15,7 @@ import { sceneTeaching } from "@/lib/sceneTeaching";
 import { SceneRecap, SceneSynopsis, SceneWhyItMatters } from "@/components/scene/SceneTeaching";
 import { BackButton } from "@/components/BackButton";
 import { RecordLastScene } from "@/components/RecordLastScene";
+import { SceneScrollReset } from "@/components/SceneScrollReset";
 import { staticJourneyFile, staticMapFile, staticSpeechFile } from "@/lib/speech/audioMap";
 import { findSceneAudio } from "@/lib/speech/chapterClip";
 import {
@@ -81,6 +82,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
   return (
     <div className="scene-page">
       <RecordLastScene sceneId={id} />
+      <SceneScrollReset sceneId={id} />
       <SetPalette palette={palette} />
       <div className="scene-head">
         {hubHref && nav.hub ? (

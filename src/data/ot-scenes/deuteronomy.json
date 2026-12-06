@@ -1,5 +1,5 @@
 {
-  "_note": "Playable Deuteronomy scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "_note": "Playable Deuteronomy scene rows (scenes.json shape), text-only until the art pass; all 36 Deuteronomy scenes are now illustrated.",
   "scenes": [
     {
       "id": "words-of-moses",
@@ -240,6 +240,7 @@
       "passage": "Deuteronomy 21:1-23:25",
       "duration": 624,
       "palette": "clay",
+      "image": "/art/deuteronomy/laws-for-life-in-the-land.jpg",
       "mapId": "deuteronomy-plains-of-moab"
     },
     {
@@ -259,6 +260,7 @@
       "passage": "Deuteronomy 25:1-19",
       "duration": 152,
       "palette": "clay",
+      "image": "/art/deuteronomy/deuteronomy-the-brothers-duty-and-amalek.jpg",
       "mapId": "deuteronomy-plains-of-moab"
     },
     {

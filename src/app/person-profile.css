@@ -86,7 +86,8 @@ a.person-scene-link:focus-visible { outline: 3px solid var(--accent2); outline-o
 .person-more { margin-top: 4px; }
 .person-more > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 700; color: var(--ink); }
 .person-more[open] > summary { margin-bottom: 6px; }
-.person-card-status { display: flex; align-items: flex-start; gap: 8px; min-height: 24px; }
+.person-card-status { min-height: 24px; }
+.person-card-status.is-earned { display: flex; align-items: flex-start; gap: 8px; }
 .person-card-status.is-earned svg { flex: 0 0 auto; margin-top: 4px; color: var(--accent2); }
 .person-card-status a { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 3px; }
 @media (max-width: 360px) {

@@ -57,6 +57,25 @@ export interface TimelinePeriod {
   label: string;
   order: number;
   caption?: string;
+  /** Short lowercase phrase for the book timeline card ("in the life of Jesus"). */
+  phrase?: string;
+}
+
+/** One hand-picked event on a book's timeline card (title, BSB reference, optional scene to open). */
+export interface BookTimelineEventDef {
+  id: string;
+  title: string;
+  /** Short dot label (about 14 characters). Defaults to the title. */
+  label?: string;
+  reference: string;
+  sceneId?: string;
+}
+
+/** One main section of a longer book: starts at `fromSceneId` and runs to the next section's start. */
+export interface BookTimelineSectionDef {
+  id: string;
+  label: string;
+  fromSceneId: string;
 }
 
 /** Book-at-a-glance intro card (5 W's). Written in our own words; keyVerse.text is exact BSB. */
@@ -93,6 +112,12 @@ export interface BookIndex {
   subtitle?: string;
   introKey: string;
   timelineIds: string[];
+  /** Book timeline card: era phrase after "<Book>'s story · N events". Falls back to the period's phrase. */
+  timelinePhrase?: string;
+  /** Book timeline card: hand-picked events (up to 12). Without it, built scenes are the events. */
+  timelineEvents?: BookTimelineEventDef[];
+  /** Book timeline card: 5 to 10 main sections for books with more than 12 events. Without it, scenes are split by chapter. */
+  timelineSections?: BookTimelineSectionDef[];
   mapId?: string;
   overviewRouteIds: string[];
   /** Close-up and region maps offered on the book hub switcher. */

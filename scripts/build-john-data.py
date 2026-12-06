@@ -182,6 +182,13 @@ for i, (sid, title, passage, canon, map_id, route, cast, *_r) in enumerate(SCENE
         entry["mapRouteId"] = route
     book["scenes"].append(entry)
     book["discussions"].append({"id": f"q-{sid}", "draft": True, "prompt": QUESTIONS[sid], "sceneId": sid})
+# Keep the hand-edited book timeline card fields (docs/book-template-timeline.md) across a rebuild.
+_prev = D / "books/john.json"
+if _prev.exists():
+    _old = json.loads(_prev.read_text())
+    for _k in ("timelinePhrase", "timelineEvents", "timelineSections"):
+        if _k in _old:
+            book[_k] = _old[_k]
 save("books/john.json", book)
 
 # ---- cast/john.json ----

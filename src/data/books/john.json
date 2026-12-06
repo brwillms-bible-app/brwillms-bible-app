@@ -8,6 +8,49 @@
   "timelineIds": [
     "life-of-jesus"
   ],
+  "timelinePhrase": "in Jesus' ministry",
+  "timelineSections": [
+    {
+      "id": "word",
+      "label": "The Word",
+      "fromSceneId": "the-word-became-flesh"
+    },
+    {
+      "id": "new-birth",
+      "label": "New birth",
+      "fromSceneId": "nicodemus-at-night"
+    },
+    {
+      "id": "bread",
+      "label": "Life and bread",
+      "fromSceneId": "the-pool-of-bethesda"
+    },
+    {
+      "id": "light",
+      "label": "Light of the world",
+      "fromSceneId": "the-feast-of-tabernacles"
+    },
+    {
+      "id": "shepherd",
+      "label": "Shepherd and Lazarus",
+      "fromSceneId": "the-good-shepherd"
+    },
+    {
+      "id": "upper-room",
+      "label": "Entry and upper room",
+      "fromSceneId": "the-triumphal-entry"
+    },
+    {
+      "id": "cross",
+      "label": "Arrest and cross",
+      "fromSceneId": "the-arrest-in-the-garden"
+    },
+    {
+      "id": "risen",
+      "label": "Resurrection",
+      "fromSceneId": "the-empty-tomb"
+    }
+  ],
   "mapId": "john-land",
   "overviewRouteIds": [
     "judea-to-galilee",

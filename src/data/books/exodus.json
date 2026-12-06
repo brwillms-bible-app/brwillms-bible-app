@@ -10,6 +10,49 @@
   "timelineIds": [
     "exodus"
   ],
+  "timelinePhrase": "from Egypt to Sinai",
+  "timelineSections": [
+    {
+      "id": "slavery",
+      "label": "Moses called",
+      "fromSceneId": "exodus-israel-in-egypt"
+    },
+    {
+      "id": "plagues",
+      "label": "The plagues",
+      "fromSceneId": "exodus-aaron-before-pharaoh"
+    },
+    {
+      "id": "passover",
+      "label": "Passover and the sea",
+      "fromSceneId": "exodus-the-passover"
+    },
+    {
+      "id": "wilderness",
+      "label": "Wilderness road",
+      "fromSceneId": "exodus-the-waters-of-marah"
+    },
+    {
+      "id": "sinai",
+      "label": "Sinai and the law",
+      "fromSceneId": "exodus-at-mount-sinai"
+    },
+    {
+      "id": "plans",
+      "label": "Tabernacle plans",
+      "fromSceneId": "exodus-offerings-for-the-sanctuary"
+    },
+    {
+      "id": "calf",
+      "label": "Calf and renewal",
+      "fromSceneId": "exodus-the-golden-calf"
+    },
+    {
+      "id": "built",
+      "label": "Tabernacle built",
+      "fromSceneId": "exodus-offerings-for-the-tabernacle"
+    }
+  ],
   "overviewRouteIds": [
     "exodus-egypt-to-midian",
     "exodus-rameses-to-the-sea",
@@ -1178,7 +1221,7 @@
     {
       "id": "exodus-timeline",
       "kind": "timeline",
-      "title": "Exodus Timeline",
+      "title": "Exodus's timeline",
       "blurb": "Egypt and the Exodus on the Emmaus timeline. Dates are approximate."
     }
   ],

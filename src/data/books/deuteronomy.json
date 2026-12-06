@@ -10,6 +10,39 @@
   "timelineIds": [
     "exodus"
   ],
+  "timelinePhrase": "in the fortieth year",
+  "timelineSections": [
+    {
+      "id": "looking-back",
+      "label": "Looking back",
+      "fromSceneId": "words-of-moses"
+    },
+    {
+      "id": "ten-words",
+      "label": "The Ten Words",
+      "fromSceneId": "the-ten-words-retold"
+    },
+    {
+      "id": "worship",
+      "label": "Worship and holiness",
+      "fromSceneId": "one-place-of-worship"
+    },
+    {
+      "id": "justice",
+      "label": "Justice in the land",
+      "fromSceneId": "judges-and-the-king"
+    },
+    {
+      "id": "blessing-curse",
+      "label": "Blessing and curse",
+      "fromSceneId": "gerizim-and-ebal"
+    },
+    {
+      "id": "farewell",
+      "label": "Moses says goodbye",
+      "fromSceneId": "joshua-commissioned"
+    }
+  ],
   "overviewRouteIds": [
     "deuteronomy-horeb-to-kadesh",
     "deuteronomy-wilderness-to-moab"
@@ -667,7 +700,7 @@
     {
       "id": "deuteronomy-timeline",
       "kind": "timeline",
-      "title": "The Fortieth Year",
+      "title": "Deuteronomy's timeline",
       "blurb": "Deuteronomy is set on the plains of Moab in the fortieth year after the exodus. Dates are approximate."
     }
   ],

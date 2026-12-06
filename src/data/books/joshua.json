@@ -11,6 +11,39 @@
   "timelineIds": [
     "conquest-judges"
   ],
+  "timelinePhrase": "as Israel enters the land",
+  "timelineSections": [
+    {
+      "id": "crossing",
+      "label": "Crossing the Jordan",
+      "fromSceneId": "joshua-be-strong-and-courageous"
+    },
+    {
+      "id": "jericho-ai",
+      "label": "Jericho and Ai",
+      "fromSceneId": "joshua-the-walls-of-jericho"
+    },
+    {
+      "id": "taking",
+      "label": "Taking the land",
+      "fromSceneId": "joshua-the-gibeonite-deception"
+    },
+    {
+      "id": "dividing",
+      "label": "Dividing the land",
+      "fromSceneId": "joshua-the-land-that-remains"
+    },
+    {
+      "id": "promise",
+      "label": "Cities and promise",
+      "fromSceneId": "joshua-cities-of-refuge"
+    },
+    {
+      "id": "farewell",
+      "label": "Joshua's farewell",
+      "fromSceneId": "joshua-joshuas-farewell"
+    }
+  ],
   "overviewRouteIds": [],
   "defaultPalette": "clay",
   "intro": {

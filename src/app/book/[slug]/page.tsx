@@ -34,13 +34,9 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
       <SetPalette palette={paletteForBookSlug(book.slug)} />
       <SectionHeader
         className="hub-hero-band"
-        eyebrow={(
-          <>
-            <span className="pill">{intro.testament}</span>
-            <span>{book.name}</span>
-          </>
-        )}
-        title={book.subtitle ?? book.name}
+        eyebrow={<span className="pill">{intro.testament}</span>}
+        title={book.name}
+        subtitle={book.subtitle}
       />
       <header className="hub-hero">
         <div className="hub-hero-body">

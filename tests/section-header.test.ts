@@ -52,4 +52,17 @@ describe("shared SectionHeader", () => {
       /\.section-header\.is-brand \.hero-brand \{[\s\S]*?font-size: clamp\(52px, 14vw, 96px\)/,
     );
   });
+
+  it("promotes the book name to the h1 and keeps only the testament pill as the eyebrow", () => {
+    const page = src("src/app/book/[slug]/page.tsx");
+    expect(page).toContain("title={book.name}");
+    expect(page).toContain("subtitle={book.subtitle}");
+    expect(page).toContain('<span className="pill">{intro.testament}</span>');
+    expect(page).not.toMatch(/eyebrow=\{\([\s\S]*?<span>\{book\.name\}<\/span>/);
+    expect(page).not.toContain("title={book.subtitle ?? book.name}");
+    const css = src("src/app/globals.css");
+    expect(css).toMatch(/\.section-header-title \{[\s\S]*?color: var\(--text-reading/);
+    expect(css).toMatch(/\.section-header-title \{[\s\S]*?font-size: clamp\(2rem/);
+    expect(css).toMatch(/\.hub-section h2 \{[\s\S]*?font-size: clamp\(1\.45rem/);
+  });
 });

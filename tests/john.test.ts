@@ -7,6 +7,7 @@ import sharp from "sharp";
 import { getScene, maps, objectives } from "@/lib/content";
 import { getBookIndex, getRawBookIndex, sceneNavigation, builtScenesInStoryOrder } from "@/lib/books";
 import {
+  cardForCastPerson,
   cardFrontVisual,
   cardsForBook,
   cardsForScene,
@@ -15,6 +16,7 @@ import {
   isCardUnlockable,
   visibleCardsForBook,
 } from "@/lib/cards";
+import { albumPortraitCards } from "@/lib/albumMedia";
 import { reflectionPromptFor } from "@/lib/reflections";
 import {
   BSB_JOHN_CHAPTER_COUNTS,
@@ -435,6 +437,39 @@ describe("John cards and Journey characters", () => {
     const first = completeScene([], "the-word-became-flesh", "john");
     expect(first.newlyUnlocked.map((c) => c.id)).toContain("promise-living-water");
     expect(getRawBookIndex("john")!.cast.find((p) => p.id === "jesus")?.sceneIds.length).toBeGreaterThan(5);
+  });
+
+  it("puts Nathanael in My Album like the other Come and See disciples", () => {
+    const card = cardsForBook("john").find((c) => c.id === "char-nathanael");
+    expect(card).toBeTruthy();
+    expect(card).toMatchObject({
+      title: "Nathanael",
+      type: "character",
+      bookId: "john",
+      sceneId: "come-and-see",
+      passageRef: "John 1:45-51",
+      characterId: "nathanael",
+    });
+    expect(JOHN_CARD_IDS).toContain("char-nathanael");
+    expect(visibleCardsForBook("john").some((c) => c.id === "char-nathanael")).toBe(true);
+    expect(visibleCardsForBook("all").some((c) => c.id === "char-nathanael")).toBe(true);
+    expect(isCardUnlockable(card!)).toBe(true);
+    const visual = cardFrontVisual(card!);
+    expect(visual.kind).toBe("photo");
+    if (visual.kind === "photo") {
+      expect(visual.src).toBe("/art/vignettes/char-nathanael.jpg");
+      expect(exists(visual.src)).toBe(true);
+    }
+    const earned = completeScene([], "come-and-see", "john");
+    expect(earned.newlyUnlocked.map((c) => c.id)).toEqual(
+      expect.arrayContaining(["char-andrew", "char-peter", "char-nathanael"]),
+    );
+    const person = getRawBookIndex("john")!.cast.find((p) => p.id === "nathanael");
+    expect(person?.name).toBe("Nathanael");
+    expect(person?.sceneIds).toEqual(expect.arrayContaining(["come-and-see"]));
+    expect(cardForCastPerson(person!, characterCardsForJourney("john"))?.id).toBe("char-nathanael");
+    expect(getBookIndex("john")!.cast.some((p) => p.id === "nathanael")).toBe(true);
+    expect(albumPortraitCards().some((c) => c.id === "char-nathanael")).toBe(true);
   });
 });
 

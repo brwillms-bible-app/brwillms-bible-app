@@ -112,7 +112,7 @@ export interface BookIndex {
   subtitle?: string;
   introKey: string;
   timelineIds: string[];
-  /** Book timeline card: era phrase after "<Book>'s story · N events". Falls back to the period's phrase. */
+  /** Book timeline card: era phrase shown in the card head (the peek replaces it). Falls back to the period's phrase. */
   timelinePhrase?: string;
   /** Book timeline card: hand-picked events (up to 12). Without it, built scenes are the events. */
   timelineEvents?: BookTimelineEventDef[];

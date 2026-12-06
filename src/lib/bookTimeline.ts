@@ -57,7 +57,7 @@ export interface BookTimelineNeighbor {
 export interface BookTimeline {
   slug: string;
   name: string;
-  /** Generated heading: "Ruth's timeline" or "Genesis timeline". Never hand-written per book. */
+  /** Generated heading: "The Book of Genesis timeline". Never hand-written per book. */
   heading: string;
   /** Media timeline blurb, or glance.when / the era caption when the book has none. */
   blurb: string;
@@ -149,54 +149,6 @@ export const TIMELINE_BOOKS: readonly { slug: string; name: string }[] = [
   { slug: "revelation", name: "Revelation" },
 ];
 
-/**
- * Books named for a person. These take an apostrophe s: "Ruth's timeline",
- * "1 Samuel's timeline", "Titus's timeline". Every other book has no apostrophe:
- * "Genesis timeline", "Judges timeline", "Romans timeline".
- * The set is keyed by slug; timelineHeading() also accepts the display name.
- */
-export const PERSON_NAMED_BOOK_SLUGS: ReadonlySet<string> = new Set([
-  "joshua",
-  "ruth",
-  "1-samuel",
-  "2-samuel",
-  "ezra",
-  "nehemiah",
-  "esther",
-  "job",
-  "isaiah",
-  "jeremiah",
-  "ezekiel",
-  "daniel",
-  "hosea",
-  "joel",
-  "amos",
-  "obadiah",
-  "jonah",
-  "micah",
-  "nahum",
-  "habakkuk",
-  "zephaniah",
-  "haggai",
-  "zechariah",
-  "malachi",
-  "matthew",
-  "mark",
-  "luke",
-  "john",
-  "1-timothy",
-  "2-timothy",
-  "titus",
-  "philemon",
-  "james",
-  "1-peter",
-  "2-peter",
-  "1-john",
-  "2-john",
-  "3-john",
-  "jude",
-]);
-
 /** Alternate keys that still resolve to a book in TIMELINE_BOOKS. */
 const TIMELINE_BOOK_ALIASES: Record<string, string> = {
   psalm: "psalms",
@@ -217,17 +169,11 @@ export function resolveTimelineBook(slugOrName: string): { slug: string; name: s
   return alias ? TIMELINE_BOOKS.find((b) => b.slug === alias) : undefined;
 }
 
-export function isPersonNamedBook(slugOrName: string): boolean {
-  const book = resolveTimelineBook(slugOrName);
-  return book ? PERSON_NAMED_BOOK_SLUGS.has(book.slug) : false;
-}
-
-/** The one heading rule. Accepts a slug or a display name. */
+/** The one heading rule for every book: "The Book of [Name] timeline". Accepts a slug or a display name. */
 export function timelineHeading(slugOrName: string): string {
   const book = resolveTimelineBook(slugOrName);
   const name = book?.name ?? slugOrName.trim();
-  const person = book ? PERSON_NAMED_BOOK_SLUGS.has(book.slug) : false;
-  return person ? `${name}'s timeline` : `${name} timeline`;
+  return `The Book of ${name} timeline`;
 }
 
 /** The "See the timeline" link is shown only when a book has at least one built scene. */

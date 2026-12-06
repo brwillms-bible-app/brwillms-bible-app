@@ -15,28 +15,10 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-# Same heading rule as src/lib/bookTimeline.ts (timelineHeading): books named for a person
-# take an apostrophe s ("Ruth's timeline", "Titus's timeline"); every other book has none
-# ("Genesis timeline", "Judges timeline"). Keyed by slug or display name.
-PERSON_NAMED_BOOK_SLUGS = {
-    "joshua", "ruth", "1-samuel", "2-samuel", "ezra", "nehemiah", "esther", "job",
-    "isaiah", "jeremiah", "ezekiel", "daniel", "hosea", "joel", "amos", "obadiah",
-    "jonah", "micah", "nahum", "habakkuk", "zephaniah", "haggai", "zechariah", "malachi",
-    "matthew", "mark", "luke", "john", "1-timothy", "2-timothy", "titus", "philemon",
-    "james", "1-peter", "2-peter", "1-john", "2-john", "3-john", "jude",
-}
-PERSON_NAMED_BOOK_NAMES = {
-    "Joshua", "Ruth", "1 Samuel", "2 Samuel", "Ezra", "Nehemiah", "Esther", "Job",
-    "Isaiah", "Jeremiah", "Ezekiel", "Daniel", "Hosea", "Joel", "Amos", "Obadiah",
-    "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi",
-    "Matthew", "Mark", "Luke", "John", "1 Timothy", "2 Timothy", "Titus", "Philemon",
-    "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude",
-}
-
+# Same heading rule as src/lib/bookTimeline.ts (timelineHeading): every book is
+# "The Book of [Name] timeline", using the repo's display name with no possessive.
 def timeline_heading(slug, name):
-    if slug in PERSON_NAMED_BOOK_SLUGS or name in PERSON_NAMED_BOOK_NAMES:
-        return f"{name}'s timeline"
-    return f"{name} timeline"
+    return f"The Book of {name} timeline"
 
 CODES = {"deuteronomy": "DEU", "joshua": "JOS", "judges": "JDG", "1-samuel": "1SA", "2-samuel": "2SA", "1-kings": "1KI"}
 ERAS = {"exodus": "Egypt", "conquest-judges": "Conquest and judges", "united-kingdom": "United kingdom", "divided-kingdom": "Divided kingdom"}

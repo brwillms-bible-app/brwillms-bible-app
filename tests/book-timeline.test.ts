@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import {
-  PERSON_NAMED_BOOK_SLUGS,
   TIMELINE_BOOKS,
   TIMELINE_DOT_LIMIT,
   bookHeading,
@@ -23,31 +22,31 @@ const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 describe("book timeline heading rule", () => {
-  it("uses an apostrophe s only for books named for a person, and lists all 66", () => {
+  it("is \"The Book of [Name] timeline\" for every book, using the repo's names", () => {
     expect(TIMELINE_BOOKS).toHaveLength(66);
     const canon = switcherBookList();
     expect(TIMELINE_BOOKS.map((b) => b.slug)).toEqual(canon.map((b) => b.slug));
     expect(TIMELINE_BOOKS.map((b) => b.name)).toEqual(canon.map((b) => b.name));
-    expect(PERSON_NAMED_BOOK_SLUGS.size).toBe(39);
 
-    expect(timelineHeading("Ruth")).toBe("Ruth's timeline");
-    expect(timelineHeading("ruth")).toBe("Ruth's timeline");
-    expect(timelineHeading("1 Samuel")).toBe("1 Samuel's timeline");
-    expect(timelineHeading("1-samuel")).toBe("1 Samuel's timeline");
-    expect(timelineHeading("Titus")).toBe("Titus's timeline");
-    expect(timelineHeading("John")).toBe("John's timeline");
-    expect(timelineHeading("Genesis")).toBe("Genesis timeline");
-    expect(timelineHeading("genesis")).toBe("Genesis timeline");
-    expect(timelineHeading("Judges")).toBe("Judges timeline");
-    expect(timelineHeading("1 Kings")).toBe("1 Kings timeline");
-    expect(timelineHeading("Psalms")).toBe("Psalms timeline");
-    expect(timelineHeading("Song of Songs")).toBe("Song of Songs timeline");
-    expect(timelineHeading("song-of-songs")).toBe("Song of Songs timeline");
-    expect(timelineHeading("Romans")).toBe("Romans timeline");
-    expect(bookHeading({ name: "Psalms", media: [{ id: "x", kind: "timeline", title: "Anything hand-written", blurb: "b" }] }).heading).toBe("Psalms timeline");
+    expect(timelineHeading("Ruth")).toBe("The Book of Ruth timeline");
+    expect(timelineHeading("ruth")).toBe("The Book of Ruth timeline");
+    expect(timelineHeading("1 Samuel")).toBe("The Book of 1 Samuel timeline");
+    expect(timelineHeading("1-samuel")).toBe("The Book of 1 Samuel timeline");
+    expect(timelineHeading("Titus")).toBe("The Book of Titus timeline");
+    expect(timelineHeading("John")).toBe("The Book of John timeline");
+    expect(timelineHeading("Genesis")).toBe("The Book of Genesis timeline");
+    expect(timelineHeading("genesis")).toBe("The Book of Genesis timeline");
+    expect(timelineHeading("Judges")).toBe("The Book of Judges timeline");
+    expect(timelineHeading("1 Kings")).toBe("The Book of 1 Kings timeline");
+    expect(timelineHeading("Psalms")).toBe("The Book of Psalms timeline");
+    expect(timelineHeading("Song of Songs")).toBe("The Book of Song of Songs timeline");
+    expect(timelineHeading("song-of-songs")).toBe("The Book of Song of Songs timeline");
+    expect(timelineHeading("2 Thessalonians")).toBe("The Book of 2 Thessalonians timeline");
+    expect(timelineHeading("Romans")).toBe("The Book of Romans timeline");
+    expect(bookHeading({ name: "Psalms", media: [{ id: "x", kind: "timeline", title: "Anything hand-written", blurb: "b" }] }).heading).toBe("The Book of Psalms timeline");
 
     for (const book of TIMELINE_BOOKS) {
-      const expected = PERSON_NAMED_BOOK_SLUGS.has(book.slug) ? `${book.name}'s timeline` : `${book.name} timeline`;
+      const expected = `The Book of ${book.name} timeline`;
       expect(timelineHeading(book.slug), book.slug).toBe(expected);
       expect(timelineHeading(book.name), book.name).toBe(expected);
     }
@@ -55,6 +54,15 @@ describe("book timeline heading rule", () => {
       const t = bookTimeline(slug)!;
       expect(t.heading).toBe(timelineHeading(slug));
     }
+  });
+
+  it("does not put a summary line on the card; the heading lives on the page", () => {
+    const card = src("src/components/timeline/BookTimelineCard.tsx");
+    expect(card).not.toMatch(/'s story/);
+    expect(card).not.toContain("btl-title");
+    expect(card).not.toContain("book-timeline-card-title");
+    expect(card).toContain("book-timeline-card-sub");
+    expect(card).toContain("book-timeline-list-toggle");
   });
 });
 

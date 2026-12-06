@@ -1500,7 +1500,28 @@ html[data-theme="night"] .book-timeline-zoom { color: #e7a483; border-color: #e7
 html[data-theme="night"] .bible-era-here { color: #e7a483; }
 #you-are-here { scroll-margin-top: 80px; }
 
-/* ---------- Book timeline card: one compact card per book (96px; summary line + one swipe row) ---------- */
+
+/* Long headings such as "The Book of 2 Thessalonians timeline" must wrap, never ellipsis. */
+.book-timeline-page .section-header-title,
+.bible-timeline-page .section-header-title {
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+.book-timeline-page .back-btn,
+.bible-timeline-page .back-btn {
+  max-width: 100%;
+  height: auto;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-align: left;
+  line-height: 1.25;
+}
+.book-timeline-zoom {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* ---------- Book timeline card: one compact card per book (96px; phrase/peek + one swipe row) ---------- */
 .btl { margin: 0 0 12px; }
 .btl-card {
   --btl-bg: color-mix(in srgb, var(--accent2, #2f6f6a) 8%, var(--card, #fbf4e1));
@@ -1524,10 +1545,16 @@ html[data-theme="night"] .bible-era-here { color: #e7a483; }
   padding: 0 2px 0 12px;
 }
 .btl-head-text { min-width: 0; flex: 1 1 auto; }
-.btl-title,
-.btl-sub { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.btl-title { font-size: 0.8rem; font-weight: 800; line-height: 1.25; }
-.btl-sub { font-size: 0.72rem; font-weight: 700; line-height: 1.25; color: var(--bt-sage, #3d6b3a); }
+.btl-sub {
+  margin: 0;
+  overflow: visible;
+  overflow-wrap: break-word;
+  white-space: normal;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--bt-sage, #3d6b3a);
+}
 .btl-sub.is-peek { color: var(--accent, #a5502e); }
 html[data-theme="night"] .btl-sub.is-peek { color: #e7a483; }
 .btl-list-btn {
@@ -1662,7 +1689,6 @@ a.btl-list-row:focus { outline: none; }
 a.btl-list-row:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-offset: -3px; }
 @media (max-width: 359px) {
   .btl-head { padding-left: 10px; }
-  .btl-title { font-size: 0.76rem; }
   .btl-list-btn { min-width: 52px; }
   .btl-list-btn > span { padding: 0 10px; }
 }

@@ -50,7 +50,6 @@ export function BookTimelineCard({ timeline }: { timeline: BookTimeline }) {
   }, [openId, mode]);
 
   const sub = peek ?? (section ? `${section.label} \u00b7 ${section.reference}` : phrase);
-  const title = `${name}'s story${eventCount ? ` \u00b7 ${countLabel(eventCount)}` : ""}`;
   const peekProps = (text: string) => ({
     onMouseEnter: () => setPeek(text),
     onMouseLeave: () => setPeek(null),
@@ -63,7 +62,6 @@ export function BookTimelineCard({ timeline }: { timeline: BookTimeline }) {
       <div className="btl-card">
         <div className="btl-head">
           <div className="btl-head-text">
-            <p className="btl-title" data-testid="book-timeline-card-title">{title}</p>
             <p className={`btl-sub${peek ? " is-peek" : ""}`} data-testid="book-timeline-card-sub">{sub}</p>
           </div>
           {eventCount > 0 ? (
@@ -85,7 +83,7 @@ export function BookTimelineCard({ timeline }: { timeline: BookTimeline }) {
             ref={trackRef}
             onScroll={measure}
             role="group"
-            aria-label={section ? `${section.label}: ${countLabel(section.events.length)}` : `${name}'s story`}
+            aria-label={section ? `${section.label}: ${countLabel(section.events.length)}` : `The Book of ${name}`}
             data-testid="book-timeline-track"
           >
             {section ? (

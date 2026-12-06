@@ -250,11 +250,34 @@
 }
 .landing-scene-art-coming { display: inline-flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; color: var(--text-quiet, var(--muted)); }
 
-.landing-person { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
+/* People: each person once, the whole row opens their profile */
+.landing-people { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.landing-person { display: block; }
+.landing-person-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 6px 4px;
+  border-radius: 12px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.landing-person-link:hover { background: var(--soft); }
+.landing-person-link:focus-visible { outline: 3px solid var(--accent2); outline-offset: 1px; }
+.landing-person-chevron {
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  margin: 0 6px 0 2px;
+  border-right: 2.5px solid var(--accent2);
+  border-bottom: 2.5px solid var(--accent2);
+  transform: rotate(-45deg);
+}
 .landing-portrait {
   flex: 0 0 auto;
-  width: 52px;
-  height: 52px;
+  width: 56px;
+  height: 56px;
   border-radius: 999px;
   overflow: hidden;
   border: 2px solid var(--hero-border);
@@ -262,31 +285,65 @@
   display: flex;
 }
 .landing-portrait img { width: 100%; height: 100%; object-fit: cover; }
-.landing-portrait .card-silhouette, .landing-card-art .card-silhouette { min-height: 0; width: 100%; height: 100%; border-radius: 0; color: var(--accent2); }
-.landing-portrait .card-silhouette svg { width: 34px; }
+/* A person with no painted portrait yet: a quiet initial, never a silhouette */
+.landing-portrait.is-monogram, .person-portrait.is-monogram {
+  align-items: center;
+  justify-content: center;
+  background: var(--soft);
+  color: var(--accent2);
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-weight: 700;
+  line-height: 1;
+}
+.landing-portrait.is-monogram { font-size: 1.6rem; }
+.landing-person-badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  padding: 1px 9px;
+  min-height: 22px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.landing-person-badge.is-earned { border-color: var(--accent2); background: var(--soft); }
+.landing-person-badge.is-earned svg { color: var(--accent2); }
+.landing-person-badge.is-pending { visibility: hidden; }
+.landing-person-link .landing-row-meta { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
-.landing-cards-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 8px; }
-.landing-cards-head h3 { margin: 0; font-size: 1rem; }
-.landing-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; }
-.landing-card {
+.landing-cards-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 12px; }
+.landing-cards-head h3 { margin: 0; font-size: 1rem; color: var(--ink); }
+.landing-other-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.landing-other-card {
   display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 8px;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px 6px 6px;
   border-radius: 10px;
   border: 1px solid var(--border-strong);
   background: var(--card);
+  flex-wrap: wrap;
 }
-.landing-card-art { display: flex; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: var(--card-img-bg); }
-.landing-card-art img { width: 100%; height: 100%; object-fit: cover; }
-.landing-card-art .card-silhouette svg { width: 56px; }
-/* Unearned: name in full ink, never faded text. */
-.landing-card-name { font-weight: 800; color: var(--ink); }
-.landing-card-type { font-size: 0.78rem; color: var(--text-quiet, var(--muted)); }
-.landing-card-earned { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; font-size: 0.85rem; color: var(--ink); }
-.landing-card-earned svg { color: var(--accent); }
+.landing-other-card > .landing-row-text { flex: 1 1 140px; }
+.landing-other-art {
+  flex: 0 0 auto;
+  display: flex;
+  width: 40px;
+  height: 50px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--card-img-bg);
+}
+.landing-other-art img { width: 100%; height: 100%; object-fit: cover; }
+.landing-other-art .card-silhouette { min-height: 0; width: 100%; height: 100%; border-radius: 0; color: var(--accent2); }
+.landing-other-art .card-silhouette svg { width: 26px; }
 .landing-card-hint { font-size: 0.82rem; color: var(--text-secondary, var(--ink)); }
-a.landing-card-hint { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 2px; min-height: 24px; }
+a.landing-card-hint { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 2px; min-height: 24px; display: inline-flex; align-items: center; }
 
 .landing-quiz-line, .landing-timeline-link { margin: 0; }
 .book-media.is-bare { margin: 0; padding: 0; border: 0; background: transparent; }

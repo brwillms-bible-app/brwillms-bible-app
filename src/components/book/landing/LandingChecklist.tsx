@@ -2,20 +2,9 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
-import { CardSilhouette } from "@/components/collection/CardFrontArt";
-import {
-  cardForCastPerson,
-  cardFrontVisual,
-  cardState,
-  characterCardsForJourney,
-  sceneForCard,
-  scenesForBook,
-  scenesForEvaluatingCard,
-  typeLabel,
-  visibleCardsForBook,
-  type CardState,
-  type CollectionCard,
-} from "@/lib/cards";
+import { LandingOtherCards, LandingPeopleList } from "./LandingPeople";
+import { personRowsForBook } from "@/lib/personProfile";
+import { cardState, sceneForCard, scenesForBook, scenesForEvaluatingCard, visibleCardsForBook } from "@/lib/cards";
 import { bookContinueTarget, countMark, groupForHash, type ChecklistMark } from "@/lib/bookLanding";
 import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
@@ -103,39 +92,6 @@ function Group({
   );
 }
 
-function CardTile({ card, state, sceneTitle, sceneId }: { card: CollectionCard; state: CardState; sceneTitle?: string; sceneId?: string }) {
-  const earned = state === "unlocked";
-  const visual = cardFrontVisual(card);
-  return (
-    <li className={`landing-card${earned ? " is-earned" : " is-unearned"}`} data-testid={`landing-card-${card.id}`} data-state={earned ? "earned" : state === "locked" ? "to-earn" : "coming"}>
-      <span className="landing-card-art">
-        {earned && visual.kind === "photo" ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={visual.src} alt="" style={{ objectPosition: visual.objectPosition }} />
-        ) : (
-          <CardSilhouette />
-        )}
-      </span>
-      <span className="landing-card-name">{card.title}</span>
-      <span className="landing-card-type">{typeLabel(card.type)}</span>
-      {earned ? (
-        <span className="landing-card-earned">
-          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
-            <path d="M3 8.5l3 3 7-7.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-          Earned
-        </span>
-      ) : state === "locked" && sceneId ? (
-        <Link href={`/scene/${sceneId}`} className="landing-card-hint">
-          Read {sceneTitle ?? "its scene"} to earn it
-        </Link>
-      ) : (
-        <span className="landing-card-hint">Card coming</span>
-      )}
-    </li>
-  );
-}
-
 /**
  * "In this book": an open checklist of chapters, scenes, people, maps, timeline, and quiz.
  * Collapsible groups, no padlocks. The quiet ring means "open to you"; a check only means visited or finished.
@@ -194,7 +150,7 @@ export function LandingChecklist({
 
   const bookScenes = useMemo(() => scenesForBook(slug), [slug]);
   const cards = useMemo(() => visibleCardsForBook(slug), [slug]);
-  const characterCards = useMemo(() => characterCardsForJourney(slug), [slug]);
+  const personRows = useMemo(() => personRowsForBook(slug, people), [slug, people]);
   const completed = progress.completedSceneIds;
 
   const cardRows = cards.map((card) => {
@@ -209,7 +165,6 @@ export function LandingChecklist({
   const readScenes = builtScenes.filter((s) => completed.includes(s.id)).length;
   const savedChapter = bookContinueTarget(slug, progress.last)?.chapter;
   const quizTaken = Boolean(progress.trivia && (isBeforeLocked(progress.trivia) || progress.trivia.after));
-  const portraits = people.filter((p) => cardForCastPerson(p, characterCards)?.portrait).length;
   const lastChapter = chapters[chapters.length - 1]?.n ?? 0;
 
   return (
@@ -289,48 +244,15 @@ export function LandingChecklist({
         <Group
           id="people"
           title="People"
-          meta={`${people.length} in the cast · ${portraits} portraits · ${cards.length} trading cards${progress.ready ? ` · ${earnedCards} earned` : ""}`}
+          meta={`${people.length} in the cast · ${cards.length} trading cards${progress.ready ? ` · ${earnedCards} earned` : ""}`}
           mark={countMark(earnedCards, collectible)}
           markLabel={earnedCards >= collectible && collectible > 0 ? "Every card earned" : "Open"}
           open={open.people}
           onToggle={toggle}
         >
-          <ul className="landing-people">
-            {people.map((person) => {
-              const card = cardForCastPerson(person, characterCards);
-              const state = card ? cardState(card, completed, scenesForEvaluatingCard(card, bookScenes)) : undefined;
-              const visual = card ? cardFrontVisual(card) : undefined;
-              const earned = state === "unlocked";
-              return (
-                <li key={person.id} className="landing-person" data-testid={`landing-person-${person.id}`}>
-                  <span className={`landing-portrait${earned ? " is-earned" : ""}`}>
-                    {earned && visual?.kind === "photo" ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={visual.src} alt="" style={{ objectPosition: visual.objectPosition }} />
-                    ) : (
-                      <CardSilhouette />
-                    )}
-                  </span>
-                  <span className="landing-row-text">
-                    <span className="landing-row-title">{person.name}</span>
-                    <span className="landing-row-meta">{person.role}</span>
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-          <div className="landing-cards-head">
-            <h3>Trading cards</h3>
-            <Link href="/collection" className="hub-link">
-              My Album
-            </Link>
-          </div>
-          <p className="landing-fine">Cards you haven’t earned yet show as a silhouette. Read their scene to earn them.</p>
-          <ul className="landing-cards" data-testid="landing-cards">
-            {cardRows.map(({ card, state, scene }) => (
-              <CardTile key={card.id} card={card} state={state} sceneTitle={scene?.title} sceneId={scene?.status === "built" ? scene.id : undefined} />
-            ))}
-          </ul>
+          <p className="landing-fine">Tap anyone to meet them. Only their trading card is earned, by reading their scene.</p>
+          <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
+          <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
         </Group>
 
         <Group id="maps" title="Maps" meta={mapsMeta} mark="open" markLabel="Open" open={open.maps} onToggle={toggle}>

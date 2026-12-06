@@ -3,7 +3,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { getRawBookIndex, timelinePeriods, type BookIndex } from "@/lib/books";
 import {
-  PERSON_NAMED_BOOK_SLUGS,
   TIMELINE_DOT_LIMIT,
   TIMELINE_SECTION_MAX,
   TIMELINE_SECTION_MIN,
@@ -213,7 +212,7 @@ describe("per-book hub conformance", () => {
   });
 
   // Book timeline standard (docs/book-template-timeline.md). Every book gets the same compact card, built from
-  // its index data, and the heading comes from timelineHeading() (person-named books take 's; others do not).
+  // its index data, and the heading comes from timelineHeading() ("The Book of [Name] timeline").
   // These tests fail if any book lacks a valid one.
   describe("book timeline card", () => {
     const periodIds = new Set(timelinePeriods.map((p) => p.id));
@@ -244,7 +243,7 @@ describe("per-book hub conformance", () => {
       }
     });
 
-    it.each(named(everyBook))("%s timeline heading is generated (person-named books take 's; others do not) and never hand-written", (_slug, book) => {
+    it.each(named(everyBook))("%s timeline heading is generated as \"The Book of [Name] timeline\" and never hand-written", (_slug, book) => {
       const heading = timelineHeading(book.slug);
       expect(heading).toBe(timelineHeading(book.name));
       expect(bookTimeline(book.slug)?.heading ?? buildBookTimeline(book).heading).toBe(heading);
@@ -328,7 +327,7 @@ describe("per-book hub conformance", () => {
       expect(map).toContain('data-testid="book-timeline-link"');
       expect(map).toContain("hasBookTimeline(scenes)");
       expect(map).not.toMatch(/deuteronomy|ruth|genesis|joshua/i);
-      // bookTimeline.ts holds the 66-book heading table and the person-named set; the UI files stay generic.
+      // bookTimeline.ts holds the 66-book heading table; the UI files stay generic.
       for (const f of ["src/components/timeline/BookTimelineCard.tsx", "src/components/timeline/BookTimelineView.tsx"]) {
         expect(src(f), `${f} must not name a book`).not.toMatch(/["'](deuteronomy|ruth|genesis|joshua|judges|john|luke)["']/);
       }
@@ -339,7 +338,7 @@ describe("per-book hub conformance", () => {
       expect(py).toContain('"timelineIds": timeline_ids');
       expect(py).toContain('"kind": "timeline"');
       expect(py).toContain("def timeline_heading(slug, name):");
-      expect(py).toContain("PERSON_NAMED_BOOK_SLUGS");
+      expect(py).toContain("The Book of {name} timeline");
       expect(py).toContain("timeline_heading(slug, name)");
       expect(py).not.toContain("in order\"");
       expect(py).toContain('"timelineId": timeline');
@@ -348,12 +347,10 @@ describe("per-book hub conformance", () => {
       expect(py).toContain("timelineEvents");
     });
 
-    it("scaffold-book.py uses the same person-named set as timelineHeading()", () => {
+    it("scaffold-book.py uses the same \"The Book of [Name] timeline\" heading as the app", () => {
       const py = src("scripts/books/scaffold-book.py");
-      const start = py.indexOf("PERSON_NAMED_BOOK_SLUGS = {");
-      const block = py.slice(start, py.indexOf("}", start));
-      const slugs = [...block.matchAll(/"([^"]+)"/g)].map((m) => m[1]).sort();
-      expect(slugs).toEqual([...PERSON_NAMED_BOOK_SLUGS].sort());
+      expect(py).toContain('return f"The Book of {name} timeline"');
+      expect(py).not.toContain("'s timeline");
     });
   });
 });

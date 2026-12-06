@@ -255,7 +255,8 @@ describe("Start Story red-letter wiring", () => {
   it("styles the legend and LORD lines in bold #1d4ed8, with AA muted footnote color", () => {
     const css = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");
     expect(css).toMatch(/--lord:\s*#1d4ed8/);
-    expect(css).toMatch(/data-palette="night"[\s\S]*?--lord:\s*#8cb4ff/);
+    // The Night THEME (not the Night Sky palette) brightens the LORD blue for the dark page.
+    expect(css).toMatch(/data-theme="night"\] \{[\s\S]*?--lord:\s*#9db8ff/);
     expect(css).toMatch(/\.speech-red-letter \{ color: var\(--lord\); font-weight: 700; \}/);
     expect(css).toMatch(/\.speech-red-letter-note \{[^}]*color: var\(--muted\)/);
     expect(css).toMatch(/--highlight:\s*#f3c56e/);

@@ -23,6 +23,7 @@ import { AddToHomeScreen } from "@/components/pwa/AddToHomeScreen";
 import { trapTabKey } from "@/lib/unlockReveal";
 import { useAppSettings } from "./useAppSettings";
 import { ToggleSwitch } from "./ToggleSwitch";
+import { PALETTE_MOOD_NOTE } from "@/lib/palette";
 
 const HARD_RESET_PHRASE = "ERASE";
 const HOLD_MS = 1800;
@@ -263,6 +264,9 @@ export function SettingsMenu() {
               onChange={(nightMode) => writeAppSettings({ nightMode })}
               testId="settings-night-mode"
             />
+            <p className="settings-appearance-note" data-testid="settings-appearance-note">
+              {PALETTE_MOOD_NOTE}
+            </p>
             <ToggleSwitch
               label="Show verse of the day"
               checked={settings.showVerseOfTheDay}

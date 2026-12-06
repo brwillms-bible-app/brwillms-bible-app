@@ -66,7 +66,7 @@ describe("era palettes", () => {
     const css = readFileSync(path.join(root, "src/app/globals.css"), "utf8");
     expect(css).toMatch(/transition:\s*background-color 0\.5s ease/);
     expect(css).toMatch(/prefers-reduced-motion:\s*reduce/);
-    expect(css).toMatch(/--lord:\s*#8cb4ff/);
+    expect(css).toMatch(/--lord:\s*#9db8ff/);
     expect(css).toMatch(/--accent-fg:\s*#3b2f25/);
     expect(css).toMatch(/--pin:\s*#a5502e/);
     expect(css).toMatch(/--pin-start:\s*#2f6f6a/);

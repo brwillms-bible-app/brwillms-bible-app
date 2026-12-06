@@ -5,7 +5,7 @@ import { findBookScene, getRawBookIndex, hubHrefForBook, sceneNavigation } from 
 import { SceneArtComing } from "@/components/scene/SceneArtComing";
 import { SceneCompletion } from "@/components/collection/SceneCompletion";
 import { SetPalette } from "@/components/SetPalette";
-import { DEFAULT_PALETTE, paletteForBookScene, paletteForScene } from "@/lib/palette";
+import { DEFAULT_PALETTE, paletteForBookScene, paletteForScene, sceneOverrideCaption } from "@/lib/palette";
 import { getActiveProvider, providerInfo } from "@/lib/scripture/registry";
 import { ScenePlayer } from "@/components/ScenePlayer";
 import { BookIntroCard } from "@/components/BookIntroCard";
@@ -74,6 +74,12 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
     : bookScene
       ? paletteForBookScene(bookScene.entry)
       : DEFAULT_PALETTE;
+  // A caption only when the scene's palette differs from its book's default (a scene override).
+  const moodLine = sceneOverrideCaption({
+    id,
+    book: bookName,
+    palette: scene?.palette ?? bookScene?.entry.palette,
+  });
   const scriptureVerses = versesForPassageLabel(passage);
   const chapterNum = chapterNumberFromPassage(passage);
   const continueChapter = continueChapterCta({
@@ -95,6 +101,11 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
         ) : (
           <BackButton href="/" label="Home" />
         )}
+        {moodLine ? (
+          <p className="scene-mood-line" data-testid="scene-mood-line">
+            {moodLine}
+          </p>
+        ) : null}
         <SectionHeader as="div" title={title} />
         <p className="scene-ref" data-testid="scene-ref">{passage}</p>
         <BsbTextNotes notes={bsbTextNotesForPassage(passage)} />

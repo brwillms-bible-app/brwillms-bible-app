@@ -233,13 +233,11 @@ html[data-home] .topbar { grid-template-areas: ". nav gear"; }
 }
 .scene-read-pill { background: color-mix(in srgb, var(--accent2, #2f6f6a) 14%, var(--card)); color: var(--accent2, #2f6f6a); border: 1px solid var(--accent2, #2f6f6a); }
 .scene-next-pill { background: var(--accent2, #2f6f6a); color: #fffcf6; border: 1px solid transparent; }
-html[data-theme="night"] .scene-read-pill,
-html[data-palette="night"] .scene-read-pill { color: #9dc0be; border-color: #9dc0be; background: transparent; }
+html[data-theme="night"] .scene-read-pill { color: #9dc0be; border-color: #9dc0be; background: transparent; }
 /* "Last read": the scene the reader opened most recently, marked in the list (gold, with a teal card edge). */
 .scene-last-pill { background: #f6e7b8; color: #5c4410; border: 1px solid #c9a24a; }
 .scene-last-pill > span { font-size: 0.6rem; }
-html[data-theme="night"] .scene-last-pill,
-html[data-palette="night"] .scene-last-pill { background: transparent; color: #e6c978; border-color: #c9a24a; }
+html[data-theme="night"] .scene-last-pill { background: transparent; color: #e6c978; border-color: #c9a24a; }
 .hub-card.is-last-read,
 .scene-card.is-last-read { border-color: var(--accent2, #2f6f6a); box-shadow: 0 5px 0 var(--accent2, #2f6f6a); }
 .scene-card-status { display: block; padding: 0 12px 10px; }
@@ -530,20 +528,15 @@ html[data-palette="night"] .scene-last-pill { background: transparent; color: #e
 .map-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: #fbf4e1; }
 .map-popup.maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: #fbf4e1; }
 .map-popup .maplibregl-popup-close-button { color: #2b2118; min-width: 32px; min-height: 32px; font-size: 1.2rem; }
-html[data-theme="night"] .map-popup .maplibregl-popup-content,
-html[data-palette="night"] .map-popup .maplibregl-popup-content {
+html[data-theme="night"] .map-popup .maplibregl-popup-content {
   background: #1d2540;
   color: #f3ead8;
   border-color: #c9a24a;
 }
-html[data-theme="night"] .map-popup .maplibregl-popup-content a,
-html[data-palette="night"] .map-popup .maplibregl-popup-content a { color: #9dc0be; }
-html[data-theme="night"] .map-popup .maplibregl-popup-close-button,
-html[data-palette="night"] .map-popup .maplibregl-popup-close-button { color: #f3ead8; }
-html[data-theme="night"] .map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
-html[data-palette="night"] .map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: #1d2540; }
-html[data-theme="night"] .map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
-html[data-palette="night"] .map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color: #1d2540; }
+html[data-theme="night"] .map-popup .maplibregl-popup-content a { color: #9dc0be; }
+html[data-theme="night"] .map-popup .maplibregl-popup-close-button { color: #f3ead8; }
+html[data-theme="night"] .map-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: #1d2540; }
+html[data-theme="night"] .map-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color: #1d2540; }
 .map-pin-popup-scenes { max-height: 150px; }
 .map-pin-popup-scenes a { min-height: 36px; padding: 4px 0; }
 
@@ -810,13 +803,11 @@ html[data-theme="night"] .unlock-reveal .unlock-reveal-heading { color: #3b2f25;
 .art-frame-static { cursor: default; }
 .hub-card-art-coming { border-radius: 0; }
 .scene-text-only-note { margin: 8px 0 0; }
-html[data-palette="night"] .scene-art-coming,
 html[data-theme="night"] .scene-art-coming {
   background:
     linear-gradient(color-mix(in srgb, var(--accent, #6fb3ad) 16%, transparent), color-mix(in srgb, var(--accent, #6fb3ad) 8%, transparent)),
     linear-gradient(#2a241c, #1f1a14);
 }
-html[data-palette="night"] .scene-art-coming .card-art-coming-label,
 html[data-theme="night"] .scene-art-coming .card-art-coming-label { color: #e8d9b8; }
 
 /* ---------- Chapter reader: stationary play bar + fixed-viewport reading window ----------
@@ -1070,6 +1061,46 @@ html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510
   }
   .reader-bar { position: sticky; top: 0; z-index: var(--z-sticky); }
   .chapter-page .speech-verses li[id^="v"] { scroll-margin-top: 84px; }
+}
+
+/* ---------- Palette as mood: scene header band + override line ----------
+   The palette tints chrome only. The band, back pill, art frame and card border take the palette;
+   the page and the Scripture card stay neutral parchment (or the Night theme). The title is the
+   band's own ink (dark ink on Clay, Morning Light and Garden; cream on the Night Sky navy band),
+   never the accent color. */
+.scene-page .scene-head {
+  gap: 4px;
+  padding: 14px 18px 16px;
+  margin-bottom: 14px;
+  border-radius: 18px;
+  background: var(--hero-band);
+  color: var(--hero-band-fg);
+  border-bottom: 3px solid var(--hero-border);
+}
+.scene-page .scene-head .section-header { margin: 0; }
+.scene-page .scene-head .section-header-title { color: var(--hero-band-fg); }
+.scene-page .scene-head .scene-ref { color: var(--hero-band-muted); }
+.scene-page .scene-head .bsb-text-note { color: var(--hero-band-fg); }
+/* Only on a scene whose palette differs from its book's default. One quiet line under the back pill. */
+.scene-mood-line {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  color: var(--hero-band-muted);
+}
+@media (max-width: 860px) {
+  .scene-page .scene-head {
+    margin: -20px -20px 14px;
+    padding: 16px 20px 16px;
+    border-radius: 0;
+  }
+}
+/* Reading card: neutral parchment inside, palette on the border only (Night mode keeps its own border). */
+.scripture.card {
+  border-color: var(--card-border);
+  border-left: 4px solid var(--hero-border);
 }
 
 /* ---------- Tall / rotated monitors: centered reading column + optional side panels ----------

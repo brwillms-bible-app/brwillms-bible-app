@@ -21,14 +21,10 @@ describe("home palette reset", () => {
     );
   });
 
-  it("retints hardcoded home dashboard stats under the Night Sky palette", () => {
+  it("keeps Home dashboard stats on the page tokens: Night Sky no longer retints the page", () => {
     const css = read("src/app/globals.css");
-    expect(css).toContain('html[data-palette="night"] .dash-stat-value { color: #e0b080; }');
-    expect(css).toContain(
-      'html[data-palette="night"] .dash-stat:nth-child(2) .dash-stat-value { color: #9dc0be; }',
-    );
-    expect(css).toContain(
-      'html[data-palette="night"] .dash-stat:nth-child(3) .dash-stat-value { color: #c9a24a; }',
-    );
+    // Night Sky is chrome only now, so Home needs no palette-specific page retint. Night mode still does.
+    expect(css).not.toMatch(/html\[data-palette="night"\] \.dash-/);
+    expect(css).toContain('html[data-theme="night"] .dash-stat-value { color: #e0b080; }');
   });
 });

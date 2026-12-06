@@ -11,8 +11,7 @@
   --trivia-gold: #c9a24a;
   --trivia-option-bg: #fffaf0;
 }
-html[data-theme="night"],
-html[data-palette="night"] {
+html[data-theme="night"] {
   --trivia-teal: #9dc0be;
   --trivia-teal-fg: #16110c;
   --trivia-sage: #8fa583;

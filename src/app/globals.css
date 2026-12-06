@@ -43,48 +43,39 @@ main#main-content:focus {
   outline: none;
 }
 
-/* Palette exploration copy only. Do not deploy. */
-/* Palette system. Clay is the home key. Other keys set data-palette on <html>. */
+/* Palette system: partial palettes (palette as mood).
+   Base tokens (page, Scripture, ink, cards, panels, text) belong to the THEME only:
+   parchment here in :root, the warm dark set under html[data-theme="night"]. A palette
+   never changes them, so there is no full-screen color swap.
+   Chrome tokens belong to the palette (data-palette on <html>, resolved in src/lib/palette.ts):
+   top bar, header band, art frame, card borders, buttons, chips. Clay is the home key.
+   Night mode (data-theme="night") is a separate layer, not a fifth palette; it sets every token
+   below, so it wins over the palette (same specificity, later in this file).
+   Tokens that can paint small text (accent2, xref-fg, soft-border, pin-start) are kept at 4.5:1
+   or better on parchment, cards and soft chips; tests/palette-mood.test.ts enforces this. */
 :root,
 html[data-palette="clay"] {
+  /* Base: neutral parchment (theme-owned). */
   --bg: #f3e6cc;
   --bg-wash: #e6d5b0;
   --ink: #3b2f25;
-  --accent: #a5502e;
-  --accent-fg: #ffffff;
-  --accent-shadow: #7a3a20;
-  --accent2: #2f6f6a;
   --card: #fbf4e1;
   --muted: #6e5e4c;
   --line: #e0c9a0;
   --border: #3b2f2522;
   --border-strong: #3b2f2544;
-  --topbar-bg: #3b2f25;
-  --topbar-fg: #fbf4e1;
-  --hero-band: #e6d5b0;
-  --hero-band-fg: #3b2f25;
-  --hero-border: #c9a24a;
   --shadow: #e0c9a0;
-  --shadow-hi: #c9a24a;
   --lord: #1d4ed8;
   --highlight: #f3c56e;
   --highlight-verse: #f5c97a;
   --lord-on-highlight: #1a44c4;
   --pin: #a5502e;
-  --pin-start: #2f6f6a;
   --pin-end: #c9a24a;
-  --soft: #f2e2c1;
-  --soft-border: #2f6f6a;
-  --era-pill-bg: #f2e2c1;
-  --era-pill-border: #c9a24a;
   --notice-bg: #f2e2c1;
   --notice-border: #c9a24a;
   --soon: #9a987e;
-  --built: #2f6f6a;
   --soon-fg: #6e5e4c;
-  --focus: #2f6f6a;
   --card-img-bg: #e6d5b0;
-  --xref-fg: #2f6f6a;
   --xref-line: #9dc0be;
   --xref-hover: #f3efe0;
   --warn-bg: #f2e2c1;
@@ -92,7 +83,6 @@ html[data-palette="clay"] {
   --objective-bg: #fbf4e1;
   --objective-fg: #a5502e;
   --footer-rule: #e0c9a0;
-  --dot: #2f6f6a;
   --map-fallback: #e6d5b0;
   --text: #3b2f25;
   --text-reading: #241c14;
@@ -103,6 +93,31 @@ html[data-palette="clay"] {
   --panel: #fbf4e1;
   --panel-input: #fffaf0;
   --panel-saved: #f8edcc;
+  /* Chrome: Earthy Clay (palette-owned). */
+  --accent: #a5502e;
+  --accent-fg: #ffffff;
+  --accent-shadow: #7a3a20;
+  --accent2: #2f6f6a;
+  --topbar-bg: #3b2f25;
+  --topbar-fg: #fbf4e1;
+  --hero-band: #e6d5b0;
+  --hero-band-fg: #3b2f25;
+  --hero-band-muted: #5a4a3c;
+  --hero-border: #c9a24a;
+  --shadow-hi: #c9a24a;
+  --soft: #f2e2c1;
+  --soft-border: #2f6f6a;
+  --era-pill-bg: #f2e2c1;
+  --era-pill-border: #c9a24a;
+  --pin-start: #2f6f6a;
+  --built: #2f6f6a;
+  --focus: #2f6f6a;
+  --xref-fg: #2f6f6a;
+  --dot: #2f6f6a;
+  --frame-border: #3b2f25;
+  --frame-mat: #000;
+  --frame-inset: 0px;
+  --card-border: #e0c9a0;
   /* Stacking scale: content < sticky sub-nav < header < popovers < modals < toasts */
   --z-content: 1;
   --z-sticky: 20;
@@ -113,184 +128,92 @@ html[data-palette="clay"] {
   font-family: "Trebuchet MS", "Comic Sans MS", "Chalkboard SE", system-ui, sans-serif;
 }
 
-/* 1. Night Sky — void / pre-creation */
+/* Night Sky: chrome only (the first day, and a few night, fire and glory scenes).
+   Navy top bar and header band with cream type and a gold rule; art sits in a dark mat. */
+
+/* Night Sky: chrome only (the first day, and a few night, fire and glory scenes).
+   Navy top bar and header band with cream type and a gold rule; art sits in a dark mat. */
 html[data-palette="night"] {
-  --bg: #0c1220;
-  --bg-wash: #1a2240;
-  --ink: #f3ead8;
   --accent: #c9a24a;
   --accent-fg: #3b2f25;
   --accent-shadow: #8a6d28;
-  --accent2: #9dc0be;
-  --card: #171e32;
-  --muted: #9aa3b8;
-  --line: #2a3350;
-  --border: #8cb4ff33;
-  --border-strong: #8cb4ff55;
-  --topbar-bg: #080b14;
+  --accent2: #2e4f86;
+  --topbar-bg: #12182c;
   --topbar-fg: #f3ead8;
   --hero-band: #12182c;
   --hero-band-fg: #f3ead8;
+  --hero-band-muted: #cbbba6;
   --hero-border: #c9a24a;
-  --shadow: #080b14;
-  --shadow-hi: #2a3350;
-  --lord: #8cb4ff;
-  --highlight: #7a6030;
-  --highlight-verse: #6b5428;
-  --lord-on-highlight: #d8e8ff;
-  --pin: #a5502e;
-  --pin-start: #9dc0be;
-  --pin-end: #c9a24a;
-  --soft: #1c243c;
-  --soft-border: #9dc0be;
-  --era-pill-bg: #1c243c;
+  --shadow-hi: #c9a24a;
+  --soft: #dfe2ec;
+  --soft-border: #2a3a6a;
+  --era-pill-bg: #dfe2ec;
   --era-pill-border: #c9a24a;
-  --notice-bg: #1c243c;
-  --notice-border: #c9a24a;
-  --soon: #4a5368;
+  --pin-start: #2a3a6a;
   --built: #2f6f6a;
-  --soon-fg: #9aa3b8;
-  --focus: #8cb4ff;
-  --card-img-bg: #12182c;
-  --xref-fg: #9dc0be;
-  --xref-line: #7ea8a6;
-  --xref-hover: #1c243c;
-  --warn-bg: #3f3420;
-  --warn-border: #c9a24a;
-  --objective-bg: #1c243c;
-  --objective-fg: #c9a24a;
-  --footer-rule: #2a3350;
-  --dot: #c9a24a;
-  --map-fallback: #1c243c;
-  --text: #f3ead8;
-  --text-reading: #f3ead8;
-  --text-secondary: #cbbba6;
-  --text-quiet: #cbbba6;
-  --text-soft: #cbbba6;
-  --verse-num: #e0b080;
-  --panel: #221c16;
-  --panel-input: #1a1510;
-  --panel-saved: #2a2118;
+  --focus: #2a3a6a;
+  --xref-fg: #2e4f86;
+  --dot: #2a3a6a;
+  --frame-border: #c9a24a;
+  --frame-mat: #0c1220;
+  --frame-inset: 8px;
+  --card-border: #c9a24a;
 }
 
-/* 3. Morning Light — Gospels */
+/* Morning Light: Gospels. Chrome only. */
 html[data-palette="gospels"] {
-  --bg: #f6f4ea;
-  --bg-wash: #e4efec;
-  --ink: #2c3330;
   --accent: #247872;
   --accent-fg: #ffffff;
   --accent-shadow: #1d5d58;
-  --accent2: #2f7c86;
-  --card: #fffcf6;
-  --muted: #5f6a66;
-  --line: #d5e0d8;
-  --border: #2c333022;
-  --border-strong: #2c333044;
+  --accent2: #1f666a; /* was #2f7c86: 3.91:1 on parchment, now 5.37:1 */
   --topbar-bg: #1e3d3a;
   --topbar-fg: #fffcf6;
   --hero-band: #d4ece8;
   --hero-band-fg: #2c3330;
+  --hero-band-muted: #3f4e4a;
   --hero-border: #c9a24a;
-  --shadow: #d5e0d8;
   --shadow-hi: #9dc0be;
-  --lord: #1d4ed8;
-  --highlight: #f3c56e;
-  --highlight-verse: #f5c97a;
-  --lord-on-highlight: #1a44c4;
-  --pin: #a5502e;
-  --pin-start: #247872;
-  --pin-end: #c9a24a;
   --soft: #e4efec;
-  --soft-border: #247872;
+  --soft-border: #1f666a;
   --era-pill-bg: #e4efec;
   --era-pill-border: #9dc0be;
-  --notice-bg: #fff8e8;
-  --notice-border: #c9a24a;
-  --soon: #9a987e;
+  --pin-start: #1f666a;
   --built: #247872;
-  --soon-fg: #5f6a66;
   --focus: #247872;
-  --card-img-bg: #e4efec;
-  --xref-fg: #247872;
-  --xref-line: #9dc0be;
-  --xref-hover: #e4efec;
-  --warn-bg: #fff8e8;
-  --warn-border: #c9a24a;
-  --objective-bg: #fffcf6;
-  --objective-fg: #247872;
-  --footer-rule: #d5e0d8;
+  --xref-fg: #1f666a;
   --dot: #247872;
-  --map-fallback: #e4efec;
-  --text: #3b2f25;
-  --text-reading: #241c14;
-  --text-secondary: #4a3b2c;
-  --text-quiet: #5a4a3c;
-  --text-soft: #6e5e4c;
-  --verse-num: #5a2e14;
-  --panel: #fbf4e1;
-  --panel-input: #fffaf0;
-  --panel-saved: #f8edcc;
+  --frame-border: #247872;
+  --frame-mat: #000;
+  --frame-inset: 0px;
+  --card-border: #9dc0be;
 }
 
-/* 4. Garden — Eden / lush green */
+/* Garden: Eden / lush green. Chrome only. */
 html[data-palette="eden"] {
-  --bg: #eef3e4;
-  --bg-wash: #dce8c8;
-  --ink: #243028;
   --accent: #3d6b3a;
   --accent-fg: #ffffff;
   --accent-shadow: #2a4a28;
   --accent2: #2f6f6a;
-  --card: #f7faf0;
-  --muted: #5a6758;
-  --line: #cfd9b8;
-  --border: #24302822;
-  --border-strong: #24302844;
   --topbar-bg: #243028;
   --topbar-fg: #f7faf0;
   --hero-band: #c5d6a8;
   --hero-band-fg: #243028;
+  --hero-band-muted: #3f4e3e;
   --hero-border: #7da56f;
-  --shadow: #cfd9b8;
   --shadow-hi: #7da56f;
-  --lord: #1d4ed8;
-  --highlight: #f3c56e;
-  --highlight-verse: #f5c97a;
-  --lord-on-highlight: #1a44c4;
-  --pin: #a5502e;
-  --pin-start: #3d6b3a;
-  --pin-end: #c9a24a;
   --soft: #e8f0d8;
   --soft-border: #3d6b3a;
   --era-pill-bg: #e8f0d8;
   --era-pill-border: #7da56f;
-  --notice-bg: #e8f0d8;
-  --notice-border: #7da56f;
-  --soon: #9a987e;
+  --pin-start: #3d6b3a;
   --built: #3d6b3a;
-  --soon-fg: #5a6758;
   --focus: #3d6b3a;
-  --card-img-bg: #dce8c8;
   --xref-fg: #2f6f6a;
-  --xref-line: #7da56f;
-  --xref-hover: #e8f0d8;
-  --warn-bg: #f2e2c1;
-  --warn-border: #c9a24a;
-  --objective-bg: #f7faf0;
-  --objective-fg: #3d6b3a;
-  --footer-rule: #cfd9b8;
   --dot: #3d6b3a;
-  --map-fallback: #dce8c8;
-  --text: #3b2f25;
-  --text-reading: #241c14;
-  --text-secondary: #4a3b2c;
-  --text-quiet: #5a4a3c;
-  --text-soft: #6e5e4c;
-  --verse-num: #5a2e14;
-  --panel: #fbf4e1;
-  --panel-input: #fffaf0;
-  --panel-saved: #f8edcc;
+  --frame-border: #3d6b3a;
+  --frame-mat: #243028;
+  --frame-inset: 6px;
+  --card-border: #7da56f;
 }
 
 * { box-sizing: border-box; }
@@ -308,21 +231,6 @@ body {
 .topbar, .card, .hub-hero, .hub-hero-band, .hub-btn, .pill, .intro-head,
 .hub-card, .timeline-era, .footer, .scene-card, .chip, button.big, .start-btn {
   transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease;
-}
-html[data-palette="night"] body {
-  background-color: var(--bg);
-  background-image:
-    radial-gradient(circle at 12% 0%, #c9a24a33 0, transparent 26%),
-    radial-gradient(circle at 82% 10%, #8cb4ff22 0, transparent 22%),
-    radial-gradient(1.2px 1.2px at 18% 22%, #f3ead8 50%, transparent 51%),
-    radial-gradient(1px 1px at 42% 12%, #f3ead8 50%, transparent 51%),
-    radial-gradient(1.4px 1.4px at 70% 18%, #f3ead8 50%, transparent 51%),
-    radial-gradient(1px 1px at 88% 32%, #c9a24a 50%, transparent 51%),
-    radial-gradient(1.2px 1.2px at 28% 48%, #8cb4ff 50%, transparent 51%),
-    radial-gradient(1px 1px at 60% 40%, #f3ead8 50%, transparent 51%),
-    radial-gradient(1.2px 1.2px at 8% 70%, #f3ead8 50%, transparent 51%),
-    radial-gradient(1px 1px at 92% 68%, #f3ead8 50%, transparent 51%),
-    radial-gradient(circle at 50% 100%, #1a2240 0, transparent 45%);
 }
 a { color: var(--accent2); }
 main { max-width: 1200px; margin: 0 auto; padding: 20px; min-width: 0; overflow-x: clip; }
@@ -527,11 +435,6 @@ html[data-palette="night"] .topbar { border-bottom: 2px solid #c9a24a55; }
   line-height: 1.3;
   color: var(--ink);
 }
-html[data-palette="night"] .hero-brand { color: var(--ink); }
-html[data-palette="night"] .hero-brand::before,
-html[data-palette="night"] .hero-brand::after { border-top-color: #c9a24a; }
-html[data-palette="night"] .hero-tagline { color: var(--muted); }
-
 /* Shared section heading used on Home, Continue (book hubs), My Album, and other top-level pages. */
 .section-header {
   margin: 0 0 22px;
@@ -630,8 +533,6 @@ html[data-palette="night"] .hero-tagline { color: var(--muted); }
   letter-spacing: 0.02em;
   color: var(--text-secondary);
 }
-html[data-palette="night"] .section-header.is-brand .section-header-subtitle,
-html[data-palette="night"] .section-header.is-brand .hero-tagline { color: var(--muted); }
 .section-header.is-brand .section-header-lede,
 .section-header.is-brand .hero-explore {
   margin: 0 0 10px;
@@ -667,8 +568,19 @@ html[data-palette="night"] .section-header.is-brand .hero-tagline { color: var(-
 .scene-head { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
 .scene-head h1 { margin: 6px 0; }
 .stage { display: grid; grid-template-columns: 3fr 2fr; gap: 18px; margin-top: 12px; }
-.art-frame { align-self: start; position: relative; border-radius: 22px; overflow: hidden; border: 5px solid var(--ink); background: #000; aspect-ratio: 16/9; }
-.art-frame img { width: 100%; height: 100%; position: absolute; inset: 0; object-position: center 30%; object-fit: cover; display: block; transform-origin: center; }
+.art-frame { align-self: start; position: relative; border-radius: 22px; overflow: hidden; border: 5px solid var(--frame-border); background: var(--frame-mat); aspect-ratio: 16/9; }
+.art-frame img {
+  /* --frame-inset is the dark mat (Night Sky 8px, Garden 6px); Clay, Morning Light and Night mode keep 0. */
+  width: calc(100% - var(--frame-inset) * 2);
+  height: calc(100% - var(--frame-inset) * 2);
+  position: absolute;
+  inset: var(--frame-inset);
+  border-radius: calc(var(--frame-inset) * 1.75);
+  object-position: center 30%;
+  object-fit: cover;
+  display: block;
+  transform-origin: center;
+}
 .art-frame.playing img { animation: kenburns var(--dur) ease-in-out forwards; }
 .art-frame .progress { position: absolute; left: 0; bottom: 0; height: 8px; width: 0; background: var(--accent); }
 .art-frame.playing .progress { animation: grow var(--dur) linear forwards; }
@@ -684,8 +596,7 @@ html[data-palette="night"] .section-header.is-brand .hero-tagline { color: var(-
 .controls audio { flex: 1; min-width: 240px; }
 button.big { font: inherit; font-size: 1.1rem; font-weight: 800; background: var(--accent); color: var(--accent-fg); border: none; border-radius: 999px; padding: 12px 24px; cursor: pointer; box-shadow: 0 4px 0 var(--accent-shadow); }
 button.big:disabled { background: #6e5e4c; color: #fbf4e1; box-shadow: none; cursor: not-allowed; }
-html[data-theme="night"] button.big:disabled,
-html[data-palette="night"] button.big:disabled {
+html[data-theme="night"] button.big:disabled {
   background: #3a3026;
   color: #f3ead8;
 }
@@ -728,7 +639,7 @@ button.art-frame { padding: 0; cursor: pointer; width: 100%; font: inherit; }
 }
 .verses { list-style: none; padding: 0; margin: 10px 0; font-family: Georgia, serif; font-size: 1.05rem; line-height: 1.6; }
 .verses li { margin-bottom: 8px; }
-.verses sup { color: var(--accent); font-weight: 700; font-family: inherit; margin-right: 2px; }
+.verses sup { color: var(--verse-num); font-weight: 700; font-family: inherit; margin-right: 2px; }
 .pill.stub { background: var(--soon-fg); color: #fff; }
 .audio-soon { display: inline-block; background: var(--soft); border: 2px dashed var(--soft-border); border-radius: 12px; padding: 8px 12px; font-weight: 700; }
 .objective { display: flex; gap: 14px; align-items: flex-start; background: var(--objective-bg); border-color: var(--notice-border); }
@@ -1143,15 +1054,9 @@ html[data-theme="night"] .status-chip.built {
   color: #16110c;
 }
 html[data-theme="night"] .status-chip.soon,
-html[data-theme="night"] .pill.stub,
-html[data-palette="night"] .status-chip.soon,
-html[data-palette="night"] .pill.stub {
+html[data-theme="night"] .pill.stub {
   background: #3a3026;
   color: #f3ead8;
-}
-html[data-palette="night"] .status-chip.soon,
-html[data-palette="night"] .pill.stub {
-  background: #2a3350;
 }
 .hub-card.soon { opacity: 0.98; }
 
@@ -2115,7 +2020,8 @@ html[data-palette="night"] .pill.stub {
   padding: 18px 20px 20px;
   background: var(--panel-input);
   color: var(--text-reading);
-  border: 2px solid var(--line);
+  border: 2px solid var(--card-border);
+  border-left: 4px solid var(--hero-border);
   border-radius: 16px;
   box-shadow: 0 3px 0 #e6d5b088;
 }
@@ -2850,12 +2756,6 @@ html[data-palette="night"] .pill.stub {
   font-weight: 700;
   color: var(--text);
 }
-html[data-palette="night"] .settings-panel {
-  background: #1a2240;
-  color: var(--ink);
-  border-color: #c9a24a;
-}
-html[data-palette="night"] .settings-panel-title { color: var(--ink); }
 @media (max-width: 700px) {
   .settings-menu { padding-right: 12px; }
   .settings-panel { right: 12px; }
@@ -2953,6 +2853,11 @@ html[data-theme="night"] {
   --panel: #221c16;
   --panel-input: #1a1510;
   --panel-saved: #2a2118;
+  --hero-band-muted: #cbbba6;
+  --frame-border: #f3ead8;
+  --frame-mat: #000;
+  --frame-inset: 0px;
+  --card-border: #3a3026;
 }
 html[data-theme="night"] body {
   background-color: var(--bg);
@@ -3289,14 +3194,6 @@ html[data-theme="night"] .dash-meter-fill { background: linear-gradient(90deg, #
 html[data-theme="night"] .dash-links a { background: #16110c; border-color: #3a3026; }
 html[data-theme="night"] .dash-links a:hover { border-color: #9dc0be; }
 
-/* Home dashboard hardcodes clay rust/teal/gold. If Night Sky leaks onto Home
-   (or is used there), retint the stats the same way night mode does. */
-html[data-palette="night"] .dash-eyebrow { color: #9dc0be; }
-html[data-palette="night"] .dash-stat-value { color: #e0b080; }
-html[data-palette="night"] .dash-stat:nth-child(2) .dash-stat-value { color: #9dc0be; }
-html[data-palette="night"] .dash-stat:nth-child(3) .dash-stat-value { color: #c9a24a; }
-html[data-palette="night"] .dash-meter { background: #2a3350; }
-html[data-palette="night"] .dash-meter-fill { background: linear-gradient(90deg, #9dc0be, #c9a24a); }
 
 /* ---------- Phone-style on/off switch (Narration, Night mode) ---------- */
 .settings-switches { display: grid; gap: 4px; }
@@ -3309,6 +3206,14 @@ html[data-palette="night"] .dash-meter-fill { background: linear-gradient(90deg,
   margin: 0 0 6px;
 }
 .toggle-text { display: flex; flex-direction: column; min-width: 0; }
+/* Appearance note under the Night mode toggle: muted, small, readable in both themes
+   (--muted is 5.68:1 on the light panel, 8.99:1 on the Night panel). */
+.settings-appearance-note {
+  margin: -2px 0 10px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
 .toggle-label { font-weight: 700; color: var(--ink); }
 .settings-panel .toggle-label { color: var(--text); font-size: 0.85rem; }
 .toggle-desc { font-size: 0.85rem; color: var(--muted); }
@@ -4103,22 +4008,18 @@ html[data-theme="night"] .ot-books-chevron { color: #9dc0be; }
 }
 /* Night mode is data-theme="night" (Settings toggle). data-palette="night" is the era palette. */
 html[data-theme="night"] .favorite-btn,
-html[data-theme="night"] .favorite-btn.is-saved,
-html[data-palette="night"] .favorite-btn,
-html[data-palette="night"] .favorite-btn.is-saved {
+html[data-theme="night"] .favorite-btn.is-saved {
   color: #e08a68;
   border-color: #e08a68;
 }
-html[data-theme="night"] .favorite-btn.is-saved,
-html[data-palette="night"] .favorite-btn.is-saved {
+html[data-theme="night"] .favorite-btn.is-saved {
   background: color-mix(in srgb, #e08a68 18%, var(--panel-input));
 }
 .favorite-verses-empty .favorite-cross {
   color: #a5502e;
   margin-top: 2px;
 }
-html[data-theme="night"] .favorite-verses-empty .favorite-cross,
-html[data-palette="night"] .favorite-verses-empty .favorite-cross {
+html[data-theme="night"] .favorite-verses-empty .favorite-cross {
   color: #e08a68;
 }
 .votd-amen {
@@ -4481,9 +4382,7 @@ html[data-theme="night"] .collection-toast {
   flex: none;
 }
 html[data-theme="night"] .jesus-cross { color: #e2bd62; }
-html[data-palette="night"] .jesus-cross { color: #e2bd62; }
 html[data-theme="night"] .jesus-avatar { border-color: #e2bd62; background: #3b2f25; }
-html[data-palette="night"] .jesus-avatar { border-color: #e2bd62; background: #3b2f25; }
 .cast-portrait {
   width: 40px;
   height: 40px;
@@ -4595,9 +4494,7 @@ html[data-palette="night"] .jesus-avatar { border-color: #e2bd62; background: #3
 .favorite-btn.favorite-btn-compact.is-saved { background: transparent; opacity: 1; }
 .favorite-btn.favorite-btn-compact:hover { opacity: 1; }
 html[data-theme="night"] .favorite-btn.favorite-btn-compact,
-html[data-palette="night"] .favorite-btn.favorite-btn-compact,
-html[data-theme="night"] .favorite-btn.favorite-btn-compact.is-saved,
-html[data-palette="night"] .favorite-btn.favorite-btn-compact.is-saved { background: transparent; }
+html[data-theme="night"] .favorite-btn.favorite-btn-compact.is-saved { background: transparent; }
 .book-glance .glance-verse cite { font-style: normal; font-size: 0.9rem; color: var(--muted); }
 .book-glance .glance-journey { margin: 0 0 6px; }
 @media (max-width: 420px) { .book-glance .glance-row { grid-template-columns: 1fr; gap: 2px; } }
@@ -4703,8 +4600,7 @@ html[data-palette="night"] .favorite-btn.favorite-btn-compact.is-saved { backgro
 .glance-overlay-map { text-align: left; }
 .glance-overlay-map-label { margin: 0 0 8px; font-weight: 700; }
 html[data-theme="night"] .glance-overlay { background: rgba(8, 12, 16, 0.72); }
-html[data-theme="night"] .glance-overlay-panel,
-html[data-palette="night"] .glance-overlay-panel {
+html[data-theme="night"] .glance-overlay-panel {
   box-shadow: 0 8px 0 rgba(0, 0, 0, 0.4);
 }
 @media (max-width: 420px) {
@@ -5468,7 +5364,7 @@ html[data-theme="night"] .plan-day-list {
 }
 .album-explore-door-count {
   font-weight: 700;
-  color: var(--accent, var(--soft-border, #2f6f6a));
+  color: var(--soft-border, #2f6f6a);
 }
 .album-maps-layout {
   display: grid;
@@ -5615,18 +5511,13 @@ html[data-theme="night"] .plan-day-list {
   margin: 0;
   padding: 0;
 }
-html[data-palette="night"] .album-explore-door,
 html[data-theme="night"] .album-explore-door,
-html[data-palette="night"] .album-map-item,
 html[data-theme="night"] .album-map-item,
-html[data-palette="night"] .album-portrait-frame,
 html[data-theme="night"] .album-portrait-frame,
-html[data-palette="night"] .album-genealogy-art,
 html[data-theme="night"] .album-genealogy-art {
   background: var(--panel, #1c241c);
   border-color: var(--border, #3d4a3d);
 }
-html[data-palette="night"] .album-map-item.is-active,
 html[data-theme="night"] .album-map-item.is-active {
   background: var(--soft, #243024);
   border-color: var(--soft-border, #c9a24a);

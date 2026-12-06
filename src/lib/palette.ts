@@ -49,3 +49,37 @@ export const PALETTE_LABELS: Record<AppPalette, string> = {
   eden: "Garden",
   gospels: "Morning Light",
 };
+
+/**
+ * Settings copy under the Night mode toggle. Four palettes plus Night mode as the reader's own
+ * choice; Night mode is a theme layer, not a fifth palette. Exact wording approved by Barry.
+ */
+export const PALETTE_MOOD_NOTE =
+  "The page stays parchment, or Night if you choose it. Accent colors set the mood of the passage — Earthy Clay for most of the Old Testament, Morning Light for the Gospels, Garden for the early chapters of Genesis, and Night Sky for the first day of creation.";
+
+/** Where each override palette is used, for the one-line scene caption. Genesis keeps its own wording. */
+function paletteUseLine(palette: AppPalette, book: string): string {
+  switch (palette) {
+    case "night":
+      return book === "Genesis" ? "for the first day." : "for scenes of night, fire and glory.";
+    case "eden":
+      return "for the early chapters of Genesis.";
+    case "gospels":
+      return "for the Gospels.";
+    default:
+      return "for most of the Old Testament.";
+  }
+}
+
+/**
+ * The quiet line under the back pill, shown ONLY when a scene's palette differs from its book's
+ * default (a scene override). Ordinary reading pages return null: no caption. Derived from data,
+ * never from a hardcoded scene-id list.
+ */
+export function sceneOverrideCaption(
+  scene: Pick<Scene, "id" | "book"> & { palette?: string },
+): string | null {
+  const palette = paletteForScene(scene);
+  if (palette === paletteForBookName(scene.book)) return null;
+  return `${PALETTE_LABELS[palette]} — ${paletteUseLine(palette, scene.book)}`;
+}

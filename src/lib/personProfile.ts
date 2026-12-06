@@ -111,8 +111,17 @@ export function keyVerseFor(slug: string, person: CastPerson, card: CollectionCa
   };
 }
 
-function firstWords(text: string, n: number): string {
-  return text.toLowerCase().replace(/[^a-z0-9 ]/g, "").split(/\s+/).slice(0, n).join(" ");
+function wordSet(text: string): Set<string> {
+  return new Set(text.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean));
+}
+
+/** True when two sentences say nearly the same thing, so the profile shows only one of them. */
+function nearDuplicate(a: string, b: string): boolean {
+  const x = wordSet(a);
+  const y = wordSet(b);
+  const shared = [...x].filter((w) => y.has(w)).length;
+  const union = new Set([...x, ...y]).size;
+  return union > 0 && shared / union >= 0.5;
 }
 
 export interface PersonProfile {
@@ -124,7 +133,7 @@ export interface PersonProfile {
   sharedCard: boolean;
   portrait?: PersonPortrait;
   initial: string;
-  /** Two or three short lines: the cast role, then the card's own blurb and key moment when they add something. */
+  /** Two or three short lines: the cast role, then the card back's key moment (or its blurb when there is none). */
   bio: string[];
   keyVerse?: ProfileVerse;
   scenes: { id: string; title: string; reference: string; built: boolean }[];
@@ -145,8 +154,9 @@ export function personProfile(slug: string, personId: string): PersonProfile | u
 
   const bio: string[] = [];
   if (person.role.trim()) bio.push(person.role.trim());
-  if (ownCard && card!.blurb.trim() && firstWords(card!.blurb, 4) !== firstWords(person.role, 4)) bio.push(card!.blurb.trim());
+  // The card back's key moment adds the story context; the blurb only stands in when there is no key moment.
   if (ownCard && card!.keyMoment?.trim()) bio.push(card!.keyMoment.trim());
+  else if (ownCard && card!.blurb.trim() && !nearDuplicate(card!.blurb, person.role)) bio.push(card!.blurb.trim());
 
   const cardSceneEntry = card ? sceneForCard(card, scenesForEvaluatingCard(card, book.scenes)) : undefined;
   return {

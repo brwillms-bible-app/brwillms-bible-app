@@ -22,7 +22,16 @@
   background: var(--card-img-bg);
 }
 .person-portrait img { width: 100%; height: 100%; object-fit: cover; }
-.person-portrait.is-monogram { font-size: 3.4rem; }
+.person-portrait.is-monogram {
+  align-items: center;
+  justify-content: center;
+  background: var(--soft);
+  color: var(--accent2);
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-weight: 700;
+  line-height: 1;
+  font-size: 3.4rem;
+}
 .person-head-text { min-width: 0; display: grid; gap: 3px; }
 .person-kicker { margin: 0; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent2); }
 .person-name {
@@ -81,6 +90,7 @@ a.person-scene-link:focus-visible { outline: 3px solid var(--accent2); outline-o
 .person-card-status.is-earned svg { flex: 0 0 auto; margin-top: 4px; color: var(--accent2); }
 .person-card-status a { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 3px; }
 @media (max-width: 360px) {
-  .person-head { flex-direction: column; align-items: flex-start; }
-  .person-portrait { width: 100%; height: 200px; }
+  .person-head { gap: 12px; padding: 12px; }
+  .person-portrait { width: 92px; height: 116px; }
+  .person-name { font-size: 1.6rem; }
 }

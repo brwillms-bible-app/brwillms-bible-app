@@ -177,6 +177,7 @@ describe("People group markup", () => {
         chapters: [{ n: 1, verses: 22 }],
         scenes: [],
         people: getRawBookIndex("ruth")!.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })),
+        mapIds: [],
         mapsMeta: "",
         mapsContent: null,
         timelineMeta: "",

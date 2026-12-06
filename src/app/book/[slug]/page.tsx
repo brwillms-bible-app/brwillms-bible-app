@@ -11,6 +11,8 @@ import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TriviaEntry } from "@/components/trivia/TriviaEntry";
 import { hasTrivia } from "@/lib/trivia";
+import { BookLanding } from "@/components/book/landing/BookLanding";
+import { hasLandingPage } from "@/lib/bookLanding";
 
 export const dynamic = "force-dynamic";
 
@@ -27,6 +29,17 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
   const overviewRoutes = (book.overviewRouteIds ?? [])
     .map((id) => (routes[id] ? { id, route: routes[id] } : undefined))
     .filter((r): r is { id: string; route: (typeof routes)[string] } => Boolean(r));
+
+  // Approved "Listen, Learn, Look" landing page: Ruth only for now. Other books keep the page below.
+  if (hasLandingPage(book.slug)) {
+    return (
+      <>
+        <SetWalkingThrough bookName={book.name} />
+        <SetPalette palette={paletteForBookSlug(book.slug)} />
+        <BookLanding book={book} map={map} overviewMaps={overviewMaps} routes={overviewRoutes} />
+      </>
+    );
+  }
 
   return (
     <div className="book-hub" data-testid="book-hub" data-book={book.slug}>

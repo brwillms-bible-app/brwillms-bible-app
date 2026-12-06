@@ -15,7 +15,18 @@ import { GlanceOverlay, type GlanceOverlayState } from "./GlanceOverlay";
  * Written in our own words; only keyVerse.text is Scripture (exact BSB, tested).
  * Who and Where pills open an in-place overlay; the key verse can be saved with the rust cross.
  */
-export function BookGlance({ glance, bookSlug, intro }: { glance?: BookGlanceData; bookSlug: string; intro?: BookIntro }) {
+export function BookGlance({
+  glance,
+  bookSlug,
+  intro,
+  showAuthor = true,
+}: {
+  glance?: BookGlanceData;
+  bookSlug: string;
+  intro?: BookIntro;
+  /** The landing page shows the author in its orientation block, so it skips the Background rows here. */
+  showAuthor?: boolean;
+}) {
   const [overlay, setOverlay] = useState<GlanceOverlayState | null>(null);
   const [completedSceneIds, setCompletedSceneIds] = useState<string[]>([]);
   const [saved, setSaved] = useState(false);
@@ -36,7 +47,7 @@ export function BookGlance({ glance, bookSlug, intro }: { glance?: BookGlanceDat
 
   const closeOverlay = useCallback(() => setOverlay(null), []);
 
-  const authorship = authorshipFor(bookSlug, intro);
+  const authorship = showAuthor ? authorshipFor(bookSlug, intro) : undefined;
   const authorBlock = authorship ? (
     <div className="glance-author" data-testid="glance-author">
       <p className="glance-author-label">Background</p>

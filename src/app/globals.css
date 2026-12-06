@@ -1158,19 +1158,55 @@ html[data-theme="night"] .pill.stub {
 
 .hub-map .map-frame { height: 280px; }
 .hub-map-legend { margin-top: 12px; }
-.hub-map-legend h3 { margin: 0 0 6px; }
-.map-legend-heading {
+.hub-map-legend h3 { margin: 0; }
+.map-legend-heading,
+.map-legend-toggle {
   display: flex;
   align-items: center;
-  gap: 6px;
-  margin: 0 0 6px;
+  gap: 8px;
+  margin: 0;
 }
+.map-legend-toggle {
+  list-style: none;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  color: var(--ink);
+}
+.map-legend-toggle::-webkit-details-marker,
+.map-legend-toggle::marker { display: none; content: none; }
 .map-legend-heading h2,
 .map-legend-heading h3,
-.map-legend-heading p {
+.map-legend-heading p,
+.map-legend-title {
   margin: 0;
   flex: 1 1 auto;
 }
+.map-legend-chevron {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  color: var(--ink);
+  transition: transform 0.18s ease;
+}
+details[data-testid="map-legend"][open] .map-legend-chevron { transform: rotate(90deg); }
+details[data-testid="map-legend"][open] .map-legend-toggle,
+.map-legend-toggle:hover,
+.map-legend-toggle:focus-visible {
+  background: var(--soft, #f4efe4);
+}
+.map-legend-toggle:focus { outline: none; }
+.map-legend-toggle:focus-visible {
+  outline: 2px solid var(--teal, #2f6f6a);
+  outline-offset: 2px;
+}
+.map-legend-body { margin: 6px 0 0; padding: 0 10px 4px; }
 .map-legend-listen {
   flex: 0 0 auto;
   display: inline-flex;
@@ -1210,7 +1246,9 @@ html[data-theme="night"] .pill.stub {
 .map-place-pill { pointer-events: auto; }
 .map-area-label { font-family: Georgia, "Palatino Linotype", Palatino, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; white-space: nowrap; text-shadow: 0 0 3px #fbf4e1, 0 0 3px #fbf4e1, 0 0 6px #fbf4e1; pointer-events: none; }
 .nations-map-legend { margin-top: 12px; }
-.nations-map-legend .map-legend-heading { margin-bottom: 8px; }
+.nations-map-legend .map-legend-heading,
+.nations-map-legend .map-legend-toggle { margin-bottom: 0; }
+.nations-map-legend .map-legend-body { margin-top: 8px; }
 .map-legend-note {
   margin: 0 0 8px;
   font-size: 0.78rem;

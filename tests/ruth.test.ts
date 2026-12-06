@@ -162,7 +162,7 @@ describe("Ruth book wiring", () => {
     );
     expect(maps["ruth-bethlehem"].context).toMatch(/Ruth/);
     expect(getScene("to-moab")?.mapRoute).toBe("ruth-moab-to-bethlehem");
-    expect(getScene("at-the-threshing-floor")?.palette).toBe("night");
+    expect(getScene("at-the-threshing-floor")?.palette).toBe("clay");
   });
 
   it("puts only word-for-word BSB inside curly quotes in Ruth cards, cast, glance, and prompts", () => {

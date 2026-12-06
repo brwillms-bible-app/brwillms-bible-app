@@ -128,10 +128,7 @@ html[data-palette="clay"] {
   font-family: "Trebuchet MS", "Comic Sans MS", "Chalkboard SE", system-ui, sans-serif;
 }
 
-/* Night Sky: chrome only (the first day, and a few night, fire and glory scenes).
-   Navy top bar and header band with cream type and a gold rule; art sits in a dark mat. */
-
-/* Night Sky: chrome only (the first day, and a few night, fire and glory scenes).
+/* Night Sky: chrome only (Day One and a few night, fire and glory scenes).
    Navy top bar and header band with cream type and a gold rule; art sits in a dark mat. */
 html[data-palette="night"] {
   --accent: #c9a24a;
@@ -2795,25 +2792,19 @@ html[data-scripture-size="l"] .scripture-text .passage {
 .scripture-status { margin: 0 0 12px; }
 
 /* User night mode — warm dark theme, separate from the Night Sky scene palette.
+   Night mode sets BASE tokens only (page, cards, ink, reading text, panels). It no longer forces
+   --accent or any chrome token to gold: each scene keeps its own palette accents in Night, using the
+   per-palette Night variants right below (same four palettes, dark-safe values).
    Scripture #f3ead8 on #1a1510 is 15.17:1 (AAA). UI muted #cbbba6 on #16110c is 10.00:1. */
 html[data-theme="night"] {
   --bg: #16110c;
   --bg-wash: #2a2118;
   --ink: #f3ead8;
-  --accent: #c9a24a;
-  --accent-fg: #16110c;
-  --accent-shadow: #8a6d28;
-  --accent2: #9dc0be;
   --card: #221c16;
   --muted: #cbbba6;
   --line: #3a3026;
   --border: #c9a24a33;
   --border-strong: #c9a24a55;
-  --topbar-bg: #100c09;
-  --topbar-fg: #f3ead8;
-  --hero-band: #221c16;
-  --hero-band-fg: #f3ead8;
-  --hero-border: #c9a24a;
   --shadow: #0a0806;
   --shadow-hi: #3a3026;
   --lord: #9db8ff;
@@ -2821,20 +2812,13 @@ html[data-theme="night"] {
   --highlight-verse: #6b5428;
   --lord-on-highlight: #d8e8ff;
   --pin: #e0b080;
-  --pin-start: #9dc0be;
   --pin-end: #c9a24a;
-  --soft: #2a2118;
-  --soft-border: #9dc0be;
-  --era-pill-bg: #2a2118;
   --era-pill-border: #c9a24a;
   --notice-bg: #2a2118;
   --notice-border: #c9a24a;
   --soon: #6a5e50;
-  --built: #9dc0be;
   --soon-fg: #cbbba6;
-  --focus: #c9a24a;
   --card-img-bg: #221c16;
-  --xref-fg: #9dc0be;
   --xref-line: #7ea8a6;
   --xref-hover: #2a2118;
   --warn-bg: #3f3420;
@@ -2842,7 +2826,6 @@ html[data-theme="night"] {
   --objective-bg: #2a2118;
   --objective-fg: #c9a24a;
   --footer-rule: #3a3026;
-  --dot: #c9a24a;
   --map-fallback: #221c16;
   --text: #f3ead8;
   --text-reading: #f3ead8;
@@ -2853,11 +2836,111 @@ html[data-theme="night"] {
   --panel: #221c16;
   --panel-input: #1a1510;
   --panel-saved: #2a2118;
+}
+
+/* Per-palette Night variants. Rust, green, navy-with-gold and teal accents stay; only the small-text
+   tokens (accent2, soft-border, pin-start, xref-fg) are lightened so they pass AA (4.5:1, 8:1 or better)
+   on the Night page (#16110c), cards (#221c16), Scripture panel (#1a1510) and the palette's own chip. */
+html[data-theme="night"][data-palette="clay"],
+html[data-theme="night"]:not([data-palette]) {
+  /* Earthy Clay: rust button, warm dark band with a gold rule. */
+  --accent: #a5502e;
+  --accent-fg: #ffffff;
+  --accent-shadow: #7a3a20;
+  --accent2: #9dc0be;
+  --topbar-bg: #100c09;
+  --topbar-fg: #f3ead8;
+  --hero-band: #221c16;
+  --hero-band-fg: #f3ead8;
   --hero-band-muted: #cbbba6;
+  --hero-border: #c9a24a;
+  --soft: #2a2118;
+  --soft-border: #9dc0be;
+  --era-pill-bg: #2a2118;
+  --pin-start: #9dc0be;
+  --built: #9dc0be;
+  --focus: #c9a24a;
+  --xref-fg: #9dc0be;
+  --dot: #c9a24a;
   --frame-border: #f3ead8;
   --frame-mat: #000;
   --frame-inset: 0px;
   --card-border: #3a3026;
+}
+html[data-theme="night"][data-palette="eden"] {
+  /* Garden: green button and dark green band. */
+  --accent: #3d6b3a;
+  --accent-fg: #ffffff;
+  --accent-shadow: #2a4a28;
+  --accent2: #a8cf94;
+  --topbar-bg: #243028;
+  --topbar-fg: #f7faf0;
+  --hero-band: #243028;
+  --hero-band-fg: #f7faf0;
+  --hero-band-muted: #c5d6b8;
+  --hero-border: #7da56f;
+  --soft: #1f2a22;
+  --soft-border: #a8cf94;
+  --era-pill-bg: #1f2a22;
+  --pin-start: #a8cf94;
+  --built: #a8cf94;
+  --focus: #a8cf94;
+  --xref-fg: #a8cf94;
+  --dot: #7da56f;
+  --frame-border: #7da56f;
+  --frame-mat: #243028;
+  --frame-inset: 6px;
+  --card-border: #7da56f;
+}
+html[data-theme="night"][data-palette="night"] {
+  /* Night Sky: navy band with a gold rule, gold button. */
+  --accent: #c9a24a;
+  --accent-fg: #16110c;
+  --accent-shadow: #8a6d28;
+  --accent2: #a9bfe8;
+  --topbar-bg: #12182c;
+  --topbar-fg: #f3ead8;
+  --hero-band: #12182c;
+  --hero-band-fg: #f3ead8;
+  --hero-band-muted: #cbbba6;
+  --hero-border: #c9a24a;
+  --soft: #1a2240;
+  --soft-border: #a9bfe8;
+  --era-pill-bg: #1a2240;
+  --pin-start: #a9bfe8;
+  --built: #a9bfe8;
+  --focus: #c9a24a;
+  --xref-fg: #a9bfe8;
+  --dot: #c9a24a;
+  --frame-border: #c9a24a;
+  --frame-mat: #0c1220;
+  --frame-inset: 8px;
+  --card-border: #c9a24a;
+}
+html[data-theme="night"][data-palette="gospels"] {
+  /* Morning Light: teal button and dark teal band. */
+  --accent: #247872;
+  --accent-fg: #ffffff;
+  --accent-shadow: #1d5d58;
+  --accent2: #8fd0c8;
+  --topbar-bg: #1e3d3a;
+  --topbar-fg: #fffcf6;
+  --hero-band: #1e3d3a;
+  --hero-band-fg: #f3ead8;
+  --hero-band-muted: #c8dcd8;
+  --hero-border: #9dc0be;
+  --soft: #1c2e2c;
+  --soft-border: #8fd0c8;
+  --era-pill-bg: #1c2e2c;
+  --pin-start: #8fd0c8;
+  --built: #8fd0c8;
+  --focus: #8fd0c8;
+  --xref-fg: #8fd0c8;
+  --dot: #8fd0c8;
+  --frame-border: #8fd0c8;
+  --frame-mat: #000;
+  --frame-inset: 0px;
+  --card-border: #3f7f78;
 }
 html[data-theme="night"] body {
   background-color: var(--bg);

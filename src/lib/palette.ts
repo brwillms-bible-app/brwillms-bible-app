@@ -55,13 +55,13 @@ export const PALETTE_LABELS: Record<AppPalette, string> = {
  * choice; Night mode is a theme layer, not a fifth palette. Exact wording approved by Barry.
  */
 export const PALETTE_MOOD_NOTE =
-  "The page stays parchment, or Night if you choose it. Accent colors set the mood of the passage — Earthy Clay for most of the Old Testament, Morning Light for the Gospels, Garden for the early chapters of Genesis, and Night Sky for the first day of creation.";
+  "The page stays parchment, or Night if you choose it. Accent colors set the mood of the passage — Earthy Clay for most of the Old Testament, Morning Light for the Gospels, and Garden for the early chapters of Genesis. A few scenes use Night Sky.";
 
-/** Where each override palette is used, for the one-line scene caption. Genesis keeps its own wording. */
+/** Where each override palette is used, for the one-line scene caption. */
 function paletteUseLine(palette: AppPalette, book: string): string {
   switch (palette) {
     case "night":
-      return book === "Genesis" ? "for the first day." : "for scenes of night, fire and glory.";
+      return "for the first day.";
     case "eden":
       return "for the early chapters of Genesis.";
     case "gospels":
@@ -81,5 +81,7 @@ export function sceneOverrideCaption(
 ): string | null {
   const palette = paletteForScene(scene);
   if (palette === paletteForBookName(scene.book)) return null;
+  // Night Sky is captioned on Day One only; its other scenes (night, fire, glory) carry no caption.
+  if (palette === "night" && scene.book !== "Genesis") return null;
   return `${PALETTE_LABELS[palette]} — ${paletteUseLine(palette, scene.book)}`;
 }

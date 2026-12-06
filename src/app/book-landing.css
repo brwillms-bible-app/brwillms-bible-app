@@ -283,7 +283,8 @@
 /* Unearned: name in full ink, never faded text. */
 .landing-card-name { font-weight: 800; color: var(--ink); }
 .landing-card-type { font-size: 0.78rem; color: var(--text-quiet, var(--muted)); }
-.landing-card-earned { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; font-size: 0.85rem; color: var(--accent); }
+.landing-card-earned { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; font-size: 0.85rem; color: var(--ink); }
+.landing-card-earned svg { color: var(--accent); }
 .landing-card-hint { font-size: 0.82rem; color: var(--text-secondary, var(--ink)); }
 a.landing-card-hint { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 2px; min-height: 24px; }
 

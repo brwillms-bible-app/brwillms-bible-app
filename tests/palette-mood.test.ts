@@ -36,12 +36,22 @@ const PALETTE_BLOCKS: Record<AppPalette, string> = {
   eden: 'html[data-palette="eden"]',
 };
 const NIGHT_THEME = 'html[data-theme="night"]';
+// Night mode sets base tokens; each palette then keeps its own accents through a Night variant block.
+const NIGHT_VARIANTS: Record<AppPalette, string> = {
+  clay: 'html[data-theme="night"][data-palette="clay"],\nhtml[data-theme="night"]:not([data-palette])',
+  night: 'html[data-theme="night"][data-palette="night"]',
+  gospels: 'html[data-theme="night"][data-palette="gospels"]',
+  eden: 'html[data-theme="night"][data-palette="eden"]',
+};
 
 /** Cascade the way the browser does: :root, then the palette block, then (if on) the Night theme. */
 function resolve(palette: AppPalette, theme: "light" | "night"): Tokens {
   const tokens: Tokens = { ...blockFor(HOME_BLOCK) };
   if (palette !== "clay") Object.assign(tokens, blockFor(PALETTE_BLOCKS[palette]));
-  if (theme === "night") Object.assign(tokens, blockFor(NIGHT_THEME));
+  if (theme === "night") {
+    Object.assign(tokens, blockFor(NIGHT_THEME));
+    Object.assign(tokens, blockFor(NIGHT_VARIANTS[palette]));
+  }
   return tokens;
 }
 
@@ -103,6 +113,28 @@ describe("partial palettes: the palette never repaints the page or the reading",
       const values = new Set(APP_PALETTES.map((p) => night[p][token]));
       expect(values.size, `${token} differs by palette in Night mode`).toBe(1);
     }
+  });
+
+  it("Night mode sets base tokens only: it no longer forces the accent or any chrome token to gold", () => {
+    const own = Object.keys(blockFor(NIGHT_THEME));
+    expect(own.filter((k) => CHROME_TOKENS.includes(k)), "Night base block sets chrome tokens").toEqual([]);
+    expect(own).toContain("--bg");
+    expect(own).toContain("--ink");
+  });
+
+  it("each scene keeps its own palette accents in Night mode", () => {
+    const n = (p: AppPalette) => resolve(p, "night");
+    expect(n("clay")["--accent"]).toBe("#a5502e"); // Clay rust
+    expect(n("eden")["--accent"]).toBe("#3d6b3a"); // Garden green
+    expect(n("gospels")["--accent"]).toBe("#247872"); // Morning Light teal
+    expect(n("night")["--hero-band"]).toBe("#12182c"); // Night Sky navy band...
+    expect(n("night")["--hero-border"]).toBe("#c9a24a"); // ...with a gold rule
+    expect(n("night")["--topbar-bg"]).toBe("#12182c");
+    const accents = new Set(APP_PALETTES.map((p) => n(p)["--accent"]));
+    expect(accents.size).toBe(APP_PALETTES.length);
+    // Only Night Sky has a gold button; Clay's Read/primary button stays rust in light and Night.
+    expect(n("clay")["--accent"]).toBe(resolve("clay", "light")["--accent"]);
+    expect(n("clay")["--accent-fg"]).toBe("#ffffff");
   });
 
   it("has no palette rule that paints the page, body or reading surfaces", () => {
@@ -181,9 +213,34 @@ describe("contrast of every palette text token, light and Night", () => {
         }
         // white label on the "built" status chip
         if (theme === "light") expect(contrast("#ffffff", t["--built"])).toBeGreaterThanOrEqual(4.5);
+        // Night mode: the "built" chip uses dark text (#16110c) on the palette's light built color.
+        if (theme === "night") expect(contrast("#16110c", t["--built"])).toBeGreaterThanOrEqual(4.5);
       });
     }
   }
+
+  it("Night mode: every palette text token is AA on the Night base and well above it on cards and Scripture", () => {
+    for (const p of APP_PALETTES) {
+      const t = resolve(p, "night");
+      expect(t["--bg"]).toBe("#16110c");
+      for (const token of TEXT_TOKENS) {
+        for (const surface of ["--bg", "--card", "--panel", "--panel-input", "--panel-saved", "--soft", "--era-pill-bg"]) {
+          const ratio = contrast(t[token], t[surface]);
+          expect(ratio, `Night ${p}: ${token} ${t[token]} on ${surface} ${t[surface]} = ${ratio.toFixed(2)}`).toBeGreaterThanOrEqual(4.5);
+        }
+      }
+      // Non-text accents: the button fill and focus ring stay visible (3:1) on the Night page.
+      expect(contrast(t["--accent"], t["--bg"]), `${p} accent on Night page`).toBeGreaterThanOrEqual(3);
+      expect(contrast(t["--focus"], t["--bg"]), `${p} focus ring on Night page`).toBeGreaterThanOrEqual(3);
+      expect(contrast(t["--frame-border"], t["--bg"]), `${p} art frame on Night page`).toBeGreaterThanOrEqual(3);
+      // Band and top bar type, and the white or dark label on the accent button.
+      expect(contrast(t["--hero-band-fg"], t["--hero-band"])).toBeGreaterThanOrEqual(7);
+      expect(contrast(t["--hero-band-muted"], t["--hero-band"])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t["--topbar-fg"], t["--topbar-bg"])).toBeGreaterThanOrEqual(7);
+      expect(contrast(t["--accent-fg"], t["--accent"])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t["--ink"], t["--soft"])).toBeGreaterThanOrEqual(7);
+    }
+  });
 
   it("scene override lines meet AA on their header bands", () => {
     const ns = resolve("night", "light");
@@ -209,7 +266,7 @@ describe("contrast of every palette text token, light and Night", () => {
 describe("Settings: the Appearance note under Night mode", () => {
   it("uses Barry's exact wording", () => {
     expect(PALETTE_MOOD_NOTE).toBe(
-      "The page stays parchment, or Night if you choose it. Accent colors set the mood of the passage — Earthy Clay for most of the Old Testament, Morning Light for the Gospels, Garden for the early chapters of Genesis, and Night Sky for the first day of creation.",
+      "The page stays parchment, or Night if you choose it. Accent colors set the mood of the passage — Earthy Clay for most of the Old Testament, Morning Light for the Gospels, and Garden for the early chapters of Genesis. A few scenes use Night Sky.",
     );
   });
 
@@ -217,6 +274,7 @@ describe("Settings: the Appearance note under Night mode", () => {
     for (const label of ["Earthy Clay", "Morning Light", "Garden", "Night Sky"]) expect(PALETTE_MOOD_NOTE).toContain(label);
     expect(PALETTE_MOOD_NOTE).toContain("or Night if you choose it");
     expect(PALETTE_MOOD_NOTE).not.toMatch(/fifth|five/i);
+    expect(PALETTE_MOOD_NOTE).not.toMatch(/first day/i);
     expect(APP_PALETTES).toHaveLength(4);
   });
 
@@ -247,6 +305,53 @@ describe("scene override caption: only where a scene differs from its book", () 
     }
   });
 
+  it("Night Sky is captioned on Day One only; the old night, fire and glory caption is gone", () => {
+    // Registered books: no Night Sky caption except Day One.
+    for (const slug of listBookSlugs()) {
+      const book = getRawBookIndex(slug)!;
+      for (const entry of scenesInStoryOrder(book)) {
+        const scene = { id: entry.id, book: book.name, palette: entry.palette };
+        const caption = sceneOverrideCaption(scene);
+        if (caption) expect(caption, `${book.name}/${entry.id}`).not.toMatch(/night, fire and glory/i);
+        if (caption?.startsWith("Night Sky")) expect(entry.id).toBe("creation-light");
+      }
+    }
+    // Every book JSON on disk (Numbers is data-only for now): Day One plus 14 other scenes keep Night Sky.
+    const nightScenes: { id: string; book: string }[] = [];
+    for (const slug of ["genesis", "exodus", "numbers", "ruth"]) {
+      const json = JSON.parse(read(`src/data/books/${slug}.json`));
+      for (const e of json.scenes) if (e.palette === "night") nightScenes.push({ id: e.id, book: json.name });
+    }
+    expect(nightScenes).toHaveLength(15);
+    for (const s of nightScenes.filter((n) => n.id !== "creation-light")) {
+      expect(sceneOverrideCaption({ id: s.id, book: s.book, palette: "night" }), s.id).toBeNull();
+    }
+    expect(sceneOverrideCaption({ id: "creation-light", book: "Genesis", palette: "night" })).toBe("Night Sky — for the first day.");
+    expect(read("src/lib/palette.ts")).not.toContain("night, fire and glory.\"");
+  });
+
+  it("five scenes are back on their book default, Earthy Clay, matched by scene id", () => {
+    const back: [string, string][] = [
+      ["ruth", "at-the-threshing-floor"], // Ruth 3
+      ["exodus", "exodus-i-am-the-lord"], // Exodus 6
+      ["exodus", "exodus-the-final-plague-announced"],
+      ["numbers", "the-leaders-offerings-days-7-12"],
+      ["numbers", "a-star-out-of-jacob"],
+    ];
+    for (const [slug, id] of back) {
+      const entry = JSON.parse(read(`src/data/books/${slug}.json`)).scenes.find((e: { id: string }) => e.id === id);
+      expect(entry, id).toBeTruthy();
+      expect(entry.palette, id).toBe("clay");
+      const row = JSON.parse(read(`src/data/ot-scenes/${slug}.json`)).scenes.find((r: { id: string }) => r.id === id);
+      expect(row.palette, `${id} (scene row)`).toBe("clay");
+    }
+    expect(paletteForScene({ id: "at-the-threshing-floor", book: "Ruth" })).toBe("clay");
+    expect(sceneOverrideCaption({ id: "at-the-threshing-floor", book: "Ruth" })).toBeNull();
+    // Neighbours that stay Night Sky.
+    expect(JSON.parse(read("src/data/books/exodus.json")).scenes.find((e: { id: string }) => e.id === "exodus-the-passover").palette).toBe("night");
+    expect(JSON.parse(read("src/data/books/numbers.json")).scenes.find((e: { id: string }) => e.id === "fire-at-taberah").palette).toBe("night");
+  });
+
   it("shows nothing on ordinary reading pages", () => {
     expect(sceneOverrideCaption(getScene("abram-called")!)).toBeNull();
     expect(sceneOverrideCaption(getScene("covenant-promise")!)).toBeNull();
@@ -260,7 +365,10 @@ describe("scene override caption: only where a scene differs from its book", () 
       const book = getRawBookIndex(slug)!;
       for (const entry of scenesInStoryOrder(book)) {
         const scene = { id: entry.id, book: book.name, palette: entry.palette };
-        const differs = paletteForScene(scene) !== paletteForBookName(book.name);
+        // Night Sky outside Genesis is a scene override with no caption (Day One is the only Night Sky caption).
+        const differs =
+          paletteForScene(scene) !== paletteForBookName(book.name) &&
+          !(paletteForScene(scene) === "night" && book.name !== "Genesis");
         const caption = sceneOverrideCaption(scene);
         expect(caption !== null, `${book.name} / ${entry.id}`).toBe(differs);
         if (caption) {
@@ -270,10 +378,11 @@ describe("scene override caption: only where a scene differs from its book", () 
       }
     }
     for (const s of scenes) {
-      const differs = paletteForScene(s) !== paletteForBookName(s.book);
+      const differs =
+        paletteForScene(s) !== paletteForBookName(s.book) && !(paletteForScene(s) === "night" && s.book !== "Genesis");
       expect(sceneOverrideCaption(s) !== null).toBe(differs);
     }
-    expect(withCaption).toBeGreaterThan(30);
+    expect(withCaption).toBeGreaterThan(15);
   });
 
   it("renders the line under the back pill and above the title, never inside it", () => {

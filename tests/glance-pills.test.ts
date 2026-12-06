@@ -140,6 +140,10 @@ describe("Who and Where targets", () => {
     expect(peter.kind).toBe("card");
     if (peter.kind === "card") expect(peter.card.id).toBe("char-peter");
 
+    const nathanael = whoTarget("john", "Nathanael");
+    expect(nathanael.kind).toBe("card");
+    if (nathanael.kind === "card") expect(nathanael.card.id).toBe("char-nathanael");
+
     const samaritan = whoTarget("john", "The Samaritan woman");
     expect(samaritan.kind).toBe("card");
     if (samaritan.kind === "card") expect(samaritan.card.id).toBe("char-samaritan-woman");

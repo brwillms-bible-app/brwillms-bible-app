@@ -141,3 +141,18 @@ html[data-theme="night"] {
   border: 2px dashed var(--trivia-gold); color: var(--ink);
 }
 .trivia-entry-locked { margin: 10px 0 0; font-size: 0.92rem; }
+
+/* Genesis section practice: the muted line under the quiz button, the end-of-section card, the quiz-screen list */
+.trivia-entry-sections { margin-top: 6px; font-size: 0.85rem; color: var(--trivia-sage-ink); }
+.trivia-section-card {
+  margin: 18px 0 8px; padding: 14px 16px; border-radius: 16px;
+  background: var(--trivia-sage-bg); border: 2px solid var(--trivia-sage);
+}
+.trivia-section-card-title { margin: 0 0 6px; font-size: 1.15rem; line-height: 1.25; color: var(--ink); }
+.trivia-section-card-body { margin: 0; line-height: 1.45; color: var(--trivia-sage-ink); }
+.trivia-practice { margin-top: 14px; }
+.trivia-practice-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.trivia-practice-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.trivia-practice-name { flex: 1 1 200px; font-weight: 800; line-height: 1.3; }
+.trivia-practice-meta { font-weight: 600; color: var(--muted); }
+.trivia-practice-list .trivia-btn { flex: 0 0 auto; min-width: 120px; }

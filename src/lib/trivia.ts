@@ -7,6 +7,7 @@
  * To add a book: drop a set in src/data/trivia/<slug>.json (same shape as ruth.json) and register it below.
  * tests/trivia.test.ts checks every proof quote is an exact substring of that book's BSB text.
  */
+import genesisTrivia from "@/data/trivia/genesis.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import johnTrivia from "@/data/trivia/john.json";
 
@@ -39,9 +40,12 @@ export interface TriviaSet {
   translation: "BSB";
   bsbSource: string;
   questions: TriviaQuestion[];
+  /** Long books only: optional, unscored after-reading section practice (see the bottom of this file). */
+  checkpoints?: TriviaCheckpoint[];
 }
 
 const SETS: Record<string, TriviaSet> = {
+  genesis: genesisTrivia as TriviaSet,
   ruth: ruthTrivia as TriviaSet,
   john: johnTrivia as TriviaSet,
 };
@@ -91,6 +95,8 @@ export interface TriviaBookRecord {
   before?: TriviaScore;
   after?: TriviaAfterRecord;
   challenge?: TriviaScore & { friendScore: number };
+  /** Optional section practice, by checkpoint id. Never part of before/after or the challenge score. */
+  sections?: Record<string, TriviaSectionRecord>;
 }
 
 export type TriviaRecords = Record<string, TriviaBookRecord>;
@@ -116,6 +122,26 @@ function parseAfter(raw: unknown): TriviaAfterRecord | undefined {
   return { best, last, attempts };
 }
 
+function parseSections(raw: unknown): Record<string, TriviaSectionRecord> | undefined {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return undefined;
+  const out: Record<string, TriviaSectionRecord> = {};
+  for (const [id, rec] of Object.entries(raw as Record<string, unknown>)) {
+    if (!rec || typeof rec !== "object") continue;
+    const r = rec as Record<string, unknown>;
+    const best = parseScore(r.best);
+    const last = parseScore(r.last) ?? best;
+    const attempts = best && Number.isInteger(r.attempts) && (r.attempts as number) > 0 ? (r.attempts as number) : best ? 1 : 0;
+    const entry: TriviaSectionRecord = { attempts };
+    if (best && last) {
+      entry.best = best;
+      entry.last = last;
+    }
+    if (r.dismissed === true) entry.dismissed = true;
+    if (entry.best || entry.dismissed) out[id] = entry;
+  }
+  return Object.keys(out).length > 0 ? out : undefined;
+}
+
 export function parseTriviaRecords(raw: unknown): TriviaRecords {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
   const out: TriviaRecords = {};
@@ -130,7 +156,9 @@ export function parseTriviaRecords(raw: unknown): TriviaRecords {
     if (before) entry.before = before;
     if (after) entry.after = after;
     if (challenge && Number.isInteger(friend)) entry.challenge = { ...challenge, friendScore: friend as number };
-    if (entry.before || entry.after || entry.challenge) out[slug] = entry;
+    const sections = parseSections(r.sections);
+    if (sections) entry.sections = sections;
+    if (entry.before || entry.after || entry.challenge || entry.sections) out[slug] = entry;
   }
   return out;
 }
@@ -383,4 +411,140 @@ export function challengeFromUrl(url: string, expectedTotal: number): ChallengeS
 
 export function shareText(book: string, score: number, total: number): string {
   return `I scored ${score} of ${total} on the ${book} quiz in Emmaus. Take the same quiz and see how you do.`;
+}
+
+/* ------------------------------------------------------------------ optional section practice (long books)
+ * Genesis (and any later long book) may carry 5–8 question "checkpoints" per section. They reuse the after-reading quiz
+ * component and rules (one pick, no retry, unlimited retakes, reshuffled), but have no locked before-quiz and never
+ * count toward the book score or Challenge a Friend. The reader is offered one once, in context, and can refuse.
+ */
+
+export interface TriviaCheckpoint {
+  id: string;
+  title: string;
+  chapterStart: number;
+  chapterEnd: number;
+  /** The scene that ends the section: finishing it is what brings up the end-of-section card. */
+  lastSceneId: string;
+  /** 5–8 questions, same shape as the book quiz. */
+  questions: TriviaQuestion[];
+}
+
+export interface TriviaSectionRecord {
+  best?: TriviaScore;
+  last?: TriviaScore;
+  attempts: number;
+  /** "Not now" was chosen on the end-of-section card: never offer it again. */
+  dismissed?: boolean;
+}
+
+export const CHECKPOINT_PARAM = "section";
+export const CHECKPOINT_MIN_QUESTIONS = 5;
+export const CHECKPOINT_MAX_QUESTIONS = 8;
+
+/** The muted line under the quiz button on a book that has checkpoints (screen readers get the spelled-out version). */
+export const SECTION_PRACTICE_NOTE = "Short optional practice is offered after each section. It isn’t scored.";
+export const SECTION_PRACTICE_NOTE_SR = "Short optional practice is offered after each section. It is not scored.";
+
+export function checkpointsOf(set: TriviaSet | undefined): TriviaCheckpoint[] {
+  return set?.checkpoints ?? [];
+}
+
+export function getCheckpoint(set: TriviaSet | undefined, id: string | string[] | null | undefined): TriviaCheckpoint | undefined {
+  const value = Array.isArray(id) ? id[0] : id;
+  return typeof value === "string" ? checkpointsOf(set).find((c) => c.id === value) : undefined;
+}
+
+/** A checkpoint as a quiz set, so the after-reading quiz flow (plan, picks, score) runs on it unchanged. */
+export function checkpointAsSet(set: TriviaSet, checkpoint: TriviaCheckpoint): TriviaSet {
+  return { slug: set.slug, book: set.book, translation: set.translation, bsbSource: set.bsbSource, questions: checkpoint.questions };
+}
+
+export function checkpointHref(slug: string, id: string): string {
+  return `${triviaHref(slug)}?${CHECKPOINT_PARAM}=${id}`;
+}
+
+/** The checkpoint (and its book slug) that a scene ends, if any. */
+export function checkpointEndingAt(sceneId: string): { slug: string; set: TriviaSet; checkpoint: TriviaCheckpoint } | undefined {
+  for (const [slug, set] of Object.entries(SETS)) {
+    const checkpoint = checkpointsOf(set).find((c) => c.lastSceneId === sceneId);
+    if (checkpoint) return { slug, set, checkpoint };
+  }
+  return undefined;
+}
+
+/** Checkpoints whose closing scene the reader has finished (never lists a section still ahead). */
+export function finishedCheckpoints(set: TriviaSet | undefined, completedSceneIds: readonly string[]): TriviaCheckpoint[] {
+  return checkpointsOf(set).filter((c) => completedSceneIds.includes(c.lastSceneId));
+}
+
+const NUMBER_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+export function numberWord(n: number): string {
+  return NUMBER_WORDS[n] ?? String(n);
+}
+
+export function numberWordCapitalized(n: number): string {
+  const word = numberWord(n);
+  return word.charAt(0).toUpperCase() + word.slice(1);
+}
+
+export function sectionCardCopy(checkpoint: TriviaCheckpoint): { title: string; body: string; label: string } {
+  const count = numberWordCapitalized(checkpoint.questions.length);
+  return {
+    title: `${checkpoint.title} practice (optional)`,
+    body: `${count} short questions on what you just read. This is not part of your book score or Challenge a Friend.`,
+    label: `${checkpoint.title} practice, optional. ${count} questions. Not part of your book score. Practice, or Not now.`,
+  };
+}
+
+/** Offer the card once: only after the section is finished, never after Not now, and not once the reader has practiced. */
+export function isSectionCardVisible(record: TriviaBookRecord | undefined, id: string, sectionFinished: boolean): boolean {
+  if (!sectionFinished) return false;
+  const rec = record?.sections?.[id];
+  return !rec?.dismissed && !rec?.attempts;
+}
+
+/** Pure update: one finished practice attempt. Keeps the best, the latest and the count (never touches before/after). */
+export function recordSectionPractice(
+  record: TriviaBookRecord | undefined,
+  id: string,
+  score: number,
+  total: number,
+  at: number,
+): TriviaBookRecord {
+  const prev = record?.sections?.[id];
+  const entry: TriviaScore = { score, total, at };
+  const best = !prev?.best || score > prev.best.score || prev.best.total !== total ? entry : prev.best;
+  const next: TriviaSectionRecord = { ...prev, best, last: entry, attempts: (prev?.attempts ?? 0) + 1 };
+  return { ...(record ?? {}), sections: { ...(record?.sections ?? {}), [id]: next } };
+}
+
+/** Pure update: "Not now". Remembered so the card never comes back; the practice stays on the quiz screen. */
+export function dismissSectionPractice(record: TriviaBookRecord | undefined, id: string): TriviaBookRecord {
+  const prev = record?.sections?.[id];
+  return { ...(record ?? {}), sections: { ...(record?.sections ?? {}), [id]: { attempts: 0, ...prev, dismissed: true } } };
+}
+
+function saveBookRecord(slug: string, update: (record: TriviaBookRecord | undefined) => TriviaBookRecord): TriviaBookRecord {
+  const all = readTriviaRecords();
+  const rec = update(all[slug]);
+  all[slug] = rec;
+  const store = storage();
+  if (store) {
+    try {
+      store.setItem(TRIVIA_STORAGE_KEY, JSON.stringify(all));
+      window.dispatchEvent?.(new Event(TRIVIA_EVENT));
+    } catch {
+      /* storage full or blocked: practice still works, it just isn't remembered */
+    }
+  }
+  return rec;
+}
+
+export function saveSectionPractice(slug: string, id: string, score: number, total: number, at: number = Date.now()): TriviaBookRecord {
+  return saveBookRecord(slug, (rec) => recordSectionPractice(rec, id, score, total, at));
+}
+
+export function dismissSectionCard(slug: string, id: string): TriviaBookRecord {
+  return saveBookRecord(slug, (rec) => dismissSectionPractice(rec, id));
 }

@@ -31,10 +31,13 @@ export function TriviaQuiz({
   set,
   challenge,
   bookHref,
+  introExtra,
 }: {
   set: TriviaSet;
   challenge: ChallengeScore | null;
   bookHref: string;
+  /** Optional extra block shown under the intro only (Genesis: finished-section practice). */
+  introExtra?: React.ReactNode;
 }) {
   const total = set.questions.length;
   const [record, setRecord] = useState<TriviaBookRecord>({});
@@ -89,6 +92,7 @@ export function TriviaQuiz({
           onStartAfter={() => begin("after")}
         />
       )}
+      {phase === "intro" && introExtra}
       {phase === "quiz" && state && !isFinished(state) && (
         <TriviaQuestionCard
           set={set}
@@ -198,6 +202,7 @@ export function TriviaQuestionCard({
   headingRef,
   onPick,
   onNext,
+  eyebrow,
 }: {
   set: TriviaSet;
   state: QuizState;
@@ -205,6 +210,8 @@ export function TriviaQuestionCard({
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   onPick: (optionIndex: number) => void;
   onNext: () => void;
+  /** Replaces the default "{book} quiz · {attempt}" label (section practice). */
+  eyebrow?: string;
 }) {
   const step = state.current;
   const planned = state.plan[step];
@@ -217,7 +224,7 @@ export function TriviaQuestionCard({
   return (
     <section className="card trivia-card" aria-labelledby="trivia-q" data-testid="trivia-question" data-question-id={q.id}>
       <div className="trivia-progress-row">
-        <span className="trivia-eyebrow">{set.book} quiz · {attemptLabel(kind)}</span>
+        <span className="trivia-eyebrow">{eyebrow ?? `${set.book} quiz · ${attemptLabel(kind)}`}</span>
         <span className="trivia-count">
           Question {step + 1} of {state.plan.length}
         </span>

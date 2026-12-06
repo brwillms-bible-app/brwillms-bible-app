@@ -1,0 +1,703 @@
+{
+  "_note": "Emmaus trivia set. Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-genesis-*.json); tests/trivia.test.ts and tests/trivia-genesis.test.ts enforce this. Questions and 'why' lines are written by the Emmaus team, not Scripture. 'checkpoints' are optional after-reading section practice (5–8 questions each): same quiz component and rules as the after-reading quiz, no locked before-quiz, never part of the book score or Challenge a Friend.",
+  "slug": "genesis",
+  "book": "Genesis",
+  "translation": "BSB",
+  "bsbSource": "bsb-genesis-1-3.json, bsb-genesis-4-10.json, bsb-genesis-11-25.json, bsb-genesis-26-36.json, bsb-genesis-37-39.json, bsb-genesis-40-50.json",
+  "questions": [
+    {
+      "id": "genesis-01",
+      "chapter": 1,
+      "question": "In whose image does Genesis 1 say God created mankind?",
+      "options": [
+        "The image of the heavenly beings",
+        "His own image",
+        "The image of the earth’s creatures"
+      ],
+      "answer": 1,
+      "reference": "Genesis 1:27",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 27,
+        "verseEnd": 27,
+        "quote": "So God created man in His own image; in the image of God He created him; male and female He created them."
+      },
+      "why": "People stand apart from the rest of creation by bearing God’s image, male and female alike."
+    },
+    {
+      "id": "genesis-02",
+      "chapter": 3,
+      "question": "What question did the serpent put to the woman in the garden?",
+      "options": [
+        "Why would God plant a garden you cannot enjoy?",
+        "Has the LORD told you which fruit to eat first?",
+        "Did God really say, ‘You must not eat from any tree in the garden?’"
+      ],
+      "answer": 2,
+      "reference": "Genesis 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Did God really say, ‘You must not eat from any tree in the garden?’"
+      },
+      "why": "He doesn’t deny God’s word; he twists it into a question. Doubt about what God said is where the fall begins."
+    },
+    {
+      "id": "genesis-03",
+      "chapter": 4,
+      "question": "When the LORD asked Cain where his brother Abel was, how did Cain answer?",
+      "options": [
+        "He said he did not know, and asked, “Am I my brother’s keeper?”",
+        "He said Abel had gone out to the field and had not come back.",
+        "He told the LORD to ask Abel’s flock, since Abel had cared for them."
+      ],
+      "answer": 0,
+      "reference": "Genesis 4:9",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "“I do not know!” he answered. “Am I my brother’s keeper?”"
+      },
+      "why": "Cain answers a question with a question, and a lie. The LORD isn’t asking for information; He is giving Cain a chance to speak."
+    },
+    {
+      "id": "genesis-04",
+      "chapter": 9,
+      "question": "What did God set in the clouds as the sign of His covenant never again to destroy the earth by flood?",
+      "options": [
+        "A pillar of cloud",
+        "A dove carrying an olive leaf",
+        "A rainbow"
+      ],
+      "answer": 2,
+      "reference": "Genesis 9:13",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "I have set My rainbow in the clouds, and it will be a sign of the covenant between Me and the earth."
+      },
+      "why": "The promise is for every living creature (9:12–17), and its sign hangs where everyone can see it after the rain."
+    },
+    {
+      "id": "genesis-05",
+      "chapter": 12,
+      "question": "What did the LORD promise Abram would come through him?",
+      "options": [
+        "All the families of the earth would be blessed through him",
+        "The kings of the earth would serve him",
+        "No enemy would ever stand against his household"
+      ],
+      "answer": 0,
+      "reference": "Genesis 12:3",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "all the families of the earth will be blessed through you."
+      },
+      "why": "From the start, the call to Abram looks past his own family to every family on earth."
+    },
+    {
+      "id": "genesis-06",
+      "chapter": 15,
+      "question": "How does Genesis 15:6 describe Abram’s response to the LORD’s promise of countless descendants?",
+      "options": [
+        "He laughed, doubting that Sarai could bear a child.",
+        "He believed the LORD, and it was credited to him as righteousness.",
+        "He built an altar and called on the name of the LORD."
+      ],
+      "answer": 1,
+      "reference": "Genesis 15:6",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "Abram believed the LORD, and it was credited to him as righteousness."
+      },
+      "why": "The verse sets trust before anything Abram does: the LORD counts his belief as righteousness."
+    },
+    {
+      "id": "genesis-07",
+      "chapter": 22,
+      "question": "On the way up the mountain, Isaac asked where the lamb for the offering was. How did Abraham answer?",
+      "options": [
+        "There is a ram waiting in the thicket just ahead of us.",
+        "The servants will bring one up from the camp tomorrow.",
+        "God Himself will provide the lamb for the burnt offering, my son."
+      ],
+      "answer": 2,
+      "reference": "Genesis 22:8",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "God Himself will provide the lamb for the burnt offering, my son."
+      },
+      "why": "Abraham answers with trust, not an explanation, and the chapter shows it was no empty phrase: the LORD provides a ram (22:13). This is one of Genesis’s hardest passages, and it ends with the LORD stopping the sacrifice."
+    },
+    {
+      "id": "genesis-08",
+      "chapter": 28,
+      "question": "What did Jacob see in his dream at Bethel?",
+      "options": [
+        "A burning bush that was not consumed",
+        "A ladder reaching up to heaven, with God’s angels going up and down",
+        "A ram caught by its horns in a thicket"
+      ],
+      "answer": 1,
+      "reference": "Genesis 28:12",
+      "proof": {
+        "chapter": 28,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "a ladder that rested on the earth with its top reaching up to heaven, and God’s angels were going up and down the ladder."
+      },
+      "why": "Alone and running from his brother, Jacob is shown that heaven and earth meet at the very spot where he lies down."
+    },
+    {
+      "id": "genesis-09",
+      "chapter": 32,
+      "question": "After struggling through the night at the Jabbok, what new name was Jacob given?",
+      "options": [
+        "Israel",
+        "Peniel",
+        "Benoni"
+      ],
+      "answer": 0,
+      "reference": "Genesis 32:28",
+      "proof": {
+        "chapter": 32,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "Your name will no longer be Jacob, but Israel, because you have struggled with God and with men, and you have prevailed."
+      },
+      "why": "The new name is tied to his struggle “with God and with men,” and it becomes the name of his whole family."
+    },
+    {
+      "id": "genesis-10",
+      "chapter": 37,
+      "question": "For how much did Joseph’s brothers sell him to the Ishmaelites?",
+      "options": [
+        "Ten pieces of gold",
+        "Thirty shekels of silver",
+        "Twenty shekels of silver"
+      ],
+      "answer": 2,
+      "reference": "Genesis 37:28",
+      "proof": {
+        "chapter": 37,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "sold him for twenty shekels of silver to the Ishmaelites"
+      },
+      "why": "Their own brother, sold for a price, is carried off to Egypt. Everything else in Genesis 37–50 grows from this sale."
+    },
+    {
+      "id": "genesis-11",
+      "chapter": 38,
+      "question": "When Tamar showed Judah the seal, cord and staff and said they belonged to the father of her child, what did Judah say?",
+      "options": [
+        "She must still be burned to death, as he had ordered.",
+        "She is more righteous than I, since I did not give her to my son Shelah.",
+        "Someone had stolen the seal, cord and staff from his tent."
+      ],
+      "answer": 1,
+      "reference": "Genesis 38:26",
+      "proof": {
+        "chapter": 38,
+        "verseStart": 26,
+        "verseEnd": 26,
+        "quote": "She is more righteous than I, since I did not give her to my son Shelah."
+      },
+      "why": "Judah admits his own failure to Tamar. This is a hard chapter, and it is Judah’s turn that prepares him to speak as he does in chapter 44."
+    },
+    {
+      "id": "genesis-12",
+      "chapter": 40,
+      "question": "Two of Pharaoh’s officials in prison were troubled by dreams no one could interpret. What did Joseph say?",
+      "options": [
+        "Don’t interpretations belong to God? Tell me your dreams.",
+        "I learned to read dreams in Pharaoh’s own household.",
+        "Only Pharaoh’s wise men can explain such dreams."
+      ],
+      "answer": 0,
+      "reference": "Genesis 40:8",
+      "proof": {
+        "chapter": 40,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Don’t interpretations belong to God? Tell me your dreams."
+      },
+      "why": "Joseph points away from himself: the meaning of a dream is God’s to give."
+    },
+    {
+      "id": "genesis-13",
+      "chapter": 44,
+      "question": "When the silver cup was found in Benjamin’s sack, what did Judah offer Joseph?",
+      "options": [
+        "To stay as Joseph’s slave in place of the boy",
+        "To pay for the cup many times over with the brothers’ own silver",
+        "To go back to Canaan and bring their father to answer for it"
+      ],
+      "answer": 0,
+      "reference": "Genesis 44:33",
+      "proof": {
+        "chapter": 44,
+        "verseStart": 33,
+        "verseEnd": 33,
+        "quote": "Now please let your servant stay here as my lord’s slave in place of the boy."
+      },
+      "why": "Judah, who once proposed selling a brother (37:26–27), now offers his own freedom to save another."
+    },
+    {
+      "id": "genesis-14",
+      "chapter": 50,
+      "question": "What did Joseph tell his brothers about the evil they had intended against him?",
+      "options": [
+        "That the years of famine had been punishment enough for them",
+        "That Pharaoh alone would decide what they deserved",
+        "What they intended for evil, God intended for good, to preserve many lives"
+      ],
+      "answer": 2,
+      "reference": "Genesis 50:20",
+      "proof": {
+        "chapter": 50,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people."
+      },
+      "why": "Joseph doesn’t say the evil was good. He says God worked through it for good, and the brothers’ guilt stays real."
+    },
+    {
+      "id": "genesis-15",
+      "chapter": 50,
+      "question": "At the end of Genesis, what did Joseph make the sons of Israel swear to do?",
+      "options": [
+        "Never leave Egypt while Pharaoh lived",
+        "Carry his bones up from Egypt when God attends to them",
+        "Bury him beside Jacob in the cave at Machpelah"
+      ],
+      "answer": 1,
+      "reference": "Genesis 50:25",
+      "proof": {
+        "chapter": 50,
+        "verseStart": 25,
+        "verseEnd": 25,
+        "quote": "God will surely attend to you, and then you must carry my bones up from this place."
+      },
+      "why": "Genesis closes in Egypt with Joseph’s eyes on the promise: God will bring Israel out, and Joseph wants to go with them."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "primeval",
+      "title": "Primeval",
+      "chapterStart": 1,
+      "chapterEnd": 11,
+      "lastSceneId": "ur-to-haran",
+      "questions": [
+        {
+          "id": "genesis-pri-01",
+          "chapter": 2,
+          "question": "In the garden, what did the LORD God say was “not good”?",
+          "options": [
+            "For the man to be alone",
+            "For the earth to have no rain",
+            "For the garden to have no wall"
+          ],
+          "answer": 0,
+          "reference": "Genesis 2:18",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "It is not good for the man to be alone."
+          },
+          "why": "In a creation called “good,” the first thing called not good is being alone. It leads to the making of the woman (2:21–22)."
+        },
+        {
+          "id": "genesis-pri-02",
+          "chapter": 3,
+          "question": "After the man and woman were driven out of Eden, what guarded the way to the tree of life?",
+          "options": [
+            "A wall of thorns around the whole garden",
+            "Cherubim and a whirling sword of flame",
+            "A great stone rolled across the entrance"
+          ],
+          "answer": 1,
+          "reference": "Genesis 3:24",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "stationed cherubim on the east side of the Garden of Eden, along with a whirling sword of flame to guard the way to the tree of life."
+          },
+          "why": "The way back is closed, and the text says so plainly: the way to the tree of life is guarded."
+        },
+        {
+          "id": "genesis-pri-03",
+          "chapter": 4,
+          "question": "Before Cain killed his brother, what did the LORD warn him was crouching at his door?",
+          "options": [
+            "Famine",
+            "His brother’s revenge",
+            "Sin"
+          ],
+          "answer": 2,
+          "reference": "Genesis 4:7",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "sin is crouching at your door; it desires you, but you must master it."
+          },
+          "why": "The warning comes before the act. Sin desires Cain, but he is told he must master it."
+        },
+        {
+          "id": "genesis-pri-04",
+          "chapter": 7,
+          "question": "How long did the rain fall on the earth when the flood began?",
+          "options": [
+            "Forty days and forty nights",
+            "Seven days and seven nights",
+            "One hundred fifty days"
+          ],
+          "answer": 0,
+          "reference": "Genesis 7:12",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "the rain fell upon the earth for forty days and forty nights."
+          },
+          "why": "The rain lasted forty days; the waters then prevailed on the earth for 150 days (7:24)."
+        },
+        {
+          "id": "genesis-pri-05",
+          "chapter": 9,
+          "question": "After Noah woke from his drunkenness and learned what his youngest son had done, whom did he curse?",
+          "options": [
+            "Ham, his youngest son",
+            "Canaan, the son of Ham",
+            "Japheth, his eldest son"
+          ],
+          "answer": 1,
+          "reference": "Genesis 9:25",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "Cursed be Canaan! A servant of servants shall he be to his brothers."
+          },
+          "why": "This is one of Genesis’s hard passages. Noah’s curse names Canaan, Ham’s son, not Ham himself, and the text says nothing more about why."
+        },
+        {
+          "id": "genesis-pri-06",
+          "chapter": 11,
+          "question": "According to Genesis 11:9, why was the city called Babel?",
+          "options": [
+            "Its builders named it after their king",
+            "It was the name of the plain where they first settled",
+            "The LORD confused the language of the whole world there"
+          ],
+          "answer": 2,
+          "reference": "Genesis 11:9",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "That is why it is called Babel, for there the LORD confused the language of the whole world"
+          },
+          "why": "The name explains the scattering: the people who wanted to stay together and make a name for themselves were scattered over all the earth."
+        }
+      ]
+    },
+    {
+      "id": "patriarchs",
+      "title": "Patriarchs",
+      "chapterStart": 12,
+      "chapterEnd": 36,
+      "lastSceneId": "esaus-line",
+      "questions": [
+        {
+          "id": "genesis-pat-01",
+          "chapter": 14,
+          "question": "After Abram’s victory over the kings, who brought out bread and wine and blessed him?",
+          "options": [
+            "Abimelech, king of Gerar",
+            "Melchizedek, king of Salem",
+            "Lot, whom Abram had rescued"
+          ],
+          "answer": 1,
+          "reference": "Genesis 14:18",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Melchizedek king of Salem brought out bread and wine"
+          },
+          "why": "Melchizedek is both king of Salem and priest of God Most High, and Abram gives him a tenth of everything (14:20)."
+        },
+        {
+          "id": "genesis-pat-02",
+          "chapter": 16,
+          "question": "Fleeing Sarai, Hagar met the LORD in the wilderness. What name did she give Him?",
+          "options": [
+            "“The God who provides”",
+            "“The God of my father”",
+            "“You are the God who sees me”"
+          ],
+          "answer": 2,
+          "reference": "Genesis 16:13",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "You are the God who sees me"
+          },
+          "why": "Hagar is a runaway servant with no standing, yet the LORD speaks to her, and she answers with a name that says He has seen her."
+        },
+        {
+          "id": "genesis-pat-03",
+          "chapter": 17,
+          "question": "What reason did God give for changing Abram’s name to Abraham?",
+          "options": [
+            "Because He had made him a father of many nations",
+            "Because he had defeated the kings of the east",
+            "Because he had left his father’s household for a land he did not know"
+          ],
+          "answer": 0,
+          "reference": "Genesis 17:5",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "No longer will you be called Abram, but your name will be Abraham, for I have made you a father of many nations."
+          },
+          "why": "The new name carries the promise. Abraham means “father of many,” spoken to a man who still has no child by Sarah."
+        },
+        {
+          "id": "genesis-pat-04",
+          "chapter": 18,
+          "question": "When the LORD told Abraham what He meant to do to Sodom, what did Abraham plead?",
+          "options": [
+            "That Lot and his family be led out before anything happened",
+            "That the cities be given one more year to repent",
+            "That the Judge of all the earth not kill the righteous with the wicked"
+          ],
+          "answer": 2,
+          "reference": "Genesis 18:25",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "Will not the Judge of all the earth do what is right?"
+          },
+          "why": "Abraham doesn’t argue that Sodom is innocent. He appeals to God’s own justice and bargains from fifty righteous down to ten (18:24–32)."
+        },
+        {
+          "id": "genesis-pat-05",
+          "chapter": 24,
+          "question": "How did Abraham’s servant plan to recognize the woman the LORD had chosen for Isaac?",
+          "options": [
+            "She would greet him by Abraham’s name",
+            "She would offer him a drink and water his camels too",
+            "Her family would send him off with a ring and a blessing"
+          ],
+          "answer": 1,
+          "reference": "Genesis 24:14",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Drink, and I will water your camels as well"
+          },
+          "why": "The servant asks for a sign of ordinary kindness, and it is Rebekah who gives it before he has finished praying (24:15–20)."
+        },
+        {
+          "id": "genesis-pat-06",
+          "chapter": 25,
+          "question": "What did Esau get from Jacob in exchange for his birthright?",
+          "options": [
+            "Bread and lentil stew",
+            "A flock of goats",
+            "Ten silver coins"
+          ],
+          "answer": 0,
+          "reference": "Genesis 25:34",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 34,
+            "verseEnd": 34,
+            "quote": "Then Jacob gave some bread and lentil stew to Esau"
+          },
+          "why": "The narrator sums it up flatly: “Thus Esau despised his birthright.”"
+        },
+        {
+          "id": "genesis-pat-07",
+          "chapter": 29,
+          "question": "After seven years of work for Rachel, who was beside Jacob when morning came?",
+          "options": [
+            "Bilhah, Rachel’s maid",
+            "Zilpah, Laban’s servant",
+            "Leah"
+          ],
+          "answer": 2,
+          "reference": "Genesis 29:25",
+          "proof": {
+            "chapter": 29,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "When morning came, there was Leah!"
+          },
+          "why": "The deceiver is deceived: Jacob, who tricked his own father, is tricked at his wedding by Laban."
+        },
+        {
+          "id": "genesis-pat-08",
+          "chapter": 34,
+          "question": "After Shechem violated Dinah, which two of her brothers took their swords into the unsuspecting city?",
+          "options": [
+            "Reuben and Judah",
+            "Simeon and Levi",
+            "Levi and Judah"
+          ],
+          "answer": 1,
+          "reference": "Genesis 34:25",
+          "proof": {
+            "chapter": 34,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "two of Jacob’s sons (Dinah’s brothers Simeon and Levi) took their swords, went into the unsuspecting city, and slaughtered every male."
+          },
+          "why": "This is a hard chapter. Jacob rebukes them (34:30), and on his deathbed he returns to it: “their swords are weapons of violence” (49:5)."
+        }
+      ]
+    },
+    {
+      "id": "joseph",
+      "title": "Joseph in Egypt",
+      "chapterStart": 37,
+      "chapterEnd": 50,
+      "lastSceneId": "meant-for-good",
+      "questions": [
+        {
+          "id": "genesis-jos-01",
+          "chapter": 37,
+          "question": "Who suggested selling Joseph to the Ishmaelites instead of killing him?",
+          "options": [
+            "Reuben",
+            "Judah",
+            "Simeon"
+          ],
+          "answer": 1,
+          "reference": "Genesis 37:26–27",
+          "proof": {
+            "chapter": 37,
+            "verseStart": 26,
+            "verseEnd": 27,
+            "quote": "Come, let us sell him to the Ishmaelites and not lay a hand on him"
+          },
+          "why": "Reuben had tried to rescue Joseph (37:21), but it is Judah’s plan that the brothers accept."
+        },
+        {
+          "id": "genesis-jos-02",
+          "chapter": 39,
+          "question": "When Potiphar’s wife pressed him, Joseph said that giving in would be a great evil and a sin against whom?",
+          "options": [
+            "God",
+            "Pharaoh",
+            "Potiphar"
+          ],
+          "answer": 0,
+          "reference": "Genesis 39:9",
+          "proof": {
+            "chapter": 39,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "So how could I do such a great evil and sin against God?"
+          },
+          "why": "Joseph names his master’s trust (39:8–9), but the offense he finally fears is against God."
+        },
+        {
+          "id": "genesis-jos-03",
+          "chapter": 41,
+          "question": "What did Joseph advise Pharaoh to do about the coming famine?",
+          "options": [
+            "Close Egypt’s borders and stop all grain from leaving",
+            "Send men to buy grain from other lands before the famine began",
+            "Take a fifth of the harvest during the seven years of abundance"
+          ],
+          "answer": 2,
+          "reference": "Genesis 41:34",
+          "proof": {
+            "chapter": 41,
+            "verseStart": 34,
+            "verseEnd": 34,
+            "quote": "appoint commissioners over the land to take a fifth of the harvest of Egypt during the seven years of abundance."
+          },
+          "why": "Joseph doesn’t just interpret the dream; he gives a plan for surviving it, and Pharaoh puts him in charge of it."
+        },
+        {
+          "id": "genesis-jos-04",
+          "chapter": 42,
+          "question": "In Egypt, under suspicion and in trouble, what did Joseph’s brothers say to one another was the reason for their distress?",
+          "options": [
+            "They were being punished because of what they had done to their brother",
+            "They had not paid for the grain on their first visit",
+            "Their father had sent them without a gift for the ruler"
+          ],
+          "answer": 0,
+          "reference": "Genesis 42:21",
+          "proof": {
+            "chapter": 42,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "Surely we are being punished because of our brother."
+          },
+          "why": "Years later their guilt is still fresh, and they don’t know Joseph understands every word."
+        },
+        {
+          "id": "genesis-jos-05",
+          "chapter": 45,
+          "question": "When Joseph said, “I am Joseph!”, what did he ask his brothers?",
+          "options": [
+            "Why did you not come for me sooner?",
+            "Is my father still alive?",
+            "Did Pharaoh send you here?"
+          ],
+          "answer": 1,
+          "reference": "Genesis 45:3",
+          "proof": {
+            "chapter": 45,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "I am Joseph! Is my father still alive?"
+          },
+          "why": "After all the tests, his first question is about his father. The brothers are too terrified to answer."
+        },
+        {
+          "id": "genesis-jos-06",
+          "chapter": 48,
+          "question": "When Jacob blessed Joseph’s two sons, where did he put his right hand?",
+          "options": [
+            "On the head of Manasseh, the firstborn",
+            "On neither son, since he blessed Joseph alone",
+            "On the head of Ephraim, the younger"
+          ],
+          "answer": 2,
+          "reference": "Genesis 48:14",
+          "proof": {
+            "chapter": 48,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Israel stretched out his right hand and put it on the head of Ephraim, the younger"
+          },
+          "why": "Jacob crosses his hands on purpose: the younger is given the place of the firstborn, as it so often is in Genesis."
+        }
+      ]
+    }
+  ]
+}

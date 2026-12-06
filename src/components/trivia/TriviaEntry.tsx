@@ -7,6 +7,9 @@ import {
   TRIVIA_STORAGE_KEY,
   getTriviaSet,
   readTriviaRecord,
+  SECTION_PRACTICE_NOTE,
+  SECTION_PRACTICE_NOTE_SR,
+  checkpointsOf,
   triviaEntryLabel,
   triviaHref,
   type TriviaBookRecord,
@@ -51,6 +54,12 @@ export function TriviaEntry({ slug }: { slug: string }) {
       <p className="trivia-entry-detail">
         {entry.detail} Reading and your card album are never locked behind it.
       </p>
+      {checkpointsOf(set).length > 0 && (
+        <p className="trivia-entry-detail trivia-entry-sections" data-testid="trivia-section-note">
+          <span aria-hidden="true">{SECTION_PRACTICE_NOTE}</span>
+          <span className="sr-only">{SECTION_PRACTICE_NOTE_SR}</span>
+        </p>
+      )}
     </section>
   );
 }

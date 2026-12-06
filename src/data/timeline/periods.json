@@ -1,5 +1,5 @@
 {
-  "_note": "Shared biblical-era spine. Dates are approximate and never presented as settled fact. Book hubs point at these ids rather than hardcoding years. Each period has a short `phrase` (lowercase, reads after \"<Book>'s story · N events\") used by the book timeline card when a book has no timelinePhrase of its own.",
+  "_note": "Shared biblical-era spine. Dates are approximate and never presented as settled fact. Book hubs point at these ids rather than hardcoding years. Each period has a short `phrase` (lowercase) used as the card's phrase line when a book has no timelinePhrase of its own.",
   "periods": [
     {
       "id": "primeval",

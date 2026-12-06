@@ -212,7 +212,8 @@ describe("per-book hub conformance", () => {
   });
 
   // Book timeline standard (docs/book-template-timeline.md). Every book gets the same compact card, built from
-  // its index data, and the heading is always "<Book>'s timeline". These tests fail if any book lacks a valid one.
+  // its index data, and the heading comes from timelineHeading() ("The Book of [Name] timeline").
+  // These tests fail if any book lacks a valid one.
   describe("book timeline card", () => {
     const periodIds = new Set(timelinePeriods.map((p) => p.id));
     type Source = TimelineSource;
@@ -242,11 +243,13 @@ describe("per-book hub conformance", () => {
       }
     });
 
-    it.each(named(everyBook))("%s timeline heading is generated as \"<Book>'s timeline\" and never hand-written", (_slug, book) => {
-      expect(bookTimeline(book.slug)?.heading ?? buildBookTimeline(book).heading).toBe(`${book.name}'s timeline`);
-      expect(buildBookTimeline(book).heading).toBe(timelineHeading(book.name));
+    it.each(named(everyBook))("%s timeline heading is generated as \"The Book of [Name] timeline\" and never hand-written", (_slug, book) => {
+      const heading = timelineHeading(book.slug);
+      expect(heading).toBe(timelineHeading(book.name));
+      expect(bookTimeline(book.slug)?.heading ?? buildBookTimeline(book).heading).toBe(heading);
+      expect(buildBookTimeline(book).heading).toBe(heading);
       for (const item of (book.media ?? []).filter((m) => m.kind === "timeline")) {
-        expect(item.title, `${book.slug} media timeline title must be exactly the generated heading`).toBe(`${book.name}'s timeline`);
+        expect(item.title, `${book.slug} media timeline title must be exactly the generated heading`).toBe(heading);
       }
     });
 
@@ -324,7 +327,8 @@ describe("per-book hub conformance", () => {
       expect(map).toContain('data-testid="book-timeline-link"');
       expect(map).toContain("hasBookTimeline(scenes)");
       expect(map).not.toMatch(/deuteronomy|ruth|genesis|joshua/i);
-      for (const f of ["src/lib/bookTimeline.ts", "src/components/timeline/BookTimelineCard.tsx", "src/components/timeline/BookTimelineView.tsx"]) {
+      // bookTimeline.ts holds the 66-book heading table; the UI files stay generic.
+      for (const f of ["src/components/timeline/BookTimelineCard.tsx", "src/components/timeline/BookTimelineView.tsx"]) {
         expect(src(f), `${f} must not name a book`).not.toMatch(/["'](deuteronomy|ruth|genesis|joshua|judges|john|luke)["']/);
       }
     });
@@ -333,12 +337,20 @@ describe("per-book hub conformance", () => {
       const py = src("scripts/books/scaffold-book.py");
       expect(py).toContain('"timelineIds": timeline_ids');
       expect(py).toContain('"kind": "timeline"');
-      expect(py).toContain("'s timeline");
+      expect(py).toContain("def timeline_heading(slug, name):");
+      expect(py).toContain("The Book of {name} timeline");
+      expect(py).toContain("timeline_heading(slug, name)");
       expect(py).not.toContain("in order\"");
       expect(py).toContain('"timelineId": timeline');
       expect(py).toContain("periods.json");
       expect(py).toContain("timelineSections");
       expect(py).toContain("timelineEvents");
+    });
+
+    it("scaffold-book.py uses the same \"The Book of [Name] timeline\" heading as the app", () => {
+      const py = src("scripts/books/scaffold-book.py");
+      expect(py).toContain('return f"The Book of {name} timeline"');
+      expect(py).not.toContain("'s timeline");
     });
   });
 });

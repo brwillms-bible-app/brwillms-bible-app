@@ -57,7 +57,7 @@ export interface BookTimelineNeighbor {
 export interface BookTimeline {
   slug: string;
   name: string;
-  /** Always "<Book>'s timeline", generated here, never hand-written per book. */
+  /** Generated heading: "The Book of Genesis timeline". Never hand-written per book. */
   heading: string;
   /** Media timeline blurb, or glance.when / the era caption when the book has none. */
   blurb: string;
@@ -76,9 +76,104 @@ export interface BookTimeline {
 export type TimelineSource = Pick<BookIndex, "slug" | "name" | "scenes" | "timelineIds"> &
   Partial<Pick<BookIndex, "timelineEvents" | "timelineSections" | "timelinePhrase" | "media" | "glance">>;
 
-/** The one heading rule: "<Book>'s timeline", with 's even after an s ("Judges's timeline"). */
-export function timelineHeading(bookName: string): string {
-  return `${bookName}'s timeline`;
+/**
+ * All 66 books in print order, with the slug and display name the app uses
+ * (Song of Songs, not Song of Solomon; Psalms, not Psalm).
+ */
+export const TIMELINE_BOOKS: readonly { slug: string; name: string }[] = [
+  { slug: "genesis", name: "Genesis" },
+  { slug: "exodus", name: "Exodus" },
+  { slug: "leviticus", name: "Leviticus" },
+  { slug: "numbers", name: "Numbers" },
+  { slug: "deuteronomy", name: "Deuteronomy" },
+  { slug: "joshua", name: "Joshua" },
+  { slug: "judges", name: "Judges" },
+  { slug: "ruth", name: "Ruth" },
+  { slug: "1-samuel", name: "1 Samuel" },
+  { slug: "2-samuel", name: "2 Samuel" },
+  { slug: "1-kings", name: "1 Kings" },
+  { slug: "2-kings", name: "2 Kings" },
+  { slug: "1-chronicles", name: "1 Chronicles" },
+  { slug: "2-chronicles", name: "2 Chronicles" },
+  { slug: "ezra", name: "Ezra" },
+  { slug: "nehemiah", name: "Nehemiah" },
+  { slug: "esther", name: "Esther" },
+  { slug: "job", name: "Job" },
+  { slug: "psalms", name: "Psalms" },
+  { slug: "proverbs", name: "Proverbs" },
+  { slug: "ecclesiastes", name: "Ecclesiastes" },
+  { slug: "song-of-songs", name: "Song of Songs" },
+  { slug: "isaiah", name: "Isaiah" },
+  { slug: "jeremiah", name: "Jeremiah" },
+  { slug: "lamentations", name: "Lamentations" },
+  { slug: "ezekiel", name: "Ezekiel" },
+  { slug: "daniel", name: "Daniel" },
+  { slug: "hosea", name: "Hosea" },
+  { slug: "joel", name: "Joel" },
+  { slug: "amos", name: "Amos" },
+  { slug: "obadiah", name: "Obadiah" },
+  { slug: "jonah", name: "Jonah" },
+  { slug: "micah", name: "Micah" },
+  { slug: "nahum", name: "Nahum" },
+  { slug: "habakkuk", name: "Habakkuk" },
+  { slug: "zephaniah", name: "Zephaniah" },
+  { slug: "haggai", name: "Haggai" },
+  { slug: "zechariah", name: "Zechariah" },
+  { slug: "malachi", name: "Malachi" },
+  { slug: "matthew", name: "Matthew" },
+  { slug: "mark", name: "Mark" },
+  { slug: "luke", name: "Luke" },
+  { slug: "john", name: "John" },
+  { slug: "acts", name: "Acts" },
+  { slug: "romans", name: "Romans" },
+  { slug: "1-corinthians", name: "1 Corinthians" },
+  { slug: "2-corinthians", name: "2 Corinthians" },
+  { slug: "galatians", name: "Galatians" },
+  { slug: "ephesians", name: "Ephesians" },
+  { slug: "philippians", name: "Philippians" },
+  { slug: "colossians", name: "Colossians" },
+  { slug: "1-thessalonians", name: "1 Thessalonians" },
+  { slug: "2-thessalonians", name: "2 Thessalonians" },
+  { slug: "1-timothy", name: "1 Timothy" },
+  { slug: "2-timothy", name: "2 Timothy" },
+  { slug: "titus", name: "Titus" },
+  { slug: "philemon", name: "Philemon" },
+  { slug: "hebrews", name: "Hebrews" },
+  { slug: "james", name: "James" },
+  { slug: "1-peter", name: "1 Peter" },
+  { slug: "2-peter", name: "2 Peter" },
+  { slug: "1-john", name: "1 John" },
+  { slug: "2-john", name: "2 John" },
+  { slug: "3-john", name: "3 John" },
+  { slug: "jude", name: "Jude" },
+  { slug: "revelation", name: "Revelation" },
+];
+
+/** Alternate keys that still resolve to a book in TIMELINE_BOOKS. */
+const TIMELINE_BOOK_ALIASES: Record<string, string> = {
+  psalm: "psalms",
+  "song-of-solomon": "song-of-songs",
+  "song of solomon": "song-of-songs",
+  songs: "song-of-songs",
+};
+
+/** Resolve a slug or display name (or a known alias) to the canonical book. */
+export function resolveTimelineBook(slugOrName: string): { slug: string; name: string } | undefined {
+  const raw = slugOrName.trim();
+  if (!raw) return undefined;
+  const key = raw.toLowerCase();
+  const dashed = key.replace(/\s+/g, "-");
+  const found = TIMELINE_BOOKS.find((b) => b.slug === key || b.slug === dashed || b.name.toLowerCase() === key);
+  if (found) return found;
+  const alias = TIMELINE_BOOK_ALIASES[key] ?? TIMELINE_BOOK_ALIASES[dashed];
+  return alias ? TIMELINE_BOOKS.find((b) => b.slug === alias) : undefined;
+}
+
+/** The one heading rule for every book: "The Book of [Name] timeline". Accepts a slug or a display name. */
+export function timelineHeading(slugOrName: string): string {
+  const book = resolveTimelineBook(slugOrName);
+  const name = book?.name ?? slugOrName.trim();
+  return `The Book of ${name} timeline`;
 }
 
 /** The "See the timeline" link is shown only when a book has at least one built scene. */
@@ -98,9 +193,9 @@ export function bookMapHref(slug: string): string {
   return `/book/${slug}#hub-map`;
 }
 
-export function bookHeading(book: Pick<BookIndex, "name" | "media">): { heading: string; blurb?: string } {
+export function bookHeading(book: Pick<BookIndex, "name" | "media"> & { slug?: string }): { heading: string; blurb?: string } {
   const item = book.media?.find((m) => m.kind === "timeline");
-  return { heading: timelineHeading(book.name), blurb: item?.blurb?.trim() || undefined };
+  return { heading: timelineHeading(book.slug ?? book.name), blurb: item?.blurb?.trim() || undefined };
 }
 
 interface ParsedRef {

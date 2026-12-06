@@ -18,13 +18,22 @@ import {
 } from "@/lib/collectionProgress";
 import { parseUnlockRevealDemo } from "@/lib/unlockReveal";
 
+function sameIds(a: readonly string[], b: readonly string[]): boolean {
+  if (a.length !== b.length) return false;
+  return a.every((id, index) => id === b[index]);
+}
+
 function sameProgress(a: CollectionProgress, b: CollectionProgress): boolean {
-  if (a.completedSceneIds.length !== b.completedSceneIds.length) return false;
-  return a.completedSceneIds.every((id, index) => id === b.completedSceneIds[index]);
+  return (
+    sameIds(a.completedSceneIds, b.completedSceneIds) &&
+    sameIds(a.completedChapterKeys, b.completedChapterKeys) &&
+    sameIds(a.openedMapIds, b.openedMapIds) &&
+    sameIds(a.viewedTimelineBooks, b.viewedTimelineBooks)
+  );
 }
 
 function applyUnlockSome(current: CollectionProgress): CollectionProgress {
-  return { completedSceneIds: mergeCompletedSceneIds(current.completedSceneIds, DEMO_UNLOCK_SOME_SCENE_IDS) };
+  return { ...current, completedSceneIds: mergeCompletedSceneIds(current.completedSceneIds, DEMO_UNLOCK_SOME_SCENE_IDS) };
 }
 
 export function useCollectionProgress(bookId: string) {
@@ -75,7 +84,7 @@ export function useCollectionProgress(bookId: string) {
     (sceneId: string): CollectionCard[] => {
       const current = readCollectionProgress();
       const result = completeScenePure(current.completedSceneIds, sceneId, bookId);
-      const next = { completedSceneIds: result.completedSceneIds };
+      const next = { ...current, completedSceneIds: result.completedSceneIds };
       setProgress(next);
       writeCollectionProgress(next);
       return result.newlyUnlocked;
@@ -85,7 +94,7 @@ export function useCollectionProgress(bookId: string) {
 
   const recordCompletedScenes = useCallback((sceneIds: readonly string[]) => {
     const current = readCollectionProgress();
-    const next = { completedSceneIds: mergeCompletedSceneIds(current.completedSceneIds, sceneIds) };
+    const next = { ...current, completedSceneIds: mergeCompletedSceneIds(current.completedSceneIds, sceneIds) };
     setProgress(next);
     writeCollectionProgress(next);
     return next;

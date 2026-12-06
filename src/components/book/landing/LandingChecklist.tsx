@@ -5,7 +5,8 @@ import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react
 import { LandingOtherCards, LandingPeopleList } from "./LandingPeople";
 import { personRowsForBook } from "@/lib/personProfile";
 import { cardState, sceneForCard, scenesForBook, scenesForEvaluatingCard, visibleCardsForBook } from "@/lib/cards";
-import { bookContinueTarget, countMark, groupForHash, type ChecklistMark } from "@/lib/bookLanding";
+import { bookContinueTarget, finishedChapterCount, groupForHash, groupProgress, openedMapCount, type GroupProgressView } from "@/lib/bookLanding";
+import { recordViewedTimeline } from "@/lib/collectionProgress";
 import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
 
@@ -28,20 +29,24 @@ export interface LandingPerson {
 
 type GroupId = "chapters" | "scenes" | "people" | "maps" | "timeline" | "quiz";
 
-function Mark({ mark, label }: { mark: ChecklistMark; label: string }) {
+function ProgressMark({ progress }: { progress: GroupProgressView }) {
   return (
-    <span className={`landing-mark is-${mark}`} data-mark={mark} title={label}>
-      {mark === "done" ? (
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">
-          <circle cx="10" cy="10" r="10" fill="currentColor" />
-          <path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="var(--card)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+    <span
+      className={`landing-progress${progress.complete ? " is-done" : ""}`}
+      data-progress={progress.complete ? "done" : "count"}
+      data-testid="landing-progress"
+      title={progress.label}
+    >
+      {progress.complete ? (
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
+          <path d="M4.5 10.5l3.5 3.5 8-9" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       ) : (
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">
-          <circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" strokeWidth="2" />
-        </svg>
+        <span className="landing-progress-count" aria-hidden="true">
+          {progress.countText}
+        </span>
       )}
-      <span className="sr-only">{label}</span>
+      <span className="sr-only">{progress.label}</span>
     </span>
   );
 }
@@ -50,8 +55,7 @@ function Group({
   id,
   title,
   meta,
-  mark,
-  markLabel,
+  progress,
   open,
   onToggle,
   children,
@@ -59,8 +63,7 @@ function Group({
   id: GroupId;
   title: string;
   meta: ReactNode;
-  mark: ChecklistMark;
-  markLabel: string;
+  progress: GroupProgressView;
   open: boolean;
   onToggle: (id: GroupId) => void;
   children: ReactNode;
@@ -76,7 +79,7 @@ function Group({
         onClick={() => onToggle(id)}
         data-testid={`landing-group-${id}-toggle`}
       >
-        <Mark mark={mark} label={markLabel} />
+        <ProgressMark progress={progress} />
         <span className="landing-group-text">
           <span className="landing-group-title">{title}</span>
           <span className="landing-group-meta">{meta}</span>
@@ -94,7 +97,8 @@ function Group({
 
 /**
  * "In this book": an open checklist of chapters, scenes, people, maps, timeline, and quiz.
- * Collapsible groups, no padlocks. The quiet ring means "open to you"; a check only means visited or finished.
+ * Group headers show a small progress count, or a check once that group is finished.
+ * Scene rows themselves carry no marks.
  */
 export function LandingChecklist({
   slug,
@@ -102,6 +106,7 @@ export function LandingChecklist({
   chapters,
   scenes,
   people,
+  mapIds,
   mapsMeta,
   mapsContent,
   timelineMeta,
@@ -113,6 +118,7 @@ export function LandingChecklist({
   chapters: { n: number; verses: number }[];
   scenes: LandingScene[];
   people: LandingPerson[];
+  mapIds: string[];
   mapsMeta: string;
   mapsContent: ReactNode;
   timelineMeta: string;
@@ -148,6 +154,10 @@ export function LandingChecklist({
     };
   }, []);
 
+  useEffect(() => {
+    if (open.timeline) recordViewedTimeline(slug);
+  }, [open.timeline, slug]);
+
   const bookScenes = useMemo(() => scenesForBook(slug), [slug]);
   const cards = useMemo(() => visibleCardsForBook(slug), [slug]);
   const personRows = useMemo(() => personRowsForBook(slug, people), [slug, people]);
@@ -163,22 +173,64 @@ export function LandingChecklist({
 
   const builtScenes = scenes.filter((s) => s.status === "built");
   const readScenes = builtScenes.filter((s) => completed.includes(s.id)).length;
+  const nextUnread = builtScenes.find((s) => !completed.includes(s.id));
   const savedChapter = bookContinueTarget(slug, progress.last)?.chapter;
   const quizTaken = Boolean(progress.trivia && (isBeforeLocked(progress.trivia) || progress.trivia.after));
   const lastChapter = chapters[chapters.length - 1]?.n ?? 0;
+  const chaptersDone = finishedChapterCount(
+    progress.completedChapterKeys,
+    slug,
+    chapters.map((c) => c.n),
+  );
+  const mapsDone = openedMapCount(progress.openedMapIds, mapIds);
+  const timelineViewed = progress.viewedTimelineBooks.includes(slug);
+
+  const chaptersProgress = groupProgress(
+    chaptersDone,
+    chapters.length,
+    `${chaptersDone} of ${chapters.length} chapters finished`,
+    "All chapters finished",
+  );
+  const scenesProgress = groupProgress(
+    readScenes,
+    builtScenes.length,
+    `${readScenes} of ${builtScenes.length} scenes read`,
+    "All scenes read",
+  );
+  const peopleProgress = groupProgress(
+    earnedCards,
+    collectible,
+    `${earnedCards} of ${collectible} cards earned`,
+    "Every card earned",
+  );
+  const mapsProgress = groupProgress(
+    mapsDone,
+    mapIds.length,
+    `${mapsDone} of ${mapIds.length} maps opened`,
+    "All maps opened",
+  );
+  const timelineProgress = groupProgress(
+    timelineViewed ? 1 : 0,
+    1,
+    "Timeline not viewed yet",
+    "Timeline viewed",
+  );
+  const quizProgress = quiz
+    ? groupProgress(quizTaken ? 1 : 0, 1, "Quiz not taken", "Quiz taken")
+    : groupProgress(0, 0, "Quiz coming", "Quiz coming");
 
   return (
     <section className="landing-checklist" id="in-this-book" aria-labelledby="landing-checklist-heading" data-testid="landing-checklist">
       <h2 id="landing-checklist-heading" className="landing-h2">In this book</h2>
       <p className="landing-lede" data-testid="landing-open-line">Everything is open. You can pick any path first.</p>
       <p className="landing-fine">You can open every chapter, scene, and map. Cards are earned in My Album as you read.</p>
+      <p className="landing-finished-hint" data-testid="landing-finished-line">✓ means finished.</p>
       <ul className="landing-groups">
         <Group
           id="chapters"
           title="Chapters"
           meta={`${chapters.length} chapters to read · ${bookName} 1–${lastChapter}`}
-          mark="open"
-          markLabel="Open"
+          progress={chaptersProgress}
           open={open.chapters}
           onToggle={toggle}
         >
@@ -201,7 +253,6 @@ export function LandingChecklist({
           meta={
             <>
               {builtScenes.length} illustrated scenes, each with teaching notes
-              {progress.ready && readScenes > 0 ? ` · ${readScenes} of ${builtScenes.length} read` : ""}
               <span className="landing-thumbs" aria-hidden="true">
                 {scenes.slice(0, 8).map((s) =>
                   s.thumbnail ? (
@@ -212,14 +263,19 @@ export function LandingChecklist({
               </span>
             </>
           }
-          mark={countMark(readScenes, builtScenes.length)}
-          markLabel={readScenes >= builtScenes.length && builtScenes.length > 0 ? "All scenes read" : "Open"}
+          progress={scenesProgress}
           open={open.scenes}
           onToggle={toggle}
         >
+          {nextUnread ? (
+            <p className="landing-next-unread">
+              <Link href={`/scene/${nextUnread.id}`} className="hub-link" data-testid="landing-next-unread">
+                Next unread scene: {nextUnread.title}
+              </Link>
+            </p>
+          ) : null}
           <ul className="landing-scenes">
             {scenes.map((s) => {
-              const done = completed.includes(s.id);
               return (
                 <li key={s.id}>
                   <Link href={`/scene/${s.id}`} className="landing-scene-link" data-testid={`landing-scene-${s.id}`}>
@@ -233,7 +289,6 @@ export function LandingChecklist({
                       <span className="landing-row-title">{s.title}</span>
                       <span className="landing-row-meta">{s.reference}</span>
                     </span>
-                    <Mark mark={done ? "done" : "open"} label={done ? "Read" : "Open"} />
                   </Link>
                 </li>
               );
@@ -245,8 +300,7 @@ export function LandingChecklist({
           id="people"
           title="People"
           meta={`${people.length} in the cast · ${cards.length} trading cards${progress.ready ? ` · ${earnedCards} earned` : ""}`}
-          mark={countMark(earnedCards, collectible)}
-          markLabel={earnedCards >= collectible && collectible > 0 ? "Every card earned" : "Open"}
+          progress={peopleProgress}
           open={open.people}
           onToggle={toggle}
         >
@@ -255,11 +309,11 @@ export function LandingChecklist({
           <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
         </Group>
 
-        <Group id="maps" title="Maps" meta={mapsMeta} mark="open" markLabel="Open" open={open.maps} onToggle={toggle}>
+        <Group id="maps" title="Maps" meta={mapsMeta} progress={mapsProgress} open={open.maps} onToggle={toggle}>
           {mapsContent}
         </Group>
 
-        <Group id="timeline" title="Timeline" meta={timelineMeta} mark="open" markLabel="Open" open={open.timeline} onToggle={toggle}>
+        <Group id="timeline" title="Timeline" meta={timelineMeta} progress={timelineProgress} open={open.timeline} onToggle={toggle}>
           {timelineContent}
         </Group>
 
@@ -267,8 +321,7 @@ export function LandingChecklist({
           id="quiz"
           title="Quiz"
           meta={quiz ? `${quiz.total} questions · a before-reading quiz and an after-reading quiz` : "Quiz coming"}
-          mark={quizTaken ? "done" : "open"}
-          markLabel={quizTaken ? "Taken" : "Open"}
+          progress={quizProgress}
           open={open.quiz}
           onToggle={toggle}
         >

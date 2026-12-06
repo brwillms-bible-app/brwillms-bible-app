@@ -10,21 +10,37 @@ export interface LandingProgress {
   ready: boolean;
   last: LastScene | null;
   completedSceneIds: string[];
+  completedChapterKeys: string[];
+  openedMapIds: string[];
+  viewedTimelineBooks: string[];
   trivia: TriviaBookRecord | undefined;
 }
 
-/** Saved reading place, earned scenes, and quiz record for one book, kept in sync with other tabs and pages. */
+/** Saved reading place, earned scenes, quiz record, and landing counts for one book, kept in sync with other tabs and pages. */
 export function useLandingProgress(slug: string): LandingProgress {
-  const [state, setState] = useState<LandingProgress>({ ready: false, last: null, completedSceneIds: [], trivia: undefined });
+  const [state, setState] = useState<LandingProgress>({
+    ready: false,
+    last: null,
+    completedSceneIds: [],
+    completedChapterKeys: [],
+    openedMapIds: [],
+    viewedTimelineBooks: [],
+    trivia: undefined,
+  });
 
   useEffect(() => {
-    const sync = () =>
+    const sync = () => {
+      const collection = readCollectionProgress();
       setState({
         ready: true,
         last: readLastScene(),
-        completedSceneIds: readCollectionProgress().completedSceneIds,
+        completedSceneIds: collection.completedSceneIds,
+        completedChapterKeys: collection.completedChapterKeys,
+        openedMapIds: collection.openedMapIds,
+        viewedTimelineBooks: collection.viewedTimelineBooks,
         trivia: readTriviaRecord(slug),
       });
+    };
     sync();
     const onStorage = (e: StorageEvent) => {
       if (e.key === null || e.key === LAST_SCENE_STORAGE_KEY || e.key === COLLECTION_STORAGE_KEY || e.key === TRIVIA_STORAGE_KEY) sync();

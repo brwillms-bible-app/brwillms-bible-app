@@ -133,6 +133,17 @@ describe("Genesis collection cards", () => {
     expect(good.newlyUnlocked.map((c) => c.id)).toContain("promise-meant-for-good");
   });
 
+  it("unlocks Simon Peter and Nathanael in the demo mixed state", () => {
+    const ids = [...DEMO_UNLOCK_SOME_SCENE_IDS];
+    expect(ids).toContain("come-and-see");
+    const peter = cardsForBook("john").find((c) => c.id === "char-peter");
+    const nathanael = cardsForBook("john").find((c) => c.id === "char-nathanael");
+    expect(peter).toBeTruthy();
+    expect(nathanael).toBeTruthy();
+    expect(isCardUnlocked(peter!, ids)).toBe(true);
+    expect(isCardUnlocked(nathanael!, ids)).toBe(true);
+  });
+
   it("leaves later built-scene cards locked in the demo mixed state", () => {
     const ids = [...DEMO_UNLOCK_SOME_SCENE_IDS];
     expect(ids).not.toContain("abram-called");

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { cardFrontVisual, getCollectionCard } from "@/lib/cards";
+import { cardFrontVisual, cardsForBook, getCollectionCard } from "@/lib/cards";
 
 /** Parse the vertical object-position percentage (e.g. "50% 16%" -> 16). */
 function posY(pos: string | undefined): number {
@@ -54,6 +54,40 @@ describe("character portrait headroom", () => {
     expect(visual.kind).toBe("photo");
     if (visual.kind === "photo") {
       expect(posY(visual.objectPosition)).toBeLessThanOrEqual(18);
+    }
+  });
+
+  it("frames Numbers and Deuteronomy Moses and Joshua like the Exodus cards", () => {
+    const expected: Record<string, string> = {
+      "char-moses": "50% 1%",
+      "char-joshua": "50% 3%",
+    };
+    const sources: Record<string, string> = {
+      "char-moses": "/art/vignettes/exodus/char-moses.jpg",
+      "char-joshua": "/art/vignettes/exodus/char-joshua.jpg",
+    };
+    for (const bookId of ["exodus", "numbers", "deuteronomy"] as const) {
+      const file = JSON.parse(
+        fs.readFileSync(path.resolve(__dirname, `../src/data/cards/${bookId}.json`), "utf8"),
+      ) as { cards: { id: string; portrait?: string; portraitPosition?: string }[] };
+      for (const [id, position] of Object.entries(expected)) {
+        const card = file.cards.find((c) => c.id === id);
+        expect(card, `${bookId}/${id}`).toBeTruthy();
+        expect(card!.portrait, `${bookId}/${id} source`).toBe(sources[id]);
+        expect(card!.portraitPosition, `${bookId}/${id}`).toBe(position);
+      }
+      // Enabled books also resolve through cardFrontVisual (Numbers is not in the live registry).
+      if (bookId === "numbers") continue;
+      for (const [id, position] of Object.entries(expected)) {
+        const card = cardsForBook(bookId).find((c) => c.id === id);
+        expect(card, `${bookId}/${id} registry`).toBeTruthy();
+        const visual = cardFrontVisual(card!);
+        expect(visual.kind).toBe("photo");
+        if (visual.kind === "photo") {
+          expect(visual.src).toBe(sources[id]);
+          expect(visual.objectPosition).toBe(position);
+        }
+      }
     }
   });
 });

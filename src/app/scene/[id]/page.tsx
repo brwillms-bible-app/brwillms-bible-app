@@ -30,6 +30,7 @@ import { NationsMap } from "@/components/scene/NationsMap";
 import { continueChapterCta } from "@/lib/readingPlans";
 import { DIVINE_SPEAKERS, narrationScriptSegments } from "@/lib/scenes/narrationScripts";
 import { SectionHeader } from "@/components/SectionHeader";
+import { TriviaSectionCard } from "@/components/trivia/TriviaSectionCard";
 
 // Rendered per request so the active provider reflects the live server env.
 export const dynamic = "force-dynamic";
@@ -185,6 +186,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
       {!isPreview && scene && (
         <>
           <SceneCompletion sceneId={scene.id} sceneTitle={scene.title} bookId={bookSlug} />
+          <TriviaSectionCard sceneId={scene.id} />
           <div className="side-by-side">
             {scene.mapId && scene.mapId !== "table-of-nations" ? (
               <MapPanel map={maps[scene.mapId]} mapId={scene.mapId} listenSrc={staticMapFile(scene.mapId)} preferredPlaces={preferredPlacesForScene(id)} bookSlug={bookSlug} />

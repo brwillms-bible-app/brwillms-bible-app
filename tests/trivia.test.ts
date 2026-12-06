@@ -139,9 +139,9 @@ describe("Ruth trivia data", () => {
 
 describe("trivia button placement", () => {
   it("shows on the Ruth book page only", () => {
-    expect(triviaSlugs()).toEqual(["ruth"]);
+    expect(triviaSlugs().sort()).toEqual(["genesis", "ruth"]); // genesis: see tests/trivia-genesis.test.ts
     expect(hasTrivia("ruth")).toBe(true);
-    const others = ["genesis", "john", "luke", ...OT_REGISTRY_ALL.map((b) => b.slug)].filter((s) => s !== "ruth");
+    const others = ["john", "luke", ...OT_REGISTRY_ALL.map((b) => b.slug)].filter((s) => s !== "ruth" && s !== "genesis");
     for (const slug of others) expect(hasTrivia(slug)).toBe(false);
     expect(getRawBookIndex("ruth")).toBeTruthy();
 
@@ -155,7 +155,7 @@ describe("trivia button placement", () => {
     expect(html).toContain('href="/trivia/ruth"');
     expect(html).toContain("Try the Ruth quiz before you read");
     expect(html).toContain("never locked");
-    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "genesis" }))).toBe("");
+    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "luke" }))).toBe("");
   });
 
   it("labels the attempt before vs after reading", () => {

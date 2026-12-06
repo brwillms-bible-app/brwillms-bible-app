@@ -29,4 +29,27 @@ describe("shared previous / next / back navigation", () => {
     expect(src("src/app/friday-fixes.css")).toMatch(/\.story-step-row\.is-single/);
     expect(css).toMatch(/\.story-step-back \{[\s\S]*?font-size:\s*0\.88rem/);
   });
+
+  it("keeps prev and next pills the same height and parks both arrows in the same centered top row", () => {
+    const nav = src("src/components/StoryStepNav.tsx");
+    const css = src("src/app/globals.css");
+    const fixes = src("src/app/friday-fixes.css");
+    expect(nav).toContain("story-step-arrow");
+    expect(nav).toContain("story-step-label");
+    expect(nav).toMatch(/story-step-prev[\s\S]*?story-step-arrow[\s\S]*?story-step-label/);
+    expect(nav).toMatch(/story-step-next[\s\S]*?story-step-arrow[\s\S]*?story-step-label/);
+    expect(css).toMatch(/\.story-step-row \{[\s\S]*?align-items:\s*stretch/);
+    expect(css).toMatch(/\.story-step-btn \{[\s\S]*?grid-template-rows:\s*auto 1fr/);
+    expect(css).toMatch(/\.story-step-btn \{[\s\S]*?min-height:\s*44px/);
+    expect(css).toMatch(/\.story-step-btn \{[\s\S]*?height:\s*100%/);
+    expect(css).toMatch(/\.story-step-arrow \{[\s\S]*?grid-row:\s*1/);
+    expect(css).toMatch(/\.story-step-label \{[\s\S]*?grid-row:\s*2/);
+    expect(css).not.toMatch(/\.story-step-label \{[\s\S]*?text-overflow:\s*ellipsis/);
+    expect(css).toMatch(/\.story-step-forward \{[\s\S]*?align-items:\s*stretch/);
+    expect(css).toMatch(/\.story-step-forward \{[\s\S]*?justify-content:\s*stretch/);
+    expect(css).toMatch(/\.story-step-forward \.story-step-btn \{[^}]*height:\s*100%/);
+    expect(fixes).toMatch(/\.story-step-row \{[^}]*align-items:\s*stretch/);
+    expect(fixes).toMatch(/\.story-step-forward \{[^}]*align-items:\s*stretch[^}]*justify-content:\s*stretch/);
+    expect(fixes).not.toContain(".story-step-forward { justify-content: flex-end; }");
+  });
 });

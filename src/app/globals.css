@@ -3575,16 +3575,20 @@ html[data-theme="night"] .recent-books-back {
   gap: 10px;
   width: 100%;
   min-width: 0;
+  align-items: stretch;
 }
 .story-step-btn {
-  display: inline-flex;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  justify-items: center;
   align-items: center;
-  justify-content: center;
+  align-self: stretch;
   box-sizing: border-box;
   min-height: 44px;
   min-width: 44px;
   width: 100%;
   max-width: 100%;
+  height: 100%;
   padding: 8px 12px;
   border-radius: 12px;
   border: 2px solid var(--soft-border, #2f6f6a);
@@ -3596,18 +3600,36 @@ html[data-theme="night"] .recent-books-back {
   text-align: center;
   line-height: 1.2;
 }
-.story-step-prev { justify-self: start; }
-.story-step-next { justify-self: end; }
+.story-step-arrow {
+  grid-row: 1;
+  flex: none;
+  display: block;
+  line-height: 1;
+  font-size: 1em;
+  min-height: 1em;
+  pointer-events: none;
+}
+.story-step-label {
+  grid-row: 2;
+  min-width: 0;
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+.story-step-prev { justify-self: stretch; }
+.story-step-next { justify-self: stretch; }
 .story-step-forward {
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
-  justify-self: end;
+  align-items: stretch;
+  justify-content: stretch;
+  justify-self: stretch;
   width: 100%;
+  height: 100%;
   min-width: 0;
   gap: 4px;
 }
-.story-step-forward .story-step-btn { width: 100%; }
+.story-step-forward .story-step-btn { width: 100%; height: 100%; flex: 1 1 auto; }
 .story-step-finished,
 .plan-finished-note {
   margin: 0;

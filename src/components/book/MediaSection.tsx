@@ -13,20 +13,34 @@ export function MediaSection({
   bookSlug,
   bookName,
   periods = [],
+  bare = false,
 }: {
   items?: BookMediaItem[];
   bookSlug: string;
   bookName: string;
   periods?: TimelinePeriod[];
+  /** Inside a landing-page checklist group: no Media heading, lede, or #media anchor. */
+  bare?: boolean;
 }) {
   const shown = (items ?? []).filter((item) => item.kind !== "map" || (item.mapId && maps[item.mapId]));
   if (shown.length === 0) return null;
   return (
-    <section className="book-media" id="media" data-testid="book-media" data-book={bookSlug} aria-labelledby={`media-${bookSlug}`}>
-      <h2 id={`media-${bookSlug}`} className="book-media-title">
-        Media
-      </h2>
-      <p className="book-media-lede">Maps, timelines, and diagrams for {bookName}.</p>
+    <section
+      className={`book-media${bare ? " is-bare" : ""}`}
+      id={bare ? undefined : "media"}
+      data-testid="book-media"
+      data-book={bookSlug}
+      aria-labelledby={bare ? undefined : `media-${bookSlug}`}
+      aria-label={bare ? `Maps and timeline for ${bookName}` : undefined}
+    >
+      {bare ? null : (
+        <>
+          <h2 id={`media-${bookSlug}`} className="book-media-title">
+            Media
+          </h2>
+          <p className="book-media-lede">Maps, timelines, and diagrams for {bookName}.</p>
+        </>
+      )}
       <div className="book-media-list">
         {shown.map((item) => (
           <article key={item.id} className="book-media-item" data-testid={`media-${item.id}`} data-kind={item.kind}>

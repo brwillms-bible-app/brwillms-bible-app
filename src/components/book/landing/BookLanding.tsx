@@ -1,0 +1,171 @@
+import Link from "next/link";
+import type { BookIndex } from "@/lib/books";
+import { scenesInStoryOrder } from "@/lib/books";
+import type { MapInfo, MapRoute } from "@/lib/content";
+import { SectionHeader } from "@/components/SectionHeader";
+import { BookGlance } from "@/components/book/BookGlance";
+import { MediaSection } from "@/components/book/MediaSection";
+import { DiscussionPrompts } from "@/components/book/DiscussionPrompts";
+import { JourneyOverviewMap } from "@/components/book/JourneyOverviewMap";
+import { landingOrientation } from "@/lib/bookLanding";
+import { authorshipFor } from "@/lib/bookAuthorship";
+import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
+import { findChapterAudio } from "@/lib/speech/audioMap";
+import { getTriviaSet } from "@/lib/trivia";
+import { ReadContinueButton } from "./ReadContinueButton";
+import { LandingDoors } from "./LandingDoors";
+import { LandingChecklist } from "./LandingChecklist";
+import "@/app/book-landing.css";
+
+function plural(n: number, one: string, many: string): string {
+  return `${n} ${n === 1 ? one : many}`;
+}
+
+/**
+ * Book landing page, "Listen, Learn, Look" (approved Ruth template, Dec 5, 2026):
+ * title, art + orientation, one big Read/Continue button, three equal doors, then an open
+ * "In this book" checklist. Nothing is locked; Scripture is never gated.
+ */
+export function BookLanding({
+  book,
+  map,
+  overviewMaps,
+  routes,
+}: {
+  book: BookIndex;
+  map?: MapInfo;
+  overviewMaps: { id: string; map: MapInfo }[];
+  routes: { id: string; route: MapRoute }[];
+}) {
+  const intro = book.intro;
+  const scenes = scenesInStoryOrder(book);
+  const orientation = landingOrientation(book.slug);
+  const keyVerse = book.glance?.keyVerse;
+  const keyMatch = keyVerse?.ref.match(/(\d+):(\d+)/);
+  const keyHref = keyMatch ? `/book/${book.slug}/${keyMatch[1]}#v${keyMatch[2]}` : `/book/${book.slug}/1`;
+  const featured = scenes.find((s) => s.id === book.featuredSceneId && s.thumbnail) ?? scenes.find((s) => s.thumbnail);
+
+  const bundled = bundledBookBySlug(book.slug);
+  const chapters = bundled
+    ? Array.from({ length: bundled.lastChapter }, (_, i) => ({ n: i + 1, verses: bundled.counts[i + 1] ?? 0 }))
+    : [];
+  // Listen links to real chapter narration only when the book has it; otherwise the honest "coming" door.
+  const narrated = chapters.find((c) => findChapterAudio(book.name, c.n));
+  const listenHref = narrated ? `/book/${book.slug}/${narrated.n}` : undefined;
+
+  const trivia = getTriviaSet(book.slug);
+  const quiz = trivia ? { total: trivia.questions.length } : null;
+
+  const routesWithScenes = routes.map((r) => ({ ...r, scene: scenes.find((s) => s.mapRouteId === r.id) }));
+  const mapItems = (book.media ?? []).filter((m) => m.kind === "map");
+  const timelineItems = (book.media ?? []).filter((m) => m.kind === "timeline");
+  const mapCount = overviewMaps.length || mapItems.length;
+  const routeCount = routes.length;
+  const mapNames = (overviewMaps.length ? overviewMaps.map((m) => m.map.title) : mapItems.map((m) => m.title)).join(" · ");
+  const mapsMeta = `${plural(mapCount, "map", "maps")}${routeCount ? ` and ${plural(routeCount, "journey route", "journey routes")}` : ""}${mapNames ? ` · ${mapNames}` : ""}`;
+  const timelineMeta = timelineItems[0]?.blurb ?? "Where this book sits in the whole Bible story.";
+  const lookDetail = [
+    plural(scenes.filter((s) => s.status === "built").length, "scene", "scenes"),
+    "portraits",
+    plural(mapCount, "map", "maps"),
+    "timeline",
+  ].join(" · ");
+
+  const authorship = authorshipFor(book.slug, intro);
+
+  return (
+    <div className="book-hub book-landing" data-testid="book-hub" data-book={book.slug} data-landing="listen-learn-look">
+      <SectionHeader
+        className="hub-hero-band"
+        eyebrow={<span className="pill">{intro.testament}</span>}
+        title={book.name}
+        subtitle={book.subtitle}
+      />
+      {book.glance?.tagline ? <p className="landing-tagline">{book.glance.tagline}</p> : null}
+
+      <section className="landing-top" aria-label={`${book.name} at a glance`}>
+        {featured ? (
+          <figure className="landing-art">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={featured.thumbnail} alt={`Illustration: ${featured.title}`} />
+          </figure>
+        ) : null}
+        <dl className="landing-orientation" data-testid="landing-orientation">
+          <p className="landing-orientation-kicker">Orientation</p>
+          {orientation ? (
+            <>
+              <div>
+                <dt>Author</dt>
+                <dd>{orientation.author}</dd>
+              </div>
+              <div>
+                <dt>Set in</dt>
+                <dd>{orientation.setIn}</dd>
+              </div>
+            </>
+          ) : null}
+          {keyVerse ? (
+            <div>
+              <dt>Key verse</dt>
+              <dd>
+                <Link href={keyHref} className="landing-verse-link" data-testid="landing-key-verse">
+                  {keyVerse.ref}
+                </Link>
+              </dd>
+            </div>
+          ) : null}
+        </dl>
+        <ReadContinueButton slug={book.slug} bookName={book.name} />
+      </section>
+
+      <LandingDoors slug={book.slug} bookName={book.name} listenHref={listenHref} quiz={quiz} lookDetail={lookDetail} />
+
+      <LandingChecklist
+        slug={book.slug}
+        bookName={book.name}
+        chapters={chapters}
+        scenes={scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status }))}
+        people={book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId }))}
+        mapsMeta={mapsMeta}
+        mapsContent={
+          <>
+            {map ? (
+              <JourneyOverviewMap book={book} map={map} mapId={book.mapId} overviewMaps={overviewMaps} routes={routesWithScenes} scenes={scenes} embedded />
+            ) : null}
+            <MediaSection items={mapItems} bookSlug={book.slug} bookName={book.name} periods={book.periods} bare />
+          </>
+        }
+        timelineMeta={timelineMeta}
+        timelineContent={
+          <>
+            <MediaSection items={timelineItems} bookSlug={book.slug} bookName={book.name} periods={book.periods} bare />
+            <p className="landing-timeline-link">
+              <Link href="/timeline" className="hub-link" data-testid="whole-bible-timeline-link">
+                Whole Bible timeline
+              </Link>
+            </p>
+          </>
+        }
+        quiz={quiz}
+      />
+
+      <details className="landing-about" data-testid="landing-about">
+        <summary>
+          <span className="landing-about-title">About {book.name}</span>
+          <span className="landing-about-meta">The big idea, who, what, where, and when</span>
+        </summary>
+        <div className="landing-about-body">
+          <p className="hub-focus">{intro.focus}</p>
+          <BookGlance glance={book.glance} bookSlug={book.slug} intro={intro} showAuthor={false} />
+          {authorship ? (
+            <p className="fineprint" data-testid="landing-transmitted">
+              {authorship.transmitted} Background commentary, not Scripture text.
+            </p>
+          ) : null}
+        </div>
+      </details>
+
+      <DiscussionPrompts prompts={book.discussions} scenes={scenes} objectives={intro.objectives} bookName={book.name} />
+    </div>
+  );
+}

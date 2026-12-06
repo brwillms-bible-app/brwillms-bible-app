@@ -1,0 +1,318 @@
+/*
+ * Book landing page ("Listen, Learn, Look") — Ruth template.
+ * Colors come only from the shared palette variables so the parallel palette work
+ * (chrome-only tinting on a neutral page) applies here without edits.
+ */
+.book-landing { gap: 22px; max-width: 760px; width: 100%; margin: 0 auto; }
+.book-landing > .section-header { margin: 0; }
+.landing-tagline { margin: -14px 0 0; color: var(--text-quiet, var(--muted)); font-size: 1rem; }
+
+.landing-h2 {
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-size: 1.6rem;
+  line-height: 1.15;
+  margin: 0;
+  color: var(--ink);
+}
+.landing-lede { margin: 4px 0 12px; color: var(--text-secondary, var(--ink)); }
+.landing-fine { margin: -6px 0 12px; font-size: 0.9rem; color: var(--text-quiet, var(--muted)); }
+
+/* Art + orientation + Read */
+.landing-top { display: flex; flex-direction: column; gap: 14px; }
+.landing-art {
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid var(--hero-border);
+  background: var(--card-img-bg);
+  aspect-ratio: 16 / 9;
+}
+.landing-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.landing-orientation {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  display: grid;
+  gap: 6px;
+}
+.landing-orientation-kicker {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent2);
+}
+.landing-orientation > div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.landing-orientation dt { color: var(--text-quiet, var(--muted)); font-weight: 600; }
+.landing-orientation dd { margin: 0; font-weight: 800; text-align: right; color: var(--ink); }
+.landing-verse-link { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 3px; }
+
+.landing-read { display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+.landing-read-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 4px 0 var(--accent-shadow);
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+}
+.landing-read-btn:hover { filter: brightness(1.05); }
+.landing-read-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.landing-read-note { margin: 0; text-align: center; font-size: 0.85rem; color: var(--text-quiet, var(--muted)); }
+
+/* Three equal doors */
+.landing-doors { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 12px; }
+.landing-doors > li { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.landing-door {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 76px;
+  box-sizing: border-box;
+  padding: 14px 16px 14px 18px;
+  border-radius: 14px;
+  border: 2px solid var(--border-strong);
+  border-left-width: 6px;
+  background: var(--card);
+  color: var(--ink);
+  text-align: left;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+}
+.landing-door.is-listen { border-left-color: var(--accent2); }
+.landing-door.is-learn { border-left-color: var(--accent); }
+.landing-door.is-look { border-left-color: var(--hero-border); }
+.landing-door.is-static { cursor: default; }
+.landing-door:not(.is-static):hover { background: var(--soft); }
+.landing-door:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.landing-door-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  color: var(--card);
+  background: var(--accent2);
+}
+.landing-door-icon.is-learn { background: var(--accent); color: var(--accent-fg); }
+.landing-door-icon.is-look { background: var(--hero-border); color: var(--card); }
+.landing-door-glyph { font-weight: 900; font-size: 1.25rem; line-height: 1; }
+.landing-door-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.landing-door-kicker { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-quiet, var(--muted)); }
+.landing-door-title {
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.landing-door-detail { font-size: 0.9rem; color: var(--text-secondary, var(--ink)); }
+.landing-door-action {
+  align-self: flex-start;
+  margin-top: 4px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+.landing-coming-tag {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--accent2);
+  color: var(--accent2);
+  font-size: 0.75rem;
+  font-weight: 800;
+  background: transparent;
+}
+.landing-door.is-listen .landing-door-text { padding-right: 64px; }
+.landing-listen-note {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--accent2);
+  background: var(--soft);
+  color: var(--ink);
+}
+.landing-listen-note p { margin: 0 0 8px; }
+.landing-note-close {
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid var(--accent2);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* In this book */
+.landing-groups { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.landing-group {
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  scroll-margin-top: 72px;
+}
+.landing-group-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 14px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 12px;
+}
+.landing-group-head:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.landing-group-text { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.landing-group-title { font-weight: 800; font-size: 1.05rem; }
+.landing-group-meta { font-size: 0.9rem; color: var(--text-secondary, var(--ink)); }
+.landing-group-chevron {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  margin-top: 6px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg);
+  transition: transform 0.15s ease;
+}
+.landing-group.is-open .landing-group-chevron { transform: rotate(-135deg); margin-top: 10px; }
+.landing-group-body { padding: 0 14px 14px; display: flex; flex-direction: column; gap: 10px; }
+
+.landing-mark { flex: 0 0 auto; display: inline-flex; width: 20px; height: 20px; margin-top: 2px; }
+.landing-mark.is-open { color: var(--soon); }
+.landing-mark.is-done { color: var(--accent2); }
+
+.landing-thumbs { display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap; }
+.landing-thumbs img { width: 34px; height: 26px; object-fit: cover; border-radius: 4px; border: 1px solid var(--border-strong); }
+
+.landing-chapters, .landing-scenes, .landing-people { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.landing-row-link, .landing-scene-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--border);
+}
+.landing-row-link:hover, .landing-scene-link:hover { background: var(--soft); }
+.landing-row-link:focus-visible, .landing-scene-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.landing-row-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.landing-row-title { font-weight: 800; }
+.landing-row-meta { font-size: 0.88rem; color: var(--text-secondary, var(--ink)); }
+.landing-row-link .landing-row-meta { margin-left: auto; }
+.landing-here {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--accent2);
+  color: var(--accent2);
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+.landing-scene-link img, .landing-scene-art-coming {
+  flex: 0 0 auto;
+  width: 72px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--card-img-bg);
+}
+.landing-scene-art-coming { display: inline-flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; color: var(--text-quiet, var(--muted)); }
+
+.landing-person { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
+.landing-portrait {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 2px solid var(--hero-border);
+  background: var(--card-img-bg);
+  display: flex;
+}
+.landing-portrait img { width: 100%; height: 100%; object-fit: cover; }
+.landing-portrait .card-silhouette, .landing-card-art .card-silhouette { min-height: 0; width: 100%; height: 100%; border-radius: 0; color: var(--accent2); }
+.landing-portrait .card-silhouette svg { width: 34px; }
+
+.landing-cards-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: 8px; }
+.landing-cards-head h3 { margin: 0; font-size: 1rem; }
+.landing-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; }
+.landing-card {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+}
+.landing-card-art { display: flex; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: var(--card-img-bg); }
+.landing-card-art img { width: 100%; height: 100%; object-fit: cover; }
+.landing-card-art .card-silhouette svg { width: 56px; }
+/* Unearned: name in full ink, never faded text. */
+.landing-card-name { font-weight: 800; color: var(--ink); }
+.landing-card-type { font-size: 0.78rem; color: var(--text-quiet, var(--muted)); }
+.landing-card-earned { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; font-size: 0.85rem; color: var(--accent); }
+.landing-card-hint { font-size: 0.82rem; color: var(--text-secondary, var(--ink)); }
+a.landing-card-hint { color: var(--ink); text-decoration-color: var(--accent2); text-underline-offset: 2px; min-height: 24px; }
+
+.landing-quiz-line, .landing-timeline-link { margin: 0; }
+.book-media.is-bare { margin: 0; padding: 0; border: 0; background: transparent; }
+
+/* About */
+.landing-about { border-radius: 12px; border: 1px solid var(--border-strong); background: var(--card); }
+.landing-about > summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 56px;
+  justify-content: center;
+  padding: 10px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.landing-about > summary::-webkit-details-marker { display: none; }
+.landing-about > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 12px; }
+.landing-about-title { font-weight: 800; font-size: 1.05rem; color: var(--ink); }
+.landing-about-meta { font-size: 0.9rem; color: var(--text-secondary, var(--ink)); }
+.landing-about-body { padding: 0 14px 14px; }
+
+@media (min-width: 860px) {
+  .book-landing { max-width: 960px; }
+  .landing-top { display: grid; grid-template-columns: 1.4fr 1fr; align-items: start; }
+  .landing-art { grid-row: span 2; }
+  .landing-doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .landing-door { flex-direction: column; align-items: flex-start; height: 100%; }
+  .landing-door.is-listen .landing-door-text { padding-right: 0; }
+}

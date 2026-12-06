@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import {
+  PERSON_NAMED_BOOK_SLUGS,
+  TIMELINE_BOOKS,
   TIMELINE_DOT_LIMIT,
   bookHeading,
   bookMapHref,
@@ -21,15 +23,37 @@ const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 describe("book timeline heading rule", () => {
-  it("is always \"<Book>'s timeline\", generated, with 's even after an s", () => {
+  it("uses an apostrophe s only for books named for a person, and lists all 66", () => {
+    expect(TIMELINE_BOOKS).toHaveLength(66);
+    const canon = switcherBookList();
+    expect(TIMELINE_BOOKS.map((b) => b.slug)).toEqual(canon.map((b) => b.slug));
+    expect(TIMELINE_BOOKS.map((b) => b.name)).toEqual(canon.map((b) => b.name));
+    expect(PERSON_NAMED_BOOK_SLUGS.size).toBe(39);
+
     expect(timelineHeading("Ruth")).toBe("Ruth's timeline");
-    expect(timelineHeading("Genesis")).toBe("Genesis's timeline");
-    expect(timelineHeading("Judges")).toBe("Judges's timeline");
-    expect(timelineHeading("1 Kings")).toBe("1 Kings's timeline");
-    expect(bookHeading({ name: "Psalms", media: [{ id: "x", kind: "timeline", title: "Anything hand-written", blurb: "b" }] }).heading).toBe("Psalms's timeline");
+    expect(timelineHeading("ruth")).toBe("Ruth's timeline");
+    expect(timelineHeading("1 Samuel")).toBe("1 Samuel's timeline");
+    expect(timelineHeading("1-samuel")).toBe("1 Samuel's timeline");
+    expect(timelineHeading("Titus")).toBe("Titus's timeline");
+    expect(timelineHeading("John")).toBe("John's timeline");
+    expect(timelineHeading("Genesis")).toBe("Genesis timeline");
+    expect(timelineHeading("genesis")).toBe("Genesis timeline");
+    expect(timelineHeading("Judges")).toBe("Judges timeline");
+    expect(timelineHeading("1 Kings")).toBe("1 Kings timeline");
+    expect(timelineHeading("Psalms")).toBe("Psalms timeline");
+    expect(timelineHeading("Song of Songs")).toBe("Song of Songs timeline");
+    expect(timelineHeading("song-of-songs")).toBe("Song of Songs timeline");
+    expect(timelineHeading("Romans")).toBe("Romans timeline");
+    expect(bookHeading({ name: "Psalms", media: [{ id: "x", kind: "timeline", title: "Anything hand-written", blurb: "b" }] }).heading).toBe("Psalms timeline");
+
+    for (const book of TIMELINE_BOOKS) {
+      const expected = PERSON_NAMED_BOOK_SLUGS.has(book.slug) ? `${book.name}'s timeline` : `${book.name} timeline`;
+      expect(timelineHeading(book.slug), book.slug).toBe(expected);
+      expect(timelineHeading(book.name), book.name).toBe(expected);
+    }
     for (const slug of ["ruth", "genesis", "deuteronomy", "joshua", "john", "exodus", "leviticus"]) {
       const t = bookTimeline(slug)!;
-      expect(t.heading).toBe(`${t.name}'s timeline`);
+      expect(t.heading).toBe(timelineHeading(slug));
     }
   });
 });

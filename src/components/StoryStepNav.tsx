@@ -11,6 +11,10 @@ export interface StoryStepLink {
  * lone button spans the full row evenly (first or last chapter/scene).
  * The quieter Back link sits below, centered.
  * Shared by scene pages and Genesis chapter pages.
+ *
+ * Each pill stacks a centered arrow on its own row above a centered, wrapping
+ * label so both arrows stay in the same place when a title wraps. Pills stretch
+ * to the taller neighbor instead of shrinking the longer title.
  */
 export function StoryStepNav({
   prev,
@@ -36,13 +40,15 @@ export function StoryStepNav({
       <div className={`story-step-row${prev && next ? "" : " is-single"}`}>
         {prev ? (
           <Link href={prev.href} className="story-step-btn story-step-prev" data-testid={prev.testId}>
-            ← {prev.label}
+            <span className="story-step-arrow" aria-hidden="true">←</span>
+            <span className="story-step-label">{prev.label}</span>
           </Link>
         ) : null}
         {next ? (
         <div className="story-step-forward">
             <Link href={next.href} className="story-step-btn story-step-next" data-testid={next.testId}>
-              {next.label} →
+              <span className="story-step-arrow" aria-hidden="true">→</span>
+              <span className="story-step-label">{next.label}</span>
             </Link>
         </div>
         ) : null}

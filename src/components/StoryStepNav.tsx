@@ -12,9 +12,9 @@ export interface StoryStepLink {
  * The quieter Back link sits below, centered.
  * Shared by scene pages and Genesis chapter pages.
  *
- * Each pill stacks a centered arrow on its own row above a centered, wrapping
- * label so both arrows stay in the same place when a title wraps. Pills stretch
- * to the taller neighbor instead of shrinking the longer title.
+ * Each pill stacks a centered arrow, a small Previous/Next eyebrow, then a
+ * centered wrapping title, so both arrows stay in the same place when a title
+ * wraps. Pills stretch to the taller neighbor instead of shrinking the longer title.
  */
 export function StoryStepNav({
   prev,
@@ -39,15 +39,27 @@ export function StoryStepNav({
       {prev || next ? (
       <div className={`story-step-row${prev && next ? "" : " is-single"}`}>
         {prev ? (
-          <Link href={prev.href} className="story-step-btn story-step-prev" data-testid={prev.testId}>
+          <Link
+            href={prev.href}
+            className="story-step-btn story-step-prev"
+            data-testid={prev.testId}
+            aria-label={`Previous, ${prev.label}`}
+          >
             <span className="story-step-arrow" aria-hidden="true">←</span>
+            <span className="story-step-eyebrow">Previous</span>
             <span className="story-step-label">{prev.label}</span>
           </Link>
         ) : null}
         {next ? (
         <div className="story-step-forward">
-            <Link href={next.href} className="story-step-btn story-step-next" data-testid={next.testId}>
+            <Link
+              href={next.href}
+              className="story-step-btn story-step-next"
+              data-testid={next.testId}
+              aria-label={`Next, ${next.label}`}
+            >
               <span className="story-step-arrow" aria-hidden="true">→</span>
+              <span className="story-step-eyebrow">Next</span>
               <span className="story-step-label">{next.label}</span>
             </Link>
         </div>

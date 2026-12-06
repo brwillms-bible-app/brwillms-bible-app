@@ -39,11 +39,11 @@ describe("shared previous / next / back navigation", () => {
     expect(nav).toMatch(/story-step-prev[\s\S]*?story-step-arrow[\s\S]*?story-step-label/);
     expect(nav).toMatch(/story-step-next[\s\S]*?story-step-arrow[\s\S]*?story-step-label/);
     expect(css).toMatch(/\.story-step-row \{[\s\S]*?align-items:\s*stretch/);
-    expect(css).toMatch(/\.story-step-btn \{[\s\S]*?grid-template-rows:\s*auto 1fr/);
+    expect(css).toMatch(/\.story-step-btn \{[\s\S]*?grid-template-rows:\s*auto auto 1fr/);
     expect(css).toMatch(/\.story-step-btn \{[\s\S]*?min-height:\s*44px/);
     expect(css).toMatch(/\.story-step-btn \{[\s\S]*?height:\s*100%/);
     expect(css).toMatch(/\.story-step-arrow \{[\s\S]*?grid-row:\s*1/);
-    expect(css).toMatch(/\.story-step-label \{[\s\S]*?grid-row:\s*2/);
+    expect(css).toMatch(/\.story-step-label \{[\s\S]*?grid-row:\s*3/);
     expect(css).not.toMatch(/\.story-step-label \{[\s\S]*?text-overflow:\s*ellipsis/);
     expect(css).toMatch(/\.story-step-forward \{[\s\S]*?align-items:\s*stretch/);
     expect(css).toMatch(/\.story-step-forward \{[\s\S]*?justify-content:\s*stretch/);
@@ -51,5 +51,24 @@ describe("shared previous / next / back navigation", () => {
     expect(fixes).toMatch(/\.story-step-row \{[^}]*align-items:\s*stretch/);
     expect(fixes).toMatch(/\.story-step-forward \{[^}]*align-items:\s*stretch[^}]*justify-content:\s*stretch/);
     expect(fixes).not.toContain(".story-step-forward { justify-content: flex-end; }");
+  });
+
+  it("adds a Previous/Next eyebrow under the arrow and uses it in the accessible name", () => {
+    const nav = src("src/components/StoryStepNav.tsx");
+    const css = src("src/app/globals.css");
+    expect(nav).toContain("story-step-eyebrow");
+    expect(nav).toMatch(/story-step-arrow[\s\S]*?story-step-eyebrow[\s\S]*?story-step-label/);
+    expect(nav).toContain("Previous");
+    expect(nav).toContain("Next");
+    expect(nav).toContain("aria-label={`Previous, ${prev.label}`}");
+    expect(nav).toContain("aria-label={`Next, ${next.label}`}");
+    expect(nav).toMatch(/story-step-arrow" aria-hidden="true"/);
+    expect(css).toMatch(/\.story-step-eyebrow \{[\s\S]*?grid-row:\s*2/);
+    expect(css).toMatch(/\.story-step-eyebrow \{[\s\S]*?text-transform:\s*uppercase/);
+    expect(css).toMatch(/\.story-step-eyebrow \{[\s\S]*?letter-spacing:\s*0\.08em/);
+    expect(css).toMatch(/\.story-step-eyebrow \{[\s\S]*?color:\s*var\(--muted/);
+    expect(css).toMatch(/\.story-step-btn \{[\s\S]*?grid-template-rows:\s*auto auto 1fr/);
+    expect(css).toMatch(/\.story-step-btn \{[\s\S]*?min-height:\s*44px/);
+    expect(css).not.toMatch(/\.story-step-label \{[\s\S]*?text-overflow:\s*ellipsis/);
   });
 });

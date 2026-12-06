@@ -142,21 +142,33 @@ export function OverviewExtras({
         </details>
       ) : null}
 
-      <details id="hub-discuss" className="overview-accordion" data-testid="overview-tile-notes">
-        <summary>
-          <span className="overview-tile-head">
-            <strong>Talk about it</strong>
-            <span className="muted"> Tap to open</span>
-          </span>
-        </summary>
-        <DiscussionPrompts
-          prompts={book.discussions}
-          scenes={scenes}
-          objectives={book.intro.objectives}
-          bookName={book.name}
-          embedded
-        />
-      </details>
+      {book.discussions.length > 0 ? (
+        <details id="hub-discuss" className="overview-accordion" data-testid="overview-tile-notes">
+          <summary>
+            <span className="overview-tile-head">
+              <strong>Talk about it</strong>
+              <span className="muted"> Tap to open</span>
+            </span>
+          </summary>
+          <DiscussionPrompts
+            prompts={book.discussions}
+            scenes={scenes}
+            objectives={book.intro.objectives}
+            bookName={book.name}
+            embedded
+          />
+        </details>
+      ) : (
+        <div id="hub-discuss" className="overview-accordion overview-notes-empty" data-testid="overview-tile-notes">
+          <DiscussionPrompts
+            prompts={book.discussions}
+            scenes={scenes}
+            objectives={book.intro.objectives}
+            bookName={book.name}
+            embedded
+          />
+        </div>
+      )}
     </div>
   );
 }

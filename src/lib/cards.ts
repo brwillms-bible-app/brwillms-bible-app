@@ -241,6 +241,7 @@ export const DEMO_UNLOCK_SOME_SCENE_IDS = [
   "creation-sun-stars-animals",
   "to-moab",
   "ruths-vow",
+  "come-and-see",
 ] as const;
 
 export const COLLECTION_STORAGE_KEY = "pba.collection.v1";

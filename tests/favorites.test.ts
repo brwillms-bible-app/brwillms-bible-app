@@ -77,7 +77,7 @@ describe("favorite verses", () => {
     expect(src).not.toMatch(/♥|♡|❤/);
     const collection = fs.readFileSync(path.join(root, "src/components/collection/CollectionClient.tsx"), "utf8");
     expect(collection).toContain("<FavoriteVerses");
-    const votd = fs.readFileSync(path.join(root, "src/components/VerseOfTheDay.tsx"), "utf8");
+    const votd = fs.readFileSync(path.join(root, "src/components/HomeVerseCard.tsx"), "utf8");
     expect(votd).toContain("Save to favorites");
     expect(votd).toContain('aria-pressed={saved}');
     expect(votd).toContain('aria-label={saved ? "Saved" : "Save to favorites"}');

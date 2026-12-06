@@ -8,7 +8,6 @@ import { SceneStatusCard } from "@/components/SceneStatusCard";
 import { OtBookSynopses } from "@/components/OtBookSynopses";
 import { NtBookSynopses } from "@/components/NtBookSynopses";
 import { parseCarouselLabelStyle } from "@/lib/carouselLabel";
-import { SectionHeader } from "@/components/SectionHeader";
 import { SetPalette } from "@/components/SetPalette";
 import { DEFAULT_PALETTE } from "@/lib/palette";
 
@@ -23,16 +22,8 @@ export default async function Home({
   return (
     <div className="home">
       <SetPalette palette={DEFAULT_PALETTE} />
-      <SectionHeader
-        variant="brand"
-        title="Emmaus"
-        subtitle="A Journey with God"
-        lede="Explore the Bible, one picture at a time"
-      >
-        <Link href="/timeline" className="hub-btn secondary home-timeline-link" data-testid="home-timeline-link">
-          Bible timeline
-        </Link>
-      </SectionHeader>
+      {/* One quiet heading for screen readers; the top bar already carries the Emmaus name. */}
+      <h1 className="sr-only">Emmaus, A Journey with God</h1>
       <HomeStoryFocus labelStyle={labelStyle}>
       <OtBookSynopses />
       <NtBookSynopses />

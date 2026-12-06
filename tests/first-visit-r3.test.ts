@@ -3,7 +3,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { albumCardCounts, preferCollectionBook } from "@/lib/cards";
 import { dashboardStats, hasDashboardProgress } from "@/lib/dashboard";
-import { shouldShowVotd } from "@/lib/verseOfTheDay";
 import {
   EMPTY_READING_PLAN_STATE,
   START_WITH_JOHN_ID,
@@ -22,13 +21,12 @@ const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 const css = src("src/app/globals.css");
 const emptyListening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 };
 
-describe("1. Verse of the Day stays off the first-visit choice", () => {
-  it("does not show a VOTD modal before a path is chosen", () => {
-    expect(shouldShowVotd({ enabled: true, lastShown: null, today: "2026-12-01", hasChosenPath: false })).toBe(false);
-    expect(shouldShowVotd({ enabled: true, lastShown: null, today: "2026-12-01", hasChosenPath: true })).toBe(true);
+describe("1. Verse of the Day is never a pop-up, so it never covers the first-visit choice", () => {
+  it("has no VOTD modal at all; the verse is a card in the Home page flow", () => {
     expect(hasChosenReadingPath(EMPTY_READING_PLAN_STATE)).toBe(false);
     expect(hasChosenReadingPath({ ...EMPTY_READING_PLAN_STATE, path: "explore" })).toBe(true);
-    expect(src("src/components/VerseOfTheDay.tsx")).toContain("hasChosenReadingPath");
+    expect(src("src/app/layout.tsx")).not.toContain("VerseOfTheDay");
+    expect(src("src/components/HomeStoryFocus.tsx")).toContain("<HomeVerseCard");
   });
 });
 
@@ -120,11 +118,11 @@ describe("6. The painting grid sits behind Browse all scenes", () => {
     expect(focus).toContain("BrowseAllScenes");
     expect(src("src/components/BrowseAllScenes.tsx")).toContain("Browse all scenes");
     expect(src("src/components/BrowseAllScenes.tsx")).toContain("browse-scenes");
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain('href="#browse-scenes"');
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain("openBrowseScenesList");
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="#browse-scenes"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain("openBrowseScenesList");
     expect(src("src/components/BrowseAllScenes.tsx")).toContain("pba:open-browse-scenes");
     expect(src("src/components/BrowseAllScenes.tsx")).toContain("popstate");
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain('data-testid="dash-link-scenes"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('data-testid="home-link-browse"');
     expect(src("src/components/BrowseAllScenes.tsx")).toContain("hidden={!open}");
   });
 });

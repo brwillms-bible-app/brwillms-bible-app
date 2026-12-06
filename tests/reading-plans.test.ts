@@ -403,7 +403,7 @@ describe("reading plan surface", () => {
     expect(src("src/components/plans/PlanList.tsx")).not.toContain("Show the first-visit choice again");
     expect(src("src/components/HomeStoryFocus.tsx")).toContain("FirstVisitChoice");
     expect(src("src/components/HomeStoryFocus.tsx")).toContain("TodayReadingCard");
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain('href="/plans"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="/plans"');
     expect(src("src/components/SettingsMenu.tsx")).toContain('href="/plans"');
     expect(src("src/lib/resetProgress.ts")).toContain("pba.readingPlan.v1");
     const todayCard = src("src/components/plans/TodayReadingCard.tsx");
@@ -419,7 +419,9 @@ describe("reading plan surface", () => {
     expect(home).toContain("home-catalog");
     expect(home).toContain("{children}");
     expect(home).toContain('data-plan-active');
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain("planActive");
+    // The first-visit prompt only shows while there is nothing read yet; Today's reading leads on a plan.
+    expect(home).toContain("showFirstVisitChoice");
+    expect(home).toContain("homeTopState");
     expect(src("src/components/plans/PlanDetail.tsx")).toContain("plan-projection");
     expect(src("src/components/plans/PlanDetail.tsx")).toContain("plan-undo-day");
     expect(src("src/components/plans/PlanReadingEnd.tsx")).toContain("Done with");

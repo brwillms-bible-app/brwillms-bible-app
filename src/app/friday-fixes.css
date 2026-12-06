@@ -49,10 +49,7 @@ main {
   }
   .topbar nav a { font-size: 0.98rem; }
   .settings-menu { padding-right: 0; }
-  /* Home hides the small wordmark: tabs centered, gear on the same row in its own column. */
-  html[data-home] .topbar { grid-template-areas: ". nav gear"; }
 }
-html[data-home] .topbar { grid-template-areas: ". nav gear"; }
 
 /* ---------- One back button, at least 44px, clear of the status bar ---------- */
 .back-btn {
@@ -416,7 +413,6 @@ html[data-theme="night"] .scene-last-pill { background: transparent; color: #e6c
 .collection-shelf-panel[hidden] { display: none; }
 
 /* ---------- Whole-Bible timeline ---------- */
-.home-timeline-link { margin-top: 10px; }
 .bible-timeline-page { max-width: 960px; margin: 0 auto; }
 .bible-timeline-page h1 { margin: 12px 0 4px; }
 .bible-timeline { list-style: none; margin: 18px 0 0; padding: 0; position: relative; }

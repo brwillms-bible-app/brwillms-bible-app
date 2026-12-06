@@ -7,7 +7,7 @@ const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 describe("All pictures Go tile", () => {
   it("opens the scene list on the first tap without waiting for the hash to already be set", () => {
-    const dash = src("src/components/dashboard/HomeDashboard.tsx");
+    const dash = src("src/components/HomeQuickLinks.tsx");
     const browse = src("src/components/BrowseAllScenes.tsx");
     // A native same-page hash link, not a Next.js Link to "/#browse-scenes",
     // so the App Router does not swallow the first iPhone tap.

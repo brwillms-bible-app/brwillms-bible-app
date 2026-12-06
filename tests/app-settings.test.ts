@@ -122,11 +122,12 @@ describe("app settings", () => {
     expect(src("src/lib/scripture/passageRoute.ts")).toContain("never cached or stored");
   });
 
-  it("hides the small home wordmark and keeps the settings gear", () => {
-    const css = src("src/app/globals.css");
-    expect(css).toMatch(/html\[data-home\] \.topbar \.logo \{/);
-    expect(src("src/app/layout.tsx")).toContain("HomeChrome");
+  it("keeps the slim top bar wordmark and the settings gear on Home (no second Emmaus hero)", () => {
+    const css = src("src/app/globals.css") + src("src/app/friday-fixes.css");
+    expect(css).not.toMatch(/html\[data-home\]/);
+    expect(src("src/app/layout.tsx")).not.toContain("HomeChrome");
     expect(src("src/app/layout.tsx")).toContain("SettingsMenu");
+    expect(src("src/app/layout.tsx")).toContain('className="logo-name">Emmaus<');
   });
 
   it("defines a warm night theme with scripture contrast of at least 7:1 and UI contrast of at least 4.5:1", () => {

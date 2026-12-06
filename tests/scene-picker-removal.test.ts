@@ -43,7 +43,7 @@ describe("scene picker removed (arrows, dots, counter) from every book and home"
     expect(focus).not.toContain("GenesisCarousel");
     expect(focus).not.toContain("book.slides}");
     expect(focus).not.toContain("aria-roledescription");
-    expect(focus).toContain("<ContinueCard");
+    expect(focus).toContain("<HomeContinueCard");
     expect(focus).toContain("<ContinueListeningBar");
     const home = src("src/app/page.tsx");
     expect(home).toContain("<SceneStatusCard");

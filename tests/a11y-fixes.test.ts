@@ -79,10 +79,13 @@ describe("heading, skip link, dashboard label, and map tabs", () => {
     expect(css).toContain(".skip-link:focus-visible");
   });
 
-  it("points the Home dashboard labelledby at the greeting only when that heading exists", () => {
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain(
-      'aria-labelledby={!planActive && showProgress ? "dash-greeting" : undefined}',
-    );
+  it("labels Home progress by its own heading, rendered only when there is progress to show", () => {
+    const dash = src("src/components/dashboard/HomeDashboard.tsx");
+    // The greeting heading is gone, so nothing may point at it.
+    expect(dash).not.toContain("dash-greeting");
+    expect(dash).toContain('aria-labelledby="dash-progress-title"');
+    expect(dash).toContain('id="dash-progress-title"');
+    expect(dash).toMatch(/\{showProgress \? \(\s*<div className="dash-panels">/);
   });
 
   it("keeps map marker wrappers out of the tab order", () => {

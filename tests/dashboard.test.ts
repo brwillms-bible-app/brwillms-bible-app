@@ -135,33 +135,32 @@ describe("home dashboard wiring", () => {
   it("renders the dashboard on home around the Continue card", () => {
     const home = src("src/app/page.tsx") + src("src/components/HomeStoryFocus.tsx");
     expect(home).toContain("<HomeDashboard");
-    expect(home).toContain("<ContinueCard");
+    expect(home).toContain("<HomeContinueCard");
     expect(home).toContain('id="home-scenes"');
   });
 
-  it("has stats, quick links, and quick settings with accessible labels", () => {
+  it("keeps progress on Home (lower on the page) and moves quick settings and the Go to panel out", () => {
     const dash = src("src/components/dashboard/HomeDashboard.tsx");
-    for (const id of ["dash-stat-scenes", "dash-stat-audio", "dash-stat-cards", "dash-quick-settings", "dash-all-settings"]) {
+    for (const id of ["dash-stat-scenes", "dash-stat-audio", "dash-stat-cards", "dash-stat-chapters", "dash-progress"]) {
       expect(dash).toContain(id);
     }
-    expect(dash).toContain('journeyHref = "/book/genesis"');
-    expect(dash).toContain("href={journeyHref}");
-    expect(dash).toContain('href="#browse-scenes"');
-    expect(dash).toContain('href="/collection"');
-    expect(dash).toContain("<strong>Continue</strong>");
-    expect(dash).toContain("<strong>All pictures</strong>");
-    expect(dash).toContain("canResume");
-    expect(dash).toContain("hasResumeTarget");
-    expect(dash).toContain("<strong>My Album</strong>");
-    expect(dash).not.toContain('href="/quizzes"');
-    expect(dash).toContain('aria-labelledby={!planActive && showProgress ? "dash-greeting" : undefined}');
-    expect(dash).toContain("dash-greeting");
-    expect(dash).toContain("planActive");
     expect(dash).toContain('role="progressbar"');
-    // Narration and Night mode are the same switches as the Settings panel; Text size stays S/M/L.
-    expect(dash).toMatch(/<ToggleSwitch\s+label="Narration"/);
-    expect(dash).toMatch(/<ToggleSwitch\s+label="Night mode"/);
-    expect(dash).toContain('legend="Text size"');
+    // Text size, Narration and Night mode are Settings switches; Home no longer repeats them.
+    for (const gone of ["dash-quick-settings", "dash-all-settings", "ToggleSwitch", "Text size", "dash-goto", "dash-greeting"]) {
+      expect(dash, gone).not.toContain(gone);
+    }
+    const settings = src("src/components/SettingsMenu.tsx");
+    expect(settings).toContain("<legend>Text size</legend>");
+    expect(settings).toContain('label="Narration"');
+    expect(settings).toContain('label="Night mode"');
+    // The quiet link row replaces the Go to panel.
+    const links = src("src/components/HomeQuickLinks.tsx");
+    for (const label of ["Bible timeline", "Browse scenes", "Reading plans", "My Album"]) expect(links).toContain(label);
+    expect(links).toContain('href="/timeline"');
+    expect(links).toContain('href="/plans"');
+    expect(links).toContain('href="/collection"');
+    expect(links).toContain('href="#browse-scenes"');
+    expect(dash).not.toContain('href="/quizzes"');
   });
 
   it("opens the header Settings panel from the dashboard and clears listening on reset", () => {

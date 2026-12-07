@@ -1501,9 +1501,15 @@ html[data-theme="night"] .bible-era-here { color: #e7a483; }
 #you-are-here { scroll-margin-top: 80px; }
 
 
-/* Long headings such as "The Book of 2 Thessalonians timeline" must wrap, never ellipsis. */
-.book-timeline-page .section-header-title,
-.bible-timeline-page .section-header-title {
+/* Book-timeline heading stays one line at every width, including long titles
+   such as "The Book of Second Chronicles timeline". Sized so a 38-character
+   title fits at 320px inside main's 20px padding; desktop stays at 2.75rem. */
+.book-timeline-page .section-header-title {
+  font-size: clamp(0.85rem, 4.9vw - 0.15rem, 2.75rem);
+  white-space: nowrap;
+}
+/* The whole-Bible timeline heading may still wrap. */
+.bible-timeline-page:not(.book-timeline-page) .section-header-title {
   overflow-wrap: break-word;
   white-space: normal;
 }

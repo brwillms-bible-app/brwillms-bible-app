@@ -168,7 +168,8 @@ describe("book timeline card data", () => {
   it("only enabled neighbors are tappable and nothing invents dates", () => {
     const view = src("src/components/timeline/BookTimelineView.tsx");
     expect(view).toContain("Not open yet");
-    expect(view).toContain("Open the book");
+    expect(view).toContain("See the timeline");
+    expect(view).toContain("bookTimelineHref(other.slug)");
     expect(view).toContain("other.open ?");
     for (const f of [view, src("src/components/timeline/BookTimelineCard.tsx")]) expect(f).not.toMatch(/\b(year|BC|AD)\b/);
     const list = switcherBookList();

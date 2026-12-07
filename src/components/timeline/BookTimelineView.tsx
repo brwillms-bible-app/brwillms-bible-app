@@ -2,7 +2,7 @@ import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BookTimelineCard } from "@/components/timeline/BookTimelineCard";
-import { bookMapHref, bookTimelineWholeHref, type BookTimeline, type BookTimelineNeighbor } from "@/lib/bookTimeline";
+import { bookMapHref, bookTimelineHref, bookTimelineWholeHref, type BookTimeline, type BookTimelineNeighbor } from "@/lib/bookTimeline";
 import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
 
 function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimelineNeighbor }) {
@@ -12,12 +12,12 @@ function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimel
     <>
       <span className="kicker">{kicker}</span>
       <strong>{other.name}</strong>
-      <span className="muted">{other.open ? "Open the book" : "Not open yet"}</span>
+      <span className="muted">{other.open ? "See the timeline" : "Not open yet"}</span>
     </>
   );
   const cls = `book-timeline-neighbor is-${side}`;
   return other.open ? (
-    <Link href={`/book/${other.slug}`} className={cls} data-testid={`book-timeline-${side}`}>
+    <Link href={bookTimelineHref(other.slug)} className={cls} data-testid={`book-timeline-${side}`}>
       {body}
     </Link>
   ) : (

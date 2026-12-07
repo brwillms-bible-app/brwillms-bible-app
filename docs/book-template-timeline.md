@@ -57,7 +57,7 @@ An unknown slug shows the whole-Bible timeline. The hub opens the Map accordion 
 
 ## Neighbor books
 
-Before and After come from the canonical 66-book order (`switcherBookList`). Only enabled books (`builtBookSlugs`) are tappable and say "Open the book"; the rest are dashed and say "Not open yet". Genesis has no Before.
+Before and After come from the canonical 66-book order (`switcherBookList`). Only enabled books (`builtBookSlugs`) are tappable and go to that book's timeline (`/timeline?book=<slug>`); they say "See the timeline". The rest are dashed and say "Not open yet". Genesis has no Before.
 
 ## Rules that stay true
 

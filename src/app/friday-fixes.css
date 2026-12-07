@@ -1406,10 +1406,15 @@ a.book-timeline-neighbor:focus-visible {
   outline-offset: 2px;
 }
 
-.book-timeline-page { --bt-sage: #3d6b3a; --bt-sage-bg: #e8f0d8; }
+.book-timeline-page { --bt-sage: #3d6b3a; --bt-sage-bg: #e8f0d8; container-type: inline-size; }
 html[data-theme="night"] .book-timeline-page { --bt-sage: #a8cf94; --bt-sage-bg: #1f2a22; }
 .book-timeline-page .section-header { margin-bottom: 6px; }
-.book-timeline-blurb { margin: 0 0 8px; }
+/* Blurb stays clearly smaller than the heading, including at 320px. */
+.book-timeline-blurb {
+  margin: 0 0 8px;
+  font-size: clamp(0.75rem, calc(100cqi / 20 * 0.72), 1rem);
+  line-height: 1.45;
+}
 .book-timeline-zoom {
   display: flex;
   align-items: center;
@@ -1501,11 +1506,17 @@ html[data-theme="night"] .bible-era-here { color: #e7a483; }
 #you-are-here { scroll-margin-top: 80px; }
 
 
-/* Book-timeline heading stays one line at every width, including long titles
-   such as "The Book of Second Chronicles timeline". Sized so a 38-character
-   title fits at 320px inside main's 20px padding; desktop stays at 2.75rem. */
+/* Book-timeline heading: same typeface as other section headers, sized from
+   the longest title ("The Book of Second Chronicles timeline") so every book
+   stays on one line and the type nearly fills the content width. */
 .book-timeline-page .section-header-title {
-  font-size: clamp(0.85rem, 4.9vw - 0.15rem, 2.75rem);
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+  color: var(--text-reading, var(--ink));
+  font-size: clamp(0.875rem, calc(100cqi / 20), 3rem);
   white-space: nowrap;
 }
 /* The whole-Bible timeline heading may still wrap. */

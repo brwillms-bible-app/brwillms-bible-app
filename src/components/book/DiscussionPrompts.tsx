@@ -48,12 +48,15 @@ export function DiscussionPrompts({
   objectives,
   bookName = "Genesis",
   embedded = false,
+  collapseAbove,
 }: {
   prompts: DiscussionPrompt[];
   scenes: BookSceneEntry[];
   objectives: string[];
   bookName?: string;
   embedded?: boolean;
+  /** On wide screens the list opens by default; with more prompts than this it starts closed (book landing pages). */
+  collapseAbove?: number;
 }) {
   if (prompts.length === 0) {
     return <DiscussionPromptsEmpty objectives={objectives} bookName={bookName} embedded={embedded} />;
@@ -66,6 +69,7 @@ export function DiscussionPrompts({
       objectives={objectives}
       bookName={bookName}
       embedded={embedded}
+      startClosed={collapseAbove !== undefined && prompts.length > collapseAbove}
     />
   );
 }
@@ -76,25 +80,27 @@ function DiscussionPromptsList({
   objectives,
   bookName,
   embedded,
+  startClosed,
 }: {
   prompts: DiscussionPrompt[];
   scenes: BookSceneEntry[];
   objectives: string[];
   bookName: string;
   embedded: boolean;
+  startClosed: boolean;
 }) {
-  const [open, setOpen] = useState(!embedded);
+  const [open, setOpen] = useState(!embedded && !startClosed);
   useEffect(() => {
     if (embedded) {
       setOpen(true);
       return;
     }
     const mq = window.matchMedia("(max-width: 860px)");
-    const sync = () => setOpen(!mq.matches);
+    const sync = () => setOpen(!mq.matches && !startClosed);
     sync();
     mq.addEventListener("change", sync);
     return () => mq.removeEventListener("change", sync);
-  }, [embedded]);
+  }, [embedded, startClosed]);
 
   const sceneById = new Map(scenes.map((s) => [s.id, s]));
   const bookLevel = prompts.filter((p) => p.scope === "book" || !p.sceneId);

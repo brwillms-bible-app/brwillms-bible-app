@@ -267,6 +267,17 @@
 .landing-row-title { font-weight: 800; }
 .landing-row-meta { font-size: 0.88rem; color: var(--text-secondary, var(--ink)); }
 .landing-row-link .landing-row-meta { margin-left: auto; }
+.landing-listen-tag {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--accent2);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
 .landing-here {
   padding: 2px 8px;
   border-radius: 999px;

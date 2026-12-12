@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react
 import { LandingOtherCards, LandingPeopleList } from "./LandingPeople";
 import { personRowsForBook } from "@/lib/personProfile";
 import { cardState, sceneForCard, scenesForBook, scenesForEvaluatingCard, visibleCardsForBook } from "@/lib/cards";
-import { bookContinueTarget, finishedChapterCount, groupForHash, groupProgress, openedMapCount, type GroupProgressView } from "@/lib/bookLanding";
+import { bookContinueTarget, finishedChapterCount, groupForHash, groupProgress, lookTargetGroup, openedMapCount, type GroupProgressView, type LandingSections } from "@/lib/bookLanding";
 import { recordViewedTimeline } from "@/lib/collectionProgress";
 import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
@@ -104,6 +104,8 @@ export function LandingChecklist({
   slug,
   bookName,
   chapters,
+  narratedChapters = [],
+  sections,
   scenes,
   people,
   mapIds,
@@ -116,6 +118,10 @@ export function LandingChecklist({
   slug: string;
   bookName: string;
   chapters: { n: number; verses: number }[];
+  /** Chapters that have a recording; they get a small Listen tag. */
+  narratedChapters?: number[];
+  /** Which groups this book has data for. A group with nothing behind it is not rendered. */
+  sections: LandingSections;
   scenes: LandingScene[];
   people: LandingPerson[];
   mapIds: string[];
@@ -138,7 +144,10 @@ export function LandingChecklist({
 
   useEffect(() => {
     const fromHash = () => {
-      const id = groupForHash(window.location.hash) as GroupId | undefined;
+      const hash = window.location.hash.replace(/^#/, "");
+      // The Look door (#look) opens the first group this book has; a hidden group never opens.
+      let id = (hash === "look" ? lookTargetGroup(sections) : groupForHash(hash)) as GroupId | undefined;
+      if (id && id !== "chapters" && !sections[id]) id = hash === "look" ? undefined : lookTargetGroup(sections);
       if (!id) return;
       setOpen((prev) => (prev[id] ? prev : { ...prev, [id]: true }));
       window.setTimeout(() => {
@@ -152,7 +161,7 @@ export function LandingChecklist({
       window.removeEventListener("hashchange", fromHash);
       window.removeEventListener(LANDING_OPEN_EVENT, fromHash);
     };
-  }, []);
+  }, [sections]);
 
   useEffect(() => {
     if (open.timeline) recordViewedTimeline(slug);
@@ -223,7 +232,10 @@ export function LandingChecklist({
     <section className="landing-checklist" id="in-this-book" aria-labelledby="landing-checklist-heading" data-testid="landing-checklist">
       <h2 id="landing-checklist-heading" className="landing-h2">In this book</h2>
       <p className="landing-lede" data-testid="landing-open-line">Everything is open. You can pick any path first.</p>
-      <p className="landing-fine">You can open every chapter, scene, and map. Cards are earned in My Album as you read.</p>
+      <p className="landing-fine">
+        You can open every chapter{sections.scenes && sections.maps ? ", scene, and map" : sections.scenes ? " and scene" : sections.maps ? " and map" : ""}.
+        {sections.scenes && cards.length > 0 ? " Cards are earned in My Album as you read." : ""}
+      </p>
       <p className="landing-finished-hint" data-testid="landing-finished-line">✓ means finished.</p>
       <ul className="landing-groups">
         <Group
@@ -239,6 +251,7 @@ export function LandingChecklist({
               <li key={c.n}>
                 <Link href={`/book/${slug}/${c.n}`} className="landing-row-link" data-testid={`landing-chapter-${c.n}`}>
                   <span className="landing-row-title">{bookName} {c.n}</span>
+                  {narratedChapters.includes(c.n) ? <span className="landing-listen-tag" data-testid={`landing-chapter-listen-${c.n}`}>Listen</span> : null}
                   <span className="landing-row-meta">{c.verses} verses</span>
                   {savedChapter === c.n ? <span className="landing-here">Where you left off</span> : null}
                 </Link>
@@ -247,6 +260,7 @@ export function LandingChecklist({
           </ol>
         </Group>
 
+{sections.scenes ? (
         <Group
           id="scenes"
           title="Scenes"
@@ -295,7 +309,9 @@ export function LandingChecklist({
             })}
           </ul>
         </Group>
+        ) : null}
 
+{sections.people ? (
         <Group
           id="people"
           title="People"
@@ -304,19 +320,27 @@ export function LandingChecklist({
           open={open.people}
           onToggle={toggle}
         >
-          <p className="landing-fine">Tap anyone to meet them. Only their trading card is earned, by reading their scene.</p>
+          <p className="landing-fine">
+            {sections.scenes ? "Tap anyone to meet them. Only their trading card is earned, by reading their scene." : "Tap anyone to meet them."}
+          </p>
           <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
           <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
         </Group>
+        ) : null}
 
+{sections.maps ? (
         <Group id="maps" title="Maps" meta={mapsMeta} progress={mapsProgress} open={open.maps} onToggle={toggle}>
           {mapsContent}
         </Group>
+        ) : null}
 
+{sections.timeline ? (
         <Group id="timeline" title="Timeline" meta={timelineMeta} progress={timelineProgress} open={open.timeline} onToggle={toggle}>
           {timelineContent}
         </Group>
+        ) : null}
 
+{sections.quiz ? (
         <Group
           id="quiz"
           title="Quiz"
@@ -337,6 +361,7 @@ export function LandingChecklist({
             <p className="landing-quiz-line">The {bookName} quiz isn’t written yet.</p>
           )}
         </Group>
+        ) : null}
       </ul>
     </section>
   );

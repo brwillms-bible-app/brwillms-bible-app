@@ -15,14 +15,19 @@ const MIN = 44;
 const TARGETS: { name: string; path: string; sel: string }[] = [
   { name: "header nav links", path: "/book/genesis", sel: ".topbar nav a" },
   { name: "header logo", path: "/book/genesis", sel: ".topbar .logo" },
-  { name: "Overview | Full toggle", path: "/book/genesis", sel: ".hub-view-toggle button" },
-  { name: "sticky section tabs", path: "/book/genesis", sel: ".hub-bottom-tab" },
-  { name: "scene cards", path: "/book/genesis", sel: ".hub-card-link" },
   { name: "sticky prev / back / next", path: "/scene/creation-people", sel: ".scene-pin-nav a" },
   { name: "collection filter chips", path: "/collection?demo=unlock-some", sel: ".collection-filters .chip" },
   { name: "Ruth Read / Continue button", path: "/book/ruth", sel: ".landing-read-btn" },
   { name: "Ruth Listen / Learn / Look doors", path: "/book/ruth", sel: ".landing-door" },
   { name: "Ruth In this book groups", path: "/book/ruth", sel: ".landing-group-head" },
+  // Every live book shares the dashboard; check the busiest, one with no art or scenes, and one with no maps.
+  { name: "Genesis Read / Continue button", path: "/book/genesis", sel: ".landing-read-btn" },
+  { name: "Genesis Listen / Learn / Look doors", path: "/book/genesis", sel: ".landing-door" },
+  { name: "Genesis In this book groups", path: "/book/genesis", sel: ".landing-group-head" },
+  { name: "Joshua In this book groups", path: "/book/joshua", sel: ".landing-group-head" },
+  { name: "Luke Read / Continue button", path: "/book/luke", sel: ".landing-read-btn" },
+  { name: "Luke Listen / Learn / Look doors", path: "/book/luke", sel: ".landing-door" },
+  { name: "Luke In this book groups", path: "/book/luke", sel: ".landing-group-head" },
   { name: "trivia start / skip", path: "/trivia/ruth", sel: ".trivia-actions .trivia-btn" },
 ];
 

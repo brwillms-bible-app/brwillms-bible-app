@@ -111,6 +111,7 @@ export function LandingDoors({
             </div>
           )}
         </li>
+        {lookDetail ? (
         <li>
           <a
             href="#look"
@@ -126,6 +127,7 @@ export function LandingDoors({
             </span>
           </a>
         </li>
+        ) : null}
       </ul>
     </section>
   );

@@ -41,21 +41,23 @@ const LANDING_FILES = [
   "src/components/book/landing/useLandingProgress.ts",
 ];
 
-describe("book landing: Ruth only", () => {
-  it("only Ruth uses the Listen, Learn, Look landing page", () => {
-    expect(LANDING_BOOK_SLUGS).toEqual(["ruth"]);
-    expect(hasLandingPage("ruth")).toBe(true);
-    for (const slug of listBookSlugs().filter((s) => s !== "ruth")) expect(hasLandingPage(slug)).toBe(false);
+describe("book landing: every live book", () => {
+  it("every live book uses the Listen, Learn, Look landing page", () => {
+    expect([...LANDING_BOOK_SLUGS].sort()).toEqual(
+      ["deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "ruth"],
+    );
+    for (const slug of LANDING_BOOK_SLUGS) expect(hasLandingPage(slug)).toBe(true);
+    // Any book the app lists must have a landing page (a new enabled book fails here until it is added).
+    for (const slug of listBookSlugs()) expect(hasLandingPage(slug), slug).toBe(true);
+    // Books that are not enabled stay off.
+    for (const slug of ["numbers", "judges", "1-samuel", "2-samuel", "1-kings"]) expect(listBookSlugs()).not.toContain(slug);
     expect(hasLandingPage(undefined)).toBe(false);
   });
 
-  it("the book route switches to the landing page only through hasLandingPage, keeping the old page for others", () => {
+  it("the book route switches to the landing page through hasLandingPage", () => {
     const page = src("src/app/book/[slug]/page.tsx");
     expect(page).toContain("if (hasLandingPage(book.slug))");
     expect(page).toContain("<BookLanding");
-    // The old page is still there for every other book.
-    expect(page).toContain("<BookHubClient");
-    expect(page).toContain("<MediaSection items={book.media}");
   });
 
   it("uses the promoted book title: h1 Ruth, subtitle A Story of Kindness, testament pill as the only eyebrow", () => {
@@ -148,6 +150,7 @@ describe("In this book checklist", () => {
       slug: "ruth",
       bookName: "Ruth",
       chapters: Array.from({ length: bundled.lastChapter }, (_, i) => ({ n: i + 1, verses: bundled.counts[i + 1] })),
+      sections: { scenes: true, people: true, maps: true, timeline: true, quiz: true },
       scenes: ruth.scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status })),
       people: ruth.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })),
       mapIds: ["ruth-region", "ruth-moab-bethlehem", "ruth-bethlehem"],

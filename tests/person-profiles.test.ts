@@ -121,7 +121,8 @@ describe("Ruth profiles", () => {
     expect(profileHref("ruth", "naomi")).toBe("/person/ruth/naomi");
     expect(albumCardHref("char-naomi")).toBe("/collection?tab=cards&card=char-naomi");
     expect(peopleBackHref("ruth")).toBe("/book/ruth#people");
-    expect(peopleBackHref("genesis")).toBe("/book/genesis#hub-cast");
+    // Every live book now has the dashboard, so its People group is #people.
+    expect(peopleBackHref("genesis")).toBe("/book/genesis#people");
   });
 });
 
@@ -175,6 +176,7 @@ describe("People group markup", () => {
         slug: "ruth",
         bookName: "Ruth",
         chapters: [{ n: 1, verses: 22 }],
+        sections: { scenes: true, people: true, maps: true, timeline: true, quiz: true },
         scenes: [],
         people: getRawBookIndex("ruth")!.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })),
         mapIds: [],

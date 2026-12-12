@@ -1,0 +1,180 @@
+{
+  "_note": "ElevenLabs voice labels (gender, accent) for every voice id Emmaus uses, read from the ElevenLabs voices API on 2026-12-12. Used by scripts/lib/speakerCheck.mjs. Public voice ids only; no secrets. Refresh with the same read-only GET /v1/voices/{id} call when a voice is added.",
+  "voices": {
+    "7lJ2JuXZKHyck5zlS7XQ": {
+      "name": "Romulus - Man at Peniel",
+      "gender": "male",
+      "accent": "american"
+    },
+    "8fwYhwfiWkLjR4FKLHSQ": {
+      "name": "Elise Hart - Warm, Clear & Engaging",
+      "gender": "female",
+      "accent": "american"
+    },
+    "CwhRBWXzGAHq8TQ4Fs17": {
+      "name": "Roger - Laid-Back, Casual, Resonant",
+      "gender": "male",
+      "accent": "american"
+    },
+    "Dg1lUQiSAGVHkoQMG3QX": {
+      "name": "Jerry B. - Premium Luxury Commercial",
+      "gender": "male",
+      "accent": "american"
+    },
+    "EkK5I93UQWFDigLMpZcX": {
+      "name": "James - Husky & Engaging",
+      "gender": "male",
+      "accent": "american"
+    },
+    "Enon49nSds4wDZZqnHN1": {
+      "name": "Young Preacher (Frank Esten)",
+      "gender": "male",
+      "accent": "american"
+    },
+    "FmtiHEcHpocK7YiZwa46": {
+      "name": "Jason - Mamre visitors",
+      "gender": "male",
+      "accent": "american"
+    },
+    "GLSWsaquVBsIPLPPRi2s": {
+      "name": "Admiral Action - Military Man",
+      "gender": "male",
+      "accent": "american"
+    },
+    "I1ejplf72DWHJzwAiw4n": {
+      "name": "Zacchaeus candidate - Tyler - Upbeat and Helpful",
+      "gender": "male",
+      "accent": "american"
+    },
+    "IKne3meq5aSn9XLyUdCD": {
+      "name": "Charlie - Deep, Confident, Energetic",
+      "gender": "male",
+      "accent": "australian"
+    },
+    "LtYRTlMfWU5Q6Me90AIR": {
+      "name": "Lily D - Clear, Calm, Expressive ",
+      "gender": "female",
+      "accent": "american"
+    },
+    "N2lVS1w4EtoT3dr4eOWO": {
+      "name": "Callum - Husky Trickster",
+      "gender": "male",
+      "accent": "american"
+    },
+    "PGoKnSD4gKn2aS99wOR2": {
+      "name": "Brian S. - Viral Social Media Narration",
+      "gender": "male",
+      "accent": "american"
+    },
+    "PerZoH0r6nxBZXCoIPpv": {
+      "name": "Michael Moody - Grandfatherly and warm",
+      "gender": "male",
+      "accent": "american"
+    },
+    "QzgYVYSNBgksoEWDkpKt": {
+      "name": "Amanda Beans - Indie Movie Woman from American Suburb",
+      "gender": "female",
+      "accent": "american"
+    },
+    "RexqLjNzkCjWogguKyff": {
+      "name": "Bradley - Earnest Narrator",
+      "gender": "male",
+      "accent": "american"
+    },
+    "SOYHLrjzK2X1ezoPC6cr": {
+      "name": "Harry - Fierce Warrior",
+      "gender": "male",
+      "accent": "american"
+    },
+    "TX3LPaxmHKxFdv7VOQHJ": {
+      "name": "Liam - Energetic, Social Media Creator",
+      "gender": "male",
+      "accent": "american"
+    },
+    "bIHbv24MWmeRgasZH58o": {
+      "name": "Will - Relaxed Optimist",
+      "gender": "male",
+      "accent": "american"
+    },
+    "cgSgspJ2msm6clMCkdW9": {
+      "name": "Jessica - Playful, Bright, Warm",
+      "gender": "female",
+      "accent": "american"
+    },
+    "cjVigY5qzO86Huf0OWal": {
+      "name": "Eric - Smooth, Trustworthy",
+      "gender": "male",
+      "accent": "american"
+    },
+    "exurTFaGNF2gnRcPNH8I": {
+      "name": "Philip - The Voice of Quiet Authority",
+      "gender": "male",
+      "accent": "american"
+    },
+    "fCxG8OHm4STbIsWe4aT9": {
+      "name": "Harrison Gale – The Velvet Voice: deep, resonant, powerful, smooth, rich, storytelling, narrator",
+      "gender": "male",
+      "accent": "american"
+    },
+    "gPiEpcKoaZywgOzc0Zn9": {
+      "name": "Dr Odom - Authoritative, Clear, Warm",
+      "gender": "male",
+      "accent": "american"
+    },
+    "hpp4J3VqNfWAUOO0d1Us": {
+      "name": "Bella - Professional, Bright, Warm",
+      "gender": "female",
+      "accent": "american"
+    },
+    "nNXPmxHfg9PtGzFxr9Zd": {
+      "name": "VALF - Young & Energetic",
+      "gender": "male",
+      "accent": "american"
+    },
+    "nPczCjzI2devNBz1zQrb": {
+      "name": "Brian - Deep, Resonant and Comforting",
+      "gender": "male",
+      "accent": "american"
+    },
+    "pNInz6obpgDQGcFmaJgB": {
+      "name": "Adam - Dominant, Firm",
+      "gender": "male",
+      "accent": "american"
+    },
+    "pqHfZKP75CvOlQylNhV4": {
+      "name": "Bill - Wise, Mature, Balanced",
+      "gender": "male",
+      "accent": "american"
+    },
+    "rU18Fk3uSDhmg5Xh41o4": {
+      "name": "Ryan Kurk",
+      "gender": "male",
+      "accent": "american"
+    },
+    "snODv2VnG1inLn1Ba0dk": {
+      "name": "Jeremy - Friendly Guy Next Door",
+      "gender": "male",
+      "accent": "american"
+    },
+    "tsbhFO2bJJJOVV5mYQis": {
+      "name": "Juliet - Natural Conversations",
+      "gender": "female",
+      "accent": "american"
+    },
+    "uju3wxzG5OhpWcoi3SMy": {
+      "name": "Michael C. Vincent",
+      "gender": "male",
+      "accent": "american"
+    },
+    "wWWn96OtTHu1sn8SRGEr": {
+      "name": "Hale v3 - Expressive, Emotive, Trained with v3 in Mind!",
+      "gender": "male",
+      "accent": "american"
+    },
+    "zYcjlYFOd3taleS0gkk3": {
+      "name": "Inferno - Arrogant Male Villain",
+      "gender": "male",
+      "accent": "american"
+    }
+  }
+}

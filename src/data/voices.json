@@ -10,7 +10,11 @@
     "owners": "crowd",
     "a_guest": "crowd",
     "apostles": "generic_male",
-    "the_eleven": "generic_male"
+    "the_eleven": "generic_male",
+    "elizabeth": "generic_female",
+    "anna": "generic_female",
+    "zechariah": "generic_male",
+    "simeon": "generic_male"
   },
   "roles": {
     "narrator": {
@@ -154,8 +158,8 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "LtYRTlMfWU5Q6Me90AIR",
-      "cast": "Lily D — Clear, Calm, Expressive"
+      "defaultVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "cast": "Bella — Mary, the mother of Jesus. Barry (Dec 12, 2026): Mary, Elizabeth and Anna all use the generic female voice, Bella. Replaces Lily D."
     },
     "mary_older": {
       "voiceEnv": "ELEVENLABS_VOICE_MARY_OLDER",
@@ -260,6 +264,14 @@
       ],
       "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
       "cast": "Will - Relaxed Optimist: the generic male voice. In Luke 13-24 the group voice for Jesus' followers (apostles, the eleven; disciples and two_disciples by chapter), approved by Barry 2026-12-11 (Luke 13-24 casting table). Generic female is Bella (the eve role)."
+    },
+    "generic_female": {
+      "voiceEnv": "ELEVENLABS_VOICE_GENERIC_FEMALE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "cast": "Bella — the generic female voice (the eve role is the same voice). Barry Dec 12, 2026: Mary, Elizabeth and Anna use Bella."
     },
     "blind_man": {
       "voiceEnv": "ELEVENLABS_VOICE_BLIND_MAN",

@@ -34,14 +34,14 @@ describe("journey pin kinds and era ticks", () => {
     expect(ticks).toEqual([
       { id: "primeval", label: "Primeval story", start: 1, end: 17 },
       { id: "patriarchs", label: "Patriarchs", start: 18, end: 58 },
-      { id: "egypt-sojourn", label: "Egypt", start: 59, end: 74 },
+      { id: "egypt-sojourn", label: "Joseph in Egypt", start: 59, end: 74 },
     ]);
     const raw = getRawBookIndex("genesis");
     if (!raw) throw new Error("missing raw genesis");
     expect(eraTickRanges(scenesInStoryOrder(raw), raw.periods)).toEqual([
       { id: "primeval", label: "Primeval story", start: 1, end: 17 },
       { id: "patriarchs", label: "Patriarchs", start: 18, end: 58 },
-      { id: "egypt-sojourn", label: "Egypt", start: 59, end: 74 },
+      { id: "egypt-sojourn", label: "Joseph in Egypt", start: 59, end: 74 },
     ]);
   });
 });
@@ -181,7 +181,7 @@ describe("journey-path TimelineStrip wiring", () => {
     const hub = src("src/components/book/BookHubClient.tsx");
     const css = src("src/app/globals.css");
     if (!book) throw new Error("missing genesis index");
-    expect(book.periods.map((p) => p.label)).toEqual(["Primeval story", "Patriarchs", "Egypt"]);
+    expect(book.periods.map((p) => p.label)).toEqual(["Primeval story", "Patriarchs", "Joseph in Egypt"]);
     expect(strip).toContain("data-testid=\"timeline-period-row\"");
     expect(strip).toContain("periods.map");
     expect(strip).toContain("{period.label}");

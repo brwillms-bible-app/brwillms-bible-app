@@ -70,8 +70,8 @@ describe("whole-Bible timeline book-row affordance", () => {
     expect(withBooks.map((e) => e.period.label)).toEqual([
       "Primeval story",
       "Patriarchs",
-      "Egypt",
-      "Egypt and the Exodus",
+      "Joseph in Egypt",
+      "Exodus and wilderness",
       "Conquest and judges",
       "Life of Jesus",
     ]);

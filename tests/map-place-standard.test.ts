@@ -57,7 +57,7 @@ describe("map canvas place standard", () => {
     expect(canvas).toContain("mergeRegionsIntoPlaces");
     expect(canvas).toContain('lab.className = "map-label"');
     expect(canvas).toContain('pill.className = "map-place-pill"');
-    expect(canvas).toContain("el.click()");
+    expect(canvas).toContain("own.addTo(m);");
     expect(canvas).toContain("muteBasemapDuplicates");
     expect(canvas).toContain("PIN_HIT_RADIUS");
     expect(css).toMatch(/\.map-label[^}]*border:\s*2px solid #2f6f6a/);

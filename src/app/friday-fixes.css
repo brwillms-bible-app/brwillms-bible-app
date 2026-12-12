@@ -1860,3 +1860,45 @@ a.bte-chip:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-off
   .bte-chips { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 }
 @media (prefers-reduced-motion: no-preference) { .bte-chip { transition: background-color 0.12s ease; } }
+
+/* ---------- Ultra-wide header (audit finding 20c) ----------
+   Above the content column's max width, the full-width header left the brand at the screen
+   edge, the tabs in the middle of the screen and Settings at the far right. Line the header up
+   with the main content column instead: side padding grows so the brand sits at the column's
+   left edge, and the tabs move right to sit beside Settings at the column's right edge.
+   Below these widths (including 390px and 1280px) nothing changes: tabs stay centered. */
+@media (min-width: 1201px) and (max-width: 1279px) {
+  .topbar {
+    padding-left: max(calc((100% - 1200px) / 2 + 20px), env(safe-area-inset-left, 0px));
+    padding-right: max(calc((100% - 1200px) / 2 + 20px), env(safe-area-inset-right, 0px));
+  }
+}
+@media (min-width: 1481px) and (max-width: 1599px) {
+  .topbar {
+    padding-left: max(calc((100% - 1480px) / 2 + 20px), env(safe-area-inset-left, 0px));
+    padding-right: max(calc((100% - 1480px) / 2 + 20px), env(safe-area-inset-right, 0px));
+  }
+}
+@media (min-width: 1761px) {
+  .topbar {
+    padding-left: max(calc((100% - 1760px) / 2 + 20px), env(safe-area-inset-left, 0px));
+    padding-right: max(calc((100% - 1760px) / 2 + 20px), env(safe-area-inset-right, 0px));
+  }
+}
+@media (min-width: 1201px) and (max-width: 1279px),
+       (min-width: 1481px) and (max-width: 1599px),
+       (min-width: 1761px) {
+  .topbar {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+  }
+  .topbar > nav { justify-content: flex-end; }
+}
+@media (min-width: 1201px) and (max-width: 1279px) {
+  .settings-panel { right: calc((100% - 1200px) / 2 + 20px); }
+}
+@media (min-width: 1481px) and (max-width: 1599px) {
+  .settings-panel { right: calc((100% - 1480px) / 2 + 20px); }
+}
+@media (min-width: 1761px) {
+  .settings-panel { right: calc((100% - 1760px) / 2 + 20px); }
+}

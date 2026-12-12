@@ -9,6 +9,8 @@ import { bookContinueTarget, finishedChapterCount, sceneCountLabel, groupForHash
 import { recordViewedTimeline } from "@/lib/collectionProgress";
 import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
+import { CommandmentsGroupBody } from "@/components/commandments/CommandmentsGroupBody";
+import { tenCommandmentsUnlocked } from "@/lib/tenCommandments";
 
 export const LANDING_OPEN_EVENT = "pba:landing-open";
 
@@ -27,7 +29,7 @@ export interface LandingPerson {
   cardId?: string;
 }
 
-type GroupId = "chapters" | "scenes" | "people" | "maps" | "timeline" | "quiz";
+type GroupId = "chapters" | "scenes" | "people" | "maps" | "timeline" | "quiz" | "commandments";
 
 function ProgressMark({ progress }: { progress: GroupProgressView }) {
   return (
@@ -114,6 +116,7 @@ export function LandingChecklist({
   timelineMeta,
   timelineContent,
   quiz,
+  commandments = false,
 }: {
   slug: string;
   bookName: string;
@@ -130,6 +133,8 @@ export function LandingChecklist({
   timelineMeta: string;
   timelineContent: ReactNode;
   quiz: { total: number } | null;
+  /** Exodus only: show the Ten Commandments card set, locked until the reader reaches Sinai. */
+  commandments?: boolean;
 }) {
   const progress = useLandingProgress(slug);
   const [open, setOpen] = useState<Record<GroupId, boolean>>({
@@ -139,6 +144,7 @@ export function LandingChecklist({
     maps: false,
     timeline: false,
     quiz: false,
+    commandments: false,
   });
   const toggle = useCallback((id: GroupId) => setOpen((prev) => ({ ...prev, [id]: !prev[id] })), []);
 
@@ -147,7 +153,7 @@ export function LandingChecklist({
       const hash = window.location.hash.replace(/^#/, "");
       // The Look door (#look) opens the first group this book has; a hidden group never opens.
       let id = (hash === "look" ? lookTargetGroup(sections) : groupForHash(hash)) as GroupId | undefined;
-      if (id && id !== "chapters" && !sections[id]) id = hash === "look" ? undefined : lookTargetGroup(sections);
+      if (id && id !== "chapters" && id !== "commandments" && !sections[id as keyof LandingSections]) id = hash === "look" ? undefined : lookTargetGroup(sections);
       if (!id) return;
       setOpen((prev) => (prev[id] ? prev : { ...prev, [id]: true }));
       window.setTimeout(() => {
@@ -224,6 +230,13 @@ export function LandingChecklist({
     "Timeline not viewed yet",
     "Timeline viewed",
   );
+  const commandmentsUnlocked = tenCommandmentsUnlocked(progress);
+  const commandmentsProgress = groupProgress(
+    commandmentsUnlocked ? 1 : 0,
+    1,
+    "Locked until you reach Mount Sinai",
+    "Ten Commandments open",
+  );
   const quizProgress = quiz
     ? groupProgress(quizTaken ? 1 : 0, 1, "Quiz not taken", "Quiz taken")
     : groupProgress(0, 0, "Quiz coming", "Quiz coming");
@@ -235,6 +248,7 @@ export function LandingChecklist({
       <p className="landing-fine">
         You can open every chapter{sections.scenes && sections.maps ? ", scene, and map" : sections.scenes ? " and scene" : sections.maps ? " and map" : ""}.
         {sections.scenes && cards.length > 0 ? " Cards are earned in My Album as you read." : ""}
+        {commandments ? " Only the Ten Commandments card set waits for Mount Sinai; reading is never held back." : ""}
       </p>
       <p className="landing-finished-hint" data-testid="landing-finished-line">✓ means finished.</p>
       <ul className="landing-groups">
@@ -360,6 +374,19 @@ export function LandingChecklist({
           ) : (
             <p className="landing-quiz-line">The {bookName} quiz isn’t written yet.</p>
           )}
+        </Group>
+        ) : null}
+
+{commandments ? (
+        <Group
+          id="commandments"
+          title="The Ten Commandments"
+          meta={commandmentsUnlocked ? "Ten cards from Exodus 20 · open" : "Ten cards · opens when you reach Mount Sinai"}
+          progress={commandmentsProgress}
+          open={open.commandments}
+          onToggle={toggle}
+        >
+          <CommandmentsGroupBody unlocked={commandmentsUnlocked} ready={progress.ready} />
         </Group>
         ) : null}
       </ul>

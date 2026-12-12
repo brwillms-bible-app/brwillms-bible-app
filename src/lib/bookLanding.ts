@@ -232,6 +232,8 @@ export const LANDING_HASH_GROUPS: Readonly<Record<string, string>> = {
   media: "maps",
   timeline: "timeline",
   quiz: "quiz",
+  commandments: "commandments",
+  "ten-commandments": "commandments",
 };
 
 export function groupForHash(hash: string): string | undefined {

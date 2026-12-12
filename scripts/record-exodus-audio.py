@@ -15,6 +15,7 @@ KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 book = sys.argv[1]
 assert book == "exodus"
 THROUGH = int(sys.argv[2]) if len(sys.argv) > 2 else 999
+REBUILD = "--rebuild" in sys.argv   # restitch finished chapters from saved clips only (never calls TTS)
 # Speaker ids shared with other books: map to the Exodus role only for this recording (see cast audit).
 OVERRIDES = {"pharaoh": "exodus_pharaoh", "joseph": "governor_joseph", "the_people": "crowd", "heralds": "exodus_heralds"}
 TITLE = book.capitalize()
@@ -86,42 +87,22 @@ def tts(voice_id, text, dest):
 def pcm(path):
     return subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"])
 
-TARGET_LUFS = -22.8   # median of the existing chapters (Genesis, Luke, John, Ruth, Joshua: -21.3 to -24.3)
-TOL = 0.7
-def measure(path):
-    import re
-    o = subprocess.run(["ffmpeg", "-nostats", "-i", str(path), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
-    i = re.findall(r"I:\s+(-?[\d.]+) LUFS", o); tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", o)
-    return float(i[-1]), float(tp[-1])
-
-def encode(buf, tmp, gain_db):
-    af = ["-af", f"volume={gain_db:.2f}dB"] if abs(gain_db) > 0.01 else []
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "1", "-ar", str(SR), "-i", "-", *af, "-c:a", "aac", "-b:a", "64k", "-ac", "1", "-ar", str(SR), "-movflags", "+faststart", str(tmp)], input=bytes(buf), check=True)
-
-def stitch(mp3s, out):
-    gap = b"\x00\x00" * int(GAP * SR); buf = bytearray(); bounds = []
-    for i, p in enumerate(mp3s):
-        s = len(buf) // 2; buf += pcm(p)
-        if i < len(mp3s) - 1: buf += gap
-        bounds.append((s, len(buf) // 2))
-    frames = [round(e / FRAME) - round(s / FRAME) for s, e in bounds]
-    out.parent.mkdir(parents=True, exist_ok=True)
-    tmp = out.with_suffix(".tmp.m4a")
-    encode(buf, tmp, 0.0)
-    lufs, peak = measure(tmp); gain = 0.0
-    if abs(lufs - TARGET_LUFS) > TOL:
-        gain = TARGET_LUFS - lufs
-        gain = min(gain, -0.0 - peak - 1.0) if gain > 0 else gain   # never push peaks above -1 dBFS
-        encode(buf, tmp, gain)
-        lufs2, peak2 = measure(tmp)
-        log(f"  leveled {out.name}: {lufs:.1f} -> {lufs2:.1f} LUFS (gain {gain:+.2f} dB, peak {peak2:.1f})")
-    tmp.replace(out)
-    LEVELS[out.name] = {"lufs_raw": lufs, "gain_db": round(gain, 2)}
-    return frames, len(buf) / 2 / SR
+# MANDATORY (Barry, Dec 12, 2026): per-voice level normalization, then chapter levelling to -22.8 LUFS.
+# Always on; there is no flag to skip it. See scripts/level_chapter.py and public/audio/README.md.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from level_chapter import stitch_levelled
 
 LEVELS = {}
+VOICE_REPORTS = OUT / "voice-levelling"
+def stitch(mp3s, speakers, out, ch):
+    frames, sec, report = stitch_levelled(mp3s, speakers, out, log)
+    VOICE_REPORTS.mkdir(parents=True, exist_ok=True)
+    (VOICE_REPORTS / f"{book}-{ch:02d}.json").write_text(json.dumps(report, indent=1))
+    LEVELS[out.name] = {"lufs_before_chapter_gain": report["chapter_lufs_before_chapter_gain"], "gain_db": report["chapter_gain_db"], "final_lufs": report["final_lufs"], "final_peak": report["final_peak"], "per_voice": report["speaker_gains"]}
+    return frames, sec
+
 usage = json.load(open(USAGE)) if USAGE.exists() else {"book": book, "chars_sent": 0, "cost_sum": 0, "clips": {}, "chapters": {}, "balance_start": None, "stopped": None}
-if usage["balance_start"] is None:
+if usage["balance_start"] is None and not REBUILD:
     usage["balance_start"] = balance()
 def persist():
     usage["stopped"] = stop_reason
@@ -141,6 +122,8 @@ for ch in sorted(chapters):
         if c and c["text"] == g["text"] and dest.exists() and dest.stat().st_size > 100: continue
         pending.append((key, i, g, dest))
     need = sum(len(g["text"]) for _, _, g, _ in pending)
+    if pending and REBUILD:
+        stop_reason = f"rebuild: chapter {ch} has {len(pending)} missing clips; rebuild never calls TTS"; break
     if pending:
         bal = balance()
         if bal - need < FLOOR:
@@ -165,9 +148,10 @@ for ch in sorted(chapters):
             for f in as_completed([ex.submit(one, j) for j in pending]): f.result()
         persist()
     if stop_reason: break
+    if REBUILD and str(ch) not in usage["chapters"]: continue
     mp3s = [OUT / "clips" / book / f"{ch:02d}" / f"{i:03d}-{g['speaker']}.mp3" for i, g in enumerate(segs)]
     out = WT / "public" / rel.lstrip("/")
-    frames, sec = stitch(mp3s, out)
+    frames, sec = stitch(mp3s, [g['speaker'] for g in segs], out, ch)
     usage["chapters"][str(ch)] = {"chapter": ch, "file": rel, "frames": frames, "duration": round(sec, 3), "level": LEVELS.get(Path(rel).name), "clips": len(mp3s), "chars": sum(len(g["text"]) for g in segs)}
     persist()
     log(f"stitched {book} {ch} {sec:.1f}s -> {rel} (sent so far {usage['chars_sent']}, billed {usage['cost_sum']})")
@@ -184,7 +168,7 @@ for ch in sorted(chapters):
     a["chapters"].append({"id": f"{book}-{ch}", "passage": f"{TITLE} {ch}:1-{last_verse[ch]}", "kind": "tts-segments", "translation": "bsb", "segments": segs, "measuredTimings": {"sampleRate": SR, "frames": rec["frames"]}, "file": rec["file"]})
     added.append(ch)
 ap.write_text(json.dumps(a, indent=2, ensure_ascii=False) + "\n")
-try: end_bal = balance()
+try: end_bal = None if REBUILD else balance()
 except Exception: end_bal = None
 usage["balance_end"] = end_bal; persist()
 done = sorted(int(k) for k in usage["chapters"])

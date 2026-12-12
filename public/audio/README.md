@@ -78,3 +78,7 @@ Genesis 12 TTS is synthesized one segment at a time (under the Free-plan concurr
   - One file per chapter: `public/audio/john-<n>-1-<last>.m4a`.
   - All of them are wired into `src/data/audio.json` (scenes in `entries`, chapters in `chapters`) with measured per-segment frame timings.
   - The per-segment clips are kept, so any role can be recast and re-stitched without re-rendering the others.
+
+## Mandatory levelling step (Barry, Dec 12, 2026)
+
+Every chapter of audio in every book must go through **per-voice level normalization** before the chapter counts as done, whether or not anything is flagged. Quiet or loud voices are evened out against the narrator, using gain only on the same takes (no re-recording, no credits). After that, the chapter is levelled as a whole to -22.8 LUFS, with peaks at or under -1 dBFS. The step is built into `scripts/level_chapter.py` (`stitch_levelled`) and is always on in `scripts/record-exodus-audio.py`; it cannot be skipped. Per-chapter reports of every adjusted clip are written to the recording folder (`voice-levelling/<book>-<ch>.json`). Finished chapters can be rebuilt from the saved clips for free with `scripts/record-exodus-audio.py exodus <through> --rebuild`.

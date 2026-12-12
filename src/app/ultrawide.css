@@ -134,5 +134,12 @@
   :root .collection-grid, :root .cast-card-grid { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; }
 
   /* ---------- Reading progress: wider, three section columns per testament ---------- */
-  :root .bp-sections { column-count: 4; }
+  :root .bp-testaments { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 14px; }
+  :root .bp-testament:first-child .bp-sections { column-count: 5; }
+  :root .bp-testament:last-child .bp-sections { column-count: 4; }
+  :root .bp-hero { padding: 12px 24px; }
+  :root .bp-toolbar { margin: 8px 0 8px; }
+  :root .bp-testament { padding: 14px 20px 16px; }
+  :root .bp-section-head { min-height: 56px; padding: 8px 12px; }
+  :root .bp-books { gap: 3px; }
 }

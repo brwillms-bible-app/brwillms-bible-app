@@ -89,7 +89,7 @@ export function ReaderPlayBar({
                 ? `Listen from verse ${verse}, starting at ${startLabel}`
                 : `Listen to ${title}`;
   return (
-    <div className="reader-bar" data-testid="reader-bar" data-resume-verse={verse} data-status={status}>
+    <div className="reader-bar" data-float-anchor="chapter" data-testid="reader-bar" data-resume-verse={verse} data-status={status}>
       <button type="button" className="reader-bar-play" onClick={onToggle} aria-label={aria} data-testid="reader-bar-play">
         <span className="reader-bar-icon" aria-hidden="true">
           {status === "failed" ? (

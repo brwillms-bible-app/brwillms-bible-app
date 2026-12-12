@@ -34,6 +34,7 @@ import { useScreenWakeLock } from "@/components/useScreenWakeLock";
 import { ImageLightbox } from "@/components/ImageLightbox";
 import { PlaybackSpeedChip, usePlaybackSpeed } from "@/components/PlaybackSpeedChip";
 import { ContinueListeningBar } from "@/components/ContinueListeningBar";
+import { useFloatingPlayer } from "@/components/useFloatingPlayer";
 import { LISTEN_RESUME_PLAY_EVENT, clearListenResume, saveListenResume, shouldSaveResume } from "@/lib/listenResume";
 
 type State =
@@ -143,6 +144,7 @@ export function ScenePlayer({
   const [activeVerse, setActiveVerse] = useState(-1);
   const audioRef = useRef<HTMLAudioElement>(null);
   const speechRef = useRef<HTMLAudioElement>(null);
+  const playerRef = useRef<HTMLDivElement>(null);
   const speech = Boolean(speechFile || mappedSpeechRef);
   const ctrlRef = useRef<AbortController | null>(null);
   const beginSceneLock = useRef(false);
@@ -320,6 +322,30 @@ export function ScenePlayer({
     void beginScene();
   };
 
+  // Floating play/pause once the Listen button and audio bar have scrolled away. Same audio element, same toggle.
+  useFloatingPlayer({
+    id: "scene",
+    label: title,
+    audioRef: speechRef,
+    rootRef: playerRef,
+    onToggle: () => void start(),
+    playing: speechPlaying,
+    clip: speechClip,
+  });
+  useFloatingPlayer({
+    id: "scene-passage",
+    label: title,
+    audioRef,
+    rootRef: playerRef,
+    onToggle: () => {
+      const el = audioRef.current;
+      if (!el) return;
+      if (el.paused) void el.play();
+      else el.pause();
+    },
+    playing,
+  });
+
   const resumeHrefHere = sceneId ? `/scene/${sceneId}` : undefined;
   const clipEndSec = (el: HTMLAudioElement) =>
     speechClip && Number.isFinite(el.duration) && el.duration > 0 ? speechClip.endRatio * el.duration : undefined;
@@ -438,7 +464,7 @@ export function ScenePlayer({
   }, [speechManifest, verses, segments]);
 
   return (
-    <div className="player">
+    <div className="player" ref={playerRef}>
       <div className="stage">
         <div className="art-frame-wrap">
         {/* Nothing is drawn over the painting: the art is a plain picture; controls sit below it. */}
@@ -465,6 +491,7 @@ export function ScenePlayer({
           ) : (
           <button
             type="button"
+            data-float-anchor="scene"
             className="hub-btn primary art-listen"
             onClick={start}
             aria-label={
@@ -513,7 +540,7 @@ export function ScenePlayer({
             </p>
           ) : null}
           {speech && settings.narration && (
-            <div className="speech-controls scene-listen-top" data-testid="speech-controls">
+            <div className="speech-controls scene-listen-top" data-testid="speech-controls" data-float-anchor="scene">
               <div className="speech-controls-row">
               <audio
                 ref={speechRef}
@@ -536,6 +563,7 @@ export function ScenePlayer({
           {data && settings.narration && data.audio.url ? (
             <audio
               ref={audioRef}
+              data-float-anchor="scene-passage"
               src={data.audio.url}
               controls
               controlsList="nodownload noplaybackrate"

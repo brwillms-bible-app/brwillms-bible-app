@@ -315,11 +315,13 @@ describe("per-book hub conformance", () => {
       }
     });
 
-    it("Luke has no scenes yet: its card is one era dot and the Map-section link stays hidden", () => {
+    it("Luke lists all 83 of its scene pages again (the Dec 5 merge 4012706 had emptied them)", () => {
       const luke = enabledSources.find((b) => b.slug === "luke")!;
-      expect(luke.scenes.length).toBe(0);
-      expect(buildBookTimeline(luke).mode).toBe("era");
-      expect(hasBookTimeline(luke.scenes)).toBe(false);
+      expect(luke.scenes.length).toBe(83);
+      expect(new Set(luke.scenes.map((s) => s.id)).size).toBe(83);
+      expect(luke.scenes.every((s) => s.status === "built")).toBe(true);
+      expect(hasBookTimeline(luke.scenes)).toBe(true);
+      expect(buildBookTimeline(luke).mode).not.toBe("era");
     });
 
     it("renders the Map-section link generically (no per-book code) and hides it with no scenes", () => {

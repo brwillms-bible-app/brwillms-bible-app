@@ -104,9 +104,13 @@ describe("Option B: which scene holds which verse (Genesis 1 stopped at v6)", ()
     expect(sceneForVerse([], 6)).toBeUndefined();
   });
 
-  it("returns no scenes for a chapter with no built scene (Luke has none), so no chip slot renders", () => {
+  it("returns no scenes for an unknown book, and every Luke chapter now has its built scene pages", () => {
     expect(scenesForChapter("not-a-book", 1)).toEqual([]);
-    for (let ch = 1; ch <= 24; ch++) expect(scenesForChapter("luke", ch)).toEqual([]);
+    for (let ch = 1; ch <= 24; ch++) {
+      const found = scenesForChapter("luke", ch);
+      expect(found.length, "Luke chapter " + ch + " should list its scenes").toBeGreaterThan(0);
+      expect(found.every((x) => x.id.startsWith("luke-"))).toBe(true);
+    }
     expect(chapterHref("luke", 2, 8)).toBe("/book/luke/2#v8");
     expect(chapterResumeHref("/book/luke/2#v8")).toBe("/book/luke/2#v8");
   });

@@ -376,13 +376,62 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           wrap.appendChild(inner);
           return wrap;
         };
-        const keepPopupInFrame = (node: HTMLElement) => {
+        // How much of the other places' name pills a card would hide, plus (weighted heavily) its own pin and name.
+        const coverage = (node: HTMLElement) => {
+          const card = node.getBoundingClientRect();
+          const overlap = (el: Element) => {
+            const r = el.getBoundingClientRect();
+            if (r.width === 0 || r.height === 0) return 0;
+            const w = Math.min(card.right, r.right) - Math.max(card.left, r.left);
+            const h = Math.min(card.bottom, r.bottom) - Math.max(card.top, r.top);
+            return w > 1 && h > 1 ? w * h : 0;
+          };
+          let others = 0;
+          let own = 0;
+          for (const pill of Array.from(root.querySelectorAll(".map-place-pill"))) {
+            if (pill.getAttribute("aria-expanded") === "true") own += overlap(pill);
+            else others += overlap(pill);
+          }
+          for (const pin of Array.from(root.querySelectorAll(".map-pin[aria-expanded='true']"))) own += overlap(pin);
+          return { others, score: others + own * 4 };
+        };
+        const keepPopupInFrame = (node: HTMLElement, popup?: import("maplibre-gl").Popup, allowPan = false) => {
           const frameEl = popupHost ?? root;
-          const apply = () => {
-            if (cancelled || !node.isConnected) return;
+          const place = () => {
             node.style.translate = "none";
             const shift = popupShiftToFit(node.getBoundingClientRect(), frameEl.getBoundingClientRect(), 6);
             if (shift.dx || shift.dy) node.style.translate = `${shift.dx}px ${shift.dy}px`;
+          };
+          let panned = false;
+          const apply = () => {
+            if (cancelled || !node.isConnected) return;
+            place();
+            // A card must not hide a neighboring place's name. If it would, try the other sides of the pin
+            // and keep the side that hides the least (the default side wins a tie). If every side still hides
+            // something, slide the map so the card fits above its pin.
+            if (!popup || coverage(node).others === 0) return;
+            const original = popup.options.anchor;
+            let best: { anchor: typeof original; score: number } = { anchor: original, score: coverage(node).score };
+            for (const anchor of ["bottom", "top", "right", "left"] as const) {
+              popup.options.anchor = anchor;
+              popup.setOffset(24);
+              place();
+              const score = coverage(node).score;
+              if (score < best.score) best = { anchor, score };
+              if (score === 0) break;
+            }
+            popup.options.anchor = best.anchor;
+            popup.setOffset(24);
+            place();
+            if (best.score > 0 && allowPan && !panned) {
+              panned = true;
+              popup.options.anchor = "bottom";
+              popup.setOffset(24);
+              node.style.translate = "none";
+              const room = node.getBoundingClientRect().top - frameEl.getBoundingClientRect().top - 6;
+              if (room < 0) m.panBy([0, room], { duration: 250 });
+              place();
+            }
           };
           apply();
           requestAnimationFrame(apply);
@@ -404,6 +453,8 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             // Host popups on the map-frame layer, then nudge any overflow back inside the frame.
             if (popupHost && node.parentElement !== popupHost) popupHost.appendChild(node);
             keepPopupInFrame(node);
+            // Selection (and so the open pin's own name) is marked after this handler, so judge overlaps a frame later.
+            requestAnimationFrame(() => keepPopupInFrame(node, popup, true));
           });
           const box = document.createElement("div");
           if (showName) {
@@ -708,7 +759,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           for (const item of placed) {
             const open = item.marker.getPopup();
             const node = open?.isOpen() ? open.getElement() : null;
-            if (node) keepPopupInFrame(node);
+            if (node) keepPopupInFrame(node, open ?? undefined);
           }
         };
         m.on("moveend", declutter);

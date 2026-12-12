@@ -200,3 +200,66 @@ describe("book timeline card data", () => {
     expect(src("src/components/book/BookHubClient.tsx")).toContain("jumpToHubSection(id");
   });
 });
+
+describe("era-grouped timeline (Genesis only)", () => {
+  const ERAS: [string, string, number][] = [
+    ["creation", "Creation", 5],
+    ["fall", "The Fall", 4],
+    ["flood", "The Flood", 5],
+    ["babel", "Babel", 3],
+    ["abraham", "Abraham", 17],
+    ["isaac-jacob", "Isaac and Jacob", 24],
+    ["joseph", "Joseph in Egypt", 16],
+  ];
+
+  it("Genesis is grouped by era, in order, with the agreed scene counts", () => {
+    const t = bookTimeline("genesis")!;
+    expect(t.grouping).toBe("eras");
+    expect(t.sections!.map((s) => [s.id, s.label, s.events.length])).toEqual(ERAS);
+    expect(t.sections!.reduce((n, s) => n + s.events.length, 0)).toBe(74);
+  });
+
+  it("only a book whose data asks for eras gets era grouping; others never invent them", () => {
+    const flagged = TIMELINE_BOOKS.filter((b) => bookTimeline(b.slug)?.grouping === "eras").map((b) => b.slug);
+    expect(flagged).toEqual(["genesis"]);
+    for (const slug of ["exodus", "leviticus", "deuteronomy", "joshua", "john"]) {
+      const t = bookTimeline(slug)!;
+      expect(t.grouping, slug).toBeUndefined();
+      expect(t.mode).toBe("sections");
+    }
+    expect(bookTimeline("ruth")!.grouping).toBeUndefined();
+    expect(bookTimeline("luke")!.grouping).toBeUndefined();
+  });
+
+  it("grouping needs resolvable authored sections: the flag alone does nothing", () => {
+    const events = Array.from({ length: 14 }, (_, i) => ({ id: `e${i}`, title: `E${i}`, reference: `Test 1:${i + 1}`, sceneId: `s${i}` }));
+    const mk = (extra: object) =>
+      buildBookTimeline({ slug: "x", name: "X", scenes: [], timelineIds: [], timelineEvents: events, timelineGrouping: "eras", ...extra } as never);
+    expect(mk({}).grouping).toBeUndefined();
+    expect(mk({ timelineSections: [{ id: "a", label: "A", fromSceneId: "nope" }] }).grouping).toBeUndefined();
+  });
+
+  it("the page renders era sections for Genesis and the compact card for everyone else", () => {
+    const view = src("src/components/timeline/BookTimelineView.tsx");
+    expect(view).toContain('timeline.grouping === "eras"');
+    expect(view).toContain("<BookTimelineEras");
+    expect(view).toContain("<BookTimelineCard");
+    expect(view).toContain("book-timeline-zoom-out");
+    expect(view).toContain("Neighbor side=\"before\"");
+    expect(view).toContain("Neighbor side=\"after\"");
+    const eras = src("src/components/timeline/BookTimelineEras.tsx");
+    expect(eras).toContain("book-timeline-dot-");
+    expect(eras).toContain("/scene/");
+    expect(eras).toContain("<h2");
+  });
+
+  it("chips are at least 44px tall, wrap long titles, and use the app palette", () => {
+    const css = src("src/app/friday-fixes.css");
+    const chip = /\.bte-chip \{([^}]*)\}/.exec(css)![1]!;
+    expect(chip).toMatch(/min-height:\s*44px/);
+    expect(/\.bte-txt \{([^}]*)\}/.exec(css)![1]).toMatch(/overflow-wrap:\s*anywhere/);
+    for (const hex of ["#a5502e", "#2f6f6a", "#3d6b3a", "#c9a24a"]) expect(css).toContain(hex);
+    expect(css).toMatch(/@media \(min-width: 1800px\)[\s\S]*repeat\(12, minmax\(0, 1fr\)\)/);
+    expect(css).toContain('html[data-theme="night"] .book-timeline-page.is-eras');
+  });
+});

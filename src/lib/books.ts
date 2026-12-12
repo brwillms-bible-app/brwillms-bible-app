@@ -118,6 +118,8 @@ export interface BookIndex {
   timelineEvents?: BookTimelineEventDef[];
   /** Book timeline card: 5 to 10 main sections for books with more than 12 events. Without it, scenes are split by chapter. */
   timelineSections?: BookTimelineSectionDef[];
+  /** Book timeline page: "eras" shows the authored sections as era rows. Set only where the sections really are eras. */
+  timelineGrouping?: "eras";
   mapId?: string;
   overviewRouteIds: string[];
   /** Close-up and region maps offered on the book hub switcher. */

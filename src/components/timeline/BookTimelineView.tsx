@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
 import { SectionHeader } from "@/components/SectionHeader";
+import { BookTimelineEras } from "@/components/timeline/BookTimelineEras";
 import { BookTimelineCard } from "@/components/timeline/BookTimelineCard";
 import { bookMapHref, bookTimelineHref, bookTimelineWholeHref, type BookTimeline, type BookTimelineNeighbor } from "@/lib/bookTimeline";
 import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
@@ -34,13 +35,13 @@ function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimel
 export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {
   const { slug, name, heading, blurb, before, after } = timeline;
   return (
-    <div className="bible-timeline-page book-timeline-page" data-testid="book-timeline" data-book={slug}>
+    <div className={`bible-timeline-page book-timeline-page${timeline.grouping === "eras" ? " is-eras" : ""}`} data-testid="book-timeline" data-book={slug}>
       <RecordViewedTimeline slug={slug} />
       <BackButton href={bookMapHref(slug)} label={name} testId="book-timeline-back" />
       <SectionHeader title={heading} testId="book-timeline-header">
         {blurb ? <p className="muted book-timeline-blurb">{blurb}</p> : null}
       </SectionHeader>
-      <BookTimelineCard timeline={timeline} />
+      {timeline.grouping === "eras" ? <BookTimelineEras timeline={timeline} /> : <BookTimelineCard timeline={timeline} />}
       <Link href={bookTimelineWholeHref(slug)} className="book-timeline-zoom" data-testid="book-timeline-zoom-out">
         See the whole story
       </Link>

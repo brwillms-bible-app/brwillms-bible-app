@@ -44,7 +44,8 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
   const isPreview = !scene || bookScene?.entry.status === "coming-soon";
   const title = scene?.title ?? bookScene!.entry.title;
   const passage = scene?.passage ?? bookScene!.entry.reference;
-  const image = scene?.image ?? bookScene!.entry.thumbnail;
+  // A scene with no painting of its own (Luke's Art coming slots) may have no book-index entry to fall back on.
+  const image = scene?.image ?? bookScene?.entry.thumbnail;
   const bookName = scene?.book ?? bookScene!.book.name;
   const nav = sceneNavigation(id);
   const prev = nav.prev;

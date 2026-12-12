@@ -69,12 +69,18 @@ export interface BookTimeline {
   /** Number shown in "N events"; 0 in era mode. */
   eventCount: number;
   sections?: TimelineSection[];
+  /**
+   * "eras" when the page shows the sections as era rows (a heading row, then every event as a chip).
+   * Set only when the book's data says timelineGrouping "eras" and its authored sections resolve.
+   * Never inferred, so every other book keeps the compact card.
+   */
+  grouping?: "eras";
   before?: BookTimelineNeighbor;
   after?: BookTimelineNeighbor;
 }
 
 export type TimelineSource = Pick<BookIndex, "slug" | "name" | "scenes" | "timelineIds"> &
-  Partial<Pick<BookIndex, "timelineEvents" | "timelineSections" | "timelinePhrase" | "media" | "glance">>;
+  Partial<Pick<BookIndex, "timelineEvents" | "timelineSections" | "timelineGrouping" | "timelinePhrase" | "media" | "glance">>;
 
 /**
  * All 66 books in print order, with the slug and display name the app uses
@@ -310,8 +316,10 @@ export function buildBookTimeline(book: TimelineSource): BookTimeline {
   if (events.length <= TIMELINE_DOT_LIMIT) {
     return { ...base, mode: "events", events, eventCount: events.length };
   }
-  const sections = authoredSections(book, events) ?? autoSections(events);
-  return { ...base, mode: "sections", events, eventCount: events.length, sections };
+  const authored = authoredSections(book, events);
+  const sections = authored ?? autoSections(events);
+  const grouping = authored && book.timelineGrouping === "eras" ? ({ grouping: "eras" } as const) : {};
+  return { ...base, mode: "sections", events, eventCount: events.length, sections, ...grouping };
 }
 
 function neighborFor(slug: string, offset: -1 | 1, open: Set<string>): BookTimelineNeighbor | undefined {

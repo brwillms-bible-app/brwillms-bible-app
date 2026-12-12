@@ -1710,3 +1710,102 @@ a.btl-list-row:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline
   .btl-list-btn > span { padding: 0 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .btl-track { scroll-behavior: auto; } }
+
+/* ---------- Era-grouped book timeline (Genesis): era sections, a heading row, then scene chips ---------- */
+.book-timeline-page.is-eras {
+  --bte-gold: #c9a24a; --bte-rust: #a5502e; --bte-teal: #2f6f6a; --bte-sage: #3d6b3a;
+  --era-creation: #9a7424; --era-fall: #a5502e; --era-flood: #2f6f6a; --era-babel: #3d6b3a;
+  --era-abraham: #b06a2b; --era-isaac-jacob: #2f6f6a; --era-joseph: #3d6b3a;
+}
+html[data-theme="night"] .book-timeline-page.is-eras {
+  --bte-gold: #e0bd69; --bte-rust: #e7a483; --bte-teal: #9dc0be; --bte-sage: #a8cf94;
+  --era-creation: #e0bd69; --era-fall: #e7a483; --era-flood: #9dc0be; --era-babel: #a8cf94;
+  --era-abraham: #e3a25f; --era-isaac-jacob: #9dc0be; --era-joseph: #a8cf94;
+}
+.bte { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin: 0 0 12px; }
+.bte-era {
+  --era: var(--bte-teal);
+  min-width: 0;
+  padding: 8px 8px 10px;
+  border-radius: 14px;
+  border: 2px solid color-mix(in srgb, var(--era) 40%, var(--border, #3b2f2522));
+  background: color-mix(in srgb, var(--card, #fbf4e1) 70%, transparent);
+}
+.bte-era[data-era="creation"] { --era: var(--era-creation); }
+.bte-era[data-era="fall"] { --era: var(--era-fall); }
+.bte-era[data-era="flood"] { --era: var(--era-flood); }
+.bte-era[data-era="babel"] { --era: var(--era-babel); }
+.bte-era[data-era="abraham"] { --era: var(--era-abraham); }
+.bte-era[data-era="isaac-jacob"] { --era: var(--era-isaac-jacob); }
+.bte-era[data-era="joseph"] { --era: var(--era-joseph); }
+.bte-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 6px;
+  margin: 0 2px 8px;
+  padding: 0 0 6px;
+  border-bottom: 2px solid color-mix(in srgb, var(--era) 45%, transparent);
+  font-family: var(--font-ui, system-ui, sans-serif);
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+.bte-name { color: var(--era); }
+.bte-count { color: var(--bt-sage, #3d6b3a); }
+.bte-ref { margin-left: auto; font-size: 0.72rem; font-weight: 600; color: var(--muted, #6e5e4c); }
+.bte-chips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.bte-li { min-width: 0; display: flex; }
+.bte-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 6px 10px 6px 8px;
+  border-radius: 12px;
+  border: 2px solid color-mix(in srgb, var(--era) 50%, var(--border, #3b2f2522));
+  background: var(--card, #fbf4e1);
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: left;
+  text-decoration: none;
+}
+a.bte-chip:hover { background: color-mix(in srgb, var(--era) 12%, var(--card, #fbf4e1)); }
+a.bte-chip:focus { outline: none; }
+a.bte-chip:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-offset: 2px; }
+.bte-num {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--era);
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--ink);
+}
+.bte-txt { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+@media (min-width: 700px) {
+  .bte-chips { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+  .bte-chip { font-size: 0.9rem; }
+}
+/* Ultra-wide: a dashboard. Short eras share a row (3 of 12 columns each), long eras take 4 of 12. */
+@media (min-width: 1800px) {
+  main:has(.book-timeline-page.is-eras) { max-width: min(3300px, 100%); }
+  .book-timeline-page.is-eras { max-width: none; }
+  .book-timeline-page.is-eras .book-timeline-zoom,
+  .book-timeline-page.is-eras .book-timeline-neighbors { max-width: 760px; }
+  .bte { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; align-items: start; }
+  .bte-era[data-size="small"] { grid-column: span 3; }
+  .bte-era[data-size="large"] { grid-column: span 4; }
+  .bte-chips { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+}
+@media (prefers-reduced-motion: no-preference) { .bte-chip { transition: background-color 0.12s ease; } }

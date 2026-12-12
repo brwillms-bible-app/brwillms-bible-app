@@ -22,7 +22,7 @@ async function renderScene(id: string): Promise<string> {
 }
 
 describe("scene pages render when a scene has no painting of its own", () => {
-  it("renders Luke scene pages that have no image and no book-index entry (Mary and Martha, The Prodigal Son)", async () => {
+  it("renders Luke scene pages that were the 500 cases (Mary and Martha, The Prodigal Son), with and without a painting", async () => {
     for (const id of ["luke-mary-and-martha", "luke-the-prodigal-son"]) {
       const html = await renderScene(id);
       const scene = scenes.find((s) => s.id === id)!;
@@ -38,7 +38,8 @@ describe("scene pages render when a scene has no painting of its own", () => {
     // Luke scenes are indexed again, but the art fallback must still hold: render every scene with no painting.
     const atRisk = scenes.filter((s) => !s.image);
     // Guard: the data really does contain such scenes, so this test exercises the crash path.
-    expect(atRisk.map((s) => s.id)).toContain("luke-mary-and-martha");
+    // (Mary and Martha now has a painting; Luke's later scenes still have none, so the placeholder path is still exercised.)
+    expect(atRisk.map((s) => s.id)).toContain("luke-theophilus");
     const failures: string[] = [];
     for (const s of atRisk) {
       try {

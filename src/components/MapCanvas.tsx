@@ -9,6 +9,7 @@ import { MAX_LABELED_MAP_POINTS } from "@/lib/mapPoints";
 import { basemapDuplicateNames, mergeRegionsIntoPlaces } from "@/lib/mapPlaceStandard";
 import { areaCenter, areasToGeoJson, type MapArea } from "@/lib/mapAreas";
 import { popupShiftToFit } from "@/lib/mapPopupFrame";
+import { cardCoverage, cardNeedsBetterSide, type CoverTarget } from "@/lib/mapCardCoverage";
 import { mapClickIsTap, startMapTapGesture, trackMapTapGesture, type MapTapGesture } from "@/lib/mapPinTap";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
@@ -378,22 +379,16 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
         };
         // How much of the other places' name pills a card would hide, plus (weighted heavily) its own pin and name.
         const coverage = (node: HTMLElement) => {
-          const card = node.getBoundingClientRect();
-          const overlap = (el: Element) => {
-            const r = el.getBoundingClientRect();
-            if (r.width === 0 || r.height === 0) return 0;
-            const w = Math.min(card.right, r.right) - Math.max(card.left, r.left);
-            const h = Math.min(card.bottom, r.bottom) - Math.max(card.top, r.top);
-            return w > 1 && h > 1 ? w * h : 0;
-          };
-          let others = 0;
-          let own = 0;
+          const targets: CoverTarget[] = [];
           for (const pill of Array.from(root.querySelectorAll(".map-place-pill"))) {
-            if (pill.getAttribute("aria-expanded") === "true") own += overlap(pill);
-            else others += overlap(pill);
+            targets.push({ rect: pill.getBoundingClientRect(), own: pill.getAttribute("aria-expanded") === "true" });
           }
-          for (const pin of Array.from(root.querySelectorAll(".map-pin[aria-expanded='true']"))) own += overlap(pin);
-          return { others, score: others + own * 4 };
+          for (const pin of Array.from(root.querySelectorAll(".map-pin[aria-expanded='true']"))) {
+            // The pin's tap box is 44px but the visible dot is about 20px: only the dot counts as "hidden".
+            const box = pin.getBoundingClientRect();
+            targets.push({ rect: { left: box.left + 12, right: box.right - 12, top: box.top + 12, bottom: box.bottom - 12 }, own: true });
+          }
+          return cardCoverage(node.getBoundingClientRect(), targets);
         };
         const keepPopupInFrame = (node: HTMLElement, popup?: import("maplibre-gl").Popup, allowPan = false) => {
           const frameEl = popupHost ?? root;
@@ -409,19 +404,23 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             // A card must not hide a neighboring place's name. If it would, try the other sides of the pin
             // and keep the side that hides the least (the default side wins a tie). If every side still hides
             // something, slide the map so the card fits above its pin.
-            if (!popup || coverage(node).others === 0) return;
+            if (!popup || !cardNeedsBetterSide(coverage(node))) return;
             const original = popup.options.anchor;
-            let best: { anchor: typeof original; score: number } = { anchor: original, score: coverage(node).score };
-            for (const anchor of ["bottom", "top", "right", "left"] as const) {
-              popup.options.anchor = anchor;
-              popup.setOffset(24);
-              place();
-              const score = coverage(node).score;
-              if (score < best.score) best = { anchor, score };
-              if (score === 0) break;
+            let best: { anchor: typeof original; offset: number; score: number } = { anchor: original, offset: 24, score: coverage(node).score };
+            // Try every side of the pin, and for each side step the card further from the pin (24, 48, 72px) so a card
+            // beside the pin can clear the pin's own name pill as well as the neighbors' names.
+            search: for (const anchor of ["bottom", "top", "right", "left"] as const) {
+              for (const offset of [24, 48, 72]) {
+                popup.options.anchor = anchor;
+                popup.setOffset(offset);
+                place();
+                const score = coverage(node).score;
+                if (score < best.score) best = { anchor, offset, score };
+                if (score === 0) break search;
+              }
             }
             popup.options.anchor = best.anchor;
-            popup.setOffset(24);
+            popup.setOffset(best.offset);
             place();
             if (best.score > 0 && allowPan && !panned) {
               panned = true;

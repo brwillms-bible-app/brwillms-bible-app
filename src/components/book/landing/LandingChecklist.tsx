@@ -55,11 +55,11 @@ function ProgressMark({ progress }: { progress: GroupProgressView }) {
 }
 
 /**
- * On an ultra-wide screen the checklist is a dashboard of open tiles. These groups are light, so they open on their own
- * there. Maps stay closed until asked (opening a map counts it as opened), and Timeline stays a tap so it is only counted
+ * On an ultra-wide screen only Chapters starts open (UX review, Dec 12, 2026). The other groups start closed as header rows.
+ * Maps stay closed until asked (opening a map counts it as opened), and Timeline stays a tap so it is only counted
  * as viewed when the reader opens it.
  */
-const ULTRAWIDE_OPEN: ReadonlySet<GroupId> = new Set<GroupId>(["chapters", "scenes", "people", "quiz", "commandments"]);
+const ULTRAWIDE_OPEN: ReadonlySet<GroupId> = new Set<GroupId>(["chapters"]);
 
 function Group({
   id,

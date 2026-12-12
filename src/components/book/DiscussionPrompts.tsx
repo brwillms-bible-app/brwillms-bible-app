@@ -96,10 +96,16 @@ function DiscussionPromptsList({
       return;
     }
     const mq = window.matchMedia("(max-width: 860px)");
-    const sync = () => setOpen(!mq.matches && !startClosed);
+    // Ultra-wide book pages start with Go Deeper closed (UX review, Dec 12, 2026).
+    const wide = window.matchMedia("(min-width: 2200px)");
+    const sync = () => setOpen(!mq.matches && !startClosed && !wide.matches);
     sync();
     mq.addEventListener("change", sync);
-    return () => mq.removeEventListener("change", sync);
+    wide.addEventListener("change", sync);
+    return () => {
+      mq.removeEventListener("change", sync);
+      wide.removeEventListener("change", sync);
+    };
   }, [embedded, startClosed]);
 
   const sceneById = new Map(scenes.map((s) => [s.id, s]));

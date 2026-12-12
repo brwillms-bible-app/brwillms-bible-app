@@ -116,6 +116,8 @@ def persist():
     usage["stopped"] = stop_reason
     t = USAGE.with_suffix(".tmp"); t.write_text(json.dumps(usage, indent=1)); t.replace(USAGE)
 
+SESSION0 = (usage["chars_sent"], usage["cost_sum"])
+RATE_EST = 0.44
 log(f"start {book}: balance_start={usage['balance_start']} planned_chars={sum(len(g['text']) for c in chapters.values() for g in c)}")
 
 for ch in sorted(chapters):
@@ -127,7 +129,7 @@ for ch in sorted(chapters):
         key = f"{ch}:{i}"
         dest = OUT / "clips" / book / f"{ch:02d}" / f"{i:03d}-{g['speaker']}.mp3"
         c = usage["clips"].get(key)
-        if c and c["text"] == g["text"] and dest.exists() and dest.stat().st_size > 100: continue
+        if c and c["text"] == g["text"] and c.get("voiceId") == voice_for(g["speaker"]) and dest.exists() and dest.stat().st_size > 100: continue
         pending.append((key, i, g, dest))
     need = sum(len(g["text"]) for _, _, g, _ in pending)
     if pending and REBUILD:
@@ -155,6 +157,9 @@ for ch in sorted(chapters):
         with ThreadPoolExecutor(max_workers=CONC) as ex:
             for f in as_completed([ex.submit(one, j) for j in pending]): f.result()
         persist()
+        sess_chars = usage["chars_sent"] - SESSION0[0]; sess_cost = usage["cost_sum"] - SESSION0[1]
+        if sess_chars > 1000 and sess_cost > 1.25 * RATE_EST * sess_chars:
+            stop_reason = f"billed {sess_cost} credits for {sess_chars} chars this run, more than 25% over the {RATE_EST}/char estimate"
     if stop_reason: break
     if REBUILD and str(ch) not in usage["chapters"]: continue
     mp3s = [OUT / "clips" / book / f"{ch:02d}" / f"{i:03d}-{g['speaker']}.mp3" for i, g in enumerate(segs)]
@@ -171,9 +176,15 @@ have = {c["id"] for c in a["chapters"]}
 added = []
 for ch in sorted(chapters):
     rec = usage["chapters"].get(str(ch))
-    if not rec or f"{book}-{ch}" in have: continue
+    if not rec: continue
     segs = [{k: g[k] for k in ("chapter", "verses", "quoted", "text") if k in g} | {"speaker": g["speaker"]} for g in chapters[ch]]
-    a["chapters"].append({"id": f"{book}-{ch}", "passage": f"{TITLE} {ch}:1-{last_verse[ch]}", "kind": "tts-segments", "translation": "bsb", "segments": segs, "measuredTimings": {"sampleRate": SR, "frames": rec["frames"]}, "file": rec["file"]})
+    entry = {"id": f"{book}-{ch}", "passage": f"{TITLE} {ch}:1-{last_verse[ch]}", "kind": "tts-segments", "translation": "bsb", "segments": segs, "measuredTimings": {"sampleRate": SR, "frames": rec["frames"]}, "file": rec["file"]}
+    if f"{book}-{ch}" in have:
+        for k, e in enumerate(a["chapters"]):
+            if e["id"] == entry["id"] and e.get("measuredTimings", {}).get("frames") != rec["frames"]:
+                a["chapters"][k]["measuredTimings"] = entry["measuredTimings"]; added.append(f"{ch} (timings updated)")
+        continue
+    a["chapters"].append(entry)
     added.append(ch)
 ap.write_text(json.dumps(a, indent=2, ensure_ascii=False) + "\n")
 try: end_bal = None if REBUILD else balance()

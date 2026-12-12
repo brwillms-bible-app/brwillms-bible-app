@@ -19,7 +19,7 @@ GAP = 0.25
 FRAME = 1152
 TARGET_LUFS = -22.8
 TOL = 0.7
-DEADBAND = 1.5
+DEADBAND = 1.0   # each voice within ~1 dB of the narrator (Barry, Dec 12, 2026)
 PEAK_CEILING = -1.0
 MAX_BOOST = 18.0
 

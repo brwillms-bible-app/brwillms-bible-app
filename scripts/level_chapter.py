@@ -101,6 +101,11 @@ def stitch_levelled(mp3s, speakers, out, log=print):
         if cgain > 0: cgain = min(cgain, PEAK_CEILING - peak)
         encode(buf, tmp, cgain)
     final_lufs, final_peak = measure_file(tmp)
+    for _ in range(4):   # AAC encoding can overshoot the sample peak; trim gain until the encoded peak is under the ceiling
+        if final_peak <= PEAK_CEILING: break
+        cgain -= (final_peak - PEAK_CEILING) + 0.2
+        encode(buf, tmp, cgain)
+        final_lufs, final_peak = measure_file(tmp)
     tmp.replace(out)
     lines = []
     for i, (st, sp, g) in enumerate(zip(sts, speakers, gains)):

@@ -1,0 +1,945 @@
+{
+ "note": "Patch plan for the minimal base cast (settings only; nothing recorded). A recorded 1-10 clip is kept only if it was already recorded in the base-cast voice for its speaker.",
+ "rate_credits_per_char": 0.44,
+ "patch_1_10": {
+  "segments": 75,
+  "characters": 7347,
+  "credits_est": 3233,
+  "by_speaker": {
+   "pharaoh": {
+    "segments": 24,
+    "characters": 2510,
+    "from": [
+     "Adam"
+    ],
+    "to": "Will"
+   },
+   "midwives": {
+    "segments": 1,
+    "characters": 112,
+    "from": [
+     "Juliet"
+    ],
+    "to": "Bella"
+   },
+   "pharaohs_daughter": {
+    "segments": 4,
+    "characters": 136,
+    "from": [
+     "Molly"
+    ],
+    "to": "Bella"
+   },
+   "miriam": {
+    "segments": 1,
+    "characters": 71,
+    "from": [
+     "Matilda"
+    ],
+    "to": "Bella"
+   },
+   "moses": {
+    "segments": 28,
+    "characters": 2881,
+    "from": [
+     "Eric"
+    ],
+    "to": "Will"
+   },
+   "hebrew_man": {
+    "segments": 1,
+    "characters": 93,
+    "from": [
+     "Harry"
+    ],
+    "to": "Will"
+   },
+   "jethro": {
+    "segments": 4,
+    "characters": 134,
+    "from": [
+     "Brian"
+    ],
+    "to": "Will"
+   },
+   "jethros_daughters": {
+    "segments": 2,
+    "characters": 90,
+    "from": [
+     "Laura"
+    ],
+    "to": "Bella"
+   },
+   "zipporah": {
+    "segments": 2,
+    "characters": 63,
+    "from": [
+     "Fiona"
+    ],
+    "to": "Bella"
+   },
+   "moses_and_aaron": {
+    "segments": 4,
+    "characters": 897,
+    "from": [
+     "Eric"
+    ],
+    "to": "Will"
+   },
+   "taskmasters_and_foremen": {
+    "segments": 1,
+    "characters": 158,
+    "from": [
+     "Admiral Action"
+    ],
+    "to": "Will"
+   },
+   "taskmasters": {
+    "segments": 3,
+    "characters": 202,
+    "from": [
+     "Admiral Action"
+    ],
+    "to": "Will"
+   }
+  },
+  "segments_list": [
+   {
+    "chapter": 1,
+    "index": 1,
+    "verses": "9",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 5
+   },
+   {
+    "chapter": 1,
+    "index": 3,
+    "verses": "9-10",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 228
+   },
+   {
+    "chapter": 1,
+    "index": 5,
+    "verses": "16",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 147
+   },
+   {
+    "chapter": 1,
+    "index": 7,
+    "verses": "18",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 55
+   },
+   {
+    "chapter": 1,
+    "index": 9,
+    "verses": "19",
+    "speaker": "midwives",
+    "recordedVoice": "Juliet",
+    "recordedVoiceId": "tsbhFO2bJJJOVV5mYQis",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 112
+   },
+   {
+    "chapter": 1,
+    "index": 11,
+    "verses": "22",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 101
+   },
+   {
+    "chapter": 2,
+    "index": 1,
+    "verses": "6",
+    "speaker": "pharaohs_daughter",
+    "recordedVoice": "Molly",
+    "recordedVoiceId": "NIPHfiR4kB4aHfvaKvYb",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 35
+   },
+   {
+    "chapter": 2,
+    "index": 3,
+    "verses": "7",
+    "speaker": "miriam",
+    "recordedVoice": "Matilda",
+    "recordedVoiceId": "XrExE9yKIg1WjnnlVkGX",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 71
+   },
+   {
+    "chapter": 2,
+    "index": 4,
+    "verses": "8",
+    "speaker": "pharaohs_daughter",
+    "recordedVoice": "Molly",
+    "recordedVoiceId": "NIPHfiR4kB4aHfvaKvYb",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 9
+   },
+   {
+    "chapter": 2,
+    "index": 6,
+    "verses": "9",
+    "speaker": "pharaohs_daughter",
+    "recordedVoice": "Molly",
+    "recordedVoiceId": "NIPHfiR4kB4aHfvaKvYb",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 64
+   },
+   {
+    "chapter": 2,
+    "index": 8,
+    "verses": "10",
+    "speaker": "pharaohs_daughter",
+    "recordedVoice": "Molly",
+    "recordedVoiceId": "NIPHfiR4kB4aHfvaKvYb",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 28
+   },
+   {
+    "chapter": 2,
+    "index": 10,
+    "verses": "13",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 37
+   },
+   {
+    "chapter": 2,
+    "index": 12,
+    "verses": "14",
+    "speaker": "hebrew_man",
+    "recordedVoice": "Harry",
+    "recordedVoiceId": "SOYHLrjzK2X1ezoPC6cr",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 93
+   },
+   {
+    "chapter": 2,
+    "index": 14,
+    "verses": "14",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 47
+   },
+   {
+    "chapter": 2,
+    "index": 16,
+    "verses": "18",
+    "speaker": "jethro",
+    "recordedVoice": "Brian",
+    "recordedVoiceId": "nPczCjzI2devNBz1zQrb",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 37
+   },
+   {
+    "chapter": 2,
+    "index": 17,
+    "verses": "19",
+    "speaker": "jethros_daughters",
+    "recordedVoice": "Laura",
+    "recordedVoiceId": "FGY2WhTYpPnrIDTdsKH5",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 42
+   },
+   {
+    "chapter": 2,
+    "index": 19,
+    "verses": "19",
+    "speaker": "jethros_daughters",
+    "recordedVoice": "Laura",
+    "recordedVoiceId": "FGY2WhTYpPnrIDTdsKH5",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 48
+   },
+   {
+    "chapter": 2,
+    "index": 20,
+    "verses": "20",
+    "speaker": "jethro",
+    "recordedVoice": "Brian",
+    "recordedVoiceId": "nPczCjzI2devNBz1zQrb",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 15
+   },
+   {
+    "chapter": 2,
+    "index": 22,
+    "verses": "20",
+    "speaker": "jethro",
+    "recordedVoice": "Brian",
+    "recordedVoiceId": "nPczCjzI2devNBz1zQrb",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 70
+   },
+   {
+    "chapter": 2,
+    "index": 24,
+    "verses": "22",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 44
+   },
+   {
+    "chapter": 3,
+    "index": 1,
+    "verses": "3",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 76
+   },
+   {
+    "chapter": 3,
+    "index": 4,
+    "verses": "4",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 10
+   },
+   {
+    "chapter": 3,
+    "index": 14,
+    "verses": "11",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 76
+   },
+   {
+    "chapter": 3,
+    "index": 19,
+    "verses": "13",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 155
+   },
+   {
+    "chapter": 4,
+    "index": 1,
+    "verses": "1",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 107
+   },
+   {
+    "chapter": 4,
+    "index": 4,
+    "verses": "2",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 8
+   },
+   {
+    "chapter": 4,
+    "index": 17,
+    "verses": "10",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 13
+   },
+   {
+    "chapter": 4,
+    "index": 19,
+    "verses": "10",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 126
+   },
+   {
+    "chapter": 4,
+    "index": 23,
+    "verses": "13",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 32
+   },
+   {
+    "chapter": 4,
+    "index": 27,
+    "verses": "18",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 76
+   },
+   {
+    "chapter": 4,
+    "index": 28,
+    "verses": "18",
+    "speaker": "jethro",
+    "recordedVoice": "Brian",
+    "recordedVoiceId": "nPczCjzI2devNBz1zQrb",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 12
+   },
+   {
+    "chapter": 4,
+    "index": 34,
+    "verses": "25",
+    "speaker": "zipporah",
+    "recordedVoice": "Fiona",
+    "recordedVoiceId": "RXtWW6etvimS8QJ5nhVk",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 43
+   },
+   {
+    "chapter": 4,
+    "index": 36,
+    "verses": "26",
+    "speaker": "zipporah",
+    "recordedVoice": "Fiona",
+    "recordedVoiceId": "RXtWW6etvimS8QJ5nhVk",
+    "newVoice": "Bella",
+    "newVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+    "characters": 20
+   },
+   {
+    "chapter": 5,
+    "index": 1,
+    "verses": "1",
+    "speaker": "moses_and_aaron",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 122
+   },
+   {
+    "chapter": 5,
+    "index": 3,
+    "verses": "2",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 117
+   },
+   {
+    "chapter": 5,
+    "index": 4,
+    "verses": "3",
+    "speaker": "moses_and_aaron",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 39
+   },
+   {
+    "chapter": 5,
+    "index": 6,
+    "verses": "3",
+    "speaker": "moses_and_aaron",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 145
+   },
+   {
+    "chapter": 5,
+    "index": 8,
+    "verses": "4",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 89
+   },
+   {
+    "chapter": 5,
+    "index": 10,
+    "verses": "5",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 95
+   },
+   {
+    "chapter": 5,
+    "index": 12,
+    "verses": "7-9",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 365
+   },
+   {
+    "chapter": 5,
+    "index": 14,
+    "verses": "10-11",
+    "speaker": "taskmasters_and_foremen",
+    "recordedVoice": "Admiral Action",
+    "recordedVoiceId": "GLSWsaquVBsIPLPPRi2s",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 158
+   },
+   {
+    "chapter": 5,
+    "index": 16,
+    "verses": "13",
+    "speaker": "taskmasters",
+    "recordedVoice": "Admiral Action",
+    "recordedVoiceId": "GLSWsaquVBsIPLPPRi2s",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 69
+   },
+   {
+    "chapter": 5,
+    "index": 18,
+    "verses": "14",
+    "speaker": "taskmasters",
+    "recordedVoice": "Admiral Action",
+    "recordedVoiceId": "GLSWsaquVBsIPLPPRi2s",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 86
+   },
+   {
+    "chapter": 5,
+    "index": 21,
+    "verses": "17",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 17
+   },
+   {
+    "chapter": 5,
+    "index": 23,
+    "verses": "17-18",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 169
+   },
+   {
+    "chapter": 5,
+    "index": 25,
+    "verses": "19",
+    "speaker": "taskmasters",
+    "recordedVoice": "Admiral Action",
+    "recordedVoiceId": "GLSWsaquVBsIPLPPRi2s",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 47
+   },
+   {
+    "chapter": 5,
+    "index": 31,
+    "verses": "22-23",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 219
+   },
+   {
+    "chapter": 6,
+    "index": 7,
+    "verses": "12",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 109
+   },
+   {
+    "chapter": 6,
+    "index": 14,
+    "verses": "30",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 63
+   },
+   {
+    "chapter": 8,
+    "index": 5,
+    "verses": "8",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 131
+   },
+   {
+    "chapter": 8,
+    "index": 7,
+    "verses": "9",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 182
+   },
+   {
+    "chapter": 8,
+    "index": 8,
+    "verses": "10",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 9
+   },
+   {
+    "chapter": 8,
+    "index": 10,
+    "verses": "10",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 21
+   },
+   {
+    "chapter": 8,
+    "index": 12,
+    "verses": "10-11",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 182
+   },
+   {
+    "chapter": 8,
+    "index": 21,
+    "verses": "25",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 43
+   },
+   {
+    "chapter": 8,
+    "index": 23,
+    "verses": "26-27",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 318
+   },
+   {
+    "chapter": 8,
+    "index": 25,
+    "verses": "28",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 118
+   },
+   {
+    "chapter": 8,
+    "index": 26,
+    "verses": "29",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 23
+   },
+   {
+    "chapter": 8,
+    "index": 28,
+    "verses": "29",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 223
+   },
+   {
+    "chapter": 9,
+    "index": 12,
+    "verses": "27",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 24
+   },
+   {
+    "chapter": 9,
+    "index": 14,
+    "verses": "27-28",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 180
+   },
+   {
+    "chapter": 9,
+    "index": 16,
+    "verses": "29-30",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 260
+   },
+   {
+    "chapter": 10,
+    "index": 3,
+    "verses": "3-6",
+    "speaker": "moses_and_aaron",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 591
+   },
+   {
+    "chapter": 10,
+    "index": 7,
+    "verses": "8",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 30
+   },
+   {
+    "chapter": 10,
+    "index": 9,
+    "verses": "8",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 30
+   },
+   {
+    "chapter": 10,
+    "index": 10,
+    "verses": "9",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 34
+   },
+   {
+    "chapter": 10,
+    "index": 12,
+    "verses": "9",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 108
+   },
+   {
+    "chapter": 10,
+    "index": 14,
+    "verses": "10-11",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 189
+   },
+   {
+    "chapter": 10,
+    "index": 18,
+    "verses": "16-17",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 164
+   },
+   {
+    "chapter": 10,
+    "index": 23,
+    "verses": "24",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 105
+   },
+   {
+    "chapter": 10,
+    "index": 25,
+    "verses": "25-26",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 288
+   },
+   {
+    "chapter": 10,
+    "index": 27,
+    "verses": "28",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 15
+   },
+   {
+    "chapter": 10,
+    "index": 29,
+    "verses": "28",
+    "speaker": "pharaoh",
+    "recordedVoice": "Adam",
+    "recordedVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 84
+   },
+   {
+    "chapter": 10,
+    "index": 30,
+    "verses": "29",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 11
+   },
+   {
+    "chapter": 10,
+    "index": 32,
+    "verses": "29",
+    "speaker": "moses",
+    "recordedVoice": "Eric",
+    "recordedVoiceId": "cjVigY5qzO86Huf0OWal",
+    "newVoice": "Will",
+    "newVoiceId": "bIHbv24MWmeRgasZH58o",
+    "characters": 33
+   }
+  ]
+ },
+ "new_11_40": {
+  "segments": 294,
+  "characters": 115208,
+  "credits_est": 50692
+ },
+ "total": {
+  "segments": 369,
+  "characters": 122555,
+  "credits_est": 53924
+ },
+ "kept_1_10_segments": 165
+}

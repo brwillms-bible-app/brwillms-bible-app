@@ -269,8 +269,8 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "iP95p4xoKVk53GoZ742B",
-      "cast": "Chris - Charming, Down-to-Earth (american, middle-aged): Aaron, Exodus 32. New to the app. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Superseded by the minimal base cast (Barry, Dec 12, 2026): Aaron is recorded as generic_male (Will) through the Exodus map in scripts/record-exodus-audio.py. The earlier Dec 12 audit pick, Chris, was removed because tests/speech.test.ts lists that voice as a rejected earlier Jesus voice."
     },
     "exodus_pharaoh": {
       "voiceEnv": "ELEVENLABS_VOICE_EXODUS_PHARAOH",
@@ -367,6 +367,22 @@
       ],
       "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
       "cast": "Will - Relaxed Optimist (american, young): Exodus officials, foremen, magicians and craftsmen groups (Exodus 5, 8, 10, 36), same voice as the Luke disciples/officers group. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "generic_male": {
+      "voiceEnv": "ELEVENLABS_VOICE_GENERIC_MALE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will - Relaxed Optimist (american, young) — minimal base cast generic male, decided by Barry Dec 12, 2026. Used for every male speaking role other than the narrator, the LORD, Jesus and Satan (Exodus first)."
+    },
+    "generic_female": {
+      "voiceEnv": "ELEVENLABS_VOICE_GENERIC_FEMALE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "cast": "Bella - Professional, Bright, Warm (american, middle-aged) — minimal base cast generic female, decided by Barry Dec 12, 2026. Also Eve in Genesis (already recorded, unchanged)."
     }
   }
 }

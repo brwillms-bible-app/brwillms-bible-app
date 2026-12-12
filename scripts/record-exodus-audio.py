@@ -16,8 +16,16 @@ book = sys.argv[1]
 assert book == "exodus"
 THROUGH = int(sys.argv[2]) if len(sys.argv) > 2 else 999
 REBUILD = "--rebuild" in sys.argv   # restitch finished chapters from saved clips only (never calls TTS)
-# Speaker ids shared with other books: map to the Exodus role only for this recording (see cast audit).
-OVERRIDES = {"pharaoh": "exodus_pharaoh", "joseph": "governor_joseph", "the_people": "crowd", "heralds": "exodus_heralds"}
+# MINIMAL BASE CAST (Barry, Dec 12, 2026, 5:15 AM CT), Exodus only. Narrator = Roger, the LORD = Bill.
+# Every other male role -> generic_male (Will); every female role -> generic_female (Bella).
+# Other books' roles in voices.json are untouched. See docs/cast-audit-exodus-2026-12-12.md.
+EXODUS_FEMALE = {"midwives", "pharaohs_daughter", "miriam", "zipporah", "jethros_daughters"}
+EXODUS_KEEP = {"narrator": "narrator", "the_lord": "the_lord"}
+# Previous per-character cast (Dec 12 audit, superseded): kept for the record only, not used.
+SUPERSEDED_OVERRIDES = {"pharaoh": "exodus_pharaoh", "joseph": "governor_joseph", "the_people": "crowd", "heralds": "exodus_heralds"}
+def base_role(speaker):
+    if speaker in EXODUS_KEEP: return EXODUS_KEEP[speaker]
+    return "generic_female" if speaker in EXODUS_FEMALE else "generic_male"
 TITLE = book.capitalize()
 LOG = OUT / f"record-{book}.log"
 USAGE = OUT / f"usage-{book}.json"
@@ -37,7 +45,7 @@ def balance():
 
 voices = json.load(open(WT / "src/data/voices.json"))
 def voice_for(speaker):
-    speaker = OVERRIDES.get(speaker, speaker)
+    speaker = base_role(speaker)
     role = voices["roles"].get(speaker) or voices["roles"][voices["aliases"].get(speaker, "narrator")]
     vid = role["defaultVoiceId"]
     assert vid, speaker

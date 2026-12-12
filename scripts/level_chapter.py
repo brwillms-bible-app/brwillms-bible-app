@@ -81,15 +81,23 @@ def measure_file(path):
     i = re.findall(r"I:\s+(-?[\d.]+) LUFS", o); tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", o)
     return float(i[-1]), float(tp[-1])
 
-def stitch_levelled(mp3s, speakers, out, log=print):
+SPEAKER_CHANGE_GAP = 0.6   # pause where the speaker changes between two non-narrator characters (Barry, Dec 12, 2026)
+
+def stitch_levelled(mp3s, speakers, out, log=print, speaker_change_gap=SPEAKER_CHANGE_GAP):
     """Always applies per-voice levelling, then chapter levelling. Returns (frames, seconds, report)."""
     assert len(mp3s) == len(speakers)
     sts, ref, spk_gain, gains = plan_voice_gains(mp3s, speakers)
-    gap = b"\x00\x00" * int(GAP * SR); buf = bytearray(); bounds = []
+    gap = b"\x00\x00" * int(GAP * SR); long_gap = b"\x00\x00" * int(speaker_change_gap * SR)
+    long_gaps = []   # indexes i where the pause after clip i is the longer speaker-change pause
+    buf = bytearray(); bounds = []
     for i, p in enumerate(mp3s):
         s = len(buf) // 2
         buf += apply_gain(pcm(p), gains[i])
-        if i < len(mp3s) - 1: buf += gap
+        if i < len(mp3s) - 1:
+            a_, b_ = speakers[i], speakers[i + 1]
+            longer = a_ != b_ and a_ != "narrator" and b_ != "narrator"
+            buf += long_gap if longer else gap
+            if longer: long_gaps.append(i)
         bounds.append((s, len(buf) // 2))
     frames = [round(e / FRAME) - round(s / FRAME) for s, e in bounds]
     out = Path(out); out.parent.mkdir(parents=True, exist_ok=True)
@@ -111,6 +119,6 @@ def stitch_levelled(mp3s, speakers, out, log=print):
     for i, (st, sp, g) in enumerate(zip(sts, speakers, gains)):
         before = level_of(st)
         lines.append({"index": i, "speaker": sp, "level_before": None if before is None else round(before, 1), "metric": "lufs" if st["lufs"] is not None else "mean", "gain_db": g, "level_after": None if before is None else round(before + g, 1)})
-    report = {"narrator_ref": round(ref, 1), "speaker_gains": {k: round(v, 2) for k, v in spk_gain.items()}, "chapter_lufs_before_chapter_gain": lufs, "chapter_gain_db": round(cgain, 2), "final_lufs": final_lufs, "final_peak": final_peak, "clips": lines, "per_voice_levelling": "applied (mandatory)"}
+    report = {"narrator_ref": round(ref, 1), "speaker_gains": {k: round(v, 2) for k, v in spk_gain.items()}, "chapter_lufs_before_chapter_gain": lufs, "chapter_gain_db": round(cgain, 2), "final_lufs": final_lufs, "final_peak": final_peak, "clips": lines, "per_voice_levelling": "applied (mandatory)", "speaker_change_gap_s": speaker_change_gap, "speaker_change_pauses_after_clip": long_gaps}
     log(f"  per-voice levelling: narrator ref {ref:.1f}; " + ", ".join(f"{k} {v:+.1f} dB" for k, v in spk_gain.items() if abs(v) > 0.01) + f"; chapter {lufs:.1f} -> {final_lufs:.1f} LUFS (chapter gain {cgain:+.2f} dB, peak {final_peak:.1f})")
     return frames, len(buf) / 2 / SR, report

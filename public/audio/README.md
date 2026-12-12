@@ -82,3 +82,7 @@ Genesis 12 TTS is synthesized one segment at a time (under the Free-plan concurr
 ## Mandatory levelling step (Barry, Dec 12, 2026)
 
 Every chapter of audio in every book must go through **per-voice level normalization** before the chapter counts as done, whether or not anything is flagged. Quiet or loud voices are evened out against the narrator, using gain only on the same takes (no re-recording, no credits). After that, the chapter is levelled as a whole to -22.8 LUFS, with peaks at or under -1 dBFS. The step is built into `scripts/level_chapter.py` (`stitch_levelled`) and is always on in `scripts/record-exodus-audio.py`; it cannot be skipped. Per-chapter reports of every adjusted clip are written to the recording folder (`voice-levelling/<book>-<ch>.json`). Finished chapters can be rebuilt from the saved clips for free with `scripts/record-exodus-audio.py exodus <through> --rebuild`.
+
+## Speaker-change pause (Barry, Dec 12, 2026)
+
+When the speaker changes between two non-narrator characters, `stitch_levelled` in `scripts/level_chapter.py` inserts about 0.6 s of silence instead of the usual 0.25 s. The length is the `speaker_change_gap` parameter (default `SPEAKER_CHANGE_GAP = 0.6`). Chapters already built keep their old 0.25 s gaps until they are rebuilt.

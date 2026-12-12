@@ -3,7 +3,14 @@
   "aliases": {
     "_note": "Speaker ids used in scripts, audio data, cast and cards that mean an existing role here. Resolution applies the alias first, so the speaker gets that role's voice instead of silently falling back to the narrator (Roger). Only add an entry when the speaker really is that role.",
     "john_baptist": "john_the_baptist",
-    "abraham": "abram"
+    "abraham": "abram",
+    "peter_and_john": "peter",
+    "spies": "pharisee",
+    "ten_lepers": "crowd",
+    "owners": "crowd",
+    "a_guest": "crowd",
+    "apostles": "generic_male",
+    "the_eleven": "generic_male"
   },
   "roles": {
     "narrator": {
@@ -245,6 +252,62 @@
       ],
       "defaultVoiceId": "7lJ2JuXZKHyck5zlS7XQ",
       "cast": "Romulus — Man at Peniel: the man who wrestles Jacob in Genesis 32, approved by Barry 2026-12-11."
+    },
+    "generic_male": {
+      "voiceEnv": "ELEVENLABS_VOICE_GENERIC_MALE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will - Relaxed Optimist: the generic male voice. In Luke 13-24 the group voice for Jesus' followers (apostles, the eleven; disciples and two_disciples by chapter), approved by Barry 2026-12-11 (Luke 13-24 casting table). Generic female is Bella (the eve role)."
+    },
+    "blind_man": {
+      "voiceEnv": "ELEVENLABS_VOICE_BLIND_MAN",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "cast": "Liam - Energetic: the blind beggar at Jericho (Luke 18:35-43), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+    },
+    "cleopas": {
+      "voiceEnv": "ELEVENLABS_VOICE_CLEOPAS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "nPczCjzI2devNBz1zQrb",
+      "cast": "Brian - Deep, Resonant and Comforting: Cleopas on the road to Emmaus (Luke 24:18), approved by Barry 2026-12-11 (Luke 13-24 casting table). Not Brian S. (Peter)."
+    },
+    "synagogue_leader": {
+      "voiceEnv": "ELEVENLABS_VOICE_SYNAGOGUE_LEADER",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "pNInz6obpgDQGcFmaJgB",
+      "cast": "Adam - Dominant, Firm: the indignant synagogue leader (Luke 13:14), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+    },
+    "rich_ruler": {
+      "voiceEnv": "ELEVENLABS_VOICE_RICH_RULER",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "IKne3meq5aSn9XLyUdCD",
+      "cast": "Charlie - Deep, Confident: the rich ruler (Luke 18:18-21). Australian accent, not British. approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+    },
+    "criminal": {
+      "voiceEnv": "ELEVENLABS_VOICE_CRIMINAL",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "SOYHLrjzK2X1ezoPC6cr",
+      "cast": "Harry - Fierce Warrior: the criminal who mocks Jesus on the cross (Luke 23:39), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+    },
+    "the_thief": {
+      "voiceEnv": "ELEVENLABS_VOICE_THE_THIEF",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "GLSWsaquVBsIPLPPRi2s",
+      "cast": "Admiral Action - Military Man: the repentant criminal (Luke 23:40-42), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
     }
   }
 }

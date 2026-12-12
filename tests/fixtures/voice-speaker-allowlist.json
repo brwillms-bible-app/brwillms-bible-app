@@ -8,13 +8,11 @@
       "speakers": [
         "accused_woman",
         "andrew",
-        "angels",
         "beloved_disciple",
         "brothers",
         "caiaphas",
         "chief_priests",
         "chief_priests_and_pharisees",
-        "disciples",
         "greeks",
         "healed_blind_man",
         "healed_man",
@@ -39,14 +37,12 @@
         "samaritan_woman",
         "samaritans",
         "scribes_and_pharisees",
-        "servant_girl",
         "servants",
         "sisters",
         "soldiers",
         "the_jews",
         "the_people",
-        "thomas",
-        "two_disciples"
+        "thomas"
       ]
     },
     {
@@ -124,7 +120,6 @@
         "men_of_the_place",
         "potiphars_wife",
         "reuben",
-        "someone",
         "tamar"
       ]
     },
@@ -176,14 +171,8 @@
       "reason": "Luke: No dedicated voice is cast for these speakers yet, so they fall back to the narrator (Roger). Barry has not reviewed this list; it is explicit so a new or renamed speaker cannot slip in unnoticed.",
       "speakers": [
         "a_disciple",
-        "a_guest",
         "a_woman",
         "angel",
-        "another_man",
-        "apostles",
-        "blind_man",
-        "cleopas",
-        "criminal",
         "demon",
         "demon_possessed_man",
         "demons",
@@ -195,19 +184,11 @@
         "john",
         "leper",
         "man_in_the_crowd",
-        "owners",
-        "peter_and_john",
-        "rich_ruler",
         "simeon",
         "some",
-        "spies",
         "still_another",
-        "synagogue_leader",
         "tax_collectors",
-        "ten_lepers",
-        "the_eleven",
         "the_seventy_two",
-        "the_thief",
         "zechariah"
       ]
     },
@@ -222,6 +203,19 @@
         "speaker",
         "the_donkey"
       ]
+    },
+    {
+      "id": "shared-ids-voiced-by-book",
+      "status": "context-dependent",
+      "reason": "Speaker ids shared by several books or chapter ranges that were recorded in different voices, so they cannot be a single role or alias. John (all) and Luke 1-12 / Genesis: narrator (Roger). Luke 13-24 (approved 2026-12-11): disciples, two_disciples = Will (generic_male); angels = Jason (the_visitors voice); servant_girl = Jessica; someone, another_man = Jeremy (crowd). The recorder maps these per chapter (/workspace/luke-audio/record-luke.py LATER_ROLE). See docs/luke-13-24-cast-audit.md.",
+      "speakers": [
+        "disciples",
+        "two_disciples",
+        "angels",
+        "servant_girl",
+        "someone",
+        "another_man"
+      ]
     }
   ],
   "distinctFrom": {
@@ -231,7 +225,6 @@
     "judas": "judah: Judas Iscariot in John 12, unrelated to Judah the son of Jacob",
     "man_in_the_crowd": "crowd: a single individual from the crowd in Luke, recorded as narrator-covered like other minor speakers; not the John crowd group",
     "mary_of_bethany": "mary: Mary of Bethany (John 11), not Mary the mother of Jesus",
-    "peter_and_john": "peter: a joint line by Peter and John in Luke, not Peter alone",
     "pharaoh_and_officials": "pharaoh: a group line (Exodus), narrator-covered like other groups",
     "pharisees": "pharisee: the plural group speaker in John, recorded in Roger like the other John group speakers (19 clips). Open question for Barry: should the group use the Pharisee voice (Odom)?",
     "martha_and_mary": "mary / martha: cast and card id only, never a script speaker",
@@ -245,7 +238,6 @@
     "healed_blind_man": "the_man: the man born blind whom Jesus healed (John 9), not the man who wrestles Jacob at Peniel (Genesis 32)",
     "demon_possessed_man": "the_man: a man possessed by demons in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
     "another_man": "the_man: a minor speaker in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
-    "blind_man": "the_man: the blind man in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
     "the-old-man-of-gibeah": "the_man: the old man of Gibeah (Judges 19), a cast id; not the man who wrestles Jacob at Peniel (Genesis 32)"
   }
 }

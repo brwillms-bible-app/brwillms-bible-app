@@ -14,6 +14,7 @@ import { authorshipFor } from "@/lib/bookAuthorship";
 import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 import { findChapterAudio } from "@/lib/speech/audioMap";
 import { getTriviaSet } from "@/lib/trivia";
+import { hasTenCommandments } from "@/lib/tenCommandments";
 import { ReadContinueButton } from "./ReadContinueButton";
 import { LandingDoors } from "./LandingDoors";
 import { LandingChecklist } from "./LandingChecklist";
@@ -180,6 +181,7 @@ export function BookLanding({
           </>
         }
         quiz={quiz}
+        commandments={hasTenCommandments(book.slug)}
       />
 
       <details className="landing-about" data-testid="landing-about">

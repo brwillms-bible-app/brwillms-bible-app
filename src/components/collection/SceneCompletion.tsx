@@ -14,6 +14,7 @@ import { deferUntilNarrationIdle } from "@/lib/speech/narrationActivity";
 import { useCollectionProgress } from "./useCollectionProgress";
 import { UnlockReveal } from "./UnlockReveal";
 import { SavedReflection } from "./SavedReflection";
+import { CommandmentsSceneNote } from "@/components/commandments/CommandmentsSceneNote";
 
 function SceneCompletionInner({
   sceneId,
@@ -108,6 +109,7 @@ function SceneCompletionInner({
           )}
         </>
       )}
+      <CommandmentsSceneNote sceneId={sceneId} />
       {canReflect && (already || (isShareDemo(demo) && saved)) && (
         <SavedReflection
           sceneId={sceneId}

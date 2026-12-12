@@ -21,6 +21,7 @@ export function navSectionForPath(pathname: string | null | undefined): MainNavI
   if (clean === "/timeline") return "scenes";
   if (clean === "/book" || clean.startsWith("/book/")) return "journey";
   if (clean === "/read" || clean.startsWith("/read/")) return "journey";
+  if (clean === "/ten-commandments") return "collection";
   if (clean === "/collection" || clean.startsWith("/collection/")) return "collection";
   return null;
 }

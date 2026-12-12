@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import {
   cardFrontVisual,
   cardState,
@@ -33,6 +33,7 @@ import {
   type AlbumTypeFilter,
 } from "@/lib/albumShelves";
 import { UnlockReveal } from "./UnlockReveal";
+import { CommandmentsShelf, COMMANDMENTS_SHELF_SLUG } from "@/components/commandments/CommandmentsShelf";
 import { ImageLightbox } from "@/components/ImageLightbox";
 import { cardsForUnlockRevealDemo } from "@/lib/unlockReveal";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
@@ -351,19 +352,27 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
       ) : null}
 
       {visibleBookGroups.map((group) => (
-        <Shelf
-          key={group.slug}
-          title={group.label}
-          headingId={`collection-book-${group.slug}`}
-          cards={group.cards}
-          completedSceneIds={completedSceneIds}
-          scenes={scenes}
-          open={isShelfOpen(shelfState, group.slug, defaultShelf)}
-          onToggle={() => setShelfState((prev) => toggleShelf(prev, group.slug, defaultShelf))}
-          onOpen={setSelected}
-          onComingSoon={() => setComingSoon(true)}
-          resetNonce={faceResetNonce}
-        />
+        <Fragment key={group.slug}>
+          <Shelf
+            title={group.label}
+            headingId={`collection-book-${group.slug}`}
+            cards={group.cards}
+            completedSceneIds={completedSceneIds}
+            scenes={scenes}
+            open={isShelfOpen(shelfState, group.slug, defaultShelf)}
+            onToggle={() => setShelfState((prev) => toggleShelf(prev, group.slug, defaultShelf))}
+            onOpen={setSelected}
+            onComingSoon={() => setComingSoon(true)}
+            resetNonce={faceResetNonce}
+          />
+          {/* The Ten Commandments set sits right after Exodus, the book it opens in. */}
+          {group.slug === "exodus" && typeFilter === "all" ? (
+            <CommandmentsShelf
+              open={isShelfOpen(shelfState, COMMANDMENTS_SHELF_SLUG, defaultShelf)}
+              onToggle={() => setShelfState((prev) => toggleShelf(prev, COMMANDMENTS_SHELF_SLUG, defaultShelf))}
+            />
+          ) : null}
+        </Fragment>
       ))}
 
       {showDevTools && (

@@ -221,6 +221,14 @@
       ],
       "defaultVoiceId": "nNXPmxHfg9PtGzFxr9Zd",
       "cast": "Valf — Young & Energetic (Luke 2:49 only; never Bradley)"
+    },
+    "zacchaeus": {
+      "voiceEnv": "ELEVENLABS_VOICE_ZACCHAEUS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "I1ejplf72DWHJzwAiw4n",
+      "cast": "Tyler — Upbeat and Helpful: Zacchaeus (Luke 19:8), a lighter, quicker voice approved by Barry 2026-12-11 to replace Romulus, which is reserved for the Man at Peniel"
     }
   }
 }

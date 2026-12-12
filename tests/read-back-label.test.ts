@@ -53,10 +53,10 @@ describe("/read back label follows where the reader came from", () => {
     expect(markup("home")).toContain("Home");
   });
 
-  it("timeline: from=timeline shows Bible timeline and goes to /timeline", () => {
+  it("timeline: from=timeline shows Timeline and goes to /timeline", () => {
     expect(readBackTarget("timeline", psalm)).toEqual({
       href: "/timeline",
-      label: "Bible timeline",
+      label: "Timeline",
       origin: "timeline",
     });
     expect(markup("timeline")).toContain('href="/timeline"');

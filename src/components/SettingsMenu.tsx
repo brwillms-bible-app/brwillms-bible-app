@@ -314,7 +314,14 @@ export function SettingsMenu() {
           </div>
 
           <div className="settings-reset-group">
-            <p className="settings-reset-label">Your progress</p>
+            <p className="settings-reset-label">Progress</p>
+            <Link href="/progress" className="hub-btn secondary settings-reset" data-testid="settings-progress" onClick={() => setOpen(false)}>
+              Progress
+            </Link>
+          </div>
+
+          <div className="settings-reset-group">
+            <p className="settings-reset-label">Reset</p>
             <button
               type="button"
               className="hub-btn secondary settings-reset"

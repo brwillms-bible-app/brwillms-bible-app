@@ -70,7 +70,7 @@ export function TimelineStrip({
       <div className="discuss-head">
         <h2 id="hub-timeline-heading">The story in order</h2>
         <Link href="/timeline" className="hub-link" data-testid="whole-bible-timeline-link">
-          Whole Bible timeline
+          Timeline
         </Link>
       </div>
       {!compact && (

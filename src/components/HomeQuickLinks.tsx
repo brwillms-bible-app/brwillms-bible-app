@@ -13,7 +13,7 @@ export function HomeQuickLinks() {
       <ul>
         <li>
           <Link href="/timeline" data-testid="home-timeline-link">
-            Bible timeline
+            Timeline
           </Link>
         </li>
         <li>

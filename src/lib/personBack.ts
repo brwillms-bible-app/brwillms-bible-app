@@ -6,7 +6,7 @@
  *   from=album          My Album (/collection)
  *   from=scene:<id>     a scene page (/scene/<id>)
  *   from=people         the book's People section (/book/<book>#people)
- *   from=timeline       Bible timeline (/timeline)
+ *   from=timeline       Timeline (/timeline)
  *   from=home           Home (/)
  * With no (or an unknown) origin, or a scene id that doesn't exist, Back goes to the book's People section.
  *
@@ -69,7 +69,7 @@ export function personBackTarget(
     case "home":
       return { href: "/", label: "Home", origin: "home" };
     case "timeline":
-      return { href: "/timeline", label: "Bible timeline", origin: "timeline" };
+      return { href: "/timeline", label: "Timeline", origin: "timeline" };
     case "people":
     case "book":
       return people;

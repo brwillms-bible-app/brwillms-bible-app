@@ -69,7 +69,7 @@ describe("links to /quizzes", () => {
     expect(home).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
     expect(home).toMatch(/<a[^>]*href="\/progress"[^>]*>\s*Progress\s*<\/a>/);
     const labels = [...home.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
-    expect(labels).toEqual(["Bible timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"]);
+    expect(labels).toEqual(["Timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"]);
     expect(src("src/components/HomeQuickLinks.tsx")).not.toMatch(/useState|useEffect|hasAnyProgress|localStorage/);
   });
 });

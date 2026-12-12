@@ -18,7 +18,7 @@ export function BibleProgressCard() {
     <section className="bp-card" aria-labelledby="bp-card-title" data-testid="bible-progress-card">
       <div className="bp-card-head">
         <h2 id="bp-card-title" className="bp-card-title">
-          Your Bible
+          Progress
         </h2>
         <p className="bp-card-figure" data-testid="bible-progress-card-figure">
           <strong>{chaptersLabel(overall.read, overall.total)}</strong> chapters · {percentLabel(overall.read, overall.total)}
@@ -29,7 +29,7 @@ export function BibleProgressCard() {
         {overall.openBooks} of {TOTAL_BOOKS} books are open to read today.
       </p>
       <Link href="/progress" className="bp-link" data-testid="bible-progress-link">
-        See every book
+        Progress
       </Link>
     </section>
   );

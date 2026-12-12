@@ -110,5 +110,5 @@ export function recentSwitcherBooks(
 }
 
 export function bookSwitcherLabel(currentName: string | null | undefined): string {
-  return currentName ? `Choose a book, currently ${currentName}` : "Choose a book";
+  return currentName ? `Books, currently ${currentName}` : "Books";
 }

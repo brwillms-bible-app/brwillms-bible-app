@@ -307,7 +307,7 @@ export function BookPicker({
         <div className="book-picker-handle" aria-hidden="true" />
         <div className="book-picker-head">
           <h2 id="book-picker-title" className="book-picker-title">
-            Choose a book
+            Books
             {currentName ? <span className="book-picker-here"> · now in {currentName}</span> : null}
           </h2>
           <button

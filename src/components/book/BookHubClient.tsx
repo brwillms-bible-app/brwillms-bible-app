@@ -78,7 +78,7 @@ export function BookHubClient({
       {book.slug === "luke" ? <ChapterIndex bookSlug={book.slug} bookName={book.name} lastChapter={24} listenThrough={12} /> : null}
       <p className="hub-bible-timeline-link">
         <Link href="/timeline" className="hub-link" data-testid="whole-bible-timeline-link">
-          Whole Bible timeline
+          Timeline
         </Link>
       </p>
       <SceneGrid scenes={scenes} highlightedIds={highlighted} compact={compact} bookSlug={book.slug} label={label} />

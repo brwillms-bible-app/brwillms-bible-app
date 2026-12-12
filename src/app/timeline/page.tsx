@@ -8,7 +8,7 @@ const first = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v
 
 export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
   const book = bookTimeline(first((await searchParams).book));
-  return { title: book ? book.heading : "Bible timeline" };
+  return { title: book ? book.heading : "Timeline" };
 }
 
 /**

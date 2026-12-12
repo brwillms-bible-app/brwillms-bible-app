@@ -155,7 +155,7 @@ describe("home dashboard wiring", () => {
     expect(settings).toContain('label="Night mode"');
     // The quiet link row replaces the Go to panel.
     const links = src("src/components/HomeQuickLinks.tsx");
-    for (const label of ["Bible timeline", "Browse scenes", "Reading plans", "My Album"]) expect(links).toContain(label);
+    for (const label of ["Timeline", "Browse scenes", "Reading plans", "My Album"]) expect(links).toContain(label);
     expect(links).toContain('href="/timeline"');
     expect(links).toContain('href="/plans"');
     expect(links).toContain('href="/collection"');

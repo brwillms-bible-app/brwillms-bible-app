@@ -175,7 +175,7 @@ export function BookLanding({
             ) : null}
             <p className="landing-timeline-link">
               <Link href="/timeline" className="hub-link" data-testid="whole-bible-timeline-link">
-                Whole Bible timeline
+                Timeline
               </Link>
             </p>
           </>

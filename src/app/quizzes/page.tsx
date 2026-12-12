@@ -57,7 +57,7 @@ export default function QuizzesPage() {
       {count > 0 ? <p className="muted quiz-hub-more">More books’ quizzes are on the way.</p> : null}
       <nav className="quiz-hub-foot" aria-label="More places to go">
         <Link href="/" data-testid="quiz-hub-home">Home</Link>
-        <Link href="/timeline" data-testid="quiz-hub-timeline">Bible timeline</Link>
+        <Link href="/timeline" data-testid="quiz-hub-timeline">Timeline</Link>
       </nav>
     </div>
   );

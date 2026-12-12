@@ -20,10 +20,10 @@ describe("finding 19 part 1: person page Back follows where the reader came from
     expect(personBackTarget("people", { slug: "genesis", name: "Genesis" }).href).toBe(peopleBackHref("genesis"));
   });
 
-  it("goes back to My Album, Home and the Bible timeline", () => {
+  it("goes back to My Album, Home and the Timeline", () => {
     expect(personBackTarget("album", luke)).toEqual({ href: "/collection", label: "My Album", origin: "album" });
     expect(personBackTarget("home", luke)).toEqual({ href: "/", label: "Home", origin: "home" });
-    expect(personBackTarget("timeline", luke)).toEqual({ href: "/timeline", label: "Bible timeline", origin: "timeline" });
+    expect(personBackTarget("timeline", luke)).toEqual({ href: "/timeline", label: "Timeline", origin: "timeline" });
     expect(personBackTarget(["album"], luke).origin).toBe("album");
   });
 

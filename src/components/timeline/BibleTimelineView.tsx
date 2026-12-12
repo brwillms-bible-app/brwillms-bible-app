@@ -39,7 +39,7 @@ export function BibleTimelineView({
       {embedded ? (
         <>
           <h2 className="album-explore-heading" id="album-timeline-heading">
-            The whole Bible, in order
+            Timeline
           </h2>
           <p className="muted">
             From creation to the early church. Eras are in story order; dates are approximate and left out on purpose.
@@ -52,7 +52,7 @@ export function BibleTimelineView({
           ) : (
             <BackButton href="/" label="Home" />
           )}
-          <SectionHeader title="The whole Bible, in order">
+          <SectionHeader title="Timeline">
             <p className="muted">
               From creation to the early church. Eras are in story order; dates are approximate and left out on purpose.
             </p>

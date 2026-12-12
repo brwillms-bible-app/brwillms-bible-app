@@ -87,7 +87,7 @@ describe("book switcher: the picker", () => {
     expect(html).toContain('role="dialog"');
     expect(html).toContain('aria-modal="true"');
     expect(html).toContain('aria-labelledby="book-picker-title"');
-    expect(html).toContain("Choose a book");
+    expect(html).toContain("Books");
     expect(html).toContain('aria-label="Close book list"');
     expect(html).toContain('role="tablist"');
     expect(html).toContain(">Old Testament<");
@@ -147,7 +147,7 @@ describe("book switcher: the picker", () => {
     expect(switcherHref({ slug: "ruth", built: true })).toBe("/book/ruth");
     expect(switcherHref({ slug: "numbers", built: false })).toBeNull();
     const trigger = renderToStaticMarkup(createElement(BookSwitcherTrigger, { bookName: "Joshua", children: "Walking through the book of Joshua" }));
-    expect(trigger).toContain('aria-label="Choose a book, currently Joshua"'); // tap 1
+    expect(trigger).toContain('aria-label="Books, currently Joshua"'); // tap 1
     expect(trigger).toContain('aria-haspopup="dialog"');
     expect(trigger).toContain('aria-expanded="false"');
     expect(anchors(render())).toContain("/book/genesis"); // tap 2
@@ -156,7 +156,7 @@ describe("book switcher: the picker", () => {
     expect(source).toContain("recordRecentBook(slug)");
     expect(source).toContain("recordRecentBook(currentSlug)");
     expect(source).toContain("[pathname]");
-    expect(bookSwitcherLabel(null)).toBe("Choose a book");
+    expect(bookSwitcherLabel(null)).toBe("Books");
     expect(slugForBookName(groups, "Joshua")).toBe("joshua");
     expect(slugForBookName(groups, "Psalms")).toBe("psalms");
     expect(slugForBookName(groups, "Nothing")).toBeNull();

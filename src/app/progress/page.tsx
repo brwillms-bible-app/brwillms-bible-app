@@ -5,7 +5,7 @@ import { BibleProgressView } from "@/components/progress/BibleProgressView";
 import { buildProgressStructure } from "@/lib/bibleProgressStructure";
 
 export const metadata: Metadata = {
-  title: "Bible reading progress",
+  title: "Progress",
   description: "How far you have read across all 66 books, kept on this device.",
 };
 
@@ -14,7 +14,7 @@ export default function ProgressPage() {
   return (
     <div className="bible-progress-page" data-testid="bible-progress-page">
       <BackButton href="/" label="Home" />
-      <SectionHeader title="Your reading across the Bible" subtitle="All 66 books, overall and by section" />
+      <SectionHeader title="Progress" subtitle="All 66 books, overall and by section" />
       <BibleProgressView structure={buildProgressStructure()} />
     </div>
   );

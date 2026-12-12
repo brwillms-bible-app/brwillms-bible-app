@@ -85,7 +85,7 @@ export function HomeDashboard({
         <div className="dash-panels">
           <section className="dash-panel dash-panel-progress" aria-labelledby="dash-progress-title" data-testid="dash-progress">
             <h2 id="dash-progress-title" className="dash-panel-title">
-              Your progress
+              Progress
             </h2>
             <ul className="dash-stats" data-testid="dash-stats">
               {stats.planActive ? (

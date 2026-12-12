@@ -6,7 +6,7 @@ import { displayBookName, getReadingPlan } from "@/lib/readingPlans/catalog";
  *   from=plan:<planId>  a reading plan page (/plans/<planId>)
  *   from=album          My Album (/collection)
  *   from=home           Home (/)
- *   from=timeline       Bible timeline (/timeline)
+ *   from=timeline       Timeline (/timeline)
  * With no (or an unknown) origin the reader goes back to the book's page, or to Home for a book that
  * has no book page (only the books with scenes have one).
  *
@@ -82,7 +82,7 @@ export function readBackTarget(
     case "home":
       return { href: "/", label: "Home", origin: "home" };
     case "timeline":
-      return { href: "/timeline", label: "Bible timeline", origin: "timeline" };
+      return { href: "/timeline", label: "Timeline", origin: "timeline" };
     default:
       return bookTarget;
   }

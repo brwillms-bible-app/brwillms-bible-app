@@ -96,7 +96,7 @@ describe("Emmaus branding", () => {
     const layout = srcText("src/app/layout.tsx");
     const css = srcText("src/app/globals.css");
     expect(layout).toContain("Scripture source: {provider.name}. {provider.attribution}");
-    expect(layout).toContain("Free forever: no ads, no subscriptions, no paywalls, no donation requests.");
+    expect(layout).toContain("Free for personal use, with no ads.");
     expect(layout).toContain("© Emmaus · ");
     expect(layout).toMatch(/<Link href="\/copyright">Copyright &amp; Terms<\/Link>/);
     expect(layout).not.toMatch(/provider\.attribution\.(slice|substring|substr)\(/);

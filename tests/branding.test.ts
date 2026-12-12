@@ -97,7 +97,7 @@ describe("Emmaus branding", () => {
     const css = srcText("src/app/globals.css");
     expect(layout).toContain("Scripture source: {provider.name}. {provider.attribution}");
     expect(layout).toContain("Free for personal use, with no ads.");
-    expect(layout).toContain("© Emmaus · ");
+    expect(layout).toContain("© 2026 Barry Williams · ");
     expect(layout).toMatch(/<Link href="\/copyright">Copyright &amp; Terms<\/Link>/);
     expect(layout).not.toMatch(/provider\.attribution\.(slice|substring|substr)\(/);
     expect(css).toMatch(/\.topbar\s*\{[^}]*flex-wrap:\s*wrap/);

@@ -9,6 +9,7 @@ import { MAX_LABELED_MAP_POINTS } from "@/lib/mapPoints";
 import { basemapDuplicateNames, mergeRegionsIntoPlaces } from "@/lib/mapPlaceStandard";
 import { areaCenter, areasToGeoJson, type MapArea } from "@/lib/mapAreas";
 import { popupShiftToFit } from "@/lib/mapPopupFrame";
+import { mapClickIsTap, startMapTapGesture, trackMapTapGesture, type MapTapGesture } from "@/lib/mapPinTap";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
 export const MAP_STYLE_URL = process.env.NEXT_PUBLIC_MAP_STYLE_URL || "https://tiles.openfreemap.org/styles/liberty";
@@ -336,6 +337,31 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
         // Pins stay above labels, but never above the popup (MAP_PIN_Z_MAX < MAP_POPUP_Z_INDEX).
         // MapLibre only toggles the popup when the click target is the pin or region element.
         let pinZ = 2;
+        // Pin info opens only from a real tap: remember each press so a swipe or scroll that starts on
+        // a pin or its name pill is not treated as a tap. See src/lib/mapPinTap.ts.
+        const gestures = new WeakMap<HTMLElement, MapTapGesture>();
+        let programmaticPinClick = false;
+        const watchTap = (node: HTMLElement) => {
+          node.addEventListener("pointerdown", (event) => {
+            gestures.set(node, startMapTapGesture(event.clientX, event.clientY, window.scrollX, window.scrollY));
+          });
+          node.addEventListener("pointermove", (event) => {
+            trackMapTapGesture(gestures.get(node) ?? null, event.clientX, event.clientY);
+          });
+          node.addEventListener("pointercancel", () => {
+            const g = gestures.get(node);
+            if (g) g.moved = true;
+          });
+        };
+        const clickIsTap = (node: HTMLElement, event: MouseEvent) =>
+          mapClickIsTap({
+            isTrusted: event.isTrusted,
+            detail: event.detail,
+            gesture: gestures.get(node) ?? null,
+            scrollX: window.scrollX,
+            scrollY: window.scrollY,
+            allowProgrammatic: programmaticPinClick,
+          });
         const raisePin = (el: HTMLElement) => {
           pinZ = Math.min(pinZ + 1, MAP_PIN_Z_MAX);
           el.style.zIndex = String(pinZ);
@@ -533,6 +559,18 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           const pin = wrapMarker(el);
           pin.style.zIndex = "2";
           el.addEventListener("pointerdown", () => raisePin(pin));
+          watchTap(el);
+          // Runs before MapLibre's own click handling: drop clicks that are not a real tap on this pin.
+          el.addEventListener(
+            "click",
+            (event) => {
+              if (clickIsTap(el, event)) return;
+              event.preventDefault();
+              event.stopPropagation();
+              event.stopImmediatePropagation();
+            },
+            true,
+          );
           el.addEventListener("mouseenter", () => raisePin(pin));
           el.addEventListener("focus", () => raisePin(pin));
           // Every place gets a pill (map place standard), unless the map names its 2–3 focus pills
@@ -567,9 +605,22 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           pill.addEventListener("click", (event) => {
             event.preventDefault();
             event.stopPropagation();
-            el.click();
+            // Only a real tap or key press on the pill opens or closes this pin's card. A swipe or
+            // scroll that began on the pill does nothing.
+            if (!clickIsTap(pill, event)) return;
+            // Open the card directly. Forwarding a synthetic click to the pin does not work after a
+            // real press, because MapLibre drops clicks that follow a press it did not see end on the map.
+            const own = marker.getPopup();
+            if (!own) return;
+            if (own.isOpen()) own.remove();
+            else {
+              // Same as MapLibre's own marker toggle: place the card on the pin before adding it.
+              own.setLngLat(marker.getLngLat());
+              own.addTo(m);
+            }
           });
           pill.addEventListener("pointerdown", () => raisePin(pin));
+          watchTap(pill);
           if (popup) {
             popup.on("open", () => selectPlaced(marker));
             popup.on("close", () => setLabelSelected(lab, el, pill, false));
@@ -671,7 +722,12 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           const openPopup = () => {
             // Clicking the pin uses the same MapLibre handler as a user tap, which is more
             // reliable here than togglePopup before the worker finishes loading.
-            focus.el.click();
+            programmaticPinClick = true;
+            try {
+              focus.el.click();
+            } finally {
+              programmaticPinClick = false;
+            }
             const popup = focus.marker.getPopup();
             if (popup && !popup.isOpen()) popup.addTo(m);
           };

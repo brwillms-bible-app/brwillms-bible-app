@@ -226,7 +226,13 @@ export interface BsbTextNote {
   source: string;
 }
 
+// Luke 17:36 and 23:17 are blank in the BSB (the verse numbers stay, the text is never filled in or changed).
+const LUKE_BLANK_VERSE_SOURCE = "BSB text (bereanbible.com/bsb.txt leaves this verse blank)";
 const TEXT_NOTES: Record<string, BsbTextNote[]> = {
+  Luke: [
+    { start: [17, 36], end: [17, 36], text: "The BSB prints no text for Luke 17:36, because some early manuscripts do not include it.", source: LUKE_BLANK_VERSE_SOURCE },
+    { start: [23, 17], end: [23, 17], text: "The BSB prints no text for Luke 23:17, because some early manuscripts do not include it.", source: LUKE_BLANK_VERSE_SOURCE },
+  ],
   John: ((johnBsb as unknown as { notes?: BsbTextNote[] }).notes ?? []),
   ...Object.fromEntries(otPacks.map(({ pack }) => [pack.book, pack.notes ?? []])),
 };

@@ -1,0 +1,23 @@
+/* Bundle QA fixes (Dec 12, 2026): tap targets. */
+
+/* "View My Album" in the scene's collection note: a 44px tap target (it was an inline 22px link). */
+.scene-complete .scene-complete-album {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 4px;
+}
+
+/* Key verse link on a book page ("Genesis 1:1", "Ruth 1:16"): at least 24px tall. */
+.landing-verse-link {
+  display: inline-block;
+  min-height: 24px;
+  line-height: 24px;
+}
+
+/* Discussion prompt source links ("To Moab", "Ruth's Vow" ...): at least 24px tall (they were 19px inline links). */
+.discuss-prompt footer a {
+  display: inline-block;
+  min-height: 24px;
+  line-height: 24px;
+}

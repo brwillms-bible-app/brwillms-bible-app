@@ -91,7 +91,7 @@ function SceneCompletionInner({
         <p className="muted">
           This scene is in your collection.
           {related.length > 0 ? ` ${related.length} card${related.length === 1 ? "" : "s"} earned.` : ""}{" "}
-          <a href="/collection">View My Album</a>
+          <a href="/collection" className="scene-complete-album" data-testid="scene-complete-album">View My Album</a>
         </p>
       ) : (
         <>

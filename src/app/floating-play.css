@@ -122,3 +122,8 @@ html[data-float-play="on"] main,
 html[data-float-play="on"] body:has(.chapter-page[data-reader]) > main {
   padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
 }
+
+/* Desktop: let the scene or chapter name show in full instead of "Shepherds and An…". */
+@media (min-width: 1280px) {
+  .float-play-jump { max-width: 18rem; }
+}

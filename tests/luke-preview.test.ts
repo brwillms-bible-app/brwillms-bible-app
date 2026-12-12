@@ -18,7 +18,7 @@ import { reconstructBsbText } from "@/lib/speech/segments";
 const root = path.join(__dirname, "..");
 const publicAudio = path.join(root, "public/audio");
 
-describe("Luke private preview: official BSB text and listen on chapters 1–12 only", () => {
+describe("Luke private preview: official BSB text and listen on chapters 1–24", () => {
   it("bundles official BSB Luke 1–24 with exact verse counts and no ESV", () => {
     expect(bundledBookBySlug("luke")?.lastChapter).toBe(24);
     for (const [ch, count] of Object.entries(BSB_LUKE_CHAPTER_COUNTS)) {
@@ -31,16 +31,13 @@ describe("Luke private preview: official BSB text and listen on chapters 1–12 
     expect(raw).not.toMatch(/English Standard Version|Crossway/);
   });
 
-  it("wires chapter audio only for Luke 1–12, with files on disk and safe paths", () => {
-    for (let n = 1; n <= 12; n += 1) {
+  it("wires chapter audio for every Luke chapter 1–24, with files on disk and safe paths", () => {
+    for (let n = 1; n <= 24; n += 1) {
       const entry = findChapterAudio("Luke", n);
       expect(entry, `Luke ${n} audio`).toBeDefined();
       const file = staticSpeechFile(entry!);
       expect(file).toMatch(/^\/audio\/luke-\d+-\d+-\d+\.m4a$/);
       expect(fs.existsSync(path.join(root, "public", file!))).toBe(true);
-    }
-    for (let n = 13; n <= 24; n += 1) {
-      expect(findChapterAudio("Luke", n), `Luke ${n} should have no audio yet`).toBeUndefined();
     }
   });
 

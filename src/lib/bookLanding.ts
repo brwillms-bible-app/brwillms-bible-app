@@ -238,3 +238,16 @@ export function groupForHash(hash: string): string | undefined {
   const key = hash.replace(/^#/, "");
   return LANDING_HASH_GROUPS[key];
 }
+
+/**
+ * Scenes group meta on a book landing, derived from the data: only scenes that
+ * have a painting count as illustrated (Luke's scenes are still "Art coming").
+ */
+export function sceneCountLabel(scenes: readonly { thumbnail?: string | null }[]): string {
+  const total = scenes.length;
+  const illustrated = scenes.filter((s) => Boolean(s.thumbnail)).length;
+  const noun = total === 1 ? "scene" : "scenes";
+  if (illustrated === total) return total + " illustrated " + noun;
+  if (illustrated === 0) return total + " " + noun;
+  return total + " " + noun + " (" + illustrated + " illustrated)";
+}

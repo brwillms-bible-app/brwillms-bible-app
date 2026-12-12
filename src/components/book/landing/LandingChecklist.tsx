@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react
 import { LandingOtherCards, LandingPeopleList } from "./LandingPeople";
 import { personRowsForBook } from "@/lib/personProfile";
 import { cardState, sceneForCard, scenesForBook, scenesForEvaluatingCard, visibleCardsForBook } from "@/lib/cards";
-import { bookContinueTarget, finishedChapterCount, groupForHash, groupProgress, lookTargetGroup, openedMapCount, type GroupProgressView, type LandingSections } from "@/lib/bookLanding";
+import { bookContinueTarget, finishedChapterCount, sceneCountLabel, groupForHash, groupProgress, lookTargetGroup, openedMapCount, type GroupProgressView, type LandingSections } from "@/lib/bookLanding";
 import { recordViewedTimeline } from "@/lib/collectionProgress";
 import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
@@ -266,7 +266,7 @@ export function LandingChecklist({
           title="Scenes"
           meta={
             <>
-              {builtScenes.length} illustrated scenes, each with teaching notes
+              {sceneCountLabel(builtScenes)}, each with teaching notes
               <span className="landing-thumbs" aria-hidden="true">
                 {scenes.slice(0, 8).map((s) =>
                   s.thumbnail ? (

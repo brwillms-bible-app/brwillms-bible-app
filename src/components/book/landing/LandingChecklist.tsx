@@ -11,6 +11,7 @@ import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
 import { CommandmentsGroupBody } from "@/components/commandments/CommandmentsGroupBody";
 import { tenCommandmentsUnlocked } from "@/lib/tenCommandments";
+import { useUltraWide } from "@/lib/useUltraWide";
 
 export const LANDING_OPEN_EVENT = "pba:landing-open";
 
@@ -53,12 +54,20 @@ function ProgressMark({ progress }: { progress: GroupProgressView }) {
   );
 }
 
+/**
+ * On an ultra-wide screen the checklist is a dashboard of open tiles. These groups are light, so they open on their own
+ * there. Maps stay closed until asked (opening a map counts it as opened), and Timeline stays a tap so it is only counted
+ * as viewed when the reader opens it.
+ */
+const ULTRAWIDE_OPEN: ReadonlySet<GroupId> = new Set<GroupId>(["chapters", "scenes", "people", "quiz", "commandments"]);
+
 function Group({
   id,
   title,
   meta,
   progress,
-  open,
+  open: openState,
+  wide = false,
   onToggle,
   children,
 }: {
@@ -67,27 +76,46 @@ function Group({
   meta: ReactNode;
   progress: GroupProgressView;
   open: boolean;
+  /** True on an ultra-wide screen. */
+  wide?: boolean;
   onToggle: (id: GroupId) => void;
   children: ReactNode;
 }) {
   const bodyId = `landing-group-${id}-body`;
+  const tile = wide && ULTRAWIDE_OPEN.has(id);
+  const open = openState || tile;
+  const headInner = (
+    <>
+      <ProgressMark progress={progress} />
+      <span className="landing-group-text">
+        <span className="landing-group-title">{title}</span>
+        <span className="landing-group-meta">{meta}</span>
+      </span>
+      <span className="landing-group-chevron" aria-hidden="true" />
+    </>
+  );
   return (
-    <li className={`landing-group${open ? " is-open" : ""}`} id={`landing-group-${id}`} data-testid={`landing-group-${id}`}>
-      <button
-        type="button"
-        className="landing-group-head"
-        aria-expanded={open}
-        aria-controls={bodyId}
-        onClick={() => onToggle(id)}
-        data-testid={`landing-group-${id}-toggle`}
-      >
-        <ProgressMark progress={progress} />
-        <span className="landing-group-text">
-          <span className="landing-group-title">{title}</span>
-          <span className="landing-group-meta">{meta}</span>
-        </span>
-        <span className="landing-group-chevron" aria-hidden="true" />
-      </button>
+    <li
+      className={`landing-group${open ? " is-open" : ""}${tile ? " is-tile" : ""}`}
+      id={`landing-group-${id}`}
+      data-testid={`landing-group-${id}`}
+    >
+      {tile ? (
+        <div className="landing-group-head is-static" data-testid={`landing-group-${id}-toggle`}>
+          {headInner}
+        </div>
+      ) : (
+        <button
+          type="button"
+          className="landing-group-head"
+          aria-expanded={open}
+          aria-controls={bodyId}
+          onClick={() => onToggle(id)}
+          data-testid={`landing-group-${id}-toggle`}
+        >
+          {headInner}
+        </button>
+      )}
       {open ? (
         <div id={bodyId} className="landing-group-body">
           {children}
@@ -137,6 +165,7 @@ export function LandingChecklist({
   commandments?: boolean;
 }) {
   const progress = useLandingProgress(slug);
+  const wide = useUltraWide();
   const [open, setOpen] = useState<Record<GroupId, boolean>>({
     chapters: false,
     scenes: false,
@@ -252,7 +281,7 @@ export function LandingChecklist({
       </p>
       <p className="landing-finished-hint" data-testid="landing-finished-line">✓ means finished.</p>
       <ul className="landing-groups">
-        <Group
+        <Group wide={wide}
           id="chapters"
           title="Chapters"
           meta={`${chapters.length} chapters to read · ${bookName} 1–${lastChapter}`}
@@ -275,7 +304,7 @@ export function LandingChecklist({
         </Group>
 
 {sections.scenes ? (
-        <Group
+        <Group wide={wide}
           id="scenes"
           title="Scenes"
           meta={
@@ -326,7 +355,7 @@ export function LandingChecklist({
         ) : null}
 
 {sections.people ? (
-        <Group
+        <Group wide={wide}
           id="people"
           title="People"
           meta={`${people.length} in the cast · ${cards.length} trading cards${progress.ready ? ` · ${earnedCards} earned` : ""}`}
@@ -343,19 +372,19 @@ export function LandingChecklist({
         ) : null}
 
 {sections.maps ? (
-        <Group id="maps" title="Maps" meta={mapsMeta} progress={mapsProgress} open={open.maps} onToggle={toggle}>
+        <Group wide={wide} id="maps" title="Maps" meta={mapsMeta} progress={mapsProgress} open={open.maps} onToggle={toggle}>
           {mapsContent}
         </Group>
         ) : null}
 
 {sections.timeline ? (
-        <Group id="timeline" title="Timeline" meta={timelineMeta} progress={timelineProgress} open={open.timeline} onToggle={toggle}>
+        <Group wide={wide} id="timeline" title="Timeline" meta={timelineMeta} progress={timelineProgress} open={open.timeline} onToggle={toggle}>
           {timelineContent}
         </Group>
         ) : null}
 
 {sections.quiz ? (
-        <Group
+        <Group wide={wide}
           id="quiz"
           title="Quiz"
           meta={quiz ? `${quiz.total} questions · a before-reading quiz and an after-reading quiz` : "Quiz coming"}
@@ -378,7 +407,7 @@ export function LandingChecklist({
         ) : null}
 
 {commandments ? (
-        <Group
+        <Group wide={wide}
           id="commandments"
           title="The Ten Commandments"
           meta={commandmentsUnlocked ? "Ten cards from Exodus 20 · open" : "Ten cards · opens when you reach Mount Sinai"}

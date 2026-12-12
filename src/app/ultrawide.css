@@ -219,4 +219,27 @@
   :root .landing-shelf-person .landing-shelf-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   :root button.landing-shelf-person { width: 100%; padding: 0; border: 0; background: transparent; font: inherit; cursor: pointer; }
   :root .landing-shelf-more-person .landing-shelf-monogram { border-style: dashed; border-color: var(--border-strong); background: var(--soft); color: var(--accent2); font-size: 1.3rem; }
+
+  /* ---------- Header follows the dashboard width (merge of finding 20c with layout B) ----------
+     Finding 20c lines the header up with the 1760px reading column. On the pages that become full-width dashboards at 2200px and up,
+     the content is wider than that (home 2000px, progress 3000px, book landings and My Album 3300px), so the brand and tabs follow
+     the dashboard's own edges instead. Only min-width: 2200px; 390px and 1280px are untouched. */
+
+  :root body:has(.book-landing) .topbar,
+  :root body:has(.collection-wrap) .topbar {
+    padding-left: max(calc((100% - 3300px) / 2 + 48px), env(safe-area-inset-left, 0px));
+    padding-right: max(calc((100% - 3300px) / 2 + 48px), env(safe-area-inset-right, 0px));
+  }
+  :root body:has(.book-landing) .settings-panel,
+  :root body:has(.collection-wrap) .settings-panel { right: calc((100% - 3300px) / 2 + 48px); }
+  :root body:has(.bible-progress-page) .topbar {
+    padding-left: max(calc((100% - 3000px) / 2 + 48px), env(safe-area-inset-left, 0px));
+    padding-right: max(calc((100% - 3000px) / 2 + 48px), env(safe-area-inset-right, 0px));
+  }
+  :root body:has(.bible-progress-page) .settings-panel { right: calc((100% - 3000px) / 2 + 48px); }
+  :root body:has(.home-top) .topbar {
+    padding-left: max(calc((100% - 2000px) / 2 + 20px), env(safe-area-inset-left, 0px));
+    padding-right: max(calc((100% - 2000px) / 2 + 20px), env(safe-area-inset-right, 0px));
+  }
+  :root body:has(.home-top) .settings-panel { right: calc((100% - 2000px) / 2 + 20px); }
 }

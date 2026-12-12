@@ -179,7 +179,7 @@ function MapPanel({ data, scene }: { data: NonNullable<ChapterReaderDashData["ma
           path={data.routePath}
           center={data.center}
           zoom={data.zoom}
-          height={200}
+          height={320}
           label={data.title}
           openPlaces={preferred && preferred.length > 0 ? preferred : markers.map((m) => m.name)}
           fit="tight"

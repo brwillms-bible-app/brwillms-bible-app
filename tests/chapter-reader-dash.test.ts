@@ -93,8 +93,12 @@ describe("rotated-monitor hub and album grids stay compact and readable", () => 
     expect(globals).toContain(".hub-grid.is-compact { grid-template-columns: repeat(10, 1fr); }");
   });
 
-  it("keeps dashboard maps short so the side column stays scannable", () => {
-    expect(dashCss).toContain("max-height: 18vh");
+  it("keeps dashboard maps a fixed, modest height, tall enough that a pin's card is not cut off", () => {
+    expect(dashCss).toContain("height: 20rem;");
+    expect(dashCss).toContain("max-height: none;");
+    // A card taller than the frame scrolls inside it instead of being clipped.
+    expect(dashCss).toContain(".reader-dash-map .maplibregl-popup-content");
+    expect(dashCss).toContain("max-height: 18rem;");
   });
 
   it("links John chapter scenes to map pins by place key (Temple courts in John 7)", () => {

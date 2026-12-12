@@ -1323,11 +1323,16 @@ html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510
     overflow: hidden;
     border: 1px solid var(--border, #e2d3b3);
   }
+  /* Tall enough that a pin's card (note + scene links, about 18rem) fits inside the frame instead of being cut off at its bottom edge. */
   .reader-dash-map .map-frame,
   .reader-dash-map .maplibregl-map {
     border-radius: 12px;
-    height: 11rem;
-    max-height: 18vh;
+    height: 20rem;
+    max-height: none;
+  }
+  .reader-dash-map .maplibregl-popup-content {
+    max-height: 18rem;
+    overflow-y: auto;
   }
   .reader-dash-map-fallback {
     margin: 0;

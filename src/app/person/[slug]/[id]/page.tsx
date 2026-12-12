@@ -9,7 +9,8 @@ import { BsbTextNotes } from "@/components/scripture/BsbTextNote";
 import { BsbPublicDomainNote } from "@/components/scripture/ScriptureText";
 import { paletteForBookSlug } from "@/lib/palette";
 import { bsbTextNotesForPassage } from "@/lib/scripture/bsbGenesis";
-import { peopleBackHref, personProfile } from "@/lib/personProfile";
+import { personProfile } from "@/lib/personProfile";
+import { personBackTarget } from "@/lib/personBack";
 import "@/app/person-profile.css";
 
 export const dynamic = "force-dynamic";
@@ -22,11 +23,20 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return { title: profile ? `${profile.person.name} in ${profile.bookName}` : "Person" };
 }
 
-export default async function PersonPage({ params }: { params: Promise<{ slug: string; id: string }> }) {
+export default async function PersonPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ slug: string; id: string }>;
+  searchParams?: Promise<{ from?: string | string[] }>;
+}) {
   const { slug, id } = await params;
+  const from = (await searchParams)?.from;
   const profile = personProfile(slug, id);
   if (!profile) notFound();
   const { person, card, keyVerse, scenes } = profile;
+  // Back goes where the reader came from (?from=), otherwise to the book's People section.
+  const back = personBackTarget(from, { slug, name: profile.bookName });
   const shownScenes = scenes.slice(0, VISIBLE_SCENES);
   const moreScenes = scenes.slice(VISIBLE_SCENES);
 
@@ -47,7 +57,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
     <div className="person-page" data-testid="person-page" data-book={slug} data-person={person.id}>
       <SetWalkingThrough bookName={profile.bookName} />
       <SetPalette palette={paletteForBookSlug(slug)} />
-      <BackButton href={peopleBackHref(slug)} label={`People in ${profile.bookName}`} />
+      <BackButton href={back.href} label={back.label} />
 
       <header className="person-head">
         <PersonPortrait row={profile} className="person-portrait" />

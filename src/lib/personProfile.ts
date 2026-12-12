@@ -16,6 +16,7 @@ import {
 import { bundledBookBySlug, versesForPassageLabel, type BsbVerse } from "@/lib/scripture/bsbGenesis";
 import { parseReference } from "@/lib/bible/reference";
 import { hasLandingPage } from "@/lib/bookLanding";
+import { derivedSceneIdsForPerson } from "@/lib/personScenes";
 
 export function profileHref(slug: string, personId: string): string {
   return `/person/${slug}/${personId}`;
@@ -159,6 +160,9 @@ export function personProfile(slug: string, personId: string): PersonProfile | u
   else if (ownCard && card!.blurb.trim() && !nearDuplicate(card!.blurb, person.role)) bio.push(card!.blurb.trim());
 
   const cardSceneEntry = card ? sceneForCard(card, scenesForEvaluatingCard(card, book.scenes)) : undefined;
+  // Finding 19: a person whose sceneIds resolve to nothing (all of Luke, Genesis Pharaoh) still gets a scene list.
+  const listedSceneIds = person.sceneIds.filter((id) => sceneById.has(id));
+  const sceneIds = listedSceneIds.length > 0 ? listedSceneIds : derivedSceneIdsForPerson(slug, person, book.scenes);
   return {
     slug,
     bookName: book.name,
@@ -169,7 +173,7 @@ export function personProfile(slug: string, personId: string): PersonProfile | u
     initial: monogram(person.name),
     bio: bio.slice(0, 3),
     keyVerse: keyVerseFor(slug, person, card, ownCard),
-    scenes: person.sceneIds
+    scenes: sceneIds
       .map((id) => sceneById.get(id))
       .filter((s): s is BookSceneEntry => Boolean(s))
       .map((s) => ({ id: s.id, title: s.title, reference: s.reference, built: s.status === "built" })),

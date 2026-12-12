@@ -37,7 +37,7 @@ describe("one primary Next", () => {
 
   it("drops Next at the end of a book and leaves Back to the book", () => {
     expect(chapter).toContain("n < book.lastChapter ? n + 1 : undefined");
-    expect(chapter).toContain("<BackButton href={hub} label={book.name} />");
+    expect(chapter).toContain("<BackButton href={back.href} label={back.label} />");
     expect(books).toContain("const next = built.find((s) => s.order > current.order)");
   });
 

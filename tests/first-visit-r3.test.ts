@@ -56,7 +56,7 @@ describe("3. End of John 1 has one primary action and no Journey copy", () => {
     expect(end).toContain("keepReadingLabel");
     expect(end).not.toMatch(/plan-keep-reading[\s\S]*plan-done-with/);
     const chapter = src("src/app/book/[slug]/[chapter]/page.tsx");
-    expect(chapter).toContain("<BackButton href={hub} label={book.name} />");
+    expect(chapter).toContain("<BackButton href={back.href} label={back.label} />");
     expect(chapter).not.toContain("Back to Journey");
     expect(chapter).not.toContain("hub-crumb");
     expect(css).toContain('.chapter-page:has([data-testid="plan-reading-end"]) .story-step-next');

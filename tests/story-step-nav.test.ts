@@ -13,7 +13,7 @@ describe("shared previous / next / back navigation", () => {
     const css = src("src/app/globals.css");
     expect(scene).toContain("StoryStepNav");
     expect(chapter).toContain("StoryStepNav");
-    expect(chapter).toContain("<BackButton href={hub} label={book.name} />");
+    expect(chapter).toContain("<BackButton href={back.href} label={back.label} />");
     expect(nav).toContain("story-step-row");
     expect(nav).toContain("story-step-prev");
     expect(nav).toContain("story-step-next");

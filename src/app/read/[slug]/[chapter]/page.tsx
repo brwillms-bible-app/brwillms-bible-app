@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { ScripturePane } from "@/components/scripture/ScripturePane";
 import { StoryStepNav } from "@/components/StoryStepNav";
 import { PlanReadingEnd } from "@/components/plans/PlanReadingEnd";
 import { RecordLastScene } from "@/components/RecordLastScene";
 import { officialBsbBookBySlug, officialBsbChapter } from "@/lib/scripture/officialBsb";
 import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
-import { ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
+import { hasBookPage, ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
+import { hasBundledChapterPage } from "@/lib/readingPlans/href";
+import { RecordChapterFinished } from "@/components/book/RecordChapterFinished";
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
 import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
@@ -43,6 +45,9 @@ export default async function PlainChapterPage({
   const book = officialBsbBookBySlug(slug);
   const n = Number(chapter);
   if (!book || !Number.isInteger(n) || n < 1 || n > book.lastChapter) notFound();
+  // One chapter reader: a book with book data (scenes, audio, side panels) is rendered by /book/<slug>/<n>,
+  // so every link lands on the same layout. ?from= goes along so the back label stays the same.
+  if (hasBundledChapterPage(book.name, n)) redirect(`/book/${book.slug}/${n}` + readFromSuffix(from));
   const verses = officialBsbChapter(book.name, n);
   if (!verses || verses.length === 0) notFound();
 
@@ -50,13 +55,15 @@ export default async function PlainChapterPage({
   const next = n < book.lastChapter ? n + 1 : undefined;
   const heading = passageLabel(book.name, n);
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, displayBookName(book.name));
-  // Back goes where the reader came from (?from=), otherwise to the book's page.
-  const back = readBackTarget(from, book);
+  // Back goes where the reader came from (?from=), otherwise to the book's page, or to Home for a book
+  // that has no book page (/book/<slug> would be a 404).
+  const back = readBackTarget(from, book, hasBookPage(book.slug));
 
   return (
     <><SetPalette palette={paletteForBookSlug(book.slug)} />
     <SetWalkingThrough bookName={displayBookName(book.name)} />
     <RecordLastScene bookSlug={book.slug} chapter={n} href={`/read/${book.slug}/${n}`} />
+    <RecordChapterFinished slug={book.slug} chapter={n} lastVerse={verses.length} />
     <div className="chapter-page read-page" data-testid="plain-chapter-page" data-book={book.slug} data-chapter={n}>
       <BackButton href={back.href} label={back.label} />
       <header className="chapter-head">

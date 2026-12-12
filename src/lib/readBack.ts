@@ -7,7 +7,11 @@ import { displayBookName, getReadingPlan } from "@/lib/readingPlans/catalog";
  *   from=album          My Album (/collection)
  *   from=home           Home (/)
  *   from=timeline       Bible timeline (/timeline)
- * With no (or an unknown) origin the reader goes back to the book's page.
+ * With no (or an unknown) origin the reader goes back to the book's page, or to Home for a book that
+ * has no book page (only the books with scenes have one).
+ *
+ * Both chapter readers (/read/<slug>/<n> and /book/<slug>/<n>) are one layout and take ?from=:
+ * /read redirects to /book for books that have book data, keeping ?from=.
  */
 export type ReadOrigin = "album" | "home" | "timeline";
 
@@ -23,9 +27,12 @@ export function planFromValue(planId: string): string {
   return `plan:${planId}`;
 }
 
-/** Add (or replace) ?from= on a /read href; any other href is returned unchanged. */
+/** Chapter reader hrefs: /read/<slug>/<n> and /book/<slug>/<n> (not the /book/<slug> hub, not scenes). */
+const CHAPTER_READER_HREF = /^\/(?:read\/[^/?#]+|book\/[^/?#]+)\/\d+(?:[?#]|$)/;
+
+/** Add (or replace) ?from= on a chapter reader href; any other href is returned unchanged. */
 export function withReadFrom(href: string, from: string): string {
-  if (!/^\/read\//.test(href)) return href;
+  if (!CHAPTER_READER_HREF.test(href)) return href;
   const hashAt = href.indexOf("#");
   const hash = hashAt >= 0 ? href.slice(hashAt) : "";
   const base = hashAt >= 0 ? href.slice(0, hashAt) : href;
@@ -57,13 +64,13 @@ function firstValue(value: string | string[] | undefined): string | undefined {
 export function readBackTarget(
   from: string | string[] | undefined,
   book: { slug: string; name: string },
+  hasBookPage = true,
 ): ReadBackTarget {
   const value = firstValue(from)?.trim();
-  const bookTarget: ReadBackTarget = {
-    href: `/book/${book.slug}`,
-    label: displayBookName(book.name),
-    origin: "book",
-  };
+  // A book without a book page has no /book/<slug> to go back to (it would 404): default to Home.
+  const bookTarget: ReadBackTarget = hasBookPage
+    ? { href: `/book/${book.slug}`, label: displayBookName(book.name), origin: "book" }
+    : { href: "/", label: "Home", origin: "book" };
   if (!value) return bookTarget;
   if (value.startsWith("plan:")) {
     const plan = getReadingPlan(value.slice("plan:".length));

@@ -24,6 +24,11 @@ export function chapterHasBuiltScene(slug: string, chapter: number): boolean {
   });
 }
 
+/** True when /book/<slug> (the book page) exists, i.e. the book has scenes and book data. */
+export function hasBookPage(slug: string): boolean {
+  return Boolean(getBookIndex(slug));
+}
+
 /** Prefer a bundled illustrated chapter page; otherwise the official BSB /read page. */
 export function readableTextHref(slug: string, chapter: number): string | undefined {
   const bundled = bundledBookBySlug(slug);

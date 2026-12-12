@@ -113,7 +113,7 @@ describe("UX label fixes", () => {
     expect(files).not.toContain("Back to ${book.name}");
     expect(files).not.toContain("Back to {name}");
     // Dec 4: one back button per page (BackButton), labelled with just the book name.
-    expect(src("src/app/book/[slug]/[chapter]/page.tsx")).toContain("<BackButton href={hub} label={book.name} />");
+    expect(src("src/app/book/[slug]/[chapter]/page.tsx")).toContain("<BackButton href={back.href} label={back.label} />");
     expect(src("src/app/scene/[id]/page.tsx")).toContain("<BackButton href={hubHref} label={nav.hub.name} />");
     expect(src("src/lib/navSections.ts")).toContain('label: "Continue"');
   });

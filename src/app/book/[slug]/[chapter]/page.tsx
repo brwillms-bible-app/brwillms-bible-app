@@ -22,6 +22,7 @@ import { scenesForChapter } from "@/lib/resumeChapter";
 import { chapterReaderDashData } from "@/lib/chapterReaderDash";
 import { ChapterReaderDash } from "@/components/ChapterReaderDash";
 import { EndOfBookCard } from "@/components/EndOfBookCard";
+import { readBackTarget, readFromSuffix } from "@/lib/readBack";
 import { endOfBookForChapter } from "@/lib/endOfBook";
 
 export const dynamic = "force-dynamic";
@@ -44,8 +45,15 @@ export async function generateMetadata({
   return { title: `${found.book.name} ${found.n}` };
 }
 
-export default async function ChapterPage({ params }: { params: Promise<{ slug: string; chapter: string }> }) {
+export default async function ChapterPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ slug: string; chapter: string }>;
+  searchParams?: Promise<{ from?: string | string[] }>;
+}) {
   const { slug, chapter } = await params;
+  const from = (await searchParams)?.from;
   const index = getBookIndex(slug);
   const found = bundledChapter(slug, chapter);
   if (!index || !found) notFound();
@@ -58,6 +66,9 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
   const chapterAudio = findChapterAudio(book.name, n);
   const chapterAudioSrc = chapterAudio ? staticSpeechFile(chapterAudio) : undefined;
   const hub = `/book/${book.slug}`;
+  // Back goes where the reader came from (?from=, same as /read), otherwise to the book's page.
+  const back = readBackTarget(from, { slug: book.slug, name: book.name });
+  const fromSuffix = readFromSuffix(from);
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, book.name);
   const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;
 
@@ -67,7 +78,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
       <RecordLastScene bookSlug={book.slug} chapter={n} />
       <RecordChapterFinished slug={book.slug} chapter={n} lastVerse={book.counts[n] ?? verses.length} />
       <SetWalkingThrough bookName={index.name} />
-      <BackButton href={hub} label={book.name} />
+      <BackButton href={back.href} label={back.label} />
       <header className="chapter-head">
         <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
         <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />
@@ -100,8 +111,8 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
       <StoryStepNav
         testId="chapter-nav"
         ariaLabel="Chapter"
-        prev={prev ? { href: `${hub}/${prev}`, label: `${book.name} ${prev}` } : undefined}
-        next={next ? { href: `${hub}/${next}`, label: `${book.name} ${next}` } : undefined}
+        prev={prev ? { href: `${hub}/${prev}` + fromSuffix, label: `${book.name} ${prev}` } : undefined}
+        next={next ? { href: `${hub}/${next}` + fromSuffix, label: `${book.name} ${next}` } : undefined}
       />
     </div>
   );

@@ -263,7 +263,7 @@ describe("navigation", () => {
   it("the reader's back arrow (← Ruth) always links to /book/ruth, not browser history", () => {
     const chapter = src("src/app/book/[slug]/[chapter]/page.tsx");
     expect(chapter).toContain("const hub = `/book/${book.slug}`;");
-    expect(chapter).toContain("<BackButton href={hub} label={book.name} />");
+    expect(chapter).toContain("<BackButton href={back.href} label={back.label} />");
     const back = src("src/components/BackButton.tsx");
     expect(back).not.toMatch(/router\.back|history\.back/);
     const html = renderToStaticMarkup(createElement(BackButton, { href: "/book/ruth", label: "Ruth" }));

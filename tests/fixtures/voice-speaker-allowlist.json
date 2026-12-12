@@ -214,13 +214,33 @@
     {
       "id": "numbers-unreviewed",
       "status": "unreviewed",
-      "reason": "Numbers speakers with no role in src/data/voices.json yet; they fall back to the narrator voice. No Numbers audio has been recorded. Needs Barry's review before any recording.",
+      "reason": "Leviticus, Numbers and Deuteronomy script speakers with no role in src/data/voices.json yet; they fall back to the narrator voice (Roger). Barry's base cast (2026-12-12) is narrator Roger, the LORD Bill, every other male Will, every other female Bella, so these ids are not yet mapped to a voice. the_donkey (Balaam's donkey) is read by the narrator on purpose, Barry's decision of 2026-12-12. No Leviticus, Numbers or Deuteronomy audio has been recorded. See docs/cast-audit-lev-num-deut-2026-12-12.md; needs Barry's review before any recording.",
       "speakers": [
+        "a_young_man",
         "balaam",
         "balak",
+        "balaks_messengers",
+        "caleb",
+        "dathan_and_abiram",
+        "eleazar",
         "hobab",
-        "speaker",
-        "the_donkey"
+        "israels_messengers",
+        "joshua_and_caleb",
+        "korah",
+        "miriam_and_aaron",
+        "moabites",
+        "moses_and_the_elders",
+        "moses_and_the_levitical_priests",
+        "the_commanders",
+        "the_donkey",
+        "the_edomites",
+        "the_family_heads_of_gilead",
+        "the_israelites",
+        "the_poets",
+        "the_reubenites_and_gadites",
+        "the_spies",
+        "the_unclean_men",
+        "zelophehads_daughters"
       ]
     }
   ],
@@ -246,6 +266,7 @@
     "demon_possessed_man": "the_man: a man possessed by demons in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
     "another_man": "the_man: a minor speaker in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
     "blind_man": "the_man: the blind man in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
-    "the-old-man-of-gibeah": "the_man: the old man of Gibeah (Judges 19), a cast id; not the man who wrestles Jacob at Peniel (Genesis 32)"
+    "the-old-man-of-gibeah": "the_man: the old man of Gibeah (Judges 19), a cast id; not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "a_young_man": "the_man: the young man who reports Eldad and Medad to Moses (Numbers 11:27), not the man who wrestles Jacob at Peniel (Genesis 32)"
   }
 }

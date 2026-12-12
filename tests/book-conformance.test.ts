@@ -29,7 +29,9 @@ function enabledBooks(): BookIndex[] {
   return slugs.map((s) => getRawBookIndex(s)).filter((b): b is BookIndex => Boolean(b));
 }
 
-const DEFERRED_EMPTY_SCRIPTS = new Set(["leviticus", "ruth"]);
+const DEFERRED_EMPTY_SCRIPTS = new Set(["ruth"]);
+// Text-only books whose narration scripts were drafted for Barry's review (2026-12-12).
+const SCRIPTED_TEXT_ONLY = new Set(["deuteronomy"]);
 
 function scriptFilesFor(slug: string): string[] {
   const dir = path.join(root, "src/data/narration-scripts");
@@ -175,7 +177,7 @@ describe("per-book hub conformance", () => {
       const data = JSON.parse(fs.readFileSync(file, "utf8")) as { scenes?: { segments?: { speaker?: string }[] }[] };
       return data.scenes ?? [];
     });
-    if (DEFERRED_EMPTY_SCRIPTS.has(book.slug) || book.textOnly) {
+    if (DEFERRED_EMPTY_SCRIPTS.has(book.slug) || (book.textOnly && !SCRIPTED_TEXT_ONLY.has(book.slug))) {
       expect(scenes, `${book.slug} LORD scripts still deferred`).toEqual([]);
       return;
     }

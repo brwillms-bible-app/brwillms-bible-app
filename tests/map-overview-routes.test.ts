@@ -74,9 +74,9 @@ describe("hub overview maps draw every journey route", () => {
     }
     expect(routes["haran-to-shechem"].stops.find((s) => s.name === "Shechem (Canaan)")?.note).toMatch(/oak of Moreh/);
     // John journey stops are unchanged in this pass.
-    // Every John journey stop now opens with content: Judea has a note, the others list their scenes.
+    // Every John journey stop now opens with content: each stop has its own note (2026-12-12 pin notes).
     expect(routes["judea-to-galilee"].stops.find((s) => s.name === "Judea")?.note).toMatch(/John 4:3-4/);
-    expect(routes["judea-to-galilee"].stops.filter((s) => s.name !== "Judea").every((s) => !s.note)).toBe(true);
+    expect(routes["judea-to-galilee"].stops.every((s) => Boolean(s.note && s.note.trim()))).toBe(true);
   });
 
 });

@@ -3,6 +3,7 @@ import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 import { cardFrontVisual, getCollectionCard } from "@/lib/cards";
 import { getScene, maps, routes, type MapInfo } from "@/lib/content";
 import { MAX_LABELED_MAP_POINTS, preferredPlacesForScene, selectMapPlaces } from "@/lib/mapPoints";
+import { placeKeyFromName } from "@/lib/placeScenes";
 import { scenesForChapter } from "@/lib/resumeChapter";
 
 /** Character ids that must never be shown as a person. God appears only as light, cloud, or voice. */
@@ -122,8 +123,14 @@ function mapForChapter(
     lng: place.lng,
     lat: place.lat,
     note: place.note,
-    scenes: scenes
-      .filter((scene) => scene.places.some((name) => name.toLowerCase() === place.name.toLowerCase()))
+    scenes: scenes.filter((scene) => {
+      // Scene places are stored as keys (e.g. "temple"); match them through the pin name's place key,
+      // and keep the old display-name match as a fallback.
+      const key = placeKeyFromName(place.name);
+      return scene.places.some(
+        (name) => (key !== undefined && name.toLowerCase() === key) || name.toLowerCase() === place.name.toLowerCase(),
+      );
+    })
       .map((scene) => ({ id: scene.id, title: scene.title })),
   }));
 

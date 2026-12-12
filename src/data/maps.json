@@ -534,21 +534,24 @@
           "lng": 35.59,
           "lat": 32.82,
           "x": 64,
-          "y": 20
+          "y": 20,
+          "note": "Also called the Sea of Tiberias. Here the disciples saw Jesus walking on the water in a storm, and He told them not to be afraid (John 6:1, 16-21)."
         },
         {
           "name": "Capernaum",
           "lng": 35.575,
           "lat": 32.88,
           "x": 62,
-          "y": 14
+          "y": 14,
+          "note": "The disciples row here; Jesus teaches in the synagogue (John 6:17, 6:59)"
         },
         {
           "name": "Cana (traditional site)",
           "lng": 35.34,
           "lat": 32.75,
           "x": 47,
-          "y": 22
+          "y": 22,
+          "note": "Where Jesus turned water into wine at a wedding, the first of His signs, and later healed an official's son with a word (John 2:1-11; 4:46-54)."
         },
         {
           "name": "Nazareth",
@@ -563,28 +566,32 @@
           "lng": 35.285,
           "lat": 32.21,
           "x": 45,
-          "y": 50
+          "y": 50,
+          "note": "Jesus sits by the well and talks with a Samaritan woman (John 4:5-6)"
         },
         {
           "name": "Jerusalem",
           "lng": 35.235,
           "lat": 31.778,
           "x": 44,
-          "y": 72
+          "y": 72,
+          "note": "Where Jesus went up for the feasts, taught in the temple, and was crucified near the city (John 2:13-23; 7:14; 19:17-20)."
         },
         {
           "name": "Bethany beyond the Jordan (possible site)",
           "lng": 35.55,
           "lat": 31.84,
           "x": 64,
-          "y": 68
+          "y": 68,
+          "note": "Where John was baptizing, and where he pointed to Jesus and called Him the Lamb of God (John 1:28-34)."
         },
         {
           "name": "Jordan River",
           "lng": 35.57,
           "lat": 32.3,
           "x": 66,
-          "y": 45
+          "y": 45,
+          "note": "The river east of Judea. John the Baptist was baptizing at Bethany beyond the Jordan (John 1:28), and his disciples later spoke of Jesus as the One who had been with him beyond the Jordan (John 3:26)."
         },
         {
           "name": "Tiberias",
@@ -639,14 +646,16 @@
           "lng": 35.548,
           "lat": 32.872,
           "x": 40,
-          "y": 30
+          "y": 30,
+          "note": "On a mountainside near the Sea of Galilee, Jesus fed a large crowd with five loaves and two fish (John 6:1-13). The exact spot is traditional."
         },
         {
           "name": "Sea of Galilee",
           "lng": 35.59,
           "lat": 32.82,
           "x": 56,
-          "y": 48
+          "y": 48,
+          "note": "Also called the Sea of Tiberias. Here the disciples saw Jesus walking on the water in a storm, and He told them not to be afraid (John 6:1, 16-21)."
         }
       ]
     },
@@ -709,7 +718,8 @@
           "lng": 35.2354,
           "lat": 31.7781,
           "x": 52,
-          "y": 40
+          "y": 40,
+          "note": "Where Jesus drove out the sellers and money changers, and later taught during the feasts (John 2:13-17; 7:14, 37)."
         },
         {
           "name": "Pool of Siloam",
@@ -724,14 +734,16 @@
           "lng": 35.2357,
           "lat": 31.7815,
           "x": 53,
-          "y": 28
+          "y": 28,
+          "note": "Near the Sheep Gate, a pool with five covered colonnades, where Jesus healed a man who had been unable to walk for thirty-eight years (John 5:2-9)."
         },
         {
           "name": "Kidron Valley",
           "lng": 35.2385,
           "lat": 31.776,
           "x": 60,
-          "y": 48
+          "y": 48,
+          "note": "The valley Jesus crossed with His disciples on the way to the garden where He was arrested (John 18:1)."
         },
         {
           "name": "Garden across the Kidron (traditional site)",
@@ -746,7 +758,8 @@
           "lng": 35.2441,
           "lat": 31.7784,
           "x": 74,
-          "y": 38
+          "y": 38,
+          "note": "The traditional route of Jesus' entry into Jerusalem, when crowds welcomed Him with palm branches (John 12:12-15). John does not name the Mount of Olives."
         },
         {
           "name": "Bethany",
@@ -761,7 +774,8 @@
           "lng": 35.2297,
           "lat": 31.7765,
           "x": 36,
-          "y": 50
+          "y": 50,
+          "note": "The governor's headquarters, where Jesus was brought before Pilate (John 18:28-33)."
         },
         {
           "name": "Golgotha (traditional site)",
@@ -1036,13 +1050,15 @@
           "name": "Sychar (Jacob's well)",
           "lng": 35.285,
           "lat": 32.21,
-          "kind": "via"
+          "kind": "via",
+          "note": "Jesus sits by the well and talks with a Samaritan woman (John 4:5-6)"
         },
         {
           "name": "Cana",
           "lng": 35.34,
           "lat": 32.75,
-          "kind": "end"
+          "kind": "end",
+          "note": "Where Jesus turned water into wine at a wedding, the first of His signs, and later healed an official's son with a word (John 2:1-11; 4:46-54)."
         }
       ],
       "path": [
@@ -1079,13 +1095,15 @@
           "name": "Cana",
           "lng": 35.34,
           "lat": 32.75,
-          "kind": "start"
+          "kind": "start",
+          "note": "Where Jesus turned water into wine at a wedding, the first of His signs, and later healed an official's son with a word (John 2:1-11; 4:46-54)."
         },
         {
           "name": "Capernaum",
           "lng": 35.575,
           "lat": 32.88,
-          "kind": "end"
+          "kind": "end",
+          "note": "The disciples row here; Jesus teaches in the synagogue (John 6:17, 6:59)"
         }
       ],
       "path": [
@@ -1118,19 +1136,22 @@
           "name": "Bethany",
           "lng": 35.2617,
           "lat": 31.7714,
-          "kind": "start"
+          "kind": "start",
+          "note": "Home of Martha, Mary, and Lazarus (John 11:1, 11:18)"
         },
         {
           "name": "Mount of Olives",
           "lng": 35.2441,
           "lat": 31.7784,
-          "kind": "via"
+          "kind": "via",
+          "note": "The traditional route of Jesus' entry into Jerusalem, when crowds welcomed Him with palm branches (John 12:12-15). John does not name the Mount of Olives."
         },
         {
           "name": "Jerusalem",
           "lng": 35.2354,
           "lat": 31.7781,
-          "kind": "end"
+          "kind": "end",
+          "note": "Where Jesus went up for the feasts, taught in the temple, and was crucified near the city (John 2:13-23; 7:14; 19:17-20)."
         }
       ],
       "path": [

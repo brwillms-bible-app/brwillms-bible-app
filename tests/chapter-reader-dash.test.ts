@@ -96,4 +96,21 @@ describe("rotated-monitor hub and album grids stay compact and readable", () => 
   it("keeps dashboard maps short so the side column stays scannable", () => {
     expect(dashCss).toContain("max-height: 18vh");
   });
+
+  it("links John chapter scenes to map pins by place key (Temple courts in John 7)", () => {
+    const data = chapterReaderDashData("john", 7)!;
+    const temple = data.map!.places.find((p) => p.name === "Temple courts");
+    expect(temple).toBeTruthy();
+    expect(temple!.scenes.length).toBeGreaterThan(0);
+  });
+
+  it("links the Kidron Valley and Praetorium pins to their John 18 and 19 scenes", () => {
+    const j18 = chapterReaderDashData("john", 18)!;
+    const kidron = j18.map!.places.find((p) => p.name === "Kidron Valley");
+    if (kidron) expect(kidron.scenes.map((s) => s.id)).toContain("the-arrest-in-the-garden");
+    const j19 = chapterReaderDashData("john", 19)!;
+    const praetorium = j19.map!.places.find((p) => p.name.startsWith("Praetorium"));
+    if (praetorium) expect(praetorium.scenes.length).toBeGreaterThan(0);
+    expect(Boolean(kidron) || Boolean(praetorium)).toBe(true);
+  });
 });

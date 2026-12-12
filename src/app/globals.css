@@ -5680,3 +5680,6 @@ html[data-theme="night"] .album-map-item.is-active {
   background: var(--soft, #243024);
   border-color: var(--soft-border, #c9a24a);
 }
+
+/* App-wide: Cormorant Garamond defaults to old-style figures, where "1" reads as a Roman "I". Use lining figures everywhere. */
+html { font-variant-numeric: lining-nums; }

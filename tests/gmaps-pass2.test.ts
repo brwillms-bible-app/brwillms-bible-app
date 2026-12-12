@@ -109,9 +109,9 @@ describe("second-pass Genesis journeys", () => {
     ]);
     expect(john.overviewRouteIds).toEqual(["judea-to-galilee", "cana-to-capernaum", "bethany-to-jerusalem"]);
     expect(routes["judea-to-galilee"].overviewMapIds).toEqual(["john-land"]);
-    // Every John journey stop now opens with content: Judea has a note, the others list their scenes.
+    // Every John journey stop now opens with content: each stop has its own note (2026-12-12 pin notes).
     expect(routes["judea-to-galilee"].stops.find((s) => s.name === "Judea")?.note).toMatch(/John 4:3-4/);
-    expect(routes["judea-to-galilee"].stops.filter((s) => s.name !== "Judea").every((s) => !s.note)).toBe(true);
+    expect(routes["judea-to-galilee"].stops.every((s) => Boolean(s.note && s.note.trim()))).toBe(true);
   });
 
   it("filters close-up journeys so only routes listed for that map appear", () => {

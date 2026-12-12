@@ -42,6 +42,7 @@ describe("every map pin opens with content", () => {
     "src/data/maps/leviticus.json",
     "src/data/maps/deuteronomy.json",
     "src/data/maps/ruth.json",
+    "src/data/maps/numbers.json",
   ];
 
   it("gives every place, region, and route stop a note or linked scenes", () => {
@@ -62,6 +63,36 @@ describe("every map pin opens with content", () => {
       }
     }
     expect(empty).toEqual([]);
+  });
+});
+
+describe("Numbers route stops and John pins carry a note", () => {
+  const hasNote = (p: Point) => Boolean(p.note && p.note.trim());
+
+  it("gives every Numbers place, region, and route stop a note", () => {
+    const data = read("src/data/maps/numbers.json") as MapFile;
+    const missing: string[] = [];
+    for (const [id, map] of Object.entries(data.maps)) {
+      for (const p of [...map.places, ...(map.regions ?? [])]) if (!hasNote(p)) missing.push(id + ": " + p.name);
+    }
+    for (const [id, route] of Object.entries(data.routes)) {
+      for (const p of route.stops) if (!hasNote(p)) missing.push(id + ": " + p.name);
+    }
+    expect(missing).toEqual([]);
+  });
+
+  it("gives every John place and route stop a note, not only linked scenes", () => {
+    const data = read("src/data/maps.json") as MapFile;
+    const missing: string[] = [];
+    for (const [id, map] of Object.entries(data.maps)) {
+      if (!JOHN_IDS.has(id)) continue;
+      for (const p of [...map.places, ...(map.regions ?? [])]) if (!hasNote(p)) missing.push(id + ": " + p.name);
+    }
+    for (const [id, route] of Object.entries(data.routes)) {
+      if (!JOHN_IDS.has(id)) continue;
+      for (const p of route.stops) if (!hasNote(p)) missing.push(id + ": " + p.name);
+    }
+    expect(missing).toEqual([]);
   });
 });
 

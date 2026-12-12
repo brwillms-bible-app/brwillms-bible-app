@@ -189,9 +189,24 @@ export function SettingsMenu() {
           data-testid="settings-panel"
           tabIndex={-1}
         >
-          <p id={`${titleId}-title`} className="settings-panel-title">
-            Settings
-          </p>
+          <div className="settings-panel-head">
+            <p id={`${titleId}-title`} className="settings-panel-title">
+              Settings
+            </p>
+            <button
+              type="button"
+              className="settings-close-top"
+              aria-label="Close settings"
+              data-testid="settings-close-top"
+              onClick={() => {
+                closeConfirm();
+                setOpen(false);
+                buttonRef.current?.focus();
+              }}
+            >
+              Close
+            </button>
+          </div>
 
           <fieldset className="settings-fieldset">
             <legend>Translation</legend>

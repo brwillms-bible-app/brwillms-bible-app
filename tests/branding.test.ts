@@ -113,14 +113,14 @@ describe("Emmaus branding", () => {
     expect(srcText("src/app/copyright/page.tsx")).toContain("Copyright");
   });
 
-  it("adds a coming-soon /quizzes page titled Quizzes · Emmaus", () => {
+  it("adds a /quizzes hub titled Quizzes · Emmaus that lists the real book quizzes", () => {
     const pagePath = path.join(root, "src/app/quizzes/page.tsx");
     expect(fs.existsSync(pagePath)).toBe(true);
     const page = srcText("src/app/quizzes/page.tsx");
     expect(page).toContain('title: "Quizzes"');
     expect(page).toContain('title="Quizzes"');
-    expect(page).toContain("Quizzes for each {SCOPE_LABEL} scene are coming soon.");
-    expect(page).toContain('href="/book/genesis"');
+    expect(page).not.toMatch(/coming soon/i);
+    expect(page).toContain('href="/"');
   });
 
 

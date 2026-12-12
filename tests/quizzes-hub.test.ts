@@ -1,0 +1,75 @@
+import { describe, expect, it } from "vitest";
+import fs from "node:fs";
+import path from "node:path";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import QuizzesPage from "@/app/quizzes/page";
+import CollectionPage from "@/app/collection/page";
+import { HomeQuickLinks } from "@/components/HomeQuickLinks";
+import { listQuizHubEntries, quizHubScoreLine } from "@/lib/quizHub";
+import { getTriviaSet, triviaSlugs } from "@/lib/trivia";
+
+const root = path.resolve(__dirname, "..");
+const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
+
+describe("/quizzes hub", () => {
+  const html = renderToStaticMarkup(createElement(QuizzesPage));
+
+  it("lists exactly the quizzes that exist, each linking to /trivia/<slug>", () => {
+    const existing = triviaSlugs().filter((slug) => (getTriviaSet(slug)?.questions.length ?? 0) > 0);
+    expect(existing.sort()).toEqual(["genesis", "john", "ruth"]);
+    const listed = [...html.matchAll(/data-testid="quiz-hub-card-([a-z0-9-]+)"/g)].map((m) => m[1]).sort();
+    expect(listed).toEqual(existing.sort());
+    expect(listQuizHubEntries().map((q) => q.slug).sort()).toEqual(existing.sort());
+    for (const slug of existing) {
+      expect(html).toContain(`href="/trivia/${slug}"`);
+      expect(html).toContain(`${getTriviaSet(slug)!.questions.length} questions`);
+    }
+    // Books in the app's book order.
+    expect(listQuizHubEntries().map((q) => q.book)).toEqual(["Genesis", "Ruth", "John"]);
+  });
+
+  it("has no stale coming-soon copy", () => {
+    expect(html).not.toMatch(/coming soon/i);
+    expect(src("src/app/quizzes/page.tsx")).not.toMatch(/coming soon/i);
+    expect(src("src/app/quizzes/page.tsx")).not.toContain("SCOPE_LABEL");
+  });
+
+  it("is titled Quizzes and says more books' quizzes are on the way", () => {
+    expect(html).toContain(">Quizzes<");
+    expect(html).toContain("More books’ quizzes are on the way.");
+  });
+
+  it("shows the reader's own results from this device's trivia record", () => {
+    expect(quizHubScoreLine(undefined)).toBe("Not taken yet");
+    expect(quizHubScoreLine({ before: { score: 9, total: 15, at: 1 } })).toBe("Before reading: 9 of 15");
+    expect(
+      quizHubScoreLine({
+        before: { score: 9, total: 15, at: 1 },
+        after: { best: { score: 14, total: 15, at: 2 }, last: { score: 12, total: 15, at: 3 }, attempts: 2 },
+      }),
+    ).toBe("Before reading: 9 of 15 · Best after reading: 14 of 15");
+  });
+});
+
+describe("links to /quizzes", () => {
+  const home = renderToStaticMarkup(createElement(HomeQuickLinks));
+
+  it("Home quick chips include Quizzes", () => {
+    expect(home).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
+  });
+
+  it("My Album (/collection) links to Quizzes", () => {
+    const album = renderToStaticMarkup(createElement(CollectionPage));
+    expect(album).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
+  });
+
+  it("the Quizzes and Progress chips both render on a fresh install, with nothing read yet", () => {
+    // HomeQuickLinks takes no props and reads no progress, so a fresh device gets the same chips.
+    expect(home).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
+    expect(home).toMatch(/<a[^>]*href="\/progress"[^>]*>\s*Progress\s*<\/a>/);
+    const labels = [...home.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
+    expect(labels).toEqual(["Bible timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"]);
+    expect(src("src/components/HomeQuickLinks.tsx")).not.toMatch(/useState|useEffect|hasAnyProgress|localStorage/);
+  });
+});

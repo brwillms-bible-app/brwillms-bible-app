@@ -1099,6 +1099,52 @@ html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510
   border-left: 4px solid var(--hero-border);
 }
 
+/* UX audit finding 17: on phones the scene Previous/Next bar is fixed to the bottom of the screen and covered
+   the site footer (the "Copyright & Terms" link). The padding on .scene-page sits above the footer, so give the
+   footer itself room equal to the bar's height plus the safe area. Only where the bar is fixed (<= 860px). */
+:root { --scene-bottom-bar-height: 132px; }
+@media (max-width: 860px) {
+  body:has(.scene-page .story-step-nav) > .footer {
+    padding-bottom: calc(16px + var(--scene-bottom-bar-height) + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* UX audit finding 18: a Close button at the top of the Settings sheet, kept in view while the sheet scrolls. */
+.settings-panel-head {
+  position: sticky;
+  top: -14px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: -14px -16px 12px;
+  padding: 8px 12px 8px 16px;
+  background: var(--panel);
+  border-bottom: 1px solid #c9a24a66;
+  border-radius: 12px 12px 0 0;
+}
+.settings-panel-head .settings-panel-title { margin: 0; }
+.settings-panel .settings-close-top {
+  appearance: none;
+  flex: none;
+  width: auto;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  border-radius: 10px;
+  background: var(--soft, #f2e2c1);
+  color: var(--ink, #3b2f25);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.settings-close-top:focus { outline: none; }
+.settings-close-top:focus-visible { outline: 2px solid #c9a24a; outline-offset: 2px; }
+html[data-theme="night"] .settings-panel-head { background: #221c16; }
+html[data-theme="night"] .settings-panel .settings-close-top { background: #3a3026; color: #f3ead8; border-color: #c9a24a66; }
+
 /* ---------- Tall / rotated monitors: centered reading column + optional side panels ----------
    Only when the screen is at least 861px wide AND no wider than 3:4 (a 90-degree-rotated
    desktop). Phones (max-width 860px) and landscape desktops (wider than 3:4, e.g. 1440×900)

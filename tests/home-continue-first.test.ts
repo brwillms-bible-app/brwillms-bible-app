@@ -84,10 +84,12 @@ describe("Home Continue-first: the three top states", () => {
     expect((html.match(/hub-btn primary/g) ?? []).length).toBe(1);
   });
 
-  it("the quiet link row has the four links, in order", () => {
+  it("the quiet link row has the six links, in order", () => {
     const html = renderToStaticMarkup(createElement(HomeQuickLinks));
     const labels = [...html.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
-    expect(labels).toEqual(["Bible timeline", "Browse scenes", "Reading plans", "My Album"]);
+    expect(labels).toEqual(["Bible timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"]);
+    expect(html).toContain('href="/quizzes"');
+    expect(html).toContain('href="/progress"');
     expect(html).toContain('href="/timeline"');
     expect(html).toContain('href="#browse-scenes"');
     expect(html).toContain('href="/plans"');

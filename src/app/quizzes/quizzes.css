@@ -1,0 +1,70 @@
+/* /quizzes hub. Palette: parchment, teal, sage, rust, gold (shared theme variables, so light and dark both work). */
+.quiz-hub { display: flex; flex-direction: column; gap: 16px; }
+.quiz-hub-lede { margin: 0; line-height: 1.5; }
+.quiz-hub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+@media (min-width: 720px) {
+  .quiz-hub-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .quiz-hub-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.quiz-hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 6px solid #c9a24a;
+}
+.quiz-hub-book {
+  margin: 0;
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 1.9rem);
+  line-height: 1.15;
+  color: var(--ink);
+}
+.quiz-hub-meta { margin: 0; font-weight: 700; color: var(--text-secondary, var(--muted)); }
+.quiz-hub-score { display: block; min-height: 1.4em; font-weight: 700; color: var(--soft-border, #2f6f6a); }
+.quiz-hub-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: auto; padding-top: 4px; }
+.quiz-hub-open { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.quiz-hub-book-link { min-height: 44px; display: inline-flex; align-items: center; }
+.quiz-hub-more { margin: 0; }
+.quiz-hub-foot { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+.quiz-hub-foot a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 6px 16px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: 2px solid var(--soft-border);
+  background: var(--soft);
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+}
+/* My Album: Quizzes link under the album header */
+.collection-quizzes-link { margin: 8px 0 12px; }
+.collection-quizzes-link a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 6px 16px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: 2px solid var(--soft-border);
+  background: var(--soft);
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+}

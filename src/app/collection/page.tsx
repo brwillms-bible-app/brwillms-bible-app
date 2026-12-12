@@ -1,4 +1,6 @@
 import { Suspense } from "react";
+import Link from "next/link";
+import "@/app/quizzes/quizzes.css";
 import { CollectionClient } from "@/components/collection/CollectionClient";
 import { CollectionHero } from "@/components/collection/CollectionHero";
 
@@ -13,6 +15,11 @@ export default function CollectionPage() {
   return (
     <div className="collection-wrap">
       <CollectionHero />
+      <p className="collection-quizzes-link">
+        <Link href="/quizzes" data-testid="collection-link-quizzes">
+          Quizzes
+        </Link>
+      </p>
       <Suspense fallback={<p className="muted">Loading your album…</p>}>
         <CollectionClient />
       </Suspense>

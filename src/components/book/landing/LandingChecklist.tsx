@@ -354,7 +354,7 @@ export function LandingChecklist({
               </Link>
             </p>
           ) : null}
-          {wide ? <ScenesShelf scenes={scenes} chapterSceneIds={chapters.flatMap((c) => (c.art ? [c.art.sceneId] : []))} all={(
+          {wide ? <ScenesShelf slug={slug} scenes={scenes} chapterSceneIds={chapters.flatMap((c) => (c.art ? [c.art.sceneId] : []))} all={(
           <ul className="landing-scenes">
             {scenes.map((s) => {
               return (
@@ -414,6 +414,7 @@ export function LandingChecklist({
           </p>
           {wide ? (
             <PeopleStrip
+              slug={slug}
               rows={personRows}
               all={
                 <>

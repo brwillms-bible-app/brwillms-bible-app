@@ -64,11 +64,15 @@ describe("compliance guards", () => {
       path.join(root, "src/lib/listenResume.ts"),
       // Book trivia attempts (pba.trivia.v1): per-book scores, attempt count and lock — device-only.
       path.join(root, "src/lib/trivia.ts"),
+      // Ultra-wide shelf expand/collapse, remembered for this session only (UX finding 16). Uses sessionStorage, see below.
+      path.join(root, "src/lib/shelfShowAll.ts"),
     ]);
+    // The one file allowed to use sessionStorage: a per-session UI preference, cleared when the tab closes.
+    const sessionAllowed = new Set([path.join(root, "src/lib/shelfShowAll.ts")]);
     for (const f of srcFiles) {
       const code = fs.readFileSync(f, "utf8");
       if (allowed.has(f)) {
-        expect(code, f).not.toMatch(/sessionStorage|indexedDB|caches\.open|serviceWorker/);
+        expect(code, f).not.toMatch(sessionAllowed.has(f) ? /indexedDB|caches\.open|serviceWorker/ : /sessionStorage|indexedDB|caches\.open|serviceWorker/);
         continue;
       }
       expect(code, f).not.toMatch(/localStorage|sessionStorage|indexedDB|caches\.open|serviceWorker/);

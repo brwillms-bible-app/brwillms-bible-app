@@ -202,6 +202,11 @@
     border: 2px dashed var(--border-strong); border-radius: 10px; background: transparent; color: var(--accent2); font: inherit; font-weight: 700; cursor: pointer; text-align: center; padding: 8px;
   }
   :root .landing-shelf-all:hover { background: var(--soft); }
+  :root .landing-shelf-fewer {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 12px; padding: 8px 16px;
+    border: 2px dashed var(--border-strong); border-radius: 10px; background: transparent; color: var(--accent2); font: inherit; font-weight: 700; cursor: pointer;
+  }
+  :root .landing-shelf-fewer:hover { background: var(--soft); }
   :root .landing-shelf-all-count { font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif; font-size: 2rem; font-weight: 600; color: var(--ink); }
 
   /* People: one line of portraits with names, the last tile "+N more". */

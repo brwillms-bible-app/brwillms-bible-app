@@ -2,9 +2,27 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
+import { readShelfShowAll, writeShelfShowAll, type ShelfKind } from "@/lib/shelfShowAll";
 import type { PersonRow } from "@/lib/personProfile";
 import type { LandingScene } from "./LandingChecklist";
+
+/**
+ * Expand/collapse state for one shelf. Starts collapsed on the server and on the first client render (no hydration mismatch),
+ * then restores the state saved for this session after mount. Every change is saved back for this session.
+ */
+function useShelfShowAll(shelf: ShelfKind, slug: string) {
+  const [showAll, setShowAll] = useState(false);
+  useEffect(() => {
+    setShowAll(readShelfShowAll(shelf, slug));
+  }, [shelf, slug]);
+  const toggle = () =>
+    setShowAll((prev) => {
+      writeShelfShowAll(shelf, slug, !prev);
+      return !prev;
+    });
+  return [showAll, toggle] as const;
+}
 
 const SCENE_SHELF = 7; // one row of eight: seven scenes and a "Show all" tile
 const SCENE_MIN = 4;
@@ -15,9 +33,8 @@ const PEOPLE_COLUMNS = 14; // one line: thirteen faces and a "+N more" tile
  * Scenes that already stand for a chapter (the chapter cards show them) come last, so the same painting is not shown twice in one screen.
  * A book with no paintings gets text cards instead of empty art boxes.
  */
-export function ScenesShelf({ scenes, chapterSceneIds, all }: { scenes: LandingScene[]; chapterSceneIds: readonly string[]; all: ReactNode }) {
-  const [showAll, setShowAll] = useState(false);
-  if (scenes.length === 0 || showAll) return <>{all}</>;
+export function ScenesShelf({ slug, scenes, chapterSceneIds, all }: { slug: string; scenes: LandingScene[]; chapterSceneIds: readonly string[]; all: ReactNode }) {
+  const [showAll, toggle] = useShelfShowAll("scenes", slug);
   const painted = scenes.filter((s) => s.thumbnail);
   const used = new Set(chapterSceneIds);
   let tiles: LandingScene[];
@@ -29,6 +46,19 @@ export function ScenesShelf({ scenes, chapterSceneIds, all }: { scenes: LandingS
     tiles = scenes.slice(0, SCENE_SHELF);
   }
   const textOnly = painted.length === 0;
+  const canExpand = scenes.length > tiles.length;
+  if (scenes.length === 0 || (showAll && canExpand)) {
+    return (
+      <div className="landing-shelf-expanded" data-testid="landing-shelf-scenes-expanded">
+        {all}
+        {canExpand ? (
+          <button type="button" className="landing-shelf-fewer" aria-expanded="true" onClick={toggle} data-testid="landing-shelf-scenes-fewer">
+            Show fewer
+          </button>
+        ) : null}
+      </div>
+    );
+  }
   return (
     <ul className={`landing-shelf-scenes${textOnly ? " is-text" : ""}`} data-testid="landing-shelf-scenes">
       {tiles.map((s) => (
@@ -46,7 +76,7 @@ export function ScenesShelf({ scenes, chapterSceneIds, all }: { scenes: LandingS
       ))}
       {scenes.length > tiles.length ? (
         <li>
-          <button type="button" className="landing-shelf-all" onClick={() => setShowAll(true)} data-testid="landing-shelf-scenes-all">
+          <button type="button" className="landing-shelf-all" aria-expanded="false" onClick={toggle} data-testid="landing-shelf-scenes-all">
             <span className="landing-shelf-all-count">+{scenes.length - tiles.length}</span>
             <span>Show all {scenes.length} scenes</span>
           </button>
@@ -57,11 +87,20 @@ export function ScenesShelf({ scenes, chapterSceneIds, all }: { scenes: LandingS
 }
 
 /** Ultra-wide only: one line of portraits with names, the last tile "+N more" for the full cast list. */
-export function PeopleStrip({ rows, all }: { rows: PersonRow[]; all: ReactNode }) {
-  const [showAll, setShowAll] = useState(false);
-  if (showAll) return <>{all}</>;
+export function PeopleStrip({ slug, rows, all }: { slug: string; rows: PersonRow[]; all: ReactNode }) {
+  const [showAll, toggle] = useShelfShowAll("people", slug);
   const ordered = [...rows.filter((r) => r.portrait), ...rows.filter((r) => !r.portrait)];
   const more = ordered.length > PEOPLE_COLUMNS;
+  if (showAll && more) {
+    return (
+      <div className="landing-shelf-expanded" data-testid="landing-shelf-people-expanded">
+        {all}
+        <button type="button" className="landing-shelf-fewer" aria-expanded="true" onClick={toggle} data-testid="landing-shelf-people-fewer">
+          Show fewer
+        </button>
+      </div>
+    );
+  }
   const faces = more ? ordered.slice(0, PEOPLE_COLUMNS - 1) : ordered;
   return (
     <ul className="landing-shelf-people" data-testid="landing-shelf-people">
@@ -80,7 +119,7 @@ export function PeopleStrip({ rows, all }: { rows: PersonRow[]; all: ReactNode }
       ))}
       {more ? (
         <li>
-          <button type="button" className="landing-shelf-person landing-shelf-more-person" onClick={() => setShowAll(true)} data-testid="landing-shelf-people-all">
+          <button type="button" className="landing-shelf-person landing-shelf-more-person" aria-expanded="false" onClick={toggle} data-testid="landing-shelf-people-all">
             <span className="landing-shelf-monogram">+{ordered.length - faces.length}</span>
             <span className="landing-shelf-title">more</span>
           </button>

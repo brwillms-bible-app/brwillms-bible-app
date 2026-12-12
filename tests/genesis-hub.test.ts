@@ -109,10 +109,11 @@ describe("Genesis story order and data integrity", () => {
     expect(fall.next?.id).toBe("east-of-eden");
 
     // John and Luke stay on the global list and must not use Genesis story order.
+    // The old hidden-nav scenes stay out of the book lists, but know their own book for the hub and teaching.
     const john = sceneNavigation("word-was-god");
-    expect(john.hub).toBeUndefined();
+    expect(john.hub?.slug).toBe("john");
     const luke = sceneNavigation("shepherds-angels");
-    expect(luke.hub).toBeUndefined();
+    expect(luke.hub?.slug).toBe("luke");
   });
 
   it("has a cast roster filterable by scene, reusing voice ids where they match", () => {

@@ -167,10 +167,11 @@ describe("Emmaus Genesis 1–50 scope (v1 Genesis 1–3 plus 4–10 plus 11–25
 
     const abram = sceneNavigation("abram-called");
     expect(abram.hub?.slug).toBe("genesis");
+    // The old hidden-nav scenes stay out of the book lists, but know their own book for the hub and teaching.
     const john = sceneNavigation("word-was-god");
-    expect(john.hub).toBeUndefined();
+    expect(john.hub?.slug).toBe("john");
     const luke = sceneNavigation("shepherds-angels");
-    expect(luke.hub).toBeUndefined();
+    expect(luke.hub?.slug).toBe("luke");
   });
 
   it("adds seven new garden and fall cards with film-still art", () => {

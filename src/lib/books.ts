@@ -246,9 +246,20 @@ export function sceneNavigation(sceneId: string): SceneNav {
     const fromRaw = navFromBook(raw, sceneId);
     if (fromRaw) return fromRaw;
   }
-  // Non-hub scenes keep the global scenes.json neighbors.
+  // Scenes that live only in scenes.json (the old hidden-nav Gospel scenes "word-was-god" and
+  // "shepherds-angels") are placed by verse inside their own book. They stay out of the book's scene
+  // list and sequences, but get their book's hub and in-book Previous/Next.
+  const standalone = scenes.find((s) => s.id === sceneId);
+  if (standalone) {
+    const fromOwnBook = navForStandaloneScene(standalone);
+    if (fromOwnBook) return fromOwnBook;
+  }
+  // Last resort: global scenes.json neighbors, but never across a book boundary.
   const idx = scenes.findIndex((s) => s.id === sceneId);
   if (idx < 0) return {};
+  const ownBook = scenes[idx].book;
+  const prevSameBook = scenes[idx - 1]?.book === ownBook ? scenes[idx - 1] : undefined;
+  const nextSameBook = scenes[idx + 1]?.book === ownBook ? scenes[idx + 1] : undefined;
   const asEntry = (s?: Scene): BookSceneEntry | undefined =>
     s
       ? {
@@ -264,7 +275,49 @@ export function sceneNavigation(sceneId: string): SceneNav {
           status: "built",
         }
       : undefined;
-  return { prev: asEntry(scenes[idx - 1]), next: asEntry(scenes[idx + 1]) };
+  return { prev: asEntry(prevSameBook), next: asEntry(nextSameBook) };
+}
+
+/** Start chapter and verse of a passage label such as "Luke 2:8-14" or "John 1:1-18". */
+function startOfReference(ref: string): [number, number] | undefined {
+  const m = /(\d+):(\d+)/.exec(ref ?? "");
+  return m ? [Number(m[1]), Number(m[2])] : undefined;
+}
+
+function compareStart(a: [number, number], b: [number, number]): number {
+  return a[0] - b[0] || a[1] - b[1];
+}
+
+/**
+ * Navigation for a scene that is in scenes.json but in no book index. Previous is the last built scene
+ * of the same book that starts before it; Next is the first built scene of the same book that starts at
+ * or after it (so a scene whose verses sit inside a listed scene leads on to that listed scene).
+ * Returns undefined when the scene's book has no index, so the caller can fall back.
+ */
+function navForStandaloneScene(scene: Scene): SceneNav | undefined {
+  const slug = Object.keys(indexes).find((key) => getRawBookIndex(key)?.name === scene.book);
+  if (!slug) return undefined;
+  const book = getBookIndex(slug) ?? getRawBookIndex(slug);
+  if (!book) return undefined;
+  const hub = { slug: book.slug, name: book.name };
+  const start = startOfReference(scene.passage);
+  if (!start) return { hub };
+  const built = builtScenesInStoryOrder(book).filter((entry) => entry.id !== scene.id);
+  let prev: BookSceneEntry | undefined;
+  let next: BookSceneEntry | undefined;
+  for (const entry of built) {
+    const entryStart = startOfReference(entry.reference);
+    if (!entryStart) continue;
+    const c = compareStart(entryStart, start);
+    if (c < 0) {
+      if (!prev || compareStart(entryStart, startOfReference(prev.reference) ?? entryStart) >= 0) prev = entry;
+    } else {
+      // Compare candidate starts with each other (never their distances from this scene).
+      const nextStart = next ? startOfReference(next.reference) : undefined;
+      if (!next || !nextStart || compareStart(entryStart, nextStart) < 0) next = entry;
+    }
+  }
+  return { hub, prev, next };
 }
 
 export function hubHrefForBook(name: string): string | undefined {

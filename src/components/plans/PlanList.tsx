@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { READING_PLANS, chooseExplore, choosePlan, clearPathChoice, completedDayNumbers, resolveDayHref } from "@/lib/readingPlans";
 import { useReadingPlan } from "./useReadingPlan";
 import { SectionHeader } from "@/components/SectionHeader";
+import { planFromValue, withReadFrom } from "@/lib/readBack";
 
 export function PlanList() {
   const router = useRouter();
@@ -15,7 +16,8 @@ export function PlanList() {
     const done = plan ? completedDayNumbers(state, plan).length : 0;
     choosePlan(planId);
     if (plan && done === 0 && plan.days[0]) {
-      router.push(resolveDayHref(plan.days[0].passages).href);
+      // Starting a plan opens its first day from the plan, so /read goes back to that plan.
+      router.push(withReadFrom(resolveDayHref(plan.days[0].passages).href, planFromValue(plan.id)));
       return;
     }
     router.push("/");

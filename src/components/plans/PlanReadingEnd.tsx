@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { carryReadFrom } from "@/lib/readBack";
 import { isNarrationPlaying } from "@/lib/speech/narrationActivity";
 import {
   READING_PLAN_EVENT,
@@ -212,6 +213,9 @@ export function PlanReadingEnd(location: ReadingLocation & { chapterHref?: strin
   const chapterDayOnScene = Boolean(day.passages.every((item) => !item.sceneId) && location.sceneId);
   if (chapterDayOnScene && location.sceneEndsChapter) return null;
   const continueChapterHref = chapterDayOnScene ? nextHref : null;
+  // Keep the /read reader's origin (?from=) when the plan moves on to another /read chapter.
+  const currentSearch = globalThis.location?.search ?? "";
+  const carry = (href: string) => carryReadFrom(href, currentSearch);
   const following = nextHref && nextHref !== "/plans" ? nextLabel : "Back to reading plans";
 
   return (
@@ -223,7 +227,7 @@ export function PlanReadingEnd(location: ReadingLocation & { chapterHref?: strin
       data-plan-continue-chapter={chapterDayOnScene ? "true" : "false"}
     >
       {chapterDayOnScene && continueChapterHref ? (
-        <Link href={continueChapterHref} className="hub-btn primary" data-testid="plan-continue-chapter">
+        <Link href={carry(continueChapterHref)} className="hub-btn primary" data-testid="plan-continue-chapter">
           {buttonLabel}
         </Link>
       ) : !done ? (
@@ -242,7 +246,7 @@ export function PlanReadingEnd(location: ReadingLocation & { chapterHref?: strin
               {finishedChapterLabel(location.book, location.chapter)}
             </p>
           ) : null}
-          <Link href={nextHref} className="hub-btn primary" data-testid="plan-keep-reading">
+          <Link href={carry(nextHref)} className="hub-btn primary" data-testid="plan-keep-reading">
             {following}
           </Link>
         </div>

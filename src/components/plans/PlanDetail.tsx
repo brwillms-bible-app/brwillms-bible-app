@@ -22,6 +22,7 @@ import {
 } from "@/lib/readingPlans";
 import { useReadingPlan } from "./useReadingPlan";
 import { SectionHeader } from "@/components/SectionHeader";
+import { planFromValue, withReadFrom } from "@/lib/readBack";
 
 export function PlanDetail({ planId }: { planId: string }) {
   const router = useRouter();
@@ -37,7 +38,9 @@ export function PlanDetail({ planId }: { planId: string }) {
 
   const active = ready && state.path === "plan" && state.planId === plan.id;
   const done = doneDays.length;
-  const firstHref = resolveDayHref(plan.days[0]?.passages ?? []).href;
+  // ?from=plan:<id> lets the /read reader send the reader back to this plan.
+  const fromPlan = planFromValue(plan.id);
+  const firstHref = withReadFrom(resolveDayHref(plan.days[0]?.passages ?? []).href, fromPlan);
   const projection = ready ? projectionForPlan(plan, state) : null;
   const months = planMonthRanges(plan.days.length);
   const visible = slicePlanDays(plan.days, currentStart, limit);
@@ -129,7 +132,7 @@ export function PlanDetail({ planId }: { planId: string }) {
         ) : null}
         <ol className="plan-day-list" data-testid="plan-day-list">
           {visible.map((day) => {
-            const href = resolveDayHref(day.passages).href;
+            const href = withReadFrom(resolveDayHref(day.passages).href, fromPlan);
             const marked = isDayComplete(state, plan.id, day.day);
             return (
               <li key={day.day} className={marked ? "is-done" : undefined} data-plan-day={day.day}>

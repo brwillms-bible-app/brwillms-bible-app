@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { bookProgressLabel, firstIncompletePassage, planDayCtaHref, readButtonLabel, readReadingPlan, resolveReadingHref } from "@/lib/readingPlans";
 import { useReadingPlan } from "./useReadingPlan";
+import { withReadFrom } from "@/lib/readBack";
 
 /** Home card: where the reader is in the plan, and a single Read button. No done checkbox. */
 export function TodayReadingCard() {
@@ -27,13 +28,15 @@ export function TodayReadingCard() {
   if (!plan || !day || todayReading.dayNumber == null) return null;
 
   const passage = firstIncompletePassage(readReadingPlan(), plan, day) ?? day.passages[0];
-  const mainHref = planDayCtaHref({
+  // This card is on Home, so a /read chapter opened from it goes back to Home.
+  const mainHref = withReadFrom(planDayCtaHref({
     day,
     dayNumber: todayReading.dayNumber,
     kind: todayReading.kind,
     passage,
-  });
+  }), "home");
   const side = day.side ? resolveReadingHref(day.side) : null;
+  const sideHref = side ? withReadFrom(side.href, "home") : null;
   const bookNote =
     todayReading.completedBook && todayReading.nextBook
       ? `${todayReading.completedBook} is complete. ${todayReading.nextBook} is next, whenever you are ready.`
@@ -53,7 +56,7 @@ export function TodayReadingCard() {
       {side ? (
         <p className="plan-today-side">
           Also today, if you like:{" "}
-          <Link href={side.href} data-testid="today-side-reading">
+          <Link href={sideHref!} data-testid="today-side-reading">
             {day.side!.label}
           </Link>
         </p>

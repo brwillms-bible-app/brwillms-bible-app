@@ -12,6 +12,7 @@ import { TodayReadingCard } from "@/components/plans/TodayReadingCard";
 import { useReadingPlan } from "@/components/plans/useReadingPlan";
 import { bookSlug, displayBookName } from "@/lib/readingPlans";
 import { readableTextHref } from "@/lib/plainReading";
+import { withReadFrom } from "@/lib/readBack";
 import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
 import { BrowseAllScenes } from "@/components/BrowseAllScenes";
 import {
@@ -171,7 +172,9 @@ export function HomeStoryFocus({
   const headingName = planActive && planBook ? displayBookName(planBook) : book.name;
   const headingSlug = planActive && planBook ? bookSlug(planBook) : book.slug;
   const choosing = planReady && todayReading.kind === "choose";
-  const readHref = readableTextHref(book.slug, 1);
+  // From Home, a /read chapter goes back to Home (?from=home).
+  const readHrefRaw = readableTextHref(book.slug, 1);
+  const readHref = readHrefRaw ? withReadFrom(readHrefRaw, "home") : readHrefRaw;
   const continueChoice = useContinueChoice(book.firstScene ?? FALLBACK_FIRST_SCENE);
   const topState = homeTopState({ planActive, choiceKind: continueChoice.kind });
   // The first-visit "how would you like to read?" prompt only appears while there is nothing read yet.

@@ -1651,6 +1651,13 @@ details[data-testid="map-legend"]:not([open])::details-content { content-visibil
   border-radius: 14px;
 }
 .scene-complete-copy { margin: 0 0 10px; max-width: 60ch; }
+/* Night mode: the box takes the dark theme tokens (it was hard-coded light cream). */
+html[data-theme="night"] .scene-complete {
+  background: var(--panel);
+  border-color: var(--soft-border);
+  color: var(--text);
+}
+html[data-theme="night"] .scene-complete-copy { color: var(--text-secondary); }
 
 .unlock-reveal, .card-detail {
   position: fixed;

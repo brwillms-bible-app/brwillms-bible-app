@@ -421,3 +421,25 @@ a.landing-card-hint { color: var(--ink); text-decoration-color: var(--accent2); 
   .landing-door { flex-direction: column; align-items: flex-start; height: 100%; }
   .landing-door.is-listen .landing-door-text { padding-right: 0; }
 }
+
+/* Chapter rows (Barry, Dec 12, 2026): name on one line with the verse count as a small muted line under it;
+   the Listen pill is pinned to the right edge so every row's pill lines up in one column; "Where you left off"
+   sits just left of Listen without squeezing the name. */
+.landing-chapter-row { flex-wrap: nowrap; gap: 8px; padding-top: 7px; padding-bottom: 7px; }
+.landing-chapter-text { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; gap: 1px; }
+.landing-chapter-row .landing-row-title { white-space: nowrap; line-height: 1.3; }
+.landing-chapter-row .landing-chapter-verses {
+  margin-left: 0;
+  white-space: nowrap;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-quiet, var(--muted));
+}
+.landing-chapter-row .landing-here,
+.landing-chapter-row .landing-listen-tag { flex: none; white-space: nowrap; }
+.landing-chapter-row .landing-here { margin-left: auto; font-size: 0.72rem; }
+.landing-chapter-row .landing-listen-tag { min-width: 3.6em; text-align: center; }
+@media (max-width: 359px) {
+  .landing-chapter-row .landing-here { padding: 2px 6px; font-size: 0.66rem; }
+}

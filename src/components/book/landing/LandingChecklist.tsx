@@ -314,11 +314,13 @@ export function LandingChecklist({
           <ol className="landing-chapters">
             {chapters.map((c) => (
               <li key={c.n}>
-                <Link href={`/book/${slug}/${c.n}`} className="landing-row-link" data-testid={`landing-chapter-${c.n}`}>
-                  <span className="landing-row-title">{bookName} {c.n}</span>
-                  {narratedChapters.includes(c.n) ? <span className="landing-listen-tag" data-testid={`landing-chapter-listen-${c.n}`}>Listen</span> : null}
-                  <span className="landing-row-meta">{c.verses} verses</span>
+                <Link href={`/book/${slug}/${c.n}`} className="landing-row-link landing-chapter-row" data-testid={`landing-chapter-${c.n}`}>
+                  <span className="landing-chapter-text">
+                    <span className="landing-row-title">{bookName} {c.n}</span>
+                    <span className="landing-row-meta landing-chapter-verses">{c.verses} verses</span>
+                  </span>
                   {savedChapter === c.n ? <span className="landing-here">Where you left off</span> : null}
+                  {narratedChapters.includes(c.n) ? <span className="landing-listen-tag" data-testid={`landing-chapter-listen-${c.n}`}>Listen</span> : null}
                 </Link>
               </li>
             ))}

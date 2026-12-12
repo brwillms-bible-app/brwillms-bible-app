@@ -1745,13 +1745,17 @@ html[data-theme="night"] .btl-pip.is-back { color: #e7a483; border-color: #e7a48
 .btl-list-h { margin: 8px 0 2px; font-size: 0.9rem; }
 .btl-list-ol { list-style: none; margin: 0; padding: 0; counter-reset: btl; }
 .btl-list-ol li { counter-increment: btl; }
+/* Numbered timeline/scene list (Barry, Dec 12, 2026): the number sits in a fixed-width column (fits 3 digits),
+   the title wraps in its own column, and the reference is a small muted line under the title in that column. */
 .btl-list-row {
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px;
+  display: grid; grid-template-columns: 2.4em minmax(0, 1fr); align-content: center; align-items: baseline; gap: 1px 8px;
   min-height: 44px; box-sizing: border-box; padding: 8px 4px;
   color: var(--ink); text-decoration: none; font-size: 0.85rem;
   border-bottom: 1px solid var(--border);
 }
-.btl-list-row::before { content: counter(btl) "."; font-weight: 800; color: var(--muted); min-width: 1.6em; }
+.btl-list-row::before { content: counter(btl) "."; font-weight: 800; color: var(--muted); grid-column: 1; grid-row: 1; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.btl-list-row > strong, .btl-list-row > .muted { grid-column: 2; min-width: 0; }
+.btl-list-row > strong { overflow-wrap: anywhere; }
 .btl-list-row .muted { font-size: 0.78rem; }
 a.btl-list-row:focus { outline: none; }
 a.btl-list-row:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-offset: -3px; }

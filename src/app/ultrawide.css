@@ -142,4 +142,43 @@
     font-weight: 600;
     font-size: 0.85rem;
   }
+
+  /* ---------- Shared: chapters as a number grid ---------- */
+  :root .landing-chapter-chips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, 48px); gap: 8px; }
+  :root .landing-chip {
+    display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; box-sizing: border-box;
+    border: 1px solid var(--border-strong); border-radius: 8px; background: var(--card); color: var(--ink);
+    font-weight: 700; font-size: 0.95rem; text-decoration: none;
+  }
+  :root .landing-chip:hover { background: var(--soft); }
+  :root .landing-chip.is-done { background: var(--accent2); border-color: var(--accent2); color: var(--accent-fg); }
+  :root .landing-chip.is-here { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--hero-border); }
+
+  /* ---------- Direction B: Chapters, Scenes and People open as compact shelves; the rest three across ---------- */
+  :root .landing-checklist > .landing-groups { margin-top: 16px; }
+  :root .landing-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; grid-auto-flow: row dense; }
+  :root .landing-group.is-open { grid-column: 1 / -1; }
+  :root .landing-group-head { min-height: 72px; padding: 8px 24px; }
+  :root .landing-group-body { padding: 4px 24px 24px; }
+  :root .landing-group-title { font-size: 1.15rem; }
+  :root .landing-shelf-scenes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; }
+  :root .landing-shelf-scene, :root .landing-shelf-person { display: flex; flex-direction: column; gap: 2px; min-height: 44px; color: inherit; text-decoration: none; }
+  :root .landing-shelf-scene img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 6px; }
+  :root .landing-shelf-scene:hover .landing-shelf-title, :root .landing-shelf-person:hover .landing-shelf-title { color: var(--accent); }
+  :root .landing-shelf-title { font-weight: 700; font-size: 0.95rem; line-height: 1.25; color: var(--ink); }
+  :root .landing-shelf-ref { font-size: 0.8rem; color: var(--muted); line-height: 1.25; }
+  :root .landing-shelf-people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 16px; }
+  :root .landing-shelf-person { align-items: center; text-align: center; }
+  :root .landing-shelf-person img, :root .landing-shelf-monogram {
+    width: 88px; height: 88px; border-radius: 50%; object-fit: cover; border: 2px solid var(--hero-border); margin-bottom: 6px; background: var(--card-img-bg);
+    display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--accent);
+  }
+  :root .landing-shelf-more {
+    margin-top: 16px; min-height: 44px; padding: 0 20px; border: 1px solid var(--border-strong); border-radius: 22px;
+    background: transparent; color: var(--accent2); font-weight: 700; cursor: pointer;
+  }
+  :root .landing-shelf-more:hover { background: var(--soft); }
+  :root .landing-group-body > .landing-fine, :root .landing-group-body > .landing-next-unread { display: none; }
+  :root .landing-shelf-person .landing-shelf-ref { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  :root .landing-shelf-coming { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 16 / 10; box-sizing: border-box; border-radius: 8px; border: 1px dashed var(--border-strong); background: var(--soft); color: var(--muted); font-size: 0.85rem; margin-bottom: 6px; }
 }

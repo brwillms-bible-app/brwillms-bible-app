@@ -12,6 +12,8 @@ import { useLandingProgress } from "./useLandingProgress";
 import { CommandmentsGroupBody } from "@/components/commandments/CommandmentsGroupBody";
 import { tenCommandmentsUnlocked } from "@/lib/tenCommandments";
 import { useUltraWide } from "@/lib/useUltraWide";
+import { LandingChapterChips } from "./LandingChapterChips";
+import { PeopleStrip, ScenesShelf } from "./LandingShelves";
 
 export const LANDING_OPEN_EVENT = "pba:landing-open";
 
@@ -59,7 +61,7 @@ function ProgressMark({ progress }: { progress: GroupProgressView }) {
  * Maps stay closed until asked (opening a map counts it as opened), and Timeline stays a tap so it is only counted
  * as viewed when the reader opens it.
  */
-const ULTRAWIDE_OPEN: ReadonlySet<GroupId> = new Set<GroupId>(["chapters"]);
+const ULTRAWIDE_OPEN: ReadonlySet<GroupId> = new Set<GroupId>(["chapters", "scenes", "people"]);
 
 function Group({
   id,
@@ -289,6 +291,9 @@ export function LandingChecklist({
           open={open.chapters}
           onToggle={toggle}
         >
+          {wide ? (
+            <LandingChapterChips slug={slug} bookName={bookName} chapters={chapters} doneKeys={progress.completedChapterKeys} savedChapter={savedChapter} />
+          ) : (
           <ol className="landing-chapters">
             {chapters.map((c) => (
               <li key={c.n}>
@@ -301,6 +306,7 @@ export function LandingChecklist({
               </li>
             ))}
           </ol>
+          )}
         </Group>
 
 {sections.scenes ? (
@@ -331,6 +337,7 @@ export function LandingChecklist({
               </Link>
             </p>
           ) : null}
+          {wide ? <ScenesShelf scenes={scenes} all={(
           <ul className="landing-scenes">
             {scenes.map((s) => {
               return (
@@ -351,6 +358,28 @@ export function LandingChecklist({
               );
             })}
           </ul>
+          )} /> : (
+          <ul className="landing-scenes">
+            {scenes.map((s) => {
+              return (
+                <li key={s.id}>
+                  <Link href={`/scene/${s.id}`} className="landing-scene-link" data-testid={`landing-scene-${s.id}`}>
+                    {s.thumbnail ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={s.thumbnail} alt="" loading="lazy" />
+                    ) : (
+                      <span className="landing-scene-art-coming">Art coming</span>
+                    )}
+                    <span className="landing-row-text">
+                      <span className="landing-row-title">{s.title}</span>
+                      <span className="landing-row-meta">{s.reference}</span>
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+          )}
         </Group>
         ) : null}
 
@@ -366,8 +395,22 @@ export function LandingChecklist({
           <p className="landing-fine">
             {sections.scenes ? "Tap anyone to meet them. Only their trading card is earned, by reading their scene." : "Tap anyone to meet them."}
           </p>
-          <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
-          <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
+          {wide ? (
+            <PeopleStrip
+              rows={personRows}
+              all={
+                <>
+                  <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
+                  <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
+                </>
+              }
+            />
+          ) : (
+            <>
+              <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
+              <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
+            </>
+          )}
         </Group>
         ) : null}
 

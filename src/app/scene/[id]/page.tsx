@@ -165,7 +165,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
           bookSlug={bookSlug}
           intro={teaching ? <SceneSynopsis text={teaching.synopsis} /> : undefined}
           afterReading={
-            teaching ? (
+            teaching && teaching.whyItMatters ? (
               <>
                 <SceneWhyItMatters text={teaching.whyItMatters} />
                 <SceneRecap teaching={teaching} bookSlug={bookSlug} sceneId={id} />

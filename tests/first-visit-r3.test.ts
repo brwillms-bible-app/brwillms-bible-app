@@ -134,7 +134,8 @@ describe("7. Continue resumes the last scene, chapter, or plan day", () => {
     expect(resumeHref({ sceneId: "the-word-became-flesh", at: 1, href: "/scene/the-word-became-flesh" })).toBe(
       "/book/john/1#v1", // legacy scene record resumes in the chapter reader
     );
-    expect(src("src/components/MainNav.tsx")).toContain("continueTabHref");
+    // Audit finding 8: the Continue tab was removed; the Home card and hub buttons resume instead.
+    expect(src("src/components/MainNav.tsx")).not.toContain("continueTabHref");
     const store = new Map<string, string>();
     vi.stubGlobal("window", {
       localStorage: {

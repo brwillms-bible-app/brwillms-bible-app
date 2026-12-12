@@ -1,3 +1,4 @@
+import { resumeContinueLabel } from "@/lib/resumeLabel";
 import { bookIndexByName } from "@/lib/books";
 import { readCollectionProgress } from "@/lib/collectionProgress";
 import { readLastScene, resumeTargetHref, type SceneSummary } from "@/lib/continueProgress";
@@ -122,12 +123,15 @@ function ctaForBook(
         : `Begin with ${book.name}`;
   const ids = new Set(book.scenes.map((scene) => scene.id));
   if (lastSceneId && ids.has(lastSceneId)) {
-    return { ctaLabel: "Continue the story", ctaHref: resumeTargetHref(lastSceneId, lastVerse) };
+    // Saved position in this book: the one resume label, "Continue <Book> <n>" (audit finding 8).
+    const href = resumeTargetHref(lastSceneId, lastVerse);
+    return { ctaLabel: resumeContinueLabel(href, lastSceneId), ctaHref: href };
   }
   const next = book.scenes.find((scene) => !completedSceneIds.includes(scene.id));
   const earnedInBook = book.scenes.some((scene) => completedSceneIds.includes(scene.id));
   if (next && earnedInBook) {
-    return { ctaLabel: "Continue the story", ctaHref: `/scene/${next.id}` };
+    // Progress but no saved position: never say "Continue" (audit finding 8).
+    return { ctaLabel: `Read ${book.name}`, ctaHref: `/scene/${next.id}` };
   }
   return { ctaLabel: startLabel, ctaHref: startHref };
 }

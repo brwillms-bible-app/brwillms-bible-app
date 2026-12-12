@@ -328,9 +328,9 @@ describe("Ten Commandments: wiring", () => {
     expect(read("src/components/collection/SceneCompletion.tsx")).toContain("<CommandmentsSceneNote");
   });
 
-  it("highlights My Album in the top bar and opens the dashboard group from a hash", () => {
-    expect(navSectionForPath("/ten-commandments")).toBe("collection");
-    expect(navSectionForPath("/ten-commandments/")).toBe("collection");
+  it("highlights Home in the top bar (it is part of reading Exodus) and opens the dashboard group from a hash", () => {
+    expect(navSectionForPath("/ten-commandments")).toBe("scenes");
+    expect(navSectionForPath("/ten-commandments/")).toBe("scenes");
     expect(groupForHash("#ten-commandments")).toBe("commandments");
     expect(groupForHash("commandments")).toBe("commandments");
   });

@@ -115,7 +115,8 @@ describe("UX label fixes", () => {
     // Dec 4: one back button per page (BackButton), labelled with just the book name.
     expect(src("src/app/book/[slug]/[chapter]/page.tsx")).toContain("<BackButton href={back.href} label={back.label} />");
     expect(src("src/app/scene/[id]/page.tsx")).toContain("<BackButton href={hubHref} label={nav.hub.name} />");
-    expect(src("src/lib/navSections.ts")).toContain('label: "Continue"');
+    // Audit finding 8: the Continue tab is gone; the header is Home and My Album.
+    expect(src("src/lib/navSections.ts")).not.toContain('label: "Continue"');
   });
 
   it("7. renames View collection to View My Album", () => {

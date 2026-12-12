@@ -52,7 +52,7 @@ describe("active book selection", () => {
   it("uses the book of the last visited scene, including a later Genesis arc", () => {
     const book = resolveActiveBook({ lastSceneId: laterGenesis });
     expect(book.slug).toBe("genesis");
-    expect(book.ctaLabel).toBe("Continue the story");
+    expect(book.ctaLabel).toBe("Continue Genesis 32");
     expect(book.ctaHref).toBe("/book/genesis/32#v1"); // resume stays in the reader, never the scene page
     expect(book.slides.some((slide) => slide.id === laterGenesis)).toBe(true);
   });
@@ -67,7 +67,7 @@ describe("active book selection", () => {
     });
     expect(fromProgress.slug).toBe("exodus");
     expect(fromProgress.name).toBe("Exodus");
-    expect(fromProgress.ctaLabel).toBe("Continue the story");
+    expect(fromProgress.ctaLabel).toBe("Read Exodus");
     expect(fromProgress.ctaHref).toBe("/scene/burning-bush");
     expect(fromProgress.slides.map((slide) => slide.id)).toEqual(["burning-bush", "parting-sea"]);
     expect(fromProgress.slides).toEqual(bookCarouselSlides(twoBookCatalog[1].scenes));

@@ -19,9 +19,9 @@ function read(rel: string) {
 }
 
 describe("My Album as the media home (version A)", () => {
-  it("keeps the three-item top bar and does not add a Media tab", () => {
-    expect(MAIN_NAV.map((item) => item.label)).toEqual(["Continue", "Home", "My Album"]);
-    expect(MAIN_NAV.map((item) => item.id)).toEqual(["journey", "scenes", "collection"]);
+  it("keeps the two-item top bar (Home, My Album) and does not add a Media tab", () => {
+    expect(MAIN_NAV.map((item) => item.label)).toEqual(["Home", "My Album"]);
+    expect(MAIN_NAV.map((item) => item.id)).toEqual(["scenes", "collection"]);
     expect(MAIN_NAV.some((item) => /media/i.test(item.label) || item.id === "media")).toBe(false);
     expect(navSectionForPath("/collection?tab=explore&view=maps")).toBe("collection");
     expect(navSectionForPath("/timeline")).toBe("scenes");

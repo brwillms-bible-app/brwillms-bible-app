@@ -5,6 +5,7 @@
  * never filled with invented content (see landingSections below).
  */
 import { resumeHref, type LastScene } from "@/lib/continueProgress";
+import { continueLabel } from "@/lib/resumeLabel";
 import { isBeforeLocked, type TriviaBookRecord } from "@/lib/trivia";
 
 export const LANDING_BOOK_SLUGS: readonly string[] = [
@@ -118,7 +119,7 @@ export function readButton(
   bookName: string,
   target: BookContinueTarget | null,
 ): { label: string; href: string; kind: "read" | "continue" } {
-  if (target) return { kind: "continue", label: `Continue in ${bookName} ${target.chapter}`, href: target.href };
+  if (target) return { kind: "continue", label: continueLabel(bookName, target.chapter), href: target.href };
   return { kind: "read", label: `Read ${bookName}`, href: `/book/${slug}/1` };
 }
 

@@ -277,6 +277,12 @@ main { max-width: 1200px; margin: 0 auto; padding: 20px; min-width: 0; overflow-
   font-weight: 700;
   border-bottom: 3px solid transparent;
 }
+/* Stack the hidden bold copy above the label (zero height) so it reserves the bold width
+   without sitting beside the label. Side by side, it doubled the tab on wide screens and the
+   active underline ran wider than its label (audit finding 20, 1280px). */
+.topbar nav a {
+  flex-direction: column;
+}
 .topbar nav a::before {
   content: attr(data-label);
   font-weight: 800;

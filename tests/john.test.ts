@@ -527,7 +527,7 @@ describe("Home and hub support for John", () => {
     const john = resolveActiveBook({ lastSceneId: "come-and-see" });
     expect(john.slug).toBe("john");
     expect(john.slides).toHaveLength(49);
-    expect(john.ctaLabel).toBe("Continue the story");
+    expect(john.ctaLabel).toBe("Continue John 1");
     expect(john.ctaHref).toBe("/book/john/1#v35"); // resume stays in the reader
     expect(resolveActiveBook({ focusedBookId: "john" }).ctaHref).toBe("/scene/the-word-became-flesh");
     expect(resolveActiveBook({}).slug).toBe("genesis");

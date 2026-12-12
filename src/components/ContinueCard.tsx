@@ -14,6 +14,7 @@ import {
 } from "@/lib/continueProgress";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
 import { homeContinueView } from "@/lib/homeContinue";
+import { resumeContinueLabel } from "@/lib/resumeLabel";
 
 function startView(fallback: SceneSummary): ContinueChoice {
   return {
@@ -127,7 +128,7 @@ export function ContinueCard({ fallback }: { fallback: SceneSummary }) {
         <span className="pill">{choice.kind === "start" ? `⭐ ${kicker} · ${passage}` : kicker}</span>
         <h2>{title}</h2>
         {choice.kind === "start" ? <p>{START_SCENE_BLURB}</p> : passage && passage !== title ? <p>{passage}</p> : null}
-        <span className="go">{choice.kind === "continue" ? "▶ Continue reading" : "▶ Open the scene"}</span>
+        <span className="go">{choice.kind === "continue" ? `▶ ${resumeContinueLabel(href, choice.sceneId)}` : "▶ Open the scene"}</span>
       </div>
     </Link>
   );

@@ -30,13 +30,13 @@ describe("Home Continue-first: the three top states", () => {
     const view = homeContinueView(choice, fallback, hrefFor);
     expect(view.eyebrow).toBe("Start here");
     expect(view.ctaLabel).toBe(HOME_START_CTA);
-    expect(HOME_START_CTA).toBe("Start in Genesis 1");
+    expect(HOME_START_CTA).toBe("Start reading");
     expect(view.passage).toBe("Genesis 1:1-5");
     expect(view.blurb).toBe(START_SCENE_BLURB);
     expect(view.href).toBe("/scene/creation-light");
   });
 
-  it("returning reader: the card shows the last place, one 'Continue reading' button, and resumes in the chapter", () => {
+  it("returning reader: the card shows the last place, one 'Continue Genesis 12' button, and resumes in the chapter", () => {
     const choice = resolveContinueChoice({
       scenes,
       completedSceneIds: ["creation-light"],
@@ -48,7 +48,7 @@ describe("Home Continue-first: the three top states", () => {
     const view = homeContinueView(choice, fallback, hrefFor);
     expect(view.eyebrow).toBe(HOME_CONTINUE_EYEBROW);
     expect(HOME_CONTINUE_EYEBROW).toBe("Pick up where you left off");
-    expect(view.ctaLabel).toBe(HOME_CONTINUE_CTA);
+    expect(view.ctaLabel).toBe("Continue Genesis 12");
     expect(view.title.length).toBeGreaterThan(0);
     expect(view.blurb).toBeNull();
     // A resume lands in the chapter reader at the verse (existing Option B logic), not on the scene page.
@@ -79,7 +79,7 @@ describe("Home Continue-first: the three top states", () => {
     expect(html).toContain('data-testid="continue-card"');
     expect(html).toContain('data-continue-kind="start"');
     expect(html).toContain("Start here");
-    expect(html).toContain("Start in Genesis 1");
+    expect(html).toContain("Start reading");
     expect(html).toContain('href="/scene/creation-light"');
     expect((html.match(/hub-btn primary/g) ?? []).length).toBe(1);
   });

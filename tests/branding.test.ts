@@ -61,24 +61,22 @@ describe("Emmaus branding", () => {
     expect(hits).toEqual([]);
   });
 
-  it("uses the header menu Continue, Home, My Album", () => {
+  it("uses the header menu Home, My Album (no Continue tab)", () => {
     const layout = srcText("src/app/layout.tsx");
     const nav = srcText("src/components/MainNav.tsx") + srcText("src/lib/navSections.ts");
     expect(layout).toContain("<MainNav");
     expect(nav).toContain('href: "/"');
     expect(nav).toContain('label: "Home"');
-    expect(nav).toContain('href: "/book/genesis"');
-    expect(nav).toContain('label: "Continue"');
+    expect(nav).not.toContain('href: "/book/genesis"');
+    expect(nav).not.toContain('label: "Continue"');
     expect(nav).toContain('href: "/collection"');
     expect(nav).toContain('label: "My Album"');
     expect(nav).not.toContain('href: "/quizzes"');
     expect(nav).not.toContain('label: "Quizzes"');
     const navOrder = srcText("src/lib/navSections.ts");
-    const journeyAt = navOrder.indexOf('label: "Continue"');
     const scenesAt = navOrder.indexOf('label: "Home"');
     const collectionAt = navOrder.indexOf('label: "My Album"');
-    expect(journeyAt).toBeGreaterThan(-1);
-    expect(journeyAt).toBeLessThan(scenesAt);
+    expect(scenesAt).toBeGreaterThan(-1);
     expect(scenesAt).toBeLessThan(collectionAt);
     expect(nav).toContain('aria-current={isActive ? "page" : undefined}');
     expect(nav).toContain("usePathname");

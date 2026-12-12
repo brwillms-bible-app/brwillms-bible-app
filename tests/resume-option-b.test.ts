@@ -352,7 +352,8 @@ describe("Option B: wiring and design rules", () => {
     expect(src("src/lib/activeBook.ts")).toContain("resumeTargetHref(lastSceneId, lastVerse)");
     expect(src("src/components/ContinueListeningBar.tsx")).toContain("chapterResumeHref");
     expect(src("src/components/ContinueListeningBar.tsx")).toContain("href={openHref}");
-    expect(src("src/components/MainNav.tsx")).toContain("continueTabHref");
+    // Audit finding 8: the Continue tab was removed; the Home card and hub buttons resume instead.
+    expect(src("src/components/MainNav.tsx")).not.toContain("continueTabHref");
     const progress = src("src/lib/continueProgress.ts");
     expect(progress).toContain("resumeTargetHref(id, verse, lastHere)");
     expect(progress).toContain("export function resumeTargetHref");

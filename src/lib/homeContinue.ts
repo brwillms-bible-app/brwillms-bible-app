@@ -1,5 +1,6 @@
 import { START_SCENE_BLURB, type ContinueChoice, type SceneSummary } from "@/lib/continueProgress";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
+import { RESUME_START_LABEL, resumeContinueLabel } from "@/lib/resumeLabel";
 
 /**
  * What the Home page leads with. Exactly one card:
@@ -27,8 +28,10 @@ export interface HomeContinueView {
   image: string | null;
 }
 
-export const HOME_START_CTA = "Start in Genesis 1";
+/** No saved position: the button starts, so it never says "Continue" (audit finding 8). */
+export const HOME_START_CTA = RESUME_START_LABEL;
 export const HOME_CONTINUE_EYEBROW = "Pick up where you left off";
+/** Saved position: "Continue <Book> <n>" (see resumeContinueLabel). Kept for older imports. */
 export const HOME_CONTINUE_CTA = "Continue reading";
 
 /** Words for the one Continue card, from the existing continue choice (see resolveContinueChoice). */
@@ -59,6 +62,11 @@ export function homeContinueView(choice: ContinueChoice, fallback: SceneSummary,
         image: fallback.image,
       };
     default:
-      return { ...base, eyebrow: HOME_CONTINUE_EYEBROW, blurb: null, ctaLabel: HOME_CONTINUE_CTA };
+      return {
+        ...base,
+        eyebrow: HOME_CONTINUE_EYEBROW,
+        blurb: null,
+        ctaLabel: resumeContinueLabel(base.href, choice.sceneId),
+      };
   }
 }

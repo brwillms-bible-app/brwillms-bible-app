@@ -81,18 +81,18 @@ describe("Read / Continue button", () => {
     expect(bookContinueTarget("ruth", genesis)).toBeNull();
   });
 
-  it("becomes Continue in Ruth N at the saved chapter and verse", () => {
+  it("becomes Continue Ruth N at the saved chapter and verse", () => {
     const last = { sceneId: "", at: Date.now(), href: "/book/ruth/2#v7", verse: 7 };
     const target = bookContinueTarget("ruth", last);
     expect(target?.chapter).toBe(2);
     expect(target?.href).toMatch(/^\/book\/ruth\/2#v7$/);
-    expect(readButton("ruth", "Ruth", target)).toMatchObject({ kind: "continue", label: "Continue in Ruth 2" });
+    expect(readButton("ruth", "Ruth", target)).toMatchObject({ kind: "continue", label: "Continue Ruth 2" });
   });
 
   it("maps a saved Ruth scene to its chapter, like Home's resume", () => {
     const target = bookContinueTarget("ruth", { sceneId: "ruth-gleans", at: Date.now() });
     expect(target?.chapter).toBe(2);
-    expect(readButton("ruth", "Ruth", target).label).toBe("Continue in Ruth 2");
+    expect(readButton("ruth", "Ruth", target).label).toBe("Continue Ruth 2");
   });
 });
 

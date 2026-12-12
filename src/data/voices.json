@@ -3,7 +3,14 @@
   "aliases": {
     "_note": "Speaker ids used in scripts, audio data, cast and cards that mean an existing role here. Resolution applies the alias first, so the speaker gets that role's voice instead of silently falling back to the narrator (Roger). Only add an entry when the speaker really is that role.",
     "john_baptist": "john_the_baptist",
-    "abraham": "abram"
+    "abraham": "abram",
+    "the-two-spies": "two_spies",
+    "the-commander-of-the-lords-army": "commander_of_the_lords_army",
+    "the-daughters-of-zelophehad": "daughters_of_zelophehad",
+    "daughters-of-zelophehad": "daughters_of_zelophehad",
+    "kinsman": "kinsman_redeemer",
+    "elders": "elders_and_people",
+    "the-gibeonites": "gibeonites"
   },
   "roles": {
     "narrator": {
@@ -221,6 +228,238 @@
       ],
       "defaultVoiceId": "nNXPmxHfg9PtGzFxr9Zd",
       "cast": "Valf — Young & Energetic (Luke 2:49 only; never Bradley)"
+    },
+    "boaz": {
+      "voiceEnv": "ELEVENLABS_VOICE_BOAZ",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "nPczCjzI2devNBz1zQrb",
+      "cast": "Brian - Deep, Resonant and Comforting — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "naomi": {
+      "voiceEnv": "ELEVENLABS_VOICE_NAOMI",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "8fwYhwfiWkLjR4FKLHSQ",
+      "cast": "Elise Hart - Warm, Clear & Engaging — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "ruth": {
+      "voiceEnv": "ELEVENLABS_VOICE_RUTH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "EXAVITQu4vr4xnSDxMaL",
+      "cast": "Sarah - Mature, Reassuring, Confident — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "ruth_and_orpah": {
+      "voiceEnv": "ELEVENLABS_VOICE_RUTH_AND_ORPAH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "EXAVITQu4vr4xnSDxMaL",
+      "cast": "Sarah (Ruth and Orpah speaking together) — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "elders_and_people": {
+      "voiceEnv": "ELEVENLABS_VOICE_ELDERS_AND_PEOPLE",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "snODv2VnG1inLn1Ba0dk",
+      "cast": "Jeremy - Friendly Guy Next Door — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "harvesters": {
+      "voiceEnv": "ELEVENLABS_VOICE_HARVESTERS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "snODv2VnG1inLn1Ba0dk",
+      "cast": "Jeremy - Friendly Guy Next Door — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "women_of_bethlehem": {
+      "voiceEnv": "ELEVENLABS_VOICE_WOMEN_OF_BETHLEHEM",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "NIPHfiR4kB4aHfvaKvYb",
+      "cast": "Molly - Warm, Matter-of-Fact Narrator — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "foreman": {
+      "voiceEnv": "ELEVENLABS_VOICE_FOREMAN",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will - Relaxed Optimist — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "kinsman_redeemer": {
+      "voiceEnv": "ELEVENLABS_VOICE_KINSMAN_REDEEMER",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "Dg1lUQiSAGVHkoQMG3QX",
+      "cast": "Jerry B. - Premium Luxury Commercial — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "joshua": {
+      "voiceEnv": "ELEVENLABS_VOICE_JOSHUA",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "exurTFaGNF2gnRcPNH8I",
+      "cast": "Philip - The Voice of Quiet Authority — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "eastern_tribes": {
+      "voiceEnv": "ELEVENLABS_VOICE_EASTERN_TRIBES",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "EkK5I93UQWFDigLMpZcX",
+      "cast": "James - Husky & Engaging — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "gibeonites": {
+      "voiceEnv": "ELEVENLABS_VOICE_GIBEONITES",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "wWWn96OtTHu1sn8SRGEr",
+      "cast": "Hale - Expressive, Emotive — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "caleb": {
+      "voiceEnv": "ELEVENLABS_VOICE_CALEB",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "PerZoH0r6nxBZXCoIPpv",
+      "cast": "Michael Moody - Grandfatherly and warm — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "phinehas": {
+      "voiceEnv": "ELEVENLABS_VOICE_PHINEHAS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "gPiEpcKoaZywgOzc0Zn9",
+      "cast": "Dr Odom - Authoritative, Clear, Warm — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "rahab": {
+      "voiceEnv": "ELEVENLABS_VOICE_RAHAB",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "tsbhFO2bJJJOVV5mYQis",
+      "cast": "Juliet - Natural Conversations — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "two_spies": {
+      "voiceEnv": "ELEVENLABS_VOICE_TWO_SPIES",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "GLSWsaquVBsIPLPPRi2s",
+      "cast": "Admiral Action - Military Man — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "people_of_israel": {
+      "voiceEnv": "ELEVENLABS_VOICE_PEOPLE_OF_ISRAEL",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "snODv2VnG1inLn1Ba0dk",
+      "cast": "Jeremy - Friendly Guy Next Door — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "men_of_israel": {
+      "voiceEnv": "ELEVENLABS_VOICE_MEN_OF_ISRAEL",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "snODv2VnG1inLn1Ba0dk",
+      "cast": "Jeremy - Friendly Guy Next Door — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "israelite_officers": {
+      "voiceEnv": "ELEVENLABS_VOICE_ISRAELITE_OFFICERS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will - Relaxed Optimist — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "joshua_messengers": {
+      "voiceEnv": "ELEVENLABS_VOICE_JOSHUA_MESSENGERS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "cast": "Liam - Energetic, Social Media Creator — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "achan": {
+      "voiceEnv": "ELEVENLABS_VOICE_ACHAN",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "I1ejplf72DWHJzwAiw4n",
+      "cast": "Tyler - Upbeat and Helpful — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "leaders_of_israel": {
+      "voiceEnv": "ELEVENLABS_VOICE_LEADERS_OF_ISRAEL",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "fCxG8OHm4STbIsWe4aT9",
+      "cast": "Harrison Gale - The Velvet Voice — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "sons_of_joseph": {
+      "voiceEnv": "ELEVENLABS_VOICE_SONS_OF_JOSEPH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "rU18Fk3uSDhmg5Xh41o4",
+      "cast": "Ryan Kurk — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "commander_of_the_lords_army": {
+      "voiceEnv": "ELEVENLABS_VOICE_COMMANDER_OF_THE_LORDS_ARMY",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "FmtiHEcHpocK7YiZwa46",
+      "cast": "Jason - Mamre visitors — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "levite_family_heads": {
+      "voiceEnv": "ELEVENLABS_VOICE_LEVITE_FAMILY_HEADS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "uju3wxzG5OhpWcoi3SMy",
+      "cast": "Michael C. Vincent — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "adoni_zedek": {
+      "voiceEnv": "ELEVENLABS_VOICE_ADONI_ZEDEK",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "pNInz6obpgDQGcFmaJgB",
+      "cast": "Adam - Dominant, Firm — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "king_of_jericho": {
+      "voiceEnv": "ELEVENLABS_VOICE_KING_OF_JERICHO",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "zYcjlYFOd3taleS0gkk3",
+      "cast": "Edward - Loud, Confident and Cocky — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "acsah": {
+      "voiceEnv": "ELEVENLABS_VOICE_ACSAH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "cgSgspJ2msm6clMCkdW9",
+      "cast": "Jessica - Playful, Bright, Warm — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "daughters_of_zelophehad": {
+      "voiceEnv": "ELEVENLABS_VOICE_DAUGHTERS_OF_ZELOPHEHAD",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "RXtWW6etvimS8QJ5nhVk",
+      "cast": "Fiona - chill, natural, real — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
     }
   }
 }

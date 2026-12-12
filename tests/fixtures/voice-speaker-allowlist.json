@@ -155,7 +155,6 @@
         "israelite_foremen",
         "jethro",
         "jethros_daughters",
-        "joshua",
         "magicians",
         "midwives",
         "miriam",
@@ -225,45 +224,6 @@
         "speaker",
         "the_donkey"
       ]
-    },
-    {
-      "id": "ruth-unreviewed",
-      "status": "unreviewed",
-      "reason": "Ruth speakers with no role in src/data/voices.json yet; they fall back to the narrator voice. No Ruth audio has been recorded. Needs Barry's review of the Ruth cast audit before any recording.",
-      "speakers": [
-        "boaz",
-        "elders_and_people",
-        "foreman",
-        "harvesters",
-        "kinsman_redeemer",
-        "naomi",
-        "ruth",
-        "ruth_and_orpah",
-        "women_of_bethlehem"
-      ]
-    },
-    {
-      "id": "joshua-unreviewed",
-      "status": "unreviewed",
-      "reason": "Joshua speakers with no role in src/data/voices.json yet; they fall back to the narrator voice. No Joshua audio has been recorded. Needs Barry's review of the Joshua cast audit before any recording.",
-      "speakers": [
-        "achan",
-        "acsah",
-        "adoni_zedek",
-        "caleb",
-        "commander_of_the_lords_army",
-        "daughters_of_zelophehad",
-        "eastern_tribes",
-        "gibeonites",
-        "king_of_jericho",
-        "leaders_of_israel",
-        "levite_family_heads",
-        "men_of_israel",
-        "people_of_israel",
-        "phinehas",
-        "rahab",
-        "sons_of_joseph"
-      ]
     }
   ],
   "distinctFrom": {
@@ -280,6 +240,15 @@
     "israel": "old_jacob: see genesis-joseph-story-principals",
     "pharaoh-exodus": "pharaoh: the Exodus Pharaoh's cast id; never a script speaker (Exodus scripts use pharaoh / pharaoh_and_officials)",
     "pharaoh-joseph": "genesis_pharaoh: the Joseph-story Pharaoh's cast and card id; never a script speaker. The Genesis 37-50 scripts use the speaker id pharaoh, which resolves to the Abram-Pharaoh role (Roger), see ROLES_WITHOUT_OWN_VOICE in tests/voice-speakers.test.ts",
-    "the-angel-of-the-lord": "the_lord: the angel of the LORD in Judges is a cast id for a text-only book (no script speaker yet); whether His lines use the LORD's voice is Barry's call before any recording"
+    "the-angel-of-the-lord": "the_lord: the angel of the LORD in Judges is a cast id for a text-only book (no script speaker yet); whether His lines use the LORD's voice is Barry's call before any recording",
+    "the_people": "elders_and_people: the Israelite people as a group speaker in Exodus, narrator-covered; not the elders at Bethlehem's gate in Ruth 4",
+    "family": "levite_family_heads: Rebekah's family in Genesis 24, not the Levite family heads of Joshua 21",
+    "messengers": "joshua_messengers: Jacob's messengers in Genesis 32, not the reporters in Joshua 2, 10 and 22 (Joshua scripts use joshua_messengers)",
+    "officers": "israelite_officers: the officers in John 7 and 18, not the Israelite officers of Joshua 3 (Joshua scripts use israelite_officers)",
+    "spies": "two_spies: the spies sent to watch Jesus in Luke 20, not Joshua's two spies (Joshua scripts use two_spies)",
+    "ahab": "rahab: King Ahab in 1 Kings, a different person from Rahab of Jericho",
+    "elders_of_israel": "leaders_of_israel: the elders of Israel in Deuteronomy, not the leaders who swear the oath to the Gibeonites in Joshua 9",
+    "the-levite": "levite_family_heads: the Levite of Judges 19, a single man, not the Levite family heads of Joshua 21",
+    "orpah": "ruth_and_orpah: Orpah is a cast id only; she has no lines of her own in Ruth, and ruth_and_orpah is the joint line in Ruth 1:10"
   }
 }

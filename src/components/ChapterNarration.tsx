@@ -47,6 +47,7 @@ import { useListeningTracker } from "./useListeningTracker";
 import { useScreenWakeLock } from "./useScreenWakeLock";
 import { PLAN_PASSAGE_ENDED_EVENT } from "@/components/plans/PlanReadingEnd";
 import { PlaybackSpeedChip, usePlaybackSpeed } from "@/components/PlaybackSpeedChip";
+import { useFloatingPlayer } from "@/components/useFloatingPlayer";
 
 interface Props {
   book?: string;
@@ -86,6 +87,7 @@ export function ChapterNarration({
   footer,
 }: Props) {
   const audioRef = useRef<HTMLAudioElement>(null);
+  const sectionRef = useRef<HTMLElement>(null);
   const [playing, setPlaying] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [duration, setDuration] = useState(0);
@@ -543,6 +545,43 @@ export function ChapterNarration({
     status === "ok" &&
     savedPlaceMatchesHash(savedVerse > 0 ? savedVerse : undefined, resumeVerse);
 
+  /** Continue a paused recording exactly where it stopped. */
+  const resumeInPlace = (el: HTMLAudioElement) => {
+    wantsPlayRef.current = true;
+    lastProgressRef.current = { time: el.currentTime, at: Date.now() };
+    startWatchdog();
+    wakeLock.acquire();
+    void el.play().catch(() => {
+      wantsPlayRef.current = false;
+      setError("Could not play audio.");
+      wakeLock.release();
+    });
+  };
+
+  /** Floating play/pause: pause, retry, or continue from the paused spot, whichever control started the audio. */
+  const floatingToggle = () => {
+    const el = audioRef.current;
+    if (!el) return;
+    if (statusRef.current !== "failed" && el.paused && el.getAttribute("src") && el.currentTime > 0) {
+      cancelRecovery();
+      setError(null);
+      setBarStarted(true);
+      announceAudioStart("verses");
+      resumeInPlace(el);
+      return;
+    }
+    playFromVerse(resumeVerse);
+  };
+  useFloatingPlayer({
+    id: "chapter",
+    label: `${book} ${chapter}`,
+    audioRef,
+    rootRef: sectionRef,
+    onToggle: floatingToggle,
+    playing,
+    status,
+  });
+
   /** Bar: play the saved chapter recording from the saved place, else the resume verse, else the start. */
   const playFromVerse = (verse: number | undefined) => {
     const el = audioRef.current;
@@ -559,15 +598,7 @@ export function ChapterNarration({
     setError(null);
     announceAudioStart("verses");
     if (barStarted && el.getAttribute("src") && el.currentTime > 0) {
-      wantsPlayRef.current = true;
-      lastProgressRef.current = { time: el.currentTime, at: Date.now() };
-      startWatchdog();
-      wakeLock.acquire();
-      void el.play().catch(() => {
-        wantsPlayRef.current = false;
-        setError("Could not play audio.");
-        wakeLock.release();
-      });
+      resumeInPlace(el);
       return;
     }
     if (offerSavedPlace && savedPlace) {
@@ -613,8 +644,8 @@ export function ChapterNarration({
             : "🔊 Listen";
 
   return (
-    <section className="scripture-text" data-testid="scripture-text" aria-label={`${book} ${chapter}`}>
-      <div className="journey-listen scene-listen-top reader-top-listen">
+    <section ref={sectionRef} className="scripture-text" data-testid="scripture-text" aria-label={`${book} ${chapter}`}>
+      <div className="journey-listen scene-listen-top reader-top-listen" data-float-anchor="chapter">
         <button
           type="button"
           className="journey-listen-btn"

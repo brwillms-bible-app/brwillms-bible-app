@@ -1,0 +1,124 @@
+/* ---------- Floating play/pause ----------
+   A small capsule that follows the reader once the page's own play controls have scrolled away. It uses the same
+   parchment panel, teal edge and gold accent as the chapter play bar, and the night theme swaps the same variables.
+   Position: bottom edge (clear of the iPhone home indicator and of any fixed bottom bar, via --fp-bottom) and the
+   right edge of the reading column (via --fp-right), set from FloatingPlayControl so it sits with the text on
+   ultra-wide screens instead of in the far corner. */
+.float-play {
+  --fp-gold: #a07a1e;
+  --fp-rust: #a8432a;
+  position: fixed;
+  right: var(--fp-right, 16px);
+  bottom: var(--fp-bottom, calc(14px + env(safe-area-inset-bottom, 0px)));
+  z-index: var(--z-popover, 50);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  box-sizing: border-box;
+  max-width: calc(100vw - 32px);
+  padding: 4px 6px 4px 4px;
+  background: var(--panel);
+  color: var(--ink);
+  border: 2px solid var(--accent2, #2f6f6a);
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(36, 28, 20, 0.22);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity 180ms ease-out, transform 180ms ease-out, visibility 0s linear 180ms;
+}
+html[data-theme="night"] .float-play {
+  --fp-gold: #c9a24a;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+.float-play.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+.float-play[data-state="failed"] { border-color: var(--fp-rust); }
+.float-play-toggle,
+.float-play-jump {
+  appearance: none;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.float-play-toggle {
+  position: relative;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.float-play-ring { position: absolute; inset: 0; }
+.float-play-track { stroke: color-mix(in srgb, var(--accent2, #2f6f6a) 28%, transparent); }
+.float-play-progress { stroke: var(--fp-gold); transition: stroke-dashoffset 250ms linear; }
+.float-play[data-state="failed"] .float-play-progress { stroke: var(--fp-rust); }
+.float-play-icon { position: relative; display: grid; place-items: center; color: var(--accent2, #2f6f6a); }
+.float-play[data-state="failed"] .float-play-icon { color: var(--fp-rust); }
+.float-play-jump {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "label up" "time up";
+  align-items: center;
+  column-gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 11rem;
+  padding: 2px 8px 2px 6px;
+  border-radius: 999px;
+  text-align: left;
+  line-height: 1.2;
+}
+.float-play-label {
+  grid-area: label;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.float-play-time {
+  grid-area: time;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary, var(--muted));
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.float-play-up { grid-area: up; color: var(--muted); }
+
+/* Phones: icon, ring and time only. The title is dropped (it stays in the aria-labels) so the capsule is short
+   and never crowds the Previous / Next pills or a play bar; tap the time to jump back to the player. */
+@media (max-width: 520px) {
+  .float-play-label { display: none; }
+  .float-play-jump { grid-template-areas: "time up"; align-content: center; min-width: 44px; padding: 2px 10px 2px 4px; }
+  .float-play-time { font-size: 0.8rem; color: var(--ink); }
+}
+.float-play-toggle:focus-visible,
+.float-play-jump:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
+@keyframes float-play-spin { to { transform: rotate(360deg); } }
+.float-play-spin { animation: float-play-spin 800ms linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .float-play { transform: none; transition: opacity 180ms ease-out, visibility 0s linear 180ms; }
+  .float-play-progress { transition: none; }
+  .float-play-spin { animation: none; }
+}
+
+/* Keep the last verses clear of the control: extra room under the page while it shows. */
+html[data-float-play="on"] main,
+html[data-float-play="on"] body:has(.chapter-page[data-reader]) > main {
+  padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+}

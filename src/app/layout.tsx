@@ -8,6 +8,8 @@ import "./resume-option-b.css";
 import "./home-continue.css";
 import "./book-switcher.css";
 import "./trivia.css";
+import "./floating-play.css";
+import { FloatingPlayControl } from "@/components/FloatingPlayControl";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";
@@ -94,6 +96,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main-content" tabIndex={-1}>{children}</main>
         </BookSwitcherHost>
         </WalkingThroughProvider>
+        <FloatingPlayControl />
         <footer className="footer">
           {provider.id === "esv" ? (
             <>

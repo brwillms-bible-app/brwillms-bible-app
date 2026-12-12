@@ -222,9 +222,12 @@ describe("divine speech legend and official BSB quotes", () => {
     const player = src("src/components/ScenePlayer.tsx");
     const chapter = src("src/components/ChapterNarration.tsx");
     const pane = src("src/components/scripture/ScripturePane.tsx");
-    expect(pane).toContain('hasLord={passageHasSpeaker(speakerLayout, "the_lord")}');
-    expect(player).toContain('hasLord={passageHasSpeaker(laidOut, "the_lord")}');
-    expect(chapter).toContain('hasLord={passageHasSpeaker(laidOut, "the_lord")}');
+    // The three readers share divineLegendFlags: hasLord is true only for a the_lord / voice_from_heaven speaker.
+    expect(pane).toContain("divineLegendFlags(speakerLayout");
+    expect(player).toContain("divineLegendFlags(laidOut");
+    expect(chapter).toContain("divineLegendFlags(laidOut");
+    const marks = src("src/lib/speech/jesusMark.ts");
+    expect(marks).toContain("hasLord: GOD_SPEAKERS.some((speaker) => passageHasSpeaker(verses, speaker))");
     expect(player).not.toContain('hasLord={!passageHasSpeaker(laidOut, "jesus") || passageHasSpeaker(laidOut, "the_lord")}');
     expect(chapter).not.toContain('hasLord={!passageHasSpeaker(laidOut, "jesus") || passageHasSpeaker(laidOut, "the_lord")}');
   });

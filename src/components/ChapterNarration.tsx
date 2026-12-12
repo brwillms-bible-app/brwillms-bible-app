@@ -30,7 +30,7 @@ import { resumeVerseFromHash, scaledSeekSeconds, verseStartSeconds } from "@/lib
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { DivineSpeechLegend } from "@/components/scripture/JesusMark";
-import { passageHasSpeaker } from "@/lib/speech/jesusMark";
+import { divineLegendFlags } from "@/lib/speech/jesusMark";
 import { announceAudioStart, onOtherAudioStart } from "@/lib/speech/audioExclusive";
 import { setNarrationPlaying } from "@/lib/speech/narrationActivity";
 import type { SpeechSegment } from "@/lib/speech/segments";
@@ -743,8 +743,7 @@ export function ChapterNarration({
       />
       {redLetterSpeakers && redLetterSpeakers.length > 0 && (
         <DivineSpeechLegend
-          hasLord={passageHasSpeaker(laidOut, "the_lord")}
-          hasJesus={passageHasSpeaker(laidOut, "jesus")}
+          {...divineLegendFlags(laidOut, `${book} ${chapter}`)}
         />
       )}
       {footer}

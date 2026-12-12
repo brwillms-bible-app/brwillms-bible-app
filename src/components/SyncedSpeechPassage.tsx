@@ -2,8 +2,19 @@
 
 import { useEffect, useRef, useState } from "react";
 import { isRedLetterSpeaker, type LaidOutVerse } from "@/lib/speech/sync";
-import { JESUS_SPEAKER, jesusRunStartAt, jesusRunStarts } from "@/lib/speech/jesusMark";
-import { JesusMark } from "@/components/scripture/JesusMark";
+import {
+  GOD_SPEAKERS,
+  JESUS_SPEAKER,
+  CHILD_JESUS_SPEAKER,
+  WORD_BECAME_FLESH_VERSE,
+  childJesusRunStarts,
+  godRunStarts,
+  jesusRunStartAt,
+  jesusRunStarts,
+  runStartAt,
+  showsWordBecameFlesh,
+} from "@/lib/speech/jesusMark";
+import { ChildJesusMark, JesusMark, LordLightMark, WordBecameFleshMark } from "@/components/scripture/JesusMark";
 import { useReadAlongFollow } from "./useReadAlongFollow";
 import {
   ACTIVE_VERSE_ANNOUNCE_MS,
@@ -60,6 +71,12 @@ export function SyncedSpeechPassage({
   const showFollowPill = !following && (playing || activeVerse > 0);
   const markJesus = isRedLetterSpeaker(JESUS_SPEAKER, redLetterSpeakers);
   const jesusStarts = markJesus ? jesusRunStarts(verses) : new Map();
+  const markChild = isRedLetterSpeaker(CHILD_JESUS_SPEAKER, redLetterSpeakers);
+  const childStarts = markChild ? childJesusRunStarts(verses) : new Map();
+  const markGod = GOD_SPEAKERS.some((speaker) => isRedLetterSpeaker(speaker, redLetterSpeakers));
+  const godStarts = markGod ? godRunStarts(verses) : new Map();
+  // The cross and light together appear only on John 1:14, "The Word Became Flesh".
+  const markWord = showsWordBecameFlesh(verses, verseReferencePrefix);
   const announcement = useThrottledVerseAnnouncement(activeVerse, verseReferencePrefix);
 
   return (
@@ -94,6 +111,9 @@ export function SyncedSpeechPassage({
                   .filter(Boolean)
                   .join(" ");
                 const runStart = markJesus ? jesusRunStartAt(jesusStarts, v.number, i) : undefined;
+                const childStart = markChild ? runStartAt(childStarts, v.number, i) : undefined;
+                const godStart = markGod ? runStartAt(godStarts, v.number, i) : undefined;
+                const wordMark = markWord && v.number === WORD_BECAME_FLESH_VERSE && i === 0;
                 return (
                   <span
                     key={i}
@@ -102,6 +122,9 @@ export function SyncedSpeechPassage({
                     className={classes || undefined}
                   >
                     {runStart ? <JesusMark first={runStart.first} /> : null}
+                    {childStart ? <ChildJesusMark /> : null}
+                    {godStart ? <LordLightMark first={godStart.first} speaker={godStart.speaker} /> : null}
+                    {wordMark ? <WordBecameFleshMark /> : null}
                     {part.text}
                   </span>
                 );

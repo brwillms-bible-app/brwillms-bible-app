@@ -94,8 +94,7 @@
         "sarah",
         "sarai",
         "servant",
-        "the_angels",
-        "the_visitors"
+        "the_angels"
       ]
     },
     {
@@ -113,8 +112,7 @@
         "rachel_and_leah",
         "shechem",
         "shepherds",
-        "sons_of_jacob",
-        "the_man"
+        "sons_of_jacob"
       ]
     },
     {
@@ -241,6 +239,14 @@
     "israel": "old_jacob: see genesis-joseph-story-principals",
     "pharaoh-exodus": "pharaoh: the Exodus Pharaoh's cast id; never a script speaker (Exodus scripts use pharaoh / pharaoh_and_officials)",
     "pharaoh-joseph": "genesis_pharaoh: the Joseph-story Pharaoh's cast and card id; never a script speaker. The Genesis 37-50 scripts use the speaker id pharaoh, which resolves to the Abram-Pharaoh role (Roger), see ROLES_WITHOUT_OWN_VOICE in tests/voice-speakers.test.ts",
-    "the-angel-of-the-lord": "the_lord: the angel of the LORD in Judges is a cast id for a text-only book (no script speaker yet); whether His lines use the LORD's voice is Barry's call before any recording"
+    "the-angel-of-the-lord": "the_lord: the angel of the LORD in Judges is a cast id for a text-only book (no script speaker yet); whether His lines use the LORD's voice is Barry's call before any recording",
+    "man": "the_man: the man who finds Joseph wandering near Shechem (Genesis 37:15-17), not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "hebrew_man": "the_man: a Hebrew man in Exodus, not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "healed_man": "the_man: a man Jesus healed in John, not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "healed_blind_man": "the_man: the man born blind whom Jesus healed (John 9), not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "demon_possessed_man": "the_man: a man possessed by demons in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "another_man": "the_man: a minor speaker in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "blind_man": "the_man: the blind man in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "the-old-man-of-gibeah": "the_man: the old man of Gibeah (Judges 19), a cast id; not the man who wrestles Jacob at Peniel (Genesis 32)"
   }
 }

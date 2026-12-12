@@ -221,6 +221,22 @@
       ],
       "defaultVoiceId": "nNXPmxHfg9PtGzFxr9Zd",
       "cast": "Valf — Young & Energetic (Luke 2:49 only; never Bradley)"
+    },
+    "the_visitors": {
+      "voiceEnv": "ELEVENLABS_VOICE_THE_VISITORS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "FmtiHEcHpocK7YiZwa46",
+      "cast": "Jason — Mamre visitors: the visitors' group lines in Genesis 18, approved by Barry 2026-12-11. The LORD's own lines stay on the_lord (Bill)."
+    },
+    "the_man": {
+      "voiceEnv": "ELEVENLABS_VOICE_THE_MAN",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "7lJ2JuXZKHyck5zlS7XQ",
+      "cast": "Romulus — Man at Peniel: the man who wrestles Jacob in Genesis 32, approved by Barry 2026-12-11."
     }
   }
 }

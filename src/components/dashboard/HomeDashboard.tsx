@@ -7,6 +7,7 @@ import { useReadingPlan } from "@/components/plans/useReadingPlan";
 import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgress";
 import { useListeningSummary } from "./useListeningSummary";
 import { AddToHomeScreen } from "@/components/pwa/AddToHomeScreen";
+import { BibleProgressCard } from "@/components/progress/BibleProgressCard";
 
 function StatTile({
   label,
@@ -107,6 +108,8 @@ export function HomeDashboard({
           </section>
         </div>
       ) : null}
+
+      <BibleProgressCard />
 
       <AddToHomeScreen placement="home" />
     </section>

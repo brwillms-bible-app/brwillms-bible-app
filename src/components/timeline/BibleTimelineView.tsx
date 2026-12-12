@@ -58,6 +58,11 @@ export function BibleTimelineView({
                 Also in My Album
               </Link>
             </p>
+            <p>
+              <Link href="/progress" className="hub-link" data-testid="timeline-progress-link">
+                Your reading across the Bible
+              </Link>
+            </p>
           </SectionHeader>
         </>
       )}

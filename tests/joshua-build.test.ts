@@ -129,15 +129,17 @@ describe("Joshua book build (enabled for preview, text-only until narration)", (
     expect(teaching.scenes["joshua-the-sun-stands-still"].synopsis).toContain("hailstones");
   });
 
-  it("has no chapter or scene narration recorded (only the short OT-synopsis clip exists)", () => {
+  it("has chapter narration recorded for all 24 chapters (Dec 11, 2026) plus the short OT-synopsis clip", () => {
     for (let chapter = 1; chapter <= 24; chapter += 1) {
-      expect(findChapterAudio("Joshua", chapter), `Joshua ${chapter}`).toBeUndefined();
+      expect(findChapterAudio("Joshua", chapter), "Joshua " + chapter).toBeDefined();
     }
-    const audio = load("src/data/audio.json") as { chapters?: { passage: string }[]; entries?: { passage: string }[] };
-    const mentions = [...(audio.chapters ?? []), ...(audio.entries ?? [])].filter((entry) =>
-      /\bJoshua\b/.test(entry.passage),
-    );
-    expect(mentions).toEqual([]);
+    const audio = load("src/data/audio.json") as { chapters?: { id: string; passage: string; file?: string }[] };
+    const mentions = (audio.chapters ?? []).filter((entry) => /\bJoshua\b/.test(entry.passage));
+    expect(mentions.length).toBe(24);
+    for (const entry of mentions) {
+      expect(entry.file, entry.id).toBeTruthy();
+      expect(fs.existsSync(path.join(root, "public", entry.file as string)), entry.file).toBe(true);
+    }
     expect(fs.existsSync(path.join(root, "public/audio/ot-books/joshua.m4a"))).toBe(true);
   });
 

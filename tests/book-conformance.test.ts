@@ -29,7 +29,11 @@ function enabledBooks(): BookIndex[] {
   return slugs.map((s) => getRawBookIndex(s)).filter((b): b is BookIndex => Boolean(b));
 }
 
-const DEFERRED_EMPTY_SCRIPTS = new Set(["leviticus", "ruth"]);
+const DEFERRED_EMPTY_SCRIPTS = new Set(["leviticus"]);
+/** Books whose speaker-cast narration is recorded (Ruth, Joshua: Dec 11, 2026), so their scripts are populated even when textOnly. */
+const RECORDED_SCRIPT_BOOKS = new Set(["ruth", "joshua"]);
+/** Speaker ids that contain "lord" but are not God: the commander of the LORD's army (Joshua 5:13-15) is a heavenly figure with his own cast voice (Jason). God himself is only ever the_lord. */
+const LORD_NAMED_NOT_GOD = new Set(["commander_of_the_lords_army"]);
 
 function scriptFilesFor(slug: string): string[] {
   const dir = path.join(root, "src/data/narration-scripts");
@@ -175,7 +179,7 @@ describe("per-book hub conformance", () => {
       const data = JSON.parse(fs.readFileSync(file, "utf8")) as { scenes?: { segments?: { speaker?: string }[] }[] };
       return data.scenes ?? [];
     });
-    if (DEFERRED_EMPTY_SCRIPTS.has(book.slug) || book.textOnly) {
+    if (DEFERRED_EMPTY_SCRIPTS.has(book.slug) || (book.textOnly && !RECORDED_SCRIPT_BOOKS.has(book.slug))) {
       expect(scenes, `${book.slug} LORD scripts still deferred`).toEqual([]);
       return;
     }
@@ -193,7 +197,7 @@ describe("per-book hub conformance", () => {
       expect(divineAliases, `${book.slug} speaker ${name}`).not.toContain(name);
     }
     const allowedDivine = new Set<string>(DIVINE_SPEAKERS);
-    const foundDivine = [...speakers].filter((s) => allowedDivine.has(s) || /lord|jesus/i.test(s));
+    const foundDivine = [...speakers].filter((s) => !LORD_NAMED_NOT_GOD.has(s) && (allowedDivine.has(s) || /lord|jesus/i.test(s)));
     for (const name of foundDivine) {
       expect(allowedDivine.has(name), `${book.slug} divine speaker ${name}`).toBe(true);
     }

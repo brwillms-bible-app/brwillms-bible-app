@@ -225,6 +225,45 @@
         "speaker",
         "the_donkey"
       ]
+    },
+    {
+      "id": "ruth-unreviewed",
+      "status": "unreviewed",
+      "reason": "Ruth speakers with no role in src/data/voices.json yet; they fall back to the narrator voice. No Ruth audio has been recorded. Needs Barry's review of the Ruth cast audit before any recording.",
+      "speakers": [
+        "boaz",
+        "elders_and_people",
+        "foreman",
+        "harvesters",
+        "kinsman_redeemer",
+        "naomi",
+        "ruth",
+        "ruth_and_orpah",
+        "women_of_bethlehem"
+      ]
+    },
+    {
+      "id": "joshua-unreviewed",
+      "status": "unreviewed",
+      "reason": "Joshua speakers with no role in src/data/voices.json yet; they fall back to the narrator voice. No Joshua audio has been recorded. Needs Barry's review of the Joshua cast audit before any recording.",
+      "speakers": [
+        "achan",
+        "acsah",
+        "adoni_zedek",
+        "caleb",
+        "commander_of_the_lords_army",
+        "daughters_of_zelophehad",
+        "eastern_tribes",
+        "gibeonites",
+        "king_of_jericho",
+        "leaders_of_israel",
+        "levite_family_heads",
+        "men_of_israel",
+        "people_of_israel",
+        "phinehas",
+        "rahab",
+        "sons_of_joseph"
+      ]
     }
   ],
   "distinctFrom": {

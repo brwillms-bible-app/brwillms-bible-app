@@ -14,8 +14,10 @@ SR = 44100; GAP = 0.25; FRAME = 1152; CONC = 3
 KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 book = sys.argv[1]
 assert book == "exodus"
-THROUGH = int(sys.argv[2]) if len(sys.argv) > 2 else 999
-REBUILD = "--rebuild" in sys.argv   # restitch finished chapters from saved clips only (never calls TTS)
+THROUGH = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 999
+REBUILD = "--rebuild" in sys.argv
+FROM = int(sys.argv[sys.argv.index("--from") + 1]) if "--from" in sys.argv else 1   # first chapter to touch (earlier chapters are left alone)
+LINE_LEVEL = "--chapter-level" not in sys.argv   # line-by-line levelling is the default (Barry, Dec 12, 2026)   # restitch finished chapters from saved clips only (never calls TTS)
 # MINIMAL BASE CAST (Barry, Dec 12, 2026, 5:15 AM CT), Exodus only. Narrator = Roger, the LORD = Bill.
 # Every other male role -> generic_male (Will); every female role -> generic_female (Bella).
 # Other books' roles in voices.json are untouched. See docs/cast-audit-exodus-2026-12-12.md.
@@ -61,7 +63,7 @@ for sc in script["scenes"]:
 
 def tts(voice_id, text, dest):
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}"
-    body = json.dumps({"text": text, "model_id": MODEL}).encode()
+    body = json.dumps({"text": tts_text(text), "model_id": MODEL}).encode()
     last = ""
     for attempt in range(10):
         req = urllib.request.Request(url, data=body, method="POST", headers={"xi-api-key": KEY, "Accept": "audio/mpeg", "Content-Type": "application/json"})
@@ -99,10 +101,21 @@ def pcm(path):
 # Always on; there is no flag to skip it. See scripts/level_chapter.py and public/audio/README.md.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from level_chapter import stitch_levelled
+from level_lines import stitch_lines
+import re as _re
+def tts_text(text):
+    # Job is pronounced with a long O (rhymes with "robe"): respell for ElevenLabs only; stored BSB text is unchanged.
+    return _re.sub(r"\bJob\b", "Jobe", text)
 
 LEVELS = {}
 VOICE_REPORTS = OUT / "voice-levelling"
 def stitch(mp3s, speakers, out, ch):
+    if LINE_LEVEL:
+        frames, sec, report = stitch_lines(mp3s, speakers, out, log)
+        VOICE_REPORTS.mkdir(parents=True, exist_ok=True)
+        (VOICE_REPORTS / f"{book}-{ch:02d}.json").write_text(json.dumps(report, indent=1))
+        LEVELS[out.name] = {"method": "line", **report["file"]}
+        return frames, sec
     frames, sec, report = stitch_levelled(mp3s, speakers, out, log)
     VOICE_REPORTS.mkdir(parents=True, exist_ok=True)
     (VOICE_REPORTS / f"{book}-{ch:02d}.json").write_text(json.dumps(report, indent=1))
@@ -122,6 +135,7 @@ log(f"start {book}: balance_start={usage['balance_start']} planned_chars={sum(le
 
 for ch in sorted(chapters):
     if stop_reason or ch > THROUGH: break
+    if ch < FROM: continue
     segs = chapters[ch]
     rel = f"/audio/{book}-{ch}-1-{last_verse[ch]}.m4a"
     pending = []

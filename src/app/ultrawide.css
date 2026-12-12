@@ -143,42 +143,75 @@
     font-size: 0.85rem;
   }
 
-  /* ---------- Shared: chapters as a number grid ---------- */
-  :root .landing-chapter-chips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, 48px); gap: 8px; }
-  :root .landing-chip {
-    display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; box-sizing: border-box;
-    border: 1px solid var(--border-strong); border-radius: 8px; background: var(--card); color: var(--ink);
-    font-weight: 700; font-size: 0.95rem; text-decoration: none;
-  }
-  :root .landing-chip:hover { background: var(--soft); }
-  :root .landing-chip.is-done { background: var(--accent2); border-color: var(--accent2); color: var(--accent-fg); }
-  :root .landing-chip.is-here { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--hero-border); }
-
-  /* ---------- Direction B: Chapters, Scenes and People open as compact shelves; the rest three across ---------- */
+  /* ---------- Open shelves (refined): chapter cards, one-row scene shelf, one-line people strip ---------- */
   :root .landing-checklist > .landing-groups { margin-top: 16px; }
   :root .landing-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; grid-auto-flow: row dense; }
   :root .landing-group.is-open { grid-column: 1 / -1; }
-  :root .landing-group-head { min-height: 72px; padding: 8px 24px; }
-  :root .landing-group-body { padding: 4px 24px 24px; }
+  :root .landing-group-head { min-height: 64px; padding: 8px 24px; }
+  :root .landing-group-body { padding: 0 24px 20px; }
   :root .landing-group-title { font-size: 1.15rem; }
-  :root .landing-shelf-scenes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; }
+  :root .landing-group-body > .landing-fine, :root .landing-group-body > .landing-next-unread { display: none; }
+  :root #landing-group-chapters .landing-progress { display: none; }
+
+  /* Chapters header: progress ring and Continue link at the right end. */
+  :root .landing-head-extra { margin-left: auto; display: flex; align-items: center; gap: 24px; }
+  :root .lhe-ring { display: flex; align-items: center; gap: 12px; }
+  :root .lhe-ring-text { font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+  :root .lhe-continue {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 22px;
+    background: var(--accent2); color: var(--accent-fg); font-weight: 700; text-decoration: none; white-space: nowrap;
+  }
+  :root .lhe-continue:hover { opacity: 0.9; }
+
+  /* Chapter cards: a small thumbnail with the number as a badge; parchment with a large serif number when there is no painting. */
+  :root .landing-chapter-cards { list-style: none; margin: 0; padding: 4px 0 4px 4px; display: grid; grid-template-columns: repeat(auto-fill, 120px); gap: 12px 10px; }
+  :root .lcc {
+    position: relative; display: block; width: 120px; height: 68px; box-sizing: border-box; overflow: hidden;
+    border: 1px solid var(--border-strong); border-radius: 10px; background: var(--card); color: var(--ink); text-decoration: none;
+  }
+  :root .lcc:hover { border-color: var(--accent); }
+  :root .lcc-art { object-fit: cover; }
+  :root .lcc-badge {
+    position: absolute; top: 6px; left: 6px; display: inline-flex; align-items: center; gap: 3px; min-width: 26px; height: 26px; box-sizing: border-box;
+    padding: 0 8px; justify-content: center; border-radius: 13px; background: var(--card); color: var(--ink);
+    box-shadow: 0 0 0 1px var(--border-strong); font-weight: 800; font-size: 0.9rem; line-height: 1;
+  }
+  :root .lcc.has-art.is-done { border-color: var(--accent2); }
+  :root .lcc.is-done .lcc-badge { background: var(--accent2); color: var(--accent-fg); box-shadow: none; }
+  :root .lcc.no-art { display: flex; align-items: center; justify-content: center; background: var(--soft); }
+  :root .lcc.no-art .lcc-badge {
+    position: static; min-width: 0; height: auto; padding: 0; background: transparent; box-shadow: none; border-radius: 0;
+    font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif; font-weight: 600; font-size: 2rem; color: var(--ink);
+  }
+  :root .lcc.no-art.is-done { background: var(--accent2); border-color: var(--accent2); }
+  :root .lcc.no-art.is-done .lcc-badge { color: var(--accent-fg); }
+  :root .lcc.is-here { box-shadow: 0 0 0 2px var(--card), 0 0 0 5px var(--hero-border); }
+
+  /* Scenes: one row, the last tile is "Show all". */
+  :root .landing-shelf-scenes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
   :root .landing-shelf-scene, :root .landing-shelf-person { display: flex; flex-direction: column; gap: 2px; min-height: 44px; color: inherit; text-decoration: none; }
-  :root .landing-shelf-scene img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 6px; }
+  :root .landing-shelf-art { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 6px; background: var(--card-img-bg); }
+  :root .landing-shelf-art img { object-fit: cover; }
+  :root .landing-shelf-scene.is-text { height: 100%; box-sizing: border-box; padding: 16px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--soft); gap: 6px; }
+  :root .landing-shelf-scene.is-text .landing-shelf-title { font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif; font-size: 1.05rem; }
   :root .landing-shelf-scene:hover .landing-shelf-title, :root .landing-shelf-person:hover .landing-shelf-title { color: var(--accent); }
   :root .landing-shelf-title { font-weight: 700; font-size: 0.95rem; line-height: 1.25; color: var(--ink); }
   :root .landing-shelf-ref { font-size: 0.8rem; color: var(--muted); line-height: 1.25; }
+  :root .landing-shelf-all {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 100%; min-height: 120px; box-sizing: border-box;
+    border: 2px dashed var(--border-strong); border-radius: 10px; background: transparent; color: var(--accent2); font: inherit; font-weight: 700; cursor: pointer; text-align: center; padding: 8px;
+  }
+  :root .landing-shelf-all:hover { background: var(--soft); }
+  :root .landing-shelf-all-count { font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif; font-size: 2rem; font-weight: 600; color: var(--ink); }
+
+  /* People: one line of portraits with names, the last tile "+N more". */
   :root .landing-shelf-people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 16px; }
   :root .landing-shelf-person { align-items: center; text-align: center; }
   :root .landing-shelf-person img, :root .landing-shelf-monogram {
-    width: 88px; height: 88px; border-radius: 50%; object-fit: cover; border: 2px solid var(--hero-border); margin-bottom: 6px; background: var(--card-img-bg);
+    width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px solid var(--hero-border); margin-bottom: 6px; background: var(--card-img-bg);
     display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--accent);
   }
-  :root .landing-shelf-more {
-    margin-top: 16px; min-height: 44px; padding: 0 20px; border: 1px solid var(--border-strong); border-radius: 22px;
-    background: transparent; color: var(--accent2); font-weight: 700; cursor: pointer;
-  }
-  :root .landing-shelf-more:hover { background: var(--soft); }
-  :root .landing-group-body > .landing-fine, :root .landing-group-body > .landing-next-unread { display: none; }
-  :root .landing-shelf-person .landing-shelf-ref { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  :root .landing-shelf-coming { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 16 / 10; box-sizing: border-box; border-radius: 8px; border: 1px dashed var(--border-strong); background: var(--soft); color: var(--muted); font-size: 0.85rem; margin-bottom: 6px; }
+  :root .landing-shelf-person .landing-shelf-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  :root button.landing-shelf-person { width: 100%; padding: 0; border: 0; background: transparent; font: inherit; cursor: pointer; }
+  :root .landing-shelf-more-person .landing-shelf-monogram { border-style: dashed; border-color: var(--border-strong); background: var(--soft); color: var(--accent2); font-size: 1.3rem; }
 }

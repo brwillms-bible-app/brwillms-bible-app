@@ -18,6 +18,7 @@ import { hasTenCommandments } from "@/lib/tenCommandments";
 import { ReadContinueButton } from "./ReadContinueButton";
 import { LandingDoors } from "./LandingDoors";
 import { LandingChecklist } from "./LandingChecklist";
+import { chapterArtMap } from "@/lib/chapterArt";
 import "@/app/book-landing.css";
 
 function plural(n: number, one: string, many: string): string {
@@ -48,6 +49,7 @@ export function BookLanding({
   const keyHref = keyMatch ? `/book/${book.slug}/${keyMatch[1]}#v${keyMatch[2]}` : `/book/${book.slug}/1`;
   const featured = scenes.find((s) => s.id === book.featuredSceneId && s.thumbnail) ?? scenes.find((s) => s.thumbnail);
 
+  const chapterArt = chapterArtMap(scenes);
   const bundled = bundledBookBySlug(book.slug);
   const chapters = bundled
     ? Array.from({ length: bundled.lastChapter }, (_, i) => ({ n: i + 1, verses: bundled.counts[i + 1] ?? 0 }))
@@ -147,7 +149,7 @@ export function BookLanding({
       <LandingChecklist
         slug={book.slug}
         bookName={book.name}
-        chapters={chapters}
+        chapters={chapters.map((c) => ({ ...c, art: chapterArt.get(c.n) }))}
         sections={sections}
         narratedChapters={narratedChapters}
         scenes={scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status }))}

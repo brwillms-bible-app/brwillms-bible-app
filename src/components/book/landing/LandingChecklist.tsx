@@ -12,7 +12,8 @@ import { useLandingProgress } from "./useLandingProgress";
 import { CommandmentsGroupBody } from "@/components/commandments/CommandmentsGroupBody";
 import { tenCommandmentsUnlocked } from "@/lib/tenCommandments";
 import { useUltraWide } from "@/lib/useUltraWide";
-import { LandingChapterChips } from "./LandingChapterChips";
+import { ChaptersHeadExtra, LandingChapterCards } from "./LandingChapterCards";
+import type { ChapterArt } from "@/lib/chapterArt";
 import { PeopleStrip, ScenesShelf } from "./LandingShelves";
 
 export const LANDING_OPEN_EVENT = "pba:landing-open";
@@ -70,6 +71,7 @@ function Group({
   progress,
   open: openState,
   wide = false,
+  headExtra,
   onToggle,
   children,
 }: {
@@ -80,6 +82,8 @@ function Group({
   open: boolean;
   /** True on an ultra-wide screen. */
   wide?: boolean;
+  /** Ultra-wide only: extra content at the right end of an always-open header. */
+  headExtra?: ReactNode;
   onToggle: (id: GroupId) => void;
   children: ReactNode;
 }) {
@@ -105,6 +109,7 @@ function Group({
       {tile ? (
         <div className="landing-group-head is-static" data-testid={`landing-group-${id}-toggle`}>
           {headInner}
+          {headExtra}
         </div>
       ) : (
         <button
@@ -150,7 +155,7 @@ export function LandingChecklist({
 }: {
   slug: string;
   bookName: string;
-  chapters: { n: number; verses: number }[];
+  chapters: { n: number; verses: number; art?: ChapterArt }[];
   /** Chapters that have a recording; they get a small Listen tag. */
   narratedChapters?: number[];
   /** Which groups this book has data for. A group with nothing behind it is not rendered. */
@@ -290,9 +295,21 @@ export function LandingChecklist({
           progress={chaptersProgress}
           open={open.chapters}
           onToggle={toggle}
+          headExtra={
+            wide ? (
+              <ChaptersHeadExtra
+                slug={slug}
+                bookName={bookName}
+                total={chapters.length}
+                finished={finishedChapterCount(progress.completedChapterKeys, slug, chapters.map((c) => c.n))}
+                nextChapter={savedChapter ?? chapters.find((c) => !progress.completedChapterKeys.includes(`${slug}:${c.n}`))?.n ?? 1}
+                started={savedChapter !== undefined || progress.completedChapterKeys.some((k) => k.startsWith(`${slug}:`))}
+              />
+            ) : undefined
+          }
         >
           {wide ? (
-            <LandingChapterChips slug={slug} bookName={bookName} chapters={chapters} doneKeys={progress.completedChapterKeys} savedChapter={savedChapter} />
+            <LandingChapterCards slug={slug} bookName={bookName} chapters={chapters} doneKeys={progress.completedChapterKeys} savedChapter={savedChapter} />
           ) : (
           <ol className="landing-chapters">
             {chapters.map((c) => (
@@ -337,7 +354,7 @@ export function LandingChecklist({
               </Link>
             </p>
           ) : null}
-          {wide ? <ScenesShelf scenes={scenes} all={(
+          {wide ? <ScenesShelf scenes={scenes} chapterSceneIds={chapters.flatMap((c) => (c.art ? [c.art.sceneId] : []))} all={(
           <ul className="landing-scenes">
             {scenes.map((s) => {
               return (

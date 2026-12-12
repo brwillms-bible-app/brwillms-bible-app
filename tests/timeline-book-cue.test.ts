@@ -18,10 +18,13 @@ describe("whole-Bible timeline book-row affordance", () => {
     expect(summary).toContain("{book.name}");
     expect(summary).toContain("book.scenes.length");
     expect(summary).toContain("scene");
-    expect(summary).toContain('className="bible-era-book-chevron"');
+    expect(summary).toContain('bible-era-book-chevron');
     expect(summary).toContain('aria-hidden="true"');
-    expect(summary).toContain("›");
-    // Chevron is not a separate button or link.
+    // Finding 15: the trailing cue is an expand indicator (plus/minus), not a navigate chevron.
+    expect(summary).toContain("bible-era-book-expand");
+    expect(summary).toContain('>+<');
+    expect(summary).not.toContain("›");
+    // The indicator is not a separate button or link.
     expect(summary).not.toMatch(/<button|<Link|href=/);
     // Era headings stay headings, not the book-row control.
     expect(page).toContain("<h2>{period.label}</h2>");
@@ -38,7 +41,7 @@ describe("whole-Bible timeline book-row affordance", () => {
     expect(page).toContain('className="bible-era-scene"');
   });
 
-  it("styles the whole summary as a 44px teal-bordered row with a trailing chevron", () => {
+  it("styles the whole summary as a 44px teal-bordered row with a trailing expand indicator", () => {
     const css = src("src/app/friday-fixes.css");
     expect(css).toMatch(/\.bible-era-book-summary[^}]*min-height:\s*44px/);
     expect(css).toMatch(/\.bible-era-book-summary[^}]*border:\s*2px solid var\(--accent2/);

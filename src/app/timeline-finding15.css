@@ -1,0 +1,37 @@
+/* Audit finding 15: context labels before the timeline's related links, and an expand
+   indicator (plus that becomes minus) on the era book rows that expand in place. */
+.timeline-related-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 8px;
+  margin: 4px 0;
+}
+.timeline-related-lead {
+  color: var(--muted, #5f5a4e);
+  font-weight: 600;
+}
+.timeline-related-link .hub-link {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.bible-era-book-expand {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--accent2, #2f6f6a);
+  background: color-mix(in srgb, var(--gold, #c9a24a) 18%, transparent);
+  font-size: 1.15rem;
+  line-height: 1;
+  transform: none;
+}
+.bible-era-book[open] .bible-era-book-expand { transform: none; }
+.bible-era-book-expand-open { display: none; }
+.bible-era-book[open] .bible-era-book-expand-closed { display: none; }
+.bible-era-book[open] .bible-era-book-expand-open { display: inline; }

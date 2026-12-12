@@ -5,6 +5,8 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { BookTimelineView } from "@/components/timeline/BookTimelineView";
 import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
 import { bookTimelineHref, type BookTimeline } from "@/lib/bookTimeline";
+import { TimelineExpandState } from "@/components/timeline/TimelineExpandState";
+import "@/app/timeline-finding15.css";
 
 /**
  * The whole-Bible timeline (every era from periods.json). Two optional book hooks:
@@ -33,6 +35,7 @@ export function BibleTimelineView({
       data-testid="bible-timeline"
     >
       {hereSlug ? <RecordViewedTimeline slug={hereSlug} /> : null}
+      <TimelineExpandState />
       {embedded ? (
         <>
           <h2 className="album-explore-heading" id="album-timeline-heading">
@@ -53,14 +56,16 @@ export function BibleTimelineView({
             <p className="muted">
               From creation to the early church. Eras are in story order; dates are approximate and left out on purpose.
             </p>
-            <p>
+            <p className="timeline-related-link" data-testid="timeline-album-row">
+              <span className="timeline-related-lead">See this Timeline in My Album:</span>{" "}
               <Link href="/collection?tab=explore&view=timeline" className="hub-link" data-testid="timeline-album-link">
-                Also in My Album
+                My Album
               </Link>
             </p>
-            <p>
+            <p className="timeline-related-link" data-testid="timeline-progress-row">
+              <span className="timeline-related-lead">Track your reading:</span>{" "}
               <Link href="/progress" className="hub-link" data-testid="timeline-progress-link">
-                Your reading across the Bible
+                Progress
               </Link>
             </p>
           </SectionHeader>
@@ -84,7 +89,7 @@ export function BibleTimelineView({
                   const openProps = isHere ? { open: true } : {};
                   return (
                   <details key={book.slug} className="bible-era-book" id={hereAnchor ? "you-are-here" : undefined} data-here={isHere ? "true" : undefined} {...openProps} data-testid={`era-book-${period.id}-${book.slug}`}>
-                    <summary className="bible-era-book-summary">
+                    <summary className="bible-era-book-summary" aria-expanded={isHere ? "true" : "false"}>
                       <span className="bible-era-book-label">
                         <strong>{book.name}</strong> <span className="muted">· {book.scenes.length} scene{book.scenes.length === 1 ? "" : "s"}</span>
                         {isHere ? (
@@ -93,7 +98,10 @@ export function BibleTimelineView({
                           </span>
                         ) : null}
                       </span>
-                      <span className="bible-era-book-chevron" aria-hidden="true">›</span>
+                      <span className="bible-era-book-chevron bible-era-book-expand" aria-hidden="true">
+                        <span className="bible-era-book-expand-closed">+</span>
+                        <span className="bible-era-book-expand-open">−</span>
+                      </span>
                     </summary>
                     <ul className="bible-era-scenes">
                       {book.scenes.map((s) => (

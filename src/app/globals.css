@@ -4507,6 +4507,31 @@ html[data-theme="night"] .collection-toast {
   background: #e6d5b0;
   flex: none;
 }
+/* The Father's words: a small round picture of light (cropped from the LORD card art) in a gold ring. No figure. */
+.god-mark,
+.word-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-right: 4px;
+  vertical-align: -0.3em;
+  line-height: 1;
+}
+.god-light {
+  width: 1.3em;
+  height: 1.3em;
+  max-width: 24px;
+  max-height: 24px;
+  min-width: 20px;
+  min-height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #c9a24a;
+  background: #f1dc9f;
+  flex: none;
+  box-shadow: 0 0 0 1px rgba(201, 162, 74, 0.25), 0 0 6px rgba(240, 205, 120, 0.55);
+}
+html[data-theme="night"] .god-light { border-color: #e2bd62; background: #3b2f25; box-shadow: 0 0 6px rgba(226, 189, 98, 0.45); }
 html[data-theme="night"] .jesus-cross { color: #e2bd62; }
 html[data-theme="night"] .jesus-avatar { border-color: #e2bd62; background: #3b2f25; }
 .cast-portrait {

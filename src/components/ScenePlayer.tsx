@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { SceneArtComing } from "@/components/scene/SceneArtComing";
 import { DivineSpeechLegend } from "@/components/scripture/JesusMark";
-import { passageHasSpeaker } from "@/lib/speech/jesusMark";
+import { divineLegendFlags } from "@/lib/speech/jesusMark";
 import React, { useEffect, useRef, useState } from "react";
 import { EsvNotice } from "./EsvNotice";
 import { RouteMapCard } from "./RouteMapCard";
@@ -580,8 +580,7 @@ export function ScenePlayer({
             )}
             {verses && redLetterSpeakers && redLetterSpeakers.length > 0 && (
               <DivineSpeechLegend
-                hasLord={passageHasSpeaker(laidOut, "the_lord")}
-                hasJesus={passageHasSpeaker(laidOut, "jesus")}
+                {...divineLegendFlags(laidOut, bookName && chapter ? `${bookName} ${chapter}` : undefined)}
               />
             )}
             {data?.passages?.map((p, i) => (

@@ -215,8 +215,8 @@ describe("John text: word-for-word BSB plus public-domain translations, no store
 
 describe("Jesus' words: bold blue like the LORD, with a small gold cross and portrait", () => {
   it("treats Jesus as a divine speaker everywhere the LORD is styled", () => {
-    expect(DIVINE_SPEAKERS).toEqual(["the_lord", "jesus", "child_jesus"]);
-    expect(read("src/components/ChapterScripture.tsx")).toContain('["the_lord", "jesus", "child_jesus"]');
+    expect(DIVINE_SPEAKERS).toEqual(["the_lord", "voice_from_heaven", "jesus", "child_jesus"]);
+    expect(read("src/components/ChapterScripture.tsx")).toContain("DIVINE_SPEAKERS");
     expect(read("src/components/ChapterScripture.tsx")).toContain("redLetterSpeakers={DIVINE_SPEAKERS}");
   });
 

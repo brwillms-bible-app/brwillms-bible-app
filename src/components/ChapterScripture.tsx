@@ -76,10 +76,8 @@ export function ChapterScripture({
         verses={verses}
         segments={speakerSegments}
         redLetterSpeakers={
-          speakerSegments?.some(
-            (s) => s.speaker === "the_lord" || s.speaker === "jesus" || s.speaker === "child_jesus",
-          )
-            ? ["the_lord", "jesus", "child_jesus"]
+          speakerSegments?.some((s) => (DIVINE_SPEAKERS as readonly string[]).includes(s.speaker))
+            ? DIVINE_SPEAKERS
             : undefined
         }
       />

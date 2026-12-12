@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { DivineSpeechLegend } from "@/components/scripture/JesusMark";
-import { passageHasSpeaker } from "@/lib/speech/jesusMark";
+import { divineLegendFlags } from "@/lib/speech/jesusMark";
 import { EsvNotice } from "@/components/EsvNotice";
 import { useAppSettings } from "@/components/useAppSettings";
 import type { BsbVerse } from "@/lib/scripture/bsbGenesis";
@@ -114,11 +114,11 @@ export function ScripturePane({
               verses={speakerLayout}
               activeVerse={-1}
               redLetterSpeakers={redLetterSpeakers}
+              verseReferencePrefix={reference}
             />
             {redLetterSpeakers && redLetterSpeakers.length > 0 ? (
               <DivineSpeechLegend
-                hasLord={passageHasSpeaker(speakerLayout, "the_lord")}
-                hasJesus={passageHasSpeaker(speakerLayout, "jesus")}
+                {...divineLegendFlags(speakerLayout, reference)}
               />
             ) : null}
           </section>

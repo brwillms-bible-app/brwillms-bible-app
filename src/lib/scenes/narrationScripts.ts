@@ -27,8 +27,11 @@ const otScripts: NarrationScript[] = OT_REGISTRY.flatMap((b) => (b.scripts as { 
 const lukeList = (lukeScripts as { scenes: NarrationScript[] }).scenes;
 const byScene = new Map([...allScripts, ...johnList, ...lukeList, ...otScripts].map((s) => [s.sceneId, s]));
 
-/** Speakers styled as divine speech (bold blue): the LORD in Genesis and Jesus in the Gospels. */
-export const DIVINE_SPEAKERS = ["the_lord", "jesus", "child_jesus"] as const;
+/**
+ * Speakers styled as divine speech (bold blue): the LORD in the Old Testament, the Father's voice from
+ * heaven (Luke 3:22, 9:35), and Jesus in the Gospels.
+ */
+export const DIVINE_SPEAKERS = ["the_lord", "voice_from_heaven", "jesus", "child_jesus"] as const;
 
 /** First chapter number in a John passage label such as "John 4:1-26". */
 function johnChapterOf(passage: string): number | undefined {

@@ -109,10 +109,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
           )}
           <p className="fineprint">
-            Free forever: no ads, no subscriptions, no paywalls, no donation requests.
+            Free for personal use, with no ads.
           </p>
           <p className="fineprint footer-copyright">
-            © Emmaus · <Link href="/copyright">Copyright &amp; Terms</Link>
+            © 2026 Barry Williams · <Link href="/copyright">Copyright &amp; Terms</Link>
           </p>
         </footer>
       </body>

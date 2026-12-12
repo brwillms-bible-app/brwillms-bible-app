@@ -1,39 +1,68 @@
 import { EsvNotice } from "@/components/EsvNotice";
+import { getActiveProvider } from "@/lib/scripture/registry";
 
 export default function CopyrightPage() {
+  const esvOn = getActiveProvider().id === "esv";
   return (
     <div className="card prose">
       <h1>Copyright &amp; Terms</h1>
+      <p>© 2026 Barry Williams</p>
+
       <h2>Scripture</h2>
       <p>
-        By default this site uses the <strong>Berean Standard Bible (BSB)</strong>, which has been dedicated to the
-        public domain (BereanBible.com). The current build ships the official BSB text for Genesis 1–50, including earlier excerpts now covered by the full chapter bundles. The King James Version, World English Bible, and American Standard Version are bundled for Genesis 1–50, also public domain.
-      </p>
-      <h3>When the optional ESV provider is enabled</h3>
-      <EsvNotice />
-      <p>
-        Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a
-        publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be
-        quoted in any publication made available to the public by a Creative Commons license. The ESV may not be
-        translated into any other language.
+        This site uses the <strong>Berean Standard Bible (BSB)</strong>, which has been dedicated to the public domain
+        (BereanBible.com). The official BSB text is included for every book open today: Genesis, Exodus, Leviticus,
+        Deuteronomy, Joshua, Ruth, Luke, and John.
       </p>
       <p>
-        Users may not copy or download more than 500 verses of the ESV Bible or more than one half of any book of the
-        ESV Bible.
+        The King James Version (KJV), World English Bible (WEB), and American Standard Version (ASV) are also public
+        domain. Bundled copies of these translations are included for Genesis 1–50 and John 1–21. They are not offered
+        in Settings yet.
       </p>
-      <p>
-        Scripture text and audio are requested live from the{" "}
-        <a href="https://api.esv.org" target="_blank" rel="noopener noreferrer">
-          ESV API
-        </a>{" "}
-        each time you open a scene, and are never stored by this site. Each request is limited to fewer than 500 verses
-        and less than half of any book.
-      </p>
+
+      <h2>English Standard Version (ESV)</h2>
+      {esvOn ? (
+        <>
+          <EsvNotice />
+          <p>
+            Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a
+            publishing ministry of Good News Publishers. Used by permission. All rights reserved. The ESV text may not be
+            quoted in any publication made available to the public by a Creative Commons license. The ESV may not be
+            translated into any other language.
+          </p>
+          <p>
+            Users may not copy or download more than 500 verses of the ESV Bible or more than one half of any book of the
+            ESV Bible.
+          </p>
+          <p>
+            Scripture text and audio are requested live from the{" "}
+            <a href="https://api.esv.org" target="_blank" rel="noopener noreferrer">
+              ESV API
+            </a>{" "}
+            each time you open a scene, and are never stored by this site. Each request is limited to fewer than 500 verses
+            and less than half of any book.
+          </p>
+        </>
+      ) : (
+        <p>
+          The ESV is an optional scripture source and is not turned on in this app right now. If it is ever enabled,
+          Crossway&rsquo;s required copyright notice will appear here and on every page.
+        </p>
+      )}
+
       <h2>Artwork, intros, and maps</h2>
       <p>
-        Illustrations, book introductions, map panels, and timing cues are original works of this project and are kept
-        separate from the ESV text.
+        Illustrations, character portraits, book introductions, map panels, and timing cues are original works made for
+        this project. The illustrations and portraits are AI-assisted original artwork, created and reviewed for Emmaus.
       </p>
+
+      <h2>Narration</h2>
+      <p>
+        The narration you hear when you tap Listen, including chapter readings, scene narration, and the short Old
+        Testament book introductions, uses voices from ElevenLabs. Recordings are made ahead of time and saved with the
+        app.
+      </p>
+
       <h2>Ambient sounds</h2>
       <p>
         Optional looping atmosphere beds on scene pages are adapted from recordings released under
@@ -91,8 +120,21 @@ export default function CopyrightPage() {
         Atmosphere audio is off until you tap Listen, or turn Ambient sounds on
         in Settings (iPhones and iPads block sound that starts by itself). It never uses ElevenLabs.
       </p>
-      <h2>Non-commercial</h2>
-      <p>This site is free for everyone. It has no paywalls, subscriptions, advertising, sponsorships, or donation requests.</p>
+
+      <h2>Terms of use</h2>
+      <p>Emmaus is free for personal use, with no ads. We may offer plans for churches and groups in the future.</p>
+      <p>
+        The app is provided as is, with no warranty. We work hard to keep it accurate and dependable, but we can&rsquo;t
+        promise it will always be error-free or available.
+      </p>
+      <p>
+        Emmaus is a companion for reading Scripture. It isn&rsquo;t a substitute for pastoral care or professional advice.
+      </p>
+      <p>
+        Your notes, reflections, album, favorites, reading progress, and settings are saved only in your browser&rsquo;s
+        storage on your own device. They are not sent to our servers, and they don&rsquo;t sync between devices. Clearing
+        your browser data, or using a different browser or device, means they won&rsquo;t be there.
+      </p>
     </div>
   );
 }

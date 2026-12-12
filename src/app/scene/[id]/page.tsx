@@ -102,6 +102,9 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
       <div className="scene-head">
         {hubHref && nav.hub ? (
           <BackButton href={hubHref} label={nav.hub.name} />
+        ) : hubHref ? (
+          // A standalone scene (no book-index entry, e.g. Luke's Shepherds and Angels) still goes back to its own book.
+          <BackButton href={hubHref} label={bookName} />
         ) : (
           <BackButton href="/" label="Home" />
         )}

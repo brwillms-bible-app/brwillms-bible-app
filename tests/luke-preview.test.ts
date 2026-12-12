@@ -71,7 +71,7 @@ describe("Luke private preview: official BSB text and listen on chapters 1–24"
     const luke = resolveActiveBook({ focusedBookId: "luke" });
     expect(luke.slug).toBe("luke");
     expect(luke.hasChapterReader).toBe(true);
-    expect(luke.hasScenes).toBe(false);
+    expect(luke.hasScenes).toBe(true);
     expect(luke.ctaHref).toBe("/book/luke/1");
     expect(luke.hubHref).toBe("/book/luke");
     expect(getBookIndex("luke")?.name).toBe("Luke");

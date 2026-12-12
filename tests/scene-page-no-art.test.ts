@@ -35,7 +35,8 @@ describe("scene pages render when a scene has no painting of its own", () => {
     for (const slug of listBookSlugs()) {
       for (const entry of getRawBookIndex(slug)?.scenes ?? []) indexed.add(entry.id);
     }
-    const atRisk = scenes.filter((s) => !s.image && !indexed.has(s.id) && !findBookScene(s.id));
+    // Luke scenes are indexed again, but the art fallback must still hold: render every scene with no painting.
+    const atRisk = scenes.filter((s) => !s.image);
     // Guard: the data really does contain such scenes, so this test exercises the crash path.
     expect(atRisk.map((s) => s.id)).toContain("luke-mary-and-martha");
     const failures: string[] = [];
@@ -64,4 +65,23 @@ describe("scene pages render when a scene has no painting of its own", () => {
     }
     expect(failures).toEqual([]);
   }, 60000);
+
+  it("every Luke scene page (all 83 listed scenes plus Shepherds and Angels) has a back button that says Luke and goes to /book/luke", async () => {
+    const ids = new Set<string>((getRawBookIndex("luke")?.scenes ?? []).map((e) => e.id));
+    for (const s of scenes) if (s.book === "Luke") ids.add(s.id);
+    expect(ids.size).toBe(84);
+    const bad: string[] = [];
+    for (const id of ids) {
+      const html = await renderScene(id);
+      const m = html.match(/<a[^>]*data-testid="back-button"[^>]*>/);
+      if (!m || !m[0].includes('href="/book/luke"') || !m[0].includes('aria-label="Back to Luke"')) bad.push(id);
+    }
+    expect(bad).toEqual([]);
+  }, 60000);
+
+  it("Luke's book list holds 83 scenes and every one of them has a scenes.json record for its page", () => {
+    const list = getRawBookIndex("luke")!.scenes;
+    expect(list.length).toBe(83);
+    for (const e of list) expect(scenes.some((s) => s.id === e.id), e.id).toBe(true);
+  });
 });

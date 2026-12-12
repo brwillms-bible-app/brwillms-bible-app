@@ -1121,5 +1121,43 @@
       "text": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
     },
     "journey": "Here the promise first given to Abraham is told as good news for all people. The risen Lord who opens the Scriptures on the road to Emmaus is the same One this walk is named for."
-  }
+  },
+  "timelinePhrase": "in the life of Jesus",
+  "timelineSections": [
+    {
+      "id": "birth",
+      "label": "Birth and boyhood",
+      "fromSceneId": "luke-theophilus"
+    },
+    {
+      "id": "preparing",
+      "label": "Baptism and temptation",
+      "fromSceneId": "luke-john-the-baptist"
+    },
+    {
+      "id": "galilee",
+      "label": "Ministry in Galilee",
+      "fromSceneId": "luke-rejected-at-nazareth"
+    },
+    {
+      "id": "journey",
+      "label": "On the road to Jerusalem",
+      "fromSceneId": "luke-the-cost-of-following"
+    },
+    {
+      "id": "teaching",
+      "label": "Teaching in Jerusalem",
+      "fromSceneId": "luke-the-triumphal-entry"
+    },
+    {
+      "id": "passion",
+      "label": "Supper, arrest and cross",
+      "fromSceneId": "luke-the-last-supper"
+    },
+    {
+      "id": "risen",
+      "label": "Resurrection",
+      "fromSceneId": "luke-the-empty-tomb"
+    }
+  ]
 }

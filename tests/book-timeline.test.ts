@@ -126,11 +126,12 @@ describe("book timeline card data", () => {
     }
   });
 
-  it("a book with no scenes gets one era dot and still renders (Luke); its link stays hidden", () => {
+  it("Luke's 83 scenes build a sectioned timeline; a book with no scenes gets one era dot and its link stays hidden", () => {
     const t = bookTimeline("luke")!;
-    expect(t.mode).toBe("era");
-    expect(t.events.length).toBe(1);
-    expect(t.eventCount).toBe(0);
+    expect(t.mode).not.toBe("era");
+    expect(t.eventCount).toBe(83);
+    expect(t.sections?.length).toBeGreaterThanOrEqual(5);
+    expect(t.events.every((e) => e.id.startsWith("luke-"))).toBe(true);
     expect(bookTimeline("nope")).toBeNull();
     expect(bookTimeline(undefined)).toBeNull();
     expect(hasBookTimeline([])).toBe(false);

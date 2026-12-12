@@ -189,12 +189,13 @@ describe("John trivia data", () => {
 });
 
 describe("trivia button placement", () => {
-  it("shows on the Genesis, Ruth and John book pages only", () => {
-    expect(triviaSlugs().sort()).toEqual(["genesis", "john", "ruth"]);
+  it("shows on the Genesis, Ruth, John and Exodus book pages only", () => {
+    expect(triviaSlugs().sort()).toEqual(["exodus", "genesis", "john", "ruth"]);
     expect(hasTrivia("ruth")).toBe(true);
     expect(hasTrivia("john")).toBe(true);
     expect(hasTrivia("genesis")).toBe(true);
-    const others = ["luke", ...OT_REGISTRY_ALL.map((b) => b.slug)].filter((s) => s !== "ruth" && s !== "john" && s !== "genesis");
+    expect(hasTrivia("exodus")).toBe(true);
+    const others = ["luke", ...OT_REGISTRY_ALL.map((b) => b.slug)].filter((s) => s !== "ruth" && s !== "john" && s !== "genesis" && s !== "exodus");
     for (const slug of others) expect(hasTrivia(slug)).toBe(false);
     expect(getRawBookIndex("ruth")).toBeTruthy();
     expect(getRawBookIndex("john")).toBeTruthy();

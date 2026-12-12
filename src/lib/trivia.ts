@@ -10,6 +10,7 @@
 import genesisTrivia from "@/data/trivia/genesis.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import johnTrivia from "@/data/trivia/john.json";
+import exodusTrivia from "@/data/trivia/exodus.json";
 
 export interface TriviaProof {
   chapter: number;
@@ -48,6 +49,7 @@ const SETS: Record<string, TriviaSet> = {
   genesis: genesisTrivia as TriviaSet,
   ruth: ruthTrivia as TriviaSet,
   john: johnTrivia as TriviaSet,
+  exodus: exodusTrivia as TriviaSet,
 };
 
 export const TRIVIA_OPTION_COUNT = 3;

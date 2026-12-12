@@ -86,6 +86,18 @@ def tts(voice_id, text, dest):
 def pcm(path):
     return subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"])
 
+TARGET_LUFS = -22.8   # median of the existing chapters (Genesis, Luke, John, Ruth, Joshua: -21.3 to -24.3)
+TOL = 0.7
+def measure(path):
+    import re
+    o = subprocess.run(["ffmpeg", "-nostats", "-i", str(path), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    i = re.findall(r"I:\s+(-?[\d.]+) LUFS", o); tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", o)
+    return float(i[-1]), float(tp[-1])
+
+def encode(buf, tmp, gain_db):
+    af = ["-af", f"volume={gain_db:.2f}dB"] if abs(gain_db) > 0.01 else []
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "1", "-ar", str(SR), "-i", "-", *af, "-c:a", "aac", "-b:a", "64k", "-ac", "1", "-ar", str(SR), "-movflags", "+faststart", str(tmp)], input=bytes(buf), check=True)
+
 def stitch(mp3s, out):
     gap = b"\x00\x00" * int(GAP * SR); buf = bytearray(); bounds = []
     for i, p in enumerate(mp3s):
@@ -95,10 +107,19 @@ def stitch(mp3s, out):
     frames = [round(e / FRAME) - round(s / FRAME) for s, e in bounds]
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp = out.with_suffix(".tmp.m4a")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "1", "-ar", str(SR), "-i", "-", "-c:a", "aac", "-b:a", "64k", "-ac", "1", "-ar", str(SR), "-movflags", "+faststart", str(tmp)], input=bytes(buf), check=True)
+    encode(buf, tmp, 0.0)
+    lufs, peak = measure(tmp); gain = 0.0
+    if abs(lufs - TARGET_LUFS) > TOL:
+        gain = TARGET_LUFS - lufs
+        gain = min(gain, -0.0 - peak - 1.0) if gain > 0 else gain   # never push peaks above -1 dBFS
+        encode(buf, tmp, gain)
+        lufs2, peak2 = measure(tmp)
+        log(f"  leveled {out.name}: {lufs:.1f} -> {lufs2:.1f} LUFS (gain {gain:+.2f} dB, peak {peak2:.1f})")
     tmp.replace(out)
+    LEVELS[out.name] = {"lufs_raw": lufs, "gain_db": round(gain, 2)}
     return frames, len(buf) / 2 / SR
 
+LEVELS = {}
 usage = json.load(open(USAGE)) if USAGE.exists() else {"book": book, "chars_sent": 0, "cost_sum": 0, "clips": {}, "chapters": {}, "balance_start": None, "stopped": None}
 if usage["balance_start"] is None:
     usage["balance_start"] = balance()
@@ -147,7 +168,7 @@ for ch in sorted(chapters):
     mp3s = [OUT / "clips" / book / f"{ch:02d}" / f"{i:03d}-{g['speaker']}.mp3" for i, g in enumerate(segs)]
     out = WT / "public" / rel.lstrip("/")
     frames, sec = stitch(mp3s, out)
-    usage["chapters"][str(ch)] = {"chapter": ch, "file": rel, "frames": frames, "duration": round(sec, 3), "clips": len(mp3s), "chars": sum(len(g["text"]) for g in segs)}
+    usage["chapters"][str(ch)] = {"chapter": ch, "file": rel, "frames": frames, "duration": round(sec, 3), "level": LEVELS.get(Path(rel).name), "clips": len(mp3s), "chars": sum(len(g["text"]) for g in segs)}
     persist()
     log(f"stitched {book} {ch} {sec:.1f}s -> {rel} (sent so far {usage['chars_sent']}, billed {usage['cost_sum']})")
 

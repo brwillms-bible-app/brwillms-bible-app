@@ -1,13 +1,15 @@
 import Link from "next/link";
 import type { BookIndex } from "@/lib/books";
-import { scenesInStoryOrder } from "@/lib/books";
+import { getRawBookIndex, scenesInStoryOrder } from "@/lib/books";
 import type { MapInfo, MapRoute } from "@/lib/content";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BookGlance } from "@/components/book/BookGlance";
 import { MediaSection } from "@/components/book/MediaSection";
 import { DiscussionPrompts } from "@/components/book/DiscussionPrompts";
 import { JourneyOverviewMap } from "@/components/book/JourneyOverviewMap";
-import { landingOrientation } from "@/lib/bookLanding";
+import { landingOrientation, landingSections, lookDetailText } from "@/lib/bookLanding";
+import { bookTimelineHref, hasBookTimeline, timelineHeading } from "@/lib/bookTimeline";
+import type { BookMediaItem } from "@/lib/books";
 import { authorshipFor } from "@/lib/bookAuthorship";
 import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 import { findChapterAudio } from "@/lib/speech/audioMap";
@@ -50,26 +52,46 @@ export function BookLanding({
     ? Array.from({ length: bundled.lastChapter }, (_, i) => ({ n: i + 1, verses: bundled.counts[i + 1] ?? 0 }))
     : [];
   // Listen links to real chapter narration only when the book has it; otherwise the honest "coming" door.
-  const narrated = chapters.find((c) => findChapterAudio(book.name, c.n));
-  const listenHref = narrated ? `/book/${book.slug}/${narrated.n}` : undefined;
+  const narratedChapters = chapters.filter((c) => findChapterAudio(book.name, c.n)).map((c) => c.n);
+  const narrated = narratedChapters[0];
+  const listenHref = narrated ? `/book/${book.slug}/${narrated}` : undefined;
 
   const trivia = getTriviaSet(book.slug);
   const quiz = trivia ? { total: trivia.questions.length } : null;
 
   const routesWithScenes = routes.map((r) => ({ ...r, scene: scenes.find((s) => s.mapRouteId === r.id) }));
   const mapItems = (book.media ?? []).filter((m) => m.kind === "map");
-  const timelineItems = (book.media ?? []).filter((m) => m.kind === "timeline");
+  // A book with no timeline media item still has its eras (book.periods); show those instead of nothing.
+  // The scoped view drops eras with no built scenes (Luke has none yet), so read the eras from the full index.
+  const periods = getRawBookIndex(book.slug)?.periods ?? book.periods;
+  const timelineItems: BookMediaItem[] = (book.media ?? []).filter((m) => m.kind === "timeline");
+  if (timelineItems.length === 0 && periods.length > 0) {
+    timelineItems.push({
+      id: `${book.slug}-timeline`,
+      kind: "timeline",
+      title: timelineHeading(book.slug),
+      blurb: book.glance?.when ?? "",
+    });
+  }
+  const builtCount = scenes.filter((s) => s.status === "built").length;
   const mapCount = overviewMaps.length || mapItems.length;
   const routeCount = routes.length;
   const mapNames = (overviewMaps.length ? overviewMaps.map((m) => m.map.title) : mapItems.map((m) => m.title)).join(" · ");
   const mapsMeta = `${plural(mapCount, "map", "maps")}${routeCount ? ` and ${plural(routeCount, "journey route", "journey routes")}` : ""}${mapNames ? ` · ${mapNames}` : ""}`;
-  const timelineMeta = timelineItems[0]?.blurb ?? "Where this book sits in the whole Bible story.";
-  const lookDetail = [
-    plural(scenes.filter((s) => s.status === "built").length, "scene", "scenes"),
-    "portraits",
-    plural(mapCount, "map", "maps"),
-    "timeline",
-  ].join(" · ");
+  const timelineMeta = timelineItems[0]?.blurb || "Where this book sits in the whole Bible story.";
+  const sections = landingSections({
+    scenes: scenes.length,
+    people: book.cast.length,
+    maps: mapCount + routeCount + (map ? 1 : 0),
+    timeline: timelineItems.length > 0,
+    quiz: Boolean(quiz),
+  });
+  const lookDetail = lookDetailText({
+    scenes: builtCount,
+    people: book.cast.length,
+    maps: mapCount,
+    timeline: sections.timeline,
+  });
 
   const authorship = authorshipFor(book.slug, intro);
 
@@ -125,6 +147,8 @@ export function BookLanding({
         slug={book.slug}
         bookName={book.name}
         chapters={chapters}
+        sections={sections}
+        narratedChapters={narratedChapters}
         scenes={scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status }))}
         people={book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId }))}
         mapIds={overviewMaps.length ? overviewMaps.map((m) => m.id) : mapItems.map((m) => m.mapId).filter((id): id is string => Boolean(id))}
@@ -140,7 +164,14 @@ export function BookLanding({
         timelineMeta={timelineMeta}
         timelineContent={
           <>
-            <MediaSection items={timelineItems} bookSlug={book.slug} bookName={book.name} periods={book.periods} bare />
+            <MediaSection items={timelineItems} bookSlug={book.slug} bookName={book.name} periods={periods} bare />
+            {hasBookTimeline(scenes) ? (
+              <p className="landing-timeline-link">
+                <Link href={bookTimelineHref(book.slug)} className="hub-link" data-testid="landing-book-timeline-link">
+                  {timelineHeading(book.slug)}
+                </Link>
+              </p>
+            ) : null}
             <p className="landing-timeline-link">
               <Link href="/timeline" className="hub-link" data-testid="whole-bible-timeline-link">
                 Whole Bible timeline
@@ -167,7 +198,7 @@ export function BookLanding({
         </div>
       </details>
 
-      <DiscussionPrompts prompts={book.discussions} scenes={scenes} objectives={intro.objectives} bookName={book.name} />
+      <DiscussionPrompts prompts={book.discussions} scenes={scenes} objectives={intro.objectives} bookName={book.name} collapseAbove={12} />
     </div>
   );
 }

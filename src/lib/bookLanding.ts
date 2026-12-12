@@ -1,12 +1,22 @@
 /**
  * Book landing page ("Listen, Learn, Look"), the approved Ruth template (Dec 5, 2026).
- * Only books listed in LANDING_BOOK_SLUGS use it; every other book keeps its current page
- * until Barry gives a separate go-ahead for that book.
+ * On Dec 11, 2026 Barry asked for every book to have the same dashboard ("everything needs the
+ * dashboard like Ruth"), so every live book uses it. A section with no data for a book is hidden,
+ * never filled with invented content (see landingSections below).
  */
 import { resumeHref, type LastScene } from "@/lib/continueProgress";
 import { isBeforeLocked, type TriviaBookRecord } from "@/lib/trivia";
 
-export const LANDING_BOOK_SLUGS: readonly string[] = ["ruth"];
+export const LANDING_BOOK_SLUGS: readonly string[] = [
+  "genesis",
+  "exodus",
+  "leviticus",
+  "deuteronomy",
+  "joshua",
+  "ruth",
+  "luke",
+  "john",
+];
 
 export function hasLandingPage(slug: string | null | undefined): boolean {
   return Boolean(slug && LANDING_BOOK_SLUGS.includes(slug));
@@ -19,11 +29,66 @@ export interface LandingOrientation {
 }
 
 const ORIENTATION: Record<string, LandingOrientation> = {
+  genesis: { author: "Traditionally Moses", setIn: "Creation to Joseph in Egypt" },
+  exodus: { author: "Traditionally Moses", setIn: "Egypt and Mount Sinai" },
+  leviticus: { author: "Traditionally Moses", setIn: "Mount Sinai" },
+  deuteronomy: { author: "Traditionally Moses", setIn: "The plains of Moab" },
+  joshua: { author: "Not named", setIn: "The land of Canaan" },
   ruth: { author: "Unknown", setIn: "The days of the judges" },
+  luke: { author: "Luke, Paul’s companion", setIn: "Israel under Roman rule" },
+  john: { author: "Traditionally John", setIn: "Galilee, Samaria, and Judea" },
 };
 
 export function landingOrientation(slug: string): LandingOrientation | undefined {
   return ORIENTATION[slug];
+}
+
+/* ------------------------------------------------------------------ Which sections a book has */
+
+/** What a book actually has to show. Counts come from the book's own data; nothing is invented. */
+export interface LandingCounts {
+  scenes: number;
+  people: number;
+  maps: number;
+  timeline: boolean;
+  quiz: boolean;
+}
+
+export interface LandingSections {
+  scenes: boolean;
+  people: boolean;
+  maps: boolean;
+  timeline: boolean;
+  /** The Quiz row in the checklist. The Learn door always stays and says "quiz coming" when there is none. */
+  quiz: boolean;
+}
+
+/** A checklist group appears only when the book has something real behind it. */
+export function landingSections(c: LandingCounts): LandingSections {
+  return { scenes: c.scenes > 0, people: c.people > 0, maps: c.maps > 0, timeline: c.timeline, quiz: c.quiz };
+}
+
+function plural(n: number, one: string, many: string): string {
+  return `${n} ${n === 1 ? one : many}`;
+}
+
+/** Detail line on the Look door, listing only what the book really has, e.g. "8 scenes · portraits · 3 maps · timeline". */
+export function lookDetailText(c: Omit<LandingCounts, "quiz">): string {
+  const parts: string[] = [];
+  if (c.scenes > 0) parts.push(plural(c.scenes, "scene", "scenes"), "portraits");
+  else if (c.people > 0) parts.push(plural(c.people, "person", "people"));
+  if (c.maps > 0) parts.push(plural(c.maps, "map", "maps"));
+  if (c.timeline) parts.push("timeline");
+  return parts.join(" · ");
+}
+
+/** The checklist group the Look door opens: the first one this book has. */
+export function lookTargetGroup(s: LandingSections): "scenes" | "people" | "maps" | "timeline" | undefined {
+  if (s.scenes) return "scenes";
+  if (s.people) return "people";
+  if (s.maps) return "maps";
+  if (s.timeline) return "timeline";
+  return undefined;
 }
 
 /* ------------------------------------------------------------------ Read / Continue */
@@ -138,7 +203,8 @@ export function groupProgress(done: number, total: number, incompleteLabel: stri
     done,
     total,
     complete,
-    countText: `${Math.max(0, done)}/${Math.max(0, total)}`,
+    // A group with nothing to count shows a quiet dash, not "0/0".
+    countText: total > 0 ? `${Math.max(0, done)}/${total}` : "–",
     label: complete ? finishedLabel : incompleteLabel,
   };
 }

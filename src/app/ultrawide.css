@@ -1,0 +1,222 @@
+/*
+ * Ultra-wide dashboards (about 3440x1440). Everything here sits inside min-width: 2200px, so phones (390px) and
+ * ordinary desktops (1280px) are untouched. Keep 2200px in step with ULTRAWIDE_QUERY in src/lib/useUltraWide.ts.
+ * Colors come only from the shared palette variables, so Night mode and the palette tints apply with no extra work.
+ * Cleanup pass follows the UX review of Dec 12, 2026: fewer open panels, content-sized panels, 8px spacing rhythm.
+ */
+@media (min-width: 2200px) {
+  /* 48px outer margin on the pages that become dashboards. */
+  :root main:has(.book-landing),
+  :root main:has(.collection-wrap) {
+    max-width: min(3300px, 100%);
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+  :root main:has(.bible-progress-page) { max-width: min(3000px, 100%); padding-left: 48px; padding-right: 48px; }
+  :root main:has(.home-top) { max-width: min(2000px, 100%); }
+  :root body:has(.book-landing) .footer,
+  :root body:has(.collection-wrap) .footer { max-width: min(3300px, 100%); }
+  :root body:has(.bible-progress-page) .footer { max-width: min(3000px, 100%); }
+  :root body:has(.home-top) .footer { max-width: min(2000px, 100%); }
+
+  /* ---------- Book landing: art and Read on the left (760px), the book's sections on the right ---------- */
+  :root .book-landing {
+    max-width: none;
+    display: grid;
+    grid-template-columns: 760px minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto auto 1fr auto;
+    column-gap: 48px;
+    row-gap: 24px;
+    align-items: start;
+  }
+  :root .book-landing > .section-header { grid-column: 1 / -1; grid-row: 1; }
+  :root .book-landing > .landing-tagline { grid-column: 1 / -1; grid-row: 2; margin: -16px 0 0; }
+  :root .book-landing > .landing-top { grid-column: 1; grid-row: 3; }
+  :root .book-landing > .landing-doors-wrap { grid-column: 1; grid-row: 4; }
+  :root .book-landing > .landing-about { grid-column: 1; grid-row: 5; }
+  :root .book-landing > .landing-checklist { grid-column: 2; grid-row: 3 / 7; min-width: 0; }
+  :root .book-landing > .hub-discuss { grid-column: 1 / -1; grid-row: 7; }
+
+  :root .landing-top { display: flex; flex-direction: column; align-items: stretch; gap: 16px; }
+  /* Listen, Learn, Look: one row of three equal cards. */
+  :root .landing-doors-wrap .landing-h2 { font-size: 1.3rem; }
+  :root .landing-doors-wrap .landing-lede { margin-bottom: 8px; }
+  :root .landing-doors { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  :root .landing-door { flex-direction: column; align-items: flex-start; height: 100%; min-height: 76px; padding: 16px; }
+  :root .landing-door.is-listen .landing-door-text { padding-right: 0; }
+
+  /* In this book: the heading only, then the groups as calm rows on one quiet surface. */
+  :root .landing-checklist > p { display: none; }
+  :root .landing-checklist > .landing-groups { margin-top: 16px; }
+  :root .landing-groups { display: flex; flex-direction: column; gap: 16px; }
+  :root .landing-group { border-color: var(--border); scroll-margin-top: 72px; }
+  :root .landing-group-head { min-height: 64px; padding: 8px 16px; box-sizing: border-box; align-items: center; }
+  :root .landing-group-head.is-static { cursor: default; }
+  :root .landing-group.is-tile .landing-group-chevron { display: none; }
+  :root .landing-group-title { font-size: 1rem; }
+  :root .landing-group-meta { font-size: 0.85rem; }
+  :root .landing-group-body { padding: 0 16px 16px; gap: 8px; }
+  /* Panels fit their content; the page scrolls, not the panels. */
+  :root .landing-group-body { max-height: none; overflow: visible; }
+
+  /* Chapters: two columns, hairline dividers instead of a box around each row. */
+  :root .landing-chapters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; row-gap: 0; }
+  :root .landing-chapters > li { border-bottom: 1px solid var(--border); }
+  :root .landing-group .landing-row-link,
+  :root .landing-group .landing-scene-link { border-color: transparent; border-radius: 8px; }
+  :root .landing-group .landing-row-link:hover,
+  :root .landing-group .landing-scene-link:hover { border-color: var(--border); }
+  :root .landing-scenes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  :root .landing-people { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; }
+
+  /* Cut repeated small elements. */
+  :root .landing-listen-tag { display: none; }
+  :root .landing-person-badge[data-testid="person-badge-to-earn"] { display: none; }
+
+  /* Links inside the open groups keep a 44px tap height, as on a phone. */
+  :root .landing-group a.landing-card-hint,
+  :root .landing-group .hub-link,
+  :root .landing-verse-link { min-height: 44px; display: inline-flex; align-items: center; }
+
+  /* Go Deeper starts closed; when opened, three columns with a 24px gap. */
+  :root .hub-discuss #hub-discuss-body { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; align-items: start; }
+  :root .hub-discuss #hub-discuss-body > p,
+  :root .hub-discuss #hub-discuss-body > .discuss-objectives { grid-column: 1 / -1; }
+  :root .hub-discuss .discuss-prompt { margin: 8px 0; }
+  :root .hub-discuss .discuss-prompt footer a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* ---------- Home: already calm; capped at 2000px, three columns, 32px gaps ---------- */
+  :root .home-top {
+    max-width: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 32px;
+    row-gap: 16px;
+    align-items: start;
+    margin: 16px 0 24px;
+  }
+  :root .home-top > .continue-listening { grid-column: 1 / -1; }
+  :root .home-top > .home-continue { grid-column: 1; grid-row: 2; }
+  :root .home-top > .home-quick-links { grid-column: 1; grid-row: 3; }
+  :root .home-top > .plan-choice { grid-column: 2; grid-row: 2 / span 2; }
+  :root .home-top > .home-votd { grid-column: 3; grid-row: 2; }
+  :root .home-top > .dash { grid-column: 3; grid-row: 3; }
+
+  /* ---------- My Album: count and tabs on one line, open shelf full width, closed shelves four across ---------- */
+  :root .collection-wrap { max-width: none; }
+  :root .collection-page { display: flex; flex-wrap: wrap; align-items: center; column-gap: 24px; row-gap: 8px; }
+  :root .collection-page > .collection-count { margin: 0; }
+  :root .collection-page > .collection-sections { margin: 0; }
+  :root .collection-page > [role="tabpanel"],
+  :root .collection-page > .collection-dev,
+  :root .collection-page > :not(.collection-count):not(.collection-sections):not([role="tabpanel"]) { flex: 0 0 100%; min-width: 0; }
+  :root #collection-panel-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 16px;
+    align-items: start;
+  }
+  :root #collection-panel-cards > * { grid-column: 1 / -1; }
+  :root #collection-panel-cards > .collection-shelf { margin: 0; }
+  :root #collection-panel-cards > .collection-shelf.is-collapsed { grid-column: auto; }
+  :root .collection-grid, :root .cast-card-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+
+  /* ---------- Reading progress: all books open, compact rows ---------- */
+  :root .bp-testaments { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; }
+  :root .bp-testament:first-child .bp-sections { column-count: 5; }
+  :root .bp-testament:last-child .bp-sections { column-count: 4; }
+  :root .bp-hero { padding: 16px 24px; }
+  :root .bp-toolbar { margin: 8px 0; }
+  :root .bp-testament { padding: 16px 24px; }
+  :root .bp-testament-meta { display: inline; margin: 0 0 0 16px; }
+  :root .bp-testament-head { align-items: baseline; }
+  :root .bp-section { padding: 0; }
+  :root .bp-section-head { min-height: 48px; padding: 8px 12px; }
+  :root .bp-books { gap: 4px; }
+  :root .bp-book-row { min-height: 40px; padding: 4px 12px; }
+  :root .bp-badge {
+    border: 0;
+    padding: 0;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+
+  /* ---------- Open shelves (refined): chapter cards, one-row scene shelf, one-line people strip ---------- */
+  :root .landing-checklist > .landing-groups { margin-top: 16px; }
+  :root .landing-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; grid-auto-flow: row dense; }
+  :root .landing-group.is-open { grid-column: 1 / -1; }
+  :root .landing-group-head { min-height: 64px; padding: 8px 24px; }
+  :root .landing-group-body { padding: 0 24px 20px; }
+  :root .landing-group-title { font-size: 1.15rem; }
+  :root .landing-group-body > .landing-fine, :root .landing-group-body > .landing-next-unread { display: none; }
+  :root #landing-group-chapters .landing-progress { display: none; }
+
+  /* Chapters header: progress ring and Continue link at the right end. */
+  :root .landing-head-extra { margin-left: auto; display: flex; align-items: center; gap: 24px; }
+  :root .lhe-ring { display: flex; align-items: center; gap: 12px; }
+  :root .lhe-ring-text { font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+  :root .lhe-continue {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 22px;
+    background: var(--accent2); color: var(--accent-fg); font-weight: 700; text-decoration: none; white-space: nowrap;
+  }
+  :root .lhe-continue:hover { opacity: 0.9; }
+
+  /* Chapter cards: a small thumbnail with the number as a badge; parchment with a large serif number when there is no painting. */
+  :root .landing-chapter-cards { list-style: none; margin: 0; padding: 4px 0 4px 4px; display: grid; grid-template-columns: repeat(auto-fill, 120px); gap: 12px 10px; }
+  :root .lcc {
+    position: relative; display: block; width: 120px; height: 68px; box-sizing: border-box; overflow: hidden;
+    border: 1px solid var(--border-strong); border-radius: 10px; background: var(--card); color: var(--ink); text-decoration: none;
+  }
+  :root .lcc:hover { border-color: var(--accent); }
+  :root .lcc-art { object-fit: cover; }
+  :root .lcc-badge {
+    position: absolute; top: 6px; left: 6px; display: inline-flex; align-items: center; gap: 3px; min-width: 26px; height: 26px; box-sizing: border-box;
+    padding: 0 8px; justify-content: center; border-radius: 13px; background: var(--card); color: var(--ink);
+    box-shadow: 0 0 0 1px var(--border-strong); font-weight: 800; font-size: 0.9rem; line-height: 1;
+  }
+  :root .lcc.has-art.is-done { border-color: var(--accent2); }
+  :root .lcc.is-done .lcc-badge { background: var(--accent2); color: var(--accent-fg); box-shadow: none; }
+  :root .lcc.no-art { display: flex; align-items: center; justify-content: center; background: var(--soft); }
+  :root .lcc.no-art .lcc-badge {
+    position: static; min-width: 0; height: auto; padding: 0; background: transparent; box-shadow: none; border-radius: 0;
+    font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif; font-weight: 600; font-size: 2rem; color: var(--ink);
+  }
+  :root .lcc.no-art.is-done { background: var(--accent2); border-color: var(--accent2); }
+  :root .lcc.no-art.is-done .lcc-badge { color: var(--accent-fg); }
+  :root .lcc.is-here { box-shadow: 0 0 0 2px var(--card), 0 0 0 5px var(--hero-border); }
+
+  /* Scenes: one row, the last tile is "Show all". */
+  :root .landing-shelf-scenes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+  :root .landing-shelf-scene, :root .landing-shelf-person { display: flex; flex-direction: column; gap: 2px; min-height: 44px; color: inherit; text-decoration: none; }
+  :root .landing-shelf-art { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 6px; background: var(--card-img-bg); }
+  :root .landing-shelf-art img { object-fit: cover; }
+  :root .landing-shelf-scene.is-text { height: 100%; box-sizing: border-box; padding: 16px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--soft); gap: 6px; }
+  :root .landing-shelf-scene.is-text .landing-shelf-title { font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif; font-size: 1.05rem; }
+  :root .landing-shelf-scene:hover .landing-shelf-title, :root .landing-shelf-person:hover .landing-shelf-title { color: var(--accent); }
+  :root .landing-shelf-title { font-weight: 700; font-size: 0.95rem; line-height: 1.25; color: var(--ink); }
+  :root .landing-shelf-ref { font-size: 0.8rem; color: var(--muted); line-height: 1.25; }
+  :root .landing-shelf-all {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 100%; min-height: 120px; box-sizing: border-box;
+    border: 2px dashed var(--border-strong); border-radius: 10px; background: transparent; color: var(--accent2); font: inherit; font-weight: 700; cursor: pointer; text-align: center; padding: 8px;
+  }
+  :root .landing-shelf-all:hover { background: var(--soft); }
+  :root .landing-shelf-fewer {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 12px; padding: 8px 16px;
+    border: 2px dashed var(--border-strong); border-radius: 10px; background: transparent; color: var(--accent2); font: inherit; font-weight: 700; cursor: pointer;
+  }
+  :root .landing-shelf-fewer:hover { background: var(--soft); }
+  :root .landing-shelf-all-count { font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif; font-size: 2rem; font-weight: 600; color: var(--ink); }
+
+  /* People: one line of portraits with names, the last tile "+N more". */
+  :root .landing-shelf-people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 16px; }
+  :root .landing-shelf-person { align-items: center; text-align: center; }
+  :root .landing-shelf-person img, :root .landing-shelf-monogram {
+    width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px solid var(--hero-border); margin-bottom: 6px; background: var(--card-img-bg);
+    display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--accent);
+  }
+  :root .landing-shelf-person .landing-shelf-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  :root button.landing-shelf-person { width: 100%; padding: 0; border: 0; background: transparent; font: inherit; cursor: pointer; }
+  :root .landing-shelf-more-person .landing-shelf-monogram { border-style: dashed; border-color: var(--border-strong); background: var(--soft); color: var(--accent2); font-size: 1.3rem; }
+}

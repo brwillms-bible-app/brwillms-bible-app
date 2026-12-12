@@ -11,6 +11,10 @@ import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
 import { CommandmentsGroupBody } from "@/components/commandments/CommandmentsGroupBody";
 import { tenCommandmentsUnlocked } from "@/lib/tenCommandments";
+import { useUltraWide } from "@/lib/useUltraWide";
+import { ChaptersHeadExtra, LandingChapterCards } from "./LandingChapterCards";
+import type { ChapterArt } from "@/lib/chapterArt";
+import { PeopleStrip, ScenesShelf } from "./LandingShelves";
 
 export const LANDING_OPEN_EVENT = "pba:landing-open";
 
@@ -53,12 +57,21 @@ function ProgressMark({ progress }: { progress: GroupProgressView }) {
   );
 }
 
+/**
+ * On an ultra-wide screen only Chapters starts open (UX review, Dec 12, 2026). The other groups start closed as header rows.
+ * Maps stay closed until asked (opening a map counts it as opened), and Timeline stays a tap so it is only counted
+ * as viewed when the reader opens it.
+ */
+const ULTRAWIDE_OPEN: ReadonlySet<GroupId> = new Set<GroupId>(["chapters", "scenes", "people"]);
+
 function Group({
   id,
   title,
   meta,
   progress,
-  open,
+  open: openState,
+  wide = false,
+  headExtra,
   onToggle,
   children,
 }: {
@@ -67,27 +80,49 @@ function Group({
   meta: ReactNode;
   progress: GroupProgressView;
   open: boolean;
+  /** True on an ultra-wide screen. */
+  wide?: boolean;
+  /** Ultra-wide only: extra content at the right end of an always-open header. */
+  headExtra?: ReactNode;
   onToggle: (id: GroupId) => void;
   children: ReactNode;
 }) {
   const bodyId = `landing-group-${id}-body`;
+  const tile = wide && ULTRAWIDE_OPEN.has(id);
+  const open = openState || tile;
+  const headInner = (
+    <>
+      <ProgressMark progress={progress} />
+      <span className="landing-group-text">
+        <span className="landing-group-title">{title}</span>
+        <span className="landing-group-meta">{meta}</span>
+      </span>
+      <span className="landing-group-chevron" aria-hidden="true" />
+    </>
+  );
   return (
-    <li className={`landing-group${open ? " is-open" : ""}`} id={`landing-group-${id}`} data-testid={`landing-group-${id}`}>
-      <button
-        type="button"
-        className="landing-group-head"
-        aria-expanded={open}
-        aria-controls={bodyId}
-        onClick={() => onToggle(id)}
-        data-testid={`landing-group-${id}-toggle`}
-      >
-        <ProgressMark progress={progress} />
-        <span className="landing-group-text">
-          <span className="landing-group-title">{title}</span>
-          <span className="landing-group-meta">{meta}</span>
-        </span>
-        <span className="landing-group-chevron" aria-hidden="true" />
-      </button>
+    <li
+      className={`landing-group${open ? " is-open" : ""}${tile ? " is-tile" : ""}`}
+      id={`landing-group-${id}`}
+      data-testid={`landing-group-${id}`}
+    >
+      {tile ? (
+        <div className="landing-group-head is-static" data-testid={`landing-group-${id}-toggle`}>
+          {headInner}
+          {headExtra}
+        </div>
+      ) : (
+        <button
+          type="button"
+          className="landing-group-head"
+          aria-expanded={open}
+          aria-controls={bodyId}
+          onClick={() => onToggle(id)}
+          data-testid={`landing-group-${id}-toggle`}
+        >
+          {headInner}
+        </button>
+      )}
       {open ? (
         <div id={bodyId} className="landing-group-body">
           {children}
@@ -120,7 +155,7 @@ export function LandingChecklist({
 }: {
   slug: string;
   bookName: string;
-  chapters: { n: number; verses: number }[];
+  chapters: { n: number; verses: number; art?: ChapterArt }[];
   /** Chapters that have a recording; they get a small Listen tag. */
   narratedChapters?: number[];
   /** Which groups this book has data for. A group with nothing behind it is not rendered. */
@@ -137,6 +172,7 @@ export function LandingChecklist({
   commandments?: boolean;
 }) {
   const progress = useLandingProgress(slug);
+  const wide = useUltraWide();
   const [open, setOpen] = useState<Record<GroupId, boolean>>({
     chapters: false,
     scenes: false,
@@ -252,14 +288,29 @@ export function LandingChecklist({
       </p>
       <p className="landing-finished-hint" data-testid="landing-finished-line">✓ means finished.</p>
       <ul className="landing-groups">
-        <Group
+        <Group wide={wide}
           id="chapters"
           title="Chapters"
           meta={`${chapters.length} chapters to read · ${bookName} 1–${lastChapter}`}
           progress={chaptersProgress}
           open={open.chapters}
           onToggle={toggle}
+          headExtra={
+            wide ? (
+              <ChaptersHeadExtra
+                slug={slug}
+                bookName={bookName}
+                total={chapters.length}
+                finished={finishedChapterCount(progress.completedChapterKeys, slug, chapters.map((c) => c.n))}
+                nextChapter={savedChapter ?? chapters.find((c) => !progress.completedChapterKeys.includes(`${slug}:${c.n}`))?.n ?? 1}
+                started={savedChapter !== undefined || progress.completedChapterKeys.some((k) => k.startsWith(`${slug}:`))}
+              />
+            ) : undefined
+          }
         >
+          {wide ? (
+            <LandingChapterCards slug={slug} bookName={bookName} chapters={chapters} doneKeys={progress.completedChapterKeys} savedChapter={savedChapter} />
+          ) : (
           <ol className="landing-chapters">
             {chapters.map((c) => (
               <li key={c.n}>
@@ -272,10 +323,11 @@ export function LandingChecklist({
               </li>
             ))}
           </ol>
+          )}
         </Group>
 
 {sections.scenes ? (
-        <Group
+        <Group wide={wide}
           id="scenes"
           title="Scenes"
           meta={
@@ -302,6 +354,7 @@ export function LandingChecklist({
               </Link>
             </p>
           ) : null}
+          {wide ? <ScenesShelf slug={slug} scenes={scenes} chapterSceneIds={chapters.flatMap((c) => (c.art ? [c.art.sceneId] : []))} all={(
           <ul className="landing-scenes">
             {scenes.map((s) => {
               return (
@@ -322,11 +375,33 @@ export function LandingChecklist({
               );
             })}
           </ul>
+          )} /> : (
+          <ul className="landing-scenes">
+            {scenes.map((s) => {
+              return (
+                <li key={s.id}>
+                  <Link href={`/scene/${s.id}`} className="landing-scene-link" data-testid={`landing-scene-${s.id}`}>
+                    {s.thumbnail ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={s.thumbnail} alt="" loading="lazy" />
+                    ) : (
+                      <span className="landing-scene-art-coming">Art coming</span>
+                    )}
+                    <span className="landing-row-text">
+                      <span className="landing-row-title">{s.title}</span>
+                      <span className="landing-row-meta">{s.reference}</span>
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+          )}
         </Group>
         ) : null}
 
 {sections.people ? (
-        <Group
+        <Group wide={wide}
           id="people"
           title="People"
           meta={`${people.length} in the cast · ${cards.length} trading cards${progress.ready ? ` · ${earnedCards} earned` : ""}`}
@@ -337,25 +412,40 @@ export function LandingChecklist({
           <p className="landing-fine">
             {sections.scenes ? "Tap anyone to meet them. Only their trading card is earned, by reading their scene." : "Tap anyone to meet them."}
           </p>
-          <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
-          <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
+          {wide ? (
+            <PeopleStrip
+              slug={slug}
+              rows={personRows}
+              all={
+                <>
+                  <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
+                  <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
+                </>
+              }
+            />
+          ) : (
+            <>
+              <LandingPeopleList slug={slug} rows={personRows} completed={completed} ready={progress.ready} />
+              <LandingOtherCards slug={slug} bookName={bookName} rows={personRows} completed={completed} ready={progress.ready} />
+            </>
+          )}
         </Group>
         ) : null}
 
 {sections.maps ? (
-        <Group id="maps" title="Maps" meta={mapsMeta} progress={mapsProgress} open={open.maps} onToggle={toggle}>
+        <Group wide={wide} id="maps" title="Maps" meta={mapsMeta} progress={mapsProgress} open={open.maps} onToggle={toggle}>
           {mapsContent}
         </Group>
         ) : null}
 
 {sections.timeline ? (
-        <Group id="timeline" title="Timeline" meta={timelineMeta} progress={timelineProgress} open={open.timeline} onToggle={toggle}>
+        <Group wide={wide} id="timeline" title="Timeline" meta={timelineMeta} progress={timelineProgress} open={open.timeline} onToggle={toggle}>
           {timelineContent}
         </Group>
         ) : null}
 
 {sections.quiz ? (
-        <Group
+        <Group wide={wide}
           id="quiz"
           title="Quiz"
           meta={quiz ? `${quiz.total} questions · a before-reading quiz and an after-reading quiz` : "Quiz coming"}
@@ -378,7 +468,7 @@ export function LandingChecklist({
         ) : null}
 
 {commandments ? (
-        <Group
+        <Group wide={wide}
           id="commandments"
           title="The Ten Commandments"
           meta={commandmentsUnlocked ? "Ten cards from Exodus 20 · open" : "Ten cards · opens when you reach Mount Sinai"}

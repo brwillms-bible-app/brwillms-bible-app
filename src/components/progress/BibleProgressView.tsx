@@ -15,6 +15,7 @@ import {
 } from "@/lib/bibleProgress";
 import { BibleProgressMeter } from "./BibleProgressMeter";
 import { useBibleProgress } from "./useBibleProgress";
+import { useUltraWide } from "@/lib/useUltraWide";
 
 function BookRow({ item }: { item: BookProgress }) {
   const status = bookStatus(item);
@@ -125,7 +126,9 @@ function TestamentBlock({
 /** The full page: whole Bible, each testament, each section, and every one of the 66 books. */
 export function BibleProgressView({ structure }: { structure: ProgressStructure }) {
   const progress = useBibleProgress(structure);
-  const [openKeys, setOpenKeys] = useState<ReadonlySet<string>>(new Set());
+  // null until the reader taps something: closed on a phone or desktop, every section open on an ultra-wide screen.
+  const [chosenKeys, setChosenKeys] = useState<ReadonlySet<string> | null>(null);
+  const wide = useUltraWide();
   if (!progress) {
     return (
       <p className="muted" data-testid="bible-progress-loading">
@@ -134,6 +137,8 @@ export function BibleProgressView({ structure }: { structure: ProgressStructure 
     );
   }
   const allKeys = progress.testaments.flatMap((t) => t.sections.map((s) => s.key));
+  const openKeys: ReadonlySet<string> = chosenKeys ?? (wide ? new Set(allKeys) : new Set<string>());
+  const setOpenKeys = setChosenKeys;
   const allOpen = allKeys.every((k) => openKeys.has(k));
   const toggle = (key: string) =>
     setOpenKeys((cur) => {

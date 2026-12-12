@@ -1,4 +1,6 @@
 import { getRawBookIndex, listBookSlugs, type BookSceneEntry } from "@/lib/books";
+import { scenes as contentScenes } from "@/lib/content";
+import { isHiddenSceneId } from "@/lib/hiddenScenes";
 import { parseReference } from "@/lib/bible/reference";
 import { readableTextHref } from "@/lib/plainReading";
 
@@ -59,6 +61,15 @@ function allSpans(): Map<string, SceneSpan> {
       const span = spanForEntry(slug, entry);
       if (span && !map.has(entry.id)) map.set(entry.id, span);
     }
+  }
+  // Hidden duplicate scenes live only in scenes.json. They are never listed, but a saved position or
+  // listen resume on one still maps to its chapter instead of falling back to the scene page.
+  for (const scene of contentScenes) {
+    if (!isHiddenSceneId(scene.id) || map.has(scene.id)) continue;
+    const slug = listBookSlugs().find((key) => getRawBookIndex(key)?.name === scene.book);
+    if (!slug) continue;
+    const span = spanForEntry(slug, { id: scene.id, title: scene.title, reference: scene.passage });
+    if (span) map.set(scene.id, span);
   }
   spanCache = map;
   return map;

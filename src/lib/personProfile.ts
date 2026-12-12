@@ -17,6 +17,7 @@ import { bundledBookBySlug, versesForPassageLabel, type BsbVerse } from "@/lib/s
 import { parseReference } from "@/lib/bible/reference";
 import { hasLandingPage } from "@/lib/bookLanding";
 import { derivedSceneIdsForPerson } from "@/lib/personScenes";
+import { withoutHiddenSceneIds } from "@/lib/hiddenScenes";
 
 export function profileHref(slug: string, personId: string): string {
   return `/person/${slug}/${personId}`;
@@ -161,8 +162,10 @@ export function personProfile(slug: string, personId: string): PersonProfile | u
 
   const cardSceneEntry = card ? sceneForCard(card, scenesForEvaluatingCard(card, book.scenes)) : undefined;
   // Finding 19: a person whose sceneIds resolve to nothing (all of Luke, Genesis Pharaoh) still gets a scene list.
-  const listedSceneIds = person.sceneIds.filter((id) => sceneById.has(id));
-  const sceneIds = listedSceneIds.length > 0 ? listedSceneIds : derivedSceneIdsForPerson(slug, person, book.scenes);
+  const listedSceneIds = withoutHiddenSceneIds(person.sceneIds.filter((id) => sceneById.has(id)));
+  const sceneIds = withoutHiddenSceneIds(
+    listedSceneIds.length > 0 ? listedSceneIds : derivedSceneIdsForPerson(slug, person, book.scenes),
+  );
   return {
     slug,
     bookName: book.name,

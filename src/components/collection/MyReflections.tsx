@@ -3,8 +3,11 @@
 import Link from "next/link";
 import { bookSlugForSceneId } from "@/lib/activeBook";
 import { reflectionPromptFor, reflectionSceneTitle, type SavedReflection } from "@/lib/reflections";
+import { isHiddenSceneId } from "@/lib/hiddenScenes";
 
-export function MyReflections({ items }: { items: SavedReflection[] }) {
+export function MyReflections({ items: saved }: { items: SavedReflection[] }) {
+  // Reflections saved on a hidden duplicate scene are kept, but not listed (no album link to it).
+  const items = saved.filter((item) => !isHiddenSceneId(item.sceneId));
   if (items.length === 0) return null;
   return (
     <section className="my-reflections" data-testid="my-reflections" aria-labelledby="my-reflections-heading">

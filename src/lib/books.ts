@@ -6,6 +6,7 @@ import lukeIndex from "@/data/books/luke.json";
 import lukeCast from "@/data/cast/luke.json";
 import periodsData from "@/data/timeline/periods.json";
 import { bookIntros, getScene, scenes, type BookIntro, type Scene } from "@/lib/content";
+import { isHiddenSceneId, withoutHiddenScenes } from "@/lib/hiddenScenes";
 import { applyV1ScopeToBook } from "@/lib/v1Scope";
 import type { AppPalette } from "@/lib/palette";
 import { OT_REGISTRY } from "@/lib/otRegistry";
@@ -176,7 +177,8 @@ export function getRawBookIndex(slug: string): BookIndex | undefined {
   const periods = found.raw.timelineIds
     .map((id) => timelinePeriods.find((p) => p.id === id))
     .filter((p): p is TimelinePeriod => Boolean(p));
-  return { ...found.raw, intro, cast: found.cast, periods };
+  // Hidden duplicate scenes (hiddenScenes.ts) never appear in any book's scene list, raw or scoped.
+  return { ...found.raw, intro, cast: found.cast, periods, scenes: withoutHiddenScenes(found.raw.scenes) };
 }
 
 /** Book hub and v1 navigation see the scoped view. Use getRawBookIndex to read paused later content. */
@@ -258,8 +260,17 @@ export function sceneNavigation(sceneId: string): SceneNav {
   const idx = scenes.findIndex((s) => s.id === sceneId);
   if (idx < 0) return {};
   const ownBook = scenes[idx].book;
-  const prevSameBook = scenes[idx - 1]?.book === ownBook ? scenes[idx - 1] : undefined;
-  const nextSameBook = scenes[idx + 1]?.book === ownBook ? scenes[idx + 1] : undefined;
+  // Skip hidden scenes so no other scene's Previous/Next can land on them (walk on to the next
+  // same-book neighbor), and never across a book boundary.
+  const neighbor = (step: -1 | 1): Scene | undefined => {
+    for (let i = idx + step; i >= 0 && i < scenes.length; i += step) {
+      if (scenes[i].book !== ownBook) return undefined;
+      if (!isHiddenSceneId(scenes[i].id)) return scenes[i];
+    }
+    return undefined;
+  };
+  const prevSameBook = neighbor(-1);
+  const nextSameBook = neighbor(1);
   const asEntry = (s?: Scene): BookSceneEntry | undefined =>
     s
       ? {

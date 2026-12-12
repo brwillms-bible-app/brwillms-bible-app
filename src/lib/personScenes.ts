@@ -13,6 +13,7 @@
  */
 import type { BookSceneEntry, CastPerson } from "@/lib/books";
 import { sceneTeaching } from "@/lib/sceneTeaching";
+import { isHiddenSceneId } from "@/lib/hiddenScenes";
 
 /** Teaching "Who" names that stand for a cast person, beyond the person's own name and alsoCalled. */
 const WHO_ALIASES: Record<string, Record<string, string[]>> = {
@@ -78,6 +79,7 @@ export function derivedSceneIdsForPerson(slug: string, person: CastPerson, scene
   // in the birth-of-John scene.
   return scenes
     .filter((scene) => {
+      if (isHiddenSceneId(scene.id)) return false;
       if (excluded.has(scene.id)) return false;
       if (extra.has(scene.id)) return true;
       if (scene.castIds?.includes(person.id)) return true;

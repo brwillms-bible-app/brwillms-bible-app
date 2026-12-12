@@ -3,6 +3,7 @@ import type { BookIndex, BookSceneEntry, CastPerson, DiscussionPrompt, TimelineP
 import type { CollectionCard } from "@/lib/cards";
 import type { Scene } from "@/lib/content";
 import { scenes as allPlayableScenes } from "@/lib/content";
+import { HIDDEN_SCENE_IDS } from "@/lib/hiddenScenes";
 import { OT_REGISTRY, OT_REGISTRY_ALL } from "@/lib/otRegistry";
 
 /** Emmaus covers Genesis chapters 1 through 50 (v1 = 1–3, then 4–10, then 11–25, then 26–36, then 37–39, then 40–50). */
@@ -225,7 +226,7 @@ export const V1_SCENE_IDS = [
 export type V1SceneId = (typeof V1_SCENE_IDS)[number];
 
 /** Built playable scenes and other-book scenes that must not appear in v1 navigation. */
-export const V1_HIDDEN_NAV_SCENE_IDS = ["word-was-god", "shepherds-angels"] as const;
+export const V1_HIDDEN_NAV_SCENE_IDS = HIDDEN_SCENE_IDS;
 
 export const V1_GENESIS_FOCUS =
   "Beginnings: God creates the world, keeps Noah's family safe through the flood, scatters the nations at Babel, calls Abraham, and keeps the promise through Isaac, Jacob, and Joseph, who is sold into Egypt and later tells his brothers that God meant it for good.";

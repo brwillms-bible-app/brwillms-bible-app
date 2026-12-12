@@ -1,4 +1,5 @@
 import { getBookIndex, getRawBookIndex } from "@/lib/books";
+import { isHiddenSceneId } from "@/lib/hiddenScenes";
 import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 import { parseReference } from "@/lib/bible/reference";
 import { isWholeChapterPassage } from "@/lib/speech/audioMap";
@@ -27,6 +28,8 @@ export function firstSceneForPassage(passage: ReadingPassage): { id: string; tit
   if (passage.sceneId) {
     for (const slug of SCENE_BOOK_SLUGS) {
       const book = getRawBookIndex(slug) ?? getBookIndex(slug);
+      // A plan day that names a hidden duplicate scene opens the chapter text instead.
+      if (isHiddenSceneId(passage.sceneId)) return undefined;
       const scene = book?.scenes.find((entry) => entry.id === passage.sceneId && entry.status === "built");
       if (scene) {
         return { id: scene.id, title: scene.title, image: scene.thumbnail };

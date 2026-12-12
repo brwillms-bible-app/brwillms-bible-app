@@ -16,6 +16,7 @@ const CASES: Record<string, { hairTop: number; file: string; bookId?: string }> 
   "char-pharaoh-exodus": { hairTop: 0.0875, file: "public/art/vignettes/exodus/char-pharaoh-exodus.jpg" },
   "char-reuben": { hairTop: 0.13, file: "public/art/vignettes/char-reuben.jpg" },
   "char-bezalel": { hairTop: 0.1167, file: "public/art/vignettes/exodus/char-bezalel.jpg" },
+  "char-oholiab": { hairTop: 0.2, file: "public/art/vignettes/exodus/char-oholiab.jpg" },
   "char-mary-of-bethany": { hairTop: 271 / 1200, file: "public/art/vignettes/char-mary-of-bethany.jpg" },
   "char-mary-magdalene": { hairTop: 302 / 1200, file: "public/art/vignettes/char-mary-magdalene.jpg" },
   "char-judah": { hairTop: 0.1117, file: "public/art/vignettes/char-judah.jpg" },

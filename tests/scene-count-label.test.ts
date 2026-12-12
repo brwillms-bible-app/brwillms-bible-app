@@ -13,10 +13,17 @@ describe("book landing scene count copy comes from the data", () => {
     expect(sceneCountLabel([{ thumbnail: "" }, { thumbnail: "" }])).toBe("2 scenes");
     expect(sceneCountLabel([{ thumbnail: "/a.jpg" }, { thumbnail: "" }, {}])).toBe("3 scenes (1 illustrated)");
   });
-  it("Luke no longer claims its unpainted scenes are illustrated; Ruth keeps its illustrated count", () => {
+  it("Luke counts a scene as illustrated only when it has a painting; Ruth keeps its illustrated count", () => {
     const luke = built("luke");
-    expect(sceneCountLabel(luke)).not.toContain("illustrated scenes");
-    expect(sceneCountLabel(luke)).toMatch(new RegExp("^" + luke.length + " scenes"));
+    const painted = luke.filter((s) => !!s.thumbnail).length;
+    if (painted === luke.length) {
+      // Every Luke scene is painted now.
+      expect(sceneCountLabel(luke)).toBe(luke.length + " illustrated scenes");
+    } else {
+      expect(sceneCountLabel(luke)).not.toContain(" illustrated scenes");
+      expect(sceneCountLabel(luke)).toMatch(new RegExp("^" + luke.length + " scenes"));
+    }
+    expect(painted).toBe(83);
     expect(sceneCountLabel(built("ruth"))).toBe("8 illustrated scenes");
   });
 });

@@ -37,16 +37,26 @@ describe("scene pages render when a scene has no painting of its own", () => {
     }
     // Luke scenes are indexed again, but the art fallback must still hold: render every scene with no painting.
     const atRisk = scenes.filter((s) => !s.image);
-    // Guard: the data really does contain such scenes, so this test exercises the crash path.
-    // (Mary and Martha now has a painting; Luke's later scenes still have none, so the placeholder path is still exercised.)
-    expect(atRisk.map((s) => s.id)).toContain("luke-theophilus");
+    // Every Luke scene now has a painting, so also exercise the placeholder path by clearing the image on a few
+    // scenes for the duration of the render (the page must never crash on a missing painting).
+    const forced = ["luke-theophilus", "luke-the-sower", "luke-lament-over-jerusalem"]
+      .map((id) => scenes.find((s) => s.id === id)!)
+      .filter(Boolean);
+    expect(forced.length).toBe(3);
+    const saved = forced.map((s) => s.image);
     const failures: string[] = [];
-    for (const s of atRisk) {
-      try {
-        await renderScene(s.id);
-      } catch (err) {
-        failures.push(`${s.id}: ${(err as Error).message}`);
+    forced.forEach((s) => { (s as { image?: string }).image = ""; });
+    try {
+      for (const s of forced) atRisk.push(s);
+      for (const s of atRisk) {
+        try {
+          await renderScene(s.id);
+        } catch (err) {
+          failures.push(`${s.id}: ${(err as Error).message}`);
+        }
       }
+    } finally {
+      forced.forEach((s, i) => { (s as { image?: string }).image = saved[i]; });
     }
     expect(failures).toEqual([]);
   }, 60000);

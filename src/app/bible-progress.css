@@ -1,0 +1,251 @@
+/* Whole-Bible reading progress (/progress and the Home card).
+   Palette: parchment, teal, sage, rust, gold. Day tokens first, Night overrides at the end. */
+.bible-progress-page,
+.bp-card {
+  --bp-teal: #2f6f6a;
+  --bp-teal-deep: #245752;
+  --bp-sage: #7d9a72;
+  --bp-sage-tint: #cfd9bf;
+  --bp-rust: #a5502e;
+  --bp-gold: #c9a24a;
+  --bp-track: #e6d5b0;
+  --bp-hatch: #cdb98f;
+}
+.bible-progress-page { max-width: 1100px; margin: 0 auto; }
+.bible-progress-page .back-btn { margin-bottom: 4px; }
+
+/* The meter: track = coming soon (hatched), sage = open now, teal = read, gold end cap. */
+.bp-meter {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(135deg, transparent 0 5px, var(--bp-hatch) 5px 7px),
+    var(--bp-track);
+  box-sizing: border-box;
+  border: 1px solid #3b2f2522;
+}
+.bp-meter-sm { height: 8px; }
+.bp-meter-lg { height: 22px; border-radius: 12px; }
+.bp-meter-open,
+.bp-meter-read { position: absolute; inset: 0 auto 0 0; display: block; }
+.bp-meter-open { background: var(--bp-sage-tint); border-right: 2px solid var(--bp-sage); box-sizing: border-box; }
+.bp-meter-read {
+  background: linear-gradient(90deg, var(--bp-teal-deep), var(--bp-teal));
+  border-right: 3px solid var(--bp-gold);
+  box-sizing: border-box;
+  border-radius: 999px 0 0 999px;
+}
+.bp-meter-read[style*="width: 0%"] { border-right-width: 0; }
+
+/* Hero */
+.bp-hero,
+.bp-testament,
+.bp-card {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 4px 0 var(--shadow);
+  min-width: 0;
+}
+.bp-hero-title,
+.bp-testament-head h2,
+.bp-card-title {
+  margin: 0 0 6px;
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.bp-hero-figure { margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--ink); }
+.bp-big {
+  font-family: var(--font-emmaus-display), Georgia, serif;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--bp-rust);
+}
+.bp-of { font-size: 1.05rem; color: var(--muted); font-weight: 700; }
+.bp-pct {
+  margin-left: auto;
+  font-family: var(--font-emmaus-display), Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--bp-teal);
+}
+.bp-legend { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; font-size: 0.95rem; color: var(--ink); }
+.bp-legend li { display: flex; align-items: center; gap: 8px; }
+.bp-swatch { flex: none; width: 22px; height: 12px; border-radius: 6px; box-sizing: border-box; border: 1px solid #3b2f2533; }
+.bp-swatch-read { background: var(--bp-teal); border-right: 4px solid var(--bp-gold); }
+.bp-swatch-open { background: var(--bp-sage-tint); border-right: 3px solid var(--bp-sage); }
+.bp-swatch-soon { background: repeating-linear-gradient(135deg, transparent 0 4px, var(--bp-hatch) 4px 6px), var(--bp-track); }
+.bp-how { margin: 12px 0 0; font-size: 0.92rem; color: var(--muted); line-height: 1.45; }
+
+/* Toolbar */
+.bp-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 16px 0 12px; }
+.bp-toolbar-note { margin: 0; color: var(--muted); font-size: 0.95rem; flex: 1 1 14rem; }
+.bp-expand {
+  min-height: 48px;
+  min-width: 44px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: 2px solid var(--bp-teal);
+  background: var(--card);
+  color: var(--bp-teal);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.bp-expand:hover { background: var(--soft); }
+.bp-expand:focus-visible,
+.bp-section-head:focus-visible,
+.bp-book-link:focus-visible,
+.bp-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Testaments and sections */
+.bp-testaments { display: grid; gap: 16px; align-items: start; }
+.bp-testament-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; }
+.bp-testament-head h2 { margin: 0; }
+.bp-testament-figure { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.bp-testament-figure strong { color: var(--bp-rust); font-size: 1.1rem; }
+.bp-testament-meta { margin: 8px 0 12px; color: var(--muted); font-size: 0.9rem; }
+.bp-sections { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-items: start; }
+.bp-section { border: 2px solid var(--line); border-radius: 16px; background: var(--bg); overflow: hidden; min-width: 0; }
+.bp-section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas: "title figure chev" "meter meter meter" "meta meta meta";
+  align-items: center;
+  gap: 6px 10px;
+  width: 100%;
+  min-height: 64px;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.bp-section-head:hover { background: var(--soft); }
+.bp-section-title { grid-area: title; font-weight: 800; font-size: 1.08rem; }
+.bp-section-figure { grid-area: figure; font-weight: 800; color: var(--bp-rust); white-space: nowrap; }
+.bp-unit { font-weight: 600; color: var(--muted); font-size: 0.85rem; }
+.bp-section-head .bp-meter { grid-area: meter; }
+.bp-section-meta { grid-area: meta; color: var(--muted); font-size: 0.88rem; }
+.bp-chevron { grid-area: chev; width: 28px; text-align: center; color: var(--bp-teal); font-size: 1.1rem; }
+.bp-books { list-style: none; margin: 0; padding: 0 8px 8px; display: grid; gap: 4px; }
+.bp-books[hidden] { display: none; }
+.bp-book-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "name count" "meter meter";
+  align-items: center;
+  gap: 5px 10px;
+  min-height: 48px;
+  padding: 7px 10px;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.bp-book-link:hover { border-color: var(--bp-teal); }
+.bp-book-name { grid-area: name; font-weight: 700; }
+.bp-book-count { grid-area: count; color: var(--muted); font-size: 0.92rem; font-weight: 700; white-space: nowrap; }
+.bp-book-row .bp-meter { grid-area: meter; }
+.bp-book.is-finished .bp-book-count { color: var(--bp-teal); }
+.bp-badge {
+  grid-area: count;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1.5px dashed var(--soon-fg);
+  color: var(--soon-fg);
+  font-size: 0.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.bp-book.is-coming-soon .bp-book-row { background: transparent; border-style: dashed; }
+.bp-book.is-coming-soon .bp-book-name { color: var(--muted); font-weight: 600; }
+
+/* Home card */
+.dash > .bp-card { grid-column: 1 / -1; display: grid; gap: 8px; }
+.bp-card-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; }
+.bp-card-head .bp-card-title { margin: 0; }
+.bp-card-figure { margin: 0; color: var(--muted); }
+.bp-card-figure strong { color: var(--bp-rust); font-size: 1.15rem; }
+.bp-card-note { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.bp-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 4px;
+  color: var(--bp-teal);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  justify-self: start;
+}
+.bp-link::after { content: " →"; white-space: pre; }
+
+@media (min-width: 720px) {
+  .bp-hero { padding: 20px 24px; }
+  .bp-legend { grid-template-columns: repeat(auto-fit, minmax(240px, max-content)); gap: 8px 24px; }
+}
+@media (min-width: 1100px) {
+  main:has(.bible-progress-page) { max-width: 1400px; }
+  .bible-progress-page { max-width: none; }
+  .bp-testaments { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+/* Ultra-wide: a dashboard. Whole-Bible card on top, the two testaments side by side, sections in two columns each. */
+@media (min-width: 1800px) {
+  main:has(.bible-progress-page) { max-width: min(2200px, 100%); }
+  .bp-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-template-areas: "title legend" "figure legend" "meter legend" "meter how";
+    column-gap: 48px;
+    align-items: start;
+  }
+  .bp-hero-title { grid-area: title; }
+  .bp-hero-figure { grid-area: figure; }
+  .bp-hero > .bp-meter { grid-area: meter; align-self: center; }
+  .bp-legend { grid-area: legend; margin-top: 0; grid-template-columns: 1fr; }
+  .bp-how { grid-area: how; margin-top: 8px; }
+  /* Two columns that flow top to bottom, so an opened section never leaves a hole beside it. */
+  .bp-sections { display: block; column-count: 2; column-gap: 10px; }
+  .bp-section { break-inside: avoid; margin-bottom: 10px; }
+  .bp-testament { padding: 20px 24px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bp-meter-read, .bp-meter-open { transition: width 0.4s ease; }
+}
+
+/* Night */
+html[data-theme="night"] .bible-progress-page,
+html[data-theme="night"] .bp-card {
+  --bp-teal: #9dc0be;
+  --bp-teal-deep: #5f9692;
+  --bp-sage: #8fae84;
+  --bp-sage-tint: #3d4a37;
+  --bp-rust: #e0b080;
+  --bp-track: #3a3026;
+  --bp-hatch: #52463a;
+}
+html[data-theme="night"] .bp-meter { border-color: #c9a24a33; }
+html[data-theme="night"] .bp-hero,
+html[data-theme="night"] .bp-testament,
+html[data-theme="night"] .bp-card { background: #221c16; border-color: #3a3026; }
+html[data-theme="night"] .bp-section { background: #16110c; border-color: #3a3026; }
+html[data-theme="night"] .bp-section-head:hover { background: #2a2118; }
+html[data-theme="night"] .bp-book-row { background: #221c16; border-color: #3a3026; }
+html[data-theme="night"] .bp-book.is-coming-soon .bp-book-row { background: transparent; }
+html[data-theme="night"] .bp-expand { background: #221c16; }
+html[data-theme="night"] .bp-expand:hover { background: #2a2118; }
+html[data-theme="night"] .bp-swatch { border-color: #c9a24a44; }

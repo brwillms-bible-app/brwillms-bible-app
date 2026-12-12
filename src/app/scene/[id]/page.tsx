@@ -51,6 +51,9 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
   const prev = nav.prev;
   const next = nav.next;
   const bookSlug = nav.hub?.slug ?? bookScene?.book.slug ?? "genesis";
+  // The two hidden-nav Gospel scenes (Shepherds and Angels, The Word and the Light) have no book-index entry, so a map pin
+  // must look up its scene links in the scene's own book, not the "genesis" fallback (it sent the Bethlehem pin to Rachel and Benjamin).
+  const mapBookSlug = nav.hub?.slug ?? bookScene?.book.slug ?? (scene?.book ? scene.book.toLowerCase().replace(/\s+/g, "-") : "genesis");
   const teaching = sceneTeaching(bookSlug, id);
   const textOnly = getRawBookIndex(bookSlug)?.textOnly === true;
   const hubHref = nav.hub ? `/book/${nav.hub.slug}` : hubHrefForBook(bookName);
@@ -195,7 +198,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
           <TriviaSectionCard sceneId={scene.id} />
           <div className="side-by-side">
             {scene.mapId && scene.mapId !== "table-of-nations" ? (
-              <MapPanel map={maps[scene.mapId]} mapId={scene.mapId} listenSrc={staticMapFile(scene.mapId)} preferredPlaces={preferredPlacesForScene(id)} bookSlug={bookSlug} />
+              <MapPanel map={maps[scene.mapId]} mapId={scene.mapId} listenSrc={staticMapFile(scene.mapId)} preferredPlaces={preferredPlacesForScene(id)} bookSlug={mapBookSlug} />
             ) : null}
           </div>
         </>

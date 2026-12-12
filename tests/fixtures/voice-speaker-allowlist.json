@@ -144,33 +144,6 @@
       ]
     },
     {
-      "id": "exodus-unreviewed",
-      "status": "unreviewed",
-      "reason": "Exodus: No dedicated voice is cast for these speakers yet, so they fall back to the narrator (Roger). Barry has not reviewed this list; it is explicit so a new or renamed speaker cannot slip in unnoticed.",
-      "speakers": [
-        "aaron",
-        "hebrew_man",
-        "israelite_foremen",
-        "jethro",
-        "jethros_daughters",
-        "joshua",
-        "magicians",
-        "midwives",
-        "miriam",
-        "moses",
-        "moses_and_aaron",
-        "moses_and_the_israelites",
-        "pharaoh_and_officials",
-        "pharaohs_daughter",
-        "pharaohs_officials",
-        "skilled_craftsmen",
-        "taskmasters",
-        "taskmasters_and_foremen",
-        "the_egyptians",
-        "zipporah"
-      ]
-    },
-    {
       "id": "luke-unreviewed",
       "status": "unreviewed",
       "reason": "Luke: No dedicated voice is cast for these speakers yet, so they fall back to the narrator (Roger). Barry has not reviewed this list; it is explicit so a new or renamed speaker cannot slip in unnoticed.",
@@ -246,6 +219,7 @@
     "demon_possessed_man": "the_man: a man possessed by demons in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
     "another_man": "the_man: a minor speaker in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
     "blind_man": "the_man: the blind man in Luke, not the man who wrestles Jacob at Peniel (Genesis 32)",
-    "the-old-man-of-gibeah": "the_man: the old man of Gibeah (Judges 19), a cast id; not the man who wrestles Jacob at Peniel (Genesis 32)"
+    "the-old-man-of-gibeah": "the_man: the old man of Gibeah (Judges 19), a cast id; not the man who wrestles Jacob at Peniel (Genesis 32)",
+    "heralds": "exodus_heralds: the generic id \"heralds\" is shared with Genesis 41:43 (unreviewed narrator cover). Only the Exodus 36:6 heralds are recorded as exodus_heralds (Liam), via the Exodus book overrides in the recording script."
   }
 }

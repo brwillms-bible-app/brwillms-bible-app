@@ -3,7 +3,17 @@
   "aliases": {
     "_note": "Speaker ids used in scripts, audio data, cast and cards that mean an existing role here. Resolution applies the alias first, so the speaker gets that role's voice instead of silently falling back to the narrator (Roger). Only add an entry when the speaker really is that role.",
     "john_baptist": "john_the_baptist",
-    "abraham": "abram"
+    "abraham": "abram",
+    "moses_and_aaron": "moses",
+    "moses_and_the_israelites": "moses",
+    "the_egyptians": "crowd",
+    "pharaoh_and_officials": "exodus_pharaoh",
+    "taskmasters_and_foremen": "taskmasters",
+    "israelite_foremen": "exodus_work_groups",
+    "pharaohs_officials": "exodus_work_groups",
+    "magicians": "exodus_work_groups",
+    "skilled_craftsmen": "exodus_work_groups",
+    "pharaohs-daughter": "pharaohs_daughter"
   },
   "roles": {
     "narrator": {
@@ -76,7 +86,7 @@
         "ELEVENLABS_VOICE_NARRATOR"
       ],
       "defaultVoiceId": "",
-      "cast": "Pharaoh. Optional; otherwise Roger. No spoken lines in Genesis 12:1-9."
+      "cast": "Pharaoh. Optional; otherwise Roger. No spoken lines in Genesis 12:1-9. Exodus: recorded as exodus_pharaoh (Adam) via record-exodus.py book overrides; Genesis 40-50 Pharaoh is genesis_pharaoh."
     },
     "young_joseph": {
       "voiceEnv": "ELEVENLABS_VOICE_YOUNG_JOSEPH",
@@ -245,6 +255,118 @@
       ],
       "defaultVoiceId": "7lJ2JuXZKHyck5zlS7XQ",
       "cast": "Romulus — Man at Peniel: the man who wrestles Jacob in Genesis 32, approved by Barry 2026-12-11."
+    },
+    "moses": {
+      "voiceEnv": "ELEVENLABS_VOICE_MOSES",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "cjVigY5qzO86Huf0OWal",
+      "cast": "Eric - Smooth, Trustworthy (american, middle-aged): Moses, Exodus 2-36; also Numbers. Eric otherwise only voiced Adam in Genesis 2-3; never Zacchaeus. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "aaron": {
+      "voiceEnv": "ELEVENLABS_VOICE_AARON",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "iP95p4xoKVk53GoZ742B",
+      "cast": "Chris - Charming, Down-to-Earth (american, middle-aged): Aaron, Exodus 32. New to the app. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "exodus_pharaoh": {
+      "voiceEnv": "ELEVENLABS_VOICE_EXODUS_PHARAOH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "pNInz6obpgDQGcFmaJgB",
+      "cast": "Adam - Dominant, Firm (american, middle-aged): the Pharaoh of the Exodus (Exodus 1-14). Separate from genesis_pharaoh (Harrison Gale). The Exodus script's speaker id \"pharaoh\" maps here only in Exodus recordings (record-exodus.py book overrides), because \"pharaoh\" is also used in Genesis. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "jethro": {
+      "voiceEnv": "ELEVENLABS_VOICE_JETHRO",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "nPczCjzI2devNBz1zQrb",
+      "cast": "Brian - Deep, Resonant and Comforting (american, middle-aged): Jethro/Reuel, priest of Midian, Exodus 2, 4, 18. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "miriam": {
+      "voiceEnv": "ELEVENLABS_VOICE_MIRIAM",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "XrExE9yKIg1WjnnlVkGX",
+      "cast": "Matilda - Knowledgable, Professional (american, middle-aged): Miriam, Exodus 2:7 and 15:21. New to the app. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "pharaohs_daughter": {
+      "voiceEnv": "ELEVENLABS_VOICE_PHARAOHS_DAUGHTER",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "NIPHfiR4kB4aHfvaKvYb",
+      "cast": "Molly - Warm, Matter-of-Fact (american, middle-aged): Pharaoh's daughter, Exodus 2. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "jethros_daughters": {
+      "voiceEnv": "ELEVENLABS_VOICE_JETHROS_DAUGHTERS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "FGY2WhTYpPnrIDTdsKH5",
+      "cast": "Laura - Enthusiast (american, young): Jethro's seven daughters speaking together, Exodus 2:19. New to the app. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "zipporah": {
+      "voiceEnv": "ELEVENLABS_VOICE_ZIPPORAH",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "RXtWW6etvimS8QJ5nhVk",
+      "cast": "Fiona - chill, natural, real (american, young): Zipporah, Exodus 4:25-26. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "midwives": {
+      "voiceEnv": "ELEVENLABS_VOICE_MIDWIVES",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "tsbhFO2bJJJOVV5mYQis",
+      "cast": "Juliet - Natural Conversations (american, middle-aged): the Hebrew midwives Shiphrah and Puah, Exodus 1:19. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "hebrew_man": {
+      "voiceEnv": "ELEVENLABS_VOICE_HEBREW_MAN",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "SOYHLrjzK2X1ezoPC6cr",
+      "cast": "Harry - Fierce Warrior (american, young): the Hebrew man who challenges Moses, Exodus 2:14. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "taskmasters": {
+      "voiceEnv": "ELEVENLABS_VOICE_TASKMASTERS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "GLSWsaquVBsIPLPPRi2s",
+      "cast": "Admiral Action - Military Man (american, middle-aged): Pharaoh's taskmasters, Exodus 5. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "joshua": {
+      "voiceEnv": "ELEVENLABS_VOICE_JOSHUA",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "exurTFaGNF2gnRcPNH8I",
+      "cast": "Philip - The Voice of Quiet Authority — approved by Barry Dec 11, 2026 (Ruth and Joshua cast)"
+    },
+    "exodus_heralds": {
+      "voiceEnv": "ELEVENLABS_VOICE_EXODUS_HERALDS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "cast": "Liam - Energetic (american, young): the heralds proclaiming Moses' command, Exodus 36:6 (Liam is also the Joshua messengers / Luke blind man voice). Exodus 36:6 heralds map here only in Exodus recordings (\"heralds\" is also used in Genesis 41). Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
+    },
+    "exodus_work_groups": {
+      "voiceEnv": "ELEVENLABS_VOICE_EXODUS_WORK_GROUPS",
+      "fallbackEnvs": [
+        "ELEVENLABS_VOICE_NARRATOR"
+      ],
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will - Relaxed Optimist (american, young): Exodus officials, foremen, magicians and craftsmen groups (Exodus 5, 8, 10, 36), same voice as the Luke disciples/officers group. Exodus cast audit 2026-12-12 (non-British; pending Barry's listen)."
     }
   }
 }

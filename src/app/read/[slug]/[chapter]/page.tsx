@@ -12,6 +12,8 @@ import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
 import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
 import { SetPalette } from "@/components/SetPalette";
+import { EndOfBookCard } from "@/components/EndOfBookCard";
+import { endOfBookForChapter } from "@/lib/endOfBook";
 import { paletteForBookSlug } from "@/lib/palette";
 
 export const dynamic = "force-dynamic";
@@ -43,6 +45,7 @@ export default async function PlainChapterPage({
   const prev = n > 1 ? n - 1 : undefined;
   const next = n < book.lastChapter ? n + 1 : undefined;
   const heading = passageLabel(book.name, n);
+  const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, displayBookName(book.name));
 
   return (
     <><SetPalette palette={paletteForBookSlug(book.slug)} />
@@ -56,6 +59,7 @@ export default async function PlainChapterPage({
       </header>
       <ScripturePane reference={heading} verses={verses} />
       <PlanReadingEnd book={book.name} chapter={n} />
+      {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
       <StoryStepNav
         testId="plain-chapter-nav"
         ariaLabel="Chapter"

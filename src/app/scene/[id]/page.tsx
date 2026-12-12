@@ -32,6 +32,8 @@ import { DIVINE_SPEAKERS, narrationScriptSegments } from "@/lib/scenes/narration
 import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TriviaSectionCard } from "@/components/trivia/TriviaSectionCard";
+import { EndOfBookCard } from "@/components/EndOfBookCard";
+import { endOfBookForScene } from "@/lib/endOfBook";
 
 // Rendered per request so the active provider reflects the live server env.
 export const dynamic = "force-dynamic";
@@ -48,6 +50,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
   const image = scene?.image ?? bookScene?.entry.thumbnail;
   const bookName = scene?.book ?? bookScene!.book.name;
   const nav = sceneNavigation(id);
+  const endOfBook = endOfBookForScene(id);
   const prev = nav.prev;
   const next = nav.next;
   const bookSlug = nav.hub?.slug ?? bookScene?.book.slug ?? "genesis";
@@ -204,6 +207,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
         </>
       )}
       </div>
+      {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
 
     </div>
   );

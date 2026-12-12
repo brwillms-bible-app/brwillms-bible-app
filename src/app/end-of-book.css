@@ -1,0 +1,87 @@
+/* End-of-book card: the shared .card surface, display serif title and hub buttons. Colors come from theme tokens, so light and dark follow the app. */
+.end-of-book-card {
+  max-width: 640px;
+  margin: 28px auto 16px;
+  padding: 26px 22px 24px;
+  text-align: center;
+  box-sizing: border-box;
+  border-top: 4px solid var(--gold, #c9a24a);
+}
+.end-of-book-rule {
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 0 auto 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--gold, #c9a24a));
+}
+.end-of-book-title {
+  margin: 0 0 18px;
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-weight: 600;
+  font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.6rem);
+  line-height: 1.15;
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+.end-of-book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.end-of-book-actions .hub-btn {
+  min-height: 48px;
+  min-width: 44px;
+  font-size: 1rem;
+}
+@media (max-width: 520px) {
+  .end-of-book-card { margin: 22px 0 12px; padding: 22px 14px 20px; }
+  .end-of-book-actions { flex-direction: column; align-items: stretch; }
+  .end-of-book-actions .hub-btn { width: 100%; }
+}
+@media (min-width: 1600px) {
+  .end-of-book-card { max-width: 720px; }
+}
+
+/* Fixed-viewport chapter reader (screens at least 560px tall): the page itself does not scroll, so give the card its own
+   grid row above Previous and let it scroll inside if the screen is short. */
+@media (min-height: 560px) {
+  .chapter-page[data-reader="fixed"]:has(> .end-of-book-card) {
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+  }
+  .chapter-page[data-reader="fixed"] > .end-of-book-card {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    width: 100%;
+    max-width: 42rem;
+    justify-self: center;
+    margin: 8px 0;
+    max-height: 45dvh;
+    overflow-y: auto;
+  }
+  .chapter-page[data-reader="fixed"]:has(> .end-of-book-card) > .story-step-nav {
+    grid-row: 4;
+  }
+}
+
+/* Tall portrait monitors: the reader uses named areas, so add an "end" row between the text and Previous. */
+@media (min-width: 861px) and (max-aspect-ratio: 3/4) {
+  .chapter-page[data-reader="fixed"]:has(> .end-of-book-card) {
+    grid-template-areas:
+      "head side"
+      "scripture side"
+      "end side"
+      "nav side";
+  }
+  .chapter-page[data-reader="fixed"] > .end-of-book-card {
+    grid-column: auto;
+    grid-area: end;
+  }
+}
+
+/* Reading-plan chapter pages pin the plan's Done bar to the bottom; keep the card clear of it. */
+.chapter-page:has(> .plan-reading-end.is-sticky) > .end-of-book-card,
+.read-page:has(> .plan-reading-end.is-sticky) > .end-of-book-card {
+  margin-bottom: 96px;
+}

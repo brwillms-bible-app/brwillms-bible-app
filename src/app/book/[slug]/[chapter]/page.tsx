@@ -21,6 +21,8 @@ import { ChapterSceneChip } from "@/components/book/ChapterSceneChip";
 import { scenesForChapter } from "@/lib/resumeChapter";
 import { chapterReaderDashData } from "@/lib/chapterReaderDash";
 import { ChapterReaderDash } from "@/components/ChapterReaderDash";
+import { EndOfBookCard } from "@/components/EndOfBookCard";
+import { endOfBookForChapter } from "@/lib/endOfBook";
 
 export const dynamic = "force-dynamic";
 
@@ -56,6 +58,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
   const chapterAudio = findChapterAudio(book.name, n);
   const chapterAudioSrc = chapterAudio ? staticSpeechFile(chapterAudio) : undefined;
   const hub = `/book/${book.slug}`;
+  const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, book.name);
   const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;
 
   return (
@@ -92,6 +95,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         )}
       />
       <PlanReadingEnd book={book.name} chapter={n} />
+      {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
       {readerDash ? <ChapterReaderDash data={readerDash} /> : null}
       <StoryStepNav
         testId="chapter-nav"

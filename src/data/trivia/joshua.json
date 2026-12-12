@@ -1,0 +1,703 @@
+{
+  "_note": "Emmaus trivia set. Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-joshua.json); tests/trivia-joshua.test.ts enforces this. Questions and 'why' lines are written by the Emmaus team, not Scripture. 'checkpoints' are optional after-reading section practice: same quiz component and rules as the after-reading quiz, no locked before-quiz, never part of the book score or Challenge a Friend.",
+  "slug": "joshua",
+  "book": "Joshua",
+  "translation": "BSB",
+  "bsbSource": "bsb-joshua.json",
+  "questions": [
+    {
+      "id": "joshua-01",
+      "chapter": 1,
+      "question": "Why did the LORD tell Joshua not to be afraid or discouraged?",
+      "options": [
+        "Because the LORD his God would be with him wherever he went",
+        "Because Israel no longer had any enemies",
+        "Because Moses would come back to lead them"
+      ],
+      "answer": 0,
+      "reference": "Joshua 1:9",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "for the LORD your God is with you wherever you go."
+      },
+      "why": "The LORD repeats his command to be strong and courageous, and gives his own presence as the reason."
+    },
+    {
+      "id": "joshua-02",
+      "chapter": 2,
+      "question": "What sign did the spies tell Rahab to put in her window?",
+      "options": [
+        "A white flag",
+        "A scarlet cord",
+        "A burning lamp"
+      ],
+      "answer": 1,
+      "reference": "Joshua 2:18",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 18,
+        "verseEnd": 18,
+        "quote": "you have tied this scarlet cord in the window through which you let us down"
+      },
+      "why": "The cord marks the house to be spared, with Rahab’s family gathered inside."
+    },
+    {
+      "id": "joshua-03",
+      "chapter": 3,
+      "question": "What happened to the Jordan River when the priests carrying the ark touched the water?",
+      "options": [
+        "The river flooded and swept the ark away",
+        "The river grew wider, so Israel used boats",
+        "The flowing water stood still"
+      ],
+      "answer": 2,
+      "reference": "Joshua 3:16",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 16,
+        "verseEnd": 16,
+        "quote": "the flowing water stood still."
+      },
+      "why": "The Jordan was overflowing its banks (3:15), yet the whole nation crossed on dry ground."
+    },
+    {
+      "id": "joshua-04",
+      "chapter": 4,
+      "question": "What did the LORD tell Joshua to have twelve men take from the middle of the Jordan?",
+      "options": [
+        "Twelve jars of water",
+        "Twelve baskets of fish",
+        "Twelve stones"
+      ],
+      "answer": 2,
+      "reference": "Joshua 4:3",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "twelve stones from the middle of the Jordan"
+      },
+      "why": "One man from each tribe carries a stone, so the crossing will be remembered."
+    },
+    {
+      "id": "joshua-05",
+      "chapter": 5,
+      "question": "What stopped the day after Israel ate food grown in the land of Canaan?",
+      "options": [
+        "The manna",
+        "The sound of the trumpets",
+        "The flooding of the Jordan"
+      ],
+      "answer": 0,
+      "reference": "Joshua 5:12",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "the manna ceased. There was no more manna for the Israelites"
+      },
+      "why": "After forty years of the LORD’s daily provision, Israel eats from the land itself."
+    },
+    {
+      "id": "joshua-06",
+      "chapter": 6,
+      "question": "What happened to the wall of Jericho when the people shouted at the sound of the horns?",
+      "options": [
+        "The gates opened from the inside",
+        "The wall collapsed",
+        "The wall caught fire"
+      ],
+      "answer": 1,
+      "reference": "Joshua 6:20",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "the people gave a great shout, and the wall collapsed."
+      },
+      "why": "Israel did what the LORD said, marching and shouting, and the city fell."
+    },
+    {
+      "id": "joshua-07",
+      "chapter": 7,
+      "question": "What did Achan admit he had taken and hidden in his tent?",
+      "options": [
+        "Swords and shields",
+        "A beautiful cloak, silver and a bar of gold",
+        "Jars of grain and wine"
+      ],
+      "answer": 1,
+      "reference": "Joshua 7:21",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "a beautiful cloak from Shinar, two hundred shekels of silver, and a bar of gold weighing fifty shekels, I coveted them and took them."
+      },
+      "why": "Achan took what had been set apart for the LORD, and his sin brought trouble on all Israel."
+    },
+    {
+      "id": "joshua-08",
+      "chapter": 9,
+      "question": "What did the men of Israel fail to do before they made a treaty with the Gibeonites?",
+      "options": [
+        "They did not count the Gibeonites’ soldiers",
+        "They did not send spies to Gibeon",
+        "They did not ask the LORD for advice"
+      ],
+      "answer": 2,
+      "reference": "Joshua 9:14",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "did not seek the counsel of the LORD"
+      },
+      "why": "The Gibeonites tricked Israel with worn-out sacks and moldy bread. The leaders sampled the food and did not ask the LORD."
+    },
+    {
+      "id": "joshua-09",
+      "chapter": 10,
+      "question": "What did the sun and the moon do after Joshua spoke to the LORD at Gibeon?",
+      "options": [
+        "They stood still",
+        "They turned dark at noon",
+        "They rose early the next morning"
+      ],
+      "answer": 0,
+      "reference": "Joshua 10:13",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "So the sun stood still and the moon stopped"
+      },
+      "why": "Verse 14 says no day like it had come before or since, because the LORD fought for Israel."
+    },
+    {
+      "id": "joshua-10",
+      "chapter": 14,
+      "question": "How old was Caleb when he asked Joshua for the hill country?",
+      "options": [
+        "Forty",
+        "Eighty-five",
+        "One hundred ten"
+      ],
+      "answer": 1,
+      "reference": "Joshua 14:10",
+      "proof": {
+        "chapter": 14,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "So here I am today, eighty-five years old"
+      },
+      "why": "Caleb was forty when Moses sent him to spy out the land. Forty-five years later he is still strong (14:11)."
+    },
+    {
+      "id": "joshua-11",
+      "chapter": 20,
+      "question": "What were the cities of refuge for?",
+      "options": [
+        "A place to store the people’s grain",
+        "A place where the army gathered",
+        "A safe place for someone who killed another person by accident"
+      ],
+      "answer": 2,
+      "reference": "Joshua 20:3",
+      "proof": {
+        "chapter": 20,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "anyone who kills another unintentionally or accidentally may flee there"
+      },
+      "why": "They gave protection from the avenger of blood until the person’s case could be heard."
+    },
+    {
+      "id": "joshua-12",
+      "chapter": 21,
+      "question": "What does Joshua 21 say about the LORD’s good promises to Israel?",
+      "options": [
+        "Not one of them had failed",
+        "Only half of them had been kept",
+        "They would be kept after Joshua died"
+      ],
+      "answer": 0,
+      "reference": "Joshua 21:45",
+      "proof": {
+        "chapter": 21,
+        "verseStart": 45,
+        "verseEnd": 45,
+        "quote": "Not one of all the LORD’s good promises to the house of Israel had failed; everything was fulfilled."
+      },
+      "why": "The land, the rest on every side and the victories all happened just as the LORD had sworn."
+    },
+    {
+      "id": "joshua-13",
+      "chapter": 22,
+      "question": "Why did the tribes east of the Jordan build a large altar?",
+      "options": [
+        "To offer burnt offerings to a new god",
+        "To mark the border against their enemies",
+        "As a witness that they, too, worship the LORD"
+      ],
+      "answer": 2,
+      "reference": "Joshua 22:27",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 27,
+        "verseEnd": 27,
+        "quote": "let it be a witness between us and you and the generations to come"
+      },
+      "why": "They explained it was not for sacrifices. It was so later children could not say, you have no share in the LORD."
+    },
+    {
+      "id": "joshua-14",
+      "chapter": 23,
+      "question": "In his farewell talk, what did Joshua tell Israel to hold fast to?",
+      "options": [
+        "The LORD their God",
+        "The nations that remained in the land",
+        "The cities they had won"
+      ],
+      "answer": 0,
+      "reference": "Joshua 23:8",
+      "proof": {
+        "chapter": 23,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "you shall hold fast to the LORD your God, as you have done to this day."
+      },
+      "why": "Joshua is old, and he urges Israel to stay close to the LORD who fought for them."
+    },
+    {
+      "id": "joshua-15",
+      "chapter": 24,
+      "question": "After telling Israel to choose whom they would serve, what did Joshua say about himself and his house?",
+      "options": [
+        "We will serve the gods of the Amorites",
+        "We will serve the LORD",
+        "We will rest and serve no one"
+      ],
+      "answer": 1,
+      "reference": "Joshua 24:15",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "As for me and my house, we will serve the LORD!"
+      },
+      "why": "Joshua makes his own choice plain, and the people answer that they will serve the LORD too."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "jordan-and-jericho",
+      "title": "Crossing the Jordan and Jericho",
+      "chapterStart": 1,
+      "chapterEnd": 6,
+      "lastSceneId": "joshua-the-walls-of-jericho",
+      "questions": [
+        {
+          "id": "joshua-jor-01",
+          "chapter": 1,
+          "question": "What did the LORD tell Joshua to do with the Book of the Law?",
+          "options": [
+            "Keep it on his lips and think about it day and night",
+            "Keep it hidden in the tent",
+            "Read it only once a year"
+          ],
+          "answer": 0,
+          "reference": "Joshua 1:8",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "meditate on it day and night"
+          },
+          "why": "The LORD ties success to knowing and doing what is written."
+        },
+        {
+          "id": "joshua-jor-02",
+          "chapter": 2,
+          "question": "What did Rahab do with the two spies?",
+          "options": [
+            "She sent them back to Shittim",
+            "She hid them",
+            "She handed them over to the king’s men"
+          ],
+          "answer": 1,
+          "reference": "Joshua 2:4",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "the woman had taken the two men and hidden them"
+          },
+          "why": "Rahab protects the spies at great risk, and she is later spared (6:25)."
+        },
+        {
+          "id": "joshua-jor-03",
+          "chapter": 3,
+          "question": "Who carried the ark of the covenant ahead of the people as they set out to cross the Jordan?",
+          "options": [
+            "The twelve tribal leaders",
+            "Joshua alone",
+            "The priests"
+          ],
+          "answer": 2,
+          "reference": "Joshua 3:14",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "the priests carried the ark of the covenant ahead of them"
+          },
+          "why": "The ark goes first, so the people follow where the LORD leads."
+        },
+        {
+          "id": "joshua-jor-04",
+          "chapter": 4,
+          "question": "What would the twelve stones remind later generations of?",
+          "options": [
+            "That the Jordan’s waters were cut off before the ark of the covenant",
+            "That the walls of Jericho had fallen",
+            "That Moses had died on the mountain"
+          ],
+          "answer": 0,
+          "reference": "Joshua 4:7",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "The waters of the Jordan were cut off before the ark of the covenant of the LORD."
+          },
+          "why": "When children ask what the stones mean, the answer is the story of the crossing."
+        },
+        {
+          "id": "joshua-jor-05",
+          "chapter": 5,
+          "question": "What did the Commander of the LORD’s army tell Joshua to do?",
+          "options": [
+            "Put away his sword and go home",
+            "Take off his sandals, because the place was holy",
+            "Build an altar on that spot"
+          ],
+          "answer": 1,
+          "reference": "Joshua 5:15",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Take off your sandals, for the place where you are standing is holy."
+          },
+          "why": "Joshua falls facedown and obeys. The same words were spoken to Moses at the burning bush."
+        },
+        {
+          "id": "joshua-jor-06",
+          "chapter": 6,
+          "question": "On the seventh day, how many times were the people to march around Jericho?",
+          "options": [
+            "Three times",
+            "Twelve times",
+            "Seven times"
+          ],
+          "answer": 2,
+          "reference": "Joshua 6:4",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "on the seventh day, march around the city seven times, while the priests blow the horns."
+          },
+          "why": "For six days they circle once. On the seventh day they circle seven times, then shout."
+        }
+      ]
+    },
+    {
+      "id": "conquest",
+      "title": "Conquering the Land",
+      "chapterStart": 7,
+      "chapterEnd": 12,
+      "lastSceneId": "joshua-thirty-one-kings",
+      "questions": [
+        {
+          "id": "joshua-con-01",
+          "chapter": 7,
+          "question": "What is the place where Israel dealt with Achan called to this day?",
+          "options": [
+            "The Valley of Achor",
+            "The Valley of Aijalon",
+            "The Valley of Lebanon"
+          ],
+          "answer": 0,
+          "reference": "Joshua 7:26",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "that place is called the Valley of Achor to this day."
+          },
+          "why": "The name means trouble. It is a lasting reminder of what Achan’s sin cost Israel."
+        },
+        {
+          "id": "joshua-con-02",
+          "chapter": 8,
+          "question": "What did the LORD tell Joshua when it was time to go against Ai again?",
+          "options": [
+            "Do not go, because Ai is too strong",
+            "Do not be afraid or discouraged, and take the whole army",
+            "Send only a small group first"
+          ],
+          "answer": 1,
+          "reference": "Joshua 8:1",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Do not be afraid or discouraged. Take the whole army with you, and go up and attack Ai."
+          },
+          "why": "After the defeat at Ai, the LORD gives clear orders and promises victory."
+        },
+        {
+          "id": "joshua-con-03",
+          "chapter": 8,
+          "question": "What did Joshua read aloud at Mount Ebal and Mount Gerizim?",
+          "options": [
+            "Only the Ten Commandments",
+            "A list of the tribes and their lands",
+            "All the words of the law, the blessings and the curses"
+          ],
+          "answer": 2,
+          "reference": "Joshua 8:34",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 34,
+            "verseEnd": 34,
+            "quote": "Joshua read aloud all the words of the law—the blessings and the curses"
+          },
+          "why": "Joshua read every word to all Israel, including the women, the little ones and the foreigners (8:35)."
+        },
+        {
+          "id": "joshua-con-04",
+          "chapter": 9,
+          "question": "What work did the leaders give the Gibeonites after the trick was found out?",
+          "options": [
+            "Fighting in Israel’s army",
+            "Cutting wood and carrying water",
+            "Looking after Israel’s sheep"
+          ],
+          "answer": 1,
+          "reference": "Joshua 9:21",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "let them be woodcutters and water carriers for the whole congregation."
+          },
+          "why": "The leaders kept their oath to let them live, but the Gibeonites became servants."
+        },
+        {
+          "id": "joshua-con-05",
+          "chapter": 10,
+          "question": "Why does Joshua 10:14 say there was no day like that day?",
+          "options": [
+            "Israel’s army was stronger than ever",
+            "No one had fought on a Sabbath before",
+            "The LORD listened to the voice of a man and fought for Israel"
+          ],
+          "answer": 2,
+          "reference": "Joshua 10:14",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "when the LORD listened to the voice of a man, because the LORD fought for Israel."
+          },
+          "why": "The text points to the LORD as the one who fought for Israel."
+        },
+        {
+          "id": "joshua-con-06",
+          "chapter": 12,
+          "question": "How many kings in all does Joshua 12 list?",
+          "options": [
+            "Thirty-one",
+            "Seven",
+            "Twelve"
+          ],
+          "answer": 0,
+          "reference": "Joshua 12:24",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "So there were thirty-one kings in all."
+          },
+          "why": "The chapter names the defeated kings one by one, from the king of Jericho to the king of Tirzah."
+        }
+      ]
+    },
+    {
+      "id": "land-and-farewell",
+      "title": "Sharing the Land and Farewell",
+      "chapterStart": 13,
+      "chapterEnd": 24,
+      "lastSceneId": "joshua-choose-this-day",
+      "questions": [
+        {
+          "id": "joshua-lan-01",
+          "chapter": 13,
+          "question": "When Joshua was old, what did the LORD say about the land?",
+          "options": [
+            "Very much of it remained to be possessed",
+            "All of it had been taken",
+            "Only one city was left"
+          ],
+          "answer": 0,
+          "reference": "Joshua 13:1",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "very much of the land remains to be possessed."
+          },
+          "why": "Even after the great victories, there was still work to do."
+        },
+        {
+          "id": "joshua-lan-02",
+          "chapter": 14,
+          "question": "What did Caleb ask Joshua to give him?",
+          "options": [
+            "The city of Jericho",
+            "The hill country the LORD had promised",
+            "The valley of the Jordan"
+          ],
+          "answer": 1,
+          "reference": "Joshua 14:12",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "give me this hill country that the LORD promised me on that day"
+          },
+          "why": "Caleb trusted the LORD’s help even against great, fortified cities."
+        },
+        {
+          "id": "joshua-lan-03",
+          "chapter": 15,
+          "question": "Which city did Joshua give to Caleb?",
+          "options": [
+            "Jerusalem",
+            "Bethel",
+            "Hebron (Kiriath-arba)"
+          ],
+          "answer": 2,
+          "reference": "Joshua 15:13",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "Joshua gave Caleb son of Jephunneh a portion among the sons of Judah—Kiriath-arba, that is, Hebron."
+          },
+          "why": "Caleb drove out the three sons of Anak who lived there (15:14)."
+        },
+        {
+          "id": "joshua-lan-04",
+          "chapter": 17,
+          "question": "What did the daughters of Zelophehad ask for?",
+          "options": [
+            "An inheritance among their father’s brothers",
+            "A return to Egypt",
+            "A share of the temple gifts"
+          ],
+          "answer": 0,
+          "reference": "Joshua 17:4",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "The LORD commanded Moses to give us an inheritance among our brothers."
+          },
+          "why": "Joshua gave it to them, as the LORD had commanded."
+        },
+        {
+          "id": "joshua-lan-05",
+          "chapter": 18,
+          "question": "Where did the whole congregation of Israel set up the Tent of Meeting?",
+          "options": [
+            "Gilgal",
+            "Shiloh",
+            "Jericho"
+          ],
+          "answer": 1,
+          "reference": "Joshua 18:1",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "assembled at Shiloh and set up the Tent of Meeting there"
+          },
+          "why": "With the land at rest, Israel gathered at one place to worship the LORD."
+        },
+        {
+          "id": "joshua-lan-06",
+          "chapter": 23,
+          "question": "What did Joshua tell Israel to keep and obey?",
+          "options": [
+            "Only the laws about the land",
+            "The rules of the nations around them",
+            "All that is written in the Book of the Law of Moses"
+          ],
+          "answer": 2,
+          "reference": "Joshua 23:6",
+          "proof": {
+            "chapter": 23,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "keep and obey all that is written in the Book of the Law of Moses"
+          },
+          "why": "Joshua asks them not to turn aside to the right or to the left."
+        },
+        {
+          "id": "joshua-lan-07",
+          "chapter": 24,
+          "question": "How old was Joshua when he died?",
+          "options": [
+            "110",
+            "85",
+            "120"
+          ],
+          "answer": 0,
+          "reference": "Joshua 24:29",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "Joshua son of Nun, the servant of the LORD, died at the age of 110."
+          },
+          "why": "He is called the servant of the LORD. Israel served the LORD throughout his days (24:31)."
+        },
+        {
+          "id": "joshua-lan-08",
+          "chapter": 24,
+          "question": "Where were the bones of Joseph buried?",
+          "options": [
+            "In Egypt",
+            "At Shechem",
+            "At Hebron"
+          ],
+          "answer": 1,
+          "reference": "Joshua 24:32",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 32,
+            "verseEnd": 32,
+            "quote": "the bones of Joseph, which the Israelites had brought up out of Egypt, were buried at Shechem"
+          },
+          "why": "Israel brought Joseph’s bones out of Egypt, as he had asked long before."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "_note": "Emmaus trivia set. Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-leviticus.json); tests/trivia-leviticus.test.ts enforces this. Questions and 'why' lines are written by the Emmaus team, not Scripture. 'checkpoints' are optional after-reading section practice: same quiz component and rules as the after-reading quiz, no locked before-quiz, never part of the book score or Challenge a Friend.",
+  "slug": "leviticus",
+  "book": "Leviticus",
+  "translation": "BSB",
+  "bsbSource": "bsb-leviticus.json",
+  "questions": [
+    {
+      "id": "leviticus-01",
+      "chapter": 1,
+      "question": "What kind of animal was a burnt offering from the herd to be?",
+      "options": [
+        "A male without blemish",
+        "The oldest animal in the herd",
+        "A young female only"
+      ],
+      "answer": 0,
+      "reference": "Leviticus 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "he is to present an unblemished male."
+      },
+      "why": "The offering is brought to the entrance of the Tent of Meeting to be accepted before the LORD."
+    },
+    {
+      "id": "leviticus-02",
+      "chapter": 2,
+      "question": "What were the grain offerings to be seasoned with?",
+      "options": [
+        "Wine",
+        "Salt",
+        "Milk"
+      ],
+      "answer": 1,
+      "reference": "Leviticus 2:13",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "you shall season each of your grain offerings with salt."
+      },
+      "why": "The text calls it the salt of the covenant of your God, which must not be left out."
+    },
+    {
+      "id": "leviticus-03",
+      "chapter": 4,
+      "question": "What happens to the people after the priest makes atonement with the sin offering?",
+      "options": [
+        "They must bring the same offering every year",
+        "They must move outside the camp",
+        "They will be forgiven"
+      ],
+      "answer": 2,
+      "reference": "Leviticus 4:20",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "the priest will make atonement on their behalf, and they will be forgiven."
+      },
+      "why": "The sin offering deals with sins done unintentionally against the LORD’s commandments (4:2)."
+    },
+    {
+      "id": "leviticus-04",
+      "chapter": 8,
+      "question": "What did Moses pour on Aaron’s head to consecrate him?",
+      "options": [
+        "Wine from the grape harvest",
+        "Salt and water",
+        "Anointing oil"
+      ],
+      "answer": 2,
+      "reference": "Leviticus 8:12",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "He also poured some of the anointing oil on Aaron’s head"
+      },
+      "why": "Aaron is set apart as priest, dressed as the LORD commanded and anointed with oil."
+    },
+    {
+      "id": "leviticus-05",
+      "chapter": 9,
+      "question": "What happened when fire came out from the presence of the LORD at the altar?",
+      "options": [
+        "It consumed the offering, and the people shouted for joy and fell facedown",
+        "It lit the lamps inside the tent",
+        "It burned down the Tent of Meeting"
+      ],
+      "answer": 0,
+      "reference": "Leviticus 9:24",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "Fire came out from the presence of the LORD and consumed the burnt offering and the fat portions on the altar."
+      },
+      "why": "The glory of the LORD had appeared to all the people (9:23), and they responded with joy and reverence."
+    },
+    {
+      "id": "leviticus-06",
+      "chapter": 10,
+      "question": "Why did fire from the LORD’s presence consume Aaron’s sons Nadab and Abihu?",
+      "options": [
+        "They refused to come to the Tent of Meeting",
+        "They offered unauthorized fire, against the LORD’s command",
+        "They brought too few animals"
+      ],
+      "answer": 1,
+      "reference": "Leviticus 10:1",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "offered unauthorized fire before the LORD, contrary to His command."
+      },
+      "why": "This is a hard passage. Moses recalls that the LORD said he would show his holiness to those who come near him (10:3)."
+    },
+    {
+      "id": "leviticus-07",
+      "chapter": 11,
+      "question": "What reason does the LORD give when he tells Israel to be holy?",
+      "options": [
+        "Because Israel is a large nation",
+        "Because he is holy",
+        "Because Moses commanded it"
+      ],
+      "answer": 1,
+      "reference": "Leviticus 11:44",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 44,
+        "verseEnd": 44,
+        "quote": "be holy, because I am holy."
+      },
+      "why": "The call to holiness rests on who the LORD is, not on rules alone."
+    },
+    {
+      "id": "leviticus-08",
+      "chapter": 13,
+      "question": "Where was a person with an infectious skin disease to live while he remained unclean?",
+      "options": [
+        "Inside the Tent of Meeting",
+        "With the priests’ families",
+        "Alone, outside the camp"
+      ],
+      "answer": 2,
+      "reference": "Leviticus 13:46",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 46,
+        "verseEnd": 46,
+        "quote": "He must live alone in a place outside the camp."
+      },
+      "why": "These rules protected the whole community. Leviticus 14 then describes how a person is cleansed and welcomed back."
+    },
+    {
+      "id": "leviticus-09",
+      "chapter": 16,
+      "question": "What happened to the live goat on the Day of Atonement?",
+      "options": [
+        "It carried the people’s sins away into the wilderness",
+        "It was sacrificed at the altar",
+        "It was eaten by the priests"
+      ],
+      "answer": 0,
+      "reference": "Leviticus 16:22",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 22,
+        "verseEnd": 22,
+        "quote": "The goat will carry on itself all their iniquities into a solitary place"
+      },
+      "why": "Aaron confessed Israel’s sins over the goat, then a man released it into the wilderness (16:21–22)."
+    },
+    {
+      "id": "leviticus-10",
+      "chapter": 17,
+      "question": "What does Leviticus 17 say is in the blood?",
+      "options": [
+        "The strength of the nations",
+        "The life of the flesh",
+        "The memory of the people"
+      ],
+      "answer": 1,
+      "reference": "Leviticus 17:11",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "For the life of the flesh is in the blood"
+      },
+      "why": "This is why the blood is given on the altar to make atonement."
+    },
+    {
+      "id": "leviticus-11",
+      "chapter": 19,
+      "question": "What did the LORD tell Israel to do about their neighbor?",
+      "options": [
+        "Pay back every wrong in full",
+        "Keep away from other families",
+        "Love your neighbor as yourself"
+      ],
+      "answer": 2,
+      "reference": "Leviticus 19:18",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 18,
+        "verseEnd": 18,
+        "quote": "love your neighbor as yourself."
+      },
+      "why": "The same verse says not to seek revenge or hold a grudge."
+    },
+    {
+      "id": "leviticus-12",
+      "chapter": 19,
+      "question": "How were the Israelites to treat a foreigner living among them?",
+      "options": [
+        "As native-born, and love him as themselves",
+        "As a servant of the household",
+        "As a stranger to keep apart"
+      ],
+      "answer": 0,
+      "reference": "Leviticus 19:34",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 34,
+        "verseEnd": 34,
+        "quote": "You must treat the foreigner living among you as native-born and love him as yourself"
+      },
+      "why": "The reason given: they themselves had been foreigners in Egypt."
+    },
+    {
+      "id": "leviticus-13",
+      "chapter": 23,
+      "question": "Which day did the LORD set apart as a Sabbath of complete rest?",
+      "options": [
+        "The first day",
+        "The tenth day",
+        "The seventh day"
+      ],
+      "answer": 2,
+      "reference": "Leviticus 23:3",
+      "proof": {
+        "chapter": 23,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "the seventh day is a Sabbath of complete rest"
+      },
+      "why": "Work could be done for six days. The seventh was a day of sacred assembly."
+    },
+    {
+      "id": "leviticus-14",
+      "chapter": 25,
+      "question": "What was to happen in the fiftieth year, the Jubilee?",
+      "options": [
+        "Liberty was proclaimed, and each person returned to his property and clan",
+        "Every family moved to a new land",
+        "Every tribe traded its land with another"
+      ],
+      "answer": 0,
+      "reference": "Leviticus 25:10",
+      "proof": {
+        "chapter": 25,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "proclaim liberty in the land for all its inhabitants."
+      },
+      "why": "The Jubilee came after seven Sabbaths of years (25:8). It was announced by a horn blast on the Day of Atonement."
+    },
+    {
+      "id": "leviticus-15",
+      "chapter": 26,
+      "question": "What did the LORD promise Israel if they followed his statutes?",
+      "options": [
+        "I will send a king to rule over you",
+        "I will walk among you and be your God, and you will be My people",
+        "I will make you the largest nation on earth"
+      ],
+      "answer": 1,
+      "reference": "Leviticus 26:12",
+      "proof": {
+        "chapter": 26,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "I will walk among you and be your God, and you will be My people."
+      },
+      "why": "Leviticus ends the long teaching with the LORD’s promise to make his home among his people (26:11)."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "offerings-and-priests",
+      "title": "Offerings and Priests",
+      "chapterStart": 1,
+      "chapterEnd": 10,
+      "lastSceneId": "nadab-and-abihu",
+      "questions": [
+        {
+          "id": "leviticus-off-01",
+          "chapter": 1,
+          "question": "What was the person bringing a burnt offering to do with his hand?",
+          "options": [
+            "Lay it on the head of the animal",
+            "Hold it over the altar fire",
+            "Wash it in water first"
+          ],
+          "answer": 0,
+          "reference": "Leviticus 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "He is to lay his hand on the head of the burnt offering"
+          },
+          "why": "The offering was accepted on his behalf to make atonement for him."
+        },
+        {
+          "id": "leviticus-off-02",
+          "chapter": 4,
+          "question": "What sin offering did the anointed priest bring if he sinned and brought guilt on the people?",
+          "options": [
+            "A pair of doves",
+            "A young bull without blemish",
+            "A basket of grain"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 4:3",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "he must bring to the LORD a young bull without blemish as a sin offering"
+          },
+          "why": "A priest’s sin affects the people, so the offering is serious."
+        },
+        {
+          "id": "leviticus-off-03",
+          "chapter": 6,
+          "question": "What did the LORD say about the fire on the altar?",
+          "options": [
+            "It must be put out every night",
+            "It must be lit only on the Sabbath",
+            "It must be kept burning continually"
+          ],
+          "answer": 2,
+          "reference": "Leviticus 6:13",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "The fire shall be kept burning on the altar continually; it must not be extinguished."
+          },
+          "why": "Every morning the priest added wood to the fire (6:12)."
+        },
+        {
+          "id": "leviticus-off-04",
+          "chapter": 8,
+          "question": "What did Moses do first with Aaron and his sons at their consecration?",
+          "options": [
+            "He sent them into the wilderness",
+            "He washed them with water",
+            "He gave them swords"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 8:6",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Moses presented Aaron and his sons and washed them with water."
+          },
+          "why": "After washing, Moses dressed Aaron in the garments the LORD had commanded."
+        },
+        {
+          "id": "leviticus-off-05",
+          "chapter": 9,
+          "question": "What appeared to all the people after Moses and Aaron came out of the Tent of Meeting?",
+          "options": [
+            "A rainbow over the camp",
+            "A flock of birds",
+            "The glory of the LORD"
+          ],
+          "answer": 2,
+          "reference": "Leviticus 9:23",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "the glory of the LORD appeared to all the people."
+          },
+          "why": "Then fire came from the LORD’s presence and the people shouted for joy (9:24)."
+        },
+        {
+          "id": "leviticus-off-06",
+          "chapter": 10,
+          "question": "After Moses told Aaron what the LORD meant, what did Aaron do?",
+          "options": [
+            "He remained silent",
+            "He cried out against Moses",
+            "He left the camp"
+          ],
+          "answer": 0,
+          "reference": "Leviticus 10:3",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "But Aaron remained silent."
+          },
+          "why": "Aaron’s two sons had just died. The text simply says he was silent."
+        }
+      ]
+    },
+    {
+      "id": "clean-and-atonement",
+      "title": "Clean, Unclean and the Day of Atonement",
+      "chapterStart": 11,
+      "chapterEnd": 16,
+      "lastSceneId": "the-day-of-atonement",
+      "questions": [
+        {
+          "id": "leviticus-cle-01",
+          "chapter": 11,
+          "question": "What event does the LORD recall as a reason for Israel to be holy?",
+          "options": [
+            "He brought them up out of Egypt",
+            "He divided the Jordan River",
+            "He gave the Sabbath at creation"
+          ],
+          "answer": 0,
+          "reference": "Leviticus 11:45",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 45,
+            "verseEnd": 45,
+            "quote": "I am the LORD, who brought you up out of the land of Egypt so that I would be your God"
+          },
+          "why": "The LORD who rescued them is the one who calls them to be holy like him."
+        },
+        {
+          "id": "leviticus-cle-02",
+          "chapter": 12,
+          "question": "On which day was a baby boy to be circumcised?",
+          "options": [
+            "The third day",
+            "The eighth day",
+            "The fifth day"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 12:3",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "on the eighth day the flesh of the boy’s foreskin is to be circumcised."
+          },
+          "why": "The sign of the covenant was given to every boy in Israel."
+        },
+        {
+          "id": "leviticus-cle-03",
+          "chapter": 16,
+          "question": "Why was Aaron told not to enter the Most Holy Place whenever he wished?",
+          "options": [
+            "Because the room was too small",
+            "Because only Moses could see the ark",
+            "Or he would die, because the LORD appears in the cloud above the mercy seat"
+          ],
+          "answer": 2,
+          "reference": "Leviticus 16:2",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "or else he will die, because I appear in the cloud above the mercy seat."
+          },
+          "why": "Aaron could come only in the way the LORD set out on the Day of Atonement."
+        },
+        {
+          "id": "leviticus-cle-04",
+          "chapter": 16,
+          "question": "How were the two goats on the Day of Atonement assigned?",
+          "options": [
+            "By casting lots",
+            "By choosing the oldest",
+            "By a vote of the elders"
+          ],
+          "answer": 0,
+          "reference": "Leviticus 16:8",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Aaron casts lots for the two goats, one for the LORD and the other for the scapegoat"
+          },
+          "why": "One goat was for the LORD, and one was the scapegoat that was sent away alive."
+        },
+        {
+          "id": "leviticus-cle-05",
+          "chapter": 16,
+          "question": "What were the people to do on the tenth day of the seventh month?",
+          "options": [
+            "Hold a feast with music",
+            "Humble themselves and not do any work",
+            "Gather the late harvest"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 16:29",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "you shall humble yourselves and not do any work"
+          },
+          "why": "This was to be a permanent statute, for native and foreigner alike."
+        },
+        {
+          "id": "leviticus-cle-06",
+          "chapter": 16,
+          "question": "What does Leviticus 16:30 say would be made on that day?",
+          "options": [
+            "A treaty with the nations",
+            "A count of the tribes",
+            "Atonement, to cleanse them from all their sins"
+          ],
+          "answer": 2,
+          "reference": "Leviticus 16:30",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 30,
+            "verseEnd": 30,
+            "quote": "on this day atonement will be made for you to cleanse you"
+          },
+          "why": "The people would be clean from all their sins before the LORD."
+        }
+      ]
+    },
+    {
+      "id": "holy-living",
+      "title": "Holy Living, Feasts and Jubilee",
+      "chapterStart": 17,
+      "chapterEnd": 27,
+      "lastSceneId": "blessings-and-warnings",
+      "questions": [
+        {
+          "id": "leviticus-hol-01",
+          "chapter": 19,
+          "question": "What were farmers told to leave in their fields and vineyards?",
+          "options": [
+            "Grain at the edges and fallen grapes, for the poor and the foreigner",
+            "The first fruits, for the priests",
+            "The best of the harvest, for the king"
+          ],
+          "answer": 0,
+          "reference": "Leviticus 19:10",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "Leave them for the poor and the foreigner."
+          },
+          "why": "Caring for the poor was built into the way Israel harvested."
+        },
+        {
+          "id": "leviticus-hol-02",
+          "chapter": 24,
+          "question": "What did the LORD say about the law for the foreign resident and the native?",
+          "options": [
+            "Foreigners are free from the law",
+            "The same standard of law applies to both",
+            "Foreigners follow different laws"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 24:22",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "You are to have the same standard of law for the foreign resident and the native"
+          },
+          "why": "The reason given is simple: I am the LORD your God."
+        },
+        {
+          "id": "leviticus-hol-03",
+          "chapter": 19,
+          "question": "What were the Israelites to do in the presence of the elderly?",
+          "options": [
+            "Wait for them to speak first",
+            "Let them walk behind",
+            "Rise and honor them"
+          ],
+          "answer": 2,
+          "reference": "Leviticus 19:32",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 32,
+            "verseEnd": 32,
+            "quote": "You are to rise in the presence of the elderly, honor the aged"
+          },
+          "why": "Honoring the aged is tied to fearing God."
+        },
+        {
+          "id": "leviticus-hol-04",
+          "chapter": 23,
+          "question": "During the Feast of Tabernacles, where were the people to live for seven days?",
+          "options": [
+            "In booths",
+            "In stone houses in Jerusalem",
+            "In tents beside the Tent of Meeting"
+          ],
+          "answer": 0,
+          "reference": "Leviticus 23:42",
+          "proof": {
+            "chapter": 23,
+            "verseStart": 42,
+            "verseEnd": 42,
+            "quote": "You are to dwell in booths for seven days."
+          },
+          "why": "The booths reminded later generations of how the LORD brought Israel out of Egypt (23:43)."
+        },
+        {
+          "id": "leviticus-hol-05",
+          "chapter": 24,
+          "question": "What were the Israelites to bring to keep the lamps burning continually?",
+          "options": [
+            "Wax from bees",
+            "Pure oil of pressed olives",
+            "Animal fat"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 24:2",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "bring you pure oil of pressed olives for the light, to keep the lamps burning continually."
+          },
+          "why": "Aaron tended the lamps before the LORD from evening until morning (24:3)."
+        },
+        {
+          "id": "leviticus-hol-06",
+          "chapter": 25,
+          "question": "What was the land to have in the seventh year?",
+          "options": [
+            "A double crop",
+            "A feast of the harvest",
+            "A Sabbath of complete rest"
+          ],
+          "answer": 2,
+          "reference": "Leviticus 25:4",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "in the seventh year there shall be a Sabbath of complete rest for the land"
+          },
+          "why": "For six years they could sow and gather. The seventh year the land was left to rest."
+        },
+        {
+          "id": "leviticus-hol-07",
+          "chapter": 25,
+          "question": "Why must the land not be sold permanently?",
+          "options": [
+            "Because the land belongs to the LORD",
+            "Because it belongs to the king",
+            "Because it belongs to the Levites"
+          ],
+          "answer": 0,
+          "reference": "Leviticus 25:23",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "The land must not be sold permanently, because it is Mine"
+          },
+          "why": "The LORD says Israel are but foreigners and residents with him."
+        },
+        {
+          "id": "leviticus-hol-08",
+          "chapter": 26,
+          "question": "If Israel followed the LORD’s statutes, what did he promise to give?",
+          "options": [
+            "A king to rule over them",
+            "Rains in their season, so the land would yield its produce",
+            "Gold from the nations"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 26:4",
+          "proof": {
+            "chapter": 26,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "I will give you rains in their season, and the land will yield its produce"
+          },
+          "why": "The blessings also include food to the full, safety and peace (26:5–6)."
+        }
+      ]
+    }
+  ]
+}

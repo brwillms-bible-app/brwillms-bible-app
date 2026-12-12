@@ -17,7 +17,7 @@ describe("/quizzes hub", () => {
 
   it("lists exactly the quizzes that exist, each linking to /trivia/<slug>", () => {
     const existing = triviaSlugs().filter((slug) => (getTriviaSet(slug)?.questions.length ?? 0) > 0);
-    expect(existing.sort()).toEqual(["genesis", "john", "ruth"]);
+    expect(existing.sort()).toEqual(["deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "ruth"]);
     const listed = [...html.matchAll(/data-testid="quiz-hub-card-([a-z0-9-]+)"/g)].map((m) => m[1]).sort();
     expect(listed).toEqual(existing.sort());
     expect(listQuizHubEntries().map((q) => q.slug).sort()).toEqual(existing.sort());
@@ -26,7 +26,7 @@ describe("/quizzes hub", () => {
       expect(html).toContain(`${getTriviaSet(slug)!.questions.length} questions`);
     }
     // Books in the app's book order.
-    expect(listQuizHubEntries().map((q) => q.book)).toEqual(["Genesis", "Ruth", "John"]);
+    expect(listQuizHubEntries().map((q) => q.book)).toEqual(["Genesis", "Exodus", "Leviticus", "Deuteronomy", "Joshua", "Ruth", "Luke", "John"]);
   });
 
   it("has no stale coming-soon copy", () => {

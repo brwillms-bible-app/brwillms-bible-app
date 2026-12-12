@@ -1,0 +1,703 @@
+{
+  "_note": "Emmaus trivia set. Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-luke.json); tests/trivia-luke.test.ts enforces this. Questions and 'why' lines are written by the Emmaus team, not Scripture. 'checkpoints' are optional after-reading section practice: same quiz component and rules as the after-reading quiz, no locked before-quiz, never part of the book score or Challenge a Friend.",
+  "slug": "luke",
+  "book": "Luke",
+  "translation": "BSB",
+  "bsbSource": "bsb-luke.json",
+  "questions": [
+    {
+      "id": "luke-01",
+      "chapter": 1,
+      "question": "What name did the angel tell Mary to give her son?",
+      "options": [
+        "Jesus",
+        "John",
+        "Simon"
+      ],
+      "answer": 0,
+      "reference": "Luke 1:31",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 31,
+        "verseEnd": 31,
+        "quote": "you are to give Him the name Jesus"
+      },
+      "why": "The angel names the child before he is born. He is Jesus, who will be called the Son of the Most High."
+    },
+    {
+      "id": "luke-02",
+      "chapter": 2,
+      "question": "What did the angel tell the shepherds had been born in the city of David?",
+      "options": [
+        "A great teacher from Nazareth",
+        "A Savior, who is Christ the Lord",
+        "A mighty general for Israel"
+      ],
+      "answer": 1,
+      "reference": "Luke 2:11",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "a Savior has been born to you. He is Christ the Lord!"
+      },
+      "why": "The first people to hear the news are shepherds working at night. The baby is the Savior and the Lord."
+    },
+    {
+      "id": "luke-03",
+      "chapter": 4,
+      "question": "When the devil told Jesus to turn a stone into bread, how did Jesus answer?",
+      "options": [
+        "He turned the stone into bread and ate it",
+        "He said he was not hungry",
+        "He said that a person cannot live on bread alone"
+      ],
+      "answer": 2,
+      "reference": "Luke 4:4",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Man shall not live on bread alone."
+      },
+      "why": "Jesus had not eaten for forty days (4:2), yet he answered the devil with what is written in Scripture."
+    },
+    {
+      "id": "luke-04",
+      "chapter": 5,
+      "question": "What did Jesus tell Simon after the huge catch of fish?",
+      "options": [
+        "From now on he must sell his boats",
+        "From now on he would catch people",
+        "He should go home and rest"
+      ],
+      "answer": 1,
+      "reference": "Luke 5:10",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "From now on you will catch men."
+      },
+      "why": "After the great catch, Jesus gives Simon a new work: bringing people to him."
+    },
+    {
+      "id": "luke-05",
+      "chapter": 7,
+      "question": "What happened when Jesus told the dead young man at Nain to get up?",
+      "options": [
+        "Nothing happened at first, so Jesus prayed all night",
+        "The crowd carried him home still sleeping",
+        "He sat up and began to speak"
+      ],
+      "answer": 2,
+      "reference": "Luke 7:14–15",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 14,
+        "verseEnd": 15,
+        "quote": "the dead man sat up and began to speak!"
+      },
+      "why": "Jesus is moved with compassion for the widow and gives her only son back to her."
+    },
+    {
+      "id": "luke-06",
+      "chapter": 8,
+      "question": "What happened when Jesus got up and spoke to the wind and the waves?",
+      "options": [
+        "They stopped, and all was calm",
+        "The storm grew worse until morning",
+        "The boat sank, but everyone swam to shore"
+      ],
+      "answer": 0,
+      "reference": "Luke 8:24",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "rebuked the wind and the raging waters, and they subsided, and all was calm"
+      },
+      "why": "The disciples ask who this is, because even the winds and the water obey him (8:25)."
+    },
+    {
+      "id": "luke-07",
+      "chapter": 9,
+      "question": "How much food did the disciples have before Jesus fed the crowd of about five thousand men?",
+      "options": [
+        "Seven loaves of bread and three fish",
+        "Five loaves of bread and two fish",
+        "Twelve fish and no bread"
+      ],
+      "answer": 1,
+      "reference": "Luke 9:13",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "We have only five loaves of bread and two fish"
+      },
+      "why": "Jesus takes the small supply, gives thanks, and everyone eats and is satisfied (9:16–17)."
+    },
+    {
+      "id": "luke-08",
+      "chapter": 10,
+      "question": "In Jesus’ story of the Good Samaritan, who stopped to help the hurt man?",
+      "options": [
+        "A Samaritan traveler",
+        "A priest",
+        "A Levite"
+      ],
+      "answer": 0,
+      "reference": "Luke 10:33",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 33,
+        "verseEnd": 33,
+        "quote": "But a Samaritan on a journey came upon him, and when he saw him, he had compassion."
+      },
+      "why": "The priest and the Levite pass by on the other side. The Samaritan, an outsider, shows mercy."
+    },
+    {
+      "id": "luke-09",
+      "chapter": 15,
+      "question": "In the story of the lost son, what did the father do when he saw his son still far down the road?",
+      "options": [
+        "He waited at home for his son to say sorry first",
+        "He sent his servants to turn him away",
+        "He ran to him, hugged him and kissed him"
+      ],
+      "answer": 2,
+      "reference": "Luke 15:20",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "his father saw him and was filled with compassion. He ran to his son, embraced him, and kissed him."
+      },
+      "why": "The father welcomes his son home before the son can finish his speech. Jesus is showing how God welcomes people who return."
+    },
+    {
+      "id": "luke-10",
+      "chapter": 18,
+      "question": "In Jesus’ story of the Pharisee and the tax collector, what did the tax collector pray?",
+      "options": [
+        "God, thank you that I am not like other men",
+        "God, have mercy on me, a sinner",
+        "God, please make me rich"
+      ],
+      "answer": 1,
+      "reference": "Luke 18:13",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "God, have mercy on me, a sinner!"
+      },
+      "why": "The tax collector humbles himself, and Jesus says this man went home justified."
+    },
+    {
+      "id": "luke-11",
+      "chapter": 19,
+      "question": "What did Zacchaeus do so he could see Jesus over the crowd?",
+      "options": [
+        "He climbed a sycamore tree",
+        "He stood on a roof",
+        "He asked the crowd to lift him up"
+      ],
+      "answer": 0,
+      "reference": "Luke 19:4",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "So he ran on ahead and climbed a sycamore tree to see Him"
+      },
+      "why": "Zacchaeus was small in stature (19:3). Jesus looks up, calls him by name and goes to his house."
+    },
+    {
+      "id": "luke-12",
+      "chapter": 22,
+      "question": "After Peter said he did not know Jesus and the rooster crowed, what did the Lord do?",
+      "options": [
+        "He walked away without a word",
+        "He sent Peter out of the courtyard",
+        "He turned and looked at Peter"
+      ],
+      "answer": 2,
+      "reference": "Luke 22:61",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 61,
+        "verseEnd": 61,
+        "quote": "And the Lord turned and looked at Peter."
+      },
+      "why": "Peter remembers what Jesus had told him and weeps bitterly (22:61–62)."
+    },
+    {
+      "id": "luke-13",
+      "chapter": 23,
+      "question": "What did Jesus tell the criminal on the cross who asked Jesus to remember him?",
+      "options": [
+        "That day he would be with Jesus in Paradise",
+        "That he must first repay what he had done",
+        "That he should ask the soldiers for help"
+      ],
+      "answer": 0,
+      "reference": "Luke 23:43",
+      "proof": {
+        "chapter": 23,
+        "verseStart": 43,
+        "verseEnd": 43,
+        "quote": "today you will be with Me in Paradise."
+      },
+      "why": "Even in his last hours, Jesus promises welcome to a man who turns to him."
+    },
+    {
+      "id": "luke-14",
+      "chapter": 24,
+      "question": "What did the two men in shining clothes say to the women at the empty tomb?",
+      "options": [
+        "That soldiers had moved his body to another place",
+        "That Jesus is not there, because he has risen",
+        "That Jesus would come back to the tomb that night"
+      ],
+      "answer": 1,
+      "reference": "Luke 24:6",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "He is not here; He has risen!"
+      },
+      "why": "The women are told to remember Jesus’ own words in Galilee about rising on the third day (24:6–7)."
+    },
+    {
+      "id": "luke-15",
+      "chapter": 24,
+      "question": "On the road to Emmaus, what happened when Jesus broke the bread at the table?",
+      "options": [
+        "A bright light made them look away",
+        "They asked him to keep walking alone",
+        "Their eyes were opened and they recognized him"
+      ],
+      "answer": 2,
+      "reference": "Luke 24:31",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 31,
+        "verseEnd": 31,
+        "quote": "Then their eyes were opened and they recognized Jesus"
+      },
+      "why": "They had talked with Jesus for miles without knowing him. Recognition comes at the table."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "galilee",
+      "title": "Birth and Galilee",
+      "chapterStart": 1,
+      "chapterEnd": 9,
+      "lastSceneId": "luke-the-cost-of-following",
+      "questions": [
+        {
+          "id": "luke-gal-01",
+          "chapter": 2,
+          "question": "Where did Mary lay her newborn son?",
+          "options": [
+            "In a manger",
+            "In the best room of an inn",
+            "In the temple courts"
+          ],
+          "answer": 0,
+          "reference": "Luke 2:7",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "laid Him in a manger, because there was no room for them in the inn"
+          },
+          "why": "There was no room in the inn, so the newborn king is laid in a feeding trough."
+        },
+        {
+          "id": "luke-gal-02",
+          "chapter": 2,
+          "question": "After three days of looking, where did Mary and Joseph find the boy Jesus?",
+          "options": [
+            "On the road back to Nazareth",
+            "In the temple courts, sitting among the teachers",
+            "At the house of a relative"
+          ],
+          "answer": 1,
+          "reference": "Luke 2:46",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 46,
+            "verseEnd": 46,
+            "quote": "they found Him in the temple courts, sitting among the teachers"
+          },
+          "why": "Everyone who heard him was amazed at his understanding (2:47)."
+        },
+        {
+          "id": "luke-gal-03",
+          "chapter": 3,
+          "question": "What came down on Jesus like a dove when he was baptized?",
+          "options": [
+            "A flame of fire",
+            "A white cloud",
+            "The Holy Spirit"
+          ],
+          "answer": 2,
+          "reference": "Luke 3:22",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "the Holy Spirit descended on Him in a bodily form like a dove"
+          },
+          "why": "The Spirit comes on Jesus, and a voice from heaven says he is the beloved Son."
+        },
+        {
+          "id": "luke-gal-04",
+          "chapter": 5,
+          "question": "How did the friends of a paralyzed man get him in front of Jesus when the crowd blocked the way?",
+          "options": [
+            "They lowered him through the roof tiles",
+            "They waited until the crowd left",
+            "They broke down a wall"
+          ],
+          "answer": 0,
+          "reference": "Luke 5:19",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "they went up on the roof and lowered him on his mat through the tiles"
+          },
+          "why": "Jesus sees their faith and forgives the man’s sins (5:20)."
+        },
+        {
+          "id": "luke-gal-05",
+          "chapter": 6,
+          "question": "What simple rule did Jesus give for treating other people?",
+          "options": [
+            "Do to others as they have done to you",
+            "Do to others as you would have them do to you",
+            "Keep away from people who treat you badly"
+          ],
+          "answer": 1,
+          "reference": "Luke 6:31",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "Do to others as you would have them do to you."
+          },
+          "why": "This short rule sits in the middle of Jesus’ teaching on loving even enemies."
+        },
+        {
+          "id": "luke-gal-06",
+          "chapter": 7,
+          "question": "What did Jesus say about the faith of the Roman officer (centurion) who asked him to heal his servant?",
+          "options": [
+            "The officer’s faith was still very small",
+            "The officer’s faith was no different from the crowd’s",
+            "He had not found such great faith, even in Israel"
+          ],
+          "answer": 2,
+          "reference": "Luke 7:9",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "not even in Israel have I found such great faith."
+          },
+          "why": "The centurion trusted that Jesus only needed to say the word (7:7)."
+        },
+        {
+          "id": "luke-gal-07",
+          "chapter": 8,
+          "question": "In the story of the sower, what happened to the seed that fell on good soil?",
+          "options": [
+            "It grew and produced a hundred times as much",
+            "It was trampled and eaten by birds",
+            "It withered because it had no moisture"
+          ],
+          "answer": 0,
+          "reference": "Luke 8:8",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Still other seed fell on good soil, where it sprang up and produced a crop—a hundredfold."
+          },
+          "why": "The three other soils fail. Only the good soil bears a great crop."
+        },
+        {
+          "id": "luke-gal-08",
+          "chapter": 9,
+          "question": "When Jesus asked who the disciples said he was, how did Peter answer?",
+          "options": [
+            "John the Baptist",
+            "The Christ of God",
+            "Elijah"
+          ],
+          "answer": 1,
+          "reference": "Luke 9:20",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "The Christ of God."
+          },
+          "why": "The crowds named John the Baptist and Elijah (9:19). Peter named Jesus as the promised Christ."
+        }
+      ]
+    },
+    {
+      "id": "jerusalem-road",
+      "title": "The Road to Jerusalem",
+      "chapterStart": 10,
+      "chapterEnd": 19,
+      "lastSceneId": "luke-the-triumphal-entry",
+      "questions": [
+        {
+          "id": "luke-jer-01",
+          "chapter": 11,
+          "question": "What did one of the disciples ask after he saw Jesus finish praying?",
+          "options": [
+            "Lord, teach us to heal the sick",
+            "Lord, teach us to pray",
+            "Lord, teach us to preach to crowds"
+          ],
+          "answer": 1,
+          "reference": "Luke 11:1",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Lord, teach us to pray, just as John taught his disciples."
+          },
+          "why": "Jesus answers with the prayer that begins, Father, hallowed be Your name (11:2)."
+        },
+        {
+          "id": "luke-jer-02",
+          "chapter": 12,
+          "question": "In the story of the rich fool, what did God say to the man who planned to build bigger barns?",
+          "options": [
+            "That his barns would be blessed with even more grain",
+            "That he should give half his grain to his neighbors",
+            "That his life would be required of him that very night"
+          ],
+          "answer": 2,
+          "reference": "Luke 12:20",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "You fool! This very night your life will be required of you."
+          },
+          "why": "Storing up treasure for yourself is not the same as being rich toward God (12:21)."
+        },
+        {
+          "id": "luke-jer-03",
+          "chapter": 15,
+          "question": "In the story of the lost sheep, what does the shepherd do when he finds it?",
+          "options": [
+            "He joyfully puts it on his shoulders and carries it home",
+            "He scolds the sheep for wandering",
+            "He leaves it there and returns to the ninety-nine"
+          ],
+          "answer": 0,
+          "reference": "Luke 15:5",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "he joyfully puts it on his shoulders"
+          },
+          "why": "Jesus tells the story to show the joy over one person who is found."
+        },
+        {
+          "id": "luke-jer-04",
+          "chapter": 17,
+          "question": "Ten men with leprosy were cleansed. Which one came back to thank Jesus?",
+          "options": [
+            "The one who had been sick the longest",
+            "The one who was a priest",
+            "The one who was a Samaritan"
+          ],
+          "answer": 2,
+          "reference": "Luke 17:16",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "He fell facedown at Jesus’ feet in thanksgiving to Him—and he was a Samaritan."
+          },
+          "why": "Only the outsider returns to give thanks, praising God in a loud voice (17:15)."
+        },
+        {
+          "id": "luke-jer-05",
+          "chapter": 18,
+          "question": "What did Jesus say when his disciples tried to stop people from bringing babies to him?",
+          "options": [
+            "Bring them back when they are older",
+            "Let the little children come to me, and do not hinder them",
+            "Only the parents may come near"
+          ],
+          "answer": 1,
+          "reference": "Luke 18:16",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "Let the little children come to Me, and do not hinder them!"
+          },
+          "why": "Jesus says the kingdom of God belongs to such as these."
+        },
+        {
+          "id": "luke-jer-06",
+          "chapter": 19,
+          "question": "As Jesus rode a colt down the Mount of Olives, how did his disciples praise him?",
+          "options": [
+            "As the King who comes in the name of the Lord",
+            "As the teacher from Nazareth",
+            "As the shepherd of Israel"
+          ],
+          "answer": 0,
+          "reference": "Luke 19:38",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 38,
+            "verseEnd": 38,
+            "quote": "Blessed is the King who comes in the name of the Lord!"
+          },
+          "why": "The whole crowd of disciples praises God joyfully for all the miracles they had seen (19:37)."
+        }
+      ]
+    },
+    {
+      "id": "cross-and-tomb",
+      "title": "Jerusalem, Cross and Empty Tomb",
+      "chapterStart": 20,
+      "chapterEnd": 24,
+      "lastSceneId": "luke-the-ascension",
+      "questions": [
+        {
+          "id": "luke-cro-01",
+          "chapter": 20,
+          "question": "How did Jesus answer the question about paying taxes to Caesar?",
+          "options": [
+            "Do not pay any taxes at all",
+            "Give to Caesar what is Caesar’s, and to God what is God’s",
+            "Only the rich should pay"
+          ],
+          "answer": 1,
+          "reference": "Luke 20:25",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "Give to Caesar what is Caesar’s, and to God what is God’s."
+          },
+          "why": "Jesus asks to see a denarius and whose image is on it before he answers."
+        },
+        {
+          "id": "luke-cro-02",
+          "chapter": 21,
+          "question": "Who did Jesus say had given more than all the others in the temple treasury?",
+          "options": [
+            "A rich man with a large gift",
+            "A priest who gave a tenth",
+            "A poor widow who put in two small coins"
+          ],
+          "answer": 2,
+          "reference": "Luke 21:3",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "this poor widow has put in more than all the others."
+          },
+          "why": "The others gave out of their surplus, but she gave all she had to live on (21:4)."
+        },
+        {
+          "id": "luke-cro-03",
+          "chapter": 22,
+          "question": "How did Judas greet Jesus when he led the crowd to arrest him?",
+          "options": [
+            "He came up to kiss him",
+            "He bowed low and said nothing",
+            "He shouted a warning to the disciples"
+          ],
+          "answer": 0,
+          "reference": "Luke 22:47",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 47,
+            "verseEnd": 47,
+            "quote": "He approached Jesus to kiss Him."
+          },
+          "why": "Jesus asks, are you betraying the Son of Man with a kiss? (22:48)"
+        },
+        {
+          "id": "luke-cro-04",
+          "chapter": 23,
+          "question": "What did Jesus say about the people who crucified him?",
+          "options": [
+            "Father, send angels to save me",
+            "Father, forgive them, for they do not know what they are doing",
+            "Father, let them see what they have done"
+          ],
+          "answer": 1,
+          "reference": "Luke 23:34",
+          "proof": {
+            "chapter": 23,
+            "verseStart": 34,
+            "verseEnd": 34,
+            "quote": "Father, forgive them, for they do not know what they are doing."
+          },
+          "why": "Jesus prays for forgiveness while he is being crucified."
+        },
+        {
+          "id": "luke-cro-05",
+          "chapter": 23,
+          "question": "Where was the body of Jesus placed after Joseph of Arimathea took it down?",
+          "options": [
+            "In a grave dug by the soldiers",
+            "In the tomb of Pilate’s family",
+            "In a tomb cut into the rock, where no one had been laid"
+          ],
+          "answer": 2,
+          "reference": "Luke 23:53",
+          "proof": {
+            "chapter": 23,
+            "verseStart": 53,
+            "verseEnd": 53,
+            "quote": "placed it in a tomb cut into the rock, where no one had yet been laid."
+          },
+          "why": "Joseph was a good and righteous Council member who had asked Pilate for the body (23:50–52)."
+        },
+        {
+          "id": "luke-cro-06",
+          "chapter": 24,
+          "question": "What happened while Jesus was blessing his disciples at Bethany?",
+          "options": [
+            "He left them and was carried up into heaven",
+            "He walked away toward Galilee",
+            "He sat down to eat with them"
+          ],
+          "answer": 0,
+          "reference": "Luke 24:51",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 51,
+            "verseEnd": 51,
+            "quote": "While He was blessing them, He left them and was carried up into heaven."
+          },
+          "why": "The disciples worship him and return to Jerusalem with great joy (24:52)."
+        }
+      ]
+    }
+  ]
+}

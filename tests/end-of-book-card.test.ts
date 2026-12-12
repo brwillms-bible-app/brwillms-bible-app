@@ -54,7 +54,7 @@ describe("end-of-book card data", () => {
       }
     }
     expect(endOfBookCardData("genesis").quiz.href).toBe("/trivia/genesis");
-    expect(endOfBookCardData("luke").quiz.href).toBe("/quizzes");
+    expect(endOfBookCardData("luke").quiz.href).toBe("/trivia/luke");
   });
 
   it("always offers My Album and Home, and titles the card with the book name", () => {
@@ -105,7 +105,7 @@ describe("end-of-book card markup and wiring", () => {
     const luke = renderToStaticMarkup(createElement(EndOfBookCard, { data: endOfBookCardData("luke") }));
     expect(luke).toContain("You finished Luke");
     expect(luke).toContain('href="/book/john"');
-    expect(luke).toContain('href="/quizzes"');
+    expect(luke).toContain('href="/trivia/luke"');
     expect(luke).toContain('href="/collection"');
     expect(luke).toContain('href="/"');
 

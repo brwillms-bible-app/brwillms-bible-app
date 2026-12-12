@@ -1,0 +1,665 @@
+{
+  "_note": "Emmaus trivia set for Exodus (Dec 12, 2026). Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-exodus.json); tests/trivia-exodus.test.ts enforces this. Questions and 'why' lines are written by the Emmaus team, not Scripture. 'checkpoints' are optional after-reading section practice (6 questions each): same quiz component and rules as the after-reading quiz, no locked before-quiz, never part of the book score or Challenge a Friend.",
+  "slug": "exodus",
+  "book": "Exodus",
+  "translation": "BSB",
+  "bsbSource": "bsb-exodus.json",
+  "questions": [
+    {
+      "id": "exodus-01",
+      "chapter": 1,
+      "question": "What did the Hebrew midwives do when the king of Egypt told them to kill the baby boys?",
+      "options": [
+        "They feared God and let the boys live",
+        "They hid the boys among the reeds of the Nile",
+        "They obeyed him, but only for one year"
+      ],
+      "answer": 0,
+      "reference": "Exodus 1:17",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "feared God and did not do as the king of Egypt had instructed"
+      },
+      "why": "Two women with no power defy the most powerful man in Egypt, and the text gives their reason: they feared God."
+    },
+    {
+      "id": "exodus-02",
+      "chapter": 3,
+      "question": "When Moses asked God’s name at the burning bush, what did God say?",
+      "options": [
+        "“The God of Abraham, and nothing more”",
+        "“I AM WHO I AM”",
+        "“The name is too holy to be spoken”"
+      ],
+      "answer": 1,
+      "reference": "Exodus 3:14",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "I AM WHO I AM"
+      },
+      "why": "God answers with a name that says He simply is, and He tells Moses to say “I AM has sent me to you.”"
+    },
+    {
+      "id": "exodus-03",
+      "chapter": 4,
+      "question": "How did Moses describe himself when he objected to speaking to Pharaoh?",
+      "options": [
+        "Too old to make the journey",
+        "Unknown to the elders of Israel",
+        "Slow of speech and tongue"
+      ],
+      "answer": 2,
+      "reference": "Exodus 4:10",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "I am slow of speech and tongue"
+      },
+      "why": "Moses gives his weakness as the reason to send someone else, but the LORD is the one who sends him."
+    },
+    {
+      "id": "exodus-04",
+      "chapter": 7,
+      "question": "When Aaron’s staff and the magicians’ staffs all became serpents, what happened?",
+      "options": [
+        "Aaron’s staff swallowed up the other staffs",
+        "The magicians’ serpents drove Aaron’s away",
+        "All the serpents turned back into dust"
+      ],
+      "answer": 0,
+      "reference": "Exodus 7:12",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Aaron’s staff swallowed up the other staffs"
+      },
+      "why": "The first sign before Pharaoh ends with Aaron’s staff on top, yet Pharaoh’s heart stays hard (7:13)."
+    },
+    {
+      "id": "exodus-05",
+      "chapter": 12,
+      "question": "What did the LORD say He would do when He saw the blood on the houses?",
+      "options": [
+        "Keep a guard at the door until morning",
+        "Pass over them, with no plague to destroy",
+        "Spare only the firstborn sons inside"
+      ],
+      "answer": 1,
+      "reference": "Exodus 12:13",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "when I see the blood, I will pass over you"
+      },
+      "why": "The blood on the doorposts is the sign that protects the household on the night the firstborn of Egypt die."
+    },
+    {
+      "id": "exodus-06",
+      "chapter": 14,
+      "question": "What did the LORD use to drive back the sea all night so Israel could cross?",
+      "options": [
+        "A great earthquake",
+        "A rolling thunderstorm",
+        "A strong east wind"
+      ],
+      "answer": 2,
+      "reference": "Exodus 14:21",
+      "proof": {
+        "chapter": 14,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "the LORD drove back the sea with a strong east wind"
+      },
+      "why": "The wind turns the sea into dry land, and the waters stand like a wall on the right and the left (14:22)."
+    },
+    {
+      "id": "exodus-07",
+      "chapter": 16,
+      "question": "When the Israelites first saw the manna on the ground, what did they ask one another?",
+      "options": [
+        "“What is it?”",
+        "“Who sent it?”",
+        "“Is it safe to eat?”"
+      ],
+      "answer": 0,
+      "reference": "Exodus 16:15",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "they asked one another, “What is it?” For they did not know what it was"
+      },
+      "why": "They did not recognize the food, so Moses tells them it is the bread the LORD has given them."
+    },
+    {
+      "id": "exodus-08",
+      "chapter": 17,
+      "question": "During the battle with Amalek, who held up Moses’ hands until sunset?",
+      "options": [
+        "Joshua and Caleb",
+        "Aaron and Hur",
+        "Nadab and Abihu"
+      ],
+      "answer": 1,
+      "reference": "Exodus 17:12",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Aaron and Hur held his hands up"
+      },
+      "why": "As long as Moses’ hands stayed up, Israel prevailed (17:11), so two men held them steady."
+    },
+    {
+      "id": "exodus-09",
+      "chapter": 18,
+      "question": "What kind of men did Jethro tell Moses to appoint as leaders over the people?",
+      "options": [
+        "The eldest sons of every tribe",
+        "Priests from Aaron’s family",
+        "Capable, God-fearing, trustworthy men"
+      ],
+      "answer": 2,
+      "reference": "Exodus 18:21",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "select capable men from among the people—God-fearing, trustworthy men"
+      },
+      "why": "Jethro, a Midianite priest, helps Moses share the load of judging so that he will not wear himself out (18:18)."
+    },
+    {
+      "id": "exodus-10",
+      "chapter": 20,
+      "question": "What does the LORD say about other gods in the Ten Commandments?",
+      "options": [
+        "“You shall have no other gods before Me”",
+        "“You may honor them in their own lands”",
+        "“You shall serve them only on feast days”"
+      ],
+      "answer": 0,
+      "reference": "Exodus 20:3",
+      "proof": {
+        "chapter": 20,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "You shall have no other gods before Me"
+      },
+      "why": "It is the first commandment after the LORD reminds Israel that He brought them out of Egypt (20:2)."
+    },
+    {
+      "id": "exodus-11",
+      "chapter": 24,
+      "question": "How did the people answer when Moses read the Book of the Covenant to them?",
+      "options": [
+        "“We will consider it and answer in the morning”",
+        "“All that the LORD has spoken we will do, and we will be obedient”",
+        "“We will do what Moses commands, and nothing more”"
+      ],
+      "answer": 1,
+      "reference": "Exodus 24:7",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "All that the LORD has spoken we will do, and we will be obedient"
+      },
+      "why": "They promise obedience at Sinai, and not many chapters later they are at the golden calf."
+    },
+    {
+      "id": "exodus-12",
+      "chapter": 31,
+      "question": "Whom did the LORD appoint as Bezalel’s assistant for the work on the tabernacle?",
+      "options": [
+        "Caleb of the tribe of Judah",
+        "Eleazar son of Aaron, of the tribe of Levi",
+        "Oholiab son of Ahisamach, of the tribe of Dan"
+      ],
+      "answer": 2,
+      "reference": "Exodus 31:6",
+      "proof": {
+        "chapter": 31,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "I have selected Oholiab son of Ahisamach, of the tribe of Dan"
+      },
+      "why": "Bezalel is from Judah and Oholiab from Dan, and the LORD gives skill to all the craftsmen."
+    },
+    {
+      "id": "exodus-13",
+      "chapter": 32,
+      "question": "What did the people say about the golden calf that Aaron fashioned?",
+      "options": [
+        "“These, O Israel, are your gods, who brought you up out of the land of Egypt”",
+        "“This is the god of Canaan, who will go before us”",
+        "“This calf will only remind us of Moses”"
+      ],
+      "answer": 0,
+      "reference": "Exodus 32:4",
+      "proof": {
+        "chapter": 32,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "These, O Israel, are your gods, who brought you up out of the land of Egypt"
+      },
+      "why": "They credit the calf with the LORD’s own rescue, and the text does not soften what Israel did."
+    },
+    {
+      "id": "exodus-14",
+      "chapter": 34,
+      "question": "What did the LORD proclaim about Himself when He passed in front of Moses?",
+      "options": [
+        "Swift to anger and quick to judge every failure",
+        "Compassionate and gracious, slow to anger",
+        "Distant and hidden, known only to Moses"
+      ],
+      "answer": 1,
+      "reference": "Exodus 34:6",
+      "proof": {
+        "chapter": 34,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "The LORD, the LORD God, is compassionate and gracious, slow to anger"
+      },
+      "why": "After the golden calf, the LORD describes Himself as compassionate and slow to anger and renews the covenant."
+    },
+    {
+      "id": "exodus-15",
+      "chapter": 40,
+      "question": "What filled the tabernacle when the work was finished and the cloud covered the Tent of Meeting?",
+      "options": [
+        "The smoke of the incense altar",
+        "The sound of silver trumpets",
+        "The glory of the LORD"
+      ],
+      "answer": 2,
+      "reference": "Exodus 40:34",
+      "proof": {
+        "chapter": 40,
+        "verseStart": 34,
+        "verseEnd": 34,
+        "quote": "the cloud covered the Tent of Meeting, and the glory of the LORD filled the tabernacle"
+      },
+      "why": "The book ends with God’s own presence filling the place Israel built so that He may dwell among them."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "egypt",
+      "title": "Egypt and the Sea",
+      "chapterStart": 1,
+      "chapterEnd": 15,
+      "lastSceneId": "exodus-the-waters-of-marah",
+      "questions": [
+        {
+          "id": "exodus-egy-01",
+          "chapter": 2,
+          "question": "Why did Pharaoh’s daughter name the baby Moses?",
+          "options": [
+            "Because she drew him out of the water",
+            "In honor of the Hebrew midwives",
+            "After her own father"
+          ],
+          "answer": 0,
+          "reference": "Exodus 2:10",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "She named him Moses and explained, “I drew him out of the water.”"
+          },
+          "why": "The name explains the rescue: a Hebrew baby is raised in Pharaoh’s own house."
+        },
+        {
+          "id": "exodus-egy-02",
+          "chapter": 3,
+          "question": "How did the angel of the LORD appear to Moses at the mountain?",
+          "options": [
+            "In a whirlwind above the mountain",
+            "In a blazing fire from within a bush",
+            "As a man standing beside his flock"
+          ],
+          "answer": 1,
+          "reference": "Exodus 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "the angel of the LORD appeared to him in a blazing fire from within a bush"
+          },
+          "why": "The bush burns and is not consumed, and that draws Moses to turn aside and look."
+        },
+        {
+          "id": "exodus-egy-03",
+          "chapter": 5,
+          "question": "After Moses’ first request, what did Pharaoh order about the Israelites’ bricks?",
+          "options": [
+            "Their quota of bricks would be cut in half",
+            "Their work would stop during the feast",
+            "They must gather their own straw"
+          ],
+          "answer": 2,
+          "reference": "Exodus 5:7",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "You shall no longer supply the people with straw for making bricks"
+          },
+          "why": "Pharaoh answers the request with heavier work, and the people’s foremen are beaten (5:14)."
+        },
+        {
+          "id": "exodus-egy-04",
+          "chapter": 8,
+          "question": "After the plague of gnats, what did the magicians say to Pharaoh?",
+          "options": [
+            "“This is the finger of God”",
+            "“This is the work of Moses’ staff”",
+            "“This is a trick of the Nile”"
+          ],
+          "answer": 0,
+          "reference": "Exodus 8:19",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "This is the finger of God"
+          },
+          "why": "Even Pharaoh’s own magicians say it is God’s doing, but Pharaoh’s heart is hardened."
+        },
+        {
+          "id": "exodus-egy-05",
+          "chapter": 10,
+          "question": "How long did total darkness cover all the land of Egypt?",
+          "options": [
+            "One night",
+            "Three days",
+            "Seven days"
+          ],
+          "answer": 1,
+          "reference": "Exodus 10:22–23",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 22,
+            "verseEnd": 23,
+            "quote": "total darkness covered all the land of Egypt for three days"
+          },
+          "why": "The darkness falls on Egypt while the Israelites have light where they live (10:23)."
+        },
+        {
+          "id": "exodus-egy-06",
+          "chapter": 13,
+          "question": "How did the LORD give Israel light by night as they left Egypt?",
+          "options": [
+            "By a star in the east",
+            "By trumpets sounded at the front",
+            "In a pillar of fire"
+          ],
+          "answer": 2,
+          "reference": "Exodus 13:21",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "in a pillar of fire to give them light by night"
+          },
+          "why": "By day it is a pillar of cloud and by night a pillar of fire, so they can travel by day or night."
+        }
+      ]
+    },
+    {
+      "id": "sinai",
+      "title": "Wilderness and Sinai",
+      "chapterStart": 16,
+      "chapterEnd": 24,
+      "lastSceneId": "exodus-the-covenant-confirmed",
+      "questions": [
+        {
+          "id": "exodus-sin-01",
+          "chapter": 16,
+          "question": "How long did the Israelites eat manna?",
+          "options": [
+            "Forty years",
+            "Seven years, until the first harvest",
+            "Three years, until they crossed the sea"
+          ],
+          "answer": 0,
+          "reference": "Exodus 16:35",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 35,
+            "verseEnd": 35,
+            "quote": "The Israelites ate manna forty years"
+          },
+          "why": "They ate it until they reached the border of Canaan, a whole generation in the wilderness."
+        },
+        {
+          "id": "exodus-sin-02",
+          "chapter": 17,
+          "question": "What did the LORD tell Moses to strike so that water would come out for the people?",
+          "options": [
+            "The waters of Marah",
+            "The rock at Horeb",
+            "The ground beneath the pillar of cloud"
+          ],
+          "answer": 1,
+          "reference": "Exodus 17:6",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "when you strike the rock, water will come out of it for the people to drink"
+          },
+          "why": "The LORD says He will stand there before Moses by the rock, so the water is His provision."
+        },
+        {
+          "id": "exodus-sin-03",
+          "chapter": 19,
+          "question": "At Sinai, how did the LORD describe bringing Israel out of Egypt?",
+          "options": [
+            "“I led you by the hand of Moses and set you apart”",
+            "“I drove out the nations and gave you their land”",
+            "“I carried you on eagles’ wings and brought you to Myself”"
+          ],
+          "answer": 2,
+          "reference": "Exodus 19:4",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "I carried you on eagles’ wings and brought you to Myself"
+          },
+          "why": "Before giving any law, the LORD reminds Israel what He has already done for them."
+        },
+        {
+          "id": "exodus-sin-04",
+          "chapter": 20,
+          "question": "Which commandment carries the promise of long days in the land?",
+          "options": [
+            "Honor your father and mother",
+            "Remember the Sabbath day",
+            "You shall not murder"
+          ],
+          "answer": 0,
+          "reference": "Exodus 20:12",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Honor your father and mother, so that your days may be long in the land"
+          },
+          "why": "It is the commandment that links the family to the land the LORD is giving."
+        },
+        {
+          "id": "exodus-sin-05",
+          "chapter": 22,
+          "question": "Why did the LORD say Israel must not oppress a foreign resident?",
+          "options": [
+            "Because foreigners paid a tax to the sanctuary",
+            "Because they were once foreigners in Egypt",
+            "Because foreigners were descendants of Abraham"
+          ],
+          "answer": 1,
+          "reference": "Exodus 22:21",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "for you yourselves were foreigners in the land of Egypt"
+          },
+          "why": "Israel’s own story of oppression is the reason for how it must treat the stranger."
+        },
+        {
+          "id": "exodus-sin-06",
+          "chapter": 24,
+          "question": "How long did Moses stay on the mountain after he entered the cloud?",
+          "options": [
+            "Seven days",
+            "Three days",
+            "Forty days and forty nights"
+          ],
+          "answer": 2,
+          "reference": "Exodus 24:18",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "he remained on the mountain forty days and forty nights"
+          },
+          "why": "Moses is gone so long that the people, in chapter 32, say they do not know what has become of him."
+        }
+      ]
+    },
+    {
+      "id": "tabernacle",
+      "title": "The Tabernacle",
+      "chapterStart": 25,
+      "chapterEnd": 40,
+      "lastSceneId": "exodus-the-glory-fills-the-tabernacle",
+      "questions": [
+        {
+          "id": "exodus-tab-01",
+          "chapter": 25,
+          "question": "Why did the LORD tell Israel to make a sanctuary?",
+          "options": [
+            "So that He might dwell among them",
+            "So that Moses would have a place to judge disputes",
+            "So that the people could store the manna"
+          ],
+          "answer": 0,
+          "reference": "Exodus 25:8",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "make a sanctuary for Me, so that I may dwell among them"
+          },
+          "why": "The tabernacle is about God’s presence with His people, and the book closes with His glory filling it."
+        },
+        {
+          "id": "exodus-tab-02",
+          "chapter": 28,
+          "question": "What was Aaron to bear on his shoulders on the ephod?",
+          "options": [
+            "Two silver trumpets",
+            "The names of the sons of Israel, as a memorial",
+            "The tablets of the Testimony"
+          ],
+          "answer": 1,
+          "reference": "Exodus 28:12",
+          "proof": {
+            "chapter": 28,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Aaron is to bear their names on his two shoulders as a memorial before the LORD"
+          },
+          "why": "The high priest carries the whole people before the LORD."
+        },
+        {
+          "id": "exodus-tab-03",
+          "chapter": 31,
+          "question": "How were the two tablets of the Testimony written?",
+          "options": [
+            "Carved by Moses with an engraving tool",
+            "Written by Aaron the priest",
+            "Inscribed by the finger of God"
+          ],
+          "answer": 2,
+          "reference": "Exodus 31:18",
+          "proof": {
+            "chapter": 31,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "tablets of stone inscribed by the finger of God"
+          },
+          "why": "The LORD gives the tablets when He has finished speaking with Moses on Mount Sinai."
+        },
+        {
+          "id": "exodus-tab-04",
+          "chapter": 33,
+          "question": "How did the LORD speak with Moses at the tent of meeting?",
+          "options": [
+            "Face to face, as a man speaks to his friend",
+            "Only in dreams at night",
+            "Only through Aaron"
+          ],
+          "answer": 0,
+          "reference": "Exodus 33:11",
+          "proof": {
+            "chapter": 33,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "the LORD would speak to Moses face to face, as a man speaks to his friend"
+          },
+          "why": "Moses’ young assistant Joshua stays in the tent when Moses returns to the camp."
+        },
+        {
+          "id": "exodus-tab-05",
+          "chapter": 34,
+          "question": "When Moses came down from Sinai with the tablets, what did he not realize?",
+          "options": [
+            "That Aaron had gone ahead to the camp",
+            "That his face had become radiant",
+            "That the people had waited forty days"
+          ],
+          "answer": 1,
+          "reference": "Exodus 34:29",
+          "proof": {
+            "chapter": 34,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "he was unaware that his face had become radiant from speaking with the LORD"
+          },
+          "why": "His face shines because he has been speaking with the LORD."
+        },
+        {
+          "id": "exodus-tab-06",
+          "chapter": 36,
+          "question": "What proclamation went through the camp when the people had given more than enough?",
+          "options": [
+            "Every household should bring one more lamb",
+            "The craftsmen should stop work until the Sabbath",
+            "No one should make anything else as an offering for the sanctuary"
+          ],
+          "answer": 2,
+          "reference": "Exodus 36:6",
+          "proof": {
+            "chapter": 36,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "No man or woman should make anything else as an offering for the sanctuary"
+          },
+          "why": "The people’s giving is so generous that they have to be restrained from bringing more."
+        }
+      ]
+    }
+  ]
+}

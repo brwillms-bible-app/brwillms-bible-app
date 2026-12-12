@@ -189,13 +189,13 @@ describe("John trivia data", () => {
 });
 
 describe("trivia button placement", () => {
-  it("shows on the Genesis, Ruth and John book pages only", () => {
-    expect(triviaSlugs().sort()).toEqual(["genesis", "john", "ruth"]);
+  it("shows on every available book page: Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Ruth, Luke and John", () => {
+    expect(triviaSlugs().sort()).toEqual(["deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "ruth"]);
     expect(hasTrivia("ruth")).toBe(true);
     expect(hasTrivia("john")).toBe(true);
     expect(hasTrivia("genesis")).toBe(true);
-    const others = ["luke", ...OT_REGISTRY_ALL.map((b) => b.slug)].filter((s) => s !== "ruth" && s !== "john" && s !== "genesis");
-    for (const slug of others) expect(hasTrivia(slug)).toBe(false);
+    // Books that are not enabled for readers have no quiz yet.
+    for (const slug of ["numbers", "judges", "1-samuel", "2-samuel", "1-kings"]) expect(hasTrivia(slug)).toBe(false);
     expect(getRawBookIndex("ruth")).toBeTruthy();
     expect(getRawBookIndex("john")).toBeTruthy();
     expect(getRawBookIndex("genesis")).toBeTruthy();
@@ -218,7 +218,8 @@ describe("trivia button placement", () => {
     expect(genesisHtml).toContain('href="/trivia/genesis"');
     expect(genesisHtml).toContain("Try the Genesis quiz before you read");
     expect(genesisHtml).toContain("never locked");
-    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "luke" }))).toBe("");
+    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "luke" }))).toContain('href="/trivia/luke"');
+    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "numbers" }))).toBe("");
   });
 
   it("labels the attempt before vs after reading", () => {

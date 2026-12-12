@@ -8,6 +8,11 @@
  * tests/trivia.test.ts checks every proof quote is an exact substring of that book's BSB text.
  */
 import genesisTrivia from "@/data/trivia/genesis.json";
+import exodusTrivia from "@/data/trivia/exodus.json";
+import leviticusTrivia from "@/data/trivia/leviticus.json";
+import deuteronomyTrivia from "@/data/trivia/deuteronomy.json";
+import joshuaTrivia from "@/data/trivia/joshua.json";
+import lukeTrivia from "@/data/trivia/luke.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import johnTrivia from "@/data/trivia/john.json";
 
@@ -46,6 +51,11 @@ export interface TriviaSet {
 
 const SETS: Record<string, TriviaSet> = {
   genesis: genesisTrivia as TriviaSet,
+  exodus: exodusTrivia as TriviaSet,
+  leviticus: leviticusTrivia as TriviaSet,
+  deuteronomy: deuteronomyTrivia as TriviaSet,
+  joshua: joshuaTrivia as TriviaSet,
+  luke: lukeTrivia as TriviaSet,
   ruth: ruthTrivia as TriviaSet,
   john: johnTrivia as TriviaSet,
 };

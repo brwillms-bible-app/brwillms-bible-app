@@ -1,0 +1,703 @@
+{
+  "_note": "Emmaus trivia set. Every proof.quote must be an exact substring of the BSB verses it cites (src/data/bsb-deuteronomy.json); tests/trivia-deuteronomy.test.ts enforces this. Questions and 'why' lines are written by the Emmaus team, not Scripture. 'checkpoints' are optional after-reading section practice: same quiz component and rules as the after-reading quiz, no locked before-quiz, never part of the book score or Challenge a Friend.",
+  "slug": "deuteronomy",
+  "book": "Deuteronomy",
+  "translation": "BSB",
+  "bsbSource": "bsb-deuteronomy.json",
+  "questions": [
+    {
+      "id": "deuteronomy-01",
+      "chapter": 1,
+      "question": "How did Moses say the LORD carried Israel in the wilderness?",
+      "options": [
+        "As a man carries his son",
+        "As a shepherd leads his sheep",
+        "As a king carries his crown"
+      ],
+      "answer": 0,
+      "reference": "Deuteronomy 1:31",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 31,
+        "verseEnd": 31,
+        "quote": "the LORD your God carried you, as a man carries his son"
+      },
+      "why": "Moses reminds a new generation of how the LORD cared for them all the way to the border of the land."
+    },
+    {
+      "id": "deuteronomy-02",
+      "chapter": 4,
+      "question": "What did the LORD write on two tablets of stone?",
+      "options": [
+        "The names of the twelve tribes",
+        "The Ten Commandments",
+        "The history of Israel"
+      ],
+      "answer": 1,
+      "reference": "Deuteronomy 4:13",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "the Ten Commandments that He wrote on two tablets of stone."
+      },
+      "why": "This is the covenant the LORD declared to Israel and commanded them to follow."
+    },
+    {
+      "id": "deuteronomy-03",
+      "chapter": 5,
+      "question": "After reminding Israel that he brought them out of slavery in Egypt, what did the LORD command first?",
+      "options": [
+        "Observe the Sabbath day",
+        "Honor your father and mother",
+        "You shall have no other gods before me"
+      ],
+      "answer": 2,
+      "reference": "Deuteronomy 5:7",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "You shall have no other gods before Me."
+      },
+      "why": "Deuteronomy 5 repeats the Ten Commandments. The first rests on the LORD’s rescue of his people."
+    },
+    {
+      "id": "deuteronomy-04",
+      "chapter": 6,
+      "question": "How were the people told to love the LORD their God?",
+      "options": [
+        "Only with words in the assembly",
+        "Only with the best of their flocks",
+        "With all their heart, soul and strength"
+      ],
+      "answer": 2,
+      "reference": "Deuteronomy 6:5",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "you shall love the LORD your God with all your heart and with all your soul and with all your strength."
+      },
+      "why": "Jesus later called this the greatest commandment."
+    },
+    {
+      "id": "deuteronomy-05",
+      "chapter": 7,
+      "question": "Why did the LORD choose Israel?",
+      "options": [
+        "Not because they were many, but because he loved them",
+        "Because they were the largest nation",
+        "Because they were the strongest army"
+      ],
+      "answer": 0,
+      "reference": "Deuteronomy 7:7",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "The LORD did not set His affection on you and choose you because you were more numerous than the other peoples"
+      },
+      "why": "Israel was the fewest of all peoples. The reason is the LORD’s love and his oath to their fathers (7:8)."
+    },
+    {
+      "id": "deuteronomy-06",
+      "chapter": 8,
+      "question": "What did the LORD teach Israel by letting them be hungry and then giving them manna?",
+      "options": [
+        "That the desert always has plenty of food",
+        "That man does not live on bread alone, but on every word from the LORD",
+        "That the best soldiers hunt for themselves"
+      ],
+      "answer": 1,
+      "reference": "Deuteronomy 8:3",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "man does not live on bread alone, but on every word that comes from the mouth of the LORD."
+      },
+      "why": "Jesus quotes this verse to the devil in Luke 4:4."
+    },
+    {
+      "id": "deuteronomy-07",
+      "chapter": 10,
+      "question": "Why were the Israelites told to love the foreigner?",
+      "options": [
+        "Foreigners paid for the tabernacle",
+        "They themselves had been foreigners in Egypt",
+        "Foreigners were their close relatives"
+      ],
+      "answer": 1,
+      "reference": "Deuteronomy 10:19",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "So you also must love the foreigner, since you yourselves were foreigners in the land of Egypt."
+      },
+      "why": "The LORD loves the foreigner, giving him food and clothing (10:18), and his people are to do the same."
+    },
+    {
+      "id": "deuteronomy-08",
+      "chapter": 15,
+      "question": "What were the Israelites to do for a poor brother among them?",
+      "options": [
+        "Send him away to another town",
+        "Give him advice but no help",
+        "Open their hand and freely loan him what he needs"
+      ],
+      "answer": 2,
+      "reference": "Deuteronomy 15:8",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "you are to open your hand to him and freely loan him whatever he needs."
+      },
+      "why": "The command warns against hardening the heart or shutting the hand (15:7)."
+    },
+    {
+      "id": "deuteronomy-09",
+      "chapter": 18,
+      "question": "What did Moses say the LORD would raise up for Israel?",
+      "options": [
+        "A prophet like Moses",
+        "A king like the kings of the nations",
+        "An army as great as Egypt’s"
+      ],
+      "answer": 0,
+      "reference": "Deuteronomy 18:15",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "The LORD your God will raise up for you a prophet like me from among your brothers."
+      },
+      "why": "The people were to listen to him, and the LORD would put his words in the prophet’s mouth (18:18)."
+    },
+    {
+      "id": "deuteronomy-10",
+      "chapter": 19,
+      "question": "How many witnesses were needed to establish a matter of wrongdoing?",
+      "options": [
+        "One trusted witness",
+        "Two or three",
+        "Seven"
+      ],
+      "answer": 1,
+      "reference": "Deuteronomy 19:15",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "A matter must be established by the testimony of two or three witnesses."
+      },
+      "why": "A lone witness is not enough. The rule protects people from false charges."
+    },
+    {
+      "id": "deuteronomy-11",
+      "chapter": 20,
+      "question": "When Israel faced horses, chariots and an army larger than theirs, what were they told?",
+      "options": [
+        "Run to the hills",
+        "Ask Egypt for help",
+        "Do not be afraid, because the LORD is with you"
+      ],
+      "answer": 2,
+      "reference": "Deuteronomy 20:1",
+      "proof": {
+        "chapter": 20,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "do not be afraid of them; for the LORD your God, who brought you out of the land of Egypt, is with you."
+      },
+      "why": "The LORD who rescued them from Egypt goes with them into battle."
+    },
+    {
+      "id": "deuteronomy-12",
+      "chapter": 24,
+      "question": "If a farmer forgot a sheaf in his field, what was he to do?",
+      "options": [
+        "Leave it for the foreigner, the fatherless and the widow",
+        "Go back and get it",
+        "Burn it as an offering"
+      ],
+      "answer": 0,
+      "reference": "Deuteronomy 24:19",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "forget a sheaf there, do not go back to get it. It is to be left for the foreigner, the fatherless, and the widow"
+      },
+      "why": "Care for the poor is built into the harvest, so that the LORD may bless the work of their hands."
+    },
+    {
+      "id": "deuteronomy-13",
+      "chapter": 30,
+      "question": "What did Moses urge Israel to choose?",
+      "options": [
+        "Wealth",
+        "Power",
+        "Life"
+      ],
+      "answer": 2,
+      "reference": "Deuteronomy 30:19",
+      "proof": {
+        "chapter": 30,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "Therefore choose life, so that you and your descendants may live"
+      },
+      "why": "Moses set before them life and death, blessing and cursing, and called heaven and earth as witnesses."
+    },
+    {
+      "id": "deuteronomy-14",
+      "chapter": 31,
+      "question": "What did Moses tell Joshua in front of all Israel about the LORD?",
+      "options": [
+        "The LORD goes before him and will never leave him",
+        "The LORD will send an angel in his place",
+        "The LORD will leave once the land is won"
+      ],
+      "answer": 0,
+      "reference": "Deuteronomy 31:8",
+      "proof": {
+        "chapter": 31,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "He will never leave you nor forsake you."
+      },
+      "why": "Moses is about to die, and he hands the work to Joshua with this promise."
+    },
+    {
+      "id": "deuteronomy-15",
+      "chapter": 34,
+      "question": "How old was Moses when he died?",
+      "options": [
+        "One hundred",
+        "One hundred twenty",
+        "One hundred forty"
+      ],
+      "answer": 1,
+      "reference": "Deuteronomy 34:7",
+      "proof": {
+        "chapter": 34,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Moses was a hundred and twenty years old when he died"
+      },
+      "why": "The text adds that his eyes were not weak and his strength had not faded."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "looking-back",
+      "title": "Moses Looks Back",
+      "chapterStart": 1,
+      "chapterEnd": 11,
+      "lastSceneId": "a-blessing-and-a-curse",
+      "questions": [
+        {
+          "id": "deuteronomy-loo-01",
+          "chapter": 1,
+          "question": "To which three men had the LORD sworn to give the land?",
+          "options": [
+            "Abraham, Isaac and Jacob",
+            "Adam, Noah and Abraham",
+            "Moses, Aaron and Joshua"
+          ],
+          "answer": 0,
+          "reference": "Deuteronomy 1:8",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "the land that the LORD swore He would give to your fathers Abraham, Isaac, and Jacob"
+          },
+          "why": "Moses is speaking to a new generation, on the edge of the promised land."
+        },
+        {
+          "id": "deuteronomy-loo-02",
+          "chapter": 4,
+          "question": "What did Moses say about adding to or taking away from the LORD’s commands?",
+          "options": [
+            "Add whatever helps each generation",
+            "Do not add to them or subtract from them",
+            "Change them when the land is won"
+          ],
+          "answer": 1,
+          "reference": "Deuteronomy 4:2",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "You must not add to or subtract from what I command you"
+          },
+          "why": "The commands are to be kept as given, so that Israel may live in the land."
+        },
+        {
+          "id": "deuteronomy-loo-03",
+          "chapter": 5,
+          "question": "In Deuteronomy 5, what are the people told to remember when they keep the Sabbath?",
+          "options": [
+            "That the LORD rested after creation",
+            "That the manna fell for forty years",
+            "That they were slaves in Egypt, and the LORD brought them out"
+          ],
+          "answer": 2,
+          "reference": "Deuteronomy 5:15",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Remember that you were a slave in the land of Egypt"
+          },
+          "why": "Rest is a gift for everyone in the household, including servants and the foreigner (5:14)."
+        },
+        {
+          "id": "deuteronomy-loo-04",
+          "chapter": 6,
+          "question": "In the famous call that begins, Hear, O Israel, what does Moses say about the LORD?",
+          "options": [
+            "The LORD our God, the LORD is One",
+            "The LORD is the greatest among many gods",
+            "The LORD is far away"
+          ],
+          "answer": 0,
+          "reference": "Deuteronomy 6:4",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "The LORD our God, the LORD is One."
+          },
+          "why": "This call leads straight into the command to love him with all the heart."
+        },
+        {
+          "id": "deuteronomy-loo-05",
+          "chapter": 6,
+          "question": "What were parents to do with the LORD’s words?",
+          "options": [
+            "Keep them for the priests alone",
+            "Teach them diligently to their children, at home and on the road",
+            "Read them once a year"
+          ],
+          "answer": 1,
+          "reference": "Deuteronomy 6:7",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "you shall teach them diligently to your children"
+          },
+          "why": "God’s words were to be part of everyday life, from morning to night."
+        },
+        {
+          "id": "deuteronomy-loo-06",
+          "chapter": 8,
+          "question": "Why did the LORD lead Israel forty years in the wilderness?",
+          "options": [
+            "So they could build cities",
+            "So they could rest from war",
+            "To humble and test them, to know what was in their hearts"
+          ],
+          "answer": 2,
+          "reference": "Deuteronomy 8:2",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "so that He might humble you and test you in order to know what was in your heart"
+          },
+          "why": "The wilderness years taught Israel to depend on the LORD."
+        },
+        {
+          "id": "deuteronomy-loo-07",
+          "chapter": 10,
+          "question": "What does Moses say the LORD asks of Israel?",
+          "options": [
+            "To fear him, walk in his ways, love him and serve him with all their heart and soul",
+            "To give him great sacrifices of gold",
+            "To build cities in his name"
+          ],
+          "answer": 0,
+          "reference": "Deuteronomy 10:12",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "to fear the LORD your God by walking in all His ways, to love Him, to serve the LORD your God with all your heart and with all your soul"
+          },
+          "why": "The commands are given for Israel’s own good (10:13)."
+        },
+        {
+          "id": "deuteronomy-loo-08",
+          "chapter": 11,
+          "question": "What did Moses set before Israel in Deuteronomy 11?",
+          "options": [
+            "A choice of kings",
+            "A blessing and a curse",
+            "A map of the land"
+          ],
+          "answer": 1,
+          "reference": "Deuteronomy 11:26",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "today I am setting before you a blessing and a curse"
+          },
+          "why": "A blessing if they obey, and a curse if they turn to other gods (11:27–28)."
+        }
+      ]
+    },
+    {
+      "id": "laws-in-the-land",
+      "title": "Laws for Life in the Land",
+      "chapterStart": 12,
+      "chapterEnd": 26,
+      "lastSceneId": "firstfruits-and-the-tithe",
+      "questions": [
+        {
+          "id": "deuteronomy-law-01",
+          "chapter": 14,
+          "question": "Who could come and eat from the tithe stored up every third year?",
+          "options": [
+            "The Levite, the foreigner, the fatherless and the widow",
+            "Only the priests",
+            "Only the king’s household"
+          ],
+          "answer": 0,
+          "reference": "Deuteronomy 14:29",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "the foreigner, the fatherless, and the widow within your gates may come and eat and be satisfied"
+          },
+          "why": "The tithe fed those who had no land of their own."
+        },
+        {
+          "id": "deuteronomy-law-02",
+          "chapter": 17,
+          "question": "What was a king to write for himself and read all his life?",
+          "options": [
+            "A list of his victories",
+            "A copy of the instruction",
+            "A song about himself"
+          ],
+          "answer": 1,
+          "reference": "Deuteronomy 17:18",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "he must write for himself a copy of this instruction on a scroll"
+          },
+          "why": "Reading it daily would keep his heart from being exalted above his countrymen (17:19–20)."
+        },
+        {
+          "id": "deuteronomy-law-03",
+          "chapter": 25,
+          "question": "What did Moses say about weights and measures?",
+          "options": [
+            "They may be heavier for foreigners",
+            "Every family may have its own",
+            "They must be accurate and honest"
+          ],
+          "answer": 2,
+          "reference": "Deuteronomy 25:15",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "You must maintain accurate and honest weights and measures"
+          },
+          "why": "Honesty in trade is tied to living long in the land."
+        },
+        {
+          "id": "deuteronomy-law-04",
+          "chapter": 26,
+          "question": "In the prayer said with the firstfruits, how did the LORD bring Israel out of Egypt?",
+          "options": [
+            "With a mighty hand and an outstretched arm",
+            "With an army of angels",
+            "By a long march in secret"
+          ],
+          "answer": 0,
+          "reference": "Deuteronomy 26:8",
+          "proof": {
+            "chapter": 26,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "the LORD brought us out of Egypt with a mighty hand and an outstretched arm"
+          },
+          "why": "The worshiper retells the whole story of rescue before bowing down."
+        },
+        {
+          "id": "deuteronomy-law-05",
+          "chapter": 26,
+          "question": "How does the firstfruits prayer describe Israel’s father?",
+          "options": [
+            "A mighty king of Egypt",
+            "A wandering Aramean",
+            "A great warrior"
+          ],
+          "answer": 1,
+          "reference": "Deuteronomy 26:5",
+          "proof": {
+            "chapter": 26,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "My father was a wandering Aramean"
+          },
+          "why": "The prayer begins with a humble story, few in number, who became a great nation."
+        },
+        {
+          "id": "deuteronomy-law-06",
+          "chapter": 17,
+          "question": "What did Moses say a king must not collect in large amounts?",
+          "options": [
+            "Grain and oil",
+            "Land and flocks",
+            "Silver and gold"
+          ],
+          "answer": 2,
+          "reference": "Deuteronomy 17:17",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "He must not accumulate for himself large amounts of silver and gold."
+          },
+          "why": "The same verse says he must not take many wives, lest his heart go astray."
+        }
+      ]
+    },
+    {
+      "id": "covenant-and-farewell",
+      "title": "Covenant and Farewell",
+      "chapterStart": 27,
+      "chapterEnd": 34,
+      "lastSceneId": "the-death-of-moses",
+      "questions": [
+        {
+          "id": "deuteronomy-cov-01",
+          "chapter": 28,
+          "question": "If Israel faithfully obeyed the LORD, what did Moses say would happen?",
+          "options": [
+            "The LORD would set them high above all the nations",
+            "They would never grow old",
+            "Their enemies would become their rulers"
+          ],
+          "answer": 0,
+          "reference": "Deuteronomy 28:1",
+          "proof": {
+            "chapter": 28,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "the LORD your God will set you high above all the nations of the earth."
+          },
+          "why": "All these blessings would come upon them, if they obeyed the voice of the LORD (28:2)."
+        },
+        {
+          "id": "deuteronomy-cov-02",
+          "chapter": 30,
+          "question": "Where did Moses say the LORD’s word was?",
+          "options": [
+            "Far away, beyond the sea",
+            "Very near them, in their mouth and heart",
+            "High in heaven"
+          ],
+          "answer": 1,
+          "reference": "Deuteronomy 30:14",
+          "proof": {
+            "chapter": 30,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "the word is very near you; it is in your mouth and in your heart, so that you may obey it."
+          },
+          "why": "The command is not too difficult or out of reach (30:11)."
+        },
+        {
+          "id": "deuteronomy-cov-03",
+          "chapter": 31,
+          "question": "Whom did the LORD commission to bring the Israelites into the land?",
+          "options": [
+            "Caleb son of Jephunneh",
+            "Aaron the priest",
+            "Joshua son of Nun"
+          ],
+          "answer": 2,
+          "reference": "Deuteronomy 31:23",
+          "proof": {
+            "chapter": 31,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "commissioned Joshua son of Nun"
+          },
+          "why": "The LORD tells Joshua to be strong and courageous, and promises to be with him."
+        },
+        {
+          "id": "deuteronomy-cov-04",
+          "chapter": 32,
+          "question": "In the Song of Moses, what is the LORD called?",
+          "options": [
+            "The Rock",
+            "The Fortress",
+            "The Tower"
+          ],
+          "answer": 0,
+          "reference": "Deuteronomy 32:4",
+          "proof": {
+            "chapter": 32,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "He is the Rock, His work is perfect; all His ways are just."
+          },
+          "why": "The song says all his ways are just, a God of faithfulness without injustice."
+        },
+        {
+          "id": "deuteronomy-cov-05",
+          "chapter": 34,
+          "question": "What did the LORD tell Moses at the top of Mount Nebo?",
+          "options": [
+            "He would lead the people across the Jordan",
+            "He could see the land but would not cross into it",
+            "He should stay on the mountain until Joshua returned"
+          ],
+          "answer": 1,
+          "reference": "Deuteronomy 34:4",
+          "proof": {
+            "chapter": 34,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "I have let you see it with your own eyes, but you will not cross into it."
+          },
+          "why": "This is a hard moment. The LORD shows Moses the whole land he swore to give Abraham, Isaac and Jacob."
+        },
+        {
+          "id": "deuteronomy-cov-06",
+          "chapter": 34,
+          "question": "What does Deuteronomy say about the grave of Moses?",
+          "options": [
+            "It is on Mount Sinai",
+            "The Israelites built a monument to mark it",
+            "No one knows where it is"
+          ],
+          "answer": 2,
+          "reference": "Deuteronomy 34:6",
+          "proof": {
+            "chapter": 34,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "no one to this day knows the location of his grave."
+          },
+          "why": "The LORD himself buried Moses in a valley in the land of Moab."
+        }
+      ]
+    }
+  ]
+}

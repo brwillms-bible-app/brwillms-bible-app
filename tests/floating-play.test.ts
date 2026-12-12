@@ -186,3 +186,24 @@ describe("floating play/pause wiring and styles", () => {
     expect(css).toMatch(/\.float-play\s*\{[^}]*visibility: hidden/s);
   });
 });
+
+describe("floating play/pause on desktop (1280px and wider)", () => {
+  const control = read("src/components/FloatingPlayControl.tsx");
+
+  it("only changes the visibility rule on desktop, keeping the phone rule as it was", () => {
+    expect(control).toContain('const DESKTOP = "(min-width: 1280px)"');
+    expect(control).toContain("window.matchMedia(DESKTOP).matches");
+    expect(control).toContain("return r.bottom > 0 && r.top < vh;");
+  });
+
+  it("does not let the sticky Listen button under the painting keep it hidden on desktop scene pages", () => {
+    expect(control).toContain("heldByStickyArt(a)");
+    expect(control).toContain('n.classList.contains("art-frame-wrap")');
+    expect(control).toContain('getComputedStyle(n).position === "sticky"');
+  });
+
+  it("treats a control scrolled out of the reading column as out of view on desktop", () => {
+    expect(control).toContain("isOnScreen(a, vh)");
+    expect(control).toContain("overflowY");
+  });
+});

@@ -18,6 +18,42 @@ const RING_LENGTH = 2 * Math.PI * RING_RADIUS;
 const BOTTOM_BARS = ".story-step-nav, .plan-reading-end, .hub-bottom-tabs";
 /** The reading column the control lines up with on wide screens, most specific first. */
 const COLUMN = ".scripture-text, .scripture.card, .scene-page, main";
+/** Desktop only (1280px and wider, including ultra-wide). Phone behavior is untouched. */
+const DESKTOP = "(min-width: 1280px)";
+
+/**
+ * Desktop: is this control really on screen? Inside the viewport, and not scrolled out of (clipped by) a
+ * scrolling ancestor such as the scene's reading column.
+ */
+function isOnScreen(a: HTMLElement, vh: number): boolean {
+  const r = a.getBoundingClientRect();
+  let top = Math.max(r.top, 0);
+  let bottom = Math.min(r.bottom, vh);
+  for (let n = a.parentElement; n && n !== document.body; n = n.parentElement) {
+    const cs = getComputedStyle(n);
+    if (/(auto|scroll|hidden|clip)/.test(cs.overflowY)) {
+      const c = n.getBoundingClientRect();
+      top = Math.max(top, c.top);
+      bottom = Math.min(bottom, c.bottom);
+    }
+  }
+  return bottom - top > 1;
+}
+
+/**
+ * Desktop scene pages (1280px and wider): the Listen button sits under the painting in the left column, and that
+ * column is position: sticky, so the button stays on screen however far the page or the reading column scrolls.
+ * Counting it as "the page's own control is visible" kept the floating control hidden on every desktop scene page.
+ * The scene's main play control there is the audio player at the top of the reading column, so on desktop the
+ * sticky Listen button does not hold the floating control back.
+ */
+function heldByStickyArt(a: HTMLElement): boolean {
+  if (!a.closest(".scene-layout")) return false;
+  for (let n: HTMLElement | null = a; n; n = n.parentElement) {
+    if (getComputedStyle(n).position === "sticky" && n.classList.contains("art-frame-wrap")) return true;
+  }
+  return false;
+}
 
 /**
  * Small floating play/pause for whichever page player is playing (or paused part-way). It appears only once the
@@ -36,7 +72,9 @@ export function FloatingPlayControl() {
     const anchors = activeAnchors();
     const vh = window.innerHeight;
     const vw = document.documentElement.clientWidth || window.innerWidth;
+    const desktop = window.matchMedia(DESKTOP).matches;
     setAway(!anchors.some((a) => {
+      if (desktop) return isOnScreen(a, vh) && !heldByStickyArt(a);
       const r = a.getBoundingClientRect();
       return r.bottom > 0 && r.top < vh;
     }));

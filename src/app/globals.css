@@ -1214,6 +1214,11 @@ details[data-testid="map-legend"][open] .map-legend-toggle,
   outline-offset: 2px;
 }
 .map-legend-body { margin: 6px 0 0; padding: 0 10px 4px; }
+/* Every map legend starts collapsed on every screen size. Closed <details> content is hidden by
+   the browser, but this keeps the legend body hidden even where that hiding is overridden, so only
+   the "Legend" tap row shows until the reader opens it. */
+details[data-testid="map-legend"]:not([open]) > .map-legend-body { display: none; }
+details[data-testid="map-legend"]:not([open])::details-content { content-visibility: hidden; }
 .map-legend-listen {
   flex: 0 0 auto;
   display: inline-flex;

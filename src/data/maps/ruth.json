@@ -28,14 +28,16 @@
           "lng": 35.235,
           "lat": 31.778,
           "x": 32,
-          "y": 36
+          "y": 36,
+          "note": "A chief city in the hill country of Judah, north of Bethlehem."
         },
         {
           "name": "Dead Sea",
           "lng": 35.47,
           "lat": 31.5,
           "x": 58,
-          "y": 62
+          "y": 62,
+          "note": "The Salt Sea (Genesis 14:3), east of Bethlehem and Judah, with Moab on its eastern side."
         },
         {
           "name": "Jordan crossing (near Jericho)",
@@ -74,14 +76,16 @@
           "lng": 35.235,
           "lat": 31.778,
           "x": 52,
-          "y": 34
+          "y": 34,
+          "note": "A chief city in the hill country of Judah, north of Bethlehem."
         },
         {
           "name": "Bethlehem",
           "lng": 35.2,
           "lat": 31.705,
           "x": 46,
-          "y": 62
+          "y": 62,
+          "note": "Home of Elimelech and Naomi, in Judah."
         },
         {
           "name": "Town gate",
@@ -112,7 +116,8 @@
           "lng": 35.48,
           "lat": 31.55,
           "x": 84,
-          "y": 55
+          "y": 55,
+          "note": "The Salt Sea (Genesis 14:3), east of Bethlehem and Judah, with Moab on its eastern side."
         }
       ]
     },
@@ -139,7 +144,8 @@
         {
           "name": "Jerusalem",
           "lng": 35.235,
-          "lat": 31.778
+          "lat": 31.778,
+          "note": "A chief city in the hill country of Judah, north of Bethlehem."
         },
         {
           "name": "Hebron",
@@ -150,7 +156,8 @@
         {
           "name": "Dead Sea",
           "lng": 35.47,
-          "lat": 31.5
+          "lat": 31.5,
+          "note": "The Salt Sea (Genesis 14:3), east of Bethlehem and Judah, with Moab on its eastern side."
         },
         {
           "name": "Jordan crossing (near Jericho)",
@@ -167,7 +174,8 @@
         {
           "name": "Mediterranean Sea",
           "lng": 34.7,
-          "lat": 31.8
+          "lat": 31.8,
+          "note": "The Mediterranean, west of Judah, called the Great Sea in Scripture (Joshua 1:4)."
         }
       ]
     }
@@ -181,19 +189,22 @@
           "name": "Fields of Moab",
           "lng": 35.75,
           "lat": 31.45,
-          "kind": "start"
+          "kind": "start",
+          "note": "The land where Naomi's family lived about ten years. The pin marks the region, not a precise town."
         },
         {
           "name": "Jordan crossing (near Jericho)",
           "lng": 35.55,
           "lat": 31.86,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "A likely crossing on the road between Moab and Judah. Approximate."
         },
         {
           "name": "Bethlehem",
           "lng": 35.2,
           "lat": 31.705,
-          "kind": "end"
+          "kind": "end",
+          "note": "Home of Elimelech and Naomi, in Judah."
         }
       ],
       "path": [

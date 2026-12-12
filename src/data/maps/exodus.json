@@ -211,19 +211,22 @@
           "name": "Goshen",
           "lng": 31.85,
           "lat": 30.62,
-          "kind": "start"
+          "kind": "start",
+          "note": "Where Jacob's family settled and Israel lived (Exodus 8:22)"
         },
         {
           "name": "Across the Sinai",
           "lng": 33.8,
           "lat": 29.8,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "The wilderness Moses crossed when he fled from Pharaoh and settled in the land of Midian (Exodus 2:15). The route is approximate."
         },
         {
           "name": "Midian",
           "lng": 35.1,
           "lat": 28.4,
-          "kind": "end"
+          "kind": "end",
+          "note": "Where Moses fled and met Jethro (Exodus 2:15)"
         }
       ],
       "path": [
@@ -252,25 +255,29 @@
           "name": "Rameses",
           "lng": 31.83,
           "lat": 30.8,
-          "kind": "start"
+          "kind": "start",
+          "note": "Store city built by Hebrew slaves; the exodus set out from here (Exodus 12:37)"
         },
         {
           "name": "Succoth",
           "lng": 32.25,
           "lat": 30.52,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "First camp after leaving Rameses (Exodus 12:37)"
         },
         {
           "name": "Etham",
           "lng": 32.35,
           "lat": 30.55,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "Camp at the edge of the desert (Exodus 13:20)"
         },
         {
           "name": "The sea (possible area)",
           "lng": 32.55,
           "lat": 30.2,
-          "kind": "end"
+          "kind": "end",
+          "note": "The sea parted (Exodus 14); the exact place is debated"
         }
       ],
       "path": [
@@ -304,37 +311,43 @@
           "name": "The sea (possible area)",
           "lng": 32.55,
           "lat": 30.2,
-          "kind": "start"
+          "kind": "start",
+          "note": "The sea parted (Exodus 14); the exact place is debated"
         },
         {
           "name": "Marah",
           "lng": 32.9,
           "lat": 29.65,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "Bitter water made sweet (Exodus 15:23-25)"
         },
         {
           "name": "Elim",
           "lng": 33.05,
           "lat": 29.3,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "Twelve springs and seventy palms (Exodus 15:27)"
         },
         {
           "name": "Wilderness of Sin",
           "lng": 33.35,
           "lat": 28.95,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "Manna and quail (Exodus 16)"
         },
         {
           "name": "Rephidim",
           "lng": 33.62,
           "lat": 28.7,
-          "kind": "stop"
+          "kind": "stop",
+          "note": "Water from the rock; Amalek (Exodus 17)"
         },
         {
           "name": "Mount Sinai",
           "lng": 33.975,
           "lat": 28.539,
-          "kind": "end"
+          "kind": "end",
+          "note": "The LORD gives His law (Exodus 19-40)"
         }
       ],
       "path": [

@@ -7,6 +7,8 @@ import { MapPanel } from "@/components/MapPanel";
 import { RouteMapCard } from "@/components/RouteMapCard";
 import { NationsMap } from "@/components/scene/NationsMap";
 import { CardSilhouette } from "@/components/collection/CardFrontArt";
+import { albumProfileHref } from "@/lib/personLinks";
+import "@/app/person-links.css";
 import { BibleTimelineView } from "@/components/timeline/BibleTimelineView";
 import {
   ALBUM_EXPLORE_VIEWS,
@@ -80,6 +82,16 @@ function PortraitTile({
           <span>Unlock in {target.label}</span>
         )}
       </p>
+      {albumProfileHref(card) ? (
+        <Link
+          href={albumProfileHref(card)!}
+          className="person-profile-link"
+          aria-label={`View ${card.title} profile`}
+          data-testid={`album-portrait-profile-${card.id}`}
+        >
+          View profile
+        </Link>
+      ) : null}
     </li>
   );
 }

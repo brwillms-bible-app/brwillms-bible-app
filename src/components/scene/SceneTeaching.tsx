@@ -4,7 +4,10 @@ import { useCallback, useEffect, useState } from "react";
 import type { SceneTeaching } from "@/lib/sceneTeaching";
 import { whoTarget, whereTarget } from "@/lib/glanceTargets";
 import { readCollectionProgress } from "@/lib/collectionProgress";
+import Link from "next/link";
 import { GlanceOverlay, type GlanceOverlayState } from "@/components/book/GlanceOverlay";
+import { sceneProfileHref } from "@/lib/personLinks";
+import "@/app/person-links.css";
 
 /** One or two sentences under the art: what happens in this scene. Our words, not Scripture. */
 export function SceneSynopsis({ text }: { text: string }) {
@@ -43,8 +46,11 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
           <dt>Who</dt>
           <dd>
             <ul className="glance-chips">
-              {teaching.who.map((name) => (
-                <li key={name}>
+              {teaching.who.map((name) => {
+                // Finding 19: people with a profile get a "View profile" link that remembers this scene.
+                const profileHref = sceneProfileHref(bookSlug, sceneId, name);
+                return (
+                <li key={name} className={profileHref ? "person-who-item" : undefined}>
                   <button
                     type="button"
                     className="glance-chip"
@@ -54,8 +60,19 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
                   >
                     {name}
                   </button>
+                  {profileHref ? (
+                    <Link
+                      href={profileHref}
+                      className="person-profile-link person-profile-link-scene"
+                      aria-label={`View ${name} profile`}
+                      data-testid={`recap-who-profile-${name}`}
+                    >
+                      View profile
+                    </Link>
+                  ) : null}
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </dd>
         </div>

@@ -17,6 +17,8 @@ import {
 import { useCollectionProgress } from "./useCollectionProgress";
 import type { BookSceneEntry } from "@/lib/books";
 import { TradingCard } from "./TradingCard";
+import { albumProfileHref } from "@/lib/personLinks";
+import "@/app/person-links.css";
 import { groupForBookPicker } from "@/lib/bookSections";
 import {
   ALBUM_TYPE_CHIPS,
@@ -456,6 +458,15 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
             ) : (
               <p className="muted">The scene for this card is coming soon.</p>
             )}
+            {albumProfileHref(selected) ? (
+              <Link
+                href={albumProfileHref(selected)!}
+                className="hub-btn secondary"
+                data-testid="card-detail-profile"
+              >
+                View profile
+              </Link>
+            ) : null}
             {cardFrontVisual(selected).kind === "photo" ? (
               <button
                 type="button"

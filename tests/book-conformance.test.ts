@@ -29,7 +29,7 @@ function enabledBooks(): BookIndex[] {
   return slugs.map((s) => getRawBookIndex(s)).filter((b): b is BookIndex => Boolean(b));
 }
 
-const DEFERRED_EMPTY_SCRIPTS = new Set(["leviticus", "ruth"]);
+const DEFERRED_EMPTY_SCRIPTS = new Set(["leviticus", ]);
 
 function scriptFilesFor(slug: string): string[] {
   const dir = path.join(root, "src/data/narration-scripts");

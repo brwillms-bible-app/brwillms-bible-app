@@ -290,5 +290,253 @@
       },
       "why": "A Moabite widow who came to Bethlehem with nothing is named in the family line of King David (4:17)."
     }
+  ],
+  "checkpoints": [
+    {
+      "id": "moab-and-harvest",
+      "title": "From Moab to the Harvest",
+      "chapterStart": 1,
+      "chapterEnd": 2,
+      "lastSceneId": "boazs-kindness",
+      "questions": [
+        {
+          "id": "ruth-cp1-01",
+          "chapter": 1,
+          "question": "About how long did Naomi’s family live in Moab before Mahlon and Chilion died?",
+          "options": [
+            "About five years",
+            "About ten years",
+            "About twenty years"
+          ],
+          "answer": 1,
+          "reference": "Ruth 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "And after they had lived in Moab about ten years,"
+          },
+          "why": "They were not brief visitors; a decade of family life and loss unfolded in Moab."
+        },
+        {
+          "id": "ruth-cp1-02",
+          "chapter": 1,
+          "question": "When Naomi urged her daughters-in-law a second time to turn back, what did Orpah do?",
+          "options": [
+            "She kissed her mother-in-law goodbye",
+            "She walked all the way to Bethlehem",
+            "She stayed at the Jordan crossing"
+          ],
+          "answer": 0,
+          "reference": "Ruth 1:14",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Orpah kissed her mother-in-law goodbye, but Ruth clung to her."
+          },
+          "why": "Orpah’s tearful parting highlights the extraordinary weight of Ruth’s decision to cling to Naomi."
+        },
+        {
+          "id": "ruth-cp1-03",
+          "chapter": 1,
+          "question": "At what point in the year did Naomi and Ruth arrive in Bethlehem?",
+          "options": [
+            "At the end of the olive harvest",
+            "During the winter rains",
+            "At the beginning of the barley harvest"
+          ],
+          "answer": 2,
+          "reference": "Ruth 1:22",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "And they arrived in Bethlehem at the beginning of the barley harvest."
+          },
+          "why": "Arriving just as the barley harvest begins opens the very door through which God will provide food."
+        },
+        {
+          "id": "ruth-cp1-04",
+          "chapter": 2,
+          "question": "When Boaz arrived from Bethlehem, how did he greet his harvesters?",
+          "options": [
+            "“Work quickly before the heat rises.”",
+            "“The LORD be with you.”",
+            "“Bring the sheaves to the threshing floor.”"
+          ],
+          "answer": 1,
+          "reference": "Ruth 2:4",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "The LORD be with you."
+          },
+          "why": "Boaz’s first spoken words reveal a household marked by reverence and goodwill toward its workers."
+        },
+        {
+          "id": "ruth-cp1-05",
+          "chapter": 2,
+          "question": "What did Boaz invite Ruth to share with the harvesters at mealtime?",
+          "options": [
+            "Bread dipped in vinegar sauce and roasted grain",
+            "Figs and pressed olives",
+            "Fresh milk and unleavened cakes"
+          ],
+          "answer": 0,
+          "reference": "Ruth 2:14",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "have some bread and dip it into the vinegar sauce"
+          },
+          "why": "Boaz treats a foreign gleaner like an honored guest, giving her more than enough so she can carry leftovers to Naomi."
+        },
+        {
+          "id": "ruth-cp1-06",
+          "chapter": 2,
+          "question": "After Ruth beat out the grain she had gleaned until evening, about how much barley did she have?",
+          "options": [
+            "About a handful of barley",
+            "About an ephah of barley",
+            "About ten sacks of barley"
+          ],
+          "answer": 1,
+          "reference": "Ruth 2:17",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "it was about an ephah of barley."
+          },
+          "why": "An ephah was an extraordinarily generous yield for one day’s gleaning—proof of Boaz’s quiet kindness."
+        }
+      ]
+    },
+    {
+      "id": "threshing-floor-and-gate",
+      "title": "Threshing Floor to the Gate",
+      "chapterStart": 3,
+      "chapterEnd": 4,
+      "lastSceneId": "obed-is-born",
+      "questions": [
+        {
+          "id": "ruth-cp2-01",
+          "chapter": 3,
+          "question": "What work was Boaz doing at the threshing floor on the night Naomi sent Ruth there?",
+          "options": [
+            "Winnowing barley",
+            "Pressing grapes",
+            "Shearing sheep"
+          ],
+          "answer": 0,
+          "reference": "Ruth 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "tonight he is winnowing barley on the threshing floor."
+          },
+          "why": "Evening breezes made night the ideal time to toss threshed grain into the air and separate chaff from barley."
+        },
+        {
+          "id": "ruth-cp2-02",
+          "chapter": 3,
+          "question": "Why did Boaz say Ruth had shown even more kindness now than before?",
+          "options": [
+            "Because she had brought Naomi’s field deed with her",
+            "Because she had not run after the younger men, whether rich or poor",
+            "Because she had worked through the night winnowing grain"
+          ],
+          "answer": 1,
+          "reference": "Ruth 3:10",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "you have not run after the younger men, whether rich or poor."
+          },
+          "why": "Ruth chose family loyalty and redemption for Naomi’s line over pursuing an easier marriage for herself."
+        },
+        {
+          "id": "ruth-cp2-03",
+          "chapter": 3,
+          "question": "Before sending Ruth back to Naomi in the morning, what did Boaz pour into her shawl?",
+          "options": [
+            "Three measures of wheat",
+            "Six measures of barley",
+            "Ten shekels of silver"
+          ],
+          "answer": 1,
+          "reference": "Ruth 3:15",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "he poured in six measures of barley and placed it on her."
+          },
+          "why": "The generous gift is Boaz’s pledge to Naomi that he will not leave her empty-handed."
+        },
+        {
+          "id": "ruth-cp2-04",
+          "chapter": 4,
+          "question": "How many elders of the city did Boaz gather at the gate to witness the redemption?",
+          "options": [
+            "Two elders",
+            "Seven elders",
+            "Ten elders"
+          ],
+          "answer": 2,
+          "reference": "Ruth 4:2",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Then Boaz took ten of the elders of the city"
+          },
+          "why": "Ten elders form a full public quorum so the legal redemption of land and family is settled openly."
+        },
+        {
+          "id": "ruth-cp2-05",
+          "chapter": 4,
+          "question": "In their blessing over Ruth at the gate, which two women who built up the house of Israel did the elders and people name?",
+          "options": [
+            "Rachel and Leah",
+            "Sarah and Rebekah",
+            "Miriam and Deborah"
+          ],
+          "answer": 0,
+          "reference": "Ruth 4:11",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "May the LORD make the woman entering your home like Rachel and Leah, who together built up the house of Israel."
+          },
+          "why": "The town welcomes the Moabite outsider into the very heart of Israel’s founding story."
+        },
+        {
+          "id": "ruth-cp2-06",
+          "chapter": 4,
+          "question": "Who named the newborn son Obed, and whose father did Obed become?",
+          "options": [
+            "Boaz named him, and he became the father of Perez",
+            "The neighbor women named him, and he became the father of Jesse",
+            "The elders named him, and he became the father of Salmon"
+          ],
+          "answer": 1,
+          "reference": "Ruth 4:17",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "The neighbor women said, “A son has been born to Naomi,” and they named him Obed. He became the father of Jesse, the father of David."
+          },
+          "why": "The same neighborhood women who once heard Naomi call herself empty now celebrate the child who leads to King David."
+        }
+      ]
+    }
   ]
 }

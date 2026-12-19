@@ -97,10 +97,11 @@ describe("Read / Continue button", () => {
 });
 
 describe("doors", () => {
-  it("Listen is honest: Ruth has no recorded chapter narration, so the door says narration coming", () => {
-    for (let n = 1; n <= 4; n++) expect(findChapterAudio("Ruth", n)).toBeUndefined();
+  it("Listen is honest: Ruth has recorded chapter narration, while Joshua says narration coming", () => {
+    for (let n = 1; n <= 4; n++) expect(findChapterAudio("Ruth", n)).toBeDefined();
+    expect(findChapterAudio("Joshua", 1)).toBeUndefined();
     const html = renderToStaticMarkup(
-      createElement(LandingDoors, { slug: "ruth", bookName: "Ruth", quiz: { total: 15 }, lookDetail: "8 scenes · portraits · 3 maps · timeline" }),
+      createElement(LandingDoors, { slug: "joshua", bookName: "Joshua", quiz: { total: 15 }, lookDetail: "12 scenes · timeline" }),
     );
     expect(html).toContain(LISTEN_COMING_LABEL);
     expect(html).toContain(`aria-label="${LISTEN_COMING_SR}"`);

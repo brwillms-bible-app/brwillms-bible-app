@@ -76,7 +76,7 @@ describe("people profiles: every book's cast follows the pattern", () => {
 describe("Ruth profiles", () => {
   it("Naomi: portrait, bio from the cast file and card back, key verse in BSB, scene links", () => {
     const p = personProfile("ruth", "naomi")!;
-    expect(p.portrait?.src).toBe("/art/vignettes/char-naomi.jpg");
+    expect(p.portrait?.src).toBe("/art/vignettes/char-naomi.webp");
     expect(p.bio[0]).toBe(getRawBookIndex("ruth")!.cast.find((x) => x.id === "naomi")!.role);
     expect(p.person.alsoCalled).toEqual(["Mara"]);
     expect(p.keyVerse?.ref).toBe("Ruth 1:5");
@@ -137,12 +137,12 @@ describe("People group markup", () => {
     }
     expect(html).not.toContain("card-silhouette");
     expect(html).toContain('data-testid="person-monogram"');
-    expect(html).toContain("/art/vignettes/char-naomi.jpg");
+    expect(html).toContain("/art/vignettes/char-naomi.webp");
   });
 
   it("an unread person's portrait is still shown, with a 'Card to earn' badge; an earned one says In album", () => {
     const fresh = renderToStaticMarkup(createElement(LandingPeopleList, { slug: "ruth", rows, completed: [], ready: true }));
-    expect(fresh).toContain("/art/vignettes/char-boaz.jpg");
+    expect(fresh).toContain("/art/vignettes/char-boaz.webp");
     expect(fresh).toContain("Card to earn");
     expect(fresh).not.toContain("In album");
     const read = renderToStaticMarkup(createElement(LandingPeopleList, { slug: "ruth", rows, completed: ["ruth-gleans"], ready: true }));

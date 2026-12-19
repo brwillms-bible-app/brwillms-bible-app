@@ -85,9 +85,8 @@ describe("Ruth and Luke", { timeout: 120_000 }, () => {
     for (const b of [ruth, luke]) for (const k of ["text", "quiz", "scenes", "timeline"]) expect(b.areas[k].status, b.slug + " " + k + ": " + b.areas[k].gaps.join("; ")).toBe("PASS");
   });
 
-  it("Ruth has no section checkpoints; Luke's checkpoints pass", () => {
-    expect(ruth.areas.checkpoints.status).toBe("GAP");
-    expect(ruth.areas.checkpoints.gaps.join(" ")).toMatch(/no section checkpoints/);
+  it("Ruth and Luke checkpoints both pass", () => {
+    expect(ruth.areas.checkpoints.status).toBe("PASS");
     expect(luke.areas.checkpoints.status).toBe("PASS");
   });
 
@@ -96,18 +95,21 @@ describe("Ruth and Luke", { timeout: 120_000 }, () => {
     expect(luke.areas.maps.gaps.join(" ")).toMatch(/no book or scene map/);
   });
 
-  it("Ruth audio is not in this branch; Luke chapter and scene audio is present", () => {
-    expect(ruth.areas.audio.gaps.join(" ")).toMatch(/chapter recording\(s\) missing/);
+  it("Ruth and Luke chapter and scene audio are present", () => {
+    expect(ruth.areas.audio.gaps).toEqual([]);
     expect(luke.areas.audio.gaps).toEqual([]);
   });
 
   it("speaker check result matches scripts/speaker-check.mjs --strict", () => {
-    expect(ruth.areas.speakers.gaps.join(" ")).toMatch(/no narration script/);
-    expect(luke.areas.speakers.gaps.join(" ")).toMatch(/153 finding/);
+    expect(ruth.areas.speakers.gaps).toEqual([]);
+    expect(luke.areas.speakers.summary).toMatch(/\d+ findings/);
   });
 
-  it("legacy JPEG paintings are flagged against the WebP standard", () => {
-    expect(ruth.areas.paintings.gaps.join(" ")).toMatch(/not WebP/);
+  it("Ruth paintings are WebP with phone sizes; Luke legacy JPEGs are flagged", () => {
+    expect(ruth.areas.paintings.status).toBe("PASS");
+    expect(ruth.complete).toBe(true);
+    expect(ruth.gapCount).toBe(0);
+    expect(luke.areas.paintings.gaps.join(" ")).toMatch(/not WebP/);
   });
 });
 

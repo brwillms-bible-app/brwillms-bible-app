@@ -292,7 +292,7 @@ describe("Genesis muted line under the quiz button", () => {
     // One quiz door only: a single link, no list of sections on the book page.
     expect(html.match(/<a /g)).toHaveLength(1);
     expect(html).not.toContain("Primeval");
-    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "ruth" }))).not.toContain("practice is offered");
+    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "john" }))).not.toContain("practice is offered");
   });
 
   it("sits after the button on the book page through the shared entry component", () => {

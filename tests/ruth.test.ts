@@ -201,13 +201,13 @@ describe("Ruth art files", () => {
   it("has a 16:9 painting for every scene and 5:7 character refs", async () => {
     const sharp = (await import("sharp")).default;
     for (const id of SCENE_IDS) {
-      const file = path.join(root, "public/art", `ruth-${id}.jpg`);
+      const file = path.join(root, "public/art", `ruth-${id}.webp`);
       expect(fs.existsSync(file), id).toBe(true);
       const meta = await sharp(file).metadata();
       expect([meta.width, meta.height], id).toEqual([1280, 720]);
     }
     for (const id of ["char-ruth", "char-naomi", "char-boaz", "char-elimelech", "char-orpah", "char-obed"]) {
-      const file = path.join(root, "public/art/vignettes", `${id}.jpg`);
+      const file = path.join(root, "public/art/vignettes", `${id}.webp`);
       expect(fs.existsSync(file), id).toBe(true);
       const meta = await sharp(file).metadata();
       expect(meta.width, id).toBeGreaterThanOrEqual(500);

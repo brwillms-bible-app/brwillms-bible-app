@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 "use client";
 
 import Link from "next/link";
@@ -9,7 +10,7 @@ import { MAIN_NAV, navSectionForPath } from "@/lib/navSections";
  * The Continue tab was removed (audit finding 8): resuming is done by the "Continue <Book> <n>"
  * button on Home and the book hubs. Active state is route-based only (see navSectionForPath).
  */
-export function MainNav() {
+export function MainNav({ jump }: { jump?: ReactNode } = {}) {
   const pathname = usePathname();
   const active = navSectionForPath(pathname);
 
@@ -30,6 +31,7 @@ export function MainNav() {
           </Link>
         );
       })}
+      {jump}
     </nav>
   );
 }

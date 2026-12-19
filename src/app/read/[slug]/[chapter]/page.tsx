@@ -5,6 +5,7 @@ import { ScripturePane } from "@/components/scripture/ScripturePane";
 import { StoryStepNav } from "@/components/StoryStepNav";
 import { PlanReadingEnd } from "@/components/plans/PlanReadingEnd";
 import { RecordLastScene } from "@/components/RecordLastScene";
+import { VerseJumpHighlight } from "@/components/VerseJumpHighlight";
 import { officialBsbBookBySlug, officialBsbChapter } from "@/lib/scripture/officialBsb";
 import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
 import { hasBookPage, ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
@@ -62,6 +63,7 @@ export default async function PlainChapterPage({
   return (
     <><SetPalette palette={paletteForBookSlug(book.slug)} />
     <SetWalkingThrough bookName={displayBookName(book.name)} />
+    <VerseJumpHighlight />
     <RecordLastScene bookSlug={book.slug} chapter={n} href={`/read/${book.slug}/${n}`} />
     <RecordChapterFinished slug={book.slug} chapter={n} lastVerse={verses.length} />
     <div className="chapter-page read-page" data-testid="plain-chapter-page" data-book={book.slug} data-chapter={n}>

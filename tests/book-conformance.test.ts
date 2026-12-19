@@ -111,7 +111,7 @@ describe("per-book hub conformance", () => {
     expect(hub).not.toContain('aria-label="Genesis maps"');
     expect(hub).toContain("switcherLabel");
     const withSwitcher = books.filter((b) => (b.overviewMapIds?.length ?? 0) > 1);
-    expect(withSwitcher.map((b) => b.slug)).toEqual(["genesis", "john", "exodus", "leviticus", "deuteronomy", "ruth"]);
+    expect(withSwitcher.map((b) => b.slug)).toEqual(["genesis", "john", "luke", "exodus", "leviticus", "deuteronomy", "joshua", "ruth"]);
   });
 
   it.each(books.map((b) => [b.slug, b] as const))("%s built scenes are 16:9 and cards are 5:7 with a known bookId", async (_slug, book) => {

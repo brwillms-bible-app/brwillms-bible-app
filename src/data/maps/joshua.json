@@ -1,5 +1,296 @@
 {
-  "_note": "Joshua map panels and routes (same shape as src/data/maps.json). Merged into content.maps / content.routes.",
-  "maps": {},
-  "routes": {}
+  "_note": "Joshua map panels and routes (same shape as src/data/maps.json). Merged into content.maps / content.routes. Ids are prefixed with joshua-. Each map shows 2-3 focus labels.",
+  "maps": {
+    "joshua-land-of-canaan": {
+      "title": "The Land of Canaan",
+      "context": "After Moses died, Joshua led Israel across the Jordan into the land the LORD had promised, from the Jordan on the east to the Great Sea on the west (Joshua 1:2-4). The land was taken in campaigns and then divided among the tribes, and at Shechem Joshua called Israel to serve the LORD. Locations are approximate.",
+      "center": [
+        35.25,
+        31.9
+      ],
+      "zoom": 7.6,
+      "focusPlaces": [
+        "Jericho",
+        "Shiloh",
+        "Shechem"
+      ],
+      "places": [
+        {
+          "name": "Shittim",
+          "lng": 35.57,
+          "lat": 31.85,
+          "note": "Israel's camp east of the Jordan, where Joshua sent the two spies (Joshua 2:1; 3:1)."
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.55,
+          "lat": 31.85,
+          "note": "The river Israel crossed on dry ground while the priests stood with the ark (Joshua 3:14-17)."
+        },
+        {
+          "name": "Gilgal",
+          "lng": 35.5,
+          "lat": 31.865,
+          "note": "Israel's first camp west of the Jordan, where the twelve stones were set up (Joshua 4:19-20). Approximate site."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.865,
+          "note": "The city whose walls fell after Israel marched around it (Joshua 6)."
+        },
+        {
+          "name": "Ai",
+          "lng": 35.27,
+          "lat": 31.92,
+          "note": "The town Israel first failed to take because of Achan's sin, then captured by ambush (Joshua 7-8). Traditional site."
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.24,
+          "lat": 31.93,
+          "note": "The town beside Ai; the border of Joseph's sons ran from Bethel toward Luz (Joshua 16:1-2)."
+        },
+        {
+          "name": "Gibeon",
+          "lng": 35.183,
+          "lat": 31.847,
+          "note": "The city whose people tricked Israel into a treaty, later defended by Joshua (Joshua 9-10)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "note": "The city of Adoni-zedek, one of the five kings who attacked Gibeon (Joshua 10:1-5)."
+        },
+        {
+          "name": "Shiloh",
+          "lng": 35.289,
+          "lat": 32.056,
+          "note": "Where the Tent of Meeting was set up and the remaining land was divided by lot (Joshua 18:1-10)."
+        },
+        {
+          "name": "Shechem",
+          "lng": 35.281,
+          "lat": 32.213,
+          "note": "Where Joshua gathered the tribes and renewed the covenant (Joshua 24:1)."
+        },
+        {
+          "name": "Mount Ebal",
+          "lng": 35.273,
+          "lat": 32.234,
+          "note": "Where Joshua built an altar and read the law (Joshua 8:30-35)."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.099,
+          "lat": 31.533,
+          "note": "The hill country Caleb asked for and received at eighty-five (Joshua 14:13-14)."
+        },
+        {
+          "name": "Debir",
+          "lng": 34.99,
+          "lat": 31.42,
+          "note": "The town formerly called Kiriath-sepher, captured by Othniel (Joshua 15:15-17). Site approximate."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.47,
+          "lat": 31.5,
+          "note": "The Salt Sea, the eastern edge of the land (Joshua 3:16)."
+        },
+        {
+          "name": "Mediterranean Sea",
+          "lng": 34.75,
+          "lat": 32.0,
+          "note": "The Great Sea, the western border of the land (Joshua 1:4)."
+        }
+      ]
+    },
+    "joshua-jordan-and-jericho": {
+      "title": "The Jordan and Jericho",
+      "context": "Israel camped at Shittim east of the Jordan, crossed the river on dry ground, and camped at Gilgal, where the twelve memorial stones were set up. From there Israel took Jericho and later Ai. Locations are approximate.",
+      "center": [
+        35.4,
+        31.88
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Jordan River",
+        "Gilgal",
+        "Jericho"
+      ],
+      "places": [
+        {
+          "name": "Shittim",
+          "lng": 35.57,
+          "lat": 31.85,
+          "note": "Israel's camp east of the Jordan, where Joshua sent the two spies (Joshua 2:1; 3:1)."
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.55,
+          "lat": 31.85,
+          "note": "The river Israel crossed on dry ground while the priests stood with the ark (Joshua 3:14-17)."
+        },
+        {
+          "name": "Gilgal",
+          "lng": 35.5,
+          "lat": 31.865,
+          "note": "Israel's first camp west of the Jordan, where the twelve stones were set up (Joshua 4:19-20). Approximate site."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.865,
+          "note": "The city whose walls fell after Israel marched around it (Joshua 6)."
+        },
+        {
+          "name": "Ai",
+          "lng": 35.27,
+          "lat": 31.92,
+          "note": "The town Israel first failed to take because of Achan's sin, then captured by ambush (Joshua 7-8). Traditional site."
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.24,
+          "lat": 31.93,
+          "note": "The town beside Ai; men of Bethel joined Ai's pursuit (Joshua 8:17)."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.47,
+          "lat": 31.5,
+          "note": "The Salt Sea, the eastern edge of the land (Joshua 3:16)."
+        }
+      ]
+    },
+    "joshua-hill-country": {
+      "title": "The Central Hill Country",
+      "context": "In the hill country west of Jericho, Israel fought at Ai, built an altar on Mount Ebal near Shechem, and defended Gibeon. The Tent of Meeting stood at Shiloh while the land was divided, and Joshua renewed the covenant at Shechem. Locations are approximate.",
+      "center": [
+        35.25,
+        32.03
+      ],
+      "zoom": 8.6,
+      "focusPlaces": [
+        "Gibeon",
+        "Shiloh",
+        "Shechem"
+      ],
+      "places": [
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.865,
+          "note": "The city whose walls fell after Israel marched around it (Joshua 6)."
+        },
+        {
+          "name": "Gilgal",
+          "lng": 35.5,
+          "lat": 31.865,
+          "note": "Israel's first camp west of the Jordan, where the twelve stones were set up (Joshua 4:19-20). Approximate site."
+        },
+        {
+          "name": "Ai",
+          "lng": 35.27,
+          "lat": 31.92,
+          "note": "The town Israel first failed to take because of Achan's sin, then captured by ambush (Joshua 7-8). Traditional site."
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.24,
+          "lat": 31.93,
+          "note": "The town beside Ai; men of Bethel joined Ai's pursuit (Joshua 8:17)."
+        },
+        {
+          "name": "Gibeon",
+          "lng": 35.183,
+          "lat": 31.847,
+          "note": "The city whose people tricked Israel into a treaty, later defended by Joshua (Joshua 9-10)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "note": "The city of Adoni-zedek, one of the five kings who attacked Gibeon (Joshua 10:1-5)."
+        },
+        {
+          "name": "Shiloh",
+          "lng": 35.289,
+          "lat": 32.056,
+          "note": "Where the Tent of Meeting was set up and the remaining land was divided by lot (Joshua 18:1-10)."
+        },
+        {
+          "name": "Mount Gerizim",
+          "lng": 35.26,
+          "lat": 32.199,
+          "note": "The mountain of blessing, opposite Mount Ebal (Joshua 8:33)."
+        },
+        {
+          "name": "Shechem",
+          "lng": 35.281,
+          "lat": 32.213,
+          "note": "Where Joshua gathered the tribes and renewed the covenant (Joshua 24:1)."
+        },
+        {
+          "name": "Mount Ebal",
+          "lng": 35.273,
+          "lat": 32.234,
+          "note": "Where Joshua built an altar and read the law (Joshua 8:30-35)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "joshua-shittim-to-gilgal": {
+      "title": "Shittim to Gilgal",
+      "context": "Israel left Shittim, crossed the Jordan while the priests stood with the ark, and camped at Gilgal (Joshua 3-4). The line is an approximate path, not an exact historical route.",
+      "stops": [
+        {
+          "name": "Shittim",
+          "lng": 35.57,
+          "lat": 31.85,
+          "kind": "start",
+          "note": "Israel's camp east of the Jordan, where Joshua sent the two spies (Joshua 2:1; 3:1)."
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.55,
+          "lat": 31.85,
+          "kind": "stop",
+          "note": "The river Israel crossed on dry ground while the priests stood with the ark (Joshua 3:14-17)."
+        },
+        {
+          "name": "Gilgal",
+          "lng": 35.5,
+          "lat": 31.865,
+          "kind": "end",
+          "note": "Israel's first camp west of the Jordan, where the twelve stones were set up (Joshua 4:19-20). Approximate site."
+        }
+      ],
+      "path": [
+        [
+          35.57,
+          31.85
+        ],
+        [
+          35.55,
+          31.852
+        ],
+        [
+          35.525,
+          31.858
+        ],
+        [
+          35.5,
+          31.865
+        ]
+      ],
+      "overviewMapIds": [
+        "joshua-land-of-canaan",
+        "joshua-jordan-and-jericho"
+      ]
+    }
+  }
 }

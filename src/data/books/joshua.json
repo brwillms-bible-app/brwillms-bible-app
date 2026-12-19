@@ -44,7 +44,9 @@
       "fromSceneId": "joshua-joshuas-farewell"
     }
   ],
-  "overviewRouteIds": [],
+  "overviewRouteIds": [
+    "joshua-shittim-to-gilgal"
+  ],
   "defaultPalette": "clay",
   "intro": {
     "testament": "Old Testament",
@@ -72,9 +74,15 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-be-strong-and-courageous.jpg",
+      "thumbnail": "/art/joshua/joshua-be-strong-and-courageous.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "mapRouteId": "joshua-shittim-to-gilgal",
+      "places": [
+        "Shittim",
+        "Jordan River"
+      ]
     },
     {
       "id": "joshua-rahab-hides-the-spies",
@@ -88,9 +96,14 @@
         "rahab",
         "the-two-spies"
       ],
-      "thumbnail": "/art/joshua/joshua-rahab-hides-the-spies.jpg",
+      "thumbnail": "/art/joshua/joshua-rahab-hides-the-spies.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "places": [
+        "Shittim",
+        "Jericho"
+      ]
     },
     {
       "id": "joshua-crossing-the-jordan",
@@ -104,9 +117,16 @@
         "joshua",
         "the-priests"
       ],
-      "thumbnail": "/art/joshua/joshua-crossing-the-jordan.jpg",
+      "thumbnail": "/art/joshua/joshua-crossing-the-jordan.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "mapRouteId": "joshua-shittim-to-gilgal",
+      "places": [
+        "Shittim",
+        "Jordan River",
+        "Gilgal"
+      ]
     },
     {
       "id": "joshua-twelve-memorial-stones",
@@ -120,9 +140,15 @@
         "joshua",
         "the-priests"
       ],
-      "thumbnail": "/art/joshua/joshua-twelve-memorial-stones.jpg",
+      "thumbnail": "/art/joshua/joshua-twelve-memorial-stones.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "mapRouteId": "joshua-shittim-to-gilgal",
+      "places": [
+        "Jordan River",
+        "Gilgal"
+      ]
     },
     {
       "id": "joshua-circumcision-at-gilgal",
@@ -135,9 +161,14 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-circumcision-at-gilgal.jpg",
+      "thumbnail": "/art/joshua/joshua-circumcision-at-gilgal.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "places": [
+        "Gilgal",
+        "Jericho"
+      ]
     },
     {
       "id": "joshua-commander-of-the-lords-army",
@@ -151,9 +182,14 @@
         "joshua",
         "the-commander-of-the-lords-army"
       ],
-      "thumbnail": "/art/joshua/joshua-commander-of-the-lords-army.jpg",
+      "thumbnail": "/art/joshua/joshua-commander-of-the-lords-army.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "places": [
+        "Gilgal",
+        "Jericho"
+      ]
     },
     {
       "id": "joshua-the-walls-of-jericho",
@@ -168,9 +204,14 @@
         "rahab",
         "the-priests"
       ],
-      "thumbnail": "/art/joshua/joshua-the-walls-of-jericho.jpg",
+      "thumbnail": "/art/joshua/joshua-the-walls-of-jericho.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "places": [
+        "Gilgal",
+        "Jericho"
+      ]
     },
     {
       "id": "joshua-achans-sin",
@@ -184,9 +225,14 @@
         "joshua",
         "achan"
       ],
-      "thumbnail": "/art/joshua/joshua-achans-sin.jpg",
+      "thumbnail": "/art/joshua/joshua-achans-sin.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-jordan-and-jericho",
+      "places": [
+        "Jericho",
+        "Ai"
+      ]
     },
     {
       "id": "joshua-victory-at-ai",
@@ -199,9 +245,14 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-victory-at-ai.jpg",
+      "thumbnail": "/art/joshua/joshua-victory-at-ai.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-hill-country",
+      "places": [
+        "Ai",
+        "Bethel"
+      ]
     },
     {
       "id": "joshua-covenant-at-mount-ebal",
@@ -214,9 +265,15 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-covenant-at-mount-ebal.jpg",
+      "thumbnail": "/art/joshua/joshua-covenant-at-mount-ebal.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-hill-country",
+      "places": [
+        "Mount Ebal",
+        "Mount Gerizim",
+        "Shechem"
+      ]
     },
     {
       "id": "joshua-the-gibeonite-deception",
@@ -230,9 +287,14 @@
         "joshua",
         "the-gibeonites"
       ],
-      "thumbnail": "/art/joshua/joshua-the-gibeonite-deception.jpg",
+      "thumbnail": "/art/joshua/joshua-the-gibeonite-deception.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-hill-country",
+      "places": [
+        "Gilgal",
+        "Gibeon"
+      ]
     },
     {
       "id": "joshua-the-sun-stands-still",
@@ -246,9 +308,14 @@
         "joshua",
         "the-gibeonites"
       ],
-      "thumbnail": "/art/joshua/joshua-the-sun-stands-still.jpg",
+      "thumbnail": "/art/joshua/joshua-the-sun-stands-still.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-hill-country",
+      "places": [
+        "Gibeon",
+        "Jerusalem"
+      ]
     },
     {
       "id": "joshua-the-land-is-taken",
@@ -261,9 +328,15 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-the-land-is-taken.jpg",
+      "thumbnail": "/art/joshua/joshua-the-land-is-taken.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Jericho",
+        "Gibeon",
+        "Hebron"
+      ]
     },
     {
       "id": "joshua-thirty-one-kings",
@@ -276,9 +349,15 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-thirty-one-kings.jpg",
+      "thumbnail": "/art/joshua/joshua-thirty-one-kings.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Jericho",
+        "Ai",
+        "Hebron"
+      ]
     },
     {
       "id": "joshua-the-land-that-remains",
@@ -291,9 +370,14 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-the-land-that-remains.jpg",
+      "thumbnail": "/art/joshua/joshua-the-land-that-remains.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Jordan River",
+        "Mediterranean Sea"
+      ]
     },
     {
       "id": "joshua-calebs-inheritance",
@@ -308,9 +392,14 @@
         "joshua",
         "eleazar"
       ],
-      "thumbnail": "/art/joshua/joshua-calebs-inheritance.jpg",
+      "thumbnail": "/art/joshua/joshua-calebs-inheritance.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Gilgal",
+        "Hebron"
+      ]
     },
     {
       "id": "joshua-judahs-inheritance",
@@ -326,9 +415,15 @@
         "acsah",
         "othniel"
       ],
-      "thumbnail": "/art/joshua/joshua-judahs-inheritance.jpg",
+      "thumbnail": "/art/joshua/joshua-judahs-inheritance.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Hebron",
+        "Debir",
+        "Jerusalem"
+      ]
     },
     {
       "id": "joshua-the-sons-of-joseph",
@@ -342,9 +437,14 @@
         "ephraim",
         "manasseh"
       ],
-      "thumbnail": "/art/joshua/joshua-the-sons-of-joseph.jpg",
+      "thumbnail": "/art/joshua/joshua-the-sons-of-joseph.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Jericho",
+        "Bethel"
+      ]
     },
     {
       "id": "joshua-the-daughters-of-zelophehad",
@@ -361,9 +461,14 @@
         "ephraim",
         "manasseh"
       ],
-      "thumbnail": "/art/joshua/joshua-the-daughters-of-zelophehad.jpg",
+      "thumbnail": "/art/joshua/joshua-the-daughters-of-zelophehad.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Shiloh",
+        "Shechem"
+      ]
     },
     {
       "id": "joshua-the-tabernacle-at-shiloh",
@@ -376,9 +481,14 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-the-tabernacle-at-shiloh.jpg",
+      "thumbnail": "/art/joshua/joshua-the-tabernacle-at-shiloh.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-hill-country",
+      "places": [
+        "Shiloh",
+        "Shechem"
+      ]
     },
     {
       "id": "joshua-the-last-allotments",
@@ -392,9 +502,14 @@
         "joshua",
         "eleazar"
       ],
-      "thumbnail": "/art/joshua/joshua-the-last-allotments.jpg",
+      "thumbnail": "/art/joshua/joshua-the-last-allotments.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Shiloh",
+        "Shechem"
+      ]
     },
     {
       "id": "joshua-cities-of-refuge",
@@ -407,9 +522,14 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-cities-of-refuge.jpg",
+      "thumbnail": "/art/joshua/joshua-cities-of-refuge.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Hebron",
+        "Shechem"
+      ]
     },
     {
       "id": "joshua-not-one-promise-failed",
@@ -423,9 +543,15 @@
         "joshua",
         "eleazar"
       ],
-      "thumbnail": "/art/joshua/joshua-not-one-promise-failed.jpg",
+      "thumbnail": "/art/joshua/joshua-not-one-promise-failed.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Shiloh",
+        "Hebron",
+        "Shechem"
+      ]
     },
     {
       "id": "joshua-the-altar-by-the-jordan",
@@ -438,9 +564,14 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-the-altar-by-the-jordan.jpg",
+      "thumbnail": "/art/joshua/joshua-the-altar-by-the-jordan.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Shiloh",
+        "Jordan River"
+      ]
     },
     {
       "id": "joshua-joshuas-farewell",
@@ -453,9 +584,14 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-joshuas-farewell.jpg",
+      "thumbnail": "/art/joshua/joshua-joshuas-farewell.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-land-of-canaan",
+      "places": [
+        "Shiloh",
+        "Shechem"
+      ]
     },
     {
       "id": "joshua-choose-this-day",
@@ -468,12 +604,180 @@
       "castIds": [
         "joshua"
       ],
-      "thumbnail": "/art/joshua/joshua-choose-this-day.jpg",
+      "thumbnail": "/art/joshua/joshua-choose-this-day.webp",
       "status": "built",
-      "palette": "clay"
+      "palette": "clay",
+      "mapId": "joshua-hill-country",
+      "places": [
+        "Shechem",
+        "Mount Ebal"
+      ]
     }
   ],
-  "discussions": [],
+  "discussions": [
+    {
+      "id": "book-promises-kept",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The LORD tells Joshua, \"I will never leave you nor forsake you.\" Where have you needed to lean on God's presence to be strong and courageous?"
+    },
+    {
+      "id": "scene-joshua-be-strong-and-courageous",
+      "draft": true,
+      "sceneId": "joshua-be-strong-and-courageous",
+      "prompt": "The LORD commands Joshua three times to be strong and courageous, and ties courage to keeping the Book of the Law. How do God's word and God's presence work together to give courage?"
+    },
+    {
+      "id": "scene-joshua-rahab-hides-the-spies",
+      "draft": true,
+      "sceneId": "joshua-rahab-hides-the-spies",
+      "prompt": "Rahab, an outsider in Jericho, says, \"the LORD your God is God in the heavens above and on the earth below,\" and risks her life to hide the spies. What does her faith teach you about who God welcomes?"
+    },
+    {
+      "id": "scene-joshua-crossing-the-jordan",
+      "draft": true,
+      "sceneId": "joshua-crossing-the-jordan",
+      "prompt": "The priests step into the flooded Jordan carrying the ark, and the waters stop. When has God asked you to step forward before you could see the way open?"
+    },
+    {
+      "id": "scene-joshua-twelve-memorial-stones",
+      "draft": true,
+      "sceneId": "joshua-twelve-memorial-stones",
+      "prompt": "Twelve stones are set up so that children who ask what they mean will hear how the LORD dried up the Jordan. What reminders of God's faithfulness do you pass on to others?"
+    },
+    {
+      "id": "scene-joshua-circumcision-at-gilgal",
+      "draft": true,
+      "sceneId": "joshua-circumcision-at-gilgal",
+      "prompt": "At Gilgal Israel renews the covenant, keeps the Passover, and the manna stops as they eat the produce of the land. How does God prepare His people for a new chapter?"
+    },
+    {
+      "id": "scene-joshua-commander-of-the-lords-army",
+      "draft": true,
+      "sceneId": "joshua-commander-of-the-lords-army",
+      "prompt": "When Joshua asks whose side the Commander is on, He answers, \"Neither,\" and Joshua falls facedown on holy ground. Why does it matter to ask whether we are on God's side rather than asking God to be on ours?"
+    },
+    {
+      "id": "scene-joshua-the-walls-of-jericho",
+      "draft": true,
+      "sceneId": "joshua-the-walls-of-jericho",
+      "prompt": "Jericho falls God's way, by marching, trumpets, and a shout, and only Rahab and her family are spared. What does this story show about trusting God's instructions even when they seem strange?"
+    },
+    {
+      "id": "scene-joshua-achans-sin",
+      "draft": true,
+      "sceneId": "joshua-achans-sin",
+      "prompt": "Achan's hidden theft brings defeat on all Israel at Ai. How can one person's hidden sin affect a whole family, church, or community?"
+    },
+    {
+      "id": "scene-joshua-victory-at-ai",
+      "draft": true,
+      "sceneId": "joshua-victory-at-ai",
+      "prompt": "After Achan's sin is dealt with, the LORD tells Joshua, \"Do not be afraid or discouraged,\" and gives Ai into his hand. How does God offer a fresh start after failure?"
+    },
+    {
+      "id": "scene-joshua-covenant-at-mount-ebal",
+      "draft": true,
+      "sceneId": "joshua-covenant-at-mount-ebal",
+      "prompt": "Joshua reads every word of the law to all Israel, including the women, the little ones, and the foreigners among them. What changes when God's word is heard by everyone, not just a few?"
+    },
+    {
+      "id": "scene-joshua-the-gibeonite-deception",
+      "draft": true,
+      "sceneId": "joshua-the-gibeonite-deception",
+      "prompt": "Israel makes a treaty with the Gibeonites without asking counsel from the LORD, yet keeps its oath once the truth comes out. How do you seek God's guidance before important decisions, and keep your word afterward?"
+    },
+    {
+      "id": "scene-joshua-the-sun-stands-still",
+      "draft": true,
+      "sceneId": "joshua-the-sun-stands-still",
+      "prompt": "Joshua keeps Israel's promise to defend Gibeon, and the LORD fights for Israel with hailstones and a day unlike any other. What does it look like to keep a promise even when it costs you?"
+    },
+    {
+      "id": "scene-joshua-the-land-is-taken",
+      "draft": true,
+      "sceneId": "joshua-the-land-is-taken",
+      "prompt": "After long campaigns the land has rest from war, yet the conquest includes hard judgments. How do you read these hard passages honestly while remembering God's patience and justice?"
+    },
+    {
+      "id": "scene-joshua-thirty-one-kings",
+      "draft": true,
+      "sceneId": "joshua-thirty-one-kings",
+      "prompt": "Joshua 12 lists the kings defeated east and west of the Jordan, one by one. Why might Scripture take time to record God's victories in detail?"
+    },
+    {
+      "id": "scene-joshua-the-land-that-remains",
+      "draft": true,
+      "sceneId": "joshua-the-land-that-remains",
+      "prompt": "Joshua is old and much land remains, yet the LORD tells him to divide it. How do you trust God with work that is still unfinished?"
+    },
+    {
+      "id": "scene-joshua-calebs-inheritance",
+      "draft": true,
+      "sceneId": "joshua-calebs-inheritance",
+      "prompt": "At eighty-five Caleb says he is still as strong as when Moses sent him, and asks for the hill country. What does wholehearted faith look like as people grow older?"
+    },
+    {
+      "id": "scene-joshua-judahs-inheritance",
+      "draft": true,
+      "sceneId": "joshua-judahs-inheritance",
+      "prompt": "Acsah asks her father, \"Give me a blessing,\" and asks for springs of water along with the land. What does her bold request teach you about asking God for what you need?"
+    },
+    {
+      "id": "scene-joshua-the-sons-of-joseph",
+      "draft": true,
+      "sceneId": "joshua-the-sons-of-joseph",
+      "prompt": "Ephraim and Manasseh receive their inheritance, but Ephraim does not drive out the Canaanites in Gezer. Where are you tempted to settle for less than full obedience?"
+    },
+    {
+      "id": "scene-joshua-the-daughters-of-zelophehad",
+      "draft": true,
+      "sceneId": "joshua-the-daughters-of-zelophehad",
+      "prompt": "Five sisters remind Eleazar and Joshua of the LORD's command to Moses, and receive an inheritance. What does their courage say about God's care for people who might be overlooked?"
+    },
+    {
+      "id": "scene-joshua-the-tabernacle-at-shiloh",
+      "draft": true,
+      "sceneId": "joshua-the-tabernacle-at-shiloh",
+      "prompt": "Israel sets up the Tent of Meeting at Shiloh before the remaining land is divided by lot. Why does it matter to keep God's presence at the center while settling into His gifts?"
+    },
+    {
+      "id": "scene-joshua-the-last-allotments",
+      "draft": true,
+      "sceneId": "joshua-the-last-allotments",
+      "prompt": "Only after the tribes receive their land do the Israelites give Joshua his own town, Timnath-serah. What does it look like for a leader to serve others before himself?"
+    },
+    {
+      "id": "scene-joshua-cities-of-refuge",
+      "draft": true,
+      "sceneId": "joshua-cities-of-refuge",
+      "prompt": "Cities of refuge protect someone who kills a person accidentally until he stands before the congregation. How do justice and mercy meet in God's provision of refuge?"
+    },
+    {
+      "id": "scene-joshua-not-one-promise-failed",
+      "draft": true,
+      "sceneId": "joshua-not-one-promise-failed",
+      "prompt": "The book says not one of all the good promises the LORD had made to Israel failed. Which of God's promises do you most need to remember right now?"
+    },
+    {
+      "id": "scene-joshua-the-altar-by-the-jordan",
+      "draft": true,
+      "sceneId": "joshua-the-altar-by-the-jordan",
+      "prompt": "The eastern tribes build an altar that looks like rebellion, but they built it as a witness, and the conflict ends when both sides listen. How can asking questions before judging preserve unity?"
+    },
+    {
+      "id": "scene-joshua-joshuas-farewell",
+      "draft": true,
+      "sceneId": "joshua-joshuas-farewell",
+      "prompt": "Old Joshua reminds Israel that the LORD fought for them and urges them to be very strong and to love the LORD their God. What wisdom would you want to pass on at the end of your life?"
+    },
+    {
+      "id": "scene-joshua-choose-this-day",
+      "draft": true,
+      "sceneId": "joshua-choose-this-day",
+      "prompt": "At Shechem Joshua calls Israel to choose whom they will serve and says, \"As for me and my house, we will serve the LORD.\" What does that choice look like in your household today?"
+    }
+  ],
   "media": [],
   "featuredSceneId": "joshua-be-strong-and-courageous",
   "glance": {
@@ -504,5 +808,10 @@
     },
     "journey": "The promise first given to Abraham comes true as Israel enters the land. The name Joshua is the Hebrew form of the name Jesus."
   },
-  "overviewMapIds": []
+  "overviewMapIds": [
+    "joshua-land-of-canaan",
+    "joshua-jordan-and-jericho",
+    "joshua-hill-country"
+  ],
+  "mapId": "joshua-land-of-canaan"
 }

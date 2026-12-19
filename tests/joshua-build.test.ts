@@ -43,7 +43,9 @@ describe("Joshua book build (enabled for preview, text-only until narration)", (
   it("is enabled on this preview branch, text-only until narration exists, and visible in hubs", () => {
     expect(index.enabled).toBe(true);
     expect(index.textOnly).toBe(true);
-    expect(index.discussions ?? []).toEqual([]);
+    // Go Deeper prompts added for latest-build UI parity (Joshua Definition of Done, Dec 18, 2026).
+    expect(index.discussions.length).toBe(27);
+    for (const d of index.discussions) if (d.sceneId) expect(index.scenes.some((s) => s.id === d.sceneId), d.id).toBe(true);
     expect(OT_REGISTRY.some((book) => book.slug === "joshua")).toBe(true);
     expect(OT_REGISTRY_ALL.some((book) => book.slug === "joshua")).toBe(true);
     expect(getBookIndex("joshua")?.slug).toBe("joshua");
@@ -85,7 +87,7 @@ describe("Joshua book build (enabled for preview, text-only until narration)", (
     const chapters = new Set<number>();
     for (const scene of index.scenes) {
       expect(scene.status).toBe("built");
-      expect(scene.thumbnail).toBe(`/art/joshua/${scene.id}.jpg`);
+      expect(scene.thumbnail).toBe(`/art/joshua/${scene.id}.webp`);
       expect(fs.existsSync(path.join(root, "public", scene.thumbnail)), scene.thumbnail).toBe(true);
       const row = rows.find((r) => r.id === scene.id)!;
       expect(row.image).toBe(scene.thumbnail);
@@ -152,7 +154,8 @@ describe("Joshua book build (enabled for preview, text-only until narration)", (
     expect(chapterPage).toContain("findChapterAudio(book.name, n)");
     expect(chapterPage).toContain("chapterAudio && chapterAudioSrc");
     const indexText = read("src/data/books/joshua.json").toLowerCase();
-    expect(indexText).not.toMatch(/"draft"\s*:/);
+    // Discussion prompts carry the shared draft field like Ruth, John and Luke; no draft label is shown for narration.
+    expect(indexText).not.toMatch(/narration draft|draft narration/);
   });
 
 });

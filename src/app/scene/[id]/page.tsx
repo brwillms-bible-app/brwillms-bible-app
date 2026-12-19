@@ -16,6 +16,7 @@ import { ScenePinNav } from "@/components/book/ScenePinNav";
 import { sceneTeaching } from "@/lib/sceneTeaching";
 import { SceneRecap, SceneSynopsis, SceneWhyItMatters } from "@/components/scene/SceneTeaching";
 import { BackButton } from "@/components/BackButton";
+import { ScenePlayOnArrival } from "@/components/ScenePlayOnArrival";
 import { RecordLastScene } from "@/components/RecordLastScene";
 import { SceneScrollReset } from "@/components/SceneScrollReset";
 import { staticJourneyFile, staticMapFile, staticSpeechFile } from "@/lib/speech/audioMap";
@@ -236,6 +237,8 @@ export default async function ScenePage({
         </div>
       ) : null}
       {inRail ? <MeetJesusAudioNext sceneId={id} autoplay={railAutoplay} /> : null}
+      {/* "Listen to this scene" links (for example from /on-your-mind) arrive with ?play=1. */}
+      {!inRail ? <ScenePlayOnArrival /> : null}
       {!isPreview && scene && inRail ? (
         <MeetJesusMore>
           <SceneCompletion sceneId={scene.id} sceneTitle={scene.title} bookId={bookSlug} />

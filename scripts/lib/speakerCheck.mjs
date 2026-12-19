@@ -139,6 +139,7 @@ export function checkBook({ book, script, bsb, voices, catalog, config }) {
   const female = new Set(config.femaleSpeakers);
   const male = new Set(config.maleSpeakers);
   const nonHuman = new Set(Object.keys(config.nonHumanReadByRoger));
+  const unquotedBook = new Set((config.unquotedDiscourseSpeakers && config.unquotedDiscourseSpeakers[book]) || []);
   const six = new Map(Object.entries(config.sixVoices).map(([id, name]) => [id, name]));
   const findings = [];
   let segments = 0, aligned = 0, unaligned = 0;
@@ -162,7 +163,7 @@ export function checkBook({ book, script, bsb, voices, catalog, config }) {
         const frac = inside / Math.max(1, span.end - span.start);
         const where = "BSB " + stream.chapterAt[span.start] + ":" + stream.verseAt[span.start] + ", " + Math.round(frac * 100) + "% of the line is inside a quotation";
         if (isNarrator && frac >= 0.5) add("narrator-in-open-quote", scene, seg, r, "The narrator reads a line while a quotation is open (" + where + ").");
-        if (!isNarrator && frac < 0.5) add("character-outside-quote", scene, seg, r, "A character voice reads narration, no quotation is open (" + where + ").");
+        if (!isNarrator && frac < 0.5 && !(seg.quoted === false && unquotedBook.has(seg.speaker))) add("character-outside-quote", scene, seg, r, "A character voice reads narration, no quotation is open (" + where + ").");
       }
       if (isNarrator) return;
       const cat = catalog.voices[r.voiceId];

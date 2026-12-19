@@ -29,9 +29,9 @@ function enabledBooks(): BookIndex[] {
   return slugs.map((s) => getRawBookIndex(s)).filter((b): b is BookIndex => Boolean(b));
 }
 
-const DEFERRED_EMPTY_SCRIPTS = new Set(["leviticus"]);
+const DEFERRED_EMPTY_SCRIPTS = new Set<string>();
 /** Books whose speaker-cast narration is recorded, so their scripts are populated even while the index still says textOnly (Joshua audio merged Dec 18, 2026). */
-const RECORDED_SCRIPT_BOOKS = new Set(["joshua"]);
+const RECORDED_SCRIPT_BOOKS = new Set(["joshua", "deuteronomy"]);
 /** Speaker ids that contain "lord" but are not God: the commander of the LORD's army (Joshua 5:13-15) is a heavenly figure. God himself is only ever the_lord. */
 const LORD_NAMED_NOT_GOD = new Set(["commander_of_the_lords_army"]);
 

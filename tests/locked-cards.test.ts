@@ -74,7 +74,10 @@ describe("tappable locked cards", () => {
     expect(target.kind).toBe("route");
     if (cainTarget.kind === "route") expect(cainTarget.href).toBe("/scene/cain-and-abel");
     if (target.kind === "route") expect(target.href).toBe("/scene/cain-and-abel");
+    // Abram's Pharaoh is wired to the built Abram in Egypt scene (Genesis Definition of Done, 18 Dec 2026).
     const later = allCollectionCards().find((card) => card.id === "char-pharaoh")!;
-    expect(unlockTarget(later).kind).toBe("coming-soon");
+    expect(unlockTarget(later).kind).toBe("route");
+    const duplicate = allCollectionCards().find((card) => card.id === "moment-jacob-wrestles")!;
+    expect(unlockTarget(duplicate).kind).toBe("coming-soon");
   });
 });

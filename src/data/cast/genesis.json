@@ -227,10 +227,12 @@
     {
       "id": "pharaoh",
       "name": "Pharaoh",
-      "role": "The king of Egypt who appears in Abram's later sojourn, after Genesis 12:9.",
+      "role": "The king of Egypt in Abram’s day, who takes Sarai into his palace and then sends Abram away after the LORD strikes his household with plagues.",
       "firstAppearance": "Genesis 12:15",
-      "firstAppearanceNote": "The built scene “Abram's Big Journey” ends at Genesis 12:9, so this first appearance has no built scene yet.",
-      "sceneIds": []
+      "firstAppearanceNote": "He first appears in Genesis 12:15, in the built scene “Abram in Egypt” (Genesis 12:10-20).",
+      "sceneIds": [
+        "abram-in-egypt"
+      ]
     },
     {
       "id": "isaac",

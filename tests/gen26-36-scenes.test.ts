@@ -25,26 +25,26 @@ const root = path.resolve(__dirname, "..");
 const read = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 const SCENES = {
-  "the-promise-renewed": { passage: "Genesis 26:1-5", verses: 5, image: "/art/the-promise-renewed.jpg" },
-  "isaac-and-rebekah-at-gerar": { passage: "Genesis 26:6-11", verses: 6, image: "/art/isaac-and-rebekah-at-gerar.jpg" },
-  "isaac-and-the-wells": { passage: "Genesis 26:12-35", verses: 24, image: "/art/isaac-and-the-wells.jpg" },
-  "the-stolen-blessing": { passage: "Genesis 27:1-40", verses: 40, image: "/art/the-stolen-blessing.jpg" },
-  "jacob-flees": { passage: "Genesis 27:41-28:9", verses: 15, image: "/art/jacob-flees.jpg", mapRoute: "beersheba-to-haran" },
-  "the-dream-at-bethel": { passage: "Genesis 28:10-22", verses: 13, image: "/art/the-dream-at-bethel.jpg" },
-  "rachel-at-the-well": { passage: "Genesis 29:1-20", verses: 20, image: "/art/rachel-at-the-well.jpg" },
-  "it-was-leah": { passage: "Genesis 29:21-30", verses: 10, image: "/art/it-was-leah.jpg" },
-  "sons-in-paddan-aram": { passage: "Genesis 29:31-30:24", verses: 29, image: "/art/sons-in-paddan-aram.jpg" },
-  "jacobs-flocks": { passage: "Genesis 30:25-43", verses: 19, image: "/art/jacobs-flocks.jpg" },
-  "jacob-leaves-laban": { passage: "Genesis 31:1-21", verses: 21, image: "/art/jacob-leaves-laban.jpg", mapRoute: "haran-to-peniel" },
-  "covenant-at-mizpah": { passage: "Genesis 31:22-55", verses: 34, image: "/art/covenant-at-mizpah.jpg" },
-  "jacob-wrestles": { passage: "Genesis 32:1-32", verses: 32, image: "/art/jacob-wrestles.jpg" },
-  "brothers-reconcile": { passage: "Genesis 33:1-20", verses: 20, image: "/art/brothers-reconcile.jpg" },
-  "dinah-and-shechem": { passage: "Genesis 34:1-31", verses: 31, image: "/art/dinah-and-shechem.jpg" },
-  "return-to-bethel": { passage: "Genesis 35:1-15", verses: 15, image: "/art/return-to-bethel.jpg" },
-  "rachel-and-benjamin": { passage: "Genesis 35:16-21", verses: 6, image: "/art/rachel-and-benjamin.jpg" },
-  "reuben-and-bilhah": { passage: "Genesis 35:22", verses: 1, image: "/art/reuben-and-bilhah.jpg" },
-  "jacobs-twelve-sons": { passage: "Genesis 35:23-29", verses: 7, image: "/art/jacobs-twelve-sons.jpg", visual: "family-tree" },
-  "esaus-line": { passage: "Genesis 36:1-43", verses: 43, image: "/art/esaus-line.jpg", visual: "family-tree" },
+  "the-promise-renewed": { passage: "Genesis 26:1-5", verses: 5, image: "/art/the-promise-renewed.webp" },
+  "isaac-and-rebekah-at-gerar": { passage: "Genesis 26:6-11", verses: 6, image: "/art/isaac-and-rebekah-at-gerar.webp" },
+  "isaac-and-the-wells": { passage: "Genesis 26:12-35", verses: 24, image: "/art/isaac-and-the-wells.webp" },
+  "the-stolen-blessing": { passage: "Genesis 27:1-40", verses: 40, image: "/art/the-stolen-blessing.webp" },
+  "jacob-flees": { passage: "Genesis 27:41-28:9", verses: 15, image: "/art/jacob-flees.webp", mapRoute: "beersheba-to-haran" },
+  "the-dream-at-bethel": { passage: "Genesis 28:10-22", verses: 13, image: "/art/the-dream-at-bethel.webp" },
+  "rachel-at-the-well": { passage: "Genesis 29:1-20", verses: 20, image: "/art/rachel-at-the-well.webp" },
+  "it-was-leah": { passage: "Genesis 29:21-30", verses: 10, image: "/art/it-was-leah.webp" },
+  "sons-in-paddan-aram": { passage: "Genesis 29:31-30:24", verses: 29, image: "/art/sons-in-paddan-aram.webp" },
+  "jacobs-flocks": { passage: "Genesis 30:25-43", verses: 19, image: "/art/jacobs-flocks.webp" },
+  "jacob-leaves-laban": { passage: "Genesis 31:1-21", verses: 21, image: "/art/jacob-leaves-laban.webp", mapRoute: "haran-to-peniel" },
+  "covenant-at-mizpah": { passage: "Genesis 31:22-55", verses: 34, image: "/art/covenant-at-mizpah.webp" },
+  "jacob-wrestles": { passage: "Genesis 32:1-32", verses: 32, image: "/art/jacob-wrestles.webp" },
+  "brothers-reconcile": { passage: "Genesis 33:1-20", verses: 20, image: "/art/brothers-reconcile.webp" },
+  "dinah-and-shechem": { passage: "Genesis 34:1-31", verses: 31, image: "/art/dinah-and-shechem.webp" },
+  "return-to-bethel": { passage: "Genesis 35:1-15", verses: 15, image: "/art/return-to-bethel.webp" },
+  "rachel-and-benjamin": { passage: "Genesis 35:16-21", verses: 6, image: "/art/rachel-and-benjamin.webp" },
+  "reuben-and-bilhah": { passage: "Genesis 35:22", verses: 1, image: "/art/reuben-and-bilhah.webp" },
+  "jacobs-twelve-sons": { passage: "Genesis 35:23-29", verses: 7, image: "/art/jacobs-twelve-sons.webp", visual: "family-tree" },
+  "esaus-line": { passage: "Genesis 36:1-43", verses: 43, image: "/art/esaus-line.webp", visual: "family-tree" },
 } as const;
 type Gen2636Id = keyof typeof SCENES;
 const IDS = Object.keys(SCENES) as Gen2636Id[];
@@ -143,13 +143,13 @@ describe("Genesis 26–36 scenes", () => {
       }
     }
     const counts = collectionCounts(visibleCardsForBook("genesis"), completed);
-    expect(counts).toMatchObject({ earned: 73, collectible: 91, comingSoon: 0, total: 91 });
+    expect(counts).toMatchObject({ earned: 74, collectible: 92, comingSoon: 0, total: 92 });
   });
 
   it("computes dashboard totals from data when Genesis 1–50 is complete", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const all = dashboardStats({ completedSceneIds: [...V1_SCENE_IDS], listening });
-    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 91, albumCardCounts([]).total]);
+    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 92, albumCardCounts([]).total]);
   });
 
   it("has a reflection prompt and a draft discussion prompt for each scene", () => {
@@ -194,7 +194,7 @@ describe("Genesis 26–36 scenes", () => {
   });
 
   it("reuses the existing wrestling painting and adds Beersheba–Haran and Haran–Peniel routes", () => {
-    expect(getScene("jacob-wrestles")!.image).toBe("/art/jacob-wrestles.jpg");
+    expect(getScene("jacob-wrestles")!.image).toBe("/art/jacob-wrestles.webp");
     const map = maps["ancient-near-east"];
     expect(map).toBeDefined();
     expect(map.places.some((p) => p.name === "Peniel")).toBe(true);

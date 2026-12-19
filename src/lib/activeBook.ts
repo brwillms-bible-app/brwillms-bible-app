@@ -34,7 +34,7 @@ export interface ActiveBook {
 export const FALLBACK_FIRST_SCENE: SceneSummary = {
   id: "creation-light",
   title: "Day One: Light Shines",
-  image: "/art/creation-light.jpg",
+  image: "/art/creation-light.webp",
   passage: "Genesis 1:1-5",
 };
 

@@ -117,14 +117,16 @@ describe("Genesis collection cards", () => {
     expect(again.newlyUnlocked).toEqual([]);
   });
 
-  it("does not unlock coming-soon cards, even if their scene id is marked complete", () => {
-    // Abram's Pharaoh is still unwired, so that card stays coming soon.
+  it("unlocks Abram's Pharaoh with the built Abram in Egypt scene, and keeps the duplicate Jacob Wrestles card paused", () => {
+    // Genesis Definition of Done (18 Dec 2026): Abram in Egypt (12:10-20) is built, so Pharaoh's card is wired to it.
     const later = cardsForBook(bookId).filter((c) => c.id === "char-pharaoh");
     expect(later.length).toBe(1);
-    expect(later.every((c) => !isCardUnlockable(c))).toBe(true);
+    expect(later.every((c) => isCardUnlockable(c))).toBe(true);
     const after = completeScene([], "abram-in-egypt", "genesis");
-    expect(after.newlyUnlocked.map((c) => c.id)).not.toContain("char-pharaoh");
-    expect(later.every((c) => cardState(c, ["abram-in-egypt"]) === "coming-soon")).toBe(true);
+    expect(after.newlyUnlocked.map((c) => c.id)).toContain("char-pharaoh");
+    expect(later.every((c) => isCardUnlocked(c, ["abram-in-egypt"]))).toBe(true);
+    const duplicate = cardsForBook(bookId).find((c) => c.id === "moment-jacob-wrestles")!;
+    expect(isCardUnlockable(duplicate)).toBe(false);
     // Promise cards unlock from the book's first scene (5 Dec 2026), not the later story scene.
     const promise = cardsForBook(bookId).find((c) => c.id === "promise-meant-for-good")!;
     expect(isCardUnlockable(promise)).toBe(true);
@@ -166,7 +168,7 @@ describe("Genesis collection cards", () => {
       const visual = cardFrontVisual(card);
       expect(visual.kind, card.id).toBe("photo");
       if (visual.kind === "photo") {
-        expect(visual.src).toBe(`/art/vignettes/${card.id}.jpg`);
+        expect(visual.src).toBe(`/art/vignettes/${card.id}.webp`);
         const abs = path.join(root, "public", visual.src.replace(/^\//, ""));
         expect(fs.existsSync(abs), abs).toBe(true);
       }

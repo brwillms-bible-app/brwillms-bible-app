@@ -58,6 +58,7 @@ export const V1_CARD_IDS = [
   "char-abram",
   "char-sarai",
   "char-lot",
+  "char-pharaoh",
   "char-isaac",
   "char-rebekah",
   "char-esau",

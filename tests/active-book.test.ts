@@ -21,8 +21,8 @@ const twoBookCatalog: BookCatalogEntry[] = [
     slug: "genesis",
     name: "Genesis",
     scenes: [
-      { id: "creation-light", title: "Day One", image: "/art/creation-light.jpg", passage: "Genesis 1:1-5" },
-      { id: laterGenesis, title: "Jacob Wrestles", image: "/art/jacob-wrestles.jpg", passage: "Genesis 32:22-32" },
+      { id: "creation-light", title: "Day One", image: "/art/creation-light.webp", passage: "Genesis 1:1-5" },
+      { id: laterGenesis, title: "Jacob Wrestles", image: "/art/jacob-wrestles.webp", passage: "Genesis 32:22-32" },
     ],
   },
   {

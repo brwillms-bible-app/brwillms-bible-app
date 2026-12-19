@@ -34,7 +34,7 @@ describe("Emmaus Genesis 1–50 scope (v1 Genesis 1–3 plus 4–10 plus 11–25
   it("defines a Genesis 1–50 range and keeps paused cards instead of deleting them", () => {
     expect(GENESIS_RANGE).toEqual({ book: "genesis", chapters: [1, 50] });
     expect(SCOPE_LABEL).toBe("Genesis 1–50");
-    expect(V1_CARD_IDS).toHaveLength(91);
+    expect(V1_CARD_IDS).toHaveLength(92);
     expect(V1_SCENE_IDS).toHaveLength(74);
     expect(V1_SCENE_IDS[0]).toBe("creation-light");
     expect(V1_SCENE_IDS.at(-1)).toBe("meant-for-good");
@@ -56,8 +56,9 @@ describe("Emmaus Genesis 1–50 scope (v1 Genesis 1–3 plus 4–10 plus 11–25
       expect.arrayContaining(["char-cain", "place-babel", "promise-meant-for-good", "journey-haran-to-canaan"]),
     );
     const later = cardsForBook("genesis").filter((c) => !isCardInV1Scope(c));
-    expect(later).toHaveLength(2);
-    expect(later.map((c) => c.id).sort()).toEqual(["char-pharaoh", "moment-jacob-wrestles"]);
+    // char-pharaoh joined the visible set when Abram in Egypt was wired (Genesis Definition of Done, 18 Dec 2026).
+    expect(later).toHaveLength(1);
+    expect(later.map((c) => c.id).sort()).toEqual(["moment-jacob-wrestles"]);
   });
 
   it("parses Genesis passage labels and includes only chapters 1–50", () => {

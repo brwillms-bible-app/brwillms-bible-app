@@ -131,7 +131,8 @@ describe("Genesis story order and data integrity", () => {
       }
     }
     const pharaoh = raw.cast.find((p) => p.id === "pharaoh");
-    expect(pharaoh?.sceneIds).toEqual([]);
+    // Abram in Egypt (Genesis 12:10-20) is built, so Abram's Pharaoh is listed there (Genesis Definition of Done, 18 Dec 2026).
+    expect(pharaoh?.sceneIds).toEqual(["abram-in-egypt"]);
     expect(pharaoh?.firstAppearance).toMatch(/12:15/);
     const lordOnAbram = raw.cast.find((p) => p.id === "the_lord");
     expect(lordOnAbram?.sceneIds).toContain("abram-called");

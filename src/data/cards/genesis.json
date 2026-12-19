@@ -13,7 +13,8 @@
       "blurb": "A friendly modern guide who walks with you through the story, starting at the very first verse.",
       "keyMoment": "He helps you begin at Genesis 1:1, when God creates the heavens and the earth.",
       "characterId": "narrator",
-      "era": "Guide"
+      "era": "Guide",
+      "reuseNote": "The same narrator guide appears in every book; this portrait is shared with Numbers and the other books."
     },
     {
       "id": "char-the_lord",
@@ -25,7 +26,8 @@
       "blurb": "God, who makes the world, stays with people when they fail, and calls Abram with a promise to bless the nations.",
       "keyMoment": "On day one, God says, “Let there be light,” and light appears (Genesis 1:3).",
       "characterId": "the_lord",
-      "era": "Primeval"
+      "era": "Primeval",
+      "reuseNote": "The same LORD, shown only as light, cloud, fire or voice; this portrait is shared with Numbers and the other books."
     },
     {
       "id": "char-adam",
@@ -64,7 +66,8 @@
       "keyMoment": "Genesis 3 calls him “the serpent.” Later, Revelation 12:9 and 20:2 call that ancient serpent the devil and Satan.",
       "characterId": "satan",
       "attire": "upright",
-      "era": "Primeval"
+      "era": "Primeval",
+      "reuseNote": "Same character (the serpent) as in the Gospel of Luke; this portrait is shared across both books."
     },
     {
       "id": "char-cain",
@@ -221,13 +224,12 @@
       "title": "Pharaoh",
       "type": "character",
       "bookId": "genesis",
-      "sceneId": null,
+      "sceneId": "abram-in-egypt",
       "passageRef": "Genesis 12:15",
-      "blurb": "The king of Egypt who appears in Abram's later sojourn, after Genesis 12:9.",
-      "keyMoment": "Pharaoh's house first enters the story in Genesis 12:15, after Abram's journey in 12:1-9.",
+      "blurb": "The king of Egypt in Abram’s day. When his officials take Sarai into his palace, the LORD strikes his household with plagues, and he sends Abram away.",
+      "keyMoment": "Pharaoh’s officials commend Sarai to Pharaoh, and she is taken into his palace (Genesis 12:15).",
       "characterId": "pharaoh",
-      "era": "Egypt",
-      "comingSoon": true
+      "era": "Egypt"
     },
     {
       "id": "moment-in-the-beginning",
@@ -511,7 +513,7 @@
       "sceneId": "abram-called",
       "passageRef": "Genesis 12:4-5",
       "blurb": "Abram leaves Haran with Sarai and Lot and travels toward the land of Canaan, following God's call.",
-      "art": "/art/genesis-12.jpg",
+      "art": "/art/genesis-12.webp",
       "era": "Patriarchs"
     },
     {
@@ -522,7 +524,7 @@
       "sceneId": "abram-called",
       "passageRef": "Genesis 12:2-3",
       "blurb": "God promises to make Abram a great nation and to bless all the families of the earth through him.",
-      "art": "/art/genesis-12.jpg",
+      "art": "/art/genesis-12.webp",
       "era": "Patriarchs"
     },
     {
@@ -553,7 +555,7 @@
       "sceneId": "jacob-wrestles",
       "passageRef": "Genesis 32:24-30",
       "blurb": "A man wrestles with Jacob until daybreak. Jacob is named Israel and calls the place Peniel, saying he saw God face to face.",
-      "art": "/art/coming-soon.svg",
+      "art": "/art/vignettes/moment-jacob-wrestles.webp",
       "era": "Patriarchs",
       "comingSoon": true
     },
@@ -575,7 +577,7 @@
       "sceneId": "meant-for-good",
       "passageRef": "Genesis 50:20",
       "blurb": "Joseph tells his brothers that what they meant for evil, God intended for good, to save many lives.",
-      "art": "/art/coming-soon.svg",
+      "art": "/art/vignettes/promise-meant-for-good.webp",
       "era": "Egypt"
     },
     {

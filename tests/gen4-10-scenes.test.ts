@@ -26,14 +26,14 @@ const root = path.resolve(__dirname, "..");
 const read = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 const SCENES = {
-  "cain-and-abel": { passage: "Genesis 4:1-26", verses: 26, image: "/art/cain-and-abel.jpg" },
-  "adam-to-noah": { passage: "Genesis 5:1-32", verses: 32, image: "/art/adam-to-noah.jpg", visual: "family-tree" },
-  "building-the-ark": { passage: "Genesis 6:1-22", verses: 22, image: "/art/building-the-ark.jpg" },
-  "the-flood": { passage: "Genesis 7:1-24", verses: 24, image: "/art/the-flood.jpg" },
-  "dove-and-altar": { passage: "Genesis 8:1-22", verses: 22, image: "/art/dove-and-altar.jpg" },
-  "rainbow-covenant": { passage: "Genesis 9:1-17", verses: 17, image: "/art/rainbow-covenant.jpg" },
-  "noahs-drunkenness": { passage: "Genesis 9:18-29", verses: 12, image: "/art/noahs-drunkenness.jpg" },
-  "table-of-nations": { passage: "Genesis 10:1-32", verses: 32, image: "/art/table-of-nations.svg", visual: "nations-map" },
+  "cain-and-abel": { passage: "Genesis 4:1-26", verses: 26, image: "/art/cain-and-abel.webp" },
+  "adam-to-noah": { passage: "Genesis 5:1-32", verses: 32, image: "/art/adam-to-noah.webp", visual: "family-tree" },
+  "building-the-ark": { passage: "Genesis 6:1-22", verses: 22, image: "/art/building-the-ark.webp" },
+  "the-flood": { passage: "Genesis 7:1-24", verses: 24, image: "/art/the-flood.webp" },
+  "dove-and-altar": { passage: "Genesis 8:1-22", verses: 22, image: "/art/dove-and-altar.webp" },
+  "rainbow-covenant": { passage: "Genesis 9:1-17", verses: 17, image: "/art/rainbow-covenant.webp" },
+  "noahs-drunkenness": { passage: "Genesis 9:18-29", verses: 12, image: "/art/noahs-drunkenness.webp" },
+  "table-of-nations": { passage: "Genesis 10:1-32", verses: 32, image: "/art/table-of-nations.webp", visual: "nations-map" },
 } as const;
 type Gen410Id = keyof typeof SCENES;
 const IDS = Object.keys(SCENES) as Gen410Id[];
@@ -124,10 +124,10 @@ describe("Genesis 4–10 scenes", () => {
       }
     }
     const counts = collectionCounts(visibleCardsForBook("genesis"), completed);
-    expect(counts).toMatchObject({ earned: 39, collectible: 91, comingSoon: 0, total: 91 });
+    expect(counts).toMatchObject({ earned: 39, collectible: 92, comingSoon: 0, total: 92 });
   });
 
-  it("computes dashboard totals from data: scenes N of 74, cards N of 91", () => {
+  it("computes dashboard totals from data: scenes N of 74, cards N of 92", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const v1 = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 7), listening });
     expect([v1.scenesDone, v1.scenesTotal, v1.cardsEarned, v1.cardsTotal]).toEqual([7, V1_SCENE_IDS.length, 27, albumCardCounts([]).total]);
@@ -136,7 +136,7 @@ describe("Genesis 4–10 scenes", () => {
     const throughTen = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 15), listening });
     expect([throughTen.scenesDone, throughTen.scenesTotal, throughTen.cardsEarned, throughTen.cardsTotal]).toEqual([15, V1_SCENE_IDS.length, 39, albumCardCounts([]).total]);
     const all = dashboardStats({ completedSceneIds: [...V1_SCENE_IDS], listening });
-    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 91, albumCardCounts([]).total]);
+    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 92, albumCardCounts([]).total]);
     expect(all.scenesTotal).toBe(V1_SCENE_IDS.length);
     expect(all.cardsTotal).toBe(albumCardCounts([]).total);
     // No UI hardcodes the old 7 / 21 totals.

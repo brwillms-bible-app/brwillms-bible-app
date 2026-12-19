@@ -197,7 +197,7 @@ describe("Option B: resume hrefs land in the chapter at the verse", () => {
     expect(fromScene.title).toBe("Genesis 1");
     expect(fromScene.passage).toBe("Verse 6");
     // The card keeps the art of the scene the reader was in.
-    expect(fromScene.image).toBe("/art/creation-land.jpg");
+    expect(fromScene.image).toBe("/art/creation-land.webp");
 
     const fromChapter = resolveContinueChoice({ last: { sceneId: "", at: 1, verse: 6, href: "/book/genesis/1#v6" } });
     expect(fromChapter.kind).toBe("continue");

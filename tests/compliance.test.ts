@@ -112,7 +112,7 @@ describe("compliance guards", () => {
 
   it("Genesis 12 scene matches the first-deliverable spec", () => {
     const g = scenes.scenes.find((x) => x.passage === "Genesis 12:1-9") as Record<string, unknown>;
-    expect(g).toMatchObject({ image: "/art/genesis-12.jpg", objectiveId: "gen12-trust-obey", mapRoute: "haran-to-shechem" });
+    expect(g).toMatchObject({ image: "/art/genesis-12.webp", objectiveId: "gen12-trust-obey", mapRoute: "haran-to-shechem" });
     expect(objectives["gen12-trust-obey"].text).toBe(
       "God calls Abram to trust and obey, with a promise of blessing for all nations",
     );

@@ -26,29 +26,29 @@ const root = path.resolve(__dirname, "..");
 const read = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
 const SCENES = {
-  "tower-of-babel": { passage: "Genesis 11:1-9", verses: 9, image: "/art/tower-of-babel.jpg" },
-  "shem-line": { passage: "Genesis 11:10-26", verses: 17, image: "/art/shem-line.jpg", visual: "family-tree" },
-  "ur-to-haran": { passage: "Genesis 11:27-32", verses: 6, image: "/art/ur-to-haran.jpg", mapRoute: "ur-to-haran" },
-  "abram-called": { passage: "Genesis 12:1-9", verses: 9, image: "/art/genesis-12.jpg", mapRoute: "haran-to-shechem" },
-  "abram-in-egypt": { passage: "Genesis 12:10-20", verses: 11, image: "/art/abram-in-egypt.jpg" },
-  "abram-lot-separate": { passage: "Genesis 13:1-18", verses: 18, image: "/art/abram-lot-separate.jpg" },
-  "melchizedek-blesses": { passage: "Genesis 14:1-24", verses: 24, image: "/art/melchizedek-blesses.jpg" },
-  "covenant-promise": { passage: "Genesis 15:1-21", verses: 21, image: "/art/covenant-promise.jpg" },
-  "hagar-god-who-sees": { passage: "Genesis 16:1-16", verses: 16, image: "/art/hagar-god-who-sees.jpg" },
-  "a-new-name": { passage: "Genesis 17:1-14", verses: 14, image: "/art/a-new-name.jpg" },
-  "promise-of-isaac": { passage: "Genesis 17:15-27", verses: 13, image: "/art/promise-of-isaac.jpg" },
-  "visitors-at-the-tent": { passage: "Genesis 18:1-33", verses: 33, image: "/art/visitors-at-the-tent.jpg" },
-  "the-mob-at-lots-door": { passage: "Genesis 19:1-11", verses: 11, image: "/art/the-mob-at-lots-door.jpg" },
-  "lot-flees-sodom": { passage: "Genesis 19:12-29", verses: 18, image: "/art/lot-flees-sodom.jpg" },
-  "lot-in-the-cave": { passage: "Genesis 19:30-38", verses: 9, image: "/art/lot-in-the-cave.jpg" },
-  "abimelech-and-abraham": { passage: "Genesis 20:1-18", verses: 18, image: "/art/abimelech-and-abraham.jpg" },
-  "the-promised-son": { passage: "Genesis 21:1-34", verses: 34, image: "/art/the-promised-son.jpg" },
-  "binding-of-isaac": { passage: "Genesis 22:1-24", verses: 24, image: "/art/binding-of-isaac.jpg" },
-  "burial-at-machpelah": { passage: "Genesis 23:1-20", verses: 20, image: "/art/burial-at-machpelah.jpg" },
-  "rebekah-at-the-well": { passage: "Genesis 24:1-28", verses: 28, image: "/art/rebekah-at-the-well.jpg" },
-  "rebekah-goes-to-isaac": { passage: "Genesis 24:29-67", verses: 39, image: "/art/rebekah-goes-to-isaac.jpg" },
-  "abrahams-rest": { passage: "Genesis 25:1-18", verses: 18, image: "/art/abrahams-rest.jpg" },
-  "two-brothers": { passage: "Genesis 25:19-34", verses: 16, image: "/art/two-brothers.jpg" },
+  "tower-of-babel": { passage: "Genesis 11:1-9", verses: 9, image: "/art/tower-of-babel.webp" },
+  "shem-line": { passage: "Genesis 11:10-26", verses: 17, image: "/art/shem-line.webp", visual: "family-tree" },
+  "ur-to-haran": { passage: "Genesis 11:27-32", verses: 6, image: "/art/ur-to-haran.webp", mapRoute: "ur-to-haran" },
+  "abram-called": { passage: "Genesis 12:1-9", verses: 9, image: "/art/genesis-12.webp", mapRoute: "haran-to-shechem" },
+  "abram-in-egypt": { passage: "Genesis 12:10-20", verses: 11, image: "/art/abram-in-egypt.webp" },
+  "abram-lot-separate": { passage: "Genesis 13:1-18", verses: 18, image: "/art/abram-lot-separate.webp" },
+  "melchizedek-blesses": { passage: "Genesis 14:1-24", verses: 24, image: "/art/melchizedek-blesses.webp" },
+  "covenant-promise": { passage: "Genesis 15:1-21", verses: 21, image: "/art/covenant-promise.webp" },
+  "hagar-god-who-sees": { passage: "Genesis 16:1-16", verses: 16, image: "/art/hagar-god-who-sees.webp" },
+  "a-new-name": { passage: "Genesis 17:1-14", verses: 14, image: "/art/a-new-name.webp" },
+  "promise-of-isaac": { passage: "Genesis 17:15-27", verses: 13, image: "/art/promise-of-isaac.webp" },
+  "visitors-at-the-tent": { passage: "Genesis 18:1-33", verses: 33, image: "/art/visitors-at-the-tent.webp" },
+  "the-mob-at-lots-door": { passage: "Genesis 19:1-11", verses: 11, image: "/art/the-mob-at-lots-door.webp" },
+  "lot-flees-sodom": { passage: "Genesis 19:12-29", verses: 18, image: "/art/lot-flees-sodom.webp" },
+  "lot-in-the-cave": { passage: "Genesis 19:30-38", verses: 9, image: "/art/lot-in-the-cave.webp" },
+  "abimelech-and-abraham": { passage: "Genesis 20:1-18", verses: 18, image: "/art/abimelech-and-abraham.webp" },
+  "the-promised-son": { passage: "Genesis 21:1-34", verses: 34, image: "/art/the-promised-son.webp" },
+  "binding-of-isaac": { passage: "Genesis 22:1-24", verses: 24, image: "/art/binding-of-isaac.webp" },
+  "burial-at-machpelah": { passage: "Genesis 23:1-20", verses: 20, image: "/art/burial-at-machpelah.webp" },
+  "rebekah-at-the-well": { passage: "Genesis 24:1-28", verses: 28, image: "/art/rebekah-at-the-well.webp" },
+  "rebekah-goes-to-isaac": { passage: "Genesis 24:29-67", verses: 39, image: "/art/rebekah-goes-to-isaac.webp" },
+  "abrahams-rest": { passage: "Genesis 25:1-18", verses: 18, image: "/art/abrahams-rest.webp" },
+  "two-brothers": { passage: "Genesis 25:19-34", verses: 16, image: "/art/two-brothers.webp" },
 } as const;
 type Gen1125Id = keyof typeof SCENES;
 const IDS = Object.keys(SCENES) as Gen1125Id[];
@@ -58,7 +58,7 @@ const EXPECTED_CARDS: Record<Gen1125Id, string[]> = {
   "shem-line": [],
   "ur-to-haran": ["char-terah"],
   "abram-called": ["char-abram", "char-sarai", "char-lot", "journey-haran-to-canaan", "promise-bless-all-families"],
-  "abram-in-egypt": [],
+  "abram-in-egypt": ["char-pharaoh"],
   "abram-lot-separate": ["moment-lot-chooses"],
   "melchizedek-blesses": ["moment-bread-and-wine"],
   "covenant-promise": ["promise-covenant-with-abram"],
@@ -151,13 +151,13 @@ describe("Genesis 11–25 scenes", () => {
       }
     }
     const counts = collectionCounts(visibleCardsForBook("genesis"), completed);
-    expect(counts).toMatchObject({ earned: 59, collectible: 91, comingSoon: 0, total: 91 });
+    expect(counts).toMatchObject({ earned: 60, collectible: 92, comingSoon: 0, total: 92 });
   });
 
   it("computes dashboard totals from data when Genesis 1–25 is complete", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const through25 = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, V1_SCENE_IDS.indexOf("the-promise-renewed")), listening });
-    expect([through25.scenesDone, through25.scenesTotal, through25.cardsEarned, through25.cardsTotal]).toEqual([38, V1_SCENE_IDS.length, 59, albumCardCounts([]).total]);
+    expect([through25.scenesDone, through25.scenesTotal, through25.cardsEarned, through25.cardsTotal]).toEqual([38, V1_SCENE_IDS.length, 60, albumCardCounts([]).total]);
   });
 
   it("has a reflection prompt and a draft discussion prompt for each scene", () => {

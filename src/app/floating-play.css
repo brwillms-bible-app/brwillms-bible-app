@@ -2,8 +2,8 @@
    A small capsule that follows the reader once the page's own play controls have scrolled away. It uses the same
    parchment panel, teal edge and gold accent as the chapter play bar, and the night theme swaps the same variables.
    Position: bottom edge (clear of the iPhone home indicator and of any fixed bottom bar, via --fp-bottom) and the
-   right edge of the reading column (via --fp-right), set from FloatingPlayControl so it sits with the text on
-   ultra-wide screens instead of in the far corner. */
+   right edge of the reading column (via --fp-right) on phones and tablets; on desktop (1280px and wider)
+   FloatingPlayControl pins it to the bottom-right corner of the window. */
 .float-play {
   --fp-gold: #a07a1e;
   --fp-rust: #a8432a;
@@ -29,9 +29,17 @@
   transition: opacity 180ms ease-out, transform 180ms ease-out, visibility 0s linear 180ms;
 }
 html[data-theme="night"] .float-play {
-  --fp-gold: #c9a24a;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  --fp-gold: #e0bc63;
+  /* Night: the panel (#221c16) nearly vanished into the #16110c page. Lift the surface and use a bright edge. */
+  background: #2f261d;
+  color: #f7efdc;
+  border-color: #9dc0be;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(157, 192, 190, 0.35);
 }
+html[data-theme="night"] .float-play-time,
+html[data-theme="night"] .float-play-up { color: #e6dcc6; }
+html[data-theme="night"] .float-play-icon { color: #b9d8d5; }
+html[data-theme="night"] .float-play-track { stroke: rgba(185, 216, 213, 0.4); }
 .float-play.is-visible {
   opacity: 1;
   visibility: visible;

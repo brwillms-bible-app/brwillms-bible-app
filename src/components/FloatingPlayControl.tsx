@@ -91,7 +91,9 @@ export function FloatingPlayControl() {
     const column = document.querySelector<HTMLElement>(COLUMN);
     const rect = column?.getBoundingClientRect();
     const inset = rect && rect.width >= 480 ? 16 : 0;
-    const right = rect ? Math.max(16, Math.round(vw - rect.right + inset)) : 16;
+    // Desktop (1280px and wider, ultra-wide included): the bottom-right corner of the window, the same place at
+    // 1280px and 3440px. Lining it up with the reading column left it floating mid-screen on ultra-wide.
+    const right = desktop ? 20 : rect ? Math.max(16, Math.round(vw - rect.right + inset)) : 16;
     el.style.setProperty("--fp-right", `${right}px`);
   }, []);
 

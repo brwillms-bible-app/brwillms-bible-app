@@ -443,6 +443,7 @@ export function ScenePlayer({
           setSpeechPlaying(false);
           setNarrationPlaying("verses", false);
           hintFinished();
+          if (sceneId) window.dispatchEvent(new CustomEvent("pba:scene-audio-ended", { detail: { sceneId } }));
           wakeLock.release();
         }
         const last = verseTimings[verseTimings.length - 1];
@@ -553,7 +554,7 @@ export function ScenePlayer({
                 onTimeUpdate={(e) => { syncFromAudio(); speechListen.onTimeUpdate(e); }}
                 onLoadedMetadata={syncFromAudio}
                 onSeeked={syncFromAudio}
-                onEnded={() => { setNarrationPlaying("verses", false); speechListen.onEnded(); setSpeechPlaying(false); setActiveVerse(-1); hintFinished(); wakeLock.release(); if (resumeHrefHere) clearListenResume(resumeHrefHere); }}
+                onEnded={() => { setNarrationPlaying("verses", false); speechListen.onEnded(); setSpeechPlaying(false); setActiveVerse(-1); hintFinished(); if (sceneId) window.dispatchEvent(new CustomEvent("pba:scene-audio-ended", { detail: { sceneId } })); wakeLock.release(); if (resumeHrefHere) clearListenResume(resumeHrefHere); }}
                 onContextMenu={(e) => e.preventDefault()}
               />
               <PlaybackSpeedChip speed={speed} onCycle={cycleSpeed} />

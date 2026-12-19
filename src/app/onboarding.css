@@ -1,0 +1,201 @@
+/* Play-first Home hero, visible painting strip, Meet Jesus intro, and the guided Meet Jesus rail. */
+
+.home-hero {
+  display: grid;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 20px;
+  border: 2px solid var(--soft-border);
+  background: var(--card, var(--soft));
+  box-shadow: 0 4px 0 var(--shadow);
+}
+.home-hero-art {
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.home-hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.home-hero-body { display: grid; gap: 8px; }
+.home-hero-eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.home-hero-title { margin: 0; font-size: 1.6rem; line-height: 1.15; }
+.home-hero-passage { margin: 0; opacity: 0.85; }
+.home-hero-play {
+  width: 100%;
+  min-height: 52px;
+  font-size: 1.1rem;
+}
+.home-hero-audio { width: 100%; }
+.home-hero-audio:not([controls]) { display: none; }
+.home-hero-meet {
+  display: grid;
+  gap: 2px;
+  margin-top: 4px;
+  padding: 12px 14px;
+  min-height: 52px;
+  border-radius: 14px;
+  border: 2px solid var(--accent);
+  color: var(--ink);
+  text-decoration: none;
+}
+.home-hero-meet-title { font-weight: 800; font-size: 1.15rem; }
+.home-hero-meet-sub { font-size: 0.92rem; opacity: 0.85; }
+
+.home-paint-strip { display: grid; gap: 8px; }
+.home-paint-strip-title { margin: 0; font-size: 1.1rem; }
+.home-paint-strip-row {
+  list-style: none;
+  margin: 0;
+  padding: 2px 2px 8px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(150px, 42%);
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+.home-paint-strip-card {
+  display: grid;
+  gap: 2px;
+  scroll-snap-align: start;
+  color: var(--ink);
+  text-decoration: none;
+  min-height: 44px;
+}
+.home-paint-strip-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.home-paint-strip-card strong { font-size: 0.95rem; }
+.home-paint-strip-card span { font-size: 0.82rem; opacity: 0.8; }
+@media (min-width: 760px) {
+  .home-hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; padding: 18px; }
+  .home-paint-strip-row { grid-auto-columns: minmax(180px, 1fr); }
+}
+@media (min-width: 1100px) {
+  .home-paint-strip-row { grid-auto-flow: row; grid-template-columns: repeat(6, minmax(0, 1fr)); overflow: visible; }
+}
+
+/* Meet Jesus intro */
+.meet-jesus-intro {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 12px 4px 32px;
+  display: grid;
+  gap: 10px;
+  text-align: center;
+  justify-items: center;
+}
+.meet-jesus-intro-art { width: 100%; border-radius: 16px; overflow: hidden; }
+.meet-jesus-intro-art img { display: block; width: 100%; height: auto; }
+.meet-jesus-intro-title { margin: 0; font-size: 2rem; }
+.meet-jesus-intro-line { margin: 0; font-size: 1.25rem; line-height: 1.4; }
+.meet-jesus-intro-sub { margin: 0; opacity: 0.88; }
+.meet-jesus-intro-go { min-height: 56px; min-width: 220px; font-size: 1.2rem; }
+.meet-jesus-intro-list {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+.meet-jesus-intro-home { display: inline-flex; min-height: 44px; align-items: center; }
+
+/* Guided rail */
+.rail-pill-row, .rail-back-row { margin: 0 0 6px; }
+.rail-pill, .rail-back-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 2px solid var(--accent);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.rail-back-pill { min-height: 44px; background: var(--soft); }
+.rail-audio-next { margin: 12px 0; display: grid; }
+.rail-next-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  font-size: 1.15rem;
+  text-align: center;
+  text-decoration: none;
+}
+.rail-more {
+  margin: 14px 0;
+  border: 2px solid var(--soft-border);
+  border-radius: 14px;
+  background: var(--soft);
+}
+.rail-more > summary {
+  cursor: pointer;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 8px 14px;
+  font-weight: 700;
+}
+.rail-more-body { padding: 4px 10px 10px; display: grid; gap: 12px; }
+.rail-footer {
+  display: grid;
+  gap: 8px;
+  justify-items: stretch;
+  max-width: 720px;
+  margin: 20px auto 28px;
+  padding: 0 4px;
+}
+.rail-footer-count { margin: 0; text-align: center; font-weight: 700; opacity: 0.8; }
+.rail-prev {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+}
+.rail-complete {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 20px;
+  border: 2px solid var(--accent);
+  background: var(--card, var(--soft));
+  text-align: center;
+}
+.rail-complete h2 { margin: 0; }
+.rail-complete p { margin: 0; }
+.rail-complete-actions { display: grid; gap: 8px; }
+@media (min-width: 640px) {
+  .rail-complete-actions { grid-template-columns: 1fr 1fr; }
+}
+.plan-card-meet-jesus { list-style: none; margin-bottom: 14px; border-color: var(--accent); }
+
+/* Ultra-wide Home is a 3-column grid; the hero and painting strip span the full width above it. */
+@media (min-width: 2200px) {
+  :root .home-top > .home-hero,
+  :root .home-top > .home-paint-strip { grid-column: 1 / -1; }
+}

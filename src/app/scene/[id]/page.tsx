@@ -35,12 +35,32 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { TriviaSectionCard } from "@/components/trivia/TriviaSectionCard";
 import { EndOfBookCard } from "@/components/EndOfBookCard";
 import { endOfBookForScene } from "@/lib/endOfBook";
+import { isRailParam, meetJesusPosition, railFromValue } from "@/lib/meetJesusRail";
+import {
+  MeetJesusAudioNext,
+  MeetJesusMore,
+  MeetJesusRailFooter,
+  MeetJesusBackPill,
+  MeetJesusRailKeeper,
+  MeetJesusRailPill,
+} from "@/components/MeetJesusRail";
 
 // Rendered per request so the active provider reflects the live server env.
 export const revalidate = 3600;
 
-export default async function ScenePage({ params }: { params: Promise<{ id: string }> }) {
+export default async function ScenePage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ id: string }>;
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+}) {
   const { id } = await params;
+  const query = searchParams ? await searchParams : {};
+  // Guided "Meet Jesus" rail (?rail=meet-jesus), only for the seven scenes in that sequence.
+  const inRail = isRailParam(query.rail) && meetJesusPosition(id) !== null;
+  const railFrom = inRail ? null : railFromValue(query.railFrom);
+  const railAutoplay = inRail && (Array.isArray(query.play) ? query.play[0] : query.play) === "1";
   const scene = getScene(id);
   const bookScene = findBookScene(id);
   if (!scene && !bookScene) notFound();
@@ -120,6 +140,9 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
             {moodLine}
           </p>
         ) : null}
+        {inRail ? <MeetJesusRailPill sceneId={id} /> : null}
+        <MeetJesusRailKeeper sceneId={id} inRail={inRail} />
+        {railFrom ? <MeetJesusBackPill railFrom={railFrom} /> : null}
         <SectionHeader as="div" title={title} />
         <p className="scene-ref" data-testid="scene-ref">{passage}</p>
         <BsbTextNotes notes={bsbTextNotesForPassage(passage)} />
@@ -196,7 +219,19 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
           )}
         </div>
       ) : null}
-      {!isPreview && scene && (
+      {inRail ? <MeetJesusAudioNext sceneId={id} autoplay={railAutoplay} /> : null}
+      {!isPreview && scene && inRail ? (
+        <MeetJesusMore>
+          <SceneCompletion sceneId={scene.id} sceneTitle={scene.title} bookId={bookSlug} />
+          <TriviaSectionCard sceneId={scene.id} />
+          <div className="side-by-side">
+            {scene.mapId && scene.mapId !== "table-of-nations" ? (
+              <MapPanel map={maps[scene.mapId]} mapId={scene.mapId} listenSrc={staticMapFile(scene.mapId)} preferredPlaces={preferredPlacesForScene(id)} bookSlug={mapBookSlug} />
+            ) : null}
+          </div>
+        </MeetJesusMore>
+      ) : null}
+      {!isPreview && scene && !inRail && (
         <>
           <SceneCompletion sceneId={scene.id} sceneTitle={scene.title} bookId={bookSlug} />
           <TriviaSectionCard sceneId={scene.id} />
@@ -208,6 +243,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
         </>
       )}
       </div>
+      {inRail ? <MeetJesusRailFooter sceneId={id} /> : null}
       {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
 
     </div>

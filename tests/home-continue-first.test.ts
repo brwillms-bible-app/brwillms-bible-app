@@ -84,16 +84,19 @@ describe("Home Continue-first: the three top states", () => {
     expect((html.match(/hub-btn primary/g) ?? []).length).toBe(1);
   });
 
-  it("the quiet link row has the six links, in order", () => {
+  it("the quiet link row has the visit-#1 links, in order, and keeps all six once a scene is finished", () => {
     const html = renderToStaticMarkup(createElement(HomeQuickLinks));
     const labels = [...html.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
-    expect(labels).toEqual(["Timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"]);
-    expect(html).toContain('href="/quizzes"');
-    expect(html).toContain('href="/progress"');
-    expect(html).toContain('href="/timeline"');
-    expect(html).toContain('href="#browse-scenes"');
+    // Fresh render = visit #1: My Album, Quizzes and Progress chips wait until a scene is finished.
+    expect(labels).toEqual(["Timeline", "Browse scenes", "Reading plans"]);
+    const links = src("src/components/HomeQuickLinks.tsx");
+    const order = ["Timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"].map((l) => links.indexOf(">\n            " + l) >= 0 ? links.indexOf(">\n            " + l) : links.indexOf(l + "\n"));
+    expect(order.every((i, k) => i >= 0 && (k === 0 || i > order[k - 1]))).toBe(true);
+    const links2 = src("src/components/HomeQuickLinks.tsx");
+    for (const href of ['href="/quizzes"', 'href="/progress"', 'href="/timeline"', 'href="#browse-scenes"', 'href="/plans"', 'href="/collection"']) {
+      expect(links2).toContain(href);
+    }
     expect(html).toContain('href="/plans"');
-    expect(html).toContain('href="/collection"');
   });
 });
 

@@ -1,7 +1,7 @@
 /** Lets verse narration and journey narration pause each other without sharing refs. */
 export const AUDIO_START_EVENT = "illustrated-bible:audio-start";
 
-export type AudioSource = "verses" | "journey" | "legend";
+export type AudioSource = "verses" | "journey" | "legend" | "home-hero";
 
 export function announceAudioStart(source: AudioSource): void {
   if (typeof window === "undefined") return;

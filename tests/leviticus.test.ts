@@ -222,16 +222,22 @@ describe("Leviticus book wiring", () => {
 });
 
 describe("Leviticus art files", () => {
-  it("has a 16:9 painting for every scene and 5:7 character refs", async () => {
+  it("has a 16:9 WebP painting and phone WebP for every scene and 5:7 character refs", async () => {
     const sharp = (await import("sharp")).default;
     for (const id of SCENE_IDS) {
-      const file = path.join(root, "public/art", `leviticus-${id}.jpg`);
+      const file = path.join(root, "public/art", `leviticus-${id}.webp`);
       expect(fs.existsSync(file), id).toBe(true);
       const meta = await sharp(file).metadata();
       expect([meta.width, meta.height], id).toEqual([1280, 720]);
+      const phone = path.join(root, "public/art", `leviticus-${id}-phone.webp`);
+      expect(fs.existsSync(phone), `${id} phone`).toBe(true);
+      expect((await sharp(phone).metadata()).width, `${id} phone`).toBe(640);
     }
     for (const id of ["char-moses", "char-aaron", "char-nadab", "char-abihu", "char-eleazar", "char-ithamar"]) {
-      const file = path.join(root, "public/art/vignettes/leviticus", `${id}.jpg`);
+      const file = path.join(root, "public/art/vignettes/leviticus", `${id}.webp`);
+      const phone = path.join(root, "public/art/vignettes/leviticus", `${id}-phone.webp`);
+      expect(fs.existsSync(phone), `${id} phone`).toBe(true);
+      expect((await sharp(phone).metadata()).width, `${id} phone`).toBe(480);
       expect(fs.existsSync(file), id).toBe(true);
       const meta = await sharp(file).metadata();
       expect(meta.width, id).toBeGreaterThanOrEqual(500);

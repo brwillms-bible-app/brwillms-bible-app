@@ -16,7 +16,7 @@
       "characterId": "narrator",
       "portrait": "/art/vignettes/char-narrator.webp",
       "portraitPosition": "50% 22%",
-      "reuseNote": "The same narrator guide appears in every book; this portrait is shared with Genesis and the other books."
+      "reuseNote": "Same character as the narrator guide in Genesis and the other books; this portrait is shared with Genesis and the other books."
     },
     {
       "id": "char-the_lord",
@@ -31,7 +31,7 @@
       "characterId": "the_lord",
       "portrait": "/art/vignettes/char-the_lord.webp",
       "portraitPosition": "50% 22%",
-      "reuseNote": "The same LORD, shown only as light, cloud, fire or voice; this portrait is shared with Genesis and the other books."
+      "reuseNote": "Same character: the same LORD, shown only as light, cloud, fire or voice; this portrait is shared with Genesis and the other books."
     },
     {
       "id": "char-moses",
@@ -45,7 +45,8 @@
       "keyMoment": "The LORD speaks to Moses in the Tent of Meeting in the Wilderness of Sinai and tells him to number the people.",
       "characterId": "moses",
       "portrait": "/art/vignettes/exodus/char-moses.webp",
-      "portraitPosition": "50% 1%"
+      "portraitPosition": "50% 1%",
+      "reuseNote": "Same person as Moses in Exodus, Leviticus and Deuteronomy; this portrait is shared across those books."
     },
     {
       "id": "char-aaron",
@@ -59,7 +60,8 @@
       "keyMoment": "The LORD tells Moses to have Aaron and his sons bless Israel with His name.",
       "characterId": "aaron",
       "portrait": "/art/vignettes/exodus/char-aaron.webp",
-      "portraitPosition": "50% 22%"
+      "portraitPosition": "50% 22%",
+      "reuseNote": "Same person as Aaron in Exodus, Leviticus and Deuteronomy; this portrait is shared across those books."
     },
     {
       "id": "char-miriam",
@@ -73,7 +75,8 @@
       "keyMoment": "After she speaks against Moses, she is shut out of the camp seven days, and the people do not set out until she is brought back.",
       "characterId": "miriam",
       "portrait": "/art/vignettes/exodus/char-miriam.webp",
-      "portraitPosition": "50% 22%"
+      "portraitPosition": "50% 22%",
+      "reuseNote": "Same person as Miriam in Exodus; this portrait is shared across both books."
     },
     {
       "id": "char-joshua",
@@ -87,7 +90,8 @@
       "keyMoment": "Moses lays his hands on Joshua before Eleazar the priest and the whole congregation.",
       "characterId": "joshua",
       "portrait": "/art/vignettes/exodus/char-joshua.webp",
-      "portraitPosition": "50% 3%"
+      "portraitPosition": "50% 3%",
+      "reuseNote": "Same person as Joshua in Exodus, Deuteronomy and Joshua; this portrait is shared across those books."
     },
     {
       "id": "char-caleb",
@@ -101,7 +105,8 @@
       "keyMoment": "The LORD says that His servant Caleb has a different spirit and has followed Him wholeheartedly.",
       "characterId": "caleb",
       "portrait": "/art/vignettes/numbers/char-caleb.webp",
-      "portraitPosition": "50% 22%"
+      "portraitPosition": "50% 22%",
+      "reuseNote": "Same person as Caleb in Deuteronomy and Joshua; this portrait is shared across those books."
     },
     {
       "id": "char-eleazar",
@@ -115,7 +120,8 @@
       "keyMoment": "Moses removes Aaron's garments and puts them on Eleazar, and Aaron dies there on the mountain.",
       "characterId": "eleazar",
       "portrait": "/art/vignettes/leviticus/char-eleazar.webp",
-      "portraitPosition": "50% 22%"
+      "portraitPosition": "50% 22%",
+      "reuseNote": "Same person as Eleazar in Leviticus and Joshua; this portrait is shared across those books."
     },
     {
       "id": "char-phinehas",
@@ -185,7 +191,8 @@
       "keyMoment": "The LORD tells Moses that the daughters of Zelophehad are right, and that they are to receive a possession among their father's brothers.",
       "characterId": "daughters-of-zelophehad",
       "portrait": "/art/vignettes/numbers/char-daughters-of-zelophehad.webp",
-      "portraitPosition": "50% 42%"
+      "portraitPosition": "50% 42%",
+      "reuseNote": "Same women as the daughters of Zelophehad in Joshua (the same character card); this portrait is shared across both books."
     },
     {
       "id": "char-hobab",

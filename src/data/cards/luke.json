@@ -156,6 +156,45 @@
       "portraitPosition": "50% 50%",
       "revealed": true,
       "reuseNote": "Same figure (the serpent) as in Genesis; this portrait is shared across both books."
+    },
+    {
+      "id": "promise-savior-born",
+      "title": "A Savior Has Been Born",
+      "type": "promise",
+      "bookId": "luke",
+      "sceneId": "luke-nativity",
+      "passageRef": "Luke 2:10-11",
+      "blurb": "“Do not be afraid! For behold, I bring you good news of great joy that will be for all the people: Today in the city of David a Savior has been born to you. He is Christ the Lord!”",
+      "keyMoment": "An angel tells the shepherds good news of great joy for all the people: a Savior, Christ the Lord, has been born in the city of David (Luke 2:10-11).",
+      "era": "Life of Jesus",
+      "portrait": "/art/vignettes/luke/promise-savior-born.webp",
+      "portraitPosition": "50% 40%"
+    },
+    {
+      "id": "promise-little-flock",
+      "title": "Do Not Be Afraid, Little Flock",
+      "type": "promise",
+      "bookId": "luke",
+      "sceneId": "luke-do-not-worry",
+      "passageRef": "Luke 12:32",
+      "blurb": "“Do not be afraid, little flock, for your Father is pleased to give you the kingdom.”",
+      "keyMoment": "Jesus tells His disciples not to be afraid, because their Father is pleased to give them the kingdom (Luke 12:32).",
+      "era": "Life of Jesus",
+      "portrait": "/art/vignettes/luke/promise-little-flock.webp",
+      "portraitPosition": "50% 40%"
+    },
+    {
+      "id": "promise-of-the-father",
+      "title": "The Promise of My Father",
+      "type": "promise",
+      "bookId": "luke",
+      "sceneId": "luke-jesus-appears",
+      "passageRef": "Luke 24:49",
+      "blurb": "“And behold, I am sending the promise of My Father upon you. But remain in the city until you have been clothed with power from on high.”",
+      "keyMoment": "The risen Jesus tells His disciples He is sending the promise of His Father upon them, and to remain in the city until they are clothed with power from on high (Luke 24:49).",
+      "era": "Life of Jesus",
+      "portrait": "/art/vignettes/luke/promise-of-the-father.webp",
+      "portraitPosition": "50% 40%"
     }
   ]
 }

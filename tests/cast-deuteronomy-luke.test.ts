@@ -38,7 +38,7 @@ describe("Deuteronomy cast data (enabled on this preview)", () => {
 });
 
 describe("Luke cast list", () => {
-  const cards = (lukeCards as { cards: CollectionCard[] }).cards;
+  const cards = (lukeCards as { cards: CollectionCard[] }).cards.filter((c) => c.type === "character");
   it("has nine existing portraits plus Satan as the serpent, all revealed", () => {
     expect(cards).toHaveLength(10);
     const satan = cards.find((c) => c.characterId === "satan")!;
@@ -57,9 +57,11 @@ describe("Luke cast list", () => {
     expect(characterCardsForJourney("luke").filter((c) => !['char-narrator', 'char-the_lord'].includes(c.id))).toHaveLength(10);
     expect(characterCardsForJourney("luke").map((c) => c.id).slice(0, 2)).toEqual(["char-narrator", "char-the_lord"]);
   });
-  it("stays out of My Album", () => {
-    expect(visibleCardsForBook("luke")).toEqual([]);
-    expect(visibleCardsForBook("all").some((c) => c.bookId === "luke")).toBe(false);
+  it("keeps the intro portraits out of My Album; only Luke's promise cards (Dec 19, 2026) are collectible", () => {
+    const visible = visibleCardsForBook("luke");
+    expect(visible.filter((c) => c.type === "character")).toEqual([]);
+    expect(visible.map((c) => c.id)).toEqual(["promise-savior-born", "promise-little-flock", "promise-of-the-father"]);
+    expect(visibleCardsForBook("all").filter((c) => c.bookId === "luke" && c.type === "character")).toEqual([]);
   });
 });
 

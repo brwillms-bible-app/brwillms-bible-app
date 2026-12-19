@@ -1,4 +1,5 @@
 import lukeIndex from "@/data/books/luke.json";
+import lukeCards from "@/data/cards/luke.json";
 import type { BookIndex, BookSceneEntry, CastPerson, DiscussionPrompt, TimelinePeriod } from "@/lib/books";
 import type { CollectionCard } from "@/lib/cards";
 import type { Scene } from "@/lib/content";
@@ -26,6 +27,8 @@ export const SCOPE_LABEL = `Genesis ${GENESIS_RANGE.chapters[0]}–${GENESIS_RAN
 export const COLLECTION_BOOK_ORDER: readonly string[] = [
   "genesis",
   ...OT_META_REGISTRY_ALL.map((book) => book.slug),
+  // Luke's promise cards (Dec 19, 2026) give Luke its own album shelf, ahead of John.
+  "luke",
   "john",
 ];
 
@@ -363,7 +366,11 @@ const OT_SCENE_IDS: string[] = OT_META_REGISTRY.flatMap((b) =>
 );
 const OT_CARD_IDS: string[] = OT_CARDS_REGISTRY.flatMap((b) => (b.cards as { cards: { id: string }[] }).cards.map((c) => c.id));
 
-const V1_CARD_ID_SET = new Set<string>([...V1_CARD_IDS, ...JOHN_CARD_IDS, ...OT_CARD_IDS]);
+/** Luke's intro portrait cards stay out of My Album; only Luke's promise cards (added Dec 19, 2026) are collectible. */
+const LUKE_PROMISE_CARD_IDS: string[] = (lukeCards as { cards: { id: string; type: string }[] }).cards
+  .filter((c) => c.type === "promise")
+  .map((c) => c.id);
+const V1_CARD_ID_SET = new Set<string>([...V1_CARD_IDS, ...JOHN_CARD_IDS, ...OT_CARD_IDS, ...LUKE_PROMISE_CARD_IDS]);
 /** Luke scene pages (John's coexist model): every built scene in books/luke.json, beside the chapter reader. */
 const LUKE_SCENE_IDS: string[] = (lukeIndex as { scenes: { id: string; status: string }[] }).scenes
   .filter((sc) => sc.status === "built")

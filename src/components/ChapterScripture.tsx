@@ -9,6 +9,8 @@ import { useAppSettings } from "@/components/useAppSettings";
 import { DIVINE_SPEAKERS } from "@/lib/scenes/divineSpeakers";
 import type { BsbVerse } from "@/lib/scripture/bsbGenesis";
 import type { MeasuredTimings, SpeechSegment } from "@/lib/speech/audioMap";
+import { InlineSceneHeadingsProvider } from "@/components/book/InlineSceneHeadings";
+import type { InlineSceneHeading } from "@/lib/inlineSceneHeadings";
 
 /**
  * Chapter page body. With the BSB selected and narration on, a chapter that has a saved, timed
@@ -22,12 +24,15 @@ export function ChapterScripture({
   audio,
   segments,
   book = "Genesis",
+  inlineScenes,
 }: {
   book?: string;
   chapter: number;
   verses: BsbVerse[];
   audio?: { id: string; src: string; segments: SpeechSegment[]; measuredTimings?: MeasuredTimings };
   segments?: SpeechSegment[];
+  /** John inline scene subheadings prototype; empty/undefined for every other book. */
+  inlineScenes?: InlineSceneHeading[];
 }) {
   const settings = useAppSettings();
   const reference = `${book} ${chapter}`;
@@ -51,6 +56,17 @@ export function ChapterScripture({
     window.addEventListener("scroll", reset, { passive: true });
     return () => window.removeEventListener("scroll", reset);
   }, [hasReaderBar]);
+  const body = renderBody();
+  if (inlineScenes && inlineScenes.length > 0) {
+    return (
+      <InlineSceneHeadingsProvider headings={inlineScenes} bookName={book} chapter={chapter}>
+        {body}
+      </InlineSceneHeadingsProvider>
+    );
+  }
+  return body;
+
+  function renderBody() {
   if (hasReaderBar && audio && audio.measuredTimings) {
     return (
       <>
@@ -83,4 +99,5 @@ export function ChapterScripture({
       />
     </>
   );
+  }
 }

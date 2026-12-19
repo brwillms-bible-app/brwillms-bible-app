@@ -21,6 +21,8 @@ import {
   activeVerseLabel,
   verseAnnounceDelay,
 } from "@/lib/activeVerseAnnounce";
+import { Fragment } from "react";
+import { InlineSceneHeadingItem, useInlineSceneHeadings } from "@/components/book/InlineSceneHeadings";
 
 interface Props {
   verses: LaidOutVerse[];
@@ -78,6 +80,7 @@ export function SyncedSpeechPassage({
   // The cross and light together appear only on John 1:14, "The Word Became Flesh".
   const markWord = showsWordBecameFlesh(verses, verseReferencePrefix);
   const announcement = useThrottledVerseAnnouncement(activeVerse, verseReferencePrefix);
+  const inlineScenes = useInlineSceneHeadings();
 
   return (
     <>
@@ -92,7 +95,8 @@ export function SyncedSpeechPassage({
       >
         {verses.map((v) => {
           const isActive = activeVerse === v.number;
-          return (
+          const inlineHeading = inlineScenes.state ? inlineScenes.before(v.number) : undefined;
+          const verseItem = (
             <li
               key={v.number}
               id={`v${v.number}`}
@@ -130,6 +134,14 @@ export function SyncedSpeechPassage({
                 );
               })}
             </li>
+          );
+          return inlineHeading ? (
+            <Fragment key={`scene-${inlineHeading.id}-${v.number}`}>
+              <InlineSceneHeadingItem heading={inlineHeading} state={inlineScenes.state!} />
+              {verseItem}
+            </Fragment>
+          ) : (
+            verseItem
           );
         })}
       </ol>

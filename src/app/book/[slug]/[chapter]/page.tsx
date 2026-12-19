@@ -26,6 +26,7 @@ import { readBackTarget, readFromSuffix } from "@/lib/readBack";
 import { endOfBookForChapter } from "@/lib/endOfBook";
 import { ChapterTimelineLink } from "@/components/ReadingEscapeLinks";
 import { isRailParam } from "@/lib/meetJesusRail";
+import { inlineSceneHeadings } from "@/lib/inlineSceneHeadings";
 
 export const dynamic = "force-dynamic";
 
@@ -95,6 +96,7 @@ export default async function ChapterPage({
       </header>
       <ChapterScripture
         book={book.name}
+        inlineScenes={inlineSceneHeadings(book.slug, n, book.counts[n])}
         chapter={n}
         verses={verses}
         audio={

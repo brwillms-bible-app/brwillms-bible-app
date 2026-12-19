@@ -32,6 +32,19 @@ export function BookTimelineCard({ timeline }: { timeline: BookTimeline }) {
   const measure = () => {
     const el = trackRef.current;
     if (!el) return;
+    // Size stops so a whole number of them fills the visible track exactly (no label cut at the card edge).
+    el.style.removeProperty("--btl-dot");
+    const stops = el.querySelectorAll<HTMLElement>(":scope > .btl-dot");
+    const width = el.clientWidth;
+    if (stops.length > 0 && width > 0) {
+      let natural = 0;
+      for (const s of stops) natural = Math.max(natural, parseFloat(getComputedStyle(s).minWidth) || 72);
+      if (!natural) natural = 72;
+      if (stops.length * natural > width + 0.5) {
+        const fit = Math.max(1, Math.floor(width / natural + 1e-6));
+        el.style.setProperty("--btl-dot", width / fit + "px");
+      }
+    }
     setMore(el.scrollWidth - el.clientWidth - el.scrollLeft > 4);
   };
 

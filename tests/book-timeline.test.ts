@@ -169,7 +169,8 @@ describe("book timeline card data", () => {
   it("only enabled neighbors are tappable and nothing invents dates", () => {
     const view = src("src/components/timeline/BookTimelineView.tsx");
     expect(view).toContain("Not open yet");
-    expect(view).toContain("See the timeline");
+    // Neighbor cards show only the kicker and the book name (Barry, Dec 19, 2026).
+    expect(view).not.toContain(">See the timeline<");
     expect(view).toContain("bookTimelineHref(other.slug)");
     expect(view).toContain("other.open ?");
     for (const f of [view, src("src/components/timeline/BookTimelineCard.tsx")]) expect(f).not.toMatch(/\b(year|BC|AD)\b/);
@@ -266,11 +267,12 @@ describe("era-grouped timeline (Genesis only)", () => {
 });
 
 describe("book timeline neighbor labels", () => {
-  it("labels the neighbor books 'Previous book' and 'Next book', keeping 'Here' for the current book", async () => {
+  it("labels the neighbor books 'Previous book' and 'Next book', with no middle 'Here' card", async () => {
     const view = src("src/components/timeline/BookTimelineView.tsx");
     expect(view).toContain('side === "before" ? "Previous book" : "Next book"');
     expect(view).not.toMatch(/\? "Before" : "After"/);
-    expect(view).toContain('<span className="kicker">Here</span>');
+    expect(view).not.toContain("book-timeline-here");
+    expect(view).not.toContain('<span className="kicker">Here</span>');
 
     const { createElement } = await import("react");
     const { renderToStaticMarkup } = await import("react-dom/server");
@@ -283,6 +285,19 @@ describe("book timeline neighbor labels", () => {
     expect(before).toContain(">Previous book<");
     expect(after).toContain(">Next book<");
     expect(html).not.toMatch(/class="kicker">(Before|After)</);
-    expect(html).toMatch(/data-testid="book-timeline-here"[\s\S]*?>Here</);
+    expect(html).not.toContain("book-timeline-here");
+    expect(html).not.toMatch(/class="kicker">Here</);
+    expect(html).not.toContain(">See the timeline<");
+    const nav = /<nav class="book-timeline-neighbors[\s\S]*?<\/nav>/.exec(html)?.[0] ?? "";
+    expect(nav).toContain('data-testid="book-timeline-before"');
+    expect(nav).toContain('data-testid="book-timeline-after"');
+    expect((nav.match(/book-timeline-neighbor is-/g) ?? []).length).toBe(2);
+
+    // First book on the timeline: only the Next book card, marked as a single-card row.
+    const genesis = bookTimeline("genesis")!;
+    const gHtml = renderToStaticMarkup(createElement(BookTimelineView, { timeline: genesis }));
+    expect(gHtml).toContain('class="book-timeline-neighbors is-single"');
+    expect(gHtml).not.toContain('data-testid="book-timeline-before"');
+    expect(gHtml).toContain('data-testid="book-timeline-after"');
   });
 });

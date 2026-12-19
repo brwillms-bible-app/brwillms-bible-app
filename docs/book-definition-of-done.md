@@ -1,0 +1,66 @@
+# Book Definition of Done
+
+The standard for calling an Emmaus book production-ready, and the workflow that gets a book there. The automated part is checked by `node scripts/book-completeness.mjs` (see the bottom of this page). A book is done only when every item below is met. Anything still open goes on that book's gap list.
+
+## The standard
+
+1. **Scripture**
+   - Every verse is the official BSB text, unchanged, checked against `data/bsb-official.txt`.
+   - No hard passage is skipped, softened or left out.
+
+2. **Quiz**
+   - 15 questions at most, with no padding. The target is 15.
+   - Each question has 3 options, and the answer is revealed right away with a one-line reason and the BSB verse quote.
+   - Every quote is exact BSB.
+   - The set is registered in `src/lib/trivia.ts`, so the Quizzes hub, the book intro button and the end-of-book card all pick it up.
+   - The shuffled before-and-after retake and "send score to a friend" come from the shared quiz code.
+
+3. **Section checkpoints**
+   - The book has section checkpoints in its trivia file, each with 5 to 8 questions in the same format as the quiz.
+   - Each checkpoint's `lastSceneId` is a real scene id in that book.
+
+4. **Scenes, timeline and maps**
+   - Every scene is built, with unique ids and order values.
+   - The timeline is valid: `timelineIds` resolve, every scene has a matching `timelineId`, long books have 5 to 10 `timelineSections`, and events and sections point at real scenes.
+   - The book has a rank in `book-chronology.json`, so it sits in chronological order within its era.
+   - The book has at least one map, and every wired map shows 2 or 3 labels.
+
+5. **Art** (see `docs/art-rules.md`)
+   - Every scene has its own painting. Scene paintings are never reused, and none is a diagram or a placeholder.
+   - Every character card has its portrait on disk, and each character has a unique background.
+   - Reused character or miracle art (allowed only for the same person or miracle in a book from around the same time) carries a same-person or same-miracle note on the card back, in every book where it appears.
+   - Portraits follow the character's biblical age and appearance research.
+   - New paintings and portraits are WebP, with phone-sized versions. No placeholders or "coming soon" art.
+
+6. **Audio**
+   - Every chapter and every scene has narration. A scene may play a clip of its chapter recording.
+   - Files are mono AAC `.m4a` at about 64 kbps. Legacy `.mp3` files are converted. No Ogg.
+   - The cast audit is passed: every speaking role has a voice, missing voices are filled, and there are no British voices. Only the six-voice cast is used: Roger, Bill, Bradley, Callum, Will and Bella. Animal and non-human lines are read by Roger.
+   - `node scripts/speaker-check.mjs --strict` passes with no findings.
+   - Per-voice level normalization (gain only, same takes) is applied to every chapter before export. It is never skipped.
+   - "Job" is pronounced with a long O.
+
+7. **QA**
+   - Checked at phone (390px), desktop (1280px) and ultra-wide (3440x1440), each in light and dark.
+
+## Streamlined workflow
+
+- **One running gap list per book.** `node scripts/book-completeness.mjs --all --gaps <dir>` writes `<dir>/<slug>.md` for every enabled book. That file is the book's to-do list. Re-run it after each change, and tick items off as they close. Keep the gap lists outside the repo, or wherever the team agrees, so they don't clutter branches.
+- **Fewer parallel branches and worktrees.** Work one book at a time on the shared bundle branch instead of opening a branch or worktree per feature or per book. Audio, art and quiz work for a book land together, so nothing sits finished in a side worktree while the bundle still shows the gap.
+- **Autonomous gap-filling.** For each book, work through its gap list in order (text, quiz, checkpoints, timeline and maps, art, audio, QA), following the standing rules: cast audit and speaker check before recording, level normalization before export, media standard, and art rules. Re-run the check after each fix. Stop a book only when the gate passes (`--strict` exits 0 for that book) or when a step needs Barry: ElevenLabs credits below 5,000, new library voices, a new book, or the Leviticus, Numbers and Deuteronomy recording go.
+- **Release.** Passing the gate makes a book ready for a private preview. Previews can go out per change. A live production deploy still needs Barry's explicit OK every time, and before any production push every book readers can open must have its quiz. Backups go to GitHub as non-deploying tags.
+
+## Running the check
+
+```
+node scripts/book-completeness.mjs                      all enabled books
+node scripts/book-completeness.mjs --book ruth --book luke
+node scripts/book-completeness.mjs --book numbers       a registered book that is not enabled yet
+node scripts/book-completeness.mjs --all --strict       exit 1 if any checked book has gaps
+node scripts/book-completeness.mjs --all --json
+node scripts/book-completeness.mjs --all --gaps /tmp/emmaus-gaps
+```
+
+Each area is marked **PASS**, **GAP** or **manual**. Manual items can't be proven from repo files: QA screens, the cast-audit sign-off, per-voice levelling records, and unique portrait backgrounds and age research. They never count as gaps and never count as passes, so a book with no gaps still needs those sign-offs before release.
+
+Enabled books are Genesis, John and Luke, plus every OT registry book with `"enabled": true`. Today that is 8 books: Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Ruth, Luke and John. Numbers, Judges, 1–2 Samuel and 1 Kings are registered but not enabled.

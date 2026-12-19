@@ -173,9 +173,10 @@ describe("Genesis hub wiring", () => {
     expect(page).toContain("BookHubClient");
     expect(page).not.toContain("GenesisCarousel");
     expect(src("src/app/page.tsx") + src("src/components/HomeStoryFocus.tsx")).not.toContain("GenesisCarousel");
-    expect(home).toMatch(/\{book\}/);
+    // Dec 19 2026: the Home scene wall is gone; book hubs are linked from the OT/NT at-a-glance lists.
+    expect(home).not.toContain('id="home-scenes"');
     expect(home).not.toMatch(/See all of \{book\}/);
-    expect(home).toMatch(/hubHrefForBook/);
+    expect(src("src/lib/homeBookLink.ts")).toContain("`/book/${slug}`");
     expect(intro).toMatch(/>\s*\{name\}\s*</);
     expect(intro).not.toMatch(/See all of \{name\}/);
     expect(scene).toMatch(/<BackButton href=\{hubHref\} label=\{nav\.hub\.name\} \/>/);

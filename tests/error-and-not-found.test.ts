@@ -38,12 +38,13 @@ describe("Page not found (navigation audit finding 4)", () => {
 
   it("offers Home and Books links", () => {
     expect(html).toMatch(/<a[^>]*href="\/"[^>]*>Home<\/a>/);
-    expect(html).toMatch(/<a[^>]*href="\/#browse-scenes"[^>]*>Books<\/a>/);
+    expect(html).toMatch(/<a[^>]*href="\/#books-at-a-glance"[^>]*>Books<\/a>/);
     expect(html).toContain("hub-btn");
   });
 
-  it("Books points at the Home catalog, which opens on #browse-scenes", () => {
-    expect(src("src/components/BrowseAllScenes.tsx")).toContain('BROWSE_SCENES_HASH = "browse-scenes"');
+  it("Books points at the Home Old and New Testament book lists", () => {
+    expect(src("src/app/page.tsx")).toContain('id="books-at-a-glance"');
+    expect(src("src/app/not-found.tsx")).not.toContain("browse-scenes");
   });
 
   it("no source file still says Scene not found or shows the sheep", () => {

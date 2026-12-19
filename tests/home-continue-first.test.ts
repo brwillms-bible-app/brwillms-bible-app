@@ -88,12 +88,12 @@ describe("Home Continue-first: the three top states", () => {
     const html = renderToStaticMarkup(createElement(HomeQuickLinks));
     const labels = [...html.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
     // Fresh render = visit #1: My Album, Quizzes and Progress chips wait until a scene is finished.
-    expect(labels).toEqual(["Timeline", "Browse scenes", "Reading plans"]);
+    expect(labels).toEqual(["Timeline", "Browse books", "Reading plans"]);
     const links = src("src/components/HomeQuickLinks.tsx");
-    const order = ["Timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"].map((l) => links.indexOf(">\n            " + l) >= 0 ? links.indexOf(">\n            " + l) : links.indexOf(l + "\n"));
+    const order = ["Timeline", "Browse books", "Reading plans", "My Album", "Quizzes", "Progress"].map((l) => links.indexOf(">\n            " + l) >= 0 ? links.indexOf(">\n            " + l) : links.indexOf(l + "\n"));
     expect(order.every((i, k) => i >= 0 && (k === 0 || i > order[k - 1]))).toBe(true);
     const links2 = src("src/components/HomeQuickLinks.tsx");
-    for (const href of ['href="/quizzes"', 'href="/progress"', 'href="/timeline"', 'href="#browse-scenes"', 'href="/plans"', 'href="/collection"']) {
+    for (const href of ['href="/quizzes"', 'href="/progress"', 'href="/timeline"', 'href="#books-at-a-glance"', 'href="/plans"', 'href="/collection"']) {
       expect(links2).toContain(href);
     }
     expect(html).toContain('href="/plans"');
@@ -121,18 +121,17 @@ describe("Home Continue-first: layout order and no second hero", () => {
       "<FirstVisitChoice",
       "<HomeVerseCard",
       "<HomeDashboard",
-      "<BrowseAllScenes>",
     ].map((token) => focus.indexOf(token));
     expect(order.every((i) => i > -1)).toBe(true);
+    expect(focus).not.toContain("BrowseAllScenes");
     // TodayReadingCard and HomeContinueCard are alternatives in one slot; the rest are strictly ordered.
-    const [listen, today, resume, links, choice, verse, dash, browse] = order;
+    const [listen, today, resume, links, choice, verse, dash] = order;
     expect(listen).toBeLessThan(today!);
     expect(today).toBeLessThan(resume!);
     expect(resume).toBeLessThan(links!);
     expect(links).toBeLessThan(choice!);
     expect(choice).toBeLessThan(verse!);
     expect(verse).toBeLessThan(dash!);
-    expect(dash).toBeLessThan(browse!);
   });
 
   it("progress and the Go to panel are on the page lower down, and Quick settings live only in Settings", () => {

@@ -112,18 +112,15 @@ describe("5. Album numbers agree, and shelves prefer the current book", () => {
   });
 });
 
-describe("6. The painting grid sits behind Browse all scenes", () => {
-  it("wraps the home catalog in a collapsed browse control", () => {
+describe("6. The all-scenes wall is gone; Home ends with the OT/NT book lists", () => {
+  it("removes Browse all scenes and points Browse books at the at-a-glance lists", () => {
     const focus = src("src/components/HomeStoryFocus.tsx");
-    expect(focus).toContain("BrowseAllScenes");
-    expect(src("src/components/BrowseAllScenes.tsx")).toContain("Browse all scenes");
-    expect(src("src/components/BrowseAllScenes.tsx")).toContain("browse-scenes");
-    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="#browse-scenes"');
-    expect(src("src/components/HomeQuickLinks.tsx")).toContain("openBrowseScenesList");
-    expect(src("src/components/BrowseAllScenes.tsx")).toContain("pba:open-browse-scenes");
-    expect(src("src/components/BrowseAllScenes.tsx")).toContain("popstate");
+    const home = src("src/app/page.tsx");
+    expect(focus).not.toContain("BrowseAllScenes");
+    expect(home).not.toContain("SceneStatusCard");
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="#books-at-a-glance"');
     expect(src("src/components/HomeQuickLinks.tsx")).toContain('data-testid="home-link-browse"');
-    expect(src("src/components/BrowseAllScenes.tsx")).toContain("hidden={!open}");
+    expect(home).toContain('id="books-at-a-glance"');
   });
 });
 

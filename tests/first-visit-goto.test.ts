@@ -14,12 +14,11 @@ describe("first-visit Home without the Go to section", () => {
     expect(dash).not.toContain("canResume");
     expect(src("src/components/HomeQuickLinks.tsx")).toContain('data-testid="home-quick-links"');
 
-    // Scene list is still reachable without the All pictures tile.
-    const focus = src("src/components/HomeStoryFocus.tsx");
-    const browse = src("src/components/BrowseAllScenes.tsx");
-    expect(focus).toContain("BrowseAllScenes");
-    expect(browse).toContain("Browse all scenes");
-    expect(browse).toContain('id={BROWSE_SCENES_HASH}');
+    // Books are still reachable without the All pictures tile: Browse books -> at-a-glance lists.
+    const home = src("src/app/page.tsx");
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="#books-at-a-glance"');
+    expect(home).toContain('id="books-at-a-glance"');
+    expect(home).toContain("<OtBookSynopses");
 
     // Skip link still targets main, not the Go to section.
     expect(src("src/app/layout.tsx")).toContain('href="#main-content"');

@@ -7,6 +7,7 @@ import { OT_BOOKS } from "@/lib/otBooks";
 import { NT_BOOKS } from "@/lib/ntBooks";
 import { v1HomeScenesByBook } from "@/lib/v1Scope";
 import { readableTextHref } from "@/lib/plainReading";
+import { readRecentBooks } from "@/lib/recentBooks";
 
 export const DEFAULT_ACTIVE_BOOK_SLUG = "genesis";
 export const DEFAULT_ACTIVE_BOOK_NAME = "Genesis";
@@ -88,6 +89,28 @@ function bookForSceneId(catalog: BookCatalogEntry[], sceneId: string | null | un
   return catalog.find((book) => book.scenes.some((scene) => scene.id === sceneId));
 }
 
+/** Older or alternate slugs that name the same book as a catalog entry. */
+const HREF_SLUG_ALIASES: Record<string, string> = { psalm: "psalms" };
+
+/**
+ * The book named by a saved reading link: a chapter (/book/john/3, /read/ruth/1),
+ * a book hub (/book/ruth), or a scene page (/scene/<id>).
+ */
+export function bookSlugFromHref(
+  href: string | null | undefined,
+  catalog: BookCatalogEntry[] = knownBooks(),
+): string | undefined {
+  if (!href || !href.startsWith("/") || href.startsWith("//")) return undefined;
+  const path = href.split("#")[0].split("?")[0];
+  const scene = /^\/scene\/([A-Za-z0-9-]+)\/?$/.exec(path);
+  if (scene) return bookForSceneId(booksWithScenes(), scene[1])?.slug;
+  const book = /^\/(?:book|read)\/([A-Za-z0-9_-]+)(?:\/\d+)?\/?$/.exec(path);
+  if (!book) return undefined;
+  const raw = book[1].toLowerCase();
+  const slug = HREF_SLUG_ALIASES[raw] ?? raw;
+  return catalog.find((entry) => entry.slug === slug)?.slug;
+}
+
 function bookFromProgress(catalog: BookCatalogEntry[], completedSceneIds: readonly string[]): BookCatalogEntry | undefined {
   const done = new Set(completedSceneIds);
   let found: BookCatalogEntry | undefined;
@@ -160,14 +183,18 @@ function toActiveBook(
 
 /**
  * The book currently in focus on the home page: an explicit focus (recent/OT pick)
- * first, then last-visited scene, then progress, then Genesis for a new visitor.
+ * first, then last-visited scene, then the book named by the saved reading link
+ * (chapter pages such as /book/john/3 save an empty sceneId), then progress,
+ * then the most recent book, then Genesis for a new visitor.
  */
 export function resolveActiveBook(
   input: {
     lastSceneId?: string | null;
+    lastHref?: string | null;
     lastVerse?: number;
     completedSceneIds?: readonly string[];
     focusedBookId?: string | null;
+    recentBookIds?: readonly string[];
     catalog?: BookCatalogEntry[];
   } = {},
 ): ActiveBook {
@@ -190,8 +217,18 @@ export function resolveActiveBook(
   const fromLast = bookForSceneId(catalog, input.lastSceneId);
   if (fromLast) return toActiveBook(fromLast, input.lastSceneId, completedSceneIds, lastVerse);
 
+  // A saved chapter link carries no scene id; the book is in the link itself.
+  const hrefSlug = bookSlugFromHref(input.lastHref, catalog);
+  const fromHref = hrefSlug ? catalog.find((book) => book.slug === hrefSlug) : undefined;
+  if (fromHref) return toActiveBook(fromHref, input.lastSceneId, completedSceneIds, lastVerse);
+
   const fromProgress = bookFromProgress(catalog, completedSceneIds);
   if (fromProgress) return toActiveBook(fromProgress, input.lastSceneId, completedSceneIds, lastVerse);
+
+  for (const id of input.recentBookIds ?? []) {
+    const recent = catalog.find((book) => book.slug === id);
+    if (recent) return toActiveBook(recent, input.lastSceneId, completedSceneIds, lastVerse);
+  }
 
   return toActiveBook(fallback, input.lastSceneId, completedSceneIds, lastVerse);
 }
@@ -202,8 +239,10 @@ export function readActiveBook(focusedBookId?: string | null): ActiveBook {
   const last = readLastScene();
   return resolveActiveBook({
     lastSceneId: last?.sceneId,
+    lastHref: last?.href,
     lastVerse: last?.verse,
     completedSceneIds: readCollectionProgress().completedSceneIds,
     focusedBookId,
+    recentBookIds: readRecentBooks().map((item) => item.id),
   });
 }

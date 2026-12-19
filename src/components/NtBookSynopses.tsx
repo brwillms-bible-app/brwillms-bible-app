@@ -1,10 +1,12 @@
 "use client";
 
+
 import { useState } from "react";
 import { NT_BOOKS, NT_SECTIONS } from "@/lib/ntBooks";
-import { focusBook } from "@/lib/recentBooks";
+import { HomeBookNameLink } from "@/components/HomeBookNameLink";
 
-/** Collapsed New Testament row under the Old Testament overview. Tapping a book focuses it at the top. */
+/** Collapsed New Testament row under the Old Testament overview. Each book name opens its book hub. */
+
 export function NtBookSynopses() {
   const [open, setOpen] = useState(false);
   return (
@@ -34,19 +36,7 @@ export function NtBookSynopses() {
                   <li key={book.slug} className="ot-book" data-testid={`nt-book-${book.slug}`}>
                     <div className="ot-book-top">
                       <h3 className="ot-book-name">
-                        <button
-                          type="button"
-                          className="ot-book-focus"
-                          onClick={() => {
-                            focusBook(book.slug);
-                            document
-                              .getElementById("home-active-book-heading")
-                              ?.scrollIntoView({ behavior: "smooth", block: "start" });
-                          }}
-                          data-testid={`nt-book-focus-${book.slug}`}
-                        >
-                          {book.name}
-                        </button>
+                        <HomeBookNameLink slug={book.slug} name={book.name} testId={`nt-book-focus-${book.slug}`} />
                       </h3>
                     </div>
                     <p className="ot-book-synopsis">{book.synopsis}</p>

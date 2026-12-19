@@ -416,7 +416,7 @@ describe("reading plan surface", () => {
     const home = src("src/components/HomeStoryFocus.tsx");
     expect(home).toContain("planActive");
     expect(home).toContain("choosing");
-    expect(home).toContain("home-catalog");
+    expect(home).not.toContain("home-catalog");
     expect(home).toContain("{children}");
     expect(home).toContain('data-plan-active');
     // The first-visit prompt only shows while there is nothing read yet; Today's reading leads on a plan.
@@ -480,7 +480,8 @@ describe("plain reading and first-scene labels", () => {
     expect(player).not.toContain("▶ Start the story");
     expect(src("src/lib/activeBook.ts")).toContain("Begin with Genesis");
     expect(src("src/lib/activeBook.ts")).toContain("Open the first scene");
-    expect(src("src/app/page.tsx")).toContain("alt={s.title}");
+    // Scene thumbnails moved off Home with the all-scenes wall.
+    expect(src("src/app/page.tsx")).not.toContain("alt={s.title}");
     expect(src("src/components/book/DiscussionPrompts.tsx")).not.toMatch(/kid-friendly/i);
     expect(src("src/components/dashboard/HomeDashboard.tsx")).not.toContain("dash-link-icon");
     expect(src("src/components/dashboard/HomeDashboard.tsx")).not.toContain("/quizzes");

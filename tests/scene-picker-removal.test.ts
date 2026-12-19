@@ -38,7 +38,7 @@ describe("scene picker removed (arrows, dots, counter) from every book and home"
     expect(src("src/components/book/BookHubClient.tsx")).toContain("<SceneGrid");
   });
 
-  it("the home book focus renders no picker, but still has Continue and the scene lists", () => {
+  it("the home book focus renders no picker, but still has Continue", () => {
     const focus = src("src/components/HomeStoryFocus.tsx");
     expect(focus).not.toContain("GenesisCarousel");
     expect(focus).not.toContain("book.slides}");
@@ -46,7 +46,7 @@ describe("scene picker removed (arrows, dots, counter) from every book and home"
     expect(focus).toContain("<HomeContinueCard");
     expect(focus).toContain("<ContinueListeningBar");
     const home = src("src/app/page.tsx");
-    expect(home).toContain("<SceneStatusCard");
+    expect(home).not.toContain("<SceneStatusCard");
     expect(home).not.toMatch(/GenesisCarousel/);
   });
 

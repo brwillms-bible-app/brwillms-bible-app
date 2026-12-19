@@ -154,7 +154,7 @@ describe("Home first-visit rendering", () => {
     expect(html).toContain("/art/john-water-into-wine");
   });
 
-  it("shows 4–7 painted scenes without expanding Browse all scenes", () => {
+  it("shows 4–7 painted scenes on Home", () => {
     const strip = homePaintingStrip();
     expect(strip.length).toBeGreaterThanOrEqual(4);
     expect(strip.length).toBeLessThanOrEqual(7);
@@ -163,8 +163,9 @@ describe("Home first-visit rendering", () => {
     expect(html).toContain('data-testid="home-painting-strip"');
     expect((html.match(/<img /g) ?? []).length).toBe(strip.length);
     const focus = src("src/components/HomeStoryFocus.tsx");
-    expect(focus.indexOf("<HomePaintingStrip")).toBeLessThan(focus.indexOf("<BrowseAllScenes"));
-    expect(focus).toContain("<BrowseAllScenes");
+    const home = src("src/app/page.tsx");
+    expect(focus.indexOf("<HomePaintingStrip")).toBeLessThan(focus.indexOf("<HomeDashboard"));
+    expect(home.indexOf("<HomeStoryFocus")).toBeLessThan(home.indexOf('id="books-at-a-glance"'));
   });
 
   it("shows all 7 Meet Jesus scenes in the Home painting strip, in the same order as the Meet Jesus rail", () => {

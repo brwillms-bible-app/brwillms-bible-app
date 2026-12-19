@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { openBrowseScenesList } from "@/components/BrowseAllScenes";
 import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
 
 /**
@@ -26,7 +25,7 @@ export function useFirstVisit(): boolean {
 
 /**
  * A quiet row of places to go from Home. Plain chips, each at least 44px tall, none of them
- * competing with the one rust Continue button. "Browse scenes" opens the collapsed scene list below.
+ * competing with the one rust Continue button. "Browse books" scrolls to the Old and New Testament "at a glance" book lists near the bottom of Home.
  */
 export function HomeQuickLinks() {
   const firstVisit = useFirstVisit();
@@ -40,8 +39,8 @@ export function HomeQuickLinks() {
         </li>
         <li>
           {/* A native same-page hash link, so the App Router does not swallow the first iPhone tap. */}
-          <a href="#browse-scenes" data-testid="home-link-browse" onClick={() => openBrowseScenesList()}>
-            Browse scenes
+          <a href="#books-at-a-glance" data-testid="home-link-browse">
+            Browse books
           </a>
         </li>
         <li>

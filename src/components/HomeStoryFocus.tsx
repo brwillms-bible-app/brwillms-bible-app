@@ -14,135 +14,30 @@ import { bookSlug, displayBookName } from "@/lib/readingPlans";
 import { readableTextHref } from "@/lib/plainReading";
 import { withReadFrom } from "@/lib/readBack";
 import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
-import { BrowseAllScenes } from "@/components/BrowseAllScenes";
 import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
 import { HomePaintingStrip } from "@/components/HomePaintingStrip";
 import { useFirstVisit } from "@/components/HomeQuickLinks";
 import {
   type ActiveBook,
   FALLBACK_FIRST_SCENE,
-  bookNameForSlug,
   readActiveBook,
   resolveActiveBook,
 } from "@/lib/activeBook";
-import { formalBookTitle, type CarouselLabelStyle } from "@/lib/carouselLabel";
 import { COLLECTION_PROGRESS_EVENT } from "@/lib/collectionProgressStore";
 import { LAST_SCENE_EVENT } from "@/lib/continueProgress";
-import {
-  FOCUS_BOOK_EVENT,
-  RECENT_BOOKS_EVENT,
-  focusBook,
-  previousRecentBooks,
-  readRecentBooks,
-  type FocusBookDetail,
-  type RecentBook,
-} from "@/lib/recentBooks";
-
-function CarouselBookLabel({
-  book,
-  style,
-}: {
-  book: ActiveBook;
-  style: CarouselLabelStyle;
-}) {
-  const sceneCount = book.slides.length;
-  if (style === "b") {
-    return (
-      <div className="carousel-book-label carousel-book-label-b" data-testid="carousel-book-label" data-label-style="b">
-        <span className="carousel-book-label-name">{book.name}</span>
-        {sceneCount > 0 ? (
-          <span className="carousel-book-label-count">
-            {sceneCount} {sceneCount === 1 ? "scene" : "scenes"}
-          </span>
-        ) : null}
-      </div>
-    );
-  }
-  if (style === "c") {
-    return (
-      <div className="carousel-book-label carousel-book-label-c" data-testid="carousel-book-label" data-label-style="c">
-        <p className="carousel-book-label-title">{formalBookTitle(book.name)}</p>
-      </div>
-    );
-  }
-  return (
-    <p className="carousel-book-label carousel-book-label-a" data-testid="carousel-book-label" data-label-style="a">
-      Now reading · {book.name}
-    </p>
-  );
-}
-
-function RecentBooksNav({
-  currentSlug,
-  recent,
-}: {
-  currentSlug: string;
-  recent: RecentBook[];
-}) {
-  const previous = previousRecentBooks(recent, currentSlug);
-  if (previous.length === 0) return null;
-
-  if (previous.length === 1) {
-    const prior = previous[0];
-    const name = bookNameForSlug(prior.id);
-    return (
-      <div className="recent-books" data-testid="recent-books" data-recent-mode="back">
-        <button
-          type="button"
-          className="recent-books-back"
-          onClick={() => focusBook(prior.id)}
-          data-testid="recent-books-back"
-        >
-          ← {name}
-        </button>
-      </div>
-    );
-  }
-
-  return (
-    <div className="recent-books" data-testid="recent-books" data-recent-mode="chips">
-      <p id="recent-books-label" className="recent-books-label">
-        Recent books
-      </p>
-      <ul className="recent-books-row" aria-labelledby="recent-books-label">
-        {previous.map((item) => {
-          const name = bookNameForSlug(item.id);
-          return (
-            <li key={item.id}>
-              <button
-                type="button"
-                className="recent-books-chip"
-                onClick={() => focusBook(item.id)}
-                data-testid={`recent-book-${item.id}`}
-              >
-                {name}
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-    </div>
-  );
-}
+import { FOCUS_BOOK_EVENT, RECENT_BOOKS_EVENT, type FocusBookDetail } from "@/lib/recentBooks";
 
 /**
- * The home page's focused story block: the book the reader is on, the Start/Continue
- * action, the dashboard, and that book's scene carousel. New visitors see Genesis.
+ * The home page's focused story block: the hero, painted scenes, the Start/Continue
+ * action, quick links, the verse card and the dashboard, then the book lists passed
+ * as children. New visitors see Genesis.
  */
-export function HomeStoryFocus({
-  labelStyle = "a",
-  children,
-}: {
-  labelStyle?: CarouselLabelStyle;
-  children?: ReactNode;
-}) {
+export function HomeStoryFocus({ children }: { children?: ReactNode }) {
   const [book, setBook] = useState<ActiveBook>(() => resolveActiveBook({}));
   const [focusedBookId, setFocusedBookId] = useState<string | null>(null);
-  const [recent, setRecent] = useState<RecentBook[]>([]);
 
   useEffect(() => {
     const sync = () => {
-      setRecent(readRecentBooks());
       setBook(readActiveBook(focusedBookId));
     };
     sync();
@@ -154,7 +49,6 @@ export function HomeStoryFocus({
       const id = (event as CustomEvent<FocusBookDetail>).detail?.id;
       if (!id) return;
       setFocusedBookId(id);
-      setRecent(readRecentBooks());
       setBook(readActiveBook(id));
     };
     window.addEventListener(FOCUS_BOOK_EVENT, onFocus);
@@ -225,41 +119,8 @@ export function HomeStoryFocus({
         <HomeVerseCard />
         <HomeDashboard />
       </div>
-      <BrowseAllScenes>
-      <div className="home-catalog" data-testid="home-catalog">
-        <section
-          className={labelStyle === "c" ? "home-genesis home-genesis-integrated" : "home-genesis"}
-          aria-labelledby={planActive || book.firstScene ? undefined : "home-active-book-heading"}
-        >
-          <CarouselBookLabel book={book} style={labelStyle} />
-          <RecentBooksNav currentSlug={book.slug} recent={recent} />
-          {book.hasScenes ? null : book.hasChapterReader ? (
-            <p className="home-book-coming" data-testid="home-book-chapters">
-              {book.name} can be read by chapter. Listen appears on a chapter only after it has been
-              recorded
-              {book.slug === "luke" ? " (Luke 1–12 in this preview; 13–24 have the text)" : ""}.
-            </p>
-          ) : (
-            <p className="home-book-coming" data-testid="home-book-coming">
-              Scenes for {book.name} are coming.
-              {readHref ? (
-                <>
-                  {" "}
-                  You can{" "}
-                  <Link href={readHref} data-testid="home-book-read">
-                    read the text today
-                  </Link>
-                  .
-                </>
-              ) : (
-                " Scenes coming."
-              )}
-            </p>
-          )}
-        </section>
-        {children}
-      </div>
-      </BrowseAllScenes>
+      {/* Old and New Testament "at a glance" book lists, then the source note. */}
+      {children}
     </div>
   );
 }

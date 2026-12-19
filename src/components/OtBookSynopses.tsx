@@ -1,9 +1,10 @@
 "use client";
 
+
 import { useEffect, useRef, useState } from "react";
 import { announceAudioStart, onOtherAudioStart } from "@/lib/speech/audioExclusive";
 import { otBookAudioPath, otBooksBySection, OT_BOOKS, OT_BOOK_COUNT, type OtBookSynopsis } from "@/lib/otBooks";
-import { focusBook } from "@/lib/recentBooks";
+import { HomeBookNameLink } from "@/components/HomeBookNameLink";
 import { useAppSettings } from "./useAppSettings";
 import { useListeningTracker } from "./useListeningTracker";
 
@@ -34,6 +35,7 @@ function ListenButton({
     </button>
   );
 }
+
 
 export function OtBookSynopses() {
   const settings = useAppSettings();
@@ -194,17 +196,7 @@ export function OtBookSynopses() {
                       >
                         <div className="ot-book-top">
                           <h3 className="ot-book-name">
-                            <button
-                              type="button"
-                              className="ot-book-focus"
-                              onClick={() => {
-                                focusBook(book.slug);
-                                document.getElementById("home-active-book-heading")?.scrollIntoView({ behavior: "smooth", block: "start" });
-                              }}
-                              data-testid={`ot-book-focus-${book.slug}`}
-                            >
-                              {book.name}
-                            </button>
+                            <HomeBookNameLink slug={book.slug} name={book.name} testId={`ot-book-focus-${book.slug}`} />
                           </h3>
                           {showListen ? (
                             <ListenButton

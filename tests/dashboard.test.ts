@@ -136,7 +136,9 @@ describe("home dashboard wiring", () => {
     const home = src("src/app/page.tsx") + src("src/components/HomeStoryFocus.tsx");
     expect(home).toContain("<HomeDashboard");
     expect(home).toContain("<HomeContinueCard");
-    expect(home).toContain('id="home-scenes"');
+    // Dec 19 2026: the all-scenes wall is gone; the OT/NT "at a glance" lists close Home.
+    expect(home).not.toContain('id="home-scenes"');
+    expect(home).toContain('id="books-at-a-glance"');
   });
 
   it("keeps progress on Home (lower on the page) and moves quick settings and the Go to panel out", () => {
@@ -155,11 +157,11 @@ describe("home dashboard wiring", () => {
     expect(settings).toContain('label="Night mode"');
     // The quiet link row replaces the Go to panel.
     const links = src("src/components/HomeQuickLinks.tsx");
-    for (const label of ["Timeline", "Browse scenes", "Reading plans", "My Album"]) expect(links).toContain(label);
+    for (const label of ["Timeline", "Browse books", "Reading plans", "My Album"]) expect(links).toContain(label);
     expect(links).toContain('href="/timeline"');
     expect(links).toContain('href="/plans"');
     expect(links).toContain('href="/collection"');
-    expect(links).toContain('href="#browse-scenes"');
+    expect(links).toContain('href="#books-at-a-glance"');
     expect(dash).not.toContain('href="/quizzes"');
   });
 

@@ -12,8 +12,8 @@ export default function NotFound() {
         <Link href="/" className="hub-btn primary" data-testid="not-found-home">
           Home
         </Link>
-        {/* Home lists every book; #browse-scenes opens that catalog (BrowseAllScenes). */}
-        <Link href="/#browse-scenes" className="hub-btn secondary" data-testid="not-found-books">
+        {/* Home lists every book in the Old and New Testament "at a glance" lists. */}
+        <Link href="/#books-at-a-glance" className="hub-btn secondary" data-testid="not-found-books">
           Books
         </Link>
       </div>

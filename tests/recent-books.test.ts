@@ -112,30 +112,16 @@ describe("carousel book label options", () => {
     expect(formalBookTitle("Genesis")).toBe("The Book of Genesis");
   });
 
-  it("wires three preview label styles and recent-book controls, with no dev tip in the UI", () => {
-    const home = src("src/app/page.tsx");
+  it("drops the old Now reading label and duplicate Recent books row from Home (Dec 19, 2026)", () => {
     const focus = src("src/components/HomeStoryFocus.tsx");
     const ot = src("src/components/OtBookSynopses.tsx");
-    const css = src("src/app/globals.css");
-    expect(home).toContain("parseCarouselLabelStyle");
-    expect(home).toContain("labelStyle={labelStyle}");
-    expect(focus).toContain('data-testid="carousel-book-label"');
-    expect(focus).toContain("carousel-book-label-a");
-    expect(focus).toContain("carousel-book-label-b");
-    expect(focus).toContain("carousel-book-label-c");
-    expect(focus).toContain("Now reading ·");
-    expect(focus).toContain("formalBookTitle");
-    expect(focus).toContain('data-testid="recent-books"');
-    expect(focus).toContain("← {name}");
-    expect(focus).not.toContain("Back to {name}");
-    expect(focus).toContain("focusBook");
-    expect(ot).toContain("focusBook(book.slug)");
-    expect(ot).toContain("ot-book-focus");
-    expect(css).toContain(".carousel-book-label-a");
-    expect(css).toContain(".carousel-book-label-b");
-    expect(css).toContain(".carousel-book-label-c");
-    expect(css).toContain("html[data-theme=\"night\"] .carousel-book-label-a");
-    expect(css).toContain("html[data-theme=\"night\"] .recent-books-chip");
+    expect(focus).not.toContain('data-testid="carousel-book-label"');
+    expect(focus).not.toContain("Now reading ·");
+    expect(focus).not.toContain('data-testid="recent-books"');
+    expect(focus).not.toContain("focusBook");
+    // Book names in the at-a-glance lists open the book hub instead of scrolling back up.
+    expect(ot).not.toContain("focusBook(book.slug)");
+    expect(ot).toContain("HomeBookNameLink");
     expect(focus).not.toMatch(/preview only|dev tip|\?label=/i);
     expect(ot).not.toMatch(/preview only|dev tip/i);
   });

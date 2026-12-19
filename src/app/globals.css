@@ -5691,3 +5691,14 @@ html[data-theme="night"] .album-map-item.is-active {
   border-color: var(--soft-border, #c9a24a);
 }
 
+
+/* Home: Old and New Testament "at a glance" lists (Browse books / 404 Books target). */
+.home-books-at-a-glance {
+  scroll-margin-top: 72px;
+}
+a.ot-book-focus {
+  text-decoration: none;
+}
+a.ot-book-focus:hover {
+  text-decoration: underline;
+}

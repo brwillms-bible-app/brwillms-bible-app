@@ -75,10 +75,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/words-of-moses.jpg",
+      "thumbnail": "/art/deuteronomy/words-of-moses.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-wilderness-to-moab"
+      "mapId": "deuteronomy-wilderness-to-moab",
+      "places": [
+        "Plains of Moab",
+        "Horeb"
+      ]
     },
     {
       "id": "leaders-and-spies",
@@ -93,10 +97,14 @@
         "the_lord",
         "caleb"
       ],
-      "thumbnail": "/art/deuteronomy/leaders-and-spies.jpg",
+      "thumbnail": "/art/deuteronomy/leaders-and-spies.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-wilderness-to-moab"
+      "mapId": "deuteronomy-wilderness-to-moab",
+      "places": [
+        "Horeb",
+        "Kadesh-barnea"
+      ]
     },
     {
       "id": "the-wilderness-road",
@@ -109,10 +117,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/the-wilderness-road.jpg",
+      "thumbnail": "/art/deuteronomy/the-wilderness-road.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-wilderness-to-moab"
+      "mapId": "deuteronomy-wilderness-to-moab",
+      "places": [
+        "Kadesh-barnea",
+        "Plains of Moab"
+      ]
     },
     {
       "id": "og-king-of-bashan",
@@ -127,10 +139,14 @@
         "the_lord",
         "joshua"
       ],
-      "thumbnail": "/art/deuteronomy/og-king-of-bashan.jpg",
+      "thumbnail": "/art/deuteronomy/og-king-of-bashan.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-wilderness-to-moab"
+      "mapId": "deuteronomy-wilderness-to-moab",
+      "places": [
+        "Kadesh-barnea",
+        "Plains of Moab"
+      ]
     },
     {
       "id": "a-voice-from-the-fire",
@@ -144,10 +160,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/a-voice-from-the-fire.jpg",
+      "thumbnail": "/art/deuteronomy/a-voice-from-the-fire.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "do-not-forget",
@@ -161,10 +181,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/do-not-forget.jpg",
+      "thumbnail": "/art/deuteronomy/do-not-forget.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "cities-of-refuge-in-the-east",
@@ -177,10 +201,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/cities-of-refuge-in-the-east.jpg",
+      "thumbnail": "/art/deuteronomy/cities-of-refuge-in-the-east.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-view-of-the-land"
+      "mapId": "deuteronomy-view-of-the-land",
+      "places": [
+        "Jericho",
+        "Shechem"
+      ]
     },
     {
       "id": "the-ten-words-retold",
@@ -194,10 +222,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/the-ten-words-retold.jpg",
+      "thumbnail": "/art/deuteronomy/the-ten-words-retold.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "hear-o-israel",
@@ -211,10 +243,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/hear-o-israel.jpg",
+      "thumbnail": "/art/deuteronomy/hear-o-israel.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "a-holy-people",
@@ -228,10 +264,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/a-holy-people.jpg",
+      "thumbnail": "/art/deuteronomy/a-holy-people.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "not-on-bread-alone",
@@ -245,10 +285,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/not-on-bread-alone.jpg",
+      "thumbnail": "/art/deuteronomy/not-on-bread-alone.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "not-your-righteousness",
@@ -262,10 +306,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/not-your-righteousness.jpg",
+      "thumbnail": "/art/deuteronomy/not-your-righteousness.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "the-second-tablets",
@@ -280,10 +328,14 @@
         "the_lord",
         "aaron"
       ],
-      "thumbnail": "/art/deuteronomy/the-second-tablets.jpg",
+      "thumbnail": "/art/deuteronomy/the-second-tablets.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "a-blessing-and-a-curse",
@@ -297,10 +349,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/a-blessing-and-a-curse.jpg",
+      "thumbnail": "/art/deuteronomy/a-blessing-and-a-curse.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-view-of-the-land"
+      "mapId": "deuteronomy-view-of-the-land",
+      "places": [
+        "Shechem",
+        "Jericho"
+      ]
     },
     {
       "id": "one-place-of-worship",
@@ -314,10 +370,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/one-place-of-worship.jpg",
+      "thumbnail": "/art/deuteronomy/one-place-of-worship.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "if-a-prophet-arises",
@@ -331,10 +391,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/if-a-prophet-arises.jpg",
+      "thumbnail": "/art/deuteronomy/if-a-prophet-arises.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "you-are-children-of-the-lord",
@@ -348,10 +412,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/you-are-children-of-the-lord.jpg",
+      "thumbnail": "/art/deuteronomy/you-are-children-of-the-lord.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "release-and-the-poor",
@@ -364,10 +432,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/release-and-the-poor.jpg",
+      "thumbnail": "/art/deuteronomy/release-and-the-poor.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "deuteronomy-the-appointed-feasts",
@@ -380,10 +452,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/deuteronomy-the-appointed-feasts.jpg",
+      "thumbnail": "/art/deuteronomy/deuteronomy-the-appointed-feasts.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "judges-and-the-king",
@@ -397,10 +473,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/judges-and-the-king.jpg",
+      "thumbnail": "/art/deuteronomy/judges-and-the-king.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "a-prophet-like-moses",
@@ -414,10 +494,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/a-prophet-like-moses.jpg",
+      "thumbnail": "/art/deuteronomy/a-prophet-like-moses.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "deuteronomy-cities-of-refuge",
@@ -430,10 +514,15 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/deuteronomy-cities-of-refuge.jpg",
+      "thumbnail": "/art/deuteronomy/deuteronomy-cities-of-refuge.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-view-of-the-land"
+      "mapId": "deuteronomy-view-of-the-land",
+      "places": [
+        "Shechem",
+        "Hebron",
+        "Jericho"
+      ]
     },
     {
       "id": "when-you-go-to-war",
@@ -447,10 +536,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/when-you-go-to-war.jpg",
+      "thumbnail": "/art/deuteronomy/when-you-go-to-war.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "laws-for-life-in-the-land",
@@ -463,10 +556,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/laws-for-life-in-the-land.jpg",
+      "thumbnail": "/art/deuteronomy/laws-for-life-in-the-land.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "justice-in-the-gates",
@@ -479,10 +576,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/justice-in-the-gates.jpg",
+      "thumbnail": "/art/deuteronomy/justice-in-the-gates.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "deuteronomy-the-brothers-duty-and-amalek",
@@ -495,10 +596,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/deuteronomy-the-brothers-duty-and-amalek.jpg",
+      "thumbnail": "/art/deuteronomy/deuteronomy-the-brothers-duty-and-amalek.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "firstfruits-and-the-tithe",
@@ -512,10 +617,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/firstfruits-and-the-tithe.jpg",
+      "thumbnail": "/art/deuteronomy/firstfruits-and-the-tithe.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "gerizim-and-ebal",
@@ -529,10 +638,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/gerizim-and-ebal.jpg",
+      "thumbnail": "/art/deuteronomy/gerizim-and-ebal.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-view-of-the-land"
+      "mapId": "deuteronomy-view-of-the-land",
+      "places": [
+        "Shechem",
+        "Jericho"
+      ]
     },
     {
       "id": "if-you-will-not-obey",
@@ -545,10 +658,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/if-you-will-not-obey.jpg",
+      "thumbnail": "/art/deuteronomy/if-you-will-not-obey.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-view-of-the-land"
+      "mapId": "deuteronomy-view-of-the-land",
+      "places": [
+        "Shechem",
+        "Jericho"
+      ]
     },
     {
       "id": "the-covenant-in-moab",
@@ -562,10 +679,15 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/the-covenant-in-moab.jpg",
+      "thumbnail": "/art/deuteronomy/the-covenant-in-moab.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Heshbon",
+        "Jericho"
+      ]
     },
     {
       "id": "choose-life",
@@ -579,10 +701,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/choose-life.jpg",
+      "thumbnail": "/art/deuteronomy/choose-life.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "joshua-commissioned",
@@ -597,10 +723,14 @@
         "the_lord",
         "joshua"
       ],
-      "thumbnail": "/art/deuteronomy/joshua-commissioned.jpg",
+      "thumbnail": "/art/deuteronomy/joshua-commissioned.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "the-song-of-moses",
@@ -614,10 +744,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/the-song-of-moses.jpg",
+      "thumbnail": "/art/deuteronomy/the-song-of-moses.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "see-now-that-i-am-he",
@@ -631,10 +765,14 @@
         "moses",
         "the_lord"
       ],
-      "thumbnail": "/art/deuteronomy/see-now-that-i-am-he.jpg",
+      "thumbnail": "/art/deuteronomy/see-now-that-i-am-he.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "moses-blesses-israel",
@@ -647,10 +785,14 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/deuteronomy/moses-blesses-israel.jpg",
+      "thumbnail": "/art/deuteronomy/moses-blesses-israel.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-plains-of-moab"
+      "mapId": "deuteronomy-plains-of-moab",
+      "places": [
+        "Mount Nebo",
+        "Jericho"
+      ]
     },
     {
       "id": "the-death-of-moses",
@@ -664,13 +806,241 @@
         "moses",
         "joshua"
       ],
-      "thumbnail": "/art/deuteronomy/the-death-of-moses.jpg",
+      "thumbnail": "/art/deuteronomy/the-death-of-moses.webp",
       "status": "built",
       "palette": "clay",
-      "mapId": "deuteronomy-view-of-the-land"
+      "mapId": "deuteronomy-view-of-the-land",
+      "places": [
+        "Jericho",
+        "Shechem",
+        "Hebron"
+      ]
     }
   ],
-  "discussions": [],
+  "discussions": [
+    {
+      "id": "book-love-the-lord",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Moses tells Israel, \"And you shall love the LORD your God with all your heart and with all your soul and with all your strength.\" What would it look like for love of God to shape your whole life, not just part of it?"
+    },
+    {
+      "id": "scene-words-of-moses",
+      "draft": true,
+      "sceneId": "words-of-moses",
+      "prompt": "In the fortieth year Moses begins to explain the law to a new generation on the plains of Moab. Why does a new season often call for remembering what God has already said?"
+    },
+    {
+      "id": "scene-leaders-and-spies",
+      "draft": true,
+      "sceneId": "leaders-and-spies",
+      "prompt": "Moses reminds Israel of Kadesh, where the people refused to go up, yet promises that Caleb will see the land because he followed the LORD wholeheartedly. How does wholehearted trust differ from fear when God's promise is in front of you?"
+    },
+    {
+      "id": "scene-the-wilderness-road",
+      "draft": true,
+      "sceneId": "the-wilderness-road",
+      "prompt": "For thirty-eight years Israel traveled until the previous generation had passed, and Moses recalls that the LORD had blessed them so that they lacked nothing. Where have you seen God's care in a long or difficult season?"
+    },
+    {
+      "id": "scene-og-king-of-bashan",
+      "draft": true,
+      "sceneId": "og-king-of-bashan",
+      "prompt": "After the victories over Sihon and Og, Moses encourages Joshua: the LORD will do the same to all the kingdoms ahead. How can remembering God's past faithfulness give courage for what is still ahead?"
+    },
+    {
+      "id": "scene-a-voice-from-the-fire",
+      "draft": true,
+      "sceneId": "a-voice-from-the-fire",
+      "prompt": "At Horeb Israel heard the sound of words but saw no form, only a voice, so Moses warns them not to make an idol. Why does God want to be known through His word rather than through images?"
+    },
+    {
+      "id": "scene-do-not-forget",
+      "draft": true,
+      "sceneId": "do-not-forget",
+      "prompt": "Moses promises that if Israel seeks the LORD with all their heart and soul, they will find Him, because He is a merciful God. What does it look like to seek God with your whole heart?"
+    },
+    {
+      "id": "scene-cities-of-refuge-in-the-east",
+      "draft": true,
+      "sceneId": "cities-of-refuge-in-the-east",
+      "prompt": "Moses sets apart three cities east of the Jordan where someone who killed another unintentionally could flee. What does this provision show about God's justice and mercy together?"
+    },
+    {
+      "id": "scene-the-ten-words-retold",
+      "draft": true,
+      "sceneId": "the-ten-words-retold",
+      "prompt": "Moses repeats the Ten Commandments and says the covenant was made not only with the fathers but with all who are alive there that day. How do God's commands speak to each new generation, including yours?"
+    },
+    {
+      "id": "scene-hear-o-israel",
+      "draft": true,
+      "sceneId": "hear-o-israel",
+      "prompt": "\"Hear, O Israel: The LORD our God, the LORD is One.\" Israel is to keep these words on their hearts and teach them diligently to their children. How can God's word become part of ordinary daily life at home?"
+    },
+    {
+      "id": "scene-a-holy-people",
+      "draft": true,
+      "sceneId": "a-holy-people",
+      "prompt": "The LORD chose Israel not because they were more numerous, but because He loved them and kept the oath He swore to their fathers. How does knowing God's love comes first change how you respond to Him?"
+    },
+    {
+      "id": "scene-not-on-bread-alone",
+      "draft": true,
+      "sceneId": "not-on-bread-alone",
+      "prompt": "God humbled Israel and fed them manna so they would learn that man does not live on bread alone, but on every word from the mouth of the LORD. What helps you depend on God's word in both need and plenty?"
+    },
+    {
+      "id": "scene-not-your-righteousness",
+      "draft": true,
+      "sceneId": "not-your-righteousness",
+      "prompt": "Moses tells Israel not to say the LORD brought them in because of their righteousness, and he recalls the golden calf. How does remembering grace keep us humble?"
+    },
+    {
+      "id": "scene-the-second-tablets",
+      "draft": true,
+      "sceneId": "the-second-tablets",
+      "prompt": "Moses asks, what does the LORD your God ask of you but to fear Him, walk in His ways, love Him, and serve Him with all your heart and soul? Which part of this summary do you find most challenging, and why?"
+    },
+    {
+      "id": "scene-a-blessing-and-a-curse",
+      "draft": true,
+      "sceneId": "a-blessing-and-a-curse",
+      "prompt": "Moses sets before Israel a blessing and a curse, to be proclaimed on Mount Gerizim and Mount Ebal. How do everyday choices reflect which way we are walking?"
+    },
+    {
+      "id": "scene-one-place-of-worship",
+      "draft": true,
+      "sceneId": "one-place-of-worship",
+      "prompt": "Israel is to seek the place the LORD will choose as a dwelling for His Name and bring their offerings there, not worshiping as the nations do. Why does it matter to worship God in the way He asks?"
+    },
+    {
+      "id": "scene-if-a-prophet-arises",
+      "draft": true,
+      "sceneId": "if-a-prophet-arises",
+      "prompt": "Moses warns that even if a sign or wonder comes true, Israel must not follow a prophet who urges them toward other gods. How can you test spiritual messages by faithfulness to God's word?"
+    },
+    {
+      "id": "scene-you-are-children-of-the-lord",
+      "draft": true,
+      "sceneId": "you-are-children-of-the-lord",
+      "prompt": "Moses tells Israel, \"You are sons of the LORD your God,\" and calls them a people holy to Him. How does belonging to God shape ordinary habits and choices?"
+    },
+    {
+      "id": "scene-release-and-the-poor",
+      "draft": true,
+      "sceneId": "release-and-the-poor",
+      "prompt": "Israel is told to open their hand to a poor brother and freely lend whatever he needs. How does remembering God's generosity toward you shape your generosity toward others?"
+    },
+    {
+      "id": "scene-deuteronomy-the-appointed-feasts",
+      "draft": true,
+      "sceneId": "deuteronomy-the-appointed-feasts",
+      "prompt": "At the feasts Israel is to rejoice before the LORD together with children, servants, Levites, foreigners, orphans, and widows. What does it look like for joy in God to include everyone?"
+    },
+    {
+      "id": "scene-judges-and-the-king",
+      "draft": true,
+      "sceneId": "judges-and-the-king",
+      "prompt": "A future king is to write a copy of the law and read it all the days of his life, so that his heart will not be exalted above his brothers. How does staying under God's word keep leaders humble?"
+    },
+    {
+      "id": "scene-a-prophet-like-moses",
+      "draft": true,
+      "sceneId": "a-prophet-like-moses",
+      "prompt": "The LORD promises to raise up a prophet like Moses and put His words in his mouth. How does this promise point you to listen carefully to God's word?"
+    },
+    {
+      "id": "scene-deuteronomy-cities-of-refuge",
+      "draft": true,
+      "sceneId": "deuteronomy-cities-of-refuge",
+      "prompt": "Cities of refuge protect the one who killed a neighbor unintentionally, so that innocent blood is not shed. How do God's laws show care for people who are vulnerable to injustice?"
+    },
+    {
+      "id": "scene-when-you-go-to-war",
+      "draft": true,
+      "sceneId": "when-you-go-to-war",
+      "prompt": "When Israel sees horses, chariots, and a larger army, they are told not to be afraid, for the LORD who brought them out of Egypt is with them. What fears become smaller when you remember God is with you?"
+    },
+    {
+      "id": "scene-laws-for-life-in-the-land",
+      "draft": true,
+      "sceneId": "laws-for-life-in-the-land",
+      "prompt": "These chapters include hard case laws, and one says anyone hung on a tree is under God's curse, which Paul applies to Christ (Galatians 3:13). How does reading hard passages in light of Jesus help you understand them?"
+    },
+    {
+      "id": "scene-justice-in-the-gates",
+      "draft": true,
+      "sceneId": "justice-in-the-gates",
+      "prompt": "Israel is to pay a hired worker's wages each day before sunset, because he is poor and depends on them. How does God care for workers and the poor through the fairness of His people?"
+    },
+    {
+      "id": "scene-deuteronomy-the-brothers-duty-and-amalek",
+      "draft": true,
+      "sceneId": "deuteronomy-the-brothers-duty-and-amalek",
+      "prompt": "Israel must keep accurate and honest weights and measures, because anyone who does such injustice is detestable to the LORD. Where does honesty in small dealings matter in your life?"
+    },
+    {
+      "id": "scene-firstfruits-and-the-tithe",
+      "draft": true,
+      "sceneId": "firstfruits-and-the-tithe",
+      "prompt": "Bringing the firstfruits, Israel confesses, \"My father was a wandering Aramean,\" and tells how the LORD brought them out of Egypt. How does telling the story of God's help keep gratitude alive?"
+    },
+    {
+      "id": "scene-gerizim-and-ebal",
+      "draft": true,
+      "sceneId": "gerizim-and-ebal",
+      "prompt": "Israel is to write the words of the law on plastered stones and hear blessings for obedience. Why might God want His word written plainly and publicly?"
+    },
+    {
+      "id": "scene-if-you-will-not-obey",
+      "draft": true,
+      "sceneId": "if-you-will-not-obey",
+      "prompt": "Moses warns of the curses that follow turning away from the LORD, including scattering among the nations. How can God's warnings be received as a loving call to return?"
+    },
+    {
+      "id": "scene-the-covenant-in-moab",
+      "draft": true,
+      "sceneId": "the-covenant-in-moab",
+      "prompt": "\"The secret things belong to the LORD our God, but the things revealed belong to us and to our children forever.\" How do you live faithfully with what God has revealed while trusting Him with what He has not?"
+    },
+    {
+      "id": "scene-choose-life",
+      "draft": true,
+      "sceneId": "choose-life",
+      "prompt": "Moses says the word is very near, in your mouth and in your heart, and calls Israel to choose life by loving the LORD. What helps you choose life with God day by day?"
+    },
+    {
+      "id": "scene-joshua-commissioned",
+      "draft": true,
+      "sceneId": "joshua-commissioned",
+      "prompt": "Moses tells Joshua, \"Be strong and courageous,\" because the LORD goes before him and will never leave him nor forsake him. How does God's presence give courage when responsibilities pass to someone new?"
+    },
+    {
+      "id": "scene-the-song-of-moses",
+      "draft": true,
+      "sceneId": "the-song-of-moses",
+      "prompt": "The song begins, \"He is the Rock, His work is perfect; all His ways are just.\" How can songs and remembered words keep God's faithfulness in front of us?"
+    },
+    {
+      "id": "scene-see-now-that-i-am-he",
+      "draft": true,
+      "sceneId": "see-now-that-i-am-he",
+      "prompt": "The LORD says, \"See now that I am He; there is no God besides Me.\" What changes when you remember that no one can deliver from His hand?"
+    },
+    {
+      "id": "scene-moses-blesses-israel",
+      "draft": true,
+      "sceneId": "moses-blesses-israel",
+      "prompt": "Moses blesses the tribes and says, \"The eternal God is your dwelling place, and underneath are the everlasting arms.\" Where do you need to rest in God's everlasting arms?"
+    },
+    {
+      "id": "scene-the-death-of-moses",
+      "draft": true,
+      "sceneId": "the-death-of-moses",
+      "prompt": "Moses sees the land from Mount Nebo and dies there, and no prophet has since arisen in Israel like Moses, whom the LORD knew face to face. How does Moses' life point forward to the prophet God promised?"
+    }
+  ],
   "media": [
     {
       "id": "deuteronomy-map-wilderness",

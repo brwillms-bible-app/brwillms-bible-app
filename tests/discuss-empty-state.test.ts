@@ -53,7 +53,7 @@ describe("Go Deeper empty state when a book has no discussion prompts", () => {
   });
 
   it("treats books with an empty discussions list as empty, and leaves Ruth unchanged", () => {
-    const emptySlugs = ["deuteronomy", "judges", "1-samuel", "2-samuel", "1-kings"];
+    const emptySlugs = ["judges", "1-samuel", "2-samuel", "1-kings"];
     for (const slug of emptySlugs) {
       const data = JSON.parse(src(`src/data/books/${slug}.json`)) as { name: string; discussions: unknown[] };
       expect(data.discussions, slug).toEqual([]);
@@ -63,11 +63,8 @@ describe("Go Deeper empty state when a book has no discussion prompts", () => {
     }
     // Only enabled/visible books are in getBookIndex; Judges and the Samuels / 1 Kings
     // indexes exist but are not enabled on this branch.
-    for (const slug of ["deuteronomy"]) {
-      const book = getBookIndex(slug);
-      expect(book, slug).toBeTruthy();
-      expect(book!.discussions, slug).toEqual([]);
-    }
+    // Deuteronomy gained Go Deeper prompts in its non-audio Definition of Done pass (Dec 18, 2026).
+    expect(getBookIndex("deuteronomy")!.discussions.length).toBeGreaterThan(0);
     const luke = getBookIndex("luke")!;
     expect(luke.intro.objectives.length).toBeGreaterThan(0);
     // Joshua gained Go Deeper prompts in its Definition of Done pass (Dec 18, 2026).

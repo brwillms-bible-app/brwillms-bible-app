@@ -63,7 +63,9 @@ describe("character portrait headroom", () => {
       "char-joshua": "50% 3%",
     };
     const sourceFor = (bookId: string, id: string) =>
-      `/art/vignettes/exodus/${id}.${bookId === "exodus" ? "webp" : "jpg"}`;
+      bookId === "deuteronomy"
+        ? `/art/vignettes/deuteronomy/${id}.webp`
+        : `/art/vignettes/exodus/${id}.${bookId === "exodus" ? "webp" : "jpg"}`;
     for (const bookId of ["exodus", "numbers", "deuteronomy"] as const) {
       const file = JSON.parse(
         fs.readFileSync(path.resolve(__dirname, `../src/data/cards/${bookId}.json`), "utf8"),

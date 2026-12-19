@@ -28,6 +28,7 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
 5. **Character selection**
    - Review the book's full cast before painting: decide which named or recurring biblical figures warrant character cards and portraits versus unnamed minor/group roles (e.g., crowds, unnamed servants, elders).
    - Identify any character or miracle reused from another book around the same time period so card-back reuse notes are planned up front.
+   - **Promise cards (hard check):** Verify the book's BSB text explicitly to decide whether promise cards are required (`promisesRequired: true` with a curated count of the book's landmark spoken promises of God grounded in exact BSB quotes, or `promisesRequired: false` when none apply, with zero forced padding). Every book must record this verification before release.
 
 6. **Art** (see `docs/art-rules.md`)
    - Every scene has its own painting. Scene paintings are never reused, and none is a diagram or a placeholder.
@@ -66,7 +67,7 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
 
 Every item below must be green before asking Barry to approve a production deploy. If any item is red, hold the release and fix it first.
 
-- [ ] **Automated completeness gate passes:** `node scripts/book-completeness.mjs --all --strict` exits 0 for every enabled book (including every openable book having its BSB quiz, checkpoints, maps, unique art, and WebP + phone assets).
+- [ ] **Automated completeness gate passes:** `node scripts/book-completeness.mjs --all --strict` exits 0 for every enabled book (including every openable book having its BSB quiz, checkpoints, maps, verified promise-card status, unique art, and WebP + phone assets).
 - [ ] **Audio & speaker gate passes:** `node scripts/speaker-check.mjs --strict` exits 0; every enabled book's narration is mono AAC `.m4a` (~64 kbps), checked against the shared pronunciation dictionary, and per-voice levelled.
 - [ ] **Tests and build pass:** Vitest suite is green and `next build` exits 0 cleanly with zero errors.
 - [ ] **Manual sign-off ledger is current:** Every enabled book has up-to-date sign-offs (date + commit hash) for latest-build UI parity, biblical & historical accuracy audit, portrait age/background research, and 6-way visual QA (390px phone, 1280px desktop, 3440x1440 ultra-wide, light & dark).

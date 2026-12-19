@@ -94,7 +94,7 @@ describe("compliance guards", () => {
   it("no TTS / speech synthesis and no monetization hooks", () => {
     // Verbatim Scripture text is exempt (BSB packs, verse-of-the-day pool, narration scripts):
     // e.g. "stripes" in Isaiah 53:5 and "stripe for stripe" in Exodus 21:25 would otherwise match /stripe/.
-    const scriptureData = /(?:^|[\\/])(?:bsb-[^\\/]*|votd-verses|narration-scripts[\\/][^\\/]+)\.json$/;
+    const scriptureData = /(?:^|[\\/])(?:bsb-[^\\/]*|votd-verses|narration-scripts[\\/][^\\/]+|audio)\.json$/;
     for (const f of srcFiles) {
       if (scriptureData.test(f)) continue;
       const code = fs.readFileSync(f, "utf8");

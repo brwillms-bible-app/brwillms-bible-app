@@ -40,9 +40,9 @@ describe("Joshua book build (enabled for preview, text-only until narration)", (
   const cast = load("src/data/cast/joshua.json") as { people: { id: string; name: string; sceneIds: string[] }[] };
   const otScenes = load("src/data/ot-scenes/joshua.json") as { scenes: unknown[] };
 
-  it("is enabled on this preview branch, text-only until narration exists, and visible in hubs", () => {
+  it("is enabled on this preview branch, with narration audio enabled, and visible in hubs", () => {
     expect(index.enabled).toBe(true);
-    expect(index.textOnly).toBe(true);
+    expect(index.textOnly).toBe(false);
     // Go Deeper prompts added for latest-build UI parity (Joshua Definition of Done, Dec 18, 2026).
     expect(index.discussions.length).toBe(27);
     for (const d of index.discussions) if (d.sceneId) expect(index.scenes.some((s) => s.id === d.sceneId), d.id).toBe(true);
@@ -50,7 +50,7 @@ describe("Joshua book build (enabled for preview, text-only until narration)", (
     expect(OT_REGISTRY_ALL.some((book) => book.slug === "joshua")).toBe(true);
     expect(getBookIndex("joshua")?.slug).toBe("joshua");
     expect(getRawBookIndex("joshua")?.slug).toBe("joshua");
-    expect(getRawBookIndex("joshua")?.textOnly).toBe(true);
+    expect(getRawBookIndex("joshua")?.textOnly).toBe(false);
   });
 
   it("has all 24 official BSB chapters, verbatim and unaltered", () => {

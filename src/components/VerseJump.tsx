@@ -5,7 +5,7 @@
  * A header "Jump" button (and a "Jump to a verse" button in the Book Switcher) opens a sheet:
  *  - type a reference ("Jn 3:16", "Ps 23:1", "1 Cor 13:4", "Gen 12") and press Go / Enter;
  *  - or tap Book -> Chapter -> optional Verse;
- *  - or type words ("shepherd") to see matching books, painted scenes and BSB verses.
+ *  - or type words ("shepherd") to see matching books, painted scenes, people, maps, curated passages and BSB verses.
  */
 import {
   createContext,
@@ -174,7 +174,35 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
     else if (parsed.kind === "book") pickBook(parsed.book);
   };
 
+  // ArrowDown from the search box moves to the first result; ArrowUp/ArrowDown walk the results;
+  // ArrowUp from the first result returns to the search box. Tab order is unchanged.
+  const onResultsKeyDown = (e: ReactKeyboardEvent<HTMLElement>) => {
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    const root = dialogRef.current;
+    if (!root) return;
+    const items = Array.from(root.querySelectorAll<HTMLElement>(".verse-jump-results button:not([disabled])"));
+    if (items.length === 0) return;
+    const active = document.activeElement as HTMLElement | null;
+    if (active === inputRef.current) {
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        items[0]!.focus();
+      }
+      return;
+    }
+    const i = active ? items.indexOf(active) : -1;
+    if (i < 0) return;
+    e.preventDefault();
+    if (e.key === "ArrowDown") items[Math.min(i + 1, items.length - 1)]!.focus();
+    else if (i === 0) inputRef.current?.focus();
+    else items[i - 1]!.focus();
+  };
+
   const onKeyDown = (e: ReactKeyboardEvent<HTMLDivElement>) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      onResultsKeyDown(e);
+      return;
+    }
     if (e.key === "Escape") {
       e.stopPropagation();
       onClose();
@@ -334,6 +362,53 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
                       </ul>
                     </section>
                   ) : null}
+                  {results && (results.people?.length ?? 0) > 0 ? (
+                    <section aria-label="People" data-testid="verse-jump-people">
+                      <h3 className="verse-jump-section">People</h3>
+                      <ul className="verse-jump-list">
+                        {results.people.map((person) => (
+                          <li key={person.id}>
+                            <button type="button" className="verse-jump-hit" onClick={() => go(person.href)} data-testid={"verse-jump-person-" + person.id.replace("/", "-")}>
+                              <span className="verse-jump-hit-title">{person.name}</span>
+                              <span className="verse-jump-hit-sub">{person.book}{person.role ? " \u00b7 " + person.role : ""}</span>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  ) : null}
+                  {results && (results.maps?.length ?? 0) > 0 ? (
+                    <section aria-label="Maps" data-testid="verse-jump-maps">
+                      <h3 className="verse-jump-section">Maps</h3>
+                      <ul className="verse-jump-list">
+                        {results.maps.map((m) => (
+                          <li key={m.id}>
+                            <button type="button" className="verse-jump-hit" onClick={() => go(m.href)} data-testid={"verse-jump-map-" + m.id.split("/").join("-")}>
+                              <span className="verse-jump-hit-title">{m.title}</span>
+                              <span className="verse-jump-hit-sub">{m.detail}</span>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  ) : null}
+                  {results && (results.passages?.length ?? 0) > 0 ? (
+                    <section aria-label="Curated passages" data-testid="verse-jump-passages">
+                      <h3 className="verse-jump-section">Curated passages</h3>
+                      <ul className="verse-jump-list">
+                        {results.passages.map((c) => (
+                          <li key={c.id}>
+                            <button type="button" className="verse-jump-hit" onClick={() => go(c.href)} data-testid={"verse-jump-passage-" + c.id}>
+                              <span className="verse-jump-hit-title">{c.title}</span>
+                              <span className="verse-jump-hit-sub">
+                                {c.reference}
+                              </span>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  ) : null}
                   {results && results.verses.length > 0 ? (
                     <section aria-label="Verses">
                       <h3 className="verse-jump-section">
@@ -355,6 +430,9 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
                   {!searching &&
                   results &&
                   results.scenes.length === 0 &&
+                  (results.people?.length ?? 0) === 0 &&
+                  (results.maps?.length ?? 0) === 0 &&
+                  (results.passages?.length ?? 0) === 0 &&
                   results.verses.length === 0 &&
                   suggestions.length === 0 ? (
                     <p className="verse-jump-note" data-testid="verse-jump-none">

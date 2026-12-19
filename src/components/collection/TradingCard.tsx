@@ -5,6 +5,34 @@ import { useEffect, useId, useState } from "react";
 import { lockedCardAriaLabel, lockedSceneLabel, typeLabel, unlockTarget, type CardState, type CollectionCard } from "@/lib/cards";
 import { CardFrontArt, CardSilhouette } from "./CardFrontArt";
 
+
+/**
+ * Small corner badge that tells visitors a card can be flipped (Barry, Dec 18, 2026).
+ * Decorative only: the card button already says "Press to flip" / "Press to flip back".
+ */
+function FlipBadge({ side }: { side: "front" | "back" }) {
+  return (
+    <span
+      className={`trade-card-flip-badge trade-card-flip-badge-${side}`}
+      aria-hidden="true"
+      title={side === "front" ? "Flip card" : "Flip back"}
+      data-testid={`trade-card-flip-icon-${side}`}
+    >
+      <svg viewBox="0 0 24 24" width="14" height="14" focusable="false" aria-hidden="true">
+        <rect x="3.5" y="5" width="9" height="14" rx="1.6" fill="none" stroke="currentColor" strokeWidth="1.8" />
+        <path
+          d="M15 7.5c3.2.6 5 2.4 5 4.5s-1.8 3.9-5 4.5"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
+        <path d="M16.6 14.2 15 16.5l2.6.9" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
+  );
+}
+
 export function TradingCard({
   card,
   state,
@@ -83,6 +111,7 @@ export function TradingCard({
                 <div className="trade-card-art">
                   <CardFrontArt card={card} />
                 </div>
+                <FlipBadge side="front" />
                 <div className="trade-card-plate">
                   <strong className="trade-card-title" id={headingId}>
                     {card.title}
@@ -158,6 +187,7 @@ export function TradingCard({
                 </p>
               )}
             </button>
+            <FlipBadge side="back" />
             {sceneHref && (
               <Link
                 href={sceneHref}

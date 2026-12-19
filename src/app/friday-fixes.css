@@ -1906,3 +1906,44 @@ a.bte-chip:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-off
 @media (min-width: 1761px) {
   .settings-panel { right: calc((100% - 1760px) / 2 + 20px); }
 }
+
+/* Flip icon on flippable trading cards (Barry, Dec 18, 2026): a small corner badge
+   tells visitors there is information on the other side. Only unlocked cards render it,
+   so locked / coming-soon silhouettes stay clean. It sits in the name plate's bottom-right
+   corner (never over the portrait), is absolutely placed so card heights stay uniform,
+   and ignores taps so the whole card still flips. */
+.trade-card-front .trade-card-hit,
+.trade-card-back { position: relative; }
+.trade-card-front .trade-card-plate { position: relative; }
+/* Keep the reference line clear of the badge without narrowing the title above it. */
+.trade-card-front:has(.trade-card-flip-badge) .trade-card-plate .trade-card-ref { padding-right: 26px; }
+.trade-card-flip-badge {
+  position: absolute;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  pointer-events: none;
+  color: #3b2f25;
+  background: rgba(251, 244, 225, 0.94);
+  border: 1px solid rgba(122, 90, 22, 0.55);
+  box-shadow: 0 1px 2px rgba(40, 28, 16, 0.22);
+}
+.trade-card-flip-badge svg { display: block; }
+.trade-card-flip-badge-front { right: 9px; bottom: 9px; }
+.trade-card-flip-badge-back { right: 9px; top: 9px; }
+.trade-card-full .trade-card-flip-badge { width: 28px; height: 28px; right: 11px; }
+.trade-card-full .trade-card-flip-badge svg { width: 16px; height: 16px; }
+html[data-theme="night"] .trade-card-flip-badge {
+  color: #f6ead0;
+  background: rgba(43, 33, 24, 0.9);
+  border-color: rgba(214, 178, 96, 0.75);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+@media (max-width: 420px) {
+  .trade-card-small .trade-card-flip-badge { width: 22px; height: 22px; right: 8px; }
+  .trade-card-small .trade-card-flip-badge-front { bottom: 8px; }
+  .trade-card-small .trade-card-flip-badge svg { width: 13px; height: 13px; }
+}

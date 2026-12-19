@@ -66,6 +66,8 @@ describe("compliance guards", () => {
       path.join(root, "src/lib/listenResume.ts"),
       // Book trivia attempts (pba.trivia.v1): per-book scores, attempt count and lock — device-only.
       path.join(root, "src/lib/trivia.ts"),
+      // Backup & move to another device (v1.1): reads and restores the same device-only saved items above.
+      path.join(root, "src/lib/progressBackup.ts"),
       // Ultra-wide shelf expand/collapse, remembered for this session only (UX finding 16). Uses sessionStorage, see below.
       path.join(root, "src/lib/shelfShowAll.ts"),
     ]);

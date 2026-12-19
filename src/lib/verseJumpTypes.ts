@@ -11,9 +11,37 @@ export interface VerseHit {
   text: string;
   href: string;
 }
+/** A person from an open book's cast list; opens /person/<book>/<id>. */
+export interface PersonHit {
+  id: string;
+  name: string;
+  book: string;
+  role: string;
+  href: string;
+}
+/** A book's map, matched by its title or by a place or route stop on it; opens the book's Maps section. */
+export interface MapHit {
+  id: string;
+  title: string;
+  book: string;
+  /** "Jericho is on this map", or the map's book when the title matched. */
+  detail: string;
+  href: string;
+}
+/** A well-known passage from the curated list; opens the chapter at its first verse, or its painted scene. */
+export interface PassageHit {
+  id: string;
+  title: string;
+  reference: string;
+  href: string;
+  sceneHref?: string;
+}
 export interface KeywordResults {
   query: string;
   scenes: SceneHit[];
+  people: PersonHit[];
+  maps: MapHit[];
+  passages: PassageHit[];
   verses: VerseHit[];
   verseTotal: number;
 }

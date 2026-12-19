@@ -1911,9 +1911,15 @@ a.bte-chip:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-off
    tells visitors there is information on the other side. Only unlocked cards render it,
    so locked / coming-soon silhouettes stay clean. It sits in the name plate's bottom-right
    corner (never over the portrait), is absolutely placed so card heights stay uniform,
-   and ignores taps so the whole card still flips. */
-.trade-card-front .trade-card-hit,
-.trade-card-back { position: relative; }
+   and ignores taps so the whole card still flips.
+   The flip icon sits in the bottom-right corner of BOTH faces (Barry, Dec 19, 2026), so it
+   stays in the same spot while the card flips instead of jumping from bottom-right to top-right.
+   On the front that corner is the name plate (never the portrait); on the back the scene link
+   and scrolling text are kept above it by the reserved bottom strip below.
+   Only the front hit button needs position: relative here. The back face must stay
+   position: absolute (from .trade-card-face) so it overlays the front instead of stacking
+   below it and stretching every card. */
+.trade-card-front .trade-card-hit { position: relative; }
 .trade-card-front .trade-card-plate { position: relative; }
 /* Keep the reference line clear of the badge without narrowing the title above it. */
 .trade-card-front:has(.trade-card-flip-badge) .trade-card-plate .trade-card-ref { padding-right: 26px; }
@@ -1932,8 +1938,13 @@ a.bte-chip:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-off
   box-shadow: 0 1px 2px rgba(40, 28, 16, 0.22);
 }
 .trade-card-flip-badge svg { display: block; }
-.trade-card-flip-badge-front { right: 9px; bottom: 9px; }
-.trade-card-flip-badge-back { right: 9px; top: 9px; }
+/* Same corner, same inset and same size on the front and the back. */
+.trade-card-flip-badge-front,
+.trade-card-flip-badge-back { right: 9px; bottom: 9px; top: auto; }
+/* Back face: reserve a strip at the bottom for the badge so the "Open <scene>" link and the
+   scrolling details never run under it. */
+.trade-card-back:has(.trade-card-flip-badge) { padding-bottom: 36px; }
+.trade-card-full .trade-card-back:has(.trade-card-flip-badge) { padding-bottom: 40px; }
 .trade-card-full .trade-card-flip-badge { width: 28px; height: 28px; right: 11px; }
 .trade-card-full .trade-card-flip-badge svg { width: 16px; height: 16px; }
 html[data-theme="night"] .trade-card-flip-badge {
@@ -1944,6 +1955,8 @@ html[data-theme="night"] .trade-card-flip-badge {
 }
 @media (max-width: 420px) {
   .trade-card-small .trade-card-flip-badge { width: 22px; height: 22px; right: 8px; }
-  .trade-card-small .trade-card-flip-badge-front { bottom: 8px; }
+  .trade-card-small .trade-card-flip-badge-front,
+  .trade-card-small .trade-card-flip-badge-back { bottom: 8px; }
+  .trade-card-small .trade-card-back:has(.trade-card-flip-badge) { padding-bottom: 34px; }
   .trade-card-small .trade-card-flip-badge svg { width: 13px; height: 13px; }
 }

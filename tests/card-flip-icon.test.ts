@@ -44,7 +44,56 @@ describe("flip icon on flippable cards", () => {
     const css = fs.readFileSync(path.resolve(__dirname, "../src/app/friday-fixes.css"), "utf8");
     expect(css).toMatch(/\.trade-card-flip-badge\s*\{[^}]*position:\s*absolute/);
     expect(css).toMatch(/\.trade-card-flip-badge\s*\{[^}]*pointer-events:\s*none/);
-    expect(css).toMatch(/\.trade-card-flip-badge-front\s*\{[^}]*bottom:/);
+    expect(css).toMatch(/\.trade-card-flip-badge-front,\s*\.trade-card-flip-badge-back\s*\{[^}]*bottom:/);
     expect(css).toMatch(/html\[data-theme="night"\] \.trade-card-flip-badge\s*\{/);
+  });
+});
+
+describe("flip icon keeps the same corner on the front and the back (Barry, Dec 19, 2026)", () => {
+  const css = fs.readFileSync(path.resolve(__dirname, "../src/app/friday-fixes.css"), "utf8");
+  const globals = fs.readFileSync(path.resolve(__dirname, "../src/app/globals.css"), "utf8");
+  const rule = (source: string, selector: RegExp) => {
+    const m = source.match(new RegExp(selector.source + "\\s*\\{([^}]*)\\}"));
+    return m ? m[1] : "";
+  };
+
+  it("renders both badges with the shared corner classes on every unlocked card type", () => {
+    for (const type of ["character", "moment", "promise", "place", "journey"] as const) {
+      for (const size of ["small", "full"] as const) {
+        const html = render(pick(type), "unlocked", size);
+        expect(html).toContain('class="trade-card-flip-badge trade-card-flip-badge-front"');
+        expect(html).toContain('class="trade-card-flip-badge trade-card-flip-badge-back"');
+      }
+    }
+  });
+
+  it("anchors the front and back badges to the same bottom-right corner with the same inset", () => {
+    const shared = rule(css, /\.trade-card-flip-badge-front,\s*\.trade-card-flip-badge-back/);
+    expect(shared).toMatch(/right:\s*9px/);
+    expect(shared).toMatch(/bottom:\s*9px/);
+    // Neither face pins the badge to the top any more.
+    expect(css).not.toMatch(/\.trade-card-flip-badge-back\s*\{[^}]*top:\s*\d/);
+    // Phone-sized small cards use the same bottom inset on both faces.
+    const phone = css.slice(css.indexOf("@media (max-width: 420px)", css.indexOf(".trade-card-flip-badge {")));
+    expect(phone).toMatch(/\.trade-card-small \.trade-card-flip-badge-front,\s*\.trade-card-small \.trade-card-flip-badge-back\s*\{[^}]*bottom:\s*8px/);
+  });
+
+  it("keeps the back face overlaid on the front so cards do not stretch and the flip stays crisp", () => {
+    expect(rule(globals, /\.trade-card-face/)).toMatch(/position:\s*absolute/);
+    expect(rule(globals, /\.trade-card-face/)).toMatch(/backface-visibility:\s*hidden/);
+    // No later rule may turn the back face into position: relative (it would stack below the front).
+    const overrides = css.match(/(^|\})\s*[^{}]*\.trade-card-back[^{}]*\{[^}]*position:\s*relative[^}]*\}/g) ?? [];
+    expect(overrides).toEqual([]);
+  });
+
+  it("reserves room on the back so the scene link and details stay clear of the badge", () => {
+    expect(css).toMatch(/\.trade-card-back:has\(\.trade-card-flip-badge\)\s*\{[^}]*padding-bottom:/);
+  });
+
+  it("still omits both badges on locked and coming-soon silhouettes", () => {
+    for (const state of ["locked", "coming-soon"] as const) {
+      const html = render(pick("moment"), state);
+      expect(html).not.toContain("trade-card-flip-badge");
+    }
   });
 });

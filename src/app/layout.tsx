@@ -15,6 +15,7 @@ import "./bundle-qa-fixes.css";
 import "./link-affordance.css";
 import "./onboarding.css";
 import "./escape-links.css";
+import "./inline-scene-headings.css";
 import { FloatingPlayControl } from "@/components/FloatingPlayControl";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";

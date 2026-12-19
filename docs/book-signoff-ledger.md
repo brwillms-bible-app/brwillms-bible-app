@@ -39,7 +39,7 @@ One row per enabled book. A row is current only when its sign-off commit is the 
 | Genesis | Green | Green | Green | Green | Green (5 entries) | Partial: BSB text gate PASS; full manual audit of bios, art, maps, timeline and quiz answers not re-run in this pass | Partial: automated portrait checks pass; age/appearance research not re-reviewed in this pass | Green | Dec 19, 2026 · checked at 918cf47 |
 | Exodus | Green | Green | Green | Green | Green (4 entries) | Partial (same as Genesis) | Partial (same as Genesis) | Green | Dec 19, 2026 · checked at 918cf47 |
 | Leviticus | Green | Green | Green | Green | Green (3 entries) | Partial (same as Genesis) | Partial (same as Genesis) | Green | Dec 19, 2026 · checked at 918cf47 |
-| Deuteronomy | Green (note: book index marked textOnly) | Green | Green | Green | Green (3 entries) | Partial (same as Genesis) | Partial (same as Genesis) | Green | Dec 19, 2026 · checked at 918cf47 |
+| Deuteronomy | Green | Green | Green | Green | Green (3 entries) | Partial (same as Genesis) | Partial (same as Genesis) | Green | Dec 19, 2026 · checked at 918cf47 |
 | Joshua | Green | Green | Green | Green | Green (4 entries) | Partial (same as Genesis) | Partial (same as Genesis) | Green | Dec 19, 2026 · checked at 918cf47 |
 | Ruth | Green | Green | Green | Green | Green (3 entries) | Partial (same as Genesis) | Partial (same as Genesis) | Green | Dec 19, 2026 · checked at 918cf47 |
 | Luke | Green | Green | Green | Green | Green (6 entries) | Partial (same as Genesis) | Partial (same as Genesis) | Green | Dec 19, 2026 · checked at 918cf47 |
@@ -47,11 +47,9 @@ One row per enabled book. A row is current only when its sign-off commit is the 
 
 ## Notes and caveats
 
-- **Deuteronomy `textOnly: true`.** The flag dates from `a85b5e8` (Dec 4, 2026, when Deuteronomy was rebuilt as a text-first book). It was left true in `c6378c4` because flipping it fails the ambient-bed test.
-  What readers get today: all 34 chapters of narration play in the reader ("Listen to Deuteronomy 1" played `deuteronomy-1-1-46.m4a`), scene pages show and play "▶ Listen" (for example `/scene/words-of-moses`), all 36 scenes are illustrated, and cards, maps, timeline and the 15-question quiz work. Deuteronomy's cards show in My Album.
-  The visible effect found: Deuteronomy scene pages do not show the ambient-atmosphere line (for example "Tap Listen to hear the wilderness atmosphere.") that Leviticus and Joshua scene pages show, because the 36 Deuteronomy scenes have no ambient sound tags yet.
-  In code, `textOnly` hides Listen on a scene page only when that scene has no narration (`ScenePlayer.tsx`), and marks text-only books' scenes as exempt from ambient tags (`tests/ambient.test.ts`).
-  To clear the flag, add ambient tags for the 36 Deuteronomy scenes, then set `textOnly` to false and re-run the tests.
+- **Deuteronomy `textOnly` cleared (v1.1, Dec 19, 2026, branch `v1.1-deut-ambient`).** The flag dated from `a85b5e8` (Dec 4, 2026, when Deuteronomy was rebuilt as a text-first book) and was left true in `c6378c4` because flipping it failed the ambient-bed test.
+  All 36 Deuteronomy scenes now have ambient atmosphere tags in `SCENE_AMBIENT_TYPE` (`src/lib/ambient.ts`): wilderness for the plains-of-Moab camp, assembly, Horeb, Gerizim/Ebal and Mount Nebo scenes; desert for the wilderness-road memories (`the-wilderness-road`, `not-on-bread-alone`, `deuteronomy-the-brothers-duty-and-amalek`); city for towns, gates and cities of refuge (`cities-of-refuge-in-the-east`, `judges-and-the-king`, `deuteronomy-cities-of-refuge`, `justice-in-the-gates`); garden for the firstfruits harvest (`firstfruits-and-the-tithe`).
+  `src/data/books/deuteronomy.json` now has `"textOnly": false` (same as Joshua), so Deuteronomy scene pages show the ambient-atmosphere line like Leviticus and Joshua.
 - **Accuracy audit (updated Dec 19, 2026, scripture-accuracy triage).** `python3 scripts/scripture-accuracy-check.py --fail-on-hard` now exits 0 with **0 hard findings** (wording 0, reference 0, attribution 0; punctuation-only notes remain informational and are not hard findings).
   All 43 earlier hard findings were triaged against the official BSB (`/workspace/bsb-source/bsb.txt`):
   - **Real data bugs fixed (11 attribution findings, all in `src/data/narration-scripts/numbers.json`):** Numbers is registered but not enabled, and its script is used for on-screen speaker styling only (never sent to ElevenLabs), so no audio changed and no credits were spent.

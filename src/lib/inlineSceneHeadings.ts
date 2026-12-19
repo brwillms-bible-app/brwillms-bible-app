@@ -1,6 +1,17 @@
 import { getRawBookIndex } from "@/lib/books";
 import { isHiddenSceneId } from "@/lib/hiddenScenes";
 import { parseReference } from "@/lib/bible/reference";
+import { sceneTeaching } from "@/lib/sceneTeaching";
+
+export const INLINE_SCENE_STYLES = ["editorial", "minimal", "expand"] as const;
+export type InlineSceneStyle = (typeof INLINE_SCENE_STYLES)[number];
+export const DEFAULT_INLINE_SCENE_STYLE: InlineSceneStyle = "editorial";
+
+/** ?style=editorial|minimal|expand on John chapters; anything else (or missing) is the editorial default. */
+export function parseInlineSceneStyle(value: string | string[] | undefined): InlineSceneStyle {
+  const v = Array.isArray(value) ? value[0] : value;
+  return (INLINE_SCENE_STYLES as readonly string[]).includes(v ?? "") ? (v as InlineSceneStyle) : DEFAULT_INLINE_SCENE_STYLE;
+}
 
 /**
  * John inline scene subheadings prototype (Barry, Dec 18, 2026). Scoped to the Gospel of John only:
@@ -21,6 +32,14 @@ export interface InlineSceneHeading {
   thumbnail: string;
   /** Previous chapter when this scene started there (e.g. John 8 opens inside John 7:53\u20138:11). */
   continuedFrom?: number;
+  /** Scene summary from the scene teaching data (synopsis). */
+  summary?: string;
+  /** Why it matters, from the scene teaching data. */
+  whyItMatters?: string;
+  /** Characters in the scene, from the scene teaching data. */
+  who?: string[];
+  /** Where, from the scene teaching data. */
+  where?: string[];
 }
 
 export function inlineSceneHeadingsEnabled(slug: string): boolean {
@@ -46,8 +65,12 @@ export function inlineSceneHeadings(slug: string, chapter: number, lastVerse?: n
     const continued = !startsHere;
     // A carried-over scene gets its quiet "Continued from" heading at the top of the chapter.
     if (!startsHere && chapter !== p.startChapter + 1 && p.startChapter !== chapter) continue;
+    const teaching = sceneTeaching(slug, entry.id);
     out.push({
       id: entry.id,
+      ...(teaching
+        ? { summary: teaching.synopsis, whyItMatters: teaching.whyItMatters, who: teaching.who, where: teaching.where }
+        : {}),
       title: entry.title,
       beforeVerse: startsHere ? p.startVerse : 1,
       from: startsHere ? p.startVerse : 1,

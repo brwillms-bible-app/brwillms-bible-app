@@ -26,7 +26,7 @@ import { readBackTarget, readFromSuffix } from "@/lib/readBack";
 import { endOfBookForChapter } from "@/lib/endOfBook";
 import { ChapterTimelineLink } from "@/components/ReadingEscapeLinks";
 import { isRailParam } from "@/lib/meetJesusRail";
-import { inlineSceneHeadings } from "@/lib/inlineSceneHeadings";
+import { inlineSceneHeadings, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
 
 export const dynamic = "force-dynamic";
 
@@ -53,7 +53,7 @@ export default async function ChapterPage({
   searchParams,
 }: {
   params: Promise<{ slug: string; chapter: string }>;
-  searchParams?: Promise<{ from?: string | string[]; rail?: string | string[] }>;
+  searchParams?: Promise<{ from?: string | string[]; rail?: string | string[]; style?: string | string[] }>;
 }) {
   const { slug, chapter } = await params;
   const query = await searchParams;
@@ -88,7 +88,8 @@ export default async function ChapterPage({
       <header className="chapter-head">
         <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
         <div className="chapter-view-row">
-          <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />
+          {/* John inline scene prototype: the scene headings now sit inside the chapter, so the duplicate top pill is hidden on John only. */}
+          {inlineSceneHeadingsEnabled(book.slug) ? null : <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />}
           <ChapterTimelineLink bookSlug={book.slug} hidden={inRail} />
         </div>
         {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
@@ -97,6 +98,7 @@ export default async function ChapterPage({
       <ChapterScripture
         book={book.name}
         inlineScenes={inlineSceneHeadings(book.slug, n, book.counts[n])}
+        inlineStyle={parseInlineSceneStyle(query?.style)}
         chapter={n}
         verses={verses}
         audio={

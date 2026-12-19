@@ -5,21 +5,24 @@ import { createContext, useCallback, useContext, useEffect, useId, useMemo, useR
 import { createPortal } from "react-dom";
 import { artSrcSet } from "@/lib/artSrcSet";
 import { trapTabKey } from "@/lib/unlockReveal";
-import type { InlineSceneHeading } from "@/lib/inlineSceneHeadings";
+import type { InlineSceneHeading, InlineSceneStyle } from "@/lib/inlineSceneHeadings";
 
 /**
- * John inline scene subheadings prototype. Compact, fixed-height scene headings rendered as
- * list items directly above each scene's starting verse inside the chapter's verse list, so the
- * verse anchors (#vN), continuous audio and scroll-follow keep working unchanged. Tapping the
- * thumbnail or title opens the full painting in a portaled overlay (the reading column never
- * changes height, so audio scroll-follow never jumps). "More about this scene" links to the
- * standalone /scene/<id> page, where notes, map, characters and quiz already live.
+ * John inline scene subheadings prototype, three trio directions selectable with ?style=:
+ *  - editorial (default): study-Bible heading with a low, wide art strip and a quiet text link.
+ *  - minimal: hairline divider, serif title + muted range, small art peek; tap opens a bottom
+ *    sheet (phones) or side sheet (desktop) with painting, summary, characters and scene link.
+ *  - expand: one quiet heading line with a chevron; tap expands the painting and notes inline.
+ * Headings are list items directly above each scene's starting verse, so verse anchors (#vN),
+ * continuous audio and scroll-follow keep working. Nothing is boxed; the active scene gets a
+ * quiet warm tint on the title only.
  */
 
 interface InlineSceneState {
   headings: readonly InlineSceneHeading[];
   bookName: string;
   chapter: number;
+  style: InlineSceneStyle;
 }
 
 const InlineSceneContext = createContext<InlineSceneState | null>(null);
@@ -28,9 +31,10 @@ export function InlineSceneHeadingsProvider({
   headings,
   bookName,
   chapter,
+  style = "editorial",
   children,
-}: InlineSceneState & { children: ReactNode }) {
-  const value = useMemo(() => ({ headings, bookName, chapter }), [headings, bookName, chapter]);
+}: Omit<InlineSceneState, "style"> & { style?: InlineSceneStyle; children: ReactNode }) {
+  const value = useMemo(() => ({ headings, bookName, chapter, style }), [headings, bookName, chapter, style]);
   return <InlineSceneContext.Provider value={value}>{children}</InlineSceneContext.Provider>;
 }
 
@@ -115,18 +119,8 @@ function useCurrentVerse(anchor: React.RefObject<HTMLElement | null>, enabled: b
   return verse;
 }
 
-function PaintingViewer({
-  heading,
-  onClose,
-}: {
-  heading: InlineSceneHeading;
-  onClose: () => void;
-}) {
-  const titleId = useId();
-  const closeRef = useRef<HTMLButtonElement>(null);
-  const rootRef = useRef<HTMLDivElement>(null);
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+/** Shared dialog behaviour: Escape closes, Tab stays inside, focus returns without scrolling. */
+function useDialog(rootRef: React.RefObject<HTMLElement | null>, closeRef: React.RefObject<HTMLElement | null>, onClose: () => void, mounted: boolean) {
   useEffect(() => {
     if (!mounted) return;
     const prev = document.activeElement instanceof HTMLElement ? document.activeElement : null;
@@ -142,10 +136,18 @@ function PaintingViewer({
     window.addEventListener("keydown", onKey);
     return () => {
       window.removeEventListener("keydown", onKey);
-      // Return focus without scrolling, so the reading position and audio follow stay put.
       prev?.focus({ preventScroll: true });
     };
-  }, [mounted, onClose]);
+  }, [mounted, onClose, rootRef, closeRef]);
+}
+
+function PaintingViewer({ heading, onClose }: { heading: InlineSceneHeading; onClose: () => void }) {
+  const titleId = useId();
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  useDialog(rootRef, closeRef, onClose, mounted);
   if (!mounted) return null;
   const src = heading.thumbnail;
   return createPortal(
@@ -163,13 +165,10 @@ function PaintingViewer({
     >
       <figure className="inline-scene-viewer-figure">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} srcSet={artSrcSet(src)} sizes="100vw" alt={`Painting: ${heading.title}`} />
+        <img src={src} srcSet={artSrcSet(src)} sizes="100vw" alt={"Painting: " + heading.title} />
         <figcaption id={titleId} className="inline-scene-viewer-caption">
           <span className="inline-scene-viewer-title">{heading.title}</span>
           <span className="inline-scene-viewer-range">{heading.rangeLabel}</span>
-          <Link href={`/scene/${heading.id}`} className="inline-scene-viewer-more" data-testid="inline-scene-viewer-more">
-            More about this scene
-          </Link>
         </figcaption>
       </figure>
       <button type="button" className="image-lightbox-close" ref={closeRef} onClick={onClose} aria-label="Close painting">
@@ -180,63 +179,261 @@ function PaintingViewer({
   );
 }
 
+function SceneNotes({ heading }: { heading: InlineSceneHeading }) {
+  return (
+    <div className="jis-notes">
+      {heading.summary ? <p className="jis-summary">{heading.summary}</p> : null}
+      {heading.whyItMatters ? (
+        <p className="jis-why">
+          <span className="jis-kicker">Why it matters</span> {heading.whyItMatters}
+        </p>
+      ) : null}
+      {heading.who && heading.who.length > 0 ? (
+        <p className="jis-who">
+          <span className="jis-kicker">In this scene</span> {heading.who.join(", ")}
+        </p>
+      ) : null}
+      {heading.where && heading.where.length > 0 ? (
+        <p className="jis-where">
+          <span className="jis-kicker">Where</span> {heading.where.join(", ")}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
+/** Minimal direction: bottom sheet on phones, side sheet on desktop and ultra-wide. */
+function SceneSheet({ heading, state, onClose }: { heading: InlineSceneHeading; state: InlineSceneState; onClose: () => void }) {
+  const titleId = useId();
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  useDialog(rootRef, closeRef, onClose, mounted);
+  // Remember every scroll position and put it back on close, so the reader lands exactly where they were.
+  useEffect(() => {
+    if (!mounted) return;
+    const scrollers = Array.from(document.querySelectorAll<HTMLElement>(".reader-scroll, .reader-dash-scroll"));
+    const saved = scrollers.map((el) => el.scrollTop);
+    const winY = window.scrollY;
+    const winX = window.scrollX;
+    return () => {
+      scrollers.forEach((el, i) => {
+        el.scrollTop = saved[i];
+      });
+      window.scrollTo(winX, winY);
+    };
+  }, [mounted]);
+  if (!mounted) return null;
+  const src = heading.thumbnail;
+  const continued = heading.continuedFrom !== undefined;
+  return createPortal(
+    <div
+      className="jis-sheet-backdrop"
+      data-testid="inline-scene-sheet-backdrop"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div
+        className="jis-sheet"
+        ref={rootRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby={titleId}
+        data-testid="inline-scene-sheet"
+        data-scene-id={heading.id}
+      >
+        <div className="jis-sheet-handle" aria-hidden="true" />
+        <button type="button" className="jis-sheet-close" ref={closeRef} onClick={onClose} aria-label="Close scene details">
+          &times;
+        </button>
+        <div className="jis-sheet-body">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="jis-sheet-art" src={src} srcSet={artSrcSet(src)} sizes="(min-width: 701px) 480px, 100vw" alt={"Painting: " + heading.title} />
+          {continued ? (
+            <p className="jis-continued">
+              Continued from {state.bookName} {heading.continuedFrom}
+            </p>
+          ) : null}
+          <h2 id={titleId} className="jis-sheet-title">
+            {heading.title}
+          </h2>
+          <p className="jis-sheet-range">{heading.rangeLabel}</p>
+          <SceneNotes heading={heading} />
+          <Link href={"/scene/" + heading.id} className="jis-sheet-link" data-testid="inline-scene-sheet-link">
+            Open the full scene: notes, map &amp; quiz &rarr;
+          </Link>
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
+function ContinuedKicker({ heading, state }: { heading: InlineSceneHeading; state: InlineSceneState }) {
+  if (heading.continuedFrom === undefined) return null;
+  return (
+    <span className="jis-continued">
+      Continued from {state.bookName} {heading.continuedFrom}
+    </span>
+  );
+}
+
+function Thumb({ heading, className, w, h }: { heading: InlineSceneHeading; className: string; w: number; h: number }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      className={className}
+      src={heading.thumbnail.replace(/\.webp$/, "-phone.webp")}
+      alt=""
+      width={w}
+      height={h}
+      loading="lazy"
+      decoding="async"
+    />
+  );
+}
+
 export function InlineSceneHeadingItem({ heading, state }: { heading: InlineSceneHeading; state: InlineSceneState }) {
   const ref = useRef<HTMLLIElement>(null);
   const current = useCurrentVerse(ref, true);
   const [open, setOpen] = useState(false);
+  const [expanded, setExpanded] = useState(false);
   const close = useCallback(() => setOpen(false), []);
   const active = current >= heading.from && current <= heading.to;
   const continued = heading.continuedFrom !== undefined;
+  const style = state.style;
   const label = continued
-    ? `Continued from ${state.bookName} ${heading.continuedFrom}: ${heading.title}, ${heading.rangeLabel}`
-    : `${heading.title}, ${heading.rangeLabel}`;
+    ? "Continued from " + state.bookName + " " + heading.continuedFrom + ": " + heading.title + ", " + heading.rangeLabel
+    : heading.title + ", " + heading.rangeLabel;
+  const panelId = "jis-expand-" + heading.id + "-" + heading.beforeVerse;
   return (
     <li
       ref={ref}
-      className={`inline-scene-heading${continued ? " is-continued" : ""}${active ? " is-active-scene" : ""}`}
+      className={
+        "inline-scene-heading jis jis-" + style +
+        (continued ? " is-continued" : "") +
+        (active ? " is-active-scene" : "") +
+        (heading.beforeVerse === 1 ? " is-first" : "") +
+        (expanded ? " is-expanded" : "")
+      }
       data-testid="inline-scene-heading"
+      data-style={style}
       data-scene-id={heading.id}
       data-before-verse={heading.beforeVerse}
       data-active={active ? "true" : "false"}
       data-continued={continued ? "true" : undefined}
+      data-expanded={style === "expand" ? (expanded ? "true" : "false") : undefined}
     >
-      <button
-        type="button"
-        className="inline-scene-open"
-        onClick={() => setOpen(true)}
-        aria-haspopup="dialog"
-        aria-label={`View the painting: ${label}`}
-        data-testid="inline-scene-open"
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          className="inline-scene-thumb"
-          src={heading.thumbnail.replace(/\.webp$/, "-phone.webp")}
-          alt=""
-          width={64}
-          height={48}
-          loading="lazy"
-          decoding="async"
-        />
-        <span className="inline-scene-text">
-          {continued ? (
-            <span className="inline-scene-continued">
-              Continued from {state.bookName} {heading.continuedFrom}
+      {style === "editorial" ? (
+        <div className="jis-ed">
+          <ContinuedKicker heading={heading} state={state} />
+          <span className="jis-ed-range">{heading.rangeLabel}</span>
+          <span className="jis-ed-title" role="heading" aria-level={2}>
+            {heading.title}
+          </span>
+          <button
+            type="button"
+            className="jis-ed-art"
+            onClick={() => setOpen(true)}
+            aria-haspopup="dialog"
+            aria-label={"View the painting: " + label}
+            data-testid="inline-scene-open"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={heading.thumbnail}
+              srcSet={artSrcSet(heading.thumbnail)}
+              sizes="(min-width: 701px) 672px, 100vw"
+              alt=""
+              width={1280}
+              height={427}
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+          <Link
+            href={"/scene/" + heading.id}
+            className="jis-ed-more"
+            data-testid="inline-scene-more"
+            aria-label={"Notes, map and more about this scene: " + heading.title}
+          >
+            Notes, map &amp; more &rarr;
+          </Link>
+          {open ? <PaintingViewer heading={heading} onClose={close} /> : null}
+        </div>
+      ) : null}
+
+      {style === "minimal" ? (
+        <>
+          <button
+            type="button"
+            className="jis-min"
+            onClick={() => setOpen(true)}
+            aria-haspopup="dialog"
+            aria-label={"About this scene: " + label}
+            data-testid="inline-scene-open"
+          >
+            <span className="jis-min-text">
+              <ContinuedKicker heading={heading} state={state} />
+              <span className="jis-min-title">{heading.title}</span>
+              <span className="jis-min-range">{heading.rangeLabel}</span>
             </span>
+            <Thumb heading={heading} className="jis-min-peek" w={72} h={44} />
+          </button>
+          {open ? <SceneSheet heading={heading} state={state} onClose={close} /> : null}
+        </>
+      ) : null}
+
+      {style === "expand" ? (
+        <>
+          <button
+            type="button"
+            className="jis-exp"
+            onClick={() => setExpanded((v) => !v)}
+            aria-expanded={expanded}
+            aria-controls={panelId}
+            aria-label={(expanded ? "Hide the painting and notes: " : "Show the painting and notes: ") + label}
+            data-testid="inline-scene-open"
+          >
+            <Thumb heading={heading} className="jis-exp-thumb" w={56} h={40} />
+            <span className="jis-exp-text">
+              <ContinuedKicker heading={heading} state={state} />
+              <span className="jis-exp-line">
+                <span className="jis-exp-title">{heading.title}</span>
+                <span className="jis-exp-range">{heading.rangeLabel}</span>
+              </span>
+            </span>
+            <span className="jis-exp-chevron" aria-hidden="true">
+              &#9662;
+            </span>
+          </button>
+          {expanded ? (
+            <div className="jis-exp-panel" id={panelId} data-testid="inline-scene-expanded">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                className="jis-exp-art"
+                src={heading.thumbnail}
+                srcSet={artSrcSet(heading.thumbnail)}
+                sizes="(min-width: 701px) 672px, 100vw"
+                alt={"Painting: " + heading.title}
+                width={1280}
+                height={720}
+              />
+              <SceneNotes heading={heading} />
+              <Link
+                href={"/scene/" + heading.id}
+                className="jis-exp-more"
+                data-testid="inline-scene-more"
+                aria-label={"Open notes, map and quiz: " + heading.title}
+              >
+                Open notes, map &amp; quiz &rarr;
+              </Link>
+            </div>
           ) : null}
-          <span className="inline-scene-title">{heading.title}</span>
-          <span className="inline-scene-range">{heading.rangeLabel}</span>
-        </span>
-      </button>
-      <Link
-        href={`/scene/${heading.id}`}
-        className="inline-scene-more"
-        data-testid="inline-scene-more"
-        aria-label={`More about this scene: ${heading.title}`}
-      >
-        <span className="inline-scene-more-label">More about this scene</span>
-      </Link>
-      {open ? <PaintingViewer heading={heading} onClose={close} /> : null}
+        </>
+      ) : null}
     </li>
   );
 }

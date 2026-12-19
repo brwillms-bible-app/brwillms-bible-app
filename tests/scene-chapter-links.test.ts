@@ -71,9 +71,12 @@ describe("scene page: Read <Book> <chapter> + separate Timeline link", () => {
 
 describe("chapter page keeps the verse-aware View the scene chip, no duplicate controls", () => {
   it("keeps the chip and adds only one small Timeline link", async () => {
+    // John inline scene prototype (Dec 19, 2026): John chapters hide the top "View the scene" pill,
+    // because the scene headings now sit inside the chapter. Other books keep the chip (below).
     const html = await renderChapter("john", 2);
-    expect(html).toContain('data-testid="scene-chip-slot"');
-    expect(count(html, 'data-testid="scene-chip-slot"')).toBe(1);
+    expect(count(html, 'data-testid="scene-chip-slot"')).toBe(0);
+    const genesis = await renderChapter("genesis", 1);
+    expect(count(genesis, 'data-testid="scene-chip-slot"')).toBe(1);
     expect(count(html, 'data-testid="chapter-timeline-link"')).toBe(1);
     expect(html).toMatch(/<a[^>]*data-testid="chapter-timeline-link"[^>]* href="\/timeline\?book=john"/);
     // No reading-mode switcher and no reverse "Read" link on chapter pages.
@@ -109,6 +112,7 @@ describe("hidden while the guided Meet Jesus rail is active", () => {
   it("hides the chapter Timeline link with ?rail=meet-jesus and keeps the scene chip", async () => {
     const rail = await renderChapter("john", 2, { rail: "meet-jesus" });
     expect(rail).not.toContain('data-testid="chapter-timeline-link"');
-    expect(rail).toContain('data-testid="scene-chip-slot"');
+    // John hides the scene chip in the inline-scene prototype; the rail still hides the Timeline link.
+    expect(rail).not.toContain('data-testid="scene-chip-slot"');
   });
 });

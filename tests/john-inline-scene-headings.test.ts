@@ -13,7 +13,7 @@ vi.mock("next/navigation", () => ({
 
 import ChapterPage from "@/app/book/[slug]/[chapter]/page";
 import ScenePage from "@/app/scene/[id]/page";
-import { inlineSceneHeadings, inlineSceneHeadingsEnabled } from "@/lib/inlineSceneHeadings";
+import { inlineSceneHeadings, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
 import { listBookSlugs } from "@/lib/books";
 
 type Query = Record<string, string | string[] | undefined>;
@@ -122,15 +122,16 @@ describe("John inline scene subheadings prototype: chapter pages", () => {
     for (let v = 1; v <= 25; v++) expect(html).toContain('id="v' + v + '"');
   });
 
-  it("gives each heading a painting button, a fixed thumbnail and a 'More about this scene' link to /scene/<id>", async () => {
+  it("gives each editorial heading a tappable art strip and a 'Notes, map & more' link to /scene/<id>", async () => {
     const html = await renderChapter("john", 2);
     expect(count(html, 'data-testid="inline-scene-open"')).toBe(2);
     expect(html).toMatch(/<button[^>]*aria-haspopup="dialog"[^>]*data-testid="inline-scene-open"/);
-    expect(html).toMatch(/class="inline-scene-thumb"[^>]*width="64" height="48"/);
+    expect(html).toContain('class="jis-ed-art"');
     const more = /<a[^>]*data-testid="inline-scene-more"[^>]*>/.exec(html)?.[0] ?? "";
     expect(more).toContain('href="/scene/water-into-wine"');
-    expect(html).toContain("More about");
-    // The overlay is closed by default, so nothing expands inline.
+    expect(html).toContain("Notes, map &amp; more");
+    expect(html).not.toContain("More about this scene");
+    // The overlay is closed by default.
     expect(html).not.toContain('data-testid="inline-scene-viewer"');
   });
 
@@ -146,6 +147,86 @@ describe("John inline scene subheadings prototype: chapter pages", () => {
     for (const query of [{}, { rail: "meet-jesus" }]) {
       const html = await renderScene("water-into-wine", query);
       expect(html).not.toContain("inline-scene-heading");
+    }
+  });
+});
+
+describe("John inline scene subheadings: three trio directions", () => {
+  const CHIP = 'data-testid="scene-chip"';
+
+  it("parses ?style=, defaulting to editorial", () => {
+    expect(parseInlineSceneStyle(undefined)).toBe("editorial");
+    expect(parseInlineSceneStyle("minimal")).toBe("minimal");
+    expect(parseInlineSceneStyle("expand")).toBe("expand");
+    expect(parseInlineSceneStyle("editorial")).toBe("editorial");
+    expect(parseInlineSceneStyle("bogus")).toBe("editorial");
+    expect(parseInlineSceneStyle(["expand"])).toBe("expand");
+  });
+
+  it("hides the duplicate top 'View the scene' pill on John chapters but keeps it on Genesis 1", async () => {
+    for (const ch of [1, 2, 7, 8]) {
+      const html = await renderChapter("john", ch);
+      expect(html).not.toContain(CHIP);
+      expect(html).not.toContain('data-testid="scene-chip-slot"');
+    }
+    expect(await renderChapter("genesis", 1)).toContain('data-testid="scene-chip-slot"');
+  });
+
+  it("renders editorial by default and for ?style=editorial", async () => {
+    for (const q of [{}, { style: "editorial" }] as Query[]) {
+      const html = await renderChapter("john", 2, q);
+      expect(count(html, 'data-style="editorial"')).toBe(2);
+      expect(html).toContain("jis-ed-art");
+      expect(html).toContain("jis-ed-range");
+      expect(html).not.toContain("jis-min-peek");
+      expect(html).not.toContain("jis-exp-chevron");
+    }
+  });
+
+  it("renders minimal with a serif title, muted range and small art peek; sheet closed by default", async () => {
+    const html = await renderChapter("john", 2, { style: "minimal" });
+    expect(count(html, 'data-style="minimal"')).toBe(2);
+    expect(html).toContain("jis-min-title");
+    expect(html).toContain("jis-min-range");
+    expect(html).toMatch(/class="jis-min-peek"[^>]*width="72" height="44"/);
+    expect(html).not.toContain("jis-ed-art");
+    expect(html).not.toContain('data-testid="inline-scene-sheet"');
+  });
+
+  it("renders expand as one collapsed heading line with a chevron; nothing expanded on load", async () => {
+    const html = await renderChapter("john", 2, { style: "expand" });
+    expect(count(html, 'data-style="expand"')).toBe(2);
+    expect(count(html, 'data-expanded="false"')).toBe(2);
+    expect(html).toContain("jis-exp-chevron");
+    expect(html).toMatch(/class="jis-exp-thumb"[^>]*width="56" height="40"/);
+    expect(html).toMatch(/aria-expanded="false"/);
+    expect(html).not.toContain('data-testid="inline-scene-expanded"');
+  });
+
+  it("shows 'Continued from John 7' as a quiet kicker in all three styles on John 8", async () => {
+    for (const style of ["editorial", "minimal", "expand"]) {
+      const html = await renderChapter("john", 8, { style });
+      expect(count(html, 'data-style="' + style + '"')).toBe(3);
+      expect(html).toMatch(/class="jis-continued">Continued from John 7</);
+      expect(count(html, 'data-continued="true"')).toBe(1);
+      expect(html).not.toContain(CHIP);
+    }
+  });
+
+  it("carries the scene's real summary and characters for the sheet and expand panel", () => {
+    const wine = inlineSceneHeadings("john", 2)[0];
+    expect(wine.summary).toMatch(/Cana/);
+    expect(wine.who).toContain("Jesus");
+  });
+
+  it("ignores ?style= on other books and on the Meet Jesus rail scene pages", async () => {
+    for (const style of ["editorial", "minimal", "expand"]) {
+      const gen = await renderChapter("genesis", 1, { style });
+      expect(gen).not.toContain("inline-scene");
+      expect(gen).not.toContain("jis-");
+      const rail = await renderScene("water-into-wine", { rail: "meet-jesus", style });
+      expect(rail).not.toContain("inline-scene-heading");
+      expect(rail).not.toContain("jis-");
     }
   });
 });

@@ -12,6 +12,7 @@ import "./floating-play.css";
 import "./ten-commandments.css";
 import "./ultrawide.css";
 import "./bundle-qa-fixes.css";
+import "./link-affordance.css";
 import { FloatingPlayControl } from "@/components/FloatingPlayControl";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";

@@ -1,0 +1,74 @@
+/*
+ * Link affordance and Go Deeper header (Barry, Dec 18, 2026).
+ * "There are some links that don't appear like links": list rows that open a chapter, a scene, or a timeline
+ * scene were plain ink text with no underline, link color, or chevron. They now carry the same small teal
+ * chevron the People rows already use, so a row that opens something reads as a link. Colors come only from
+ * the shared palette variables, so Night mode and the palette tints apply with no extra rules.
+ * Imported last in layout.tsx so these rules win over the earlier list styles.
+ */
+
+/* Chapter rows on the book page (phone and desktop): chevron after the Listen pill, at the right edge. */
+.landing-chapter-row::after,
+.landing-scene-link::after {
+  content: "";
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  margin: 0 4px 0 2px;
+  border-right: 2.5px solid var(--accent2);
+  border-bottom: 2.5px solid var(--accent2);
+  transform: rotate(-45deg);
+}
+
+/* Timeline / scene list rows: chevron in its own right-hand column, centered on the row. */
+a.btl-list-row { grid-template-columns: 2.4em minmax(0, 1fr) auto; }
+a.btl-list-row::after {
+  content: "";
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: center;
+  width: 8px;
+  height: 8px;
+  margin: 0 6px 0 8px;
+  border-right: 2.5px solid var(--accent2);
+  border-bottom: 2.5px solid var(--accent2);
+  transform: rotate(-45deg);
+}
+a.btl-list-row:hover > strong { text-decoration: underline; text-decoration-color: var(--accent2); text-underline-offset: 3px; }
+
+/* Go Deeper: the whole header row (title, Show/Hide prompts pill, chevron) is one button. */
+.discuss-head-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 2px 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.discuss-head-toggle h2 { margin: 0; }
+.discuss-head-toggle .discuss-toggle { display: inline-flex; align-items: center; }
+.discuss-head-toggle:hover .discuss-toggle { border-color: var(--accent2); }
+.discuss-head-toggle:focus-visible { outline: 3px solid var(--focus, var(--accent2)); outline-offset: 2px; }
+.discuss-chevron {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  margin: 0 6px 0 0;
+  border-right: 2.5px solid var(--accent2);
+  border-bottom: 2.5px solid var(--accent2);
+  transform: rotate(45deg);
+  transition: transform 0.15s ease;
+}
+.discuss-head-toggle[aria-expanded="true"] .discuss-chevron { transform: rotate(-135deg); }
+@media (prefers-reduced-motion: reduce) {
+  .discuss-chevron { transition: none; }
+}

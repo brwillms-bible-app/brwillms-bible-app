@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { BookSceneEntry, DiscussionPrompt } from "@/lib/books";
 
 /** Empty-state copy is pending Barry's approval. Swap only this helper. */
@@ -90,6 +90,28 @@ function DiscussionPromptsList({
   startClosed: boolean;
 }) {
   const [open, setOpen] = useState(!embedded && !startClosed);
+  const revealOnOpen = useRef(false);
+  // When the reader opens Go Deeper, bring the prompts into view if they opened below the fold.
+  // On ultra-wide (3440x1440) the Go Deeper row sits at the very bottom of the first screen, so the
+  // opened prompts used to appear entirely below the viewport and the tap looked like it did nothing.
+  useEffect(() => {
+    if (!open || !revealOnOpen.current) return;
+    revealOnOpen.current = false;
+    const body = document.getElementById("hub-discuss-body");
+    if (!body) return;
+    const rect = body.getBoundingClientRect();
+    const viewportBottom = window.innerHeight - 24;
+    if (rect.top > viewportBottom - 80 || rect.bottom < 0) {
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      (body.closest(".hub-discuss") ?? body).scrollIntoView({ block: "start", behavior: reduce ? "auto" : "smooth" });
+    }
+  }, [open]);
+  const toggleOpen = () => {
+    setOpen((v) => {
+      if (!v) revealOnOpen.current = true;
+      return !v;
+    });
+  };
   useEffect(() => {
     if (embedded) {
       setOpen(true);
@@ -115,17 +137,25 @@ function DiscussionPromptsList({
   return (
     <section id={embedded ? undefined : "hub-discuss"} className="hub-section hub-discuss" aria-labelledby="hub-discuss-heading">
       <div className="discuss-head">
-        <h2 id="hub-discuss-heading">Go Deeper</h2>
-        {!embedded && (
+        {!embedded ? (
+          /* The whole header row is the toggle, so tapping the "Go Deeper" title itself opens the
+             prompts. On ultra-wide the title and the old right-edge button sat ~3000px apart, and
+             tapping the title did nothing (Barry, Dec 18, 2026). */
           <button
             type="button"
-            className="discuss-toggle"
+            className="discuss-head-toggle"
             aria-expanded={open}
             aria-controls="hub-discuss-body"
-            onClick={() => setOpen((v) => !v)}
+            onClick={toggleOpen}
           >
-            {open ? "Hide prompts" : "Show prompts"}
+            <h2 id="hub-discuss-heading">Go Deeper</h2>
+            <span className="discuss-toggle" aria-hidden="true">
+              {open ? "Hide prompts" : "Show prompts"}
+            </span>
+            <span className="discuss-chevron" aria-hidden="true" />
           </button>
+        ) : (
+          <h2 id="hub-discuss-heading">Go Deeper</h2>
         )}
       </div>
       {open && (

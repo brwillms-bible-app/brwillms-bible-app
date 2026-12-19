@@ -14,8 +14,9 @@
       "era": "Life of Jesus",
       "characterId": "jesus",
       "keyMoment": "John the Baptist points to Jesus: “Look, the Lamb of God, who takes away the sin of the world!” (John 1:29).",
-      "portrait": "/art/portraits/jesus.jpg",
-      "portraitPosition": "50% 12%"
+      "portrait": "/art/portraits/jesus.webp",
+      "portraitPosition": "50% 12%",
+      "reuseNote": "Same person as in the Gospel of Luke; this portrait is shared across both Gospels."
     },
     {
       "id": "char-john-baptist",
@@ -27,7 +28,8 @@
       "blurb": "Sent by God to prepare the way. He baptizes at the Jordan and points everyone to Jesus.",
       "era": "Life of Jesus",
       "characterId": "john_baptist",
-      "keyMoment": "“I am a voice of one calling in the wilderness” (John 1:23)."
+      "keyMoment": "“I am a voice of one calling in the wilderness” (John 1:23).",
+      "reuseNote": "Same person as in the Gospel of Luke; this portrait is shared across both Gospels."
     },
     {
       "id": "char-andrew",
@@ -71,7 +73,8 @@
       "passageRef": "John 2:1-5",
       "blurb": "At the wedding in Cana she trusts her son and tells the servants, “Do whatever He tells you.”",
       "era": "Life of Jesus",
-      "characterId": "mary"
+      "characterId": "mary",
+      "reuseNote": "Same person as in the Gospel of Luke; this portrait is shared across both Gospels."
     },
     {
       "id": "char-nicodemus",
@@ -255,7 +258,7 @@
       "passageRef": "John 4:3-6",
       "blurb": "Jesus travels from Judea toward Galilee and stops at Jacob's well in Samaria.",
       "era": "Life of Jesus",
-      "art": "/art/john-the-woman-at-the-well.jpg"
+      "art": "/art/john-the-woman-at-the-well.webp"
     },
     {
       "id": "promise-the-light-shines",
@@ -338,7 +341,7 @@
       "blurb": "A sister in Bethany who runs to meet Jesus and trusts that He is the resurrection and the life.",
       "era": "Life of Jesus",
       "characterId": "martha",
-      "portrait": "/art/vignettes/char-martha.jpg",
+      "portrait": "/art/vignettes/char-martha.webp",
       "portraitPosition": "50% 28%"
     },
     {
@@ -351,7 +354,7 @@
       "blurb": "Martha and Lazarus's sister, who falls at Jesus' feet in Bethany and later anoints Him with perfume.",
       "era": "Life of Jesus",
       "characterId": "mary_of_bethany",
-      "portrait": "/art/vignettes/char-mary-of-bethany.jpg",
+      "portrait": "/art/vignettes/char-mary-of-bethany.webp",
       "portraitPosition": "50% 28%"
     },
     {
@@ -589,7 +592,7 @@
       "passageRef": "John 12:1, 12:12-15",
       "blurb": "From Bethany over the Mount of Olives, Jesus rides into Jerusalem for the Passover.",
       "era": "Life of Jesus",
-      "art": "/art/john-the-triumphal-entry.jpg"
+      "art": "/art/john-the-triumphal-entry.webp"
     },
     {
       "id": "promise-light-of-the-world",

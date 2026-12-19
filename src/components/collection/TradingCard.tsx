@@ -151,6 +151,12 @@ export function TradingCard({
                   {card.keyMoment}
                 </p>
               )}
+              {card.reuseNote && (
+                <p className="trade-card-moment">
+                  <span className="trade-card-k">Across books</span>
+                  {card.reuseNote}
+                </p>
+              )}
             </button>
             {sceneHref && (
               <Link

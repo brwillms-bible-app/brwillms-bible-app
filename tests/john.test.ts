@@ -139,7 +139,7 @@ describe("John book and scenes", () => {
       expect(scene.book).toBe("John");
       expect(scene.passage).toBe(passage);
       expect(scene.palette).toBe("gospels");
-      expect(scene.image).toBe(`/art/john-${id}.jpg`);
+      expect(scene.image).toBe(`/art/john-${id}.webp`);
       expect(exists(scene.image ?? ""), scene.image).toBe(true);
       const meta = await sharp(path.join(root, "public", scene.image ?? "")).metadata();
       expect([meta.width, meta.height]).toEqual([1280, 720]);
@@ -457,7 +457,7 @@ describe("John cards and Journey characters", () => {
     const visual = cardFrontVisual(card!);
     expect(visual.kind).toBe("photo");
     if (visual.kind === "photo") {
-      expect(visual.src).toBe("/art/vignettes/char-nathanael.jpg");
+      expect(visual.src).toBe("/art/vignettes/char-nathanael.webp");
       expect(exists(visual.src)).toBe(true);
     }
     const earned = completeScene([], "come-and-see", "john");
@@ -620,7 +620,7 @@ describe("John text fidelity (hard rule: Scripture is never altered)", () => {
 describe("John art direction", () => {
   it("has a painting for every scene, including the crucifixion, trial, and empty tomb (no placeholders)", async () => {
     for (const id of ["behold-the-man", "the-crucifixion", "the-empty-tomb", "lazarus-come-out", "writing-in-the-dust", "the-arrest-in-the-garden"]) {
-      const file = path.join(root, "public/art", `john-${id}.jpg`);
+      const file = path.join(root, "public/art", `john-${id}.webp`);
       expect(fs.existsSync(file), id).toBe(true);
       const meta = await sharp(file).metadata();
       expect([meta.width, meta.height]).toEqual([1280, 720]);

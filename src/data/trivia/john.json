@@ -290,5 +290,499 @@
       },
       "why": "The first two answers are “Feed My lambs” and “Shepherd My sheep” (21:15–16). The third time, after Peter is deeply hurt, Jesus tells him, “Feed My sheep.”"
     }
+  ],
+  "checkpoints": [
+    {
+      "id": "signs-and-new-birth",
+      "title": "The Word, Cana, and Living Water",
+      "chapterStart": 1,
+      "chapterEnd": 5,
+      "lastSceneId": "the-son-gives-life",
+      "questions": [
+        {
+          "id": "john-cp1-01",
+          "chapter": 1,
+          "question": "What did John the Baptist call Jesus when he saw Him coming toward him?",
+          "options": [
+            "The Lamb of God, who takes away the sin of the world",
+            "The Prophet of Nazareth",
+            "The Lion of the tribe of Judah"
+          ],
+          "answer": 0,
+          "reference": "John 1:29",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "Look, the Lamb of God, who takes away the sin of the world!"
+          },
+          "why": "From the very first chapter, John the Baptist names Jesus’ mission in sacrificial terms."
+        },
+        {
+          "id": "john-cp1-02",
+          "chapter": 1,
+          "question": "Where did Jesus say He had seen Nathanael before Philip called him?",
+          "options": [
+            "Beside the Jordan River",
+            "Under the fig tree",
+            "In the synagogue at Cana"
+          ],
+          "answer": 1,
+          "reference": "John 1:48",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 48,
+            "verseEnd": 48,
+            "quote": "Before Philip called you, I saw you under the fig tree."
+          },
+          "why": "That unexpected knowledge turns Nathanael’s skepticism into immediate confession."
+        },
+        {
+          "id": "john-cp1-03",
+          "chapter": 2,
+          "question": "What did Jesus accuse those selling doves in the temple courts of turning His Father’s house into?",
+          "options": [
+            "A fortress",
+            "A house of mourning",
+            "A marketplace"
+          ],
+          "answer": 2,
+          "reference": "John 2:16",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "How dare you turn My Father’s house into a marketplace!"
+          },
+          "why": "Jesus claims the temple as His Father’s house and refuses to let worship become commerce."
+        },
+        {
+          "id": "john-cp1-04",
+          "chapter": 3,
+          "question": "According to John 3:16, why did God give His one and only Son?",
+          "options": [
+            "So that everyone who believes in Him shall not perish but have eternal life",
+            "So that Israel would overthrow Rome",
+            "So that the temple in Jerusalem would be rebuilt"
+          ],
+          "answer": 0,
+          "reference": "John 3:16",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life."
+          },
+          "why": "God’s love for the world is the source of the Son’s mission and the promise of eternal life."
+        },
+        {
+          "id": "john-cp1-05",
+          "chapter": 4,
+          "question": "How did the Samaritan woman describe Jesus to the people of her town?",
+          "options": [
+            "A teacher from Jerusalem who knows the law",
+            "A man who told me everything I ever did",
+            "A healer who gave sight to the blind"
+          ],
+          "answer": 1,
+          "reference": "John 4:29",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "Come, see a man who told me everything I ever did. Could this be the Christ?"
+          },
+          "why": "Her honest testimony brings the whole town out to meet Jesus for themselves."
+        },
+        {
+          "id": "john-cp1-06",
+          "chapter": 5,
+          "question": "How long had the man at the Pool of Bethesda been an invalid before Jesus healed him?",
+          "options": [
+            "Twelve years",
+            "Twenty-four years",
+            "Thirty-eight years"
+          ],
+          "answer": 2,
+          "reference": "John 5:5",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "One man there had been an invalid for thirty-eight years."
+          },
+          "why": "Almost four decades of waiting end with a single command from Jesus: “Get up, pick up your mat, and walk.”"
+        }
+      ]
+    },
+    {
+      "id": "bread-light-and-shepherd",
+      "title": "Bread, Light, and the Good Shepherd",
+      "chapterStart": 6,
+      "chapterEnd": 10,
+      "lastSceneId": "the-feast-of-dedication",
+      "questions": [
+        {
+          "id": "john-cp2-01",
+          "chapter": 6,
+          "question": "About how far had the disciples rowed when they saw Jesus walking on the sea?",
+          "options": [
+            "About three or four miles",
+            "About half a mile",
+            "About ten miles"
+          ],
+          "answer": 0,
+          "reference": "John 6:19",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "When they had rowed about three or four miles, they saw Jesus approaching the boat, walking on the sea—and they were terrified."
+          },
+          "why": "They were well out in the middle of the Sea of Galilee in the dark when Jesus came to them."
+        },
+        {
+          "id": "john-cp2-02",
+          "chapter": 6,
+          "question": "What did Jesus promise to whoever comes to Him as the bread of life?",
+          "options": [
+            "They will always have abundance in the land",
+            "They will never hunger, and whoever believes in Him will never thirst",
+            "They will see manna fall from heaven again"
+          ],
+          "answer": 1,
+          "reference": "John 6:35",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 35,
+            "verseEnd": 35,
+            "quote": "I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst."
+          },
+          "why": "Jesus points past the loaves in the field to Himself as the lasting nourishment of God."
+        },
+        {
+          "id": "john-cp2-03",
+          "chapter": 7,
+          "question": "On the last and greatest day of the Feast of Tabernacles, what did Jesus invite anyone who is thirsty to do?",
+          "options": [
+            "Draw water from the Pool of Siloam",
+            "Fast until the Sabbath ends",
+            "Come to Him and drink"
+          ],
+          "answer": 2,
+          "reference": "John 7:37",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 37,
+            "verseEnd": 37,
+            "quote": "On the last and greatest day of the feast, Jesus stood up and called out in a loud voice, “If anyone is thirsty, let him come to Me and drink."
+          },
+          "why": "Amid the feast’s water-pouring ceremony, Jesus offers the living water of the Spirit."
+        },
+        {
+          "id": "john-cp2-04",
+          "chapter": 8,
+          "question": "What did Jesus promise to whoever follows Him as the light of the world?",
+          "options": [
+            "They will never walk in the darkness, but will have the light of life",
+            "They will be made rulers over the nations",
+            "They will never face opposition"
+          ],
+          "answer": 0,
+          "reference": "John 8:12",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life."
+          },
+          "why": "Following Jesus means stepping out of spiritual darkness into the life He brings."
+        },
+        {
+          "id": "john-cp2-05",
+          "chapter": 9,
+          "question": "Where did Jesus send the man born blind to wash after putting mud on his eyes?",
+          "options": [
+            "The Pool of Bethesda",
+            "The Pool of Siloam",
+            "The Jordan River"
+          ],
+          "answer": 1,
+          "reference": "John 9:7",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Then He told him, “Go, wash in the Pool of Siloam” (which means “Sent”). So the man went and washed, and came back seeing."
+          },
+          "why": "John notes that “Siloam” means “Sent,” echoing Jesus’ own mission as the One sent by the Father."
+        },
+        {
+          "id": "john-cp2-06",
+          "chapter": 10,
+          "question": "At the Feast of Dedication, how did Jesus sum up His relationship with the Father?",
+          "options": [
+            "The Father is far above in heaven",
+            "I speak only as a prophet of the Father",
+            "I and the Father are one"
+          ],
+          "answer": 2,
+          "reference": "John 10:30",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 30,
+            "verseEnd": 30,
+            "quote": "I and the Father are one."
+          },
+          "why": "That bold claim of unity with the Father immediately provokes the crowd to pick up stones."
+        }
+      ]
+    },
+    {
+      "id": "bethany-to-upper-room",
+      "title": "Bethany and the Upper Room",
+      "chapterStart": 11,
+      "chapterEnd": 17,
+      "lastSceneId": "the-high-priestly-prayer",
+      "questions": [
+        {
+          "id": "john-cp3-01",
+          "chapter": 11,
+          "question": "How many days had Lazarus already been in the tomb when Jesus arrived in Bethany?",
+          "options": [
+            "Four days",
+            "Two days",
+            "Seven days"
+          ],
+          "answer": 0,
+          "reference": "John 11:17",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "When Jesus arrived, He found that Lazarus had already spent four days in the tomb."
+          },
+          "why": "Four days left no doubt that Lazarus was truly dead, making the raising unmistakably God’s work."
+        },
+        {
+          "id": "john-cp3-02",
+          "chapter": 12,
+          "question": "With what did Mary of Bethany anoint Jesus’ feet six days before Passover?",
+          "options": [
+            "Olive oil from the Mount of Olives",
+            "About a pint of expensive perfume made of pure nard",
+            "Myrrh and aloes from Jerusalem"
+          ],
+          "answer": 1,
+          "reference": "John 12:3",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair."
+          },
+          "why": "Mary’s extravagant devotion fills the whole house with fragrance and anticipates Jesus’ burial."
+        },
+        {
+          "id": "john-cp3-03",
+          "chapter": 13,
+          "question": "What new commandment did Jesus give His disciples in the upper room?",
+          "options": [
+            "Fast twice every week",
+            "Build a memorial in Jerusalem",
+            "Love one another as He has loved them"
+          ],
+          "answer": 2,
+          "reference": "John 13:34",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 34,
+            "verseEnd": 34,
+            "quote": "A new commandment I give you: Love one another. As I have loved you, so you also must love one another."
+          },
+          "why": "Jesus’ own self-giving love becomes the measure and mark of His followers."
+        },
+        {
+          "id": "john-cp3-04",
+          "chapter": 15,
+          "question": "In the image of the vine and the branches, what does Jesus say happens apart from Him?",
+          "options": [
+            "You can do nothing",
+            "You bear a smaller harvest",
+            "You must plant a new vine"
+          ],
+          "answer": 0,
+          "reference": "John 15:5",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing."
+          },
+          "why": "Fruitfulness comes only from staying connected to Jesus, not from self-powered effort."
+        },
+        {
+          "id": "john-cp3-05",
+          "chapter": 16,
+          "question": "Even though the disciples will have tribulation in the world, why does Jesus tell them to take courage?",
+          "options": [
+            "Because the tribulation will last only one night",
+            "Because He has overcome the world",
+            "Because they will escape Jerusalem before morning"
+          ],
+          "answer": 1,
+          "reference": "John 16:33",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 33,
+            "verseEnd": 33,
+            "quote": "In the world you will have tribulation. But take courage; I have overcome the world!"
+          },
+          "why": "Jesus speaks of victory even on the eve of the cross, grounding their peace in Him."
+        },
+        {
+          "id": "john-cp3-06",
+          "chapter": 17,
+          "question": "In His prayer to the Father, how does Jesus define eternal life?",
+          "options": [
+            "Keeping every sacrifice at the temple",
+            "Living without sorrow on earth",
+            "Knowing the only true God, and Jesus Christ whom He has sent"
+          ],
+          "answer": 2,
+          "reference": "John 17:3",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Now this is eternal life, that they may know You, the only true God, and Jesus Christ, whom You have sent."
+          },
+          "why": "Eternal life in John is not merely endless duration, but knowing God through the Son."
+        }
+      ]
+    },
+    {
+      "id": "cross-and-resurrection",
+      "title": "The Cross, Empty Tomb, and Galilee",
+      "chapterStart": 18,
+      "chapterEnd": 21,
+      "lastSceneId": "feed-my-sheep",
+      "questions": [
+        {
+          "id": "john-cp4-01",
+          "chapter": 18,
+          "question": "What was the name of the high priest’s servant whose right ear Simon Peter cut off in the garden?",
+          "options": [
+            "Malchus",
+            "Barabbas",
+            "Annas"
+          ],
+          "answer": 0,
+          "reference": "John 18:10",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "Then Simon Peter drew his sword and struck the servant of the high priest, cutting off his right ear. The servant’s name was Malchus."
+          },
+          "why": "John is the only Gospel that names both Peter as the swordsman and Malchus as the servant."
+        },
+        {
+          "id": "john-cp4-02",
+          "chapter": 19,
+          "question": "What notice did Pilate have posted on the cross above Jesus?",
+          "options": [
+            "JESUS OF GALILEE, PROPHET OF ISRAEL",
+            "JESUS OF NAZARETH, THE KING OF THE JEWS",
+            "HERE IS THE SON OF DAVID"
+          ],
+          "answer": 1,
+          "reference": "John 19:19",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "Pilate also had a notice posted on the cross. It read: JESUS OF NAZARETH, THE KING OF THE JEWS."
+          },
+          "why": "Written in Aramaic, Latin, and Greek, Pilate’s inscription unintentionally proclaims the truth to the world."
+        },
+        {
+          "id": "john-cp4-03",
+          "chapter": 19,
+          "question": "From the cross, to whom did Jesus entrust His mother?",
+          "options": [
+            "Simon Peter",
+            "Joseph of Arimathea",
+            "The disciple whom He loved"
+          ],
+          "answer": 2,
+          "reference": "John 19:26-27",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 26,
+            "verseEnd": 27,
+            "quote": "Then He said to the disciple, “Here is your mother.” So from that hour, this disciple took her into his home."
+          },
+          "why": "Even in His dying moments, Jesus cares for His mother and forms a new family at the foot of the cross."
+        },
+        {
+          "id": "john-cp4-04",
+          "chapter": 20,
+          "question": "How did Mary Magdalene recognize the risen Jesus outside the tomb?",
+          "options": [
+            "When He called her by name: “Mary”",
+            "When He broke bread with her",
+            "When an angel pointed to Him"
+          ],
+          "answer": 0,
+          "reference": "John 20:16",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "Jesus said to her, “Mary.” She turned and said to Him in Hebrew, “Rabboni!” (which means “Teacher”)."
+          },
+          "why": "Just as the Good Shepherd promised in John 10, His sheep know His voice when He calls them by name."
+        },
+        {
+          "id": "john-cp4-05",
+          "chapter": 20,
+          "question": "Why does John say the signs in this Gospel were written down?",
+          "options": [
+            "So that readers might memorize every speech Jesus gave",
+            "So that you may believe that Jesus is the Christ, the Son of God, and have life in His name",
+            "So that the Roman governors would have an official record"
+          ],
+          "answer": 1,
+          "reference": "John 20:31",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name."
+          },
+          "why": "John states his purpose plainly: the book is written to invite faith and eternal life."
+        },
+        {
+          "id": "john-cp4-06",
+          "chapter": 21,
+          "question": "How many large fish were in the net that Simon Peter dragged ashore by the Sea of Galilee?",
+          "options": [
+            "70",
+            "120",
+            "153"
+          ],
+          "answer": 2,
+          "reference": "John 21:11",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "So Simon Peter went aboard and dragged the net ashore. It was full of large fish, 153, but even with so many, the net was not torn."
+          },
+          "why": "The exact eyewitness count underlines both the abundance of the catch and the miracle that the net held."
+        }
+      ]
+    }
   ]
 }

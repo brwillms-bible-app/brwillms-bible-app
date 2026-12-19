@@ -13,10 +13,11 @@
       "blurb": "The Savior born in the city of David, who came to seek and save the lost.",
       "era": "Life of Jesus",
       "characterId": "jesus",
-      "portrait": "/art/portraits/jesus.jpg",
+      "portrait": "/art/portraits/jesus.webp",
       "portraitPosition": "50% 12%",
       "revealed": true,
-      "keyMoment": "He is laid in a manger, and an angel tells shepherds that a Savior has been born (Luke 2:11-12)."
+      "keyMoment": "He is laid in a manger, and an angel tells shepherds that a Savior has been born (Luke 2:11-12).",
+      "reuseNote": "Same person as in the Gospel of John; this portrait is shared across both Gospels."
     },
     {
       "id": "char-mary-luke",
@@ -28,10 +29,11 @@
       "blurb": "The mother of Jesus, who receives the angel's news and treasures all these things in her heart.",
       "era": "Life of Jesus",
       "characterId": "mary",
-      "portrait": "/art/vignettes/char-mary.jpg",
+      "portrait": "/art/vignettes/char-mary.webp",
       "portraitPosition": "50% 28%",
       "revealed": true,
-      "keyMoment": "Gabriel tells Mary she will bear the Son of the Most High, and she accepts, calling herself the Lord's servant (Luke 1:26-38)."
+      "keyMoment": "Gabriel tells Mary she will bear the Son of the Most High, and she accepts, calling herself the Lord's servant (Luke 1:26-38).",
+      "reuseNote": "Same person as in the Gospel of John; this portrait is shared across both Gospels."
     },
     {
       "id": "char-zechariah",
@@ -73,10 +75,11 @@
       "blurb": "The son of Zechariah and Elizabeth, who prepares the way of the Lord in the wilderness.",
       "era": "Life of Jesus",
       "characterId": "john_baptist",
-      "portrait": "/art/vignettes/char-john-baptist.jpg",
+      "portrait": "/art/vignettes/char-john-baptist.webp",
       "portraitPosition": "50% 40%",
       "revealed": true,
-      "keyMoment": "John goes through the Jordan region calling people to repent and prepare the way (Luke 3:2-6)."
+      "keyMoment": "John goes through the Jordan region calling people to repent and prepare the way (Luke 3:2-6).",
+      "reuseNote": "Same person as in the Gospel of John; this portrait is shared across both Gospels."
     },
     {
       "id": "char-the-shepherds",

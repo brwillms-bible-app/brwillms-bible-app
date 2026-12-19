@@ -10,7 +10,7 @@ export const HEAVEN_VOICE_SPEAKER = "voice_from_heaven";
 export const GOD_SPEAKERS = [LORD_SPEAKER, HEAVEN_VOICE_SPEAKER] as const;
 
 /** Portrait used for the inline avatar, the char-jesus card, and the John cast list. */
-export const JESUS_PORTRAIT = "/art/portraits/jesus.jpg";
+export const JESUS_PORTRAIT = "/art/portraits/jesus.webp";
 export const JESUS_AVATAR = "/art/portraits/jesus-avatar.webp";
 /** Light cropped from the LORD card art (char-the_lord): no figure, only light. */
 export const LORD_LIGHT = "/art/portraits/the-lord-light.webp";

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import {
   COMMANDMENTS,
   LOCKED_BODY,
@@ -10,18 +10,16 @@ import {
   PREFACE_REF,
   SINAI_SCENE_HREF,
   SINAI_SCENE_TITLE,
-  commandmentText,
   deuteronomyHref,
   deuteronomyRef,
   exodusHref,
   exodusRef,
-  prefaceText,
   type Commandment,
-} from "@/lib/tenCommandments";
+} from "@/lib/tenCommandmentsUnlock";
 import { useCommandmentsUnlock } from "./useCommandmentsUnlock";
 
 /** One typographic tablet card: numeral, short heading, the BSB words, references, and an optional plain-words note. */
-function CommandmentCard({ c }: { c: Commandment }) {
+function CommandmentCard({ c, text }: { c: Commandment; text: string }) {
   return (
     <li className="cmd-card" id={`commandment-${c.number}`} data-testid={`commandment-${c.number}`} data-state="unlocked">
       <article aria-labelledby={`cmd-title-${c.number}`}>
@@ -33,7 +31,7 @@ function CommandmentCard({ c }: { c: Commandment }) {
           </div>
         </header>
         <blockquote className="cmd-scripture" data-testid={`commandment-text-${c.number}`}>
-          <p>{commandmentText(c)}</p>
+          <p>{text}</p>
         </blockquote>
         <p className="cmd-refs">
           <Link href={exodusHref(c)} className="cmd-ref-link" data-testid={`commandment-exodus-link-${c.number}`}>
@@ -88,20 +86,45 @@ export function LockedPanel({ compact = false }: { compact?: boolean }) {
  * The whole set. Locked until the reader reaches Sinai; then the preface (Exodus 20:1-2) and ten cards.
  * `showPreface` is off in My Album, where the shelf header already frames the set.
  */
-export function TenCommandmentsSet({ showPreface = true, forceState }: { showPreface?: boolean; forceState?: "locked" | "unlocked" }) {
+export function TenCommandmentsSet({
+  showPreface = true,
+  forceState,
+  preface: initialPreface,
+  texts: initialTexts,
+}: {
+  showPreface?: boolean;
+  forceState?: "locked" | "unlocked";
+  preface?: string;
+  texts?: readonly string[];
+}) {
   const live = useCommandmentsUnlock();
   const ready = forceState ? true : live.ready;
   const unlocked = forceState ? forceState === "unlocked" : live.unlocked;
+  const [loaded, setLoaded] = useState<{ preface: string; texts: string[] } | null>(() =>
+    initialPreface !== undefined && initialTexts !== undefined
+      ? { preface: initialPreface, texts: [...initialTexts] }
+      : null,
+  );
 
-  // Deep links such as /ten-commandments#commandment-4: the cards exist only after saved progress is read,
-  // so the browser's own hash jump happens too early. Scroll to the card once the set is open.
   useEffect(() => {
-    if (!ready || !unlocked) return;
+    if (!ready || !unlocked || loaded) return;
+    let cancelled = false;
+    void import("@/lib/tenCommandments").then((mod) => {
+      if (cancelled) return;
+      setLoaded({ preface: mod.prefaceText(), texts: COMMANDMENTS.map((c) => mod.commandmentText(c)) });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [ready, unlocked, loaded]);
+
+  useEffect(() => {
+    if (!ready || !unlocked || !loaded) return;
     const id = window.location.hash.replace(/^#/, "");
     if (!/^commandment-\d+$/.test(id)) return;
     const t = window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ block: "start" }), 80);
     return () => window.clearTimeout(t);
-  }, [ready, unlocked]);
+  }, [ready, unlocked, loaded]);
 
   if (!ready) {
     return <p className="muted" data-testid="commandments-loading">Loading…</p>;
@@ -120,17 +143,21 @@ export function TenCommandmentsSet({ showPreface = true, forceState }: { showPre
     );
   }
 
+  if (!loaded) {
+    return <p className="muted" data-testid="commandments-loading">Loading…</p>;
+  }
+
   return (
     <div className="cmd-set" data-testid="commandments-set" data-state="unlocked">
       {showPreface ? (
         <figure className="cmd-preface" data-testid="commandments-preface">
-          <blockquote><p>{prefaceText()}</p></blockquote>
+          <blockquote><p>{loaded.preface}</p></blockquote>
           <figcaption>{PREFACE_REF}</figcaption>
         </figure>
       ) : null}
       <ol className="cmd-grid" aria-label="The Ten Commandments">
-        {COMMANDMENTS.map((c) => (
-          <CommandmentCard key={c.number} c={c} />
+        {COMMANDMENTS.map((c, index) => (
+          <CommandmentCard key={c.number} c={c} text={loaded.texts[index] ?? ""} />
         ))}
       </ol>
       <p className="cmd-fine cmd-numbering" data-testid="commandments-numbering">{NUMBERING_NOTE}</p>

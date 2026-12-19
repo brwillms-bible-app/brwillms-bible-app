@@ -1,5 +1,6 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { cardFrontVisual, getCollectionCard } from "@/lib/cards";
@@ -29,7 +30,7 @@ function Medallion({
     <span className={`lineage-medal${met ? " is-met" : ""}${person.walkedWithGod ? " is-walked" : ""}`} aria-hidden="true">
       {showArt ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={art.src} alt="" style={{ objectPosition: art.objectPosition }} />
+        <img src={art.src} srcSet={artSrcSet(art.src)} sizes="160px" alt="" loading="lazy" decoding="async" style={{ objectPosition: art.objectPosition }} />
       ) : (
         <span className="lineage-initial">{familyInitials(person.name)}</span>
       )}

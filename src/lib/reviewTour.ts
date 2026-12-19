@@ -1,6 +1,6 @@
 import { clearLastScene, writeLastPosition } from "@/lib/continueProgress";
 import { saveListenResume } from "@/lib/listenResume";
-import { markVotdShown } from "@/lib/verseOfTheDay";
+import { markVotdShown } from "@/lib/votdCore";
 import { OPEN_SETTINGS_EVENT } from "@/lib/dashboard";
 import {
   EMPTY_READING_PLAN_STATE,

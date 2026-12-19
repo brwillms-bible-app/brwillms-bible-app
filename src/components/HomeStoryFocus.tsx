@@ -23,7 +23,7 @@ import {
   resolveActiveBook,
 } from "@/lib/activeBook";
 import { formalBookTitle, type CarouselLabelStyle } from "@/lib/carouselLabel";
-import { COLLECTION_PROGRESS_EVENT } from "@/lib/collectionProgress";
+import { COLLECTION_PROGRESS_EVENT } from "@/lib/collectionProgressStore";
 import { LAST_SCENE_EVENT } from "@/lib/continueProgress";
 import {
   FOCUS_BOOK_EVENT,

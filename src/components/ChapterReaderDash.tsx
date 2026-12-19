@@ -1,10 +1,11 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { LazyMapCanvas as MapCanvas } from "@/components/LazyMapCanvas";
 import { SceneJournalLine } from "@/components/SceneJournalLine";
-import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgress";
+import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
 import {
   dashSceneForVerse,
   type ChapterReaderDashData,
@@ -63,7 +64,7 @@ function ScenePanel({ scene, done }: { scene: DashScene; done: boolean }) {
       </h2>
       {scene.image ? (
         <div className="reader-dash-art">
-          <img src={scene.image} alt="" />
+          <img src={scene.image} srcSet={artSrcSet(scene.image)} sizes="320px" alt="" loading="lazy" decoding="async" />
         </div>
       ) : null}
       <h3 className="reader-dash-title">{scene.title}</h3>

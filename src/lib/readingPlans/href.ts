@@ -1,6 +1,6 @@
 import { getBookIndex, getRawBookIndex } from "@/lib/books";
 import { isHiddenSceneId } from "@/lib/hiddenScenes";
-import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
+import { bundledBookBySlug } from "@/lib/scripture/bundledBooksMeta";
 import { parseReference } from "@/lib/bible/reference";
 import { isWholeChapterPassage } from "@/lib/speech/wholeChapterPassage";
 import { bookSlug, passageLabel } from "./catalog";

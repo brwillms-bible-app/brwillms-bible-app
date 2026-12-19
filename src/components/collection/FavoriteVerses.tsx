@@ -9,37 +9,46 @@ import {
   removeFavorite,
   type FavoriteVerse,
 } from "@/lib/favorites";
-import { bundledVerseText, translationShort } from "@/lib/verseOfTheDay";
+import { translationShort, verseFromPool } from "@/lib/votdCore";
 import type { TranslationId } from "@/lib/appSettings";
 
+async function fetchPassageText(ref: string, translation: TranslationId, signal: AbortSignal): Promise<string | null> {
+  const res = await fetch("/api/passage?ref=" + encodeURIComponent(ref) + "&translation=" + encodeURIComponent(translation), {
+    cache: translation === "esv" ? "no-store" : "default",
+    signal,
+  });
+  const body = await res.json();
+  if (!res.ok) return null;
+  if (Array.isArray(body.verses) && body.verses.length) {
+    const text = body.verses.map((v: { text?: string }) => v.text ?? "").join(" ").trim();
+    if (text) return text;
+  }
+  if (Array.isArray(body.passages) && body.passages.length) {
+    const text = String(body.passages[0] ?? "")
+      .replace(/^\s*\d+\s*/, "")
+      .replace(/\s*\(\s*ESV\s*\)\s*$/i, "")
+      .trim();
+    if (text) return text;
+  }
+  return null;
+}
+
 async function textForFavorite(ref: string, current: TranslationId, signal: AbortSignal): Promise<{ text: string; used: TranslationId; fallback?: boolean }> {
-  if (current !== "esv") {
-    const bundled = bundledVerseText(ref, current) ?? bundledVerseText(ref, "bsb");
-    if (!bundled) return { text: "", used: "bsb" };
-    return { text: bundled.text, used: bundled.translationId };
+  const poolHit = verseFromPool(ref);
+  if (current === "bsb" && poolHit) {
+    return { text: poolHit.text, used: "bsb" };
   }
   try {
-    const res = await fetch(`/api/passage?ref=${encodeURIComponent(ref)}&translation=esv`, {
-      cache: "no-store",
-      signal,
-    });
-    const body = await res.json();
-    if (!res.ok) throw new Error("esv failed");
-    if (Array.isArray(body.verses) && body.verses.length) {
-      return { text: body.verses.map((v: { text?: string }) => v.text ?? "").join(" ").trim(), used: "esv" };
+    const text = await fetchPassageText(ref, current, signal);
+    if (text) return { text, used: current };
+    if (current !== "bsb") {
+      const bsb = poolHit?.text ?? (await fetchPassageText(ref, "bsb", signal));
+      return { text: bsb ?? "", used: "bsb", fallback: current === "esv" };
     }
-    if (Array.isArray(body.passages) && body.passages.length) {
-      const text = String(body.passages[0] ?? "")
-        .replace(/^\s*\d+\s*/, "")
-        .replace(/\s*\(\s*ESV\s*\)\s*$/i, "")
-        .trim();
-      if (text) return { text, used: "esv" };
-    }
-    throw new Error("esv empty");
+    return { text: "", used: "bsb" };
   } catch (error) {
     if ((error as Error)?.name === "AbortError") throw error;
-    const bsb = bundledVerseText(ref, "bsb");
-    return { text: bsb?.text ?? "", used: "bsb", fallback: true };
+    return { text: poolHit?.text ?? "", used: "bsb", fallback: current === "esv" };
   }
 }
 

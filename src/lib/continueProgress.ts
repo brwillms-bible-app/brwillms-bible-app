@@ -1,5 +1,5 @@
 import { findBookScene, getBookIndex, scenesInStoryOrder } from "@/lib/books";
-import { readCollectionProgress } from "@/lib/collectionProgress";
+import { readCollectionProgress } from "@/lib/collectionProgressStore";
 import { V1_SCENE_IDS } from "@/lib/v1Scope";
 import { chapterHrefForScene, chapterResumeHref, launchSceneTable } from "@/lib/resumeChapter";
 import {

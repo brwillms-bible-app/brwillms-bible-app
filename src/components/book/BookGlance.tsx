@@ -4,7 +4,7 @@ import { useCallback, useEffect, useId, useState } from "react";
 import type { BookGlance as BookGlanceData } from "@/lib/books";
 import { FavoriteCrossIcon } from "@/components/FavoriteCrossIcon";
 import { FAVORITES_EVENT, isFavorite, toggleFavorite } from "@/lib/favorites";
-import { readCollectionProgress } from "@/lib/collectionProgress";
+import { readCollectionProgress } from "@/lib/collectionProgressStore";
 import { whoTarget, whereTarget } from "@/lib/glanceTargets";
 import { authorshipFor } from "@/lib/bookAuthorship";
 import type { BookIntro } from "@/lib/content";

@@ -1,3 +1,4 @@
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { bookIntros } from "@/lib/content";
 import { v1HomeScenesByBook } from "@/lib/v1Scope";
@@ -46,7 +47,7 @@ export default async function Home({
               {scenes.map((s) => (
                 <SceneStatusCard key={s.id} href={`/scene/${s.id}`} sceneId={s.id} className="scene-card">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {s.image ? <img src={s.image} alt={s.title} loading="lazy" decoding="async" /> : null}
+                  {s.image ? <img src={s.image} srcSet={artSrcSet(s.image)} sizes="320px" alt={s.title} loading="lazy" decoding="async" /> : null}
                   <div>
                     <strong>{s.title}</strong>
                     <span>{s.passage}</span>

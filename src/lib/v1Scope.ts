@@ -4,7 +4,9 @@ import type { CollectionCard } from "@/lib/cards";
 import type { Scene } from "@/lib/content";
 import { scenes as allPlayableScenes } from "@/lib/content";
 import { HIDDEN_SCENE_IDS } from "@/lib/hiddenScenes";
-import { OT_REGISTRY, OT_REGISTRY_ALL } from "@/lib/otRegistry";
+import { BOOKS } from "@/lib/bible/books";
+import { OT_META_REGISTRY, OT_META_REGISTRY_ALL } from "@/lib/otMetaRegistry";
+import { OT_CARDS_REGISTRY } from "@/lib/otCardsRegistry";
 
 /** Emmaus covers Genesis chapters 1 through 50 (v1 = 1–3, then 4–10, then 11–25, then 26–36, then 37–39, then 40–50). */
 export const GENESIS_RANGE = { book: "genesis" as const, chapters: [1, 50] as const };
@@ -23,7 +25,7 @@ export const SCOPE_LABEL = `Genesis ${GENESIS_RANGE.chapters[0]}–${GENESIS_RAN
 /** Canonical collection and hub order: Genesis, then the OT registry (Exodus through 1 Kings), then John. */
 export const COLLECTION_BOOK_ORDER: readonly string[] = [
   "genesis",
-  ...OT_REGISTRY_ALL.map((book) => book.slug),
+  ...OT_META_REGISTRY_ALL.map((book) => book.slug),
   "john",
 ];
 
@@ -32,15 +34,13 @@ export function scopeLabelForBook(slug: string): string {
   if (slug === "genesis") return SCOPE_LABEL;
   if (slug === "john") return JOHN_SCOPE_LABEL;
   if (slug === "luke") return LUKE_SCOPE_LABEL;
-  const entry = OT_REGISTRY_ALL.find((book) => book.slug === slug);
+  const entry = OT_META_REGISTRY_ALL.find((book) => book.slug === slug);
   const index = entry?.index as { name?: string } | undefined;
-  const bsb = entry?.bsb as { book?: string; chapters?: { chapter: number }[] } | undefined;
-  const name = index?.name ?? bsb?.book ?? slug;
-  const chapters = (bsb?.chapters ?? []).map((c) => c.chapter).filter((n) => Number.isInteger(n));
-  if (chapters.length > 0) {
-    const first = Math.min(...chapters);
-    const last = Math.max(...chapters);
-    return first === last ? `${name} ${first}` : `${name} ${first}–${last}`;
+  const name = index?.name ?? slug;
+  const info = BOOKS.find((b) => b.name === name);
+  if (info && info.chapterVerses.length > 0) {
+    const last = info.chapterVerses.length;
+    return last === 1 ? name + " 1" : name + " 1\u2013" + last;
   }
   return name;
 }
@@ -358,10 +358,10 @@ export const JOHN_SCENE_IDS = [
 ] as const;
 
 /** Enabled OT registry books: every built scene and every card in the book's own files is in scope. */
-const OT_SCENE_IDS: string[] = OT_REGISTRY.flatMap((b) =>
+const OT_SCENE_IDS: string[] = OT_META_REGISTRY.flatMap((b) =>
   (b.index as { scenes: { id: string; status: string }[] }).scenes.filter((sc) => sc.status === "built").map((sc) => sc.id),
 );
-const OT_CARD_IDS: string[] = OT_REGISTRY.flatMap((b) => (b.cards as { cards: { id: string }[] }).cards.map((c) => c.id));
+const OT_CARD_IDS: string[] = OT_CARDS_REGISTRY.flatMap((b) => (b.cards as { cards: { id: string }[] }).cards.map((c) => c.id));
 
 const V1_CARD_ID_SET = new Set<string>([...V1_CARD_IDS, ...JOHN_CARD_IDS, ...OT_CARD_IDS]);
 /** Luke scene pages (John's coexist model): every built scene in books/luke.json, beside the chapter reader. */

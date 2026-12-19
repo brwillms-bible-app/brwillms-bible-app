@@ -3,8 +3,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { SetPalette } from "@/components/SetPalette";
 import { paletteForBookSlug } from "@/lib/palette";
 import { SinaiBand, TenCommandmentsSet } from "@/components/commandments/TenCommandmentsSet";
-
-export const dynamic = "force-dynamic";
+import { COMMANDMENTS, commandmentText, prefaceText } from "@/lib/tenCommandments";
 
 export const metadata = {
   title: "The Ten Commandments",
@@ -29,7 +28,7 @@ export default function TenCommandmentsPage() {
         subtitle="Spoken at Mount Sinai, in the BSB"
       />
       <SinaiBand />
-      <TenCommandmentsSet />
+      <TenCommandmentsSet preface={prefaceText()} texts={COMMANDMENTS.map(commandmentText)} />
       <p className="cmd-back-links">
         <Link href="/scene/exodus-the-ten-commandments" className="hub-link" data-testid="commandments-scene-link">
           Open the scene The Ten Commandments

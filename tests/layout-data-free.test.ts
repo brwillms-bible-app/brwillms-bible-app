@@ -88,14 +88,14 @@ describe("layout client components are data-free", () => {
 describe("reset storage constants match their home modules", () => {
   const reset = readFileSync(path.join(SRC, "lib/resetProgress.ts"), "utf8");
   const home: Record<string, string> = {
-    COLLECTION_STORAGE_KEY: "lib/cards.ts",
-    COLLECTION_PROGRESS_EVENT: "lib/collectionProgress.ts",
+    COLLECTION_STORAGE_KEY: "lib/collectionProgressStore.ts",
+    COLLECTION_PROGRESS_EVENT: "lib/collectionProgressStore.ts",
     LAST_SCENE_STORAGE_KEY: "lib/continueProgress.ts",
     LAST_SCENE_EVENT: "lib/continueProgress.ts",
     LISTENING_STORAGE_KEY: "lib/listeningProgress.ts",
     LISTENING_EVENT: "lib/listeningProgress.ts",
     READING_PLAN_EVENT: "lib/readingPlans/progress.ts",
-    VOTD_STORAGE_KEY: "lib/verseOfTheDay.ts",
+    VOTD_STORAGE_KEY: "lib/votdCore.ts",
     REFLECTION_KEY_PREFIX: "lib/reflections.ts",
   };
   for (const [name, file] of Object.entries(home)) {

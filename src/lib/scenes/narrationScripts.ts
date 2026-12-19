@@ -7,7 +7,7 @@ import lukeScripts from "@/data/narration-scripts/luke.json";
 import type { SpeechSegment } from "@/lib/speech/segments";
 import { reconstructBsbText } from "@/lib/speech/segments";
 import { parseReference } from "@/lib/bible/reference";
-import { OT_REGISTRY } from "@/lib/otRegistry";
+import { OT_SCRIPTS_REGISTRY as OT_REGISTRY } from "@/lib/otScriptsRegistry";
 
 interface NarrationScript {
   sceneId: string;

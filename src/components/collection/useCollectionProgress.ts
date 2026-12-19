@@ -15,7 +15,7 @@ import {
   readCollectionProgress,
   writeCollectionProgress,
   type CollectionProgress,
-} from "@/lib/collectionProgress";
+} from "@/lib/collectionProgressStore";
 import { parseUnlockRevealDemo } from "@/lib/unlockReveal";
 
 function sameIds(a: readonly string[], b: readonly string[]): boolean {

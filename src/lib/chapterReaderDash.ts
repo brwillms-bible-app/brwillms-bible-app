@@ -1,5 +1,5 @@
 import { getBookIndex, type CastPerson } from "@/lib/books";
-import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
+import { bundledBookBySlug } from "@/lib/scripture/bundledBooksMeta";
 import { cardFrontVisual, getCollectionCard } from "@/lib/cards";
 import { getScene, maps, routes, type MapInfo } from "@/lib/content";
 import { MAX_LABELED_MAP_POINTS, preferredPlacesForScene, selectMapPlaces } from "@/lib/mapPoints";

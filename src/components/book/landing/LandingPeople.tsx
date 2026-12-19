@@ -1,7 +1,8 @@
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { CardSilhouette } from "@/components/collection/CardFrontArt";
-import { cardState, sceneForCard, scenesForEvaluatingCard, scenesForBook, typeLabel, cardFrontVisual, type CollectionCard } from "@/lib/cards";
-import { otherCardsForBook, type PersonRow } from "@/lib/personProfile";
+import { cardState, sceneForCard, scenesForEvaluatingCard, scenesForBook, typeLabel, cardFrontVisual, visibleCardsForBook, type CollectionCard } from "@/lib/cards";
+import type { PersonRow } from "@/lib/personProfile";
 
 /** A portrait circle: the painted portrait when there is one, otherwise a tasteful initial. Never a silhouette. */
 export function PersonPortrait({ row, className = "landing-portrait" }: { row: Pick<PersonRow, "portrait" | "initial">; className?: string }) {
@@ -9,7 +10,7 @@ export function PersonPortrait({ row, className = "landing-portrait" }: { row: P
     <span className={`${className}${row.portrait ? "" : " is-monogram"}`} data-testid={row.portrait ? undefined : "person-monogram"}>
       {row.portrait ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={row.portrait.src} alt="" loading="lazy" style={{ objectPosition: row.portrait.objectPosition }} />
+        <img src={row.portrait.src} srcSet={artSrcSet(row.portrait.src)} sizes="160px" alt="" loading="lazy" decoding="async" style={{ objectPosition: row.portrait.objectPosition }} />
       ) : (
         <span aria-hidden="true">{row.initial}</span>
       )}
@@ -81,7 +82,7 @@ function OtherCardRow({ card, earned, ready, sceneTitle, sceneId, comingSoon }: 
       <span className="landing-other-art">
         {earned && visual.kind === "photo" ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={visual.src} alt="" loading="lazy" style={{ objectPosition: visual.objectPosition }} />
+          <img src={visual.src} srcSet={artSrcSet(visual.src)} sizes="160px" alt="" loading="lazy" decoding="async" style={{ objectPosition: visual.objectPosition }} />
         ) : (
           <CardSilhouette />
         )}
@@ -120,7 +121,8 @@ export function LandingOtherCards({
   completed: string[];
   ready: boolean;
 }) {
-  const others = otherCardsForBook(slug, rows);
+  const usedCardIds = new Set(rows.map((r) => r.card?.id).filter((id): id is string => Boolean(id)));
+  const others = visibleCardsForBook(slug).filter((card) => !usedCardIds.has(card.id));
   if (others.length === 0) return null;
   const bookScenes = scenesForBook(slug);
   return (

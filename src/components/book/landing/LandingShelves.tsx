@@ -1,5 +1,6 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
@@ -109,7 +110,7 @@ export function PeopleStrip({ slug, rows, all }: { slug: string; rows: PersonRow
           <Link href={r.href} className="landing-shelf-person" title={`${r.person.name}: ${r.person.role}`} data-testid={`landing-person-link-${r.person.id}`}>
             {r.portrait ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={r.portrait.src} alt="" loading="lazy" style={{ objectPosition: r.portrait.objectPosition }} />
+              <img src={r.portrait.src} srcSet={artSrcSet(r.portrait.src)} sizes="160px" alt="" loading="lazy" decoding="async" style={{ objectPosition: r.portrait.objectPosition }} />
             ) : (
               <span className="landing-shelf-monogram" aria-hidden="true">{r.initial}</span>
             )}

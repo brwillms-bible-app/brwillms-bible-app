@@ -1,5 +1,6 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { SceneArtComing } from "@/components/scene/SceneArtComing";
 import { DivineSpeechLegend } from "@/components/scripture/JesusMark";
@@ -478,7 +479,7 @@ export function ScenePlayer({
           data-testid="scene-art-open"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={image} alt={`Illustration: ${title}`} />
+          <img src={image} srcSet={artSrcSet(image)} sizes="(max-width: 640px) 100vw, 1280px" decoding="async" alt={`Illustration: ${title}`} />
         </button>
         ) : (
           <div className="art-frame art-frame-static" data-testid="scene-art">
@@ -567,7 +568,7 @@ export function ScenePlayer({
               src={data.audio.url}
               controls
               controlsList="nodownload noplaybackrate"
-              preload="auto"
+              preload="metadata"
               onPlay={(e) => { e.currentTarget.playbackRate = speed; setPlaying(true); setNarrationPlaying("passage", true); passageListen.onPlay(e); wakeLock.acquire(); }}
               onPause={() => { setPlaying(false); setNarrationPlaying("passage", false); passageListen.onPause(); wakeLock.release(); }}
               onTimeUpdate={passageListen.onTimeUpdate}

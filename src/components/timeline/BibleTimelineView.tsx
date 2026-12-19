@@ -1,3 +1,4 @@
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
 import { bibleTimeline } from "@/lib/bibleTimeline";
@@ -109,7 +110,7 @@ export function BibleTimelineView({
                           <Link href={`/scene/${s.id}`} className="bible-era-scene" data-testid={`timeline-scene-${s.id}`}>
                             {s.thumbnail ? (
                               // eslint-disable-next-line @next/next/no-img-element
-                              <img src={s.thumbnail} alt="" loading="lazy" decoding="async" />
+                              <img src={s.thumbnail} srcSet={artSrcSet(s.thumbnail)} sizes="160px" alt="" loading="lazy" decoding="async" />
                             ) : null}
                             <span>
                               <strong>{s.title}</strong>

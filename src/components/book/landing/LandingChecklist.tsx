@@ -1,16 +1,17 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import { LandingOtherCards, LandingPeopleList } from "./LandingPeople";
-import { personRowsForBook } from "@/lib/personProfile";
+import type { PersonRow } from "@/lib/personProfile";
 import { cardState, sceneForCard, scenesForBook, scenesForEvaluatingCard, visibleCardsForBook } from "@/lib/cards";
 import { bookContinueTarget, finishedChapterCount, sceneCountLabel, groupForHash, groupProgress, lookTargetGroup, openedMapCount, type GroupProgressView, type LandingSections } from "@/lib/bookLanding";
-import { recordViewedTimeline } from "@/lib/collectionProgress";
+import { recordViewedTimeline } from "@/lib/collectionProgressStore";
 import { isBeforeLocked } from "@/lib/trivia";
 import { useLandingProgress } from "./useLandingProgress";
 import { CommandmentsGroupBody } from "@/components/commandments/CommandmentsGroupBody";
-import { tenCommandmentsUnlocked } from "@/lib/tenCommandments";
+import { tenCommandmentsUnlocked } from "@/lib/tenCommandmentsUnlock";
 import { useUltraWide } from "@/lib/useUltraWide";
 import { ChaptersHeadExtra, LandingChapterCards } from "./LandingChapterCards";
 import type { ChapterArt } from "@/lib/chapterArt";
@@ -145,6 +146,7 @@ export function LandingChecklist({
   sections,
   scenes,
   people,
+  personRows,
   mapIds,
   mapsMeta,
   mapsContent,
@@ -162,6 +164,7 @@ export function LandingChecklist({
   sections: LandingSections;
   scenes: LandingScene[];
   people: LandingPerson[];
+  personRows: PersonRow[];
   mapIds: string[];
   mapsMeta: string;
   mapsContent: ReactNode;
@@ -211,7 +214,6 @@ export function LandingChecklist({
 
   const bookScenes = useMemo(() => scenesForBook(slug), [slug]);
   const cards = useMemo(() => visibleCardsForBook(slug), [slug]);
-  const personRows = useMemo(() => personRowsForBook(slug, people), [slug, people]);
   const completed = progress.completedSceneIds;
 
   const cardRows = cards.map((card) => {
@@ -339,7 +341,7 @@ export function LandingChecklist({
                 {scenes.slice(0, 8).map((s) =>
                   s.thumbnail ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img key={s.id} src={s.thumbnail} alt="" loading="lazy" />
+                    <img key={s.id} src={s.thumbnail} srcSet={artSrcSet(s.thumbnail)} sizes="320px" alt="" loading="lazy" decoding="async" />
                   ) : null,
                 )}
               </span>
@@ -364,7 +366,7 @@ export function LandingChecklist({
                   <Link href={`/scene/${s.id}`} className="landing-scene-link" data-testid={`landing-scene-${s.id}`}>
                     {s.thumbnail ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={s.thumbnail} alt="" loading="lazy" />
+                      <img src={s.thumbnail} srcSet={artSrcSet(s.thumbnail)} sizes="320px" alt="" loading="lazy" decoding="async" />
                     ) : (
                       <span className="landing-scene-art-coming">Art coming</span>
                     )}
@@ -385,7 +387,7 @@ export function LandingChecklist({
                   <Link href={`/scene/${s.id}`} className="landing-scene-link" data-testid={`landing-scene-${s.id}`}>
                     {s.thumbnail ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={s.thumbnail} alt="" loading="lazy" />
+                      <img src={s.thumbnail} srcSet={artSrcSet(s.thumbnail)} sizes="320px" alt="" loading="lazy" decoding="async" />
                     ) : (
                       <span className="landing-scene-art-coming">Art coming</span>
                     )}

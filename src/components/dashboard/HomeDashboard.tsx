@@ -4,7 +4,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { dashboardStats, hasDashboardProgress, minutesLabel } from "@/lib/dashboard";
 import { readingProgressCounts } from "@/lib/readingPlans";
 import { useReadingPlan } from "@/components/plans/useReadingPlan";
-import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgress";
+import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
 import { useListeningSummary } from "./useListeningSummary";
 import { AddToHomeScreen } from "@/components/pwa/AddToHomeScreen";
 import { BibleProgressCard } from "@/components/progress/BibleProgressCard";

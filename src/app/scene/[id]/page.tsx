@@ -1,3 +1,4 @@
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { bookIntros, getScene, maps, objectives, routes } from "@/lib/content";
@@ -36,7 +37,7 @@ import { EndOfBookCard } from "@/components/EndOfBookCard";
 import { endOfBookForScene } from "@/lib/endOfBook";
 
 // Rendered per request so the active provider reflects the live server env.
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default async function ScenePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -130,7 +131,7 @@ export default async function ScenePage({ params }: { params: Promise<{ id: stri
           <div className="art-frame" data-testid="scene-art">
             {image ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={image} alt={`Illustration: ${title}`} />
+              <img src={image} srcSet={artSrcSet(image)} sizes="(max-width: 640px) 100vw, 1280px" decoding="async" alt={`Illustration: ${title}`} />
             ) : (
               <SceneArtComing />
             )}

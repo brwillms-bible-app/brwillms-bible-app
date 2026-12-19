@@ -1,5 +1,5 @@
 import { getBookIndex, getRawBookIndex } from "@/lib/books";
-import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
+import { bundledBookBySlug } from "@/lib/scripture/bundledBooksMeta";
 import { BOOKS } from "@/lib/bible/books";
 import { bookSlug } from "@/lib/readingPlans/catalog";
 

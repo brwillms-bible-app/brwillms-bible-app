@@ -20,7 +20,7 @@ import { applyRouteStopKinds, selectMapPlaces } from "@/lib/mapPoints";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
 import { MapLegend } from "@/components/MapLegend";
 import { bookTimelineHref, hasBookTimeline } from "@/lib/bookTimeline";
-import { recordOpenedMaps } from "@/lib/collectionProgress";
+import { recordOpenedMaps } from "@/lib/collectionProgressStore";
 
 const MapCanvas = dynamic(() => import("@/components/LazyMapCanvas").then((m) => m.LazyMapCanvas), {
   ssr: false,

@@ -39,6 +39,7 @@ describe("compliance guards", () => {
   it("no client-side persistence APIs or service workers anywhere in src except collection and reflection progress", () => {
     const allowed = new Set([
       path.join(root, "src/lib/collectionProgress.ts"),
+      path.join(root, "src/lib/collectionProgressStore.ts"),
       path.join(root, "src/lib/continueProgress.ts"),
       path.join(root, "src/lib/appSettings.ts"),
       path.join(root, "src/lib/cards.ts"),
@@ -49,6 +50,7 @@ describe("compliance guards", () => {
       path.join(root, "src/lib/resetProgress.ts"),
       path.join(root, "src/lib/favorites.ts"),
       path.join(root, "src/lib/verseOfTheDay.ts"),
+      path.join(root, "src/lib/votdCore.ts"),
       // Recently viewed books on home (pba.recentBooks.v1): book ids and timestamps only.
       path.join(root, "src/lib/recentBooks.ts"),
       // Reading-plan choice and day checks (pba.readingPlan.v1), device-only like other progress.

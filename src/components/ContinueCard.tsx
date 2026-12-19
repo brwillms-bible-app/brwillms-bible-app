@@ -1,8 +1,9 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { COLLECTION_PROGRESS_EVENT } from "@/lib/collectionProgress";
+import { COLLECTION_PROGRESS_EVENT } from "@/lib/collectionProgressStore";
 import {
   LAST_SCENE_EVENT,
   START_SCENE_BLURB,
@@ -68,7 +69,7 @@ export function HomeContinueCard({ fallback }: { fallback: SceneSummary }) {
       <div className="home-resume-place">
         {view.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img className="home-resume-thumb" src={view.image} alt="" loading="eager" decoding="async" />
+          <img className="home-resume-thumb" src={view.image} srcSet={artSrcSet(view.image)} sizes="(max-width: 640px) 100vw, 480px" alt="" loading="eager" decoding="async" />
         ) : null}
         <div className="home-resume-text">
           <h2 id="home-resume-title" className="home-resume-title">
@@ -93,7 +94,7 @@ export function ContinueCard({ fallback }: { fallback: SceneSummary }) {
       <div className="featured" data-testid="continue-card" data-continue-kind="finished">
         {fallback.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={fallback.image} alt={fallback.title} />
+          <img src={fallback.image} srcSet={artSrcSet(fallback.image)} sizes="(max-width: 640px) 100vw, 480px" alt={fallback.title} decoding="async" />
         ) : null}
         <div>
           <h2>You finished {SCOPE_LABEL} 🎉</h2>
@@ -122,7 +123,7 @@ export function ContinueCard({ fallback }: { fallback: SceneSummary }) {
     <Link href={href} className="featured" data-testid="continue-card" data-continue-kind={choice.kind}>
       {image ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={image} alt={`Illustration: ${title}`} />
+        <img src={image} srcSet={artSrcSet(image)} sizes="(max-width: 640px) 100vw, 480px" decoding="async" alt={`Illustration: ${title}`} />
       ) : null}
       <div>
         <span className="pill">{choice.kind === "start" ? `⭐ ${kicker} · ${passage}` : kicker}</span>

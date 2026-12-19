@@ -115,6 +115,7 @@
 
 /* Verse of the day: a small card in the page flow, never a pop-up */
 .home-votd {
+  min-height: 152px;
   padding: 14px 16px 10px;
   background: var(--card);
   color: var(--ink);

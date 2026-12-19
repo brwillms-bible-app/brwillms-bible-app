@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgress";
+import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
 import { computeBibleProgress, type BibleProgress, type ProgressStructure } from "@/lib/bibleProgress";
 
 let structurePromise: Promise<ProgressStructure | null> | null = null;

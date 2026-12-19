@@ -15,7 +15,7 @@
 import { getRawBookIndex, listBookSlugs } from "@/lib/books";
 import { getScene } from "@/lib/content";
 import { displayBookName } from "@/lib/readingPlans/catalog";
-import { peopleBackHref } from "@/lib/personProfile";
+import { peopleBackHref } from "@/lib/personHrefs";
 
 export const PERSON_FROM_PARAM = "from";
 

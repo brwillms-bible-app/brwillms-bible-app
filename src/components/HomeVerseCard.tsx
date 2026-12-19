@@ -12,7 +12,7 @@ import {
   votdContextLink,
   votdSharePayload,
   type VotdVerse,
-} from "@/lib/verseOfTheDay";
+} from "@/lib/votdCore";
 
 /**
  * Verse of the day as a small card in the Home page flow. It is never a pop-up: nothing opens over

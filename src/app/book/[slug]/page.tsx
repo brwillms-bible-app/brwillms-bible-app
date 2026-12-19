@@ -14,7 +14,7 @@ import { hasTrivia } from "@/lib/trivia";
 import { BookLanding } from "@/components/book/landing/BookLanding";
 import { hasLandingPage } from "@/lib/bookLanding";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default async function BookPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;

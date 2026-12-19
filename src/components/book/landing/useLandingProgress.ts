@@ -2,8 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { LAST_SCENE_EVENT, LAST_SCENE_STORAGE_KEY, readLastScene, type LastScene } from "@/lib/continueProgress";
-import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgress";
-import { COLLECTION_STORAGE_KEY } from "@/lib/cards";
+import { COLLECTION_PROGRESS_EVENT, COLLECTION_STORAGE_KEY, readCollectionProgress } from "@/lib/collectionProgressStore";
 import { TRIVIA_EVENT, TRIVIA_STORAGE_KEY, readTriviaRecord, type TriviaBookRecord } from "@/lib/trivia";
 
 export interface LandingProgress {

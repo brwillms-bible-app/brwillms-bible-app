@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { cardState, scenesForBook, scenesForEvaluatingCard, type CardState } from "@/lib/cards";
 import { useLandingProgress } from "@/components/book/landing/useLandingProgress";
-import { albumCardHref } from "@/lib/personProfile";
+import { albumCardHref } from "@/lib/personHrefs";
 import type { CollectionCard } from "@/lib/cards";
 
 /**

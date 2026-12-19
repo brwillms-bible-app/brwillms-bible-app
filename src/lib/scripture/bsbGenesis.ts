@@ -7,7 +7,7 @@ import genesis4050 from "@/data/bsb-genesis-40-50.json";
 import johnBsb from "@/data/bsb-john.json";
 import lukeBsb from "@/data/bsb-luke.json";
 import { parseReference } from "@/lib/bible/reference";
-import { OT_REGISTRY } from "@/lib/otRegistry";
+import { OT_BSB_REGISTRY as OT_REGISTRY } from "@/lib/otBsbRegistry";
 
 export const BSB_GENESIS_SOURCE_URL = "https://bereanbible.com/bsb.txt";
 

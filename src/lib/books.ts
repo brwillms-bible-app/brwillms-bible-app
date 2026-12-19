@@ -9,7 +9,7 @@ import { bookIntros, getScene, scenes, type BookIntro, type Scene } from "@/lib/
 import { isHiddenSceneId, withoutHiddenScenes } from "@/lib/hiddenScenes";
 import { applyV1ScopeToBook } from "@/lib/v1Scope";
 import type { AppPalette } from "@/lib/palette";
-import { OT_REGISTRY } from "@/lib/otRegistry";
+import { OT_META_REGISTRY as OT_REGISTRY } from "@/lib/otMetaRegistry";
 
 export type BookSceneStatus = "built" | "coming-soon";
 

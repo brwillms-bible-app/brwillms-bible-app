@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgress";
-import { COLLECTION_STORAGE_KEY } from "@/lib/cards";
-import { tenCommandmentsUnlocked } from "@/lib/tenCommandments";
+import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
+import { COLLECTION_STORAGE_KEY } from "@/lib/collectionProgressStore";
+import { tenCommandmentsUnlocked } from "@/lib/tenCommandmentsUnlock";
 
 /** Whether the reader has reached Sinai. `ready` is false until saved progress has been read, so nothing flashes locked. */
 export function useCommandmentsUnlock(): { ready: boolean; unlocked: boolean } {

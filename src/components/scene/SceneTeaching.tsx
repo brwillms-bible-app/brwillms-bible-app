@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import type { SceneTeaching } from "@/lib/sceneTeaching";
 import { whoTarget, whereTarget } from "@/lib/glanceTargets";
-import { readCollectionProgress } from "@/lib/collectionProgress";
+import { readCollectionProgress } from "@/lib/collectionProgressStore";
 import Link from "next/link";
 import { GlanceOverlay, type GlanceOverlayState } from "@/components/book/GlanceOverlay";
 import { sceneProfileHref } from "@/lib/personLinks";

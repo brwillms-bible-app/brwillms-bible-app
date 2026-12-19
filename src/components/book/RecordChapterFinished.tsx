@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { chapterProgressKey, recordCompletedChapters } from "@/lib/collectionProgress";
+import { chapterProgressKey, recordCompletedChapters } from "@/lib/collectionProgressStore";
 
 /**
  * Marks a chapter finished when the reader taps Next, or when the last verse

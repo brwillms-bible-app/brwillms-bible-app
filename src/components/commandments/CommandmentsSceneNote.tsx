@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { SINAI_SCENE_ID, TEN_COMMANDMENTS_PATH } from "@/lib/tenCommandments";
+import { SINAI_SCENE_ID, TEN_COMMANDMENTS_PATH } from "@/lib/tenCommandmentsUnlock";
 import { useCommandmentsUnlock } from "./useCommandmentsUnlock";
 
 /** Shown on the Sinai and Ten Commandments scenes once the set is open, so the reader knows where it went. */

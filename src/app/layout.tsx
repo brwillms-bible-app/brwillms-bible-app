@@ -35,9 +35,6 @@ const displaySerif = Cormorant_Garamond({
   variable: "--font-emmaus-display",
 });
 
-// Provider (bsb | esv) is chosen by server env at request time.
-export const dynamic = "force-dynamic";
-
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,

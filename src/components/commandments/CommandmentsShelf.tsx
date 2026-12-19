@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { COMMANDMENTS, TEN_COMMANDMENTS_PATH } from "@/lib/tenCommandments";
+import { COMMANDMENTS, TEN_COMMANDMENTS_PATH } from "@/lib/tenCommandmentsUnlock";
 import { TenCommandmentsSet } from "./TenCommandmentsSet";
 import { useCommandmentsUnlock } from "./useCommandmentsUnlock";
 

@@ -6,7 +6,7 @@ import { divineLegendFlags } from "@/lib/speech/jesusMark";
 import { EsvNotice } from "@/components/EsvNotice";
 import { useAppSettings } from "@/components/useAppSettings";
 import type { BsbVerse } from "@/lib/scripture/bsbGenesis";
-import { isPdTranslationId, PD_ATTRIBUTIONS, pdVersesForPassageLabel } from "@/lib/scripture/pdGenesis";
+import { isPdTranslationId, PD_ATTRIBUTIONS } from "@/lib/scripture/pdMeta";
 import { SyncedSpeechPassage } from "@/components/SyncedSpeechPassage";
 import { layoutVersesWithSegments, layoutVersesWithSpeakerMarks } from "@/lib/speech/sync";
 import type { SpeechSegment } from "@/lib/speech/segments";
@@ -30,6 +30,8 @@ export function ScripturePane({
   const [esvText, setEsvText] = useState<string[] | null>(null);
   const [esvError, setEsvError] = useState<string | null>(null);
   const [esvLoading, setEsvLoading] = useState(false);
+  const [pdVerses, setPdVerses] = useState<BsbVerse[] | undefined>(undefined);
+  const [pdLoading, setPdLoading] = useState(false);
 
   useEffect(() => {
     if (translation !== "esv") {
@@ -69,7 +71,35 @@ export function ScripturePane({
     return () => ctrl.abort();
   }, [translation, reference]);
 
-  const pdVerses = isPdTranslationId(translation) ? pdVersesForPassageLabel(translation, reference) : undefined;
+  useEffect(() => {
+    if (!isPdTranslationId(translation)) {
+      setPdVerses(undefined);
+      setPdLoading(false);
+      return;
+    }
+    const ctrl = new AbortController();
+    setPdLoading(true);
+    setPdVerses(undefined);
+    void fetch(`/api/passage?ref=${encodeURIComponent(reference)}&translation=${encodeURIComponent(translation)}`, {
+      signal: ctrl.signal,
+    })
+      .then(async (res) => {
+        const body = await res.json();
+        if (res.ok && Array.isArray(body.verses) && body.verses.length > 0) {
+          setPdVerses(
+            body.verses.map((v: { number: number; text: string }) => ({ verse: v.number, text: v.text })),
+          );
+        } else {
+          setPdVerses([]);
+        }
+      })
+      .catch((error: unknown) => {
+        if ((error as Error)?.name !== "AbortError") setPdVerses([]);
+      })
+      .finally(() => setPdLoading(false));
+    return () => ctrl.abort();
+  }, [translation, reference]);
+
   const shownVerses = translation === "bsb" ? verses : pdVerses;
   const showBsbNote = translation === "bsb";
   const narrationNote = translation !== "bsb";
@@ -104,6 +134,12 @@ export function ScripturePane({
                 </div>
               ))
             : null}
+        </section>
+      ) : pdLoading ? (
+        <section className="scripture-text" data-testid="scripture-text" aria-label={reference}>
+          {heading ? <h2 className="scripture-heading">{heading}</h2> : null}
+          <p className="scripture-ref">{reference} · {translation.toUpperCase()}</p>
+          <p className="scripture-status">Loading the {translation.toUpperCase()}…</p>
         </section>
       ) : shownVerses && shownVerses.length > 0 ? (
         speakerLayout ? (

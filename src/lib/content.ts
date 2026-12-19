@@ -2,7 +2,7 @@ import scenesData from "@/data/scenes.json";
 import booksData from "@/data/books.json";
 import mapsData from "@/data/maps.json";
 import objectivesData from "@/data/objectives.json";
-import { OT_REGISTRY } from "@/lib/otRegistry";
+import { OT_CONTENT_REGISTRY as OT_REGISTRY } from "@/lib/otContentRegistry";
 
 /** A scene links OUR artwork + timing to a verse REFERENCE. It never contains Scripture text. */
 export interface Scene {

@@ -1,5 +1,6 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import { cardFrontVisual, type CollectionCard } from "@/lib/cards";
 
 /**

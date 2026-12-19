@@ -5,7 +5,7 @@ import { getRawBookIndex, type BookSceneEntry } from "@/lib/books";
 import { COLLECTION_BOOK_ORDER, isCardInV1Scope, scopeLabelForBook } from "@/lib/v1Scope";
 import { findBook } from "@/lib/bible/books";
 import { parseReference } from "@/lib/bible/reference";
-import { OT_REGISTRY } from "@/lib/otRegistry";
+import { OT_CARDS_REGISTRY as OT_REGISTRY } from "@/lib/otCardsRegistry";
 
 export type CardType = "character" | "place" | "moment" | "promise" | "journey";
 
@@ -246,7 +246,7 @@ export const DEMO_UNLOCK_SOME_SCENE_IDS = [
   "come-and-see",
 ] as const;
 
-export const COLLECTION_STORAGE_KEY = "pba.collection.v1";
+export { COLLECTION_STORAGE_KEY } from "@/lib/collectionProgressStore";
 
 export function getCardFile(bookId: string): CardFile | undefined {
   return files[bookId];

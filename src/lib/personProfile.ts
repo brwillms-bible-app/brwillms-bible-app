@@ -19,18 +19,8 @@ import { hasLandingPage } from "@/lib/bookLanding";
 import { derivedSceneIdsForPerson } from "@/lib/personScenes";
 import { withoutHiddenSceneIds } from "@/lib/hiddenScenes";
 
-export function profileHref(slug: string, personId: string): string {
-  return `/person/${slug}/${personId}`;
-}
-
-export function albumCardHref(cardId: string): string {
-  return `/collection?tab=cards&card=${encodeURIComponent(cardId)}`;
-}
-
-/** The book page's People group, so "back" from a profile lands on the cast list. */
-export function peopleBackHref(slug: string): string {
-  return hasLandingPage(slug) ? `/book/${slug}#people` : `/book/${slug}#hub-cast`;
-}
+import { profileHref, albumCardHref, peopleBackHref } from "@/lib/personHrefs";
+export { profileHref, albumCardHref, peopleBackHref } from "@/lib/personHrefs";
 
 /** One capital letter for a portrait that doesn't exist yet ("The LORD" gives L). */
 export function monogram(name: string): string {

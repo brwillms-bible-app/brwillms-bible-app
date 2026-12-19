@@ -4,8 +4,6 @@ import "@/app/quizzes/quizzes.css";
 import { CollectionClient } from "@/components/collection/CollectionClient";
 import { CollectionHero } from "@/components/collection/CollectionHero";
 
-export const dynamic = "force-dynamic";
-
 export const metadata = {
   title: "My Album",
   description: "An album of the story that fills as you read.",
@@ -20,7 +18,7 @@ export default function CollectionPage() {
           Quizzes
         </Link>
       </p>
-      <Suspense fallback={<p className="muted">Loading your album…</p>}>
+      <Suspense fallback={<div className="collection-loading-shell"><p className="muted">Loading your album…</p></div>}>
         <CollectionClient />
       </Suspense>
     </div>

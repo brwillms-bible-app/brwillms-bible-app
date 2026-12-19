@@ -1415,7 +1415,8 @@ details[data-testid="map-legend"]:not([open])::details-content { content-visibil
 .preview-soon .art-frame { width: 100%; }
 
 /* Trading-card collection */
-.collection-wrap { max-width: 1100px; margin: 0 auto; }
+.collection-wrap { max-width: 1100px; margin: 0 auto; min-height: 75vh; }
+.collection-loading-shell { min-height: 60vh; }
 .collection-hero h1 { margin: 0; }
 .collection-hero p { max-width: 70ch; }
 .collection-count { font-weight: 800; font-size: 1.15rem; margin: 8px 0 18px; }
@@ -5689,3 +5690,4 @@ html[data-theme="night"] .album-map-item.is-active {
   background: var(--soft, #243024);
   border-color: var(--soft-border, #c9a24a);
 }
+

@@ -6,7 +6,7 @@ import { JourneyListenButton } from "@/components/JourneyListenButton";
 import { ScripturePane } from "@/components/scripture/ScripturePane";
 import { BsbPublicDomainNote } from "@/components/scripture/ScriptureText";
 import { useAppSettings } from "@/components/useAppSettings";
-import { DIVINE_SPEAKERS } from "@/lib/scenes/narrationScripts";
+import { DIVINE_SPEAKERS } from "@/lib/scenes/divineSpeakers";
 import type { BsbVerse } from "@/lib/scripture/bsbGenesis";
 import type { MeasuredTimings, SpeechSegment } from "@/lib/speech/audioMap";
 

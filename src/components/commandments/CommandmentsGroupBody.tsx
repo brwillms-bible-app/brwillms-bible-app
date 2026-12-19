@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { COMMANDMENTS, TEN_COMMANDMENTS_PATH, exodusRef } from "@/lib/tenCommandments";
+import { COMMANDMENTS, TEN_COMMANDMENTS_PATH, exodusRef } from "@/lib/tenCommandmentsUnlock";
 import { LockedPanel } from "./TenCommandmentsSet";
 
 /** Body of the "Ten Commandments" group on the Exodus dashboard. Locked until Sinai; then a short list that opens the set. */

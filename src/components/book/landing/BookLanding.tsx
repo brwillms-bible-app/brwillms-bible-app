@@ -1,3 +1,4 @@
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import type { BookIndex } from "@/lib/books";
 import { getRawBookIndex, scenesInStoryOrder } from "@/lib/books";
@@ -11,13 +12,14 @@ import { landingOrientation, landingSections, lookDetailText } from "@/lib/bookL
 import { bookTimelineHref, hasBookTimeline, timelineHeading } from "@/lib/bookTimeline";
 import type { BookMediaItem } from "@/lib/books";
 import { authorshipFor } from "@/lib/bookAuthorship";
-import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
+import { bundledBookBySlug } from "@/lib/scripture/bundledBooksMeta";
 import { findChapterAudio } from "@/lib/speech/audioMap";
 import { getTriviaSet } from "@/lib/trivia";
 import { hasTenCommandments } from "@/lib/tenCommandments";
 import { ReadContinueButton } from "./ReadContinueButton";
 import { LandingDoors } from "./LandingDoors";
 import { LandingChecklist } from "./LandingChecklist";
+import { personRowsForBook } from "@/lib/personProfile";
 import { chapterArtMap } from "@/lib/chapterArt";
 import "@/app/book-landing.css";
 
@@ -113,7 +115,7 @@ export function BookLanding({
         {featured ? (
           <figure className="landing-art">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={featured.thumbnail} alt={`Illustration: ${featured.title}`} />
+            <img src={featured.thumbnail} srcSet={artSrcSet(featured.thumbnail)} sizes="(max-width: 640px) 100vw, 800px" decoding="async" alt={`Illustration: ${featured.title}`} />
           </figure>
         ) : null}
         <dl className="landing-orientation" data-testid="landing-orientation">
@@ -154,6 +156,7 @@ export function BookLanding({
         narratedChapters={narratedChapters}
         scenes={scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status }))}
         people={book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId }))}
+        personRows={personRowsForBook(book.slug, book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })))}
         mapIds={overviewMaps.length ? overviewMaps.map((m) => m.id) : mapItems.map((m) => m.mapId).filter((id): id is string => Boolean(id))}
         mapsMeta={mapsMeta}
         mapsContent={

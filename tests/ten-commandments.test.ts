@@ -233,7 +233,7 @@ describe("Ten Commandments: rendering", () => {
   });
 
   it("unlocked: preface, ten cards, each with its BSB words, both references and a note", () => {
-    const html = renderToStaticMarkup(createElement(TenCommandmentsSet, { forceState: "unlocked" }));
+    const html = renderToStaticMarkup(createElement(TenCommandmentsSet, { forceState: "unlocked", preface: prefaceText(), texts: COMMANDMENTS.map(commandmentText) }));
     expect(html).toContain('data-state="unlocked"');
     expect(html).toContain('data-testid="commandments-preface"');
     expect((html.match(/data-testid="commandment-\d+"/g) ?? []).length).toBe(10);

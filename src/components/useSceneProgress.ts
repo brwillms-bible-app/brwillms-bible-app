@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { COLLECTION_PROGRESS_EVENT } from "@/lib/collectionProgress";
+import { COLLECTION_PROGRESS_EVENT } from "@/lib/collectionProgressStore";
 import {
   LAST_SCENE_EVENT,
   readContinueChoice,

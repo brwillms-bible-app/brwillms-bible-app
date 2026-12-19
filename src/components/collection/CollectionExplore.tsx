@@ -1,5 +1,6 @@
 "use client";
 
+import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ImageLightbox } from "@/components/ImageLightbox";
@@ -59,7 +60,7 @@ function PortraitTile({
         >
           <span className="album-portrait-frame">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={visual.src} alt="" style={{ objectPosition: visual.objectPosition }} />
+            <img src={visual.src} srcSet={artSrcSet(visual.src)} sizes="240px" alt="" loading="lazy" decoding="async" style={{ objectPosition: visual.objectPosition }} />
           </span>
         </button>
       ) : (
@@ -222,7 +223,7 @@ function AlbumGenealogy({ onOpenFamilyTree }: { onOpenFamilyTree: () => void }) 
               {scene.bookName} · {scene.reference}
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={scene.image} alt={scene.title} className="album-genealogy-art" loading="lazy" decoding="async" />
+            <img src={scene.image} srcSet={artSrcSet(scene.image)} sizes="(max-width: 640px) 100vw, 480px" alt={scene.title} className="album-genealogy-art" loading="lazy" decoding="async" />
             <p>
               <Link href={scene.href} className="hub-link">
                 Open the {scene.title} scene

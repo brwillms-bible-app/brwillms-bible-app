@@ -48,6 +48,12 @@ export function HomeQuickLinks() {
             Reading plans
           </Link>
         </li>
+        <li>
+          {/* "What's on your mind today?" feeling-finder (with the 988/911 crisis handler). */}
+          <Link href="/on-your-mind" data-testid="home-link-on-your-mind">
+            What&apos;s on your mind?
+          </Link>
+        </li>
         {firstVisit ? null : (
           <>
             <li>

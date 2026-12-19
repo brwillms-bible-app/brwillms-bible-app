@@ -1,0 +1,168 @@
+/* "What's on your mind today?" feeling-finder and 988/911 crisis handler (Feature 2). */
+
+.on-your-mind {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 4px 32px;
+  display: grid;
+  gap: 12px;
+}
+.on-your-mind .home-hero-eyebrow { margin: 0; }
+.ff-title { margin: 0; font-size: 2rem; line-height: 1.15; }
+.ff-intro { margin: 0; line-height: 1.5; opacity: 0.9; }
+
+.ff { display: grid; gap: 18px; }
+
+.ff-form { display: grid; gap: 6px; }
+.ff-label { font-weight: 700; }
+.ff-input-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.ff-input {
+  flex: 1 1 220px;
+  min-height: 48px;
+  min-width: 0;
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 12px;
+}
+.ff-input:focus-visible { outline: 3px solid var(--accent2); outline-offset: 1px; }
+.ff-submit { min-height: 48px; flex: 0 0 auto; }
+
+.ff-results { display: grid; gap: 14px; scroll-margin-top: 72px; }
+.ff-results:empty { display: none; }
+.ff-results-heading { margin: 0; font-weight: 700; }
+.ff-match-list { display: grid; gap: 14px; }
+
+.ff-groups { display: grid; gap: 16px; }
+.ff-group-title { margin: 0 0 8px; font-size: 1.15rem; }
+.ff-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ff-chip {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--soft-border, var(--line));
+  background: var(--soft, var(--card));
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ff-chip:hover { filter: brightness(0.97); }
+.ff-chip:focus-visible { outline: 3px solid var(--accent2); outline-offset: 1px; }
+
+.ff-card {
+  display: grid;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 2px solid var(--card-border, var(--line));
+  background: var(--card);
+  color: var(--ink);
+}
+.ff-card-title { margin: 0; font-size: 1.45rem; }
+
+.ff-passage { margin: 0; display: grid; gap: 4px; }
+.ff-leadin { margin: 0; font-style: italic; color: var(--muted); line-height: 1.45; }
+.ff-quote {
+  margin: 0;
+  padding: 4px 0 4px 12px;
+  border-left: 4px solid var(--line);
+  font-family: var(--font-emmaus-display), Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+.ff-verse-num { font-family: system-ui, sans-serif; font-size: 0.7rem; margin-right: 2px; color: var(--muted); }
+.ff-ref { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
+.ff-reflection { margin: 0; line-height: 1.55; }
+
+.ff-scene {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 14px;
+  border: 2px solid var(--soft-border, var(--line));
+  background: var(--soft, var(--bg));
+  color: var(--ink);
+  text-decoration: none;
+  min-height: 64px;
+}
+.ff-scene img { width: 112px; height: 72px; object-fit: cover; border-radius: 10px; flex: 0 0 auto; }
+.ff-scene-text { display: grid; gap: 2px; min-width: 0; }
+.ff-scene-cta { font-weight: 800; color: var(--accent); }
+.ff-scene-passage { font-size: 0.9rem; color: var(--muted); }
+
+.ff-back {
+  justify-self: start;
+  min-height: 44px;
+  padding: 6px 4px;
+  border: 0;
+  background: none;
+  color: var(--accent2);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Crisis note: calm, prominent, never cheerful. */
+.ff-crisis {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 18px;
+  border: 3px solid var(--accent2);
+  background: var(--card);
+  color: var(--ink);
+}
+.ff-crisis-title { margin: 0; font-size: 1.5rem; }
+.ff-crisis-lead { margin: 0; line-height: 1.5; font-size: 1.05rem; }
+.ff-crisis-actions { display: grid; gap: 10px; grid-template-columns: 1fr; }
+@media (min-width: 560px) {
+  .ff-crisis-actions { grid-template-columns: 1fr 1fr; }
+}
+.ff-crisis-call {
+  display: grid;
+  gap: 2px;
+  align-content: center;
+  min-height: 64px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  text-decoration: none;
+  background: var(--accent2);
+  color: #ffffff;
+  border: 2px solid var(--accent2);
+}
+.ff-crisis-call strong { font-size: 1.25rem; }
+.ff-crisis-call span { font-size: 0.9rem; }
+.ff-crisis-911 { background: var(--card); color: var(--ink); }
+.ff-crisis-outside { margin: 0; font-size: 0.95rem; line-height: 1.45; }
+.ff-crisis-scripture { display: grid; gap: 12px; }
+
+.ff-support {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.ff-support p { margin: 0; line-height: 1.5; }
+.ff-support a { font-weight: 800; }
+
+html[data-theme="night"] .ff-crisis-call { color: #ffffff; }
+html[data-theme="night"] .ff-crisis-911 { color: var(--ink); }
+
+/* Ultra-wide: keep a comfortable reading column. */
+@media (min-width: 2000px) {
+  .on-your-mind { max-width: 860px; }
+  .ff-quote { font-size: 1.4rem; }
+}

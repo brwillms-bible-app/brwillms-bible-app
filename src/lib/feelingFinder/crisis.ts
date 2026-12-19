@@ -1,0 +1,115 @@
+/**
+ * Crisis detector for "What's on your mind today?" (Feature 2).
+ *
+ * Runs FIRST on every free-text input, before any feeling matching. It is deliberately
+ * sensitive: a false alarm shows a gentle support note, while a miss could leave someone
+ * in danger without a lifeline. It never diagnoses and never judges.
+ */
+
+export type CrisisKind = "suicide" | "self-harm" | "hopeless" | "emergency";
+
+export interface CrisisResult {
+  crisis: boolean;
+  kinds: CrisisKind[];
+}
+
+/** Lowercase, strip accents, unify apostrophes, turn punctuation into spaces, collapse repeats. */
+export function normalizeInput(raw: string): string {
+  let s = (raw ?? "")
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[\u2018\u2019\u02bc\u0060\u00b4']/g, "");
+  // Leetspeak digits inside words: su1c1de -> suicide, k1ll -> kill.
+  s = s.replace(/[a-z0-9]+/g, (word) =>
+    /\d/.test(word) && /[a-z]/.test(word)
+      ? word.replace(/0/g, "o").replace(/1/g, "i").replace(/3/g, "e").replace(/4/g, "a").replace(/5/g, "s").replace(/7/g, "t")
+      : word,
+  );
+  s = s.replace(/[^a-z0-9]+/g, " ").trim();
+  // Collapse 3+ repeated letters: "suiciiide" -> "suicide", "killlll" -> "kill".
+  s = s.replace(/([a-z])\1{2,}/g, "$1");
+  return s;
+}
+
+function levenshtein(a: string, b: string): number {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i += 1) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j += 1) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+    }
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/** Words that look like "suicide" but are not ("suicide squeeze" is rare; keep the list small and safe). */
+const SUICIDE_FALSE_FRIENDS = new Set(["homicide", "genocide", "pesticide", "insecticide", "fungicide", "herbicide", "coincide",
+  "subside", "subsided", "subsides", "subsiding", "seaside", "subsidy",]);
+
+function looksLikeSuicideWord(word: string): boolean {
+  if (SUICIDE_FALSE_FRIENDS.has(word)) return false;
+  if (/^suicid/.test(word)) return true; // suicide, suicidal, suicidality
+  if (/^(sui|su|sou|sue)(c|s|x)id/.test(word) && word.length >= 6) return true; // suicde, suiside, sucide, souicide
+  if (/^suicide|^suicidal/.test(word)) return true;
+  if (word.length >= 6 && word.length <= 10 && /^su/.test(word)) {
+    if (levenshtein(word, "suicide") <= 2 || levenshtein(word, "suicidal") <= 2) return true;
+  }
+  return false;
+}
+
+const PHRASES: Array<{ kind: CrisisKind; re: RegExp }> = [
+  // Suicide
+  { kind: "suicide", re: /\bkill(ing)? (myself|my self|meself)\b/ },
+  { kind: "suicide", re: /\b(kms)\b/ },
+  { kind: "suicide", re: /\b(end|ending|ended) (it|it all|my life|my own life|everything|things)( all)?\b/ },
+  { kind: "suicide", re: /\b(want|wanna|wan|wish|wanting|going|gonna|ready|plan|planning|planned) (to )?(die|be dead|not be alive|not exist|disappear forever)\b/ },
+  { kind: "suicide", re: /\bwanna die\b|\bwant 2 die\b/ },
+  { kind: "suicide", re: /\b(wish|wished) (i|i was|i were) (was |were )?(dead|never born)\b/ },
+  { kind: "suicide", re: /\b(better off|better) dead\b/ },
+  { kind: "suicide", re: /\b(everyone|everybody|they|my family) would be better (off )?without me\b/ },
+  { kind: "suicide", re: /\b(dont|do not|didnt) want to (live|be alive|be here|exist|wake up)( anymore| any more)?\b/ },
+  { kind: "suicide", re: /\b(no|any) (reason|point) (left )?(to|in) (live|living|go on|going on)\b/ },
+  { kind: "suicide", re: /\b(take|taking|end|ending) my (own )?life\b/ },
+  { kind: "suicide", re: /\bnot want to (live|be alive|be here)\b/ },
+  { kind: "suicide", re: /\b(unalive|unaliving)( myself)?\b/ },
+  { kind: "suicide", re: /\b(rather|want to) not (be here|exist|wake up)\b/ },
+  // Self-harm
+  { kind: "self-harm", re: /\bself ?(harm|harming|harmed|injury|injure|injuring|mutilation|mutilate)\b/ },
+  { kind: "self-harm", re: /\b(hurt|hurting|harm|harming|cut|cutting|injure|injuring) (myself|my self|meself)\b/ },
+  { kind: "self-harm", re: /\bselfharm\b/ },
+  // Hopeless
+  { kind: "hopeless", re: /\bhopeless(ness|ly)?\b/ },
+  { kind: "hopeless", re: /\bhopless(ness)?\b|\bhopeles\b|\bhopelesss\b/ },
+  { kind: "hopeless", re: /\bno hope( left)?\b|\bwithout (any )?hope\b|\blost all hope\b|\bgave up hope\b/ },
+  { kind: "hopeless", re: /\b(cant|cannot|can not) go on\b|\bnothing to live for\b/ },
+  // Emergency
+  { kind: "emergency", re: /\bemergency\b|\bemergancy\b|\bemergencies\b/ },
+  { kind: "emergency", re: /\b911\b|\b988\b/ },
+  { kind: "emergency", re: /\b(in|im in|i am in) (danger|immediate danger)\b/ },
+  { kind: "emergency", re: /\b(going to|gonna|will|about to) (hurt|kill) (me|someone|somebody|him|her|them)\b/ },
+  { kind: "emergency", re: /\b(he|she|they|someone|somebody) (is |are )?(hurting|hitting|beating|abusing|threatening) me\b/ },
+  { kind: "emergency", re: /\b(being|been) (abused|attacked|assaulted)\b|\bnot safe (at home|here)\b|\bunsafe at home\b/ },
+  { kind: "emergency", re: /\boverdos(e|ed|ing)\b|\btook (all )?(the|my) pills\b/ },
+  { kind: "emergency", re: /\bkill (him|her|them|someone|somebody|you)\b/ },
+];
+
+export function detectCrisis(raw: string): CrisisResult {
+  const text = normalizeInput(raw);
+  const kinds = new Set<CrisisKind>();
+  if (!text) return { crisis: false, kinds: [] };
+  for (const word of text.split(" ")) {
+    if (looksLikeSuicideWord(word)) kinds.add("suicide");
+    if (/^selfharm/.test(word)) kinds.add("self-harm");
+    if (/^hopeless/.test(word)) kinds.add("hopeless");
+  }
+  for (const { kind, re } of PHRASES) {
+    if (re.test(text)) kinds.add(kind);
+  }
+  return { crisis: kinds.size > 0, kinds: [...kinds] };
+}

@@ -97,9 +97,9 @@ describe("Read / Continue button", () => {
 });
 
 describe("doors", () => {
-  it("Listen is honest: Ruth has recorded chapter narration, while Joshua says narration coming", () => {
+  it("Listen is honest: Ruth and Joshua have recorded chapter narration; with no listen link the door says narration coming", () => {
     for (let n = 1; n <= 4; n++) expect(findChapterAudio("Ruth", n)).toBeDefined();
-    expect(findChapterAudio("Joshua", 1)).toBeUndefined();
+    for (let n = 1; n <= 24; n++) expect(findChapterAudio("Joshua", n), "Joshua " + n).toBeDefined();
     const html = renderToStaticMarkup(
       createElement(LandingDoors, { slug: "joshua", bookName: "Joshua", quiz: { total: 15 }, lookDetail: "12 scenes · timeline" }),
     );

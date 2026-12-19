@@ -1,5 +1,5 @@
 {
-  "_note": "Exodus book index (Exodus agent). Scenes follow the 63-scene narration plan in /workspace/ot-scripts/exodus-scenes.md. Scenes without a painting yet stay coming-soon.",
+  "_note": "Exodus book index (Exodus agent). Scenes follow the 63-scene narration plan in /workspace/ot-scripts/exodus-scenes.md.",
   "id": "exodus",
   "slug": "exodus",
   "name": "Exodus",
@@ -86,7 +86,7 @@
         "pharaoh-exodus",
         "shiphrah-and-puah"
       ],
-      "thumbnail": "/art/exodus/exodus-israel-in-egypt.jpg",
+      "thumbnail": "/art/exodus/exodus-israel-in-egypt.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -103,7 +103,7 @@
         "miriam",
         "pharaohs-daughter"
       ],
-      "thumbnail": "/art/exodus/exodus-the-birth-of-moses.jpg",
+      "thumbnail": "/art/exodus/exodus-the-birth-of-moses.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -121,7 +121,7 @@
         "zipporah",
         "jethro"
       ],
-      "thumbnail": "/art/exodus/exodus-moses-flees-to-midian.jpg",
+      "thumbnail": "/art/exodus/exodus-moses-flees-to-midian.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt",
@@ -139,7 +139,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-burning-bush.jpg",
+      "thumbnail": "/art/exodus/exodus-the-burning-bush.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-sinai"
@@ -156,7 +156,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-signs-for-moses.jpg",
+      "thumbnail": "/art/exodus/exodus-signs-for-moses.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -174,7 +174,7 @@
         "aaron",
         "zipporah"
       ],
-      "thumbnail": "/art/exodus/exodus-moses-returns-to-egypt.jpg",
+      "thumbnail": "/art/exodus/exodus-moses-returns-to-egypt.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -192,7 +192,7 @@
         "aaron",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-bricks-without-straw.jpg",
+      "thumbnail": "/art/exodus/exodus-bricks-without-straw.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -209,7 +209,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-i-am-the-lord.jpg",
+      "thumbnail": "/art/exodus/exodus-i-am-the-lord.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -227,7 +227,7 @@
         "aaron",
         "miriam"
       ],
-      "thumbnail": "/art/exodus/exodus-the-family-of-moses-and-aaron.jpg",
+      "thumbnail": "/art/exodus/exodus-the-family-of-moses-and-aaron.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -245,7 +245,7 @@
         "aaron",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-aaron-before-pharaoh.jpg",
+      "thumbnail": "/art/exodus/exodus-aaron-before-pharaoh.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -263,7 +263,7 @@
         "aaron",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-the-nile-turned-to-blood.jpg",
+      "thumbnail": "/art/exodus/exodus-the-nile-turned-to-blood.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -281,7 +281,7 @@
         "aaron",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-the-plague-of-frogs.jpg",
+      "thumbnail": "/art/exodus/exodus-the-plague-of-frogs.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -299,7 +299,7 @@
         "aaron",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-gnats-and-flies.jpg",
+      "thumbnail": "/art/exodus/exodus-gnats-and-flies.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -317,7 +317,7 @@
         "aaron",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-livestock-and-boils.jpg",
+      "thumbnail": "/art/exodus/exodus-livestock-and-boils.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -334,7 +334,7 @@
         "moses",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-the-plague-of-hail.jpg",
+      "thumbnail": "/art/exodus/exodus-the-plague-of-hail.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-egypt"
@@ -352,7 +352,7 @@
         "aaron",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-the-plague-of-locusts.jpg",
+      "thumbnail": "/art/exodus/exodus-the-plague-of-locusts.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -368,7 +368,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-plague-of-darkness.jpg",
+      "thumbnail": "/art/exodus/exodus-the-plague-of-darkness.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-egypt"
@@ -385,7 +385,7 @@
         "moses",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-the-final-plague-announced.jpg",
+      "thumbnail": "/art/exodus/exodus-the-final-plague-announced.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-egypt"
@@ -402,7 +402,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-passover.jpg",
+      "thumbnail": "/art/exodus/exodus-the-passover.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-egypt"
@@ -419,7 +419,7 @@
         "moses",
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-exodus.jpg",
+      "thumbnail": "/art/exodus/exodus-the-exodus.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-wilderness"
@@ -436,7 +436,7 @@
         "moses",
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-passover-statute.jpg",
+      "thumbnail": "/art/exodus/exodus-the-passover-statute.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -452,7 +452,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-consecrate-the-firstborn.jpg",
+      "thumbnail": "/art/exodus/exodus-consecrate-the-firstborn.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -469,7 +469,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-pillars-of-cloud-and-fire.jpg",
+      "thumbnail": "/art/exodus/exodus-the-pillars-of-cloud-and-fire.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-wilderness"
@@ -486,7 +486,7 @@
         "moses",
         "pharaoh-exodus"
       ],
-      "thumbnail": "/art/exodus/exodus-pursued-to-the-sea.jpg",
+      "thumbnail": "/art/exodus/exodus-pursued-to-the-sea.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness",
@@ -504,7 +504,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-through-the-sea.jpg",
+      "thumbnail": "/art/exodus/exodus-through-the-sea.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-wilderness"
@@ -521,7 +521,7 @@
         "miriam",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-song-of-the-sea.jpg",
+      "thumbnail": "/art/exodus/exodus-the-song-of-the-sea.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -537,7 +537,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-waters-of-marah.jpg",
+      "thumbnail": "/art/exodus/exodus-the-waters-of-marah.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -554,7 +554,7 @@
         "moses",
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-manna-and-quail.jpg",
+      "thumbnail": "/art/exodus/exodus-manna-and-quail.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -570,7 +570,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-water-from-the-rock.jpg",
+      "thumbnail": "/art/exodus/exodus-water-from-the-rock.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -589,7 +589,7 @@
         "joshua",
         "hur"
       ],
-      "thumbnail": "/art/exodus/exodus-amalek-defeated.jpg",
+      "thumbnail": "/art/exodus/exodus-amalek-defeated.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -607,7 +607,7 @@
         "moses",
         "zipporah"
       ],
-      "thumbnail": "/art/exodus/exodus-jethros-counsel.jpg",
+      "thumbnail": "/art/exodus/exodus-jethros-counsel.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-wilderness"
@@ -624,7 +624,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-at-mount-sinai.jpg",
+      "thumbnail": "/art/exodus/exodus-at-mount-sinai.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-sinai",
@@ -642,7 +642,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-ten-commandments.jpg",
+      "thumbnail": "/art/exodus/exodus-the-ten-commandments.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-sinai"
@@ -658,7 +658,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-altar-of-earth.jpg",
+      "thumbnail": "/art/exodus/exodus-the-altar-of-earth.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -674,7 +674,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-ordinances-for-israel.jpg",
+      "thumbnail": "/art/exodus/exodus-ordinances-for-israel.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -690,7 +690,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-laws-of-restitution.jpg",
+      "thumbnail": "/art/exodus/exodus-laws-of-restitution.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -706,7 +706,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-justice-and-the-feasts.jpg",
+      "thumbnail": "/art/exodus/exodus-justice-and-the-feasts.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -725,7 +725,7 @@
         "aaron",
         "joshua"
       ],
-      "thumbnail": "/art/exodus/exodus-the-covenant-confirmed.jpg",
+      "thumbnail": "/art/exodus/exodus-the-covenant-confirmed.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -741,7 +741,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-offerings-for-the-sanctuary.jpg",
+      "thumbnail": "/art/exodus/exodus-offerings-for-the-sanctuary.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -757,7 +757,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-tabernacle.jpg",
+      "thumbnail": "/art/exodus/exodus-the-tabernacle.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -773,7 +773,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-altar-and-the-courtyard.jpg",
+      "thumbnail": "/art/exodus/exodus-the-altar-and-the-courtyard.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -790,7 +790,7 @@
         "aaron",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-ephod-and-breastpiece.jpg",
+      "thumbnail": "/art/exodus/exodus-the-ephod-and-breastpiece.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -806,7 +806,7 @@
       "castIds": [
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-robe-and-the-plate.jpg",
+      "thumbnail": "/art/exodus/exodus-the-robe-and-the-plate.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -823,7 +823,7 @@
         "moses",
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-consecration-of-the-priests.jpg",
+      "thumbnail": "/art/exodus/exodus-the-consecration-of-the-priests.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -839,7 +839,7 @@
       "castIds": [
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-daily-offerings.jpg",
+      "thumbnail": "/art/exodus/exodus-the-daily-offerings.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -855,7 +855,7 @@
       "castIds": [
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-incense-altar-and-the-oil.jpg",
+      "thumbnail": "/art/exodus/exodus-the-incense-altar-and-the-oil.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -872,7 +872,7 @@
         "bezalel",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-bezalel-and-the-sabbath.jpg",
+      "thumbnail": "/art/exodus/exodus-bezalel-and-the-sabbath.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -888,7 +888,7 @@
       "castIds": [
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-golden-calf.jpg",
+      "thumbnail": "/art/exodus/exodus-the-golden-calf.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -905,7 +905,7 @@
         "moses",
         "joshua"
       ],
-      "thumbnail": "/art/exodus/exodus-moses-breaks-the-tablets.jpg",
+      "thumbnail": "/art/exodus/exodus-moses-breaks-the-tablets.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -923,7 +923,7 @@
         "moses",
         "joshua"
       ],
-      "thumbnail": "/art/exodus/exodus-the-tent-of-meeting.jpg",
+      "thumbnail": "/art/exodus/exodus-the-tent-of-meeting.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -940,7 +940,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-show-me-your-glory.jpg",
+      "thumbnail": "/art/exodus/exodus-show-me-your-glory.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-sinai"
@@ -957,7 +957,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-new-tablets.jpg",
+      "thumbnail": "/art/exodus/exodus-the-new-tablets.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-sinai"
@@ -974,7 +974,7 @@
         "moses",
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-shining-face-of-moses.jpg",
+      "thumbnail": "/art/exodus/exodus-the-shining-face-of-moses.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -990,7 +990,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-offerings-for-the-tabernacle.jpg",
+      "thumbnail": "/art/exodus/exodus-offerings-for-the-tabernacle.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1007,7 +1007,7 @@
         "bezalel",
         "oholiab"
       ],
-      "thumbnail": "/art/exodus/exodus-bezalel-and-oholiab.jpg",
+      "thumbnail": "/art/exodus/exodus-bezalel-and-oholiab.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1024,7 +1024,7 @@
         "moses",
         "bezalel"
       ],
-      "thumbnail": "/art/exodus/exodus-more-than-enough.jpg",
+      "thumbnail": "/art/exodus/exodus-more-than-enough.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1040,7 +1040,7 @@
       "castIds": [
         "bezalel"
       ],
-      "thumbnail": "/art/exodus/exodus-making-the-tabernacle.jpg",
+      "thumbnail": "/art/exodus/exodus-making-the-tabernacle.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1056,7 +1056,7 @@
       "castIds": [
         "bezalel"
       ],
-      "thumbnail": "/art/exodus/exodus-the-ark-table-and-lampstand.jpg",
+      "thumbnail": "/art/exodus/exodus-the-ark-table-and-lampstand.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1072,7 +1072,7 @@
       "castIds": [
         "bezalel"
       ],
-      "thumbnail": "/art/exodus/exodus-the-altar-basin-and-courtyard.jpg",
+      "thumbnail": "/art/exodus/exodus-the-altar-basin-and-courtyard.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1089,7 +1089,7 @@
         "bezalel",
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-holy-garments-made.jpg",
+      "thumbnail": "/art/exodus/exodus-the-holy-garments-made.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1105,7 +1105,7 @@
       "castIds": [
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-work-completed.jpg",
+      "thumbnail": "/art/exodus/exodus-the-work-completed.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1122,7 +1122,7 @@
         "moses",
         "aaron"
       ],
-      "thumbnail": "/art/exodus/exodus-the-tabernacle-set-up.jpg",
+      "thumbnail": "/art/exodus/exodus-the-tabernacle-set-up.webp",
       "status": "built",
       "palette": "clay",
       "mapId": "exodus-sinai"
@@ -1139,7 +1139,7 @@
         "the_lord",
         "moses"
       ],
-      "thumbnail": "/art/exodus/exodus-the-glory-fills-the-tabernacle.jpg",
+      "thumbnail": "/art/exodus/exodus-the-glory-fills-the-tabernacle.webp",
       "status": "built",
       "palette": "night",
       "mapId": "exodus-sinai"

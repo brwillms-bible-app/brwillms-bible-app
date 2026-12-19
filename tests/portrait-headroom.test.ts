@@ -62,10 +62,8 @@ describe("character portrait headroom", () => {
       "char-moses": "50% 1%",
       "char-joshua": "50% 3%",
     };
-    const sources: Record<string, string> = {
-      "char-moses": "/art/vignettes/exodus/char-moses.jpg",
-      "char-joshua": "/art/vignettes/exodus/char-joshua.jpg",
-    };
+    const sourceFor = (bookId: string, id: string) =>
+      `/art/vignettes/exodus/${id}.${bookId === "exodus" ? "webp" : "jpg"}`;
     for (const bookId of ["exodus", "numbers", "deuteronomy"] as const) {
       const file = JSON.parse(
         fs.readFileSync(path.resolve(__dirname, `../src/data/cards/${bookId}.json`), "utf8"),
@@ -73,7 +71,7 @@ describe("character portrait headroom", () => {
       for (const [id, position] of Object.entries(expected)) {
         const card = file.cards.find((c) => c.id === id);
         expect(card, `${bookId}/${id}`).toBeTruthy();
-        expect(card!.portrait, `${bookId}/${id} source`).toBe(sources[id]);
+        expect(card!.portrait, `${bookId}/${id} source`).toBe(sourceFor(bookId, id));
         expect(card!.portraitPosition, `${bookId}/${id}`).toBe(position);
       }
       // Enabled books also resolve through cardFrontVisual (Numbers is not in the live registry).
@@ -84,7 +82,7 @@ describe("character portrait headroom", () => {
         const visual = cardFrontVisual(card!);
         expect(visual.kind).toBe("photo");
         if (visual.kind === "photo") {
-          expect(visual.src).toBe(sources[id]);
+          expect(visual.src).toBe(sourceFor(bookId, id));
           expect(visual.objectPosition).toBe(position);
         }
       }

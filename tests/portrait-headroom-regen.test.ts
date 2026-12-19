@@ -12,10 +12,10 @@ import { cardFrontVisual, cardsForBook, getCollectionCard } from "@/lib/cards";
 const TARGET = 0.11; // the Jesus fix landed at 11.1%
 const WELL = 5 / 7; // square well height as a fraction of a 5:7 source
 const CASES: Record<string, { hairTop: number; file: string; bookId?: string }> = {
-  "char-miriam": { hairTop: 0.0867, file: "public/art/vignettes/exodus/char-miriam.jpg" },
-  "char-pharaoh-exodus": { hairTop: 0.0875, file: "public/art/vignettes/exodus/char-pharaoh-exodus.jpg" },
+  "char-miriam": { hairTop: 0.0867, file: "public/art/vignettes/exodus/char-miriam.webp" },
+  "char-pharaoh-exodus": { hairTop: 0.0875, file: "public/art/vignettes/exodus/char-pharaoh-exodus.webp" },
   "char-reuben": { hairTop: 0.13, file: "public/art/vignettes/char-reuben.webp" },
-  "char-bezalel": { hairTop: 0.1167, file: "public/art/vignettes/exodus/char-bezalel.jpg" },
+  "char-bezalel": { hairTop: 0.1167, file: "public/art/vignettes/exodus/char-bezalel.webp" },
   "char-mary-of-bethany": { hairTop: 271 / 1200, file: "public/art/vignettes/char-mary-of-bethany.webp" },
   "char-mary-magdalene": { hairTop: 302 / 1200, file: "public/art/vignettes/char-mary-magdalene.webp" },
   "char-judah": { hairTop: 0.1117, file: "public/art/vignettes/char-judah.webp" },

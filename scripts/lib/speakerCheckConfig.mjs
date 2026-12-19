@@ -48,6 +48,13 @@ export const nonHumanReadByRoger = {
 // Filled in from the first full run on Dec 12, 2026.
 // Every scheduled fix is done (Dec 18, 2026): all scripted books now resolve every speaking role to the six-voice cast,
 // so the baseline is empty and the normal run equals the strict run.
+// Books where BSB prints a character's extended book-length discourse without outer quotation marks
+// (the narrator frames each speech, and BSB uses quotation marks only for nested quotes inside it).
+// Only segments explicitly marked quoted: false for that speaker in that book are exempt from character-outside-quote.
+export const unquotedDiscourseSpeakers = {
+  deuteronomy: ["moses"],
+};
+
 export const scheduledBaseline = {};
 
-export default { sixVoices, femaleSpeakers, maleSpeakers, nonHumanReadByRoger, scheduledBaseline };
+export default { sixVoices, femaleSpeakers, maleSpeakers, nonHumanReadByRoger, unquotedDiscourseSpeakers, scheduledBaseline };

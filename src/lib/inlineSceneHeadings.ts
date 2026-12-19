@@ -5,19 +5,19 @@ import { sceneTeaching } from "@/lib/sceneTeaching";
 
 export const INLINE_SCENE_STYLES = ["editorial", "minimal", "expand"] as const;
 export type InlineSceneStyle = (typeof INLINE_SCENE_STYLES)[number];
-export const DEFAULT_INLINE_SCENE_STYLE: InlineSceneStyle = "editorial";
+export const DEFAULT_INLINE_SCENE_STYLE: InlineSceneStyle = "expand";
 
-/** ?style=editorial|minimal|expand on John chapters; anything else (or missing) is the editorial default. */
+/** ?style=editorial|minimal|expand on all 8 built books chapters; anything else (or missing) is the expand default (Barry picked Expand, Dec 19, 2026). */
 export function parseInlineSceneStyle(value: string | string[] | undefined): InlineSceneStyle {
   const v = Array.isArray(value) ? value[0] : value;
   return (INLINE_SCENE_STYLES as readonly string[]).includes(v ?? "") ? (v as InlineSceneStyle) : DEFAULT_INLINE_SCENE_STYLE;
 }
 
 /**
- * John inline scene subheadings prototype (Barry, Dec 18, 2026). Scoped to the Gospel of John only:
+ * Inline scene subheadings prototype (Barry, Dec 18-19, 2026). Rolled out to all 8 built books (Barry, Dec 19, 2026):
  * every other book returns an empty list, so its chapter pages render exactly as before.
  */
-export const INLINE_SCENE_HEADING_BOOKS: readonly string[] = ["john"];
+export const INLINE_SCENE_HEADING_BOOKS: readonly string[] = ["genesis", "exodus", "leviticus", "deuteronomy", "joshua", "ruth", "luke", "john"];
 
 export interface InlineSceneHeading {
   id: string;
@@ -63,8 +63,8 @@ export function inlineSceneHeadings(slug: string, chapter: number, lastVerse?: n
     if (chapter < p.startChapter || chapter > p.endChapter) continue;
     const startsHere = chapter === p.startChapter;
     const continued = !startsHere;
-    // A carried-over scene gets its quiet "Continued from" heading at the top of the chapter.
-    if (!startsHere && chapter !== p.startChapter + 1 && p.startChapter !== chapter) continue;
+    // A carried-over scene gets its quiet "Continued from" heading at the top of every later chapter it
+    // covers (some Leviticus, Deuteronomy and Joshua scenes span three or more chapters).
     const teaching = sceneTeaching(slug, entry.id);
     out.push({
       id: entry.id,
@@ -76,7 +76,7 @@ export function inlineSceneHeadings(slug: string, chapter: number, lastVerse?: n
       from: startsHere ? p.startVerse : 1,
       to: chapter === p.endChapter ? p.endVerse : (lastVerse ?? 999),
       rangeLabel: prettyRange(entry.reference),
-      thumbnail: entry.thumbnail ?? `/art/john-${entry.id}.webp`,
+      thumbnail: entry.thumbnail ?? `/art/${slug}-${entry.id}.webp`,
       ...(continued ? { continuedFrom: chapter - 1 } : {}),
     });
   }

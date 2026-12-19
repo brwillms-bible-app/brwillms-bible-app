@@ -1,18 +1,19 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, useCallback, useContext, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { artSrcSet } from "@/lib/artSrcSet";
 import { trapTabKey } from "@/lib/unlockReveal";
 import type { InlineSceneHeading, InlineSceneStyle } from "@/lib/inlineSceneHeadings";
 
 /**
- * John inline scene subheadings prototype, three trio directions selectable with ?style=:
- *  - editorial (default): study-Bible heading with a low, wide art strip and a quiet text link.
+ * Inline scene subheadings prototype (all 8 built books), three trio directions selectable with ?style=:
+ *  - editorial: study-Bible heading with a low, wide art strip and a quiet text link.
  *  - minimal: hairline divider, serif title + muted range, small art peek; tap opens a bottom
  *    sheet (phones) or side sheet (desktop) with painting, summary, characters and scene link.
- *  - expand: one quiet heading line with a chevron; tap expands the painting and notes inline.
+ *  - expand (default, Barry's pick, Dec 19, 2026): one quiet heading line with a chevron; tap expands
+ *    the painting and notes inline. Tapping the opened painting or notes collapses it again.
  * Headings are list items directly above each scene's starting verse, so verse anchors (#vN),
  * continuous audio and scroll-follow keep working. Nothing is boxed; the active scene gets a
  * quiet warm tint on the title only.
@@ -31,7 +32,7 @@ export function InlineSceneHeadingsProvider({
   headings,
   bookName,
   chapter,
-  style = "editorial",
+  style = "expand",
   children,
 }: Omit<InlineSceneState, "style"> & { style?: InlineSceneStyle; children: ReactNode }) {
   const value = useMemo(() => ({ headings, bookName, chapter, style }), [headings, bookName, chapter, style]);
@@ -40,7 +41,7 @@ export function InlineSceneHeadingsProvider({
 
 /**
  * Lookup for headings inside a verse list (called once per list, never inside a loop hook).
- * Outside a John chapter there is no provider, so it always returns null and nothing changes.
+ * Outside an enabled book chapter there is no provider, so it always returns null and nothing changes.
  */
 export function useInlineSceneHeadings(): {
   state: InlineSceneState | null;
@@ -301,6 +302,39 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState(false);
   const close = useCallback(() => setOpen(false), []);
+  const expRowRef = useRef<HTMLButtonElement>(null);
+  const revealRow = useRef(false);
+  /** Collapse the expand panel; afterwards bring the heading row back if it scrolled off the top. */
+  const collapseExpanded = useCallback(() => {
+    revealRow.current = true;
+    setExpanded(false);
+  }, []);
+  useLayoutEffect(() => {
+    if (expanded || !revealRow.current) return;
+    revealRow.current = false;
+    const row = expRowRef.current;
+    if (!row) return;
+    const box = visibleBox(row);
+    // Only when the heading row has scrolled above the visible reading area.
+    if (row.getBoundingClientRect().top < box.top) {
+      const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      row.scrollIntoView({ block: "nearest", behavior: reduce ? "auto" : "smooth" });
+    }
+  }, [expanded]);
+  /** One-tap collapse: anywhere on the opened panel closes it, except links (and other controls). */
+  const onPanelClick = useCallback(
+    (e: ReactMouseEvent<HTMLDivElement>) => {
+      const target = e.target as HTMLElement | null;
+      if (target?.closest("a")) return;
+      const control = target?.closest("button");
+      if (control && !control.classList.contains("jis-exp-art-btn")) return;
+      // Selecting notes text is not a tap to close.
+      const selection = window.getSelection?.();
+      if (selection && !selection.isCollapsed && selection.toString().trim()) return;
+      collapseExpanded();
+    },
+    [collapseExpanded],
+  );
   const active = current >= heading.from && current <= heading.to;
   const continued = heading.continuedFrom !== undefined;
   const style = state.style;
@@ -390,8 +424,9 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
         <>
           <button
             type="button"
+            ref={expRowRef}
             className="jis-exp"
-            onClick={() => setExpanded((v) => !v)}
+            onClick={() => (expanded ? collapseExpanded() : setExpanded(true))}
             aria-expanded={expanded}
             aria-controls={panelId}
             aria-label={(expanded ? "Hide the painting and notes: " : "Show the painting and notes: ") + label}
@@ -410,7 +445,16 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
             </span>
           </button>
           {expanded ? (
-            <div className="jis-exp-panel" id={panelId} data-testid="inline-scene-expanded">
+            <div className="jis-exp-panel" id={panelId} data-testid="inline-scene-expanded" onClick={onPanelClick}>
+              <button
+                type="button"
+                className="jis-exp-art-btn"
+                onClick={collapseExpanded}
+                aria-expanded={true}
+                aria-controls={panelId}
+                aria-label={"Hide painting and notes: " + heading.title}
+                data-testid="inline-scene-collapse-art"
+              >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="jis-exp-art"
@@ -421,6 +465,7 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
                 width={1280}
                 height={720}
               />
+              </button>
               <SceneNotes heading={heading} />
               <Link
                 href={"/scene/" + heading.id}

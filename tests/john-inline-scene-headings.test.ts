@@ -50,9 +50,10 @@ function headingsWithNextVerse(html: string): { id: string; nextVerse: string | 
 }
 
 describe("John inline scene subheadings prototype: data", () => {
-  it("is enabled for John only", () => {
-    expect(inlineSceneHeadingsEnabled("john")).toBe(true);
-    for (const slug of listBookSlugs().filter((s) => s !== "john")) {
+  it("is enabled for all 8 built books only", () => {
+    const built = ["genesis", "exodus", "leviticus", "deuteronomy", "joshua", "ruth", "luke", "john"];
+    for (const slug of built) expect(inlineSceneHeadingsEnabled(slug), slug).toBe(true);
+    for (const slug of listBookSlugs().filter((s) => !built.includes(s))) {
       expect(inlineSceneHeadingsEnabled(slug)).toBe(false);
       expect(inlineSceneHeadings(slug, 1)).toEqual([]);
     }
@@ -122,8 +123,8 @@ describe("John inline scene subheadings prototype: chapter pages", () => {
     for (let v = 1; v <= 25; v++) expect(html).toContain('id="v' + v + '"');
   });
 
-  it("gives each editorial heading a tappable art strip and a 'Notes, map & more' link to /scene/<id>", async () => {
-    const html = await renderChapter("john", 2);
+  it("gives each editorial heading (?style=editorial) a tappable art strip and a 'Notes, map & more' link to /scene/<id>", async () => {
+    const html = await renderChapter("john", 2, { style: "editorial" });
     expect(count(html, 'data-testid="inline-scene-open"')).toBe(2);
     expect(html).toMatch(/<button[^>]*aria-haspopup="dialog"[^>]*data-testid="inline-scene-open"/);
     expect(html).toContain('class="jis-ed-art"');
@@ -135,11 +136,18 @@ describe("John inline scene subheadings prototype: chapter pages", () => {
     expect(html).not.toContain('data-testid="inline-scene-viewer"');
   });
 
-  it("leaves other books untouched (Genesis 1, Exodus 1, Luke 2)", async () => {
+  it("gives Genesis 1, Exodus 1 and Luke 2 the same inline headings", async () => {
     for (const [slug, ch] of [["genesis", 1], ["exodus", 1], ["luke", 2]] as const) {
       const html = await renderChapter(slug, ch);
-      expect(html).not.toContain(HEADING);
-      expect(html).not.toContain("inline-scene");
+      expect(html).toContain(HEADING);
+      expect(count(html, 'data-style="expand"')).toBe(inlineSceneHeadings(slug, ch).length);
+    }
+  });
+
+  it("keeps books that are not built out of the inline headings (Numbers, Judges, 1 Samuel)", () => {
+    for (const slug of ["numbers", "judges", "1-samuel", "2-samuel", "1-kings"]) {
+      expect(inlineSceneHeadingsEnabled(slug), slug).toBe(false);
+      expect(inlineSceneHeadings(slug, 1), slug).toEqual([]);
     }
   });
 
@@ -154,26 +162,26 @@ describe("John inline scene subheadings prototype: chapter pages", () => {
 describe("John inline scene subheadings: three trio directions", () => {
   const CHIP = 'data-testid="scene-chip"';
 
-  it("parses ?style=, defaulting to editorial", () => {
-    expect(parseInlineSceneStyle(undefined)).toBe("editorial");
+  it("parses ?style=, defaulting to expand (Barry's pick)", () => {
+    expect(parseInlineSceneStyle(undefined)).toBe("expand");
     expect(parseInlineSceneStyle("minimal")).toBe("minimal");
     expect(parseInlineSceneStyle("expand")).toBe("expand");
     expect(parseInlineSceneStyle("editorial")).toBe("editorial");
-    expect(parseInlineSceneStyle("bogus")).toBe("editorial");
+    expect(parseInlineSceneStyle("bogus")).toBe("expand");
     expect(parseInlineSceneStyle(["expand"])).toBe("expand");
   });
 
-  it("hides the duplicate top 'View the scene' pill on John chapters but keeps it on Genesis 1", async () => {
+  it("hides the duplicate top 'View the scene' pill on John and Genesis chapters", async () => {
     for (const ch of [1, 2, 7, 8]) {
       const html = await renderChapter("john", ch);
       expect(html).not.toContain(CHIP);
       expect(html).not.toContain('data-testid="scene-chip-slot"');
     }
-    expect(await renderChapter("genesis", 1)).toContain('data-testid="scene-chip-slot"');
+    expect(await renderChapter("genesis", 1)).not.toContain('data-testid="scene-chip-slot"');
   });
 
-  it("renders editorial by default and for ?style=editorial", async () => {
-    for (const q of [{}, { style: "editorial" }] as Query[]) {
+  it("renders editorial only when ?style=editorial is passed", async () => {
+    for (const q of [{ style: "editorial" }] as Query[]) {
       const html = await renderChapter("john", 2, q);
       expect(count(html, 'data-style="editorial"')).toBe(2);
       expect(html).toContain("jis-ed-art");
@@ -219,14 +227,121 @@ describe("John inline scene subheadings: three trio directions", () => {
     expect(wine.who).toContain("Jesus");
   });
 
-  it("ignores ?style= on other books and on the Meet Jesus rail scene pages", async () => {
+  it("ignores ?style= on books that are not built and on the Meet Jesus rail scene pages", async () => {
     for (const style of ["editorial", "minimal", "expand"]) {
-      const gen = await renderChapter("genesis", 1, { style });
-      expect(gen).not.toContain("inline-scene");
-      expect(gen).not.toContain("jis-");
       const rail = await renderScene("water-into-wine", { rail: "meet-jesus", style });
       expect(rail).not.toContain("inline-scene-heading");
       expect(rail).not.toContain("jis-");
+    }
+  });
+});
+
+describe("John + Ruth inline scene subheadings: Expand default with one-tap collapse", () => {
+  const CHIP = 'data-testid="scene-chip"';
+
+  it("opens bare John and Ruth chapter pages in expand", async () => {
+    for (const [slug, ch, n] of [["john", 1, 3], ["john", 2, 2], ["ruth", 1, 3], ["ruth", 2, 2]] as const) {
+      const html = await renderChapter(slug, ch);
+      expect(count(html, 'data-style="expand"'), slug + " " + ch).toBe(n);
+      expect(count(html, 'data-expanded="false"'), slug + " " + ch).toBe(n);
+      expect(html).not.toContain("jis-ed-art");
+      expect(html).not.toContain('data-testid="inline-scene-expanded"');
+    }
+  });
+
+  it("keeps ?style=editorial and ?style=minimal working on John and Ruth", async () => {
+    for (const slug of ["john", "ruth"]) {
+      expect(count(await renderChapter(slug, 1, { style: "editorial" }), 'data-style="editorial"')).toBe(3);
+      expect(count(await renderChapter(slug, 1, { style: "minimal" }), 'data-style="minimal"')).toBe(3);
+    }
+  });
+
+  it("hides the duplicate top 'View the scene' pill on Ruth chapters too", async () => {
+    for (const ch of [1, 2, 3, 4]) {
+      const html = await renderChapter("ruth", ch);
+      expect(html).not.toContain(CHIP);
+      expect(html).not.toContain('data-testid="scene-chip-slot"');
+    }
+  });
+
+  it("places Ruth headings above their exact starting verses, with no gaps or overlaps", async () => {
+    const expected: Record<number, [string, string][]> = {
+      1: [["to-moab", "1"], ["ruths-vow", "6"], ["return-to-bethlehem", "19"]],
+      2: [["ruth-gleans", "1"], ["boazs-kindness", "14"]],
+      3: [["at-the-threshing-floor", "1"]],
+      4: [["at-the-town-gate", "1"], ["obed-is-born", "13"]],
+    };
+    for (const ch of [1, 2, 3, 4]) {
+      expect(headingsWithNextVerse(await renderChapter("ruth", ch)).map((h) => [h.id, h.nextVerse])).toEqual(expected[ch]);
+      const hs = inlineSceneHeadings("ruth", ch);
+      for (let i = 1; i < hs.length; i++) expect(hs[i].from).toBe(hs[i - 1].to + 1);
+      expect(hs.some((h) => h.continuedFrom !== undefined)).toBe(false);
+    }
+    expect(inlineSceneHeadings("ruth", 1)[0].thumbnail).toBe("/art/ruth-to-moab.webp");
+  });
+
+  it("wraps the expanded painting in a collapse button and keeps the scene link check", async () => {
+    const src = (await import("node:fs")).readFileSync("src/components/book/InlineSceneHeadings.tsx", "utf8");
+    expect(src).toContain('className="jis-exp-art-btn"');
+    expect(src).toContain('aria-label={"Hide painting and notes: " + heading.title}');
+    expect(src).toContain("onClick={onPanelClick}");
+    expect(src).toContain('target?.closest("a")');
+    expect(src).toContain('scrollIntoView({ block: "nearest"');
+    // Panels start collapsed and only taps change them (audio never auto-expands).
+    expect(src).toContain("const [expanded, setExpanded] = useState(false);");
+  });
+
+  it("leaves standalone Ruth scene pages untouched", async () => {
+    for (const query of [{}, { rail: "meet-jesus" }, { style: "expand" }]) {
+      const html = await renderScene("ruths-vow", query);
+      expect(html).not.toContain("inline-scene-heading");
+      expect(html).not.toContain("jis-");
+    }
+  });
+});
+
+describe("Inline Expand scene subheadings rolled out to all 8 built books", () => {
+  const BUILT = ["genesis", "exodus", "leviticus", "deuteronomy", "joshua", "ruth", "luke", "john"] as const;
+
+  it("renders Expand by default on every chapter of every built book, with no top scene pill", async () => {
+    const { bundledBookBySlug } = await import("@/lib/scripture/bsbGenesis");
+    for (const slug of BUILT) {
+      const last = bundledBookBySlug(slug)?.lastChapter ?? 0;
+      expect(last, slug).toBeGreaterThan(0);
+      for (let ch = 1; ch <= last; ch++) {
+        const html = await renderChapter(slug, ch);
+        const hs = inlineSceneHeadings(slug, ch);
+        expect(hs.length, slug + " " + ch).toBeGreaterThan(0);
+        expect(count(html, 'data-style="expand"'), slug + " " + ch).toBe(hs.length);
+        expect(count(html, 'data-testid="scene-chip-slot"'), slug + " " + ch).toBe(0);
+        // Headings sit above their starting verse, in order, with no two headings on the same verse.
+        const placed = headingsWithNextVerse(html);
+        expect(placed.length, slug + " " + ch).toBe(hs.length);
+        for (let i = 0; i < hs.length; i++) {
+          expect(placed[i].id).toBe(hs[i].id);
+          expect(placed[i].nextVerse, slug + " " + ch + " " + hs[i].id).toBe(String(hs[i].beforeVerse));
+        }
+        for (let i = 1; i < hs.length; i++) expect(hs[i].beforeVerse, slug + " " + ch).toBeGreaterThan(hs[i - 1].beforeVerse);
+        // Every verse of the chapter belongs to exactly one scene heading range: no gaps, no overlaps.
+        const counts = bundledBookBySlug(slug)!.counts[ch];
+        for (let v = 1; v <= counts; v++) {
+          expect(hs.filter((h) => v >= h.from && v <= h.to).length, slug + " " + ch + ":" + v).toBe(1);
+        }
+      }
+    }
+  }, 120000);
+
+  it("shows 'Continued from' on every later chapter of scenes that span three or more chapters", async () => {
+    const lev5 = inlineSceneHeadings("leviticus", 5)[0];
+    expect(lev5.continuedFrom).toBe(4);
+    const lev7 = inlineSceneHeadings("leviticus", 7).find((h) => h.id === "sin-guilt-and-portions");
+    expect(lev7?.continuedFrom).toBe(6);
+    expect(await renderChapter("leviticus", 6)).toContain("Continued from Leviticus 5");
+  });
+
+  it("leaves books that are not built untouched", async () => {
+    for (const slug of ["numbers", "judges", "1-samuel"]) {
+      expect(inlineSceneHeadingsEnabled(slug)).toBe(false);
     }
   });
 });

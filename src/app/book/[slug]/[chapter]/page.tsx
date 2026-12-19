@@ -88,7 +88,7 @@ export default async function ChapterPage({
       <header className="chapter-head">
         <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
         <div className="chapter-view-row">
-          {/* John inline scene prototype: the scene headings now sit inside the chapter, so the duplicate top pill is hidden on John only. */}
+          {/* Inline scene prototype: the scene headings now sit inside the chapter, so the duplicate top pill is hidden on all 8 built books. */}
           {inlineSceneHeadingsEnabled(book.slug) ? null : <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />}
           <ChapterTimelineLink bookSlug={book.slug} hidden={inRail} />
         </div>

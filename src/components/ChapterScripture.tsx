@@ -25,16 +25,16 @@ export function ChapterScripture({
   segments,
   book = "Genesis",
   inlineScenes,
-  inlineStyle = "editorial",
+  inlineStyle = "expand",
 }: {
   book?: string;
   chapter: number;
   verses: BsbVerse[];
   audio?: { id: string; src: string; segments: SpeechSegment[]; measuredTimings?: MeasuredTimings };
   segments?: SpeechSegment[];
-  /** John inline scene subheadings prototype; empty/undefined for every other book. */
+  /** Inline scene subheadings prototype (all 8 built books); empty/undefined for every other book. */
   inlineScenes?: InlineSceneHeading[];
-  /** Which of the three trio directions to show (John only). */
+  /** Which of the three trio directions to show (all 8 built books only). */
   inlineStyle?: InlineSceneStyle;
 }) {
   const settings = useAppSettings();

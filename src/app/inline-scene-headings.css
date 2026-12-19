@@ -1,6 +1,6 @@
 /* ==========================================================================
    John inline scene subheadings prototype: three trio directions (Barry, Dec 19, 2026).
-   John chapter pages only. ?style=editorial (default) | minimal | expand.
+   all 8 built books chapter pages only. ?style=expand (default) | editorial | minimal.
    Shared: no boxes, no teal outlines, no thick accent bars, no dashed dividers, no gold
    button fill. The active scene is a quiet warm tint on the title only.
    ========================================================================== */
@@ -178,16 +178,30 @@ html[data-theme="night"] .jis.is-active-scene .jis-exp-title {
 }
 .jis-exp-chevron {
   flex: 0 0 auto;
-  font-size: 1rem;
-  opacity: 0.55;
-  padding: 0 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  font-size: 1.2rem;
+  line-height: 1;
+  opacity: 0.78;
+  padding: 0 4px;
   transition: transform 200ms ease;
 }
 .jis.is-expanded .jis-exp-chevron { transform: rotate(180deg); }
+/* The opened panel is itself a one-tap close target (Barry, Dec 19, 2026). */
 .jis-exp-panel {
   margin: 2px 0 1.2em;
   animation: jis-expand-in 220ms ease-out;
+  cursor: pointer;
 }
+.jis .jis-exp-art-btn {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.jis-exp-panel a { cursor: pointer; }
 @keyframes jis-expand-in {
   from { opacity: 0; transform: translateY(-4px); }
   to { opacity: 1; transform: none; }

@@ -71,12 +71,12 @@ describe("scene page: Read <Book> <chapter> + separate Timeline link", () => {
 
 describe("chapter page keeps the verse-aware View the scene chip, no duplicate controls", () => {
   it("keeps the chip and adds only one small Timeline link", async () => {
-    // John inline scene prototype (Dec 19, 2026): John chapters hide the top "View the scene" pill,
-    // because the scene headings now sit inside the chapter. Other books keep the chip (below).
+    // Inline scene headings (Dec 19, 2026, all 8 built books): chapters hide the top "View the scene"
+    // pill, because the scene headings now sit inside the chapter. Timeline link stays.
     const html = await renderChapter("john", 2);
     expect(count(html, 'data-testid="scene-chip-slot"')).toBe(0);
     const genesis = await renderChapter("genesis", 1);
-    expect(count(genesis, 'data-testid="scene-chip-slot"')).toBe(1);
+    expect(count(genesis, 'data-testid="scene-chip-slot"')).toBe(0);
     expect(count(html, 'data-testid="chapter-timeline-link"')).toBe(1);
     expect(html).toMatch(/<a[^>]*data-testid="chapter-timeline-link"[^>]* href="\/timeline\?book=john"/);
     // No reading-mode switcher and no reverse "Read" link on chapter pages.
@@ -84,10 +84,10 @@ describe("chapter page keeps the verse-aware View the scene chip, no duplicate c
     expect(html).not.toContain('data-testid="reading-mode-switcher"');
   });
 
-  it("still renders the chip slot on every chapter of every built book, with one Timeline link", async () => {
-    for (const [slug, chapter] of [["genesis", 1], ["luke", 1], ["exodus", 14], ["ruth", 4]] as const) {
+  it("hides the duplicate chip slot on every built book, keeping one Timeline link", async () => {
+    for (const [slug, chapter] of [["genesis", 1], ["luke", 1], ["exodus", 14], ["joshua", 1], ["ruth", 4], ["leviticus", 1], ["deuteronomy", 1]] as const) {
       const html = await renderChapter(slug, chapter);
-      expect(count(html, 'data-testid="scene-chip-slot"'), slug).toBe(1);
+      expect(count(html, 'data-testid="scene-chip-slot"'), slug).toBe(0);
       expect(count(html, 'data-testid="chapter-timeline-link"'), slug).toBe(1);
     }
   });

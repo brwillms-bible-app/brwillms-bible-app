@@ -5,6 +5,8 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import type { MapRegion } from "@/lib/content";
 import { PIN_HIT_RADIUS, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
 import { mapPinHasPopupContent } from "@/lib/mapPinPopup";
+import type { InHistoryEntry } from "@/lib/inHistory";
+import "@/app/in-history.css";
 import { MAX_LABELED_MAP_POINTS } from "@/lib/mapPoints";
 import { basemapDuplicateNames, mergeRegionsIntoPlaces } from "@/lib/mapPlaceStandard";
 import { areaCenter, areasToGeoJson, type MapArea } from "@/lib/mapAreas";
@@ -109,6 +111,8 @@ export interface MapMarker {
   note?: string;
   /** Related scenes listed in the pin popup. Omitted pins keep the plain note popup. */
   scenes?: MapPlaceScene[];
+  /** Verified outside historical witnesses & archaeology for this map pin. */
+  inHistory?: InHistoryEntry[];
 }
 
 /** A named, colored polyline drawn on the map (hub overviews may pass several). */
@@ -443,6 +447,10 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           apply();
           requestAnimationFrame(apply);
         };
+        const historyByPlace = new Map<string, InHistoryEntry[]>();
+        for (const mk of markers) {
+          if (mk.inHistory && mk.inHistory.length > 0) historyByPlace.set(mk.name, mk.inHistory);
+        }
         const makePopup = (
           title: string,
           note?: string,
@@ -450,9 +458,14 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           scenes?: MapPlaceScene[],
           showName = false,
         ) => {
+          const inHistory = historyByPlace.get(title);
           // A visible pill already holds the name. Unlabeled pins put the name in the card instead.
-          if (!mapPinHasPopupContent({ note, scenes, action }) && !showName) return null;
-          const popup = new maplibregl.Popup({ offset: 24, className: "map-popup", maxWidth: "220px" });
+          if (!mapPinHasPopupContent({ note, scenes, action, inHistory }) && !showName) return null;
+          const popup = new maplibregl.Popup({
+            offset: 24,
+            className: "map-popup",
+            maxWidth: inHistory && inHistory.length > 0 ? "270px" : "220px",
+          });
           popup.on("open", () => {
             const node = popup.getElement();
             if (!node) return;
@@ -494,6 +507,34 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
               list.appendChild(item);
             }
             box.appendChild(list);
+          }
+          if (inHistory && inHistory.length > 0) {
+            const histWrap = document.createElement("div");
+            histWrap.className = "map-popup-history";
+            histWrap.setAttribute("data-testid", "map-popup-in-history");
+            const badge = document.createElement("p");
+            badge.className = "map-popup-history-badge";
+            badge.textContent = "In History";
+            histWrap.appendChild(badge);
+            for (const entry of inHistory.slice(0, 1)) {
+              const hTitle = document.createElement("p");
+              hTitle.className = "map-popup-history-title";
+              hTitle.textContent = entry.title;
+              histWrap.appendChild(hTitle);
+              const hMeta = document.createElement("p");
+              hMeta.className = "map-popup-history-meta";
+              hMeta.textContent = `${entry.source} · ${entry.date}`;
+              histWrap.appendChild(hMeta);
+              const hSum = document.createElement("p");
+              hSum.className = "map-popup-history-summary";
+              hSum.textContent = entry.summary;
+              histWrap.appendChild(hSum);
+              const hLim = document.createElement("p");
+              hLim.className = "map-popup-history-limits";
+              hLim.textContent = `Limits: ${entry.limits}`;
+              histWrap.appendChild(hLim);
+            }
+            box.appendChild(histWrap);
           }
           if (action) {
             const btn = document.createElement("button");
@@ -548,6 +589,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           kind?: "start" | "end" | "stop";
           note?: string;
           scenes?: MapPlaceScene[];
+          inHistory?: InHistoryEntry[];
           action?: { label: string; onClick: () => void };
         }[] = [
           ...merged.places.map((place) => ({
@@ -557,6 +599,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             kind: place.kind,
             note: place.note,
             scenes: place.scenes,
+            inHistory: place.inHistory,
             action: place.regionAction
               ? {
                   label: place.regionAction.label,

@@ -12,6 +12,8 @@ import { bsbTextNotesForPassage } from "@/lib/scripture/bsbGenesis";
 import { personProfile } from "@/lib/personProfile";
 import { personBackTarget } from "@/lib/personBack";
 import { personBackWithRail } from "@/lib/meetJesusRail";
+import { inHistoryForPerson } from "@/lib/inHistory";
+import { InHistorySection } from "@/components/InHistorySection";
 import "@/app/person-profile.css";
 
 export const dynamic = "force-dynamic";
@@ -37,6 +39,7 @@ export default async function PersonPage({
   const profile = personProfile(slug, id);
   if (!profile) notFound();
   const { person, card, keyVerse, scenes } = profile;
+  const historyEntries = inHistoryForPerson(slug, person.id);
   // Back goes where the reader came from (?from=), otherwise to the book's People section.
   const back = personBackTarget(from, { slug, name: profile.bookName });
   // Opened from the guided Meet Jesus rail (?railFrom=): Back returns to the scene still in rail mode.
@@ -86,6 +89,8 @@ export default async function PersonPage({
           <p className="person-note" data-testid="person-bio-missing">We haven’t written about {person.name} yet.</p>
         )}
       </section>
+
+      <InHistorySection entries={historyEntries} variant="person" headingId="person-in-history" />
 
       {keyVerse ? (
         <section className="person-section" aria-labelledby="person-verse" data-testid="person-key-verse">

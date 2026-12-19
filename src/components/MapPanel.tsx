@@ -9,6 +9,8 @@ import { JourneyListenButton } from "./JourneyListenButton";
 import { markersWithScenes } from "@/lib/placeScenes";
 import { applyRouteStopKinds, includeDrawnRoutePlaces, selectMapPlaces } from "@/lib/mapPoints";
 import { MapLegend } from "@/components/MapLegend";
+import { inHistoryForMapPin, inHistoryForMapPlaces } from "@/lib/inHistory";
+import { InHistorySection } from "@/components/InHistorySection";
 
 /** Offline SVG fallback: every pin shows its place name; names stay available to screen readers. */
 function MapFallbackSvg({ title, places }: { title: string; places: { name: string; x: number; y: number }[] }) {
@@ -106,7 +108,10 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
       ) : null}
       <MapCanvas
         key={closeUpId ?? mapId ?? activeMap.title}
-        markers={markersWithScenes(applyRouteStopKinds(displayPlaces, visibleRoutes), bookSlug)}
+        markers={markersWithScenes(applyRouteStopKinds(displayPlaces, visibleRoutes), bookSlug).map((m) => ({
+          ...m,
+          inHistory: inHistoryForMapPin(bookSlug, m.name),
+        }))}
         paths={routePaths}
         regions={activeMap.regions}
         onOpenRegion={openRegion}
@@ -154,6 +159,11 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
           </ul>
         ) : null}
       </MapLegend>
+      <InHistorySection
+        entries={inHistoryForMapPlaces(bookSlug, displayPlaces.map((p) => p.name)).map((h) => h.entry)}
+        variant="map"
+        headingId={`in-history-map-${activeId ?? "panel"}`}
+      />
       <JourneyListenButton sourceId={mapId ?? map.title} audioSrc={listenSrc} label="Listen to map description" />
       <p className="fineprint">Locations are approximate. Map tiles © OpenFreeMap / OpenStreetMap contributors.</p>
     </section>

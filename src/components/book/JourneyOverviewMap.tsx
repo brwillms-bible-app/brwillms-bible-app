@@ -21,6 +21,8 @@ import { SCOPE_LABEL } from "@/lib/v1Scope";
 import { MapLegend } from "@/components/MapLegend";
 import { bookTimelineHref, hasBookTimeline } from "@/lib/bookTimeline";
 import { recordOpenedMaps } from "@/lib/collectionProgressStore";
+import { inHistoryForMapPin, inHistoryForMapPlaces } from "@/lib/inHistory";
+import { InHistorySection } from "@/components/InHistorySection";
 
 const MapCanvas = dynamic(() => import("@/components/LazyMapCanvas").then((m) => m.LazyMapCanvas), {
   ssr: false,
@@ -74,8 +76,13 @@ export function JourneyOverviewMap({
       applyRouteStopKinds(visiblePlaces, visibleRoutes).map((m) => ({
         ...m,
         scenes: scenesForPlaceFromList(m.name, scenes),
+        inHistory: book?.slug ? inHistoryForMapPin(book.slug, m.name) : undefined,
       })),
-    [visiblePlaces, visibleRoutes, scenes],
+    [visiblePlaces, visibleRoutes, scenes, book?.slug],
+  );
+  const mapHistoryEntries = useMemo(
+    () => (book?.slug ? inHistoryForMapPlaces(book.slug, visiblePlaces.map((p) => p.name)).map((h) => h.entry) : []),
+    [book?.slug, visiblePlaces],
   );
 
   const fallback = (
@@ -208,6 +215,7 @@ export function JourneyOverviewMap({
           Locations are approximate. Map tiles © OpenFreeMap / OpenStreetMap contributors.
         </p>
       </MapLegend>
+      <InHistorySection entries={mapHistoryEntries} variant="map" headingId={`in-history-hub-map-${activeId ?? "overview"}`} />
     </section>
   );
 }

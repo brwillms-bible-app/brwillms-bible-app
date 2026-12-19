@@ -1,0 +1,633 @@
+[
+  {
+    "id": "gen-ur-ziggurat",
+    "book": "genesis",
+    "title": "The Royal City and Ziggurat of Ur",
+    "source": "British Museum & University of Pennsylvania excavations at Tell el-Muqayyar, Iraq (Leonard Woolley, 1922–1934)",
+    "date": "c. 2100–1800 BC",
+    "summary": "Excavations at Ur uncovered a major Sumerian city with mudbrick courtyard houses, scribal schools, trade tablets, and a monumental stepped ziggurat. This fits Genesis's picture of Ur as an established urban center in southern Mesopotamia.",
+    "limits": "Archaeology shows the city and culture existed, not the movements of Terah or Abram's specific household, and some scholars debate whether 'Ur of the Chaldeans' refers to southern Ur or a northern Mesopotamian site near Haran.",
+    "sceneIds": [
+      "ur-to-haran"
+    ],
+    "personIds": [
+      "abram",
+      "terah"
+    ],
+    "mapPins": [
+      "Ur"
+    ]
+  },
+  {
+    "id": "gen-haran-mari",
+    "book": "genesis",
+    "title": "Haran and the Mari Royal Archives",
+    "source": "Royal Archives of Mari, excavated at Tell Hariri, Syria (1933–present)",
+    "date": "c. 1800–1750 BC",
+    "summary": "Thousands of cuneiform tablets from Mari describe Haran as a busy caravan hub in upper Mesopotamia and preserve Amorite personal names and semi-nomadic herding customs that fit the patriarchal world.",
+    "limits": "The Mari tablets reflect broad regional culture and place names rather than mentioning Abraham, Nahor, or Jacob directly.",
+    "sceneIds": [
+      "ur-to-haran",
+      "abram-called",
+      "rebekah-at-the-well"
+    ],
+    "mapPins": [
+      "Haran"
+    ]
+  },
+  {
+    "id": "gen-nuzi-customs",
+    "book": "genesis",
+    "title": "Ancient Near Eastern Household Customs (Nuzi Tablets)",
+    "source": "Nuzi cuneiform archives, Iraq (excavated 1925–1931; Harvard Semitic Museum)",
+    "date": "c. 15th–14th century BC",
+    "summary": "Legal tablets from Nuzi record household practices—including a childless wife providing a servant to bear an heir and family inheritance agreements—that resemble customs in the stories of Sarah, Hagar, and Jacob.",
+    "limits": "The Nuzi archive comes from Hurrian northern Iraq several centuries after traditional patriarchal dates, so scholars treat it as a broad cultural parallel rather than direct background for Genesis.",
+    "sceneIds": [
+      "hagar-god-who-sees",
+      "jacob-leaves-laban"
+    ]
+  },
+  {
+    "id": "gen-shechem-hebron",
+    "book": "genesis",
+    "title": "Middle Bronze Age Shechem and Hebron",
+    "source": "Excavations at Tell Balata (Shechem) and Tel Rumeida (Hebron)",
+    "date": "c. 1900–1550 BC",
+    "summary": "Excavations at Tell Balata and Tel Rumeida show that Shechem and Hebron were active Canaanite highland towns during the Middle Bronze Age, consistent with the hill-country centers Genesis names along the patriarchs' route.",
+    "limits": "Excavations confirm the existence and fortification of these towns, not specific visits or burials of individual patriarchal figures.",
+    "sceneIds": [
+      "abram-called",
+      "burial-at-machpelah",
+      "dinah-and-shechem"
+    ],
+    "mapPins": [
+      "Shechem",
+      "Hebron",
+      "Hebron / Mamre"
+    ]
+  },
+  {
+    "id": "gen-egypt-semitic-settlers",
+    "book": "genesis",
+    "title": "Semitic Settlers in Egypt's Eastern Delta",
+    "source": "Tell el-Dab'a (ancient Avaris) excavations (Manfred Bietak) and Tomb of Khnumhotep II at Beni Hasan",
+    "date": "c. 1900–1650 BC",
+    "summary": "Egyptian tomb paintings at Beni Hasan and excavations at Tell el-Dab'a confirm that Canaanite and Semitic-speaking pastoralists regularly migrated into Egypt's eastern Delta during times of famine and trade, and some rose to prominent local roles.",
+    "limits": "No Egyptian record names Joseph or Jacob, and historians debate how the Genesis narrative relates to the broader Middle Kingdom and Hyksos periods.",
+    "sceneIds": [
+      "abram-in-egypt",
+      "joseph-over-egypt",
+      "jacob-goes-to-egypt"
+    ],
+    "personIds": [
+      "joseph"
+    ],
+    "mapPins": [
+      "Egypt (Memphis)",
+      "Goshen / Rameses (approximate site)",
+      "Memphis (traditional site)"
+    ]
+  },
+  {
+    "id": "exo-pi-ramesses",
+    "book": "exodus",
+    "title": "Pi-Ramesses in the Eastern Nile Delta",
+    "source": "Qantir excavations (Roemer- and Pelizaeus-Museum / Austrian Archaeological Institute)",
+    "date": "c. 13th century BC (19th Dynasty, Ramesses II)",
+    "summary": "Archaeologists uncovered the vast royal city of Pi-Ramesses at Qantir in Egypt's eastern Delta, built with massive mudbrick construction projects and granaries—matching the geographic setting and name of 'Rameses' in Exodus 1:11.",
+    "limits": "Excavations identify the royal city and mudbrick building practices, while Egyptian royal monuments do not record an Israelite slave departure.",
+    "sceneIds": [
+      "exodus-israel-in-egypt",
+      "exodus-bricks-without-straw",
+      "exodus-the-exodus"
+    ],
+    "personIds": [
+      "pharaoh-exodus",
+      "moses"
+    ],
+    "mapPins": [
+      "Rameses (Pi-Ramesses, possible site)",
+      "Rameses",
+      "Goshen (eastern Delta)"
+    ]
+  },
+  {
+    "id": "exo-merneptah-stele",
+    "book": "exodus",
+    "title": "The Merneptah Stele ('Israel' in Canaan)",
+    "source": "Granite victory stele of Pharaoh Merneptah, Thebes (Egyptian Museum, Cairo)",
+    "date": "c. 1208 BC",
+    "summary": "The earliest known mention of 'Israel' outside the Bible appears on this Egyptian royal monument, using the hieroglyphic marker for a people group already living in Canaan by the late 13th century BC.",
+    "limits": "The stele confirms a people named Israel existed in Canaan by c. 1208 BC, but it says nothing about Egypt, Moses, or how Israel arrived there.",
+    "sceneIds": [
+      "exodus-through-the-sea",
+      "exodus-the-song-of-the-sea"
+    ],
+    "personIds": [
+      "moses"
+    ]
+  },
+  {
+    "id": "exo-mudbrick-records",
+    "book": "exodus",
+    "title": "Egyptian Mudbrick Quotas (Rekhmire & Anastasi IV)",
+    "source": "Tomb of Rekhmire at Thebes (c. 1450 BC) and Papyrus Anastasi IV (British Museum, c. 1200 BC)",
+    "date": "c. 1450–1200 BC",
+    "summary": "Wall paintings in Rekhmire's tomb depict foreign laborers making sun-dried mudbricks under overseers, and Papyrus Anastasi IV explicitly complains of a shortage of straw needed to meet brickmaking quotas.",
+    "limits": "These sources illustrate real New Kingdom Egyptian labor practices rather than recording the specific confrontation between Moses and Pharaoh.",
+    "sceneIds": [
+      "exodus-bricks-without-straw"
+    ]
+  },
+  {
+    "id": "exo-portable-shrines",
+    "book": "exodus",
+    "title": "Ancient Near Eastern Portable Tent Shrines",
+    "source": "Battle-camp reliefs of Ramesses II (Abu Simbel) and Timna tent-shrine excavations",
+    "date": "c. 13th–12th century BC",
+    "summary": "Reliefs of Ramesses II's military camp show a rectangular, two-chambered royal tent oriented east-to-west, and excavations at Timna uncovered a Midianite-era tent sanctuary—showing that portable shrines fit the Late Bronze world.",
+    "limits": "Architectural parallels show the plausibility of a portable sanctuary design, not the physical remains or exact specifications of Israel's tabernacle.",
+    "sceneIds": [
+      "exodus-the-tabernacle",
+      "exodus-the-tabernacle-set-up"
+    ],
+    "mapPins": [
+      "Midian",
+      "Mount Sinai (traditional Jebel Musa)"
+    ]
+  },
+  {
+    "id": "lev-ketef-hinnom",
+    "book": "leviticus",
+    "title": "Ketef Hinnom Silver Scrolls (Earliest Biblical Text)",
+    "source": "Gabriel Barkay excavations at Ketef Hinnom, Jerusalem (Israel Museum)",
+    "date": "c. 600 BC (late First Temple period)",
+    "summary": "Two tiny rolled silver amulets from a Jerusalem burial chamber preserve the priestly blessing (Numbers 6:24–26) alongside covenant language echoing the Torah, showing priestly liturgical texts were treasured in Judah before the Babylonian exile.",
+    "limits": "The scrolls date to the late 7th or early 6th century BC—centuries after Moses—and quote the priestly blessing from Numbers rather than a direct verse of Leviticus.",
+    "sceneIds": [
+      "aaron-is-consecrated",
+      "fire-from-the-lord"
+    ],
+    "personIds": [
+      "aaron",
+      "moses"
+    ]
+  },
+  {
+    "id": "lev-qumran-paleo-leviticus",
+    "book": "leviticus",
+    "title": "Paleo-Hebrew Leviticus Scroll (11Q1)",
+    "source": "Dead Sea Scrolls, Cave 11 at Qumran (Israel Antiquities Authority)",
+    "date": "c. 100–1 BC",
+    "summary": "Fragments of Leviticus copied in ancient Paleo-Hebrew script at Qumran match the traditional Hebrew text closely, showing how carefully Israel preserved Leviticus's holiness and atonement laws by the Second Temple period.",
+    "limits": "The scroll documents faithful textual transmission in the late Second Temple era rather than establishing when Leviticus was originally composed.",
+    "sceneIds": [
+      "the-day-of-atonement",
+      "be-holy",
+      "the-year-of-jubilee"
+    ]
+  },
+  {
+    "id": "lev-ancient-purity-codes",
+    "book": "leviticus",
+    "title": "Ancient Near Eastern Ritual & Scapegoat Parallels",
+    "source": "Hittite ritual texts (Anatolia) and Ebla / Ugarit sacrificial lists",
+    "date": "c. 15th–13th century BC",
+    "summary": "Hittite and Syrian ritual tablets describe elimination rites—driving a goat or ram into the wilderness to carry away impurity—and categorized grain and animal offerings that share broad structural features with Leviticus.",
+    "limits": "Shared ritual vocabulary shows Israel worshiped within a recognizable ancient Near Eastern world, while Leviticus's strict monotheism and ethical theology remain distinct.",
+    "sceneIds": [
+      "the-day-of-atonement",
+      "called-from-the-tent"
+    ],
+    "mapPins": [
+      "Mount Sinai",
+      "Wilderness of Sinai"
+    ]
+  },
+  {
+    "id": "deut-hittite-treaties",
+    "book": "deuteronomy",
+    "title": "Late Bronze Hittite Suzerainty Treaties",
+    "source": "Boghazköy (Hattusa) royal archives, Turkey",
+    "date": "c. 1400–1200 BC",
+    "summary": "Diplomatic treaties between Hittite great kings and their vassals follow a six-part structure—preamble, historical prologue, stipulations, deposit and reading, witnesses, and blessings and curses—closely mirroring the overall flow of Deuteronomy.",
+    "limits": "Scholars also note 1st-millennium Neo-Assyrian treaty parallels (especially Esarhaddon's curses), so treaty structure alone does not settle the exact date of Deuteronomy's final form.",
+    "sceneIds": [
+      "words-of-moses",
+      "the-covenant-in-moab",
+      "if-you-will-not-obey"
+    ],
+    "personIds": [
+      "moses"
+    ]
+  },
+  {
+    "id": "deut-nash-papyrus",
+    "book": "deuteronomy",
+    "title": "The Nash Papyrus (Ten Commandments & Shema)",
+    "source": "Acquired in Egypt (1902); Cambridge University Library",
+    "date": "c. 150–100 BC",
+    "summary": "Before the Dead Sea Scrolls were found, this single papyrus sheet was the oldest known Hebrew biblical manuscript; it pairs the Ten Commandments directly with the Shema ('Hear, O Israel,' Deuteronomy 6:4–5), showing their central role in Jewish daily devotion.",
+    "limits": "The papyrus reflects liturgical use in Hellenistic Egypt rather than serving as a full biblical scroll from Moses's era.",
+    "sceneIds": [
+      "the-ten-words-retold",
+      "hear-o-israel"
+    ]
+  },
+  {
+    "id": "deut-mount-ebal-site",
+    "book": "deuteronomy",
+    "title": "Iron Age I Structure on Mount Ebal",
+    "source": "Excavations by Adam Zertal (University of Haifa, 1982–1989)",
+    "date": "c. 1200–1150 BC (early Iron Age I)",
+    "summary": "Excavators uncovered a large rectangular stone structure on Mount Ebal containing ash and bones exclusively from kosher-type sacrificial animals (cattle, sheep, goats, fallow deer), which some archaeologists connect to the covenant altar commanded in Deuteronomy 27.",
+    "limits": "Archaeologists actively debate the site's purpose—some interpret it as an early Israelite altar, while others argue it was a watchtower or farmstead—and a tiny folded lead tablet from the dump pile remains strongly disputed among epigraphers.",
+    "sceneIds": [
+      "gerizim-and-ebal"
+    ],
+    "mapPins": [
+      "Shechem",
+      "Mount Nebo"
+    ]
+  },
+  {
+    "id": "josh-jericho-tell-es-sultan",
+    "book": "joshua",
+    "title": "Tell es-Sultan (Ancient Jericho) Excavations",
+    "source": "Excavations by John Garstang (1930–1936), Kathleen Kenyon (1952–1958), and Italian-Palestinian team (1997–present)",
+    "date": "c. 1550 BC major destruction layer (Late Bronze chronology debated)",
+    "summary": "Excavations at Tell es-Sultan revealed collapsed mudbrick city walls and a thick burn layer with storage jars still full of charred grain, showing a dramatic ancient destruction of Jericho.",
+    "limits": "Mainstream archaeology (following Kathleen Kenyon and radiocarbon dating) places that major destruction around 1550 BC—well before the 13th-century BC conquest date—leaving the relationship between Tell es-Sultan's strata and Joshua 6 an ongoing scholarly debate.",
+    "sceneIds": [
+      "joshua-the-walls-of-jericho",
+      "joshua-rahab-hides-the-spies"
+    ],
+    "personIds": [
+      "joshua",
+      "rahab"
+    ],
+    "mapPins": [
+      "Jericho"
+    ]
+  },
+  {
+    "id": "josh-hazor-destruction",
+    "book": "joshua",
+    "title": "The Late Bronze Destruction of Hazor",
+    "source": "Tel Hazor excavations (Yigael Yadin; Amnon Ben-Tor & Sharon Zuckerman, Hebrew University)",
+    "date": "c. 1250–1200 BC (Late Bronze Age II)",
+    "summary": "Hazor—the largest Canaanite city in the region, called 'the head of all those kingdoms' in Joshua 11:10—suffered an intense, citywide fire in the 13th century BC with royal statues deliberately smashed, fitting Joshua 11's note that Hazor was burned.",
+    "limits": "Archaeology cannot identify the attackers by name; scholars debate whether early Israelites, rival Canaanites, or Sea Peoples destroyed Hazor.",
+    "sceneIds": [
+      "joshua-the-land-is-taken",
+      "joshua-thirty-one-kings"
+    ]
+  },
+  {
+    "id": "josh-mount-ebal-altar",
+    "book": "joshua",
+    "title": "Mount Ebal Stone Structure (Iron Age I)",
+    "source": "Adam Zertal excavations, Mount Ebal near Shechem (1982–1989)",
+    "date": "c. 1200–1150 BC",
+    "summary": "On the northern slope of Mount Ebal, excavators found an unhewn stone complex with ramp-like features and burned bones of young male sheep, goats, and cattle—consistent with the altar Joshua built on Mount Ebal in Joshua 8:30–31.",
+    "limits": "Scholars remain divided on whether the structure was a biblical altar or a secular watchtower or dwelling, and claims about a tiny folded lead curse tablet from the site are contested by mainstream epigraphers.",
+    "sceneIds": [
+      "joshua-covenant-at-mount-ebal"
+    ],
+    "mapPins": [
+      "Mount Ebal",
+      "Shechem"
+    ]
+  },
+  {
+    "id": "josh-shiloh-iron-age",
+    "book": "joshua",
+    "title": "Tel Shiloh Excavations",
+    "source": "Danish expeditions (1922–1932), Israel Finkelstein (1981–1984), and Associates for Biblical Research",
+    "date": "c. 1200–1050 BC (Iron Age I)",
+    "summary": "Excavations at Khirbet Seilun (biblical Shiloh) uncovered an early Iron Age highland center with large storage rooms and a notable concentration of animal bones, fitting Joshua 18's description of Shiloh as Israel's central gathering place.",
+    "limits": "Excavators have not found definitive architectural remains of the tent tabernacle itself, which would have left few permanent traces.",
+    "sceneIds": [
+      "joshua-the-tabernacle-at-shiloh"
+    ],
+    "mapPins": [
+      "Shiloh"
+    ]
+  },
+  {
+    "id": "ruth-mesha-stele",
+    "book": "ruth",
+    "title": "The Mesha Stele (Moabite Stone)",
+    "source": "Found at Dhiban, Jordan (1868); Louvre Museum, Paris",
+    "date": "c. 840 BC",
+    "summary": "Inscribed by King Mesha of Moab, this basalt monument confirms Moab as a neighboring kingdom east of the Dead Sea whose language and script were closely related to Hebrew—illuminating the close cultural and geographic ties between Bethlehem and Moab in Ruth.",
+    "limits": "The Mesha Stele dates roughly two to three centuries after the period of the Judges and reflects Moabite-Israelite warfare rather than the peaceful family story of Ruth.",
+    "sceneIds": [
+      "to-moab",
+      "ruths-vow"
+    ],
+    "personIds": [
+      "ruth",
+      "naomi"
+    ],
+    "mapPins": [
+      "Fields of Moab"
+    ]
+  },
+  {
+    "id": "ruth-bethlehem-bulla",
+    "book": "ruth",
+    "title": "Ancient Bethlehem (Amarna Letters & First Temple Seal)",
+    "source": "Amarna Letter EA 290 (c. 1350 BC) and City of David 'Bethlehem' bulla (Israel Antiquities Authority, 2012)",
+    "date": "c. 1350 BC & c. 7th century BC",
+    "summary": "An Amarna letter from Jerusalem's ruler mentions a town of 'Bit-Lahmi' in the Judean hills, and a clay seal impression found in Jerusalem explicitly names Bethlehem ('Bat Lechem'), confirming Bethlehem as an enduring Judean town.",
+    "limits": "Neither artifact mentions Boaz, Naomi, or Ruth, and archaeologists have not yet excavated extensive Iron Age I residential layers under modern Bethlehem.",
+    "sceneIds": [
+      "return-to-bethlehem",
+      "at-the-town-gate",
+      "obed-is-born"
+    ],
+    "personIds": [
+      "boaz"
+    ],
+    "mapPins": [
+      "Bethlehem"
+    ]
+  },
+  {
+    "id": "ruth-tel-dan-house-of-david",
+    "book": "ruth",
+    "title": "The Tel Dan Inscription ('House of David')",
+    "source": "Tel Dan excavations (Avraham Biran, 1993–1994; Israel Museum)",
+    "date": "c. 840–800 BC",
+    "summary": "This Aramaic victory stele erected by an Aramean king refers to the Judean royal dynasty as the 'House of David,' providing the earliest outside historical witness to the dynasty that Ruth's closing genealogy introduces.",
+    "limits": "The inscription confirms a recognized royal dynasty founded by David by the 9th century BC, not the earlier family details of Boaz, Obed, and Jesse.",
+    "sceneIds": [
+      "obed-is-born"
+    ]
+  },
+  {
+    "id": "luke-quirinius-census",
+    "book": "luke",
+    "title": "Roman Provincial Censuses & Quirinius",
+    "source": "Josephus, Antiquities of the Jews 18.1.1; Roman Egyptian census papyrus P.Lond. 904",
+    "date": "AD 6 (Quirinius's Judean census); AD 104 (Egyptian return-home edict)",
+    "summary": "Josephus confirms Publius Sulpicius Quirinius was Roman governor of Syria who oversaw a tax census of Judea, and a surviving Roman edict from Egypt orders people to return to their ancestral districts for enrollment—providing real Roman context for Luke 2.",
+    "limits": "Historians widely debate the chronology because Josephus places Quirinius's documented census in AD 6, about ten years after Herod the Great's death (4 BC), whereas Luke links Jesus's birth to Herod's reign.",
+    "sceneIds": [
+      "luke-nativity"
+    ],
+    "mapPins": [
+      "Bethlehem"
+    ]
+  },
+  {
+    "id": "luke-lysanias-tiberius",
+    "book": "luke",
+    "title": "Tiberius, Pilate, Herod Antipas & Lysanias",
+    "source": "Abila inscription of Lysanias (near Damascus); Josephus, Antiquities 18; Roman coinage",
+    "date": "1st century AD (c. AD 14–37)",
+    "summary": "Luke 3:1–2 anchors John's ministry to seven named political and religious rulers; Roman coins, Josephus, and a Greek inscription from Abila mentioning 'Lysanias the tetrarch' independently confirm these offices and rulers in the early first century.",
+    "limits": "The Abila inscription confirms a tetrarch named Lysanias ruled Abilene in the early 1st century, though its exact year is debated and it does not mention John the Baptist.",
+    "sceneIds": [
+      "luke-john-the-baptist"
+    ]
+  },
+  {
+    "id": "luke-john-baptist-josephus",
+    "book": "luke",
+    "title": "Josephus on John the Baptist",
+    "source": "Flavius Josephus, Antiquities of the Jews 18.5.2 (§116–119)",
+    "date": "c. AD 93–94",
+    "summary": "The Jewish historian Josephus independently describes John as 'a good man' who urged Jews to practice righteousness and undergo baptism, and confirms that Herod Antipas feared his popular influence and had him imprisoned and executed.",
+    "limits": "Josephus frames John's arrest around Herod's political anxiety rather than his marriage to Herodias, and does not connect John's baptism to Jesus.",
+    "sceneIds": [
+      "luke-john-the-baptist",
+      "luke-johns-question"
+    ],
+    "personIds": [
+      "john_baptist"
+    ]
+  },
+  {
+    "id": "luke-nazareth-first-century",
+    "book": "luke",
+    "title": "First-Century Nazareth Settlement",
+    "source": "Israel Antiquities Authority excavations (Yardenna Alexandre, 2009) & Sisters of Nazareth site (Ken Dark)",
+    "date": "1st century AD",
+    "summary": "Excavations in central Nazareth uncovered a modest first-century Jewish courtyard house, limestone vessels used for ritual purity, and agricultural terraces, confirming Nazareth was a real, small Galilean village in Jesus's day.",
+    "limits": "Archaeology confirms the village's size and Jewish daily life in the first century, not which specific house belonged to Mary and Joseph.",
+    "sceneIds": [
+      "luke-annunciation",
+      "luke-rejected-at-nazareth"
+    ],
+    "personIds": [
+      "mary"
+    ],
+    "mapPins": [
+      "Nazareth"
+    ]
+  },
+  {
+    "id": "luke-capernaum-synagogue",
+    "book": "luke",
+    "title": "Capernaum's First-Century Synagogue Foundation",
+    "source": "Franciscan excavations at Tell Hum (Capernaum), Galilee",
+    "date": "1st century AD basalt foundation beneath the 4th–5th century limestone synagogue",
+    "summary": "Beneath the white limestone synagogue at Capernaum, archaeologists uncovered a black basalt foundation wall and cobblestone floor dated by pottery and coins to the first century AD—matching Luke 7:5's reference to a synagogue at Capernaum.",
+    "limits": "Scholars generally view the basalt layer as an earlier monumental public building or synagogue, though not every archaeologist agrees it was definitely the exact synagogue where Jesus taught.",
+    "sceneIds": [
+      "luke-ministry-in-capernaum",
+      "luke-the-centurions-servant"
+    ],
+    "mapPins": [
+      "Capernaum"
+    ]
+  },
+  {
+    "id": "luke-jesus-tacitus-josephus",
+    "book": "luke",
+    "title": "Tacitus and Josephus on Jesus of Nazareth",
+    "source": "Tacitus, Annals 15.44 (c. AD 116); Josephus, Antiquities 18.3.3 & 20.9.1 (c. AD 93–94)",
+    "date": "c. AD 93–116",
+    "summary": "The Roman senator Tacitus records that 'Christus' suffered the extreme penalty under Pontius Pilate during the reign of Tiberius, and Josephus refers to Jesus as a wise teacher crucified under Pilate and mentions 'James, the brother of Jesus, who was called Christ.'",
+    "limits": "Most historians recognize that Josephus's longer passage (the Testimonium Flavianum) contains later Christian additions around an authentic core, and outside historians do not attest to miracles or the resurrection.",
+    "sceneIds": [
+      "luke-before-pilate-and-herod",
+      "luke-the-crucifixion"
+    ],
+    "personIds": [
+      "jesus"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "john-pool-of-bethesda",
+    "book": "john",
+    "title": "The Five-Portico Pool of Bethesda",
+    "source": "Excavations at St. Anne's Church compound, Jerusalem (late 19th–20th century)",
+    "date": "1st century BC – 1st century AD",
+    "summary": "Archaeologists uncovered a large twin-basin reservoir north of the Temple Mount surrounded by four colonnaded walkways with a fifth portico dividing the two pools—matching John 5:2's remarkably specific description of a pool near the Sheep Gate with five covered colonnades.",
+    "limits": "The excavation confirms the site's unusual five-portico architecture and proximity to the Sheep Gate, not the specific healing miracle narrated in John 5.",
+    "sceneIds": [
+      "the-pool-of-bethesda"
+    ],
+    "mapPins": [
+      "Pool of Bethesda"
+    ]
+  },
+  {
+    "id": "john-pool-of-siloam",
+    "book": "john",
+    "title": "The First-Century Pool of Siloam",
+    "source": "Israel Antiquities Authority excavations in the City of David (Ronny Reich & Eli Shukron, 2004–present)",
+    "date": "1st century BC – AD 70",
+    "summary": "Archaeologists uncovered a monumental stepped stone pool fed by Hezekiah's Tunnel in Jerusalem's City of David, where first-century pilgrims gathered water and performed ritual washings—the exact setting of John 9:7.",
+    "limits": "The find confirms the pool's location, grand scale, and first-century use as a pilgrimage pool, not the individual story of the man born blind.",
+    "sceneIds": [
+      "the-man-born-blind"
+    ],
+    "mapPins": [
+      "Pool of Siloam"
+    ]
+  },
+  {
+    "id": "john-pilate-stone",
+    "book": "john",
+    "title": "The Pilate Stone (Caesarea Maritima)",
+    "source": "Limestone dedication slab discovered at Caesarea Maritima (1961; Israel Museum, Jerusalem)",
+    "date": "c. AD 26–36",
+    "summary": "This Latin inscription explicitly names 'Pontius Pilatus, Prefect of Judea' dedicating a building in honor of Emperor Tiberius—confirming both Pilate's historical rule and his exact Roman title during Jesus's ministry.",
+    "limits": "The inscription confirms Pilate's office and dates in Judea, but does not mention Jesus or the trial in Jerusalem.",
+    "sceneIds": [
+      "before-pilate",
+      "behold-the-man"
+    ],
+    "personIds": [
+      "pilate"
+    ],
+    "mapPins": [
+      "Praetorium (possible site)"
+    ]
+  },
+  {
+    "id": "john-caiaphas-ossuary",
+    "book": "john",
+    "title": "The Caiaphas Family Ossuary",
+    "source": "Peace Forest burial cave south of Jerusalem (1990; Israel Museum)",
+    "date": "1st century AD (before AD 70)",
+    "summary": "An ornate limestone bone box inscribed 'Joseph, son of Caiaphas' (matching Josephus's full name for the high priest, Joseph Caiaphas, Antiquities 18.2.2) was discovered in a wealthy first-century Jerusalem family tomb, containing the remains of a man around sixty years old.",
+    "limits": "Most archaeologists consider it a strong match for the high priest's family tomb, though a minority note that 'Caiaphas' could refer to another member of the same priestly clan.",
+    "sceneIds": [
+      "the-plot-to-kill-jesus",
+      "the-arrest-in-the-garden"
+    ],
+    "personIds": [
+      "caiaphas"
+    ]
+  },
+  {
+    "id": "john-temple-warning-inscription",
+    "book": "john",
+    "title": "Second Temple Stones & Warning Inscription",
+    "source": "Jerusalem Temple Mount excavations; Istanbul Archaeology Museums & Israel Museum",
+    "date": "1st century BC – AD 70 (Herod's Temple)",
+    "summary": "Two surviving Greek warning slabs from Herod's Temple balustrade forbid Gentiles from entering the inner courts, and Herodian paving stones and the 'Place of Trumpeting' stone confirm the vast Temple complex described in John 2, 7, and 10.",
+    "limits": "The remains confirm the grandeur and layout of Herod's Temple before Rome destroyed it in AD 70, not individual conversations held in its courts.",
+    "sceneIds": [
+      "the-temple-courts",
+      "the-feast-of-dedication"
+    ],
+    "mapPins": [
+      "Temple courts",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "john-stone-water-jars",
+    "book": "john",
+    "title": "First-Century Jewish Stone Water Jars",
+    "source": "Excavations at Khirbet Qana, Reina quarry, Capernaum, and Jerusalem",
+    "date": "1st century BC – 1st century AD",
+    "summary": "Archaeologists have found hundreds of chalk-stone jars and vessels across first-century Galilee and Judea—including a stone-vessel workshop near Nazareth—fitting John 2:6's detail that stone jars were kept 'for the Jewish rites of purification.'",
+    "limits": "Stone jars confirm the authentic first-century Jewish cultural setting of John 2, while archaeologists still debate which Galilean ruin (Khirbet Qana or Kafr Kanna) was biblical Cana.",
+    "sceneIds": [
+      "water-into-wine"
+    ],
+    "mapPins": [
+      "Cana (traditional site)"
+    ]
+  },
+  {
+    "id": "john-jacobs-well-gerizim",
+    "book": "john",
+    "title": "Mount Gerizim Samaritan Sanctuary & Jacob's Well",
+    "source": "Mount Gerizim excavations (Yitzhak Magen, 1982–2006) & Josephus, Antiquities 11–13",
+    "date": "5th–2nd century BC (destroyed c. 111–110 BC)",
+    "summary": "Excavations atop Mount Gerizim revealed a large Samaritan sacred precinct with Hebrew and Aramaic votive inscriptions, confirming the deep historical tension over worshiping on 'this mountain' versus Jerusalem in John 4:20.",
+    "limits": "The excavations verify the Samaritan sanctuary's history and ongoing reverence for Mount Gerizim, though the well shaft revered as Jacob's Well cannot be archaeologically traced back to the patriarch Jacob.",
+    "sceneIds": [
+      "the-woman-at-the-well"
+    ],
+    "mapPins": [
+      "Sychar and Jacob's well",
+      "Mount Gerizim"
+    ]
+  },
+  {
+    "id": "john-jesus-historical-witness",
+    "book": "john",
+    "title": "Outside Historians on Jesus & John the Baptist",
+    "source": "Tacitus, Annals 15.44 (c. AD 116); Josephus, Antiquities 18.3.3, 18.5.2 & 20.9.1 (c. AD 93–94)",
+    "date": "c. AD 93–116",
+    "summary": "Both the Roman historian Tacitus and the Jewish historian Josephus independently confirm that Jesus was executed under Pontius Pilate in Judea and that John the Baptist led a popular renewal movement—anchoring John's Gospel in first-century history.",
+    "limits": "Historians note later Christian editing in Josephus's longer passage about Jesus, and non-Christian Roman and Jewish sources record Jesus's crucifixion without attesting to his divine claims or resurrection.",
+    "sceneIds": [
+      "the-crucifixion",
+      "the-lamb-of-god"
+    ],
+    "personIds": [
+      "jesus",
+      "john_baptist"
+    ]
+  },
+  {
+    "id": "john-crucifixion-heel-bone",
+    "book": "john",
+    "title": "Giv'at ha-Mivtar Crucified Heel Bone (Jehohanan)",
+    "source": "Jerusalem burial cave excavation (Vassilios Tzaferis, 1968; Israel Museum)",
+    "date": "1st century AD",
+    "summary": "The ankle bone of a first-century Jewish man named Jehohanan pierced by an iron nail—recovered from a family tomb outside Jerusalem—confirms both Roman crucifixion with nails in first-century Judea and that crucified victims could receive Jewish burial.",
+    "limits": "The find confirms Roman crucifixion and burial practices in first-century Jerusalem, not the burial of Jesus himself.",
+    "sceneIds": [
+      "the-crucifixion",
+      "the-burial"
+    ],
+    "personIds": [
+      "joseph_of_arimathea"
+    ],
+    "mapPins": [
+      "Golgotha (traditional site)"
+    ]
+  },
+  {
+    "id": "john-capernaum-galilee",
+    "book": "john",
+    "title": "Capernaum & the First-Century Galilee Boat",
+    "source": "Capernaum excavations (Tell Hum) and the Kinneret Boat (discovered 1986; Yigal Allon Centre, Ginosar)",
+    "date": "1st century BC – 1st century AD",
+    "summary": "A 27-foot first-century fishing boat preserved in Sea of Galilee mud and excavations of Capernaum's basalt-stone fishing village give a concrete picture of the boats, harbor life, and lakeside town in John 6 and 21.",
+    "limits": "The boat and village remains illustrate typical first-century Galilean fishing life rather than belonging to Peter or the disciples specifically.",
+    "sceneIds": [
+      "walking-on-the-water",
+      "breakfast-by-the-sea"
+    ],
+    "mapPins": [
+      "Capernaum",
+      "Sea of Galilee"
+    ]
+  }
+]

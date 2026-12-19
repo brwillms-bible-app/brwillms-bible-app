@@ -7,6 +7,8 @@ import { readCollectionProgress } from "@/lib/collectionProgressStore";
 import Link from "next/link";
 import { GlanceOverlay, type GlanceOverlayState } from "@/components/book/GlanceOverlay";
 import { sceneProfileHref } from "@/lib/personLinks";
+import { inHistoryForScene } from "@/lib/inHistory";
+import { InHistorySection } from "@/components/InHistorySection";
 import "@/app/person-links.css";
 
 /** One or two sentences under the art: what happens in this scene. Our words, not Scripture. */
@@ -37,6 +39,7 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
     setCompleted(readCollectionProgress().completedSceneIds);
   }, [overlay]);
   const close = useCallback(() => setOverlay(null), []);
+  const historyEntries = inHistoryForScene(sceneId);
 
   return (
     <section className="card book-glance scene-recap" data-testid="scene-recap" data-scene={sceneId} aria-labelledby="scene-recap-heading">
@@ -113,6 +116,7 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
           <dd>{teaching.how}</dd>
         </div>
       </dl>
+      <InHistorySection entries={historyEntries} variant="scene" headingId={`in-history-scene-${sceneId}`} />
       <p className="fineprint">Written by our team as a study aid, not Scripture text.</p>
       {overlay ? <GlanceOverlay state={overlay} completedSceneIds={completed} onClose={close} /> : null}
     </section>

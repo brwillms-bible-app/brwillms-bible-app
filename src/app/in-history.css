@@ -1,0 +1,205 @@
+/* Quiet, clearly boxed "In History" notes (light & dark, 390px / 1280px / 3440px). */
+
+.in-history-box {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(139, 108, 66, 0.28);
+  background: rgba(246, 238, 222, 0.65);
+  color: var(--ink, #2b2118);
+}
+
+.in-history-box.in-history-map {
+  margin-top: 12px;
+  padding: 12px 14px;
+}
+
+.in-history-person .in-history-list {
+  margin-top: 10px;
+}
+
+.in-history-person .in-history-item {
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(139, 108, 66, 0.28);
+  background: rgba(246, 238, 222, 0.65);
+}
+
+.in-history-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-bottom: 10px;
+}
+
+.in-history-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: rgba(47, 111, 106, 0.13);
+  color: #1f5a55;
+  border: 1px solid rgba(47, 111, 106, 0.28);
+}
+
+.in-history-sr-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.in-history-subtitle {
+  font-size: 0.82rem;
+  color: var(--muted, #635342);
+}
+
+.in-history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.in-history-box .in-history-item + .in-history-item {
+  padding-top: 12px;
+  border-top: 1px solid rgba(139, 108, 66, 0.2);
+}
+
+.in-history-title {
+  margin: 0 0 4px;
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--ink, #2b2118);
+}
+
+.in-history-meta {
+  margin: 0 0 6px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--muted, #635342);
+}
+
+.in-history-dot {
+  margin: 0 6px;
+}
+
+.in-history-summary {
+  margin: 0 0 6px;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: var(--ink, #2b2118);
+}
+
+.in-history-limits {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--muted, #635342);
+}
+
+.in-history-limits strong {
+  font-weight: 700;
+  color: inherit;
+}
+
+/* Map pin popup "In History" block */
+.map-popup-history {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(139, 108, 66, 0.26);
+}
+
+.map-popup-history-badge {
+  display: inline-block;
+  margin: 0 0 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: rgba(47, 111, 106, 0.14);
+  color: #1f5a55;
+}
+
+.map-popup-history-title {
+  margin: 0 0 3px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.map-popup-history-meta {
+  margin: 0 0 4px;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  opacity: 0.82;
+}
+
+.map-popup-history-summary {
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  line-height: 1.38;
+}
+
+.map-popup-history-limits {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  opacity: 0.82;
+}
+
+/* Night / dark theme */
+html[data-theme="night"] .in-history-box,
+html[data-theme="night"] .in-history-person .in-history-item {
+  border-color: rgba(236, 217, 166, 0.22);
+  background: rgba(255, 245, 224, 0.06);
+  color: #f3ead8;
+}
+
+html[data-theme="night"] .in-history-box .in-history-item + .in-history-item {
+  border-top-color: rgba(236, 217, 166, 0.16);
+}
+
+html[data-theme="night"] .in-history-badge,
+html[data-theme="night"] .map-popup-history-badge {
+  background: rgba(157, 192, 190, 0.18);
+  color: #b7dedb;
+  border-color: rgba(157, 192, 190, 0.34);
+}
+
+html[data-theme="night"] .in-history-title,
+html[data-theme="night"] .in-history-summary {
+  color: #f3ead8;
+}
+
+html[data-theme="night"] .in-history-subtitle,
+html[data-theme="night"] .in-history-meta,
+html[data-theme="night"] .in-history-limits {
+  color: #cfc4b0;
+}
+
+html[data-theme="night"] .map-popup-history {
+  border-top-color: rgba(236, 217, 166, 0.22);
+}
+
+@media (max-width: 480px) {
+  .in-history-box,
+  .in-history-person .in-history-item {
+    padding: 12px 13px;
+  }
+}

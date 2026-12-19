@@ -6,8 +6,14 @@ export function mapPinHasPopupContent(opts: {
   note?: string;
   scenes?: MapPinPopupScene[];
   action?: unknown;
+  inHistory?: readonly unknown[];
 }): boolean {
-  return Boolean(opts.note) || Boolean(opts.scenes && opts.scenes.length > 0) || Boolean(opts.action);
+  return (
+    Boolean(opts.note) ||
+    Boolean(opts.scenes && opts.scenes.length > 0) ||
+    Boolean(opts.action) ||
+    Boolean(opts.inHistory && opts.inHistory.length > 0)
+  );
 }
 
 /**

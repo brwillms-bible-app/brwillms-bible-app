@@ -1,0 +1,664 @@
+{
+  "slug": "1-samuel",
+  "book": "1 Samuel",
+  "translation": "BSB",
+  "bsbSource": "bsb-1-samuel.json",
+  "questions": [
+    {
+      "id": "1-samuel-01",
+      "chapter": 1,
+      "question": "What did Hannah vow to do if the LORD gave her a son?",
+      "options": [
+        "Dedicate him to the LORD all the days of his life",
+        "Move her whole family to Bethlehem",
+        "Offer seventy bulls at Ramah"
+      ],
+      "answer": 0,
+      "reference": "1 Samuel 1:11",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "I will dedicate him to the LORD all the days of his life"
+      },
+      "why": "Hannah kept her vow and brought young Samuel to serve the LORD at Shiloh."
+    },
+    {
+      "id": "1-samuel-02",
+      "chapter": 3,
+      "question": "What did Eli tell young Samuel to say when the LORD called him in the night?",
+      "options": [
+        "Who is speaking at the gate?",
+        "Speak, LORD, for Your servant is listening",
+        "Send Eli instead of me"
+      ],
+      "answer": 1,
+      "reference": "1 Samuel 3:9",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Speak, LORD, for Your servant is listening."
+      },
+      "why": "After three calls, Eli realized the LORD was calling the boy and taught him how to answer."
+    },
+    {
+      "id": "1-samuel-03",
+      "chapter": 4,
+      "question": "Why did Phinehas's wife name her newborn son Ichabod?",
+      "options": [
+        "Because Israel had won a great victory",
+        "Because Samuel had been anointed priest",
+        "Because the glory had departed from Israel with the capture of the ark"
+      ],
+      "answer": 2,
+      "reference": "1 Samuel 4:21",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "The glory has departed from Israel"
+      },
+      "why": "The ark of God had been captured by the Philistines, and both Eli and her husband had died."
+    },
+    {
+      "id": "1-samuel-04",
+      "chapter": 7,
+      "question": "What did Samuel mean when he named the memorial stone Ebenezer?",
+      "options": [
+        "Thus far the LORD has helped us",
+        "The LORD fights at Shiloh",
+        "Here Israel crowned a king"
+      ],
+      "answer": 0,
+      "reference": "1 Samuel 7:12",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Thus far the LORD has helped us."
+      },
+      "why": "Samuel set up the stone between Mizpah and Shen after the LORD thundered against the Philistines."
+    },
+    {
+      "id": "1-samuel-05",
+      "chapter": 8,
+      "question": "When Israel demanded a king, whom did the LORD say the people had really rejected?",
+      "options": [
+        "Only Samuel's sons",
+        "The LORD Himself as their king",
+        "The tribe of Judah"
+      ],
+      "answer": 1,
+      "reference": "1 Samuel 8:7",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "it is not you they have rejected, but they have rejected Me as their king."
+      },
+      "why": "Israel wanted a king like all the other nations instead of trusting the LORD to rule over them."
+    },
+    {
+      "id": "1-samuel-06",
+      "chapter": 10,
+      "question": "Where was Saul found when the people looked for him at Mizpah?",
+      "options": [
+        "Praying beside the altar",
+        "Leading the army at Gilgal",
+        "Hidden among the baggage"
+      ],
+      "answer": 2,
+      "reference": "1 Samuel 10:22",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 22,
+        "verseEnd": 22,
+        "quote": "Behold, he has hidden himself among the baggage."
+      },
+      "why": "Even though Saul was a head taller than everyone else, he hid among the supplies when chosen by lot."
+    },
+    {
+      "id": "1-samuel-07",
+      "chapter": 14,
+      "question": "What did Jonathan tell his armor-bearer before climbing to the Philistine outpost?",
+      "options": [
+        "Nothing can hinder the LORD from saving, whether by many or by few",
+        "Wait until Saul sends ten thousand soldiers",
+        "The Philistines have already fled the pass"
+      ],
+      "answer": 0,
+      "reference": "1 Samuel 14:6",
+      "proof": {
+        "chapter": 14,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "Nothing can hinder the LORD from saving, whether by many or by few."
+      },
+      "why": "Jonathan stepped out in bold trust that victory belongs to the LORD, not to numbers."
+    },
+    {
+      "id": "1-samuel-08",
+      "chapter": 15,
+      "question": "When Saul spared the best Amalekite livestock for sacrifices, what did Samuel declare is better than sacrifice?",
+      "options": [
+        "Victory in battle",
+        "Obedience to the LORD's voice",
+        "Building a larger altar"
+      ],
+      "answer": 1,
+      "reference": "1 Samuel 15:22",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 22,
+        "verseEnd": 22,
+        "quote": "Behold, obedience is better than sacrifice"
+      },
+      "why": "Religious offerings cannot excuse disobeying what the LORD explicitly commanded."
+    },
+    {
+      "id": "1-samuel-09",
+      "chapter": 16,
+      "question": "Why did the LORD tell Samuel not to judge Jesse's sons by their appearance or height?",
+      "options": [
+        "Because only a Levite could be king",
+        "Because the eldest son had already fled",
+        "Because man sees the outward appearance, but the LORD sees the heart"
+      ],
+      "answer": 2,
+      "reference": "1 Samuel 16:7",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "For man sees the outward appearance, but the LORD sees the heart."
+      },
+      "why": "God passed over Jesse's seven older sons and chose David, the youngest shepherd."
+    },
+    {
+      "id": "1-samuel-10",
+      "chapter": 17,
+      "question": "What did David say he came against Goliath with, in contrast to Goliath's sword, spear, and javelin?",
+      "options": [
+        "The name of the LORD of Hosts",
+        "King Saul's bronze armor",
+        "A chariot from Bethlehem"
+      ],
+      "answer": 0,
+      "reference": "1 Samuel 17:45",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 45,
+        "verseEnd": 45,
+        "quote": "I come against you in the name of the LORD of Hosts, the God of the armies of Israel"
+      },
+      "why": "David faced the giant relying on the living God whom Goliath had defied."
+    },
+    {
+      "id": "1-samuel-11",
+      "chapter": 19,
+      "question": "How did Michal help David escape when Saul sent men to watch his house?",
+      "options": [
+        "She hid him inside a grain cart",
+        "She lowered him from the window",
+        "She disguised him as a Philistine"
+      ],
+      "answer": 1,
+      "reference": "1 Samuel 19:12",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "So Michal lowered David from the window, and he ran away and escaped."
+      },
+      "why": "Michal warned David of her father's plot and let him down through the window at night."
+    },
+    {
+      "id": "1-samuel-12",
+      "chapter": 24,
+      "question": "Why did David refuse to kill Saul inside the cave at En-gedi?",
+      "options": [
+        "Because David had left his sword at Nob",
+        "Because Jonathan was standing beside Saul",
+        "Because Saul was the LORD's anointed"
+      ],
+      "answer": 2,
+      "reference": "1 Samuel 24:6",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "May I never lift my hand against him, since he is the LORD’s anointed."
+      },
+      "why": "David only cut off a corner of Saul's robe and refused to seize the throne by violence."
+    },
+    {
+      "id": "1-samuel-13",
+      "chapter": 25,
+      "question": "What did David bless Abigail for after she met him with provisions and wise counsel?",
+      "options": [
+        "Keeping him from bloodshed and from avenging himself by his own hand",
+        "Giving him Nabal's flocks to feed his men",
+        "Telling him where Saul was camped"
+      ],
+      "answer": 0,
+      "reference": "1 Samuel 25:33",
+      "proof": {
+        "chapter": 25,
+        "verseStart": 33,
+        "verseEnd": 33,
+        "quote": "today you kept me from bloodshed and from avenging myself by my own hand."
+      },
+      "why": "Abigail's humility and discernment stopped David from wiping out Nabal's household in anger."
+    },
+    {
+      "id": "1-samuel-14",
+      "chapter": 30,
+      "question": "When Ziklag was burned and David's own men spoke of stoning him, where did David find strength?",
+      "options": [
+        "In an alliance with King Achish",
+        "In the LORD his God",
+        "In a message from Samuel"
+      ],
+      "answer": 1,
+      "reference": "1 Samuel 30:6",
+      "proof": {
+        "chapter": 30,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "But David found strength in the LORD his God."
+      },
+      "why": "Even in total loss and mutiny, David turned to the LORD and then recovered everyone and everything."
+    },
+    {
+      "id": "1-samuel-15",
+      "chapter": 31,
+      "question": "Who marched all night to retrieve the bodies of Saul and his sons from the wall of Beth-shan?",
+      "options": [
+        "David's men from Ziklag",
+        "The elders of Bethlehem",
+        "The men of valor from Jabesh-gilead"
+      ],
+      "answer": 2,
+      "reference": "1 Samuel 31:11–12",
+      "proof": {
+        "chapter": 31,
+        "verseStart": 11,
+        "verseEnd": 12,
+        "quote": "all their men of valor set out, journeyed all night, and retrieved the bodies of Saul and his sons from the wall of Beth-shan."
+      },
+      "why": "Jabesh-gilead remembered how Saul had rescued them at the start of his reign and honored him in death."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "samuel-and-saul",
+      "title": "Samuel and Israel's First King",
+      "chapterStart": 1,
+      "chapterEnd": 12,
+      "lastSceneId": "1-samuel-samuels-farewell",
+      "questions": [
+        {
+          "id": "1-samuel-cp1-01",
+          "chapter": 1,
+          "question": "Why did Hannah name her son Samuel?",
+          "options": [
+            "Because she had asked for him from the LORD",
+            "Because he was born at Shiloh",
+            "Because Eli chose the name for him"
+          ],
+          "answer": 0,
+          "reference": "1 Samuel 1:20",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "Because I have asked for him from the LORD."
+          },
+          "why": "Hannah's name for her son memorialized God's answer to her tearful prayer."
+        },
+        {
+          "id": "1-samuel-cp1-02",
+          "chapter": 2,
+          "question": "What was the boy Samuel wearing as he ministered before the LORD?",
+          "options": [
+            "A bronze breastplate",
+            "A linen ephod",
+            "A royal purple cloak"
+          ],
+          "answer": 1,
+          "reference": "1 Samuel 2:18",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "a boy wearing a linen ephod."
+          },
+          "why": "Even as a child, Samuel served faithfully at the tabernacle while Eli's sons despised the offerings."
+        },
+        {
+          "id": "1-samuel-cp1-03",
+          "chapter": 5,
+          "question": "What happened to the statue of Dagon on the second morning it stood near the ark in Ashdod?",
+          "options": [
+            "It was carried away by a flood",
+            "It burned to ashes",
+            "It fell facedown with its head and hands broken off"
+          ],
+          "answer": 2,
+          "reference": "1 Samuel 5:4",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "fallen on his face before the ark of the LORD, with his head and his hands broken off"
+          },
+          "why": "The LORD showed the Philistines that He needed no army to humble their idol."
+        },
+        {
+          "id": "1-samuel-cp1-04",
+          "chapter": 6,
+          "question": "What animals did the Philistines hitch to the new cart to send the ark back to Israel?",
+          "options": [
+            "Two milk cows that had never been yoked",
+            "Four white donkeys from Ekron",
+            "Two oxen from the temple of Dagon"
+          ],
+          "answer": 0,
+          "reference": "1 Samuel 6:7",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "two milk cows that have never been yoked."
+          },
+          "why": "When the cows left their calves behind and walked straight to Beth-shemesh, it proved the LORD's hand was behind the plagues."
+        },
+        {
+          "id": "1-samuel-cp1-05",
+          "chapter": 9,
+          "question": "How did Saul stand out physically among all the Israelites?",
+          "options": [
+            "He had the longest hair in Benjamin",
+            "He was a head taller than any of the people",
+            "He carried a giant iron spear"
+          ],
+          "answer": 1,
+          "reference": "1 Samuel 9:2",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "a head taller than any of the people."
+          },
+          "why": "Saul looked every bit the king Israel wanted on the outside, though his heart would later falter."
+        },
+        {
+          "id": "1-samuel-cp1-06",
+          "chapter": 12,
+          "question": "In his farewell speech, what did Samuel say it would be a sin for him to stop doing?",
+          "options": [
+            "Leading Israel into battle",
+            "Collecting grain from the tribes",
+            "Praying for the people"
+          ],
+          "answer": 2,
+          "reference": "1 Samuel 12:23",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "far be it from me that I should sin against the LORD by ceasing to pray for you."
+          },
+          "why": "Even after stepping back from ruling, Samuel pledged to keep interceding for Israel and teaching them."
+        }
+      ]
+    },
+    {
+      "id": "saul-and-david",
+      "title": "Saul's Fall and David's Rise",
+      "chapterStart": 13,
+      "chapterEnd": 20,
+      "lastSceneId": "1-samuel-jonathans-arrows",
+      "questions": [
+        {
+          "id": "1-samuel-cp2-01",
+          "chapter": 13,
+          "question": "After Saul's unlawful sacrifice at Gilgal, what kind of ruler did Samuel say the LORD had sought?",
+          "options": [
+            "A man after His own heart",
+            "A warrior from the tribe of Benjamin",
+            "A priest from the house of Eli"
+          ],
+          "answer": 0,
+          "reference": "1 Samuel 13:14",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "the LORD has sought a man after His own heart"
+          },
+          "why": "Saul's impatience cost his dynasty the throne and pointed ahead to David."
+        },
+        {
+          "id": "1-samuel-cp2-02",
+          "chapter": 16,
+          "question": "What happened to David from the day Samuel anointed him in Bethlehem?",
+          "options": [
+            "He immediately took Saul's throne",
+            "The Spirit of the LORD rushed upon him",
+            "He moved to Shiloh with Samuel"
+          ],
+          "answer": 1,
+          "reference": "1 Samuel 16:13",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "the Spirit of the LORD rushed upon David from that day forward."
+          },
+          "why": "Though David stayed a humble servant for years, God's Spirit empowered him from the moment of his anointing."
+        },
+        {
+          "id": "1-samuel-cp2-03",
+          "chapter": 16,
+          "question": "How did David bring relief to Saul when a spirit of distress came upon the king?",
+          "options": [
+            "By reading the Law aloud",
+            "By offering a burnt offering",
+            "By picking up his harp and playing"
+          ],
+          "answer": 2,
+          "reference": "1 Samuel 16:23",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "David would pick up his harp and play. Then Saul would find relief"
+          },
+          "why": "David first entered Saul's court as a gifted musician whose playing soothed the tormented king."
+        },
+        {
+          "id": "1-samuel-cp2-04",
+          "chapter": 17,
+          "question": "How many smooth stones did David select from the brook before facing Goliath?",
+          "options": [
+            "Five smooth stones",
+            "Twelve smooth stones",
+            "One large stone"
+          ],
+          "answer": 0,
+          "reference": "1 Samuel 17:40",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 40,
+            "verseEnd": 40,
+            "quote": "selected five smooth stones from the brook"
+          },
+          "why": "David put five smooth stones in his shepherd's bag, though a single stone brought the giant down."
+        },
+        {
+          "id": "1-samuel-cp2-05",
+          "chapter": 18,
+          "question": "What song did the women sing that sparked Saul's fierce jealousy of David?",
+          "options": [
+            "David has built a house for the LORD",
+            "Saul has slain his thousands, and David his tens of thousands",
+            "Jonathan has given his crown to David"
+          ],
+          "answer": 1,
+          "reference": "1 Samuel 18:7",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Saul has slain his thousands, and David his tens of thousands."
+          },
+          "why": "Saul heard the celebration as a threat to his throne and eyed David with suspicion from that day on."
+        },
+        {
+          "id": "1-samuel-cp2-06",
+          "chapter": 20,
+          "question": "What signal did Jonathan use with his arrows to warn David that he had to flee?",
+          "options": [
+            "He broke the bow in half",
+            "He shouted that the arrows were on this side of the boy",
+            "He shouted that the arrows were beyond the boy"
+          ],
+          "answer": 2,
+          "reference": "1 Samuel 20:22",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "Look, the arrows are beyond you"
+          },
+          "why": "That prearranged call warned David that Saul was determined to kill him and that he must leave immediately."
+        }
+      ]
+    },
+    {
+      "id": "wilderness-to-gilboa",
+      "title": "Wilderness Flight to Mount Gilboa",
+      "chapterStart": 21,
+      "chapterEnd": 31,
+      "lastSceneId": "1-samuel-the-death-of-saul",
+      "questions": [
+        {
+          "id": "1-samuel-cp3-01",
+          "chapter": 21,
+          "question": "What weapon did Ahimelech the priest have wrapped behind the ephod at Nob?",
+          "options": [
+            "The sword of Goliath the Philistine",
+            "Jonathan's bronze bow",
+            "Saul's royal spear"
+          ],
+          "answer": 0,
+          "reference": "1 Samuel 21:9",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "The sword of Goliath the Philistine, whom you killed in the Valley of Elah, is here"
+          },
+          "why": "Fleeing without weapons, David took Goliath's sword, saying there was none like it."
+        },
+        {
+          "id": "1-samuel-cp3-02",
+          "chapter": 22,
+          "question": "How many priests wearing the linen ephod did Doeg the Edomite kill at Saul's order?",
+          "options": [
+            "Twelve",
+            "Eighty-five",
+            "Three hundred"
+          ],
+          "answer": 1,
+          "reference": "1 Samuel 22:18",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "On that day he killed eighty-five men who wore the linen ephod."
+          },
+          "why": "When Saul's own guards refused to strike the priests of the LORD, Doeg carried out the brutal massacre."
+        },
+        {
+          "id": "1-samuel-cp3-03",
+          "chapter": 24,
+          "question": "What did David cut off in the cave to prove to Saul that he had spared his life?",
+          "options": [
+            "A lock of Saul's hair",
+            "The tassel of Saul's tent",
+            "A corner of Saul's robe"
+          ],
+          "answer": 2,
+          "reference": "1 Samuel 24:4",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "David crept up and stealthily cut off a corner of Saul’s robe."
+          },
+          "why": "Even that small act pricked David's conscience, and he held up the cloth to show he meant Saul no harm."
+        },
+        {
+          "id": "1-samuel-cp3-04",
+          "chapter": 26,
+          "question": "What two items did David take from beside the sleeping Saul's head on the hill of Hachilah?",
+          "options": [
+            "His spear and water jug",
+            "His crown and signet ring",
+            "His shield and sandals"
+          ],
+          "answer": 0,
+          "reference": "1 Samuel 26:12",
+          "proof": {
+            "chapter": 26,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "So David took the spear and water jug by Saul’s head"
+          },
+          "why": "A deep sleep from the LORD fell on Saul's camp, and David again refused to strike the LORD's anointed."
+        },
+        {
+          "id": "1-samuel-cp3-05",
+          "chapter": 28,
+          "question": "Where did Saul go in disguise the night before his final battle?",
+          "options": [
+            "To the tabernacle at Shiloh",
+            "To a medium at Endor",
+            "To Samuel's house at Ramah"
+          ],
+          "answer": 1,
+          "reference": "1 Samuel 28:7",
+          "proof": {
+            "chapter": 28,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "There is a medium at Endor"
+          },
+          "why": "Terrified because God no longer answered him, Saul broke his own ban against mediums."
+        },
+        {
+          "id": "1-samuel-cp3-06",
+          "chapter": 31,
+          "question": "How did Saul die on Mount Gilboa when his armor-bearer refused to strike him?",
+          "options": [
+            "He drowned in the Jordan River",
+            "He was captured and taken to Gath",
+            "He took his own sword and fell on it"
+          ],
+          "answer": 2,
+          "reference": "1 Samuel 31:4",
+          "proof": {
+            "chapter": 31,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "So Saul took his own sword and fell on it."
+          },
+          "why": "Badly wounded by Philistine archers, Saul ended his own life on Mount Gilboa beside his fallen sons."
+        }
+      ]
+    }
+  ]
+}

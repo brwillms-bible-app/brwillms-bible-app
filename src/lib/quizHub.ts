@@ -3,6 +3,7 @@
  * src/lib/trivia.ts and has at least one question, so the hub can never advertise a quiz that isn't there.
  * Books are listed in canonical Bible order.
  */
+import { listBookSlugs } from "@/lib/books";
 import { bookNumberForSlug } from "@/lib/bookSections";
 import { getTriviaSet, triviaHref, triviaSlugs, type TriviaBookRecord } from "@/lib/trivia";
 
@@ -17,7 +18,9 @@ export interface QuizHubEntry {
 
 export function listQuizHubEntries(): QuizHubEntry[] {
   const rank = (slug: string) => bookNumberForSlug(slug) ?? Number.MAX_SAFE_INTEGER;
+  const available = new Set(listBookSlugs());
   return triviaSlugs()
+    .filter((slug) => available.has(slug))
     .map((slug) => getTriviaSet(slug))
     .filter((set): set is NonNullable<typeof set> => Boolean(set && set.questions.length > 0))
     .sort((a, b) => rank(a.slug) - rank(b.slug))

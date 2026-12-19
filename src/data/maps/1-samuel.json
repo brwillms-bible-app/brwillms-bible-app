@@ -1,5 +1,401 @@
 {
-  "_note": "1 Samuel map panels and routes (same shape as src/data/maps.json). Merged into content.maps / content.routes.",
-  "maps": {},
-  "routes": {}
+  "_note": "1 Samuel map panels and routes (same shape as src/data/maps.json). Merged into content.maps / content.routes. Ids are prefixed with 1-samuel-. Each map shows 3 focus labels.",
+  "maps": {
+    "1-samuel-hill-country": {
+      "title": "Shiloh & the Central Hill Country",
+      "context": "From the tabernacle at Shiloh to Samuel's home in Ramah and Saul's stronghold at Gibeah, the central hill country of Ephraim and Benjamin is the stage for Samuel's ministry and the rise and fall of Israel's first king (1 Samuel 1-15). Locations are approximate.",
+      "center": [
+        35.28,
+        31.95
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Shiloh",
+        "Ramah",
+        "Gibeah"
+      ],
+      "places": [
+        {
+          "name": "Shiloh",
+          "lng": 35.289,
+          "lat": 32.056,
+          "note": "Site of the tabernacle where Hannah prayed, Eli served as priest, and the LORD called young Samuel (1 Samuel 1:3; 3:1-21)."
+        },
+        {
+          "name": "Ramah",
+          "lng": 35.232,
+          "lat": 31.853,
+          "note": "Samuel's hometown and base of ministry, where Israel's elders asked him for a king (1 Samuel 7:17; 8:4-5). Approximate site."
+        },
+        {
+          "name": "Mizpah",
+          "lng": 35.217,
+          "lat": 31.895,
+          "note": "Gathering place where Samuel judged Israel, set up the stone Ebenezer nearby, and presented Saul by lot (1 Samuel 7:5-12; 10:17-24)."
+        },
+        {
+          "name": "Gibeah",
+          "lng": 35.231,
+          "lat": 31.823,
+          "note": "Saul's hometown and royal seat in Benjamin (1 Samuel 10:26; 15:34; 22:6)."
+        },
+        {
+          "name": "Michmash",
+          "lng": 35.276,
+          "lat": 31.878,
+          "note": "Rocky pass where Jonathan and his armor-bearer climbed to attack the Philistine outpost (1 Samuel 13:23; 14:1-15)."
+        },
+        {
+          "name": "Gilgal",
+          "lng": 35.5,
+          "lat": 31.865,
+          "note": "Camp near the Jordan where Saul's kingship was renewed, where he offered the unlawful sacrifice, and where Samuel rejected him (1 Samuel 11:14-15; 13:8-14; 15:12-33). Approximate site."
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.24,
+          "lat": 31.93,
+          "note": "Hill-country town on Samuel's yearly circuit as judge (1 Samuel 7:16; 10:3)."
+        },
+        {
+          "name": "Jabesh-gilead",
+          "lng": 35.61,
+          "lat": 32.4,
+          "note": "Town east of the Jordan that Saul rescued from Nahash the Ammonite (1 Samuel 11:1-11). Approximate site."
+        }
+      ]
+    },
+    "1-samuel-philistine-plain": {
+      "title": "Philistia & the Valley of Elah",
+      "context": "Between the Philistine coastal plain and the foothills of Judah, Israel lost the ark at Ebenezer, saw it humble Dagon in Ashdod, and watched young David face Goliath in the Valley of Elah (1 Samuel 4-6; 17). Locations are approximate.",
+      "center": [
+        34.86,
+        31.78
+      ],
+      "zoom": 9,
+      "focusPlaces": [
+        "Ashdod",
+        "Gath",
+        "Valley of Elah"
+      ],
+      "places": [
+        {
+          "name": "Aphek",
+          "lng": 34.93,
+          "lat": 32.106,
+          "note": "Philistine staging camp facing Israel at Ebenezer when the ark was captured (1 Samuel 4:1-11)."
+        },
+        {
+          "name": "Ebenezer",
+          "lng": 34.96,
+          "lat": 32.09,
+          "note": "Israel's camp opposite Aphek where the ark was captured, and the name Samuel later gave a memorial stone near Mizpah (1 Samuel 4:1; 7:12). Approximate site."
+        },
+        {
+          "name": "Ashdod",
+          "lng": 34.657,
+          "lat": 31.758,
+          "note": "Philistine city where the ark was placed in Dagon's temple and the idol fell facedown before it (1 Samuel 5:1-7)."
+        },
+        {
+          "name": "Gath",
+          "lng": 34.847,
+          "lat": 31.7,
+          "note": "Philistine city, hometown of Goliath, and later refuge of David under King Achish (1 Samuel 5:8; 17:4; 27:2)."
+        },
+        {
+          "name": "Ekron",
+          "lng": 34.851,
+          "lat": 31.778,
+          "note": "Northern Philistine city that cried out when the ark was brought there (1 Samuel 5:10-12)."
+        },
+        {
+          "name": "Beth-shemesh",
+          "lng": 34.976,
+          "lat": 31.751,
+          "note": "Border town where the milk cows brought the ark back into Israel (1 Samuel 6:9-19)."
+        },
+        {
+          "name": "Kiriath-jearim",
+          "lng": 35.101,
+          "lat": 31.801,
+          "note": "Hill town where the ark rested at Abinadab's house for twenty years (1 Samuel 7:1-2)."
+        },
+        {
+          "name": "Valley of Elah",
+          "lng": 34.956,
+          "lat": 31.688,
+          "note": "Broad valley between Socoh and Azekah where David struck down Goliath with a sling and stone (1 Samuel 17:2, 19, 49)."
+        }
+      ]
+    },
+    "1-samuel-judah-wilderness": {
+      "title": "Bethlehem & the Wilderness of Judah",
+      "context": "Samuel anointed young David in Bethlehem, and when Saul's jealousy turned lethal, David fled through Nob, Adullam, En-gedi, Carmel, and the rugged wilderness of Judah (1 Samuel 16; 18-26). Locations are approximate.",
+      "center": [
+        35.18,
+        31.56
+      ],
+      "zoom": 9,
+      "focusPlaces": [
+        "Bethlehem",
+        "Nob",
+        "En-gedi"
+      ],
+      "places": [
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "note": "Jesse's town in Judah where Samuel anointed David as Israel's future king (1 Samuel 16:1-13)."
+        },
+        {
+          "name": "Nob",
+          "lng": 35.245,
+          "lat": 31.795,
+          "note": "Priestly town north of Jerusalem where Ahimelech gave David consecrated bread and Goliath's sword before Doeg's massacre (1 Samuel 21:1-9; 22:18-19). Approximate site."
+        },
+        {
+          "name": "Gibeah",
+          "lng": 35.231,
+          "lat": 31.823,
+          "note": "Saul's court where David played the harp, befriended Jonathan, and escaped Saul's spear through Michal's window (1 Samuel 16:23; 18-20)."
+        },
+        {
+          "name": "Adullam",
+          "lng": 35.003,
+          "lat": 31.644,
+          "note": "Cave stronghold in the foothills of Judah where four hundred distressed men gathered to David (1 Samuel 22:1-2)."
+        },
+        {
+          "name": "En-gedi",
+          "lng": 35.389,
+          "lat": 31.462,
+          "note": "Desert oasis and rocky caves beside the Dead Sea where David cut Saul's robe but spared his life (1 Samuel 24:1-7)."
+        },
+        {
+          "name": "Carmel",
+          "lng": 35.134,
+          "lat": 31.423,
+          "note": "Town in southern Judah where Nabal sheared sheep and wise Abigail met David to turn away bloodshed (1 Samuel 25:2-35)."
+        },
+        {
+          "name": "Wilderness of Ziph",
+          "lng": 35.14,
+          "lat": 31.477,
+          "note": "Dry hill country near the hill of Hachilah where David slipped into Saul's camp at night and took his spear and water jug (1 Samuel 26:1-12)."
+        }
+      ]
+    },
+    "1-samuel-negev-and-gilboa": {
+      "title": "Ziklag & Mount Gilboa",
+      "context": "In the final chapters of 1 Samuel, David recovered his people after the Amalekite raid on Ziklag in the Negev, while far to the north Saul consulted the medium at Endor and fell with Jonathan on Mount Gilboa (1 Samuel 27-31). Locations are approximate.",
+      "center": [
+        35.15,
+        31.95
+      ],
+      "zoom": 7.4,
+      "focusPlaces": [
+        "Ziklag",
+        "Endor",
+        "Mount Gilboa"
+      ],
+      "places": [
+        {
+          "name": "Ziklag",
+          "lng": 34.77,
+          "lat": 31.38,
+          "note": "Negev town given to David by Achish of Gath, burned by Amalekite raiders before David pursued them and recovered everything (1 Samuel 27:6; 30:1-19). Approximate site."
+        },
+        {
+          "name": "Brook Besor",
+          "lng": 34.63,
+          "lat": 31.31,
+          "note": "Wadi south of Ziklag where two hundred exhausted men stayed with the baggage while David pursued the Amalekites (1 Samuel 30:9-10, 21)."
+        },
+        {
+          "name": "Endor",
+          "lng": 35.381,
+          "lat": 32.656,
+          "note": "Village north of the Jezreel Valley where a disguised Saul consulted a medium the night before his death (1 Samuel 28:7-20)."
+        },
+        {
+          "name": "Mount Gilboa",
+          "lng": 35.416,
+          "lat": 32.499,
+          "note": "Ridge overlooking the Jezreel Valley where the Philistines defeated Israel and Saul and Jonathan died (1 Samuel 31:1-6)."
+        },
+        {
+          "name": "Beth-shan",
+          "lng": 35.503,
+          "lat": 32.502,
+          "note": "Fortified city in the Jordan Valley whose wall the Philistines used to display Saul's body (1 Samuel 31:10-12)."
+        },
+        {
+          "name": "Jabesh-gilead",
+          "lng": 35.61,
+          "lat": 32.4,
+          "note": "Town east of the Jordan whose valiant men marched all night to retrieve and bury Saul and his sons (1 Samuel 31:11-13). Approximate site."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "1-samuel-ark-journey": {
+      "title": "Capture & Return of the Ark",
+      "context": "Captured at Ebenezer, the ark of the LORD moved through Ashdod, Gath, and Ekron before returning on a cart to Beth-shemesh and resting at Kiriath-jearim (1 Samuel 4-7). The line is an approximate path.",
+      "stops": [
+        {
+          "name": "Shiloh",
+          "lng": 35.289,
+          "lat": 32.056,
+          "kind": "start",
+          "note": "Israel brought the ark out of Shiloh into battle (1 Samuel 4:3-4)."
+        },
+        {
+          "name": "Ebenezer",
+          "lng": 34.96,
+          "lat": 32.09,
+          "kind": "stop",
+          "note": "The Philistines defeated Israel and captured the ark (1 Samuel 4:10-11). Approximate site."
+        },
+        {
+          "name": "Ashdod",
+          "lng": 34.657,
+          "lat": 31.758,
+          "kind": "stop",
+          "note": "Dagon fell facedown before the ark in his own temple (1 Samuel 5:1-4)."
+        },
+        {
+          "name": "Gath",
+          "lng": 34.847,
+          "lat": 31.7,
+          "kind": "stop",
+          "note": "The LORD's hand brought panic and tumors when the ark came to Gath (1 Samuel 5:8-9)."
+        },
+        {
+          "name": "Ekron",
+          "lng": 34.851,
+          "lat": 31.778,
+          "kind": "stop",
+          "note": "Ekron demanded that the ark be sent back to Israel (1 Samuel 5:10-11)."
+        },
+        {
+          "name": "Beth-shemesh",
+          "lng": 34.976,
+          "lat": 31.751,
+          "kind": "stop",
+          "note": "Two milk cows pulled the cart straight up to Beth-shemesh (1 Samuel 6:12-14)."
+        },
+        {
+          "name": "Kiriath-jearim",
+          "lng": 35.101,
+          "lat": 31.801,
+          "kind": "end",
+          "note": "The ark rested at Abinadab's house for twenty years (1 Samuel 7:1-2)."
+        }
+      ],
+      "path": [
+        [
+          35.289,
+          32.056
+        ],
+        [
+          34.96,
+          32.09
+        ],
+        [
+          34.657,
+          31.758
+        ],
+        [
+          34.847,
+          31.7
+        ],
+        [
+          34.851,
+          31.778
+        ],
+        [
+          34.976,
+          31.751
+        ],
+        [
+          35.101,
+          31.801
+        ]
+      ],
+      "overviewMapIds": [
+        "1-samuel-philistine-plain",
+        "1-samuel-hill-country"
+      ]
+    },
+    "1-samuel-davids-flight": {
+      "title": "David's Flight from Saul",
+      "context": "Fleeing Saul's spear at Gibeah, David passed through Nob and the cave of Adullam into the wilderness of En-gedi and Carmel before finding refuge at Ziklag (1 Samuel 19-30). The line is an approximate path.",
+      "stops": [
+        {
+          "name": "Gibeah",
+          "lng": 35.231,
+          "lat": 31.823,
+          "kind": "start",
+          "note": "Michal lowered David from a window and Jonathan warned him with arrows (1 Samuel 19:12; 20:35-42)."
+        },
+        {
+          "name": "Nob",
+          "lng": 35.245,
+          "lat": 31.795,
+          "kind": "stop",
+          "note": "Ahimelech gave David consecrated bread and Goliath's sword (1 Samuel 21:1-9). Approximate site."
+        },
+        {
+          "name": "Adullam",
+          "lng": 35.003,
+          "lat": 31.644,
+          "kind": "stop",
+          "note": "David's family and four hundred men joined him at the cave (1 Samuel 22:1-2)."
+        },
+        {
+          "name": "En-gedi",
+          "lng": 35.389,
+          "lat": 31.462,
+          "kind": "stop",
+          "note": "David spared Saul in the cave by the Dead Sea (1 Samuel 24:1-7)."
+        },
+        {
+          "name": "Ziklag",
+          "lng": 34.77,
+          "lat": 31.38,
+          "kind": "end",
+          "note": "David lived in the Negev town of Ziklag and rescued its captives from the Amalekites (1 Samuel 27:6; 30:1-19). Approximate site."
+        }
+      ],
+      "path": [
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.245,
+          31.795
+        ],
+        [
+          35.003,
+          31.644
+        ],
+        [
+          35.389,
+          31.462
+        ],
+        [
+          34.77,
+          31.38
+        ]
+      ],
+      "overviewMapIds": [
+        "1-samuel-judah-wilderness",
+        "1-samuel-negev-and-gilboa"
+      ]
+    }
+  }
 }

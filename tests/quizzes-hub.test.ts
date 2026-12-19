@@ -6,6 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import QuizzesPage from "@/app/quizzes/page";
 import CollectionPage from "@/app/collection/page";
 import { HomeQuickLinks } from "@/components/HomeQuickLinks";
+import { listBookSlugs } from "@/lib/books";
 import { listQuizHubEntries, quizHubScoreLine } from "@/lib/quizHub";
 import { getTriviaSet, triviaSlugs } from "@/lib/trivia";
 
@@ -16,7 +17,8 @@ describe("/quizzes hub", () => {
   const html = renderToStaticMarkup(createElement(QuizzesPage));
 
   it("lists exactly the quizzes that exist, each linking to /trivia/<slug>", () => {
-    const existing = triviaSlugs().filter((slug) => (getTriviaSet(slug)?.questions.length ?? 0) > 0);
+    const available = new Set(listBookSlugs());
+    const existing = triviaSlugs().filter((slug) => available.has(slug) && (getTriviaSet(slug)?.questions.length ?? 0) > 0);
     expect(existing.sort()).toEqual(["deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "ruth"]);
     const listed = [...html.matchAll(/data-testid="quiz-hub-card-([a-z0-9-]+)"/g)].map((m) => m[1]).sort();
     expect(listed).toEqual(existing.sort());

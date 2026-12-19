@@ -1,5 +1,5 @@
 {
-  "_note": "Playable 1 Samuel scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "_note": "Playable 1 Samuel scene rows (scenes.json shape), one per scene with a WebP painting in public/art/1-samuel. No narration is recorded yet; duration is a reading estimate.",
   "scenes": [
     {
       "id": "1-samuel-hannahs-prayer",
@@ -7,7 +7,8 @@
       "title": "Hannah's Prayer",
       "passage": "1 Samuel 1:1-28",
       "duration": 224,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-hannahs-prayer.webp"
     },
     {
       "id": "1-samuel-hannahs-song",
@@ -15,7 +16,8 @@
       "title": "Hannah's Song",
       "passage": "1 Samuel 2:1-11",
       "duration": 88,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-hannahs-song.webp"
     },
     {
       "id": "1-samuel-elis-wicked-sons",
@@ -23,7 +25,8 @@
       "title": "Eli's Wicked Sons",
       "passage": "1 Samuel 2:12-36",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-elis-wicked-sons.webp"
     },
     {
       "id": "1-samuel-the-lord-calls-samuel",
@@ -31,7 +34,8 @@
       "title": "The LORD Calls Samuel",
       "passage": "1 Samuel 3:1-21",
       "duration": 168,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-the-lord-calls-samuel.webp"
     },
     {
       "id": "1-samuel-the-ark-is-captured",
@@ -39,7 +43,8 @@
       "title": "The Ark Is Captured",
       "passage": "1 Samuel 4:1-22",
       "duration": 176,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-the-ark-is-captured.webp"
     },
     {
       "id": "1-samuel-the-ark-among-the-philistines",
@@ -47,7 +52,8 @@
       "title": "The Ark among the Philistines",
       "passage": "1 Samuel 5:1-6:21",
       "duration": 264,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-the-ark-among-the-philistines.webp"
     },
     {
       "id": "1-samuel-ebenezer",
@@ -55,7 +61,8 @@
       "title": "Ebenezer",
       "passage": "1 Samuel 7:1-17",
       "duration": 136,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-ebenezer.webp"
     },
     {
       "id": "1-samuel-israel-asks-for-a-king",
@@ -63,7 +70,8 @@
       "title": "Israel Asks for a King",
       "passage": "1 Samuel 8:1-22",
       "duration": 176,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-israel-asks-for-a-king.webp"
     },
     {
       "id": "1-samuel-saul-is-anointed",
@@ -71,7 +79,8 @@
       "title": "Saul Is Anointed",
       "passage": "1 Samuel 9:1-10:16",
       "duration": 344,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-saul-is-anointed.webp"
     },
     {
       "id": "1-samuel-saul-becomes-king",
@@ -79,7 +88,8 @@
       "title": "Saul Becomes King",
       "passage": "1 Samuel 10:17-11:15",
       "duration": 208,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-saul-becomes-king.webp"
     },
     {
       "id": "1-samuel-samuels-farewell",
@@ -87,7 +97,8 @@
       "title": "Samuel's Farewell",
       "passage": "1 Samuel 12:1-25",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-samuels-farewell.webp"
     },
     {
       "id": "1-samuel-sauls-unlawful-sacrifice",
@@ -95,7 +106,8 @@
       "title": "Saul's Unlawful Sacrifice",
       "passage": "1 Samuel 13:1-23",
       "duration": 184,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-sauls-unlawful-sacrifice.webp"
     },
     {
       "id": "1-samuel-jonathans-bold-attack",
@@ -103,7 +115,8 @@
       "title": "Jonathan's Bold Attack",
       "passage": "1 Samuel 14:1-23",
       "duration": 184,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-jonathans-bold-attack.webp"
     },
     {
       "id": "1-samuel-saul-is-rejected",
@@ -111,7 +124,8 @@
       "title": "Saul Is Rejected",
       "passage": "1 Samuel 15:1-35",
       "duration": 280,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-saul-is-rejected.webp"
     },
     {
       "id": "1-samuel-david-is-anointed",
@@ -119,7 +133,8 @@
       "title": "David Is Anointed",
       "passage": "1 Samuel 16:1-13",
       "duration": 104,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-is-anointed.webp"
     },
     {
       "id": "1-samuel-david-plays-for-saul",
@@ -127,7 +142,8 @@
       "title": "David Plays for Saul",
       "passage": "1 Samuel 16:14-23",
       "duration": 80,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-plays-for-saul.webp"
     },
     {
       "id": "1-samuel-david-and-goliath",
@@ -135,7 +151,8 @@
       "title": "David and Goliath",
       "passage": "1 Samuel 17:1-58",
       "duration": 464,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-and-goliath.webp"
     },
     {
       "id": "1-samuel-david-and-jonathan",
@@ -143,7 +160,8 @@
       "title": "David and Jonathan",
       "passage": "1 Samuel 18:1-30",
       "duration": 240,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-and-jonathan.webp"
     },
     {
       "id": "1-samuel-saul-tries-to-kill-david",
@@ -151,7 +169,8 @@
       "title": "Saul Tries to Kill David",
       "passage": "1 Samuel 19:1-24",
       "duration": 192,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-saul-tries-to-kill-david.webp"
     },
     {
       "id": "1-samuel-jonathans-arrows",
@@ -159,7 +178,8 @@
       "title": "Jonathan's Arrows",
       "passage": "1 Samuel 20:1-42",
       "duration": 336,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-jonathans-arrows.webp"
     },
     {
       "id": "1-samuel-david-at-nob",
@@ -167,7 +187,8 @@
       "title": "David at Nob",
       "passage": "1 Samuel 21:1-22:23",
       "duration": 304,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-at-nob.webp"
     },
     {
       "id": "1-samuel-david-spares-saul-in-the-cave",
@@ -175,7 +196,8 @@
       "title": "David Spares Saul in the Cave",
       "passage": "1 Samuel 24:1-22",
       "duration": 176,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-spares-saul-in-the-cave.webp"
     },
     {
       "id": "1-samuel-abigail",
@@ -183,7 +205,8 @@
       "title": "Abigail",
       "passage": "1 Samuel 25:1-44",
       "duration": 352,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-abigail.webp"
     },
     {
       "id": "1-samuel-david-spares-saul-again",
@@ -191,7 +214,8 @@
       "title": "David Spares Saul Again",
       "passage": "1 Samuel 26:1-25",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-spares-saul-again.webp"
     },
     {
       "id": "1-samuel-saul-and-the-medium",
@@ -199,7 +223,8 @@
       "title": "Saul and the Medium",
       "passage": "1 Samuel 28:1-25",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-saul-and-the-medium.webp"
     },
     {
       "id": "1-samuel-david-at-ziklag",
@@ -207,7 +232,8 @@
       "title": "David at Ziklag",
       "passage": "1 Samuel 30:1-31",
       "duration": 248,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-david-at-ziklag.webp"
     },
     {
       "id": "1-samuel-the-death-of-saul",
@@ -215,7 +241,8 @@
       "title": "The Death of Saul",
       "passage": "1 Samuel 31:1-13",
       "duration": 104,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/1-samuel/1-samuel-the-death-of-saul.webp"
     }
   ]
 }

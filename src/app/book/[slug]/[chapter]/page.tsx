@@ -24,6 +24,8 @@ import { ChapterReaderDash } from "@/components/ChapterReaderDash";
 import { EndOfBookCard } from "@/components/EndOfBookCard";
 import { readBackTarget, readFromSuffix } from "@/lib/readBack";
 import { endOfBookForChapter } from "@/lib/endOfBook";
+import { ChapterTimelineLink } from "@/components/ReadingEscapeLinks";
+import { isRailParam } from "@/lib/meetJesusRail";
 
 export const dynamic = "force-dynamic";
 
@@ -50,10 +52,13 @@ export default async function ChapterPage({
   searchParams,
 }: {
   params: Promise<{ slug: string; chapter: string }>;
-  searchParams?: Promise<{ from?: string | string[] }>;
+  searchParams?: Promise<{ from?: string | string[]; rail?: string | string[] }>;
 }) {
   const { slug, chapter } = await params;
-  const from = (await searchParams)?.from;
+  const query = await searchParams;
+  const from = query?.from;
+  // Guided Meet Jesus rail: keep its readers in the 7-scene flow, so no Timeline escape link.
+  const inRail = isRailParam(query?.rail);
   const index = getBookIndex(slug);
   const found = bundledChapter(slug, chapter);
   if (!index || !found) notFound();
@@ -81,7 +86,10 @@ export default async function ChapterPage({
       <BackButton href={back.href} label={back.label} />
       <header className="chapter-head">
         <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
-        <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />
+        <div className="chapter-view-row">
+          <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />
+          <ChapterTimelineLink bookSlug={book.slug} hidden={inRail} />
+        </div>
         {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
         <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />
       </header>

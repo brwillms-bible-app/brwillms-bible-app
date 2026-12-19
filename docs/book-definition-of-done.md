@@ -42,7 +42,8 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
    - The cast audit is passed: every speaking role has a voice, missing voices are filled, and there are no British voices. Only the six-voice cast is used: Roger, Bill, Bradley, Callum, Will and Bella. Animal and non-human lines are read by Roger.
    - `node scripts/speaker-check.mjs --strict` passes with no findings.
    - Per-voice level normalization (gain only, same takes) is applied to every chapter before export. It is never skipped.
-   - "Job" is pronounced with a long O.
+   - Every narration script is checked against the shared pronunciation dictionary (including "Job" with a long O, units like "kilometers", and verified biblical proper names) before recording.
+   - Audio pre-flight estimates total ElevenLabs character cost against remaining credits and stops to ask Barry before going below the 5,000-credit floor.
 
 8. **Latest-build UI parity**
    - Every book uses the latest build's layout and component conventions across its book page, chapter list, numbered scene list, chapter reader, character/miracle cards, maps, and quizzes, with no older book lagging behind newer ones.
@@ -52,11 +53,12 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
 
 10. **QA**
    - Checked at phone (390px), desktop (1280px) and ultra-wide (3440x1440), each in light and dark.
+   - Record all manual sign-offs (UI parity, biblical/historical accuracy audit, portrait age/background research, cast audit, per-voice levelling, and 6-way QA) in a per-book sign-off ledger with date and commit hash so stale checks are caught after UI changes.
 
 ## Streamlined workflow
 
 - **One running gap list per book.** `node scripts/book-completeness.mjs --all --gaps <dir>` writes `<dir>/<slug>.md` for every enabled book. That file is the book's to-do list. Re-run it after each change, and tick items off as they close. Keep the gap lists outside the repo, or wherever the team agrees, so they don't clutter branches.
-- **Fewer parallel branches and worktrees.** Work one book at a time on the shared bundle branch instead of opening a branch or worktree per feature or per book. Audio, art and quiz work for a book land together, so nothing sits finished in a side worktree while the bundle still shows the gap.
+- **Worktree hygiene (merge and prune).** Work on the shared bundle branch instead of leaving finished work in side branches or worktrees. Whenever a side worktree is used, merge its outputs back into the bundle branch and prune the worktree as part of closing the task so completed audio, art, or quizzes never get stranded.
 - **Autonomous gap-filling.** For each book, work through its gap list in order (text, quiz, checkpoints, timeline and maps, character selection, art, audio, latest-build UI parity, accuracy audit, QA), following the standing rules: cast audit and speaker check before recording, level normalization before export, media standard, and art rules. Re-run the check after each fix. Stop a book only when the gate passes (`--strict` exits 0 for that book) or when a step needs Barry: ElevenLabs credits below 5,000, new library voices, a new book, or the Leviticus, Numbers and Deuteronomy recording go.
 - **Release.** Passing the gate makes a book ready for a private preview. Previews can go out per change. A live production deploy still needs Barry's explicit OK every time, and before any production push every book readers can open must have its quiz. Backups go to GitHub as non-deploying tags.
 

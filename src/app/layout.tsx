@@ -16,6 +16,7 @@ import "./link-affordance.css";
 import "./onboarding.css";
 import "./escape-links.css";
 import "./inline-scene-headings.css";
+import "./verse-jump.css";
 import { FloatingPlayControl } from "@/components/FloatingPlayControl";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
@@ -27,7 +28,8 @@ import { AnalyticsRoot } from "@/components/analytics/AnalyticsRoot";
 import { ResumeLaunch } from "@/components/ResumeLaunch";
 import { ReviewTour } from "@/components/ReviewTour";
 import { BookSwitcherHost, HeaderWalkingThrough, WalkingThroughProvider } from "@/components/book/WalkingThrough";
-import { switcherGroups } from "@/lib/bookSwitcher";
+import { builtBookSlugs, switcherGroups } from "@/lib/bookSwitcher";
+import { VerseJumpProvider, VerseJumpTrigger } from "@/components/VerseJump";
 import { getActiveProvider } from "@/lib/scripture/registry";
 
 const displaySerif = Cormorant_Garamond({
@@ -85,6 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ApplySettings />
         <ResetToast />
         <WalkingThroughProvider>
+        <VerseJumpProvider built={builtBookSlugs()}>
         <BookSwitcherHost groups={bookGroups}>
         <header className="topbar">
           <div className="brand">
@@ -94,11 +97,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
             <HeaderWalkingThrough />
           </div>
-          <MainNav />
+          <MainNav jump={<VerseJumpTrigger />} />
           <SettingsMenu />
         </header>
         <main id="main-content" tabIndex={-1}>{children}</main>
         </BookSwitcherHost>
+        </VerseJumpProvider>
         </WalkingThroughProvider>
         <FloatingPlayControl />
         <footer className="footer">

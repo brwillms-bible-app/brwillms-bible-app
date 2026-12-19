@@ -1,0 +1,234 @@
+/* ---------- Fast verse jump & search (Dec 19, 2026) ----------
+   Header "Jump" button and a bottom sheet (phone) / centered dialog (wide). Theme tokens only, so Night
+   mode wins; every target is at least 44px; nothing overflows sideways. */
+.verse-jump-trigger {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  margin: 0 0 0 18px;
+  padding: 0 12px;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  background: none;
+  color: var(--topbar-fg);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.verse-jump-trigger:focus-visible { outline: 3px solid var(--topbar-fg, currentColor); outline-offset: 2px; }
+.topbar nav .verse-jump-trigger { margin-left: 0; order: -1; }
+.verse-jump-back::first-letter { font-size: 1.2em; }
+@media (max-width: 420px) {
+  .topbar .verse-jump-trigger { padding: 0 10px; }
+  .topbar .verse-jump-trigger span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .topbar .verse-jump-trigger { position: relative; }
+}
+.verse-jump-switcher {
+  display: flex;
+  width: calc(100% - 28px);
+  margin: 6px 14px 4px;
+  border-radius: 12px;
+  color: var(--text-reading, var(--ink));
+  border-color: var(--accent, #c9a24a);
+  background: var(--paper, transparent);
+}
+
+body.verse-jump-open { overflow: hidden; }
+.verse-jump-root { position: fixed; inset: 0; z-index: calc(var(--z-modal, 70) + 1); }
+.verse-jump-backdrop { position: absolute; inset: 0; background: rgba(36, 28, 20, 0.58); }
+.verse-jump {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  max-height: min(92dvh, 820px);
+  background: var(--card);
+  color: var(--text-reading, var(--ink));
+  border: 3px solid var(--card-border);
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -8px 28px rgba(36, 28, 20, 0.35);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  outline: none;
+  overscroll-behavior: contain;
+  animation: verse-jump-up 0.2s ease-out;
+}
+@keyframes verse-jump-up { from { transform: translateY(28px); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .verse-jump { animation: none; } }
+@media (min-width: 720px) {
+  .verse-jump {
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    top: 6vh;
+    transform: translateX(-50%);
+    width: min(680px, calc(100vw - 48px));
+    max-height: 86dvh;
+    border-bottom: 3px solid var(--card-border);
+    border-radius: 20px;
+    animation: none;
+  }
+}
+@media (min-width: 2200px) {
+  .verse-jump { width: min(820px, calc(100vw - 48px)); }
+}
+.verse-jump-handle { width: 44px; height: 5px; margin: 9px auto 2px; border-radius: 3px; background: var(--border-strong, var(--card-border)); flex: 0 0 auto; }
+@media (min-width: 720px) { .verse-jump-handle { display: none; } .verse-jump-head { padding-top: 12px; } }
+.verse-jump-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 2px 10px 0 18px; flex: 0 0 auto; }
+.verse-jump-title {
+  margin: 0;
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  line-height: 1.15;
+}
+.verse-jump-close {
+  appearance: none;
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.verse-jump-close:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: -2px; }
+
+.verse-jump-form { display: flex; gap: 8px; padding: 8px 14px 10px; flex: 0 0 auto; }
+.verse-jump-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 14px;
+  font: inherit;
+  font-size: 1.05rem;
+  color: var(--text-reading, var(--ink));
+  background: var(--paper, var(--card));
+  border: 2px solid var(--border-strong, var(--card-border));
+  border-radius: 12px;
+}
+.verse-jump-input:focus-visible { outline: 3px solid var(--focus, var(--accent, #c9a24a)); outline-offset: 1px; }
+.verse-jump-go,
+.verse-jump-open,
+.verse-jump-back {
+  appearance: none;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 16px;
+  font: inherit;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  color: var(--text-reading, var(--ink));
+  background: var(--paper, transparent);
+  border: 2px solid var(--accent, #c9a24a);
+}
+.verse-jump-go:disabled { opacity: 0.45; cursor: default; }
+.verse-jump-go:focus-visible, .verse-jump-open:focus-visible, .verse-jump-back:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 2px; }
+
+.verse-jump-body { overflow-y: auto; overflow-x: hidden; padding: 0 14px 18px; -webkit-overflow-scrolling: touch; }
+.verse-jump-section {
+  margin: 12px 0 6px;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+.verse-jump-or, .verse-jump-note { margin: 8px 2px; font-size: 0.95rem; opacity: 0.85; }
+.verse-jump-list, .verse-jump-chips, .verse-jump-books, .verse-jump-numbers { list-style: none; margin: 0; padding: 0; }
+.verse-jump-list { display: grid; gap: 6px; }
+.verse-jump-hit {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: var(--paper, transparent);
+  border: 1.5px solid var(--card-border);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.verse-jump-hit.is-primary { border: 2px solid var(--accent, #c9a24a); background: var(--highlight-verse, var(--paper)); margin-bottom: 6px; }
+.verse-jump-hit:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 1px; }
+.verse-jump-hit-title { font-weight: 700; }
+.verse-jump-hit-sub { font-size: 0.88rem; opacity: 0.8; }
+.verse-jump-hit-text { font-size: 0.95rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.verse-jump-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.verse-jump-chip {
+  appearance: none;
+  min-height: 44px;
+  padding: 0 14px;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: var(--paper, transparent);
+  border: 1.5px solid var(--card-border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.verse-jump-books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+@media (min-width: 560px) { .verse-jump-books { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 2200px) { .verse-jump-books { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.verse-jump-book {
+  appearance: none;
+  width: 100%;
+  min-height: 44px;
+  padding: 4px 10px;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  color: inherit;
+  background: var(--paper, transparent);
+  border: 1.5px solid var(--card-border);
+  border-radius: 10px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.verse-jump-book:focus-visible, .verse-jump-chip:focus-visible, .verse-jump-number:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 1px; }
+
+.verse-jump-step-head { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; flex-wrap: wrap; }
+.verse-jump-step-title {
+  flex: 1 1 auto;
+  margin: 0;
+  font-family: var(--font-emmaus-display), Georgia, "Palatino Linotype", serif;
+  font-size: 1.3rem;
+  min-width: 0;
+}
+.verse-jump-numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 6px; }
+.verse-jump-number {
+  appearance: none;
+  width: 100%;
+  min-height: 46px;
+  font: inherit;
+  font-weight: 700;
+  color: inherit;
+  background: var(--paper, transparent);
+  border: 1.5px solid var(--card-border);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Brief mark on the verse a jump landed on (#vN), fading after a few seconds. */
+.chapter-page li.is-jump-target {
+  animation: verse-jump-flash 3.2s ease-out 1;
+}
+@keyframes verse-jump-flash {
+  0%, 55% { background: var(--highlight-verse); box-shadow: inset 4px 0 0 var(--accent, #c9a24a); border-radius: 8px; }
+  100% { background: transparent; box-shadow: none; }
+}
+@media (prefers-reduced-motion: reduce) { .chapter-page li.is-jump-target { animation-duration: 3.2s; } }

@@ -9,6 +9,7 @@ import { SetWalkingThrough } from "@/components/book/WalkingThrough";
 import { SectionHeader } from "@/components/SectionHeader";
 import { ChapterScripture } from "@/components/ChapterScripture";
 import { RecordLastScene } from "@/components/RecordLastScene";
+import { VerseJumpHighlight } from "@/components/VerseJumpHighlight";
 import { RecordChapterFinished } from "@/components/book/RecordChapterFinished";
 import { StoryStepNav } from "@/components/StoryStepNav";
 import { PlanReadingEnd } from "@/components/plans/PlanReadingEnd";
@@ -81,6 +82,7 @@ export default async function ChapterPage({
   return (
     <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug} data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}>
       <SetPalette palette={paletteForBookSlug(book.slug)} />
+      <VerseJumpHighlight />
       <RecordLastScene bookSlug={book.slug} chapter={n} />
       <RecordChapterFinished slug={book.slug} chapter={n} lastVerse={book.counts[n] ?? verses.length} />
       <SetWalkingThrough bookName={index.name} />

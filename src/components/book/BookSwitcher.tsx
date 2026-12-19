@@ -21,6 +21,7 @@ import {
   type TouchEvent as ReactTouchEvent,
 } from "react";
 import { readRecentBooks, recordRecentBook } from "@/lib/recentBooks";
+import { VerseJumpTrigger } from "@/components/VerseJump";
 import {
   SWITCHER_TESTAMENTS,
   bookSwitcherLabel,
@@ -324,6 +325,9 @@ export function BookPicker({
             <span aria-hidden="true">✕</span>
           </button>
         </div>
+
+        {/* Fast jump: typed reference, Book -> Chapter -> Verse taps, or keyword search. */}
+        <VerseJumpTrigger className="verse-jump-switcher" label="Jump to a verse or search" />
 
         <div className="book-picker-tabs" role="tablist" aria-label="Testament" data-testid="book-picker-tabs">
           {SWITCHER_TESTAMENTS.map((t) => {

@@ -1,0 +1,1015 @@
+{
+  "_note": "Numbers book quiz (15 questions) and 6 section checkpoints (6 questions each). Every proof quote is exact BSB from src/data/bsb-numbers.json.",
+  "slug": "numbers",
+  "book": "Numbers",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-numbers.json",
+  "questions": [
+    {
+      "id": "numbers-01",
+      "chapter": 1,
+      "question": "Which tribe was left out of the military census at Sinai and appointed to care for the tabernacle instead?",
+      "options": [
+        "The tribe of Levi",
+        "The tribe of Judah",
+        "The tribe of Benjamin"
+      ],
+      "answer": 0,
+      "reference": "Numbers 1:49–50",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 49,
+        "verseEnd": 50,
+        "quote": "Do not number the tribe of Levi in the census with the other Israelites. Instead, you are to appoint the Levites over the tabernacle of the Testimony"
+      },
+      "why": "The Levites were set apart to carry, guard, and care for the tabernacle rather than serve in Israel's army."
+    },
+    {
+      "id": "numbers-02",
+      "chapter": 6,
+      "question": "What blessing did the LORD tell Aaron and his sons to speak over the Israelites?",
+      "options": [
+        "May the LORD bless you and keep you, make His face shine on you, and give you peace",
+        "May your flocks multiply and your enemies fall before the sun sets",
+        "May the cloud never lift from Mount Sinai for a hundred years"
+      ],
+      "answer": 0,
+      "reference": "Numbers 6:24–26",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 24,
+        "verseEnd": 26,
+        "quote": "May the LORD bless you and keep you; may the LORD cause His face to shine upon you and be gracious to you; may the LORD lift up His countenance toward you and give you peace."
+      },
+      "why": "The Aaronic blessing puts the LORD's own name and peace on Israel."
+    },
+    {
+      "id": "numbers-03",
+      "chapter": 9,
+      "question": "How did Israel know when to break camp and when to stay put in the wilderness?",
+      "options": [
+        "They moved whenever the cloud lifted from above the Tent and camped wherever it settled",
+        "They marched every seven days on the first morning of the week",
+        "Moses drew lots at the entrance of the camp each dawn"
+      ],
+      "answer": 0,
+      "reference": "Numbers 9:17–18",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 17,
+        "verseEnd": 18,
+        "quote": "Whenever the cloud was lifted from above the Tent, the Israelites would set out, and wherever the cloud settled, there the Israelites would camp."
+      },
+      "why": "The LORD's visible presence over the tabernacle governed every step of the journey."
+    },
+    {
+      "id": "numbers-04",
+      "chapter": 11,
+      "question": "How did the LORD help Moses bear the burden of leading the complaining people?",
+      "options": [
+        "He put some of the Spirit that was on Moses onto seventy elders of Israel",
+        "He divided Israel into two separate camps under Aaron and Miriam",
+        "He sent Moses back to Midian to rest for a year"
+      ],
+      "answer": 0,
+      "reference": "Numbers 11:16–17",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 16,
+        "verseEnd": 17,
+        "quote": "I will take some of the Spirit that is on you and put that Spirit on them. They will help you bear the burden of the people"
+      },
+      "why": "The LORD shared the Spirit on Moses with seventy recognized elders so he would not carry the load alone."
+    },
+    {
+      "id": "numbers-05",
+      "chapter": 12,
+      "question": "How does Numbers describe Moses's character when Miriam and Aaron spoke against him?",
+      "options": [
+        "He was a very humble man, more so than any man on the face of the earth",
+        "He was the loudest speaker in all the tribes of Israel",
+        "He refused to pray for Miriam until she apologized"
+      ],
+      "answer": 0,
+      "reference": "Numbers 12:3",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Now Moses was a very humble man, more so than any man on the face of the earth."
+      },
+      "why": "Moses did not defend himself; the LORD stepped in to vindicate him, and Moses even prayed for Miriam's healing."
+    },
+    {
+      "id": "numbers-06",
+      "chapter": 13,
+      "question": "After ten spies terrified the people, who quieted the crowd and urged Israel to trust the LORD and enter Canaan?",
+      "options": [
+        "Caleb (joined by Joshua)",
+        "Korah and Dathan",
+        "Aaron and Eleazar"
+      ],
+      "answer": 0,
+      "reference": "Numbers 13:30",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 30,
+        "verseEnd": 30,
+        "quote": "Then Caleb quieted the people before Moses and said, “We must go up and take possession of the land, for we can certainly conquer it!”"
+      },
+      "why": "Caleb and Joshua trusted the LORD's promise rather than the size of Canaan's fortified cities."
+    },
+    {
+      "id": "numbers-07",
+      "chapter": 14,
+      "question": "Because the people refused to enter the land after forty days of scouting, how long did the LORD decree they would wander in the wilderness?",
+      "options": [
+        "Forty years—one year for each day the spies explored the land",
+        "Seven years—one year for each tribe that grumbled",
+        "Twelve years—one year for each spy sent into Canaan"
+      ],
+      "answer": 0,
+      "reference": "Numbers 14:34",
+      "proof": {
+        "chapter": 14,
+        "verseStart": 34,
+        "verseEnd": 34,
+        "quote": "In keeping with the forty days you spied out the land, you shall bear your guilt forty years—a year for each day"
+      },
+      "why": "Only Joshua and Caleb from the counted generation over twenty would enter the promised land."
+    },
+    {
+      "id": "numbers-08",
+      "chapter": 16,
+      "question": "What happened to Korah, Dathan, Abiram, and their households when they rebelled against Moses and Aaron?",
+      "options": [
+        "The ground split open and swallowed them and their households",
+        "They fled back across the Red Sea into Egypt",
+        "They were forgiven and appointed as judges over Reuben"
+      ],
+      "answer": 0,
+      "reference": "Numbers 16:31–32",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 31,
+        "verseEnd": 32,
+        "quote": "the ground beneath them split open, and the earth opened its mouth and swallowed them and their households"
+      },
+      "why": "The LORD confirmed His choice of Moses and Aaron with a dramatic sign no one could mistake."
+    },
+    {
+      "id": "numbers-09",
+      "chapter": 17,
+      "question": "How did the LORD settle the dispute over which tribe He had chosen for the priesthood?",
+      "options": [
+        "Aaron's staff sprouted, budded, blossomed, and produced almonds overnight",
+        "A dove landed on Aaron's tent during the morning offering",
+        "Aaron's name appeared in fire on the bronze altar"
+      ],
+      "answer": 0,
+      "reference": "Numbers 17:8",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Aaron’s staff, representing the house of Levi, had sprouted, put forth buds, blossomed, and produced almonds."
+      },
+      "why": "The dead wooden staff bursting into ripe almonds was kept before the Testimony as a lasting sign."
+    },
+    {
+      "id": "numbers-10",
+      "chapter": 20,
+      "question": "Why did the LORD tell Moses and Aaron at Meribah that they would not lead the assembly into the promised land?",
+      "options": [
+        "Instead of speaking to the rock as commanded, Moses struck it twice and failed to honor the LORD's holiness before Israel",
+        "They refused to ask Edom for water along the King's Highway",
+        "They forgot to bring the silver trumpets to Kadesh"
+      ],
+      "answer": 0,
+      "reference": "Numbers 20:11–12",
+      "proof": {
+        "chapter": 20,
+        "verseStart": 11,
+        "verseEnd": 12,
+        "quote": "Because you did not trust Me to show My holiness in the sight of the Israelites, you will not bring this assembly into the land that I have given them."
+      },
+      "why": "The LORD still gave the people water, but held His leaders accountable for trusting and honoring Him publicly."
+    },
+    {
+      "id": "numbers-11",
+      "chapter": 21,
+      "question": "When venomous snakes bit the complaining Israelites, what did the LORD tell Moses to make so that anyone who looked at it would live?",
+      "options": [
+        "A bronze snake mounted on a pole",
+        "A golden calf placed beside the spring",
+        "A stone altar built on top of Mount Hor"
+      ],
+      "answer": 0,
+      "reference": "Numbers 21:8–9",
+      "proof": {
+        "chapter": 21,
+        "verseStart": 8,
+        "verseEnd": 9,
+        "quote": "So Moses made a bronze snake and mounted it on a pole. If anyone who was bitten looked at the bronze snake, he would live."
+      },
+      "why": "Healing came not from magic, but from trusting God's word and looking where He told them to look."
+    },
+    {
+      "id": "numbers-12",
+      "chapter": 22,
+      "question": "Who spoke to Balaam on the road to Moab when he beat her three times for turning away from the angel of the LORD?",
+      "options": [
+        "His donkey, whose mouth the LORD opened",
+        "King Balak's chief messenger",
+        "A shepherd from Midian"
+      ],
+      "answer": 0,
+      "reference": "Numbers 22:28",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "Then the LORD opened the donkey’s mouth, and she said to Balaam, “What have I done to you that you have beaten me these three times?”"
+      },
+      "why": "The hired seer who claimed to see spiritual things could not see the angel standing right in front of him, while his donkey did."
+    },
+    {
+      "id": "numbers-13",
+      "chapter": 24,
+      "question": "Instead of cursing Israel for King Balak, what famous image did Balaam proclaim in his final oracle about a coming ruler from Israel?",
+      "options": [
+        "A star coming forth from Jacob and a scepter arising from Israel",
+        "A cedar tree growing over the Nile River",
+        "A wall of iron surrounding the plains of Moab"
+      ],
+      "answer": 0,
+      "reference": "Numbers 24:17",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "A star will come forth from Jacob, and a scepter will arise from Israel."
+      },
+      "why": "God turned Balak's hired curse into a prophecy of blessing and a future king from Israel."
+    },
+    {
+      "id": "numbers-14",
+      "chapter": 27,
+      "question": "How did the LORD respond when Zelophehad's five daughters asked for their late father's land inheritance because he had no sons?",
+      "options": [
+        "He said they spoke correctly and established a law granting daughters their father's inheritance",
+        "He told them to wait until the next census in forty years",
+        "He gave their father's land to the priests instead"
+      ],
+      "answer": 0,
+      "reference": "Numbers 27:7",
+      "proof": {
+        "chapter": 27,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "The daughters of Zelophehad speak correctly. You certainly must give them property as an inheritance among their father’s brothers"
+      },
+      "why": "Their bold, respectful appeal shaped Israel's inheritance law so their father's name and family share would not disappear."
+    },
+    {
+      "id": "numbers-15",
+      "chapter": 35,
+      "question": "Why did the LORD command Israel to designate cities of refuge in the land?",
+      "options": [
+        "So a person who killed someone unintentionally could flee there and stand trial safely before the assembly",
+        "So kings could store grain during years of famine",
+        "So foreign armies could surrender without a battle"
+      ],
+      "answer": 0,
+      "reference": "Numbers 35:11–12",
+      "proof": {
+        "chapter": 35,
+        "verseStart": 11,
+        "verseEnd": 12,
+        "quote": "designate cities to serve as your cities of refuge, so that a person who kills someone unintentionally may flee there."
+      },
+      "why": "The cities of refuge protected the innocent from vengeance while still ensuring a fair public trial."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "at-sinai",
+      "title": "At Sinai: Census, Camp, and Blessing",
+      "chapterStart": 1,
+      "chapterEnd": 6,
+      "lastSceneId": "the-aaronic-blessing",
+      "questions": [
+        {
+          "id": "numbers-sin-01",
+          "chapter": 1,
+          "question": "Who was counted in the first census at Sinai?",
+          "options": [
+            "Every Israelite man twenty years of age or older who could serve in the army",
+            "Every person in the camp, including infants and livestock",
+            "Only the tribal leaders and priests over fifty"
+          ],
+          "answer": 0,
+          "reference": "Numbers 1:2–3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 3,
+            "quote": "number those who are twenty years of age or older by their divisions—everyone who can serve in Israel’s army."
+          },
+          "why": "Israel was being organized as a marching nation ready to enter the promised land."
+        },
+        {
+          "id": "numbers-sin-02",
+          "chapter": 2,
+          "question": "Where were the twelve tribes told to pitch their tents around their standards?",
+          "options": [
+            "Around the Tent of Meeting at a distance from it, under their family banners",
+            "In a single straight line along the western ridge of Sinai",
+            "Inside the courtyard of the tabernacle itself"
+          ],
+          "answer": 0,
+          "reference": "Numbers 2:2",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "The Israelites are to camp around the Tent of Meeting at a distance from it, each man under his standard"
+          },
+          "why": "The camp layout placed God's dwelling at the center of Israel's life."
+        },
+        {
+          "id": "numbers-sin-03",
+          "chapter": 3,
+          "question": "Whom did the Levites replace in service to the LORD?",
+          "options": [
+            "Every firstborn Israelite from the womb",
+            "The elders who had judged Israel in Egypt",
+            "The craftsmen who built the ark"
+          ],
+          "answer": 0,
+          "reference": "Numbers 3:12",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "I have taken the Levites from among the children of Israel in place of every firstborn Israelite from the womb."
+          },
+          "why": "Because God spared Israel's firstborn at Passover, the Levites stood in their place to serve at the tabernacle."
+        },
+        {
+          "id": "numbers-sin-04",
+          "chapter": 4,
+          "question": "What age range qualified Levite men to serve in the work of carrying the Tent of Meeting?",
+          "options": [
+            "From thirty to fifty years old",
+            "From fifteen to thirty years old",
+            "From fifty to seventy years old"
+          ],
+          "answer": 0,
+          "reference": "Numbers 4:3",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "men from thirty to fifty years old—everyone who is qualified to serve in the work at the Tent of Meeting."
+          },
+          "why": "Carrying the heavy sanctuary frames, curtains, and vessels required men in the prime of their strength."
+        },
+        {
+          "id": "numbers-sin-05",
+          "chapter": 5,
+          "question": "Why did the LORD command that ceremonially unclean people be sent outside the camp?",
+          "options": [
+            "So they would not defile the camp where the LORD dwelt among His people",
+            "So they could guard the outer roads from raiders",
+            "Because they were permanently cut off from Israel"
+          ],
+          "answer": 0,
+          "reference": "Numbers 5:2–3",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 2,
+            "verseEnd": 3,
+            "quote": "send them outside the camp so they will not defile their camp, where I dwell among them."
+          },
+          "why": "God's holy presence in the middle of the camp meant Israel had to treat purity seriously."
+        },
+        {
+          "id": "numbers-sin-06",
+          "chapter": 6,
+          "question": "What were two visible marks of someone who took a Nazirite vow of separation to the LORD?",
+          "options": [
+            "Abstaining from wine and anything from the grapevine, and letting their hair grow uncut",
+            "Wearing sackcloth and fasting from bread every week",
+            "Living alone on a mountain and speaking to no one"
+          ],
+          "answer": 0,
+          "reference": "Numbers 6:2–5",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 2,
+            "verseEnd": 5,
+            "quote": "he is to abstain from wine and strong drink"
+          },
+          "why": "The Nazirite vow gave any Israelite man or woman a special season of visible devotion to the LORD."
+        }
+      ]
+    },
+    {
+      "id": "setting-out",
+      "title": "Preparing to Move & Leaving Sinai",
+      "chapterStart": 7,
+      "chapterEnd": 10,
+      "lastSceneId": "israel-sets-out",
+      "questions": [
+        {
+          "id": "numbers-set-01",
+          "chapter": 7,
+          "question": "What did the twelve tribal leaders bring together to help the Levites transport the tabernacle?",
+          "options": [
+            "Six covered carts and twelve oxen",
+            "Twelve horses and four chariots",
+            "Twenty camels loaded with timber"
+          ],
+          "answer": 0,
+          "reference": "Numbers 7:3",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "They brought as their offering before the LORD six covered carts and twelve oxen"
+          },
+          "why": "Gershon and Merari received the carts for curtains and frames, while Kohath carried the sacred furnishings on their shoulders."
+        },
+        {
+          "id": "numbers-set-02",
+          "chapter": 8,
+          "question": "What material was the seven-branched tabernacle lampstand made from?",
+          "options": [
+            "Hammered gold from its base to its blossoms",
+            "Polished bronze inlaid with silver",
+            "Acacia wood covered with linen"
+          ],
+          "answer": 0,
+          "reference": "Numbers 8:2–4",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 2,
+            "verseEnd": 4,
+            "quote": "it was made of hammered gold from its base to its blossoms, fashioned according to the pattern the LORD had shown Moses."
+          },
+          "why": "Aaron arranged the seven lamps to shine forward in the holy place just as God instructed."
+        },
+        {
+          "id": "numbers-set-03",
+          "chapter": 9,
+          "question": "What provision did the LORD make for someone who was unclean or away on a journey during the first Passover?",
+          "options": [
+            "They could observe the Passover one month later, on the fourteenth day of the second month",
+            "They had to wait until the following year with no substitute",
+            "They could send a neighbor to eat the lamb for them"
+          ],
+          "answer": 0,
+          "reference": "Numbers 9:10–11",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 10,
+            "verseEnd": 11,
+            "quote": "Such people are to observe it at twilight on the fourteenth day of the second month."
+          },
+          "why": "God's grace made sure those unavoidably detained were not left out of remembering their deliverance."
+        },
+        {
+          "id": "numbers-set-04",
+          "chapter": 10,
+          "question": "What were the two hammered silver trumpets used for?",
+          "options": [
+            "Calling the congregation together and signaling the camps to set out",
+            "Announcing the start of the harvest in Canaan",
+            "Waking the priests before dawn each day"
+          ],
+          "answer": 0,
+          "reference": "Numbers 10:2",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Make two trumpets of hammered silver to be used for calling the congregation and for having the camps set out."
+          },
+          "why": "Clear trumpet blasts let a huge wilderness camp move in unity and order."
+        },
+        {
+          "id": "numbers-set-05",
+          "chapter": 10,
+          "question": "Why did Moses urge his Midianite relative Hobab to come along with Israel?",
+          "options": [
+            "Because Hobab knew where to camp in the wilderness and could serve as their eyes",
+            "Because Hobab was the only one who knew how to blow the silver trumpets",
+            "Because Israel needed Hobab's army to fight Egypt"
+          ],
+          "answer": 0,
+          "reference": "Numbers 10:29–31",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 29,
+            "verseEnd": 31,
+            "quote": "since you know where we should camp in the wilderness, and you can serve as our eyes."
+          },
+          "why": "Trusting God's cloud did not stop Moses from valuing wise local knowledge of the desert."
+        },
+        {
+          "id": "numbers-set-06",
+          "chapter": 10,
+          "question": "What prayer did Moses speak whenever the ark set out on the march?",
+          "options": [
+            "“Rise up, O LORD! May Your enemies be scattered; may those who hate You flee before You.”",
+            "“Send us rain from the western sea, O LORD.”",
+            "“Remember the brickyards of Egypt no more.”"
+          ],
+          "answer": 0,
+          "reference": "Numbers 10:35",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 35,
+            "verseEnd": 35,
+            "quote": "Rise up, O LORD! May Your enemies be scattered; may those who hate You flee before You."
+          },
+          "why": "Every journey began with calling on the LORD to go ahead of His people."
+        }
+      ]
+    },
+    {
+      "id": "wilderness-complaints",
+      "title": "Wilderness Complaints & Twelve Spies",
+      "chapterStart": 11,
+      "chapterEnd": 15,
+      "lastSceneId": "the-sabbath-and-the-tassels",
+      "questions": [
+        {
+          "id": "numbers-wil-01",
+          "chapter": 11,
+          "question": "What happened at Taberah when the people complained about their hardship?",
+          "options": [
+            "Fire from the LORD blazed on the outskirts of the camp until Moses prayed",
+            "The manna turned bitter for seven days",
+            "A dust storm buried the tents of Judah"
+          ],
+          "answer": 0,
+          "reference": "Numbers 11:1–2",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 1,
+            "verseEnd": 2,
+            "quote": "fire from the LORD blazed among them and consumed the outskirts of the camp. And the people cried out to Moses, and he prayed to the LORD, and the fire died down."
+          },
+          "why": "Almost immediately after leaving Sinai, grumbling broke out—and Moses interceded for the people."
+        },
+        {
+          "id": "numbers-wil-02",
+          "chapter": 11,
+          "question": "How did the LORD answer the people's craving for meat in chapter 11?",
+          "options": [
+            "A wind from the LORD drove huge flocks of quail from the sea around the camp",
+            "Merchants from Midian arrived with herds of sheep",
+            "Moses struck a rock and fish poured out"
+          ],
+          "answer": 0,
+          "reference": "Numbers 11:31",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "a wind sent by the LORD came up, drove in quail from the sea, and brought them near the camp"
+          },
+          "why": "The LORD proved His hand was not too short, even as He judged their greedy rejection of Him."
+        },
+        {
+          "id": "numbers-wil-03",
+          "chapter": 12,
+          "question": "How did the LORD contrast His relationship with Moses against other prophets when Miriam and Aaron criticized him?",
+          "options": [
+            "He spoke with Moses face to face, clearly and not in riddles",
+            "He spoke with Moses only through dreams at night",
+            "He never spoke to prophets other than Moses"
+          ],
+          "answer": 0,
+          "reference": "Numbers 12:7–8",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 7,
+            "verseEnd": 8,
+            "quote": "I speak with him face to face, clearly and not in riddles; he sees the form of the LORD."
+          },
+          "why": "God defended Moses's unique calling while reminding Miriam and Aaron to fear speaking against His servant."
+        },
+        {
+          "id": "numbers-wil-04",
+          "chapter": 13,
+          "question": "What fruit did the twelve spies carry back on a pole between two men from the Valley of Eshcol?",
+          "options": [
+            "A single giant cluster of grapes, along with pomegranates and figs",
+            "Bundles of wheat and olive branches",
+            "Baskets of dates and cedar nuts"
+          ],
+          "answer": 0,
+          "reference": "Numbers 13:23",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "they cut down a branch with a single cluster of grapes, which they carried on a pole between two men."
+          },
+          "why": "Even the fearful spies admitted the land was every bit as rich as God had promised."
+        },
+        {
+          "id": "numbers-wil-05",
+          "chapter": 14,
+          "question": "Which two men from the census generation twenty and older did the LORD promise would enter the land?",
+          "options": [
+            "Caleb son of Jephunneh and Joshua son of Nun",
+            "Aaron and Eleazar",
+            "Moses and Hobab"
+          ],
+          "answer": 0,
+          "reference": "Numbers 14:29–30",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 29,
+            "verseEnd": 30,
+            "quote": "Surely none of you will enter the land in which I swore to settle you, except Caleb son of Jephunneh and Joshua son of Nun."
+          },
+          "why": "Because Caleb and Joshua followed the LORD wholeheartedly, they alone survived to enter Canaan."
+        },
+        {
+          "id": "numbers-wil-06",
+          "chapter": 15,
+          "question": "Why did the LORD tell the Israelites to wear tassels with a blue cord on the corners of their garments?",
+          "options": [
+            "So looking at them would remind them of all the LORD's commandments and keep them from following their own hearts and eyes",
+            "So they could tell which tribe belonged to the eastern camp",
+            "So merchants would recognize them as travelers from Sinai"
+          ],
+          "answer": 0,
+          "reference": "Numbers 15:38–39",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 38,
+            "verseEnd": 39,
+            "quote": "These will serve as tassels for you to look at, so that you may remember all the commandments of the LORD"
+          },
+          "why": "Everyday clothing became a gentle visual reminder of belonging to a holy God."
+        }
+      ]
+    },
+    {
+      "id": "korah-and-priesthood",
+      "title": "Korah's Rebellion & the Priesthood",
+      "chapterStart": 16,
+      "chapterEnd": 19,
+      "lastSceneId": "the-red-heifer",
+      "questions": [
+        {
+          "id": "numbers-kor-01",
+          "chapter": 16,
+          "question": "What accusation did Korah and his 250 followers bring against Moses and Aaron?",
+          "options": [
+            "That they had taken too much upon themselves, since the whole congregation was holy",
+            "That they had hidden gold from the tabernacle offerings",
+            "That they had made a secret treaty with the Canaanites"
+          ],
+          "answer": 0,
+          "reference": "Numbers 16:1–3",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 1,
+            "verseEnd": 3,
+            "quote": "You have taken too much upon yourselves! For everyone in the entire congregation is holy, and the LORD is in their midst."
+          },
+          "why": "Korah used a half-truth about Israel's holiness to challenge the leadership God Himself had appointed."
+        },
+        {
+          "id": "numbers-kor-02",
+          "chapter": 16,
+          "question": "When a plague broke out after the people blamed Moses and Aaron, how did Aaron stop it?",
+          "options": [
+            "He ran into the assembly with incense and stood between the living and the dead",
+            "He blew both silver trumpets from the top of a hill",
+            "He shut the curtains of the Tent of Meeting for three days"
+          ],
+          "answer": 0,
+          "reference": "Numbers 16:48",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 48,
+            "verseEnd": 48,
+            "quote": "He stood between the living and the dead, and the plague was halted."
+          },
+          "why": "The very priest the people resented risked his own life to make atonement and save them."
+        },
+        {
+          "id": "numbers-kor-03",
+          "chapter": 17,
+          "question": "Where were the twelve tribal staffs placed overnight to reveal whom the LORD had chosen?",
+          "options": [
+            "Inside the Tent of the Testimony",
+            "Beside the bronze basin in the courtyard",
+            "On the summit of Mount Hor"
+          ],
+          "answer": 0,
+          "reference": "Numbers 17:8",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "The next day Moses entered the Tent of the Testimony and saw that Aaron’s staff, representing the house of Levi, had sprouted"
+          },
+          "why": "Only God could bring blossoms and ripe almonds out of a cut piece of dead wood overnight."
+        },
+        {
+          "id": "numbers-kor-04",
+          "chapter": 18,
+          "question": "Instead of a tribal territory in Canaan, what did the LORD say would be Aaron's and the priests' inheritance?",
+          "options": [
+            "The LORD Himself: “I am your portion and your inheritance among the Israelites.”",
+            "Half of the pasturelands east of the Jordan",
+            "The walled cities along the Great Sea"
+          ],
+          "answer": 0,
+          "reference": "Numbers 18:20",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "You will have no inheritance in their land, nor will you have any portion among them. I am your portion and your inheritance among the Israelites."
+          },
+          "why": "The priests were supported by Israel's offerings so they could devote themselves wholly to the LORD."
+        },
+        {
+          "id": "numbers-kor-05",
+          "chapter": 19,
+          "question": "What kind of animal was brought for the water of purification ritual in chapter 19?",
+          "options": [
+            "An unblemished red heifer that had never been placed under a yoke",
+            "A white ram from the pastures of Bashan",
+            "Two young turtledoves from the wilderness"
+          ],
+          "answer": 0,
+          "reference": "Numbers 19:2",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Instruct the Israelites to bring you an unblemished red heifer that has no defect and has never been placed under a yoke."
+          },
+          "why": "Its ashes were mixed with fresh water to cleanse anyone who had become unclean through contact with death."
+        }
+      ]
+    },
+    {
+      "id": "meribah-serpents-balaam",
+      "title": "Meribah, Bronze Serpent & Balaam",
+      "chapterStart": 20,
+      "chapterEnd": 25,
+      "lastSceneId": "baal-of-peor",
+      "questions": [
+        {
+          "id": "numbers-bal-01",
+          "chapter": 20,
+          "question": "What had the LORD specifically instructed Moses and Aaron to do to the rock at Meribah?",
+          "options": [
+            "Speak to the rock while the congregation watched",
+            "Strike the rock twice with Aaron's almond staff",
+            "Dig a trench around the rock with the elders"
+          ],
+          "answer": 0,
+          "reference": "Numbers 20:8",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "You and your brother Aaron are to speak to the rock while they watch, and it will pour out its water."
+          },
+          "why": "Moses's angry strike disobeyed the LORD's clear word and misrepresented God's patience before Israel."
+        },
+        {
+          "id": "numbers-bal-02",
+          "chapter": 20,
+          "question": "Who received Aaron's priestly garments before Aaron died on top of Mount Hor?",
+          "options": [
+            "His son Eleazar",
+            "His nephew Joshua",
+            "His grandson Phinehas"
+          ],
+          "answer": 0,
+          "reference": "Numbers 20:28",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 28,
+            "verseEnd": 28,
+            "quote": "After Moses had removed Aaron’s garments and put them on his son Eleazar, Aaron died there on top of the mountain."
+          },
+          "why": "The priesthood passed cleanly from Aaron to Eleazar as the old generation gave way to the new."
+        },
+        {
+          "id": "numbers-bal-03",
+          "chapter": 21,
+          "question": "What happened when Israel asked King Sihon of the Amorites to pass peacefully along the King's Highway?",
+          "options": [
+            "Sihon refused and attacked Israel at Jahaz, and Israel defeated him and took his land",
+            "Sihon sold them bread and water and escorted them to the Jordan",
+            "Israel turned back toward Egypt to avoid fighting"
+          ],
+          "answer": 0,
+          "reference": "Numbers 21:21–24",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 21,
+            "verseEnd": 24,
+            "quote": "But Sihon would not let Israel pass through his territory. Instead, he gathered his whole army and went out to confront Israel in the wilderness."
+          },
+          "why": "Israel did not seek war with Sihon, yet God gave them victory from the Arnon to the Jabbok."
+        },
+        {
+          "id": "numbers-bal-04",
+          "chapter": 22,
+          "question": "What did God first tell Balaam when King Balak's messengers came asking him to curse Israel?",
+          "options": [
+            "“Do not go with them. You are not to curse this people, for they are blessed.”",
+            "“Go and accept half of Balak's silver.”",
+            "“Curse only the outer camps of Israel.”"
+          ],
+          "answer": 0,
+          "reference": "Numbers 22:12",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Do not go with them. You are not to curse this people, for they are blessed."
+          },
+          "why": "No diviner or king could overturn the blessing God Himself had placed on Israel."
+        },
+        {
+          "id": "numbers-bal-05",
+          "chapter": 23,
+          "question": "In Balaam's second oracle, why did he tell Balak that God would not change His blessing on Israel?",
+          "options": [
+            "Because God is not a man that He should lie, nor a son of man that He should change His mind",
+            "Because Israel's army was already camped on the hills of Moab",
+            "Because Balak had not built enough altars"
+          ],
+          "answer": 0,
+          "reference": "Numbers 23:19",
+          "proof": {
+            "chapter": 23,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act?"
+          },
+          "why": "God's faithfulness to His promises does not shift with human pressure or bribes."
+        },
+        {
+          "id": "numbers-bal-06",
+          "chapter": 25,
+          "question": "What covenant did the LORD grant Phinehas after his zeal at Baal of Peor turned back God's wrath?",
+          "options": [
+            "A covenant of peace and permanent priesthood for him and his descendants",
+            "Kingship over all the tribes east of the Jordan",
+            "Exemption from ever going to war again"
+          ],
+          "answer": 0,
+          "reference": "Numbers 25:11–13",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 11,
+            "verseEnd": 13,
+            "quote": "I am granting him My covenant of peace. It will be a covenant of permanent priesthood for him and his descendants"
+          },
+          "why": "Phinehas's decisive stand halted the plague and protected Israel's devotion to the LORD."
+        }
+      ]
+    },
+    {
+      "id": "new-generation",
+      "title": "A New Generation Ready for the Land",
+      "chapterStart": 26,
+      "chapterEnd": 36,
+      "lastSceneId": "zelophehads-daughters-marry",
+      "questions": [
+        {
+          "id": "numbers-new-01",
+          "chapter": 26,
+          "question": "In the second census on the plains of Moab, who were the only two men left from the first census at Sinai?",
+          "options": [
+            "Caleb son of Jephunneh and Joshua son of Nun",
+            "Moses and Aaron",
+            "Eleazar and Phinehas"
+          ],
+          "answer": 0,
+          "reference": "Numbers 26:64–65",
+          "proof": {
+            "chapter": 26,
+            "verseStart": 64,
+            "verseEnd": 65,
+            "quote": "Not one was left except Caleb son of Jephunneh and Joshua son of Nun."
+          },
+          "why": "Just as the LORD had spoken forty years earlier, a whole new generation now stood at the edge of Canaan."
+        },
+        {
+          "id": "numbers-new-02",
+          "chapter": 27,
+          "question": "Why did Zelophehad's five daughters come before Moses, Eleazar, and the leaders?",
+          "options": [
+            "Because their father had died without sons, and they asked for property so his name would not disappear from his clan",
+            "Because they wanted to live east of the Jordan with Reuben and Gad",
+            "Because they were asking to serve as priests in the Tent of Meeting"
+          ],
+          "answer": 0,
+          "reference": "Numbers 27:4",
+          "proof": {
+            "chapter": 27,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Why should the name of our father disappear from his clan because he had no sons? Give us property among our father’s brothers."
+          },
+          "why": "Their faith assumed God would truly give Israel the land, and they asked for their family's place in it."
+        },
+        {
+          "id": "numbers-new-03",
+          "chapter": 27,
+          "question": "Whom did the LORD choose to succeed Moses and lead Israel into the promised land?",
+          "options": [
+            "Joshua son of Nun, a man with the Spirit in him",
+            "Caleb son of Jephunneh",
+            "Phinehas son of Eleazar"
+          ],
+          "answer": 0,
+          "reference": "Numbers 27:18–20",
+          "proof": {
+            "chapter": 27,
+            "verseStart": 18,
+            "verseEnd": 20,
+            "quote": "Take Joshua son of Nun, a man with the Spirit in him, and lay your hands on him."
+          },
+          "why": "Moses laid hands on Joshua publicly before Eleazar and the assembly so Israel would follow him."
+        },
+        {
+          "id": "numbers-new-04",
+          "chapter": 32,
+          "question": "Why did the tribes of Reuben and Gad ask to settle east of the Jordan River?",
+          "options": [
+            "They had very large herds and flocks, and saw that Jazer and Gilead were suitable for livestock",
+            "They were afraid to cross the river during the flood season",
+            "They wanted to guard the tombs of their ancestors in Moab"
+          ],
+          "answer": 0,
+          "reference": "Numbers 32:1–5",
+          "proof": {
+            "chapter": 32,
+            "verseStart": 1,
+            "verseEnd": 5,
+            "quote": "Now the Reubenites and Gadites, who had very large herds and flocks, surveyed the lands of Jazer and Gilead, and they saw that the region was suitable for livestock."
+          },
+          "why": "Moses agreed only after they vowed to march armed ahead of their brothers until every tribe had its land."
+        },
+        {
+          "id": "numbers-new-05",
+          "chapter": 32,
+          "question": "What solemn warning did Moses give Reuben and Gad if they broke their promise to help the other tribes fight?",
+          "options": [
+            "“You will certainly sin against the LORD—and be assured that your sin will find you out.”",
+            "“Your flocks will be taken by the priests at Shiloh.”",
+            "“You will be sent back to Mount Sinai for forty years.”"
+          ],
+          "answer": 0,
+          "reference": "Numbers 32:23",
+          "proof": {
+            "chapter": 32,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "you will certainly sin against the LORD—and be assured that your sin will find you out."
+          },
+          "why": "Breaking faith with their brothers would be a sin against the LORD Himself."
+        },
+        {
+          "id": "numbers-new-06",
+          "chapter": 36,
+          "question": "How did the final chapter of Numbers protect tribal land boundaries when daughters inherited their father's property?",
+          "options": [
+            "They could marry anyone they pleased, provided they married within a clan of their father's tribe",
+            "Their land was returned to the priests after fifty years",
+            "They were required to give half their land to the elders"
+          ],
+          "answer": 0,
+          "reference": "Numbers 36:6–7",
+          "proof": {
+            "chapter": 36,
+            "verseStart": 6,
+            "verseEnd": 7,
+            "quote": "They may marry anyone they please, provided they marry within a clan of the tribe of their father."
+          },
+          "why": "Both the daughters' inheritance and each tribe's allotted territory stayed intact."
+        }
+      ]
+    }
+  ]
+}

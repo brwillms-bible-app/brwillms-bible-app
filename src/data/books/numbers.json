@@ -1629,5 +1629,42 @@
       "prompt": "The daughters keep their share in the land within their tribe. How do you hold a gift carefully so it can be passed on?",
       "sceneId": "zelophehads-daughters-marry"
     }
+  ],
+  "timelineSections": [
+    {
+      "id": "sinai-camp",
+      "label": "At Sinai",
+      "fromSceneId": "the-census-at-sinai"
+    },
+    {
+      "id": "preparing-to-move",
+      "label": "Preparing to move",
+      "fromSceneId": "wagons-for-the-tabernacle"
+    },
+    {
+      "id": "wilderness-complaints",
+      "label": "Wilderness complaints",
+      "fromSceneId": "fire-at-taberah"
+    },
+    {
+      "id": "twelve-spies",
+      "label": "Twelve spies & forty years",
+      "fromSceneId": "the-twelve-spies"
+    },
+    {
+      "id": "korah-priesthood",
+      "label": "Korah & the priesthood",
+      "fromSceneId": "korahs-rebellion"
+    },
+    {
+      "id": "meribah-balaam",
+      "label": "Meribah, serpents & Balaam",
+      "fromSceneId": "water-at-meribah"
+    },
+    {
+      "id": "new-generation",
+      "label": "A new generation",
+      "fromSceneId": "the-second-census"
+    }
   ]
 }

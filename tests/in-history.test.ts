@@ -61,11 +61,12 @@ function mapPlaceNamesForBook(book: string): Set<string> {
 }
 
 describe("In History historical witnesses & archaeology", () => {
-  it("covers all 8 open books with verified entries", () => {
+  it("covers all 8 open books plus Numbers with verified entries", () => {
     expect(IN_HISTORY_BOOKS).toEqual([
       "genesis",
       "exodus",
       "leviticus",
+      "numbers",
       "deuteronomy",
       "joshua",
       "ruth",

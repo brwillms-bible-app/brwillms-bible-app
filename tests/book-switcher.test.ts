@@ -38,6 +38,13 @@ function render(props: Partial<Parameters<typeof BookPicker>[0]> = {}): string {
     }),
   );
 }
+/** The Recent section inside one testament panel (empty string when that panel has none). */
+function recentSection(html: string, key: "ot" | "nt"): string {
+  const start = html.indexOf(`data-testid="book-picker-recent-${key}"`);
+  if (start < 0) return "";
+  const end = html.indexOf("</section>", start);
+  return html.slice(start, end);
+}
 const anchors = (html: string) => [...html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>/g)].map((m) => m[1]);
 
 describe("book switcher: the list comes from the app's own registries", () => {
@@ -168,15 +175,54 @@ describe("book switcher: the picker", () => {
     expect(html).toContain('data-testid="book-pick-here"');
     expect(html).toContain("currently reading this book");
     expect(html).not.toMatch(/>Here</);
-    const recent = html.slice(html.indexOf('data-testid="book-picker-recent"'), html.indexOf('class="book-picker-columns"'));
-    expect(anchors(recent)).toEqual(["/book/genesis", "/book/john", "/book/ruth"]);
-    expect(recent).not.toContain("joshua");
+    // Recent now lives inside each testament's panel, filtered to that testament.
+    const otRecent = recentSection(html, "ot");
+    const ntRecent = recentSection(html, "nt");
+    expect(anchors(otRecent)).toEqual(["/book/genesis", "/book/ruth"]);
+    expect(anchors(ntRecent)).toEqual(["/book/john", "/book/luke"]);
+    expect(otRecent + ntRecent).not.toContain("joshua");
+    expect(html.indexOf('data-testid="book-picker-panel-ot"')).toBeLessThan(html.indexOf('data-testid="book-picker-recent-ot"'));
     expect(render({ recentIds: [] })).not.toContain("book-picker-recent");
     const ids = recentSwitcherBooks(groups, ["numbers", "joshua", "luke"], "joshua").map((b) => b.slug);
     expect(ids).toEqual(["luke"]);
     // The live sheet reads the existing recent-books key.
     expect(src("src/components/book/BookSwitcher.tsx")).toContain("readRecentBooks()");
     expect(src("src/lib/recentBooks.ts")).toContain('"pba.recentBooks.v1"');
+  });
+});
+
+describe("book switcher: Recent is filtered by testament", () => {
+  it("keeps John out of the Old Testament Recent and shows it under New Testament Recent", () => {
+    const html = render({ recentIds: ["john", "genesis"], currentSlug: "ruth", currentName: "Ruth" });
+    expect(recentSection(html, "ot")).not.toContain("john");
+    expect(anchors(recentSection(html, "nt"))).toEqual(["/book/john"]);
+    const otPanel = html.slice(html.indexOf('data-testid="book-picker-panel-ot"'), html.indexOf('data-testid="book-picker-panel-nt"'));
+    expect(otPanel).not.toContain("book-recent-john");
+  });
+
+  it("shows Genesis and Ruth under Old Testament Recent and not under New Testament Recent", () => {
+    for (const slug of ["genesis", "ruth"]) {
+      const html = render({ recentIds: [slug, "john"], currentSlug: "joshua", currentName: "Joshua" });
+      expect(anchors(recentSection(html, "ot"))).toEqual(["/book/" + slug]);
+      expect(recentSection(html, "nt")).not.toContain(slug);
+      expect(anchors(recentSection(html, "nt"))).toEqual(["/book/john"]);
+    }
+  });
+
+  it("hides a testament's Recent when none of its books are recent, and gives each its own heading id", () => {
+    const onlyNt = render({ recentIds: ["john", "luke"], currentSlug: "ruth", currentName: "Ruth" });
+    expect(onlyNt).not.toContain('data-testid="book-picker-recent-ot"');
+    expect(onlyNt).toContain('aria-labelledby="book-picker-recent-h-nt"');
+    const onlyOt = render({ recentIds: ["genesis", "ruth"], currentSlug: "joshua", currentName: "Joshua" });
+    expect(onlyOt).not.toContain('data-testid="book-picker-recent-nt"');
+    expect(onlyOt).toContain('aria-labelledby="book-picker-recent-h-ot"');
+    expect(onlyOt).not.toContain('id="book-picker-recent-h"');
+  });
+
+  it("keeps up to three recent books per testament even when the other testament has newer ones", () => {
+    const html = render({ recentIds: ["john", "luke", "genesis", "ruth"], currentSlug: "exodus", currentName: "Exodus" });
+    expect(anchors(recentSection(html, "ot"))).toEqual(["/book/genesis", "/book/ruth"]);
+    expect(anchors(recentSection(html, "nt"))).toEqual(["/book/john", "/book/luke"]);
   });
 });
 

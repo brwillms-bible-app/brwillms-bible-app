@@ -221,7 +221,11 @@ export function BookPicker({
     return () => document.body.classList.remove("book-picker-open");
   }, []);
 
-  const recentBooks = recentSwitcherBooks(groups, recent, currentSlug, 3);
+  // Recent is filtered by testament (Barry, Dec 19, 2026): each testament keeps its own three most
+  // recent other built books, so John never shows under Old Testament and vice versa.
+  const recentBooks = recentSwitcherBooks(groups, recent, currentSlug, Number.POSITIVE_INFINITY);
+  const recentInTestament = (t: Testament) =>
+    recentBooks.filter((b) => testamentOfSlug(groups, b.slug) === t).slice(0, 3);
 
   const onKeyDown = (e: ReactKeyboardEvent<HTMLDivElement>) => {
     if (e.key === "Escape") {
@@ -346,19 +350,6 @@ export function BookPicker({
         </div>
 
         <div className="book-picker-body" ref={bodyRef}>
-          {recentBooks.length > 0 ? (
-            <section className="book-picker-recent" aria-labelledby="book-picker-recent-h" data-testid="book-picker-recent">
-              <h3 id="book-picker-recent-h" className="book-picker-section">
-                Recent
-              </h3>
-              <ul className="book-pick-grid">
-                {recentBooks.map((b) => (
-                  <BookRow key={b.slug} book={b} current={false} onNavigate={navigate} testId={`book-recent-${b.slug}`} />
-                ))}
-              </ul>
-            </section>
-          ) : null}
-
           <div className="book-picker-columns">
             {SWITCHER_TESTAMENTS.map((t) => {
               const key = t === "Old Testament" ? "ot" : "nt";
@@ -372,6 +363,28 @@ export function BookPicker({
                   data-testid={`book-picker-panel-${key}`}
                 >
                   <h3 className="book-picker-testament">{t}</h3>
+                  {recentInTestament(t).length > 0 ? (
+                    <section
+                      className="book-picker-recent"
+                      aria-labelledby={`book-picker-recent-h-${key}`}
+                      data-testid={`book-picker-recent-${key}`}
+                    >
+                      <h4 id={`book-picker-recent-h-${key}`} className="book-picker-section">
+                        Recent
+                      </h4>
+                      <ul className="book-pick-grid">
+                        {recentInTestament(t).map((b) => (
+                          <BookRow
+                            key={b.slug}
+                            book={b}
+                            current={false}
+                            onNavigate={navigate}
+                            testId={`book-recent-${b.slug}`}
+                          />
+                        ))}
+                      </ul>
+                    </section>
+                  ) : null}
                   {groupsForTestament(groups, t).map((group) => (
                     <section key={group.label} aria-label={group.label} className="book-picker-group">
                       <h4 className="book-picker-section">{group.section}</h4>

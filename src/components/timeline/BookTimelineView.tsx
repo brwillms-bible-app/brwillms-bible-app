@@ -12,7 +12,7 @@ function Neighbor({ side, other }: { side: "before" | "after"; other: BookTimeli
     <>
       <span className="kicker">{kicker}</span>
       <strong>{other.name}</strong>
-      {other.open ? null : <span className="sr-only">Not open yet</span>}
+      {other.open ? null : <span className="book-timeline-soon">Not open yet</span>}
     </>
   );
   const cls = `book-timeline-neighbor is-${side}`;

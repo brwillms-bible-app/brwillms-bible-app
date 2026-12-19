@@ -77,6 +77,11 @@ export function BookTimelineCard({ timeline }: { timeline: BookTimeline }) {
           <div className="btl-head-text">
             <p className={`btl-sub${peek ? " is-peek" : ""}`} data-testid="book-timeline-card-sub">{sub}</p>
           </div>
+          {more ? (
+            <span className="btl-swipe-cue" aria-hidden="true" data-testid="book-timeline-swipe-cue">
+              Swipe →
+            </span>
+          ) : null}
           {eventCount > 0 ? (
             <button
               type="button"

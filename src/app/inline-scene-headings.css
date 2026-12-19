@@ -232,9 +232,22 @@ html[data-theme="night"] .jis.is-active-scene .jis-exp-title {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   font-size: 0.9rem;
   font-weight: 600;
-  color: color-mix(in srgb, var(--text-reading) 78%, transparent);
-  text-decoration: none;
+  /* Distinct link look (trio review, Dec 19, 2026): accent teal with a soft underline, so it no longer reads as body text. */
+  color: var(--accent2, #2f6f6a);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent2, #2f6f6a) 45%, transparent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
 }
+a.jis-exp-more:hover {
+  color: var(--accent, #a5502e);
+  text-decoration-color: currentColor;
+}
+html[data-theme="night"] a.jis-exp-more {
+  color: color-mix(in srgb, var(--accent2, #9dc0be) 70%, #e9b872 30%);
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+}
+html[data-theme="night"] a.jis-exp-more:hover { color: #e9b872; }
 /* Tactile press feedback: visible the moment the finger lands, and held while the scene opens. */
 .jis-exp-more:active,
 .jis-exp-more:has(.jis-exp-more-label[data-pending="true"]) {
@@ -467,3 +480,8 @@ html[data-theme="night"] .chapter-page .scripture-verses > li.inline-scene-headi
     margin: 1.3em 0 1.5em;
   }
 }
+
+/* Duplicate thumbnail (trio review, Dec 19, 2026): keep the small thumbnail on the collapsed heading row, but hide it
+   once the scene is expanded, so the full-width painting below the title is the only image in the open card. */
+.jis.jis-expand.is-expanded > .jis-exp > .jis-exp-thumb { display: none; }
+.jis.jis-expand.is-expanded > .jis-exp { gap: 10px; }

@@ -859,7 +859,12 @@ html[data-theme="night"] .reader-bar { --reader-gold: #c9a24a; }
   animation: reader-icon-pulse 800ms ease-out 300ms 1 both;
 }
 .reader-bar-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
-.reader-bar-label { font-size: 0.95rem; font-weight: 700; overflow-wrap: anywhere; }
+.reader-bar-label { font-size: 0.95rem; font-weight: 700; overflow-wrap: normal; word-break: normal; hyphens: manual; }
+/* Phone (trio review, Dec 19, 2026): long book names ("Listen to Deuteronomy 6") used to break mid-word
+   ("Deutero / my"). The label now wraps only at spaces and its column may grow into the play button's free room
+   (.reader-bar-text had flex-shrink but no grow, so it sat at ~89px and the text spilled over the speed pills).
+   The four speed pills keep their 44px tap height and only trim side padding, so "Deuteronomy" fits whole. */
+.reader-bar-text { flex: 1 1 auto; }
 .reader-bar-sub { font-size: 0.78rem; font-weight: 700; color: var(--text-secondary, var(--muted)); font-variant-numeric: tabular-nums; }
 .reader-bar-speeds { flex: 0 0 auto; display: flex; gap: 2px; }
 .reader-bar-speed {
@@ -885,6 +890,20 @@ html[data-theme="night"] .reader-bar { --reader-gold: #c9a24a; }
   border-color: var(--accent2, #2f6f6a);
 }
 html[data-theme="night"] .reader-bar-speed[aria-pressed="true"] { color: #1a1510; }
+/* Phone overrides must follow the base speed-pill rules above so they win the cascade. */
+@media (max-width: 430px) {
+  .reader-bar-label { font-size: 0.86rem; }
+  .reader-bar-play { gap: 6px; }
+  .reader-bar-speeds { gap: 0; }
+  .reader-bar-speed { min-width: 32px; padding: 0 2px; }
+}
+/* Narrower phones: shrink the label just enough that the whole word "Deuteronomy" still fits its column. */
+@media (max-width: 380px) {
+  .reader-bar-label { font-size: 0.78rem; }
+}
+@media (max-width: 364px) {
+  .reader-bar-label { font-size: 0.68rem; }
+}
 .reader-bar[data-status="buffering"] .reader-bar-label,
 .reader-bar[data-status="retrying"] .reader-bar-label { color: var(--text-secondary, var(--muted)); }
 .reader-bar[data-status="failed"] { border-color: #e5484d; }
@@ -1965,4 +1984,51 @@ html[data-theme="night"] .trade-card-flip-badge {
   .trade-card-small .trade-card-flip-badge-back { bottom: 8px; }
   .trade-card-small .trade-card-back:has(.trade-card-flip-badge) { padding-bottom: 34px; }
   .trade-card-small .trade-card-flip-badge svg { width: 13px; height: 13px; }
+}
+
+/* ---------- Trio review tweaks (Dec 19, 2026) ---------- */
+/* Closed neighbor books: a small visible "Not open yet" label explains the muted dashed card to sighted readers. */
+.book-timeline-neighbor .book-timeline-soon {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 3px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px dashed color-mix(in srgb, var(--muted, #6e5e4c) 70%, transparent);
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  color: var(--text-secondary, var(--muted, #6e5e4c));
+  overflow-wrap: normal;
+}
+.book-timeline-neighbor.is-after .book-timeline-soon { align-self: flex-end; }
+@media (max-width: 359px) {
+  .book-timeline-neighbor.is-after .book-timeline-soon { align-self: flex-start; }
+}
+/* Swipe cue: a small pill in the card header, shown only while more stops sit to the right (.has-more state).
+   It lives in the header, so it never covers or clips a stop label. */
+.btl-swipe-cue {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent2, #2f6f6a) 45%, transparent);
+  background: color-mix(in srgb, var(--card, #fbf4e1) 70%, transparent);
+  color: var(--accent2, #2f6f6a);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: btl-swipe-in 200ms ease-out both;
+}
+@keyframes btl-swipe-in { from { opacity: 0; transform: translateX(-3px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .btl-swipe-cue { animation: none; } }
+/* Crisper right-edge hint in the existing 12px gutter outside the track. */
+.btl-track-wrap.has-more::after {
+  width: 14px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent2, #2f6f6a) 22%, var(--btl-bg)));
 }

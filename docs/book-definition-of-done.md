@@ -51,6 +51,7 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
 
 9. **Accuracy audit**
    - Biblical and historical accuracy audit covering BSB verse references and quotes, character bios/ages/relationships, art depictions (no anachronisms; God only as light, cloud, fire or voice; Satan only as a serpent), map places and routes, timeline chronology, and quiz questions/answers.
+   - **Approved open-licensed reference sources (`docs/reference-datasets.md`):** Seed and cross-check Go Deeper prompts, promises, character bios, timelines, and map coordinates only against verified open-licensed (CC-BY / CC-BY-SA with attribution) or public-domain biblical datasets (e.g., Theographic Bible Metadata, OpenBible Geocoding & Cross-References, STEPBible Data, Nave's Topical Bible, Treasury of Scripture Knowledge). Never scrape or copy copyrighted study notes or commentaries (e.g., Enduring Word, Bible Gateway study notes).
 
 10. **QA**
    - Checked at phone (390px), desktop (1280px) and ultra-wide (3440x1440), each in light and dark.

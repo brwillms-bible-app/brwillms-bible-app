@@ -629,5 +629,135 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "num-ketef-hinnom-blessing",
+    "book": "numbers",
+    "title": "The Ketef Hinnom Silver Scrolls (Priestly Blessing)",
+    "source": "Excavations at Ketef Hinnom, Jerusalem (Gabriel Barkay, 1979); Israel Museum, Jerusalem",
+    "date": "c. 650–600 BC",
+    "summary": "Two tiny rolled silver amulets found in a burial cave southwest of Jerusalem carry paleo-Hebrew inscriptions that closely match the Aaronic blessing in Numbers 6:24–26 ('May the LORD bless you and keep you; may the LORD cause His face to shine upon you...'). They are the oldest known surviving manuscripts of any biblical text, predating the Dead Sea Scrolls by roughly four centuries.",
+    "limits": "The scrolls show that the Priestly Blessing was treasured in Judah before the Babylonian exile, though they date centuries after the Sinai period and do not settle when the Book of Numbers as a whole was compiled.",
+    "sceneIds": [
+      "the-aaronic-blessing"
+    ],
+    "personIds": [
+      "aaron",
+      "moses"
+    ],
+    "mapPins": [
+      "The Tent of Meeting"
+    ]
+  },
+  {
+    "id": "num-deir-alla-balaam",
+    "book": "numbers",
+    "title": "The Deir Alla Plaster Inscription (Balaam Son of Beor)",
+    "source": "Dutch archaeological expedition at Tell Deir Alla, Jordan Valley (Henk Franken, 1967); Jordan Archaeological Museum, Amman",
+    "date": "c. 840–760 BC",
+    "summary": "Ink-on-plaster fragments recovered from a sanctuary wall in Transjordan open with the title 'The warnings of the book of Balaam son of Beor, a seer of the gods,' describing night visions and divine oracles. This is a rare outside historical witness to a named non-Israelite figure from the Pentateuch in the exact Transjordan region where Numbers 22–24 takes place.",
+    "limits": "The inscription reflects local Transjordanian religious traditions and dates to the Iron Age rather than the Late Bronze Age, so it shows Balaam's enduring regional fame rather than independently documenting the specific confrontation with King Balak.",
+    "sceneIds": [
+      "balak-summons-balaam",
+      "balaams-first-oracles",
+      "a-star-out-of-jacob"
+    ],
+    "personIds": [
+      "balaam",
+      "balak"
+    ],
+    "mapPins": [
+      "The plains of Moab",
+      "Peor"
+    ]
+  },
+  {
+    "id": "num-mesha-stele-transjordan",
+    "book": "numbers",
+    "title": "The Mesha Stele (Moabite Stone) & Transjordan Towns",
+    "source": "Discovered at Dhiban (ancient Dibon), Jordan (1868); Louvre Museum, Paris (AO 5066)",
+    "date": "c. 840 BC",
+    "summary": "King Mesha of Moab's basalt victory stele names the Arnon valley, Dibon, Medeba, Ataroth, Nebo, and Jahaz—the same Transjordan borderlands and towns that appear in Numbers 21 and 32–33—and mentions Israel and the divine name Yahweh by name.",
+    "limits": "Mesha's inscription records 9th-century BC wars between Moab and the northern kingdom of Israel, centuries after the wilderness generation, so it illuminates the geography and regional peoples rather than the earlier Amorite campaign of Numbers 21.",
+    "sceneIds": [
+      "sihon-and-og",
+      "reuben-and-gad",
+      "settled-east-of-the-jordan"
+    ],
+    "personIds": [
+      "moses"
+    ],
+    "mapPins": [
+      "The Arnon",
+      "Heshbon",
+      "The plains of Moab"
+    ]
+  },
+  {
+    "id": "num-timna-copper-serpent",
+    "book": "numbers",
+    "title": "The Timna Valley Gilded Copper Serpent & Midianite Tent-Shrine",
+    "source": "Arabah Expedition excavations at Timna Site 200, southern Israel (Beno Rothenberg, 1969); Eretz Israel Museum, Tel Aviv",
+    "date": "c. 13th–12th century BC",
+    "summary": "Inside a converted Midianite tent-shrine near the ancient copper mines of the southern Arabah, archaeologists unearthed a 12-centimeter cast copper serpent with a gilded head alongside Midianite painted pottery. The find illustrates both copper-bronze metallurgy and serpent symbolism in the exact desert corridor where Numbers 21 sets the bronze serpent episode.",
+    "limits": "The Timna serpent was a Midianite cultic object, not Moses's bronze snake, and illustrates regional craft and imagery rather than directly identifying the biblical event.",
+    "sceneIds": [
+      "the-bronze-serpent"
+    ],
+    "personIds": [
+      "moses"
+    ],
+    "mapPins": [
+      "The Arabah",
+      "Edom",
+      "Midian"
+    ]
+  },
+  {
+    "id": "num-kadesh-barnea-oases",
+    "book": "numbers",
+    "title": "Kadesh-barnea (Ein el-Qudeirat) Wilderness Oasis",
+    "source": "Excavations at Ein el-Qudeirat, northeastern Sinai (Rudolph Cohen & Hannah Bernick-Greenberg, 1976–1982)",
+    "date": "Perennial oasis; excavated fortresses c. 10th–6th century BC",
+    "summary": "Ein el-Qudeirat is the richest perennial desert spring in northeastern Sinai, capable of watering large camps along the southern approach to Canaan—fitting Numbers's picture of Kadesh-barnea as Israel's main wilderness staging base in chapters 13–14 and 20.",
+    "limits": "Archaeologists found Iron Age Judean fortresses at the site but no permanent Late Bronze Age buildings, which scholars note is consistent either with temporary nomadic tent encampments leaving faint traces or with ongoing debate over the site's earlier occupation.",
+    "sceneIds": [
+      "the-twelve-spies",
+      "water-at-meribah",
+      "edom-refuses-passage"
+    ],
+    "personIds": [
+      "moses",
+      "aaron",
+      "caleb",
+      "joshua"
+    ],
+    "mapPins": [
+      "Kadesh-barnea",
+      "Meribah",
+      "Wilderness of Paran",
+      "Wilderness of Zin"
+    ]
+  },
+  {
+    "id": "num-soleb-shasu-yahweh",
+    "book": "numbers",
+    "title": "The Soleb & Amarah West Reliefs ('Shasu of Yhw')",
+    "source": "Temple of Amenhotep III at Soleb, Sudan (c. 1400–1350 BC) and Ramesses II at Amarah West (c. 1250 BC)",
+    "date": "c. 1400–1250 BC",
+    "summary": "Egyptian topographical lists carved on temple columns record a nomadic group called the 'Shasu of Yhw' alongside Seir and Edom in southern Transjordan. Many historians view this as the earliest extrabiblical occurrence of the divine name associated with Israel in the very southern wilderness corridor traversed in Numbers 20–21 and 33.",
+    "limits": "The brief Egyptian hieroglyphic label names a geographic group or land without describing their beliefs or connecting them directly to Moses's itinerary, and scholars continue to debate its exact historical relationship to early Israel.",
+    "sceneIds": [
+      "edom-refuses-passage",
+      "stages-in-the-wilderness"
+    ],
+    "personIds": [
+      "moses"
+    ],
+    "mapPins": [
+      "Edom",
+      "Mount Hor",
+      "Ezion-geber"
+    ]
   }
 ]

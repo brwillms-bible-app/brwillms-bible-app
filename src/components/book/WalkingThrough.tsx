@@ -11,7 +11,7 @@ import {
 import { usePathname } from "next/navigation";
 import { walkingThroughTitle } from "@/lib/walkingThrough";
 import { BookSwitcherProvider, BookSwitcherTrigger } from "@/components/book/BookSwitcher";
-import type { SwitcherGroup } from "@/lib/bookSwitcher";
+import type { SwitcherGroup } from "@/lib/bookSwitcherHelpers";
 
 const WalkingThroughContext = createContext<{
   bookName: string | null;

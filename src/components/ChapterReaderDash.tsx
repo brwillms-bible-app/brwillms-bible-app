@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { MapCanvas } from "@/components/MapCanvas";
+import { LazyMapCanvas as MapCanvas } from "@/components/LazyMapCanvas";
 import { SceneJournalLine } from "@/components/SceneJournalLine";
 import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgress";
 import {

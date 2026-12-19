@@ -2,7 +2,7 @@
 
 import { Suspense, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
-import { applyReviewTour, parseReviewTour } from "@/lib/reviewTour";
+import { parseReviewTour } from "@/lib/reviewTourIds";
 
 function ReviewTourInner() {
   const params = useSearchParams();
@@ -10,7 +10,14 @@ function ReviewTourInner() {
 
   useEffect(() => {
     if (!tour) return;
-    applyReviewTour(tour);
+    // Load the seeding code (and the data it needs) only when a review link is actually open.
+    let cancelled = false;
+    void import("@/lib/reviewTour").then(({ applyReviewTour }) => {
+      if (!cancelled) applyReviewTour(tour);
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [tour]);
 
   return null;

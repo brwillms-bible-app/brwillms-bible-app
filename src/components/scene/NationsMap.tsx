@@ -6,7 +6,7 @@ import { maps } from "@/lib/content";
 import { markersWithScenes } from "@/lib/placeScenes";
 import { selectMapPlaces } from "@/lib/mapPoints";
 import type { MapArea } from "@/lib/mapAreas";
-import { MapCanvas } from "@/components/MapCanvas";
+import { LazyMapCanvas as MapCanvas } from "@/components/LazyMapCanvas";
 import { MapLegend } from "@/components/MapLegend";
 
 const NATIONS_MAP_ID = "table-of-nations";

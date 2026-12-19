@@ -1,3 +1,4 @@
+import { isWholeChapterPassage } from "./wholeChapterPassage";
 import audioData from "@/data/audio.json";
 import genesis12 from "@/data/bsb-stub/genesis-12.json";
 import { esvVerseId, parseReference, type ParsedPassage } from "@/lib/bible/reference";
@@ -124,12 +125,7 @@ export function passagesOverlap(a: ParsedPassage, b: ParsedPassage): boolean {
 }
 
 /** True when the passage covers one full chapter (e.g. Genesis 1 or Genesis 1:1-31). */
-export function isWholeChapterPassage(passage: ParsedPassage): boolean {
-  if (passage.startChapter !== passage.endChapter) return false;
-  if (passage.startVerse !== 1) return false;
-  const last = passage.book.chapterVerses[passage.startChapter - 1];
-  return !last || passage.endVerse === last;
-}
+export { isWholeChapterPassage } from "./wholeChapterPassage";
 
 /** Find a mapped audio entry whose passage overlaps the requested reference. */
 export function findAudioEntry(ref: string): { request: ParsedPassage; entry: AudioEntry; mapped: ParsedPassage } | undefined {

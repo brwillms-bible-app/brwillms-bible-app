@@ -10,7 +10,7 @@ import {
   type TextSize,
   type TranslationId,
 } from "@/lib/appSettings";
-import { OPEN_SETTINGS_EVENT } from "@/lib/dashboard";
+import { OPEN_SETTINGS_EVENT } from "@/lib/settingsEvents";
 import {
   announceResetDialog,
   announceResetToast,
@@ -20,10 +20,10 @@ import {
 import { unlockAmbient } from "@/lib/ambientEngine";
 import { AppStoreInterest } from "@/components/analytics/AppStoreInterest";
 import { AddToHomeScreen } from "@/components/pwa/AddToHomeScreen";
-import { trapTabKey } from "@/lib/unlockReveal";
+import { trapTabKey } from "@/lib/focusTrap";
 import { useAppSettings } from "./useAppSettings";
 import { ToggleSwitch } from "./ToggleSwitch";
-import { PALETTE_MOOD_NOTE } from "@/lib/palette";
+import { PALETTE_MOOD_NOTE } from "@/lib/paletteKeys";
 
 const HARD_RESET_PHRASE = "ERASE";
 const HOLD_MS = 1800;

@@ -2,7 +2,7 @@ import { getBookIndex, getRawBookIndex } from "@/lib/books";
 import { isHiddenSceneId } from "@/lib/hiddenScenes";
 import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 import { parseReference } from "@/lib/bible/reference";
-import { isWholeChapterPassage } from "@/lib/speech/audioMap";
+import { isWholeChapterPassage } from "@/lib/speech/wholeChapterPassage";
 import { bookSlug, passageLabel } from "./catalog";
 import type { ReadingDay, ReadingPassage } from "./types";
 

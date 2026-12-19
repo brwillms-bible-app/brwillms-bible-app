@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import type { MapInfo, MapRegion } from "@/lib/content";
 import { maps, routes } from "@/lib/content";
 import { overviewRouteColor, routesDrawnOnMap } from "@/lib/mapRoutes";
-import { MapCanvas } from "./MapCanvas";
+import { LazyMapCanvas as MapCanvas } from "./LazyMapCanvas";
 import { JourneyListenButton } from "./JourneyListenButton";
 import { markersWithScenes } from "@/lib/placeScenes";
 import { applyRouteStopKinds, includeDrawnRoutePlaces, selectMapPlaces } from "@/lib/mapPoints";

@@ -1,30 +1,60 @@
 import { SETTINGS_STORAGE_KEY } from "@/lib/appSettings";
-import { COLLECTION_PROGRESS_EVENT, clearCollectionProgress } from "@/lib/collectionProgress";
-import { clearLastScene } from "@/lib/continueProgress";
-import { LISTENING_EVENT, clearListening } from "@/lib/listeningProgress";
-import { REFLECTION_KEY_PREFIX } from "@/lib/reflections";
 import { FAVORITES_STORAGE_KEY } from "@/lib/favorites";
 import { clearRecentBooks } from "@/lib/recentBooks";
-import { READING_PLAN_EVENT } from "@/lib/readingPlans/progress";
-import { VOTD_STORAGE_KEY } from "@/lib/verseOfTheDay";
+
+// Storage keys and events, repeated here (not imported) so the header Settings menu, which is on every
+// page, does not pull the card, book, listening and verse-of-the-day data into the shared layout bundle.
+// Each must stay equal to the constant in its home module (checked by tests/layout-data-free.test.ts).
+const COLLECTION_STORAGE_KEY = "pba.collection.v1";
+const COLLECTION_PROGRESS_EVENT = "pba:collection-progress";
+const LAST_SCENE_STORAGE_KEY = "pba.lastScene.v1";
+const LAST_SCENE_EVENT = "pba:last-scene";
+const LISTENING_STORAGE_KEY = "pba.listening.v1";
+const LISTENING_EVENT = "pba:listening";
+const READING_PLAN_EVENT = "pba:reading-plan";
+const VOTD_STORAGE_KEY = "pba.votd.v1";
+const REFLECTION_KEY_PREFIX = "pba.reflection.v1.";
+
+/** Same as clearCollectionProgress() in lib/collectionProgress.ts. */
+function clearCollectionProgress(): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.removeItem(COLLECTION_STORAGE_KEY);
+    window.dispatchEvent(new Event(COLLECTION_PROGRESS_EVENT));
+  } catch {
+    /* Ignore storage errors. */
+  }
+}
+
+/** Same as clearLastScene() in lib/continueProgress.ts. */
+function clearLastScene(): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.removeItem(LAST_SCENE_STORAGE_KEY);
+    window.dispatchEvent(new Event(LAST_SCENE_EVENT));
+  } catch {
+    /* Private mode or a full store should not break the page. */
+  }
+}
+
+/** Same as clearListening() in lib/listeningProgress.ts. */
+function clearListening(): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.removeItem(LISTENING_STORAGE_KEY);
+    window.dispatchEvent(new Event(LISTENING_EVENT));
+  } catch {
+    /* Ignore storage errors. */
+  }
+}
 
 /** Every on-device Emmaus key lives in localStorage under this prefix. No accounts, IndexedDB, or cookies. */
 export const PBA_KEY_PREFIX = "pba.";
 
-export const RESET_TOAST_EVENT = "pba:reset-toast";
-export const RESET_DIALOG_EVENT = "pba:reset-dialog";
 
-export type ResetToastKind = "soft" | "hard";
 
-export interface ResetToastDetail {
-  kind: ResetToastKind;
-  message: string;
-}
 
-export const SOFT_RESET_MESSAGE =
-  "Your progress has been cleared. Settings, favorite verses, and the verse of the day are still saved.";
 
-export const HARD_RESET_MESSAGE = "All saved data has been erased. Emmaus is back to its starting settings.";
 
 function storage(): Storage | undefined {
   if (typeof window === "undefined") return undefined;
@@ -81,11 +111,6 @@ function notifyProgressCleared(): void {
   window.dispatchEvent(new Event(READING_PLAN_EVENT));
 }
 
-export function announceResetToast(kind: ResetToastKind): void {
-  if (typeof window === "undefined") return;
-  const message = kind === "soft" ? SOFT_RESET_MESSAGE : HARD_RESET_MESSAGE;
-  window.dispatchEvent(new CustomEvent<ResetToastDetail>(RESET_TOAST_EVENT, { detail: { kind, message } }));
-}
 
 /**
  * Soft reset: clear scene progress, cards, reflections, listening, last scene,
@@ -129,9 +154,12 @@ export const SOFT_RESET_CLEARS_EXAMPLES = [
   `${REFLECTION_KEY_PREFIX}garden-of-eden`,
 ] as const;
 
-export type ResetDialogKind = "soft" | "hard" | null;
-
-export function announceResetDialog(kind: ResetDialogKind): void {
-  if (typeof window === "undefined") return;
-  window.dispatchEvent(new CustomEvent(RESET_DIALOG_EVENT, { detail: { kind } }));
-}
+export {
+  RESET_TOAST_EVENT,
+  RESET_DIALOG_EVENT,
+  SOFT_RESET_MESSAGE,
+  HARD_RESET_MESSAGE,
+  announceResetToast,
+  announceResetDialog,
+} from "@/lib/settingsEvents";
+export type { ResetToastKind, ResetToastDetail, ResetDialogKind } from "@/lib/settingsEvents";

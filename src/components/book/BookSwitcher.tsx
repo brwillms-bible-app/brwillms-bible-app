@@ -32,7 +32,7 @@ import {
   type SwitcherBook,
   type SwitcherGroup,
   type Testament,
-} from "@/lib/bookSwitcher";
+} from "@/lib/bookSwitcherHelpers";
 
 interface SwitcherContextValue {
   isOpen: boolean;

@@ -133,4 +133,5 @@ export function minutesLabel(stats: Pick<DashboardStats, "minutesListened" | "li
 }
 
 /** Event the dashboard fires to open the header Settings panel. */
-export const OPEN_SETTINGS_EVENT = "pba:open-settings";
+
+export { OPEN_SETTINGS_EVENT } from "@/lib/settingsEvents";

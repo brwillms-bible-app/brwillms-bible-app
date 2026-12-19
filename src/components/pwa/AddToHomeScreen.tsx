@@ -16,7 +16,7 @@ import {
   type A2hsBrowserKind,
 } from "@/lib/addToHomeScreen";
 import { track, trackDaily, trackInstalled } from "@/lib/analytics";
-import { localDateStamp } from "@/lib/readingPlans";
+import { localDateStamp } from "@/lib/localDateStamp";
 
 type BeforeInstallPromptEvent = Event & {
   prompt: () => Promise<void>;

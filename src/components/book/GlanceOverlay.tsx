@@ -11,7 +11,7 @@ import { focusableElements } from "@/lib/unlockReveal";
 import type { GlanceWhoTarget, GlanceWhereTarget, GlanceSceneLink } from "@/lib/glanceTargets";
 import { MapLegend } from "@/components/MapLegend";
 
-const MapCanvas = dynamic(() => import("@/components/MapCanvas").then((m) => m.MapCanvas), {
+const MapCanvas = dynamic(() => import("@/components/LazyMapCanvas").then((m) => m.LazyMapCanvas), {
   ssr: false,
   loading: () => <p className="muted">Loading the map…</p>,
 });

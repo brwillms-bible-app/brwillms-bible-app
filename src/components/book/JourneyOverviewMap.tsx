@@ -22,7 +22,7 @@ import { MapLegend } from "@/components/MapLegend";
 import { bookTimelineHref, hasBookTimeline } from "@/lib/bookTimeline";
 import { recordOpenedMaps } from "@/lib/collectionProgress";
 
-const MapCanvas = dynamic(() => import("@/components/MapCanvas").then((m) => m.MapCanvas), {
+const MapCanvas = dynamic(() => import("@/components/LazyMapCanvas").then((m) => m.LazyMapCanvas), {
   ssr: false,
   loading: () => <p className="muted">Loading the map…</p>,
 });

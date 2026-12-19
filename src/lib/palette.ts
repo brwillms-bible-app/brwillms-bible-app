@@ -1,15 +1,11 @@
 import { bookIntros, type Scene } from "@/lib/content";
 import { bookIndexByName, getBookIndex, type BookSceneEntry } from "@/lib/books";
 
-export const APP_PALETTES = ["clay", "night", "eden", "gospels"] as const;
-export type AppPalette = (typeof APP_PALETTES)[number];
-export const DEFAULT_PALETTE: AppPalette = "clay";
+import { isAppPalette, DEFAULT_PALETTE, PALETTE_LABELS, type AppPalette } from "@/lib/paletteKeys";
+export { APP_PALETTES, DEFAULT_PALETTE, isAppPalette, PALETTE_LABELS, PALETTE_MOOD_NOTE } from "@/lib/paletteKeys";
+export type { AppPalette } from "@/lib/paletteKeys";
 
 const GOSPEL_BOOKS = new Set(["Matthew", "Mark", "Luke", "John"]);
-
-export function isAppPalette(value: unknown): value is AppPalette {
-  return typeof value === "string" && (APP_PALETTES as readonly string[]).includes(value);
-}
 
 export function paletteForBookName(name: string): AppPalette {
   const book = bookIndexByName(name);
@@ -42,20 +38,6 @@ export function paletteForBookScene(scene: Pick<BookSceneEntry, "palette"> & { e
   if (isAppPalette(scene.palette)) return scene.palette;
   return DEFAULT_PALETTE;
 }
-
-export const PALETTE_LABELS: Record<AppPalette, string> = {
-  clay: "Earthy Clay",
-  night: "Night Sky",
-  eden: "Garden",
-  gospels: "Morning Light",
-};
-
-/**
- * Settings copy under the Night mode toggle. Four palettes plus Night mode as the reader's own
- * choice; Night mode is a theme layer, not a fifth palette. Exact wording approved by Barry.
- */
-export const PALETTE_MOOD_NOTE =
-  "The page stays parchment, or Night if you choose it. Accent colors set the mood of the passage — Earthy Clay for most of the Old Testament, Morning Light for the Gospels, and Garden for the early chapters of Genesis. A few scenes use Night Sky.";
 
 /** Where each override palette is used, for the one-line scene caption. */
 function paletteUseLine(palette: AppPalette, book: string): string {

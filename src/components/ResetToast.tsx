@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { RESET_TOAST_EVENT, type ResetToastDetail } from "@/lib/resetProgress";
+import { RESET_TOAST_EVENT, type ResetToastDetail } from "@/lib/settingsEvents";
 
 export function ResetToast() {
   const [toast, setToast] = useState<ResetToastDetail | null>(null);

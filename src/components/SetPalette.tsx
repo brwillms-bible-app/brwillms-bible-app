@@ -1,7 +1,7 @@
 "use client";
 
 import { useLayoutEffect } from "react";
-import { DEFAULT_PALETTE, isAppPalette, type AppPalette } from "@/lib/palette";
+import { DEFAULT_PALETTE, isAppPalette, type AppPalette } from "@/lib/paletteKeys";
 
 function applyPalette(palette: AppPalette) {
   document.documentElement.setAttribute("data-palette", palette);

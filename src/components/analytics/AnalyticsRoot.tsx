@@ -10,7 +10,7 @@ import {
   trackLoadFailure,
   trackReminderOpenFromUrl,
 } from "@/lib/analytics";
-import { localDateStamp } from "@/lib/readingPlans";
+import { localDateStamp } from "@/lib/localDateStamp";
 
 /** Invisible. Renders nothing; does nothing at all unless analytics is switched on and not opted out. */
 export function AnalyticsRoot() {

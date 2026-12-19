@@ -1,7 +1,7 @@
 "use client";
 
 import type { MapRoute } from "@/lib/content";
-import { MapCanvas } from "./MapCanvas";
+import { LazyMapCanvas as MapCanvas } from "./LazyMapCanvas";
 import { JourneyListenButton } from "./JourneyListenButton";
 import { markersWithScenes } from "@/lib/placeScenes";
 import { selectRouteStops } from "@/lib/mapPoints";

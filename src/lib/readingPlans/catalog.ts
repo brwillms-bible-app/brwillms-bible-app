@@ -639,3 +639,25 @@ export function getReadingPlan(id: string | null | undefined): ReadingPlan | und
 export function getReadingDay(plan: ReadingPlan, day: number): ReadingDay | undefined {
   return plan.days.find((entry) => entry.day === day);
 }
+
+/**
+ * Display order for /plans: the approachable short plans (7-day John, 14-day Genesis) first,
+ * then the other plans, with the long whole-Bible-from-John (about 3 years) plan last.
+ * READING_PLANS itself keeps its catalog order for everything else.
+ */
+const LISTING_ORDER = [
+  "life-of-jesus",
+  "story-of-genesis",
+  "gospels-in-30-days",
+  "psalms-of-comfort",
+  "bible-in-a-year",
+  START_WITH_JOHN_ID,
+];
+
+export function plansForListing(): ReadingPlan[] {
+  const rank = (id: string) => {
+    const i = LISTING_ORDER.indexOf(id);
+    return i < 0 ? LISTING_ORDER.length : i;
+  };
+  return [...READING_PLANS].sort((a, b) => rank(a.id) - rank(b.id));
+}

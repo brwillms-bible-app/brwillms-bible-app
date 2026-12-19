@@ -11,6 +11,7 @@ import { paletteForBookSlug } from "@/lib/palette";
 import { bsbTextNotesForPassage } from "@/lib/scripture/bsbGenesis";
 import { personProfile } from "@/lib/personProfile";
 import { personBackTarget } from "@/lib/personBack";
+import { personBackWithRail } from "@/lib/meetJesusRail";
 import "@/app/person-profile.css";
 
 export const dynamic = "force-dynamic";
@@ -28,21 +29,24 @@ export default async function PersonPage({
   searchParams,
 }: {
   params: Promise<{ slug: string; id: string }>;
-  searchParams?: Promise<{ from?: string | string[] }>;
+  searchParams?: Promise<{ from?: string | string[]; railFrom?: string | string[] }>;
 }) {
   const { slug, id } = await params;
-  const from = (await searchParams)?.from;
+  const query = await searchParams;
+  const from = query?.from;
   const profile = personProfile(slug, id);
   if (!profile) notFound();
   const { person, card, keyVerse, scenes } = profile;
   // Back goes where the reader came from (?from=), otherwise to the book's People section.
   const back = personBackTarget(from, { slug, name: profile.bookName });
+  // Opened from the guided Meet Jesus rail (?railFrom=): Back returns to the scene still in rail mode.
+  back.href = personBackWithRail(back.href, query?.railFrom);
   const shownScenes = scenes.slice(0, VISIBLE_SCENES);
   const moreScenes = scenes.slice(VISIBLE_SCENES);
 
   const sceneLink = (s: (typeof scenes)[number]) =>
     s.built ? (
-      <Link href={`/scene/${s.id}`} className="person-scene-link" data-testid={`person-scene-${s.id}`}>
+      <Link href={personBackWithRail(`/scene/${s.id}`, query?.railFrom)} className="person-scene-link" data-testid={`person-scene-${s.id}`}>
         <span className="person-scene-title">{s.title}</span>
         <span className="person-scene-ref">{s.reference}</span>
       </Link>

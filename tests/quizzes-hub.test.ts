@@ -57,8 +57,10 @@ describe("/quizzes hub", () => {
 describe("links to /quizzes", () => {
   const home = renderToStaticMarkup(createElement(HomeQuickLinks));
 
-  it("Home quick chips include Quizzes", () => {
-    expect(home).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
+  it("Home quick chips include Quizzes once the visitor has finished a scene (hidden on visit #1)", () => {
+    // Server render is the fresh-visit state: visit #1 hides the empty-room chips (onboarding, Dec 18 2026).
+    expect(home).not.toMatch(/href="\/quizzes"/);
+    expect(src("src/components/HomeQuickLinks.tsx")).toMatch(/href="\/quizzes"[^>]*>\s*Quizzes\s*<\/Link>/);
   });
 
   it("My Album (/collection) links to Quizzes", () => {
@@ -66,12 +68,11 @@ describe("links to /quizzes", () => {
     expect(album).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
   });
 
-  it("the Quizzes and Progress chips both render on a fresh install, with nothing read yet", () => {
-    // HomeQuickLinks takes no props and reads no progress, so a fresh device gets the same chips.
-    expect(home).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
-    expect(home).toMatch(/<a[^>]*href="\/progress"[^>]*>\s*Progress\s*<\/a>/);
+  it("on a fresh install (visit #1) the empty-room chips are hidden and the onward links stay", () => {
+    // Onboarding bundle (Dec 18 2026): visit #1 hides My Album, Quizzes and Progress until a scene is finished.
     const labels = [...home.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
-    expect(labels).toEqual(["Timeline", "Browse scenes", "Reading plans", "My Album", "Quizzes", "Progress"]);
-    expect(src("src/components/HomeQuickLinks.tsx")).not.toMatch(/useState|useEffect|hasAnyProgress|localStorage/);
+    expect(labels).toEqual(["Timeline", "Browse scenes", "Reading plans"]);
+    const links = src("src/components/HomeQuickLinks.tsx");
+    for (const chip of ['href="/collection"', 'href="/quizzes"', 'href="/progress"']) expect(links).toContain(chip);
   });
 });

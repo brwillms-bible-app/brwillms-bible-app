@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { plansForListing } from "@/lib/readingPlans";
+import { MEET_JESUS_INTRO_HREF } from "@/lib/meetJesusRail";
 import { READING_PLANS, chooseExplore, choosePlan, clearPathChoice, completedDayNumbers, resolveDayHref } from "@/lib/readingPlans";
 import { useReadingPlan } from "./useReadingPlan";
 import { SectionHeader } from "@/components/SectionHeader";
@@ -33,8 +35,21 @@ export function PlanList() {
         ledeClassName="plan-page-lead"
       />
 
+      <section className="plan-card plan-card-meet-jesus" data-testid="plans-meet-jesus" aria-labelledby="plans-meet-jesus-title">
+        <h2 id="plans-meet-jesus-title">Meet Jesus</h2>
+        <p className="plan-card-desc">
+          A short guided visit: seven painted, narrated scenes from the Gospel of John, from Water into Wine to the Empty Tomb.
+        </p>
+        <p className="plan-card-length">7 scenes · about 15 minutes</p>
+        <div className="plan-card-actions">
+          <Link href={MEET_JESUS_INTRO_HREF} className="hub-btn primary" data-testid="plans-meet-jesus-start">
+            ▶ Meet Jesus
+          </Link>
+        </div>
+      </section>
+
       <ul className="plan-card-list">
-        {READING_PLANS.map((plan) => {
+        {plansForListing().map((plan) => {
           const active = ready && state.path === "plan" && state.planId === plan.id;
           const done = completedDayNumbers(state, plan).length;
           return (

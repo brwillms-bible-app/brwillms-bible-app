@@ -15,6 +15,9 @@ import { readableTextHref } from "@/lib/plainReading";
 import { withReadFrom } from "@/lib/readBack";
 import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
 import { BrowseAllScenes } from "@/components/BrowseAllScenes";
+import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
+import { HomePaintingStrip } from "@/components/HomePaintingStrip";
+import { useFirstVisit } from "@/components/HomeQuickLinks";
 import {
   type ActiveBook,
   FALLBACK_FIRST_SCENE,
@@ -178,7 +181,9 @@ export function HomeStoryFocus({
   const continueChoice = useContinueChoice(book.firstScene ?? FALLBACK_FIRST_SCENE);
   const topState = homeTopState({ planActive, choiceKind: continueChoice.kind });
   // The first-visit "how would you like to read?" prompt only appears while there is nothing read yet.
-  const showFirstVisitChoice = choosing && continueChoice.kind === "start";
+  const firstVisit = useFirstVisit();
+  // The reading-plan chooser waits until the visitor has finished at least one scene (/plans stays in the link row and nav).
+  const showFirstVisitChoice = choosing && continueChoice.kind === "start" && !firstVisit;
 
   return (
     <div
@@ -190,6 +195,8 @@ export function HomeStoryFocus({
       data-top-state={topState}
     >
       <div className="home-top">
+        <HomeFirstVisitHero />
+        <HomePaintingStrip />
         <ContinueListeningBar />
         {planActive ? (
           <div className="home-continue" data-testid="home-today">

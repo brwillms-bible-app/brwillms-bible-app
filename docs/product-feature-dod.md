@@ -61,7 +61,7 @@ A row is current only when its sign-off commit hash matches the commit the featu
 
 | # | Feature | Status | Spec | Tone/Safety Review | 6-Way QA | Sign-off Date + Commit Hash |
 |---|---|---|---|---|---|---|
-| 1 | Guided First-Time Onboarding & "Learn about Jesus" Intro Path (instant Play hero, visible painting strip, 7-day/14-day plans above 3-year plan) | Planned | — | — | — | — |
+| 1 | Guided First-Time Onboarding & "Learn about Jesus" Intro Path (instant Play hero, visible painting strip, 7-day/14-day plans above 3-year plan) | In progress | Spec recorded in this doc; built on `feat/onboarding-meet-jesus` (Play-first Home hero, visible 6-painting strip, visit-#1 chrome, `/meet-jesus` warm intro, 7-scene Meet Jesus rail, `/plans` order); tests `tests/onboarding-meet-jesus.test.ts` green; Vitest green except 3 failures already present at base f45a466; `next build` exit 0 | Pending tone review | Pending 6-way QA (phone 390 / desktop 1280 / ultra-wide 3440, light + dark) and first-visit 60-second smoke test | — |
 | 2 | "What's on your mind today?" Feeling-Finder & 988/911 Crisis Handler (25–35 curated honest states, BSB passages in context, 1-tap "Listen to this scene" bridge) | Planned | — | — | — | — |
 | 3 | Story-First Cross-Book Search (Scenes, People, Maps, Curated Passages first; 66-book BSB text second) | Planned | — | — | — | — |
 | 4 | Daily Reading Habit Loop (gentle low-shame return + cross-device continuity options) | Planned | — | — | — | — |

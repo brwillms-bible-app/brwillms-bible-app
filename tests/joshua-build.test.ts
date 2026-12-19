@@ -24,7 +24,7 @@ describe("Joshua book build (enabled for preview, text-only until narration)", (
   const index = load("src/data/books/joshua.json") as {
     enabled: boolean;
     textOnly?: boolean;
-    discussions?: unknown[];
+    discussions: { id: string; sceneId?: string }[];
     name: string;
     subtitle: string;
     scenes: { id: string; status: string; thumbnail: string; reference: string; title: string }[];

@@ -42,7 +42,7 @@ describe("active book selection", () => {
     expect(book.name).toBe("Genesis");
     expect(book.hubHref).toBe("/book/genesis");
     expect(book.startChapterHref).toBe("/book/genesis/1");
-    expect(book.firstScene.id).toBe("creation-light");
+    expect(book.firstScene?.id).toBe("creation-light");
     expect(book.ctaLabel).toBe("Begin with Genesis");
     expect(book.ctaHref).toBe("/scene/creation-light");
     expect(book.slides.map((slide) => slide.id)).toEqual([...V1_SCENE_IDS]);
@@ -81,7 +81,7 @@ describe("active book selection", () => {
     });
     expect(book.slug).toBe("exodus");
     expect(book.name).toBe("Exodus");
-    expect(book.firstScene.id).toBe("burning-bush");
+    expect(book.firstScene?.id).toBe("burning-bush");
     expect(book.ctaHref).toBe("/scene/burning-bush");
     expect(book.startChapterHref).toBe("/book/exodus/1");
   });

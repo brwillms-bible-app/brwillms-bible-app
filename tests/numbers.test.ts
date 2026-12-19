@@ -288,7 +288,7 @@ describe.skipIf(!NUMBERS_ENABLED)("Numbers book wiring", () => {
     ]) {
       expect(routes[id], id).toBeTruthy();
     }
-    expect(book!.media.some((m) => m.kind === "diagram")).toBe(false);
+    expect(book!.media?.some((m) => m.kind === "diagram")).toBe(false);
   });
 
   it("every scene painting and card portrait is on disk", () => {

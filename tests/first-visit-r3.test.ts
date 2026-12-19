@@ -19,7 +19,7 @@ import { applyReviewTour, parseReviewTour } from "@/lib/reviewTour";
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 const css = src("src/app/globals.css");
-const emptyListening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 };
+const emptyListening = { scenesHeard: 0, scenesCompleted: 0, minutes: 0, totalSeconds: 0 };
 
 describe("1. Verse of the Day is never a pop-up, so it never covers the first-visit choice", () => {
   it("has no VOTD modal at all; the verse is a card in the Home page flow", () => {

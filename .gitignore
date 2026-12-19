@@ -9,3 +9,7 @@ next-env.d.ts
 !.env.example
 .vercel
 public/vendor/
+
+# Python bytecode caches
+__pycache__/
+*.pyc

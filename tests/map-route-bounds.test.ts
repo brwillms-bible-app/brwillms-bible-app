@@ -72,7 +72,7 @@ describe("route points stay inside the map they are drawn on", () => {
 
     const marked = applyRouteStopKinds(maps.egypt.places, [drawn!]);
     const goshenPin = marked.find((place) => /Goshen/i.test(place.name));
-    expect(goshenPin?.kind).toBe("end");
+    expect((goshenPin as { kind?: string } | undefined)?.kind).toBe("end");
   });
 
   it("adds the Goshen end pin when a scene's preferred places omitted it", () => {
@@ -82,7 +82,7 @@ describe("route points stay inside the map they are drawn on", () => {
     const drawn = routesDrawnOnMap(entries, "egypt", maps.egypt.places);
     const placed = includeDrawnRoutePlaces(preferred, maps.egypt.places, drawn);
     expect(placed.some((place) => /Goshen/i.test(place.name))).toBe(true);
-    expect(applyRouteStopKinds(placed, drawn).find((place) => /Goshen/i.test(place.name))?.kind).toBe("end");
+    expect((applyRouteStopKinds(placed, drawn).find((place) => /Goshen/i.test(place.name)) as { kind?: string } | undefined)?.kind).toBe("end");
   });
 
   it("does not draw Moses' flight to Midian on the Exodus Egypt close-up", () => {

@@ -163,7 +163,7 @@ describe("journey Listen control", () => {
     const { staticJourneyFile, staticMapFile } = await import("@/lib/speech/audioMap");
     // Ur-to-Haran narration waits for Barry's OK on credits; no new audio in this preview.
     // John routes and maps also wait for narration approval (no ElevenLabs calls in the John preview).
-    const awaitingJourneyNarration = new Set(["ur-to-haran", "beersheba-to-haran", "haran-to-peniel", "beersheba-to-moriah", "sodom-to-zoar", "beersheba-to-goshen", "judea-to-galilee", "cana-to-capernaum", "bethany-to-jerusalem"]);
+    const awaitingJourneyNarration = new Set(["ur-to-haran", "beersheba-to-haran", "haran-to-peniel", "beersheba-to-moriah", "sodom-to-zoar", "beersheba-to-goshen", "judea-to-galilee", "cana-to-capernaum", "bethany-to-jerusalem", "luke-galilee-to-jerusalem"]);
     for (const [id, route] of Object.entries(mapsData.routes)) {
       if (!route.context?.trim()) continue;
       if (awaitingJourneyNarration.has(id)) {
@@ -176,7 +176,7 @@ describe("journey Listen control", () => {
     }
     // Genesis 4–10 narration (including the Table of Nations map) waits for Barry's OK on credits.
     // The new Canaan close-up map also waits; Phase 1 does not add listen audio.
-    const awaitingNarration = new Set(["table-of-nations", "canaan", "egypt", "primeval-near-east", "john-land", "john-galilee", "john-samaria", "john-jerusalem"]);
+    const awaitingNarration = new Set(["table-of-nations", "canaan", "egypt", "primeval-near-east", "john-land", "john-galilee", "john-samaria", "john-jerusalem", "luke-galilee", "luke-jerusalem-emmaus"]);
     for (const [id, map] of Object.entries(mapsData.maps)) {
       if (!map.context?.trim()) continue;
       if (awaitingNarration.has(id)) {

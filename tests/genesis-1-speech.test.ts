@@ -12,6 +12,11 @@ import {
 import { chapterSpeechClip, findSceneAudio } from "@/lib/speech/chapterClip";
 import { handleSpeechRequest } from "@/lib/speech/speechRoute";
 
+import type { AudioEntry } from "@/lib/speech/audioMap";
+
+/** Saved file of an audio entry, if the entry has one (tts-segments entries may carry an optional file). */
+const fileOf = (entry: AudioEntry | undefined): string | undefined => (entry && "file" in entry ? entry.file : undefined);
+
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 
@@ -129,11 +134,11 @@ describe("whole-chapter Listen shortcuts through /api/speech", () => {
       for (const ref of [entry.passage, bare]) {
         const res = await handleSpeechRequest(new Request(`http://x/api/speech?ref=${encodeURIComponent(ref)}`));
         expect(res.status, ref).toBe(302);
-        expect(res.headers.get("location")).toMatch(new RegExp(`${entry.file.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`));
+        expect(res.headers.get("location")).toMatch(new RegExp(`${entry.file!.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`));
       }
     }
     // Genesis 2 keeps its scene entry for the exact garden range, but the file is the same.
-    expect(findAudioEntry("Genesis 2")?.entry.file).toBe("/audio/genesis-2-1-25.m4a");
+    expect(fileOf(findAudioEntry("Genesis 2")?.entry)).toBe("/audio/genesis-2-1-25.m4a");
     expect(findAudioEntry("Genesis 3")?.entry.id).toBe("genesis-3");
     expect(findAudioEntry("Genesis 3:1-24")?.entry.id).toBe("genesis-3");
     expect(findAudioEntry("Genesis 3:1-22")?.entry.id).toBe("genesis-3-fall");
@@ -142,10 +147,10 @@ describe("whole-chapter Listen shortcuts through /api/speech", () => {
     expect(findAudioEntry("Genesis 9:18-29")?.entry.id).toBe("noahs-drunkenness");
     expect(findAudioEntry("Genesis 9")?.entry.id).toBe("genesis-9");
     expect(findAudioEntry("Genesis 9:1-29")?.entry.id).toBe("genesis-9");
-    expect(findAudioEntry("Genesis 9")?.entry.file).toBe("/audio/genesis-9-1-29.m4a");
+    expect(fileOf(findAudioEntry("Genesis 9")?.entry)).toBe("/audio/genesis-9-1-29.m4a");
     for (const n of [4, 5, 6, 7, 8, 10, 40, 42, 43, 44, 45, 46, 47, 48, 49]) {
       expect(findChapterAudio("Genesis", n), `chapter ${n}`).toBeTruthy();
-      expect(findAudioEntry(`Genesis ${n}`)?.entry.file, `Genesis ${n}`).toBe(
+      expect(fileOf(findAudioEntry(`Genesis ${n}`)?.entry), `Genesis ${n}`).toBe(
         findChapterAudio("Genesis", n)!.file,
       );
       const res = await handleSpeechRequest(new Request(`http://x/api/speech?ref=Genesis+${n}`));
@@ -154,10 +159,10 @@ describe("whole-chapter Listen shortcuts through /api/speech", () => {
     expect(findAudioEntry("Genesis 41:1-36")?.entry.id).toBe("pharaohs-dreams");
     expect(findAudioEntry("Genesis 41:37-57")?.entry.id).toBe("joseph-over-egypt");
     expect(findAudioEntry("Genesis 41")?.entry.id).toBe("genesis-41");
-    expect(findAudioEntry("Genesis 41")?.entry.file).toBe("/audio/genesis-41-1-57.m4a");
+    expect(fileOf(findAudioEntry("Genesis 41")?.entry)).toBe("/audio/genesis-41-1-57.m4a");
     expect(findAudioEntry("Genesis 50:1-14")?.entry.id).toBe("joseph-buries-jacob");
     expect(findAudioEntry("Genesis 50:15-26")?.entry.id).toBe("meant-for-good");
     expect(findAudioEntry("Genesis 50")?.entry.id).toBe("genesis-50");
-    expect(findAudioEntry("Genesis 50")?.entry.file).toBe("/audio/genesis-50-1-26.m4a");
+    expect(fileOf(findAudioEntry("Genesis 50")?.entry)).toBe("/audio/genesis-50-1-26.m4a");
   });
 });

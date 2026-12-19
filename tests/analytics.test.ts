@@ -74,7 +74,7 @@ describe("track helper", () => {
   it("treats DNT '0' as not opted out", () => {
     expect(isOptedOut({ doNotTrack: "0" } as Navigator)).toBe(false);
     expect(isOptedOut({ doNotTrack: "1" } as Navigator)).toBe(true);
-    expect(isOptedOut({ globalPrivacyControl: true } as Navigator)).toBe(true);
+    expect(isOptedOut({ globalPrivacyControl: true } as unknown as Navigator)).toBe(true);
   });
 
   it("drops events and props that are not on the allowlist", () => {

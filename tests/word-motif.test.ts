@@ -36,7 +36,7 @@ describe("Word of God motif", () => {
     expect(fs.existsSync(path.join(root, "public", LORD_LIGHT))).toBe(true);
     const meta = await sharp(path.join(root, "public", LORD_LIGHT)).metadata();
     expect(meta.width).toBe(meta.height);
-    expect(fs.existsSync(path.join(root, "public/art/vignettes/char-the_lord.jpg"))).toBe(true);
+    expect(fs.existsSync(path.join(root, "public/art/vignettes/char-the_lord.webp"))).toBe(true);
   });
 
   it("marks each run of the LORD's words in Genesis 1 with light, never a figure, not every line", () => {

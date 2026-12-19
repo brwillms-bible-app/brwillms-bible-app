@@ -1,6 +1,5 @@
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-// @ts-expect-error plain ES module with a .d.mts next to it
 import { buildStream, checkBook, checkRoot, countByRule, discoverBooks, makeResolver, RULES } from "../scripts/lib/speakerCheck.mjs";
 import config from "../scripts/lib/speakerCheckConfig.mjs";
 import voices from "../src/data/voices.json";
@@ -82,7 +81,7 @@ describe("the cast: six voices, Mary/Elizabeth/Anna = Bella, Zechariah/Simeon = 
 
   it("Luke 1-2: Mary's song, Elizabeth, Zechariah, Simeon and Mary in 2:48 have no findings at all", () => {
     const luke = results.find((r: { book: string }) => r.book === "luke");
-    const mine = luke.findings.filter((f: { speaker: string }) => ["mary", "elizabeth", "anna", "zechariah", "simeon"].includes(f.speaker));
+    const mine = luke!.findings.filter((f: { speaker: string }) => ["mary", "elizabeth", "anna", "zechariah", "simeon"].includes(f.speaker));
     expect(mine).toEqual([]);
   });
 
@@ -164,8 +163,9 @@ describe("the rules catch the bugs they exist for (synthetic scripts)", () => {
       { verse: 1, text: "He said, “I will say, “Father, I sinned.”" }, // nested double mark closes the inner quotation only
       { verse: 2, text: "And he went away.’”" },
     ] }] });
-    const state = (needle: string) => s.inside[s.text.indexOf(needle)];
+    const stream = s as { text: string; inside: boolean[] };
+    const state = (needle: string) => stream.inside[stream.text.indexOf(needle)];
     expect(state("wentaway")).toBe(true);
-    expect(s.inside[s.text.length - 1]).toBe(true);
+    expect(stream.inside[stream.text.length - 1]).toBe(true);
   });
 });

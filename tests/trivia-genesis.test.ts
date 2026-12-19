@@ -292,7 +292,12 @@ describe("Genesis muted line under the quiz button", () => {
     // One quiz door only: a single link, no list of sections on the book page.
     expect(html.match(/<a /g)).toHaveLength(1);
     expect(html).not.toContain("Primeval");
-    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "john" }))).not.toContain("practice is offered");
+    // John gained 4 section checkpoints when it was completed to the Definition of Done, so it now shows the same note.
+    const john = renderToStaticMarkup(createElement(TriviaEntry, { slug: "john" }));
+    expect(john).toContain(`<span aria-hidden="true">${SECTION_PRACTICE_NOTE}</span>`);
+    expect(john).toContain(`<span class="sr-only">${SECTION_PRACTICE_NOTE_SR}</span>`);
+    // The note only appears for books that have section checkpoints.
+    expect(src("src/components/trivia/TriviaEntry.tsx")).toContain("{checkpointsOf(set).length > 0 && (");
   });
 
   it("sits after the button on the book page through the shared entry component", () => {

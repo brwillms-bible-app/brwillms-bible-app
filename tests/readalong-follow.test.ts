@@ -155,8 +155,8 @@ describe("read-along auto-follow pause rules", () => {
   it("does not treat a window scroll as a pause signal on an inner scroller", () => {
     const box = { tagName: "OL" } as HTMLElement;
     const windowLike = { name: "window" };
-    expect(isWindowScrollOnInnerScroller("window", windowLike, windowLike)).toBe(false);
-    expect(isWindowScrollOnInnerScroller(box, windowLike, windowLike)).toBe(true);
+    expect(isWindowScrollOnInnerScroller("window", windowLike as unknown as EventTarget, windowLike)).toBe(false);
+    expect(isWindowScrollOnInnerScroller(box, windowLike as unknown as EventTarget, windowLike)).toBe(true);
     expect(isWindowScrollOnInnerScroller(box, box, windowLike)).toBe(false);
   });
 });

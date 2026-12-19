@@ -10,6 +10,7 @@ import {
 } from "@/lib/bookLanding";
 import { getBookIndex, getRawBookIndex } from "@/lib/books";
 import { LandingChecklist } from "@/components/book/landing/LandingChecklist";
+import { personRowsForBook } from "@/lib/personProfile";
 import { LandingDoors } from "@/components/book/landing/LandingDoors";
 import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 
@@ -69,6 +70,7 @@ describe("one dashboard for every live book", () => {
         sections: { scenes: false, people: true, maps: false, timeline: true, quiz: false },
         scenes: [],
         people: [],
+        personRows: personRowsForBook("luke", []),
         mapIds: [],
         mapsMeta: "",
         mapsContent: null,

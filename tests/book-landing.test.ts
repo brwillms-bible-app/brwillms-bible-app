@@ -26,6 +26,7 @@ import { getTriviaSet, triviaHref } from "@/lib/trivia";
 import { bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
 import { LandingDoors } from "@/components/book/landing/LandingDoors";
 import { LandingChecklist } from "@/components/book/landing/LandingChecklist";
+import { personRowsForBook } from "@/lib/personProfile";
 import { BackButton } from "@/components/BackButton";
 
 const root = path.resolve(__dirname, "..");
@@ -154,6 +155,7 @@ describe("In this book checklist", () => {
       sections: { scenes: true, people: true, maps: true, timeline: true, quiz: true },
       scenes: ruth.scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status })),
       people: ruth.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })),
+      personRows: personRowsForBook("ruth", ruth.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId }))),
       mapIds: ["ruth-region", "ruth-moab-bethlehem", "ruth-bethlehem"],
       mapsMeta: "3 maps",
       mapsContent: null,

@@ -7,7 +7,7 @@ voice settings). Text is the narration-script segment text verbatim (BSB words, 
 stripped only). Never prints the API key. Stops at the first quota/credit/permission error.
 Resume-safe: existing files are skipped.
 
-Files: public/audio/john/<sceneId>/<segmentIndex:02d>-jesus.mp3, where segmentIndex is the
+Files: public/audio/john/<sceneId>/<segmentIndex:02d>-jesus.m4a, where segmentIndex is the
 segment's index in src/data/narration-scripts/john.json, so narrator/other segments can be
 slotted in later without re-rendering Jesus. Manifest: src/data/john-jesus-audio.json.
 """
@@ -78,7 +78,7 @@ def main() -> int:
         for i, g in enumerate(s["segments"]):
             if g["speaker"] != "jesus":
                 continue
-            rel = f"/audio/john/{s['sceneId']}/{i:02d}-jesus.mp3"
+            rel = f"/audio/john/{s['sceneId']}/{i:02d}-jesus.m4a"
             dest = ROOT / "public" / rel.lstrip("/")
             key = (s["sceneId"], i)
             if key in done and dest.exists() and done[key]["text"] == g["text"]:

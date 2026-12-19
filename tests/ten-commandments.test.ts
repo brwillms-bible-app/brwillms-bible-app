@@ -28,6 +28,7 @@ import { TenCommandmentsSet, LockedPanel } from "@/components/commandments/TenCo
 import { CommandmentsShelf } from "@/components/commandments/CommandmentsShelf";
 import { CommandmentsGroupBody } from "@/components/commandments/CommandmentsGroupBody";
 import { LandingChecklist } from "@/components/book/landing/LandingChecklist";
+import { personRowsForBook } from "@/lib/personProfile";
 
 const root = path.resolve(__dirname, "..");
 const read = (p: string) => fs.readFileSync(path.join(root, p), "utf8");
@@ -290,6 +291,7 @@ describe("Ten Commandments: rendering", () => {
         sections: { scenes: true, people: true, maps: true, timeline: true, quiz: false },
         scenes: scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status })),
         people: [],
+        personRows: personRowsForBook("exodus", []),
         mapIds: [],
         mapsMeta: "",
         mapsContent: null,

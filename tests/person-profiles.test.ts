@@ -179,6 +179,7 @@ describe("People group markup", () => {
         sections: { scenes: true, people: true, maps: true, timeline: true, quiz: true },
         scenes: [],
         people: getRawBookIndex("ruth")!.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })),
+        personRows: personRowsForBook("ruth"),
         mapIds: [],
         mapsMeta: "",
         mapsContent: null,

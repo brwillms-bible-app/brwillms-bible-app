@@ -8,7 +8,7 @@ Roles not in voices.json fall back to Roger. Model eleven_multilingual_v2 with d
 (same as Genesis). Text is the segment text verbatim. Never prints the API key. Stops at the first
 402/401/403/quota error. Resume-safe.
 
-Files: public/audio/john/<sceneId>/<segmentIndex:02d>-<speaker>.mp3; manifest src/data/john-segment-audio.json.
+Files: public/audio/john/<sceneId>/<segmentIndex:02d>-<speaker>.m4a; manifest src/data/john-segment-audio.json.
 """
 from __future__ import annotations
 import json, os, subprocess, sys, threading, time, urllib.error, urllib.request
@@ -114,7 +114,7 @@ def main() -> int:
             assert voice not in REJECTED, g["speaker"]
             if g["speaker"] not in VOICES or env_name == "ELEVENLABS_VOICE_NARRATOR" and g["speaker"] != "narrator":
                 fallbacks.setdefault(g["speaker"], 0); fallbacks[g["speaker"]] += len(g["text"])
-            rel = f"/audio/john/{s['sceneId']}/{i:02d}-{g['speaker']}.mp3"
+            rel = f"/audio/john/{s['sceneId']}/{i:02d}-{g['speaker']}.m4a"
             dest = ROOT / "public" / rel.lstrip("/")
             prev = done.get((s["sceneId"], i))
             if prev and dest.exists() and prev["text"] == g["text"] and prev["voiceId"] == voice:

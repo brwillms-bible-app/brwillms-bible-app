@@ -176,8 +176,9 @@ describe("Who and Where targets", () => {
     }
     expect(whoTarget("luke", "Jesus").kind).toBe("card");
     expect(whoTarget("luke", "Mary").kind).toBe("card");
-    if (whoTarget("luke", "Mary").kind === "card") {
-      expect(whoTarget("luke", "Mary").card.id).toBe("char-mary-luke");
+    const mary = whoTarget("luke", "Mary");
+    if (mary.kind === "card") {
+      expect(mary.card.id).toBe("char-mary-luke");
     }
   });
 

@@ -3,7 +3,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { getBookIndex, getRawBookIndex } from "@/lib/books";
 import { maps, routes } from "@/lib/content";
-import { staticMapFile, findAudioEntry, isSafeAudioFilePath } from "@/lib/speech/audioMap";
+import { staticMapFile, findAudioEntry, isSafeAudioFilePath, type AudioEntry } from "@/lib/speech/audioMap";
+/** Saved file of an audio entry, if the entry has one (tts-segments entries may carry an optional file). */
+const fileOf = (entry: AudioEntry | undefined): string | undefined => (entry && "file" in entry ? entry.file : undefined);
+
 import { getScene } from "@/lib/content";
 import { stopFitsMapPlaces } from "@/lib/mapRoutes";
 
@@ -46,7 +49,7 @@ describe("Genesis v1 journey map stays available", () => {
       expect(isSafeAudioFilePath(file!)).toBe(true);
       expect(fs.existsSync(path.join(root, "public", file!.slice(1))), file).toBe(true);
     }
-    expect(findAudioEntry("Genesis 12")?.entry.file).toMatch(/\.m4a$/);
+    expect(fileOf(findAudioEntry("Genesis 12")?.entry)).toMatch(/\.m4a$/);
   });
 });
 

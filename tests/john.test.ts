@@ -409,7 +409,7 @@ describe("John cards and Journey characters", () => {
 
   it("never shows the Jesus portrait on the LOCKED char-jesus card (normal locked treatment)", () => {
     const jesus = cardsForBook("john").find((c) => c.id === "char-jesus")!;
-    expect((jesus as Record<string, unknown>).lockedPortrait).toBeUndefined();
+    expect((jesus as unknown as Record<string, unknown>).lockedPortrait).toBeUndefined();
     for (const state of ["locked", "coming-soon"] as const) {
       const html = renderToStaticMarkup(createElement(TradingCard, { card: jesus, state }));
       expect(html).not.toContain(JESUS_PORTRAIT);
@@ -656,7 +656,7 @@ describe("John: Jesus clips (Bradley)", () => {
       expect(clip.text).toBe(g.text);
       expect(clip.speaker).toBe("jesus");
       expect(clip.voiceId).toBe("RexqLjNzkCjWogguKyff");
-      expect(clip.file).toBe(`/audio/john/${s.sceneId}/${String(i).padStart(2, "0")}-jesus.mp3`);
+      expect(clip.file).toBe(`/audio/john/${s.sceneId}/${String(i).padStart(2, "0")}-jesus.m4a`);
       expect(fs.existsSync(path.join(process.cwd(), "public", clip.file))).toBe(true);
     }
     expect(manifest.clips.every((c) => c.speaker === "jesus")).toBe(true);
@@ -683,7 +683,7 @@ describe("John: full multi-voice audio (narrator + other voices + Bradley Jesus)
         expect(clip, `${script.sceneId} #${i}`).toBeTruthy();
         expect(clip.text).toBe(g.text);
         expect(clip.speaker).toBe(g.speaker);
-        expect(clip.file).toBe(`/audio/john/${script.sceneId}/${String(i).padStart(2, "0")}-${g.speaker}.mp3`);
+        expect(clip.file).toBe(`/audio/john/${script.sceneId}/${String(i).padStart(2, "0")}-${g.speaker}.m4a`);
         expect(fs.existsSync(path.join(root, "public", clip.file))).toBe(true);
         if (g.speaker !== "jesus") otherChars += g.text.length;
         n++;

@@ -66,3 +66,19 @@ describe("map pin info stays closed until tapped", () => {
     expect(canvas).toMatch(/if \(!selected\) \{\s*const other = item\.marker\.getPopup\(\);\s*if \(other\?\.isOpen\(\)\) other\.remove\(\);/);
   });
 });
+
+describe("Book at a Glance Where sheet opens with pin cards closed", () => {
+  const overlay = src("src/components/book/GlanceOverlay.tsx");
+  const canvas = src("src/components/MapCanvas.tsx");
+  it("never asks MapCanvas to auto-open a pin card on entry", () => {
+    expect(overlay).not.toMatch(/openPlace=/);
+    expect(overlay).toContain("openPlaces={focusNames}");
+  });
+  it("still frames a single framing-only focus without opening its card", () => {
+    expect(canvas).toContain("const singleFrameOnly = focusPoints.length === 1 && !openPlace;");
+    expect(canvas).toContain("if (focusPoints.length !== 1 || singleFrameOnly) {");
+    // Only openPlace may mark a pin to be opened on load.
+    expect(canvas).toContain("if (openPlace && !openedMarker && p.name === openPlace)");
+    expect(canvas).not.toMatch(/openPlaces[^\n]*openedMarker\s*=/);
+  });
+});

@@ -256,8 +256,14 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
         // Close-ups frame their own pins plus any already-clipped in-bounds route
         // (so an arrival line and its end pin stay on screen). A combined glance
         // pill fits only the named pins.
+        // A single framing-only focus (openPlaces with one name and no openPlace card) is shown
+        // among its neighbors: the focus plus the frame points (and the other pins when no frame
+        // is given). Never a lone close-up, never off-screen, and never with its card opened.
+        const singleFrameOnly = focusPoints.length === 1 && !openPlace;
         const points: [number, number][] =
           focusPoints.length >= 2 ? focusPoints
+          : singleFrameOnly && frame && frame.length >= 1 ? [...focusPoints, ...frame]
+          : singleFrameOnly ? [...focusPoints, ...pinPoints, ...drawn.flatMap((route) => route.coordinates)]
           : tight && pinPoints.length >= 1
             ? [...pinPoints, ...(frame ?? []), ...drawn.flatMap((route) => route.coordinates)]
           : [...drawn.flatMap((route) => route.coordinates), ...pinPoints, ...(frame ?? [])];
@@ -275,7 +281,9 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           }
           keepCollapsed();
         };
-        if (focusPoints.length !== 1) {
+        // A single openPlace focus is framed later by its reveal (which also opens its card).
+        // A single framing-only focus has no reveal, so fit the camera here instead.
+        if (focusPoints.length !== 1 || singleFrameOnly) {
           if (m.loaded()) applyCamera();
           else m.once("load", applyCamera);
         }

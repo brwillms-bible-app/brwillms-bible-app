@@ -42,11 +42,11 @@
         "_note": "Relative segment lengths, originally measured as MPEG-1 Layer III frame counts on the source recording (1152 samples/frame at 44100 Hz). The shipped file is public/audio/genesis-12-1-9.m4a (AAC 64 kb/s mono). The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          59,
-          996,
-          1141,
-          91,
-          688
+          72,
+          971,
+          1135,
+          95,
+          708
         ]
       },
       "file": "/audio/genesis-12-1-9.m4a"
@@ -241,36 +241,36 @@
       "measuredTimings": {
         "sampleRate": 44100,
         "frames": [
-          232,
-          152,
-          66,
-          411,
-          68,
-          57,
-          261,
-          1288,
-          37,
+          241,
+          176,
+          72,
+          420,
           79,
-          40,
-          143,
-          69,
-          53,
-          138,
-          51,
-          182,
-          76,
-          54,
-          56,
-          43,
-          37,
-          84,
-          955,
+          67,
+          278,
+          1247,
+          48,
+          81,
           49,
-          452,
-          54,
-          1298,
-          430,
-          517
+          132,
+          90,
+          61,
+          164,
+          59,
+          184,
+          81,
+          64,
+          70,
+          51,
+          45,
+          86,
+          858,
+          64,
+          474,
+          65,
+          1296,
+          428,
+          540
         ]
       },
       "file": "/audio/genesis-3-1-22.m4a"
@@ -291,7 +291,7 @@
       "measuredTimings": {
         "sampleRate": 44100,
         "frames": [
-          578
+          567
         ]
       },
       "file": "/audio/genesis-3-23-24.m4a"
@@ -390,20 +390,20 @@
       "measuredTimings": {
         "sampleRate": 44100,
         "frames": [
-          683,
-          1128,
-          651,
-          1189,
-          182,
-          70,
-          424,
-          59,
-          202,
-          847,
-          525,
-          51,
-          310,
-          376
+          706,
+          1176,
+          646,
+          1201,
+          203,
+          83,
+          466,
+          72,
+          216,
+          880,
+          542,
+          52,
+          274,
+          404
         ]
       },
       "file": "/audio/genesis-2-1-25.m4a"
@@ -575,32 +575,32 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          171,
-          118,
-          1103,
-          50,
-          57,
-          649,
-          81,
-          53,
-          243,
-          56,
-          48,
-          33,
-          57,
-          45,
-          47,
-          806,
+          184,
+          125,
+          1076,
+          63,
+          63,
+          580,
+          88,
+          70,
+          246,
           68,
-          525,
-          37,
+          61,
           44,
+          68,
+          56,
+          54,
+          802,
+          68,
+          538,
+          43,
+          54,
+          181,
+          2183,
+          643,
+          246,
           169,
-          2217,
-          507,
-          208,
-          169,
-          286
+          274
         ]
       },
       "file": "/audio/genesis-4-1-26.m4a"
@@ -634,9 +634,9 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          5785,
-          224,
-          633
+          5864,
+          232,
+          620
         ]
       },
       "file": "/audio/genesis-5-1-32.m4a"
@@ -694,13 +694,13 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          489,
-          329,
-          1104,
-          459,
-          1070,
-          3424,
-          123
+          466,
+          316,
+          1122,
+          467,
+          1055,
+          3615,
+          119
         ]
       },
       "file": "/audio/genesis-6-1-22.m4a"
@@ -734,9 +734,9 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          62,
-          1582,
-          5111
+          68,
+          1606,
+          4846
         ]
       },
       "file": "/audio/genesis-7-1-24.m4a"
@@ -776,10 +776,10 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          3906,
-          802,
-          1015,
-          921
+          3919,
+          790,
+          1010,
+          886
         ]
       },
       "file": "/audio/genesis-8-1-22.m4a"
@@ -843,14 +843,14 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          101,
-          2379,
-          94,
-          1132,
-          41,
-          1852,
-          57,
-          210
+          111,
+          2456,
+          103,
+          1116,
+          50,
+          1974,
+          65,
+          229
         ]
       },
       "file": "/audio/genesis-9-1-17.m4a"
@@ -896,11 +896,11 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          1763,
-          159,
-          47,
-          495,
-          256
+          1720,
+          162,
+          58,
+          552,
+          272
         ]
       },
       "file": "/audio/genesis-9-18-29.m4a"
@@ -922,7 +922,7 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          6983
+          6686
         ]
       },
       "file": "/audio/genesis-10-1-32.m4a"
@@ -20765,29 +20765,29 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is public/audio/genesis-1-1-31.m4a (AAC 64 kb/s mono). The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          489,
-          55,
-          647,
-          196,
-          533,
-          236,
-          377,
-          345,
-          620,
-          612,
-          1004,
-          277,
-          532,
-          235,
-          183,
-          421,
-          544,
-          576,
-          347,
-          446,
-          43,
-          1038,
-          350
+          511,
+          59,
+          605,
+          222,
+          574,
+          250,
+          399,
+          376,
+          651,
+          536,
+          996,
+          315,
+          559,
+          248,
+          177,
+          397,
+          571,
+          605,
+          376,
+          451,
+          54,
+          1081,
+          365
         ]
       },
       "file": "/audio/genesis-1-1-31.m4a"
@@ -20989,37 +20989,37 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is public/audio/genesis-3-1-24.m4a (AAC 64 kb/s mono). The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          232,
-          152,
-          66,
-          411,
-          68,
-          57,
-          261,
-          1288,
-          37,
+          241,
+          176,
+          72,
+          420,
           79,
-          40,
-          143,
-          69,
-          53,
-          138,
-          51,
-          182,
-          76,
-          54,
-          56,
-          43,
-          37,
-          84,
-          955,
+          67,
+          278,
+          1247,
+          48,
+          81,
           49,
-          452,
-          54,
-          1298,
-          430,
-          517,
-          578
+          132,
+          90,
+          61,
+          164,
+          59,
+          184,
+          81,
+          64,
+          70,
+          51,
+          45,
+          86,
+          858,
+          64,
+          474,
+          65,
+          1296,
+          428,
+          550,
+          567
         ]
       },
       "file": "/audio/genesis-3-1-24.m4a"
@@ -21119,20 +21119,20 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is public/audio/genesis-2-1-25.m4a (AAC 64 kb/s mono). The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          683,
-          1128,
-          651,
-          1189,
-          182,
-          70,
-          424,
-          59,
-          202,
-          847,
-          525,
-          51,
-          310,
-          376
+          706,
+          1176,
+          646,
+          1201,
+          203,
+          83,
+          466,
+          72,
+          216,
+          880,
+          542,
+          52,
+          274,
+          404
         ]
       },
       "file": "/audio/genesis-2-1-25.m4a"
@@ -21304,32 +21304,32 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          171,
-          118,
-          1103,
-          50,
-          57,
-          649,
-          81,
-          53,
-          243,
-          56,
-          48,
-          33,
-          57,
-          45,
-          47,
-          806,
+          184,
+          125,
+          1076,
+          63,
+          63,
+          580,
+          88,
+          70,
+          246,
           68,
-          525,
-          37,
+          61,
           44,
+          68,
+          56,
+          54,
+          802,
+          68,
+          538,
+          43,
+          54,
+          181,
+          2183,
+          643,
+          246,
           169,
-          2217,
-          507,
-          208,
-          169,
-          286
+          274
         ]
       },
       "file": "/audio/genesis-4-1-26.m4a"
@@ -21363,9 +21363,9 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          5785,
-          224,
-          633
+          5864,
+          232,
+          620
         ]
       },
       "file": "/audio/genesis-5-1-32.m4a"
@@ -21423,13 +21423,13 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          489,
-          329,
-          1104,
-          459,
-          1070,
-          3424,
-          123
+          466,
+          316,
+          1122,
+          467,
+          1055,
+          3615,
+          119
         ]
       },
       "file": "/audio/genesis-6-1-22.m4a"
@@ -21463,9 +21463,9 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          62,
-          1582,
-          5111
+          68,
+          1606,
+          4846
         ]
       },
       "file": "/audio/genesis-7-1-24.m4a"
@@ -21505,10 +21505,10 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          3906,
-          802,
-          1015,
-          921
+          3919,
+          790,
+          1010,
+          886
         ]
       },
       "file": "/audio/genesis-8-1-22.m4a"
@@ -21530,7 +21530,7 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          6983
+          6686
         ]
       },
       "file": "/audio/genesis-10-1-32.m4a"
@@ -21624,19 +21624,19 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          101,
-          2379,
-          94,
-          1132,
-          41,
-          1852,
-          57,
-          210,
-          1763,
-          159,
-          47,
-          495,
-          256
+          111,
+          2456,
+          103,
+          1116,
+          50,
+          1974,
+          65,
+          239,
+          1720,
+          162,
+          58,
+          552,
+          272
         ]
       },
       "file": "/audio/genesis-9-1-29.m4a"
@@ -21804,16 +21804,16 @@
         "_note": "Relative segment lengths, measured from the source recordings as 1152-sample frames at 44100 Hz. The shipped file is AAC 64 kb/s mono. The client scales start/duration to the audio element’s actual duration.",
         "sampleRate": 44100,
         "frames": [
-          59,
-          996,
-          1141,
-          91,
-          688,
-          421,
-          711,
-          1144,
-          503,
-          223
+          72,
+          971,
+          1135,
+          95,
+          717,
+          429,
+          719,
+          1151,
+          514,
+          224
         ]
       },
       "file": "/audio/genesis-12-1-20.m4a"

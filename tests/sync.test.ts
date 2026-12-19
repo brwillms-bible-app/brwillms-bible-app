@@ -18,7 +18,7 @@ import {
   activeVerseNumber,
 } from "@/lib/speech/sync";
 
-const GENESIS_FRAMES = [59, 996, 1141, 91, 688];
+const GENESIS_FRAMES = [72, 971, 1135, 95, 708]; // re-measured after the Dec 19, 2026 clean single-encode rebuild of genesis-12-1-9.m4a
 const SAMPLE_RATE = 44100;
 
 function genesisEntry() {

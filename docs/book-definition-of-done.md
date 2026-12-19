@@ -62,6 +62,19 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
 - **Autonomous gap-filling.** For each book, work through its gap list in order (text, quiz, checkpoints, timeline and maps, character selection, art, audio, latest-build UI parity, accuracy audit, QA), following the standing rules: cast audit and speaker check before recording, level normalization before export, media standard, and art rules. Re-run the check after each fix. Stop a book only when the gate passes (`--strict` exits 0 for that book) or when a step needs Barry: ElevenLabs credits below 5,000, new library voices, a new book, or the Leviticus, Numbers and Deuteronomy recording go.
 - **Release.** Passing the gate makes a book ready for a private preview. Previews can go out per change. A live production deploy still needs Barry's explicit OK every time, and before any production push every book readers can open must have its quiz. Backups go to GitHub as non-deploying tags.
 
+## Production release checklist
+
+Every item below must be green before asking Barry to approve a production deploy. If any item is red, hold the release and fix it first.
+
+- [ ] **Automated completeness gate passes:** `node scripts/book-completeness.mjs --all --strict` exits 0 for every enabled book (including every openable book having its BSB quiz, checkpoints, maps, unique art, and WebP + phone assets).
+- [ ] **Audio & speaker gate passes:** `node scripts/speaker-check.mjs --strict` exits 0; every enabled book's narration is mono AAC `.m4a` (~64 kbps), checked against the shared pronunciation dictionary, and per-voice levelled.
+- [ ] **Tests and build pass:** Vitest suite is green and `next build` exits 0 cleanly with zero errors.
+- [ ] **Manual sign-off ledger is current:** Every enabled book has up-to-date sign-offs (date + commit hash) for latest-build UI parity, biblical & historical accuracy audit, portrait age/background research, and 6-way visual QA (390px phone, 1280px desktop, 3440x1440 ultra-wide, light & dark).
+- [ ] **Worktree hygiene clean:** No finished book audio, art, or fixes are stranded in side worktrees; merged worktrees are pruned.
+- [ ] **Private preview verified on Barry's phone:** Fresh private preview deployed with direct `?_vercel_share=` deep links to each change, checked by Barry on his phone.
+- [ ] **Backup tag pushed:** Non-deploying GitHub backup tag pushed for the exact release commit.
+- [ ] **Explicit production approval:** Barry gives an explicit go-ahead to deploy to `https://brwillms-bible-app.vercel.app`.
+
 ## Running the check
 
 ```

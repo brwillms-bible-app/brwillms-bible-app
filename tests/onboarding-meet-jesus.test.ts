@@ -7,7 +7,9 @@ import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
 import { HomePaintingStrip } from "@/components/HomePaintingStrip";
 import { HomeQuickLinks } from "@/components/HomeQuickLinks";
 import MeetJesusIntroPage from "@/app/meet-jesus/page";
+import scenesData from "@/data/scenes.json";
 import {
+  HOME_PAINTING_STRIP_IDS,
   MEET_JESUS_INTRO_LINE,
   MEET_JESUS_STEPS,
   backToRailLabel,
@@ -148,6 +150,28 @@ describe("Home first-visit rendering", () => {
     const focus = src("src/components/HomeStoryFocus.tsx");
     expect(focus.indexOf("<HomePaintingStrip")).toBeLessThan(focus.indexOf("<BrowseAllScenes"));
     expect(focus).toContain("<BrowseAllScenes");
+  });
+
+  it("shows only John scenes in the Home painting strip, in John's order, with Jesus Washes Their Feet in place of Day One", () => {
+    expect(HOME_PAINTING_STRIP_IDS).toEqual([
+      "water-into-wine",
+      "the-woman-at-the-well",
+      "feeding-the-five-thousand",
+      "the-good-shepherd",
+      "jesus-washes-feet",
+      "the-empty-tomb",
+    ]);
+    const strip = homePaintingStrip();
+    expect(strip.map((scene) => scene.id)).toEqual(HOME_PAINTING_STRIP_IDS);
+    expect(strip).toHaveLength(6);
+    const rows = (scenesData as { scenes: { id: string; book?: string }[] }).scenes;
+    for (const scene of strip) {
+      expect(rows.find((row) => row.id === scene.id)?.book, scene.id).toBe("John");
+    }
+    const html = renderToStaticMarkup(createElement(HomePaintingStrip));
+    expect(html).toContain('data-testid="home-strip-jesus-washes-feet"');
+    expect(html).not.toContain('data-testid="home-strip-creation-light"');
+    expect(html).not.toContain("Day One");
   });
 
   it("hides empty-room chips and defers the reading-plan chooser on visit #1, keeping /plans reachable", () => {

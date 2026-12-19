@@ -1485,9 +1485,11 @@ html[data-theme="night"] .book-timeline-page { --bt-sage: #a8cf94; --bt-sage-bg:
   text-decoration: none;
 }
 html[data-theme="night"] .book-timeline-zoom { color: #e7a483; border-color: #e7a483; }
+/* Neighbor books only (Barry, Dec 19, 2026): the middle "Here" card is gone, so Previous book and Next book
+   share the row in two equal columns and each kicker stays on one line at 390px. */
 .book-timeline-neighbors {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 6px;
   align-items: stretch;
   margin: 0 0 14px;
@@ -1519,16 +1521,13 @@ html[data-theme="night"] .book-timeline-zoom { color: #e7a483; border-color: #e7
 .book-timeline-neighbor strong { font-size: 0.9rem; }
 .book-timeline-neighbor.is-after { text-align: right; }
 .book-timeline-neighbor.is-soon { border-style: dashed; opacity: 0.85; }
-.book-timeline-neighbor.is-none { border-color: transparent; background: transparent; }
-.book-timeline-neighbor.is-here {
-  text-align: center;
-  border-color: var(--accent2, #2f6f6a);
-  background: color-mix(in srgb, var(--accent2, #2f6f6a) 9%, var(--card, #fbf4e1));
-}
+/* First or last book on the timeline: the one neighbor card keeps a half-row width instead of stretching. */
+.book-timeline-neighbors.is-single { grid-template-columns: minmax(0, 1fr); max-width: calc(50% - 3px); }
+.book-timeline-neighbors.is-single:has(.is-after) { margin-left: auto; }
+.book-timeline-neighbor .kicker { white-space: nowrap; }
 @media (max-width: 359px) {
-  .book-timeline-neighbors { grid-template-columns: minmax(0, 1fr); }
-  .book-timeline-neighbor.is-after, .book-timeline-neighbor.is-before, .book-timeline-neighbor.is-here { text-align: left; }
-  .book-timeline-neighbor.is-none { display: none; }
+  .book-timeline-neighbors, .book-timeline-neighbors.is-single { grid-template-columns: minmax(0, 1fr); max-width: none; }
+  .book-timeline-neighbor.is-after, .book-timeline-neighbor.is-before { text-align: left; }
 }
 .bible-era-scene:focus { outline: none; }
 .bible-era-scene:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-offset: 2px; }
@@ -1652,24 +1651,31 @@ html[data-theme="night"] .btl-sub.is-peek { color: #e7a483; }
 .btl-list-btn[aria-expanded="true"] > span { background: var(--accent2, #2f6f6a); color: var(--card, #fbf4e1); }
 html[data-theme="night"] .btl-list-btn[aria-expanded="true"] > span { color: #12100c; }
 .btl-track-wrap { position: relative; height: 48px; }
+/* The "more to swipe" fade lives in a 12px gutter at the right of the card, outside the track, so it never
+   washes out the last fully visible stop label (Barry, Dec 19, 2026). */
+.btl-track-wrap.has-more .btl-track { margin-right: 12px; }
 .btl-track-wrap.has-more::after {
   content: "";
   position: absolute;
   top: 0; right: 0; bottom: 0;
-  width: 40px;
+  width: 12px;
   background: linear-gradient(90deg, transparent, var(--btl-bg));
   pointer-events: none;
 }
+/* Whole stops only (Barry, Dec 19, 2026): when the row is wider than the card, BookTimelineCard sets --btl-dot so
+   a whole number of stops fills the card exactly. Every resting scroll position is a multiple of one stop, so the
+   visible edge never cuts a label in half; stops past the edge are fully off the card until swiped in. */
 .btl-track {
+  --btl-dot: 72px;
   position: relative;
   display: flex;
   align-items: flex-start;
   box-sizing: border-box;
   height: 100%;
-  padding: 0 8px;
+  padding: 0;
   overflow-x: auto;
   overflow-y: hidden;
-  scroll-snap-type: x proximity;
+  scroll-snap-type: x mandatory;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
@@ -1677,7 +1683,7 @@ html[data-theme="night"] .btl-list-btn[aria-expanded="true"] > span { color: #12
 .btl-track::before {
   content: "";
   position: absolute;
-  left: 44px; right: 44px; top: 9px;
+  left: calc(var(--btl-dot) / 2); right: calc(var(--btl-dot) / 2); top: 9px;
   height: 3px;
   border-radius: 2px;
   background: linear-gradient(90deg, var(--gold, #c9a24a), var(--accent, #a5502e));
@@ -1685,9 +1691,9 @@ html[data-theme="night"] .btl-list-btn[aria-expanded="true"] > span { color: #12
 }
 .btl-dot {
   position: relative;
-  flex: 1 0 72px;
+  flex: 1 0 var(--btl-dot);
   max-width: 120px;
-  min-width: 72px;
+  min-width: var(--btl-dot);
   height: 48px;
   display: flex;
   flex-direction: column;

@@ -6,14 +6,13 @@ import { BookTimelineCard } from "@/components/timeline/BookTimelineCard";
 import { bookMapHref, bookTimelineHref, bookTimelineWholeHref, type BookTimeline, type BookTimelineNeighbor } from "@/lib/bookTimeline";
 import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
 
-function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimelineNeighbor }) {
-  if (!other) return <span className="book-timeline-neighbor is-none" aria-hidden="true" />;
+function Neighbor({ side, other }: { side: "before" | "after"; other: BookTimelineNeighbor }) {
   const kicker = side === "before" ? "Previous book" : "Next book";
   const body = (
     <>
       <span className="kicker">{kicker}</span>
       <strong>{other.name}</strong>
-      <span className="muted">{other.open ? "See the timeline" : "Not open yet"}</span>
+      {other.open ? null : <span className="sr-only">Not open yet</span>}
     </>
   );
   const cls = `book-timeline-neighbor is-${side}`;
@@ -45,14 +44,15 @@ export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {
       <Link href={bookTimelineWholeHref(slug)} className="book-timeline-zoom" data-testid="book-timeline-zoom-out">
         See the whole story
       </Link>
-      <nav className="book-timeline-neighbors" aria-label={`Books next to ${name}`}>
-        <Neighbor side="before" other={before} />
-        <span className="book-timeline-neighbor is-here" aria-current="page" data-testid="book-timeline-here">
-          <span className="kicker">Here</span>
-          <strong>{name}</strong>
-        </span>
-        <Neighbor side="after" other={after} />
-      </nav>
+      {before || after ? (
+        <nav
+          className={`book-timeline-neighbors${before && after ? "" : " is-single"}`}
+          aria-label={`Books next to ${name}`}
+        >
+          {before ? <Neighbor side="before" other={before} /> : null}
+          {after ? <Neighbor side="after" other={after} /> : null}
+        </nav>
+      ) : null}
     </div>
   );
 }

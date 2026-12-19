@@ -1,0 +1,59 @@
+/* ==========================================================================
+   Escape links between Chapter, Scene and Timeline (Barry, Dec 18, 2026).
+   Scene pages: "Read <Book> <chapter>" + a separate small "Timeline" link under the passage.
+   Chapter pages: one small "Timeline" link beside the existing "View the scene" chip.
+   Normal in-flow links, 44px tap targets, wrap on phones, never stretch on ultra-wide.
+   ========================================================================== */
+
+.escape-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 6px 0 0;
+  max-width: 100%;
+}
+.escape-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 6px 14px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  text-decoration: none;
+  width: auto;
+  flex: 0 0 auto;
+}
+.escape-link span { min-width: 0; overflow-wrap: anywhere; }
+.escape-link-icon { flex: 0 0 auto; }
+.escape-link:hover { filter: brightness(0.97); }
+.escape-link:focus-visible { outline: 3px solid var(--accent, #c9a24a); outline-offset: 2px; }
+
+/* Timeline stays quieter than the reading link: same size target, lighter outline. */
+.escape-link-timeline { font-weight: 700; background: transparent; }
+
+/* Scene header band: use the band's own ink so the links read on every palette and in Night. */
+.scene-page .scene-head .escape-link {
+  color: var(--hero-band-fg);
+  border-color: var(--hero-band-muted);
+  background: color-mix(in srgb, var(--hero-band-fg) 8%, transparent);
+}
+.scene-page .scene-head .escape-link-timeline { background: transparent; }
+
+/* Chapter header: the chip slot and the Timeline link share one row and wrap on narrow phones. */
+.chapter-view-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0 10px;
+}
+.chapter-view-row > .scene-chip-slot { flex: 0 1 auto; min-width: 0; }
+.chapter-timeline-link { margin-top: 8px; }

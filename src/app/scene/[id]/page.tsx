@@ -36,6 +36,8 @@ import { TriviaSectionCard } from "@/components/trivia/TriviaSectionCard";
 import { EndOfBookCard } from "@/components/EndOfBookCard";
 import { endOfBookForScene } from "@/lib/endOfBook";
 import { isRailParam, meetJesusPosition, railFromValue } from "@/lib/meetJesusRail";
+import { SceneEscapeLinks } from "@/components/ReadingEscapeLinks";
+import { sceneSpanForId } from "@/lib/resumeChapter";
 import {
   MeetJesusAudioNext,
   MeetJesusMore,
@@ -145,6 +147,7 @@ export default async function ScenePage({
         {railFrom ? <MeetJesusBackPill railFrom={railFrom} /> : null}
         <SectionHeader as="div" title={title} />
         <p className="scene-ref" data-testid="scene-ref">{passage}</p>
+        <SceneEscapeLinks sceneId={id} bookSlug={sceneSpanForId(id)?.slug ?? mapBookSlug} hidden={inRail} />
         <BsbTextNotes notes={bsbTextNotesForPassage(passage)} />
       </div>
       <ScenePinNav prev={prev} next={next} />

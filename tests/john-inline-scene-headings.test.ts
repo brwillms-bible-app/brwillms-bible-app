@@ -345,3 +345,46 @@ describe("Inline Expand scene subheadings rolled out to all 8 built books", () =
     }
   });
 });
+
+describe("expanded panel 'Open notes, map & quiz' link: tap feedback and faster scene navigation", () => {
+  const comp = () => (require("node:fs") as typeof import("node:fs")).readFileSync("src/components/book/InlineSceneHeadings.tsx", "utf8");
+  const css = () => (require("node:fs") as typeof import("node:fs")).readFileSync("src/app/inline-scene-headings.css", "utf8");
+
+  it("prefetches the scene route in full and keeps the plain /scene/<id> href", () => {
+    const src = comp();
+    const link = /<Link\s+href=\{"\/scene\/" \+ heading\.id\}\s+prefetch=\{true\}\s+className="jis-exp-more"/.exec(src);
+    expect(link).not.toBeNull();
+    // The link carries no query string, so prefetching it cannot drop or change ?rail / ?play on rail links.
+    expect(src).not.toMatch(/jis-exp-more[\s\S]{0,200}\?rail/);
+  });
+
+  it("shows 'Opening…' while the scene navigation is pending (Next 15 useLinkStatus inside the Link)", () => {
+    const src = comp();
+    expect(src).toContain('import Link, { useLinkStatus } from "next/link";');
+    expect(src).toContain("const { pending } = useLinkStatus();");
+    expect(src).toContain("<SceneMoreLabel />");
+    expect(src).toContain(`pending ? "Opening…" : <>Open notes, map &amp; quiz &rarr;</>`);
+    expect(src).toContain('data-pending={pending ? "true" : "false"}');
+    // The label is a child of the Link, which useLinkStatus requires.
+    const block = src.slice(src.indexOf('className="jis-exp-more"'), src.indexOf('className="jis-exp-more"') + 300);
+    expect(block.indexOf("<SceneMoreLabel />")).toBeGreaterThan(-1);
+    expect(block.indexOf("<SceneMoreLabel />")).toBeLessThan(block.indexOf("</Link>"));
+  });
+
+  it("gives the link clear :active press feedback, held while pending, with reduced-motion respected", () => {
+    const c = css();
+    expect(c).toMatch(/\.jis-exp-more:active,[\s\S]*?\.jis-exp-more:has\(\.jis-exp-more-label\[data-pending="true"\]\) \{[^}]*background:[^}]*transform: scale\(0\.97\);/);
+    expect(c).toMatch(/@media \(prefers-reduced-motion: reduce\) \{[\s\S]*?\.jis-exp-more:active[\s\S]*?transform: none;/);
+    expect(/\.jis-exp-more \{([^}]*)\}/.exec(c)![1]).toMatch(/min-height: 44px;/);
+  });
+
+  it("does not change the scene page's query handling (?rail, ?railFrom, ?play)", () => {
+    const page = (require("node:fs") as typeof import("node:fs")).readFileSync("src/app/scene/[id]/page.tsx", "utf8");
+    expect(page).toContain("query.rail");
+    expect(page).toContain("query.railFrom");
+    expect(page).toContain("query.play");
+    const cfg = (require("node:fs") as typeof import("node:fs")).readFileSync("next.config.mjs", "utf8");
+    expect(cfg).not.toContain("staleTimes");
+  });
+});
+

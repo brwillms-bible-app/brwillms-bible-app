@@ -8,7 +8,7 @@ import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
 
 function Neighbor({ side, other }: { side: "before" | "after"; other?: BookTimelineNeighbor }) {
   if (!other) return <span className="book-timeline-neighbor is-none" aria-hidden="true" />;
-  const kicker = side === "before" ? "Before" : "After";
+  const kicker = side === "before" ? "Previous book" : "Next book";
   const body = (
     <>
       <span className="kicker">{kicker}</span>

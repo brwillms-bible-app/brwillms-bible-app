@@ -264,3 +264,25 @@ describe("era-grouped timeline (Genesis only)", () => {
     expect(css).toContain('html[data-theme="night"] .book-timeline-page.is-eras');
   });
 });
+
+describe("book timeline neighbor labels", () => {
+  it("labels the neighbor books 'Previous book' and 'Next book', keeping 'Here' for the current book", async () => {
+    const view = src("src/components/timeline/BookTimelineView.tsx");
+    expect(view).toContain('side === "before" ? "Previous book" : "Next book"');
+    expect(view).not.toMatch(/\? "Before" : "After"/);
+    expect(view).toContain('<span className="kicker">Here</span>');
+
+    const { createElement } = await import("react");
+    const { renderToStaticMarkup } = await import("react-dom/server");
+    const { BookTimelineView } = await import("@/components/timeline/BookTimelineView");
+    const timeline = bookTimeline("exodus");
+    expect(timeline).not.toBeNull();
+    const html = renderToStaticMarkup(createElement(BookTimelineView, { timeline: timeline! }));
+    const before = /data-testid="book-timeline-before"[\s\S]*?<\/(a|span)>/.exec(html)?.[0] ?? "";
+    const after = /data-testid="book-timeline-after"[\s\S]*?<\/(a|span)>/.exec(html)?.[0] ?? "";
+    expect(before).toContain(">Previous book<");
+    expect(after).toContain(">Next book<");
+    expect(html).not.toMatch(/class="kicker">(Before|After)</);
+    expect(html).toMatch(/data-testid="book-timeline-here"[\s\S]*?>Here</);
+  });
+});

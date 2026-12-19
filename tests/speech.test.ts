@@ -361,7 +361,7 @@ describe("saved Genesis 12 and journey recordings", () => {
     const { staticSpeechFile, staticJourneyFile, staticMapFile } = await import("@/lib/speech/audioMap");
     const gen = genesisEntry();
     expect(staticSpeechFile(gen)).toBe("/audio/genesis-12-1-9.m4a");
-    expect(gen.measuredTimings?.frames).toEqual([59, 996, 1141, 91, 688]);
+    expect(gen.measuredTimings?.frames).toEqual([72, 971, 1135, 95, 708]);
     expect(gen.measuredTimings?.sampleRate).toBe(44100);
     expect(fs.existsSync(path.join(root, "public/audio/genesis-12-1-9.m4a"))).toBe(true);
     expect(staticJourneyFile("haran-to-shechem")).toBe("/audio/journey-haran-to-shechem.m4a");

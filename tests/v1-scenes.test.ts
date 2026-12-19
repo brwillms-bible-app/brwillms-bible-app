@@ -126,9 +126,16 @@ describe("Emmaus v1: Garden of Eden, The Fall, East of Eden scenes", () => {
     const chapter = findChapterAudio("Genesis", 3)!;
     if (fall!.entry.kind !== "tts-segments" || east!.entry.kind !== "tts-segments") throw new Error("expected segments");
     expect([...fall!.entry.segments, ...east!.entry.segments]).toEqual(chapter.segments);
-    expect([...fall!.entry.measuredTimings!.frames, ...east!.entry.measuredTimings!.frames]).toEqual(
-      chapter.measuredTimings!.frames,
-    );
+    // The clips reuse the chapter's segments. Each segment's frame count includes the pause that follows it,
+    // so the Fall's last segment is one inter-line pause (~0.25 s) longer inside the chapter, where East of Eden
+    // follows it, than at the end of the standalone Fall clip. Every other boundary must match exactly.
+    const sceneFrames = [...fall!.entry.measuredTimings!.frames, ...east!.entry.measuredTimings!.frames];
+    const chapterFrames = chapter.measuredTimings!.frames;
+    const boundary = fall!.entry.measuredTimings!.frames.length - 1;
+    expect(sceneFrames.filter((_, i) => i !== boundary)).toEqual(chapterFrames.filter((_, i) => i !== boundary));
+    const gapFrames = chapterFrames[boundary] - sceneFrames[boundary];
+    expect(gapFrames).toBeGreaterThanOrEqual(0);
+    expect(gapFrames).toBeLessThanOrEqual(Math.ceil((0.25 * 44100) / 1152) + 1);
     expect(reconstructBsbText(east!.entry.segments)).toBe(
       versesForPassageLabel("Genesis 3:23-24")!.map((v) => v.text).join(" "),
     );

@@ -40,14 +40,20 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
    - Per-voice level normalization (gain only, same takes) is applied to every chapter before export. It is never skipped.
    - "Job" is pronounced with a long O.
 
-7. **QA**
+7. **Latest-build UI parity**
+   - Every book uses the latest build's layout and component conventions across its book page, chapter list, numbered scene list, chapter reader, character/miracle cards, maps, and quizzes, with no older book lagging behind newer ones.
+
+8. **Accuracy audit**
+   - Biblical and historical accuracy audit covering BSB verse references and quotes, character bios/ages/relationships, art depictions (no anachronisms; God only as light, cloud, fire or voice; Satan only as a serpent), map places and routes, timeline chronology, and quiz questions/answers.
+
+9. **QA**
    - Checked at phone (390px), desktop (1280px) and ultra-wide (3440x1440), each in light and dark.
 
 ## Streamlined workflow
 
 - **One running gap list per book.** `node scripts/book-completeness.mjs --all --gaps <dir>` writes `<dir>/<slug>.md` for every enabled book. That file is the book's to-do list. Re-run it after each change, and tick items off as they close. Keep the gap lists outside the repo, or wherever the team agrees, so they don't clutter branches.
 - **Fewer parallel branches and worktrees.** Work one book at a time on the shared bundle branch instead of opening a branch or worktree per feature or per book. Audio, art and quiz work for a book land together, so nothing sits finished in a side worktree while the bundle still shows the gap.
-- **Autonomous gap-filling.** For each book, work through its gap list in order (text, quiz, checkpoints, timeline and maps, art, audio, QA), following the standing rules: cast audit and speaker check before recording, level normalization before export, media standard, and art rules. Re-run the check after each fix. Stop a book only when the gate passes (`--strict` exits 0 for that book) or when a step needs Barry: ElevenLabs credits below 5,000, new library voices, a new book, or the Leviticus, Numbers and Deuteronomy recording go.
+- **Autonomous gap-filling.** For each book, work through its gap list in order (text, quiz, checkpoints, timeline and maps, art, audio, latest-build UI parity, accuracy audit, QA), following the standing rules: cast audit and speaker check before recording, level normalization before export, media standard, and art rules. Re-run the check after each fix. Stop a book only when the gate passes (`--strict` exits 0 for that book) or when a step needs Barry: ElevenLabs credits below 5,000, new library voices, a new book, or the Leviticus, Numbers and Deuteronomy recording go.
 - **Release.** Passing the gate makes a book ready for a private preview. Previews can go out per change. A live production deploy still needs Barry's explicit OK every time, and before any production push every book readers can open must have its quiz. Backups go to GitHub as non-deploying tags.
 
 ## Running the check
@@ -61,6 +67,6 @@ node scripts/book-completeness.mjs --all --json
 node scripts/book-completeness.mjs --all --gaps /tmp/emmaus-gaps
 ```
 
-Each area is marked **PASS**, **GAP** or **manual**. Manual items can't be proven from repo files: QA screens, the cast-audit sign-off, per-voice levelling records, and unique portrait backgrounds and age research. They never count as gaps and never count as passes, so a book with no gaps still needs those sign-offs before release.
+Each area is marked **PASS**, **GAP** or **manual**. Manual items can't be proven from repo files: QA screens, latest-build UI parity, the accuracy audit, the cast-audit sign-off, per-voice levelling records, and unique portrait backgrounds and age research. They never count as gaps and never count as passes, so a book with no gaps still needs those sign-offs before release.
 
 Enabled books are Genesis, John and Luke, plus every OT registry book with `"enabled": true`. Today that is 8 books: Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Ruth, Luke and John. Numbers, Judges, 1–2 Samuel and 1 Kings are registered but not enabled.

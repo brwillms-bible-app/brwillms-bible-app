@@ -1,5 +1,5 @@
 {
-  "_note": "Speaker-marked BSB lines for Numbers (styling only: the LORD in bold blue). Wording is word-for-word BSB; only outer quotation marks are removed. Never sent to ElevenLabs.",
+  "_note": "Speaker-marked BSB lines for Numbers (styling only: the LORD in bold blue). Wording is word-for-word BSB; only outer quotation marks are removed. Never sent to ElevenLabs. 2026-12-12: every line tagged with its real speaker (no generic speaker ids left); merged lines split where the BSB has two quotations; unclosed/continued mark a speech left open across a scene edge. Balaam's donkey (the_donkey) is read by the narrator, Barry's decision of 2026-12-12.",
   "translation": "bsb",
   "scenes": [
     {
@@ -475,11 +475,18 @@
           "text": " So Moses told the Israelites to observe the Passover, and they did so in the Wilderness of Sinai, at twilight on the fourteenth day of the first month. The Israelites did everything just as the LORD had commanded Moses. But there were some men who were unclean due to a dead body, so they could not observe the Passover on that day. And they came before Moses and Aaron that same day and said to Moses, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_unclean_men",
           "chapter": 9,
-          "verses": "7-8",
+          "verses": "7",
           "quoted": true,
-          "text": "We are unclean because of a dead body, but why should we be excluded from presenting the LORD’s offering with the other Israelites at the appointed time? Wait here until I find out what the LORD commands concerning you,"
+          "text": "We are unclean because of a dead body, but why should we be excluded from presenting the LORD’s offering with the other Israelites at the appointed time?"
+        },
+        {
+          "speaker": "moses",
+          "chapter": 9,
+          "verses": "8",
+          "quoted": true,
+          "text": "Wait here until I find out what the LORD commands concerning you,"
         },
         {
           "speaker": "narrator",
@@ -489,7 +496,7 @@
           "text": " Moses replied. Then the LORD said to Moses,"
         },
         {
-          "speaker": "moses",
+          "speaker": "the_lord",
           "chapter": 9,
           "verses": "10-14",
           "quoted": true,
@@ -544,33 +551,47 @@
         {
           "speaker": "moses",
           "chapter": 10,
-          "verses": "29-30",
+          "verses": "29",
           "quoted": true,
-          "text": "We are setting out for the place of which the LORD said: ‘I will give it to you.’ Come with us, and we will treat you well, for the LORD has promised good things to Israel. I will not go,"
+          "text": "We are setting out for the place of which the LORD said: ‘I will give it to you.’ Come with us, and we will treat you well, for the LORD has promised good things to Israel."
+        },
+        {
+          "speaker": "hobab",
+          "chapter": 10,
+          "verses": "30",
+          "quoted": true,
+          "text": "I will not go,"
         },
         {
           "speaker": "narrator",
           "chapter": 10,
           "verses": "30",
           "quoted": false,
-          "text": " Hobab replied. "
+          "text": "Hobab replied."
         },
         {
           "speaker": "hobab",
           "chapter": 10,
-          "verses": "30-31",
+          "verses": "30",
           "quoted": true,
-          "text": "Instead, I am going back to my own land and my own people. Please do not leave us,"
+          "text": "Instead, I am going back to my own land and my own people."
+        },
+        {
+          "speaker": "moses",
+          "chapter": 10,
+          "verses": "31",
+          "quoted": true,
+          "text": "Please do not leave us,"
         },
         {
           "speaker": "narrator",
           "chapter": 10,
           "verses": "31",
           "quoted": false,
-          "text": " Moses said, "
+          "text": "Moses said,"
         },
         {
-          "speaker": "hobab",
+          "speaker": "moses",
           "chapter": 10,
           "verses": "31-32",
           "quoted": true,
@@ -584,7 +605,7 @@
           "text": " So they set out on a three-day journey from the mountain of the LORD, with the ark of the covenant of the LORD traveling ahead of them for those three days to seek a resting place for them. And the cloud of the LORD was over them by day when they set out from the camp. Whenever the ark set out, Moses would say, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 10,
           "verses": "35",
           "quoted": true,
@@ -598,7 +619,7 @@
           "text": " And when it came to rest, he would say: "
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 10,
           "verses": "36",
           "quoted": true,
@@ -618,7 +639,7 @@
           "text": "Soon the people began to complain about their hardship in the hearing of the LORD, and when He heard them, His anger was kindled, and fire from the LORD blazed among them and consumed the outskirts of the camp. And the people cried out to Moses, and he prayed to the LORD, and the fire died down. So that place was called Taberah, because the fire of the LORD had burned among them. Meanwhile, the rabble among them had a strong craving for other food, and again the Israelites wept and said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_israelites",
           "chapter": 11,
           "verses": "4-6",
           "quoted": true,
@@ -680,7 +701,7 @@
           "text": " The LORD answered Moses, "
         },
         {
-          "speaker": "moses",
+          "speaker": "the_lord",
           "chapter": 11,
           "verses": "23",
           "quoted": true,
@@ -694,7 +715,7 @@
           "text": " So Moses went out and relayed to the people the words of the LORD, and he gathered seventy of the elders of the people and had them stand around the tent. Then the LORD came down in the cloud and spoke to him, and He took some of the Spirit that was on Moses and placed that Spirit on the seventy elders. As the Spirit rested on them, they prophesied—but they never did so again. Two men, however, had remained in the camp—one named Eldad and the other Medad—and the Spirit rested on them. They were among those listed, but they had not gone out to the tent, and they prophesied in the camp. A young man ran and reported to Moses, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "a_young_man",
           "chapter": 11,
           "verses": "27",
           "quoted": true,
@@ -708,7 +729,7 @@
           "text": " Joshua son of Nun, the attendant to Moses since youth, spoke up and said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "joshua",
           "chapter": 11,
           "verses": "28",
           "quoted": true,
@@ -749,7 +770,7 @@
           "text": "Then Miriam and Aaron criticized Moses because of the Cushite woman he had married, for he had taken a Cushite wife."
         },
         {
-          "speaker": "speaker",
+          "speaker": "miriam_and_aaron",
           "chapter": 12,
           "verses": "2",
           "quoted": true,
@@ -763,7 +784,7 @@
           "text": " they said. "
         },
         {
-          "speaker": "speaker",
+          "speaker": "miriam_and_aaron",
           "chapter": 12,
           "verses": "2",
           "quoted": true,
@@ -805,7 +826,7 @@
           "text": " So the anger of the LORD burned against them, and He departed. As the cloud lifted from above the Tent, suddenly Miriam became leprous, white as snow. Aaron turned toward her, saw that she was leprous, and said to Moses, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "aaron",
           "chapter": 12,
           "verses": "11-12",
           "quoted": true,
@@ -833,7 +854,7 @@
           "text": " But the LORD answered Moses, "
         },
         {
-          "speaker": "moses",
+          "speaker": "the_lord",
           "chapter": 12,
           "verses": "14",
           "quoted": true,
@@ -874,7 +895,7 @@
           "text": " So at the command of the LORD, Moses sent them out from the Wilderness of Paran. All the men were leaders of the Israelites, and these were their names: From the tribe of Reuben, Shammua son of Zaccur; from the tribe of Simeon, Shaphat son of Hori; from the tribe of Judah, Caleb son of Jephunneh; from the tribe of Issachar, Igal son of Joseph; from the tribe of Ephraim, Hoshea son of Nun; from the tribe of Benjamin, Palti son of Raphu; from the tribe of Zebulun, Gaddiel son of Sodi; from the tribe of Manasseh (a tribe of Joseph), Gaddi son of Susi; from the tribe of Dan, Ammiel son of Gemalli; from the tribe of Asher, Sethur son of Michael; from the tribe of Naphtali, Nahbi son of Vophsi; and from the tribe of Gad, Geuel son of Machi. These were the names of the men Moses sent to spy out the land; and Moses gave to Hoshea son of Nun the name Joshua. When Moses sent them to spy out the land of Canaan, he told them, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 13,
           "verses": "17-20",
           "quoted": true,
@@ -888,7 +909,7 @@
           "text": " (It was the season for the first ripe grapes.) So they went up and spied out the land from the Wilderness of Zin as far as Rehob, toward Lebo-hamath. They went up through the Negev and came to Hebron, where Ahiman, Sheshai, and Talmai, the descendants of Anak, dwelled. It had been built seven years before Zoan in Egypt. When they came to the Valley of Eshcol, they cut down a branch with a single cluster of grapes, which they carried on a pole between two men. They also took some pomegranates and figs. Because of the cluster of grapes the Israelites cut there, that place was called the Valley of Eshcol. After forty days the men returned from spying out the land, and they went back to Moses, Aaron, and the whole congregation of Israel in the Wilderness of Paran at Kadesh. They brought back a report for the whole congregation and showed them the fruit of the land. And they gave this account to Moses: "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_spies",
           "chapter": 13,
           "verses": "27-29",
           "quoted": true,
@@ -902,7 +923,7 @@
           "text": " Then Caleb quieted the people before Moses and said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "caleb",
           "chapter": 13,
           "verses": "30",
           "quoted": true,
@@ -916,7 +937,7 @@
           "text": " But the men who had gone up with him replied, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_spies",
           "chapter": 13,
           "verses": "31",
           "quoted": true,
@@ -930,7 +951,7 @@
           "text": " So they gave the Israelites a bad report about the land that they had spied out: "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_spies",
           "chapter": 13,
           "verses": "32-33",
           "quoted": true,
@@ -978,7 +999,7 @@
           "text": " Then Moses and Aaron fell facedown before the whole assembly of the congregation of Israel. Joshua son of Nun and Caleb son of Jephunneh, who were among those who had spied out the land, tore their clothes and said to the whole congregation of Israel, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "joshua_and_caleb",
           "chapter": 14,
           "verses": "7-9",
           "quoted": true,
@@ -1061,7 +1082,7 @@
           "text": " So the men Moses had sent to spy out the land, who had returned and made the whole congregation grumble against him by bringing out a bad report about the land— those men who had brought out the bad report about the land—were struck down by a plague before the LORD. Of those men who had gone to spy out the land, only Joshua son of Nun and Caleb son of Jephunneh remained alive. And when Moses relayed these words to all the Israelites, the people mourned bitterly. Early the next morning they got up and went up toward the ridge of the hill country. "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_people",
           "chapter": 14,
           "verses": "40",
           "quoted": true,
@@ -1075,7 +1096,7 @@
           "text": " they said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_people",
           "chapter": 14,
           "verses": "40",
           "quoted": true,
@@ -1184,7 +1205,7 @@
           "text": "Now Korah son of Izhar, the son of Kohath son of Levi, along with some Reubenites—Dathan and Abiram, sons of Eliab, and On son of Peleth—conducted a rebellion against Moses, along with 250 men of Israel renowned as leaders of the congregation and representatives in the assembly. They came together against Moses and Aaron and told them, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "korah",
           "chapter": 16,
           "verses": "3",
           "quoted": true,
@@ -1198,7 +1219,7 @@
           "text": " When Moses heard this, he fell facedown. Then he said to Korah and all his followers, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 16,
           "verses": "5-7",
           "quoted": true,
@@ -1212,7 +1233,7 @@
           "text": " Moses also said to Korah, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 16,
           "verses": "8-11",
           "quoted": true,
@@ -1226,7 +1247,7 @@
           "text": " Then Moses summoned Dathan and Abiram, the sons of Eliab, but they said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "dathan_and_abiram",
           "chapter": 16,
           "verses": "12-14",
           "quoted": true,
@@ -1240,7 +1261,7 @@
           "text": " Then Moses became very angry and said to the LORD, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 16,
           "verses": "15",
           "quoted": true,
@@ -1282,7 +1303,7 @@
           "text": " But Moses and Aaron fell facedown and said, "
         },
         {
-          "speaker": "the_lord",
+          "speaker": "moses_and_aaron",
           "chapter": 16,
           "verses": "22",
           "quoted": true,
@@ -1310,7 +1331,7 @@
           "text": " So Moses got up and went to Dathan and Abiram, and the elders of Israel followed him. And he warned the congregation, "
         },
         {
-          "speaker": "the_lord",
+          "speaker": "moses",
           "chapter": 16,
           "verses": "26",
           "quoted": true,
@@ -1338,7 +1359,7 @@
           "text": " As soon as Moses had finished saying all this, the ground beneath them split open, and the earth opened its mouth and swallowed them and their households—all Korah’s men and all their possessions. They went down alive into Sheol with all they owned. The earth closed over them, and they vanished from the assembly. At their cries, all the people of Israel who were around them fled, saying, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_israelites",
           "chapter": 16,
           "verses": "34",
           "quoted": true,
@@ -1379,7 +1400,7 @@
           "text": " So Eleazar the priest took the bronze censers brought by those who had been burned up, and he had them hammered out to overlay the altar, just as the LORD commanded him through Moses. This was to be a reminder to the Israelites that no outsider who is not a descendant of Aaron should approach to offer incense before the LORD, lest he become like Korah and his followers. The next day the whole congregation of Israel grumbled against Moses and Aaron, saying, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_people",
           "chapter": 16,
           "verses": "41",
           "quoted": true,
@@ -1462,7 +1483,7 @@
           "text": " So Moses did as the LORD had commanded him. Then the Israelites declared to Moses, "
         },
         {
-          "speaker": "the_lord",
+          "speaker": "the_israelites",
           "chapter": 17,
           "verses": "12-13",
           "quoted": true,
@@ -1514,7 +1535,8 @@
           "chapter": 18,
           "verses": "20",
           "quoted": true,
-          "text": "You will have no inheritance in their land, nor will you have any portion among them. I am your portion and your inheritance among the Israelites."
+          "text": "You will have no inheritance in their land, nor will you have any portion among them. I am your portion and your inheritance among the Israelites.",
+          "unclosed": true
         }
       ],
       "unclosed": true
@@ -1528,7 +1550,8 @@
           "chapter": 18,
           "verses": "21-24",
           "quoted": true,
-          "text": "Behold, I have given to the Levites all the tithes in Israel as an inheritance in return for the work they do, the service of the Tent of Meeting. No longer may the Israelites come near to the Tent of Meeting, or they will incur guilt and die. The Levites are to perform the work of the Tent of Meeting, and they must bear their iniquity. This is a permanent statute for the generations to come. The Levites will not receive an inheritance among the Israelites. For I have given to the Levites as their inheritance the tithe that the Israelites present to the LORD as a contribution. That is why I told them that they would not receive an inheritance among the Israelites."
+          "text": "Behold, I have given to the Levites all the tithes in Israel as an inheritance in return for the work they do, the service of the Tent of Meeting. No longer may the Israelites come near to the Tent of Meeting, or they will incur guilt and die. The Levites are to perform the work of the Tent of Meeting, and they must bear their iniquity. This is a permanent statute for the generations to come. The Levites will not receive an inheritance among the Israelites. For I have given to the Levites as their inheritance the tithe that the Israelites present to the LORD as a contribution. That is why I told them that they would not receive an inheritance among the Israelites.",
+          "continued": true
         },
         {
           "speaker": "narrator",
@@ -1579,7 +1602,7 @@
           "text": "In the first month, the whole congregation of Israel entered the Wilderness of Zin and stayed in Kadesh. There Miriam died and was buried. Now there was no water for the congregation, so they gathered against Moses and Aaron. The people quarreled with Moses and said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_people",
           "chapter": 20,
           "verses": "3-5",
           "quoted": true,
@@ -1621,7 +1644,7 @@
           "text": " Then Moses raised his hand and struck the rock twice with his staff, so that a great amount of water gushed out, and the congregation and their livestock were able to drink. But the LORD said to Moses and Aaron, "
         },
         {
-          "speaker": "moses",
+          "speaker": "the_lord",
           "chapter": 20,
           "verses": "12",
           "quoted": true,
@@ -1648,7 +1671,7 @@
           "text": "From Kadesh, Moses sent messengers to tell the king of Edom, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "israels_messengers",
           "chapter": 20,
           "verses": "14-17",
           "quoted": true,
@@ -1662,21 +1685,28 @@
           "text": " But Edom answered, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_edomites",
           "chapter": 20,
-          "verses": "18-19",
+          "verses": "18",
           "quoted": true,
-          "text": "You may not travel through our land, or we will come out and confront you with the sword. We will stay on the main road,"
+          "text": "You may not travel through our land, or we will come out and confront you with the sword."
+        },
+        {
+          "speaker": "the_israelites",
+          "chapter": 20,
+          "verses": "19",
+          "quoted": true,
+          "text": "We will stay on the main road,"
         },
         {
           "speaker": "narrator",
           "chapter": 20,
           "verses": "19",
           "quoted": false,
-          "text": " the Israelites replied, "
+          "text": "the Israelites replied,"
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_israelites",
           "chapter": 20,
           "verses": "19",
           "quoted": true,
@@ -1690,7 +1720,7 @@
           "text": " But Edom insisted, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_edomites",
           "chapter": 20,
           "verses": "20",
           "quoted": true,
@@ -1744,7 +1774,7 @@
           "text": "When the Canaanite king of Arad, who lived in the Negev, heard that Israel was coming along the road to Atharim, he attacked Israel and captured some prisoners. So Israel made a vow to the LORD: "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_israelites",
           "chapter": 21,
           "verses": "2",
           "quoted": true,
@@ -1758,7 +1788,7 @@
           "text": " And the LORD heard Israel’s plea and delivered up the Canaanites. Israel devoted them and their cities to destruction; so they named the place Hormah. Then they set out from Mount Hor along the route to the Red Sea, in order to bypass the land of Edom. But the people grew impatient on the journey and spoke against God and against Moses: "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_people",
           "chapter": 21,
           "verses": "5",
           "quoted": true,
@@ -1772,7 +1802,7 @@
           "text": " So the LORD sent venomous snakes among the people, and many of the Israelites were bitten and died. Then the people came to Moses and said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_people",
           "chapter": 21,
           "verses": "7",
           "quoted": true,
@@ -1841,7 +1871,7 @@
           "text": " Then Israel sang this song: "
         },
         {
-          "speaker": "the_lord",
+          "speaker": "the_israelites",
           "chapter": 21,
           "verses": "17-18",
           "quoted": true,
@@ -1868,7 +1898,7 @@
           "text": "Then Israel sent messengers to Sihon king of the Amorites, saying,"
         },
         {
-          "speaker": "speaker",
+          "speaker": "israels_messengers",
           "chapter": 21,
           "verses": "22",
           "quoted": true,
@@ -1882,7 +1912,7 @@
           "text": " But Sihon would not let Israel pass through his territory. Instead, he gathered his whole army and went out to confront Israel in the wilderness. When he came to Jahaz, he fought against Israel. And Israel put him to the sword and took possession of his land, from the Arnon to the Jabbok—but only up to the border of the Ammonites, because it was fortified. Israel captured all the cities of the Amorites and occupied them, including Heshbon and all its villages. Heshbon was the city of Sihon king of the Amorites, who had fought against the former king of Moab and taken all his land as far as the Arnon. That is why the poets say: "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_poets",
           "chapter": 21,
           "verses": "27-30",
           "quoted": true,
@@ -1923,7 +1953,7 @@
           "text": "Then the Israelites traveled on and camped in the plains of Moab near the Jordan, across from Jericho. Now Balak son of Zippor saw all that Israel had done to the Amorites, and Moab was terrified of the people because they were numerous. Indeed, Moab dreaded the Israelites. So the Moabites said to the elders of Midian, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "moabites",
           "chapter": 22,
           "verses": "4",
           "quoted": true,
@@ -1937,7 +1967,7 @@
           "text": " Since Balak son of Zippor was king of Moab at that time, he sent messengers to summon Balaam son of Beor at Pethor, which is by the Euphrates in the land of his people. "
         },
         {
-          "speaker": "speaker",
+          "speaker": "balak",
           "chapter": 22,
           "verses": "5",
           "quoted": true,
@@ -1951,7 +1981,7 @@
           "text": " said Balak. "
         },
         {
-          "speaker": "speaker",
+          "speaker": "balak",
           "chapter": 22,
           "verses": "5-6",
           "quoted": true,
@@ -1965,7 +1995,7 @@
           "text": " The elders of Moab and Midian departed with the fees for divination in hand. They came to Balaam and relayed to him the words of Balak."
         },
         {
-          "speaker": "speaker",
+          "speaker": "balaam",
           "chapter": 22,
           "verses": "8",
           "quoted": true,
@@ -1993,7 +2023,7 @@
           "text": " So the princes of Moab stayed with Balaam. Then God came to Balaam and asked, "
         },
         {
-          "speaker": "balaam",
+          "speaker": "the_lord",
           "chapter": 22,
           "verses": "9",
           "quoted": true,
@@ -2021,7 +2051,7 @@
           "text": " But God said to Balaam, "
         },
         {
-          "speaker": "balaam",
+          "speaker": "the_lord",
           "chapter": 22,
           "verses": "12",
           "quoted": true,
@@ -2049,7 +2079,7 @@
           "text": " And the princes of Moab arose, returned to Balak, and said, "
         },
         {
-          "speaker": "balaam",
+          "speaker": "balaks_messengers",
           "chapter": 22,
           "verses": "14",
           "quoted": true,
@@ -2063,7 +2093,7 @@
           "text": " Then Balak sent other princes, more numerous and more distinguished than the first messengers. They came to Balaam and said, "
         },
         {
-          "speaker": "balak",
+          "speaker": "balaks_messengers",
           "chapter": 22,
           "verses": "16-17",
           "quoted": true,
@@ -2077,7 +2107,7 @@
           "text": " But Balaam replied to the servants of Balak, "
         },
         {
-          "speaker": "balak",
+          "speaker": "balaam",
           "chapter": 22,
           "verses": "18-19",
           "quoted": true,
@@ -2091,7 +2121,7 @@
           "text": " That night God came to Balaam and said, "
         },
         {
-          "speaker": "balak",
+          "speaker": "the_lord",
           "chapter": 22,
           "verses": "20",
           "quoted": true,
@@ -2146,7 +2176,7 @@
           "text": " But the donkey said to Balaam, "
         },
         {
-          "speaker": "balaam",
+          "speaker": "the_donkey",
           "chapter": 22,
           "verses": "30",
           "quoted": true,
@@ -2169,16 +2199,23 @@
         {
           "speaker": "the_lord",
           "chapter": 22,
-          "verses": "32-34",
+          "verses": "32-33",
           "quoted": true,
-          "text": "Why have you beaten your donkey these three times? Behold, I have come out to oppose you, because your way is perverse before me. The donkey saw me and turned away from me these three times. If she had not turned away, then by now I would surely have killed you and let her live. I have sinned,"
+          "text": "Why have you beaten your donkey these three times? Behold, I have come out to oppose you, because your way is perverse before me. The donkey saw me and turned away from me these three times. If she had not turned away, then by now I would surely have killed you and let her live."
+        },
+        {
+          "speaker": "balaam",
+          "chapter": 22,
+          "verses": "34",
+          "quoted": true,
+          "text": "I have sinned,"
         },
         {
           "speaker": "narrator",
           "chapter": 22,
           "verses": "34",
           "quoted": false,
-          "text": " Balaam said to the angel of the LORD, "
+          "text": "Balaam said to the angel of the LORD,"
         },
         {
           "speaker": "balaam",
@@ -2195,7 +2232,7 @@
           "text": " But the angel of the LORD said to Balaam, "
         },
         {
-          "speaker": "balaam",
+          "speaker": "the_lord",
           "chapter": 22,
           "verses": "35",
           "quoted": true,
@@ -2209,18 +2246,25 @@
           "text": " So Balaam went with the princes of Balak. When Balak heard that Balaam was coming, he went out to meet him at the Moabite city on the Arnon border, at the edge of his territory. And he said to Balaam, "
         },
         {
-          "speaker": "the_lord",
+          "speaker": "balak",
           "chapter": 22,
-          "verses": "37-38",
+          "verses": "37",
           "quoted": true,
-          "text": "Did I not send you an urgent summons? Why did you not come to me? Am I really not able to reward you richly? See, I have come to you,"
+          "text": "Did I not send you an urgent summons? Why did you not come to me? Am I really not able to reward you richly?"
+        },
+        {
+          "speaker": "balaam",
+          "chapter": 22,
+          "verses": "38",
+          "quoted": true,
+          "text": "See, I have come to you,"
         },
         {
           "speaker": "narrator",
           "chapter": 22,
           "verses": "38",
           "quoted": false,
-          "text": " Balaam replied, "
+          "text": "Balaam replied,"
         },
         {
           "speaker": "balaam",
@@ -2320,7 +2364,7 @@
           "text": " Then the LORD put a message in Balaam’s mouth, saying, "
         },
         {
-          "speaker": "balaam",
+          "speaker": "the_lord",
           "chapter": 23,
           "verses": "5",
           "quoted": true,
@@ -2362,7 +2406,7 @@
           "text": " But Balaam replied, "
         },
         {
-          "speaker": "balak",
+          "speaker": "balaam",
           "chapter": 23,
           "verses": "12",
           "quoted": true,
@@ -2390,7 +2434,7 @@
           "text": " So Balak took him to the field of Zophim, to the top of Pisgah, where he built seven altars and offered a bull and a ram on each altar. Balaam said to Balak, "
         },
         {
-          "speaker": "balak",
+          "speaker": "balaam",
           "chapter": 23,
           "verses": "15",
           "quoted": true,
@@ -2404,7 +2448,7 @@
           "text": " And the LORD met with Balaam and put a message in his mouth, saying, "
         },
         {
-          "speaker": "balaam",
+          "speaker": "the_lord",
           "chapter": 23,
           "verses": "16",
           "quoted": true,
@@ -2418,7 +2462,7 @@
           "text": " So he returned to Balak, who was standing there by his burnt offering with the princes of Moab. "
         },
         {
-          "speaker": "balaam",
+          "speaker": "balak",
           "chapter": 23,
           "verses": "17",
           "quoted": true,
@@ -2432,7 +2476,7 @@
           "text": " Balak asked. Then Balaam lifted up an oracle, saying: "
         },
         {
-          "speaker": "balak",
+          "speaker": "balaam",
           "chapter": 23,
           "verses": "18-24",
           "quoted": true,
@@ -2460,18 +2504,25 @@
           "text": " But Balaam replied, "
         },
         {
+          "speaker": "balaam",
+          "chapter": 23,
+          "verses": "26",
+          "quoted": true,
+          "text": "Did I not tell you that whatever the LORD says, I must do?"
+        },
+        {
           "speaker": "balak",
           "chapter": 23,
-          "verses": "26-27",
+          "verses": "27",
           "quoted": true,
-          "text": "Did I not tell you that whatever the LORD says, I must do? Please come,"
+          "text": "Please come,"
         },
         {
           "speaker": "narrator",
           "chapter": 23,
           "verses": "27",
           "quoted": false,
-          "text": " said Balak, "
+          "text": "said Balak,"
         },
         {
           "speaker": "balak",
@@ -2488,7 +2539,7 @@
           "text": " And Balak took Balaam to the top of Peor, which overlooks the wasteland. Then Balaam said, "
         },
         {
-          "speaker": "balak",
+          "speaker": "balaam",
           "chapter": 23,
           "verses": "29",
           "quoted": true,
@@ -2515,7 +2566,7 @@
           "text": "And when Balaam saw that it pleased the LORD to bless Israel, he did not seek omens as on previous occasions, but he turned his face toward the wilderness. When Balaam looked up and saw Israel encamped tribe by tribe, the Spirit of God came upon him, and he lifted up an oracle, saying: "
         },
         {
-          "speaker": "speaker",
+          "speaker": "balaam",
           "chapter": 24,
           "verses": "3-9",
           "quoted": true,
@@ -2529,7 +2580,7 @@
           "text": " Then Balak’s anger burned against Balaam, and he struck his hands together and said to Balaam, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "balak",
           "chapter": 24,
           "verses": "10-11",
           "quoted": true,
@@ -2702,7 +2753,7 @@
           "text": " So on the plains of Moab by the Jordan, across from Jericho, Moses and Eleazar the priest issued the instruction,"
         },
         {
-          "speaker": "the_lord",
+          "speaker": "moses",
           "chapter": 26,
           "verses": "4",
           "quoted": true,
@@ -2804,7 +2855,7 @@
           "text": " Those were the waters of Meribah in Kadesh, in the Wilderness of Zin. So Moses appealed to the LORD,"
         },
         {
-          "speaker": "the_lord",
+          "speaker": "moses",
           "chapter": 27,
           "verses": "16-17",
           "quoted": true,
@@ -2849,7 +2900,8 @@
           "chapter": 28,
           "verses": "2-31",
           "quoted": true,
-          "text": " Command the Israelites and say to them: See that you present to Me at its appointed time the food for My food offerings, as a pleasing aroma to Me. And tell them that this is the food offering you are to present to the LORD as a regular burnt offering each day: two unblemished year-old male lambs. Offer one lamb in the morning and the other at twilight, along with a tenth of an ephah of fine flour as a grain offering, mixed with a quarter hin of oil from pressed olives. This is a regular burnt offering established at Mount Sinai as a pleasing aroma, a food offering to the LORD. The drink offering accompanying each lamb shall be a quarter hin. Pour out the offering of fermented drink to the LORD in the sanctuary area. And offer the second lamb at twilight, with the same grain offering and drink offering as in the morning. It is a food offering, a pleasing aroma to the LORD. On the Sabbath day, present two unblemished year-old male lambs, accompanied by a grain offering of two-tenths of an ephah of fine flour mixed with oil, as well as a drink offering. This is the burnt offering for every Sabbath, in addition to the regular burnt offering and its drink offering. At the beginning of every month, you are to present to the LORD a burnt offering of two young bulls, one ram, and seven male lambs a year old, all unblemished, along with three-tenths of an ephah of fine flour mixed with oil as a grain offering with each bull, two-tenths of an ephah of fine flour mixed with oil as a grain offering with the ram, and a tenth of an ephah of fine flour mixed with oil as a grain offering with each lamb. This is a burnt offering, a pleasing aroma, a food offering to the LORD. Their drink offerings shall be half a hin of wine with each bull, a third of a hin with the ram, and a quarter hin with each lamb. This is the monthly burnt offering to be made at each new moon throughout the year. In addition to the regular burnt offering with its drink offering, one male goat is to be presented to the LORD as a sin offering. The fourteenth day of the first month is the LORD’s Passover. On the fifteenth day of this month, there shall be a feast; for seven days unleavened bread is to be eaten. On the first day there is to be a sacred assembly; you must not do any regular work. Present to the LORD a food offering, a burnt offering of two young bulls, one ram, and seven male lambs a year old, all unblemished. The grain offering shall consist of fine flour mixed with oil; offer three-tenths of an ephah with each bull, two-tenths of an ephah with the ram, and a tenth of an ephah with each of the seven lambs. Include one male goat as a sin offering to make atonement for you. You are to present these in addition to the regular morning burnt offering. Offer the same food each day for seven days as a food offering, a pleasing aroma to the LORD. It is to be offered with its drink offering and the regular burnt offering. On the seventh day you shall hold a sacred assembly; you must not do any regular work. On the day of firstfruits, when you present an offering of new grain to the LORD during the Feast of Weeks, you are to hold a sacred assembly; you must not do any regular work. Present a burnt offering of two young bulls, one ram, and seven male lambs a year old as a pleasing aroma to the LORD, together with their grain offerings of fine flour mixed with oil—three-tenths of an ephah with each bull, two-tenths of an ephah with the ram, and a tenth of an ephah with each of the seven lambs. Include one male goat to make atonement for you. Offer them with their drink offerings in addition to the regular burnt offering and its grain offering. The animals must be unblemished."
+          "text": " Command the Israelites and say to them: See that you present to Me at its appointed time the food for My food offerings, as a pleasing aroma to Me. And tell them that this is the food offering you are to present to the LORD as a regular burnt offering each day: two unblemished year-old male lambs. Offer one lamb in the morning and the other at twilight, along with a tenth of an ephah of fine flour as a grain offering, mixed with a quarter hin of oil from pressed olives. This is a regular burnt offering established at Mount Sinai as a pleasing aroma, a food offering to the LORD. The drink offering accompanying each lamb shall be a quarter hin. Pour out the offering of fermented drink to the LORD in the sanctuary area. And offer the second lamb at twilight, with the same grain offering and drink offering as in the morning. It is a food offering, a pleasing aroma to the LORD. On the Sabbath day, present two unblemished year-old male lambs, accompanied by a grain offering of two-tenths of an ephah of fine flour mixed with oil, as well as a drink offering. This is the burnt offering for every Sabbath, in addition to the regular burnt offering and its drink offering. At the beginning of every month, you are to present to the LORD a burnt offering of two young bulls, one ram, and seven male lambs a year old, all unblemished, along with three-tenths of an ephah of fine flour mixed with oil as a grain offering with each bull, two-tenths of an ephah of fine flour mixed with oil as a grain offering with the ram, and a tenth of an ephah of fine flour mixed with oil as a grain offering with each lamb. This is a burnt offering, a pleasing aroma, a food offering to the LORD. Their drink offerings shall be half a hin of wine with each bull, a third of a hin with the ram, and a quarter hin with each lamb. This is the monthly burnt offering to be made at each new moon throughout the year. In addition to the regular burnt offering with its drink offering, one male goat is to be presented to the LORD as a sin offering. The fourteenth day of the first month is the LORD’s Passover. On the fifteenth day of this month, there shall be a feast; for seven days unleavened bread is to be eaten. On the first day there is to be a sacred assembly; you must not do any regular work. Present to the LORD a food offering, a burnt offering of two young bulls, one ram, and seven male lambs a year old, all unblemished. The grain offering shall consist of fine flour mixed with oil; offer three-tenths of an ephah with each bull, two-tenths of an ephah with the ram, and a tenth of an ephah with each of the seven lambs. Include one male goat as a sin offering to make atonement for you. You are to present these in addition to the regular morning burnt offering. Offer the same food each day for seven days as a food offering, a pleasing aroma to the LORD. It is to be offered with its drink offering and the regular burnt offering. On the seventh day you shall hold a sacred assembly; you must not do any regular work. On the day of firstfruits, when you present an offering of new grain to the LORD during the Feast of Weeks, you are to hold a sacred assembly; you must not do any regular work. Present a burnt offering of two young bulls, one ram, and seven male lambs a year old as a pleasing aroma to the LORD, together with their grain offerings of fine flour mixed with oil—three-tenths of an ephah with each bull, two-tenths of an ephah with the ram, and a tenth of an ephah with each of the seven lambs. Include one male goat to make atonement for you. Offer them with their drink offerings in addition to the regular burnt offering and its grain offering. The animals must be unblemished.",
+          "unclosed": true
         }
       ],
       "unclosed": true
@@ -2942,7 +2994,7 @@
           "text": " So a thousand men were recruited from each tribe of Israel—twelve thousand armed for war. And Moses sent the thousand from each tribe into battle, along with Phinehas son of Eleazar the priest, who took with him the vessels of the sanctuary and the trumpets for signaling. Then they waged war against Midian, as the LORD had commanded Moses, and they killed every male. Among the slain were Evi, Rekem, Zur, Hur, and Reba—the five kings of Midian. They also killed Balaam son of Beor with the sword. The Israelites captured the Midianite women and their children, and they plundered all their herds, flocks, and goods. Then they burned all the cities where the Midianites had lived, as well as all their encampments, and carried away all the plunder and spoils, both people and animals. They brought the captives, spoils, and plunder to Moses, to Eleazar the priest, and to the congregation of Israel at the camp on the plains of Moab, by the Jordan across from Jericho. And Moses, Eleazar the priest, and all the leaders of the congregation went to meet them outside the camp. But Moses was angry with the officers of the army—the commanders of thousands and commanders of hundreds—who were returning from the battle."
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 31,
           "verses": "15",
           "quoted": true,
@@ -2956,7 +3008,7 @@
           "text": " he asked them."
         },
         {
-          "speaker": "speaker",
+          "speaker": "moses",
           "chapter": 31,
           "verses": "16-20",
           "quoted": true,
@@ -2970,7 +3022,7 @@
           "text": " Then Eleazar the priest said to the soldiers who had gone into battle, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "eleazar",
           "chapter": 31,
           "verses": "21-24",
           "quoted": true,
@@ -3004,7 +3056,7 @@
           "text": " So Moses and Eleazar the priest did as the LORD had commanded Moses, and this plunder remained from the spoils the soldiers had taken: 675,000 sheep, 72,000 cattle, 61,000 donkeys, and 32,000 women who had not slept with a man. This was the half portion for those who had gone to war: 337,500 sheep, including a tribute to the LORD of 675, 36,000 cattle, including a tribute to the LORD of 72, 30,500 donkeys, including a tribute to the LORD of 61, and 16,000 people, including a tribute to the LORD of 32. Moses gave the tribute to Eleazar the priest as an offering for the LORD, as the LORD had commanded Moses. From the Israelites’ half, which Moses had set apart from the men who had gone to war, this half belonged to the congregation: 337,500 sheep, 36,000 cattle, 30,500 donkeys, and 16,000 people. From the Israelites’ half, Moses took one out of every fifty persons and animals and gave them to the Levites who kept charge of the tabernacle of the LORD, as the LORD had commanded him. Then the officers who were over the units of the army—the commanders of thousands and of hundreds—approached Moses and said, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_commanders",
           "chapter": 31,
           "verses": "49-50",
           "quoted": true,
@@ -3031,21 +3083,28 @@
           "text": "Now the Reubenites and Gadites, who had very large herds and flocks, surveyed the lands of Jazer and Gilead, and they saw that the region was suitable for livestock. So the Gadites and Reubenites came to Moses, Eleazar the priest, and the leaders of the congregation, and said,"
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_reubenites_and_gadites",
           "chapter": 32,
-          "verses": "3-5",
+          "verses": "3-4",
           "quoted": true,
-          "text": " Ataroth, Dibon, Jazer, Nimrah, Heshbon, Elealeh, Sebam, Nebo, and Beon, which the LORD conquered before the congregation of Israel, are suitable for livestock—and your servants have livestock. If we have found favor in your sight,"
+          "text": "Ataroth, Dibon, Jazer, Nimrah, Heshbon, Elealeh, Sebam, Nebo, and Beon, which the LORD conquered before the congregation of Israel, are suitable for livestock—and your servants have livestock."
+        },
+        {
+          "speaker": "the_reubenites_and_gadites",
+          "chapter": 32,
+          "verses": "5",
+          "quoted": true,
+          "text": "If we have found favor in your sight,"
         },
         {
           "speaker": "narrator",
           "chapter": 32,
           "verses": "5",
           "quoted": false,
-          "text": " they said, "
+          "text": "they said,"
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_reubenites_and_gadites",
           "chapter": 32,
           "verses": "5",
           "quoted": true,
@@ -3073,7 +3132,7 @@
           "text": " Then the Gadites and Reubenites approached Moses and said, "
         },
         {
-          "speaker": "moses",
+          "speaker": "the_reubenites_and_gadites",
           "chapter": 32,
           "verses": "16-19",
           "quoted": true,
@@ -3101,7 +3160,7 @@
           "text": " The Gadites and Reubenites said to Moses, "
         },
         {
-          "speaker": "moses",
+          "speaker": "the_reubenites_and_gadites",
           "chapter": 32,
           "verses": "25-27",
           "quoted": true,
@@ -3135,7 +3194,7 @@
           "text": " The Gadites and Reubenites replied, "
         },
         {
-          "speaker": "moses",
+          "speaker": "the_reubenites_and_gadites",
           "chapter": 32,
           "verses": "31-32",
           "quoted": true,
@@ -3223,7 +3282,7 @@
           "text": " Then the LORD said to Moses,"
         },
         {
-          "speaker": "moses",
+          "speaker": "the_lord",
           "chapter": 34,
           "verses": "17-28",
           "quoted": true,
@@ -3284,7 +3343,7 @@
           "text": "Now the family heads of the clan of Gilead son of Machir son of Manasseh, one of the clans of Joseph, approached Moses and the leaders who were the heads of the Israelite families and addressed them, saying, "
         },
         {
-          "speaker": "speaker",
+          "speaker": "the_family_heads_of_gilead",
           "chapter": 36,
           "verses": "2-4",
           "quoted": true,

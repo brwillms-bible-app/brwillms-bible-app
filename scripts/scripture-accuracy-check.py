@@ -547,7 +547,20 @@ def segment_source_text(seg: dict[str, Any]) -> str:
 
 
 def reconstruct_bsb(segments: list[dict[str, Any]]) -> str:
-    return " ".join(segment_source_text(s) for s in segments)
+    """Join segments with a space, except where BSB has no space: an em/en dash directly
+    followed by an opening quotation mark (e.g. Joshua 17:17 'Manasseh-“You have...').
+    Segment texts drop only the outer quote marks, so the join would otherwise add a space
+    that the BSB does not have. Words are never changed."""
+    out = ""
+    for s in segments:
+        piece = segment_source_text(s)
+        if out and piece:
+            if out[-1] in "—–" and piece[0] == OPEN_Q:
+                out += piece
+                continue
+            out += " "
+        out += piece
+    return out
 
 
 def parse_verse_token(token: str) -> list[int]:
@@ -1005,9 +1018,32 @@ class Checker:
 
     def hidden_nav_scene_ids(self) -> set[str]:
         """Placeholder scenes hidden from nav should not count as overlapping ranges."""
-        text = (self.repo / "src/lib/v1Scope.ts").read_text(encoding="utf-8") if (self.repo / "src/lib/v1Scope.ts").exists() else ""
+        ids: set[str] = set()
+        scope = self.repo / "src/lib/v1Scope.ts"
+        text = scope.read_text(encoding="utf-8") if scope.exists() else ""
         match = re.search(r"V1_HIDDEN_NAV_SCENE_IDS\s*=\s*\[([^\]]+)\]", text)
-        return set(re.findall(r'"([^"]+)"', match.group(1))) if match else set()
+        if match:
+            ids |= set(re.findall(r'"([^"]+)"', match.group(1)))
+        elif re.search(r"V1_HIDDEN_NAV_SCENE_IDS\s*=\s*HIDDEN_SCENE_IDS\b", text):
+            # Dec 12, 2026: the list moved to src/lib/hiddenScenes.ts (word-was-god, shepherds-angels).
+            hidden_file = self.repo / "src/lib/hiddenScenes.ts"
+            if hidden_file.exists():
+                m2 = re.search(r"HIDDEN_SCENE_IDS\s*=\s*\[([^\]]+)\]", hidden_file.read_text(encoding="utf-8"))
+                if m2:
+                    ids |= set(re.findall(r'"([^"]+)"', m2.group(1)))
+        return ids
+
+    def book_is_enabled(self, book: str) -> bool:
+        """Registered OT books carry "enabled"; Genesis, John and Luke have no flag and are open."""
+        slug = (book or "").strip().lower().replace(" ", "-")
+        path = self.repo / "src/data/books" / f"{slug}.json"
+        if not path.exists():
+            return True
+        try:
+            data = load_json(path)
+        except Exception:
+            return True
+        return not (isinstance(data, dict) and data.get("enabled") is False)
 
     def check_scene_rows(self, path: Path, scenes: list[dict[str, Any]], book_hint: str = "") -> None:
         hidden = self.hidden_nav_scene_ids()
@@ -1063,7 +1099,9 @@ class Checker:
                     message=f"Scene ranges overlap on {len(overlap_notes)} verse(s): {preview}",
                 )
             official_total = self.bible.total_verses(book)
-            if official_total and len(covered) >= max(10, int(official_total * 0.8)):
+            # Books that are registered but not enabled are unfinished text-only scaffolds that readers
+            # cannot open (Judges, 1-2 Samuel, 1 Kings); their partial scene lists are not reference bugs.
+            if official_total and self.book_is_enabled(book) and len(covered) >= max(10, int(official_total * 0.8)):
                 missing = []
                 for ch, verses in self.bible.chapters(book).items():
                     for vs in verses:
@@ -1291,7 +1329,11 @@ class Checker:
                         idx = hay.find(nfc(seg.get("text") or "").strip())
                     if idx != -1:
                         expected = expected_speaker_before(hay, idx, aliases, book)
-                        if expected and is_named_person(expected) and not speakers_compatible(speaker, expected, book):
+                        if (
+                            expected and is_named_person(expected)
+                            and not speakers_compatible(speaker, expected, book)
+                            and not self.group_subject_includes(hay, idx, speaker, expected)
+                        ):
                             serious = {norm_id(speaker), norm_id(expected)} & {"jesus", "the_lord", "god"}
                             if serious or (norm_id(expected) not in {"crowd", "people", "them", "they"}):
                                 self.add(
@@ -1316,6 +1358,111 @@ class Checker:
                                         f"(Jesus/LORD words should be marked for bold-blue styling)"
                                     ),
                                 )
+
+    def group_subject_includes(self, hay: str, idx: int, speaker: str, expected: str) -> bool:
+        """A group speaker id (eastern_tribes, ...) may voice a quote introduced by a compound subject
+        such as "Then the Reubenites, the Gadites, and the half-tribe of Manasseh answered ...:".
+        The name regex keeps only the last member ("Manasseh"); if the assigned group id names that
+        kind of group and the clause lists several parties joined by "and", it is not a mismatch."""
+        sid = norm_id(speaker)
+        if not re.search(r"(^|_)(tribes|people|israelites|spies|elders|leaders|messengers|group)(_|$)", sid):
+            return False
+        prefix = hay[:idx]
+        last_close = max(prefix.rfind(CLOSE_Q), prefix.rfind('"'))
+        if last_close != -1:
+            prefix = prefix[last_close + 1:]
+        last_period = prefix.rfind(".")
+        if last_period != -1:
+            prefix = prefix[last_period + 1:]
+        if " and " not in prefix or "," not in prefix:
+            return False
+        return norm_id(expected) in {norm_id(w) for w in re.findall(r"[A-Z][\w'-]+", prefix)}
+
+    def check_trivia_file(self, path: Path, data: Any) -> None:
+        """Quiz files, checked string by string (never on the serialized blob, where a BSB quote that
+        ends a verse without a closing quote mark, e.g. John 7:37 / 21:17, would run on into the next
+        JSON fields).
+
+        - References in any string are checked as before.
+        - proof.quote is compared with the official BSB verses it cites (hard wording error if not found).
+        - Curly-quoted fragments are checked against the BSB, except wrong answer options (distractors),
+          which are deliberately not Scripture, and one-word scare quotes in explanations (e.g. "chance").
+        """
+        file = rel(self.repo, path)
+        hint = canonical_book(book_from_filename(path.name)) or ""
+        slug = path.stem
+
+        def walk(node: Any, where: str) -> Iterator[tuple[str, str]]:
+            if isinstance(node, dict):
+                for k, v in node.items():
+                    yield from walk(v, f"{where}.{k}" if where else str(k))
+            elif isinstance(node, list):
+                for i, v in enumerate(node):
+                    yield from walk(v, f"{where}[{i}]")
+            elif isinstance(node, str):
+                yield where, node
+
+        for where, text in walk(data, ""):
+            self.check_free_text_refs(text, hint, file, where or "json")
+
+        def check_questions(questions: Any, base: str) -> None:
+            if not isinstance(questions, list):
+                return
+            for qi, q in enumerate(questions):
+                if not isinstance(q, dict):
+                    continue
+                qid = q.get("id") or f"{base}[{qi}]"
+                ref = q.get("reference") or ""
+                ranges = parse_reference(ref, self.bible).ranges if ref else []
+                proof = q.get("proof")
+                if isinstance(proof, dict) and isinstance(proof.get("quote"), str) and ranges:
+                    book = ranges[0].book
+                    try:
+                        ch = int(proof.get("chapter"))
+                        a = int(proof.get("verseStart"))
+                        b = int(proof.get("verseEnd", a))
+                    except (TypeError, ValueError):
+                        ch = a = b = None
+                    if ch is not None:
+                        official = " ".join(filter(None, (self.bible.verse(book, ch, v) for v in range(a, b + 1))))
+                        self.stats_for(book).quoted_verses += 1
+                        hit = is_substring_match(proof["quote"], official) if official else "wording"
+                        if hit == "wording":
+                            self.add(
+                                severity="wording", book=book, ref=f"{book} {ch}:{a}" + (f"-{b}" if b != a else ""),
+                                file=file, field=f"{qid}.proof.quote", app=proof["quote"], bsb=official,
+                                message="Quiz proof quote is not word-for-word official BSB for the verses it cites",
+                            )
+                options = q.get("options") if isinstance(q.get("options"), list) else []
+                answer = q.get("answer")
+                for oi, opt in enumerate(options):
+                    if not isinstance(opt, str):
+                        continue
+                    if isinstance(answer, int) and oi != answer:
+                        continue  # distractor: intentionally not Scripture
+                    for m in CURLY_SPAN.finditer(opt):
+                        self.compare_fragment(m.group(1), ranges, hint, file, f"{qid}.options[{oi}]", ref)
+                for key in ("question", "why", "explanation"):
+                    val = q.get(key)
+                    if not isinstance(val, str):
+                        continue
+                    for m in CURLY_SPAN.finditer(val):
+                        frag = m.group(1)
+                        if key != "question" and len(words_only(frag).split()) <= 1:
+                            self.stats_for(hint or "Unknown").quoted_fragments += 1
+                            continue  # scare quotes around a single ordinary word
+                        # Explanations often quote a neighbouring verse on purpose ("..." (49:5));
+                        # check the words against the BSB without requiring the question's own verse.
+                        self.compare_fragment(frag, [], hint, file, f"{qid}.{key}")
+
+        if isinstance(data, dict):
+            check_questions(data.get("questions"), "questions")
+            for ci, cp in enumerate(data.get("checkpoints") or []):
+                if isinstance(cp, dict):
+                    check_questions(cp.get("questions"), f"checkpoints[{ci}].questions")
+            # Any other strings (titles, intros) keep the plain curly-quote check.
+            for where, text in walk({k: v for k, v in data.items() if k not in {"questions", "checkpoints"}}, ""):
+                self.check_curly_quotes(text, [], hint, file, where or "json")
 
     def check_narration_file(self, path: Path, data: dict[str, Any]) -> None:
         book_hint = canonical_book(data.get("book") or book_from_filename(path.name)) or ""
@@ -1504,6 +1651,9 @@ class Checker:
             elif name == "objectives.json":
                 if isinstance(data, dict):
                     self.check_objectives(path, data)
+            elif path.parent.name == "trivia":
+                if isinstance(data, (dict, list)):
+                    self.check_trivia_file(path, data)
             else:
                 if isinstance(data, (dict, list)):
                     blob = json.dumps(data, ensure_ascii=False)

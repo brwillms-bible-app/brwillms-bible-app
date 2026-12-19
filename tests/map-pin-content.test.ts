@@ -22,7 +22,7 @@ const JOHN_IDS = new Set([
   "cana-to-capernaum",
   "bethany-to-jerusalem",
 ]);
-const LUKE_IDS = new Set(["galilee-judea", "bethlehem"]);
+const LUKE_IDS = new Set(["galilee-judea", "bethlehem", "luke-galilee", "luke-jerusalem-emmaus", "luke-galilee-to-jerusalem"]);
 
 function bookFor(file: string, id: string): string {
   if (file !== "src/data/maps.json") return path.basename(file, ".json");

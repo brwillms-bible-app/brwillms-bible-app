@@ -45,7 +45,7 @@
       "blurb": "An elderly priest of the division of Abijah, husband of Elizabeth and father of John the Baptist.",
       "era": "Life of Jesus",
       "characterId": "zechariah",
-      "portrait": "/art/vignettes/luke/char-zechariah.jpg",
+      "portrait": "/art/vignettes/luke/char-zechariah.webp",
       "portraitPosition": "50% 28%",
       "revealed": true,
       "keyMoment": "An angel tells Zechariah that his wife Elizabeth will bear a son named John (Luke 1:11-13)."
@@ -60,7 +60,7 @@
       "blurb": "An elderly woman, wife of Zechariah, who conceives in her later years and becomes the mother of John.",
       "era": "Life of Jesus",
       "characterId": "elizabeth",
-      "portrait": "/art/vignettes/luke/char-elizabeth.jpg",
+      "portrait": "/art/vignettes/luke/char-elizabeth.webp",
       "portraitPosition": "50% 28%",
       "revealed": true,
       "keyMoment": "Elizabeth greets Mary as the mother of her Lord, and the baby leaps in her womb (Luke 1:41-45)."
@@ -91,7 +91,7 @@
       "blurb": "Shepherds in the fields near Bethlehem, who hear the good news and go to see the child.",
       "era": "Life of Jesus",
       "characterId": "the_shepherds",
-      "portrait": "/art/vignettes/luke/char-the-shepherds.jpg",
+      "portrait": "/art/vignettes/luke/char-the-shepherds.webp",
       "portraitPosition": "50% 35%",
       "revealed": true,
       "keyMoment": "They hear the angels' news, hurry to Bethlehem, and find the child in a manger (Luke 2:8-20)."
@@ -106,7 +106,7 @@
       "blurb": "The twelve Jesus named as apostles, who walk with Him from Galilee toward Jerusalem.",
       "era": "Life of Jesus",
       "characterId": "the_disciples",
-      "portrait": "/art/vignettes/luke/char-the-disciples.jpg",
+      "portrait": "/art/vignettes/luke/char-the-disciples.webp",
       "portraitPosition": "50% 35%",
       "revealed": true,
       "keyMoment": "After a night of prayer, Jesus chooses twelve of His disciples and names them apostles (Luke 6:12-16)."
@@ -121,7 +121,7 @@
       "blurb": "A chief tax collector in Jericho who climbs a sycamore to see Jesus, then welcomes Him into his home.",
       "era": "Life of Jesus",
       "characterId": "zacchaeus",
-      "portrait": "/art/vignettes/luke/char-zacchaeus.jpg",
+      "portrait": "/art/vignettes/luke/char-zacchaeus.webp",
       "portraitPosition": "50% 28%",
       "revealed": true,
       "keyMoment": "Jesus calls Zacchaeus down from the sycamore tree and stays at his house (Luke 19:5-6)."
@@ -136,7 +136,7 @@
       "blurb": "One of the two disciples on the road to Emmaus, who walks with the risen Lord and later recognizes Him in the breaking of the bread.",
       "era": "Life of Jesus",
       "characterId": "cleopas",
-      "portrait": "/art/vignettes/luke/char-cleopas.jpg",
+      "portrait": "/art/vignettes/luke/char-cleopas.webp",
       "portraitPosition": "50% 28%",
       "revealed": true,
       "keyMoment": "He walks to Emmaus with the risen Jesus and recognizes Him when He breaks the bread (Luke 24:30-31)."
@@ -152,9 +152,10 @@
       "keyMoment": "After forty days without food, Jesus answers each temptation with Scripture, and the devil leaves Him for a time (Luke 4:1-13).",
       "era": "Life of Jesus",
       "characterId": "satan",
-      "portrait": "/art/vignettes/char-satan.jpg",
+      "portrait": "/art/vignettes/char-satan.webp",
       "portraitPosition": "50% 50%",
-      "revealed": true
+      "revealed": true,
+      "reuseNote": "Same figure (the serpent) as in Genesis; this portrait is shared across both books."
     }
   ]
 }

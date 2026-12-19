@@ -42,7 +42,7 @@ describe("Luke cast list", () => {
   it("has nine existing portraits plus Satan as the serpent, all revealed", () => {
     expect(cards).toHaveLength(10);
     const satan = cards.find((c) => c.characterId === "satan")!;
-    expect(satan.portrait).toBe("/art/vignettes/char-satan.jpg");
+    expect(satan.portrait).toBe("/art/vignettes/char-satan.webp");
     for (const c of cards) {
       expect(pub(c.portrait!)).toBe(true);
       expect(cardState(c, [])).toBe("unlocked");

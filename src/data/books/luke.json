@@ -8,7 +8,9 @@
   "timelineIds": [
     "life-of-jesus"
   ],
-  "overviewRouteIds": [],
+  "overviewRouteIds": [
+    "luke-galilee-to-jerusalem"
+  ],
   "defaultPalette": "gospels",
   "scenes": [
     {
@@ -20,9 +22,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-theophilus.jpg",
+      "thumbnail": "/art/luke-theophilus.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-annunciation-to-zechariah",
@@ -33,9 +36,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-annunciation-to-zechariah.jpg",
+      "thumbnail": "/art/luke-annunciation-to-zechariah.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "bethlehem"
     },
     {
       "id": "luke-annunciation",
@@ -46,9 +50,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-annunciation.jpg",
+      "thumbnail": "/art/luke-annunciation.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-magnificat",
@@ -59,9 +64,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-magnificat.jpg",
+      "thumbnail": "/art/luke-magnificat.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-birth-of-john",
@@ -72,9 +78,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-birth-of-john.jpg",
+      "thumbnail": "/art/luke-birth-of-john.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-nativity",
@@ -85,12 +92,13 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-nativity.jpg",
+      "thumbnail": "/art/luke-nativity.webp",
       "status": "built",
       "palette": "gospels",
       "places": [
         "bethlehem"
-      ]
+      ],
+      "mapId": "bethlehem"
     },
     {
       "id": "luke-simeon-and-anna",
@@ -101,9 +109,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-simeon-and-anna.jpg",
+      "thumbnail": "/art/luke-simeon-and-anna.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "bethlehem"
     },
     {
       "id": "luke-the-boy-jesus",
@@ -114,9 +123,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-boy-jesus.jpg",
+      "thumbnail": "/art/luke-the-boy-jesus.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-john-the-baptist",
@@ -127,9 +137,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-john-the-baptist.jpg",
+      "thumbnail": "/art/luke-john-the-baptist.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-baptism",
@@ -140,9 +151,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-baptism.jpg",
+      "thumbnail": "/art/luke-the-baptism.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-temptation",
@@ -153,9 +165,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-temptation.jpg",
+      "thumbnail": "/art/luke-the-temptation.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-rejected-at-nazareth",
@@ -166,9 +179,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-rejected-at-nazareth.jpg",
+      "thumbnail": "/art/luke-rejected-at-nazareth.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-ministry-in-capernaum",
@@ -179,9 +193,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-ministry-in-capernaum.jpg",
+      "thumbnail": "/art/luke-ministry-in-capernaum.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-great-catch",
@@ -192,9 +207,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-great-catch.jpg",
+      "thumbnail": "/art/luke-the-great-catch.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-a-man-with-leprosy",
@@ -205,9 +221,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-a-man-with-leprosy.jpg",
+      "thumbnail": "/art/luke-a-man-with-leprosy.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-paralytic",
@@ -218,9 +235,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-paralytic.jpg",
+      "thumbnail": "/art/luke-the-paralytic.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-calling-of-levi",
@@ -231,9 +249,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-calling-of-levi.jpg",
+      "thumbnail": "/art/luke-the-calling-of-levi.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-lord-of-the-sabbath",
@@ -244,9 +263,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-lord-of-the-sabbath.jpg",
+      "thumbnail": "/art/luke-lord-of-the-sabbath.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-sermon-on-the-plain",
@@ -257,9 +277,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-sermon-on-the-plain.jpg",
+      "thumbnail": "/art/luke-sermon-on-the-plain.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-centurions-servant",
@@ -270,9 +291,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-centurions-servant.jpg",
+      "thumbnail": "/art/luke-the-centurions-servant.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-widow-of-nain",
@@ -283,9 +305,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-widow-of-nain.jpg",
+      "thumbnail": "/art/luke-the-widow-of-nain.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-johns-question",
@@ -296,9 +319,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-johns-question.jpg",
+      "thumbnail": "/art/luke-johns-question.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-sinful-woman",
@@ -309,9 +333,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-sinful-woman.jpg",
+      "thumbnail": "/art/luke-the-sinful-woman.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-sower",
@@ -322,9 +347,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-sower.jpg",
+      "thumbnail": "/art/luke-the-sower.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-calming-the-storm",
@@ -335,9 +361,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-calming-the-storm.jpg",
+      "thumbnail": "/art/luke-calming-the-storm.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-legion",
@@ -348,9 +375,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-legion.jpg",
+      "thumbnail": "/art/luke-legion.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-jairus-and-the-woman",
@@ -361,9 +389,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-jairus-and-the-woman.jpg",
+      "thumbnail": "/art/luke-jairus-and-the-woman.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-sending-the-twelve",
@@ -374,9 +403,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-sending-the-twelve.jpg",
+      "thumbnail": "/art/luke-sending-the-twelve.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-feeding-the-five-thousand",
@@ -387,9 +417,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-feeding-the-five-thousand.jpg",
+      "thumbnail": "/art/luke-feeding-the-five-thousand.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-peters-confession",
@@ -400,9 +431,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-peters-confession.jpg",
+      "thumbnail": "/art/luke-peters-confession.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-transfiguration",
@@ -413,9 +445,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-transfiguration.jpg",
+      "thumbnail": "/art/luke-the-transfiguration.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-boy-with-a-demon",
@@ -426,9 +459,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-boy-with-a-demon.jpg",
+      "thumbnail": "/art/luke-the-boy-with-a-demon.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-galilee"
     },
     {
       "id": "luke-the-cost-of-following",
@@ -439,9 +473,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-cost-of-following.jpg",
+      "thumbnail": "/art/luke-the-cost-of-following.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-seventy-two",
@@ -452,9 +487,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-seventy-two.jpg",
+      "thumbnail": "/art/luke-the-seventy-two.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-good-samaritan",
@@ -465,9 +501,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-good-samaritan.jpg",
+      "thumbnail": "/art/luke-the-good-samaritan.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-mary-and-martha",
@@ -478,9 +515,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-mary-and-martha.jpg",
+      "thumbnail": "/art/luke-mary-and-martha.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-lords-prayer",
@@ -491,9 +529,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-lords-prayer.jpg",
+      "thumbnail": "/art/luke-the-lords-prayer.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-a-house-divided",
@@ -504,9 +543,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-a-house-divided.jpg",
+      "thumbnail": "/art/luke-a-house-divided.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-sign-of-jonah",
@@ -517,9 +557,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-sign-of-jonah.jpg",
+      "thumbnail": "/art/luke-the-sign-of-jonah.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-woe-to-the-pharisees",
@@ -530,9 +571,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-woe-to-the-pharisees.jpg",
+      "thumbnail": "/art/luke-woe-to-the-pharisees.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-beware-the-leaven",
@@ -543,9 +585,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-beware-the-leaven.jpg",
+      "thumbnail": "/art/luke-beware-the-leaven.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-rich-fool",
@@ -556,9 +599,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-rich-fool.jpg",
+      "thumbnail": "/art/luke-the-rich-fool.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-do-not-worry",
@@ -569,9 +613,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-do-not-worry.jpg",
+      "thumbnail": "/art/luke-do-not-worry.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-faithful-manager",
@@ -582,9 +627,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-faithful-manager.jpg",
+      "thumbnail": "/art/luke-the-faithful-manager.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-interpret-the-times",
@@ -595,9 +641,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-interpret-the-times.jpg",
+      "thumbnail": "/art/luke-interpret-the-times.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-repent-or-perish",
@@ -608,9 +655,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-repent-or-perish.jpg",
+      "thumbnail": "/art/luke-repent-or-perish.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-bent-woman",
@@ -621,9 +669,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-bent-woman.jpg",
+      "thumbnail": "/art/luke-the-bent-woman.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-narrow-door",
@@ -634,9 +683,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-narrow-door.jpg",
+      "thumbnail": "/art/luke-the-narrow-door.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-lament-over-jerusalem",
@@ -647,9 +697,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-lament-over-jerusalem.jpg",
+      "thumbnail": "/art/luke-lament-over-jerusalem.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-great-banquet",
@@ -660,9 +711,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-great-banquet.jpg",
+      "thumbnail": "/art/luke-the-great-banquet.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-cost-of-discipleship",
@@ -673,9 +725,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-cost-of-discipleship.jpg",
+      "thumbnail": "/art/luke-the-cost-of-discipleship.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-lost-sheep-and-coin",
@@ -686,9 +739,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-lost-sheep-and-coin.jpg",
+      "thumbnail": "/art/luke-the-lost-sheep-and-coin.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-prodigal-son",
@@ -699,9 +753,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-prodigal-son.jpg",
+      "thumbnail": "/art/luke-the-prodigal-son.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-shrewd-manager",
@@ -712,9 +767,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-shrewd-manager.jpg",
+      "thumbnail": "/art/luke-the-shrewd-manager.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-rich-man-and-lazarus",
@@ -725,9 +781,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-rich-man-and-lazarus.jpg",
+      "thumbnail": "/art/luke-the-rich-man-and-lazarus.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-unworthy-servants",
@@ -738,9 +795,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-unworthy-servants.jpg",
+      "thumbnail": "/art/luke-unworthy-servants.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-ten-lepers",
@@ -751,9 +809,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-ten-lepers.jpg",
+      "thumbnail": "/art/luke-the-ten-lepers.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-coming-of-the-kingdom",
@@ -764,9 +823,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-coming-of-the-kingdom.jpg",
+      "thumbnail": "/art/luke-the-coming-of-the-kingdom.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-persistent-widow",
@@ -777,9 +837,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-persistent-widow.jpg",
+      "thumbnail": "/art/luke-the-persistent-widow.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-pharisee-and-the-tax-collector",
@@ -790,9 +851,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-pharisee-and-the-tax-collector.jpg",
+      "thumbnail": "/art/luke-the-pharisee-and-the-tax-collector.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-rich-ruler",
@@ -803,9 +865,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-rich-ruler.jpg",
+      "thumbnail": "/art/luke-the-rich-ruler.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "galilee-judea"
     },
     {
       "id": "luke-the-blind-beggar",
@@ -816,9 +879,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-blind-beggar.jpg",
+      "thumbnail": "/art/luke-the-blind-beggar.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-zacchaeus",
@@ -829,9 +893,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-zacchaeus.jpg",
+      "thumbnail": "/art/luke-zacchaeus.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-ten-minas",
@@ -842,9 +907,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-ten-minas.jpg",
+      "thumbnail": "/art/luke-the-ten-minas.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-triumphal-entry",
@@ -855,9 +921,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-triumphal-entry.jpg",
+      "thumbnail": "/art/luke-the-triumphal-entry.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-by-what-authority",
@@ -868,9 +935,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-by-what-authority.jpg",
+      "thumbnail": "/art/luke-by-what-authority.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-paying-taxes-to-caesar",
@@ -881,9 +949,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-paying-taxes-to-caesar.jpg",
+      "thumbnail": "/art/luke-paying-taxes-to-caesar.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-resurrection-question",
@@ -894,9 +963,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-resurrection-question.jpg",
+      "thumbnail": "/art/luke-the-resurrection-question.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-davids-son",
@@ -907,9 +977,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-davids-son.jpg",
+      "thumbnail": "/art/luke-davids-son.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-widows-offering",
@@ -920,9 +991,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-widows-offering.jpg",
+      "thumbnail": "/art/luke-the-widows-offering.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-olivet-discourse",
@@ -933,9 +1005,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-olivet-discourse.jpg",
+      "thumbnail": "/art/luke-the-olivet-discourse.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-last-supper",
@@ -946,9 +1019,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-last-supper.jpg",
+      "thumbnail": "/art/luke-the-last-supper.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-who-is-the-greatest",
@@ -959,9 +1033,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-who-is-the-greatest.jpg",
+      "thumbnail": "/art/luke-who-is-the-greatest.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-mount-of-olives",
@@ -972,9 +1047,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-mount-of-olives.jpg",
+      "thumbnail": "/art/luke-the-mount-of-olives.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-peter-denies-jesus",
@@ -985,9 +1061,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-peter-denies-jesus.jpg",
+      "thumbnail": "/art/luke-peter-denies-jesus.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-before-the-council",
@@ -998,9 +1075,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-before-the-council.jpg",
+      "thumbnail": "/art/luke-before-the-council.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-before-pilate-and-herod",
@@ -1011,9 +1089,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-before-pilate-and-herod.jpg",
+      "thumbnail": "/art/luke-before-pilate-and-herod.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-crucifixion",
@@ -1024,9 +1103,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-crucifixion.jpg",
+      "thumbnail": "/art/luke-the-crucifixion.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-burial",
@@ -1037,9 +1117,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-burial.jpg",
+      "thumbnail": "/art/luke-the-burial.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-empty-tomb",
@@ -1050,9 +1131,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-empty-tomb.jpg",
+      "thumbnail": "/art/luke-the-empty-tomb.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-road-to-emmaus",
@@ -1063,9 +1145,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-road-to-emmaus.jpg",
+      "thumbnail": "/art/luke-road-to-emmaus.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-jesus-appears",
@@ -1076,9 +1159,10 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-jesus-appears.jpg",
+      "thumbnail": "/art/luke-jesus-appears.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     },
     {
       "id": "luke-the-ascension",
@@ -1089,12 +1173,62 @@
       "era": "Life of Jesus",
       "timelineId": "life-of-jesus",
       "castIds": [],
-      "thumbnail": "/art/luke-the-ascension.jpg",
+      "thumbnail": "/art/luke-the-ascension.webp",
       "status": "built",
-      "palette": "gospels"
+      "palette": "gospels",
+      "mapId": "luke-jerusalem-emmaus"
     }
   ],
-  "discussions": [],
+  "discussions": [
+    {
+      "id": "scene-luke-annunciation",
+      "sceneId": "luke-annunciation",
+      "prompt": "Mary is troubled by Gabriel's greeting, yet answers, 'I am the Lord's servant.' What does faithful trust look like when God's word interrupts your plans?",
+      "draft": true
+    },
+    {
+      "id": "scene-luke-nativity",
+      "sceneId": "luke-nativity",
+      "prompt": "The angels announce the Savior's birth first to shepherds watching flocks at night, and the newborn King is laid in a manger. What does this tell you about who Jesus came for?",
+      "draft": true
+    },
+    {
+      "id": "scene-luke-the-temptation",
+      "sceneId": "luke-the-temptation",
+      "prompt": "After forty days without food, Jesus answers every temptation with Scripture. How does knowing God's word steady you when you feel weak or pressured?",
+      "draft": true
+    },
+    {
+      "id": "scene-luke-sermon-on-the-plain",
+      "sceneId": "luke-sermon-on-the-plain",
+      "prompt": "Jesus calls His followers to love their enemies, bless those who curse them, and be merciful as their Father is merciful. Which part of that call challenges you most right now?",
+      "draft": true
+    },
+    {
+      "id": "scene-luke-the-good-samaritan",
+      "sceneId": "luke-the-good-samaritan",
+      "prompt": "When asked 'Who is my neighbor?', Jesus tells a story about an outsider who stops to show mercy. Who in your ordinary week is easiest to walk past on the other side?",
+      "draft": true
+    },
+    {
+      "id": "scene-luke-the-prodigal-son",
+      "sceneId": "luke-the-prodigal-son",
+      "prompt": "The father runs to welcome the younger son home and also goes out to plead with the resentful older brother. Which brother do you recognize more easily in yourself?",
+      "draft": true
+    },
+    {
+      "id": "scene-luke-zacchaeus",
+      "sceneId": "luke-zacchaeus",
+      "prompt": "Before Zacchaeus promises to change a thing, Jesus calls him by name and invites Himself to dinner. How does being welcomed by Jesus lead to real repentance and generosity?",
+      "draft": true
+    },
+    {
+      "id": "scene-luke-road-to-emmaus",
+      "sceneId": "luke-road-to-emmaus",
+      "prompt": "Two grieving disciples walk miles with the risen Jesus without recognizing Him until He opens the Scriptures and breaks the bread. Where have you only recognized God's presence looking back?",
+      "draft": true
+    }
+  ],
   "glance": {
     "title": "Luke, a Careful Account for Everyone",
     "tagline": "Where the Savior comes for everyone.",
@@ -1161,6 +1295,46 @@
       "id": "risen",
       "label": "Resurrection",
       "fromSceneId": "luke-the-empty-tomb"
+    }
+  ],
+  "mapId": "galilee-judea",
+  "overviewMapIds": [
+    "galilee-judea",
+    "bethlehem",
+    "luke-galilee",
+    "luke-jerusalem-emmaus"
+  ],
+  "media": [
+    {
+      "id": "luke-map-land",
+      "kind": "map",
+      "title": "Galilee and Judea",
+      "blurb": "Where Jesus walked in Luke's Gospel, from Nazareth and the Lake of Gennesaret to Jerusalem.",
+      "mapId": "galilee-judea",
+      "routeIds": [
+        "luke-galilee-to-jerusalem"
+      ]
+    },
+    {
+      "id": "luke-map-bethlehem",
+      "kind": "map",
+      "title": "Around Bethlehem",
+      "blurb": "Bethlehem, the city of David, and the shepherds' fields near Jerusalem.",
+      "mapId": "bethlehem"
+    },
+    {
+      "id": "luke-map-galilee",
+      "kind": "map",
+      "title": "Galilee and the Lake of Gennesaret",
+      "blurb": "Nazareth, Capernaum, Nain, and the lake where Jesus taught and healed.",
+      "mapId": "luke-galilee"
+    },
+    {
+      "id": "luke-map-jerusalem-emmaus",
+      "kind": "map",
+      "title": "Jerusalem, Jericho, and Emmaus",
+      "blurb": "Jericho, the road up to Jerusalem, the Mount of Olives, Bethany, and the road to Emmaus.",
+      "mapId": "luke-jerusalem-emmaus"
     }
   ]
 }

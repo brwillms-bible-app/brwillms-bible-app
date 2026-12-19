@@ -90,9 +90,9 @@ describe("Ruth and Luke", { timeout: 120_000 }, () => {
     expect(luke.areas.checkpoints.status).toBe("PASS");
   });
 
-  it("Ruth has maps; Luke has no book or scene map wired", () => {
+  it("Ruth and Luke maps both pass", () => {
     expect(ruth.areas.maps.status).toBe("PASS");
-    expect(luke.areas.maps.gaps.join(" ")).toMatch(/no book or scene map/);
+    expect(luke.areas.maps.status).toBe("PASS");
   });
 
   it("Ruth and Luke chapter and scene audio are present", () => {
@@ -105,11 +105,14 @@ describe("Ruth and Luke", { timeout: 120_000 }, () => {
     expect(luke.areas.speakers.summary).toMatch(/\d+ findings/);
   });
 
-  it("Ruth paintings are WebP with phone sizes; Luke legacy JPEGs are flagged", () => {
+  it("Ruth and Luke paintings and portraits are WebP with phone sizes and 0 gaps", () => {
     expect(ruth.areas.paintings.status).toBe("PASS");
     expect(ruth.complete).toBe(true);
     expect(ruth.gapCount).toBe(0);
-    expect(luke.areas.paintings.gaps.join(" ")).toMatch(/not WebP/);
+    expect(luke.areas.paintings.status).toBe("PASS");
+    expect(luke.areas.portraits.gaps).toEqual([]);
+    expect(luke.complete).toBe(true);
+    expect(luke.gapCount).toBe(0);
   });
 });
 

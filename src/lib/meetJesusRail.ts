@@ -53,13 +53,14 @@ export const MEET_JESUS_STEPS: MeetJesusStep[] = ORDER.map(({ id, line }) => {
 
 export const MEET_JESUS_TOTAL = MEET_JESUS_STEPS.length;
 
-/** Scenes shown in the Home painting strip (visible without expanding "Browse all scenes"). All from John, in John's order, to match the Meet Jesus hero above it (Barry, Dec 19, 2026). */
+/** Scenes shown in the Home painting strip (visible without expanding "Browse all scenes"). All 7 Meet Jesus scenes, in the same order as MEET_JESUS_STEPS (Barry, Dec 19, 2026). */
 export const HOME_PAINTING_STRIP_IDS = [
   "water-into-wine",
   "the-woman-at-the-well",
   "feeding-the-five-thousand",
   "the-good-shepherd",
   "jesus-washes-feet",
+  "the-crucifixion",
   "the-empty-tomb",
 ];
 

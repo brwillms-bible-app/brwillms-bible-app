@@ -24,7 +24,7 @@ export default async function Home({
     <div className="home">
       <SetPalette palette={DEFAULT_PALETTE} />
       {/* One quiet heading for screen readers; the top bar already carries the Emmaus name. */}
-      <h1 className="sr-only">Emmaus, A Journey with God</h1>
+      <h1 className="sr-only">Emmaus, Your Journey with God</h1>
       <HomeStoryFocus labelStyle={labelStyle}>
       <OtBookSynopses />
       <NtBookSynopses />

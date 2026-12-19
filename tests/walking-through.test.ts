@@ -75,9 +75,9 @@ describe("Walking through [Book] heading", () => {
     const layout = src("src/app/layout.tsx");
     const header = layout.slice(layout.indexOf("<header"), layout.indexOf("</header>"));
     expect(header).toContain('className="logo-name">Emmaus<');
-    expect(header).toContain('className="logo-tagline">A Journey with God<');
+    expect(header).toContain('className="logo-tagline">Your Journey with God<');
     expect(header).toContain("<HeaderWalkingThrough");
-    expect(header.indexOf('className="logo-tagline">A Journey with God<')).toBeLessThan(
+    expect(header.indexOf('className="logo-tagline">Your Journey with God<')).toBeLessThan(
       header.indexOf("<HeaderWalkingThrough"),
     );
     expect(header).toContain('className="brand"');

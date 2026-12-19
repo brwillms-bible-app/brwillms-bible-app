@@ -1,6 +1,6 @@
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
-import { MEET_JESUS_INTRO_LINE, MEET_JESUS_STEPS, firstRailHref } from "@/lib/meetJesusRail";
+import { MEET_JESUS_INTRO_LINE, MEET_JESUS_STEPS, firstRailHref, railHref } from "@/lib/meetJesusRail";
 
 export const metadata = { title: "Meet Jesus" };
 
@@ -34,10 +34,22 @@ export default function MeetJesusIntroPage() {
       <p className="fineprint">
         Scene 1 of 7 · {first.title} · {first.passage}
       </p>
-      <ol className="meet-jesus-intro-list" aria-label="The seven scenes">
+      <ol className="meet-jesus-intro-list meet-jesus-playlist" aria-label="The seven scenes" data-testid="meet-jesus-playlist">
         {MEET_JESUS_STEPS.map((step, i) => (
           <li key={step.id}>
-            <span aria-hidden="true">{i + 1}.</span> {step.title}
+            <Link
+              href={railHref(step.id, { play: "1" })}
+              className="meet-jesus-playlist-track"
+              data-testid={"meet-jesus-track-" + step.id}
+            >
+              <span className="meet-jesus-playlist-num" aria-hidden="true">
+                {i + 1}
+              </span>
+              <span className="meet-jesus-playlist-text">
+                <strong>{step.title}</strong>
+                <span className="meet-jesus-playlist-passage">{step.passage}</span>
+              </span>
+            </Link>
           </li>
         ))}
       </ol>

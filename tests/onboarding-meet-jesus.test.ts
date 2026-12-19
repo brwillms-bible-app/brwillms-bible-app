@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { createElement } from "react";
@@ -6,6 +6,17 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
 import { HomePaintingStrip } from "@/components/HomePaintingStrip";
 import { HomeQuickLinks } from "@/components/HomeQuickLinks";
+vi.mock("next/navigation", () => ({
+  notFound: () => {
+    throw new Error("NEXT_NOT_FOUND");
+  },
+  useRouter: () => ({ push: () => {}, replace: () => {}, back: () => {}, refresh: () => {}, prefetch: () => {} }),
+  usePathname: () => "/",
+  useSearchParams: () => new URLSearchParams(),
+}));
+
+import ScenePage from "@/app/scene/[id]/page";
+import type { ReactElement } from "react";
 import MeetJesusIntroPage from "@/app/meet-jesus/page";
 import scenesData from "@/data/scenes.json";
 import {
@@ -26,6 +37,10 @@ import { READING_PLANS, START_WITH_JOHN_ID, plansForListing } from "@/lib/readin
 
 const root = path.resolve(__dirname, "..");
 const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
+async function renderScene(id: string, query: Record<string, string | string[] | undefined> = {}): Promise<string> {
+  const element = (await ScenePage({ params: Promise.resolve({ id }), searchParams: Promise.resolve(query) })) as ReactElement;
+  return renderToStaticMarkup(createElement(() => element));
+}
 const exists = (pub: string) => fs.existsSync(path.join(root, "public", pub));
 
 describe("Meet Jesus rail order", () => {
@@ -139,10 +154,10 @@ describe("Home first-visit rendering", () => {
     expect(html).toContain("/art/john-water-into-wine");
   });
 
-  it("shows 4–6 painted scenes without expanding Browse all scenes", () => {
+  it("shows 4–7 painted scenes without expanding Browse all scenes", () => {
     const strip = homePaintingStrip();
     expect(strip.length).toBeGreaterThanOrEqual(4);
-    expect(strip.length).toBeLessThanOrEqual(6);
+    expect(strip.length).toBeLessThanOrEqual(7);
     for (const scene of strip) expect(exists(scene.image), scene.image).toBe(true);
     const html = renderToStaticMarkup(createElement(HomePaintingStrip));
     expect(html).toContain('data-testid="home-painting-strip"');
@@ -152,24 +167,27 @@ describe("Home first-visit rendering", () => {
     expect(focus).toContain("<BrowseAllScenes");
   });
 
-  it("shows only John scenes in the Home painting strip, in John's order, with Jesus Washes Their Feet in place of Day One", () => {
+  it("shows all 7 Meet Jesus scenes in the Home painting strip, in the same order as the Meet Jesus rail", () => {
     expect(HOME_PAINTING_STRIP_IDS).toEqual([
       "water-into-wine",
       "the-woman-at-the-well",
       "feeding-the-five-thousand",
       "the-good-shepherd",
       "jesus-washes-feet",
+      "the-crucifixion",
       "the-empty-tomb",
     ]);
+    expect(HOME_PAINTING_STRIP_IDS).toEqual(MEET_JESUS_STEPS.map((step) => step.id));
     const strip = homePaintingStrip();
     expect(strip.map((scene) => scene.id)).toEqual(HOME_PAINTING_STRIP_IDS);
-    expect(strip).toHaveLength(6);
+    expect(strip).toHaveLength(7);
     const rows = (scenesData as { scenes: { id: string; book?: string }[] }).scenes;
     for (const scene of strip) {
       expect(rows.find((row) => row.id === scene.id)?.book, scene.id).toBe("John");
     }
     const html = renderToStaticMarkup(createElement(HomePaintingStrip));
     expect(html).toContain('data-testid="home-strip-jesus-washes-feet"');
+    expect(html).toContain('data-testid="home-strip-the-crucifixion"');
     expect(html).not.toContain('data-testid="home-strip-creation-light"');
     expect(html).not.toContain("Day One");
   });
@@ -188,5 +206,63 @@ describe("Home first-visit rendering", () => {
     expect(html).toContain("▶ Meet Jesus");
     expect(firstRailHref(true)).toBe("/scene/water-into-wine?rail=meet-jesus&play=1");
     expect(html).toContain('href="/scene/water-into-wine?rail=meet-jesus&amp;play=1"');
+  });
+});
+
+describe("Meet Jesus 7-scene playlist flow", () => {
+  it("/meet-jesus lists all 7 scenes as clickable playlist tracks carrying ?rail=meet-jesus&play=1", () => {
+    const html = renderToStaticMarkup(createElement(MeetJesusIntroPage));
+    expect(html).toContain('data-testid="meet-jesus-playlist"');
+    for (const step of MEET_JESUS_STEPS) {
+      expect(html).toContain(`data-testid="meet-jesus-track-${step.id}"`);
+      expect(html).toContain(`href="/scene/${step.id}?rail=meet-jesus&amp;play=1"`);
+      expect(html).toContain(step.title);
+      expect(html).toContain(step.passage);
+    }
+    expect((html.match(/data-testid="meet-jesus-track-/g) ?? []).length).toBe(7);
+  });
+
+  it("the Up next button after narration continues listening on the next rail scene", () => {
+    const rail = src("src/components/MeetJesusRail.tsx");
+    expect(rail).toContain('href={railHref(pos.next.id, { play: "1" })}');
+    expect(rail).toContain('data-testid="rail-playlist"');
+  });
+});
+
+describe("rail-mode navigation leaks on the scene page", () => {
+  const anchor = (html: string, testId: string) =>
+    (html.match(/<a\b[^>]*>/g) ?? []).find((tag) => tag.includes(`data-testid="${testId}"`)) ?? null;
+
+  it("in ?rail=meet-jesus on water-into-wine: back is Meet Jesus, no chapter CTA, pin nav follows the rail, playlist lists 7", async () => {
+    const html = await renderScene("water-into-wine", { rail: "meet-jesus" });
+    expect(anchor(html, "back-button")).toContain('href="/meet-jesus"');
+    expect(html).toContain("←</span> Meet Jesus");
+    expect(html).not.toContain('data-testid="continue-chapter"');
+    expect(html).not.toContain("Read the rest of John 2");
+    expect(anchor(html, "scene-next")).toContain('href="/scene/the-woman-at-the-well?rail=meet-jesus"');
+    expect(html).not.toContain('data-testid="scene-prev"');
+    expect(html).toContain('data-testid="rail-playlist"');
+    for (const step of MEET_JESUS_STEPS) expect(html).toContain(`data-testid="rail-playlist-${step.id}"`);
+    expect(html).toContain('href="/scene/the-good-shepherd?rail=meet-jesus&amp;play=1"');
+  });
+
+  it("in rail mode a middle scene's pinned prev/next are the neighbouring Meet Jesus scenes", async () => {
+    const html = await renderScene("the-good-shepherd", { rail: "meet-jesus" });
+    expect(anchor(html, "scene-prev")).toContain('href="/scene/feeding-the-five-thousand?rail=meet-jesus"');
+    expect(anchor(html, "scene-next")).toContain('href="/scene/jesus-washes-feet?rail=meet-jesus"');
+  });
+
+  it("outside rail mode water-into-wine keeps ← John, the chapter CTA and John's book order", async () => {
+    const html = await renderScene("water-into-wine");
+    expect(html).toContain("←</span> John");
+    expect(anchor(html, "back-button")).not.toContain('href="/meet-jesus"');
+    expect(html).toContain('data-testid="continue-chapter"');
+    expect(html).toContain("Read the rest of John 2");
+    expect(html).not.toContain('data-testid="rail-playlist"');
+    const next = anchor(html, "scene-next");
+    expect(next).not.toBeNull();
+    expect(next).not.toContain("rail=meet-jesus");
+    expect(next).not.toContain("/scene/the-woman-at-the-well");
+    if (html.includes('data-testid="scene-prev"')) expect(anchor(html, "scene-prev")).not.toContain("rail=meet-jesus");
   });
 });

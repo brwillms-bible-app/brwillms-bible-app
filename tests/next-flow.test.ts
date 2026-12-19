@@ -16,7 +16,8 @@ describe("one primary Next", () => {
   const planEnd = src("src/components/plans/PlanReadingEnd.tsx");
 
   it("keeps scene Next on scenes and chapter Next on chapter pages, with no global mode flag", () => {
-    expect(sceneNav).toContain('href: `/scene/${next.id}`');
+    // Default (no explicit href) is still the plain /scene/<id> link; only rail mode passes an href override.
+    expect(sceneNav).toContain('href: next.href ?? `/scene/${next.id}`');
     expect(chapter).toContain("href: `${hub}/${next}`");
     expect(chapter).toContain("n < book.lastChapter ? n + 1 : undefined");
     expect(read).toContain("href: `/read/${book.slug}/${next}`");

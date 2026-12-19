@@ -35,7 +35,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { TriviaSectionCard } from "@/components/trivia/TriviaSectionCard";
 import { EndOfBookCard } from "@/components/EndOfBookCard";
 import { endOfBookForScene } from "@/lib/endOfBook";
-import { isRailParam, meetJesusPosition, railFromValue } from "@/lib/meetJesusRail";
+import { isRailParam, meetJesusPosition, railFromValue, railHref } from "@/lib/meetJesusRail";
 import { SceneEscapeLinks } from "@/components/ReadingEscapeLinks";
 import { sceneSpanForId } from "@/lib/resumeChapter";
 import {
@@ -62,6 +62,7 @@ export default async function ScenePage({
   // Guided "Meet Jesus" rail (?rail=meet-jesus), only for the seven scenes in that sequence.
   const inRail = isRailParam(query.rail) && meetJesusPosition(id) !== null;
   const railFrom = inRail ? null : railFromValue(query.railFrom);
+  const railPos = inRail ? meetJesusPosition(id) : null;
   const railAutoplay = inRail && (Array.isArray(query.play) ? query.play[0] : query.play) === "1";
   const scene = getScene(id);
   const bookScene = findBookScene(id);
@@ -129,7 +130,10 @@ export default async function ScenePage({
       <SceneScrollReset sceneId={id} />
       <SetPalette palette={palette} />
       <div className="scene-head">
-        {hubHref && nav.hub ? (
+        {inRail ? (
+          // Guided Meet Jesus rail: back returns to the Meet Jesus intro, not the John book hub.
+          <BackButton href="/meet-jesus" label="Meet Jesus" />
+        ) : hubHref && nav.hub ? (
           <BackButton href={hubHref} label={nav.hub.name} />
         ) : hubHref ? (
           // A standalone scene (no book-index entry, e.g. Luke's Shepherds and Angels) still goes back to its own book.
@@ -150,7 +154,15 @@ export default async function ScenePage({
         <SceneEscapeLinks sceneId={id} bookSlug={sceneSpanForId(id)?.slug ?? mapBookSlug} hidden={inRail} />
         <BsbTextNotes notes={bsbTextNotesForPassage(passage)} />
       </div>
-      <ScenePinNav prev={prev} next={next} />
+      {inRail ? (
+        // In the rail the pinned arrows step through the 7 Meet Jesus scenes, carrying ?rail=meet-jesus.
+        <ScenePinNav
+          prev={railPos?.prev ? { id: railPos.prev.id, title: railPos.prev.title, href: railHref(railPos.prev.id) } : undefined}
+          next={railPos?.next ? { id: railPos.next.id, title: railPos.next.title, href: railHref(railPos.next.id) } : undefined}
+        />
+      ) : (
+        <ScenePinNav prev={prev} next={next} />
+      )}
       <div className="scene-layout">
       {isPreview ? (
         <div className="preview-soon" data-testid="story-coming-soon">
@@ -185,9 +197,10 @@ export default async function ScenePage({
           journeyFile={scene!.mapRoute ? staticJourneyFile(scene!.mapRoute) : undefined}
           redLetterSpeakers={DIVINE_SPEAKERS}
           initialVerses={scriptureVerses?.map((v) => ({ number: v.verse, text: v.text }))}
-          continueChapter={continueChapter ?? undefined}
-          fullChapterHref={fullChapterHref}
-          sceneEndsChapter={sceneEndsChapter}
+          // Rail mode: no "Read the rest of John 2" chapter CTA competing with the 7-scene Meet Jesus flow.
+          continueChapter={inRail ? undefined : (continueChapter ?? undefined)}
+          fullChapterHref={inRail ? undefined : fullChapterHref}
+          sceneEndsChapter={inRail ? false : sceneEndsChapter}
           bookName={bookName}
           bookSlug={bookSlug}
           intro={teaching ? <SceneSynopsis text={teaching.synopsis} /> : undefined}

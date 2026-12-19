@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   backToRailLabel,
   keepOnRail,
+  MEET_JESUS_STEPS,
   meetJesusPosition,
   nextButtonLabel,
   railHref,
@@ -19,11 +20,52 @@ export function MeetJesusRailPill({ sceneId }: { sceneId: string }) {
   const pos = meetJesusPosition(sceneId);
   if (!pos) return null;
   return (
-    <p className="rail-pill-row">
+    <div className="rail-pill-row">
       <Link href="/meet-jesus" className="rail-pill" data-testid="rail-pill">
         Meet Jesus · {scenePillLabel(pos.number, pos.total)}
       </Link>
-    </p>
+      <MeetJesusPlaylist sceneId={sceneId} />
+    </div>
+  );
+}
+
+/**
+ * Playlist drawer beside the "Meet Jesus · Scene n of 7" pill: all 7 tracks, the current one highlighted,
+ * each other track a jump that stays on the rail and starts its narration (like picking a song in a playlist).
+ */
+export function MeetJesusPlaylist({ sceneId }: { sceneId: string }) {
+  const pos = meetJesusPosition(sceneId);
+  if (!pos) return null;
+  return (
+    <details className="rail-playlist" data-testid="rail-playlist">
+      <summary className="rail-playlist-toggle" aria-label={`Playlist: all ${pos.total} Meet Jesus scenes`}>
+        <span aria-hidden="true">☰</span> Playlist
+      </summary>
+      <ol className="rail-playlist-list" aria-label="Meet Jesus playlist">
+        {MEET_JESUS_STEPS.map((step, i) => {
+          const current = step.id === sceneId;
+          return (
+            <li key={step.id}>
+              <Link
+                href={current ? railHref(step.id) : railHref(step.id, { play: "1" })}
+                className={"rail-playlist-track" + (current ? " is-current" : "")}
+                aria-current={current ? "step" : undefined}
+                data-testid={"rail-playlist-" + step.id}
+              >
+                <span className="rail-playlist-num" aria-hidden="true">
+                  {current ? "▶" : i + 1}
+                </span>
+                <span className="rail-playlist-text">
+                  <strong>{step.title}</strong>
+                  <span className="rail-playlist-passage">{step.passage}</span>
+                </span>
+                {current ? <span className="rail-playlist-now">This scene</span> : null}
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+    </details>
   );
 }
 
@@ -65,7 +107,7 @@ export function MeetJesusAudioNext({ sceneId, autoplay }: { sceneId: string; aut
   return (
     <div className="rail-audio-next" role="status" data-testid="rail-audio-next">
       {pos.next ? (
-        <Link href={railHref(pos.next.id)} className="hub-btn primary rail-next-btn">
+        <Link href={railHref(pos.next.id, { play: "1" })} className="hub-btn primary rail-next-btn">
           {upNextLabel(pos.next)}
         </Link>
       ) : (

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link, { useLinkStatus } from "next/link";
 import { createContext, useCallback, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { artSrcSet } from "@/lib/artSrcSet";
@@ -52,6 +52,19 @@ export function useInlineSceneHeadings(): {
     state,
     before: (verse: number) => state?.headings.find((h) => h.beforeVerse === verse),
   };
+}
+
+/**
+ * Label of the expanded panel's "Open notes, map & quiz" link. While the scene route is loading
+ * (Next 15 useLinkStatus, read inside the Link), it says "Opening…" so a tap never feels ignored.
+ */
+function SceneMoreLabel() {
+  const { pending } = useLinkStatus();
+  return (
+    <span className="jis-exp-more-label" data-pending={pending ? "true" : "false"} aria-live="polite">
+      {pending ? "Opening…" : <>Open notes, map &amp; quiz &rarr;</>}
+    </span>
+  );
 }
 
 function visibleBox(el: HTMLElement): { top: number; bottom: number } {
@@ -469,11 +482,12 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
               <SceneNotes heading={heading} />
               <Link
                 href={"/scene/" + heading.id}
+                prefetch={true}
                 className="jis-exp-more"
                 data-testid="inline-scene-more"
                 aria-label={"Open notes, map and quiz: " + heading.title}
               >
-                Open notes, map &amp; quiz &rarr;
+                <SceneMoreLabel />
               </Link>
             </div>
           ) : null}

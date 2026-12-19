@@ -74,7 +74,7 @@ describe("Home Continue-first: the three top states", () => {
     expect(src("src/components/plans/TodayReadingCard.tsx")).toContain("Today's reading");
   });
 
-  it("server-renders the Start card for a first-time reader, with one rust button and no hero", () => {
+  it("the Continue card component itself still server-renders its Start view (Home no longer mounts it for first-time readers; see home-first-visit-no-start-card)", () => {
     const html = renderToStaticMarkup(createElement(HomeContinueCard, { fallback }));
     expect(html).toContain('data-testid="continue-card"');
     expect(html).toContain('data-continue-kind="start"');

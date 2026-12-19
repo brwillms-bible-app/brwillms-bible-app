@@ -30,7 +30,7 @@ import { FOCUS_BOOK_EVENT, RECENT_BOOKS_EVENT, type FocusBookDetail } from "@/li
 /**
  * The home page's focused story block: the hero, painted scenes, the Start/Continue
  * action, quick links, the verse card and the dashboard, then the book lists passed
- * as children. New visitors see Genesis.
+ * as children. New visitors see Genesis, but no Genesis Start card: Meet Jesus leads the first visit.
  */
 export function HomeStoryFocus({ children }: { children?: ReactNode }) {
   const [book, setBook] = useState<ActiveBook>(() => resolveActiveBook({}));
@@ -96,6 +96,11 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
           <div className="home-continue" data-testid="home-today">
             <TodayReadingCard />
           </div>
+        ) : continueChoice.kind === "start" ? (
+          // Brand-new visitor (Barry, Dec 19, 2026): no Genesis "Start here" card, so Meet Jesus and the
+          // Painted scenes own the first screen. useContinueChoice starts as "start" on the server and on
+          // first paint, so the Start card never flashes in SSR HTML; returning readers get Continue after hydration.
+          null
         ) : book.firstScene ? (
           <div className="home-continue" data-testid="home-continue">
             <HomeContinueCard fallback={book.firstScene} />

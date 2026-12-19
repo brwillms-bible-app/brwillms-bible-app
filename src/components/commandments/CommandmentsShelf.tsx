@@ -13,7 +13,7 @@ export function CommandmentsShelf({ open, onToggle }: { open: boolean; onToggle:
   const headingId = "collection-ten-commandments";
   const panelId = headingId + "-panel";
   const total = COMMANDMENTS.length;
-  const countText = !ready ? "" : unlocked ? total + " of " + total : "Locked until Sinai";
+  const countText = !ready ? "" : unlocked ? total + " of " + total : "Unlocks at Mount Sinai (Exodus 19)";
   return (
     <section
       className={"collection-shelf" + (open ? " is-open" : " is-collapsed")}

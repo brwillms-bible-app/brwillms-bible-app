@@ -130,7 +130,7 @@ function WhereBody({ target }: { target: GlanceWhereTarget }) {
             height={260}
             label={`Map of ${target.placeName}: ${target.mapTitle}`}
             fallback={fallback}
-            openPlace={focusNames.length === 1 ? focusNames[0] : undefined}
+            // Framing only: openPlaces never opens a pin card. The reader taps a pin to see its details.
             openPlaces={focusNames}
             frame={(map.places ?? []).map((p) => [p.lng, p.lat] as [number, number])}
           />

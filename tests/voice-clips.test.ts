@@ -9,33 +9,16 @@ import { clipFiles, readClips, rel } from "./helpers/voiceSources";
 const ROGER = voiceRoles.narrator.defaultVoiceId;
 
 /**
- * Barry has put the re-record on hold. These 11 john_baptist clips were recorded in Roger's voice
- * because the speaker id did not match the voices.json role john_the_baptist (Frank Esten). The alias
- * now resolves them correctly; the audio files are unchanged until Barry approves a re-record.
+ * Six-voice cast re-record (Barry, Dec 12, 2026; done Dec 18, 2026): the 11 john_baptist clips that
+ * had been recorded in Roger's voice, and the crowd, pilate, martha, mary_magdalene and mary clips
+ * recorded before those roles got their cast voice, were re-recorded in their resolved cast voices
+ * (Will for men and groups, Bella for women). Nothing is pending, so both lists are empty.
  * Key: sceneId#segmentIndex in src/data/john-segment-audio.json. Do not add to this list to silence a
  * new mismatch: fix the speaker id or the role instead.
- *
- * (The one johns_disciples clip, he-must-increase#1, resolves to the narrator on purpose, see the
- * allowlist, so it is not a mismatch and is not listed.)
  */
-const KNOWN_PENDING_RERECORD = new Set([
-  "come-and-see#1", "he-must-increase#3", "the-lamb-of-god#3", "the-lamb-of-god#8", "the-lamb-of-god#11",
-  "the-lamb-of-god#15", "the-lamb-of-god#18", "the-lamb-of-god#20", "the-lamb-of-god#22", "the-lamb-of-god#24",
-  "the-word-became-flesh#1",
-]);
+const KNOWN_PENDING_RERECORD = new Set<string>([]);
 
-/**
- * Found by this guard: these roles got their own voice in voices.json after the John clips were
- * recorded, so the existing clips are still in Roger's voice. Counts are exact. Awaiting Barry's
- * decision (re-record, or accept narrator for these lines); not part of the John Baptist hold.
- */
-const ROLE_ADDED_AFTER_RECORDING: Record<string, number> = {
-  crowd: 19,
-  pilate: 17,
-  martha: 7,
-  mary_magdalene: 7,
-  mary: 2,
-};
+const ROLE_ADDED_AFTER_RECORDING: Record<string, number> = {};
 
 const envNames = [...new Set(Object.values(voiceRoles).map((r) => r.voiceEnv))];
 beforeEach(() => envNames.forEach((n) => vi.stubEnv(n, "")));

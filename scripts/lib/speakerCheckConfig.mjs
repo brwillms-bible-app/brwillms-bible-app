@@ -46,22 +46,8 @@ export const nonHumanReadByRoger = {
 // fails the test, and a fixed one fails it until the count is lowered here. Do not raise a number to hide a new bug.
 // "node scripts/speaker-check.mjs --strict" ignores this table (use it as the gate before recording a book).
 // Filled in from the first full run on Dec 12, 2026.
-export const scheduledBaseline = {
-  // Exodus: Moses, Pharaoh and the others have no voice of their own (Roger reads them); Egyptian and Midianite women read by Roger.
-  exodus: { "no-voice": 165, "female-speaker-male-voice": 11 },
-  // Genesis: patriarchs and matriarchs have no voice in voices.json; Abraham/Abram use Brian, the visitors Jason.
-  "genesis-11-25": { "no-voice": 77, "voice-outside-cast": 39, "female-speaker-male-voice": 20 },
-  "genesis-26-36": { "no-voice": 153, "female-speaker-male-voice": 27, "voice-outside-cast": 4 },
-  "genesis-37-39": { "no-voice": 43, "voice-outside-cast": 12, "female-speaker-male-voice": 13 },
-  "genesis-4-10": { "no-voice": 8 },
-  "genesis-40-50": { "no-voice": 132, "voice-outside-cast": 5 },
-  // John: Peter, Pilate, Martha, Mary Magdalene, John the Baptist and the crowd have their own non-cast voices; the rest are read by Roger.
-  john: { "voice-outside-cast": 79, "no-voice": 166, "female-speaker-male-voice": 16 },
-  // Luke: the other Luke voices (Pharisee, crowd, Peter, John the Baptist, Pilate, ...) are outside the six; shepherds, disciples,
-  // a woman in the crowd and the servant girl (Luke 22) have no voice. Mary, Elizabeth, Anna, Zechariah and Simeon are FIXED
-  // (Dec 12, 2026, backup-2026-12-12-luke-mary-voice) and must stay at zero findings (see tests/speaker-check.test.ts).
-  luke: { "voice-outside-cast": 103, "no-voice": 48, "female-speaker-male-voice": 2 },
-  numbers: { "no-voice": 121 },
-};
+// Every scheduled fix is done (Dec 18, 2026): all scripted books now resolve every speaking role to the six-voice cast,
+// so the baseline is empty and the normal run equals the strict run.
+export const scheduledBaseline = {};
 
 export default { sixVoices, femaleSpeakers, maleSpeakers, nonHumanReadByRoger, scheduledBaseline };

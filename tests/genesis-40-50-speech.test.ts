@@ -105,13 +105,13 @@ describe("Genesis 40–50 narration audio", () => {
     expect(fetchSpy).not.toHaveBeenCalled();
   });
 
-  it("resolves the locked Joseph-story cast, leaving Abram's Pharaoh on Roger", () => {
-    expect(resolveVoice("young_joseph")).toMatchObject({ voiceId: "rU18Fk3uSDhmg5Xh41o4", source: "default" });
-    expect(resolveVoice("governor_joseph")).toMatchObject({ voiceId: "wWWn96OtTHu1sn8SRGEr", source: "default" });
-    expect(resolveVoice("old_jacob")).toMatchObject({ voiceId: "PerZoH0r6nxBZXCoIPpv", source: "default" });
-    expect(resolveVoice("young_jacob")).toMatchObject({ voiceId: "uju3wxzG5OhpWcoi3SMy", source: "default" });
-    expect(resolveVoice("judah")).toMatchObject({ voiceId: "EkK5I93UQWFDigLMpZcX", source: "default" });
-    expect(resolveVoice("genesis_pharaoh")).toMatchObject({ voiceId: "fCxG8OHm4STbIsWe4aT9", source: "default" });
-    expect(resolveVoice("pharaoh")).toMatchObject({ voiceId: "CwhRBWXzGAHq8TQ4Fs17", source: "default" });
+  it("resolves the Joseph-story cast on Will (six-voice cast), including Abram's Pharaoh", () => {
+    expect(resolveVoice("young_joseph")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
+    expect(resolveVoice("governor_joseph")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
+    expect(resolveVoice("old_jacob")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
+    expect(resolveVoice("young_jacob")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
+    expect(resolveVoice("judah")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
+    expect(resolveVoice("genesis_pharaoh")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
+    expect(resolveVoice("pharaoh")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
   });
 });

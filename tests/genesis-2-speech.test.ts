@@ -36,10 +36,10 @@ describe("Genesis 2 narration (Garden of Eden)", () => {
     expect(adam.map((s) => s.verses)).toEqual(["23"]);
     expect(adam[0].text).toMatch(/^This is now bone of my bones/);
     expect(new Set(entry.segments.map((s) => s.speaker))).toEqual(new Set(["narrator", "the_lord", "adam"]));
-    // Default voices: Roger narrator, Bill the LORD, Eric Adam.
+    // Default voices: Roger narrator, Bill the LORD, Will Adam (six-voice cast).
     expect(resolveVoice("narrator")).toMatchObject({ voiceId: "CwhRBWXzGAHq8TQ4Fs17" });
     expect(resolveVoice("the_lord")).toMatchObject({ voiceId: "pqHfZKP75CvOlQylNhV4" });
-    expect(resolveVoice("adam")).toMatchObject({ voiceId: "cjVigY5qzO86Huf0OWal" });
+    expect(resolveVoice("adam")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o" });
     const layout = layoutVersesWithSegments(
       verses.map((v) => ({ number: v.verse, text: v.text })),
       entry.segments,

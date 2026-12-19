@@ -14,7 +14,155 @@
     "elizabeth": "generic_female",
     "anna": "generic_female",
     "zechariah": "generic_male",
-    "simeon": "generic_male"
+    "simeon": "generic_male",
+    "sarah": "generic_female",
+    "sarai": "generic_female",
+    "hagar": "generic_female",
+    "rebekah": "generic_female",
+    "rachel": "generic_female",
+    "leah": "generic_female",
+    "tamar": "generic_female",
+    "potiphars_wife": "generic_female",
+    "midwife": "generic_female",
+    "midwives": "generic_female",
+    "first_daughter": "generic_female",
+    "jethros_daughters": "generic_female",
+    "zipporah": "generic_female",
+    "miriam": "generic_female",
+    "pharaohs_daughter": "generic_female",
+    "zelophehads_daughters": "generic_female",
+    "mary_of_bethany": "generic_female",
+    "samaritan_woman": "generic_female",
+    "accused_woman": "generic_female",
+    "servant_girl": "generic_female",
+    "a_woman": "generic_female",
+    "sisters": "generic_female",
+    "rachel_and_leah": "generic_female",
+    "a_disciple": "generic_male",
+    "aaron": "generic_male",
+    "abimelech": "generic_male",
+    "andrew": "generic_male",
+    "another_man": "generic_male",
+    "baker": "generic_male",
+    "balaam": "generic_male",
+    "balak": "generic_male",
+    "beloved_disciple": "generic_male",
+    "brother": "generic_male",
+    "brothers": "generic_male",
+    "caiaphas": "generic_male",
+    "cain": "generic_male",
+    "canaanites": "generic_male",
+    "chief_priests": "generic_male",
+    "chief_priests_and_pharisees": "generic_male",
+    "cupbearer": "generic_male",
+    "demon_possessed_man": "generic_male",
+    "disciples": "generic_male",
+    "egyptians": "generic_male",
+    "ephron": "generic_male",
+    "esau": "generic_male",
+    "family": "generic_male",
+    "greeks": "generic_male",
+    "guests": "generic_male",
+    "hamor": "generic_male",
+    "healed_blind_man": "generic_male",
+    "healed_man": "generic_male",
+    "hebrew_man": "generic_male",
+    "heralds": "generic_male",
+    "herdsmen_of_gerar": "generic_male",
+    "high_priests_servant": "generic_male",
+    "hittites": "generic_male",
+    "hobab": "generic_male",
+    "isaac": "generic_male",
+    "israel": "generic_male",
+    "israelite_foremen": "generic_male",
+    "jacob": "generic_male",
+    "james_and_john": "generic_male",
+    "jethro": "generic_male",
+    "jewish_elders": "generic_male",
+    "john": "generic_male",
+    "johns_disciples": "generic_male",
+    "joseph": "generic_male",
+    "joshua": "generic_male",
+    "judas": "generic_male",
+    "judas_not_iscariot": "generic_male",
+    "king_of_sodom": "generic_male",
+    "laban": "generic_male",
+    "labans_sons": "generic_male",
+    "lamech": "generic_male",
+    "lamech_of_cain": "generic_male",
+    "leper": "generic_male",
+    "lot": "generic_male",
+    "magicians": "generic_male",
+    "man": "generic_male",
+    "man_in_the_crowd": "generic_male",
+    "master_of_the_banquet": "generic_male",
+    "melchizedek": "generic_male",
+    "men_of_the_city": "generic_male",
+    "men_of_the_place": "generic_male",
+    "messenger": "generic_male",
+    "messengers": "generic_male",
+    "moses": "generic_male",
+    "moses_and_aaron": "generic_male",
+    "moses_and_the_israelites": "generic_male",
+    "mourners": "generic_male",
+    "nathanael": "generic_male",
+    "neighbors": "generic_male",
+    "nicodemus": "generic_male",
+    "noah": "generic_male",
+    "officer": "generic_male",
+    "officers": "generic_male",
+    "officials": "generic_male",
+    "parents": "generic_male",
+    "people_of_babel": "generic_male",
+    "people_of_jerusalem": "generic_male",
+    "pharaoh_and_officials": "generic_male",
+    "pharaohs_officials": "generic_male",
+    "pharisees": "generic_male",
+    "philip": "generic_male",
+    "priests_and_levites": "generic_male",
+    "reuben": "generic_male",
+    "royal_official": "generic_male",
+    "samaritans": "generic_male",
+    "scribes_and_pharisees": "generic_male",
+    "servant": "generic_male",
+    "servants": "generic_male",
+    "shechem": "generic_male",
+    "shepherds": "generic_male",
+    "skilled_craftsmen": "generic_male",
+    "soldiers": "generic_male",
+    "some": "generic_male",
+    "someone": "generic_male",
+    "sons_of_jacob": "generic_male",
+    "steward": "generic_male",
+    "still_another": "generic_male",
+    "taskmasters": "generic_male",
+    "taskmasters_and_foremen": "generic_male",
+    "tax_collectors": "generic_male",
+    "the_egyptians": "generic_male",
+    "the_jews": "generic_male",
+    "the_people": "generic_male",
+    "the_seventy_two": "generic_male",
+    "thomas": "generic_male",
+    "two_disciples": "generic_male",
+    "the_donkey": "narrator",
+    "gabriel": "narrator",
+    "angel": "narrator",
+    "angels": "narrator",
+    "the_angels": "narrator",
+    "demon": "narrator",
+    "demons": "narrator",
+    "speaker": "generic_male",
+    "naomi": "generic_female",
+    "ruth": "generic_female",
+    "ruth_and_orpah": "generic_female",
+    "women_of_bethlehem": "generic_female",
+    "boaz": "generic_male",
+    "harvesters": "generic_male",
+    "foreman": "generic_male",
+    "kinsman_redeemer": "generic_male",
+    "elders_and_people": "generic_male",
+    "kinsman": "generic_male",
+    "elders": "generic_male"
   },
   "roles": {
     "narrator": {
@@ -53,8 +201,8 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "cjVigY5qzO86Huf0OWal",
-      "cast": "Eric — Adam (the man)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Adam. Six-voice cast (Barry, Dec 12, 2026): was cjVigY5qzO86Huf0OWal."
     },
     "eve": {
       "voiceEnv": "ELEVENLABS_VOICE_EVE",
@@ -69,73 +217,72 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "PGoKnSD4gKn2aS99wOR2",
-      "cast": "Brian — Peter, and the default voice for Abram (main human character)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Peter. Six-voice cast (Barry, Dec 12, 2026): was PGoKnSD4gKn2aS99wOR2."
     },
     "abram": {
       "voiceEnv": "ELEVENLABS_VOICE_ABRAM",
       "fallbackEnvs": [
-        "ELEVENLABS_VOICE_PETER",
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "",
-      "cast": "Abram/Abraham. Optional ELEVENLABS_VOICE_ABRAM; otherwise Brian, then Roger. Genesis 12:10–20 narration was recorded with Brian for both Abram and Abraham."
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Abram/Abraham. Six-voice cast (Barry, Dec 12, 2026): was unset (fell back to another role)."
     },
     "pharaoh": {
       "voiceEnv": "ELEVENLABS_VOICE_PHARAOH",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "",
-      "cast": "Pharaoh. Optional; otherwise Roger. No spoken lines in Genesis 12:1-9."
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Pharaoh. Six-voice cast (Barry, Dec 12, 2026): was unset (fell back to another role)."
     },
     "young_joseph": {
       "voiceEnv": "ELEVENLABS_VOICE_YOUNG_JOSEPH",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "rU18Fk3uSDhmg5Xh41o4",
-      "cast": "Ryan Kurk — young Joseph (Genesis 37–40, including Joseph in prison)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - young Joseph. Six-voice cast (Barry, Dec 12, 2026): was rU18Fk3uSDhmg5Xh41o4."
     },
     "governor_joseph": {
       "voiceEnv": "ELEVENLABS_VOICE_GOVERNOR_JOSEPH",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "wWWn96OtTHu1sn8SRGEr",
-      "cast": "Hale — Joseph as governor (Genesis 41–50)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Joseph as governor. Six-voice cast (Barry, Dec 12, 2026): was wWWn96OtTHu1sn8SRGEr."
     },
     "young_jacob": {
       "voiceEnv": "ELEVENLABS_VOICE_YOUNG_JACOB",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "uju3wxzG5OhpWcoi3SMy",
-      "cast": "Michael C. Vincent — young Jacob (Genesis 25–36), recorded 2026-11-21"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - young Jacob. Six-voice cast (Barry, Dec 12, 2026): was uju3wxzG5OhpWcoi3SMy."
     },
     "old_jacob": {
       "voiceEnv": "ELEVENLABS_VOICE_OLD_JACOB",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "PerZoH0r6nxBZXCoIPpv",
-      "cast": "Michael Moody — older Jacob (Genesis 37–50)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - older Jacob/Israel. Six-voice cast (Barry, Dec 12, 2026): was PerZoH0r6nxBZXCoIPpv."
     },
     "judah": {
       "voiceEnv": "ELEVENLABS_VOICE_JUDAH",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "EkK5I93UQWFDigLMpZcX",
-      "cast": "James — Judah (Genesis 37–50)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Judah. Six-voice cast (Barry, Dec 12, 2026): was EkK5I93UQWFDigLMpZcX."
     },
     "genesis_pharaoh": {
       "voiceEnv": "ELEVENLABS_VOICE_GENESIS_PHARAOH",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "fCxG8OHm4STbIsWe4aT9",
-      "cast": "Harrison Gale — Pharaoh in Joseph’s story (Genesis 41–50). Not Abram’s Pharaoh and not the Exodus Pharaoh."
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Pharaoh in Joseph’s story. Six-voice cast (Barry, Dec 12, 2026): was fCxG8OHm4STbIsWe4aT9."
     },
     "voice_from_heaven": {
       "voiceEnv": "ELEVENLABS_VOICE_THE_LORD",
@@ -150,8 +297,8 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "Enon49nSds4wDZZqnHN1",
-      "cast": "Frank Esten — Young Preacher"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - John the Baptist. Six-voice cast (Barry, Dec 12, 2026): was Enon49nSds4wDZZqnHN1."
     },
     "mary": {
       "voiceEnv": "ELEVENLABS_VOICE_MARY",
@@ -166,96 +313,96 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "8fwYhwfiWkLjR4FKLHSQ",
-      "cast": "Elise Hart — Warm, Clear & Engaging"
+      "defaultVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "cast": "Bella (generic female) - Mary. Six-voice cast (Barry, Dec 12, 2026): was 8fwYhwfiWkLjR4FKLHSQ."
     },
     "pilate": {
       "voiceEnv": "ELEVENLABS_VOICE_PILATE",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "Dg1lUQiSAGVHkoQMG3QX",
-      "cast": "Jerry B. — Premium Luxury Commercial"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Pilate. Six-voice cast (Barry, Dec 12, 2026): was Dg1lUQiSAGVHkoQMG3QX."
     },
     "herod": {
       "voiceEnv": "ELEVENLABS_VOICE_HEROD",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "zYcjlYFOd3taleS0gkk3",
-      "cast": "Edward — Loud, Confident and Cocky (Herod Antipas)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Herod. Six-voice cast (Barry, Dec 12, 2026): was zYcjlYFOd3taleS0gkk3."
     },
     "pharisee": {
       "voiceEnv": "ELEVENLABS_VOICE_PHARISEE",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "gPiEpcKoaZywgOzc0Zn9",
-      "cast": "Odom — Authoritative, Clear, Warm"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Pharisee. Six-voice cast (Barry, Dec 12, 2026): was gPiEpcKoaZywgOzc0Zn9."
     },
     "crowd": {
       "voiceEnv": "ELEVENLABS_VOICE_CROWD",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "snODv2VnG1inLn1Ba0dk",
-      "cast": "Jeremy — Friendly Guy Next Door"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - crowd. Six-voice cast (Barry, Dec 12, 2026): was snODv2VnG1inLn1Ba0dk."
     },
     "centurion": {
       "voiceEnv": "ELEVENLABS_VOICE_CENTURION",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "exurTFaGNF2gnRcPNH8I",
-      "cast": "Philip — Quiet Authority"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - centurion. Six-voice cast (Barry, Dec 12, 2026): was exurTFaGNF2gnRcPNH8I."
     },
     "martha": {
       "voiceEnv": "ELEVENLABS_VOICE_MARTHA",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "tsbhFO2bJJJOVV5mYQis",
-      "cast": "Juliet — Warm, Approachable and Friendly"
+      "defaultVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "cast": "Bella (generic female) - Martha. Six-voice cast (Barry, Dec 12, 2026): was tsbhFO2bJJJOVV5mYQis."
     },
     "mary_magdalene": {
       "voiceEnv": "ELEVENLABS_VOICE_MARY_MAGDALENE",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "QzgYVYSNBgksoEWDkpKt",
-      "cast": "Amanda Beans — Kind, Quirky and Hearfelt"
+      "defaultVoiceId": "hpp4J3VqNfWAUOO0d1Us",
+      "cast": "Bella (generic female) - Mary Magdalene. Six-voice cast (Barry, Dec 12, 2026): was QzgYVYSNBgksoEWDkpKt."
     },
     "child_jesus": {
       "voiceEnv": "ELEVENLABS_VOICE_CHILD_JESUS",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "nNXPmxHfg9PtGzFxr9Zd",
-      "cast": "Valf — Young & Energetic (Luke 2:49 only; never Bradley)"
+      "defaultVoiceId": "RexqLjNzkCjWogguKyff",
+      "cast": "Bradley (Jesus) - the boy Jesus, Luke 2:49. Six-voice cast (Barry, Dec 12, 2026): was nNXPmxHfg9PtGzFxr9Zd."
     },
     "zacchaeus": {
       "voiceEnv": "ELEVENLABS_VOICE_ZACCHAEUS",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "I1ejplf72DWHJzwAiw4n",
-      "cast": "Tyler — Upbeat and Helpful: Zacchaeus (Luke 19:8), a lighter, quicker voice approved by Barry 2026-12-11 to replace Romulus, which is reserved for the Man at Peniel"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Zacchaeus. Six-voice cast (Barry, Dec 12, 2026): was I1ejplf72DWHJzwAiw4n."
     },
     "the_visitors": {
       "voiceEnv": "ELEVENLABS_VOICE_THE_VISITORS",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "FmtiHEcHpocK7YiZwa46",
-      "cast": "Jason — Mamre visitors: the visitors' group lines in Genesis 18, approved by Barry 2026-12-11. The LORD's own lines stay on the_lord (Bill)."
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - the Mamre visitors’ group lines (Genesis 18); the LORD’s own lines stay Bill. Six-voice cast (Barry, Dec 12, 2026): was FmtiHEcHpocK7YiZwa46."
     },
     "the_man": {
       "voiceEnv": "ELEVENLABS_VOICE_THE_MAN",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "7lJ2JuXZKHyck5zlS7XQ",
-      "cast": "Romulus — Man at Peniel: the man who wrestles Jacob in Genesis 32, approved by Barry 2026-12-11."
+      "defaultVoiceId": "pqHfZKP75CvOlQylNhV4",
+      "cast": "Bill (the LORD) - the man who wrestles Jacob at Peniel (Genesis 32), whom Jacob calls God (32:30). Six-voice cast (Barry, Dec 12, 2026): was 7lJ2JuXZKHyck5zlS7XQ."
     },
     "generic_male": {
       "voiceEnv": "ELEVENLABS_VOICE_GENERIC_MALE",
@@ -278,48 +425,48 @@
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
-      "cast": "Liam - Energetic: the blind beggar at Jericho (Luke 18:35-43), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - the blind beggar. Six-voice cast (Barry, Dec 12, 2026): was TX3LPaxmHKxFdv7VOQHJ."
     },
     "cleopas": {
       "voiceEnv": "ELEVENLABS_VOICE_CLEOPAS",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "nPczCjzI2devNBz1zQrb",
-      "cast": "Brian - Deep, Resonant and Comforting: Cleopas on the road to Emmaus (Luke 24:18), approved by Barry 2026-12-11 (Luke 13-24 casting table). Not Brian S. (Peter)."
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - Cleopas. Six-voice cast (Barry, Dec 12, 2026): was nPczCjzI2devNBz1zQrb."
     },
     "synagogue_leader": {
       "voiceEnv": "ELEVENLABS_VOICE_SYNAGOGUE_LEADER",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "pNInz6obpgDQGcFmaJgB",
-      "cast": "Adam - Dominant, Firm: the indignant synagogue leader (Luke 13:14), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - synagogue leader. Six-voice cast (Barry, Dec 12, 2026): was pNInz6obpgDQGcFmaJgB."
     },
     "rich_ruler": {
       "voiceEnv": "ELEVENLABS_VOICE_RICH_RULER",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "IKne3meq5aSn9XLyUdCD",
-      "cast": "Charlie - Deep, Confident: the rich ruler (Luke 18:18-21). Australian accent, not British. approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - rich ruler. Six-voice cast (Barry, Dec 12, 2026): was IKne3meq5aSn9XLyUdCD."
     },
     "criminal": {
       "voiceEnv": "ELEVENLABS_VOICE_CRIMINAL",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "SOYHLrjzK2X1ezoPC6cr",
-      "cast": "Harry - Fierce Warrior: the criminal who mocks Jesus on the cross (Luke 23:39), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - the mocking criminal. Six-voice cast (Barry, Dec 12, 2026): was SOYHLrjzK2X1ezoPC6cr."
     },
     "the_thief": {
       "voiceEnv": "ELEVENLABS_VOICE_THE_THIEF",
       "fallbackEnvs": [
         "ELEVENLABS_VOICE_NARRATOR"
       ],
-      "defaultVoiceId": "GLSWsaquVBsIPLPPRi2s",
-      "cast": "Admiral Action - Military Man: the repentant criminal (Luke 23:40-42), approved by Barry 2026-12-11 (Luke 13-24 casting table)"
+      "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
+      "cast": "Will (generic male) - the repentant criminal. Six-voice cast (Barry, Dec 12, 2026): was GLSWsaquVBsIPLPPRi2s."
     }
   }
 }

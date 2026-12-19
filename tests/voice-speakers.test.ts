@@ -97,10 +97,8 @@ describe("speaker ids resolve to an explicit voice role", () => {
 
   it("roles that have no voice of their own are known, so they cannot be mistaken for cast voices", () => {
     // A role with no defaultVoiceId and no fallback voice resolves to the narrator (Roger).
-    const ROLES_WITHOUT_OWN_VOICE: Record<string, string> = {
-      pharaoh:
-        "Abram's Pharaoh stays on Roger by design (voices.json). Open question: the Genesis 40-50 scripts also use the speaker id pharaoh for Joseph's Pharaoh, whose cast role is genesis_pharaoh (Harrison Gale).",
-    };
+    // Six-voice cast (Dec 18, 2026): every role has its own voice, including pharaoh (Will, generic male).
+    const ROLES_WITHOUT_OWN_VOICE: Record<string, string> = {};
     const bare = Object.entries(voiceRoles)
       .filter(([name, cfg]) => name !== "narrator" && !(cfg.defaultVoiceId ?? "").trim())
       .filter(([, cfg]) => cfg.fallbackEnvs.every((env) => env === "ELEVENLABS_VOICE_NARRATOR"))

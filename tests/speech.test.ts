@@ -43,6 +43,7 @@ const DEFAULT_BILL = "pqHfZKP75CvOlQylNhV4";
 const DEFAULT_CALLUM = "N2lVS1w4EtoT3dr4eOWO";
 const DEFAULT_ERIC = "cjVigY5qzO86Huf0OWal";
 const DEFAULT_BELLA = "hpp4J3VqNfWAUOO0d1Us";
+const DEFAULT_WILL = "bIHbv24MWmeRgasZH58o"; // Will - generic male (six-voice cast, Barry, Dec 12, 2026)
 const root = path.resolve(__dirname, "..");
 
 const req = (ref: string, extra: Record<string, string> = {}) => {
@@ -149,9 +150,9 @@ describe("role-to-voice resolution", () => {
       "ELEVENLABS_VOICE_JESUS",
       "ELEVENLABS_VOICE_NARRATOR",
     ]);
+    // Six-voice cast (Barry, Dec 12, 2026): Abram no longer falls back to Peter's env.
     expect(voiceEnvChain("abram")).toEqual([
       "ELEVENLABS_VOICE_ABRAM",
-      "ELEVENLABS_VOICE_PETER",
       "ELEVENLABS_VOICE_NARRATOR",
     ]);
     expect(voiceEnvChain("pharaoh")).toEqual(["ELEVENLABS_VOICE_PHARAOH", "ELEVENLABS_VOICE_NARRATOR"]);
@@ -161,12 +162,12 @@ describe("role-to-voice resolution", () => {
     expect(voiceEnvChain("unknown_role")).toEqual(["ELEVENLABS_VOICE_NARRATOR"]);
   });
 
-  it("uses baked-in Roger, Bradley, Bill, Brian, Callum, Eric, and Bella IDs when env vars are unset", () => {
+  it("uses baked-in Roger, Bradley, Bill, Callum, Will, and Bella IDs when env vars are unset (six-voice cast)", () => {
     expect(voiceRoles.narrator.defaultVoiceId).toBe(DEFAULT_ROGER);
     expect(voiceRoles.jesus.defaultVoiceId).toBe(DEFAULT_BRADLEY);
     expect(voiceRoles.the_lord.defaultVoiceId).toBe(DEFAULT_BILL);
     expect(voiceRoles.satan.defaultVoiceId).toBe(DEFAULT_CALLUM);
-    expect(voiceRoles.peter.defaultVoiceId).toBe(DEFAULT_BRIAN);
+    expect(voiceRoles.peter.defaultVoiceId).toBe(DEFAULT_WILL);
     expect(voiceRoles.peter.todo).toBeUndefined();
     expect(resolveVoice("narrator")).toEqual({
       ok: true, role: "narrator", voiceId: DEFAULT_ROGER, fromEnv: "ELEVENLABS_VOICE_NARRATOR", source: "default",
@@ -177,10 +178,10 @@ describe("role-to-voice resolution", () => {
     expect(resolveVoice("satan")).toEqual({
       ok: true, role: "satan", voiceId: DEFAULT_CALLUM, fromEnv: "ELEVENLABS_VOICE_SATAN", source: "default",
     });
-    expect(voiceRoles.adam.defaultVoiceId).toBe(DEFAULT_ERIC);
+    expect(voiceRoles.adam.defaultVoiceId).toBe(DEFAULT_WILL);
     expect(voiceRoles.eve.defaultVoiceId).toBe(DEFAULT_BELLA);
     expect(resolveVoice("adam")).toEqual({
-      ok: true, role: "adam", voiceId: DEFAULT_ERIC, fromEnv: "ELEVENLABS_VOICE_ADAM", source: "default",
+      ok: true, role: "adam", voiceId: DEFAULT_WILL, fromEnv: "ELEVENLABS_VOICE_ADAM", source: "default",
     });
     expect(resolveVoice("eve")).toEqual({
       ok: true, role: "eve", voiceId: DEFAULT_BELLA, fromEnv: "ELEVENLABS_VOICE_EVE", source: "default",
@@ -191,9 +192,9 @@ describe("role-to-voice resolution", () => {
     for (const rejected of [["hfqsl1", "OMbiWsgPpht3el"].join(""), ["iP95p4", "xoKVk53GoZ742B"].join("")]) {
       expect(JSON.stringify(voiceRoles)).not.toContain(rejected);
     }
-    expect(resolveVoice("peter")).toMatchObject({ voiceId: DEFAULT_BRIAN, fromEnv: "ELEVENLABS_VOICE_PETER", source: "default" });
-    expect(resolveVoice("abram")).toMatchObject({ voiceId: DEFAULT_BRIAN, fromEnv: "ELEVENLABS_VOICE_PETER", source: "default" });
-    expect(resolveVoice("pharaoh")).toMatchObject({ voiceId: DEFAULT_ROGER, fromEnv: "ELEVENLABS_VOICE_NARRATOR", source: "default" });
+    expect(resolveVoice("peter")).toMatchObject({ voiceId: DEFAULT_WILL, fromEnv: "ELEVENLABS_VOICE_PETER", source: "default" });
+    expect(resolveVoice("abram")).toMatchObject({ voiceId: DEFAULT_WILL, fromEnv: "ELEVENLABS_VOICE_ABRAM", source: "default" });
+    expect(resolveVoice("pharaoh")).toMatchObject({ voiceId: DEFAULT_WILL, fromEnv: "ELEVENLABS_VOICE_PHARAOH", source: "default" });
   });
 
   it("lets env vars override defaults: GOD -> JESUS -> NARRATOR", () => {
@@ -211,15 +212,16 @@ describe("role-to-voice resolution", () => {
     });
   });
 
-  it("lets ABRAM and PETER env vars override Brian's default, and PHARAOH fall back to Roger", () => {
+  it("lets ABRAM and PETER env vars override Will's default, and PHARAOH use its own env", () => {
     vi.stubEnv("ELEVENLABS_VOICE_NARRATOR", VOICE_NARRATOR);
     vi.stubEnv("ELEVENLABS_VOICE_PETER", VOICE_PETER);
     vi.stubEnv("ELEVENLABS_VOICE_ABRAM", "");
     vi.stubEnv("ELEVENLABS_VOICE_PHARAOH", "");
-    expect(resolveVoice("abram")).toMatchObject({ voiceId: VOICE_PETER, fromEnv: "ELEVENLABS_VOICE_PETER", source: "env" });
+    // Six-voice cast: with ABRAM unset, Abram uses Will's baked-in default, not Peter's env.
+    expect(resolveVoice("abram")).toMatchObject({ voiceId: DEFAULT_WILL, fromEnv: "ELEVENLABS_VOICE_ABRAM", source: "default" });
     vi.stubEnv("ELEVENLABS_VOICE_ABRAM", VOICE_ABRAM);
     expect(resolveVoice("abram")).toMatchObject({ voiceId: VOICE_ABRAM, fromEnv: "ELEVENLABS_VOICE_ABRAM", source: "env" });
-    expect(resolveVoice("pharaoh")).toMatchObject({ voiceId: VOICE_NARRATOR, fromEnv: "ELEVENLABS_VOICE_NARRATOR", source: "env" });
+    expect(resolveVoice("pharaoh")).toMatchObject({ voiceId: DEFAULT_WILL, fromEnv: "ELEVENLABS_VOICE_PHARAOH", source: "default" });
   });
 });
 

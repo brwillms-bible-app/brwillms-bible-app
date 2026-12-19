@@ -77,10 +77,10 @@ describe("Genesis 3 chapter narration", () => {
     expect(layout[3].parts.some((p) => p.speaker === "satan")).toBe(true);
   });
 
-  it("uses Bill, Callum, Eric, and Bella for the LORD, Satan, Adam, and Eve", () => {
+  it("uses Bill, Callum, Will, and Bella for the LORD, Satan, Adam, and Eve", () => {
     expect(resolveVoice("the_lord")).toMatchObject({ voiceId: "pqHfZKP75CvOlQylNhV4", source: "default" });
     expect(resolveVoice("satan")).toMatchObject({ voiceId: "N2lVS1w4EtoT3dr4eOWO", source: "default" });
-    expect(resolveVoice("adam")).toMatchObject({ voiceId: "cjVigY5qzO86Huf0OWal", source: "default" });
+    expect(resolveVoice("adam")).toMatchObject({ voiceId: "bIHbv24MWmeRgasZH58o", source: "default" });
     expect(resolveVoice("eve")).toMatchObject({ voiceId: "hpp4J3VqNfWAUOO0d1Us", source: "default" });
   });
 });

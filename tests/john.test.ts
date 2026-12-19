@@ -693,15 +693,15 @@ describe("John: full multi-voice audio (narrator + other voices + Bradley Jesus)
     expect(otherChars).toBeLessThanOrEqual(56000);
   });
 
-  it("uses Bradley for Jesus, Roger/Brian/Bill for narrator/Peter/the LORD, Roger for uncast roles, and never Kai or Chris", () => {
+  it("uses Bradley for Jesus, Roger/Will/Bill for narrator/Peter/the LORD, Will for the other speaking roles (six-voice cast), and never Kai or Chris", () => {
     for (const c of jesus.clips) expect(c.voiceId).toBe(BRADLEY);
     for (const c of other.clips) {
       expect(c.speaker).not.toBe("jesus");
       expect(REJECTED).not.toContain(c.voiceId);
       if (c.speaker === "narrator") expect(c.voiceId).toBe(ROGER);
-      if (c.speaker === "peter") expect(c.voiceId).toBe("PGoKnSD4gKn2aS99wOR2");
+      if (c.speaker === "peter") expect(c.voiceId).toBe("bIHbv24MWmeRgasZH58o");
       if (c.speaker === "the_lord") expect(c.voiceId).toBe("pqHfZKP75CvOlQylNhV4");
-      if (c.speaker === "pilate" || c.speaker === "john_baptist") expect(c.voiceId).toBe(ROGER);
+      if (c.speaker === "pilate" || c.speaker === "john_baptist") expect(c.voiceId).toBe("bIHbv24MWmeRgasZH58o");
     }
     for (const r of REJECTED) expect(read("src/data/john-segment-audio.json")).not.toContain(r);
   });

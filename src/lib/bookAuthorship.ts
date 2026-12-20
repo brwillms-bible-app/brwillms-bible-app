@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  malachi: {
+    writtenBy: "Malachi, whose name means ‘my messenger’ (Malachi 1:1); nothing else is recorded about him, and some readers take the name as a title.",
+    transmitted:
+      "Probably written in the fifth century BC, after the Second Temple was rebuilt, and preserved as the last book of the Twelve (Minor Prophets); attested in the Qumran scroll 4QXIIᵃ (c. 150–125 BC) and the Wadi Murabba‘at scroll (Mur 88).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

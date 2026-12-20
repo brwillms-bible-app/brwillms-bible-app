@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Malachi
+  "malachi-i-have-loved-you": "desert",
+  "malachi-unworthy-offerings-at-the-altar": "city",
+  "malachi-covenant-of-levi-and-faithful-marriage": "city",
+  "malachi-messenger-and-refiners-fire": "city",
+  "malachi-return-to-me-and-windows-of-heaven": "garden",
+  "malachi-scroll-of-remembrance": "night",
+  "malachi-sun-of-righteousness-and-elijah": "wilderness",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

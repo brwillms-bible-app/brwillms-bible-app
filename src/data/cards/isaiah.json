@@ -1,0 +1,125 @@
+{
+  "_note": "Collectible character and promise cards for Isaiah. Every portrait uses living biblical scenery; Narrator is never included.",
+  "bookId": "isaiah",
+  "bookName": "Isaiah",
+  "cards": [
+    {
+      "id": "char-isaiah",
+      "title": "Prophet Isaiah",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-here-am-i-send-me",
+      "passageRef": "Isaiah 1–66",
+      "blurb": "Court prophet of Jerusalem cleansed by a burning altar coal, whose 66 chapters proclaim the Holy One of Israel, Immanuel, and the Suffering Servant.",
+      "characterId": "isaiah",
+      "portrait": "/art/vignettes/isaiah/char-isaiah.webp",
+      "keyMoment": "Answers the LORD's call in the smoking temple: 'Here am I. Send me!'"
+    },
+    {
+      "id": "char-hezekiah",
+      "title": "King Hezekiah",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+      "passageRef": "Isaiah 36–39",
+      "blurb": "Faithful king of Judah who fortified Jerusalem's water supply and spread Sennacherib's threatening letter openly before the LORD in the temple.",
+      "characterId": "hezekiah",
+      "portrait": "/art/vignettes/isaiah/char-hezekiah.webp",
+      "keyMoment": "Prays in the sanctuary: 'Save us from his hand, so that all the kingdoms of the earth may know that You alone, O LORD, are God.'"
+    },
+    {
+      "id": "char-ahaz",
+      "title": "King Ahaz",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-sign-of-immanuel",
+      "passageRef": "Isaiah 7:1-17",
+      "blurb": "Fearful king of Judah who inspected Jerusalem's water conduit during an invasion scare and looked to Assyria rather than standing firm in faith.",
+      "characterId": "ahaz",
+      "portrait": "/art/vignettes/isaiah/char-ahaz.webp",
+      "keyMoment": "Refuses to ask for a sign, yet hears the enduring promise: 'The virgin will be with child... and will call Him Immanuel.'"
+    },
+    {
+      "id": "char-uzziah",
+      "title": "King Uzziah",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-here-am-i-send-me",
+      "passageRef": "Isaiah 1:1; 6:1",
+      "blurb": "Long-reigning king of Judah whose passing after fifty-two years shook the nation—just before Isaiah saw the undying King on His heavenly throne.",
+      "characterId": "uzziah",
+      "portrait": "/art/vignettes/isaiah/char-uzziah.webp",
+      "keyMoment": "In the year King Uzziah died, Isaiah beheld the LORD seated on a throne, high and exalted."
+    },
+    {
+      "id": "char-sennacherib",
+      "title": "King Sennacherib",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+      "passageRef": "Isaiah 36–37",
+      "blurb": "Formidable emperor of Assyria who captured Lachish and boasted against Zion until the angel of the LORD struck his camp in a single night.",
+      "characterId": "sennacherib",
+      "portrait": "/art/vignettes/isaiah/char-sennacherib.webp",
+      "keyMoment": "Forced to withdraw to Nineveh without firing a single arrow into Jerusalem."
+    },
+    {
+      "id": "char-rabshakeh",
+      "title": "The Rabshakeh",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+      "passageRef": "Isaiah 36:2-22; 37:4-8",
+      "blurb": "Assyrian royal commander who stood outside Jerusalem's wall shouting in Hebrew to break the people's courage and mock their trust in God.",
+      "characterId": "rabshakeh",
+      "portrait": "/art/vignettes/isaiah/char-rabshakeh.webp",
+      "keyMoment": "Met with disciplined silence from the people on Jerusalem's wall, just as Hezekiah commanded."
+    },
+    {
+      "id": "char-eliakim",
+      "title": "Eliakim Son of Hilkiah",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+      "passageRef": "Isaiah 22:20-24; 36–37",
+      "blurb": "Faithful palace administrator who bore the key of the house of David and carried Hezekiah's urgent plea for prayer to Isaiah.",
+      "characterId": "eliakim",
+      "portrait": "/art/vignettes/isaiah/char-eliakim.webp",
+      "keyMoment": "Wore sackcloth and went straight to Isaiah with word of Sennacherib's blasphemy."
+    },
+    {
+      "id": "char-cyrus",
+      "title": "Cyrus the Great",
+      "type": "character",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-cyrus-and-no-other-god",
+      "passageRef": "Isaiah 44:28–45:13",
+      "blurb": "Persian conqueror of Babylon called by name in Isaiah as God's shepherd to open bronze gates and release the Judean exiles home.",
+      "characterId": "cyrus",
+      "portrait": "/art/vignettes/isaiah/char-cyrus.webp",
+      "keyMoment": "Addressed by the LORD before his rise: 'I will open the doors before him, so that the gates will not be shut.'"
+    },
+    {
+      "id": "promise-isaiah-wings-like-eagles",
+      "title": "Mount Up with Wings Like Eagles",
+      "type": "promise",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-comfort-and-wings-like-eagles",
+      "passageRef": "Isaiah 40:31",
+      "blurb": "Even youths grow tired and weary, yet those who wait upon the everlasting Creator receive renewed strength to soar, run, and walk without fainting.",
+      "portrait": "/art/vignettes/isaiah/promise-isaiah-wings-like-eagles.webp",
+      "keyMoment": "Those who wait upon the LORD will renew their strength; they will mount up with wings like eagles."
+    },
+    {
+      "id": "promise-isaiah-by-his-wounds",
+      "title": "By His Wounds We Are Healed",
+      "type": "promise",
+      "bookId": "isaiah",
+      "sceneId": "isaiah-the-suffering-servant",
+      "passageRef": "Isaiah 53:5",
+      "blurb": "At the heart of Isaiah's fourth Servant Song, the innocent Servant bears our transgressions so that peace and healing flow to straying sheep.",
+      "portrait": "/art/vignettes/isaiah/promise-isaiah-by-his-wounds.webp",
+      "keyMoment": "The punishment that brought us peace was upon Him, and by His stripes we are healed."
+    }
+  ]
+}

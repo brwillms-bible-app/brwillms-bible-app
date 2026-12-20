@@ -1,0 +1,96 @@
+{
+  "_note": "Character cast for Isaiah. Narrator is never included.",
+  "bookId": "isaiah",
+  "people": [
+    {
+      "id": "isaiah",
+      "name": "Prophet Isaiah",
+      "role": "Court prophet of Judah & messenger of the Holy One",
+      "bio": "Son of Amoz who prophesied in Jerusalem across the reigns of Uzziah, Jotham, Ahaz, and Hezekiah. Cleansed by a live coal in his temple vision, Isaiah confronted Judah's empty worship and political fear while announcing Immanuel, the Suffering Servant, and the new creation.",
+      "sceneIds": [
+        "isaiah-come-let-us-reason",
+        "isaiah-here-am-i-send-me",
+        "isaiah-sign-of-immanuel",
+        "isaiah-unto-us-a-child-is-born",
+        "isaiah-shoot-from-the-stump-of-jesse",
+        "isaiah-fall-of-babylon-and-morning-star",
+        "isaiah-feast-and-death-swallowed-up",
+        "isaiah-perfect-peace-in-the-rock",
+        "isaiah-precious-cornerstone-in-zion",
+        "isaiah-highway-of-holiness",
+        "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+        "isaiah-comfort-and-wings-like-eagles",
+        "isaiah-cyrus-and-no-other-god",
+        "isaiah-the-suffering-servant",
+        "isaiah-come-all-who-are-thirsty",
+        "isaiah-spirit-of-the-sovereign-lord",
+        "isaiah-new-heavens-and-new-earth"
+      ]
+    },
+    {
+      "id": "hezekiah",
+      "name": "King Hezekiah",
+      "role": "Faithful king of Judah during the Assyrian siege",
+      "bio": "Son of Ahaz who trusted the LORD when Sennacherib's armies overran Judah. He fortified Jerusalem's walls and water supply (Hezekiah's Tunnel), tore his robes in humility, and spread the Assyrian king's taunting letter before God in the temple.",
+      "sceneIds": [
+        "isaiah-precious-cornerstone-in-zion",
+        "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+      ]
+    },
+    {
+      "id": "ahaz",
+      "name": "King Ahaz",
+      "role": "Anxious king of Judah who refused the LORD's sign",
+      "bio": "Father of Hezekiah who panicked when Aram and northern Israel marched against Jerusalem. Meeting Isaiah by the conduit of the Upper Pool, Ahaz leaned on Assyria instead of God—yet still heard the promise of Immanuel, 'God with us.'",
+      "sceneIds": [
+        "isaiah-sign-of-immanuel"
+      ]
+    },
+    {
+      "id": "uzziah",
+      "name": "King Uzziah",
+      "role": "Long-reigning king of Judah whose death framed Isaiah's call",
+      "bio": "Ruled Judah for fifty-two prosperous years, strengthening agriculture and Jerusalem's defenses before pride led to his leprosy. The year King Uzziah died (c. 740 BC) became the turning point when Isaiah saw the true King enthroned in the temple.",
+      "sceneIds": [
+        "isaiah-come-let-us-reason",
+        "isaiah-here-am-i-send-me"
+      ]
+    },
+    {
+      "id": "sennacherib",
+      "name": "King Sennacherib",
+      "role": "Neo-Assyrian emperor who besieged Judah",
+      "bio": "Powerful king of Assyria (705–681 BC) whose 701 BC campaign crushed fortified Judean cities including Lachish and boasted of shutting Hezekiah in Jerusalem 'like a bird in a cage'—before his army was struck down in the night.",
+      "sceneIds": [
+        "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+      ]
+    },
+    {
+      "id": "rabshakeh",
+      "name": "The Rabshakeh",
+      "role": "Assyrian field commander & royal envoy",
+      "bio": "Senior Assyrian official sent by Sennacherib from Lachish to the walls of Jerusalem. Speaking loudly in Hebrew so the people on the wall could understand, he mocked trust in Egypt and even challenged the LORD's power to rescue Zion.",
+      "sceneIds": [
+        "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+      ]
+    },
+    {
+      "id": "eliakim",
+      "name": "Eliakim Son of Hilkiah",
+      "role": "Steward over Hezekiah's royal household",
+      "bio": "Trusted palace administrator who replaced the boastful Shebna (Isaiah 22) and received the key of the house of David. During the Assyrian crisis, Eliakim met the Rabshakeh at the Upper Pool and carried Hezekiah's plea for prayer to Isaiah.",
+      "sceneIds": [
+        "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+      ]
+    },
+    {
+      "id": "cyrus",
+      "name": "Cyrus the Great",
+      "role": "Persian king called the LORD's shepherd and anointed",
+      "bio": "Founder of the Achaemenid Persian Empire who conquered Babylon in 539 BC. Remarkable in Isaiah 44–45, Cyrus is named as God's instrument to topple Babylon's bronze gates and let the Judean exiles return to rebuild Jerusalem and the Temple.",
+      "sceneIds": [
+        "isaiah-cyrus-and-no-other-god"
+      ]
+    }
+  ]
+}

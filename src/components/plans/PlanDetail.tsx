@@ -103,7 +103,6 @@ export function PlanDetail({ planId }: { planId: string }) {
         <p className="plan-card-desc">{plan.description}</p>
         <div className="plan-detail-meta-row">
           <p className="plan-card-length">{plan.lengthLabel}</p>
-          <span className="plan-pill">Free</span>
         </div>
         {plan.blended ? (
           <p className="plan-grace-note" data-testid="plan-grace-note">

@@ -73,10 +73,11 @@ export function PlanList() {
       >
         <div className="plan-card-top">
           <h3>{plan.title}</h3>
-          <div className="plan-card-badges">
-            {active ? <span className="plan-pill is-active">Active</span> : null}
-            <span className="plan-pill">Free</span>
-          </div>
+          {active ? (
+            <div className="plan-card-badges">
+              <span className="plan-pill is-active">Active</span>
+            </div>
+          ) : null}
         </div>
         <p className="plan-card-desc">{plan.description}</p>
         <p className="plan-card-length">{plan.lengthLabel}</p>

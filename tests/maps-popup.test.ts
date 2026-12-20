@@ -10,7 +10,7 @@ const read = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 describe("Maps page opens each map in a popup", () => {
   it("serves a standalone /maps page with the shared Maps list", () => {
     const page = read("src/app/maps/page.tsx");
-    expect(page).toContain("<AlbumMaps standalone />");
+    expect(page).toContain("<MapsSectionsPage />"); // /maps now groups the shared Maps list by Bible section
   });
 
   it("opens a map card into an accessible dialog instead of an off-screen stage", () => {

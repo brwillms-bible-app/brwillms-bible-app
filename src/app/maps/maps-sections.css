@@ -1,0 +1,217 @@
+/* /maps: Bible sections (like the book list) with expandable book rows and a search bar. */
+
+.maps-sections-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 14px 0 18px;
+}
+.maps-sections-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+.maps-sections-search-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--text-secondary, var(--muted));
+  pointer-events: none;
+}
+.maps-sections-search input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 44px 10px 42px;
+  border-radius: 999px;
+  border: 2px solid var(--border, #c9b896);
+  background: var(--panel, var(--card, #fff8ea));
+  color: var(--text, var(--ink));
+  font: inherit;
+  font-size: 1rem;
+}
+.maps-sections-search input::-webkit-search-cancel-button { display: none; }
+.maps-sections-search input:focus { outline: none; }
+.maps-sections-search input:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 2px;
+}
+.maps-sections-search-clear {
+  position: absolute;
+  right: 6px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  color: var(--text-secondary, var(--muted));
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.maps-sections-search-clear:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 1px;
+}
+.maps-sections-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 1 auto;
+}
+.maps-sections-summary { margin: 0; font-size: 0.95rem; }
+.maps-sections-expand-all {
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--border, #c9b896);
+  background: transparent;
+  color: var(--text, var(--ink));
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.maps-sections-expand-all:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 2px;
+}
+.maps-sections-empty { margin: 8px 0 20px; }
+
+.maps-testament-block { min-width: 0; }
+.maps-testament-heading {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.45rem;
+  margin: 26px 0 10px;
+  color: var(--text, var(--ink));
+}
+.maps-testament-block:first-child .maps-testament-heading { margin-top: 6px; }
+
+.maps-section {
+  margin: 0 0 14px;
+  padding: 10px 12px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--border, #c9b896);
+  background: color-mix(in srgb, var(--panel, #fff8ea) 70%, transparent);
+}
+.maps-section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 8px;
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.12rem;
+  color: var(--text, var(--ink));
+}
+.maps-section-count {
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary, var(--muted));
+  white-space: nowrap;
+}
+
+.maps-book-rows,
+.maps-book-panel {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.maps-book {
+  border-radius: 12px;
+  border: 1px solid var(--border, #c9b896);
+  background: var(--panel, var(--card, #fff8ea));
+  margin: 0 0 8px;
+  overflow: hidden;
+}
+.maps-book:last-child { margin-bottom: 0; }
+.maps-book-toggle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 0;
+  background: transparent;
+  color: var(--text, var(--ink));
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.maps-book-name {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+.maps-book-count {
+  font-size: 0.9rem;
+  color: var(--text-secondary, var(--muted));
+  white-space: nowrap;
+}
+.maps-book-chevron {
+  display: inline-block;
+  font-size: 0.95rem;
+  transition: transform 0.15s ease;
+  color: var(--text-secondary, var(--muted));
+}
+.maps-book.is-open .maps-book-chevron { transform: rotate(180deg); }
+.maps-book-toggle:focus { outline: none; }
+.maps-book-toggle:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: -3px;
+}
+@media (hover: hover) {
+  .maps-book-toggle:hover { background: var(--soft, #f2e2c1); }
+}
+
+.maps-book-panel {
+  display: grid;
+  gap: 10px;
+  padding: 4px 12px 12px;
+  border-top: 1px dashed var(--border, #c9b896);
+}
+.maps-book-panel .album-map-item { margin: 0; height: 100%; }
+.maps-book-panel > li { min-width: 0; padding-top: 8px; }
+@media (min-width: 760px) {
+  .maps-book-panel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1800px) {
+  .maps-book-panel { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Coming-soon placeholders: muted and compact so the full Bible roadmap shows without clutter. */
+.maps-coming-soon {
+  margin: 8px 2px 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary, var(--muted));
+  opacity: 0.85;
+}
+.maps-coming-soon-label { font-style: italic; }
+.maps-section.is-coming-soon {
+  padding: 8px 12px;
+  border-style: dashed;
+  background: transparent;
+}
+.maps-section.is-coming-soon .maps-section-heading { margin: 0 0 2px; }
+.maps-section.is-coming-soon .maps-section-heading > span:first-child { opacity: 0.8; }
+.maps-section.is-coming-soon .maps-coming-soon { margin-top: 0; }
+
+html[data-theme="night"] .maps-section,
+html[data-theme="night"] .maps-book {
+  border-color: var(--border, #3d4a3d);
+}
+html[data-theme="night"] .maps-book,
+html[data-theme="night"] .maps-sections-search input {
+  background: var(--panel, #1c241c);
+  border-color: var(--border, #3d4a3d);
+  color: var(--text, #f3ead6);
+}
+html[data-theme="night"] .maps-sections-expand-all { border-color: var(--border, #3d4a3d); }
+@media (hover: hover) {
+  html[data-theme="night"] .maps-book-toggle:hover { background: var(--soft, #243024); }
+}

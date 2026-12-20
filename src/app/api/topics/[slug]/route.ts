@@ -7,9 +7,10 @@ export const dynamic = "force-dynamic";
 export async function GET(req: Request, context: { params: Promise<{ slug: string }> }) {
   const { slug } = await context.params;
   const url = new URL(req.url);
-  const maxRaw = Number(url.searchParams.get("maxRefs") ?? "48");
-  const maxTotalRefs = Number.isFinite(maxRaw) ? Math.min(Math.max(maxRaw, 6), 120) : 48;
-  const detail = getTopicDetail(slug, { maxTotalRefs });
+  const maxParam = url.searchParams.get("maxRefs");
+  const maxRaw = Number(maxParam ?? "48");
+  const maxTotalRefs = maxParam === "all" ? undefined : Number.isFinite(maxRaw) ? Math.min(Math.max(maxRaw, 6), 400) : 48;
+  const detail = getTopicDetail(slug, maxTotalRefs ? { maxTotalRefs } : undefined);
   if (!detail) {
     return NextResponse.json({ error: "Topic not found" }, { status: 404, headers: { "Cache-Control": "no-store" } });
   }

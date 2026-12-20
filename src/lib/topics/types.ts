@@ -12,6 +12,8 @@ export interface NavesRef {
 }
 
 export interface TopicSummary {
+  /** Coming-soon references, so openBookRefCount + comingSoonRefCount === refCount. */
+  comingSoonRefCount?: number;
   slug: string;
   title: string;
   section: string;
@@ -25,6 +27,10 @@ export interface TopicSummary {
 }
 
 export interface ResolvedTopicVerse {
+  /** Study-note numbers attached to this verse (superscript markers). */
+  noteNumbers?: number[];
+  /** Anchor id used by the bottom note's "Back to verse" link. */
+  anchorId?: string;
   ref: NavesRef;
   /** Display reference, e.g. "Genesis 45:5–15" or "Ephesians 4:32". */
   label: string;
@@ -42,6 +48,11 @@ export interface ResolvedTopicVerse {
 export interface ResolvedTopicSubtopic {
   label: string;
   refs: ResolvedTopicVerse[];
+  /** Study-note numbers attached to this subtopic heading. */
+  noteNumbers?: number[];
+  anchorId?: string;
+  /** How many references this subtopic has in the full 1896 index. */
+  totalRefs?: number;
 }
 
 export interface TopicCrossRef {
@@ -63,6 +74,14 @@ export interface ResolvedTopicDetail {
   /** When this headword is a cross-reference pointer (e.g. "Anxiety" -> "Care"), names the resolved primary topic. */
   redirectedFrom?: string;
   attribution: string;
+  /** Slug of the Nave's headword whose index is shown (differs from slug for pointer headwords like anxiety -> care). */
+  indexSlug?: string;
+  /** How many references are rendered on this response (may be less than refCount on capped previews). */
+  shownRefCount?: number;
+  startHere?: { intro: string; refs: ResolvedTopicVerse[] };
+  notes?: import("@/lib/topics/notes").TopicNote[];
+  /** True for suicide / self-harm topics: show the 988/911 crisis help card first. */
+  crisis?: boolean;
 }
 
 export interface FeaturedSubjectChip {

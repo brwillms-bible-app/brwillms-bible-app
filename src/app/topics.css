@@ -240,3 +240,70 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Hybrid polish: Start here box, study-note markers, bottom notes, crisis card. */
+.topic-start-here {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 18px;
+  border: 2px solid var(--accent, var(--accent2, var(--line)));
+  background: var(--soft, var(--card));
+  color: var(--ink);
+}
+.topic-start-here-title { margin: 0; font-size: 1.4rem; }
+.topic-start-here-intro { margin: 0; line-height: 1.5; }
+.topic-index-title {
+  margin: 8px 0 0;
+  font-size: 1.3rem;
+  padding-top: 12px;
+  border-top: 2px solid var(--line);
+}
+.topic-verse-ref-wrap { display: inline-flex; align-items: baseline; gap: 2px; }
+a.topic-book-badge { text-decoration: none; }
+.topic-note-wrap { position: relative; display: inline-block; }
+.topic-note-marker {
+  border: 0;
+  background: transparent;
+  color: var(--accent2, var(--muted));
+  font: inherit;
+  font-weight: 700;
+  padding: 0 4px;
+  min-width: 28px;
+  min-height: 28px;
+  cursor: pointer;
+  vertical-align: baseline;
+}
+.topic-note-marker sup { font-size: 0.8rem; }
+.topic-note-marker:focus-visible { outline: 2px solid var(--accent2); outline-offset: 1px; border-radius: 6px; }
+.topic-note-peek {
+  display: block;
+  margin: 6px 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 400;
+  line-height: 1.45;
+  max-width: 34rem;
+}
+h3 .topic-note-peek, h4 .topic-note-peek { font-size: 0.92rem; }
+.topic-note-peek-jump { margin-left: 8px; white-space: nowrap; font-weight: 700; color: var(--ink); }
+.topic-notes {
+  display: grid;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+}
+.topic-notes-title { margin: 0; font-size: 1.15rem; }
+.topic-notes-list { margin: 0; padding-left: 22px; display: grid; gap: 10px; }
+.topic-note-item { scroll-margin-top: 80px; line-height: 1.5; }
+.topic-note-item p { margin: 0 0 4px; }
+.topic-note-back { font-weight: 700; color: var(--ink); }
+[id^="naves-ref-"], [id^="naves-sub-"] { scroll-margin-top: 80px; }
+.topic-crisis .ff-crisis { margin: 0; }
+.verse-jump-crisis { margin: 0 0 12px; }

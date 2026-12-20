@@ -5,6 +5,9 @@ import { findBook } from "@/lib/bible/books";
 import { builtBookSlugs } from "@/lib/bookSwitcher";
 import { jumpBooks, jumpHref, type JumpBook } from "@/lib/verseJump";
 import { getTriviaSet, triviaSlugs, type TriviaProof } from "@/lib/trivia";
+import { START_HERE_BY_SLUG } from "@/lib/topics/startHere";
+import { noteForHeading, noteForRef, type TopicNote } from "@/lib/topics/notes";
+import { detectCrisis } from "@/lib/feelingFinder/crisis";
 import type {
   NavesRef,
   ResolvedTopicDetail,
@@ -176,23 +179,47 @@ function bsbExcerptFor(ref: NavesRef, verseMap: Map<string, string>): string {
   return end > maxEnd ? joined + " …" : joined;
 }
 
+/** Full exact BSB text for a short curated range (Start here boxes show the whole passage). */
+function bsbFullFor(ref: NavesRef, verseMap: Map<string, string>): string {
+  const start = ref.vs ?? 1;
+  const end = ref.vs == null ? start : (ref.ve ?? ref.vs);
+  const parts: string[] = [];
+  for (let v = start; v <= end; v++) {
+    const tx = verseMap.get(ref.b + ":" + ref.c + ":" + v);
+    if (tx) parts.push(tx);
+  }
+  return parts.join(" ");
+}
+
+function refKeyOf(x: NavesRef): string {
+  return x.b + ":" + x.c + ":" + (x.vs ?? 0) + ":" + (x.ve ?? 0);
+}
+
+/** Unique references of a topic, split into open-book and coming-soon books (open + coming === total). */
+function countTopicRefs(topic: RawTopic, books: Map<string, JumpBook>) {
+  const seen = new Set<string>();
+  let open = 0;
+  let soon = 0;
+  for (const st of topic.subtopics) {
+    for (const x of st.refs) {
+      const k = refKeyOf(x);
+      if (seen.has(k)) continue;
+      seen.add(k);
+      const book = books.get(x.b);
+      if (!book) continue;
+      if (book.built) open++;
+      else soon++;
+    }
+  }
+  return { total: open + soon, open, soon };
+}
+
 function normQuery(raw: string): string {
   return raw
     .toLowerCase()
     .replace(/[^a-z0-9\s]+/g, " ")
     .trim()
     .replace(/\s+/g, " ");
-}
-
-function countOpenBookRefs(topic: RawTopic, openSlugs: Set<string>): number {
-  const seen = new Set<string>();
-  for (const st of topic.subtopics) {
-    for (const r of st.refs) {
-      if (!openSlugs.has(r.b)) continue;
-      seen.add(r.b + ":" + r.c + ":" + (r.vs ?? 0) + ":" + (r.ve ?? 0));
-    }
-  }
-  return seen.size;
 }
 
 function effectiveTopicFor(raw: RawTopic, bySlug: Map<string, RawTopic>): RawTopic {
@@ -204,14 +231,16 @@ function effectiveTopicFor(raw: RawTopic, bySlug: Map<string, RawTopic>): RawTop
   return raw;
 }
 
-function toSummary(raw: RawTopic, openSlugs: Set<string>, bySlug: Map<string, RawTopic>): TopicSummary {
+function toSummary(raw: RawTopic, books: Map<string, JumpBook>, bySlug: Map<string, RawTopic>): TopicSummary {
   const eff = effectiveTopicFor(raw, bySlug);
+  const counts = countTopicRefs(eff, books);
   return {
     slug: raw.slug,
     title: raw.title,
     section: raw.section,
-    refCount: eff.refCount,
-    openBookRefCount: countOpenBookRefs(eff, openSlugs),
+    refCount: counts.total,
+    openBookRefCount: counts.open,
+    comingSoonRefCount: counts.soon,
     subtopicCount: eff.subtopics.length,
     seeAlso: raw.seeAlso ?? [],
     href: "/topics/" + raw.slug,
@@ -235,7 +264,7 @@ export function searchTopics(query: string, limit = 8): TopicSummary[] {
 
   const ds = loadDataset();
   const bySlug = getBySlugMap();
-  const openSlugs = new Set(builtBookSlugs());
+  const books = bookMap();
   const scored = new Map<string, { topic: RawTopic; score: number }>();
 
   const consider = (topic: RawTopic, score: number) => {
@@ -283,7 +312,7 @@ export function searchTopics(query: string, limit = 8): TopicSummary[] {
       return a.topic.title.localeCompare(b.topic.title);
     })
     .slice(0, limit)
-    .map(({ topic }) => toSummary(topic, openSlugs, bySlug));
+    .map(({ topic }) => toSummary(topic, books, bySlug));
 }
 
 /**
@@ -302,8 +331,9 @@ export function getTopicDetail(
 
   const books = bookMap();
   const verseMap = loadBsbVerseMap();
-  const maxPerSub = options?.maxRefsPerSubtopic ?? 16;
-  const maxTotal = options?.maxTotalRefs ?? 120;
+  // Default: show the complete 1896 index. Previews (the /on-your-mind panel) may pass caps.
+  const maxPerSub = options?.maxRefsPerSubtopic ?? Number.POSITIVE_INFINITY;
+  const maxTotal = options?.maxTotalRefs ?? Number.POSITIVE_INFINITY;
 
   let primary = raw;
   let redirectedFrom: string | undefined;
@@ -322,15 +352,11 @@ export function getTopicDetail(
 
   const subtopics: ResolvedTopicSubtopic[] = [];
   let totalIncluded = 0;
-  let openBookRefCount = 0;
-  let comingSoonRefCount = 0;
 
   const resolveRef = (ref: NavesRef, subtopicLabel: string): ResolvedTopicVerse | null => {
     const book = books.get(ref.b);
     if (!book) return null;
     const isOpenBook = book.built;
-    if (isOpenBook) openBookRefCount++;
-    else comingSoonRefCount++;
     return {
       ref,
       label: formatNavesRef(ref, book),
@@ -345,12 +371,8 @@ export function getTopicDetail(
 
   for (const st of primary.subtopics) {
     if (totalIncluded >= maxTotal) break;
-    // Sort open-book references first within each subtopic so readers see interactive Emmaus chapters first.
-    const sorted = [...st.refs].sort((a, b) => {
-      const aOpen = books.get(a.b)?.built ? 0 : 1;
-      const bOpen = books.get(b.b)?.built ? 0 : 1;
-      return aOpen - bOpen;
-    });
+    // Keep Nave's own 1896 order so the historical index stays intact.
+    const sorted = st.refs;
 
     const resolved: ResolvedTopicVerse[] = [];
     for (const r of sorted) {
@@ -362,9 +384,49 @@ export function getTopicDetail(
       }
     }
     if (resolved.length > 0) {
-      subtopics.push({ label: st.label, refs: resolved });
+      subtopics.push({ label: st.label, refs: resolved, totalRefs: st.refs.length });
     }
   }
+
+  // Counts are over the FULL unique index, never over the rendered subset, so every surface agrees.
+  const counts = countTopicRefs(primary, books);
+
+  // Curated "Start here" verses (wording read from the repo BSB text).
+  const startSpec = START_HERE_BY_SLUG[raw.slug] ?? (redirectedFrom ? START_HERE_BY_SLUG[primary.slug] : undefined);
+  const startHere = startSpec
+    ? {
+        intro: startSpec.intro,
+        refs: startSpec.refs
+          .map((x) => {
+            const v = resolveRef(x, "Start here");
+            return v ? { ...v, text: bsbFullFor(x, verseMap) } : null;
+          })
+          .filter((v): v is ResolvedTopicVerse => v !== null),
+      }
+    : undefined;
+
+  // Study notes: number markers in reading order; identical note texts share one number.
+  const notes: TopicNote[] = [];
+  const noteIndex = new Map<string, TopicNote>();
+  const noteFor = (text: string, backId: string, backLabel: string): number => {
+    let note = noteIndex.get(text);
+    if (!note) {
+      note = { n: notes.length + 1, id: "naves-note-" + (notes.length + 1), text, backId, backLabel };
+      noteIndex.set(text, note);
+      notes.push(note);
+    }
+    return note.n;
+  };
+  subtopics.forEach((st, si) => {
+    st.anchorId = "naves-sub-" + si;
+    const hn = noteForHeading(primary.slug, st.label) ?? noteForHeading(raw.slug, st.label);
+    if (hn) st.noteNumbers = [noteFor(hn, st.anchorId, "Back to heading")];
+    st.refs.forEach((v, vi) => {
+      v.anchorId = "naves-ref-" + si + "-" + vi;
+      const rn = noteForRef(primary.slug, v.ref) ?? noteForRef(raw.slug, v.ref);
+      if (rn) v.noteNumbers = [noteFor(rn, v.anchorId, "Back to verse")];
+    });
+  });
 
   // Build resolved cross-reference chips
   const seeAlso: TopicCrossRef[] = [...extraSeeAlso]
@@ -381,11 +443,16 @@ export function getTopicDetail(
     slug: raw.slug,
     title: raw.title,
     section: raw.section,
-    refCount: primary.refCount,
-    openBookRefCount,
-    comingSoonRefCount,
+    refCount: counts.total,
+    openBookRefCount: counts.open,
+    comingSoonRefCount: counts.soon,
+    shownRefCount: totalIncluded,
+    indexSlug: primary.slug,
     subtopics,
     seeAlso,
+    ...(startHere && startHere.refs.length > 0 ? { startHere } : {}),
+    ...(notes.length > 0 ? { notes } : {}),
+    ...(isCrisisTopicSlug(raw.slug) || isCrisisTopicSlug(primary.slug) ? { crisis: true } : {}),
     ...(redirectedFrom ? { redirectedFrom } : {}),
     attribution: ds.meta.source,
   };
@@ -483,4 +550,17 @@ export function getTopicStudyBundle(topicSlug: string): TopicStudyBundle | null 
   if (!topic) return null;
   const questions = getQuestionsByTopic(topicSlug);
   return { topic, questions };
+}
+
+/** Suicide / self-harm topic slugs always show the 988/911 crisis help card first. */
+const CRISIS_TOPIC_SLUGS = new Set(["suicide", "self-harm", "self-murder"]);
+
+export function isCrisisTopicSlug(slug: string): boolean {
+  const s = slug.toLowerCase().trim();
+  return CRISIS_TOPIC_SLUGS.has(s) || detectCrisis(s.replace(/-/g, " ")).crisis;
+}
+
+/** True when a Jump search query is a crisis / self-harm phrase (uses the feeling-finder detector). */
+export function isCrisisQuery(query: string): boolean {
+  return detectCrisis(query).crisis;
 }

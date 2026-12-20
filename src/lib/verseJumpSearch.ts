@@ -10,7 +10,8 @@ import { maps, routes } from "@/lib/content";
 import { hasLandingPage } from "@/lib/bookLanding";
 import { profileHref } from "@/lib/personHrefs";
 import { CURATED_PASSAGES } from "@/lib/curatedPassages";
-import { searchTopics } from "@/lib/topics/naves";
+import { isCrisisQuery, searchTopics } from "@/lib/topics/naves";
+import { buildFeelingFinderData } from "@/lib/feelingFinder/server";
 
 import type { KeywordResults, MapHit, PassageHit, PersonHit, SceneHit, TopicHit, VerseHit } from "@/lib/verseJumpTypes";
 export type { KeywordResults, MapHit, PassageHit, PersonHit, SceneHit, TopicHit, VerseHit };
@@ -348,8 +349,13 @@ export function keywordSearch(query: string, limit = 12): KeywordResults {
     text: row.text,
     href: jumpHref(row.book, row.chapter, row.verse),
   }));
+  const crisis = isCrisisQuery(q);
+  const crisisData = crisis ? buildFeelingFinderData() : null;
   return {
     query: q,
+    ...(crisisData
+      ? { crisis: true, crisisPassages: crisisData.crisisPassages, ...(crisisData.crisisBridge ? { crisisBridge: crisisData.crisisBridge } : {}) }
+      : {}),
     scenes,
     people: searchPeople(words, phrase),
     maps: searchMaps(words, phrase),

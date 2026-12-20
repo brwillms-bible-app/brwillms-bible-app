@@ -403,8 +403,36 @@ export function FeelingFinder({
               </div>
               <p className="topic-summary">
                 {activeTopic.refCount} mapped Scripture {activeTopic.refCount === 1 ? "reference" : "references"}
-                {activeTopic.openBookRefCount > 0 ? <> · {activeTopic.openBookRefCount} shown in open Emmaus books</> : null}
+                {" · "}
+                {activeTopic.openBookRefCount} in open Emmaus books
+                {" · "}
+                {activeTopic.comingSoonRefCount} in coming-soon books
               </p>
+
+              {activeTopic.startHere ? (
+                <div className="topic-start-here" data-testid="ff-topic-start-here">
+                  <h4 className="topic-start-here-title">Start here</h4>
+                  <p className="topic-start-here-intro">{activeTopic.startHere.intro}</p>
+                  <ul className="topic-verse-list">
+                    {activeTopic.startHere.refs.map((v) => (
+                      <li
+                        key={"start-" + v.label}
+                        className={"topic-verse-card " + (v.isOpenBook ? "is-open-book" : "is-coming-soon")}
+                      >
+                        <div className="topic-verse-head">
+                          <Link href={v.href} className="topic-verse-ref">
+                            {v.label}
+                          </Link>
+                          <span className={"topic-book-badge " + (v.isOpenBook ? "is-open" : "is-soon")}>
+                            {v.isOpenBook ? "Open in Emmaus" : "Coming soon · BSB text"}
+                          </span>
+                        </div>
+                        {v.text ? <p className="topic-verse-text">{v.text}</p> : null}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
 
               {activeTopic.seeAlso.length > 0 ? (
                 <ul className="topic-chips" aria-label="Related subjects">

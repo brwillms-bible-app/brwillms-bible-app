@@ -51,6 +51,10 @@ export interface KeywordResults {
   maps: MapHit[];
   passages: PassageHit[];
   topics?: TopicHit[];
+  /** Crisis / self-harm query: show the 988/911 crisis help card first, before any topic results. */
+  crisis?: boolean;
+  crisisPassages?: import("@/lib/feelingFinder/states").FeelingPassage[];
+  crisisBridge?: import("@/lib/feelingFinder/types").SceneBridge;
   verses: VerseHit[];
   verseTotal: number;
 }

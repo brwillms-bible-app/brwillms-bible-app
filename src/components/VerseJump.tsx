@@ -27,6 +27,7 @@ import {
   type JumpBook,
 } from "@/lib/verseJump";
 import type { KeywordResults } from "@/lib/verseJumpTypes";
+import { CrisisNote } from "@/components/feelingFinder/FeelingFinder";
 
 interface JumpContextValue {
   open: (trigger: HTMLElement | null) => void;
@@ -347,6 +348,11 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
               ) : null}
               {parsed.kind === "keyword" ? (
                 <>
+                  {results?.crisis ? (
+                    <div className="verse-jump-crisis" data-testid="verse-jump-crisis">
+                      <CrisisNote passages={results.crisisPassages ?? []} bridge={results.crisisBridge} />
+                    </div>
+                  ) : null}
                   {results && results.scenes.length > 0 ? (
                     <section aria-label="Painted scenes">
                       <h3 className="verse-jump-section">Painted scenes</h3>

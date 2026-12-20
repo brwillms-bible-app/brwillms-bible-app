@@ -7,6 +7,7 @@ export type InHistoryBook =
   | "numbers"
   | "deuteronomy"
   | "joshua"
+  | "judges"
   | "ruth"
   | "luke"
   | "john";
@@ -39,6 +40,7 @@ export const IN_HISTORY_BOOKS: readonly InHistoryBook[] = [
   "numbers",
   "deuteronomy",
   "joshua",
+  "judges",
   "ruth",
   "luke",
   "john",

@@ -1,5 +1,5 @@
 {
-  "_note": "Playable Judges scene rows (scenes.json shape), text-only: no image until the art pass.",
+  "_note": "Playable Judges scene rows (scenes.json shape) with unique WebP paintings; kept hidden (enabled: false) pending audio.",
   "scenes": [
     {
       "id": "judges-the-unfinished-conquest",
@@ -7,7 +7,8 @@
       "title": "The Unfinished Conquest",
       "passage": "Judges 1:1-36",
       "duration": 288,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-the-unfinished-conquest.webp"
     },
     {
       "id": "judges-the-angel-at-bokim",
@@ -15,15 +16,17 @@
       "title": "The Angel at Bokim",
       "passage": "Judges 2:1-23",
       "duration": 184,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-the-angel-at-bokim.webp"
     },
     {
       "id": "judges-othniel-and-ehud",
       "book": "Judges",
       "title": "Othniel and Ehud",
-      "passage": "Judges 3:7-31",
+      "passage": "Judges 3:1-31",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-othniel-and-ehud.webp"
     },
     {
       "id": "judges-deborah-and-barak",
@@ -31,7 +34,8 @@
       "title": "Deborah and Barak",
       "passage": "Judges 4:1-24",
       "duration": 192,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-deborah-and-barak.webp"
     },
     {
       "id": "judges-the-song-of-deborah",
@@ -39,7 +43,8 @@
       "title": "The Song of Deborah",
       "passage": "Judges 5:1-31",
       "duration": 248,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-the-song-of-deborah.webp"
     },
     {
       "id": "judges-gideon-is-called",
@@ -47,7 +52,8 @@
       "title": "Gideon Is Called",
       "passage": "Judges 6:1-24",
       "duration": 192,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-gideon-is-called.webp"
     },
     {
       "id": "judges-gideon-and-the-fleece",
@@ -55,7 +61,8 @@
       "title": "Gideon and the Fleece",
       "passage": "Judges 6:25-40",
       "duration": 128,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-gideon-and-the-fleece.webp"
     },
     {
       "id": "judges-gideons-three-hundred",
@@ -63,7 +70,8 @@
       "title": "Gideon's Three Hundred",
       "passage": "Judges 7:1-25",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-gideons-three-hundred.webp"
     },
     {
       "id": "judges-gideons-ephod",
@@ -71,7 +79,8 @@
       "title": "Gideon's Ephod",
       "passage": "Judges 8:1-35",
       "duration": 280,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-gideons-ephod.webp"
     },
     {
       "id": "judges-abimelech",
@@ -79,15 +88,17 @@
       "title": "Abimelech",
       "passage": "Judges 9:1-57",
       "duration": 456,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-abimelech.webp"
     },
     {
       "id": "judges-jephthah",
       "book": "Judges",
       "title": "Jephthah",
-      "passage": "Judges 10:6-12:15",
+      "passage": "Judges 10:1-12:15",
       "duration": 544,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-jephthah.webp"
     },
     {
       "id": "judges-samsons-birth",
@@ -95,7 +106,8 @@
       "title": "Samson's Birth",
       "passage": "Judges 13:1-25",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-samsons-birth.webp"
     },
     {
       "id": "judges-samsons-riddle",
@@ -103,7 +115,8 @@
       "title": "Samson's Riddle",
       "passage": "Judges 14:1-20",
       "duration": 160,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-samsons-riddle.webp"
     },
     {
       "id": "judges-samson-fights-the-philistines",
@@ -111,7 +124,8 @@
       "title": "Samson Fights the Philistines",
       "passage": "Judges 15:1-20",
       "duration": 160,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-samson-fights-the-philistines.webp"
     },
     {
       "id": "judges-samson-and-delilah",
@@ -119,7 +133,8 @@
       "title": "Samson and Delilah",
       "passage": "Judges 16:1-22",
       "duration": 176,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-samson-and-delilah.webp"
     },
     {
       "id": "judges-samsons-death",
@@ -127,7 +142,8 @@
       "title": "Samson's Death",
       "passage": "Judges 16:23-31",
       "duration": 72,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-samsons-death.webp"
     },
     {
       "id": "judges-micahs-idol",
@@ -135,7 +151,8 @@
       "title": "Micah's Idol",
       "passage": "Judges 17:1-18:31",
       "duration": 352,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-micahs-idol.webp"
     },
     {
       "id": "judges-the-levites-concubine",
@@ -143,7 +160,8 @@
       "title": "The Levite's Concubine",
       "passage": "Judges 19:1-30",
       "duration": 240,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-the-levites-concubine.webp"
     },
     {
       "id": "judges-war-against-benjamin",
@@ -151,7 +169,8 @@
       "title": "War against Benjamin",
       "passage": "Judges 20:1-48",
       "duration": 384,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-war-against-benjamin.webp"
     },
     {
       "id": "judges-wives-for-benjamin",
@@ -159,7 +178,8 @@
       "title": "Wives for Benjamin",
       "passage": "Judges 21:1-25",
       "duration": 200,
-      "palette": "clay"
+      "palette": "clay",
+      "image": "/art/judges/judges-wives-for-benjamin.webp"
     }
   ]
 }

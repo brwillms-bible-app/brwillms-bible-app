@@ -572,6 +572,29 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Judges (Dec 20, 2026): highland ridges, altars, battles and Gilead hills = wilderness;
+  // Jordan/Kishon river valleys = river; towns, gates, shrines and Philistine temple = city;
+  // terraced Sorek vineyards and Shiloh autumn vineyards = garden; Gideon's night raid = night.
+  "judges-the-unfinished-conquest": "wilderness",
+  "judges-the-angel-at-bokim": "wilderness",
+  "judges-othniel-and-ehud": "wilderness",
+  "judges-deborah-and-barak": "wilderness",
+  "judges-the-song-of-deborah": "river",
+  "judges-gideon-is-called": "wilderness",
+  "judges-gideon-and-the-fleece": "wilderness",
+  "judges-gideons-three-hundred": "night",
+  "judges-gideons-ephod": "city",
+  "judges-abimelech": "city",
+  "judges-jephthah": "wilderness",
+  "judges-samsons-birth": "wilderness",
+  "judges-samsons-riddle": "garden",
+  "judges-samson-fights-the-philistines": "wilderness",
+  "judges-samson-and-delilah": "city",
+  "judges-samsons-death": "city",
+  "judges-micahs-idol": "city",
+  "judges-the-levites-concubine": "city",
+  "judges-war-against-benjamin": "wilderness",
+  "judges-wives-for-benjamin": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

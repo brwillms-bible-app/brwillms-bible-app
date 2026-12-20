@@ -1,0 +1,712 @@
+{
+  "_note": "Emmaus trivia set for Judges. Every proof.quote is an exact substring of the BSB verses it cites (src/data/bsb-judges.json). Questions and 'why' lines are written by the Emmaus team, not Scripture. Checkpoints are optional after-reading section practice.",
+  "slug": "judges",
+  "book": "Judges",
+  "translation": "BSB",
+  "bsbSource": "bsb-judges.json",
+  "questions": [
+    {
+      "id": "judges-01",
+      "chapter": 1,
+      "question": "After the death of Joshua, which tribe did the LORD appoint to go up first against the Canaanites?",
+      "options": [
+        "Judah",
+        "Benjamin",
+        "Ephraim"
+      ],
+      "answer": 0,
+      "reference": "Judges 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“Judah shall go up,” answered the LORD."
+      },
+      "why": "Judah leads the tribes first, teaming up with Simeon in the opening campaign."
+    },
+    {
+      "id": "judges-02",
+      "chapter": 2,
+      "question": "Why did the LORD keep raising up judges to save Israel even when they wandered?",
+      "options": [
+        "Because Israel never sinned again",
+        "Because the LORD was moved to pity by their groaning under oppression",
+        "Because neighboring kings asked Him to"
+      ],
+      "answer": 1,
+      "reference": "Judges 2:18",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 18,
+        "verseEnd": 18,
+        "quote": "for the LORD was moved to pity by their groaning under those who oppressed them and afflicted them."
+      },
+      "why": "Even in Israel's repeated cycle of forgetting God, the LORD heard their cries with compassion."
+    },
+    {
+      "id": "judges-03",
+      "chapter": 3,
+      "question": "Who was the first judge the LORD raised up to deliver Israel?",
+      "options": [
+        "Ehud",
+        "Gideon",
+        "Othniel"
+      ],
+      "answer": 2,
+      "reference": "Judges 3:9",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "He raised up Othniel son of Caleb’s younger brother Kenaz as a deliverer to save them."
+      },
+      "why": "Othniel, Caleb's younger kinsman, delivered Israel from Cushan-rishathaim and brought forty years of rest."
+    },
+    {
+      "id": "judges-04",
+      "chapter": 3,
+      "question": "What detail does Judges highlight about Ehud when he was sent with tribute to King Eglon of Moab?",
+      "options": [
+        "He was a left-handed Benjamite",
+        "He was a priest from Shiloh",
+        "He was the eldest son of Judah"
+      ],
+      "answer": 0,
+      "reference": "Judges 3:15",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "He raised up Ehud son of Gera, a left-handed Benjamite, as their deliverer."
+      },
+      "why": "Because Ehud was left-handed, he strapped his short sword to his right thigh where guards did not expect it."
+    },
+    {
+      "id": "judges-05",
+      "chapter": 4,
+      "question": "Who was the prophetess judging Israel beneath a palm tree in the hill country of Ephraim?",
+      "options": [
+        "Jael",
+        "Deborah",
+        "Delilah"
+      ],
+      "answer": 1,
+      "reference": "Judges 4:4",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Now Deborah, a prophetess, the wife of Lappidoth, was judging Israel at that time."
+      },
+      "why": "Deborah heard Israel's disputes and delivered the LORD's command to Barak."
+    },
+    {
+      "id": "judges-06",
+      "chapter": 4,
+      "question": "How did the Canaanite commander Sisera meet his end after fleeing the battle?",
+      "options": [
+        "He drowned in the Jordan River",
+        "Barak captured him at Hazor",
+        "Jael drove a tent peg through his temple while he slept"
+      ],
+      "answer": 2,
+      "reference": "Judges 4:21",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "Heber’s wife Jael took a tent peg, grabbed a hammer, and went silently to Sisera."
+      },
+      "why": "Just as Deborah foretold, the LORD delivered Sisera into the hand of a woman."
+    },
+    {
+      "id": "judges-07",
+      "chapter": 6,
+      "question": "Where was Gideon hiding to thresh wheat when the angel of the LORD appeared to him?",
+      "options": [
+        "In a winepress",
+        "Inside a cave on Mount Tabor",
+        "Beside the Jordan River"
+      ],
+      "answer": 0,
+      "reference": "Judges 6:11",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "where his son Gideon was threshing wheat in a winepress to hide it from the Midianites."
+      },
+      "why": "Midianite raiders stripped the land, so Gideon threshed grain out of sight in a sunken winepress."
+    },
+    {
+      "id": "judges-08",
+      "chapter": 7,
+      "question": "How many men did the LORD leave with Gideon to defeat the Midianites?",
+      "options": [
+        "Ten thousand",
+        "Three hundred",
+        "One thousand"
+      ],
+      "answer": 1,
+      "reference": "Judges 7:7",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "With the three hundred men who lapped the water I will save you and deliver the Midianites into your hand."
+      },
+      "why": "The LORD trimmed Gideon's army to three hundred so Israel could never boast that its own strength won the day."
+    },
+    {
+      "id": "judges-09",
+      "chapter": 8,
+      "question": "When the Israelites asked Gideon to rule over them as king, how did he answer?",
+      "options": [
+        "He accepted the crown for himself and his sons",
+        "He appointed Abimelech in his place",
+        "He refused and said the LORD would rule over them"
+      ],
+      "answer": 2,
+      "reference": "Judges 8:23",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 23,
+        "verseEnd": 23,
+        "quote": "I will not rule over you, nor will my son. The LORD shall rule over you."
+      },
+      "why": "Gideon's words were faithful, though the golden ephod he later made still became a snare to Israel."
+    },
+    {
+      "id": "judges-10",
+      "chapter": 9,
+      "question": "In Jotham's parable on Mount Gerizim, what went out to anoint a king for themselves?",
+      "options": [
+        "The trees",
+        "The rivers",
+        "The eagles"
+      ],
+      "answer": 0,
+      "reference": "Judges 9:8",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "One day the trees set out to anoint a king for themselves."
+      },
+      "why": "Fruitful trees refused to reign, leaving only the thorny bramble—a warning about Abimelech's violent rule."
+    },
+    {
+      "id": "judges-11",
+      "chapter": 11,
+      "question": "Who came out first to greet Jephthah with tambourines and dancing when he returned from fighting Ammon?",
+      "options": [
+        "His older brother",
+        "His daughter, his only child",
+        "The elders of Gilead"
+      ],
+      "answer": 1,
+      "reference": "Judges 11:34",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 34,
+        "verseEnd": 34,
+        "quote": "there was his daughter coming out to meet him with tambourines and dancing! She was his only child"
+      },
+      "why": "Jephthah's rash, unnecessary vow turned his homecoming into deep grief."
+    },
+    {
+      "id": "judges-12",
+      "chapter": 13,
+      "question": "What special lifelong calling was Samson given before he was born?",
+      "options": [
+        "He would be a king over Judah",
+        "He would be a Levite priest at Shiloh",
+        "He would be a Nazirite to God from the womb"
+      ],
+      "answer": 2,
+      "reference": "Judges 13:5",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "no razor shall touch his head, because the boy will be a Nazirite to God from the womb"
+      },
+      "why": "Samson's uncut hair was the outward sign of his Nazirite devotion to God."
+    },
+    {
+      "id": "judges-13",
+      "chapter": 16,
+      "question": "What did Samson finally tell Delilah was the secret behind his great strength?",
+      "options": [
+        "His hair had never been cut because he was a Nazirite to God",
+        "He carried a hidden bronze amulet",
+        "He drank water from a spring in Zorah"
+      ],
+      "answer": 0,
+      "reference": "Judges 16:17",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "My hair has never been cut, because I have been a Nazirite to God from my mother’s womb."
+      },
+      "why": "Samson's real strength came from the LORD, and his uncut hair marked that covenant."
+    },
+    {
+      "id": "judges-14",
+      "chapter": 16,
+      "question": "What did the blinded Samson pray as he stood between the pillars of Dagon's temple in Gaza?",
+      "options": [
+        "That God would help him escape back to Zorah",
+        "That the Lord GOD would remember him and strengthen him just once more",
+        "That Delilah would return the silver"
+      ],
+      "answer": 1,
+      "reference": "Judges 16:28",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "O Lord GOD, please remember me. Strengthen me, O God, just once more"
+      },
+      "why": "Humbled at the end of his life, Samson called on the LORD and struck down the Philistine lords."
+    },
+    {
+      "id": "judges-15",
+      "chapter": 21,
+      "question": "What famous closing refrain sums up the chaos at the end of Judges?",
+      "options": [
+        "And the land had rest forevermore",
+        "Every tribe built a wall around its cities",
+        "In those days there was no king in Israel; everyone did what was right in his own eyes"
+      ],
+      "answer": 2,
+      "reference": "Judges 21:25",
+      "proof": {
+        "chapter": 21,
+        "verseStart": 25,
+        "verseEnd": 25,
+        "quote": "In those days there was no king in Israel; everyone did what was right in his own eyes."
+      },
+      "why": "The closing line points Israel forward to its need for a faithful king—and ultimately a better Savior."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "early-judges",
+      "title": "Othniel, Ehud & Deborah",
+      "chapterStart": 1,
+      "chapterEnd": 5,
+      "lastSceneId": "judges-the-song-of-deborah",
+      "questions": [
+        {
+          "id": "judges-cp1-01",
+          "chapter": 1,
+          "question": "Whose death opens the book of Judges?",
+          "options": [
+            "Joshua",
+            "Moses",
+            "Caleb"
+          ],
+          "answer": 0,
+          "reference": "Judges 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "After the death of Joshua, the Israelites inquired of the LORD"
+          },
+          "why": "Judges picks up right after Joshua's death as the tribes face the remaining Canaanite strongholds."
+        },
+        {
+          "id": "judges-cp1-02",
+          "chapter": 2,
+          "question": "What did the LORD raise up to rescue Israel from plunderers?",
+          "options": [
+            "Foreign armies",
+            "Judges",
+            "A new tabernacle"
+          ],
+          "answer": 1,
+          "reference": "Judges 2:16",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "Then the LORD raised up judges, who saved them from the hands of those who plundered them."
+          },
+          "why": "In Judges, 'judges' were Spirit-empowered deliverers and leaders raised up in times of crisis."
+        },
+        {
+          "id": "judges-cp1-03",
+          "chapter": 4,
+          "question": "From which mountain did Barak descend with ten thousand men to fight Sisera?",
+          "options": [
+            "Mount Sinai",
+            "Mount Carmel",
+            "Mount Tabor"
+          ],
+          "answer": 2,
+          "reference": "Judges 4:14",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "So Barak came down from Mount Tabor with ten thousand men following him."
+          },
+          "why": "Mount Tabor overlooked the Jezreel Valley where Sisera's chariots were gathered."
+        },
+        {
+          "id": "judges-cp1-04",
+          "chapter": 5,
+          "question": "What title does Deborah give herself in her victory song?",
+          "options": [
+            "A mother in Israel",
+            "Queen of Ephraim",
+            "Commander of the north"
+          ],
+          "answer": 0,
+          "reference": "Judges 5:7",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "until I, Deborah, arose, a mother in Israel."
+          },
+          "why": "Deborah cared for and protected the nation like a mother watching over her household."
+        },
+        {
+          "id": "judges-cp1-05",
+          "chapter": 3,
+          "question": "Who came after Ehud and struck down six hundred Philistines with an oxgoad?",
+          "options": [
+            "Shamgar",
+            "Barak",
+            "Othniel"
+          ],
+          "answer": 0,
+          "reference": "Judges 3:31",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "After Ehud came Shamgar son of Anath. And he too saved Israel, striking down six hundred Philistines with an oxgoad."
+          },
+          "why": "Even a single verse about Shamgar shows the LORD raising up unlikely deliverers."
+        }
+      ]
+    },
+    {
+      "id": "gideon-and-abimelech",
+      "title": "Gideon & Abimelech",
+      "chapterStart": 6,
+      "chapterEnd": 9,
+      "lastSceneId": "judges-abimelech",
+      "questions": [
+        {
+          "id": "judges-cp2-01",
+          "chapter": 6,
+          "question": "What promise did the LORD give Gideon when he felt too weak to fight Midian?",
+          "options": [
+            "Surely I will be with you",
+            "I will send Egypt to help you",
+            "You will not need to leave your house"
+          ],
+          "answer": 0,
+          "reference": "Judges 6:16",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "“Surely I will be with you,” the LORD replied"
+          },
+          "why": "God's own presence—not Gideon's résumé—was the guarantee of victory."
+        },
+        {
+          "id": "judges-cp2-02",
+          "chapter": 6,
+          "question": "What did Gideon place on the threshing floor to ask God for a sign of dew?",
+          "options": [
+            "A linen cloak",
+            "A fleece of wool",
+            "A bronze shield"
+          ],
+          "answer": 1,
+          "reference": "Judges 6:37",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 37,
+            "verseEnd": 37,
+            "quote": "I will place a fleece of wool on the threshing floor."
+          },
+          "why": "God patiently answered Gideon's request—first dew only on the fleece, then only on the ground."
+        },
+        {
+          "id": "judges-cp2-03",
+          "chapter": 7,
+          "question": "What did each of Gideon's three hundred men carry into the night attack on Midian?",
+          "options": [
+            "A chariot and two spears",
+            "A bow and quiver of arrows",
+            "A ram's horn and a large jar containing a torch"
+          ],
+          "answer": 2,
+          "reference": "Judges 7:16",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "gave each man a ram’s horn in one hand and a large jar in the other, containing a torch."
+          },
+          "why": "The sudden blaze of torches and blasts of horns threw the Midianite camp into panic."
+        },
+        {
+          "id": "judges-cp2-04",
+          "chapter": 9,
+          "question": "How did Abimelech die while besieging the tower of Thebez?",
+          "options": [
+            "A woman dropped an upper millstone on his head",
+            "He fell into the Jordan River",
+            "Jotham struck him with a spear"
+          ],
+          "answer": 0,
+          "reference": "Judges 9:53",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 53,
+            "verseEnd": 53,
+            "quote": "a woman dropped an upper millstone on Abimelech’s head, crushing his skull."
+          },
+          "why": "Abimelech's violent seizure of power ended in humiliation, fulfilling Jotham's warning."
+        },
+        {
+          "id": "judges-cp2-05",
+          "chapter": 6,
+          "question": "Why did Gideon tear down his father's altar to Baal at night instead of in the daytime?",
+          "options": [
+            "Because he was too afraid of his father's household and the men of the city",
+            "Because the Midianites were sleeping inside",
+            "Because the LORD told him to wait until winter"
+          ],
+          "answer": 0,
+          "reference": "Judges 6:27",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 27,
+            "verseEnd": 27,
+            "quote": "because he was too afraid of his father’s household and the men of the city, he did it by night rather than in the daytime."
+          },
+          "why": "Gideon obeyed even while afraid—and the LORD still worked through him."
+        }
+      ]
+    },
+    {
+      "id": "jephthah-and-samson",
+      "title": "Jephthah & Samson",
+      "chapterStart": 10,
+      "chapterEnd": 16,
+      "lastSceneId": "judges-samsons-death",
+      "questions": [
+        {
+          "id": "judges-cp3-01",
+          "chapter": 11,
+          "question": "How does Judges introduce Jephthah the Gileadite?",
+          "options": [
+            "As a mighty man of valor",
+            "As a quiet shepherd from Judah",
+            "As a priest of Shiloh"
+          ],
+          "answer": 0,
+          "reference": "Judges 11:1",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Now Jephthah the Gileadite was a mighty man of valor"
+          },
+          "why": "Though rejected by his brothers, Jephthah was called back to lead Gilead against Ammon."
+        },
+        {
+          "id": "judges-cp3-02",
+          "chapter": 14,
+          "question": "What riddle did Samson pose to the thirty Philistine companions at his wedding feast?",
+          "options": [
+            "Who can weigh the mountains in a balance?",
+            "Out of the eater came something to eat, and out of the strong came something sweet",
+            "What walks on four legs at dawn and two at noon?"
+          ],
+          "answer": 1,
+          "reference": "Judges 14:14",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Out of the eater came something to eat, and out of the strong came something sweet."
+          },
+          "why": "The riddle referred to the honey Samson scooped from the carcass of the lion he had killed."
+        },
+        {
+          "id": "judges-cp3-03",
+          "chapter": 15,
+          "question": "What unlikely weapon did Samson pick up at Lehi to strike down a thousand Philistines?",
+          "options": [
+            "A bronze chariot wheel",
+            "A wooden tent peg",
+            "The fresh jawbone of a donkey"
+          ],
+          "answer": 2,
+          "reference": "Judges 15:15",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "He found the fresh jawbone of a donkey, reached out his hand and took it, and struck down a thousand men."
+          },
+          "why": "Empowered by the Spirit of the LORD, Samson broke free from his ropes and routed his attackers."
+        },
+        {
+          "id": "judges-cp3-04",
+          "chapter": 16,
+          "question": "What happened to Samson's strength after Delilah had his hair shaved?",
+          "options": [
+            "His strength left him and he became as weak as any other man",
+            "His strength doubled",
+            "He immediately escaped back to Zorah"
+          ],
+          "answer": 0,
+          "reference": "Judges 16:17",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "If I am shaved, my strength will leave me, and I will become as weak as any other man."
+          },
+          "why": "When his Nazirite sign was broken, the LORD departed from him until Samson later cried out in humility."
+        },
+        {
+          "id": "judges-cp3-05",
+          "chapter": 12,
+          "question": "What word did the Gileadites ask escaping Ephraimites to pronounce at the fords of the Jordan?",
+          "options": [
+            "Shiloh",
+            "Shibboleth",
+            "Shechem"
+          ],
+          "answer": 1,
+          "reference": "Judges 12:6",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "they told him, “Please say Shibboleth.”"
+          },
+          "why": "Tribal jealousy turned a victory over Ammon into bitter civil bloodshed."
+        }
+      ]
+    },
+    {
+      "id": "no-king-in-israel",
+      "title": "No King in Israel",
+      "chapterStart": 17,
+      "chapterEnd": 21,
+      "lastSceneId": "judges-wives-for-benjamin",
+      "questions": [
+        {
+          "id": "judges-cp4-01",
+          "chapter": 17,
+          "question": "What explanation does Judges 17 give right after Micah builds his private idol shrine?",
+          "options": [
+            "In those days there was no king in Israel; everyone did what was right in his own eyes",
+            "The Philistines had burned the tabernacle",
+            "The priests had moved to Egypt"
+          ],
+          "answer": 0,
+          "reference": "Judges 17:6",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "In those days there was no king in Israel; everyone did what was right in his own eyes."
+          },
+          "why": "This refrain echoes through chapters 17–21 to diagnose Israel's spiritual and moral breakdown."
+        },
+        {
+          "id": "judges-cp4-02",
+          "chapter": 18,
+          "question": "What was the former name of the northern city the Danites captured and renamed Dan?",
+          "options": [
+            "Hazor",
+            "Laish",
+            "Shechem"
+          ],
+          "answer": 1,
+          "reference": "Judges 18:29",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "They named it Dan, after their forefather Dan, who was born to Israel—though the city was formerly named Laish."
+          },
+          "why": "The Danites seized peaceful Laish in the far north and set up Micah's stolen idol there."
+        },
+        {
+          "id": "judges-cp4-03",
+          "chapter": 20,
+          "question": "Which priest, grandson of Aaron, served before the ark at Bethel during the war with Benjamin?",
+          "options": [
+            "Eli",
+            "Zadok",
+            "Phinehas"
+          ],
+          "answer": 2,
+          "reference": "Judges 20:28",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 28,
+            "verseEnd": 28,
+            "quote": "Phinehas son of Eleazar, the son of Aaron, served before it."
+          },
+          "why": "Phinehas's presence shows that these tragic events happened early in the judges period, not long after Joshua."
+        },
+        {
+          "id": "judges-cp4-04",
+          "chapter": 17,
+          "question": "Why did Micah think the LORD would be good to him after hiring a wandering Levite?",
+          "options": [
+            "Because a Levite had become his personal priest",
+            "Because he tore down his household idol",
+            "Because he traveled to Shiloh to repent"
+          ],
+          "answer": 0,
+          "reference": "Judges 17:13",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "Now I know that the LORD will be good to me, because a Levite has become my priest."
+          },
+          "why": "Micah treated God like a good-luck charm instead of obeying His covenant."
+        },
+        {
+          "id": "judges-cp4-05",
+          "chapter": 19,
+          "question": "What did the elderly man of Gibeah warn the traveling Levite not to do?",
+          "options": [
+            "Do not cross the Jordan",
+            "Do not spend the night in the square",
+            "Do not speak to the elders"
+          ],
+          "answer": 1,
+          "reference": "Judges 19:20",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "Only do not spend the night in the square."
+          },
+          "why": "The old man knew how lawless and dangerous Gibeah had become."
+        }
+      ]
+    }
+  ]
+}

@@ -759,5 +759,144 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "judges-merneptah-stele",
+    "book": "judges",
+    "title": "The Merneptah Stele (“Israel” in Canaan)",
+    "source": "Victory Stele of Pharaoh Merneptah, discovered by Flinders Petrie at Thebes (1896), Egyptian Museum, Cairo",
+    "date": "c. 1208 BC",
+    "summary": "This monumental granite inscription celebrates Pharaoh Merneptah's campaign in Canaan and contains the earliest known outside mention of 'Israel'—written with the hieroglyphic sign for a people group rather than a fortified city-state, fitting the tribal, pre-monarchy setting of Judges.",
+    "limits": "The stele confirms a people called Israel lived in Canaan by the late 13th century BC, but it does not name any individual judge or confirm specific battles in the book of Judges.",
+    "sceneIds": [
+      "judges-the-unfinished-conquest",
+      "judges-the-angel-at-bokim"
+    ],
+    "mapPins": [
+      "Hebron",
+      "Bethel"
+    ]
+  },
+  {
+    "id": "judges-hazor-destruction",
+    "book": "judges",
+    "title": "Hazor's Late Bronze–Iron I Destruction Layer",
+    "source": "Hebrew University excavations at Tel Hazor (Yigael Yadin, 1955–1968; Amnon Ben-Tor, 1990–present)",
+    "date": "c. 13th–12th century BC",
+    "summary": "Excavations at Tel Hazor in northern Galilee uncovered a massive Late Bronze Age Canaanite royal city destroyed by an intense fire, followed by modest Iron Age I settlement—matching Hazor's prominence as the northern Canaanite stronghold of King Jabin in Judges 4.",
+    "limits": "Archaeologists debate the exact date and perpetrators of Hazor's destruction and how the destruction in Joshua 11 relates chronologically to Jabin of Hazor in Judges 4.",
+    "sceneIds": [
+      "judges-deborah-and-barak",
+      "judges-the-song-of-deborah"
+    ],
+    "personIds": [
+      "deborah",
+      "barak",
+      "sisera"
+    ],
+    "mapPins": [
+      "Hazor"
+    ]
+  },
+  {
+    "id": "judges-jezreel-kishon-chariots",
+    "book": "judges",
+    "title": "The Jezreel Valley & Kishon Chariot Corridor",
+    "source": "Regional excavations at Megiddo, Taanach, and geological surveys of the Jezreel–Kishon basin",
+    "date": "c. 13th–11th century BC",
+    "summary": "Excavations at Megiddo and Taanach along the Jezreel Valley confirm a string of fortified Canaanite lowland cities equipped for bronze-and-iron chariot warfare, while the clay-rich Kishon floodplain turns into deep mud during sudden storms—illuminating why heavy chariots bogged down in Judges 4–5.",
+    "limits": "Geography and regional fortifications explain the military setting of Judges 4–5, but no inscription from the valley names Deborah, Barak, or Sisera directly.",
+    "sceneIds": [
+      "judges-deborah-and-barak",
+      "judges-the-song-of-deborah",
+      "judges-gideons-three-hundred"
+    ],
+    "personIds": [
+      "deborah",
+      "barak",
+      "sisera",
+      "gideon"
+    ],
+    "mapPins": [
+      "Mount Tabor",
+      "Kishon River"
+    ]
+  },
+  {
+    "id": "judges-shechem-migdal",
+    "book": "judges",
+    "title": "The Fortress-Temple (Migdal) of Shechem",
+    "source": "Excavations at Tell Balata / ancient Shechem (Ernst Sellin, 1913–1934; G. Ernest Wright, 1956–1968)",
+    "date": "c. 1650–1100 BC",
+    "summary": "Digs at Tell Balata uncovered a massive thick-walled fortress-temple (migdal) with standing stones in front of it, along with an Iron Age I destruction layer around 1100 BC—closely matching the 'house of Baal-berith' and the 'Tower of Shechem' described in Abimelech's story (Judges 9).",
+    "limits": "While the temple architecture and destruction horizon fit Judges 9 remarkably well, no inscription at Tell Balata explicitly names Abimelech or Jotham.",
+    "sceneIds": [
+      "judges-abimelech"
+    ],
+    "personIds": [
+      "abimelech",
+      "jotham"
+    ],
+    "mapPins": [
+      "Shechem"
+    ]
+  },
+  {
+    "id": "judges-philistine-pentapolis",
+    "book": "judges",
+    "title": "The Philistine Pentapolis Cities in Iron Age I",
+    "source": "Excavations at Ashkelon (Leon Levy Expedition), Tel Miqne-Ekron, Tell es-Safi/Gath, and Ashdod",
+    "date": "c. 1200–1000 BC",
+    "summary": "Archaeology along the southern coastal plain shows the arrival of Aegean-style Sea Peoples (Philistines) around 1200 BC, building major fortified cities with distinctive bichrome pottery, pig-bone foodways, and pillared halls—matching the coastal Philistine lords and the pillared temple of Dagon in Samson's era (Judges 13–16).",
+    "limits": "Excavations illuminate Philistine culture, architecture, and coastal power in the 12th–11th centuries BC, rather than recording Samson or Delilah by name.",
+    "sceneIds": [
+      "judges-samsons-birth",
+      "judges-samsons-riddle",
+      "judges-samson-fights-the-philistines",
+      "judges-samson-and-delilah",
+      "judges-samsons-death"
+    ],
+    "personIds": [
+      "samson",
+      "delilah"
+    ],
+    "mapPins": [
+      "Gaza",
+      "Zorah"
+    ]
+  },
+  {
+    "id": "judges-tel-dan-laish",
+    "book": "judges",
+    "title": "From Canaanite Laish to Israelite Dan",
+    "source": "Hebrew Union College excavations at Tel Dan (Avraham Biran, 1966–1999)",
+    "date": "c. 12th–11th century BC",
+    "summary": "At Tel Dan in the far north, excavators found a Late Bronze Canaanite city destroyed and replaced in Iron Age I by a markedly different settlement with collared-rim storage jars and grain silos typical of highland Israel—echoing the Danite migration and capture of Laish in Judges 18.",
+    "limits": "Material culture changes point to a new Iron Age I population at Tel Dan, though archaeology alone cannot verify every detail of Micah's household shrine or the wandering Levite.",
+    "sceneIds": [
+      "judges-micahs-idol"
+    ],
+    "personIds": [
+      "micah"
+    ],
+    "mapPins": [
+      "Dan"
+    ]
+  },
+  {
+    "id": "judges-shiloh-iron-i",
+    "book": "judges",
+    "title": "Iron Age I Settlement and Storage at Shiloh",
+    "source": "Excavations at Khirbet Seilun / Shiloh (Danish Expedition 1926–1932; Israel Finkelstein 1981–1984; ABR 2017–present)",
+    "date": "c. 12th–11th century BC",
+    "summary": "Excavations at ancient Shiloh revealed substantial Iron Age I pillared storage buildings filled with collared-rim jars and animal bone deposits consistent with a major highland gathering and cultic center—aligning with Judges' notes that the house of God stood at Shiloh (Judges 18:31; 21:19).",
+    "limits": "Because the hilltop summit was eroded and built over in later centuries, no direct structural remains of the portable tent-tabernacle itself have been identified.",
+    "sceneIds": [
+      "judges-micahs-idol",
+      "judges-wives-for-benjamin"
+    ],
+    "mapPins": [
+      "Shiloh"
+    ]
   }
 ]

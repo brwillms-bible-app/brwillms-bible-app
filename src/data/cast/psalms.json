@@ -1,0 +1,78 @@
+{
+  "_note": "Character cast for Psalms. Narrator is never included.",
+  "bookId": "psalms",
+  "people": [
+    {
+      "id": "david",
+      "name": "King David",
+      "role": "Shepherd-king & sweet psalmist of Israel",
+      "bio": "Shepherd of Bethlehem, anointed king of Israel, and chief psalmist attributed 73 psalms. From wilderness caves to Mount Zion, David pours out songs of wonder, anguish, repentance, and deep trust in the LORD as his Shepherd and Light.",
+      "sceneIds": [
+        "psalms-the-two-ways",
+        "psalms-majesty-under-the-stars",
+        "psalms-the-heavens-declare",
+        "psalms-my-god-my-god",
+        "psalms-the-lord-is-my-shepherd",
+        "psalms-the-lord-is-my-light",
+        "psalms-create-in-me-a-clean-heart",
+        "psalms-the-righteous-king",
+        "psalms-bless-the-lord-o-my-soul",
+        "psalms-a-lamp-to-my-feet",
+        "psalms-fearfully-and-wonderfully-made",
+        "psalms-everything-that-has-breath"
+      ]
+    },
+    {
+      "id": "asaph",
+      "name": "Asaph",
+      "role": "Chief Levitical musician & seer",
+      "bio": "Appointed by David to lead liturgical worship before the ark with bronze cymbals and song (1 Chronicles 16). Attributed Psalms 50 and 73–83, Asaph wrestles honestly with injustice, national grief, and the steady nearness of God.",
+      "sceneIds": [
+        "psalms-until-i-entered-the-sanctuary",
+        "psalms-by-the-rivers-of-babylon",
+        "psalms-everything-that-has-breath"
+      ]
+    },
+    {
+      "id": "sons-of-korah",
+      "name": "The Sons of Korah",
+      "role": "Levitical temple singers & gatekeepers",
+      "bio": "Descendants of Korah whose line was spared in Numbers 26 and later served as doorkeepers and choir leaders in Jerusalem. Their psalms (42–49, 84–85, 87–88) ache with longing for God's courts and confidence in Him as our refuge.",
+      "sceneIds": [
+        "psalms-as-the-deer-pants",
+        "psalms-god-is-our-refuge",
+        "psalms-how-lovely-is-your-dwelling",
+        "psalms-i-lift-up-my-eyes",
+        "psalms-everything-that-has-breath"
+      ]
+    },
+    {
+      "id": "solomon",
+      "name": "King Solomon",
+      "role": "King of Israel & builder of the Temple",
+      "bio": "David's son and heir, attributed Psalms 72 and 127. In Psalm 72, Solomon prays for a king who defends the afflicted, rescues the needy, and spreads righteous peace from sea to sea.",
+      "sceneIds": [
+        "psalms-the-righteous-king"
+      ]
+    },
+    {
+      "id": "moses",
+      "name": "Moses",
+      "role": "Man of God & author of Psalm 90",
+      "bio": "Israel's deliverer and lawgiver, author of Psalm 90—the oldest prayer in the Psalter. Looking back across wilderness years, Moses contrasts fragile human life with the everlasting LORD who has been His people's dwelling place in every generation.",
+      "sceneIds": [
+        "psalms-from-everlasting-to-everlasting",
+        "psalms-shadow-of-the-almighty"
+      ]
+    },
+    {
+      "id": "nathan",
+      "name": "Nathan the Prophet",
+      "role": "Royal prophet & truth-teller",
+      "bio": "Courageous prophet in David's court who confronted the king after his sin with Bathsheba (2 Samuel 12). The superscription of Psalm 51 anchors David's greatest prayer of repentance directly to Nathan's visit.",
+      "sceneIds": [
+        "psalms-create-in-me-a-clean-heart"
+      ]
+    }
+  ]
+}

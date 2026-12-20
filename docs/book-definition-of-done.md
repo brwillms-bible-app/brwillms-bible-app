@@ -74,6 +74,11 @@ Every item below must be green before asking Barry to approve a production deplo
 - [ ] **Audio & speaker gate passes:** `node scripts/speaker-check.mjs --strict` exits 0; every enabled book's narration is mono AAC `.m4a` (~64 kbps), checked against the shared pronunciation dictionary, and per-voice levelled.
 - [ ] **Tests and build pass:** Vitest suite is green and `next build` exits 0 cleanly with zero errors.
 - [ ] **Manual sign-off ledger is current:** Every enabled book has up-to-date sign-offs (date + commit hash) for latest-build UI parity, biblical & historical accuracy audit, portrait age/background research, and 6-way visual QA (390px phone, 1280px desktop, 3440x1440 ultra-wide, light & dark).
+- [ ] **Read-Only Book Release Gate (for non-audio books, Barry, Dec 20, 2026):**
+  - Visual art & architecture audit complete: living-scenery WebP assets + `-phone` variants, zero flat studio headshots, and zero classical Greek/Roman columns on Old Testament scenes.
+  - Clean `textOnly: true` / "Audio coming soon" UI parity across book pages, chapter list, chapter reader, and scene pages with zero broken Listen controls, zero 404 audio requests, and zero Narrator entries in People/Cast lists.
+  - Full `node scripts/book-completeness.mjs --all --strict`, `node scripts/speaker-check.mjs --strict`, `npx tsc --noEmit`, Vitest, and `next build` green.
+  - Private Vercel preview verified on Barry's phone, annotated backup tag pushed, and explicit production go-ahead received before promoting to `main`.
 - [ ] **First-Visit & Product Experience Gate:** Every enabled product feature has a current row in the per-feature sign-off ledger in [`docs/product-feature-dod.md`](product-feature-dod.md), and the First-Visit 60-Second Smoke Test passes on a fresh session (empty `localStorage` or incognito): 1-tap narrated audio, visible art without expanding a collapsed button, a clean "Learn about Jesus" / onboarding path, and the 988/911 crisis-handler test if the feeling-finder is live. No UI change may break the first-visit experience.
 - [ ] **Worktree hygiene clean:** No finished book audio, art, or fixes are stranded in side worktrees; merged worktrees are pruned.
 - [ ] **Private preview verified on Barry's phone:** Fresh private preview deployed with direct `?_vercel_share=` deep links to each change, checked by Barry on his phone.

@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  "2-kings": {
+    writtenBy: "The author is not named; traditionally associated with later prophetic scribes.",
+    transmitted:
+      "It traces Israel and Judah through the fall of Samaria and Jerusalem (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

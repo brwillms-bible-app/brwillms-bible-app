@@ -629,5 +629,126 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "2ki-mesha-stele",
+    "book": "2-kings",
+    "title": "The Mesha Stele (Moabite Stone)",
+    "source": "Black basalt inscription discovered at Dhiban, Jordan (1868; Louvre Museum, Paris)",
+    "date": "c. 840 BC",
+    "summary": "Erected by King Mesha of Moab, this 34-line Moabite royal inscription recounts Moab's revolt against the 'house of Omri' in Israel and names both King Omri and Israel's God YHWH—offering a rare Moabite perspective on the same regional conflict narrated in 2 Kings 1:1 and 3:4–27.",
+    "limits": "Written as royal victory propaganda for Mesha's god Chemosh, the stele tells Moab's side of the wars and does not describe the specific desert-trench campaign of 2 Kings 3.",
+    "sceneIds": [
+      "2-kings-elijah-and-king-ahaziah",
+      "2-kings-water-in-the-wilderness"
+    ],
+    "personIds": [
+      "jehoram_israel"
+    ],
+    "mapPins": [
+      "Moab",
+      "Samaria"
+    ]
+  },
+  {
+    "id": "2ki-black-obelisk-jehu",
+    "book": "2-kings",
+    "title": "Black Obelisk of Shalmaneser III (Jehu's Tribute)",
+    "source": "Limestone relief pillar excavated at Nimrud by Austen Henry Layard (1846; British Museum)",
+    "date": "c. 825 BC",
+    "summary": "A carved register on Assyria's Black Obelisk depicts 'Jehu, son of Omri' (using Assyria's standard diplomatic label for Israel's northern dynasty) bowing before King Shalmaneser III while bearers carry silver and gold tribute—the earliest surviving visual depiction of an Israelite king.",
+    "limits": "2 Kings does not mention this specific tribute payment, and scholars debate whether the kneeling figure represents Jehu himself or his royal envoy.",
+    "sceneIds": [
+      "2-kings-jehu-anointed-king",
+      "2-kings-jehu-destroys-baal-worship"
+    ],
+    "personIds": [
+      "jehu"
+    ],
+    "mapPins": [
+      "Samaria",
+      "Nineveh"
+    ]
+  },
+  {
+    "id": "2ki-siloam-tunnel-inscription",
+    "book": "2-kings",
+    "title": "Hezekiah's Tunnel & the Siloam Inscription",
+    "source": "Rock-cut water tunnel beneath the City of David and paleo-Hebrew wall inscription found in 1880 (Istanbul Archaeology Museums)",
+    "date": "c. 701 BC",
+    "summary": "Carved roughly 1,750 feet through solid Jerusalem bedrock by two teams digging from opposite ends until their pickaxes met, the tunnel channels the Gihon Spring safely inside the city walls—matching 2 Kings 20:20's summary of how Hezekiah 'made the pool and the conduit and brought water into the city.'",
+    "limits": "The Siloam Inscription celebrates the engineering breakthrough without naming King Hezekiah directly, though radiocarbon and paleographic dating align closely with his reign.",
+    "sceneIds": [
+      "2-kings-hezekiah-and-sennacherib",
+      "2-kings-hezekiahs-illness-and-babylon"
+    ],
+    "personIds": [
+      "hezekiah"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2ki-sennacherib-prism-lachish",
+    "book": "2-kings",
+    "title": "Sennacherib's Taylor Prism & the Lachish Reliefs",
+    "source": "Assyrian clay prism (discovered 1830) and palace stone reliefs from Nineveh (excavated 1845–1847; British Museum)",
+    "date": "c. 700–691 BC",
+    "summary": "Sennacherib's annals boast of capturing 46 fortified cities of Judah—with monumental wall reliefs from Nineveh depicting the brutal siege of Lachish—yet famously claim only that he shut 'Hezekiah the Judean' inside Jerusalem 'like a bird in a cage,' never claiming to have captured the city itself.",
+    "limits": "Assyrian royal records omit defeats and make no mention of the overnight disaster in 2 Kings 19:35, while highlighting tribute Hezekiah paid (compare 2 Kings 18:14–16).",
+    "sceneIds": [
+      "2-kings-hezekiah-and-sennacherib",
+      "2-kings-hezekiahs-prayer-and-deliverance"
+    ],
+    "personIds": [
+      "hezekiah",
+      "isaiah"
+    ],
+    "mapPins": [
+      "Lachish",
+      "Jerusalem",
+      "Nineveh"
+    ]
+  },
+  {
+    "id": "2ki-hezekiah-royal-bulla",
+    "book": "2-kings",
+    "title": "Royal Seal Impression (Bulla) of King Hezekiah",
+    "source": "Ophel excavations south of the Temple Mount, Jerusalem (Eilat Mazar, excavated 2009, published 2015; Israel Museum)",
+    "date": "c. 727–698 BC",
+    "summary": "A tiny clay seal impression unearthed in a royal refuse dump near the Temple Mount reads in ancient Hebrew script, 'Belonging to Hezekiah [son of] Ahaz, king of Judah,' flanked by a winged sun disk and ankh life symbols.",
+    "limits": "A seal impression confirms Hezekiah's historical royal administration in Jerusalem rather than authenticating any single speech or miracle in 2 Kings 18–20.",
+    "sceneIds": [
+      "2-kings-hezekiah-and-sennacherib",
+      "2-kings-hezekiahs-prayer-and-deliverance"
+    ],
+    "personIds": [
+      "hezekiah"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2ki-babylonian-chronicle-ration-tablets",
+    "book": "2-kings",
+    "title": "Babylonian Chronicles (BM 21946) & Jehoiachin's Ration Tablets",
+    "source": "Cuneiform clay tablets from Babylon (British Museum BM 21946; Pergamon Museum, Berlin, excavated by Robert Koldewey)",
+    "date": "597–592 BC",
+    "summary": "The Babylonian Chronicle records Nebuchadnezzar's capture of 'the city of Judah' on March 16, 597 BC, seizing its king and installing a new ruler—matching 2 Kings 24:10–17—while administrative ration tablets from Babylon's Ishtar Gate list regular oil allotments for 'Ya'ukin, king of the land of Yahud' (Jehoiachin) and his five sons.",
+    "limits": "The surviving ration tablets date to Nebuchadnezzar's reign rather than Evil-merodach's later release in 2 Kings 25:27–30, yet they corroborate Jehoiachin's royal household living on Babylonian palace rations.",
+    "sceneIds": [
+      "2-kings-babylon-besieges-jerusalem",
+      "2-kings-the-fall-of-jerusalem"
+    ],
+    "personIds": [
+      "nebuchadnezzar",
+      "jehoiachin"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Babylon"
+    ]
   }
 ]

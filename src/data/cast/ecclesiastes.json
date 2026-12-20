@@ -1,0 +1,58 @@
+{
+  "_note": "Cast profiles for Ecclesiastes. Narrator is never included.",
+  "bookId": "ecclesiastes",
+  "bookName": "Ecclesiastes",
+  "people": [
+    {
+      "id": "the-teacher",
+      "name": "The Teacher (Qoheleth / Solomon)",
+      "role": "Son of David, king in Jerusalem, who tests pleasure, grand projects, wealth, and philosophy to discern what endures under the sun.",
+      "firstAppearance": "Ecclesiastes 1:1",
+      "sceneIds": [
+        "ecclesiastes-everything-is-futile",
+        "ecclesiastes-pleasure-wisdom-and-toil",
+        "ecclesiastes-a-time-for-everything",
+        "ecclesiastes-two-are-better-than-one",
+        "ecclesiastes-guard-your-steps",
+        "ecclesiastes-wealth-without-enjoyment",
+        "ecclesiastes-better-the-end-than-the-beginning",
+        "ecclesiastes-wisdom-and-the-king",
+        "ecclesiastes-eat-your-bread-with-joy",
+        "ecclesiastes-a-little-folly-outweighs-wisdom",
+        "ecclesiastes-cast-your-bread-on-the-waters",
+        "ecclesiastes-remember-your-creator"
+      ],
+      "cardId": "char-the-teacher"
+    },
+    {
+      "id": "king-david",
+      "name": "King David",
+      "role": "Israel's royal forefather whose dynasty and throne in Jerusalem frame the Teacher's opening identification ('the son of David, king in Jerusalem').",
+      "firstAppearance": "Ecclesiastes 1:1",
+      "sceneIds": [
+        "ecclesiastes-everything-is-futile"
+      ],
+      "cardId": "char-king-david-eccl"
+    },
+    {
+      "id": "the-poor-wise-man",
+      "name": "The Poor Wise Man",
+      "role": "Humble sage in the Teacher's parable whose quiet wisdom delivered a small besieged city from a mighty king—even though no one remembered him afterward.",
+      "firstAppearance": "Ecclesiastes 9:15",
+      "sceneIds": [
+        "ecclesiastes-eat-your-bread-with-joy"
+      ],
+      "cardId": "char-poor-wise-man"
+    },
+    {
+      "id": "the-shepherd-scribe",
+      "name": "The Wise Frame-Scribe",
+      "role": "Faithful wisdom compiler who frames the Teacher's book (1:1–2; 12:9–14), calls the reader 'my son,' and points to the single Shepherd and the fear of God.",
+      "firstAppearance": "Ecclesiastes 12:9",
+      "sceneIds": [
+        "ecclesiastes-remember-your-creator"
+      ],
+      "cardId": "char-shepherd-scribe"
+    }
+  ]
+}

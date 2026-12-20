@@ -759,5 +759,103 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "ecclesiastes-qumran-4qqoha",
+    "book": "ecclesiastes",
+    "title": "Dead Sea Scrolls Fragment of Ecclesiastes (4QQohᵃ / 4Q109)",
+    "source": "Qumran Cave 4 manuscript 4Q109 (4QQohᵃ), published by James Muilenburg (1954) and Eugene Ulrich (DJD XVI)",
+    "date": "c. 175–150 BC (paleographic dating)",
+    "summary": "Leather fragments from Qumran Cave 4 preserve substantial portions of Ecclesiastes 5:13–7:20 in Hebrew closely matching the later Masoretic Text, confirming that Ecclesiastes was already copied and circulated as a recognized Hebrew book well before the mid-second century BC.",
+    "limits": "4QQohᵃ is a partial copy from Qumran rather than an autograph; it establishes a firm latest possible date for the book's circulation but does not pinpoint the original century of composition.",
+    "sceneIds": [
+      "ecclesiastes-guard-your-steps",
+      "ecclesiastes-wealth-without-enjoyment",
+      "ecclesiastes-better-the-end-than-the-beginning"
+    ],
+    "personIds": [
+      "the-teacher",
+      "the-shepherd-scribe"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "ecclesiastes-ramat-rahel-royal-gardens",
+    "book": "ecclesiastes",
+    "title": "Iron Age Royal Terraced Gardens & Waterworks at Ramat Rahel",
+    "source": "Excavations at Ramat Rahel south of Jerusalem led by Yohanan Aharoni (1954–1962) and Oded Lipschits, Yuval Gadot, and Manfred Oeming (2005–2010), with fossil pollen analysis by Dafna Langgut",
+    "date": "c. 8th–5th centuries BC (Iron Age II through Persian period)",
+    "summary": "Archaeologists uncovered an elaborate Judean royal palace and irrigated garden complex with rock-cut pools, stone channels, and fossil pollen of exotic fruit and ornamental trees—vividly illustrating the kind of terraced royal gardens and reservoirs described in Ecclesiastes 2:4–6.",
+    "limits": "Ramat Rahel dates to the later Judahite monarchy and Persian period rather than Solomon's tenth-century reign; it illuminates the real engineering and aesthetics of Judean royal gardens rather than identifying the specific estate in Ecclesiastes 2.",
+    "sceneIds": [
+      "ecclesiastes-pleasure-wisdom-and-toil"
+    ],
+    "personIds": [
+      "the-teacher"
+    ],
+    "mapPins": [
+      "Ramat Rahel Royal Gardens",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "ecclesiastes-solomons-pools-etham",
+    "book": "ecclesiastes",
+    "title": "The Pools of Etham ('Solomon's Pools') & Josephus's Witness",
+    "source": "Flavius Josephus, Jewish Antiquities 8.186, alongside the spring-fed stone reservoirs and aqueducts at Etham south of Bethlehem",
+    "date": "Josephus c. AD 93–94; surviving masonry primarily Hasmonean, Herodian, Roman, and Ottoman rebuilds",
+    "summary": "Josephus reports that King Solomon delighted in the well-watered gardens and pools of Etham south of Jerusalem, preserving an ancient Jewish memory connecting Ecclesiastes 2:6 ('I built reservoirs to water groves of flourishing trees') with the highland springs feeding Jerusalem.",
+    "limits": "The monumental stone pools visible at Etham today were built and repaired from the Hasmonean period through the Ottoman era; no tenth-century BC inscription links the extant masonry directly to Solomon.",
+    "sceneIds": [
+      "ecclesiastes-pleasure-wisdom-and-toil"
+    ],
+    "personIds": [
+      "the-teacher"
+    ],
+    "mapPins": [
+      "Solomon's Pools (Etham)"
+    ]
+  },
+  {
+    "id": "ecclesiastes-ane-wisdom-parallels",
+    "book": "ecclesiastes",
+    "title": "Ancient Near Eastern Carpe Diem & Wisdom Reflections",
+    "source": "Old Babylonian Epic of Gilgamesh (Siduri's speech, Meissner Tablet, c. 1800 BC) and Egyptian Harper's Songs (Middle and New Kingdom tombs)",
+    "date": "c. 2000–1200 BC",
+    "summary": "The Teacher's call in Ecclesiastes 9:7–9 ('eat your bread with joy… wear white clothes… enjoy life with your beloved wife') echoes a classic ancient Near Eastern literary motif on human mortality—yet transforms it by grounding daily joy in God's approval and ultimate accountability rather than fatalism.",
+    "limits": "These Mesopotamian and Egyptian texts are broad cultural parallels rather than direct literary sources; they reflect polytheistic worldviews and do not mention Israel or Jerusalem.",
+    "sceneIds": [
+      "ecclesiastes-eat-your-bread-with-joy",
+      "ecclesiastes-everything-is-futile"
+    ],
+    "personIds": [
+      "the-teacher"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Shephelah Hill Town"
+    ]
+  },
+  {
+    "id": "ecclesiastes-septuagint-and-ben-sira",
+    "book": "ecclesiastes",
+    "title": "Early Jewish Reception & Greek Translation of Ecclesiastes",
+    "source": "Wisdom of Ben Sira (Sirach, c. 180 BC), Septuagint Greek Ecclesiastes (c. 1st–2nd century AD), and Mishnah Yadayim 3:5 (Council of Jamnia discussions)",
+    "date": "c. 180 BC – AD 200",
+    "summary": "Early Jewish sages debated Ecclesiastes's candid tone yet affirmed its place in Scripture ('defiles the hands' in Mishnah Yadayim 3:5), and its painstakingly literal Greek translation reflects deep reverence for every Hebrew word of the book.",
+    "limits": "Rabbinic discussions in the Mishnah were compiled around AD 200 and reflect later memory of first-century debates rather than verbatim minutes.",
+    "sceneIds": [
+      "ecclesiastes-remember-your-creator"
+    ],
+    "personIds": [
+      "the-teacher",
+      "the-shepherd-scribe"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Temple Mount"
+    ]
   }
 ]

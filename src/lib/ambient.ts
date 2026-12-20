@@ -533,6 +533,19 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // Ecclesiastes
+  "ecclesiastes-everything-is-futile": "city",
+  "ecclesiastes-pleasure-wisdom-and-toil": "garden",
+  "ecclesiastes-a-time-for-everything": "wilderness",
+  "ecclesiastes-two-are-better-than-one": "wilderness",
+  "ecclesiastes-guard-your-steps": "city",
+  "ecclesiastes-wealth-without-enjoyment": "city",
+  "ecclesiastes-better-the-end-than-the-beginning": "night",
+  "ecclesiastes-wisdom-and-the-king": "city",
+  "ecclesiastes-eat-your-bread-with-joy": "city",
+  "ecclesiastes-a-little-folly-outweighs-wisdom": "wilderness",
+  "ecclesiastes-cast-your-bread-on-the-waters": "sea",
+  "ecclesiastes-remember-your-creator": "night",
   // Deuteronomy (v1.1, Dec 19, 2026): the whole book is Moses speaking to Israel camped on the plains of Moab, so the camp and assembly = wilderness.
   // The journeys retold from Horeb to Moab and the wilderness-road memories = desert; towns, city gates and cities of refuge = city;
   // the firstfruits harvest = garden; Mount Nebo and the land seen across the Jordan = wilderness.

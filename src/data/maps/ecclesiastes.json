@@ -1,0 +1,297 @@
+{
+  "_note": "Ecclesiastes maps and routes: Jerusalem royal terrace, Solomon's Pools & royal gardens, Judean agricultural seasons, and Mediterranean/Red Sea trade ventures.",
+  "maps": {
+    "ecclesiastes-jerusalem-and-judah": {
+      "title": "Jerusalem & the Judean Hills",
+      "context": "The Teacher ('son of David, king in Jerusalem') writes from the royal city—watching generations, sanctuary worshippers on the Temple Mount, and travelers along the Judean ridge road.",
+      "center": [
+        35.22,
+        31.76
+      ],
+      "zoom": 10.5,
+      "focusPlaces": [
+        "Jerusalem",
+        "Temple Mount",
+        "Judean Hills"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.2345,
+          "lat": 31.7767,
+          "x": 52,
+          "y": 44,
+          "note": "Royal capital where the Teacher reigned as 'king over Israel in Jerusalem' (Ecclesiastes 1:1, 12)."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.2358,
+          "lat": 31.7781,
+          "x": 55,
+          "y": 40,
+          "note": "The House of God where the Teacher urges worshippers to guard their steps and draw near to listen (Ecclesiastes 5:1)."
+        },
+        {
+          "name": "City of David",
+          "lng": 35.2353,
+          "lat": 31.7715,
+          "x": 54,
+          "y": 49,
+          "note": "Ancient southeastern ridge of Jerusalem associated with King David's dynasty (Ecclesiastes 1:1)."
+        },
+        {
+          "name": "Judean Hills",
+          "lng": 35.16,
+          "lat": 31.71,
+          "x": 38,
+          "y": 62,
+          "note": "Limestone highland ridges surrounding Jerusalem where winds sweep across terraced valleys (Ecclesiastes 1:6; 12:1–7)."
+        },
+        {
+          "name": "Judean Ridge Road",
+          "lng": 35.19,
+          "lat": 31.69,
+          "x": 44,
+          "y": 68,
+          "note": "Highland travel route linking Jerusalem, Bethlehem, and Hebron—evoking the companions who lift one another up on the road (Ecclesiastes 4:9–12)."
+        }
+      ]
+    },
+    "ecclesiastes-royal-gardens-and-pools": {
+      "title": "Royal Gardens, Vineyards & Water Pools",
+      "context": "In Ecclesiastes 2:4–6 the Teacher describes planting vineyards, gardens, and orchards and constructing reservoirs of water to irrigate groves—echoing the royal gardens south of Jerusalem toward Ramat Rahel and the pools of Etham.",
+      "center": [
+        35.2,
+        31.72
+      ],
+      "zoom": 11.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "Ramat Rahel Royal Gardens",
+        "Solomon's Pools (Etham)"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.2345,
+          "lat": 31.7767,
+          "x": 58,
+          "y": 26,
+          "note": "Palace seat from which the Teacher undertook monumental building and garden projects (Ecclesiastes 2:4)."
+        },
+        {
+          "name": "Kidron Valley",
+          "lng": 35.239,
+          "lat": 31.768,
+          "x": 64,
+          "y": 34,
+          "note": "Valley bordering eastern Jerusalem where royal gardens and springs lay below the city walls."
+        },
+        {
+          "name": "Ramat Rahel Royal Gardens",
+          "lng": 35.217,
+          "lat": 31.74,
+          "x": 50,
+          "y": 52,
+          "note": "Iron Age royal palace and irrigated garden complex excavated between Jerusalem and Bethlehem, illustrating Judean royal landscaping (Ecclesiastes 2:5–6)."
+        },
+        {
+          "name": "Solomon's Pools (Etham)",
+          "lng": 35.17,
+          "lat": 31.689,
+          "x": 34,
+          "y": 78,
+          "note": "Historic stone reservoirs south of Bethlehem long linked in tradition (Josephus, Antiquities 8.186) with Solomon's irrigated gardens and aqueducts (Ecclesiastes 2:6)."
+        }
+      ]
+    },
+    "ecclesiastes-seasons-and-agriculture": {
+      "title": "Seasons of Planting, Harvest & Hill Towns",
+      "context": "Ecclesiastes weaves Israel's agricultural rhythm—planting and uprooting, rain clouds, olive groves, and small fortified hill towns in the Shephelah—into timeless wisdom for daily life.",
+      "center": [
+        35.05,
+        31.7
+      ],
+      "zoom": 10,
+      "focusPlaces": [
+        "Bethlehem Terraces",
+        "Shephelah Valleys",
+        "Shephelah Hill Town"
+      ],
+      "places": [
+        {
+          "name": "Bethlehem Terraces",
+          "lng": 35.2024,
+          "lat": 31.7054,
+          "x": 64,
+          "y": 48,
+          "note": "Fertile hillside terraces of wheat, olive trees, and vineyards illustrating 'a time to plant and a time to uproot' (Ecclesiastes 3:2; 10:8–9)."
+        },
+        {
+          "name": "Judean Hills",
+          "lng": 35.14,
+          "lat": 31.73,
+          "x": 54,
+          "y": 42,
+          "note": "Highland orchards and stone walls where workers sow seed morning and evening (Ecclesiastes 11:6)."
+        },
+        {
+          "name": "Shephelah Valleys",
+          "lng": 34.96,
+          "lat": 31.68,
+          "x": 32,
+          "y": 58,
+          "note": "Western foothills descending toward the coastal plain, rich in grain fields and almond blossoms (Ecclesiastes 3:1–8; 12:5)."
+        },
+        {
+          "name": "Shephelah Hill Town",
+          "lng": 34.93,
+          "lat": 31.63,
+          "x": 26,
+          "y": 72,
+          "note": "Representative small walled Judean town illustrating the Teacher's parable of the poor wise man who saved a besieged city (Ecclesiastes 9:14–15)."
+        }
+      ]
+    },
+    "ecclesiastes-maritime-and-trade": {
+      "title": "Maritime Trade & Venturing on the Waters",
+      "context": "Ecclesiastes 11:1–2 ('Cast your bread upon the waters, for after many days you will find it again; give a portion to seven, or even to eight') draws on the world of long-distance maritime grain and spice commerce from Israel's ports.",
+      "center": [
+        35,
+        30.8
+      ],
+      "zoom": 7,
+      "focusPlaces": [
+        "Joppa",
+        "Mediterranean Sea",
+        "Ezion-Geber"
+      ],
+      "places": [
+        {
+          "name": "Joppa",
+          "lng": 34.7519,
+          "lat": 32.0543,
+          "x": 36,
+          "y": 26,
+          "note": "Ancient Mediterranean port serving Jerusalem, gateway for timber and maritime trade (cf. 2 Chronicles 2:16; Ecclesiastes 11:1)."
+        },
+        {
+          "name": "Mediterranean Sea",
+          "lng": 34.2,
+          "lat": 32.2,
+          "x": 18,
+          "y": 20,
+          "note": "The Great Sea to which Israel's westward streams flow, 'yet the sea is never full' (Ecclesiastes 1:7; 11:1)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.2345,
+          "lat": 31.7767,
+          "x": 52,
+          "y": 34,
+          "note": "Inland capital linking Mediterranean trade with southern Red Sea expeditions."
+        },
+        {
+          "name": "Ezion-Geber",
+          "lng": 34.96,
+          "lat": 29.55,
+          "x": 46,
+          "y": 88,
+          "note": "Solomon's Red Sea port at the Gulf of Aqaba (1 Kings 9:26), famed for multi-year sea ventures returning gold and exotic goods (Ecclesiastes 2:8; 11:1–2)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "ecclesiastes-royal-estate-circuit": {
+      "title": "Royal Gardens & Pools Circuit",
+      "subtitle": "From Jerusalem to Ramat Rahel and Etham",
+      "reference": "Ecclesiastes 2:4–6",
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.2345,
+          "lat": 31.7767,
+          "x": 58,
+          "y": 26,
+          "note": "The Teacher's royal palace and Temple Mount."
+        },
+        {
+          "name": "Ramat Rahel Royal Gardens",
+          "lng": 35.217,
+          "lat": 31.74,
+          "x": 50,
+          "y": 52,
+          "note": "Terraced royal garden complex overlooking Bethlehem and the Judean hills."
+        },
+        {
+          "name": "Solomon's Pools (Etham)",
+          "lng": 35.17,
+          "lat": 31.689,
+          "x": 34,
+          "y": 78,
+          "note": "Spring-fed stone reservoirs irrigating orchards and aqueducts toward Jerusalem."
+        }
+      ],
+      "path": [
+        [
+          35.2345,
+          31.7767
+        ],
+        [
+          35.217,
+          31.74
+        ],
+        [
+          35.17,
+          31.689
+        ]
+      ]
+    },
+    "ecclesiastes-mediterranean-trade-venture": {
+      "title": "Trade Ventures by Land & Sea",
+      "subtitle": "Jerusalem, Joppa & Ezion-Geber",
+      "reference": "Ecclesiastes 11:1–2",
+      "stops": [
+        {
+          "name": "Joppa",
+          "lng": 34.7519,
+          "lat": 32.0543,
+          "x": 36,
+          "y": 26,
+          "note": "Mediterranean seaport handling shipments across the Great Sea."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.2345,
+          "lat": 31.7767,
+          "x": 52,
+          "y": 34,
+          "note": "Royal treasury and crossroads of highland trade."
+        },
+        {
+          "name": "Ezion-Geber",
+          "lng": 34.96,
+          "lat": 29.55,
+          "x": 46,
+          "y": 88,
+          "note": "Southern Red Sea fleet port sending diversified cargo ventures."
+        }
+      ],
+      "path": [
+        [
+          34.7519,
+          32.0543
+        ],
+        [
+          35.2345,
+          31.7767
+        ],
+        [
+          34.96,
+          29.55
+        ]
+      ]
+    }
+  }
+}

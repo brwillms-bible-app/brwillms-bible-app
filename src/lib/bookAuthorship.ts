@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  ecclesiastes: {
+    writtenBy: "The Teacher (Qoheleth, 'the son of David, king in Jerusalem'), traditionally identified with King Solomon in his reflective later years, framed by an inspired wisdom scribe.",
+    transmitted:
+      "Set in royal Jerusalem during the united monarchy (the date of final composition is debated); copied by scribes and preserved in the Hebrew Scriptures, including Dead Sea Scrolls fragments (4QQohᵃ) from Qumran.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

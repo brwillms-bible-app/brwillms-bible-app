@@ -572,6 +572,18 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Amos
+  "amos-shepherd-of-tekoa-and-the-nations": "wilderness",
+  "amos-judgment-on-israel": "city",
+  "amos-lion-has-roared": "wilderness",
+  "amos-prepare-to-meet-your-god": "desert",
+  "amos-seek-the-lord-and-live": "night",
+  "amos-day-of-the-lord-woe": "night",
+  "amos-let-justice-roll": "river",
+  "amos-woe-to-those-at-ease": "city",
+  "amos-plumb-line-and-amaziah": "city",
+  "amos-basket-of-summer-fruit": "desert",
+  "amos-davids-fallen-tent": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

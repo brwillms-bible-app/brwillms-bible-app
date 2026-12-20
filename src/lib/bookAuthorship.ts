@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  amos: {
+    writtenBy: "Amos, a shepherd and tender of sycamore-fig trees from Tekoa in Judah, whom the LORD took from following the flock to prophesy to Israel (Amos 1:1; 7:14–15).",
+    transmitted:
+      "Spoken and written down in the days of Uzziah of Judah and Jeroboam II of Israel, about 760 BC, preserved among the Book of the Twelve (Minor Prophets), and attested among the Dead Sea Scrolls (4QXIIc, 4QXIIg, 5QAmos).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

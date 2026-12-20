@@ -1,0 +1,303 @@
+{
+  "_note": "Complete multi-voice BSB narration script for Nahum curated scenes (speaker-check --strict clean; zero ElevenLabs calls).",
+  "scenes": [
+    {
+      "sceneId": "nahum-slow-to-anger-and-stronghold",
+      "passage": "Nahum 1:1-1:8",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 1001,
+        "narrator": 1001
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite: The LORD is a jealous and avenging God; the LORD is avenging and full of wrath. The LORD takes vengeance on His foes and reserves wrath for His enemies. The LORD is slow to anger and great in power; the LORD will by no means leave the guilty unpunished. His path is in the whirlwind and storm, and clouds are the dust beneath His feet."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "4-6",
+          "quoted": false,
+          "text": "He rebukes the sea and dries it up; He makes all the rivers run dry. Bashan and Carmel wither, and the flower of Lebanon wilts. The mountains quake before Him, and the hills melt away; the earth trembles at His presence—the world and all its dwellers. Who can withstand His indignation? Who can endure His burning anger? His wrath is poured out like fire; even rocks are shattered before Him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "7-8",
+          "quoted": false,
+          "text": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him. But with an overwhelming flood He will make an end of Nineveh and pursue His enemies into darkness."
+        }
+      ]
+    },
+    {
+      "sceneId": "nahum-good-news-on-the-mountains",
+      "passage": "Nahum 1:9-1:15",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1016,
+        "narrator": 612,
+        "the_lord": 404
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "9-11",
+          "quoted": false,
+          "text": "Whatever you plot against the LORD, He will bring to an end. Affliction will not rise up a second time. For they will be entangled as with thorns and consumed like the drink of a drunkard—like stubble that is fully dry. From you, O Nineveh, comes forth a plotter of evil against the LORD, a counselor of wickedness."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "12",
+          "quoted": false,
+          "text": "This is what the LORD says:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 1,
+          "verses": "12-13",
+          "quoted": true,
+          "text": "“Though they are allied and numerous, yet they will be cut down and pass away. Though I have afflicted you, O Judah, I will afflict you no longer. For I will now break their yoke from your neck and tear away your shackles.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "14",
+          "quoted": false,
+          "text": "The LORD has issued a command concerning you, O Nineveh:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 1,
+          "verses": "14",
+          "quoted": true,
+          "text": "“There will be no descendants to carry on your name. I will cut off the carved image and cast idol from the house of your gods; I will prepare your grave, for you are contemptible.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "15",
+          "quoted": false,
+          "text": "Look to the mountains—the feet of one who brings good news, who proclaims peace! Celebrate your feasts, O Judah; fulfill your vows. For the wicked will never again march through you; they will be utterly cut off."
+        }
+      ]
+    },
+    {
+      "sceneId": "nahum-siege-and-river-gates",
+      "passage": "Nahum 2:1-2:10",
+      "speakers": [
+        "narrator",
+        "fleeing_people_of_nineveh",
+        "plunderers_of_nineveh"
+      ],
+      "characters": {
+        "total": 1269,
+        "narrator": 1217,
+        "fleeing_people_of_nineveh": 13,
+        "plunderers_of_nineveh": 39
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "One who scatters advances against you, O Nineveh. Guard the fortress! Watch the road! Brace yourselves! Summon all your strength! For the LORD will restore the splendor of Jacob like the splendor of Israel, though destroyers have laid them waste and ruined the branches of their vine. The shields of his mighty men are red; the valiant warriors are dressed in scarlet. The fittings of the chariots flash like fire on the day they are prepared, and the spears of cypress have been brandished."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "4-6",
+          "quoted": false,
+          "text": "The chariots dash through the streets; they rush around the plazas, appearing like torches, darting about like lightning. He summons his nobles; they stumble as they advance. They race to its wall; the protective shield is set in place. The river gates are thrown open and the palace collapses."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "7-8",
+          "quoted": false,
+          "text": "It is decreed that the city be exiled and carried away; her maidservants moan like doves, and beat upon their breasts. Nineveh has been like a pool of water throughout her days, but now it is draining away."
+        },
+        {
+          "speaker": "fleeing_people_of_nineveh",
+          "chapter": 2,
+          "verses": "8",
+          "quoted": true,
+          "text": "“Stop! Stop!”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "8",
+          "quoted": false,
+          "text": "they cry, but no one turns back."
+        },
+        {
+          "speaker": "plunderers_of_nineveh",
+          "chapter": 2,
+          "verses": "9",
+          "quoted": true,
+          "text": "“Plunder the silver! Plunder the gold!”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "9-10",
+          "quoted": false,
+          "text": "There is no end to the treasure, an abundance of every precious thing. She is emptied! Yes, she is desolate and laid waste! Hearts melt, knees knock, bodies tremble, and every face grows pale!"
+        }
+      ]
+    },
+    {
+      "sceneId": "nahum-where-is-the-lions-den",
+      "passage": "Nahum 2:11-2:13",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 532,
+        "narrator": 320,
+        "the_lord": 212
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "11-12",
+          "quoted": false,
+          "text": "Where is the lions’ lair or the feeding ground of the young lions, where the lion and lioness prowled with their cubs, with nothing to frighten them away? The lion mauled enough for its cubs and strangled prey for the lioness. It filled its dens with the kill, and its lairs with mauled prey."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 2,
+          "verses": "13",
+          "quoted": true,
+          "text": "“Behold, I am against you,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "13",
+          "quoted": false,
+          "text": "declares the LORD of Hosts."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 2,
+          "verses": "13",
+          "quoted": true,
+          "text": "“I will reduce your chariots to cinders, and the sword will devour your young lions. I will cut off your prey from the earth, and the voices of your messengers will no longer be heard.”"
+        }
+      ]
+    },
+    {
+      "sceneId": "nahum-woe-to-the-city-of-blood",
+      "passage": "Nahum 3:1-3:11",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1319,
+        "narrator": 951,
+        "the_lord": 368
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Woe to the city of blood, full of lies, full of plunder, never without prey. The crack of the whip, the rumble of the wheel, galloping horse and bounding chariot! Charging horseman, flashing sword, shining spear; heaps of slain, mounds of corpses, dead bodies without end—they stumble over their dead—"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "4",
+          "quoted": false,
+          "text": "because of the many harlotries of the harlot, the seductive mistress of sorcery, who betrays nations by her prostitution and clans by her witchcraft."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "5",
+          "quoted": true,
+          "text": "“Behold, I am against you,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "5",
+          "quoted": false,
+          "text": "declares the LORD of Hosts."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "5-7",
+          "quoted": true,
+          "text": "“I will lift your skirts over your face. I will show your nakedness to the nations and your shame to the kingdoms. I will pelt you with filth and treat you with contempt; I will make a spectacle of you. Then all who see you will recoil from you and say, ‘Nineveh is devastated; who will grieve for her?’ Where can I find comforters for you?”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "8-9",
+          "quoted": false,
+          "text": "Are you better than Thebes, stationed by the Nile with water around her, whose rampart was the sea, whose wall was the water? Cush and Egypt were her boundless strength; Put and Libya were her allies."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "Yet she became an exile; she went into captivity. Her infants were dashed to pieces at the head of every street. They cast lots for her dignitaries, and all her nobles were bound in chains. You too will become drunk; you will go into hiding and seek refuge from the enemy."
+        }
+      ]
+    },
+    {
+      "sceneId": "nahum-end-of-ninevehs-tyranny",
+      "passage": "Nahum 3:12-3:19",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 1131,
+        "narrator": 1131
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "12-14",
+          "quoted": false,
+          "text": "All your fortresses are fig trees with the first ripe figs; when shaken, they fall into the mouth of the eater! Look at your troops—they are like your women! The gates of your land are wide open to your enemies; fire consumes their bars. Draw your water for the siege; strengthen your fortresses. Work the clay and tread the mortar; repair the brick kiln!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "15-17",
+          "quoted": false,
+          "text": "There the fire will devour you; the sword will cut you down and consume you like a young locust. Make yourself many like the young locust; make yourself many like the swarming locust! You have multiplied your merchants more than the stars of the sky. The young locust strips the land and flies away. Your guards are like the swarming locust, and your scribes like clouds of locusts that settle on the walls on a cold day. When the sun rises, they fly away, and no one knows where."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "18-19",
+          "quoted": false,
+          "text": "O king of Assyria, your shepherds slumber; your officers sleep. Your people are scattered on the mountains with no one to gather them. There is no healing for your injury; your wound is severe. All who hear the news of you applaud your downfall, for who has not experienced your constant cruelty?"
+        }
+      ]
+    }
+  ]
+}

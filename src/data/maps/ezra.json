@@ -1,0 +1,289 @@
+{
+  "_note": "Maps and routes for Ezra. All coordinates are approximate ancient Near Eastern locations.",
+  "maps": {
+    "ezra-persian-empire-return": {
+      "title": "From Babylon & Ecbatana to Jerusalem",
+      "context": "The vast arc of the Persian Empire from which Jewish exiles returned home—from Cyrus's proclamation in Babylon and the archive scroll found at Ecbatana to Ezra's four-month journey past the Ahava Canal to Jerusalem (Ezra 1, 6–8). Locations are approximate.",
+      "center": [
+        41.5,
+        33.2
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Babylon",
+        "Ecbatana",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 68,
+          "y": 58,
+          "note": "Former seat of Judah's exile where Cyrus issued his decree and where both Zerubbabel and Ezra departed for Jerusalem (Ezra 1:1–11; 7:9)."
+        },
+        {
+          "name": "Susa",
+          "lng": 48.243,
+          "lat": 32.189,
+          "x": 84,
+          "y": 62,
+          "note": "Major Persian royal winter capital in Elam under Darius and Artaxerxes (Ezra 4:9; 7:1)."
+        },
+        {
+          "name": "Ecbatana",
+          "lng": 48.515,
+          "lat": 34.799,
+          "x": 86,
+          "y": 34,
+          "note": "Median summer fortress where Darius's archivists discovered the original scroll of Cyrus's decree authorizing the Temple (Ezra 6:2)."
+        },
+        {
+          "name": "Ahava Canal",
+          "lng": 43.2,
+          "lat": 33.3,
+          "x": 60,
+          "y": 48,
+          "note": "Waterway northwest of Babylon where Ezra gathered his caravan, recruited Levites, and proclaimed a fast for safe travel (Ezra 8:15–31)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 18,
+          "y": 66,
+          "note": "City of the house of God to which both waves of exiles returned across roughly 900 miles of Fertile Crescent roads (Ezra 1:3; 7:9)."
+        }
+      ]
+    },
+    "ezra-yehud-and-samaria": {
+      "title": "Yehud & the Province West of the Euphrates",
+      "context": "The Persian sub-province of Yehud (Judah), where returned families resettled their ancestral towns while facing local resistance from officials in Samaria and across the region west of the Euphrates (Ezra 2, 4–5). Locations are approximate.",
+      "center": [
+        35.15,
+        31.95
+      ],
+      "zoom": 8.5,
+      "focusPlaces": [
+        "Jerusalem",
+        "Samaria",
+        "Joppa"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 56,
+          "y": 64,
+          "note": "Heart of Persian-period Yehud where the returning families assembled as one man to rebuild the altar and Temple (Ezra 3:1)."
+        },
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 52,
+          "y": 24,
+          "note": "Provincial center to the north from which Rehum, Shimshai, and adversaries wrote letters accusing Jerusalem of rebellion (Ezra 4:8–10)."
+        },
+        {
+          "name": "Joppa",
+          "lng": 34.752,
+          "lat": 32.054,
+          "x": 20,
+          "y": 42,
+          "note": "Mediterranean port where Sidonian and Tyrian sailors floated cedar logs from Lebanon for the Second Temple (Ezra 3:7)."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 53,
+          "y": 72,
+          "note": "Judean town whose returning descendants numbered 123 in the census of Ezra 2:21."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.45,
+          "lat": 31.866,
+          "x": 74,
+          "y": 56,
+          "note": "Jordan Valley oasis town whose returning men numbered 345 in the list of Ezra 2:34."
+        }
+      ]
+    },
+    "ezra-jerusalem-second-temple": {
+      "title": "Jerusalem & the Rebuilt Temple",
+      "context": "The focal point of Ezra's entire narrative: rebuilding the altar on its original base, laying the Second Temple's foundation, dedicating the finished house with Passover, and gathering in the temple square for covenant renewal (Ezra 3, 5–6, 9–10). Locations are approximate.",
+      "center": [
+        35.235,
+        31.79
+      ],
+      "zoom": 11,
+      "focusPlaces": [
+        "Temple Mount",
+        "Altar of Burnt Offering",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Temple Mount",
+          "lng": 35.236,
+          "lat": 31.778,
+          "x": 54,
+          "y": 46,
+          "note": "Mount Moriah site where the Second Temple foundation was laid in tears and joy and completed in Darius's sixth year (Ezra 3:10–13; 6:15)."
+        },
+        {
+          "name": "Altar of Burnt Offering",
+          "lng": 35.237,
+          "lat": 31.777,
+          "x": 62,
+          "y": 52,
+          "note": "Rebuilt first on its original foundation by Jeshua and Zerubbabel so daily sacrifices resumed before the Temple walls rose (Ezra 3:2–3)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 48,
+          "y": 62,
+          "note": "The open square before the house of God where the people trembled in the winter rain and pledged covenant renewal (Ezra 10:9)."
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.222,
+          "lat": 31.93,
+          "x": 44,
+          "y": 18,
+          "note": "Northern Benjamite border town whose returning exiles (with Ai) are counted in Ezra 2:28."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "ezra-first-return-route": {
+      "title": "The First Return Under Zerubbabel",
+      "subtitle": "From Babylonian Exile to the Ruined Temple Site",
+      "reference": "Ezra 1:1–2:70",
+      "stops": [
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 86,
+          "y": 66,
+          "note": "Cyrus issues his decree and releases 5,400 gold and silver temple vessels to Sheshbazzar and the returning exiles (Ezra 1:7–11)."
+        },
+        {
+          "name": "Euphrates Road (Carchemish)",
+          "lng": 38.01,
+          "lat": 36.83,
+          "x": 44,
+          "y": 18,
+          "note": "The northern Fertile Crescent highway following the Euphrates River around the Syrian desert."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.292,
+          "lat": 33.514,
+          "x": 30,
+          "y": 50,
+          "note": "Major caravan crossroads in the province west of the Euphrates leading south toward Judah."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 16,
+          "y": 72,
+          "note": "42,360 returnees arrive in Judah and settle in their ancestral towns before gathering in Jerusalem in the seventh month (Ezra 2:64–3:1)."
+        }
+      ],
+      "path": [
+        [
+          44.421,
+          32.536
+        ],
+        [
+          40.5,
+          35.3
+        ],
+        [
+          38.01,
+          36.83
+        ],
+        [
+          36.292,
+          33.514
+        ],
+        [
+          35.235,
+          31.773
+        ]
+      ]
+    },
+    "ezra-second-return-route": {
+      "title": "Ezra's Four-Month Journey",
+      "subtitle": "Fasting by the Ahava Canal & Carrying Temple Treasures to Jerusalem",
+      "reference": "Ezra 7:9–8:36",
+      "stops": [
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 86,
+          "y": 66,
+          "note": "Ezra sets out on the first day of the first month under King Artaxerxes's commission (Ezra 7:9)."
+        },
+        {
+          "name": "Ahava Canal",
+          "lng": 43.2,
+          "lat": 33.3,
+          "x": 74,
+          "y": 54,
+          "note": "Three-day encampment where Ezra recruits Levites, weighs the silver and gold, and proclaims a fast for safe travel (Ezra 8:15–31)."
+        },
+        {
+          "name": "Euphrates Crossing",
+          "lng": 38.01,
+          "lat": 36.83,
+          "x": 44,
+          "y": 18,
+          "note": "The caravan travels unescorted by royal troops, trusting the hand of God against bandits along the highway (Ezra 8:22, 31)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 16,
+          "y": 72,
+          "note": "Arrival on the first day of the fifth month; the treasures are weighed out intact in the house of God (Ezra 7:9; 8:32–34)."
+        }
+      ],
+      "path": [
+        [
+          44.421,
+          32.536
+        ],
+        [
+          43.2,
+          33.3
+        ],
+        [
+          38.01,
+          36.83
+        ],
+        [
+          36.292,
+          33.514
+        ],
+        [
+          35.235,
+          31.773
+        ]
+      ]
+    }
+  }
+}

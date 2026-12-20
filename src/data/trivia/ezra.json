@@ -1,0 +1,607 @@
+{
+  "slug": "ezra",
+  "book": "Ezra",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-ezra.json",
+  "questions": [
+    {
+      "id": "ezra-q01",
+      "chapter": 1,
+      "question": "Which prophet's word was fulfilled when the LORD stirred the spirit of Cyrus king of Persia?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Ezekiel"
+      ],
+      "answer": 1,
+      "reference": "Ezra 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "In the first year of Cyrus king of Persia, to fulfill the word of the LORD spoken through Jeremiah, the LORD stirred the spirit of Cyrus king of Persia"
+      },
+      "why": "Jeremiah had prophesied seventy years of Babylonian exile before the LORD would bring His people home."
+    },
+    {
+      "id": "ezra-q02",
+      "chapter": 1,
+      "question": "What did Cyrus bring out from the house of his gods to return with the exiles?",
+      "options": [
+        "The articles belonging to the house of the LORD that Nebuchadnezzar had carried away",
+        "The bronze pillars of Solomon's palace",
+        "The royal chariots of Judah"
+      ],
+      "answer": 0,
+      "reference": "Ezra 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "King Cyrus also brought out the articles belonging to the house of the LORD that Nebuchadnezzar had carried away from Jerusalem and placed in the temple of his gods."
+      },
+      "why": "Even the temple vessels carried off decades earlier were preserved and restored to Jerusalem."
+    },
+    {
+      "id": "ezra-q03",
+      "chapter": 2,
+      "question": "How many people were in the whole assembly that returned from captivity in Ezra 2?",
+      "options": [
+        "12,000",
+        "42,360",
+        "70,000"
+      ],
+      "answer": 1,
+      "reference": "Ezra 2:64",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 64,
+        "verseEnd": 64,
+        "quote": "The whole assembly numbered 42,360,"
+      },
+      "why": "This detailed family roll call confirmed that a real, numbered remnant returned to rebuild Judah."
+    },
+    {
+      "id": "ezra-q04",
+      "chapter": 3,
+      "question": "What did Jeshua and Zerubbabel build first before laying the Temple's foundation?",
+      "options": [
+        "The city walls of Jerusalem",
+        "The altar of the God of Israel",
+        "A royal palace for the governor"
+      ],
+      "answer": 1,
+      "reference": "Ezra 3:2",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Then Jeshua son of Jozadak and his fellow priests, along with Zerubbabel son of Shealtiel and his associates, began to build the altar of the God of Israel to sacrifice burnt offerings on it"
+      },
+      "why": "The returning community put worship and daily sacrifice first, even while living in fear of surrounding peoples."
+    },
+    {
+      "id": "ezra-q05",
+      "chapter": 3,
+      "question": "Why could the people not distinguish the shouts of joy from the sound of weeping when the Temple foundation was laid?",
+      "options": [
+        "A thunderstorm drowned out the instruments",
+        "Older leaders who had seen the first temple wept loudly while many others shouted joyfully",
+        "The trumpets stopped playing halfway through"
+      ],
+      "answer": 1,
+      "reference": "Ezra 3:12-13",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 12,
+        "verseEnd": 13,
+        "quote": "But many of the older priests, Levites, and family heads who had seen the first temple wept loudly when they saw the foundation of this temple. Still, many others shouted joyfully."
+      },
+      "why": "God's new beginnings often mingle grief for what was lost with real gratitude for His continuing mercy."
+    },
+    {
+      "id": "ezra-q06",
+      "chapter": 4,
+      "question": "How did Zerubbabel and Jeshua respond when the enemies of Judah offered to help build the Temple?",
+      "options": [
+        "They accepted their offer to finish faster",
+        "They replied that the adversaries had no part with them in building a house for their God",
+        "They asked them to build the outer courtyard only"
+      ],
+      "answer": 1,
+      "reference": "Ezra 4:3",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "You have no part with us in building a house for our God, since we alone must build it for the LORD, the God of Israel, as Cyrus king of Persia has commanded us."
+      },
+      "why": "Zerubbabel guarded the purity of Israel's worship against syncretistic compromise."
+    },
+    {
+      "id": "ezra-q07",
+      "chapter": 4,
+      "question": "Until which king's reign did construction on the house of God remain at a standstill?",
+      "options": [
+        "The second year of the reign of Darius king of Persia",
+        "The seventh year of Xerxes",
+        "The twentieth year of Artaxerxes"
+      ],
+      "answer": 0,
+      "reference": "Ezra 4:24",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "Thus the construction of the house of God in Jerusalem ceased, and it remained at a standstill until the second year of the reign of Darius king of Persia."
+      },
+      "why": "Persistent opposition stalled the work for years until God stirred His people again."
+    },
+    {
+      "id": "ezra-q08",
+      "chapter": 5,
+      "question": "Which two prophets prophesied to the Jews in Judah and Jerusalem, encouraging them to resume rebuilding?",
+      "options": [
+        "Isaiah and Micah",
+        "Haggai and Zechariah son of Iddo",
+        "Jeremiah and Baruch"
+      ],
+      "answer": 1,
+      "reference": "Ezra 5:1",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Later, the prophets Haggai and Zechariah son of Iddo prophesied to the Jews in Judah and Jerusalem in the name of the God of Israel, who was over them."
+      },
+      "why": "God used His spoken Word through the prophets to break through years of discouragement."
+    },
+    {
+      "id": "ezra-q09",
+      "chapter": 6,
+      "question": "In which fortress was the scroll containing Cyrus's original decree found?",
+      "options": [
+        "The fortress of Ecbatana, in the province of Media",
+        "The citadel of Nineveh",
+        "The palace at Damascus"
+      ],
+      "answer": 0,
+      "reference": "Ezra 6:2",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "And a scroll was found in the fortress of Ecbatana, in the province of Media, with the following written on it:"
+      },
+      "why": "What looked like a threatening inquiry led Darius to uncover Cyrus's memorandum and fund the Temple."
+    },
+    {
+      "id": "ezra-q10",
+      "chapter": 6,
+      "question": "When was the Second Temple finally completed?",
+      "options": [
+        "On the tenth day of Nisan in Cyrus's third year",
+        "On the third day of the month of Adar, in the sixth year of the reign of King Darius",
+        "On the fifteenth day of the seventh month in Artaxerxes's first year"
+      ],
+      "answer": 1,
+      "reference": "Ezra 6:15",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "And this temple was completed on the third day of the month of Adar, in the sixth year of the reign of King Darius."
+      },
+      "why": "Completed in 516 BC, the rebuilt house allowed the exiles to celebrate Passover with joy again."
+    },
+    {
+      "id": "ezra-q11",
+      "chapter": 7,
+      "question": "What three things had Ezra set his heart to do with the Law of the LORD?",
+      "options": [
+        "Copy it, seal it, and store it in Babylon",
+        "Study it, practice it, and teach its statutes and ordinances in Israel",
+        "Translate it, debate it, and memorize its genealogies"
+      ],
+      "answer": 1,
+      "reference": "Ezra 7:10",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "For Ezra had set his heart to study the Law of the LORD, to practice it, and to teach its statutes and ordinances in Israel."
+      },
+      "why": "Ezra's order—study, obey, then teach—remains the timeless pattern for faithful spiritual leadership."
+    },
+    {
+      "id": "ezra-q12",
+      "chapter": 8,
+      "question": "Why was Ezra ashamed to ask King Artaxerxes for soldiers and horsemen to protect his caravan?",
+      "options": [
+        "Because the king had no troops available",
+        "Because they had told the king that the hand of their God is gracious to all who seek Him",
+        "Because the road to Jerusalem had no bandits"
+      ],
+      "answer": 1,
+      "reference": "Ezra 8:22",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 22,
+        "verseEnd": 22,
+        "quote": "For I was ashamed to ask the king for an escort of soldiers and horsemen to protect us from our enemies on the road, since we had told him, “The hand of our God is gracious to all who seek Him, but His great anger is against all who forsake Him.”"
+      },
+      "why": "Instead of leaning on royal soldiers, Ezra proclaimed a fast by the Ahava Canal and trusted God's protection."
+    },
+    {
+      "id": "ezra-q13",
+      "chapter": 9,
+      "question": "What did Ezra do at the evening offering after hearing of Israel's unfaithfulness?",
+      "options": [
+        "He called a banquet for the officials",
+        "He fell on his knees, spread out his hands to the LORD, and confessed Israel's guilt",
+        "He immediately returned to Babylon"
+      ],
+      "answer": 1,
+      "reference": "Ezra 9:5-6",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 5,
+        "verseEnd": 6,
+        "quote": "I fell on my knees, spread out my hands to the LORD my God, and said: “O my God, I am ashamed and embarrassed to lift up my face to You, my God"
+      },
+      "why": "Ezra responded to crisis with deep grief and humble corporate confession before God."
+    },
+    {
+      "id": "ezra-q14",
+      "chapter": 10,
+      "question": "Who spoke up to Ezra during his weeping prayer, saying 'yet in spite of this, there is hope for Israel'?",
+      "options": [
+        "Zerubbabel son of Shealtiel",
+        "Shecaniah son of Jehiel, an Elamite",
+        "Tattenai the governor"
+      ],
+      "answer": 1,
+      "reference": "Ezra 10:2",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Then Shecaniah son of Jehiel, an Elamite, said to Ezra: “We have been unfaithful to our God by marrying foreign women from the people of the land, yet in spite of this, there is hope for Israel."
+      },
+      "why": "Honest confession never ends in despair; Shecaniah recognized that repentance opens the path to hope."
+    },
+    {
+      "id": "ezra-q15",
+      "chapter": 10,
+      "question": "Under what weather conditions did the assembly of Judah and Benjamin sit trembling in the square before the house of God?",
+      "options": [
+        "Scorching summer heat",
+        "Heavy rain on the twentieth day of the ninth month",
+        "A desert sandstorm"
+      ],
+      "answer": 1,
+      "reference": "Ezra 10:9",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "on the twentieth day of the ninth month, all the people sat in the square at the house of God, trembling regarding this matter and because of the heavy rain."
+      },
+      "why": "The winter downpour underscored the sober weight of the moment as the people pledged to renew their covenant."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "return-and-foundation",
+      "title": "Cyrus's Decree & the Foundation",
+      "chapterStart": 1,
+      "chapterEnd": 3,
+      "lastSceneId": "ezra-altar-and-temple-foundation",
+      "questions": [
+        {
+          "id": "ezra-cp1-01",
+          "chapter": 1,
+          "question": "Who prepared to go up and rebuild the house of the LORD in Jerusalem?",
+          "options": [
+            "Everyone whose spirit God had stirred",
+            "Only the king's Persian soldiers",
+            "Only the residents of Babylon"
+          ],
+          "answer": 0,
+          "reference": "Ezra 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "everyone whose spirit God had stirred—prepared to go up and rebuild the house of the LORD in Jerusalem."
+          },
+          "why": "God not only moved the king to issue the decree; He stirred ordinary hearts to respond."
+        },
+        {
+          "id": "ezra-cp1-02",
+          "chapter": 1,
+          "question": "How many gold and silver articles in total did Sheshbazzar bring up from Babylon to Jerusalem?",
+          "options": [
+            "1,000",
+            "5,400",
+            "10,000"
+          ],
+          "answer": 1,
+          "reference": "Ezra 1:11",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "In all, there were 5,400 gold and silver articles."
+          },
+          "why": "The careful inventory showed that God's sacred vessels were accounted for and returned."
+        },
+        {
+          "id": "ezra-cp1-03",
+          "chapter": 3,
+          "question": "Which annual feast did the returned exiles celebrate after rebuilding the altar in the seventh month?",
+          "options": [
+            "The Feast of Tabernacles",
+            "The Feast of Purim",
+            "The Feast of Dedication"
+          ],
+          "answer": 0,
+          "reference": "Ezra 3:4",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "They also celebrated the Feast of Tabernacles in accordance with what is written, and they offered burnt offerings daily"
+          },
+          "why": "Tabernacles reminded Israel of God's faithful provision when they lived in tents in the wilderness."
+        },
+        {
+          "id": "ezra-cp1-04",
+          "chapter": 3,
+          "question": "From which port did the builders bring cedar logs from Lebanon for the Second Temple?",
+          "options": [
+            "Tyre",
+            "Joppa",
+            "Gaza"
+          ],
+          "answer": 1,
+          "reference": "Ezra 3:7",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "to bring cedar logs from Lebanon to Joppa by sea, as authorized by Cyrus king of Persia."
+          },
+          "why": "Echoing Solomon's original Temple, cedar from Lebanon was floated down the coast to Joppa."
+        },
+        {
+          "id": "ezra-cp1-05",
+          "chapter": 3,
+          "question": "What refrain did the priests and Levites sing responsively when the Temple foundation was laid?",
+          "options": [
+            "“For He is good; for His loving devotion to Israel endures forever.”",
+            "“The LORD is my shepherd; I shall not want.”",
+            "“Holy, holy, holy is the LORD of Hosts.”"
+          ],
+          "answer": 0,
+          "reference": "Ezra 3:11",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "“For He is good; for His loving devotion to Israel endures forever.”"
+          },
+          "why": "They sang the same covenant praise that had rung out at Solomon's Temple dedication."
+        }
+      ]
+    },
+    {
+      "id": "opposition-and-dedication",
+      "title": "Opposition, Prophets & Dedication",
+      "chapterStart": 4,
+      "chapterEnd": 6,
+      "lastSceneId": "ezra-darius-decree-and-temple-dedication",
+      "questions": [
+        {
+          "id": "ezra-cp2-01",
+          "chapter": 4,
+          "question": "What did the people of the land do to stop the people of Judah from building?",
+          "options": [
+            "They offered to pay their taxes",
+            "They discouraged them, made them afraid to build, and hired counselors against them",
+            "They moved away to Samaria"
+          ],
+          "answer": 1,
+          "reference": "Ezra 4:4-5",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 4,
+            "verseEnd": 5,
+            "quote": "Then the people of the land set out to discourage the people of Judah and make them afraid to build. They hired counselors against them to frustrate their plans"
+          },
+          "why": "Discouragement and political pressure were the adversaries' main tools to stall God's work."
+        },
+        {
+          "id": "ezra-cp2-02",
+          "chapter": 5,
+          "question": "Why did Governor Tattenai not stop the Jews from building while waiting for Darius's reply?",
+          "options": [
+            "The eye of their God was on the elders of the Jews",
+            "Tattenai had already seen Cyrus's scroll",
+            "The builders hid the construction at night"
+          ],
+          "answer": 0,
+          "reference": "Ezra 5:5",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "But the eye of their God was on the elders of the Jews, so that they were not stopped until a report was sent to Darius"
+          },
+          "why": "God's watchful providence kept the work moving even during an imperial investigation."
+        },
+        {
+          "id": "ezra-cp2-03",
+          "chapter": 5,
+          "question": "How did the Jewish elders identify themselves in their reply to Tattenai?",
+          "options": [
+            "“We are servants of the God of heaven and earth”",
+            "“We are soldiers of the king of Judah”",
+            "“We are merchants from Babylon”"
+          ],
+          "answer": 0,
+          "reference": "Ezra 5:11",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "“We are servants of the God of heaven and earth, and we are rebuilding the temple that was built many years ago"
+          },
+          "why": "Their answer was humble, truthful, and anchored in who God is."
+        },
+        {
+          "id": "ezra-cp2-04",
+          "chapter": 6,
+          "question": "How did King Darius order the Temple construction expenses to be paid?",
+          "options": [
+            "From the royal treasury out of the taxes of the provinces west of the Euphrates",
+            "By borrowing from Egypt",
+            "By taxing only the Levites"
+          ],
+          "answer": 0,
+          "reference": "Ezra 6:8",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "The cost is to be paid in full to these men from the royal treasury out of the taxes of the provinces west of the Euphrates"
+          },
+          "why": "God turned an official challenge into full royal backing for His house."
+        },
+        {
+          "id": "ezra-cp2-05",
+          "chapter": 6,
+          "question": "What feast did the exiles celebrate on the fourteenth day of the first month after dedicating the Temple?",
+          "options": [
+            "Pentecost",
+            "The Passover",
+            "The Day of Atonement"
+          ],
+          "answer": 1,
+          "reference": "Ezra 6:19",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "On the fourteenth day of the first month, the exiles kept the Passover."
+          },
+          "why": "Celebrating Passover in the finished Temple marked a fresh exodus from Babylon back to God's presence."
+        }
+      ]
+    },
+    {
+      "id": "ezras-journey-and-renewal",
+      "title": "Ezra's Journey & Covenant Renewal",
+      "chapterStart": 7,
+      "chapterEnd": 10,
+      "lastSceneId": "ezra-covenant-renewal-in-the-rain",
+      "questions": [
+        {
+          "id": "ezra-cp3-01",
+          "chapter": 7,
+          "question": "How long did Ezra's journey from Babylon to Jerusalem take?",
+          "options": [
+            "Four months—from the first day of the first month to the first day of the fifth month",
+            "Forty days",
+            "Two full years"
+          ],
+          "answer": 0,
+          "reference": "Ezra 7:9",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "He had begun the journey from Babylon on the first day of the first month, and he arrived in Jerusalem on the first day of the fifth month, for the gracious hand of his God was upon him."
+          },
+          "why": "Ezra credited every mile of that four-month trek to the gracious hand of God."
+        },
+        {
+          "id": "ezra-cp3-02",
+          "chapter": 8,
+          "question": "Where did Ezra proclaim a fast to ask God for a safe journey?",
+          "options": [
+            "At the Jordan River",
+            "By the Ahava Canal",
+            "At Mount Carmel"
+          ],
+          "answer": 1,
+          "reference": "Ezra 8:21",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "And there by the Ahava Canal I proclaimed a fast, so that we might humble ourselves before our God and ask Him for a safe journey for us and our children, with all our possessions."
+          },
+          "why": "Before stepping onto dangerous roads with families and temple treasure, Ezra paused to pray."
+        },
+        {
+          "id": "ezra-cp3-03",
+          "chapter": 8,
+          "question": "What did Ezra tell the twelve leading priests entrusted with the silver and gold?",
+          "options": [
+            "“You are holy to the LORD, and these articles are holy.”",
+            "“Hide them in the desert until winter.”",
+            "“Spend half of them along the road.”"
+          ],
+          "answer": 0,
+          "reference": "Ezra 8:28",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 28,
+            "verseEnd": 28,
+            "quote": "“You are holy to the LORD, and these articles are holy. The silver and gold are a freewill offering to the LORD, the God of your fathers."
+          },
+          "why": "Ezra paired deep trust in God with careful, transparent financial accountability."
+        },
+        {
+          "id": "ezra-cp3-04",
+          "chapter": 9,
+          "question": "In his prayer of confession, what did Ezra say God had extended to them in the sight of the kings of Persia?",
+          "options": [
+            "A new army",
+            "Grace, giving them new life to rebuild the house of God and repair its ruins",
+            "Rule over all of Babylon"
+          ],
+          "answer": 1,
+          "reference": "Ezra 9:9",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "He has extended to us grace in the sight of the kings of Persia, giving us new life to rebuild the house of our God and repair its ruins"
+          },
+          "why": "Remembering God's undeserved grace made Israel's unfaithfulness more heartbreaking—and hope more real."
+        },
+        {
+          "id": "ezra-cp3-05",
+          "chapter": 10,
+          "question": "How did the whole assembly respond when Ezra called them to make a confession and do God's will?",
+          "options": [
+            "They walked away in silence",
+            "They responded in a loud voice: “Truly we must do as you say!”",
+            "They asked to wait ten years"
+          ],
+          "answer": 1,
+          "reference": "Ezra 10:12",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "And the whole assembly responded in a loud voice: “Truly we must do as you say!"
+          },
+          "why": "The community accepted the call to covenant faithfulness and set up an orderly process to carry it out."
+        }
+      ]
+    }
+  ]
+}

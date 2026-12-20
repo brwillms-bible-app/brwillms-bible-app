@@ -1,0 +1,76 @@
+{
+  "_note": "Character cast for Song of Solomon. Narrator is never included.",
+  "bookId": "song-of-solomon",
+  "people": [
+    {
+      "id": "shulammite",
+      "name": "The Shulammite Bride",
+      "role": "Vineyard keeper & covenant bride",
+      "bio": "The poetic heroine of Song of Solomon (called 'the Shulammite' in 6:13), sun-darkened from tending her family's vineyards yet radiant with dignity, loyalty, and warmth. Her voice opens and closes the Song, urging patience until the right time and declaring that true love is a seal upon the heart.",
+      "sceneIds": [
+        "song-of-solomon-vineyards-of-en-gedi",
+        "song-of-solomon-a-lily-among-thorns",
+        "song-of-solomon-winter-is-past",
+        "song-of-solomon-searching-through-the-night",
+        "song-of-solomon-the-walled-garden",
+        "song-of-solomon-the-knock-at-night",
+        "song-of-solomon-beloved-among-the-lilies",
+        "song-of-solomon-morning-in-the-vineyards",
+        "song-of-solomon-love-strong-as-death"
+      ]
+    },
+    {
+      "id": "solomon",
+      "name": "The Beloved (King Solomon)",
+      "role": "King of Israel & covenant groom",
+      "bio": "King Solomon, whose name opens the Song of Songs (1:1) and whose cedar wedding carriage arrives in Jerusalem (3:6–11). Portrayed as both royal groom and tender shepherd-lover, he praises his bride's beauty, invites her into the springtime countryside, and honors her as unique among all.",
+      "sceneIds": [
+        "song-of-solomon-vineyards-of-en-gedi",
+        "song-of-solomon-a-lily-among-thorns",
+        "song-of-solomon-winter-is-past",
+        "song-of-solomon-searching-through-the-night",
+        "song-of-solomon-the-royal-wedding-procession",
+        "song-of-solomon-the-walled-garden",
+        "song-of-solomon-the-knock-at-night",
+        "song-of-solomon-beloved-among-the-lilies",
+        "song-of-solomon-morning-in-the-vineyards",
+        "song-of-solomon-love-strong-as-death"
+      ]
+    },
+    {
+      "id": "daughters-of-jerusalem",
+      "name": "Daughters of Jerusalem",
+      "role": "Chorus of young women of Zion",
+      "bio": "The attentive chorus of Jerusalem's young women who accompany the Song from start to finish. They admire the royal wedding procession, ask the bride what sets her beloved apart, offer to seek him with her, and receive her three solemn refrains to wait for love's proper time.",
+      "sceneIds": [
+        "song-of-solomon-vineyards-of-en-gedi",
+        "song-of-solomon-a-lily-among-thorns",
+        "song-of-solomon-searching-through-the-night",
+        "song-of-solomon-the-royal-wedding-procession",
+        "song-of-solomon-the-knock-at-night",
+        "song-of-solomon-beloved-among-the-lilies",
+        "song-of-solomon-love-strong-as-death"
+      ]
+    },
+    {
+      "id": "watchmen-of-jerusalem",
+      "name": "Watchmen of Jerusalem",
+      "role": "Night guardians of the city walls",
+      "bio": "The armed night patrol walking Jerusalem's stone ramparts and streets. The bride meets them during both of her nocturnal searches (3:3; 5:7), underscoring the vulnerability of seeking in the dark compared to the safety of home and covenant belonging.",
+      "sceneIds": [
+        "song-of-solomon-searching-through-the-night",
+        "song-of-solomon-the-knock-at-night"
+      ]
+    },
+    {
+      "id": "brothers-of-the-bride",
+      "name": "The Bride's Brothers",
+      "role": "Protective older brothers & vineyard keepers",
+      "bio": "The Shulammite's older brothers who earlier assigned her to keep the family's vineyards under the hot sun (1:6) and later confer about protecting their younger sister's honor before her wedding day (8:8–9), prompting her confident reply that she has stood firm like a wall.",
+      "sceneIds": [
+        "song-of-solomon-vineyards-of-en-gedi",
+        "song-of-solomon-love-strong-as-death"
+      ]
+    }
+  ]
+}

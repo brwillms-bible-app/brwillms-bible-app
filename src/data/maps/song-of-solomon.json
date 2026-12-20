@@ -1,0 +1,216 @@
+{
+  "_note": "Maps and routes for Song of Solomon across En-gedi, Jerusalem, Sharon, Carmel, Gilead, Tirzah, and Lebanon.",
+  "maps": {
+    "song-of-solomon-en-gedi-and-jerusalem": {
+      "title": "En-gedi, Sharon & Jerusalem",
+      "subtitle": "From the fragrant oasis vineyards of En-gedi and the coastal Plain of Sharon to Jerusalem",
+      "focusPlaces": [
+        "En-gedi",
+        "Jerusalem",
+        "Plain of Sharon"
+      ],
+      "places": [
+        {
+          "name": "En-gedi",
+          "lng": 35.389,
+          "lat": 31.462,
+          "description": "Lush freshwater oasis beside the Dead Sea famed in antiquity for terraced vineyards, henna blossoms, and aromatic spices (Song 1:14)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Royal capital of King Solomon where the daughters of Jerusalem witness the wedding procession and the city watchmen patrol the walls."
+        },
+        {
+          "name": "Plain of Sharon",
+          "lng": 34.89,
+          "lat": 32.33,
+          "description": "Fertile coastal plain between Joppa and Mount Carmel celebrated for its wildflowers and lilies (Song 2:1)."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "description": "Judean hill town south of Jerusalem overlooking the terraced pastures and springs of David and Solomon's homeland."
+        }
+      ]
+    },
+    "song-of-solomon-northern-hills-and-lebanon": {
+      "title": "Mount Lebanon, Hermon & Carmel",
+      "subtitle": "Cedar-clad northern peaks, mountain springs, and coastal ridges celebrated in the Song",
+      "focusPlaces": [
+        "Mount Lebanon",
+        "Mount Hermon",
+        "Mount Carmel"
+      ],
+      "places": [
+        {
+          "name": "Mount Lebanon",
+          "lng": 36.11,
+          "lat": 34.3,
+          "description": "Fragrant cedar range supplying timber for Solomon's royal carriage and evoking majesty, cool streams, and spice-scented breezes (Song 3:9; 4:8, 15)."
+        },
+        {
+          "name": "Mount Hermon",
+          "lng": 35.857,
+          "lat": 33.416,
+          "description": "Snow-crowned peak (also linked with Senir and Amana) towering above Israel's northern frontier (Song 4:8)."
+        },
+        {
+          "name": "Mount Carmel",
+          "lng": 35.04,
+          "lat": 32.73,
+          "description": "Prominent wooded ridge overlooking the Mediterranean, used as a poetic picture of regal crown-like beauty (Song 7:5)."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.292,
+          "lat": 33.513,
+          "description": "Ancient Aramean city northeast of Mount Lebanon referenced in the poetic watchtower imagery of Song 7:4."
+        }
+      ]
+    },
+    "song-of-solomon-gilead-and-tirzah": {
+      "title": "Tirzah, Mount Gilead & Heshbon",
+      "subtitle": "Hill-country beauty across Ephraim and the Transjordan highlands",
+      "focusPlaces": [
+        "Tirzah",
+        "Mount Gilead",
+        "Heshbon"
+      ],
+      "places": [
+        {
+          "name": "Tirzah",
+          "lng": 35.344,
+          "lat": 32.293,
+          "description": "Renowned northern hill-country town prized for its beauty alongside Jerusalem (Song 6:4)."
+        },
+        {
+          "name": "Mount Gilead",
+          "lng": 35.75,
+          "lat": 32.22,
+          "description": "Wooded, flock-covered highlands east of the Jordan River whose grazing slopes inspire the Song's pastoral imagery (Song 4:1; 6:5)."
+        },
+        {
+          "name": "Heshbon",
+          "lng": 35.809,
+          "lat": 31.802,
+          "description": "Transjordan city famed for its clear stone water pools by the gate of Bath-rabbim (Song 7:4)."
+        },
+        {
+          "name": "Mahanaim",
+          "lng": 35.69,
+          "lat": 32.19,
+          "description": "Historic Jordan-valley city remembered in Song 6:13 for the celebratory 'dance of Mahanaim.'"
+        }
+      ]
+    },
+    "song-of-solomon-jerusalem-royal-gardens": {
+      "title": "Jerusalem, Mount Zion & Shunem",
+      "subtitle": "Royal courtyards, stone city walls, and the northern home of the Shulammite",
+      "focusPlaces": [
+        "Jerusalem",
+        "Mount Zion",
+        "Shunem"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "The walled royal city whose streets, squares, and watchmen frame the bride's nighttime searches (Song 3:2–3; 5:7)."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.229,
+          "lat": 31.772,
+          "description": "The royal ridge of Jerusalem where the 'daughters of Zion' come out to greet King Solomon on his wedding day (Song 3:11)."
+        },
+        {
+          "name": "Shunem",
+          "lng": 35.335,
+          "lat": 32.605,
+          "description": "Jezreel Valley town traditionally linked to the title 'Shulammite' (Song 6:13), surrounded by fertile orchards and vineyards."
+        },
+        {
+          "name": "En-gedi",
+          "lng": 35.389,
+          "lat": 31.462,
+          "description": "Desert-edge oasis famous for fragrant henna clusters and terraced gardens (Song 1:14)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "song-of-solomon-en-gedi-to-jerusalem": {
+      "title": "From the Wilderness & En-gedi to Jerusalem",
+      "subtitle": "Ascending from the spice-scented oasis and Judean wilderness to Mount Zion",
+      "stops": [
+        {
+          "name": "En-gedi"
+        },
+        {
+          "name": "Bethlehem"
+        },
+        {
+          "name": "Jerusalem"
+        }
+      ],
+      "path": [
+        [
+          35.389,
+          31.462
+        ],
+        [
+          35.31,
+          31.58
+        ],
+        [
+          35.202,
+          31.705
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ]
+    },
+    "song-of-solomon-lebanon-to-zion": {
+      "title": "From Lebanon's Cedars to Mount Zion",
+      "subtitle": "The timber and spice corridor linking Mount Lebanon, Hermon, Tirzah, and Jerusalem",
+      "stops": [
+        {
+          "name": "Mount Lebanon"
+        },
+        {
+          "name": "Mount Hermon"
+        },
+        {
+          "name": "Tirzah"
+        },
+        {
+          "name": "Jerusalem"
+        }
+      ],
+      "path": [
+        [
+          36.11,
+          34.3
+        ],
+        [
+          35.857,
+          33.416
+        ],
+        [
+          35.344,
+          32.293
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ]
+    }
+  }
+}

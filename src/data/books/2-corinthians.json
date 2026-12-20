@@ -1,0 +1,479 @@
+{
+  "_note": "2 Corinthians book index (non-audio Definition of Done, hidden until audio).",
+  "id": "2-corinthians",
+  "slug": "2-corinthians",
+  "name": "2 Corinthians",
+  "subtitle": "Strength Made Perfect in Weakness",
+  "introKey": "2 Corinthians",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/2-corinthians.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "from Macedonia (c. AD 55–56)",
+  "timelineSections": [
+    {
+      "id": "comfort-and-covenant",
+      "label": "Comfort & covenant",
+      "fromSceneId": "2-corinthians-god-of-all-comfort"
+    },
+    {
+      "id": "jars-of-clay",
+      "label": "Jars of clay",
+      "fromSceneId": "2-corinthians-treasure-in-jars-of-clay"
+    },
+    {
+      "id": "joy-and-reunion",
+      "label": "Joy & reunion",
+      "fromSceneId": "2-corinthians-open-wide-your-hearts"
+    },
+    {
+      "id": "generous-giving",
+      "label": "Generous giving",
+      "fromSceneId": "2-corinthians-generosity-of-macedonia"
+    },
+    {
+      "id": "grace-in-weakness",
+      "label": "Grace in weakness",
+      "fromSceneId": "2-corinthians-weapons-of-divine-power"
+    }
+  ],
+  "overviewMapIds": [
+    "2-corinthians-macedonia-to-corinth",
+    "2-corinthians-troas-and-aegean-crossing",
+    "2-corinthians-corinth-and-achaia",
+    "2-corinthians-damascus-wall-escape",
+    "2-corinthians-jerusalem-relief-collection"
+  ],
+  "overviewRouteIds": [
+    "2-corinthians-paul-ephesus-troas-macedonia-corinth",
+    "2-corinthians-relief-collection-to-jerusalem"
+  ],
+  "mapId": "2-corinthians-macedonia-to-corinth",
+  "featuredSceneId": "2-corinthians-treasure-in-jars-of-clay",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Paul, an apostle of Christ Jesus by the will of God, writing together with Timothy our brother (2 Corinthians 1:1). It is Paul’s most personal and vulnerable letter.",
+    "written": "Written from Macedonia around AD 55–56 after Titus arrived with encouraging news from Corinth, ahead of Paul’s third visit. Copied by early churches and preserved in Papyrus 46 (c. AD 175–225).",
+    "summary": "Writing from Macedonia after a season of deadly peril in Asia and painful tension with the church in Corinth, Paul opens by blessing ‘the Father of compassion and the God of all comfort’ (1:3). He urges forgiveness for a repentant offender, celebrates the glory of the New Covenant written by the Spirit on human hearts (3:3), and describes gospel ministry as ‘this treasure in jars of clay’ so that all surpassing power belongs to God (4:7). In Christ, anyone is ‘a new creation’ and an ambassador of reconciliation (5:17–20). Rejoicing over Titus’s report of the Corinthians’ godly sorrow (7:6–10), Paul points to the overflowing generosity of the Macedonian churches to encourage their relief gift for Jerusalem (8–9). Finally, answering boasting rivals, Paul recounts his hardships—including escaping over Damascus’s wall in a basket (11:32–33)—and shares Christ’s answer to his thorn in the flesh: ‘My grace is sufficient for you, for My power is perfected in weakness’ (12:9).",
+    "themes": [
+      "The God of all comfort meets us in affliction so we can comfort others (1:3–7)",
+      "New Covenant ministry carries priceless treasure in fragile jars of clay (3:6; 4:7)",
+      "In Christ we are a new creation and ambassadors of reconciliation (5:17–20)",
+      "Godly sorrow leads to repentance, reconciliation, and deep joy (7:6–10)",
+      "Cheerful, generous giving mirrors the grace of Christ who became poor for us (8:9; 9:7)",
+      "Christ’s grace is sufficient, and His power is perfected in human weakness (12:9–10)"
+    ],
+    "keyPeople": [
+      "Paul the Apostle",
+      "Timothy, Paul’s Brother & Coworker",
+      "Titus, Messenger of Reconciliation",
+      "The Macedonian Churches",
+      "The Corinthian Church"
+    ],
+    "keyPlaces": [
+      "Macedonia & Philippi",
+      "Troas",
+      "Corinth & Achaia",
+      "Damascus",
+      "Jerusalem"
+    ],
+    "when": "Paul’s third missionary journey, written from Macedonia around AD 55–56.",
+    "keyVerse": {
+      "ref": "2 Corinthians 12:9",
+      "text": "But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me."
+    },
+    "journey": "From affliction in Asia and an anxious crossing at Troas, to joyful reunion with Titus in Macedonia, across the Aegean to Corinth’s house churches, remembering the night escape over Damascus’s wall, and sending relief to Jerusalem."
+  },
+  "glance": {
+    "title": "2 Corinthians, at a glance",
+    "tagline": "Comfort in affliction, treasure in jars of clay, and Christ’s power perfected in weakness.",
+    "why": "Paul’s most personal letter shows how God’s comfort, reconciliation, cheerful generosity, and sufficient grace shine brightest through human weakness.",
+    "who": [
+      "Paul the Apostle",
+      "Timothy",
+      "Titus",
+      "The Macedonian Churches",
+      "The Corinthian Church"
+    ],
+    "what": "Paul comforts and reconciles with Corinth, defends humble New Covenant ministry, encourages generous giving for Jerusalem, and boasts in Christ’s sufficient grace.",
+    "where": [
+      "Macedonia & Philippi",
+      "Troas",
+      "Corinth & Achaia",
+      "Damascus",
+      "Jerusalem"
+    ],
+    "when": "Written from Macedonia around AD 55–56, ahead of Paul’s third visit to Corinth.",
+    "keyVerse": {
+      "ref": "2 Corinthians 12:9",
+      "text": "My grace is sufficient for you, for My power is perfected in weakness."
+    },
+    "journey": "Follow Paul from Macedonia and Troas to Corinth, back to Damascus’s wall, and onward with the relief gift to Jerusalem."
+  },
+  "media": [
+    {
+      "id": "2-corinthians-map-macedonia-to-corinth",
+      "kind": "map",
+      "title": "Macedonia to Corinth",
+      "blurb": "Philippi, Thessalonica, Berea, and Corinth, where Titus brought word of reconciliation.",
+      "mapId": "2-corinthians-macedonia-to-corinth",
+      "routeIds": [
+        "2-corinthians-paul-ephesus-troas-macedonia-corinth"
+      ]
+    },
+    {
+      "id": "2-corinthians-map-troas-aegean",
+      "kind": "map",
+      "title": "Troas & the Aegean Crossing",
+      "blurb": "Ephesus, Troas, and Neapolis, where Paul waited anxiously for Titus before sailing to Macedonia.",
+      "mapId": "2-corinthians-troas-and-aegean-crossing"
+    },
+    {
+      "id": "2-corinthians-map-corinth-achaia",
+      "kind": "map",
+      "title": "Corinth & Achaia",
+      "blurb": "Corinth, its twin ports of Lechaeum and Cenchreae, and the province of Achaia.",
+      "mapId": "2-corinthians-corinth-and-achaia"
+    },
+    {
+      "id": "2-corinthians-map-damascus-wall",
+      "kind": "map",
+      "title": "Damascus & the Wall Escape",
+      "blurb": "Damascus, where Paul was lowered in a basket through a window in the city wall.",
+      "mapId": "2-corinthians-damascus-wall-escape"
+    },
+    {
+      "id": "2-corinthians-map-jerusalem-relief",
+      "kind": "map",
+      "title": "The Relief Collection to Jerusalem",
+      "blurb": "Generous gifts from Macedonia and Achaia carried across the Mediterranean to the saints in Jerusalem.",
+      "mapId": "2-corinthians-jerusalem-relief-collection",
+      "routeIds": [
+        "2-corinthians-relief-collection-to-jerusalem"
+      ]
+    },
+    {
+      "id": "2-corinthians-timeline",
+      "kind": "timeline",
+      "title": "The Book of 2 Corinthians timeline",
+      "blurb": "Five movements from comfort and New Covenant glory to joyful giving and grace in weakness."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "2-corinthians-god-of-all-comfort",
+      "title": "The God of All Comfort",
+      "reference": "2 Corinthians 1:1-24",
+      "canonicalRef": "2CO.1.1-2CO.1.24",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "timothy-coworker",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-god-of-all-comfort.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-macedonia-to-corinth",
+      "places": [
+        "Philippi",
+        "Corinth",
+        "Macedonia"
+      ]
+    },
+    {
+      "id": "2-corinthians-forgiveness-and-aroma-of-christ",
+      "title": "Forgiveness & the Aroma of Christ",
+      "reference": "2 Corinthians 2:1-17",
+      "canonicalRef": "2CO.2.1-2CO.2.17",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "titus-messenger-of-reconciliation",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-forgiveness-and-aroma-of-christ.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-troas-and-aegean-crossing",
+      "places": [
+        "Troas",
+        "Ephesus",
+        "Neapolis"
+      ]
+    },
+    {
+      "id": "2-corinthians-ministers-of-a-new-covenant",
+      "title": "Ministers of a New Covenant",
+      "reference": "2 Corinthians 3:1-18",
+      "canonicalRef": "2CO.3.1-2CO.3.18",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-ministers-of-a-new-covenant.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-corinth-and-achaia",
+      "places": [
+        "Corinth",
+        "Achaia"
+      ]
+    },
+    {
+      "id": "2-corinthians-treasure-in-jars-of-clay",
+      "title": "Treasure in Jars of Clay",
+      "reference": "2 Corinthians 4:1-18",
+      "canonicalRef": "2CO.4.1-2CO.4.18",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-treasure-in-jars-of-clay.webp",
+      "status": "built",
+      "palette": "night",
+      "mapId": "2-corinthians-corinth-and-achaia",
+      "places": [
+        "Corinth",
+        "Lechaeum"
+      ]
+    },
+    {
+      "id": "2-corinthians-new-creation-and-reconciliation",
+      "title": "New Creation & Ambassadors of Reconciliation",
+      "reference": "2 Corinthians 5:1-21",
+      "canonicalRef": "2CO.5.1-2CO.5.21",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-new-creation-and-reconciliation.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-corinth-and-achaia",
+      "places": [
+        "Corinth",
+        "Cenchreae"
+      ]
+    },
+    {
+      "id": "2-corinthians-open-wide-your-hearts",
+      "title": "Open Wide Your Hearts",
+      "reference": "2 Corinthians 6:1-18",
+      "canonicalRef": "2CO.6.1-2CO.6.18",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-open-wide-your-hearts.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-corinth-and-achaia",
+      "places": [
+        "Corinth",
+        "Achaia"
+      ]
+    },
+    {
+      "id": "2-corinthians-godly-sorrow-and-titus-brings-joy",
+      "title": "Godly Sorrow & Titus Brings Joy",
+      "reference": "2 Corinthians 7:1-16",
+      "canonicalRef": "2CO.7.1-2CO.7.16",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "titus-messenger-of-reconciliation",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-godly-sorrow-and-titus-brings-joy.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-macedonia-to-corinth",
+      "places": [
+        "Philippi",
+        "Thessalonica",
+        "Corinth"
+      ]
+    },
+    {
+      "id": "2-corinthians-generosity-of-macedonia",
+      "title": "Generosity of the Macedonian Churches",
+      "reference": "2 Corinthians 8:1-24",
+      "canonicalRef": "2CO.8.1-2CO.8.24",
+      "order": 8,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "titus-messenger-of-reconciliation",
+        "macedonian-churches",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-generosity-of-macedonia.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-jerusalem-relief-collection",
+      "places": [
+        "Philippi",
+        "Corinth",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-corinthians-god-loves-a-cheerful-giver",
+      "title": "God Loves a Cheerful Giver",
+      "reference": "2 Corinthians 9:1-15",
+      "canonicalRef": "2CO.9.1-2CO.9.15",
+      "order": 9,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "macedonian-churches",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-god-loves-a-cheerful-giver.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-jerusalem-relief-collection",
+      "places": [
+        "Corinth",
+        "Philippi",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-corinthians-weapons-of-divine-power",
+      "title": "Weapons of Divine Power",
+      "reference": "2 Corinthians 10:1-18",
+      "canonicalRef": "2CO.10.1-2CO.10.18",
+      "order": 10,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-weapons-of-divine-power.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-corinth-and-achaia",
+      "places": [
+        "Corinth",
+        "Achaia"
+      ]
+    },
+    {
+      "id": "2-corinthians-hardships-and-damascus-wall",
+      "title": "Hardships & Escape Over Damascus’s Wall",
+      "reference": "2 Corinthians 11:1-33",
+      "canonicalRef": "2CO.11.1-2CO.11.33",
+      "order": 11,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-hardships-and-damascus-wall.webp",
+      "status": "built",
+      "palette": "night",
+      "mapId": "2-corinthians-damascus-wall-escape",
+      "places": [
+        "Damascus",
+        "Straight Street"
+      ]
+    },
+    {
+      "id": "2-corinthians-thorn-in-the-flesh-sufficient-grace",
+      "title": "Thorn in the Flesh & “My Grace Is Sufficient”",
+      "reference": "2 Corinthians 12:1-21",
+      "canonicalRef": "2CO.12.1-2CO.12.21",
+      "order": 12,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "titus-messenger-of-reconciliation",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-thorn-in-the-flesh-sufficient-grace.webp",
+      "status": "built",
+      "palette": "night",
+      "mapId": "2-corinthians-macedonia-to-corinth",
+      "places": [
+        "Philippi",
+        "Corinth"
+      ]
+    },
+    {
+      "id": "2-corinthians-examine-yourselves-and-final-blessing",
+      "title": "Final Warning, Peace & the Trinitarian Blessing",
+      "reference": "2 Corinthians 13:1-14",
+      "canonicalRef": "2CO.13.1-2CO.13.14",
+      "order": 13,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "timothy-coworker",
+        "corinthian-church"
+      ],
+      "thumbnail": "/art/2-corinthians/2-corinthians-examine-yourselves-and-final-blessing.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-corinthians-corinth-and-achaia",
+      "places": [
+        "Corinth",
+        "Achaia"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-2-corinthians-god-of-all-comfort",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul says God comforts us in all our troubles ‘so that we can comfort those in any trouble with the comfort we ourselves have received from God’ (2 Corinthians 1:4). When has a hardship you walked through equipped you to comfort someone else?"
+    },
+    {
+      "id": "book-2-corinthians-jars-of-clay",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Why do you think God chooses to place the treasure of the gospel in ordinary, fragile ‘jars of clay’ (2 Corinthians 4:7) rather than in people who appear invincible?"
+    },
+    {
+      "id": "book-2-corinthians-cheerful-giver",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul says ‘God loves a cheerful giver’ and urges giving without reluctance or compulsion (2 Corinthians 9:7). What helps generosity shift from obligation into genuine joy?"
+    },
+    {
+      "id": "book-2-corinthians-grace-sufficient",
+      "draft": true,
+      "scope": "book",
+      "prompt": "When Paul pleaded three times for his thorn to be removed, the Lord answered, ‘My grace is sufficient for you, for My power is perfected in weakness’ (2 Corinthians 12:9). How does that reshape the way we pray through persistent limits?"
+    }
+  ]
+}

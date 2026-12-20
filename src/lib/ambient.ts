@@ -572,6 +572,20 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // 2 Corinthians (non-audio build, Dec 20, 2026)
+  "2-corinthians-god-of-all-comfort": "city",
+  "2-corinthians-forgiveness-and-aroma-of-christ": "sea",
+  "2-corinthians-ministers-of-a-new-covenant": "city",
+  "2-corinthians-treasure-in-jars-of-clay": "night",
+  "2-corinthians-new-creation-and-reconciliation": "city",
+  "2-corinthians-open-wide-your-hearts": "city",
+  "2-corinthians-godly-sorrow-and-titus-brings-joy": "city",
+  "2-corinthians-generosity-of-macedonia": "city",
+  "2-corinthians-god-loves-a-cheerful-giver": "garden",
+  "2-corinthians-weapons-of-divine-power": "city",
+  "2-corinthians-hardships-and-damascus-wall": "night",
+  "2-corinthians-thorn-in-the-flesh-sufficient-grace": "night",
+  "2-corinthians-examine-yourselves-and-final-blessing": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

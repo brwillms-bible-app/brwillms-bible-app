@@ -80,6 +80,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 85–95; copied in the early churches and preserved in the New Testament.",
   },
+  "2-corinthians": {
+    writtenBy: "Paul the Apostle, writing together with Timothy our brother (2 Corinthians 1:1).",
+    transmitted:
+      "Written from Macedonia around AD 55–56 ahead of Paul’s third visit to Corinth; preserved in Papyrus 46 (c. AD 175–225) and early Greek manuscripts.",
+  },
 };
 
 const OT_FALLBACK_TRANSMISSION =

@@ -80,6 +80,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 85–95; copied in the early churches and preserved in the New Testament.",
   },
+  zechariah: {
+    writtenBy: "The prophet Zechariah son of Berechiah, the son of Iddo (1:1), writing to the returned exiles rebuilding Jerusalem.",
+    transmitted:
+      "Dated visions begin in 520–518 BC under Darius I; preserved among the Book of the Twelve in the Dead Sea Scrolls (4QXIIe, 8HevXIIgr, Mur 88) and Masoretic Text.",
+  },
 };
 
 const OT_FALLBACK_TRANSMISSION =

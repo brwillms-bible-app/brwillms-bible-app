@@ -18,6 +18,8 @@ import samuel2Index from "@/data/books/2-samuel.json";
 import samuel2Cast from "@/data/cast/2-samuel.json";
 import kings1Index from "@/data/books/1-kings.json";
 import kings1Cast from "@/data/cast/1-kings.json";
+import zechariahIndex from "@/data/books/zechariah.json";
+import zechariahCast from "@/data/cast/zechariah.json";
 
 export interface OtMetaEntry {
   slug: string;
@@ -36,6 +38,7 @@ const ALL: OtMetaEntry[] = [
   { slug: "1-samuel", index: samuel1Index, cast: samuel1Cast },
   { slug: "2-samuel", index: samuel2Index, cast: samuel2Cast },
   { slug: "1-kings", index: kings1Index, cast: kings1Cast },
+  { slug: "zechariah", index: zechariahIndex, cast: zechariahCast },
 ];
 
 export const OT_META_REGISTRY: OtMetaEntry[] = ALL.filter((b) => (b.index as { enabled?: boolean }).enabled === true);

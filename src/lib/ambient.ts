@@ -572,6 +572,21 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Zechariah
+  "zechariah-return-and-myrtle-horsemen": "night",
+  "zechariah-measuring-line-and-wall-of-fire": "city",
+  "zechariah-joshuas-clean-robes": "city",
+  "zechariah-golden-lampstand-and-spirit": "city",
+  "zechariah-flying-scroll-and-basket": "wilderness",
+  "zechariah-four-chariots-and-crown": "desert",
+  "zechariah-fasting-and-true-justice": "city",
+  "zechariah-city-of-truth-and-joy": "city",
+  "zechariah-humble-king-on-a-donkey": "city",
+  "zechariah-lord-gathers-his-flock": "garden",
+  "zechariah-two-staffs-and-thirty-silver": "city",
+  "zechariah-looking-on-the-pierced-one": "night",
+  "zechariah-fountain-opened-and-shepherd": "river",
+  "zechariah-mount-of-olives-and-living-water": "river",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

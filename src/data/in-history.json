@@ -759,5 +759,110 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "ezek-al-yahudu-tablets",
+    "book": "ezekiel",
+    "title": "The Al-Yahudu ('Judah-Town') Cuneiform Tablets",
+    "source": "Neo-Babylonian clay tablet archives from southern Mesopotamia (published by Laurie Pearce & Cornelia Wunsch, 2014)",
+    "date": "c. 572–477 BC",
+    "summary": "Over two hundred Babylonian cuneiform tablets record contracts, land leases, and family names of Judean exiles settled in Al-Yahudu ('City of Judah') and nearby villages along the Nar Kabari ('Grand Canal' / Chebar Canal) near Nippur—matching Ezekiel's exact Babylonian canal setting.",
+    "limits": "The tablets document real Judean exile communities living along the Chebar canal system in Babylonia, not Ezekiel himself or his specific visions.",
+    "sceneIds": [
+      "ezekiel-chariot-throne-by-chebar",
+      "ezekiel-call-and-the-scroll",
+      "ezekiel-watchman-and-siege-signs"
+    ],
+    "personIds": [
+      "ezekiel",
+      "elders-of-israel"
+    ],
+    "mapPins": [
+      "Nippur",
+      "Tel-abib",
+      "Chebar Canal"
+    ]
+  },
+  {
+    "id": "ezek-babylonian-chronicles",
+    "book": "ezekiel",
+    "title": "The Babylonian Chronicles (597 BC Jerusalem Campaign)",
+    "source": "British Museum cuneiform tablet BM 21946 (Neo-Babylonian Chronicle Series, translated by A. K. Grayson)",
+    "date": "c. 597 BC (6th century BC tablet)",
+    "summary": "Nebuchadnezzar II's official court chronicle explicitly records that in his seventh year (March 597 BC) he marched to the 'city of Judah,' captured the king (Jehoiachin), appointed a king of his own choice (Zedekiah), and took heavy tribute to Babylon—directly anchoring Ezekiel's exile dating formula (Ezekiel 1:2; 17:12).",
+    "limits": "The surviving chronicle breaks off before the 586 BC destruction of Jerusalem and records royal military events from Babylon's perspective rather than Israel's prophets.",
+    "sceneIds": [
+      "ezekiel-exiles-baggage-and-false-prophets",
+      "ezekiel-two-eagles-and-cedar"
+    ],
+    "personIds": [
+      "king-zedekiah",
+      "king-nebuchadnezzar"
+    ],
+    "mapPins": [
+      "Babylon",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "ezek-jehoiachin-rations-tablets",
+    "book": "ezekiel",
+    "title": "King Jehoiachin's Babylonian Ration Tablets",
+    "source": "Pergamon Museum, Berlin (excavated near Babylon's Ishtar Gate by Robert Koldewey, 1899–1917; published by Ernst Weidner)",
+    "date": "c. 592 BC",
+    "summary": "Administrative clay tablets from Babylon's vaulted palace storerooms list sesame oil and barley rations issued to 'Yau-kin, king of the land of Judah,' and his five sons—written in the exact year Ezekiel dated his Temple vision (Ezekiel 8:1).",
+    "limits": "The tablets confirm the exiled Judean royal household's presence and upkeep in Babylon, not the private gatherings of elders in Ezekiel's home.",
+    "sceneIds": [
+      "ezekiel-visions-of-temple-idolatry",
+      "ezekiel-glory-departs-the-temple"
+    ],
+    "personIds": [
+      "king-nebuchadnezzar",
+      "elders-of-israel"
+    ],
+    "mapPins": [
+      "Babylon"
+    ]
+  },
+  {
+    "id": "ezek-lachish-letters",
+    "book": "ezekiel",
+    "title": "The Lachish Ostraca (Letters from the 588–586 BC Siege)",
+    "source": "Tell ed-Duweir excavations (James Leslie Starkey, 1935; Israel Museum & British Museum)",
+    "date": "c. 588 BC",
+    "summary": "Ink-inscribed Hebrew pottery shards discovered in the burned gatehouse of Lachish preserve urgent military dispatches written during Nebuchadnezzar's final advance on Judah, noting that the signal fires of Azekah could no longer be seen—echoing the siege tension of Ezekiel 24 and 33.",
+    "limits": "These letters come from Judah's western frontline just before Jerusalem fell and do not mention Ezekiel in Babylonia.",
+    "sceneIds": [
+      "ezekiel-sign-of-ezekiels-wife",
+      "ezekiel-watchman-and-fall-of-jerusalem"
+    ],
+    "personIds": [
+      "king-zedekiah",
+      "fugitive-from-jerusalem"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "ezek-masada-and-qumran-scrolls",
+    "book": "ezekiel",
+    "title": "The Masada & Qumran Ezekiel Manuscripts (MasEzek, 4QEzek)",
+    "source": "Masada synagogue floor excavations (Yigael Yadin, 1963–1965) & Qumran Cave 4 manuscripts (Israel Antiquities Authority)",
+    "date": "1st century BC – 1st century AD",
+    "summary": "Buried beneath the floor of the Masada synagogue before AD 73, the parchment scroll MasEzek preserves substantial portions of Ezekiel 35–38—including the Valley of Dry Bones in chapter 37—matching the traditional Hebrew text with remarkable fidelity.",
+    "limits": "These manuscripts date centuries after Ezekiel's lifetime and witness to the careful ancient transmission of his book rather than original 6th-century BC autographs.",
+    "sceneIds": [
+      "ezekiel-new-heart-and-new-spirit",
+      "ezekiel-valley-of-dry-bones",
+      "ezekiel-gog-of-magog"
+    ],
+    "personIds": [
+      "ezekiel"
+    ],
+    "mapPins": [
+      "Dead Sea",
+      "En-gedi"
+    ]
   }
 ]

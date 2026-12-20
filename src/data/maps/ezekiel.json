@@ -1,0 +1,317 @@
+{
+  "_note": "Maps and routes for the Book of Ezekiel (every map shows 2-3 focusPlaces).",
+  "maps": {
+    "ezekiel-chebar-and-babylonia": {
+      "title": "By the Chebar Canal in Babylonia",
+      "context": "Deported from Judah in 597 BC, Ezekiel lived among Judean exiles settled at Tel-abib along the Chebar Canal (Nar Kabari) near Nippur, southeast of Babylon (Ezekiel 1:1–3; 3:15). Locations are approximate.",
+      "center": [
+        44.8,
+        32.3
+      ],
+      "zoom": 7.4,
+      "focusPlaces": [
+        "Babylon",
+        "Nippur",
+        "Tel-abib"
+      ],
+      "places": [
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 36,
+          "y": 34,
+          "note": "Imperial capital of Nebuchadnezzar II on the Euphrates, where exiled King Jehoiachin received royal rations (Ezekiel 17:12; 29:18)."
+        },
+        {
+          "name": "Nippur",
+          "lng": 45.231,
+          "lat": 32.126,
+          "x": 68,
+          "y": 58,
+          "note": "Ancient Mesopotamian city beside the Nar Kabari ('Grand Canal' / Chebar Canal), near the Al-Yahudu exile settlements."
+        },
+        {
+          "name": "Tel-abib",
+          "lng": 45.05,
+          "lat": 32.22,
+          "x": 58,
+          "y": 50,
+          "note": "Exile community by the Chebar Canal where Ezekiel sat stunned for seven days after his call and ministered from his house (Ezekiel 3:15)."
+        },
+        {
+          "name": "Chebar Canal",
+          "lng": 44.92,
+          "lat": 32.31,
+          "x": 50,
+          "y": 44,
+          "note": "Major Babylonian irrigation waterway where the heavens opened and Ezekiel saw the chariot-throne of God's glory (Ezekiel 1:1–3)."
+        }
+      ]
+    },
+    "ezekiel-jerusalem-temple-and-valleys": {
+      "title": "Jerusalem, the Temple & Kidron Valley",
+      "context": "Transported in visions of God from Babylonia to Jerusalem, Ezekiel watched hidden idolatry inside the Temple, saw the glory rise over the east gate to the Mount of Olives, and later saw that same glory return from the east (Ezekiel 8–11; 43). Locations are approximate.",
+      "center": [
+        35.24,
+        31.778
+      ],
+      "zoom": 13.5,
+      "focusPlaces": [
+        "Temple Mount",
+        "Mount of Olives",
+        "Kidron Valley"
+      ],
+      "places": [
+        {
+          "name": "Temple Mount",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 42,
+          "y": 48,
+          "note": "Site of Solomon's Temple, from whose eastern gate the LORD's glory departed (Ezekiel 10:18–19) and later returned in vision (Ezekiel 43:1–5)."
+        },
+        {
+          "name": "Kidron Valley",
+          "lng": 35.24,
+          "lat": 31.776,
+          "x": 56,
+          "y": 54,
+          "note": "Steep valley separating the Temple Mount from the Mount of Olives, pathway of the visionary river flowing eastward toward the Dead Sea."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.246,
+          "lat": 31.778,
+          "x": 72,
+          "y": 46,
+          "note": "The mountain east of the city where the glory of the LORD paused after rising from the midst of Jerusalem (Ezekiel 11:23)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.231,
+          "lat": 31.774,
+          "x": 34,
+          "y": 56,
+          "note": "Besieged by Nebuchadnezzar from 588 to 586 BC (Ezekiel 24:1–2) and renamed in Ezekiel's closing vision 'THE LORD IS THERE' (Ezekiel 48:35)."
+        }
+      ]
+    },
+    "ezekiel-nations-tyre-and-egypt": {
+      "title": "Oracles Against Tyre, Sidon & Egypt",
+      "context": "Ezekiel 25–32 declares that the LORD is sovereign not only over Judah but over every surrounding power—from the island trading fortress of Tyre and Phoenician Sidon to Pharaoh's Nile cities of Memphis and Syene. Locations are approximate.",
+      "center": [
+        33.5,
+        31.2
+      ],
+      "zoom": 5.5,
+      "focusPlaces": [
+        "Tyre",
+        "Sidon",
+        "Memphis"
+      ],
+      "places": [
+        {
+          "name": "Tyre",
+          "lng": 35.203,
+          "lat": 33.27,
+          "x": 68,
+          "y": 26,
+          "note": "Wealthy Phoenician island city-state praised as a magnificent merchant ship before its pride brought judgment (Ezekiel 26–28)."
+        },
+        {
+          "name": "Sidon",
+          "lng": 35.371,
+          "lat": 33.563,
+          "x": 71,
+          "y": 20,
+          "note": "Northern Phoenician port city addressed alongside Tyre in Ezekiel 28:20–24."
+        },
+        {
+          "name": "Memphis",
+          "lng": 31.255,
+          "lat": 29.849,
+          "x": 36,
+          "y": 66,
+          "note": "Ancient royal capital of Lower Egypt ('Noph'), whose idols and reliance on Pharaoh's Nile strength would fail (Ezekiel 30:13)."
+        },
+        {
+          "name": "Syene",
+          "lng": 32.899,
+          "lat": 24.088,
+          "x": 48,
+          "y": 92,
+          "note": "Southern Nile border town ('from Migdol to Syene,' modern Aswan), marking the full length of Egypt in Ezekiel 29:10."
+        }
+      ]
+    },
+    "ezekiel-healing-river-to-dead-sea": {
+      "title": "The Healing River from the Temple to the Sea",
+      "context": "In Ezekiel 47:1–12, a trickle flowing from beneath the restored Temple threshold grows into a deep, uncrossable river running east through the Judean wilderness to freshen the salt waters of the Dead Sea. Locations are approximate.",
+      "center": [
+        35.38,
+        31.6
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "En-gedi",
+        "Dead Sea"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 34,
+          "y": 26,
+          "note": "Source of the visionary stream emerging from the south side of the restored altar and eastern threshold (Ezekiel 47:1–2)."
+        },
+        {
+          "name": "En-gedi",
+          "lng": 35.388,
+          "lat": 31.462,
+          "x": 56,
+          "y": 72,
+          "note": "Oasis on the western shore of the Dead Sea where Ezekiel sees fishermen standing and spreading nets beside teeming fresh water (Ezekiel 47:10)."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.48,
+          "lat": 31.55,
+          "x": 68,
+          "y": 58,
+          "note": "The lifeless salt sea ('the Arabah sea') whose bitter waters are healed wherever the Temple river enters (Ezekiel 47:8–9)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "ezekiel-exile-road-jerusalem-to-chebar": {
+      "title": "The Deportation Road: Jerusalem to the Chebar Canal",
+      "subtitle": "The 597 BC Exile March Along the Fertile Crescent",
+      "reference": "Ezekiel 1:1–3; 17:12",
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 18,
+          "y": 62,
+          "note": "Home of priest Ezekiel and King Jehoiachin before Nebuchadnezzar's 597 BC deportation."
+        },
+        {
+          "name": "Riblah",
+          "lng": 36.55,
+          "lat": 34.45,
+          "x": 30,
+          "y": 34,
+          "note": "Babylonian military staging base on the Orontes River along the northern highway."
+        },
+        {
+          "name": "Carchemish",
+          "lng": 38.01,
+          "lat": 36.83,
+          "x": 45,
+          "y": 18,
+          "note": "Euphrates crossing where caravans turned southeast down the river valley toward Babylonia."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 76,
+          "y": 54,
+          "note": "Imperial heart of Nebuchadnezzar's empire on the Euphrates."
+        },
+        {
+          "name": "Tel-abib",
+          "lng": 45.05,
+          "lat": 32.22,
+          "x": 84,
+          "y": 62,
+          "note": "Judean exile settlement by the Chebar Canal where Ezekiel received his visions."
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          36.55,
+          34.45
+        ],
+        [
+          38.01,
+          36.83
+        ],
+        [
+          44.421,
+          32.536
+        ],
+        [
+          45.05,
+          32.22
+        ]
+      ]
+    },
+    "ezekiel-healing-river-path": {
+      "title": "The River of Life: Temple Threshold to the Dead Sea",
+      "subtitle": "From Ankle-Deep Trickle to Uncrossable River",
+      "reference": "Ezekiel 47:1–12",
+      "stops": [
+        {
+          "name": "Temple Mount",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 26,
+          "y": 24,
+          "note": "Water trickles out from beneath the eastern threshold south of the altar (Ezekiel 47:1)."
+        },
+        {
+          "name": "Kidron Valley",
+          "lng": 35.248,
+          "lat": 31.762,
+          "x": 34,
+          "y": 34,
+          "note": "Within four thousand cubits the stream rises ankle-deep, knee-deep, waist-deep, and too deep to cross (Ezekiel 47:3–5)."
+        },
+        {
+          "name": "En-gedi",
+          "lng": 35.388,
+          "lat": 31.462,
+          "x": 62,
+          "y": 74,
+          "note": "Fruit trees line both banks for food and healing, and fishermen cast nets from En-gedi to En-eglaim (Ezekiel 47:10–12)."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.48,
+          "lat": 31.55,
+          "x": 74,
+          "y": 62,
+          "note": "Where the river flows into the stagnant sea, the waters become fresh and everything lives (Ezekiel 47:8–9)."
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.248,
+          31.762
+        ],
+        [
+          35.388,
+          31.462
+        ],
+        [
+          35.48,
+          31.55
+        ]
+      ]
+    }
+  }
+}

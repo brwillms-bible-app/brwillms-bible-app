@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  ezekiel: {
+    writtenBy: "Ezekiel son of Buzi, a Zadokite priest and prophet deported to Babylonia with King Jehoiachin in 597 BC (Ezekiel 1:1–3).",
+    transmitted:
+      "Dated visions spanning 593–571 BC by the Chebar Canal, compiled into 48 chapters and preserved in the Hebrew Scriptures (including Masada and Qumran scrolls).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

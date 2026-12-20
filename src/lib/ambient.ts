@@ -572,6 +572,25 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Ezekiel
+  "ezekiel-chariot-throne-by-chebar": "river",
+  "ezekiel-call-and-the-scroll": "river",
+  "ezekiel-watchman-and-siege-signs": "city",
+  "ezekiel-visions-of-temple-idolatry": "night",
+  "ezekiel-glory-departs-the-temple": "night",
+  "ezekiel-exiles-baggage-and-false-prophets": "city",
+  "ezekiel-two-eagles-and-cedar": "wilderness",
+  "ezekiel-the-soul-who-sins": "garden",
+  "ezekiel-sign-of-ezekiels-wife": "night",
+  "ezekiel-lament-over-tyre": "sea",
+  "ezekiel-oracle-against-egypt": "river",
+  "ezekiel-watchman-and-fall-of-jerusalem": "desert",
+  "ezekiel-shepherds-and-the-true-shepherd": "garden",
+  "ezekiel-new-heart-and-new-spirit": "garden",
+  "ezekiel-valley-of-dry-bones": "desert",
+  "ezekiel-gog-of-magog": "wilderness",
+  "ezekiel-glory-returns-to-the-temple": "city",
+  "ezekiel-river-of-life-and-lord-is-there": "river",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

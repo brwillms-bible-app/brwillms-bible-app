@@ -21,7 +21,7 @@ describe("Topical UI branding: datasets credited only in the attribution footer"
       expect(before).not.toMatch(/Nave/);
       expect(before).not.toMatch(/OpenBible/);
       expect(before).not.toMatch(/BibleData/);
-      if (slug === "prayer" || slug === "loneliness") expect(footer).toContain("OpenBible.info Topical Bible");
+      expect(footer).toContain("OpenBible.info Topical Bible");
       expect(footer).toContain("Brady Stephenson");
       expect(footer).toContain("CC BY 4.0");
       expect(footer).toContain("Nave");
@@ -42,7 +42,10 @@ describe("Topical UI branding: datasets credited only in the attribution footer"
     const html = renderToStaticMarkup(
       createElement(FeelingFinder, { states: data.states, crisisPassages: data.crisisPassages, crisisBridge: data.crisisBridge }),
     );
-    expect(html).toContain("Explore over 5,000 Bible subjects");
+    const src = fs.readFileSync(path.join(root, "src/components/feelingFinder/FeelingFinder.tsx"), "utf8");
+    expect(src).toContain("Type any of 5,000+ Bible subjects");
+    expect(src).not.toMatch(/Nave/);
+    expect(src).not.toMatch(/OpenBible/);
     expect(html).not.toMatch(/Nave/);
     expect(html).not.toMatch(/OpenBible/);
   });

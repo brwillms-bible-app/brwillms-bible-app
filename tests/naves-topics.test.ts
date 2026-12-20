@@ -143,9 +143,9 @@ describe("Feeling-finder subject integration & 988/911 crisis-handler priority",
         crisisBridge: data.crisisBridge,
       }),
     );
-    expect(html).toContain("Browse or search by subject");
-    expect(html).toContain("ff-subject-input");
-    expect(html).toContain("ff-subject-chip-forgiveness");
+    expect(html).toContain("or search any Bible subject");
+    expect(html).toContain("ff-tab-subjects");
+    expect(html).toContain('data-testid="ff-tab-feelings"');
   });
 
   it("keeps 988/911 crisis detection at highest priority over any topic/subject lookup", () => {

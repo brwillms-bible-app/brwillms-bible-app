@@ -50,6 +50,28 @@ export default function CopyrightPage() {
         </p>
       )}
 
+      <h2>Subject Guide sources</h2>
+      <p data-testid="copyright-subject-sources">
+        The Subject Guide&rsquo;s &ldquo;Key verses&rdquo; are drawn from the{" "}
+        <a href="https://www.openbible.info/topics/" target="_blank" rel="noopener noreferrer">
+          OpenBible.info Topical Bible
+        </a>
+        , licensed under{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">
+          CC BY 4.0
+        </a>{" "}
+        (filtered and adapted). Its subject index comes from{" "}
+        <a href="https://github.com/BradyStephenson/bible-data" target="_blank" rel="noopener noreferrer">
+          Brady Stephenson&rsquo;s BibleData
+        </a>
+        , licensed under{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">
+          CC BY 4.0
+        </a>
+        , and from Orville J. Nave, <em>Nave&rsquo;s Topical Bible</em> (1896, public domain). All verse wording shown is
+        from the Berean Standard Bible.
+      </p>
+
       <h2>Artwork, intros, and maps</h2>
       <p>
         Illustrations, character portraits, book introductions, map panels, and timing cues are original works made for

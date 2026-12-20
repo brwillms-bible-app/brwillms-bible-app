@@ -129,20 +129,19 @@ export function FeelingFinder({
   crisisBridge?: SceneBridge;
 }) {
   const [text, setText] = useState("");
-  const [submitted, setSubmitted] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const resultRef = useRef<HTMLDivElement>(null);
 
-  // Nave's Topical Bible subject browser state
-  const [subjectQuery, setSubjectQuery] = useState("");
+  // One unified search drives both feelings and Bible subjects.
   const [subjectHits, setSubjectHits] = useState<TopicSummary[]>([]);
   const [subjectSearching, setSubjectSearching] = useState(false);
   const [activeTopic, setActiveTopic] = useState<ResolvedTopicDetail | null>(null);
   const [loadingTopic, setLoadingTopic] = useState(false);
+  const [tab, setTab] = useState<"feelings" | "subjects">("feelings");
   const topicPanelRef = useRef<HTMLDivElement>(null);
 
-  // Crisis check runs FIRST on both the feeling input and the subject search input.
-  const subjectCrisis = useMemo(() => detectCrisis(subjectQuery).crisis, [subjectQuery]);
+  // Crisis check runs FIRST on the unified search box, live, before feelings or subjects.
+  const crisis = useMemo(() => detectCrisis(text).crisis, [text]);
 
   const loadTopic = useCallback((slug: string) => {
     setLoadingTopic(true);
@@ -166,18 +165,21 @@ export function FeelingFinder({
     const id = params.get("feeling");
     if (id && states.some((s) => s.id === id)) setSelectedId(id);
     const topicSlug = params.get("topic");
-    if (topicSlug) loadTopic(topicSlug);
+    if (topicSlug) {
+      setTab("subjects");
+      loadTopic(topicSlug);
+    }
   }, [states, loadTopic]);
 
-  // Live Nave's subject search (strictly skipped if crisis phrase detected)
+  // Live Bible-subject suggestions under the unified box (strictly skipped if a crisis phrase is detected)
   useEffect(() => {
-    if (subjectCrisis) {
+    if (crisis) {
       setSubjectHits([]);
       setActiveTopic(null);
       setSubjectSearching(false);
       return;
     }
-    const q = subjectQuery.trim();
+    const q = text.trim();
     if (q.length < 2) {
       setSubjectHits([]);
       setSubjectSearching(false);
@@ -202,49 +204,77 @@ export function FeelingFinder({
       controller.abort();
       window.clearTimeout(t);
     };
-  }, [subjectQuery, subjectCrisis]);
+  }, [text, crisis]);
 
   const byId = useMemo(() => new Map(states.map((s) => [s.id, s])), [states]);
-  const response = submitted === null ? null : respondToFeelingInput(submitted);
+  const typed = text.trim();
+  const response = typed ? respondToFeelingInput(typed) : null;
   const selected = selectedId ? byId.get(selectedId) : undefined;
-  const showCrisis = response?.kind === "crisis" || subjectCrisis;
+  const showCrisis = crisis || response?.kind === "crisis";
 
   useEffect(() => {
-    if (showCrisis || response || selected) resultRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
-  }, [showCrisis, response, selected]);
+    if (showCrisis || selected) resultRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
+  }, [showCrisis, selected]);
 
   const submit = (event: React.FormEvent) => {
     event.preventDefault();
     setSelectedId(null);
-    setSubmitted(text);
+    resultRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
   };
 
   const reset = () => {
     setSelectedId(null);
-    setSubmitted(null);
+    setActiveTopic(null);
     setText("");
+    setSubjectHits([]);
   };
+
+  // Tapping any preset pill clears the stale typed query and its hits, so the search box never disagrees with the selection.
+  const clearTypedSearch = () => {
+    setText("");
+    setSubjectHits([]);
+    setSubjectSearching(false);
+  };
+
+  const chooseFeeling = (id: string) => {
+    clearTypedSearch();
+    setActiveTopic(null);
+    setSelectedId(id);
+  };
+
+  const chooseSubject = (slug: string) => {
+    clearTypedSearch();
+    setSelectedId(null);
+    setTab("subjects");
+    loadTopic(slug);
+  };
+
+  const showTypedResults = !showCrisis && !selected && !activeTopic && !loadingTopic && typed.length > 0;
 
   return (
     <div className="ff" data-testid="feeling-finder">
       <form className="ff-form" onSubmit={submit} role="search" aria-label="What's on your mind today?">
         <label htmlFor="ff-input" className="ff-label">
-          Tell us in your own words, or choose a feeling below.
+          Tell us what&apos;s on your mind, or search any Bible subject.
         </label>
         <div className="ff-input-row">
           <input
             id="ff-input"
-            type="text"
+            type="search"
             className="ff-input"
             value={text}
-            onChange={(e) => setText(e.target.value)}
-            placeholder="For example: I'm worn out, or I feel alone"
+            onChange={(e) => {
+              setText(e.target.value);
+              setSelectedId(null);
+              setActiveTopic(null);
+            }}
+            placeholder="Tell us what's on your mind, or search any Bible subject…"
             autoComplete="off"
             enterKeyHint="search"
             data-testid="ff-input"
           />
           <button type="submit" className="hub-btn primary ff-submit" data-testid="ff-submit">
-            Find a passage
+            Find verses
           </button>
         </div>
       </form>
@@ -252,171 +282,82 @@ export function FeelingFinder({
       <div ref={resultRef} className="ff-results" aria-live="polite">
         {showCrisis ? <CrisisNote passages={crisisPassages} bridge={crisisBridge} /> : null}
 
-        {!showCrisis && response?.kind === "matches" ? (
-          <div className="ff-match-list" data-testid="ff-matches">
-            <p className="ff-results-heading">Here is what might meet you where you are:</p>
-            {response.matches.map((m) => {
-              const view = byId.get(m.state.id);
-              return view ? <StateCard key={m.state.id} state={view} /> : null;
-            })}
-            <button type="button" className="ff-back" onClick={reset} data-testid="ff-back">
-              ← Choose another feeling
-            </button>
-          </div>
-        ) : null}
-
-        {!showCrisis && response?.kind === "none" ? (
-          <div className="ff-none" data-testid="ff-none">
-            <p className="ff-results-heading">
-              We couldn&apos;t match those words to a feeling yet. You can choose one below, search by Bible subject
-              further down, or sit with one of these:
-            </p>
-            <div className="ff-match-list">
-              {response.suggestions.map((s) => {
-                const view = byId.get(s.id);
-                return view ? <StateCard key={s.id} state={view} /> : null;
-              })}
-            </div>
-          </div>
-        ) : null}
-
         {!showCrisis && selected ? <StateCard state={selected} onBack={reset} /> : null}
-      </div>
 
-      {!showCrisis && !selected && (!response || response.kind === "empty") ? (
-        <div className="ff-groups" data-testid="ff-groups">
-          {TONE_ORDER.map(({ tone, heading }) => (
-            <section key={tone} className="ff-group" aria-labelledby={"ff-group-" + tone}>
-              <h2 id={"ff-group-" + tone} className="ff-group-title">
-                {heading}
-              </h2>
-              <ul className="ff-chips">
-                {states
-                  .filter((s) => s.tone === tone)
-                  .map((s) => (
-                    <li key={s.id}>
-                      <button
-                        type="button"
-                        className={"ff-chip ff-chip-" + tone}
-                        onClick={() => {
-                          setSubmitted(null);
-                          setSelectedId(s.id);
-                        }}
-                        data-testid={"ff-chip-" + s.id}
-                      >
-                        {s.label}
-                      </button>
+        {!showCrisis && !selected && (loadingTopic || activeTopic) ? (
+          <div className="ff-subjects ff-topic-result" data-testid="ff-subjects">
+            {loadingTopic ? <p className="ff-subjects-intro">Loading verses…</p> : null}
+        {!loadingTopic && activeTopic ? (
+          <div ref={topicPanelRef} className="ff-topic-panel" data-testid="ff-topic-panel" data-topic-slug={activeTopic.slug}>
+            <div className="ff-topic-panel-head">
+              <h3 className="ff-topic-panel-title">{activeTopic.title}</h3>
+              <button
+                type="button"
+                className="ff-topic-panel-close"
+                onClick={() => setActiveTopic(null)}
+                data-testid="ff-topic-close"
+              >
+                Close
+              </button>
+            </div>
+            <p className="topic-summary">
+              {activeTopic.refCount} mapped Scripture {activeTopic.refCount === 1 ? "reference" : "references"}
+              {" · "}
+              {activeTopic.openBookRefCount} in open Emmaus books
+              {" · "}
+              {activeTopic.comingSoonRefCount} in coming-soon books
+            </p>
+    
+            {activeTopic.topLayer ? (
+              <div className="topic-start-here" data-testid="ff-topic-start-here">
+                <h4 className="topic-start-here-title">{activeTopic.topLayer.title}</h4>
+                <p className="topic-start-here-intro">{activeTopic.topLayer.intro}</p>
+                <ul className="topic-verse-list">
+                  {activeTopic.topLayer.refs.map((v) => (
+                    <li
+                      key={"start-" + v.label}
+                      className={"topic-verse-card " + (v.isOpenBook ? "is-open-book" : "is-coming-soon")}
+                    >
+                      <div className="topic-verse-head">
+                        <Link href={v.href} className="topic-verse-ref">
+                          {v.label}
+                        </Link>
+                        <span className={"topic-book-badge " + (v.isOpenBook ? "is-open" : "is-soon")}>
+                          {v.isOpenBook ? "Open in Emmaus" : "Coming soon · BSB text"}
+                        </span>
+                      </div>
+                      {v.text ? <p className="topic-verse-text">{v.text}</p> : null}
                     </li>
                   ))}
-              </ul>
-            </section>
-          ))}
-        </div>
-      ) : null}
-
-      {!showCrisis ? (
-        <section className="ff-subjects" aria-labelledby="ff-subjects-heading" data-testid="ff-subjects">
-          <div className="ff-subjects-head">
-            <h2 id="ff-subjects-heading" className="ff-subjects-title">
-              Browse or search by subject
-            </h2>
-            <p className="ff-subjects-intro">
-              Explore over 5,000 Bible subjects — forgiveness, grief, prayer, courage,
-              faith, and more.
-            </p>
-          </div>
-
-          <div className="ff-input-row">
-            <label htmlFor="ff-subject-input" className="sr-only">
-              Search Bible subjects
-            </label>
-            <input
-              id="ff-subject-input"
-              type="search"
-              className="ff-input"
-              value={subjectQuery}
-              onChange={(e) => setSubjectQuery(e.target.value)}
-              placeholder="Search a subject: forgiveness, prayer, courage, faith…"
-              autoComplete="off"
-              data-testid="ff-subject-input"
-            />
-          </div>
-
-          {subjectSearching ? <p className="ff-subjects-intro">Searching subjects…</p> : null}
-
-          {!subjectSearching && subjectHits.length > 0 ? (
-            <ul className="ff-subject-results" data-testid="ff-subject-results">
-              {subjectHits.map((t) => (
-                <li key={t.slug}>
-                  <button
-                    type="button"
-                    className="ff-subject-hit"
-                    onClick={() => loadTopic(t.slug)}
-                    data-testid={"ff-subject-hit-" + t.slug}
-                  >
-                    <span className="ff-subject-hit-title">{t.title}</span>
-                    <span className="ff-subject-hit-meta">
-                      {t.refCount} {t.refCount === 1 ? "ref" : "refs"}
-                    </span>
-                  </button>
-                </li>
-              ))}
-            </ul>
-          ) : null}
-
-          {!subjectSearching && subjectQuery.trim().length >= 2 && subjectHits.length === 0 ? (
-            <p className="ff-subjects-intro" data-testid="ff-subject-empty">
-              No subjects matched &ldquo;{subjectQuery.trim()}&rdquo;. Try a broader word like forgiveness, prayer, or
-              hope.
-            </p>
-          ) : null}
-
-          <ul className="topic-chips" aria-label="Popular Bible subjects" data-testid="ff-subject-chips">
-            {FEATURED_SUBJECT_CHIPS.map((chip) => (
-              <li key={chip.slug}>
-                <button
-                  type="button"
-                  className={"topic-chip" + (activeTopic?.slug === chip.slug ? " is-active" : "")}
-                  onClick={() => loadTopic(chip.slug)}
-                  data-testid={"ff-subject-chip-" + chip.slug}
-                >
-                  {chip.label}
-                </button>
-              </li>
-            ))}
-          </ul>
-
-          {loadingTopic ? <p className="ff-subjects-intro">Loading verses…</p> : null}
-
-          {!loadingTopic && activeTopic ? (
-            <div ref={topicPanelRef} className="ff-topic-panel" data-testid="ff-topic-panel" data-topic-slug={activeTopic.slug}>
-              <div className="ff-topic-panel-head">
-                <h3 className="ff-topic-panel-title">{activeTopic.title}</h3>
-                <button
-                  type="button"
-                  className="ff-topic-panel-close"
-                  onClick={() => setActiveTopic(null)}
-                  data-testid="ff-topic-close"
-                >
-                  Close
-                </button>
+                </ul>
               </div>
-              <p className="topic-summary">
-                {activeTopic.refCount} mapped Scripture {activeTopic.refCount === 1 ? "reference" : "references"}
-                {" · "}
-                {activeTopic.openBookRefCount} in open Emmaus books
-                {" · "}
-                {activeTopic.comingSoonRefCount} in coming-soon books
-              </p>
-
-              {activeTopic.topLayer ? (
-                <div className="topic-start-here" data-testid="ff-topic-start-here">
-                  <h4 className="topic-start-here-title">{activeTopic.topLayer.title}</h4>
-                  <p className="topic-start-here-intro">{activeTopic.topLayer.intro}</p>
+            ) : null}
+    
+            {activeTopic.seeAlso.length > 0 ? (
+              <ul className="topic-chips" aria-label="Related subjects">
+                {activeTopic.seeAlso.slice(0, 6).map((rel) => (
+                  <li key={rel.slug}>
+                    <button
+                      type="button"
+                      className="topic-chip"
+                      onClick={() => chooseSubject(rel.slug)}
+                      data-testid={"ff-topic-seealso-" + rel.slug}
+                    >
+                      See also: {rel.title}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+    
+            <div className="topic-subtopics">
+              {activeTopic.subtopics.slice(0, 4).map((st, idx) => (
+                <div key={st.label + "-" + idx} className="topic-subtopic">
+                  <h4 className="topic-subtopic-title">{st.label}</h4>
                   <ul className="topic-verse-list">
-                    {activeTopic.topLayer.refs.map((v) => (
+                    {st.refs.slice(0, 4).map((v) => (
                       <li
-                        key={"start-" + v.label}
+                        key={v.bookSlug + "-" + v.label + "-" + idx}
                         className={"topic-verse-card " + (v.isOpenBook ? "is-open-book" : "is-coming-soon")}
                       >
                         <div className="topic-verse-head">
@@ -432,63 +373,170 @@ export function FeelingFinder({
                     ))}
                   </ul>
                 </div>
-              ) : null}
+              ))}
+            </div>
+    
+            <div className="ff-topic-panel-actions">
+              <Link
+                href={"/topics/" + activeTopic.slug}
+                className="ff-topic-full-link"
+                data-testid="ff-topic-view-all"
+              >
+                View all {activeTopic.refCount} references for {activeTopic.title} →
+              </Link>
+            </div>
+          </div>
+        ) : null}
+    
+          </div>
+        ) : null}
 
-              {activeTopic.seeAlso.length > 0 ? (
-                <ul className="topic-chips" aria-label="Related subjects">
-                  {activeTopic.seeAlso.slice(0, 6).map((rel) => (
-                    <li key={rel.slug}>
+        {showTypedResults ? (
+          <div className="ff-combined" data-testid="ff-combined-results">
+            {response?.kind === "matches" ? (
+              <div className="ff-match-list" data-testid="ff-matches">
+                <p className="ff-results-heading">Here is what might meet you where you are:</p>
+                {response.matches.map((m) => {
+                  const view = byId.get(m.state.id);
+                  return view ? <StateCard key={m.state.id} state={view} /> : null;
+                })}
+              </div>
+            ) : null}
+
+            {response?.kind === "none" && !subjectSearching && subjectHits.length === 0 ? (
+              <div className="ff-none" data-testid="ff-none">
+                <p className="ff-results-heading">
+                  We couldn&apos;t match those words to a feeling or subject yet. You can choose a feeling below, or sit
+                  with one of these:
+                </p>
+                <div className="ff-match-list">
+                  {response.suggestions.map((s) => {
+                    const view = byId.get(s.id);
+                    return view ? <StateCard key={s.id} state={view} /> : null;
+                  })}
+                </div>
+              </div>
+            ) : null}
+
+            {subjectSearching ? <p className="ff-subjects-intro">Searching subjects…</p> : null}
+
+            {!subjectSearching && subjectHits.length > 0 ? (
+              <div className="ff-subject-matches" data-testid="ff-subject-matches">
+                <p className="ff-results-heading ff-subject-matches-heading">Matching Bible subjects</p>
+                <ul className="ff-subject-results" data-testid="ff-subject-results">
+                  {subjectHits.map((t) => (
+                    <li key={t.slug}>
                       <button
                         type="button"
-                        className="topic-chip"
-                        onClick={() => loadTopic(rel.slug)}
-                        data-testid={"ff-topic-seealso-" + rel.slug}
+                        className="ff-subject-hit"
+                        onClick={() => chooseSubject(t.slug)}
+                        data-testid={"ff-subject-hit-" + t.slug}
                       >
-                        See also: {rel.title}
+                        <span className="ff-subject-hit-title">{t.title}</span>
+                        <span className="ff-subject-hit-meta">
+                          {t.refCount} {t.refCount === 1 ? "ref" : "refs"}
+                        </span>
                       </button>
                     </li>
                   ))}
                 </ul>
-              ) : null}
+              </div>
+            ) : null}
+          </div>
+        ) : null}
+      </div>
 
-              <div className="topic-subtopics">
-                {activeTopic.subtopics.slice(0, 4).map((st, idx) => (
-                  <div key={st.label + "-" + idx} className="topic-subtopic">
-                    <h4 className="topic-subtopic-title">{st.label}</h4>
-                    <ul className="topic-verse-list">
-                      {st.refs.slice(0, 4).map((v) => (
-                        <li
-                          key={v.bookSlug + "-" + v.label + "-" + idx}
-                          className={"topic-verse-card " + (v.isOpenBook ? "is-open-book" : "is-coming-soon")}
-                        >
-                          <div className="topic-verse-head">
-                            <Link href={v.href} className="topic-verse-ref">
-                              {v.label}
-                            </Link>
-                            <span className={"topic-book-badge " + (v.isOpenBook ? "is-open" : "is-soon")}>
-                              {v.isOpenBook ? "Open in Emmaus" : "Coming soon · BSB text"}
-                            </span>
-                          </div>
-                          {v.text ? <p className="topic-verse-text">{v.text}</p> : null}
+      {!showCrisis ? (
+        <div className="ff-browse" data-testid="ff-browse">
+          <div className="ff-tabs" role="tablist" aria-label="Browse feelings or subjects">
+            <button
+              type="button"
+              role="tab"
+              id="ff-tab-feelings"
+              aria-selected={tab === "feelings"}
+              aria-controls="ff-tabpanel-feelings"
+              className={"ff-tab" + (tab === "feelings" ? " is-active" : "")}
+              onClick={() => setTab("feelings")}
+              data-testid="ff-tab-feelings"
+            >
+              Feelings
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="ff-tab-subjects"
+              aria-selected={tab === "subjects"}
+              aria-controls="ff-tabpanel-subjects"
+              className={"ff-tab" + (tab === "subjects" ? " is-active" : "")}
+              onClick={() => setTab("subjects")}
+              data-testid="ff-tab-subjects"
+            >
+              Subjects
+            </button>
+          </div>
+
+          {tab === "feelings" ? (
+            <div
+              className="ff-groups"
+              role="tabpanel"
+              id="ff-tabpanel-feelings"
+              aria-labelledby="ff-tab-feelings"
+              data-testid="ff-groups"
+            >
+              {TONE_ORDER.map(({ tone, heading }) => (
+                <section key={tone} className="ff-group" aria-labelledby={"ff-group-" + tone}>
+                  <h2 id={"ff-group-" + tone} className="ff-group-title">
+                    {heading}
+                  </h2>
+                  <ul className="ff-chips">
+                    {states
+                      .filter((s) => s.tone === tone)
+                      .map((s) => (
+                        <li key={s.id}>
+                          <button
+                            type="button"
+                            className={"ff-chip ff-chip-" + tone + (selectedId === s.id ? " is-active" : "")}
+                            aria-pressed={selectedId === s.id}
+                            onClick={() => chooseFeeling(s.id)}
+                            data-testid={"ff-chip-" + s.id}
+                          >
+                            {s.label}
+                          </button>
                         </li>
                       ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-
-              <div className="ff-topic-panel-actions">
-                <Link
-                  href={"/topics/" + activeTopic.slug}
-                  className="ff-topic-full-link"
-                  data-testid="ff-topic-view-all"
-                >
-                  View all {activeTopic.refCount} references for {activeTopic.title} →
-                </Link>
-              </div>
+                  </ul>
+                </section>
+              ))}
             </div>
-          ) : null}
-        </section>
+          ) : (
+            <section
+              className="ff-subjects"
+              role="tabpanel"
+              id="ff-tabpanel-subjects"
+              aria-labelledby="ff-tab-subjects"
+              data-testid="ff-subjects-tab"
+            >
+              <p className="ff-subjects-intro">
+                Type any of 5,000+ Bible subjects in the search box above, or start with one of these.
+              </p>
+              <ul className="topic-chips" aria-label="Popular Bible subjects" data-testid="ff-subject-chips">
+                {FEATURED_SUBJECT_CHIPS.map((chip) => (
+                  <li key={chip.slug}>
+                    <button
+                      type="button"
+                      className={"topic-chip" + (activeTopic?.slug === chip.slug ? " is-active" : "")}
+                      aria-pressed={activeTopic?.slug === chip.slug}
+                      onClick={() => chooseSubject(chip.slug)}
+                      data-testid={"ff-subject-chip-" + chip.slug}
+                    >
+                      {chip.label}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
       ) : null}
 
       <aside className="ff-support" data-testid="ff-support-note">

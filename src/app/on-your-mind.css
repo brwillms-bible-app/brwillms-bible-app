@@ -198,3 +198,33 @@ html[data-theme="night"] .ff-crisis-911 { color: var(--ink); }
   white-space: normal;
   overflow-wrap: anywhere;
 }
+
+/* Condensed layout: Feelings | Subjects segmented toggle */
+.ff-browse { margin-top: 22px; }
+.ff-tabs {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg) 80%, var(--ink) 6%);
+  margin-bottom: 14px;
+}
+.ff-tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 8px 20px;
+  min-height: 44px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.ff-tab.is-active { background: var(--accent, #8a5a2b); color: var(--bg); }
+.ff-tab:focus-visible { outline: 3px solid var(--accent2, #8a5a2b); outline-offset: 2px; }
+.ff-subject-matches { margin-top: 14px; }
+.ff-subject-matches-heading { font-size: 1rem; }
+.ff-topic-result { margin-top: 4px; }

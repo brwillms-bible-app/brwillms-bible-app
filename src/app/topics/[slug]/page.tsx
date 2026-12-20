@@ -170,8 +170,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
       ) : null}
 
       <p className="topic-attribution" data-testid="topic-attribution">
-        {topic.topLayer?.kind === "openbible" ? (
-          <>
+        <>
             Key verses:{" "}
             <a href="https://www.openbible.info/topics/" rel="noopener noreferrer" target="_blank">
               OpenBible.info Topical Bible
@@ -182,7 +181,6 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
             </a>{" "}
             (filtered and adapted; verse text from the BSB).{" "}
           </>
-        ) : null}
         Subject index: Orville J. Nave, <em>Nave&apos;s Topical Bible</em> (1896), public domain. Structured dataset:{" "}
         <a href="https://github.com/BradyStephenson/bible-data" rel="noopener noreferrer" target="_blank">
           BibleData

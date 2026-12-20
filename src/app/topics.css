@@ -136,11 +136,15 @@
   color: var(--ink);
 }
 .topic-attribution {
-  margin: 8px 0 0;
-  font-size: 0.85rem;
-  color: var(--muted);
-  line-height: 1.45;
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+  /* Blend muted toward ink so the credits stay quiet but clearly legible in light and dark. */
+  color: color-mix(in srgb, var(--ink) 72%, var(--muted));
+  line-height: 1.55;
 }
+.topic-attribution a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .topic-nav-links {
   display: flex;
   gap: 16px;

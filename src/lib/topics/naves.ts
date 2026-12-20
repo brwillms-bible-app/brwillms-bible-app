@@ -101,6 +101,7 @@ const MODERN_ALIASES: Record<string, string[]> = {
   stress: ["care", "peace", "rest"],
   stressed: ["care", "peace", "rest"],
   tired: ["rest", "weariness"],
+  worn: ["weary", "tired", "rest"],
   exhausted: ["rest", "weariness"],
   guidance: ["guidance", "wisdom", "counsel"],
   marriage: ["marriage", "husband", "wife"],
@@ -257,7 +258,7 @@ export function getNavesMeta() {
  * Searches Nave's Topical Bible subjects by keyword or phrase.
  * Ranks exact matches and curated modern aliases first, then prefix matches, then word-boundary matches.
  */
-export function searchTopics(query: string, limit = 8): TopicSummary[] {
+function searchTopicsOnce(query: string, limit = 8): TopicSummary[] {
   const norm = normQuery(query);
   if (norm.length < 2) return [];
   const words = norm.split(" ").filter((w) => w.length >= 2);
@@ -340,6 +341,41 @@ export function searchTopics(query: string, limit = 8): TopicSummary[] {
   const restModern = modern.filter((m) => !exactModern.includes(m));
   // Never surface a dead-end subject with no verses at all (e.g. Nave's "Comfort" is only a "See ..." pointer).
   return [...exactModern, ...navesHits, ...restModern].filter((t) => t.refCount > 0).slice(0, limit);
+}
+
+const PHRASE_STOPWORDS = new Set([
+  "i", "im", "i'm", "am", "me", "my", "myself", "we", "us", "our", "you", "your", "he", "she", "it", "they", "them",
+  "is", "are", "was", "were", "be", "been", "being", "do", "does", "did", "have", "has", "had", "can", "cant", "cannot",
+  "will", "would", "should", "could", "the", "a", "an", "and", "or", "but", "of", "to", "in", "on", "at", "for", "with",
+  "about", "from", "by", "so", "too", "very", "really", "just", "feel", "feeling", "feels", "felt", "like", "why",
+  "what", "how", "when", "not", "no", "dont", "all", "some", "this", "that", "get", "got", "out",
+]);
+
+/**
+ * Public subject search. Tries the whole query first; if a natural phrase (e.g. "I'm worn out") finds nothing,
+ * retries with its meaningful words (aliases included) so everyday phrases still surface Bible subjects.
+ * Crisis phrases always return no subjects (the 988/911 card takes priority).
+ */
+export function searchTopics(query: string, limit = 8): TopicSummary[] {
+  if (detectCrisis(query).crisis) return [];
+  const direct = searchTopicsOnce(query, limit);
+  if (direct.length > 0) return direct;
+  const words = normQuery(query)
+    .split(" ")
+    .filter((w) => w.length >= 3 && !PHRASE_STOPWORDS.has(w));
+  if (words.length === 0 || normQuery(query).split(" ").length < 2) return direct;
+  const merged: TopicSummary[] = [];
+  const seen = new Set<string>();
+  // Longer words first (usually the emotional keyword), then original order.
+  const ordered = [...words].sort((a, b) => b.length - a.length);
+  for (const w of ordered) {
+    for (const hit of searchTopicsOnce(w, limit)) {
+      if (seen.has(hit.slug)) continue;
+      seen.add(hit.slug);
+      merged.push(hit);
+    }
+  }
+  return merged.slice(0, limit);
 }
 
 /**

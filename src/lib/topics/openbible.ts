@@ -29,6 +29,7 @@ export function openbibleSlugify(q: string): string {
 /** Modern everyday words -> OpenBible.info topic slugs. */
 export const OPENBIBLE_ALIASES: Record<string, string> = {
   burnout: "weary",
+  worn: "weary",
   "burned-out": "weary",
   "burnt-out": "weary",
   exhausted: "tired",

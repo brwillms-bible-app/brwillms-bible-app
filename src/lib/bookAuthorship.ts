@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  ephesians: {
+    writtenBy: "Paul the Apostle, writing as a prisoner of Christ Jesus in Rome (Ephesians 1:1; 3:1; 6:20), carried to Ephesus and Asia Minor by Tychicus (Ephesians 6:21–22).",
+    transmitted:
+      "Written around AD 60–62 during Paul's first Roman house arrest and circulated among Ephesus and neighboring churches in Roman Asia; preserved in Papyrus 46 (c. AD 175–225) and the major fourth-century codices.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

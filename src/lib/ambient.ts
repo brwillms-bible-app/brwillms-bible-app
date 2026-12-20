@@ -572,6 +572,16 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Ephesians (non-audio Definition of Done, Dec 20, 2026): Ephesus/Rome cityscapes & households = city;
+  // Paul praying in chains at twilight = night; walking in light in Ephesian garden = garden.
+  "ephesians-spiritual-blessings-in-christ": "city",
+  "ephesians-saved-by-grace-through-faith": "city",
+  "ephesians-mystery-and-prayer-for-fullness": "night",
+  "ephesians-unity-of-the-body": "city",
+  "ephesians-put-on-the-new-self": "city",
+  "ephesians-walk-in-love-and-light": "garden",
+  "ephesians-christ-and-the-christian-household": "city",
+  "ephesians-the-full-armor-of-god": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -1,0 +1,319 @@
+{
+  "_note": "Geographically grounded maps and routes for Proverbs.",
+  "maps": {
+    "proverbs-jerusalem-gates-and-court": {
+      "title": "Jerusalem's Royal Court & City Gates",
+      "context": "Proverbs comes alive in the daily spaces of ancient Jerusalem: Solomon's royal palace and Temple Mount, the bubbling Gihon Spring below the eastern slope, and the bustling city gates where Lady Wisdom calls out and elders decide justice (Proverbs 1, 4, 8, 15, 16, 29, 31). Locations are approximate.",
+      "center": [
+        35.235,
+        31.775
+      ],
+      "zoom": 14.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "City Gate",
+        "Temple Mount"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 50,
+          "y": 54,
+          "note": "Capital of Solomon's united kingdom and Hezekiah's Judah, where Israel's royal wisdom collections were authored, taught, and copied (Proverbs 1:1; 25:1)."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.236,
+          "lat": 31.778,
+          "x": 54,
+          "y": 34,
+          "note": "The royal and temple precinct built by Solomon, anchoring Israel's worship and the reverence that Proverbs calls 'the fear of the LORD' (Proverbs 1:7; 3:9)."
+        },
+        {
+          "name": "City Gate",
+          "lng": 35.233,
+          "lat": 31.771,
+          "x": 42,
+          "y": 66,
+          "note": "Public square, market, and civic court of ancient Jerusalem where Lady Wisdom cries aloud (Proverbs 8:3) and the noble wife's husband sits among the elders (Proverbs 31:23, 31)."
+        },
+        {
+          "name": "Gihon Spring",
+          "lng": 35.237,
+          "lat": 31.773,
+          "x": 64,
+          "y": 56,
+          "note": "Jerusalem's vital natural spring in the Kidron Valley—vivid backdrop for Proverbs' imagery of guarding the heart as the wellspring of life (Proverbs 4:23; 13:14)."
+        }
+      ]
+    },
+    "proverbs-judah-solomon-to-hezekiah": {
+      "title": "Judah from Solomon to Hezekiah",
+      "context": "Between Solomon's reign (10th century BC) and Hezekiah's royal scribes (late 8th century BC), wisdom and literacy flourished across Judah's fortified cities, hill-country vineyards, and harvest terraces (Proverbs 6, 22, 24, 25–29). Locations are approximate.",
+      "center": [
+        35.12,
+        31.68
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "Lachish",
+        "Gezer"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 62,
+          "y": 38,
+          "note": "Seat of Solomon's wisdom court and later Hezekiah's scriptorium, where royal scribes copied Proverbs 25–29 (Proverbs 25:1)."
+        },
+        {
+          "name": "Gezer",
+          "lng": 34.919,
+          "lat": 31.859,
+          "x": 24,
+          "y": 22,
+          "note": "Fortified Solomonic city where the 10th-century BC Gezer Calendar limestone tablet was discovered, illustrating early Hebrew agricultural literacy."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 58,
+          "y": 54,
+          "note": "Hill-country town of terraced barley fields and vineyards just south of Jerusalem, evoking Proverbs' harvest lessons from the ant and the well-tended field (Proverbs 6:6–8; 24:30–34)."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.099,
+          "lat": 31.532,
+          "x": 46,
+          "y": 80,
+          "note": "Ancient Judean highland center of vineyards, orchards, and royal storage hubs stamped with Hezekiah-era LMLK ('belonging to the king') jar seals."
+        },
+        {
+          "name": "Lachish",
+          "lng": 34.849,
+          "lat": 31.565,
+          "x": 18,
+          "y": 74,
+          "note": "Second-largest fortified city of Hezekiah's Judah, yielding abundant LMLK royal administrative jar handles from the exact era Proverbs 25–29 was compiled."
+        }
+      ]
+    },
+    "proverbs-wisdom-crossroads-egypt-to-judah": {
+      "title": "Ancient Wisdom Crossroads: Egypt to Judah",
+      "context": "Israel's sages did not live in isolation; Solomon's court interacted with the international wisdom traditions of Egypt and the Levant, reshaping common Near Eastern counsel around the fear of the LORD (1 Kings 4:30; Proverbs 22:17–24:22). Locations are approximate.",
+      "center": [
+        33.5,
+        29
+      ],
+      "zoom": 5.4,
+      "focusPlaces": [
+        "Jerusalem",
+        "Thebes"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 72,
+          "y": 26,
+          "note": "Home of Israel's royal wisdom school, where the 'thirty sayings' of Proverbs 22:17–24:22 ground ethical instruction in trust in the LORD (Proverbs 22:19–20)."
+        },
+        {
+          "name": "Gaza",
+          "lng": 34.467,
+          "lat": 31.501,
+          "x": 62,
+          "y": 30,
+          "note": "Coastal gateway along the Via Maris trade road linking Judah and Egypt for diplomats, merchants, and traveling scribes."
+        },
+        {
+          "name": "Memphis",
+          "lng": 31.255,
+          "lat": 29.849,
+          "x": 34,
+          "y": 48,
+          "note": "Major Egyptian administrative capital near the Nile Delta, center of scribal training and diplomatic exchange with Levantine courts."
+        },
+        {
+          "name": "Thebes",
+          "lng": 32.639,
+          "lat": 25.687,
+          "x": 48,
+          "y": 84,
+          "note": "Upper Egyptian cultural center where the papyrus of the Instruction of Amenemope (British Museum EA 10474) was preserved—a famous ancient parallel to Proverbs 22:17–24:22."
+        }
+      ]
+    },
+    "proverbs-arabia-and-massa-trade-roads": {
+      "title": "Massa & the Arabian Caravan Roads",
+      "context": "The final two chapters of Proverbs preserve wisdom from Agur and King Lemuel—both linked in the Hebrew text to 'Massa' (or 'oracle'), an Ishmaelite oasis region in northern Arabia connected to Judah by the caravan roads (Genesis 25:14; Proverbs 30:1; 31:1). Locations are approximate.",
+      "center": [
+        37,
+        29.8
+      ],
+      "zoom": 5.5,
+      "focusPlaces": [
+        "Massa",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 34,
+          "y": 26,
+          "note": "Destination of caravan traders and international wisdom collected into Israel's Scriptures, where Agur's and Lemuel's sayings conclude Proverbs."
+        },
+        {
+          "name": "Ezion-Geber",
+          "lng": 34.996,
+          "lat": 29.558,
+          "x": 30,
+          "y": 54,
+          "note": "Red Sea port at the Gulf of Aqaba connecting Solomon's kingdom with Arabian spice and trade routes."
+        },
+        {
+          "name": "Tema",
+          "lng": 38.544,
+          "lat": 27.629,
+          "x": 74,
+          "y": 78,
+          "note": "Prominent northern Arabian oasis hub along the frankincense caravan highway, neighboring the Ishmaelite region of Massa."
+        },
+        {
+          "name": "Massa",
+          "lng": 39.867,
+          "lat": 29.811,
+          "x": 84,
+          "y": 50,
+          "note": "Northern Arabian oasis region (often associated with the Dumat al-Jandal / northern Arabian desert corridor) linked to Ishmael's descendants and to the headings of Agur and King Lemuel (Proverbs 30:1; 31:1)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "proverbs-wisdom-corridor-egypt-to-jerusalem": {
+      "title": "The Scribal & Diplomatic Corridor (Egypt to Jerusalem)",
+      "subtitle": "International Wisdom Exchange Along the Via Maris",
+      "reference": "Proverbs 22:17–24:22",
+      "stops": [
+        {
+          "name": "Thebes",
+          "lng": 32.639,
+          "lat": 25.687,
+          "x": 48,
+          "y": 84,
+          "note": "Nile Valley home of Egyptian wisdom manuscripts such as the Instruction of Amenemope."
+        },
+        {
+          "name": "Memphis",
+          "lng": 31.255,
+          "lat": 29.849,
+          "x": 34,
+          "y": 48,
+          "note": "Royal administrative capital linking Upper Egypt to the Sinai coastal road."
+        },
+        {
+          "name": "Gaza",
+          "lng": 34.467,
+          "lat": 31.501,
+          "x": 62,
+          "y": 30,
+          "note": "Coastal caravan junction entering southern Canaan along the Via Maris."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 72,
+          "y": 26,
+          "note": "Israel's sages anchor wisdom firmly in the fear of the LORD, the covenant God of Israel."
+        }
+      ],
+      "path": [
+        [
+          32.639,
+          25.687
+        ],
+        [
+          31.255,
+          29.849
+        ],
+        [
+          34.467,
+          31.501
+        ],
+        [
+          35.235,
+          31.773
+        ]
+      ]
+    },
+    "proverbs-arabian-incense-road-to-judah": {
+      "title": "Northern Arabian Caravan Road (Massa to Jerusalem)",
+      "subtitle": "From the Sages of Massa to Judah's Scriptures",
+      "reference": "Proverbs 30:1–31:31",
+      "stops": [
+        {
+          "name": "Massa",
+          "lng": 39.867,
+          "lat": 29.811,
+          "x": 84,
+          "y": 50,
+          "note": "Northern Arabian oasis region associated with the headings of Agur and King Lemuel (Proverbs 30:1; 31:1)."
+        },
+        {
+          "name": "Tema",
+          "lng": 38.544,
+          "lat": 27.629,
+          "x": 74,
+          "y": 78,
+          "note": "Major desert caravan oasis on the northern Arabian trade network."
+        },
+        {
+          "name": "Ezion-Geber",
+          "lng": 34.996,
+          "lat": 29.558,
+          "x": 30,
+          "y": 54,
+          "note": "Gateway at the head of the Gulf of Aqaba where Arabian routes turned north into Judah."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 34,
+          "y": 26,
+          "note": "Where the oracles of Agur and King Lemuel's mother were preserved as the climax of Proverbs."
+        }
+      ],
+      "path": [
+        [
+          39.867,
+          29.811
+        ],
+        [
+          38.544,
+          27.629
+        ],
+        [
+          34.996,
+          29.558
+        ],
+        [
+          35.235,
+          31.773
+        ]
+      ]
+    }
+  }
+}

@@ -759,5 +759,111 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "prov-hezekiah-royal-bulla",
+    "book": "proverbs",
+    "title": "King Hezekiah's Royal Bulla (Clay Seal Impression)",
+    "source": "Ophel Excavations south of the Temple Mount, Jerusalem (Eilat Mazar, Hebrew University of Jerusalem, 2009; published 2015)",
+    "date": "c. 715–686 BC",
+    "summary": "An oval clay seal impression excavated in a royal refuse dump near Jerusalem's Ophel bears the Paleo-Hebrew inscription 'Belonging to Hezekiah [son of] Ahaz king of Judah' alongside a winged sun disk and ankh symbols. It directly confirms the active royal chancellery and scribal administration of King Hezekiah—the very king whose 'men' copied Proverbs 25–29 (Proverbs 25:1).",
+    "limits": "The bulla confirms Hezekiah's historical kingship and royal document-sealing office in Jerusalem, not the specific copying of Proverbs 25–29 itself.",
+    "sceneIds": [
+      "proverbs-hezekiahs-scribes",
+      "proverbs-righteous-leadership"
+    ],
+    "personIds": [
+      "hezekiah"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Temple Mount"
+    ]
+  },
+  {
+    "id": "prov-lmlk-jar-handles",
+    "book": "proverbs",
+    "title": "Hezekiah-Era LMLK ('Belonging to the King') Jar Handles",
+    "source": "Excavations at Lachish, Jerusalem, Ramat Rahel, and Hebron (Israel Antiquities Authority & Tel Aviv University, 19th–21st centuries)",
+    "date": "Late 8th century BC (c. 715–701 BC)",
+    "summary": "Over two thousand stamped storage jar handles bearing the Paleo-Hebrew letters LMLK ('belonging to the king') and four Judean administrative town names (Hebron, Socoh, Ziph, and MMST) document an extensive literate bureaucracy in Judah during Hezekiah's reign. This widespread royal scribal infrastructure provides tangible historical context for Hezekiah's scribes preserving earlier Solomonic wisdom collections (Proverbs 25:1).",
+    "limits": "The handles attest to royal taxation, provisioning, and literacy under Hezekiah rather than directly mentioning wisdom literature.",
+    "sceneIds": [
+      "proverbs-hezekiahs-scribes",
+      "proverbs-iron-sharpens-iron"
+    ],
+    "personIds": [
+      "hezekiah"
+    ],
+    "mapPins": [
+      "Lachish",
+      "Hebron",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "prov-instruction-of-amenemope",
+    "book": "proverbs",
+    "title": "The Egyptian Instruction of Amenemope (British Museum Papyrus EA 10474)",
+    "source": "British Museum, London (acquired 1888 from Thebes, Egypt; published by E. A. Wallis Budge, 1923)",
+    "date": "Composed c. 1300–1075 BC (surviving papyrus copy c. 1000–600 BC)",
+    "summary": "Arranged in thirty chapters, this Egyptian wisdom text shares striking structural and thematic parallels with the 'thirty sayings' of Proverbs 22:17–24:22—including warning against moving ancient boundary stones, robbing the poor at the gate, or befriending a hot-tempered person, and comparing fleeting riches to wings flying to the sky. Scholars widely recognize a real literary relationship, while noting that Proverbs thoroughly reshapes international wisdom around trust in the LORD, Israel's covenant God (Proverbs 22:19).",
+    "limits": "Scholars debate the exact direction and mechanism of borrowing (whether Israel's sages adapted an Egyptian classic directly, via Phoenician/Canaanite intermediaries, or from shared scribal traditions).",
+    "sceneIds": [
+      "proverbs-thirty-sayings-of-the-wise",
+      "proverbs-rescue-and-vineyard"
+    ],
+    "personIds": [
+      "solomon",
+      "wise-father"
+    ],
+    "mapPins": [
+      "Thebes",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "prov-gezer-calendar",
+    "book": "proverbs",
+    "title": "The Gezer Calendar Limestone Tablet",
+    "source": "Excavated at Tell Gezer by R. A. S. Macalister (1908); held at the Istanbul Archaeology Museums",
+    "date": "10th century BC",
+    "summary": "This small inscribed limestone plaque lists the agricultural year month by month—olive harvest, grain planting, flax pulling, barley harvest, and grape pruning—in early Paleo-Hebrew or Canaanite script. Dating to Solomon's century, it illustrates the kind of rhythmic, memory-friendly scribal instruction and rural harvest life reflected throughout Proverbs (such as the ant storing summer grain in Proverbs 6:6–8).",
+    "limits": "Its short agricultural list is likely a student exercise or seasonal mnemonic rather than a wisdom book, and specialists debate whether its dialect is strictly Hebrew or a closely related Phoenician-Canaanite script.",
+    "sceneIds": [
+      "proverbs-ant-and-diligence",
+      "proverbs-good-name-and-training"
+    ],
+    "personIds": [
+      "solomon",
+      "wise-father"
+    ],
+    "mapPins": [
+      "Gezer",
+      "Bethlehem"
+    ]
+  },
+  {
+    "id": "prov-iron-age-city-gates",
+    "book": "proverbs",
+    "title": "Iron Age Chambered City Gates of Judah & Israel",
+    "source": "Excavations at Lachish, Gezer, Megiddo, Hazor, and Beersheba (10th–8th centuries BC)",
+    "date": "c. 1000–700 BC",
+    "summary": "Archaeologists have uncovered monumental multi-chambered stone city gates equipped with built-in stone benches, open plazas, and scale weights across Iron Age Israel and Judah. These plazas served as the town's open-air courtroom, marketplace, and public forum—bringing into sharp focus why Lady Wisdom calls aloud 'beside the gates to the city' (Proverbs 8:3) and why the noble wife's husband sits respected 'at the city gate with the elders of the land' (Proverbs 31:23, 31).",
+    "limits": "Excavated gates illustrate the civic and legal architecture presupposed by Proverbs, not any single named figure in the book.",
+    "sceneIds": [
+      "proverbs-lady-wisdom-at-the-gate",
+      "proverbs-words-of-life",
+      "proverbs-king-lemuel-and-noble-wife"
+    ],
+    "personIds": [
+      "lady-wisdom",
+      "noble-wife"
+    ],
+    "mapPins": [
+      "City Gate",
+      "Jerusalem",
+      "Lachish"
+    ]
   }
 ]

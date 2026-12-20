@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  proverbs: {
+    writtenBy: "Principally King Solomon son of David (Proverbs 1:1; 10:1; 25:1), alongside the Sayings of the Wise (22:17–24:34), scribes of King Hezekiah (25:1), Agur son of Jakeh (30:1), and King Lemuel's mother (31:1).",
+    transmitted:
+      "Rooted in Solomon's reign (10th century BC), expanded by Hezekiah's royal scribes (late 8th century BC), and preserved in Israel's Wisdom Literature.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

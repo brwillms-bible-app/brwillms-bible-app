@@ -572,6 +572,22 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Proverbs
+  "proverbs-beginning-of-knowledge": "city",
+  "proverbs-trust-in-the-lord": "wilderness",
+  "proverbs-guard-your-heart": "garden",
+  "proverbs-ant-and-diligence": "garden",
+  "proverbs-lady-wisdom-at-the-gate": "city",
+  "proverbs-words-of-life": "garden",
+  "proverbs-pride-and-humility": "wilderness",
+  "proverbs-good-name-and-training": "city",
+  "proverbs-thirty-sayings-of-the-wise": "night",
+  "proverbs-rescue-and-vineyard": "garden",
+  "proverbs-hezekiahs-scribes": "city",
+  "proverbs-iron-sharpens-iron": "city",
+  "proverbs-righteous-leadership": "city",
+  "proverbs-agurs-prayer": "night",
+  "proverbs-king-lemuel-and-noble-wife": "night",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

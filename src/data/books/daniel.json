@@ -1,0 +1,354 @@
+{
+  "_note": "Daniel book index (non-audio Definition of Done, hidden until audio).",
+  "id": "daniel",
+  "slug": "daniel",
+  "name": "Daniel",
+  "subtitle": "Faithful in Exile & the Everlasting Kingdom",
+  "introKey": "Daniel",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/daniel.json",
+  "timelineIds": [
+    "exile",
+    "return"
+  ],
+  "timelinePhrase": "among the exiles in Babylon",
+  "overviewMapIds": [
+    "daniel-jerusalem-to-babylon",
+    "daniel-babylon-and-plain-of-dura",
+    "daniel-susa-and-the-ulai-canal",
+    "daniel-tigris-river"
+  ],
+  "overviewRouteIds": [
+    "daniel-exile-jerusalem-to-babylon",
+    "daniel-babylon-to-susa-and-tigris"
+  ],
+  "mapId": "daniel-jerusalem-to-babylon",
+  "featuredSceneId": "daniel-lions-den",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Traditionally attributed to Daniel, the Judean exile who served in the royal courts of Babylon and Persia; the book speaks of Daniel in both the third person (chapters 1–6) and the first person (chapters 7–12).",
+    "written": "Set across the Babylonian exile and the early Persian period (c. 605–536 BC), from Nebuchadnezzar's first siege of Jerusalem to the third year of Cyrus.",
+    "focus": "God rules over every kingdom. Daniel and his friends stay faithful in a foreign court, and visions reveal that the Most High sets up kings, humbles the proud, and will establish an everlasting kingdom through One like the Son of Man.",
+    "objectives": [
+      "Faithfulness to God can be lived out with integrity even inside a foreign, powerful culture.",
+      "The Most High rules over the kingdom of mankind and gives it to whom He wishes (4:17).",
+      "God is able to deliver His servants—and they remain faithful even if He does not (3:17–18).",
+      "God's everlasting kingdom, given to One like the Son of Man, will never be destroyed (2:44; 7:13–14).",
+      "In the end, many who sleep in the dust will awake, and the wise will shine like the stars (12:2–3)."
+    ],
+    "color": "#b5651d",
+    "palette": "clay"
+  },
+  "glance": {
+    "title": "Daniel, Faithfulness & God's Everlasting Kingdom",
+    "tagline": "Empires rise and fall, but the Most High rules—and His kingdom will never be shaken.",
+    "why": "Carried off to Babylon as a young man, Daniel shows what it looks like to serve God faithfully far from home, while his visions reveal that God is sovereign over every empire and will bring an everlasting kingdom.",
+    "who": [
+      "Daniel",
+      "Shadrach, Meshach, and Abednego",
+      "King Nebuchadnezzar",
+      "King Belshazzar",
+      "Darius the Mede",
+      "Gabriel"
+    ],
+    "what": "Daniel and three friends are trained in Babylon's court, interpret the king's dreams, survive the fiery furnace and the lions' den, and receive visions of beasts, kingdoms, seventy weeks, and the time of the end.",
+    "where": [
+      "Jerusalem",
+      "Babylon",
+      "Plain of Dura",
+      "Susa",
+      "Ulai Canal",
+      "Tigris River"
+    ],
+    "when": "From Nebuchadnezzar's siege of Jerusalem (c. 605 BC) through the fall of Babylon (539 BC) to the third year of Cyrus (c. 536 BC).",
+    "keyVerse": {
+      "ref": "Daniel 2:44",
+      "text": "In the days of those kings, the God of heaven will set up a kingdom that will never be destroyed, nor will it be left to another people. It will shatter all these kingdoms and bring them to an end, but will itself stand forever."
+    },
+    "journey": "From the royal court of Babylon to the fiery furnace, the humbled king, the writing on the wall, the lions' den, and visions by the Ulai Canal and the Tigris River that reach to the resurrection."
+  },
+  "scenes": [
+    {
+      "id": "daniel-royal-court-resolve",
+      "title": "Royal Court Resolve: Vegetables and Water",
+      "reference": "Daniel 1:1-21",
+      "canonicalRef": "DAN.1.1-DAN.1.21",
+      "order": 1,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "daniel",
+        "shadrach-meshach-and-abednego",
+        "nebuchadnezzar"
+      ],
+      "thumbnail": "/art/daniel/daniel-royal-court-resolve.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-jerusalem-to-babylon",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "daniel-nebuchadnezzars-statue-dream",
+      "title": "Nebuchadnezzar's Statue Dream & the Stone",
+      "reference": "Daniel 2:1-49",
+      "canonicalRef": "DAN.2.1-DAN.2.49",
+      "order": 2,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "daniel",
+        "nebuchadnezzar",
+        "shadrach-meshach-and-abednego"
+      ],
+      "thumbnail": "/art/daniel/daniel-nebuchadnezzars-statue-dream.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-babylon-and-plain-of-dura",
+      "places": [
+        "Babylon",
+        "Plain of Dura"
+      ]
+    },
+    {
+      "id": "daniel-fiery-furnace",
+      "title": "The Fiery Furnace & the Fourth Man",
+      "reference": "Daniel 3:1-30",
+      "canonicalRef": "DAN.3.1-DAN.3.30",
+      "order": 3,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "shadrach-meshach-and-abednego",
+        "nebuchadnezzar"
+      ],
+      "thumbnail": "/art/daniel/daniel-fiery-furnace.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-babylon-and-plain-of-dura",
+      "places": [
+        "Plain of Dura",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "daniel-humbling-of-nebuchadnezzar",
+      "title": "The Great Tree & the Humbling of Nebuchadnezzar",
+      "reference": "Daniel 4:1-37",
+      "canonicalRef": "DAN.4.1-DAN.4.37",
+      "order": 4,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "nebuchadnezzar",
+        "daniel"
+      ],
+      "thumbnail": "/art/daniel/daniel-humbling-of-nebuchadnezzar.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-babylon-and-plain-of-dura",
+      "places": [
+        "Babylon"
+      ]
+    },
+    {
+      "id": "daniel-writing-on-the-wall",
+      "title": "The Writing on the Wall",
+      "reference": "Daniel 5:1-31",
+      "canonicalRef": "DAN.5.1-DAN.5.31",
+      "order": 5,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "belshazzar",
+        "daniel",
+        "nebuchadnezzar"
+      ],
+      "thumbnail": "/art/daniel/daniel-writing-on-the-wall.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-babylon-and-plain-of-dura",
+      "places": [
+        "Babylon"
+      ]
+    },
+    {
+      "id": "daniel-lions-den",
+      "title": "Daniel in the Lions' Den",
+      "reference": "Daniel 6:1-28",
+      "canonicalRef": "DAN.6.1-DAN.6.28",
+      "order": 6,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "daniel",
+        "darius-the-mede"
+      ],
+      "thumbnail": "/art/daniel/daniel-lions-den.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-babylon-and-plain-of-dura",
+      "places": [
+        "Babylon"
+      ]
+    },
+    {
+      "id": "daniel-four-beasts-and-son-of-man",
+      "title": "Four Beasts, the Ancient of Days & the Son of Man",
+      "reference": "Daniel 7:1-28",
+      "canonicalRef": "DAN.7.1-DAN.7.28",
+      "order": 7,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "daniel",
+        "belshazzar"
+      ],
+      "thumbnail": "/art/daniel/daniel-four-beasts-and-son-of-man.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-babylon-and-plain-of-dura",
+      "places": [
+        "Babylon"
+      ]
+    },
+    {
+      "id": "daniel-ram-and-goat",
+      "title": "The Ram, the Goat & Gabriel by the Ulai Canal",
+      "reference": "Daniel 8:1-27",
+      "canonicalRef": "DAN.8.1-DAN.8.27",
+      "order": 8,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "daniel",
+        "gabriel"
+      ],
+      "thumbnail": "/art/daniel/daniel-ram-and-goat.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-susa-and-the-ulai-canal",
+      "places": [
+        "Susa",
+        "Ulai Canal"
+      ]
+    },
+    {
+      "id": "daniel-seventy-weeks",
+      "title": "Daniel's Prayer & the Seventy Weeks",
+      "reference": "Daniel 9:1-27",
+      "canonicalRef": "DAN.9.1-DAN.9.27",
+      "order": 9,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "daniel",
+        "gabriel",
+        "darius-the-mede"
+      ],
+      "thumbnail": "/art/daniel/daniel-seventy-weeks.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-jerusalem-to-babylon",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "daniel-vision-by-the-tigris",
+      "title": "The Vision by the Tigris",
+      "reference": "Daniel 10:1-21",
+      "canonicalRef": "DAN.10.1-DAN.10.21",
+      "order": 10,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "daniel"
+      ],
+      "thumbnail": "/art/daniel/daniel-vision-by-the-tigris.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-tigris-river",
+      "places": [
+        "Tigris River",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "daniel-kings-of-the-south-and-north",
+      "title": "The Kings of the South and the North",
+      "reference": "Daniel 11:1-45",
+      "canonicalRef": "DAN.11.1-DAN.11.45",
+      "order": 11,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "daniel"
+      ],
+      "thumbnail": "/art/daniel/daniel-kings-of-the-south-and-north.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-tigris-river",
+      "places": [
+        "Tigris River"
+      ]
+    },
+    {
+      "id": "daniel-time-of-the-end",
+      "title": "The Time of the End & Resurrection Hope",
+      "reference": "Daniel 12:1-13",
+      "canonicalRef": "DAN.12.1-DAN.12.13",
+      "order": 12,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "daniel"
+      ],
+      "thumbnail": "/art/daniel/daniel-time-of-the-end.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "daniel-tigris-river",
+      "places": [
+        "Tigris River"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-daniel-faithful-in-exile",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Daniel and his friends lived faithfully inside a culture that tried to rename and reshape them. What helps you stay rooted in your faith when the surrounding culture pulls the other way?"
+    },
+    {
+      "id": "scene-daniel-fiery-furnace",
+      "draft": true,
+      "sceneId": "daniel-fiery-furnace",
+      "prompt": "Shadrach, Meshach, and Abednego said God was able to deliver them, 'But even if He does not,' they would not bow (3:17–18). How does that kind of faith differ from faith that depends on a certain outcome?"
+    },
+    {
+      "id": "scene-daniel-humbling-of-nebuchadnezzar",
+      "draft": true,
+      "sceneId": "daniel-humbling-of-nebuchadnezzar",
+      "prompt": "Nebuchadnezzar boasted, 'Is this not Babylon the Great, which I myself have built...?' (4:30). Where do pride and self-credit sneak into our own lives, and what does it look like to give God the glory?"
+    },
+    {
+      "id": "scene-daniel-lions-den",
+      "draft": true,
+      "sceneId": "daniel-lions-den",
+      "prompt": "Daniel kept praying three times a day with his windows open toward Jerusalem, even when it put him in danger (6:10). What habits of prayer keep you steady under pressure?"
+    },
+    {
+      "id": "scene-daniel-time-of-the-end",
+      "draft": true,
+      "sceneId": "daniel-time-of-the-end",
+      "prompt": "Daniel is promised, 'You will rest, and then you will arise to your inheritance at the end of the days' (12:13). How does the hope of resurrection shape the way we live and wait today?"
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,368 @@
+{
+  "_note": "Geographically grounded maps and routes for Micah.",
+  "maps": {
+    "micah-shephelah-moresheth-lachish": {
+      "title": "The Shephelah: Moresheth, Lachish & Mareshah",
+      "context": "Micah came from Moresheth in the Judean Shephelah, the low foothills west of Jerusalem's ridge. His lament in Micah 1:10–16 names towns of this region—Lachish, Moresheth-gath, Mareshah, and Adullam—that lay in the path of invading armies. Locations are approximate.",
+      "center": [
+        34.98,
+        31.65
+      ],
+      "zoom": 9.6,
+      "focusPlaces": [
+        "Moresheth-gath",
+        "Lachish",
+        "Mareshah"
+      ],
+      "places": [
+        {
+          "name": "Moresheth-gath",
+          "lng": 34.895,
+          "lat": 31.608,
+          "x": 34,
+          "y": 56,
+          "note": "Micah's hometown in the Judean Shephelah, usually identified near Tell el-Judeideh; Micah is called 'the Moreshite' and mourns that farewell gifts will be sent to Moresheth-gath (Micah 1:1, 14)."
+        },
+        {
+          "name": "Lachish",
+          "lng": 34.849,
+          "lat": 31.565,
+          "x": 20,
+          "y": 76,
+          "note": "Great fortified city of the Shephelah, 'the beginning of sin to the Daughter of Zion'; destroyed by Sennacherib of Assyria in 701 BC (Micah 1:13)."
+        },
+        {
+          "name": "Mareshah",
+          "lng": 34.893,
+          "lat": 31.593,
+          "x": 30,
+          "y": 70,
+          "note": "Shephelah town near Moresheth against which the LORD says He will 'again bring a conqueror' (Micah 1:15)."
+        },
+        {
+          "name": "Gath",
+          "lng": 34.847,
+          "lat": 31.699,
+          "x": 16,
+          "y": 40,
+          "note": "Philistine city whose name Micah echoes: 'Do not tell it in Gath' (Micah 1:10)."
+        },
+        {
+          "name": "Adullam",
+          "lng": 35.0,
+          "lat": 31.65,
+          "x": 62,
+          "y": 52,
+          "note": "Town near a famous cave where David hid, where Micah says 'the glory of Israel' will come (Micah 1:15)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 86,
+          "y": 22,
+          "note": "Capital of Judah on Mount Zion, whose leaders 'judge for a bribe' and which Micah warns will become 'a heap of rubble' (Micah 1:5, 9; 3:10–12)."
+        }
+      ]
+    },
+    "micah-jerusalem-and-mount-zion": {
+      "title": "Jerusalem & Mount Zion",
+      "context": "Micah's message concerned Jerusalem as well as Samaria (Micah 1:1). He denounced leaders who built Zion with bloodshed, promised that the mountain of the LORD would be raised above the hills, and looked for the day of 'rebuilding your walls' (Micah 3:10–12; 4:1–2; 7:11). Locations are approximate.",
+      "center": [
+        35.23,
+        31.75
+      ],
+      "zoom": 10.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "Mount Zion",
+        "Bethlehem Ephrathah"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 58,
+          "y": 36,
+          "note": "Capital of Judah on Mount Zion, whose leaders 'judge for a bribe' and which Micah warns will become 'a heap of rubble' (Micah 1:5, 9; 3:10–12)."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.232,
+          "lat": 31.773,
+          "x": 46,
+          "y": 44,
+          "note": "The mountain of the house of the LORD, promised to be 'established as the chief of the mountains' as the peoples stream to it (Micah 4:1–2)."
+        },
+        {
+          "name": "Bethlehem Ephrathah",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 50,
+          "y": 78,
+          "note": "Small town among the clans of Judah, a few miles south of Jerusalem, from which the promised ruler over Israel will come (Micah 5:2)."
+        },
+        {
+          "name": "Kidron Valley",
+          "lng": 35.238,
+          "lat": 31.775,
+          "x": 72,
+          "y": 46,
+          "note": "Valley east of Jerusalem below the temple mount and Mount Zion."
+        },
+        {
+          "name": "Moresheth-gath",
+          "lng": 34.895,
+          "lat": 31.608,
+          "x": 14,
+          "y": 84,
+          "note": "Micah's hometown in the Judean Shephelah, usually identified near Tell el-Judeideh; Micah is called 'the Moreshite' and mourns that farewell gifts will be sent to Moresheth-gath (Micah 1:1, 14)."
+        }
+      ]
+    },
+    "micah-bethlehem-ephrathah": {
+      "title": "Bethlehem Ephrathah & the Hill Country of Judah",
+      "context": "Micah 5:2 promises that from Bethlehem Ephrathah, 'small among the clans of Judah,' will come a ruler over Israel whose origins are of old. Bethlehem, the town of David, lies in the hill country a few miles south of Jerusalem. Locations are approximate.",
+      "center": [
+        35.2,
+        31.72
+      ],
+      "zoom": 10.4,
+      "focusPlaces": [
+        "Bethlehem Ephrathah",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Bethlehem Ephrathah",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 44,
+          "y": 62,
+          "note": "Small town among the clans of Judah, a few miles south of Jerusalem, from which the promised ruler over Israel will come (Micah 5:2)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 58,
+          "y": 28,
+          "note": "Capital of Judah on Mount Zion, whose leaders 'judge for a bribe' and which Micah warns will become 'a heap of rubble' (Micah 1:5, 9; 3:10–12)."
+        },
+        {
+          "name": "Tekoa",
+          "lng": 35.212,
+          "lat": 31.636,
+          "x": 56,
+          "y": 86,
+          "note": "Hill-country town of Judah south of Bethlehem, home of the prophet Amos."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.099,
+          "lat": 31.532,
+          "x": 22,
+          "y": 90,
+          "note": "Ancient city of Judah in the southern hill country, the burial place of Abraham and Sarah."
+        }
+      ]
+    },
+    "micah-samaria-jerusalem-and-assyria": {
+      "title": "Samaria, Jerusalem & the Assyrian Threat",
+      "context": "Micah saw the word of the LORD 'regarding Samaria and Jerusalem' (Micah 1:1). Samaria fell to Assyria in 722 BC, and Assyria later invaded Judah and besieged Jerusalem in 701 BC; Micah promises that the coming ruler 'will be our peace when Assyria invades our land' (Micah 5:5–6). Locations are approximate.",
+      "center": [
+        35.6,
+        32.0
+      ],
+      "zoom": 7.6,
+      "focusPlaces": [
+        "Samaria",
+        "Jerusalem",
+        "Lachish"
+      ],
+      "places": [
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 42,
+          "y": 22,
+          "note": "Capital of the northern kingdom, named as 'the transgression of Jacob' and sentenced to become 'a heap of rubble'; it fell to Assyria in 722 BC (Micah 1:5–6)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 48,
+          "y": 62,
+          "note": "Capital of Judah on Mount Zion, whose leaders 'judge for a bribe' and which Micah warns will become 'a heap of rubble' (Micah 1:5, 9; 3:10–12)."
+        },
+        {
+          "name": "Lachish",
+          "lng": 34.849,
+          "lat": 31.565,
+          "x": 26,
+          "y": 80,
+          "note": "Great fortified city of the Shephelah, 'the beginning of sin to the Daughter of Zion'; destroyed by Sennacherib of Assyria in 701 BC (Micah 1:13)."
+        },
+        {
+          "name": "Assyria",
+          "lng": 43.15,
+          "lat": 36.36,
+          "x": 88,
+          "y": 12,
+          "note": "Mesopotamian empire that conquered Samaria in 722 BC and invaded Judah in 701 BC (Micah 5:5–6)."
+        },
+        {
+          "name": "Egypt",
+          "lng": 31.25,
+          "lat": 29.85,
+          "x": 10,
+          "y": 92,
+          "note": "Land from which the LORD brought His people up and redeemed them from slavery (Micah 6:4; 7:15)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "micah-assyrian-invasion-route-through-the-shephelah": {
+      "title": "The Invasion Route Through the Shephelah",
+      "subtitle": "From Lachish and the Shephelah towns toward the gate of Jerusalem",
+      "reference": "Micah 1:9–15",
+      "stops": [
+        {
+          "name": "Lachish",
+          "lng": 34.849,
+          "lat": 31.565,
+          "x": 16,
+          "y": 78,
+          "note": "Lachish, told to 'harness your chariot horses' (Micah 1:13); besieged and captured by Sennacherib in 701 BC."
+        },
+        {
+          "name": "Mareshah",
+          "lng": 34.893,
+          "lat": 31.593,
+          "x": 28,
+          "y": 68,
+          "note": "Mareshah, warned that the LORD would 'again bring a conqueror against you' (Micah 1:15)."
+        },
+        {
+          "name": "Moresheth-gath",
+          "lng": 34.895,
+          "lat": 31.608,
+          "x": 34,
+          "y": 58,
+          "note": "Moresheth-gath, Micah's hometown, sent 'farewell gifts' (Micah 1:14)."
+        },
+        {
+          "name": "Adullam",
+          "lng": 35.0,
+          "lat": 31.65,
+          "x": 46,
+          "y": 50,
+          "note": "'The glory of Israel will come to Adullam' (Micah 1:15)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 80,
+          "y": 24,
+          "note": "The disaster 'has approached the gate of my people, as far as Jerusalem itself' (Micah 1:9, 12)."
+        }
+      ],
+      "path": [
+        [
+          34.849,
+          31.565
+        ],
+        [
+          34.893,
+          31.593
+        ],
+        [
+          34.895,
+          31.608
+        ],
+        [
+          35.0,
+          31.65
+        ],
+        [
+          35.235,
+          31.776
+        ]
+      ]
+    },
+    "micah-peoples-streaming-to-mount-zion": {
+      "title": "The Peoples Streaming to the Mountain of the LORD",
+      "subtitle": "'Come, let us go up to the mountain of the LORD'",
+      "reference": "Micah 4:1–3; 7:12",
+      "stops": [
+        {
+          "name": "Assyria",
+          "lng": 43.15,
+          "lat": 36.36,
+          "x": 86,
+          "y": 16,
+          "note": "On that day people will come 'from Assyria and the cities of Egypt' (Micah 7:12)."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.3,
+          "lat": 33.51,
+          "x": 62,
+          "y": 32,
+          "note": "Northern gateway on the road from Mesopotamia toward the land of Israel."
+        },
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 46,
+          "y": 48,
+          "note": "The road south through the hill country of the former northern kingdom."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.232,
+          "lat": 31.773,
+          "x": 40,
+          "y": 74,
+          "note": "'Many nations will come and say: Come, let us go up to the mountain of the LORD' (Micah 4:2)."
+        },
+        {
+          "name": "Egypt",
+          "lng": 31.25,
+          "lat": 29.85,
+          "x": 12,
+          "y": 90,
+          "note": "People will come from the cities of Egypt to the restored city (Micah 7:12)."
+        }
+      ],
+      "path": [
+        [
+          43.15,
+          36.36
+        ],
+        [
+          36.3,
+          33.51
+        ],
+        [
+          35.195,
+          32.276
+        ],
+        [
+          35.232,
+          31.773
+        ],
+        [
+          31.25,
+          29.85
+        ]
+      ]
+    }
+  }
+}

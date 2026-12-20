@@ -8,6 +8,7 @@ import deuteronomy from "@/data/scene-teaching/deuteronomy.json";
 import ruth from "@/data/scene-teaching/ruth.json";
 import joshua from "@/data/scene-teaching/joshua.json";
 import firstKings from "@/data/scene-teaching/1-kings.json";
+import thessalonians2 from "@/data/scene-teaching/2-thessalonians.json";
 import secondSamuel from "@/data/scene-teaching/2-samuel.json";
 import firstSamuel from "@/data/scene-teaching/1-samuel.json";
 import judges from "@/data/scene-teaching/judges.json";
@@ -27,6 +28,7 @@ export interface SceneTeaching {
 
 const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
   john: (john as { scenes: Record<string, SceneTeaching> }).scenes,
+  "2-thessalonians": (thessalonians2 as { scenes: Record<string, SceneTeaching> }).scenes,
   genesis: (genesis as { scenes: Record<string, SceneTeaching> }).scenes,
   luke: (luke as { scenes: Record<string, SceneTeaching> }).scenes,
   exodus: (exodus as { scenes: Record<string, SceneTeaching> }).scenes,

@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  "2-thessalonians": {
+    writtenBy: "Paul the Apostle, joined by Silvanus (Silas) and Timothy (2 Thessalonians 1:1), with the closing greeting in Paul’s own hand (3:17).",
+    transmitted:
+      "Written from Corinth around AD 51–52, probably only months after 1 Thessalonians, and carried to the church in Thessalonica; preserved in early manuscripts of Paul’s letters and the major fourth-century codices.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

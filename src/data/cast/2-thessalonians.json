@@ -1,0 +1,67 @@
+{
+  "_note": "Cast for 2 Thessalonians (non-audio Definition of Done; Narrator excluded per Emmaus standing rule).",
+  "book": "2-thessalonians",
+  "people": [
+    {
+      "id": "paul-the-apostle",
+      "name": "Paul the Apostle",
+      "role": "Apostle and co-sender who boasts among the churches about the Thessalonians’ perseverance, corrects alarming claims about the Day of the Lord, and closes the letter with a greeting in his own hand as his authenticating mark.",
+      "firstAppearance": "2 Thessalonians 1:1",
+      "sceneIds": [
+        "2-thessalonians-persevering-faith-and-hope-of-relief",
+        "2-thessalonians-the-day-of-the-lord-and-the-man-of-lawlessness",
+        "2-thessalonians-stand-firm-in-the-truth",
+        "2-thessalonians-pray-for-us-the-lord-is-faithful",
+        "2-thessalonians-working-quietly-and-not-growing-weary",
+        "2-thessalonians-the-lord-of-peace-and-pauls-own-hand"
+      ],
+      "cardId": "char-paul-the-apostle",
+      "voiceKey": "paul_apostle",
+      "portrait": "/art/vignettes/2-thessalonians/char-paul-the-apostle.webp"
+    },
+    {
+      "id": "silvanus",
+      "name": "Silvanus (Silas)",
+      "role": "Co-sender and missionary companion of Paul who helped plant the church in Thessalonica and joins in thanking God for the believers’ growing faith and love.",
+      "firstAppearance": "2 Thessalonians 1:1",
+      "sceneIds": [
+        "2-thessalonians-persevering-faith-and-hope-of-relief",
+        "2-thessalonians-stand-firm-in-the-truth",
+        "2-thessalonians-pray-for-us-the-lord-is-faithful"
+      ],
+      "cardId": "char-silvanus",
+      "voiceKey": "silvanus",
+      "portrait": "/art/vignettes/2-thessalonians/char-silvanus.webp"
+    },
+    {
+      "id": "timothy",
+      "name": "Timothy",
+      "role": "Young co-sender and fellow worker of Paul and Silvanus, named with them in the greeting to the Thessalonian church.",
+      "firstAppearance": "2 Thessalonians 1:1",
+      "sceneIds": [
+        "2-thessalonians-persevering-faith-and-hope-of-relief",
+        "2-thessalonians-stand-firm-in-the-truth",
+        "2-thessalonians-pray-for-us-the-lord-is-faithful"
+      ],
+      "cardId": "char-timothy",
+      "voiceKey": "timothy",
+      "portrait": "/art/vignettes/2-thessalonians/char-timothy.webp"
+    },
+    {
+      "id": "thessalonian-believers",
+      "name": "The Thessalonian Believers",
+      "role": "Macedonian congregation whose faith kept growing and whose love increased amid persecution, shaken by claims that the Day of the Lord had already come, and called to stand firm and work quietly.",
+      "firstAppearance": "2 Thessalonians 1:1",
+      "sceneIds": [
+        "2-thessalonians-persevering-faith-and-hope-of-relief",
+        "2-thessalonians-the-day-of-the-lord-and-the-man-of-lawlessness",
+        "2-thessalonians-stand-firm-in-the-truth",
+        "2-thessalonians-working-quietly-and-not-growing-weary",
+        "2-thessalonians-the-lord-of-peace-and-pauls-own-hand"
+      ],
+      "cardId": "char-thessalonian-believers",
+      "voiceKey": "thessalonian_believers",
+      "portrait": "/art/vignettes/2-thessalonians/char-thessalonian-believers.webp"
+    }
+  ]
+}

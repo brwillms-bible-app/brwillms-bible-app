@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // 2 Thessalonians (non-audio Definition of Done, Dec 20, 2026): Thessalonica/Corinth city & workshops = city;
+  // Jerusalem temple at dawn = city; writing the greeting by lamplight at night = night.
+  "2-thessalonians-persevering-faith-and-hope-of-relief": "city",
+  "2-thessalonians-the-day-of-the-lord-and-the-man-of-lawlessness": "city",
+  "2-thessalonians-stand-firm-in-the-truth": "city",
+  "2-thessalonians-pray-for-us-the-lord-is-faithful": "city",
+  "2-thessalonians-working-quietly-and-not-growing-weary": "city",
+  "2-thessalonians-the-lord-of-peace-and-pauls-own-hand": "night",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

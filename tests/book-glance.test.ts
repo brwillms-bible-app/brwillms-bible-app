@@ -9,7 +9,7 @@ import { findBook } from "@/lib/bible/books";
 
 const root = path.resolve(__dirname, "..");
 
-const OT_SLUGS = ["exodus", "leviticus", "numbers", "deuteronomy", "joshua", "judges", "ruth", "1-samuel", "2-samuel", "1-kings"];
+const OT_SLUGS = ["exodus", "leviticus", "numbers", "deuteronomy", "joshua", "judges", "ruth", "1-samuel", "2-samuel", "1-kings", "jude"];
 
 function booksWithGlance(): BookIndex[] {
   const slugs = ["genesis", "john", "luke", ...OT_REGISTRY.map((b) => b.slug)];

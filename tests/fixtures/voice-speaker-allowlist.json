@@ -2,6 +2,7 @@
   "_note": "Speaker ids that intentionally (or provisionally) resolve to the narrator voice because no role or alias exists for them in src/data/voices.json. Used by tests/voice-speakers.test.ts. Every speaker id in scripts and audio data must be a role, an alias in voices.json, or listed here with a reason. status: intentional = approved by Barry in recorded audio; context-dependent = needs a per-passage mapping; unreviewed = narrator fallback not yet reviewed by Barry. distinctFrom explains ids that look like a role name but are deliberately not that role. Dec 18, 2026: the six-voice cast gives every speaking role a voice (Will for men and groups, Bella for women, Roger for animal and non-human lines), so the narrator-cover groups were removed.",
   "groups": [],
   "distinctFrom": {
+  "enoch-seventh-from-adam": "adam: the Jude cast id for Enoch, the seventh from Adam (Jude 1:14); Enoch is Adam's descendant, a different person from Adam",
     "jacob": "young_jacob / old_jacob: one id covers both ages, see genesis-joseph-story-principals",
     "joseph": "young_joseph / governor_joseph: one id covers both periods, see genesis-joseph-story-principals",
     "john": "john_the_baptist: in Luke 9 this is the apostle John (Master, we saw someone driving out demons), not the Baptist",

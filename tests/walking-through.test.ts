@@ -36,6 +36,7 @@ describe("Walking through [Book] heading", () => {
         "1-samuel",
         "2-samuel",
         "1-kings",
+        "jude",
         "john",
         "luke",
       ].sort(),

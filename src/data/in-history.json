@@ -759,5 +759,112 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "jude-papyrus-p72-bodmer",
+    "book": "jude",
+    "title": "Papyrus P72: An Early Copy of Jude",
+    "source": "Papyrus 72 (Bodmer Papyrus VIII), a Greek codex containing 1 Peter, 2 Peter, and Jude, held at the Vatican Library (Bodmer papyri)",
+    "date": "c. AD 300 (3rd–4th century)",
+    "summary": "Papyrus P72 preserves the text of Jude alongside 1 and 2 Peter, making it one of the earliest surviving copies of the letter and a witness that Jude circulated with the other general letters.",
+    "limits": "P72 was copied more than two centuries after Jude was written, and its text has some distinctive readings; it confirms that Jude was known and copied early, not who wrote it or when.",
+    "sceneIds": [
+      "jude-called-loved-and-kept",
+      "jude-able-to-keep-you-from-stumbling"
+    ],
+    "personIds": [
+      "jude-brother-of-james"
+    ],
+    "mapPins": [
+      "Egypt"
+    ]
+  },
+  {
+    "id": "jude-muratorian-fragment-and-clement",
+    "book": "jude",
+    "title": "The Muratorian Fragment & Clement of Alexandria",
+    "source": "Muratorian Fragment (a Latin list of New Testament books); Clement of Alexandria, comments on Jude preserved in Latin as the Adumbrationes",
+    "date": "c. AD 170–200 (Clement); the Muratorian Fragment is usually dated late 2nd century, though some scholars argue for the 4th century",
+    "summary": "The Muratorian Fragment lists Jude among the writings received by the church, and Clement of Alexandria wrote short comments on the letter, showing that Jude was read and valued by Christians of the late 2nd century.",
+    "limits": "The date of the Muratorian Fragment is debated, and Clement notes that Jude drew on a writing about Moses's assumption; these witnesses show early reception but do not settle later debates about the letter.",
+    "sceneIds": [
+      "jude-contend-earnestly-for-the-faith",
+      "jude-michael-cain-balaam-and-korah"
+    ],
+    "personIds": [
+      "jude-brother-of-james",
+      "archangel-michael"
+    ],
+    "mapPins": []
+  },
+  {
+    "id": "jude-1-enoch-qumran-4qen",
+    "book": "jude",
+    "title": "1 Enoch Fragments at Qumran (4QEn)",
+    "source": "Aramaic fragments of 1 Enoch from Qumran Cave 4 (4Q201–4Q212, known as 4QEn), discovered in 1952; published by J. T. Milik, The Books of Enoch (1976)",
+    "date": "Manuscripts copied c. 200–50 BC",
+    "summary": "The prophecy Jude quotes in 1:14–15 closely matches 1 Enoch 1:9. Aramaic copies of 1 Enoch found among the Dead Sea Scrolls show that this Jewish writing, attributed to Enoch, was being copied before the time of Jesus.",
+    "limits": "The Qumran finds show that 1 Enoch existed and was valued by some Jewish groups before Jude wrote; they do not show that 1 Enoch was Scripture, and Jude does not say where he learned Enoch's prophecy.",
+    "sceneIds": [
+      "jude-hidden-reefs-and-enochs-prophecy"
+    ],
+    "personIds": [
+      "enoch-seventh-from-adam"
+    ],
+    "mapPins": [
+      "Dead Sea"
+    ]
+  },
+  {
+    "id": "jude-hegesippus-grandsons-of-jude",
+    "book": "jude",
+    "title": "Hegesippus on the Grandsons of Jude",
+    "source": "Hegesippus, quoted by Eusebius, Church History 3.19–20 and 3.32",
+    "date": "Hegesippus wrote c. AD 180; events set in the reign of Domitian (AD 81–96)",
+    "summary": "Hegesippus tells of two grandsons of Jude, 'who was called the brother of the Lord,' who were brought before the emperor Domitian; questioned about Christ and His kingdom, they showed their farmer's calloused hands, and Domitian dismissed them.",
+    "limits": "Hegesippus wrote about a century later, and his account survives only as quoted by Eusebius; it fits with Jude belonging to the family of Jesus but is a later tradition, not a record from Jude's own lifetime.",
+    "sceneIds": [
+      "jude-called-loved-and-kept"
+    ],
+    "personIds": [
+      "jude-brother-of-james"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Judea"
+    ]
+  },
+  {
+    "id": "jude-codex-sinaiticus-and-vaticanus",
+    "book": "jude",
+    "title": "Jude in Codex Sinaiticus & Codex Vaticanus",
+    "source": "Codex Sinaiticus (British Library and partner libraries) and Codex Vaticanus (Vatican Library), Greek Bible manuscripts",
+    "date": "4th century AD",
+    "summary": "Both great 4th-century Greek Bibles include Jude among the general letters, showing that the letter was copied as part of the New Testament in the early church.",
+    "limits": "These codices are centuries later than the letter and differ in some small readings; they witness to Jude's place in the church's Scriptures, not to the circumstances of its writing.",
+    "sceneIds": [
+      "jude-keep-yourselves-and-show-mercy",
+      "jude-able-to-keep-you-from-stumbling"
+    ],
+    "personIds": [],
+    "mapPins": []
+  },
+  {
+    "id": "jude-babatha-archive-love-feasts",
+    "book": "jude",
+    "title": "Daily Life by the Dead Sea: The Babatha Archive",
+    "source": "The archive of Babatha, personal legal documents found in the Cave of Letters in Nahal Hever near the Dead Sea, excavated by Yigael Yadin in 1960–61",
+    "date": "Documents dated AD 93/94–132",
+    "summary": "Dozens of papyrus documents belonging to a Jewish woman named Babatha record family property, marriages, and legal disputes in the Dead Sea region, giving a glimpse of ordinary Jewish life in Judea in the generations just after the apostles.",
+    "limits": "The archive does not mention Jude or Christians; it only fits with the everyday setting of Jewish communities in Judea around the time the letter circulated, and it dates a little later than most estimates for Jude.",
+    "sceneIds": [
+      "jude-examples-of-judgment",
+      "jude-hidden-reefs-and-enochs-prophecy"
+    ],
+    "personIds": [],
+    "mapPins": [
+      "Dead Sea",
+      "Judea"
+    ]
   }
 ]

@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  jude: {
+    writtenBy: "Jude, 'a servant of Jesus Christ and a brother of James' (Jude 1:1), counted among the brothers of Jesus (Matthew 13:55).",
+    transmitted:
+      "Probably written around AD 60–80; listed in the Muratorian Fragment and commented on by Clement of Alexandria (late 2nd century), preserved early in Papyrus P72 (c. AD 300) and in Codex Sinaiticus and Codex Vaticanus (4th century).",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

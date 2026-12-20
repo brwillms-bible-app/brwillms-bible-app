@@ -1,5 +1,214 @@
 {
-  "_note": "2 Samuel map panels and routes (same shape as src/data/maps.json). Merged into content.maps / content.routes.",
-  "maps": {},
-  "routes": {}
+  "_note": "2 Samuel map panels and routes (same shape as src/data/maps.json). 4 focused maps (max 3 pins each) + 1 route.",
+  "maps": {
+    "2-samuel-hebron-and-judah": {
+      "title": "Hebron & the Struggle for the Throne",
+      "context": "From Ziklag in the south, David goes up to Hebron to be anointed king over Judah, while Abner and Joab clash at the pool of Gibeon during the seven-year struggle between the houses of David and Saul (2 Samuel 1–4). Locations are approximate.",
+      "center": [
+        35.05,
+        31.6
+      ],
+      "zoom": 8.3,
+      "focusPlaces": [
+        "Ziklag",
+        "Hebron",
+        "Gibeon"
+      ],
+      "places": [
+        {
+          "name": "Ziklag",
+          "lng": 34.72,
+          "lat": 31.38,
+          "x": 20,
+          "y": 78,
+          "note": "Negev border town where David hears of Saul and Jonathan's deaths and sings his lament: “How the mighty have fallen!” (2 Samuel 1:1–27). Approximate site."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.109,
+          "lat": 31.524,
+          "x": 54,
+          "y": 62,
+          "note": "Highland city of Judah where David is anointed king over Judah and reigns seven and a half years, and where Abner is killed at the gate (2 Samuel 2:1–11; 3:27)."
+        },
+        {
+          "name": "Gibeon",
+          "lng": 35.185,
+          "lat": 31.848,
+          "x": 64,
+          "y": 24,
+          "note": "Benjaminite town north of Jerusalem where Joab's and Abner's men meet by the pool of Gibeon in a bloody contest (2 Samuel 2:12–17)."
+        }
+      ]
+    },
+    "2-samuel-jerusalem-city-of-david": {
+      "title": "Jerusalem, City of David",
+      "context": "Once crowned king over all Israel, David captures the Jebusite stronghold of Jerusalem, brings the Ark up from Kiriath-jearim, receives God's everlasting covenant, and buys Araunah's hilltop threshing floor above the city (2 Samuel 5–7; 11–12; 24). Locations are approximate.",
+      "center": [
+        35.18,
+        31.76
+      ],
+      "zoom": 9.8,
+      "focusPlaces": [
+        "Kiriath-jearim",
+        "Jerusalem",
+        "Bethlehem"
+      ],
+      "places": [
+        {
+          "name": "Kiriath-jearim",
+          "lng": 35.098,
+          "lat": 31.805,
+          "x": 26,
+          "y": 34,
+          "note": "Hill-country town (Baalah of Judah) from which David sets out with thirty thousand men to bring the Ark of God up toward Jerusalem (2 Samuel 6:2)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 70,
+          "y": 48,
+          "note": "The Jebusite fortress of Zion captured by David as his neutral capital (the City of David), site of the Ark's tent, Nathan's covenant, and Araunah's threshing floor (2 Samuel 5:6–9; 7:1–17; 24:18–25)."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 58,
+          "y": 76,
+          "note": "David's hometown south of Jerusalem, where three of his mighty men break through Philistine lines to draw him water from the well by the gate (2 Samuel 23:14–17)."
+        }
+      ]
+    },
+    "2-samuel-david-and-absalom": {
+      "title": "David's Flight & Absalom's Rebellion",
+      "context": "When Absalom seizes the throne, David flees barefoot over the Mount of Olives, endures Shimei's curses at Bahurim, and crosses the Jordan to Mahanaim—where Israel's civil war is decided in the forest of Ephraim (2 Samuel 15–19). Locations are approximate.",
+      "center": [
+        35.48,
+        32.02
+      ],
+      "zoom": 8.4,
+      "focusPlaces": [
+        "Mount of Olives",
+        "Bahurim",
+        "Mahanaim"
+      ],
+      "places": [
+        {
+          "name": "Mount of Olives",
+          "lng": 35.245,
+          "lat": 31.778,
+          "x": 26,
+          "y": 76,
+          "note": "Olive-covered ridge east of Jerusalem that David climbs weeping and barefoot, praying that the LORD would turn Ahithophel's counsel into foolishness (2 Samuel 15:30–32)."
+        },
+        {
+          "name": "Bahurim",
+          "lng": 35.275,
+          "lat": 31.795,
+          "x": 34,
+          "y": 70,
+          "note": "Village along the descent toward the Jordan wilderness where Shimei curses David and throws stones, and where David's spies later hide in a courtyard well (2 Samuel 16:5–13; 17:18)."
+        },
+        {
+          "name": "Mahanaim",
+          "lng": 35.69,
+          "lat": 32.19,
+          "x": 78,
+          "y": 24,
+          "note": "Fortified Gilead city east of the Jordan—once Ish-bosheth's capital and later David's refuge during Absalom's revolt, where David weeps over his fallen son (2 Samuel 2:8; 17:24–29; 18:33)."
+        }
+      ]
+    },
+    "2-samuel-kingdom-borders": {
+      "title": "Gilead, Gibeah & Ammon",
+      "context": "From Lo-debar in Gilead where David finds Mephibosheth, to the siege of Ammonite Rabbah where Uriah falls, to the rocky ridge of Gibeah where Rizpah keeps her vigil (2 Samuel 9–12; 21). Locations are approximate.",
+      "center": [
+        35.58,
+        32.02
+      ],
+      "zoom": 8.1,
+      "focusPlaces": [
+        "Gibeah",
+        "Lo-debar",
+        "Rabbah"
+      ],
+      "places": [
+        {
+          "name": "Gibeah",
+          "lng": 35.23,
+          "lat": 31.823,
+          "x": 24,
+          "y": 72,
+          "note": "Saul's former highland stronghold north of Jerusalem, where Rizpah spreads sackcloth on the rock to guard the slain sons of Saul's house until the autumn rains (2 Samuel 21:6–14)."
+        },
+        {
+          "name": "Lo-debar",
+          "lng": 35.69,
+          "lat": 32.51,
+          "x": 58,
+          "y": 18,
+          "note": "Town east of the Jordan in Gilead where Jonathan's son Mephibosheth lived in obscurity until David sent for him to eat continually at the royal table (2 Samuel 9:4–7). Approximate site."
+        },
+        {
+          "name": "Rabbah",
+          "lng": 35.933,
+          "lat": 31.954,
+          "x": 80,
+          "y": 58,
+          "note": "Fortified capital of the Ammonites (modern Amman), besieged by Joab during the campaign in which Uriah the Hittite was placed at the fiercest front (2 Samuel 11:1, 14–17; 12:26–29)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "2-samuel-david-flight-and-return": {
+      "title": "David's Flight to Mahanaim",
+      "subtitle": "Across the Kidron, Mount of Olives & Jordan",
+      "reference": "2 Samuel 15:14–17:24",
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 18,
+          "y": 78,
+          "note": "David leaves Jerusalem with his household to spare the city from bloodshed as Absalom approaches (2 Samuel 15:14)."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.245,
+          "lat": 31.778,
+          "x": 32,
+          "y": 72,
+          "note": "David weeps ascending the slope and sends Hushai back to Jerusalem to counter Ahithophel's counsel (2 Samuel 15:30–37)."
+        },
+        {
+          "name": "Bahurim",
+          "lng": 35.275,
+          "lat": 31.795,
+          "x": 48,
+          "y": 62,
+          "note": "Shimei curses David along the ridge, and David refuses to let Abishai strike him down (2 Samuel 16:5–13)."
+        },
+        {
+          "name": "Jordan Fords",
+          "lng": 35.54,
+          "lat": 31.86,
+          "x": 64,
+          "y": 48,
+          "note": "Warned by Hushai's messengers at night, David and all his people cross the Jordan before daybreak (2 Samuel 17:21–22)."
+        },
+        {
+          "name": "Mahanaim",
+          "lng": 35.69,
+          "lat": 32.19,
+          "x": 82,
+          "y": 22,
+          "note": "Loyal friends in Gilead bring provisions to David's weary company before the decisive battle in the forest of Ephraim (2 Samuel 17:24–29)."
+        }
+      ]
+    }
+  }
 }

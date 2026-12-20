@@ -1,0 +1,914 @@
+{
+  "slug": "amos",
+  "book": "Amos",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-amos.json",
+  "questions": [
+    {
+      "id": "amos-q01",
+      "chapter": 1,
+      "question": "How does Amos 1:1 describe Amos?",
+      "options": [
+        "He was among the sheepherders of Tekoa",
+        "He was a priest of Bethel",
+        "He was a scribe in the royal court"
+      ],
+      "answer": 0,
+      "reference": "Amos 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "These are the words of Amos, who was among the sheepherders of Tekoa—what he saw concerning Israel two years before the earthquake, in the days when Uzziah was king of Judah and Jeroboam son of Jehoash was king of Israel."
+      },
+      "why": "Amos came from the shepherds of Tekoa in Judah, not from a prophetic family or the royal court.",
+      "topics": [
+        "uzziah",
+        "amos",
+        "earthquakes",
+        "tekoah"
+      ]
+    },
+    {
+      "id": "amos-q02",
+      "chapter": 1,
+      "question": "According to Amos 1:2, from where does the LORD roar?",
+      "options": [
+        "From Zion",
+        "From Mount Carmel",
+        "From Mount Sinai"
+      ],
+      "answer": 0,
+      "reference": "Amos 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "He said: “The LORD roars from Zion and raises His voice from Jerusalem; the pastures of the shepherds mourn, and the summit of Carmel withers.”"
+      },
+      "why": "The book opens with the LORD roaring from Zion and raising His voice from Jerusalem.",
+      "topics": [
+        "carmel",
+        "god",
+        "shepherd"
+      ]
+    },
+    {
+      "id": "amos-q03",
+      "chapter": 1,
+      "question": "Why would the LORD not revoke judgment on Damascus?",
+      "options": [
+        "Because they threshed Gilead with sledges of iron",
+        "Because they refused to trade with Israel",
+        "Because they built a tower to heaven"
+      ],
+      "answer": 0,
+      "reference": "Amos 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "This is what the LORD says: “For three transgressions of Damascus, even four, I will not revoke My judgment, because they threshed Gilead with sledges of iron."
+      },
+      "why": "Damascus was judged for brutal wartime cruelty against Gilead.",
+      "topics": [
+        "damascus",
+        "gilead",
+        "iron",
+        "syria"
+      ]
+    },
+    {
+      "id": "amos-q04",
+      "chapter": 2,
+      "question": "Why would the LORD not revoke judgment on Israel?",
+      "options": [
+        "Because they sell the righteous for silver and the needy for a pair of sandals",
+        "Because they refused to crown a king",
+        "Because they stopped farming the land"
+      ],
+      "answer": 0,
+      "reference": "Amos 2:6",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "This is what the LORD says: “For three transgressions of Israel, even four, I will not revoke My judgment, because they sell the righteous for silver and the needy for a pair of sandals."
+      },
+      "why": "Israel's judgment centers on injustice and treating poor people as property.",
+      "topics": [
+        "poor",
+        "israel-prophecies-concerning",
+        "bribery",
+        "shoe"
+      ]
+    },
+    {
+      "id": "amos-q05",
+      "chapter": 3,
+      "question": "What does the LORD say about Israel in Amos 3:2?",
+      "options": [
+        "Only you have I known from all the families of the earth",
+        "You are the least of all the nations",
+        "You have never received My law"
+      ],
+      "answer": 0,
+      "reference": "Amos 3:2",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“Only you have I known from all the families of the earth; therefore I will punish you for all your iniquities.”"
+      },
+      "why": "Israel's special relationship with God brought greater responsibility, not exemption.",
+      "topics": [
+        "god",
+        "sin",
+        "ingratitude",
+        "judgment"
+      ]
+    },
+    {
+      "id": "amos-q06",
+      "chapter": 3,
+      "question": "What does Amos 3:7 say the Lord GOD does?",
+      "options": [
+        "He does nothing without revealing His plan to His servants the prophets",
+        "He hides every warning from His prophets",
+        "He speaks only through foreign kings"
+      ],
+      "answer": 0,
+      "reference": "Amos 3:7",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Surely the Lord GOD does nothing without revealing His plan to His servants the prophets."
+      },
+      "why": "God reveals His plans to His servants the prophets before acting.",
+      "topics": [
+        "prophets",
+        "mysteries",
+        "secret",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "amos-q07",
+      "chapter": 4,
+      "question": "What refrain is repeated in Amos 4:6–11?",
+      "options": [
+        "yet you did not return to Me",
+        "yet you built new altars",
+        "yet you sought the LORD"
+      ],
+      "answer": 0,
+      "reference": "Amos 4:6",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "“I afflicted all your cities with cleanness of teeth and all your towns with lack of bread, yet you did not return to Me,” declares the LORD."
+      },
+      "why": "Five times God recalls sending hardship, and each time Israel did not return to Him.",
+      "topics": [
+        "afflictions-and-adversities",
+        "famine",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "amos-q08",
+      "chapter": 4,
+      "question": "What does Amos 4:12 tell Israel to do?",
+      "options": [
+        "Prepare to meet your God",
+        "Flee to Egypt",
+        "Rebuild the walls of Samaria"
+      ],
+      "answer": 0,
+      "reference": "Amos 4:12",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "“Therefore, that is what I will do to you, O Israel, and since I will do this to you, prepare to meet your God, O Israel!"
+      },
+      "why": "Because Israel had not returned, they were told to prepare to meet their God.",
+      "topics": [
+        "god",
+        "repentance",
+        "temptation",
+        "afflictions-and-adversities"
+      ]
+    },
+    {
+      "id": "amos-q09",
+      "chapter": 5,
+      "question": "What does the LORD say to the house of Israel in Amos 5:4?",
+      "options": [
+        "Seek Me and live!",
+        "Build more sanctuaries!",
+        "Wait for the Day of the LORD!"
+      ],
+      "answer": 0,
+      "reference": "Amos 5:4",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "For this is what the LORD says to the house of Israel: “Seek Me and live!"
+      },
+      "why": "Even amid a lament over Israel, God invites His people to seek Him and live.",
+      "topics": [
+        "prayer",
+        "repentance",
+        "salvation",
+        "seekers"
+      ]
+    },
+    {
+      "id": "amos-q10",
+      "chapter": 5,
+      "question": "According to Amos 5:24, what should roll on like a river?",
+      "options": [
+        "Justice",
+        "Wealth",
+        "Armies"
+      ],
+      "answer": 0,
+      "reference": "Amos 5:24",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "But let justice roll on like a river, and righteousness like an ever-flowing stream."
+      },
+      "why": "God desires justice and righteousness to flow continually, not empty religious ceremonies.",
+      "topics": [
+        "worship",
+        "hypocrisy",
+        "offerings",
+        "sin"
+      ]
+    },
+    {
+      "id": "amos-q11",
+      "chapter": 6,
+      "question": "On what did those at ease lounge, according to Amos 6:4?",
+      "options": [
+        "Beds inlaid with ivory",
+        "Beds of woven reeds",
+        "Stone benches at the gate"
+      ],
+      "answer": 0,
+      "reference": "Amos 6:4",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "You lie on beds inlaid with ivory, and lounge upon your couches. You dine on lambs from the flock and calves from the stall."
+      },
+      "why": "Ivory-inlaid beds were a sign of the luxury of Israel's wealthy elite.",
+      "topics": [
+        "ivory",
+        "feasts",
+        "bed",
+        "amusements-and-worldly-pleasures"
+      ]
+    },
+    {
+      "id": "amos-q12",
+      "chapter": 7,
+      "question": "What did Amos answer when the LORD asked, 'Amos, what do you see?' in the third vision?",
+      "options": [
+        "A plumb line",
+        "A basket of summer fruit",
+        "A swarm of locusts"
+      ],
+      "answer": 0,
+      "reference": "Amos 7:8",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "“Amos, what do you see?” asked the LORD. “A plumb line,” I replied. “Behold,” said the Lord, “I am setting a plumb line among My people Israel; I will no longer spare them:"
+      },
+      "why": "The plumb line showed God measuring His people, and He would no longer spare them.",
+      "topics": [
+        "vision",
+        "jeroboam",
+        "symbols-and-similitudes",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "amos-q13",
+      "chapter": 7,
+      "question": "How did Amos describe himself to Amaziah?",
+      "options": [
+        "A herdsman and a tender of sycamore-fig trees",
+        "A priest and son of a priest",
+        "A royal counselor from Samaria"
+      ],
+      "answer": 0,
+      "reference": "Amos 7:14",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "“I was not a prophet,” Amos replied, “nor was I the son of a prophet; rather, I was a herdsman and a tender of sycamore-fig trees."
+      },
+      "why": "Amos said he was not a prophet by profession but a herdsman called by the LORD.",
+      "topics": [
+        "call",
+        "amaziah",
+        "amos",
+        "prophets"
+      ]
+    },
+    {
+      "id": "amos-q14",
+      "chapter": 8,
+      "question": "What kind of famine does Amos 8:11 describe?",
+      "options": [
+        "A famine of hearing the words of the LORD",
+        "A famine of bread only",
+        "A famine of wine and oil"
+      ],
+      "answer": 0,
+      "reference": "Amos 8:11",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "Behold, the days are coming, declares the Lord GOD, when I will send a famine on the land—not a famine of bread or a thirst for water, but a famine of hearing the words of the LORD."
+      },
+      "why": "The coming famine would be a hunger for God's word, not merely for food or water.",
+      "topics": [
+        "famine",
+        "hunger",
+        "thirst",
+        "word-of-god"
+      ]
+    },
+    {
+      "id": "amos-q15",
+      "chapter": 9,
+      "question": "What does the LORD promise to restore in Amos 9:11?",
+      "options": [
+        "The fallen tent of David",
+        "The walls of Jericho",
+        "The golden calf of Bethel"
+      ],
+      "answer": 0,
+      "reference": "Amos 9:11",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "“In that day I will restore the fallen tent of David. I will repair its gaps, restore its ruins, and rebuild it as in the days of old,"
+      },
+      "why": "After judgment, God promises to restore David's fallen tent and rebuild it as in the days of old.",
+      "topics": [
+        "israel-prophecies-concerning",
+        "church",
+        "gentiles",
+        "jesus-the-christ"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "oracles-against-the-nations",
+      "title": "Oracles Against the Nations & Israel (1–2)",
+      "chapterStart": 1,
+      "chapterEnd": 2,
+      "lastSceneId": "amos-judgment-on-israel",
+      "questions": [
+        {
+          "id": "amos-cp1-01",
+          "chapter": 1,
+          "question": "When did Amos see his message concerning Israel?",
+          "options": [
+            "Two years before the earthquake",
+            "Two years after the exile",
+            "During the reign of Solomon"
+          ],
+          "answer": 0,
+          "reference": "Amos 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "These are the words of Amos, who was among the sheepherders of Tekoa—what he saw concerning Israel two years before the earthquake, in the days when Uzziah was king of Judah and Jeroboam son of Jehoash was king of Israel."
+          },
+          "why": "The superscription dates Amos's visions 'two years before the earthquake.'",
+          "topics": [
+            "uzziah",
+            "amos",
+            "earthquakes",
+            "tekoah"
+          ]
+        },
+        {
+          "id": "amos-cp1-02",
+          "chapter": 1,
+          "question": "What happened to the pastures of the shepherds when the LORD roared from Zion?",
+          "options": [
+            "They mourn",
+            "They flood",
+            "They are sold"
+          ],
+          "answer": 0,
+          "reference": "Amos 1:2",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "He said: “The LORD roars from Zion and raises His voice from Jerusalem; the pastures of the shepherds mourn, and the summit of Carmel withers.”"
+          },
+          "why": "The LORD's roar affects the land itself, from the shepherds' pastures to the summit of Carmel.",
+          "topics": [
+            "carmel",
+            "god",
+            "shepherd"
+          ]
+        },
+        {
+          "id": "amos-cp1-03",
+          "chapter": 1,
+          "question": "What did Tyre break, according to Amos 1:9?",
+          "options": [
+            "A covenant of brotherhood",
+            "A treaty with Egypt",
+            "A wall around Jerusalem"
+          ],
+          "answer": 0,
+          "reference": "Amos 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "This is what the LORD says: “For three transgressions of Tyre, even four, I will not revoke My judgment, because they delivered up a whole congregation of exiles to Edom and broke a covenant of brotherhood."
+          },
+          "why": "Tyre was judged for handing over exiles to Edom and breaking a covenant of brotherhood.",
+          "topics": [
+            "alliances",
+            "edomites",
+            "covenant"
+          ]
+        },
+        {
+          "id": "amos-cp1-04",
+          "chapter": 2,
+          "question": "Why would the LORD not revoke judgment on Judah?",
+          "options": [
+            "Because they reject the Law of the LORD and fail to keep His statutes",
+            "Because they had no king",
+            "Because they refused to build a temple"
+          ],
+          "answer": 0,
+          "reference": "Amos 2:4",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "This is what the LORD says: “For three transgressions of Judah, even four, I will not revoke My judgment, because they reject the Law of the LORD and fail to keep His statutes; they are led astray by the lies in which their fathers walked."
+          },
+          "why": "Judah, Amos's own land, was judged for rejecting God's Law.",
+          "topics": [
+            "backsliders",
+            "israel-prophecies-concerning",
+            "sin",
+            "commandments"
+          ]
+        },
+        {
+          "id": "amos-cp1-05",
+          "chapter": 2,
+          "question": "Whom did the LORD destroy before Israel, though he was as strong as the oaks?",
+          "options": [
+            "The Amorite",
+            "The Philistine",
+            "The Midianite"
+          ],
+          "answer": 0,
+          "reference": "Amos 2:9",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Yet it was I who destroyed the Amorite before them, though his height was like that of the cedars, and he was as strong as the oaks. Yet I destroyed his fruit above and his roots below."
+          },
+          "why": "God reminded Israel of His past help in destroying the Amorite before them.",
+          "topics": [
+            "israel-prophecies-concerning",
+            "amorites",
+            "oak",
+            "sin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lion-has-roared",
+      "title": "The Lion Has Roared & Prepare to Meet Your God (3–4)",
+      "chapterStart": 3,
+      "chapterEnd": 4,
+      "lastSceneId": "amos-prepare-to-meet-your-god",
+      "questions": [
+        {
+          "id": "amos-cp2-01",
+          "chapter": 3,
+          "question": "According to Amos 3:3, what must two do to walk together?",
+          "options": [
+            "Agree where to go",
+            "Carry the same staff",
+            "Live in the same town"
+          ],
+          "answer": 0,
+          "reference": "Amos 3:3",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Can two walk together without agreeing where to go?"
+          },
+          "why": "Amos uses everyday questions to show that events have causes and God's word demands a response.",
+          "topics": [
+            "fellowship",
+            "sin",
+            "communion",
+            "friendship"
+          ]
+        },
+        {
+          "id": "amos-cp2-02",
+          "chapter": 3,
+          "question": "What question does Amos 3:8 ask after 'The lion has roared'?",
+          "options": [
+            "who will not fear?",
+            "who will not flee?",
+            "who will not sleep?"
+          ],
+          "answer": 0,
+          "reference": "Amos 3:8",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "The lion has roared—who will not fear? The Lord GOD has spoken—who will not prophesy?"
+          },
+          "why": "Just as a lion's roar brings fear, the Lord GOD's word compels His prophet to speak.",
+          "topics": [
+            "prophets",
+            "israel-prophecies-concerning"
+          ]
+        },
+        {
+          "id": "amos-cp2-03",
+          "chapter": 3,
+          "question": "What houses would perish along with the winter and summer houses?",
+          "options": [
+            "The houses of ivory",
+            "The houses of cedar",
+            "The houses of clay"
+          ],
+          "answer": 0,
+          "reference": "Amos 3:15",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "I will tear down the winter house along with the summer house; the houses of ivory will also perish, and the great houses will come to an end,” declares the LORD."
+          },
+          "why": "The ivory houses symbolized Samaria's wealth that judgment would bring to an end.",
+          "topics": [
+            "ivory",
+            "summer",
+            "winter",
+            "israel-prophecies-concerning"
+          ]
+        },
+        {
+          "id": "amos-cp2-04",
+          "chapter": 4,
+          "question": "Whom does Amos 4:1 address as 'cows of Bashan on Mount Samaria'?",
+          "options": [
+            "Women who oppress the poor and crush the needy",
+            "Priests who serve at Bethel",
+            "Shepherds from Tekoa"
+          ],
+          "answer": 0,
+          "reference": "Amos 4:1",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Hear this word, you cows of Bashan on Mount Samaria, you women who oppress the poor and crush the needy, who say to your husbands, “Bring us more to drink.”"
+          },
+          "why": "The wealthy women of Samaria are rebuked for oppressing the poor while living in luxury.",
+          "topics": [
+            "bashan",
+            "poor",
+            "oppression",
+            "rulers"
+          ]
+        },
+        {
+          "id": "amos-cp2-05",
+          "chapter": 4,
+          "question": "Where does Amos 4:4 ironically tell Israel to go and transgress?",
+          "options": [
+            "Bethel",
+            "Tekoa",
+            "Damascus"
+          ],
+          "answer": 0,
+          "reference": "Amos 4:4",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "“Go to Bethel and transgress; rebel even more at Gilgal! Bring your sacrifices every morning, your tithes every three days."
+          },
+          "why": "Amos sarcastically invites Israel to keep up its religious activity at Bethel and Gilgal, which had become rebellion.",
+          "topics": [
+            "tithes",
+            "idolatry",
+            "gilgal",
+            "beth-el"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seek-the-lord",
+      "title": "Seek the LORD & Let Justice Roll (5–6)",
+      "chapterStart": 5,
+      "chapterEnd": 6,
+      "lastSceneId": "amos-woe-to-those-at-ease",
+      "questions": [
+        {
+          "id": "amos-cp3-01",
+          "chapter": 5,
+          "question": "Which places does Amos 5:5 tell Israel not to seek or journey to?",
+          "options": [
+            "Bethel, Gilgal, and Beersheba",
+            "Tekoa, Jerusalem, and Hebron",
+            "Damascus, Tyre, and Gaza"
+          ],
+          "answer": 0,
+          "reference": "Amos 5:5",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Do not seek Bethel or go to Gilgal; do not journey to Beersheba, for Gilgal will surely go into exile, and Bethel will come to nothing."
+          },
+          "why": "God called Israel to seek Him rather than the popular shrines.",
+          "topics": [
+            "gilgal",
+            "idolatry",
+            "prayer",
+            "repentance"
+          ]
+        },
+        {
+          "id": "amos-cp3-02",
+          "chapter": 5,
+          "question": "Who made the Pleiades and Orion, according to Amos 5:8?",
+          "options": [
+            "He who made the Pleiades and Orion—the LORD is His name",
+            "The star god Kaiwan",
+            "The wise men of Samaria"
+          ],
+          "answer": 0,
+          "reference": "Amos 5:8",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "He who made the Pleiades and Orion, who turns darkness into dawn and darkens day into night, who summons the waters of the sea and pours them over the face of the earth—the LORD is His name—"
+          },
+          "why": "Amos praises the LORD as Creator of the stars, in contrast to the idols of the nations.",
+          "topics": [
+            "stars",
+            "god",
+            "orion",
+            "pleiades"
+          ]
+        },
+        {
+          "id": "amos-cp3-03",
+          "chapter": 5,
+          "question": "What does Amos 5:15 call Israel to establish in the gate?",
+          "options": [
+            "Justice",
+            "A market",
+            "A throne"
+          ],
+          "answer": 0,
+          "reference": "Amos 5:15",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Hate evil and love good; establish justice in the gate. Perhaps the LORD, the God of Hosts, will be gracious to the remnant of Joseph.”"
+          },
+          "why": "The city gate was where legal cases were decided, so justice there meant fairness for the poor.",
+          "topics": [
+            "repentance",
+            "israel-prophecies-concerning",
+            "sin",
+            "love"
+          ]
+        },
+        {
+          "id": "amos-cp3-04",
+          "chapter": 5,
+          "question": "For those who long for the Day of the LORD, what will that day be?",
+          "options": [
+            "Darkness and not light",
+            "A feast and not a fast",
+            "Peace and not war"
+          ],
+          "answer": 0,
+          "reference": "Amos 5:18",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Woe to you who long for the Day of the LORD! What will the Day of the LORD be for you? It will be darkness and not light."
+          },
+          "why": "Amos overturned the hope that the Day of the LORD would automatically bring victory.",
+          "topics": [
+            "darkness",
+            "day",
+            "infidelity",
+            "judgments"
+          ]
+        },
+        {
+          "id": "amos-cp3-05",
+          "chapter": 6,
+          "question": "What did those at ease fail to do, according to Amos 6:6?",
+          "options": [
+            "Grieve over the ruin of Joseph",
+            "Pay their tithes",
+            "Visit the temple"
+          ],
+          "answer": 0,
+          "reference": "Amos 6:6",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "You drink wine by the bowlful and anoint yourselves with the finest oils, but you fail to grieve over the ruin of Joseph."
+          },
+          "why": "The luxury of the elite was condemned because it came with indifference to the nation's ruin.",
+          "topics": [
+            "wine",
+            "amusements-and-worldly-pleasures",
+            "anointing",
+            "confidence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visions-and-restoration",
+      "title": "Visions, Amaziah & David's Restored Tent (7–9)",
+      "chapterStart": 7,
+      "chapterEnd": 9,
+      "lastSceneId": "amos-davids-fallen-tent",
+      "questions": [
+        {
+          "id": "amos-cp4-01",
+          "chapter": 7,
+          "question": "What did Amos say when he saw the locusts eat every green plant?",
+          "options": [
+            "Lord GOD, please forgive! How will Jacob survive, since he is so small?",
+            "Let the locusts finish their work",
+            "Send fire upon Bethel"
+          ],
+          "answer": 0,
+          "reference": "Amos 7:2",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "And when the locusts had eaten every green plant in the land, I said, “Lord GOD, please forgive! How will Jacob survive, since he is so small?”"
+          },
+          "why": "Amos interceded for Israel, and the LORD relented from this plan.",
+          "topics": [
+            "intercession",
+            "vision",
+            "israel-prophecies-concerning",
+            "forgiveness"
+          ]
+        },
+        {
+          "id": "amos-cp4-02",
+          "chapter": 7,
+          "question": "What did Amaziah tell Amos to do?",
+          "options": [
+            "Go away, you seer! Flee to the land of Judah",
+            "Stay and serve at Bethel",
+            "Become a priest of Israel"
+          ],
+          "answer": 0,
+          "reference": "Amos 7:12",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "And Amaziah said to Amos, “Go away, you seer! Flee to the land of Judah; earn your bread there and do your prophesying there."
+          },
+          "why": "The priest of Bethel tried to silence Amos and send him back to Judah.",
+          "topics": [
+            "amaziah",
+            "amos",
+            "jeroboam",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "amos-cp4-03",
+          "chapter": 8,
+          "question": "What did Amos see in the vision of Amos 8:1?",
+          "options": [
+            "A basket of summer fruit",
+            "A wall true to plumb",
+            "Swarms of locusts"
+          ],
+          "answer": 0,
+          "reference": "Amos 8:1",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "This is what the Lord GOD showed me: I saw a basket of summer fruit."
+          },
+          "why": "The ripe summer fruit signaled that the end had come for Israel.",
+          "topics": [
+            "summer",
+            "vision",
+            "symbols-and-similitudes",
+            "israel-prophecies-concerning"
+          ]
+        },
+        {
+          "id": "amos-cp4-04",
+          "chapter": 9,
+          "question": "Where did Amos see the Lord standing in Amos 9:1?",
+          "options": [
+            "Beside the altar",
+            "On Mount Carmel",
+            "At the gate of Samaria"
+          ],
+          "answer": 0,
+          "reference": "Amos 9:1",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "I saw the Lord standing beside the altar, and He said: “Strike the tops of the pillars so that the thresholds shake. Topple them on the heads of all the people, and I will kill the rest with the sword. None of those who flee will get away; none of the fugitives will escape."
+          },
+          "why": "The final vision shows the Lord beside the altar, announcing judgment.",
+          "topics": [
+            "sin",
+            "vision",
+            "wicked-people",
+            "judgments"
+          ]
+        },
+        {
+          "id": "amos-cp4-05",
+          "chapter": 9,
+          "question": "What will the people do after God restores them from captivity, according to Amos 9:14?",
+          "options": [
+            "They will rebuild and inhabit the ruined cities",
+            "They will leave the land forever",
+            "They will live in tents in the wilderness"
+          ],
+          "answer": 0,
+          "reference": "Amos 9:14",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "I will restore My people Israel from captivity; they will rebuild and inhabit the ruined cities. They will plant vineyards and drink their wine; they will make gardens and eat their fruit."
+          },
+          "why": "The book's closing promise looks beyond exile to rebuilding, planting, and lasting restoration.",
+          "topics": [
+            "israel-prophecies-concerning",
+            "covenant",
+            "ashdod"
+          ]
+        }
+      ]
+    }
+  ]
+}

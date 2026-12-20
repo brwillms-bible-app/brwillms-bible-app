@@ -126,3 +126,72 @@ describe("Maps search filtering", () => {
     if (ton) expect(placeNamesForMap(ton)).toContain("Javan");
   });
 });
+
+import {
+  firstBookWithMaps,
+  mapCountsByTestament,
+  sectionsForTestament,
+  testamentFilterForDeepLink,
+  testamentOfBook,
+} from "@/lib/mapsSections";
+
+describe("Maps testament switcher (All | Old Testament | New Testament)", () => {
+  const sections = mapsByBibleSection();
+
+  it("counts maps per testament for the switcher labels", () => {
+    const counts = mapCountsByTestament(sections);
+    const byBook = albumMapsByBook();
+    expect(counts.all).toBe(byBook.reduce((n, b) => n + b.maps.length, 0));
+    expect(counts["Old Testament"] + counts["New Testament"]).toBe(counts.all);
+    expect(counts["New Testament"]).toBe(
+      byBook.filter((b) => ["matthew", "mark", "luke", "john"].includes(b.slug)).reduce((n, b) => n + b.maps.length, 0),
+    );
+  });
+
+  it("filters sections to one testament and keeps everything for All", () => {
+    expect(sectionsForTestament(sections, "all")).toHaveLength(sections.length);
+    const ot = sectionsForTestament(sections, "Old Testament");
+    const nt = sectionsForTestament(sections, "New Testament");
+    expect(ot.every((s) => s.testament === "Old Testament")).toBe(true);
+    expect(nt.every((s) => s.testament === "New Testament")).toBe(true);
+    expect(ot.length + nt.length).toBe(sections.length);
+    expect(ot.flatMap((s) => s.books)).toHaveLength(39);
+    expect(nt.flatMap((s) => s.books)).toHaveLength(27);
+  });
+
+  it("knows the first book with maps in each testament (Genesis, Luke)", () => {
+    expect(firstBookWithMaps(sections, "Old Testament")).toBe("genesis");
+    expect(firstBookWithMaps(sections, "New Testament")).toBe("luke");
+    expect(testamentOfBook(sections, "john")).toBe("New Testament");
+    expect(testamentOfBook(sections, "ruth")).toBe("Old Testament");
+  });
+
+  it("applies search within the chosen testament and can count matches elsewhere", () => {
+    const searched = filterMapsSections(sections, "Bethlehem");
+    const all = countVisibleMaps(searched);
+    const ot = countVisibleMaps(sectionsForTestament(searched, "Old Testament"));
+    const nt = countVisibleMaps(sectionsForTestament(searched, "New Testament"));
+    expect(ot + nt).toBe(all);
+    expect(nt).toBeGreaterThan(0);
+    const galileeNt = sectionsForTestament(filterMapsSections(sections, "galilee"), "New Testament");
+    expect(galileeNt.flatMap((s) => s.books).map((b) => b.slug)).toEqual(["luke", "john"]);
+  });
+
+  it("switches a deep-linked map's testament into view when it is filtered out", () => {
+    expect(testamentFilterForDeepLink(sections, "Old Testament", "john")).toBe("New Testament");
+    expect(testamentFilterForDeepLink(sections, "New Testament", "genesis")).toBe("Old Testament");
+    expect(testamentFilterForDeepLink(sections, "New Testament", "john")).toBe("New Testament");
+    expect(testamentFilterForDeepLink(sections, "all", "john")).toBe("all");
+  });
+
+  it("renders the accessible segmented control and wires the deep-link rule", () => {
+    const comp = read("src/components/maps/MapsSectionsPage.tsx");
+    expect(comp).toContain('role="radiogroup"');
+    expect(comp).toContain('role="radio"');
+    expect(comp).toContain("aria-checked={selected}");
+    expect(comp).toContain('data-testid={`maps-testament-filter-${option.id === "all" ? "all" : option.id === "Old Testament" ? "ot" : "nt"}`}')
+    expect(comp).toContain('useState<TestamentFilter>("all")');
+    expect(comp).toContain("testamentFilterForDeepLink(sections, prev, found.bookSlug)");
+    expect(comp).toContain('data-testid="maps-show-all-testaments"');
+  });
+});

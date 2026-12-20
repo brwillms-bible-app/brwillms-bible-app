@@ -215,3 +215,89 @@ html[data-theme="night"] .maps-sections-expand-all { border-color: var(--border,
 @media (hover: hover) {
   html[data-theme="night"] .maps-book-toggle:hover { background: var(--soft, #243024); }
 }
+
+/* All | Old Testament | New Testament segmented pill switcher. */
+.maps-testament-switch {
+  display: inline-flex;
+  max-width: 100%;
+  gap: 4px;
+  padding: 4px;
+  margin: 12px 0 0;
+  border-radius: 999px;
+  border: 2px solid var(--border, #c9b896);
+  background: var(--panel, var(--card, #fff8ea));
+}
+.maps-testament-option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text, var(--ink));
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.maps-testament-option.is-selected {
+  background: var(--soft-border, #2f6f6a);
+  color: #fffaf0;
+}
+.maps-testament-option:focus { outline: none; }
+.maps-testament-option:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 2px;
+}
+.maps-testament-option-count {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--border, #c9b896) 45%, transparent);
+}
+.maps-testament-option.is-selected .maps-testament-option-count {
+  background: rgba(255, 255, 255, 0.22);
+}
+@media (max-width: 420px) {
+  .maps-testament-switch { display: flex; width: 100%; }
+  .maps-testament-option { flex: 1 1 0; padding: 6px 8px; font-size: 0.92rem; gap: 4px; }
+}
+.maps-sections-toolbar { margin-top: 10px; }
+.maps-other-testament {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: -6px 0 16px;
+  font-size: 0.95rem;
+}
+.maps-show-all {
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 2px solid var(--border, #c9b896);
+  background: transparent;
+  color: var(--text, var(--ink));
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.maps-show-all:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 2px;
+}
+html[data-theme="night"] .maps-testament-switch {
+  background: var(--panel, #1c241c);
+  border-color: var(--border, #3d4a3d);
+}
+html[data-theme="night"] .maps-testament-option.is-selected {
+  background: var(--soft-border, #c9a24a);
+  color: #1a1408;
+}
+html[data-theme="night"] .maps-show-all { border-color: var(--border, #3d4a3d); }

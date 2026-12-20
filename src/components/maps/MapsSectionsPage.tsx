@@ -6,9 +6,15 @@ import { findAlbumMap } from "@/components/collection/CollectionExplore";
 import { albumMapsByBook, type AlbumMapEntry } from "@/lib/albumMedia";
 import {
   DEFAULT_EXPANDED_BOOK,
+  TESTAMENT_FILTERS,
   countVisibleMaps,
   filterMapsSections,
+  firstBookWithMaps,
+  mapCountsByTestament,
   mapsByBibleSection,
+  sectionsForTestament,
+  testamentFilterForDeepLink,
+  type TestamentFilter,
 } from "@/lib/mapsSections";
 
 function mapKeyFromLocation(): string | null {
@@ -36,17 +42,41 @@ function mapCountLabel(n: number): string {
 export function MapsSectionsPage() {
   const books = useMemo(() => albumMapsByBook(), []);
   const sections = useMemo(() => mapsByBibleSection(books), [books]);
-  const booksWithMaps = useMemo(
-    () => sections.flatMap((s) => s.books).filter((b) => b.maps.length > 0).map((b) => b.slug),
-    [sections],
-  );
-  const totalMaps = useMemo(() => books.reduce((n, b) => n + b.maps.length, 0), [books]);
 
   const [query, setQuery] = useState("");
   const [expanded, setExpanded] = useState<Set<string>>(() => new Set([DEFAULT_EXPANDED_BOOK]));
+  const [testament, setTestament] = useState<TestamentFilter>("all");
+  const testamentCounts = useMemo(() => mapCountsByTestament(sections), [sections]);
   const searching = query.trim().length > 0;
-  const filtered = useMemo(() => filterMapsSections(sections, query), [sections, query]);
+  const searched = useMemo(() => filterMapsSections(sections, query), [sections, query]);
+  const filtered = useMemo(() => sectionsForTestament(searched, testament), [searched, testament]);
   const visibleCount = useMemo(() => countVisibleMaps(filtered), [filtered]);
+  const searchedCount = useMemo(() => countVisibleMaps(searched), [searched]);
+  const otherTestamentCount = searchedCount - visibleCount;
+  const shownBooksWithMaps = useMemo(
+    () =>
+      sectionsForTestament(sections, testament)
+        .flatMap((s) => s.books)
+        .filter((b) => b.maps.length > 0)
+        .map((b) => b.slug),
+    [sections, testament],
+  );
+  const shownMapCount = testamentCounts[testament];
+
+  const chooseTestament = (next: TestamentFilter) => {
+    setTestament(next);
+    if (next === "all") return;
+    // If no book of that testament is open, open its first book with maps (Genesis / Luke)
+    // so readers see maps right away instead of only collapsed rows.
+    setExpanded((prev) => {
+      const anyOpen = sectionsForTestament(sections, next)
+        .flatMap((s) => s.books)
+        .some((b) => b.maps.length > 0 && prev.has(b.slug));
+      if (anyOpen) return prev;
+      const first = firstBookWithMaps(sections, next);
+      return first ? new Set(prev).add(first) : prev;
+    });
+  };
 
   // Popup state (same behavior as the shared Maps list: ?map=<id> / #<id> deep links, history back on close).
   const [openId, setOpenId] = useState<string | null>(null);
@@ -58,7 +88,10 @@ export function MapsSectionsPage() {
     const sync = () => {
       const found = findAlbumMap(books, mapKeyFromLocation());
       setOpenId(found ? found.id : null);
-      if (found) setExpanded((prev) => (prev.has(found.bookSlug) ? prev : new Set(prev).add(found.bookSlug)));
+      if (found) {
+        setExpanded((prev) => (prev.has(found.bookSlug) ? prev : new Set(prev).add(found.bookSlug)));
+        setTestament((prev) => testamentFilterForDeepLink(sections, prev, found.bookSlug));
+      }
     };
     sync();
     window.addEventListener("popstate", sync);
@@ -67,7 +100,7 @@ export function MapsSectionsPage() {
       window.removeEventListener("popstate", sync);
       window.removeEventListener("hashchange", sync);
     };
-  }, [books]);
+  }, [books, sections]);
 
   const openMap = (item: AlbumMapEntry, button: HTMLButtonElement) => {
     openerRef.current = button;
@@ -102,7 +135,16 @@ export function MapsSectionsPage() {
       return next;
     });
 
-  const allExpanded = booksWithMaps.length > 0 && booksWithMaps.every((slug) => expanded.has(slug));
+  const allExpanded = shownBooksWithMaps.length > 0 && shownBooksWithMaps.every((slug) => expanded.has(slug));
+  const toggleAll = () =>
+    setExpanded((prev) => {
+      const next = new Set(prev);
+      for (const slug of shownBooksWithMaps) {
+        if (allExpanded) next.delete(slug);
+        else next.add(slug);
+      }
+      return next;
+    });
 
   let lastTestament = "";
 
@@ -114,6 +156,39 @@ export function MapsSectionsPage() {
       <p className="muted">
         Every book map and journey route, arranged like the Bible book list. Open a book to see its maps, then tap a map to view it.
       </p>
+
+      <div className="maps-testament-switch" role="radiogroup" aria-label="Show maps from" data-testid="maps-testament-switch">
+        {TESTAMENT_FILTERS.map((option, index) => {
+          const selected = testament === option.id;
+          const count = testamentCounts[option.id];
+          return (
+            <button
+              key={option.id}
+              type="button"
+              role="radio"
+              aria-checked={selected}
+              tabIndex={selected ? 0 : -1}
+              className={`maps-testament-option${selected ? " is-selected" : ""}`}
+              onClick={() => chooseTestament(option.id)}
+              onKeyDown={(e) => {
+                const dir = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
+                if (!dir) return;
+                e.preventDefault();
+                const target = TESTAMENT_FILTERS[(index + dir + TESTAMENT_FILTERS.length) % TESTAMENT_FILTERS.length]!;
+                chooseTestament(target.id);
+                const group = e.currentTarget.parentElement;
+                const buttons = group ? [...group.querySelectorAll<HTMLButtonElement>('[role="radio"]')] : [];
+                buttons[TESTAMENT_FILTERS.indexOf(target)]?.focus();
+              }}
+              data-testid={`maps-testament-filter-${option.id === "all" ? "all" : option.id === "Old Testament" ? "ot" : "nt"}`}
+            >
+              <span>{option.label}</span>
+              <span className="maps-testament-option-count">{count}</span>
+              <span className="sr-only"> {count === 1 ? "map" : "maps"}</span>
+            </button>
+          );
+        })}
+      </div>
 
       <div className="maps-sections-toolbar">
         <label className="maps-sections-search">
@@ -141,13 +216,13 @@ export function MapsSectionsPage() {
           <p className="maps-sections-summary muted" aria-live="polite" data-testid="maps-search-summary">
             {searching
               ? `${visibleCount} ${visibleCount === 1 ? "map" : "maps"} match “${query.trim()}”`
-              : `${totalMaps} maps · ${booksWithMaps.length} books`}
+              : `${shownMapCount} maps · ${shownBooksWithMaps.length} books`}
           </p>
           {!searching ? (
             <button
               type="button"
               className="maps-sections-expand-all"
-              onClick={() => setExpanded(allExpanded ? new Set() : new Set(booksWithMaps))}
+              onClick={toggleAll}
               data-testid="maps-expand-all"
             >
               {allExpanded ? "Collapse all" : "Expand all"}
@@ -158,7 +233,16 @@ export function MapsSectionsPage() {
 
       {searching && filtered.length === 0 ? (
         <p className="maps-sections-empty muted" data-testid="maps-search-empty">
-          No maps match “{query.trim()}”. Try a place like Galilee, Sinai, or Egypt, or a book name.
+          No {testament === "all" ? "" : `${testament} `}maps match “{query.trim()}”. Try a place like Galilee, Sinai, or Egypt, or a book name.
+        </p>
+      ) : null}
+      {searching && testament !== "all" && otherTestamentCount > 0 ? (
+        <p className="maps-other-testament muted" data-testid="maps-other-testament">
+          {otherTestamentCount} more {otherTestamentCount === 1 ? "match" : "matches"} in the{" "}
+          {testament === "Old Testament" ? "New Testament" : "Old Testament"}.{" "}
+          <button type="button" className="maps-show-all" onClick={() => setTestament("all")} data-testid="maps-show-all-testaments">
+            Show all testaments
+          </button>
         </p>
       ) : null}
 

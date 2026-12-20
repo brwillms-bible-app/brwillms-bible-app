@@ -139,3 +139,57 @@ export function filterMapsSections(
 export function countVisibleMaps(sections: FilteredMapsSection[]): number {
   return sections.reduce((n, s) => n + s.books.reduce((m, b) => m + b.visibleMaps.length, 0), 0);
 }
+
+export type Testament = "Old Testament" | "New Testament";
+/** The All | Old Testament | New Testament switcher on /maps. */
+export type TestamentFilter = "all" | Testament;
+
+export const TESTAMENT_FILTERS: { id: TestamentFilter; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "Old Testament", label: "Old Testament" },
+  { id: "New Testament", label: "New Testament" },
+];
+
+/** Keep only the sections of one testament ("all" keeps everything). */
+export function sectionsForTestament<T extends { testament: Testament }>(sections: T[], filter: TestamentFilter): T[] {
+  return filter === "all" ? sections : sections.filter((s) => s.testament === filter);
+}
+
+/** Map counts per testament, for the switcher labels. */
+export function mapCountsByTestament(sections: MapsBibleSection[]): Record<TestamentFilter, number> {
+  const counts: Record<TestamentFilter, number> = { all: 0, "Old Testament": 0, "New Testament": 0 };
+  for (const s of sections) {
+    counts[s.testament] += s.mapCount;
+    counts.all += s.mapCount;
+  }
+  return counts;
+}
+
+export function testamentOfBook(sections: MapsBibleSection[], slug: string): Testament | undefined {
+  for (const s of sections) if (s.books.some((b) => b.slug === slug)) return s.testament;
+  return undefined;
+}
+
+/** First book in a testament that has maps (Genesis for the OT, Luke for the NT today). */
+export function firstBookWithMaps(sections: MapsBibleSection[], testament: Testament): string | undefined {
+  for (const s of sections) {
+    if (s.testament !== testament) continue;
+    const book = s.books.find((b) => b.maps.length > 0);
+    if (book) return book.slug;
+  }
+  return undefined;
+}
+
+/**
+ * Deep link rule: if the chosen testament filter hides the linked map's book,
+ * switch to that map's own testament so the list behind the popup matches.
+ */
+export function testamentFilterForDeepLink(
+  sections: MapsBibleSection[],
+  filter: TestamentFilter,
+  bookSlug: string,
+): TestamentFilter {
+  if (filter === "all") return filter;
+  const t = testamentOfBook(sections, bookSlug);
+  return t && t !== filter ? t : filter;
+}

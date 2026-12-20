@@ -533,6 +533,21 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // Job
+  "job-blameless-in-uz": "desert",
+  "job-the-ash-heap-and-three-friends": "desert",
+  "job-curses-the-day-of-his-birth": "night",
+  "job-first-cycle-eliphaz-and-job": "night",
+  "job-bildad-and-the-mediator": "desert",
+  "job-zophar-and-hope-of-a-tree": "wilderness",
+  "job-second-cycle-my-redeemer-lives": "desert",
+  "job-third-cycle-and-hidden-wisdom": "wilderness",
+  "job-final-defense-of-integrity": "city",
+  "job-elihu-breaks-his-silence": "desert",
+  "job-elihu-beholds-the-approaching-storm": "wilderness",
+  "job-the-lord-answers-from-the-whirlwind": "wilderness",
+  "job-behemoth-and-leviathan": "river",
+  "job-repentance-and-restoration": "desert",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

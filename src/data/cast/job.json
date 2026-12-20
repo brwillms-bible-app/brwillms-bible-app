@@ -1,0 +1,86 @@
+{
+  "_note": "Cast profiles for Job. Narrator is never included.",
+  "bookId": "job",
+  "bookName": "Job",
+  "people": [
+    {
+      "id": "job",
+      "name": "Job",
+      "role": "Blameless and upright patriarch of the land of Uz who endured the loss of his children, wealth, and health without cursing God, wrestled honestly in lament, and was restored after encountering the LORD in the whirlwind.",
+      "firstAppearance": "Job 1:1",
+      "sceneIds": [
+        "job-blameless-in-uz",
+        "job-the-ash-heap-and-three-friends",
+        "job-curses-the-day-of-his-birth",
+        "job-first-cycle-eliphaz-and-job",
+        "job-bildad-and-the-mediator",
+        "job-zophar-and-hope-of-a-tree",
+        "job-second-cycle-my-redeemer-lives",
+        "job-third-cycle-and-hidden-wisdom",
+        "job-final-defense-of-integrity",
+        "job-elihu-breaks-his-silence",
+        "job-elihu-beholds-the-approaching-storm",
+        "job-the-lord-answers-from-the-whirlwind",
+        "job-behemoth-and-leviathan",
+        "job-repentance-and-restoration"
+      ]
+    },
+    {
+      "id": "jobs-wife",
+      "name": "Job's Wife",
+      "role": "Job's grieving wife who shared the devastation of losing all ten children and urged him in despair to curse God and die (Job 2:9).",
+      "firstAppearance": "Job 2:9",
+      "sceneIds": [
+        "job-the-ash-heap-and-three-friends"
+      ]
+    },
+    {
+      "id": "eliphaz",
+      "name": "Eliphaz the Temanite",
+      "role": "Eldest and most eloquent of Job's three friends, from Teman in Edom, who argued from experience and a midnight vision that suffering must be punishment for sin.",
+      "firstAppearance": "Job 2:11",
+      "sceneIds": [
+        "job-the-ash-heap-and-three-friends",
+        "job-first-cycle-eliphaz-and-job",
+        "job-second-cycle-my-redeemer-lives",
+        "job-third-cycle-and-hidden-wisdom",
+        "job-repentance-and-restoration"
+      ]
+    },
+    {
+      "id": "bildad",
+      "name": "Bildad the Shuhite",
+      "role": "Traditionalist friend from Shuah who appealed to ancient ancestral wisdom and insisted that God never perverts justice.",
+      "firstAppearance": "Job 2:11",
+      "sceneIds": [
+        "job-the-ash-heap-and-three-friends",
+        "job-bildad-and-the-mediator",
+        "job-second-cycle-my-redeemer-lives",
+        "job-third-cycle-and-hidden-wisdom",
+        "job-repentance-and-restoration"
+      ]
+    },
+    {
+      "id": "zophar",
+      "name": "Zophar the Naamathite",
+      "role": "Bluntest of Job's three friends, from Naamah, who accused Job of hidden iniquity and urged immediate repentance.",
+      "firstAppearance": "Job 2:11",
+      "sceneIds": [
+        "job-the-ash-heap-and-three-friends",
+        "job-zophar-and-hope-of-a-tree",
+        "job-second-cycle-my-redeemer-lives",
+        "job-repentance-and-restoration"
+      ]
+    },
+    {
+      "id": "elihu",
+      "name": "Elihu the Buzite",
+      "role": "Young son of Barachel from Buz who waited respectfully for his elders to finish before defending God's redemptive discipline and pointing to the approaching storm.",
+      "firstAppearance": "Job 32:2",
+      "sceneIds": [
+        "job-elihu-breaks-his-silence",
+        "job-elihu-beholds-the-approaching-storm"
+      ]
+    }
+  ]
+}

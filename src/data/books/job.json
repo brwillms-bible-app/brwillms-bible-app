@@ -1,0 +1,435 @@
+{
+  "_note": "Job book index (non-audio Definition of Done, hidden until audio). Pronunciation note: Job is pronounced with a long O (rhymes with 'robe'), never like the word for work.",
+  "id": "job",
+  "slug": "job",
+  "name": "Job",
+  "subtitle": "Suffering, Wisdom & the Whirlwind",
+  "introKey": "Job",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/job.json",
+  "timelineIds": [
+    "patriarchs"
+  ],
+  "timelinePhrase": "from Uz to the whirlwind",
+  "overviewMapIds": [
+    "job-land-of-uz-and-east",
+    "job-friends-homelands",
+    "job-ash-heap-and-courtyard"
+  ],
+  "overviewRouteIds": [
+    "job-friends-journey-to-uz",
+    "job-raiders-from-sheba-and-chaldea"
+  ],
+  "mapId": "job-land-of-uz-and-east",
+  "featuredSceneId": "job-the-lord-answers-from-the-whirlwind",
+  "defaultPalette": "amber",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Anonymous inspired Hebrew poet and wisdom writer (traditionally associated with Moses or a sage of the Solomonic era, preserving a story set in the patriarchal age).",
+    "written": "Set in the patriarchal period (c. 2000–1800 BC, reflected in Job's lifespan, family priesthood, and kesitah silver); the date of final literary composition is debated.",
+    "focus": "When a blameless man loses his children, wealth, and health in a single blow, does he love God for His gifts or for Himself? Through raw lament, flawed counsel, and God's majestic answer from the whirlwind, Job learns to trust the Creator even without seeing every reason behind his pain.",
+    "objectives": [
+      "Suffering is not always punishment for hidden sin; human formulas cannot reduce God's justice to a simple transaction.",
+      "God welcomes honest, unfiltered lament from the ash heap rather than polished religious clichés.",
+      "True wisdom begins with the fear of the Lord and humble awe before the Creator who governs every star and storm.",
+      "Even in deepest darkness, faith can cling to a living Redeemer and pray for those who misunderstood us."
+    ],
+    "color": "#c9963b",
+    "bg": "#261d12",
+    "icon": "🌩️",
+    "tagline": "Honest lament, flawed comforters, and the God who speaks out of the whirlwind.",
+    "storyArc": "In the land of Uz, blameless Job loses his ten children, his livelihood, and his health after a heavenly test he never sees. Sitting on an ash heap, he endures three cycles of debate with friends who insist he must have sinned, listens to young Elihu point toward an approaching storm, and finally encounters the LORD Himself in the whirlwind—leading to humble repentance, intercession for his friends, and double restoration."
+  },
+  "glance": {
+    "who": [
+      "Job",
+      "Job's Wife",
+      "Eliphaz",
+      "Bildad",
+      "Zophar",
+      "Elihu"
+    ],
+    "what": "A poetic masterpiece framed by prose prologue and epilogue, wrestling with innocent suffering, the limits of human wisdom, and the sovereign majesty of God.",
+    "where": [
+      "Land of Uz",
+      "Teman",
+      "Shuah",
+      "Naamah",
+      "Buz"
+    ],
+    "when": "Set in the patriarchal age east of the Jordan, when heads of households offered family sacrifices and wealth was measured in flocks and kesitah pieces of silver.",
+    "keyVerse": {
+      "ref": "Job 19:25",
+      "text": "But I know that my Redeemer lives, and in the end He will stand upon the earth."
+    },
+    "journey": "From morning sacrifices in Uz to the ash heap, three rounds of debate, Elihu's storm-watch, the LORD's voice from the whirlwind, and Job's prayer of restoration."
+  },
+  "scenes": [
+    {
+      "id": "job-blameless-in-uz",
+      "title": "Job of Uz and the Heavenly Council",
+      "reference": "Job 1:1-22",
+      "canonicalRef": "JOB.1.1-JOB.1.22",
+      "order": 1,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "job"
+      ],
+      "thumbnail": "/art/job/job-blameless-in-uz.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-land-of-uz-and-east",
+      "places": [
+        "Land of Uz",
+        "Sheba",
+        "Chaldea"
+      ]
+    },
+    {
+      "id": "job-the-ash-heap-and-three-friends",
+      "title": "The Ash Heap and the Three Friends",
+      "reference": "Job 2:1-13",
+      "canonicalRef": "JOB.2.1-JOB.2.13",
+      "order": 2,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "job",
+        "jobs-wife",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ],
+      "thumbnail": "/art/job/job-the-ash-heap-and-three-friends.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-land-of-uz-and-east",
+      "places": [
+        "Land of Uz",
+        "Teman",
+        "Shuah"
+      ]
+    },
+    {
+      "id": "job-curses-the-day-of-his-birth",
+      "title": "Job Curses the Day of His Birth",
+      "reference": "Job 3:1-26",
+      "canonicalRef": "JOB.3.1-JOB.3.26",
+      "order": 3,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "job"
+      ],
+      "thumbnail": "/art/job/job-curses-the-day-of-his-birth.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-ash-heap-and-courtyard",
+      "places": [
+        "Ash Heap",
+        "Job's Courtyard"
+      ]
+    },
+    {
+      "id": "job-first-cycle-eliphaz-and-job",
+      "title": "Eliphaz Speaks and Job Answers",
+      "reference": "Job 4:1-7:21",
+      "canonicalRef": "JOB.4.1-JOB.7.21",
+      "order": 4,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "eliphaz",
+        "job"
+      ],
+      "thumbnail": "/art/job/job-first-cycle-eliphaz-and-job.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-friends-homelands",
+      "places": [
+        "Teman",
+        "Land of Uz"
+      ]
+    },
+    {
+      "id": "job-bildad-and-the-mediator",
+      "title": "Bildad's Tradition and Job's Cry for a Mediator",
+      "reference": "Job 8:1-10:22",
+      "canonicalRef": "JOB.8.1-JOB.10.22",
+      "order": 5,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "bildad",
+        "job"
+      ],
+      "thumbnail": "/art/job/job-bildad-and-the-mediator.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-friends-homelands",
+      "places": [
+        "Shuah",
+        "Land of Uz"
+      ]
+    },
+    {
+      "id": "job-zophar-and-hope-of-a-tree",
+      "title": "Zophar's Rebuke and the Hope of a Tree",
+      "reference": "Job 11:1-14:22",
+      "canonicalRef": "JOB.11.1-JOB.14.22",
+      "order": 6,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "zophar",
+        "job"
+      ],
+      "thumbnail": "/art/job/job-zophar-and-hope-of-a-tree.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-friends-homelands",
+      "places": [
+        "Naamah",
+        "Land of Uz"
+      ]
+    },
+    {
+      "id": "job-second-cycle-my-redeemer-lives",
+      "title": "Miserable Comforters and 'My Redeemer Lives'",
+      "reference": "Job 15:1-21:34",
+      "canonicalRef": "JOB.15.1-JOB.21.34",
+      "order": 7,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "eliphaz",
+        "bildad",
+        "zophar",
+        "job"
+      ],
+      "thumbnail": "/art/job/job-second-cycle-my-redeemer-lives.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-ash-heap-and-courtyard",
+      "places": [
+        "Ash Heap",
+        "City Gate of Uz"
+      ]
+    },
+    {
+      "id": "job-third-cycle-and-hidden-wisdom",
+      "title": "Gold Tried by Fire and Where Wisdom Is Found",
+      "reference": "Job 22:1-28:28",
+      "canonicalRef": "JOB.22.1-JOB.28.28",
+      "order": 8,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "eliphaz",
+        "bildad",
+        "job"
+      ],
+      "thumbnail": "/art/job/job-third-cycle-and-hidden-wisdom.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-land-of-uz-and-east",
+      "places": [
+        "Land of Uz",
+        "Ophir"
+      ]
+    },
+    {
+      "id": "job-final-defense-of-integrity",
+      "title": "Job's Final Defense of His Integrity",
+      "reference": "Job 29:1-31:40",
+      "canonicalRef": "JOB.29.1-JOB.31.40",
+      "order": 9,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "job"
+      ],
+      "thumbnail": "/art/job/job-final-defense-of-integrity.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-ash-heap-and-courtyard",
+      "places": [
+        "City Gate of Uz",
+        "Job's Courtyard"
+      ]
+    },
+    {
+      "id": "job-elihu-breaks-his-silence",
+      "title": "Young Elihu Breaks His Silence",
+      "reference": "Job 32:1-35:16",
+      "canonicalRef": "JOB.32.1-JOB.35.16",
+      "order": 10,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "elihu",
+        "job"
+      ],
+      "thumbnail": "/art/job/job-elihu-breaks-his-silence.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-friends-homelands",
+      "places": [
+        "Buz",
+        "Land of Uz"
+      ]
+    },
+    {
+      "id": "job-elihu-beholds-the-approaching-storm",
+      "title": "Elihu Points to the Approaching Storm",
+      "reference": "Job 36:1-37:24",
+      "canonicalRef": "JOB.36.1-JOB.37.24",
+      "order": 11,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "elihu",
+        "job"
+      ],
+      "thumbnail": "/art/job/job-elihu-beholds-the-approaching-storm.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-land-of-uz-and-east",
+      "places": [
+        "Land of Uz",
+        "Buz"
+      ]
+    },
+    {
+      "id": "job-the-lord-answers-from-the-whirlwind",
+      "title": "The LORD Answers Out of the Whirlwind",
+      "reference": "Job 38:1-39:30",
+      "canonicalRef": "JOB.38.1-JOB.39.30",
+      "order": 12,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "job"
+      ],
+      "thumbnail": "/art/job/job-the-lord-answers-from-the-whirlwind.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-land-of-uz-and-east",
+      "places": [
+        "Land of Uz",
+        "Eastern Wilderness"
+      ]
+    },
+    {
+      "id": "job-behemoth-and-leviathan",
+      "title": "Behemoth, Leviathan, and Job's Silence",
+      "reference": "Job 40:1-41:34",
+      "canonicalRef": "JOB.40.1-JOB.41.34",
+      "order": 13,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "job"
+      ],
+      "thumbnail": "/art/job/job-behemoth-and-leviathan.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-land-of-uz-and-east",
+      "places": [
+        "Land of Uz",
+        "Jordan Valley"
+      ]
+    },
+    {
+      "id": "job-repentance-and-restoration",
+      "title": "Job Prays for His Friends and Is Restored",
+      "reference": "Job 42:1-17",
+      "canonicalRef": "JOB.42.1-JOB.42.17",
+      "order": 14,
+      "era": "Patriarchs",
+      "timelineId": "patriarchs",
+      "castIds": [
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ],
+      "thumbnail": "/art/job/job-repentance-and-restoration.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "job-ash-heap-and-courtyard",
+      "places": [
+        "Job's Courtyard",
+        "Stone Altar of Uz"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "prologue-and-lament",
+      "label": "Prologue & Opening Lament",
+      "fromSceneId": "job-blameless-in-uz"
+    },
+    {
+      "id": "first-dialogue-cycle",
+      "label": "First Cycle of Speeches",
+      "fromSceneId": "job-first-cycle-eliphaz-and-job"
+    },
+    {
+      "id": "second-and-third-cycles",
+      "label": "Second & Third Cycles & Wisdom",
+      "fromSceneId": "job-second-cycle-my-redeemer-lives"
+    },
+    {
+      "id": "elihu-speaks",
+      "label": "Job's Oath & Elihu's Speeches",
+      "fromSceneId": "job-final-defense-of-integrity"
+    },
+    {
+      "id": "whirlwind-and-restoration",
+      "label": "The Whirlwind & Restoration",
+      "fromSceneId": "job-the-lord-answers-from-the-whirlwind"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-job-loving-god-for-himself",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Satan's central accusation in Job 1:9 is 'Does Job fear God for nothing?' What helps you keep trusting God when life's comforts or answers are stripped away?"
+    },
+    {
+      "id": "scene-job-the-ash-heap-and-three-friends",
+      "draft": true,
+      "sceneId": "job-the-ash-heap-and-three-friends",
+      "prompt": "Eliphaz, Bildad, and Zophar do their best comforting during their seven days of silence—and their worst once they try to explain Job's pain. What does faithful presence look like when someone you love is grieving?"
+    },
+    {
+      "id": "scene-job-second-cycle-my-redeemer-lives",
+      "draft": true,
+      "sceneId": "job-second-cycle-my-redeemer-lives",
+      "prompt": "Right in the middle of feeling abandoned by friends and overwhelmed by grief, Job bursts out in Job 19:25, 'I know that my Redeemer lives.' How can honest sorrow and defiant hope live side by side?"
+    },
+    {
+      "id": "scene-job-third-cycle-and-hidden-wisdom",
+      "draft": true,
+      "sceneId": "job-third-cycle-and-hidden-wisdom",
+      "prompt": "Job 28 marvels at human ingenuity in mining silver and gold yet concludes that true wisdom is found only in fearing the Lord and turning from evil. Where do we mistake information or control for true wisdom?"
+    },
+    {
+      "id": "scene-job-the-lord-answers-from-the-whirlwind",
+      "draft": true,
+      "sceneId": "job-the-lord-answers-from-the-whirlwind",
+      "prompt": "When God finally speaks out of the whirlwind, He never explains the heavenly council of chapters 1–2; instead He reveals Himself as the Creator. Why is knowing who God is ultimately deeper comfort than knowing every 'why'?"
+    },
+    {
+      "id": "scene-job-repentance-and-restoration",
+      "draft": true,
+      "sceneId": "job-repentance-and-restoration",
+      "prompt": "Job's restoration begins 'after he had prayed for his friends'—the very men who had wrongly accused him (Job 42:10). How does praying for people who have hurt or misjudged us open our own hearts to healing?"
+    }
+  ],
+  "media": []
+}

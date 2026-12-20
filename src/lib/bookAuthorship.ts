@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  job: {
+    writtenBy: "Anonymous inspired Hebrew wisdom poet; traditionally associated with Moses or a sage of the Solomonic era.",
+    transmitted:
+      "Set in the patriarchal age in the land of Uz (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures, including Dead Sea Scrolls fragments and an Aramaic Targum from Qumran.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

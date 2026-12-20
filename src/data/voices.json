@@ -200,7 +200,13 @@
     "the_poets": "generic_male",
     "the_reubenites_and_gadites": "generic_male",
     "the_spies": "generic_male",
-    "the_unclean_men": "generic_male"
+    "the_unclean_men": "generic_male",
+    "job": "generic_male",
+    "jobs_wife": "generic_female",
+    "eliphaz": "generic_male",
+    "bildad": "generic_male",
+    "zophar": "generic_male",
+    "elihu": "generic_male"
   },
   "roles": {
     "narrator": {
@@ -506,5 +512,8 @@
       "defaultVoiceId": "bIHbv24MWmeRgasZH58o",
       "cast": "Will (generic male) - the repentant criminal. Six-voice cast (Barry, Dec 12, 2026): was GLSWsaquVBsIPLPPRi2s."
     }
+  },
+  "_pronunciationRules": {
+    "Job": "Long O (rhymes with 'robe', /dʒoʊb/), never like the English word for work (/dʒɑːb/)."
   }
 }

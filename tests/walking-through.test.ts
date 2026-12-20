@@ -26,6 +26,7 @@ describe("Walking through [Book] heading", () => {
     expect(books.map((b) => b.slug).sort()).toEqual(
       [
         "genesis",
+        "job",
         "exodus",
         "leviticus",
         "numbers",

@@ -1,0 +1,711 @@
+{
+  "slug": "job",
+  "book": "Job",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-job.json",
+  "questions": [
+    {
+      "id": "job-q01",
+      "chapter": 1,
+      "question": "In what land did Job live at the opening of the book?",
+      "options": [
+        "The land of Moab",
+        "The land of Uz",
+        "The land of Midian"
+      ],
+      "answer": 1,
+      "reference": "Job 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "There was a man in the land of Uz whose name was Job. And this man was blameless and upright, fearing God and shunning evil."
+      },
+      "why": "Job lived in the land of Uz among the people of the East."
+    },
+    {
+      "id": "job-q02",
+      "chapter": 1,
+      "question": "How many sons and daughters did Job have before his trials began?",
+      "options": [
+        "Seven sons and three daughters",
+        "Ten sons and two daughters",
+        "Five sons and five daughters"
+      ],
+      "answer": 0,
+      "reference": "Job 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "He had seven sons and three daughters,"
+      },
+      "why": "Job had a full household of seven sons and three daughters."
+    },
+    {
+      "id": "job-q03",
+      "chapter": 1,
+      "question": "What question did Satan ask the LORD to challenge Job's motives?",
+      "options": [
+        "“Does Job fear God for nothing?”",
+        "“Will Job rebuild his own house?”",
+        "“Has Job forgotten Your Law?”"
+      ],
+      "answer": 0,
+      "reference": "Job 1:9",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "“Does Job fear God for nothing?"
+      },
+      "why": "Satan accused Job of loving God only for His material hedge of blessing."
+    },
+    {
+      "id": "job-q04",
+      "chapter": 1,
+      "question": "How did Job respond after all four messengers reported the loss of his flocks and children?",
+      "options": [
+        "He fled from the land of Uz",
+        "He fell to the ground and worshiped, blessing the name of the LORD",
+        "He blamed his three friends"
+      ],
+      "answer": 1,
+      "reference": "Job 1:20-21",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 20,
+        "verseEnd": 21,
+        "quote": "Then Job stood up, tore his robe, and shaved his head. He fell to the ground and worshiped, saying: “Naked I came from my mother’s womb, and naked I will return. The LORD gave, and the LORD has taken away. Blessed be the name of the LORD.”"
+      },
+      "why": "Even in shattering grief, Job worshiped and blessed the LORD's name."
+    },
+    {
+      "id": "job-q05",
+      "chapter": 2,
+      "question": "For how long did Eliphaz, Bildad, and Zophar sit with Job on the ground without speaking a word?",
+      "options": [
+        "Three days and three nights",
+        "Seven days and seven nights",
+        "Forty days and forty nights"
+      ],
+      "answer": 1,
+      "reference": "Job 2:13",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "Then they sat on the ground with him for seven days and seven nights, but no one spoke a word to him because they saw how intense his suffering was."
+      },
+      "why": "Their silent solidarity lasted seven full days because they saw how intense his suffering was."
+    },
+    {
+      "id": "job-q06",
+      "chapter": 3,
+      "question": "When Job finally broke the seven-day silence in chapter 3, what did he curse?",
+      "options": [
+        "The LORD God of heaven",
+        "The day of his birth",
+        "The Sabeans and Chaldeans"
+      ],
+      "answer": 1,
+      "reference": "Job 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "After this, Job opened his mouth and cursed the day of his birth."
+      },
+      "why": "Job poured out raw lament over his birth yet never cursed God."
+    },
+    {
+      "id": "job-q07",
+      "chapter": 9,
+      "question": "In Job 9, what did Job long for between himself and God?",
+      "options": [
+        "A king to lead an army",
+        "An arbiter to lay his hand upon them both",
+        "A prophet to bring rain"
+      ],
+      "answer": 1,
+      "reference": "Job 9:33",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 33,
+        "verseEnd": 33,
+        "quote": "Nor is there a mediator between us, to lay his hand upon us both."
+      },
+      "why": "Job felt the vast gap between mortal humanity and the Almighty and longed for a mediator."
+    },
+    {
+      "id": "job-q08",
+      "chapter": 13,
+      "question": "What famous statement of steadfast trust did Job speak in Job 13:15?",
+      "options": [
+        "“Though He slay me, I will hope in Him.”",
+        "“The LORD is my rock and my fortress.”",
+        "“I will fear no evil in the valley.”"
+      ],
+      "answer": 0,
+      "reference": "Job 13:15",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "Though He slay me, I will hope in Him."
+      },
+      "why": "Job refused to abandon his trust in God even if his honesty cost him his life."
+    },
+    {
+      "id": "job-q09",
+      "chapter": 19,
+      "question": "What defiant confession of hope did Job declare in Job 19:25?",
+      "options": [
+        "“But I know that my Redeemer lives, and in the end He will stand upon the earth.”",
+        "“My friends will vindicate me at the city gate.”",
+        "“Gold from Ophir will restore my house.”"
+      ],
+      "answer": 0,
+      "reference": "Job 19:25",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 25,
+        "verseEnd": 25,
+        "quote": "But I know that my Redeemer lives, and in the end He will stand upon the earth."
+      },
+      "why": "Right in the middle of rejection and pain, Job anchored his hope in a living Redeemer."
+    },
+    {
+      "id": "job-q10",
+      "chapter": 23,
+      "question": "In Job 23:10, what did Job say he would come forth as after God tested him?",
+      "options": [
+        "As silver from the mine",
+        "As gold",
+        "As cedar of Lebanon"
+      ],
+      "answer": 1,
+      "reference": "Job 23:10",
+      "proof": {
+        "chapter": 23,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Yet He knows the way I have taken; when He has tested me, I will come forth as gold."
+      },
+      "why": "Job trusted that God knew his path and would refine him like pure gold."
+    },
+    {
+      "id": "job-q11",
+      "chapter": 28,
+      "question": "According to Job 28:28, where is true wisdom found?",
+      "options": [
+        "In the fear of the Lord, and turning away from evil is understanding",
+        "In the deepest mines of silver and sapphire",
+        "In the archives of ancient kings"
+      ],
+      "answer": 0,
+      "reference": "Job 28:28",
+      "proof": {
+        "chapter": 28,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "And He said to man, ‘Behold, the fear of the Lord, that is wisdom, and to turn away from evil is understanding.’”"
+      },
+      "why": "The Hymn to Wisdom concludes that reverence for God and turning from evil are true wisdom."
+    },
+    {
+      "id": "job-q12",
+      "chapter": 32,
+      "question": "Why had young Elihu waited to speak until Job's three friends fell silent?",
+      "options": [
+        "He had just arrived from Babylon",
+        "Because the others were older than he",
+        "Because Job had forbidden him to speak"
+      ],
+      "answer": 1,
+      "reference": "Job 32:4",
+      "proof": {
+        "chapter": 32,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Now Elihu had waited to speak to Job because the others were older than he."
+      },
+      "why": "Elihu respected the traditional deference owed to elders before stepping forward."
+    },
+    {
+      "id": "job-q13",
+      "chapter": 38,
+      "question": "Out of what did the LORD finally answer Job in chapter 38?",
+      "options": [
+        "A burning bush",
+        "The whirlwind",
+        "A quiet dream at midnight"
+      ],
+      "answer": 1,
+      "reference": "Job 38:1",
+      "proof": {
+        "chapter": 38,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Then the LORD answered Job out of the whirlwind and said:"
+      },
+      "why": "The LORD spoke directly out of the storm, revealing His majesty as Creator."
+    },
+    {
+      "id": "job-q14",
+      "chapter": 42,
+      "question": "What did Job confess to the LORD in Job 42:5 after hearing Him from the whirlwind?",
+      "options": [
+        "“My ears had heard of You, but now my eyes have seen You.”",
+        "“Now I understand every reason for my suffering.”",
+        "“My three friends were right about my guilt.”"
+      ],
+      "answer": 0,
+      "reference": "Job 42:5",
+      "proof": {
+        "chapter": 42,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "My ears had heard of You, but now my eyes have seen You."
+      },
+      "why": "Job moved from secondhand knowledge of God to personal, humbling encounter."
+    },
+    {
+      "id": "job-q15",
+      "chapter": 42,
+      "question": "When did the LORD restore Job's prosperity and double his former possessions?",
+      "options": [
+        "Before the whirlwind appeared",
+        "After Job had prayed for his friends",
+        "After Job traveled to Teman"
+      ],
+      "answer": 1,
+      "reference": "Job 42:10",
+      "proof": {
+        "chapter": 42,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "After Job had prayed for his friends, the LORD restored his prosperity and doubled his former possessions."
+      },
+      "why": "Restoration came right after Job interceded for the very friends who had misjudged him."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "prologue-and-lament",
+      "title": "Prologue & Opening Lament",
+      "chapterStart": 1,
+      "chapterEnd": 3,
+      "lastSceneId": "job-curses-the-day-of-his-birth",
+      "questions": [
+        {
+          "id": "job-cp1-01",
+          "chapter": 1,
+          "question": "Why did Job rise early to offer burnt offerings after his children's feasts?",
+          "options": [
+            "To celebrate the harvest",
+            "Because he thought perhaps his children had sinned and cursed God in their hearts",
+            "Because Eliphaz instructed him to"
+          ],
+          "answer": 1,
+          "reference": "Job 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "And when the days of feasting were over, Job would send for his children to purify them, rising early in the morning to offer burnt offerings for all of them. For Job thought, “Perhaps my children have sinned and cursed God in their hearts.” This was Job’s regular practice."
+          },
+          "why": "Job served as a faithful priest for his own household."
+        },
+        {
+          "id": "job-cp1-02",
+          "chapter": 1,
+          "question": "Which two raiding groups carried off Job's oxen, donkeys, and camels in chapter 1?",
+          "options": [
+            "The Philistines and Midianites",
+            "The Sabeans and the Chaldeans",
+            "The Edomites and Ammonites"
+          ],
+          "answer": 1,
+          "reference": "Job 1:15-17",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 17,
+            "quote": "the Sabeans swooped down and took them away."
+          },
+          "why": "Raiders from Sheba and Chaldea struck Job's herds in rapid succession."
+        },
+        {
+          "id": "job-cp1-03",
+          "chapter": 2,
+          "question": "What limit did the LORD place on Satan during the second test in Job 2?",
+          "options": [
+            "He could only strike Job's servants",
+            "He had to spare Job's life",
+            "He could only afflict Job for one day"
+          ],
+          "answer": 1,
+          "reference": "Job 2:6",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "“Very well,” said the LORD to Satan. “He is in your hands, but you must spare his life.”"
+          },
+          "why": "Even Satan's harshest test remained strictly bounded by God's sovereignty."
+        },
+        {
+          "id": "job-cp1-04",
+          "chapter": 2,
+          "question": "What did Job use to scrape his painful sores as he sat among the ashes?",
+          "options": [
+            "A piece of broken pottery",
+            "A cedar branch",
+            "A bronze knife"
+          ],
+          "answer": 0,
+          "reference": "Job 2:8",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "And Job took a piece of broken pottery to scrape himself as he sat among the ashes."
+          },
+          "why": "The potsherd on the ash heap became the enduring image of Job's affliction."
+        },
+        {
+          "id": "job-cp1-05",
+          "chapter": 2,
+          "question": "How did Job answer his wife when she urged him to curse God and die?",
+          "options": [
+            "“Should we accept from God only good and not adversity?”",
+            "“Leave this house and never return.”",
+            "“My three friends will answer you.”"
+          ],
+          "answer": 0,
+          "reference": "Job 2:10",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "“Should we accept from God only good and not adversity?”"
+          },
+          "why": "Job held fast to his integrity even when grief pressed closest to home."
+        }
+      ]
+    },
+    {
+      "id": "first-cycle-of-speeches",
+      "title": "First Cycle of Speeches",
+      "chapterStart": 4,
+      "chapterEnd": 14,
+      "lastSceneId": "job-zophar-and-hope-of-a-tree",
+      "questions": [
+        {
+          "id": "job-cp2-01",
+          "chapter": 4,
+          "question": "What rhetorical question did Eliphaz ask Job to argue that the innocent never suffer?",
+          "options": [
+            "“Who, being innocent, has ever perished? Or where have the upright been destroyed?”",
+            "“Who can tame Leviathan with a hook?”",
+            "“Where were you when the earth was laid?”"
+          ],
+          "answer": 0,
+          "reference": "Job 4:7",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Consider now, I plead: Who, being innocent, has ever perished? Or where have the upright been destroyed?"
+          },
+          "why": "Eliphaz assumed a strict formula where suffering always proves guilt."
+        },
+        {
+          "id": "job-cp2-02",
+          "chapter": 6,
+          "question": "To what did Job compare his undependable friends in Job 6:15?",
+          "options": [
+            "To dry mountain cedars",
+            "To intermittent streams that overflow and vanish",
+            "To broken pottery on the ash heap"
+          ],
+          "answer": 1,
+          "reference": "Job 6:15",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "But my brothers are as faithless as wadis, as seasonal streams that overflow,"
+          },
+          "why": "Like desert wadis that dry up when travelers need water most, Job's friends failed him in crisis."
+        },
+        {
+          "id": "job-cp2-03",
+          "chapter": 8,
+          "question": "To what source of authority did Bildad the Shuhite appeal in Job 8:8?",
+          "options": [
+            "A midnight dream",
+            "Past generations and the discoveries of their fathers",
+            "The law of the Persians"
+          ],
+          "answer": 1,
+          "reference": "Job 8:8",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Please inquire of past generations and consider the discoveries of their fathers."
+          },
+          "why": "Bildad leaned heavily on ancestral tradition to defend his view of retribution."
+        },
+        {
+          "id": "job-cp2-04",
+          "chapter": 11,
+          "question": "What did Zophar bluntly claim God had done regarding Job's guilt in Job 11:6?",
+          "options": [
+            "That God had even forgotten some of Job's iniquity",
+            "That God had already declared Job innocent",
+            "That God had tested Job without cause"
+          ],
+          "answer": 0,
+          "reference": "Job 11:6",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "and disclose to you the secrets of wisdom, for true wisdom has two sides. Know then that God exacts from you less than your iniquity deserves."
+          },
+          "why": "Zophar's harsh accusation went even further than Eliphaz and Bildad."
+        },
+        {
+          "id": "job-cp2-05",
+          "chapter": 14,
+          "question": "In Job 14:7, what natural image gave Job a glimpse of hope—that even if cut down, it might sprout again?",
+          "options": [
+            "A mustard seed",
+            "A tree",
+            "A desert vine"
+          ],
+          "answer": 1,
+          "reference": "Job 14:7",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "For there is hope for a tree: If it is cut down, it will sprout again, and its tender shoots will not fail."
+          },
+          "why": "Job contrasted a cut tree reviving at the scent of water with the finality of human death, leading to his question in 14:14."
+        }
+      ]
+    },
+    {
+      "id": "second-and-third-cycles",
+      "title": "Second & Third Cycles & Wisdom",
+      "chapterStart": 15,
+      "chapterEnd": 31,
+      "lastSceneId": "job-final-defense-of-integrity",
+      "questions": [
+        {
+          "id": "job-cp3-01",
+          "chapter": 16,
+          "question": "What memorable phrase did Job use to describe his three friends in Job 16:2?",
+          "options": [
+            "“Miserable comforters are you all!”",
+            "“Faithful watchmen of the East”",
+            "“Wise elders of the gate”"
+          ],
+          "answer": 0,
+          "reference": "Job 16:2",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "“I have heard many things like these; miserable comforters are you all."
+          },
+          "why": "Instead of easing his pain, their repeated lectures deepened Job's sorrow."
+        },
+        {
+          "id": "job-cp3-02",
+          "chapter": 21,
+          "question": "What real-world observation did Job raise in Job 21:7 to challenge his friends' simple formula?",
+          "options": [
+            "Why do the wicked live on, growing old and increasing in power?",
+            "Why do the rivers of Edom run dry?",
+            "Why do the stars move across the sky?"
+          ],
+          "answer": 0,
+          "reference": "Job 21:7",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Why do the wicked live on, growing old and increasing in power?"
+          },
+          "why": "Job pointed out that evildoers often prosper in this life, disproving his friends' neat equation."
+        },
+        {
+          "id": "job-cp3-03",
+          "chapter": 28,
+          "question": "In Job 28, what human skill does Job marvel at before asking where wisdom can be found?",
+          "options": [
+            "Building great ships for the sea",
+            "Mining silver, gold, iron, and sapphire from deep underground",
+            "Writing scrolls in royal palaces"
+          ],
+          "answer": 1,
+          "reference": "Job 28:1-2",
+          "proof": {
+            "chapter": 28,
+            "verseStart": 1,
+            "verseEnd": 2,
+            "quote": "“Surely there is a mine for silver and a place where gold is refined. Iron is taken from the earth, and copper is smelted from ore."
+          },
+          "why": "Humans can uncover hidden jewels in the earth's depths, yet cannot dig up God's wisdom on their own."
+        },
+        {
+          "id": "job-cp3-04",
+          "chapter": 29,
+          "question": "When Job recalled his former days of honor in Job 29, who did he say he had rescued?",
+          "options": [
+            "The poor who cried out and the fatherless who had no helper",
+            "Only the wealthy merchants of Uz",
+            "The kings of Chaldea"
+          ],
+          "answer": 0,
+          "reference": "Job 29:12",
+          "proof": {
+            "chapter": 29,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "because I rescued the poor who cried out and the fatherless who had no helper."
+          },
+          "why": "Job's life had been marked by active compassion for the vulnerable."
+        },
+        {
+          "id": "job-cp3-05",
+          "chapter": 31,
+          "question": "What solemn personal promise opened Job's final oath of innocence in Job 31:1?",
+          "options": [
+            "“I have made a covenant with my eyes.”",
+            "“I have sworn never to leave the land of Uz.”",
+            "“I have vowed to fast for forty days.”"
+          ],
+          "answer": 0,
+          "reference": "Job 31:1",
+          "proof": {
+            "chapter": 31,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "“I have made a covenant with my eyes. How then could I gaze with desire at a virgin?"
+          },
+          "why": "Job's integrity reached down to his private thoughts and gaze, not merely outward appearances."
+        }
+      ]
+    },
+    {
+      "id": "elihu-whirlwind-and-restoration",
+      "title": "Elihu, the Whirlwind & Restoration",
+      "chapterStart": 32,
+      "chapterEnd": 42,
+      "lastSceneId": "job-repentance-and-restoration",
+      "questions": [
+        {
+          "id": "job-cp4-01",
+          "chapter": 32,
+          "question": "Who was the younger man from Buz who finally stepped forward after the three friends stopped answering Job?",
+          "options": [
+            "Elihu son of Barachel the Buzite",
+            "Eliphaz the Temanite",
+            "Sheshbazzar of Judah"
+          ],
+          "answer": 0,
+          "reference": "Job 32:2",
+          "proof": {
+            "chapter": 32,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "This kindled the anger of Elihu son of Barachel the Buzite, of the family of Ram. He burned with anger against Job for justifying himself rather than God,"
+          },
+          "why": "Young Elihu waited respectfully until his elders ran out of answers."
+        },
+        {
+          "id": "job-cp4-02",
+          "chapter": 38,
+          "question": "What opening question did the LORD ask Job from the whirlwind in Job 38:4?",
+          "options": [
+            "“Where were you when I laid the foundations of the earth?”",
+            "“Why did you leave the city gate?”",
+            "“Who gave you your flocks and herds?”"
+          ],
+          "answer": 0,
+          "reference": "Job 38:4",
+          "proof": {
+            "chapter": 38,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Where were you when I laid the foundations of the earth? Tell Me, if you have understanding."
+          },
+          "why": "God immediately zoomed out from Job's courtroom complaint to the vast scale of creation."
+        },
+        {
+          "id": "job-cp4-03",
+          "chapter": 40,
+          "question": "How did Job respond in Job 40:4 after the LORD's first whirlwind speech?",
+          "options": [
+            "He demanded a second trial",
+            "“Behold, I am insignificant. How can I reply to You? I place my hand over my mouth.”",
+            "He asked Eliphaz to answer for him"
+          ],
+          "answer": 1,
+          "reference": "Job 40:4",
+          "proof": {
+            "chapter": 40,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "“Behold, I am insignificant. How can I reply to You? I place my hand over my mouth."
+          },
+          "why": "Confronted with the Creator's majesty, Job laid his hand over his mouth in humble awe."
+        },
+        {
+          "id": "job-cp4-04",
+          "chapter": 41,
+          "question": "Which untamable sea creature did the LORD describe in Job 41 to show Job the limits of human power?",
+          "options": [
+            "Leviathan",
+            "The eagle of the cliff",
+            "The wild ox"
+          ],
+          "answer": 0,
+          "reference": "Job 41:1",
+          "proof": {
+            "chapter": 41,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "“Can you pull in Leviathan with a hook or tie down his tongue with a rope?"
+          },
+          "why": "If no mortal can tame Leviathan, only the Creator can govern the fiercest forces of chaos."
+        },
+        {
+          "id": "job-cp4-05",
+          "chapter": 42,
+          "question": "What were the names of Job's three daughters born after his restoration, who received an inheritance among their brothers?",
+          "options": [
+            "Leah, Rachel, and Zilpah",
+            "Jemimah, Keziah, and Keren-happuch",
+            "Naomi, Orpah, and Ruth"
+          ],
+          "answer": 1,
+          "reference": "Job 42:14-15",
+          "proof": {
+            "chapter": 42,
+            "verseStart": 14,
+            "verseEnd": 15,
+            "quote": "He named his first daughter Jemimah, his second Keziah, and his third Keren-happuch."
+          },
+          "why": "Notably, Job's epilogue names all three daughters and records that Job granted them an inheritance alongside their brothers."
+        }
+      ]
+    }
+  ]
+}

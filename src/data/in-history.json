@@ -629,5 +629,86 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "job-land-of-uz-and-teman",
+    "book": "job",
+    "title": "The Land of Uz, Teman & Buz in Ancient Geography",
+    "source": "Biblical geographic parallels (Lamentations 4:21; Jeremiah 25:20–23; 49:7) and Neo-Assyrian royal annals naming Bazu and Suhu (British Museum)",
+    "date": "c. 9th–6th century BC inscriptions preserving older tribal regions",
+    "summary": "Job's setting among 'the people of the East' fits real ancient Near Eastern borderlands: Lamentations 4:21 links Uz directly with Edom, Jeremiah 49:7 remembers Teman (Eliphaz's homeland) as a renowned center of wisdom, and Assyrian records mention the tribal districts of Suhu (Shuah) and Bazu (Buz).",
+    "limits": "No single archaeological site has been definitively excavated as 'Job's Uz,' and scholars note both Edomite/northern Arabian and Aramean connections; these witnesses illuminate the real geographic world of the book without pinning down a single town.",
+    "sceneIds": [
+      "job-blameless-in-uz",
+      "job-the-ash-heap-and-three-friends"
+    ],
+    "personIds": [
+      "job",
+      "eliphaz",
+      "bildad",
+      "elihu"
+    ],
+    "mapPins": [
+      "Land of Uz",
+      "Teman",
+      "Buz"
+    ]
+  },
+  {
+    "id": "job-ane-righteous-sufferer-literature",
+    "book": "job",
+    "title": "Ancient Near Eastern 'Righteous Sufferer' Texts",
+    "source": "Ludlul bel nemeqi ('I Will Praise the Lord of Wisdom') and The Babylonian Theodicy (cuneiform tablets from Nineveh, Babylon, and Sultantepe, British Museum)",
+    "date": "c. 1300–1000 BC",
+    "summary": "Mesopotamian wisdom poems like Ludlul bel nemeqi and the Babylonian Theodicy show that wrestling poetically with innocent suffering and debating a friend over divine justice was a celebrated literary tradition across the ancient Near East—yet Job stands apart in its monotheism, its refusal to blame ritual neglect, and God's direct answer from the whirlwind.",
+    "limits": "These Babylonian poems are cultural parallels, not direct sources for Job; they reflect polytheistic Mesopotamian theology and do not mention Job or Israel.",
+    "sceneIds": [
+      "job-first-cycle-eliphaz-and-job",
+      "job-second-cycle-my-redeemer-lives"
+    ],
+    "personIds": [
+      "job",
+      "eliphaz"
+    ],
+    "mapPins": [
+      "Land of Uz"
+    ]
+  },
+  {
+    "id": "job-kesitah-silver-and-patriarchal-customs",
+    "book": "job",
+    "title": "The Kesitah Piece of Silver & Patriarchal-Era Customs",
+    "source": "Biblical lexical parallels (Genesis 33:19; Joshua 24:32; Job 42:11) and Middle/Late Bronze Age weighed-silver trade practices (Hacksilber hoards from the Levant)",
+    "date": "c. 2nd millennium BC (pre-coinage weighed-silver era)",
+    "summary": "When Job's relatives comfort him in Job 42:11, each gives him a 'piece of silver' (Hebrew kesitah) and a gold ring—an archaic pre-coinage unit of weighed silver that appears in Scripture only in patriarchal-era accounts (Jacob's land purchase in Genesis 33:19), alongside Job's family priesthood and wealth counted in livestock.",
+    "limits": "The exact weight of a kesitah is not specified in surviving inscriptions, and an author writing later could intentionally preserve archaic patriarchal details; this witness confirms the authenticity of Job's early setting rather than proving the exact century the book was written.",
+    "sceneIds": [
+      "job-repentance-and-restoration"
+    ],
+    "personIds": [
+      "job"
+    ],
+    "mapPins": [
+      "Job's Courtyard"
+    ]
+  },
+  {
+    "id": "job-qumran-targum-of-job",
+    "book": "job",
+    "title": "The Dead Sea Scrolls Copies & Aramaic Targum of Job",
+    "source": "Qumran Caves 2, 4, and 11 (4QpaleoJobc, 11QtgJob; Israel Museum, Jerusalem)",
+    "date": "c. 2nd–1st century BC",
+    "summary": "Fragments of Job in Paleo-Hebrew script (4QpaleoJobc) and a remarkably well-preserved Aramaic translation (11QtgJob, covering Job 17–42) found at Qumran confirm that the Hebrew text of Job—including the whirlwind speeches and restoration—was already ancient, revered, and translated for wider readers centuries before Jesus.",
+    "limits": "The Qumran scrolls witness to the antiquity and careful transmission of the book of Job from the Second Temple period, not to the original autograph or the historical date of Job's life.",
+    "sceneIds": [
+      "job-the-lord-answers-from-the-whirlwind",
+      "job-repentance-and-restoration"
+    ],
+    "personIds": [
+      "job"
+    ],
+    "mapPins": [
+      "Land of Uz"
+    ]
   }
 ]

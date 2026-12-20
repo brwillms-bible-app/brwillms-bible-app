@@ -1,0 +1,329 @@
+{
+  "_note": "Geographically grounded maps and routes for Hosea.",
+  "maps": {
+    "hosea-samaria-and-northern-israel": {
+      "title": "Samaria & the Northern Kingdom of Israel",
+      "context": "Hosea prophesied to the northern kingdom of Israel, whose capital Samaria, royal city Jezreel, and southern sanctuary Bethel framed the idolatry, injustice, and coming Assyrian conquest he announced (Hosea 1:1–5; 8:5–6; 10:15). Locations are approximate.",
+      "center": [
+        35.27,
+        32.25
+      ],
+      "zoom": 8.6,
+      "focusPlaces": [
+        "Samaria",
+        "Jezreel",
+        "Bethel"
+      ],
+      "places": [
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 38,
+          "y": 52,
+          "note": "Hilltop capital of the northern kingdom founded by Omri, whose calf idol and palace Hosea condemned and whose fall to Assyria came in 722 BC (Hosea 7:1; 8:5–6; 13:16)."
+        },
+        {
+          "name": "Jezreel",
+          "lng": 35.329,
+          "lat": 32.557,
+          "x": 56,
+          "y": 22,
+          "note": "Royal city of the Omride dynasty in the broad valley where Jehu's bloody coup took place and where the LORD said He would 'break the bow of Israel' (Hosea 1:4–5)."
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.241,
+          "lat": 31.931,
+          "x": 44,
+          "y": 82,
+          "note": "Southern royal sanctuary of the northern kingdom with its golden calf, called Beth-aven ('house of wickedness') by Hosea; where Jacob met God (Hosea 4:15; 10:5, 15; 12:4)."
+        },
+        {
+          "name": "Shechem",
+          "lng": 35.281,
+          "lat": 32.213,
+          "x": 62,
+          "y": 60,
+          "note": "Ancient city between Mount Ebal and Mount Gerizim on the road where Hosea says a band of priests committed murder (Hosea 6:9)."
+        }
+      ]
+    },
+    "hosea-jezreel-valley-and-galilee": {
+      "title": "The Jezreel Valley, Tabor & Gilead",
+      "context": "Hosea's children's first name, Jezreel, pointed to judgment in the valley where Jehu's dynasty rose by bloodshed; Mount Tabor to the north is named as a place where Israel's leaders were 'a net spread out' (Hosea 1:4–5; 5:1). Locations are approximate.",
+      "center": [
+        35.45,
+        32.6
+      ],
+      "zoom": 8.8,
+      "focusPlaces": [
+        "Jezreel",
+        "Mount Tabor",
+        "Gilead"
+      ],
+      "places": [
+        {
+          "name": "Jezreel",
+          "lng": 35.329,
+          "lat": 32.557,
+          "x": 34,
+          "y": 58,
+          "note": "Royal city of the Omride dynasty in the broad valley where Jehu's bloody coup took place and where the LORD said He would 'break the bow of Israel' (Hosea 1:4–5)."
+        },
+        {
+          "name": "Mount Tabor",
+          "lng": 35.39,
+          "lat": 32.687,
+          "x": 46,
+          "y": 26,
+          "note": "Prominent dome-shaped mountain at the northeast edge of the Jezreel Valley, named with Mizpah as a snare set by Israel's leaders (Hosea 5:1)."
+        },
+        {
+          "name": "Gilead",
+          "lng": 35.75,
+          "lat": 32.3,
+          "x": 80,
+          "y": 66,
+          "note": "Hill country east of the Jordan called 'a city of evildoers, tracked with footprints of blood' (Hosea 6:8; 12:11)."
+        },
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 20,
+          "y": 84,
+          "note": "Hilltop capital of the northern kingdom founded by Omri, whose calf idol and palace Hosea condemned and whose fall to Assyria came in 722 BC (Hosea 7:1; 8:5–6; 13:16)."
+        }
+      ]
+    },
+    "hosea-bethel-gilgal-and-benjamin": {
+      "title": "Bethel, Gilgal, Benjamin & the Valley of Achor",
+      "context": "Hosea warned Judah not to go to Gilgal or Beth-aven (Bethel), recalled the sin of Gibeah, and promised that the Valley of Achor—once a place of trouble—would become 'a gateway of hope' (Hosea 4:15; 5:8; 9:15; 2:15). Locations are approximate.",
+      "center": [
+        35.35,
+        31.9
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Bethel",
+        "Gilgal",
+        "Valley of Achor"
+      ],
+      "places": [
+        {
+          "name": "Bethel",
+          "lng": 35.241,
+          "lat": 31.931,
+          "x": 30,
+          "y": 34,
+          "note": "Southern royal sanctuary of the northern kingdom with its golden calf, called Beth-aven ('house of wickedness') by Hosea; where Jacob met God (Hosea 4:15; 10:5, 15; 12:4)."
+        },
+        {
+          "name": "Gilgal",
+          "lng": 35.5,
+          "lat": 31.865,
+          "x": 70,
+          "y": 56,
+          "note": "Ancient sanctuary near Jericho in the Jordan Valley where Israel's leaders were rebellious and where Hosea says the LORD came to hate their evil (Hosea 4:15; 9:15; 12:11)."
+        },
+        {
+          "name": "Valley of Achor",
+          "lng": 35.43,
+          "lat": 31.84,
+          "x": 58,
+          "y": 66,
+          "note": "Valley near Jericho associated with Achan's trouble, promised as 'a gateway of hope' when the LORD restores His people (Hosea 2:15)."
+        },
+        {
+          "name": "Gibeah",
+          "lng": 35.231,
+          "lat": 31.823,
+          "x": 24,
+          "y": 72,
+          "note": "Benjaminite town whose ancient outrage became Hosea's measure of Israel's deep corruption (Hosea 5:8; 9:9; 10:9)."
+        },
+        {
+          "name": "Ramah",
+          "lng": 35.232,
+          "lat": 31.853,
+          "x": 22,
+          "y": 58,
+          "note": "Benjaminite town where the trumpet of alarm was to be sounded (Hosea 5:8)."
+        },
+        {
+          "name": "Mizpah",
+          "lng": 35.209,
+          "lat": 31.885,
+          "x": 18,
+          "y": 46,
+          "note": "Benjaminite height named as a snare set by Israel's leaders (Hosea 5:1)."
+        }
+      ]
+    },
+    "hosea-assyria-and-egypt": {
+      "title": "Assyria & Egypt: Israel's Political Poles",
+      "context": "Like 'a silly, senseless dove,' Ephraim called out to Egypt and then turned to Assyria, seeking rescue from the two great powers rather than from the LORD; Hosea warned that Assyria would rule them and Egypt would gather them (Hosea 5:13; 7:11; 8:9; 9:3, 6; 11:5). Locations are approximate.",
+      "center": [
+        38.5,
+        33.0
+      ],
+      "zoom": 5.2,
+      "focusPlaces": [
+        "Samaria",
+        "Assyria",
+        "Egypt"
+      ],
+      "places": [
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 30,
+          "y": 58,
+          "note": "Hilltop capital of the northern kingdom founded by Omri, whose calf idol and palace Hosea condemned and whose fall to Assyria came in 722 BC (Hosea 7:1; 8:5–6; 13:16)."
+        },
+        {
+          "name": "Assyria",
+          "lng": 43.15,
+          "lat": 36.36,
+          "x": 80,
+          "y": 26,
+          "note": "Mesopotamian empire on the Tigris, whose 'great king' Israel courted for help and which conquered Samaria in 722 BC (Hosea 5:13; 8:9; 10:6)."
+        },
+        {
+          "name": "Egypt",
+          "lng": 31.25,
+          "lat": 29.85,
+          "x": 14,
+          "y": 84,
+          "note": "Land from which the LORD called His son Israel, and to which Hosea warned the unfaithful nation would return (Hosea 8:13; 9:3; 11:1, 5)."
+        },
+        {
+          "name": "Memphis",
+          "lng": 31.25,
+          "lat": 29.85,
+          "x": 18,
+          "y": 90,
+          "note": "Great Egyptian city that Hosea says 'will bury' those who flee destruction (Hosea 9:6)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "hosea-ephraim-tribute-road-to-assyria": {
+      "title": "Ephraim's Tribute Road to Assyria",
+      "subtitle": "From Samaria to the Great King of Assyria",
+      "reference": "Hosea 5:13; 8:9; 10:6",
+      "stops": [
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 26,
+          "y": 62,
+          "note": "Ephraim 'turned to Assyria and sent to the great king' when he saw his sickness (Hosea 5:13)."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.3,
+          "lat": 33.51,
+          "x": 40,
+          "y": 48,
+          "note": "Aramean capital on the northern route out of Israel toward Mesopotamia."
+        },
+        {
+          "name": "Along the Euphrates",
+          "lng": 39.0,
+          "lat": 35.9,
+          "x": 58,
+          "y": 34,
+          "note": "Trade and tribute corridor leading east toward Assyria's heartland."
+        },
+        {
+          "name": "Assyria",
+          "lng": 43.15,
+          "lat": 36.36,
+          "x": 82,
+          "y": 28,
+          "note": "Destination of tribute, including the calf of Beth-aven 'carried to Assyria as tribute to the great king' (Hosea 10:6)."
+        }
+      ],
+      "path": [
+        [
+          35.195,
+          32.276
+        ],
+        [
+          36.3,
+          33.51
+        ],
+        [
+          39.0,
+          35.9
+        ],
+        [
+          43.15,
+          36.36
+        ]
+      ]
+    },
+    "hosea-israel-flight-toward-egypt": {
+      "title": "The Road Toward Egypt",
+      "subtitle": "Ephraim's Flight South and the Warning of Return to Egypt",
+      "reference": "Hosea 7:11; 8:13; 9:3, 6; 11:5",
+      "stops": [
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 62,
+          "y": 22,
+          "note": "Ephraim, like a senseless dove, called out to Egypt for help (Hosea 7:11)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 58,
+          "y": 38,
+          "note": "Judah's capital on the ridge road leading south from the hill country."
+        },
+        {
+          "name": "Beersheba",
+          "lng": 34.84,
+          "lat": 31.245,
+          "x": 48,
+          "y": 52,
+          "note": "Southern gateway town of the Negev on the road toward Egypt."
+        },
+        {
+          "name": "Egypt",
+          "lng": 31.25,
+          "lat": 29.85,
+          "x": 22,
+          "y": 80,
+          "note": "'Ephraim will return to Egypt'—a reversal of the Exodus for a people who refused to repent (Hosea 8:13; 9:3)."
+        }
+      ],
+      "path": [
+        [
+          35.195,
+          32.276
+        ],
+        [
+          35.235,
+          31.776
+        ],
+        [
+          34.84,
+          31.245
+        ],
+        [
+          31.25,
+          29.85
+        ]
+      ]
+    }
+  }
+}

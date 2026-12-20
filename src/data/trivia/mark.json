@@ -1,0 +1,788 @@
+{
+  "_note": "Emmaus trivia set for the Gospel of Mark. Every proof.quote is verified as an exact substring of src/data/bsb-mark.json. Questions and 'why' lines are written by the Emmaus team, not Scripture.",
+  "slug": "mark",
+  "book": "Mark",
+  "translation": "BSB",
+  "bsbSource": "bsb-mark.json",
+  "questions": [
+    {
+      "id": "mark-01",
+      "chapter": 1,
+      "question": "What did John the Baptist eat in the wilderness?",
+      "options": [
+        "Bread and olives",
+        "Locusts and wild honey",
+        "Fish and figs"
+      ],
+      "answer": 1,
+      "reference": "Mark 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "His food was locusts and wild honey."
+      },
+      "why": "Mark paints John as a rugged wilderness prophet in the line of Elijah."
+    },
+    {
+      "id": "mark-02",
+      "chapter": 1,
+      "question": "What did Jesus promise to make Simon and Andrew if they followed Him?",
+      "options": [
+        "Rulers in Jerusalem",
+        "Fishers of men",
+        "Scribes of the law"
+      ],
+      "answer": 1,
+      "reference": "Mark 1:17",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "and I will make you fishers of men."
+      },
+      "why": "Jesus turns their fishing trade into a picture of gathering people for God's kingdom."
+    },
+    {
+      "id": "mark-03",
+      "chapter": 2,
+      "question": "How did four friends get a paralyzed man to Jesus in Capernaum?",
+      "options": [
+        "They lowered him through an opening in the roof",
+        "They waited until nightfall",
+        "They carried him through a back garden"
+      ],
+      "answer": 0,
+      "reference": "Mark 2:4",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "they uncovered the roof above Him, made an opening, and lowered the paralytic on his mat."
+      },
+      "why": "Their persistent faith stopped at nothing to bring their friend to Jesus."
+    },
+    {
+      "id": "mark-04",
+      "chapter": 2,
+      "question": "Where was Levi sitting when Jesus called him to follow Him?",
+      "options": [
+        "In a fishing boat",
+        "At the tax booth",
+        "Inside the synagogue"
+      ],
+      "answer": 1,
+      "reference": "Mark 2:14",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "He saw Levi son of Alphaeus sitting at the tax booth."
+      },
+      "why": "Jesus welcomed even a despised tax collector into His closest circle."
+    },
+    {
+      "id": "mark-05",
+      "chapter": 4,
+      "question": "What happened when Jesus commanded the storm on the Sea of Galilee, 'Silence! Be still!'?",
+      "options": [
+        "The storm grew fiercer before dawn",
+        "The wind died down and it was perfectly calm",
+        "Only the rain stopped"
+      ],
+      "answer": 1,
+      "reference": "Mark 4:39",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 39,
+        "verseEnd": 39,
+        "quote": "And the wind died down, and it was perfectly calm."
+      },
+      "why": "Jesus' instant mastery over wind and waves revealed His divine authority."
+    },
+    {
+      "id": "mark-06",
+      "chapter": 5,
+      "question": "What Aramaic words did Jesus speak when He took Jairus's daughter by the hand?",
+      "options": [
+        "Ephphatha",
+        "Talitha koum",
+        "Abba, Father"
+      ],
+      "answer": 1,
+      "reference": "Mark 5:41",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 41,
+        "verseEnd": 41,
+        "quote": "Taking her by the hand, Jesus said, “Talitha koum!”"
+      },
+      "why": "Mark preserves Jesus' tender Aramaic phrase meaning 'Little girl, I say to you, get up!'"
+    },
+    {
+      "id": "mark-07",
+      "chapter": 6,
+      "question": "How much food did the disciples find before Jesus fed the five thousand?",
+      "options": [
+        "Five loaves and two fish",
+        "Seven loaves and three fish",
+        "Two loaves and five fish"
+      ],
+      "answer": 0,
+      "reference": "Mark 6:38",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 38,
+        "verseEnd": 38,
+        "quote": "And after checking, they said, “Five—and two fish.”"
+      },
+      "why": "Jesus multiplied a small lunch into a feast with twelve baskets left over."
+    },
+    {
+      "id": "mark-08",
+      "chapter": 8,
+      "question": "When Jesus asked, 'Who do you say I am?' near Caesarea Philippi, how did Peter answer?",
+      "options": [
+        "You are Elijah returned",
+        "You are the Christ",
+        "You are a great prophet"
+      ],
+      "answer": 1,
+      "reference": "Mark 8:29",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 29,
+        "verseEnd": 29,
+        "quote": "Peter answered, “You are the Christ.”"
+      },
+      "why": "Peter's confession is the turning point of Mark's Gospel."
+    },
+    {
+      "id": "mark-09",
+      "chapter": 9,
+      "question": "What honest prayer did the distressed father cry out to Jesus for his tormented son?",
+      "options": [
+        "I have never doubted once",
+        "I do believe; help my unbelief!",
+        "Send Your disciples to heal him"
+      ],
+      "answer": 1,
+      "reference": "Mark 9:24",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "Immediately the boy’s father cried out, “I do believe; help my unbelief!”"
+      },
+      "why": "Jesus welcomed the father's honest, struggling faith and healed his boy."
+    },
+    {
+      "id": "mark-10",
+      "chapter": 10,
+      "question": "According to Jesus in Mark 10:45, why did the Son of Man come?",
+      "options": [
+        "To be served by kings",
+        "To serve, and to give His life as a ransom for many",
+        "To rebuild the walls of Jerusalem"
+      ],
+      "answer": 1,
+      "reference": "Mark 10:45",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 45,
+        "verseEnd": 45,
+        "quote": "to serve, and to give His life as a ransom for many."
+      },
+      "why": "This verse summarizes the entire message of Mark's Gospel."
+    },
+    {
+      "id": "mark-11",
+      "chapter": 10,
+      "question": "What title did blind Bartimaeus shout outside Jericho when he heard Jesus was passing by?",
+      "options": [
+        "Teacher from Galilee",
+        "Jesus, Son of David",
+        "Prophet of Nazareth"
+      ],
+      "answer": 1,
+      "reference": "Mark 10:47",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 47,
+        "verseEnd": 47,
+        "quote": "he began to cry out, “Jesus, Son of David, have mercy on me!”"
+      },
+      "why": "Though physically blind, Bartimaeus recognized Jesus as the promised Messiah."
+    },
+    {
+      "id": "mark-12",
+      "chapter": 12,
+      "question": "Why did Jesus say the poor widow put more into the temple treasury than all the others?",
+      "options": [
+        "Her two small copper coins were all she had to live on",
+        "She gave silver from her family estate",
+        "She came earlier than the rich donors"
+      ],
+      "answer": 0,
+      "reference": "Mark 12:42-43",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 42,
+        "verseEnd": 43,
+        "quote": "Then one poor widow came and put in two small copper coins"
+      },
+      "why": "God weighs generosity by sacrifice and trust, not by the size of the sum."
+    },
+    {
+      "id": "mark-13",
+      "chapter": 14,
+      "question": "What did a woman in Bethany pour over Jesus' head from a broken alabaster jar?",
+      "options": [
+        "Olive oil from Galilee",
+        "Expensive perfume made of pure nard",
+        "Spiced wine for the Passover"
+      ],
+      "answer": 1,
+      "reference": "Mark 14:3",
+      "proof": {
+        "chapter": 14,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "a woman came with an alabaster jar of expensive perfume, made of pure nard."
+      },
+      "why": "Jesus praised her devotion as preparing His body beforehand for burial."
+    },
+    {
+      "id": "mark-14",
+      "chapter": 15,
+      "question": "Who was forced by Roman soldiers to carry Jesus' cross to Golgotha?",
+      "options": [
+        "Joseph of Arimathea",
+        "Simon of Cyrene",
+        "Nicodemus"
+      ],
+      "answer": 1,
+      "reference": "Mark 15:21",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "Now Simon of Cyrene, the father of Alexander and Rufus, was passing by"
+      },
+      "why": "Mark even names Simon's sons, Alexander and Rufus, who were likely known to his first readers."
+    },
+    {
+      "id": "mark-15",
+      "chapter": 15,
+      "question": "What happened in the temple the moment Jesus breathed His last, right before the centurion's confession?",
+      "options": [
+        "The bronze altar cracked",
+        "The veil of the temple was torn in two from top to bottom",
+        "The temple lamps went out"
+      ],
+      "answer": 1,
+      "reference": "Mark 15:38-39",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 38,
+        "verseEnd": 39,
+        "quote": "And the veil of the temple was torn in two from top to bottom."
+      },
+      "why": "God Himself tore open the barrier to His presence, and a Roman soldier recognized Jesus as God's Son."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "mark-cp-1",
+      "title": "Chapters 1–4: Authority in Galilee",
+      "lastSceneId": "mark-calming-the-storm",
+      "questions": [
+        {
+          "id": "mark-cp1-1",
+          "chapter": 1,
+          "question": "What did the voice from heaven say when Jesus came up out of the Jordan River?",
+          "options": [
+            "This is the prophet of Nazareth",
+            "You are My beloved Son; in You I am well pleased.",
+            "Prepare the way in Galilee"
+          ],
+          "answer": 1,
+          "reference": "Mark 1:11",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "You are My beloved Son; in You I am well pleased."
+          },
+          "why": "The Father publicly affirms Jesus' identity at the very start of His ministry."
+        },
+        {
+          "id": "mark-cp1-2",
+          "chapter": 2,
+          "question": "What principle did Jesus state when Pharisees objected to His disciples picking grain on the Sabbath?",
+          "options": [
+            "The Sabbath was made for man, not man for the Sabbath.",
+            "Only priests may eat on the Sabbath",
+            "The Sabbath applies only inside Jerusalem"
+          ],
+          "answer": 0,
+          "reference": "Mark 2:27",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 27,
+            "verseEnd": 27,
+            "quote": "The Sabbath was made for man, not man for the Sabbath."
+          },
+          "why": "God gave the Sabbath as a gift of rest and mercy, not a harsh trap."
+        },
+        {
+          "id": "mark-cp1-3",
+          "chapter": 3,
+          "question": "Why did Jesus first appoint the twelve apostles on the mountainside?",
+          "options": [
+            "To collect taxes for the poor",
+            "To accompany Him, and to be sent out to preach",
+            "To build a synagogue in Capernaum"
+          ],
+          "answer": 1,
+          "reference": "Mark 3:14",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "to accompany Him, to be sent out to preach,"
+          },
+          "why": "Being with Jesus comes first; mission flows out of knowing Him."
+        },
+        {
+          "id": "mark-cp1-4",
+          "chapter": 1,
+          "question": "What was John the Baptist wearing in the Judean wilderness?",
+          "options": [
+            "Fine white linen robes",
+            "Camel's hair with a leather belt",
+            "A Roman travel cloak"
+          ],
+          "answer": 1,
+          "reference": "Mark 1:6",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "John was clothed in camel’s hair, with a leather belt around his waist."
+          },
+          "why": "John's clothing echoed the prophet Elijah from 2 Kings 1:8."
+        },
+        {
+          "id": "mark-cp1-5",
+          "chapter": 2,
+          "question": "Why did the paralyzed man's friends uncover the roof above Jesus?",
+          "options": [
+            "Because the door was locked from inside",
+            "Because they were unable to get to Jesus through the crowd",
+            "Because the scribes ordered them outside"
+          ],
+          "answer": 1,
+          "reference": "Mark 2:4",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Since they were unable to get to Jesus through the crowd, they uncovered the roof above Him"
+          },
+          "why": "Their creative determination showed real faith in Jesus' power to heal."
+        },
+        {
+          "id": "mark-cp1-6",
+          "chapter": 4,
+          "question": "What words did Jesus speak to calm the furious storm on the lake?",
+          "options": [
+            "Peace to the fishermen",
+            "Silence! Be still!",
+            "Turn back to the shore"
+          ],
+          "answer": 1,
+          "reference": "Mark 4:39",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 39,
+            "verseEnd": 39,
+            "quote": "“Silence!” He commanded. “Be still!”"
+          },
+          "why": "The same commanding voice that silenced unclean spirits silenced the sea."
+        }
+      ],
+      "chapterStart": 1,
+      "chapterEnd": 4
+    },
+    {
+      "id": "mark-cp-2",
+      "title": "Chapters 5–8: Power, Compassion, and Peter's Confession",
+      "lastSceneId": "mark-take-up-your-cross",
+      "questions": [
+        {
+          "id": "mark-cp2-1",
+          "chapter": 5,
+          "question": "What name did the unclean spirit give Jesus in the region of the Gerasenes?",
+          "options": [
+            "Beelzebul",
+            "Legion, for we are many",
+            "Apollyon"
+          ],
+          "answer": 1,
+          "reference": "Mark 5:9",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "“My name is Legion,” he replied, “for we are many.”"
+          },
+          "why": "Even a whole legion of spirits could not resist Jesus' command."
+        },
+        {
+          "id": "mark-cp2-2",
+          "chapter": 5,
+          "question": "What did Jesus say to Jairus after messengers reported his daughter had died?",
+          "options": [
+            "Return home in peace",
+            "Do not be afraid; just believe.",
+            "Wait until the mourning ends"
+          ],
+          "answer": 1,
+          "reference": "Mark 5:36",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 36,
+            "verseEnd": 36,
+            "quote": "Do not be afraid; just believe."
+          },
+          "why": "Jesus called Jairus to keep trusting Him even in the face of death."
+        },
+        {
+          "id": "mark-cp2-3",
+          "chapter": 6,
+          "question": "How did the people of Nazareth describe Jesus' trade when they took offense at Him?",
+          "options": [
+            "The fisherman",
+            "The carpenter",
+            "The tentmaker"
+          ],
+          "answer": 1,
+          "reference": "Mark 6:3",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Isn’t this the carpenter, the son of Mary"
+          },
+          "why": "They knew His ordinary upbringing and stumbled over accepting Him as God's messenger."
+        },
+        {
+          "id": "mark-cp2-4",
+          "chapter": 7,
+          "question": "According to Jesus, what truly defiles a person?",
+          "options": [
+            "Eating without ceremonial handwashing",
+            "The things that come out of a man",
+            "Speaking with Gentiles"
+          ],
+          "answer": 1,
+          "reference": "Mark 7:15",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "but the things that come out of a man, these are what defile him."
+          },
+          "why": "True uncleanness begins in the human heart, not in outside food."
+        },
+        {
+          "id": "mark-cp2-5",
+          "chapter": 8,
+          "question": "After Jesus first laid hands on the blind man at Bethsaida, what did the man say people looked like?",
+          "options": [
+            "Shadows in the mist",
+            "Trees walking around",
+            "Distant lanterns"
+          ],
+          "answer": 1,
+          "reference": "Mark 8:24",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "I can see the people, but they look like trees walking around."
+          },
+          "why": "Jesus touched his eyes a second time until his vision was completely clear."
+        },
+        {
+          "id": "mark-cp2-6",
+          "chapter": 8,
+          "question": "What did Jesus tell the crowd anyone who wants to come after Him must do?",
+          "options": [
+            "Leave Judea for Galilee",
+            "Deny himself and take up his cross and follow Me",
+            "Memorize every psalm"
+          ],
+          "answer": 1,
+          "reference": "Mark 8:34",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 34,
+            "verseEnd": 34,
+            "quote": "he must deny himself and take up his cross and follow Me."
+          },
+          "why": "Discipleship follows the same path of self-giving love that Jesus walked."
+        }
+      ],
+      "chapterStart": 5,
+      "chapterEnd": 8
+    },
+    {
+      "id": "mark-cp-3",
+      "title": "Chapters 9–12: On the Way and in the Temple",
+      "lastSceneId": "mark-the-widows-offering",
+      "questions": [
+        {
+          "id": "mark-cp3-1",
+          "chapter": 9,
+          "question": "At the Transfiguration, what command did the voice from the cloud give Peter, James, and John?",
+          "options": [
+            "Build three shelters here",
+            "This is My beloved Son. Listen to Him!",
+            "Tell everyone in Galilee tonight"
+          ],
+          "answer": 1,
+          "reference": "Mark 9:7",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "“This is My beloved Son. Listen to Him!”"
+          },
+          "why": "Even alongside Moses and Elijah, the Father points solely to His Son."
+        },
+        {
+          "id": "mark-cp3-2",
+          "chapter": 9,
+          "question": "When the disciples argued about who was greatest, how did Jesus define being first?",
+          "options": [
+            "Being the last of all and the servant of all",
+            "Sitting closest to Jerusalem",
+            "Winning debates with scribes"
+          ],
+          "answer": 0,
+          "reference": "Mark 9:35",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 35,
+            "verseEnd": 35,
+            "quote": "If anyone wants to be first, he must be the last of all and the servant of all."
+          },
+          "why": "In God's kingdom, humble service is the true measure of greatness."
+        },
+        {
+          "id": "mark-cp3-3",
+          "chapter": 10,
+          "question": "How did Jesus react when His disciples tried to keep little children away from Him?",
+          "options": [
+            "He agreed to see them later",
+            "He was indignant and told them not to hinder the children",
+            "He asked the parents to wait outside"
+          ],
+          "answer": 1,
+          "reference": "Mark 10:14",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "He was indignant and told them, “Let the little children come to Me, and do not hinder them!"
+          },
+          "why": "Jesus welcomes the small and powerless as models of kingdom trust."
+        },
+        {
+          "id": "mark-cp3-4",
+          "chapter": 11,
+          "question": "When clearing the temple courts, what Scripture did Jesus quote about what God's house was meant to be?",
+          "options": [
+            "A fortress for Israel",
+            "A house of prayer for all the nations",
+            "A treasury for the priests"
+          ],
+          "answer": 1,
+          "reference": "Mark 11:17",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "My house will be called a house of prayer for all the nations"
+          },
+          "why": "The outer court was meant for Gentiles to pray, not for profiteering."
+        },
+        {
+          "id": "mark-cp3-5",
+          "chapter": 12,
+          "question": "How did Jesus answer the trap question about paying taxes to Caesar?",
+          "options": [
+            "Refuse every Roman tax",
+            "Give to Caesar what is Caesar's, and to God what is God's.",
+            "Pay only half the denarius"
+          ],
+          "answer": 1,
+          "reference": "Mark 12:17",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "Give to Caesar what is Caesar’s, and to God what is God’s."
+          },
+          "why": "His answer silenced the trap while pointing to God's ultimate claim on every life."
+        },
+        {
+          "id": "mark-cp3-6",
+          "chapter": 12,
+          "question": "What two commands did Jesus name as the greatest of all?",
+          "options": [
+            "Fast twice a week and give tithes",
+            "Love the Lord your God completely, and love your neighbor as yourself",
+            "Keep the feasts and honor the elders"
+          ],
+          "answer": 1,
+          "reference": "Mark 12:30-31",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 30,
+            "verseEnd": 31,
+            "quote": "Love the Lord your God with all your heart"
+          },
+          "why": "Wholehearted love for God and genuine love for neighbor sum up God's law."
+        }
+      ],
+      "chapterStart": 9,
+      "chapterEnd": 12
+    },
+    {
+      "id": "mark-cp-4",
+      "title": "Chapters 13–16: The Cross and the Empty Tomb",
+      "lastSceneId": "mark-the-longer-ending",
+      "questions": [
+        {
+          "id": "mark-cp4-1",
+          "chapter": 13,
+          "question": "On the Mount of Olives, what did Jesus promise will never pass away?",
+          "options": [
+            "The stones of the temple",
+            "My words",
+            "The walls of Jerusalem"
+          ],
+          "answer": 1,
+          "reference": "Mark 13:31",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "Heaven and earth will pass away, but My words will never pass away."
+          },
+          "why": "Even when kingdoms and temples fall, Jesus' word stands forever."
+        },
+        {
+          "id": "mark-cp4-2",
+          "chapter": 14,
+          "question": "At the Last Supper, what did Jesus say the cup represented?",
+          "options": [
+            "The water of the Jordan",
+            "My blood of the covenant, which is poured out for many",
+            "The oil of anointing"
+          ],
+          "answer": 1,
+          "reference": "Mark 14:22-24",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 22,
+            "verseEnd": 24,
+            "quote": "This is My blood of the covenant, which is poured out for many."
+          },
+          "why": "Jesus gave His death its true meaning before it even happened."
+        },
+        {
+          "id": "mark-cp4-3",
+          "chapter": 14,
+          "question": "How did Jesus address God while praying in anguish in Gethsemane?",
+          "options": [
+            "King of the ages",
+            "Abba, Father",
+            "Lord of hosts"
+          ],
+          "answer": 1,
+          "reference": "Mark 14:36",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 36,
+            "verseEnd": 36,
+            "quote": "“Abba, Father,” He said, “all things are possible for You."
+          },
+          "why": "Mark keeps Jesus' intimate Aramaic word 'Abba' as He surrenders to His Father's will."
+        },
+        {
+          "id": "mark-cp4-4",
+          "chapter": 14,
+          "question": "What sound immediately reminded Peter of Jesus' warning after his third denial?",
+          "options": [
+            "A temple trumpet",
+            "The rooster crowing a second time",
+            "Thunder over the valley"
+          ],
+          "answer": 1,
+          "reference": "Mark 14:72",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 72,
+            "verseEnd": 72,
+            "quote": "And immediately the rooster crowed a second time."
+          },
+          "why": "Remembering Jesus' exact words broke Peter's heart into tears of repentance."
+        },
+        {
+          "id": "mark-cp4-5",
+          "chapter": 16,
+          "question": "Whom did the young man at the empty tomb specifically name alongside the disciples?",
+          "options": [
+            "Thomas",
+            "Peter",
+            "Joseph of Arimathea"
+          ],
+          "answer": 1,
+          "reference": "Mark 16:6-7",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 6,
+            "verseEnd": 7,
+            "quote": "But go, tell His disciples and Peter"
+          },
+          "why": "After Peter's bitter denial, being singled out by name was pure restoring grace."
+        },
+        {
+          "id": "mark-cp4-6",
+          "chapter": 16,
+          "question": "In Mark's longer ending, what commission does the risen Jesus give the Eleven?",
+          "options": [
+            "Stay hidden in Galilee",
+            "Go into all the world and preach the gospel to every creature",
+            "Return to their fishing nets"
+          ],
+          "answer": 1,
+          "reference": "Mark 16:15",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Go into all the world and preach the gospel to every creature."
+          },
+          "why": "The good news of Jesus is meant for the whole world."
+        }
+      ],
+      "chapterStart": 13,
+      "chapterEnd": 16
+    }
+  ]
+}

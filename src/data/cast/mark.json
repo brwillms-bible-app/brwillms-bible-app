@@ -1,0 +1,331 @@
+{
+  "_note": "Cast list for the Gospel of Mark. Character selection completed prior to the art pass: 10 same-era Gospel/biblical figures reuse existing portraits with card-back reuse notes; 9 Mark-specific named/landmark figures receive newly researched portraits; unnamed group roles (crowds, scribes, Pharisees, soldiers, servants) remain dialogue speakers without individual portrait cards.",
+  "people": [
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "A warm, steady guide walking with you through Mark's fast-moving Gospel.",
+      "firstAppearance": "Mark 1:1",
+      "sceneIds": [],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "jesus",
+      "name": "Jesus",
+      "role": "The Christ, the Son of God, and Servant King who heals, teaches with authority, and gives His life as a ransom for many.",
+      "firstAppearance": "Mark 1:9",
+      "sceneIds": [
+        "mark-the-baptism",
+        "mark-calling-the-first-disciples",
+        "mark-ministry-in-capernaum",
+        "mark-a-man-with-leprosy",
+        "mark-the-paralytic",
+        "mark-the-calling-of-levi",
+        "mark-lord-of-the-sabbath",
+        "mark-the-twelve",
+        "mark-a-house-divided",
+        "mark-the-sower",
+        "mark-parables-of-the-kingdom",
+        "mark-calming-the-storm",
+        "mark-legion",
+        "mark-jairus-and-the-woman",
+        "mark-rejected-at-nazareth",
+        "mark-sending-the-twelve",
+        "mark-feeding-the-five-thousand",
+        "mark-walking-on-the-water",
+        "mark-what-defiles",
+        "mark-the-syrophoenician-woman",
+        "mark-the-deaf-and-mute-man",
+        "mark-feeding-the-four-thousand",
+        "mark-the-leaven-of-the-pharisees",
+        "mark-the-blind-man-at-bethsaida",
+        "mark-peters-confession",
+        "mark-take-up-your-cross",
+        "mark-the-transfiguration",
+        "mark-the-boy-with-a-demon",
+        "mark-who-is-the-greatest",
+        "mark-temptations-to-sin",
+        "mark-teaching-on-divorce",
+        "mark-the-little-children",
+        "mark-the-rich-young-man",
+        "mark-the-request-of-james-and-john",
+        "mark-blind-bartimaeus",
+        "mark-the-triumphal-entry",
+        "mark-the-fig-tree-and-the-temple",
+        "mark-by-what-authority",
+        "mark-the-parable-of-the-tenants",
+        "mark-paying-taxes-to-caesar",
+        "mark-the-resurrection-question",
+        "mark-the-greatest-commandment",
+        "mark-davids-son",
+        "mark-the-widows-offering",
+        "mark-the-olivet-discourse",
+        "mark-the-anointing-at-bethany",
+        "mark-the-last-supper",
+        "mark-peters-denial-foretold",
+        "mark-gethsemane",
+        "mark-the-arrest",
+        "mark-before-the-sanhedrin",
+        "mark-before-pilate",
+        "mark-the-crucifixion",
+        "mark-the-death-of-jesus",
+        "mark-the-longer-ending"
+      ],
+      "cardId": "char-jesus-mark"
+    },
+    {
+      "id": "john_baptist",
+      "name": "John the Baptist",
+      "role": "The wilderness prophet who prepares the way for the Lord and is martyred by Herod Antipas.",
+      "firstAppearance": "Mark 1:4",
+      "sceneIds": [
+        "mark-john-the-baptist",
+        "mark-the-baptism",
+        "mark-the-death-of-john"
+      ],
+      "cardId": "char-john-baptist-mark"
+    },
+    {
+      "id": "peter",
+      "name": "Simon Peter",
+      "alsoCalled": [
+        "Simon"
+      ],
+      "role": "Galilean fisherman and outspoken leader among the Twelve, who confesses Jesus as Christ, denies Him in fear, and is singled out for grace at the empty tomb.",
+      "firstAppearance": "Mark 1:16",
+      "sceneIds": [
+        "mark-calling-the-first-disciples",
+        "mark-ministry-in-capernaum",
+        "mark-the-twelve",
+        "mark-jairus-and-the-woman",
+        "mark-peters-confession",
+        "mark-the-transfiguration",
+        "mark-the-rich-young-man",
+        "mark-the-fig-tree-and-the-temple",
+        "mark-the-olivet-discourse",
+        "mark-peters-denial-foretold",
+        "mark-gethsemane",
+        "mark-peter-denies-jesus"
+      ],
+      "cardId": "char-peter-mark"
+    },
+    {
+      "id": "andrew",
+      "name": "Andrew",
+      "role": "Simon Peter's brother and a fisherman of Galilee, among the very first called to follow Jesus.",
+      "firstAppearance": "Mark 1:16",
+      "sceneIds": [
+        "mark-calling-the-first-disciples",
+        "mark-ministry-in-capernaum",
+        "mark-the-twelve",
+        "mark-the-olivet-discourse"
+      ],
+      "cardId": "char-andrew-mark"
+    },
+    {
+      "id": "james",
+      "name": "James",
+      "role": "Son of Zebedee and older brother of John, nicknamed 'Son of Thunder' and part of Jesus' inner three.",
+      "firstAppearance": "Mark 1:19",
+      "sceneIds": [
+        "mark-calling-the-first-disciples",
+        "mark-ministry-in-capernaum",
+        "mark-the-twelve",
+        "mark-jairus-and-the-woman",
+        "mark-the-transfiguration",
+        "mark-the-request-of-james-and-john",
+        "mark-the-olivet-discourse",
+        "mark-gethsemane"
+      ],
+      "cardId": "char-james-mark"
+    },
+    {
+      "id": "john",
+      "name": "John",
+      "role": "Son of Zebedee and fisherman of Galilee, one of the inner three who witnesses the Transfiguration and Gethsemane.",
+      "firstAppearance": "Mark 1:19",
+      "sceneIds": [
+        "mark-calling-the-first-disciples",
+        "mark-ministry-in-capernaum",
+        "mark-the-twelve",
+        "mark-jairus-and-the-woman",
+        "mark-the-transfiguration",
+        "mark-temptations-to-sin",
+        "mark-the-request-of-james-and-john",
+        "mark-the-olivet-discourse",
+        "mark-gethsemane"
+      ],
+      "cardId": "char-john-mark"
+    },
+    {
+      "id": "levi",
+      "name": "Levi",
+      "alsoCalled": [
+        "Matthew"
+      ],
+      "role": "Tax collector at Capernaum who leaves his booth at once to follow Jesus and hosts a meal for sinners.",
+      "firstAppearance": "Mark 2:14",
+      "sceneIds": [
+        "mark-the-calling-of-levi",
+        "mark-the-twelve"
+      ],
+      "cardId": "char-levi-mark"
+    },
+    {
+      "id": "the_disciples",
+      "name": "The Twelve Disciples",
+      "role": "The twelve apostles Jesus appointed to be with Him and be sent out to preach.",
+      "firstAppearance": "Mark 3:14",
+      "sceneIds": [
+        "mark-lord-of-the-sabbath",
+        "mark-the-twelve",
+        "mark-the-sower",
+        "mark-parables-of-the-kingdom",
+        "mark-calming-the-storm",
+        "mark-rejected-at-nazareth",
+        "mark-sending-the-twelve",
+        "mark-feeding-the-five-thousand",
+        "mark-walking-on-the-water",
+        "mark-what-defiles",
+        "mark-feeding-the-four-thousand",
+        "mark-the-leaven-of-the-pharisees",
+        "mark-peters-confession",
+        "mark-take-up-your-cross",
+        "mark-the-boy-with-a-demon",
+        "mark-who-is-the-greatest",
+        "mark-temptations-to-sin",
+        "mark-teaching-on-divorce",
+        "mark-the-little-children",
+        "mark-the-rich-young-man",
+        "mark-the-request-of-james-and-john",
+        "mark-blind-bartimaeus",
+        "mark-the-triumphal-entry",
+        "mark-the-fig-tree-and-the-temple",
+        "mark-the-widows-offering",
+        "mark-the-last-supper",
+        "mark-peters-denial-foretold",
+        "mark-the-arrest",
+        "mark-the-longer-ending"
+      ],
+      "cardId": "char-the-disciples-mark"
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "role": "The mother of Jesus.",
+      "firstAppearance": "Mark 3:31",
+      "sceneIds": [
+        "mark-a-house-divided",
+        "mark-rejected-at-nazareth"
+      ],
+      "cardId": "char-mary-mark"
+    },
+    {
+      "id": "jairus",
+      "name": "Jairus",
+      "role": "A Galilean synagogue leader who falls at Jesus' feet begging for his dying twelve-year-old daughter.",
+      "firstAppearance": "Mark 5:22",
+      "sceneIds": [
+        "mark-jairus-and-the-woman"
+      ],
+      "cardId": "char-jairus-mark"
+    },
+    {
+      "id": "herod_antipas",
+      "name": "King Herod Antipas",
+      "role": "Tetrarch of Galilee and Perea, who fears John the Baptist yet orders his execution to keep a rash banquet oath.",
+      "firstAppearance": "Mark 6:14",
+      "sceneIds": [
+        "mark-the-death-of-john"
+      ],
+      "cardId": "char-herod-antipas-mark"
+    },
+    {
+      "id": "bartimaeus",
+      "name": "Bartimaeus",
+      "role": "Blind son of Timaeus outside Jericho who cries out to the Son of David, receives his sight, and follows Jesus.",
+      "firstAppearance": "Mark 10:46",
+      "sceneIds": [
+        "mark-blind-bartimaeus"
+      ],
+      "cardId": "char-bartimaeus-mark"
+    },
+    {
+      "id": "judas_iscariot",
+      "name": "Judas Iscariot",
+      "role": "One of the Twelve who agrees with the chief priests to hand Jesus over and betrays Him in Gethsemane with a kiss.",
+      "firstAppearance": "Mark 3:19",
+      "sceneIds": [
+        "mark-the-twelve",
+        "mark-the-anointing-at-bethany",
+        "mark-the-last-supper",
+        "mark-the-arrest"
+      ],
+      "cardId": "char-judas-iscariot-mark"
+    },
+    {
+      "id": "pilate",
+      "name": "Pontius Pilate",
+      "role": "Roman governor of Judea who marvels at Jesus' silence yet yields to the crowd and orders His crucifixion.",
+      "firstAppearance": "Mark 15:1",
+      "sceneIds": [
+        "mark-before-pilate",
+        "mark-the-burial"
+      ],
+      "cardId": "char-pilate-mark"
+    },
+    {
+      "id": "simon_of_cyrene",
+      "name": "Simon of Cyrene",
+      "role": "Traveler from North Africa, father of Alexander and Rufus, compelled by Roman soldiers to carry Jesus' cross to Golgotha.",
+      "firstAppearance": "Mark 15:21",
+      "sceneIds": [
+        "mark-the-crucifixion"
+      ],
+      "cardId": "char-simon-of-cyrene-mark"
+    },
+    {
+      "id": "centurion",
+      "name": "The Roman Centurion",
+      "role": "Roman officer overseeing the execution who sees how Jesus dies and confesses, 'Truly this man was the Son of God!'",
+      "firstAppearance": "Mark 15:39",
+      "sceneIds": [
+        "mark-the-death-of-jesus"
+      ],
+      "cardId": "char-centurion-mark"
+    },
+    {
+      "id": "joseph_of_arimathea",
+      "name": "Joseph of Arimathea",
+      "role": "Respected member of the Sanhedrin waiting for the kingdom of God who courageously buries Jesus in a rock-cut tomb.",
+      "firstAppearance": "Mark 15:43",
+      "sceneIds": [
+        "mark-the-burial"
+      ],
+      "cardId": "char-joseph-of-arimathea-mark"
+    },
+    {
+      "id": "mary_magdalene",
+      "name": "Mary Magdalene",
+      "role": "Faithful follower who watches at the cross, notes the tomb, and is among the first at the empty tomb on Easter morning.",
+      "firstAppearance": "Mark 15:40",
+      "sceneIds": [
+        "mark-the-death-of-jesus",
+        "mark-the-burial",
+        "mark-the-empty-tomb",
+        "mark-the-longer-ending"
+      ],
+      "cardId": "char-mary-magdalene-mark"
+    },
+    {
+      "id": "satan",
+      "name": "Satan (the serpent)",
+      "role": "The adversary who tests Jesus in the wilderness for forty days.",
+      "firstAppearance": "Mark 1:13",
+      "sceneIds": [
+        "mark-the-baptism"
+      ],
+      "cardId": "char-satan-mark"
+    }
+  ]
+}

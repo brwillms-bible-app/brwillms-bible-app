@@ -1,0 +1,1408 @@
+{
+  "id": "mark",
+  "slug": "mark",
+  "name": "Mark",
+  "subtitle": "The Servant King",
+  "introKey": "Mark",
+  "enabled": false,
+  "castFile": "mark.json",
+  "timelineIds": [
+    "life-of-jesus"
+  ],
+  "timelinePhrase": "in the life of Jesus",
+  "mapId": "mark-galilee",
+  "overviewMapIds": [
+    "mark-galilee",
+    "mark-north-to-jericho",
+    "mark-jerusalem-passion"
+  ],
+  "overviewRouteIds": [
+    "mark-galilee-ministry",
+    "mark-way-to-jerusalem"
+  ],
+  "featuredSceneId": "mark-john-the-baptist",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Traditionally John Mark, drawing on Peter's eyewitness account",
+    "written": "Around AD 55–68",
+    "focus": "A fast-moving, vivid portrait of Jesus as the active Son of God and Servant King who heals, teaches with authority, and gives His life as a ransom for many.",
+    "objectives": [
+      "Jesus is the Christ, the Son of God, whose authority rules sickness, storms, and darkness.",
+      "True greatness in God's kingdom looks like humble, sacrificial service.",
+      "Following Jesus means taking up the cross and trusting Him even through fear and failure.",
+      "At the cross and empty tomb, God opens the way home for every nation."
+    ],
+    "color": "#2a7b76",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "The Gospel of Mark",
+    "tagline": "Fast-moving, vivid, and unfiltered: meet the Son of God who came not to be served, but to serve.",
+    "why": "Mark writes with urgency—using the word 'immediately' again and again—so readers see Jesus in action and answer the central question: 'Who do you say I am?'",
+    "who": [
+      "Jesus",
+      "Simon Peter",
+      "John the Baptist",
+      "James and John",
+      "Pilate",
+      "Mary Magdalene"
+    ],
+    "what": "From the Jordan River to Galilee's fishing villages, across Gentile borders, and up to Jerusalem's cross and empty tomb, Mark traces how the Servant King rescues the world.",
+    "where": [
+      "Galilee & Capernaum",
+      "Caesarea Philippi",
+      "Jericho",
+      "Jerusalem"
+    ],
+    "when": "Jesus' public ministry, death, and resurrection (c. AD 28–30)",
+    "keyVerse": {
+      "ref": "Mark 10:45",
+      "text": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many."
+    },
+    "journey": "Follow Jesus from the waters of the Jordan across the Sea of Galilee, north to Caesarea Philippi, south through Jericho, and into Jerusalem for Passion Week."
+  },
+  "media": [
+    {
+      "id": "mark-map-galilee",
+      "kind": "map",
+      "title": "Galilee & the Sea",
+      "blurb": "Capernaum, Nazareth, Bethsaida, and the lake crossings where Jesus launched His ministry.",
+      "mapId": "mark-galilee",
+      "routeIds": [
+        "mark-galilee-ministry"
+      ]
+    },
+    {
+      "id": "mark-map-north-to-jericho",
+      "kind": "map",
+      "title": "Caesarea Philippi to Jericho",
+      "blurb": "From Peter's confession in the far north southward along the Jordan Valley to Jericho.",
+      "mapId": "mark-north-to-jericho",
+      "routeIds": [
+        "mark-way-to-jerusalem"
+      ]
+    },
+    {
+      "id": "mark-map-jerusalem",
+      "kind": "map",
+      "title": "Jerusalem & the Mount of Olives",
+      "blurb": "Bethany, the Mount of Olives, the temple courts, Gethsemane, Golgotha, and the empty tomb.",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-timeline",
+      "kind": "timeline",
+      "title": "The Book of Mark timeline",
+      "blurb": "Seven movements from John's baptism in the Jordan to the empty tomb in Jerusalem."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "mark-john-the-baptist",
+      "title": "John the Baptist Prepares the Way",
+      "reference": "Mark 1:1-8",
+      "canonicalRef": "MRK.1.1-MRK.1.8",
+      "order": 1,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "john_baptist"
+      ],
+      "thumbnail": "/art/mark/mark-john-the-baptist.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "mark-the-baptism",
+      "title": "The Baptism and Temptation of Jesus",
+      "reference": "Mark 1:9-13",
+      "canonicalRef": "MRK.1.9-MRK.1.13",
+      "order": 2,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "john_baptist",
+        "satan"
+      ],
+      "thumbnail": "/art/mark/mark-the-baptism.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "mark-calling-the-first-disciples",
+      "title": "Calling the First Disciples",
+      "reference": "Mark 1:14-20",
+      "canonicalRef": "MRK.1.14-MRK.1.20",
+      "order": 3,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "andrew",
+        "james",
+        "john"
+      ],
+      "thumbnail": "/art/mark/mark-calling-the-first-disciples.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee"
+      ]
+    },
+    {
+      "id": "mark-ministry-in-capernaum",
+      "title": "Authority in Capernaum",
+      "reference": "Mark 1:21-39",
+      "canonicalRef": "MRK.1.21-MRK.1.39",
+      "order": 4,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "andrew",
+        "james",
+        "john"
+      ],
+      "thumbnail": "/art/mark/mark-ministry-in-capernaum.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-a-man-with-leprosy",
+      "title": "A Man with Leprosy Cleansed",
+      "reference": "Mark 1:40-45",
+      "canonicalRef": "MRK.1.40-MRK.1.45",
+      "order": 5,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-a-man-with-leprosy.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-the-paralytic",
+      "title": "Healing and Forgiving a Paralytic",
+      "reference": "Mark 2:1-12",
+      "canonicalRef": "MRK.2.1-MRK.2.12",
+      "order": 6,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-the-paralytic.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-the-calling-of-levi",
+      "title": "The Calling of Levi",
+      "reference": "Mark 2:13-22",
+      "canonicalRef": "MRK.2.13-MRK.2.22",
+      "order": 7,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "levi"
+      ],
+      "thumbnail": "/art/mark/mark-the-calling-of-levi.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-lord-of-the-sabbath",
+      "title": "Lord of the Sabbath",
+      "reference": "Mark 2:23-3:6",
+      "canonicalRef": "MRK.2.23-MRK.3.6",
+      "order": 8,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-lord-of-the-sabbath.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-the-twelve",
+      "title": "Appointing the Twelve",
+      "reference": "Mark 3:7-19",
+      "canonicalRef": "MRK.3.7-MRK.3.19",
+      "order": 9,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "andrew",
+        "james",
+        "john",
+        "levi",
+        "judas_iscariot",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-twelve.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee"
+      ]
+    },
+    {
+      "id": "mark-a-house-divided",
+      "title": "A House Divided and Jesus' True Family",
+      "reference": "Mark 3:20-35",
+      "canonicalRef": "MRK.3.20-MRK.3.35",
+      "order": 10,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "mary"
+      ],
+      "thumbnail": "/art/mark/mark-a-house-divided.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-the-sower",
+      "title": "The Parable of the Sower",
+      "reference": "Mark 4:1-20",
+      "canonicalRef": "MRK.4.1-MRK.4.20",
+      "order": 11,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-sower.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee"
+      ]
+    },
+    {
+      "id": "mark-parables-of-the-kingdom",
+      "title": "Parables of the Growing Kingdom",
+      "reference": "Mark 4:21-34",
+      "canonicalRef": "MRK.4.21-MRK.4.34",
+      "order": 12,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-parables-of-the-kingdom.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee"
+      ]
+    },
+    {
+      "id": "mark-calming-the-storm",
+      "title": "Jesus Calms the Storm",
+      "reference": "Mark 4:35-41",
+      "canonicalRef": "MRK.4.35-MRK.4.41",
+      "order": 13,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-calming-the-storm.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee"
+      ]
+    },
+    {
+      "id": "mark-legion",
+      "title": "Healing the Gerasene Demoniac",
+      "reference": "Mark 5:1-20",
+      "canonicalRef": "MRK.5.1-MRK.5.20",
+      "order": 14,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-legion.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Gerasenes (Eastern Shore)",
+        "Decapolis"
+      ]
+    },
+    {
+      "id": "mark-jairus-and-the-woman",
+      "title": "Jairus's Daughter and the Bleeding Woman",
+      "reference": "Mark 5:21-43",
+      "canonicalRef": "MRK.5.21-MRK.5.43",
+      "order": 15,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "jairus",
+        "peter",
+        "james",
+        "john"
+      ],
+      "thumbnail": "/art/mark/mark-jairus-and-the-woman.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-rejected-at-nazareth",
+      "title": "Rejected at Nazareth",
+      "reference": "Mark 6:1-6",
+      "canonicalRef": "MRK.6.1-MRK.6.6",
+      "order": 16,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "mary",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-rejected-at-nazareth.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Nazareth"
+      ]
+    },
+    {
+      "id": "mark-sending-the-twelve",
+      "title": "Sending Out the Twelve",
+      "reference": "Mark 6:7-13",
+      "canonicalRef": "MRK.6.7-MRK.6.13",
+      "order": 17,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-sending-the-twelve.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Nazareth",
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-the-death-of-john",
+      "title": "The Death of John the Baptist",
+      "reference": "Mark 6:14-29",
+      "canonicalRef": "MRK.6.14-MRK.6.29",
+      "order": 18,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "john_baptist",
+        "herod_antipas"
+      ],
+      "thumbnail": "/art/mark/mark-the-death-of-john.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "mark-feeding-the-five-thousand",
+      "title": "Feeding the Five Thousand",
+      "reference": "Mark 6:30-44",
+      "canonicalRef": "MRK.6.30-MRK.6.44",
+      "order": 19,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-feeding-the-five-thousand.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee",
+        "Bethsaida"
+      ]
+    },
+    {
+      "id": "mark-walking-on-the-water",
+      "title": "Jesus Walks on the Water",
+      "reference": "Mark 6:45-56",
+      "canonicalRef": "MRK.6.45-MRK.6.56",
+      "order": 20,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-walking-on-the-water.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee",
+        "Gennesaret"
+      ]
+    },
+    {
+      "id": "mark-what-defiles",
+      "title": "What Truly Defiles a Person",
+      "reference": "Mark 7:1-23",
+      "canonicalRef": "MRK.7.1-MRK.7.23",
+      "order": 21,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-what-defiles.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Gennesaret",
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-the-syrophoenician-woman",
+      "title": "The Syrophoenician Woman's Faith",
+      "reference": "Mark 7:24-30",
+      "canonicalRef": "MRK.7.24-MRK.7.30",
+      "order": 22,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-the-syrophoenician-woman.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Tyre"
+      ]
+    },
+    {
+      "id": "mark-the-deaf-and-mute-man",
+      "title": "Healing a Deaf and Mute Man",
+      "reference": "Mark 7:31-37",
+      "canonicalRef": "MRK.7.31-MRK.7.37",
+      "order": 23,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-the-deaf-and-mute-man.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Decapolis"
+      ]
+    },
+    {
+      "id": "mark-feeding-the-four-thousand",
+      "title": "Feeding the Four Thousand",
+      "reference": "Mark 8:1-10",
+      "canonicalRef": "MRK.8.1-MRK.8.10",
+      "order": 24,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-feeding-the-four-thousand.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Decapolis",
+        "Sea of Galilee"
+      ]
+    },
+    {
+      "id": "mark-the-leaven-of-the-pharisees",
+      "title": "The Yeast of the Pharisees and Herod",
+      "reference": "Mark 8:11-21",
+      "canonicalRef": "MRK.8.11-MRK.8.21",
+      "order": 25,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-leaven-of-the-pharisees.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Sea of Galilee"
+      ]
+    },
+    {
+      "id": "mark-the-blind-man-at-bethsaida",
+      "title": "The Blind Man at Bethsaida",
+      "reference": "Mark 8:22-26",
+      "canonicalRef": "MRK.8.22-MRK.8.26",
+      "order": 26,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-the-blind-man-at-bethsaida.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Bethsaida"
+      ]
+    },
+    {
+      "id": "mark-peters-confession",
+      "title": "Peter's Confession of Christ",
+      "reference": "Mark 8:27-33",
+      "canonicalRef": "MRK.8.27-MRK.8.33",
+      "order": 27,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-peters-confession.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Caesarea Philippi"
+      ]
+    },
+    {
+      "id": "mark-take-up-your-cross",
+      "title": "Take Up Your Cross and Follow Me",
+      "reference": "Mark 8:34-9:1",
+      "canonicalRef": "MRK.8.34-MRK.9.1",
+      "order": 28,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-take-up-your-cross.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Caesarea Philippi"
+      ]
+    },
+    {
+      "id": "mark-the-transfiguration",
+      "title": "The Transfiguration",
+      "reference": "Mark 9:2-13",
+      "canonicalRef": "MRK.9.2-MRK.9.13",
+      "order": 29,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "james",
+        "john"
+      ],
+      "thumbnail": "/art/mark/mark-the-transfiguration.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Mount Hermon",
+        "Caesarea Philippi"
+      ]
+    },
+    {
+      "id": "mark-the-boy-with-a-demon",
+      "title": "Healing a Boy with an Unclean Spirit",
+      "reference": "Mark 9:14-29",
+      "canonicalRef": "MRK.9.14-MRK.9.29",
+      "order": 30,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-boy-with-a-demon.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Mount Hermon"
+      ]
+    },
+    {
+      "id": "mark-who-is-the-greatest",
+      "title": "Who Is the Greatest?",
+      "reference": "Mark 9:30-37",
+      "canonicalRef": "MRK.9.30-MRK.9.37",
+      "order": 31,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-who-is-the-greatest.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-temptations-to-sin",
+      "title": "Warning Against Causing Others to Stumble",
+      "reference": "Mark 9:38-50",
+      "canonicalRef": "MRK.9.38-MRK.9.50",
+      "order": 32,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "john",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-temptations-to-sin.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-galilee",
+      "places": [
+        "Capernaum"
+      ]
+    },
+    {
+      "id": "mark-teaching-on-divorce",
+      "title": "Teaching on Marriage and Divorce",
+      "reference": "Mark 10:1-12",
+      "canonicalRef": "MRK.10.1-MRK.10.12",
+      "order": 33,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-teaching-on-divorce.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "mark-the-little-children",
+      "title": "Jesus Blesses the Little Children",
+      "reference": "Mark 10:13-16",
+      "canonicalRef": "MRK.10.13-MRK.10.16",
+      "order": 34,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-little-children.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "mark-the-rich-young-man",
+      "title": "The Rich Young Man",
+      "reference": "Mark 10:17-31",
+      "canonicalRef": "MRK.10.17-MRK.10.31",
+      "order": 35,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-rich-young-man.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jordan River",
+        "Jericho"
+      ]
+    },
+    {
+      "id": "mark-the-request-of-james-and-john",
+      "title": "The Request of James and John",
+      "reference": "Mark 10:32-45",
+      "canonicalRef": "MRK.10.32-MRK.10.45",
+      "order": 36,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "james",
+        "john",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-request-of-james-and-john.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jericho"
+      ]
+    },
+    {
+      "id": "mark-blind-bartimaeus",
+      "title": "Blind Bartimaeus Receives His Sight",
+      "reference": "Mark 10:46-52",
+      "canonicalRef": "MRK.10.46-MRK.10.52",
+      "order": 37,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "bartimaeus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-blind-bartimaeus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho",
+      "places": [
+        "Jericho"
+      ]
+    },
+    {
+      "id": "mark-the-triumphal-entry",
+      "title": "The Triumphal Entry",
+      "reference": "Mark 11:1-11",
+      "canonicalRef": "MRK.11.1-MRK.11.11",
+      "order": 38,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-triumphal-entry.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Bethany",
+        "Mount of Olives",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-fig-tree-and-the-temple",
+      "title": "The Fig Tree and Clearing the Temple",
+      "reference": "Mark 11:12-26",
+      "canonicalRef": "MRK.11.12-MRK.11.26",
+      "order": 39,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-fig-tree-and-the-temple.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Bethany",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-by-what-authority",
+      "title": "Jesus' Authority Questioned",
+      "reference": "Mark 11:27-33",
+      "canonicalRef": "MRK.11.27-MRK.11.33",
+      "order": 40,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-by-what-authority.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-parable-of-the-tenants",
+      "title": "The Parable of the Tenants",
+      "reference": "Mark 12:1-12",
+      "canonicalRef": "MRK.12.1-MRK.12.12",
+      "order": 41,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-the-parable-of-the-tenants.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-paying-taxes-to-caesar",
+      "title": "Paying Taxes to Caesar",
+      "reference": "Mark 12:13-17",
+      "canonicalRef": "MRK.12.13-MRK.12.17",
+      "order": 42,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-paying-taxes-to-caesar.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-resurrection-question",
+      "title": "The Question About the Resurrection",
+      "reference": "Mark 12:18-27",
+      "canonicalRef": "MRK.12.18-MRK.12.27",
+      "order": 43,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-the-resurrection-question.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-greatest-commandment",
+      "title": "The Greatest Commandment",
+      "reference": "Mark 12:28-34",
+      "canonicalRef": "MRK.12.28-MRK.12.34",
+      "order": 44,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-the-greatest-commandment.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-davids-son",
+      "title": "Whose Son Is the Christ?",
+      "reference": "Mark 12:35-40",
+      "canonicalRef": "MRK.12.35-MRK.12.40",
+      "order": 45,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-davids-son.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-widows-offering",
+      "title": "The Widow's Offering",
+      "reference": "Mark 12:41-44",
+      "canonicalRef": "MRK.12.41-MRK.12.44",
+      "order": 46,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-widows-offering.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-olivet-discourse",
+      "title": "Signs of the End on the Mount of Olives",
+      "reference": "Mark 13:1-37",
+      "canonicalRef": "MRK.13.1-MRK.13.37",
+      "order": 47,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "james",
+        "john",
+        "andrew"
+      ],
+      "thumbnail": "/art/mark/mark-the-olivet-discourse.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Mount of Olives",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-anointing-at-bethany",
+      "title": "The Anointing at Bethany",
+      "reference": "Mark 14:1-11",
+      "canonicalRef": "MRK.14.1-MRK.14.11",
+      "order": 48,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "judas_iscariot"
+      ],
+      "thumbnail": "/art/mark/mark-the-anointing-at-bethany.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Bethany",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-last-supper",
+      "title": "The Last Supper",
+      "reference": "Mark 14:12-26",
+      "canonicalRef": "MRK.14.12-MRK.14.26",
+      "order": 49,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "judas_iscariot",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-last-supper.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-peters-denial-foretold",
+      "title": "Peter's Denial Foretold",
+      "reference": "Mark 14:27-31",
+      "canonicalRef": "MRK.14.27-MRK.14.31",
+      "order": 50,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-peters-denial-foretold.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Mount of Olives"
+      ]
+    },
+    {
+      "id": "mark-gethsemane",
+      "title": "Prayer in Gethsemane",
+      "reference": "Mark 14:32-42",
+      "canonicalRef": "MRK.14.32-MRK.14.42",
+      "order": 51,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "peter",
+        "james",
+        "john"
+      ],
+      "thumbnail": "/art/mark/mark-gethsemane.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Gethsemane",
+        "Mount of Olives"
+      ]
+    },
+    {
+      "id": "mark-the-arrest",
+      "title": "The Betrayal and Arrest",
+      "reference": "Mark 14:43-52",
+      "canonicalRef": "MRK.14.43-MRK.14.52",
+      "order": 52,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "judas_iscariot",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-arrest.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Gethsemane"
+      ]
+    },
+    {
+      "id": "mark-before-the-sanhedrin",
+      "title": "Jesus Before the Sanhedrin",
+      "reference": "Mark 14:53-65",
+      "canonicalRef": "MRK.14.53-MRK.14.65",
+      "order": 53,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus"
+      ],
+      "thumbnail": "/art/mark/mark-before-the-sanhedrin.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-peter-denies-jesus",
+      "title": "Peter Denies Jesus",
+      "reference": "Mark 14:66-72",
+      "canonicalRef": "MRK.14.66-MRK.14.72",
+      "order": 54,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "peter"
+      ],
+      "thumbnail": "/art/mark/mark-peter-denies-jesus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-before-pilate",
+      "title": "Jesus Before Pontius Pilate",
+      "reference": "Mark 15:1-15",
+      "canonicalRef": "MRK.15.1-MRK.15.15",
+      "order": 55,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "pilate"
+      ],
+      "thumbnail": "/art/mark/mark-before-pilate.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-crucifixion",
+      "title": "The Crucifixion",
+      "reference": "Mark 15:16-32",
+      "canonicalRef": "MRK.15.16-MRK.15.32",
+      "order": 56,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "simon_of_cyrene"
+      ],
+      "thumbnail": "/art/mark/mark-the-crucifixion.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Golgotha",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-death-of-jesus",
+      "title": "The Death of Jesus",
+      "reference": "Mark 15:33-41",
+      "canonicalRef": "MRK.15.33-MRK.15.41",
+      "order": 57,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "centurion",
+        "mary_magdalene"
+      ],
+      "thumbnail": "/art/mark/mark-the-death-of-jesus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Golgotha"
+      ]
+    },
+    {
+      "id": "mark-the-burial",
+      "title": "The Burial of Jesus",
+      "reference": "Mark 15:42-47",
+      "canonicalRef": "MRK.15.42-MRK.15.47",
+      "order": 58,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "joseph_of_arimathea",
+        "pilate",
+        "mary_magdalene"
+      ],
+      "thumbnail": "/art/mark/mark-the-burial.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Golgotha",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-empty-tomb",
+      "title": "The Empty Tomb",
+      "reference": "Mark 16:1-8",
+      "canonicalRef": "MRK.16.1-MRK.16.8",
+      "order": 59,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "mary_magdalene"
+      ],
+      "thumbnail": "/art/mark/mark-the-empty-tomb.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "mark-the-longer-ending",
+      "title": "The Risen Lord Appears and Commissions",
+      "reference": "Mark 16:9-20",
+      "canonicalRef": "MRK.16.9-MRK.16.20",
+      "order": 60,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "jesus",
+        "mary_magdalene",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/mark/mark-the-longer-ending.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion",
+      "places": [
+        "Jerusalem"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "mark-disc-1",
+      "draft": false,
+      "scope": "book",
+      "prompt": "In Mark 1–8, people keep asking 'Who is this?' Which moment in Jesus' Galilean ministry strikes you most vividly?"
+    },
+    {
+      "id": "mark-disc-2",
+      "draft": false,
+      "scope": "book",
+      "prompt": "Why does Jesus ask the disciples to keep quiet about His identity early in Mark, yet welcome the Roman centurion's confession at the cross?"
+    },
+    {
+      "id": "mark-disc-3",
+      "draft": false,
+      "scope": "book",
+      "prompt": "Mark 10:45 says the Son of Man came 'not to be served, but to serve.' How does that reshape what greatness looks like in everyday life?"
+    },
+    {
+      "id": "mark-disc-4",
+      "draft": false,
+      "scope": "book",
+      "prompt": "Mark shows the disciples' fears, arguments, and Peter's denial without smoothing them over. Why is that honesty encouraging?"
+    },
+    {
+      "id": "mark-disc-5",
+      "draft": false,
+      "scope": "book",
+      "prompt": "At the empty tomb, the young man says, 'Go, tell His disciples and Peter' (Mark 16:7). What does naming Peter specifically say about Jesus' grace?"
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "opening",
+      "label": "Wilderness and Galilee",
+      "fromSceneId": "mark-john-the-baptist"
+    },
+    {
+      "id": "parables-miracles",
+      "label": "Parables, storms, and life",
+      "fromSceneId": "mark-the-sower"
+    },
+    {
+      "id": "wider-ministry",
+      "label": "Feeding crowds and crossing borders",
+      "fromSceneId": "mark-rejected-at-nazareth"
+    },
+    {
+      "id": "the-way",
+      "label": "Who do you say I am?",
+      "fromSceneId": "mark-peters-confession"
+    },
+    {
+      "id": "jerusalem-temple",
+      "label": "Jerusalem and the temple",
+      "fromSceneId": "mark-the-triumphal-entry"
+    },
+    {
+      "id": "passion",
+      "label": "Betrayal, trial, and the cross",
+      "fromSceneId": "mark-the-anointing-at-bethany"
+    },
+    {
+      "id": "resurrection",
+      "label": "The empty tomb and risen Lord",
+      "fromSceneId": "mark-the-empty-tomb"
+    }
+  ]
+}

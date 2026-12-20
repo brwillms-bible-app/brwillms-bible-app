@@ -1,6 +1,7 @@
 import john from "@/data/scene-teaching/john.json";
 import genesis from "@/data/scene-teaching/genesis.json";
 import luke from "@/data/scene-teaching/luke.json";
+import acts from "@/data/scene-teaching/acts.json";
 import exodus from "@/data/scene-teaching/exodus.json";
 import leviticus from "@/data/scene-teaching/leviticus.json";
 import numbers from "@/data/scene-teaching/numbers.json";
@@ -29,6 +30,7 @@ const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
   john: (john as { scenes: Record<string, SceneTeaching> }).scenes,
   genesis: (genesis as { scenes: Record<string, SceneTeaching> }).scenes,
   luke: (luke as { scenes: Record<string, SceneTeaching> }).scenes,
+  acts: (acts as { scenes: Record<string, SceneTeaching> }).scenes,
   exodus: (exodus as { scenes: Record<string, SceneTeaching> }).scenes,
   leviticus: (leviticus as { scenes: Record<string, SceneTeaching> }).scenes,
   numbers: (numbers as { scenes: Record<string, SceneTeaching> }).scenes,

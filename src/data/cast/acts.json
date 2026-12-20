@@ -1,0 +1,353 @@
+{
+  "_note": "Cast roster for the Book of Acts (narrator + 17 character cards: 5 reused Gospel portraits and 12 newly painted Acts portraits).",
+  "people": [
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "A friendly guide who walks with you through Luke's account of the early church in Acts.",
+      "firstAppearance": "Acts 1:1",
+      "sceneIds": [
+        "acts-the-ascension",
+        "acts-matthias-chosen",
+        "acts-pentecost-fire",
+        "acts-peters-pentecost-sermon",
+        "acts-fellowship-of-believers",
+        "acts-lame-man-at-beautiful-gate",
+        "acts-peter-at-solomons-colonnade",
+        "acts-peter-and-john-before-council",
+        "acts-believers-pray-for-boldness",
+        "acts-sharing-all-things",
+        "acts-ananias-and-sapphira",
+        "acts-signs-and-prison-rescue",
+        "acts-gamaliels-counsel",
+        "acts-seven-chosen-to-serve",
+        "acts-stephen-arrested",
+        "acts-stephens-speech",
+        "acts-stoning-of-stephen",
+        "acts-philip-in-samaria",
+        "acts-simon-the-sorcerer",
+        "acts-philip-and-the-ethiopian",
+        "acts-saul-on-the-damascus-road",
+        "acts-saul-escapes-in-a-basket",
+        "acts-aeneas-and-dorcas",
+        "acts-cornelius-and-peters-vision",
+        "acts-peter-in-cornelius-house",
+        "acts-spirit-falls-on-gentiles",
+        "acts-peter-reports-to-jerusalem",
+        "acts-church-in-antioch",
+        "acts-peter-freed-from-prison",
+        "acts-death-of-herod-agrippa",
+        "acts-barnabas-and-saul-sent-out",
+        "acts-paul-in-pisidian-antioch",
+        "acts-turning-to-the-gentiles",
+        "acts-iconium-and-lystra",
+        "acts-return-to-syrian-antioch",
+        "acts-the-jerusalem-council",
+        "acts-letter-to-gentile-believers",
+        "acts-paul-and-barnabas-part",
+        "acts-timothy-and-macedonian-call",
+        "acts-lydia-at-philippi",
+        "acts-philippian-jailer",
+        "acts-thessalonica-and-berea",
+        "acts-paul-on-mars-hill",
+        "acts-paul-in-corinth",
+        "acts-priscilla-aquila-and-apollos",
+        "acts-spirit-and-miracles-in-ephesus",
+        "acts-riot-in-ephesus",
+        "acts-eutychus-in-troas",
+        "acts-farewell-to-ephesian-elders",
+        "acts-journey-to-jerusalem",
+        "acts-paul-arrested-in-the-temple",
+        "acts-paul-speaks-from-the-steps",
+        "acts-paul-the-roman-citizen",
+        "acts-paul-before-the-sanhedrin",
+        "acts-plot-and-transfer-to-caesarea",
+        "acts-paul-before-felix",
+        "acts-felix-keeps-paul-in-custody",
+        "acts-paul-appeals-to-caesar",
+        "acts-festus-consults-agrippa",
+        "acts-paul-before-king-agrippa",
+        "acts-storm-at-sea",
+        "acts-shipwreck-at-malta",
+        "acts-viper-and-healing-on-malta",
+        "acts-paul-preaches-in-rome"
+      ],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "jesus",
+      "name": "Jesus",
+      "role": "The risen and ascended Lord who promises the Holy Spirit, meets Saul on the Damascus road, and stands beside Paul in Jerusalem.",
+      "firstAppearance": "Acts 1:3-11",
+      "sceneIds": [
+        "acts-the-ascension",
+        "acts-saul-on-the-damascus-road",
+        "acts-paul-in-corinth",
+        "acts-paul-speaks-from-the-steps",
+        "acts-paul-before-the-sanhedrin",
+        "acts-paul-before-king-agrippa"
+      ],
+      "cardId": "char-jesus-acts"
+    },
+    {
+      "id": "peter",
+      "name": "Simon Peter",
+      "role": "Galilean fisherman transformed by the Spirit into the bold lead preacher at Pentecost and the apostle who opens the door of faith to Cornelius's Roman household.",
+      "firstAppearance": "Acts 2:14-41",
+      "sceneIds": [
+        "acts-matthias-chosen",
+        "acts-peters-pentecost-sermon",
+        "acts-lame-man-at-beautiful-gate",
+        "acts-peter-at-solomons-colonnade",
+        "acts-peter-and-john-before-council",
+        "acts-believers-pray-for-boldness",
+        "acts-ananias-and-sapphira",
+        "acts-signs-and-prison-rescue",
+        "acts-gamaliels-counsel",
+        "acts-simon-the-sorcerer",
+        "acts-aeneas-and-dorcas",
+        "acts-cornelius-and-peters-vision",
+        "acts-peter-in-cornelius-house",
+        "acts-spirit-falls-on-gentiles",
+        "acts-peter-reports-to-jerusalem",
+        "acts-peter-freed-from-prison",
+        "acts-the-jerusalem-council"
+      ],
+      "cardId": "char-peter-acts"
+    },
+    {
+      "id": "beloved_disciple",
+      "name": "John the Apostle",
+      "role": "Faithful companion of Peter at the Temple Beautiful Gate, before the Sanhedrin, and in Samaria as the early church takes root.",
+      "firstAppearance": "Acts 3:1-10; 4:13-20",
+      "sceneIds": [
+        "acts-lame-man-at-beautiful-gate",
+        "acts-peter-at-solomons-colonnade",
+        "acts-peter-and-john-before-council",
+        "acts-believers-pray-for-boldness",
+        "acts-simon-the-sorcerer"
+      ],
+      "cardId": "char-john-acts"
+    },
+    {
+      "id": "mary",
+      "name": "Mary, Mother of Jesus",
+      "role": "Mother of Jesus who joins the apostles, women, and Jesus' brothers in constant, united prayer in the Jerusalem upper room awaiting the Holy Spirit.",
+      "firstAppearance": "Acts 1:14",
+      "sceneIds": [
+        "acts-the-ascension"
+      ],
+      "cardId": "char-mary-acts"
+    },
+    {
+      "id": "the_disciples",
+      "name": "The Apostles",
+      "role": "Eyewitnesses of Jesus' ministry and resurrection who receive the Holy Spirit at Pentecost and anchor the teaching and fellowship of the Jerusalem church.",
+      "firstAppearance": "Acts 1:8; 2:1-4",
+      "sceneIds": [
+        "acts-the-ascension",
+        "acts-matthias-chosen",
+        "acts-pentecost-fire",
+        "acts-fellowship-of-believers",
+        "acts-believers-pray-for-boldness",
+        "acts-sharing-all-things",
+        "acts-signs-and-prison-rescue",
+        "acts-gamaliels-counsel",
+        "acts-seven-chosen-to-serve"
+      ],
+      "cardId": "char-the-disciples-acts"
+    },
+    {
+      "id": "paul",
+      "name": "Paul (Saul of Tarsus)",
+      "role": "Pharisee, tentmaker, and Roman citizen—called a young man (late 20s–early 30s) at Stephen's stoning and maturing into his 40s–50s across three missionary journeys (early Christian tradition describes him as small in stature and balding)—transformed by the risen Jesus into the apostle to the Gentiles.",
+      "firstAppearance": "Acts 7:58; 9:1-19; 13:9",
+      "sceneIds": [
+        "acts-stoning-of-stephen",
+        "acts-philip-in-samaria",
+        "acts-saul-on-the-damascus-road",
+        "acts-saul-escapes-in-a-basket",
+        "acts-church-in-antioch",
+        "acts-death-of-herod-agrippa",
+        "acts-barnabas-and-saul-sent-out",
+        "acts-paul-in-pisidian-antioch",
+        "acts-turning-to-the-gentiles",
+        "acts-iconium-and-lystra",
+        "acts-return-to-syrian-antioch",
+        "acts-the-jerusalem-council",
+        "acts-letter-to-gentile-believers",
+        "acts-paul-and-barnabas-part",
+        "acts-timothy-and-macedonian-call",
+        "acts-lydia-at-philippi",
+        "acts-philippian-jailer",
+        "acts-thessalonica-and-berea",
+        "acts-paul-on-mars-hill",
+        "acts-paul-in-corinth",
+        "acts-priscilla-aquila-and-apollos",
+        "acts-spirit-and-miracles-in-ephesus",
+        "acts-riot-in-ephesus",
+        "acts-eutychus-in-troas",
+        "acts-farewell-to-ephesian-elders",
+        "acts-journey-to-jerusalem",
+        "acts-paul-arrested-in-the-temple",
+        "acts-paul-speaks-from-the-steps",
+        "acts-paul-the-roman-citizen",
+        "acts-paul-before-the-sanhedrin",
+        "acts-plot-and-transfer-to-caesarea",
+        "acts-paul-before-felix",
+        "acts-felix-keeps-paul-in-custody",
+        "acts-paul-appeals-to-caesar",
+        "acts-festus-consults-agrippa",
+        "acts-paul-before-king-agrippa",
+        "acts-storm-at-sea",
+        "acts-shipwreck-at-malta",
+        "acts-viper-and-healing-on-malta",
+        "acts-paul-preaches-in-rome"
+      ],
+      "cardId": "char-paul"
+    },
+    {
+      "id": "stephen",
+      "name": "Stephen",
+      "role": "Hellenistic Jewish believer (likely late 20s to early 30s) chosen among the Seven to care for widows, full of faith and the Holy Spirit, whose face shone like an angel before the council.",
+      "firstAppearance": "Acts 6:5-15; 7:54-60",
+      "sceneIds": [
+        "acts-seven-chosen-to-serve",
+        "acts-stephen-arrested",
+        "acts-stephens-speech",
+        "acts-stoning-of-stephen"
+      ],
+      "cardId": "char-stephen"
+    },
+    {
+      "id": "philip_evangelist",
+      "name": "Philip the Evangelist",
+      "role": "One of the Seven (likely mid-30s in Acts 8, later father of four prophesying daughters in Caesarea) who pioneers the gospel in Samaria and on the Gaza desert road.",
+      "firstAppearance": "Acts 6:5; 8:5-40; 21:8-9",
+      "sceneIds": [
+        "acts-seven-chosen-to-serve",
+        "acts-philip-in-samaria",
+        "acts-philip-and-the-ethiopian",
+        "acts-journey-to-jerusalem"
+      ],
+      "cardId": "char-philip-evangelist"
+    },
+    {
+      "id": "barnabas",
+      "name": "Barnabas",
+      "role": "Joseph, a mature Cypriot Levite (likely 40s–50s, whose dignified bearing led Lystra's crowd to mistake him for Zeus) nicknamed 'Son of Encouragement' for his generosity and bridge-building.",
+      "firstAppearance": "Acts 4:36-37; 9:27; 11:22-26",
+      "sceneIds": [
+        "acts-sharing-all-things",
+        "acts-saul-escapes-in-a-basket",
+        "acts-church-in-antioch",
+        "acts-death-of-herod-agrippa",
+        "acts-barnabas-and-saul-sent-out",
+        "acts-paul-in-pisidian-antioch",
+        "acts-turning-to-the-gentiles",
+        "acts-iconium-and-lystra",
+        "acts-return-to-syrian-antioch",
+        "acts-the-jerusalem-council",
+        "acts-letter-to-gentile-believers",
+        "acts-paul-and-barnabas-part"
+      ],
+      "cardId": "char-barnabas"
+    },
+    {
+      "id": "cornelius",
+      "name": "Cornelius",
+      "role": "Experienced Roman centurion of the Italian Cohort in Caesarea (likely late 30s to 40s), a devout, generous God-fearer whose household becomes the first uncircumcised Gentiles to receive the Holy Spirit.",
+      "firstAppearance": "Acts 10:1-48",
+      "sceneIds": [
+        "acts-cornelius-and-peters-vision",
+        "acts-peter-in-cornelius-house",
+        "acts-spirit-falls-on-gentiles"
+      ],
+      "cardId": "char-cornelius"
+    },
+    {
+      "id": "james_brother_of_jesus",
+      "name": "James, Brother of Jesus",
+      "role": "Respected leader of the Jerusalem church (likely late 30s–40s at the AD 49 council; early Christian tradition calls him 'James the Just' for his life of prayer) who guides the council to welcome Gentile believers.",
+      "firstAppearance": "Acts 12:17; 15:13-21; 21:18",
+      "sceneIds": [
+        "acts-the-jerusalem-council",
+        "acts-paul-arrested-in-the-temple"
+      ],
+      "cardId": "char-james-brother-of-jesus"
+    },
+    {
+      "id": "silas",
+      "name": "Silas (Silvanus)",
+      "role": "Respected prophet from Jerusalem and Roman citizen (likely 30s–40s) who carries the council's letter to Antioch and partners with Paul across Macedonia and Greece.",
+      "firstAppearance": "Acts 15:22, 32; 16:25-37",
+      "sceneIds": [
+        "acts-letter-to-gentile-believers",
+        "acts-paul-and-barnabas-part",
+        "acts-timothy-and-macedonian-call",
+        "acts-lydia-at-philippi",
+        "acts-philippian-jailer",
+        "acts-thessalonica-and-berea",
+        "acts-paul-in-corinth"
+      ],
+      "cardId": "char-silas"
+    },
+    {
+      "id": "timothy",
+      "name": "Timothy",
+      "role": "Young disciple from Lystra (late teens to early 20s in Acts 16) with a Jewish mother and Greek father, well spoken of by the churches and Paul's loyal co-worker across Greece and Asia.",
+      "firstAppearance": "Acts 16:1-3; 17:14; 20:4",
+      "sceneIds": [
+        "acts-timothy-and-macedonian-call",
+        "acts-lydia-at-philippi",
+        "acts-thessalonica-and-berea",
+        "acts-paul-in-corinth",
+        "acts-eutychus-in-troas"
+      ],
+      "cardId": "char-timothy"
+    },
+    {
+      "id": "lydia",
+      "name": "Lydia of Thyatira",
+      "role": "Prosperous merchant of purple cloth from Thyatira and head of her household in Philippi (likely 30s–40s), the first European convert recorded in the New Testament.",
+      "firstAppearance": "Acts 16:14-15, 40",
+      "sceneIds": [
+        "acts-lydia-at-philippi",
+        "acts-philippian-jailer"
+      ],
+      "cardId": "char-lydia"
+    },
+    {
+      "id": "priscilla_and_aquila",
+      "name": "Priscilla and Aquila",
+      "role": "Jewish husband-and-wife tentmakers (likely 30s–40s) expelled from Rome under Claudius who host Paul in Corinth and mentor gifted teachers in Ephesus.",
+      "firstAppearance": "Acts 18:2-3, 18, 26",
+      "sceneIds": [
+        "acts-paul-in-corinth",
+        "acts-priscilla-aquila-and-apollos"
+      ],
+      "cardId": "char-priscilla-and-aquila"
+    },
+    {
+      "id": "apollos",
+      "name": "Apollos",
+      "role": "Eloquent Jewish scholar from Alexandria (likely 30s), mighty in the Scriptures and fervent in spirit, who humbly learns from Priscilla and Aquila before strengthening Corinth.",
+      "firstAppearance": "Acts 18:24-28",
+      "sceneIds": [
+        "acts-priscilla-aquila-and-apollos"
+      ],
+      "cardId": "char-apollos"
+    },
+    {
+      "id": "agrippa_ii",
+      "name": "King Herod Agrippa II",
+      "role": "Roman-educated Jewish client king (born AD 27/28, about 31–32 years old at Paul's AD 59 hearing in Caesarea), well versed in Jewish customs and the prophets.",
+      "firstAppearance": "Acts 25:13–26:32",
+      "sceneIds": [
+        "acts-festus-consults-agrippa",
+        "acts-paul-before-king-agrippa"
+      ],
+      "cardId": "char-agrippa-ii"
+    }
+  ]
+}

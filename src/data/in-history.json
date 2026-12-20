@@ -759,5 +759,158 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "acts-gallio-inscription",
+    "book": "acts",
+    "title": "The Gallio Inscription at Delphi",
+    "source": "Limestone fragments of a letter from Emperor Claudius to Delphi (SIG³ 801D), Archaeological Museum of Delphi",
+    "date": "AD 51–52 (Claudius's 26th acclamation as imperator)",
+    "summary": "Emperor Claudius explicitly names 'Lucius Junius Gallio, my friend and proconsul of Achaia,' confirming both Gallio's exact office and the narrow window (AD 51–52) when Paul appeared before him in Corinth (Acts 18:12-17)—making this one of the firmest chronological anchors in the New Testament.",
+    "limits": "The inscription records Claudius's civic letter to Delphi about population and administration; it does not mention Paul or the Corinthian hearing itself.",
+    "sceneIds": [
+      "acts-paul-in-corinth"
+    ],
+    "personIds": [
+      "paul"
+    ],
+    "mapPins": [
+      "Corinth"
+    ]
+  },
+  {
+    "id": "acts-erastus-inscription",
+    "book": "acts",
+    "title": "The Erastus Pavement Inscription at Corinth",
+    "source": "Latin limestone pavement inscription near the Theater of Corinth (AE 1930, 127), excavated by the American School of Classical Studies (1929)",
+    "date": "Mid-1st century AD",
+    "summary": "Cut in large bronze-inlaid letters beside Corinth's theater plaza, the inscription reads 'Erastus in return for his aedileship paved [this] at his own expense,' attesting a wealthy civic official named Erastus in Corinth around the time Paul worked there and sent Erastus to Macedonia (Acts 19:22; cf. Romans 16:23).",
+    "limits": "Scholars note that 'Erastus' was a known Roman-era name and debate whether the Latin civic title aedile matches Paul's Greek term oikonomos ('city treasurer'), so identification with Paul's companion is plausible rather than certain.",
+    "sceneIds": [
+      "acts-paul-in-corinth",
+      "acts-riot-in-ephesus"
+    ],
+    "personIds": [
+      "paul"
+    ],
+    "mapPins": [
+      "Corinth"
+    ]
+  },
+  {
+    "id": "acts-politarch-inscriptions",
+    "book": "acts",
+    "title": "Thessalonica's 'Politarch' Inscriptions",
+    "source": "Vardar Gate Arch inscription (British Museum GR 1877,0511.1) and over thirty Macedonian inscriptions",
+    "date": "2nd century BC – 3rd century AD (Vardar Arch, 1st–2nd century AD)",
+    "summary": "Once questioned by critics because the title politarchēs ('city ruler') never appeared in surviving classical Greek literature, dozens of inscriptions—most famously from Thessalonica's own Vardar Gate—confirm that 'politarchs' was the exact local title used for Thessalonica's magistrates, matching Acts 17:6, 8.",
+    "limits": "These civic inscriptions confirm Luke's accurate local terminology for Macedonian officials; they do not mention Jason, Paul, or the riot in Thessalonica.",
+    "sceneIds": [
+      "acts-thessalonica-and-berea"
+    ],
+    "personIds": [
+      "paul",
+      "silas"
+    ],
+    "mapPins": [
+      "Philippi"
+    ]
+  },
+  {
+    "id": "acts-temple-warning-inscription",
+    "book": "acts",
+    "title": "Jerusalem Temple Warning Inscription (Soreg)",
+    "source": "Herodian Greek limestone balustrade inscriptions from Jerusalem (Istanbul Archaeology Museum, discovered 1871; Israel Museum fragment, 1935)",
+    "date": "c. 20 BC – AD 70 (Second Temple period)",
+    "summary": "Two surviving Greek stone warnings from the low wall (soreg) dividing the Court of the Gentiles from the inner Temple courts forbid any foreigner from entering on pain of death—directly illuminating the violent accusation that Paul had brought Trophimus the Ephesian into the inner court (Acts 21:28-29).",
+    "limits": "The inscriptions verify the exact Temple boundary law and penalty behind the crowd's outrage, not the specific arrest of Paul.",
+    "sceneIds": [
+      "acts-paul-arrested-in-the-temple"
+    ],
+    "personIds": [
+      "paul",
+      "james_brother_of_jesus"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "acts-sergius-paulus-inscriptions",
+    "book": "acts",
+    "title": "Sergius Paulus & Cypriot Proconsul Inscriptions",
+    "source": "Soloi inscription on Cyprus (IGR III.930); Rome Tiber boundary stone (CIL VI 31545); Pisidian Antioch Sergii Pauli inscriptions",
+    "date": "Mid-1st century AD (reign of Claudius)",
+    "summary": "Inscriptions confirm that Cyprus was governed by a Roman proconsul (anthypatos) under Claudius—matching Luke's precise title in Acts 13:7—and attest the senatorial Sergii Pauli family both in Rome (Lucius Sergius Paullus, curator of the Tiber) and in Pisidian Antioch, Paul's very next inland destination (Acts 13:14).",
+    "limits": "While the family name and Cypriot proconsul title are firmly attested, no surviving inscription explicitly records the proconsul's conversation with Paul and Barnabas.",
+    "sceneIds": [
+      "acts-barnabas-and-saul-sent-out",
+      "acts-paul-in-pisidian-antioch"
+    ],
+    "personIds": [
+      "paul",
+      "barnabas"
+    ],
+    "mapPins": [
+      "Syrian Antioch"
+    ]
+  },
+  {
+    "id": "acts-herod-agrippa-josephus",
+    "book": "acts",
+    "title": "Death of Herod Agrippa I in Josephus",
+    "source": "Flavius Josephus, Antiquities of the Jews 19.8.2 (343–350)",
+    "date": "AD 44 (written c. AD 93–94)",
+    "summary": "The Jewish historian Josephus independently describes King Herod Agrippa I appearing in the theater at Caesarea in a dazzling silver robe, receiving flatterers' shouts hailing him as a god without rebuking them, and being struck with sudden violent abdominal pain leading to his death—closely paralleling Acts 12:20-23.",
+    "limits": "Josephus adds details (such as an owl omen and five days of illness) that differ in emphasis from Luke's brief theological summary, and does not mention James or Peter.",
+    "sceneIds": [
+      "acts-death-of-herod-agrippa"
+    ],
+    "personIds": [
+      "peter"
+    ],
+    "mapPins": [
+      "Caesarea"
+    ]
+  },
+  {
+    "id": "acts-felix-festus-agrippa-ii",
+    "book": "acts",
+    "title": "Governors Felix & Festus and King Agrippa II",
+    "source": "Josephus, Antiquities of the Jews 20.7–9 & Jewish War 2.13–14; Tacitus, Annals 12.54 & Histories 5.9",
+    "date": "c. AD 52–62 (written late 1st–early 2nd century AD)",
+    "summary": "Both Josephus and the Roman historian Tacitus corroborate the exact political cast of Acts 24–26: Antonius Felix's corrupt governorship and marriage to the Jewish princess Drusilla, his replacement by Porcius Festus around AD 59, and the ceremonial influence of King Herod Agrippa II and his sister Bernice.",
+    "limits": "Neither Josephus nor Tacitus mentions Paul's personal hearings in Caesarea; they independently verify the rulers, titles, family ties, and political climate Luke depicts.",
+    "sceneIds": [
+      "acts-paul-before-felix",
+      "acts-felix-keeps-paul-in-custody",
+      "acts-paul-appeals-to-caesar",
+      "acts-paul-before-king-agrippa"
+    ],
+    "personIds": [
+      "paul",
+      "agrippa_ii"
+    ],
+    "mapPins": [
+      "Caesarea"
+    ]
+  },
+  {
+    "id": "acts-artemis-ephesus-theater",
+    "book": "acts",
+    "title": "The Great Theater & Artemis Guilds of Ephesus",
+    "source": "Excavations of Ephesus (Austrian Archaeological Institute); Vibius Salutaris silver-statue inscription (IEph 27, AD 104)",
+    "date": "1st–2nd century AD",
+    "summary": "Ephesus's excavated 24,000-seat theater, the monumental Temple of Artemis (one of the Seven Wonders), and inscriptions detailing silver Artemis figurines and the powerful city clerk (grammateus) vividly confirm the civic setting and economic stakes of the silversmiths' riot in Acts 19:23-41.",
+    "limits": "The Salutaris inscription dates about fifty years after Paul's visit and documents official Artemis processions rather than Demetrius's specific riot.",
+    "sceneIds": [
+      "acts-riot-in-ephesus"
+    ],
+    "personIds": [
+      "paul"
+    ],
+    "mapPins": [
+      "Ephesus"
+    ]
   }
 ]

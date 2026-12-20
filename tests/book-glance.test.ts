@@ -99,7 +99,8 @@ describe("Book Media section", () => {
 
 describe("OT book registry scaffolding", () => {
   it("registers all ten next books with their own file set", () => {
-    expect(OT_REGISTRY_ALL.map((b) => b.slug)).toEqual(OT_SLUGS);
+    expect(OT_REGISTRY_ALL.map((b) => b.slug)).toEqual([...OT_SLUGS, "acts"]);
+    expect(OT_REGISTRY.map((b) => b.slug)).not.toContain("acts");
     for (const slug of OT_SLUGS) {
       for (const rel of [
         `src/data/books/${slug}.json`,

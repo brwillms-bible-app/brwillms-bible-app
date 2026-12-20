@@ -16,7 +16,7 @@
       "keyMoment": "John the Baptist points to Jesus: “Look, the Lamb of God, who takes away the sin of the world!” (John 1:29).",
       "portrait": "/art/portraits/jesus.webp",
       "portraitPosition": "50% 12%",
-      "reuseNote": "Same person as in the Gospel of Luke; this portrait is shared across both Gospels."
+      "reuseNote": "Same person as in the Gospel of Luke and Acts; this portrait is shared across the Gospels and Acts."
     },
     {
       "id": "char-john-baptist",
@@ -51,7 +51,8 @@
       "passageRef": "John 1:40-42",
       "blurb": "Andrew's brother. Jesus gives him a new name, Cephas, which means rock.",
       "era": "Life of Jesus",
-      "characterId": "peter"
+      "characterId": "peter",
+      "reuseNote": "Same person as in Acts; this portrait is shared across John and Acts."
     },
     {
       "id": "char-nathanael",
@@ -74,7 +75,7 @@
       "blurb": "At the wedding in Cana she trusts her son and tells the servants, “Do whatever He tells you.”",
       "era": "Life of Jesus",
       "characterId": "mary",
-      "reuseNote": "Same person as in the Gospel of Luke; this portrait is shared across both Gospels."
+      "reuseNote": "Same person as in the Gospel of Luke and Acts; this portrait is shared across the Gospels and Acts."
     },
     {
       "id": "char-nicodemus",
@@ -421,7 +422,8 @@
       "passageRef": "John 19:26-27",
       "blurb": "At the cross Jesus entrusts His mother to him, and he takes her into his home.",
       "era": "Life of Jesus",
-      "characterId": "beloved_disciple"
+      "characterId": "beloved_disciple",
+      "reuseNote": "Same person as John the Apostle in Acts; this portrait is shared across John and Acts."
     },
     {
       "id": "moment-come-and-drink",

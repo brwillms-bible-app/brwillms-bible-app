@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  acts: {
+    writtenBy: "Luke, the physician and travel companion of Paul, writing volume two of his account for Theophilus and the wider church.",
+    transmitted:
+      "Likely written around AD 62–85; preserved in early Greek manuscripts and placed directly after the four Gospels.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

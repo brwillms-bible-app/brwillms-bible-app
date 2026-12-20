@@ -174,3 +174,27 @@ html[data-theme="night"] .ff-crisis-911 { color: var(--ink); }
   .ff-scene img { width: 88px; height: 60px; }
   .ff-scene-cta { font-size: 0.95rem; }
 }
+
+/* Trio review r3 (Dec 19, 2026): the crisis card's longer scene link
+   ("▶ Listen: Jesus wept with those who grieved") must wrap on phones instead of
+   stretching the /on-your-mind column past the right edge. */
+.ff,
+.ff-results,
+.ff-crisis,
+.ff-card {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.ff-crisis .ff-scene,
+.ff-crisis .ff-scene-text,
+.ff-crisis a {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.ff-crisis .ff-scene-cta,
+.ff-crisis a {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

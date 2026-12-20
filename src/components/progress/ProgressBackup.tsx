@@ -85,6 +85,11 @@ export function restoreReviewNote(backup: BackupSummary, here: BackupSummary, af
   return null;
 }
 
+/** True only when the backup and this device are both empty, so restoring cannot change anything. */
+export function restoreHasNothingToRestore(backup: BackupSummary, here: BackupSummary): boolean {
+  return isEmptySummary(backup) && isEmptySummary(here);
+}
+
 function ReviewCompare({ backup, here, after }: { backup: BackupSummary; here: BackupSummary; after: BackupSummary }) {
   const note = restoreReviewNote(backup, here, after);
   const rows = summaryRows(backup, here, after);
@@ -245,6 +250,8 @@ export function ProgressBackup() {
   const current = ready ? currentSnapshotSafe() : {};
   const after = incoming ? summarizeSnapshot(previewRestore(current, incoming, mode)) : null;
   const backupSummary = incoming ? summarizeSnapshot(incoming.entries, incoming.savedAt || null) : null;
+  const hereSummary = summarizeSnapshot(current);
+  const nothingToRestore = Boolean(backupSummary && restoreHasNothingToRestore(backupSummary, hereSummary));
 
   return (
     <section className="pb-panel" aria-labelledby="pb-title" data-testid="progress-backup" id="backup">
@@ -351,9 +358,10 @@ export function ProgressBackup() {
             {backupSummary.savedAt
               ? "Backup saved " + new Date(backupSummary.savedAt).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" }) + "."
               : "Backup ready."}{" "}
-            Nothing changes until you tap Restore.
+            {nothingToRestore ? null : "Nothing changes until you tap Restore."}
           </p>
-          <ReviewCompare backup={backupSummary} here={summarizeSnapshot(current)} after={after} />
+          <ReviewCompare backup={backupSummary} here={hereSummary} after={after} />
+          {nothingToRestore ? null : (
           <fieldset className="pb-modes">
             <legend className="pb-label">How should it be restored?</legend>
             <label className="pb-mode">
@@ -369,10 +377,13 @@ export function ProgressBackup() {
               </span>
             </label>
           </fieldset>
+          )}
           <div className="pb-actions">
-            <button type="button" className="pb-btn is-primary" onClick={onRestore} data-testid="backup-restore-apply">
-              Restore
-            </button>
+            {nothingToRestore ? null : (
+              <button type="button" className="pb-btn is-primary" onClick={onRestore} data-testid="backup-restore-apply">
+                Restore
+              </button>
+            )}
             <button
               type="button"
               className="pb-btn"

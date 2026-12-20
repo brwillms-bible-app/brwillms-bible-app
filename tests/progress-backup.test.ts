@@ -12,6 +12,7 @@ import {
   summarizeSnapshot,
   transferLink,
   type StorageLike,
+  type BackupSummary,
   type StorageSnapshot,
 } from "@/lib/progressBackup";
 
@@ -221,5 +222,30 @@ describe("progress backup: malformed input is rejected safely", () => {
     const r = decodeBackupText("EMMAUS1-garbage!!");
     expect(r.ok).toBe(false);
     expect(desk.snapshot()).toEqual(desktop);
+  });
+});
+
+describe("progress backup: empty-backup restore controls", () => {
+  const summary = (over: Partial<BackupSummary> = {}): BackupSummary => ({
+    savedAt: null,
+    scenesFinished: 0,
+    chaptersFinished: 0,
+    mapsOpened: 0,
+    favorites: 0,
+    reflections: 0,
+    planDaysDone: 0,
+    quizBooks: 0,
+    items: 0,
+    ...over,
+  });
+
+  it("hides Merge/Replace and Restore only when the backup and this device are both empty", async () => {
+    const { restoreHasNothingToRestore } = await import("@/components/progress/ProgressBackup");
+    expect(restoreHasNothingToRestore(summary(), summary())).toBe(true);
+    // Empty backup on a device that has progress: keep Replace available (it would clear).
+    expect(restoreHasNothingToRestore(summary(), summary({ favorites: 2 }))).toBe(false);
+    // Backup with progress, empty device: keep restore available.
+    expect(restoreHasNothingToRestore(summary({ scenesFinished: 3 }), summary())).toBe(false);
+    expect(restoreHasNothingToRestore(summary({ quizBooks: 1 }), summary({ chaptersFinished: 4 }))).toBe(false);
   });
 });

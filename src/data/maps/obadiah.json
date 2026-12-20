@@ -1,0 +1,312 @@
+{
+  "_note": "Geographically grounded maps and routes for Obadiah.",
+  "maps": {
+    "obadiah-edom-mount-seir": {
+      "title": "Edom: Mount Seir, Sela, Bozrah & Teman",
+      "context": "Edom, the land of Esau's descendants, lay in the rugged red-sandstone highlands of Mount Seir southeast of the Dead Sea. Obadiah pictures its people dwelling 'in the clefts of the rocks' and names Teman and the mountains of Esau (Obadiah 1:3, 8–9). Locations are approximate.",
+      "center": [
+        35.55,
+        30.55
+      ],
+      "zoom": 8.2,
+      "focusPlaces": [
+        "Mount Seir",
+        "Sela",
+        "Bozrah"
+      ],
+      "places": [
+        {
+          "name": "Mount Seir",
+          "lng": 35.55,
+          "lat": 30.6,
+          "x": 40,
+          "y": 40,
+          "note": "The highland ridge of Edom, Esau's dwelling (Genesis 32:3; 36:8), addressed as the mountains of Esau (Obadiah 1:8–9, 19, 21)."
+        },
+        {
+          "name": "Sela",
+          "lng": 35.444,
+          "lat": 30.323,
+          "x": 30,
+          "y": 72,
+          "note": "Rocky stronghold near Petra whose name means 'rock,' often linked with the clefts of the rocks where Edom dwelt (Obadiah 1:3)."
+        },
+        {
+          "name": "Bozrah",
+          "lng": 35.672,
+          "lat": 30.748,
+          "x": 62,
+          "y": 28,
+          "note": "Edom's leading city (modern Buseirah), named in prophecies against Edom (Isaiah 34:6; 63:1; Jeremiah 49:13, 22)."
+        },
+        {
+          "name": "Teman",
+          "lng": 35.5,
+          "lat": 30.45,
+          "x": 50,
+          "y": 56,
+          "note": "Region and town in Edom known for its wise men and mighty men (Obadiah 1:9; Jeremiah 49:7)."
+        }
+      ]
+    },
+    "obadiah-jerusalem-and-mount-zion": {
+      "title": "Jerusalem & Mount Zion on the Day of Disaster",
+      "context": "Obadiah recalls the day foreigners entered Jerusalem's gate and cast lots for the city, and Judean fugitives fled (Obadiah 1:11–14). It promises that on Mount Zion there will be deliverance (1:17, 21). Locations are approximate.",
+      "center": [
+        35.235,
+        31.775
+      ],
+      "zoom": 14.0,
+      "focusPlaces": [
+        "Jerusalem",
+        "Mount Zion"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.776,
+          "x": 44,
+          "y": 50,
+          "note": "The city whose gate foreigners entered and for which they cast lots while Edom stood aloof (Obadiah 1:11–13)."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.2294,
+          "lat": 31.7725,
+          "x": 30,
+          "y": 66,
+          "note": "God's holy mountain, where there will be deliverance and where the deliverers will ascend (Obadiah 1:16–17, 21)."
+        },
+        {
+          "name": "City Gate",
+          "lng": 35.231,
+          "lat": 31.7735,
+          "x": 22,
+          "y": 42,
+          "note": "The gate of God's people that Edom should not have entered in the day of their disaster (Obadiah 1:13)."
+        },
+        {
+          "name": "Crossroads",
+          "lng": 35.215,
+          "lat": 31.74,
+          "x": 60,
+          "y": 84,
+          "note": "The crossroads outside the city where Edom should not have stood to cut off Judean fugitives (Obadiah 1:14)."
+        }
+      ]
+    },
+    "obadiah-negev-and-philistia": {
+      "title": "The Negev, the Foothills & Philistia",
+      "context": "Obadiah 1:19–20 promises that those from the Negev will possess the mountains of Esau, those from the foothills (Shephelah) the land of the Philistines, and that exiles from Jerusalem will possess the cities of the Negev. Locations are approximate.",
+      "center": [
+        34.85,
+        31.3
+      ],
+      "zoom": 8.0,
+      "focusPlaces": [
+        "Negev",
+        "Foothills",
+        "Philistia"
+      ],
+      "places": [
+        {
+          "name": "Negev",
+          "lng": 34.85,
+          "lat": 31.05,
+          "x": 56,
+          "y": 72,
+          "note": "The dry southern region of Judah whose people will possess the mountains of Esau (Obadiah 1:19–20)."
+        },
+        {
+          "name": "Foothills",
+          "lng": 34.9,
+          "lat": 31.65,
+          "x": 40,
+          "y": 38,
+          "note": "The Shephelah, the low hills between Judah's mountains and the coastal plain (Obadiah 1:19)."
+        },
+        {
+          "name": "Philistia",
+          "lng": 34.6,
+          "lat": 31.7,
+          "x": 18,
+          "y": 32,
+          "note": "The coastal land of the Philistines, to be possessed by those from the foothills (Obadiah 1:19)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 80,
+          "y": 26,
+          "note": "The city whose exiles in Sepharad will possess the cities of the Negev (Obadiah 1:20)."
+        }
+      ]
+    },
+    "obadiah-returning-exiles-and-the-land": {
+      "title": "Returning Exiles: Gilead, Zarephath & the Promised Land",
+      "context": "Obadiah 1:19–20 looks beyond Judah: Benjamin will possess Gilead, and the exiles of Israel will possess the land of the Canaanites as far as Zarephath, while Jerusalem's exiles in Sepharad return to the Negev. Locations are approximate.",
+      "center": [
+        35.5,
+        32.6
+      ],
+      "zoom": 7.2,
+      "focusPlaces": [
+        "Mount Zion",
+        "Gilead",
+        "Zarephath"
+      ],
+      "places": [
+        {
+          "name": "Mount Zion",
+          "lng": 35.2294,
+          "lat": 31.7725,
+          "x": 38,
+          "y": 84,
+          "note": "The holy mountain of deliverance where the deliverers ascend (Obadiah 1:17, 21)."
+        },
+        {
+          "name": "Gilead",
+          "lng": 35.75,
+          "lat": 32.25,
+          "x": 66,
+          "y": 58,
+          "note": "Fertile highland east of the Jordan that Benjamin will possess (Obadiah 1:19)."
+        },
+        {
+          "name": "Zarephath",
+          "lng": 35.296,
+          "lat": 33.451,
+          "x": 32,
+          "y": 10,
+          "note": "Phoenician coastal town between Tyre and Sidon, the northern limit of the returning exiles' possession (Obadiah 1:20; cf. 1 Kings 17:9)."
+        },
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 34,
+          "y": 52,
+          "note": "The fields of Ephraim and Samaria that the returning people will occupy (Obadiah 1:19)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "obadiah-judean-fugitives-toward-edom": {
+      "title": "Judean Fugitives & the Road South",
+      "subtitle": "Survivors Fleeing Jerusalem's Fall Toward the Southern Crossroads",
+      "reference": "Obadiah 1:12–14",
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 30,
+          "y": 20,
+          "note": "Foreigners entered the gate and cast lots for the city (Obadiah 1:11)."
+        },
+        {
+          "name": "Crossroads",
+          "lng": 35.215,
+          "lat": 31.74,
+          "x": 42,
+          "y": 40,
+          "note": "Edom should not have stood at the crossroads to cut off fugitives (Obadiah 1:14)."
+        },
+        {
+          "name": "Negev",
+          "lng": 34.95,
+          "lat": 31.1,
+          "x": 52,
+          "y": 72,
+          "note": "Southern roads where survivors sought escape toward the desert."
+        },
+        {
+          "name": "Mount Seir",
+          "lng": 35.55,
+          "lat": 30.6,
+          "x": 80,
+          "y": 88,
+          "note": "Edom's highland, whose people handed over survivors in the day of distress (Obadiah 1:14)."
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.776
+        ],
+        [
+          35.215,
+          31.74
+        ],
+        [
+          34.95,
+          31.1
+        ],
+        [
+          35.55,
+          30.6
+        ]
+      ]
+    },
+    "obadiah-exiles-return-to-zion": {
+      "title": "The Exiles of Jerusalem Return to the Negev",
+      "subtitle": "Jerusalem's Exiles Coming Home to the Cities of the Negev and Mount Zion",
+      "reference": "Obadiah 1:17, 20–21",
+      "stops": [
+        {
+          "name": "Foothills",
+          "lng": 34.9,
+          "lat": 31.65,
+          "x": 24,
+          "y": 30,
+          "note": "The low hills of Judah crossed by returning families (Obadiah 1:19)."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.2294,
+          "lat": 31.7725,
+          "x": 62,
+          "y": 22,
+          "note": "Where there will be deliverance and the deliverers ascend (Obadiah 1:17, 21)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 70,
+          "y": 30,
+          "note": "Home of the exiles who are in Sepharad (Obadiah 1:20)."
+        },
+        {
+          "name": "Negev",
+          "lng": 34.85,
+          "lat": 31.05,
+          "x": 40,
+          "y": 82,
+          "note": "Cities of the Negev possessed by Jerusalem's returning exiles (Obadiah 1:20)."
+        }
+      ],
+      "path": [
+        [
+          34.9,
+          31.65
+        ],
+        [
+          35.2294,
+          31.7725
+        ],
+        [
+          35.235,
+          31.776
+        ],
+        [
+          34.85,
+          31.05
+        ]
+      ]
+    }
+  }
+}

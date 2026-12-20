@@ -584,6 +584,12 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "the-song-of-moses": "wilderness",
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
+  // Obadiah
+  "obadiah-pride-in-the-clefts-of-the-rock": "wilderness",
+  "obadiah-edom-stripped-by-betraying-allies": "desert",
+  "obadiah-violence-against-brother-jacob": "city",
+  "obadiah-day-of-the-lord-for-all-nations": "night",
+  "obadiah-deliverance-on-mount-zion": "garden",
   "the-death-of-moses": "wilderness",
   // Judges (Dec 20, 2026): highland ridges, altars, battles and Gilead hills = wilderness;
   // Jordan/Kishon river valleys = river; towns, gates, shrines and Philistine temple = city;

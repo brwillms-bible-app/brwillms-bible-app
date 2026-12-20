@@ -1,0 +1,463 @@
+{
+  "_note": "Nehemiah book index (non-audio Definition of Done, hidden until audio).",
+  "id": "nehemiah",
+  "slug": "nehemiah",
+  "name": "Nehemiah",
+  "subtitle": "Rebuilding the Walls & Renewing the Covenant",
+  "introKey": "Nehemiah",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/nehemiah.json",
+  "timelineIds": [
+    "return"
+  ],
+  "timelinePhrase": "from Susa's royal court to Jerusalem's rebuilt walls and renewed covenant",
+  "overviewMapIds": [
+    "nehemiah-susa-to-jerusalem",
+    "nehemiah-jerusalem-walls-and-gates",
+    "nehemiah-yehud-and-neighbors",
+    "nehemiah-water-gate-renewal"
+  ],
+  "overviewRouteIds": [
+    "nehemiah-susa-to-jerusalem-route",
+    "nehemiah-wall-dedication-procession"
+  ],
+  "mapId": "nehemiah-jerusalem-walls-and-gates",
+  "featuredSceneId": "nehemiah-ezra-reads-the-law",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Largely drawn from Nehemiah's own first-person memoirs (Nehemiah 1:1), compiled together with Ezra's records as a unified Ezra–Nehemiah scroll in Hebrew tradition.",
+    "written": "Written in the late 5th century BC (c. 430–400 BC) after the walls of Jerusalem were rebuilt under Persian king Artaxerxes I.",
+    "summary": "Hearing that Jerusalem still lies in ruins nearly a century after the first exiles returned, Nehemiah—cupbearer to the Persian king—prays, travels to Judah, and leads ordinary families to rebuild the city walls in fifty-two days despite mockery, threats, and internal injustice. Even more important than stone and mortar, Ezra reads the Law at the Water Gate and the people renew their covenant with God.",
+    "themes": [
+      "Prayer before action",
+      "Courageous leadership under opposition",
+      "Ordinary families building side by side",
+      "The joy of the LORD and renewal in God's Word",
+      "Ongoing vigilance against spiritual drift"
+    ],
+    "keyPeople": [
+      "Nehemiah",
+      "King Artaxerxes",
+      "Ezra",
+      "Eliashib",
+      "Sanballat",
+      "Tobiah"
+    ],
+    "keyPlaces": [
+      "Susa",
+      "Jerusalem",
+      "Sheep Gate",
+      "Water Gate",
+      "Valley Gate",
+      "Plain of Ono"
+    ],
+    "when": "445–432 BC, during the reign of Persian King Artaxerxes I (465–424 BC).",
+    "keyVerse": {
+      "ref": "Nehemiah 8:10",
+      "text": "Then Nehemiah told them, “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of the LORD is your strength.”"
+    },
+    "journey": "From a weeping cupbearer in Susa to moonlit ruins, trowel-and-sword teamwork, fifty-two days of rebuilding, joyful Torah renewal at the Water Gate, and two choirs singing atop Jerusalem's walls."
+  },
+  "scenes": [
+    {
+      "id": "nehemiah-prayer-in-susa",
+      "title": "Nehemiah's Prayer in Susa",
+      "reference": "Nehemiah 1:1-11",
+      "canonicalRef": "NEH.1.1-NEH.1.11",
+      "order": 1,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "hanani"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-prayer-in-susa.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-susa-to-jerusalem",
+      "places": [
+        "Susa",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-before-king-artaxerxes",
+      "title": "Before King Artaxerxes",
+      "reference": "Nehemiah 2:1-10",
+      "canonicalRef": "NEH.2.1-NEH.2.10",
+      "order": 2,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "artaxerxes",
+        "sanballat",
+        "tobiah"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-before-king-artaxerxes.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-susa-to-jerusalem",
+      "places": [
+        "Susa",
+        "Damascus",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-night-inspection-of-the-walls",
+      "title": "The Night Inspection of the Walls",
+      "reference": "Nehemiah 2:11-20",
+      "canonicalRef": "NEH.2.11-NEH.2.20",
+      "order": 3,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "sanballat",
+        "tobiah",
+        "geshem"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-night-inspection-of-the-walls.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-jerusalem-walls-and-gates",
+      "places": [
+        "Valley Gate",
+        "Dung Gate",
+        "Fountain Gate",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-families-rebuild-side-by-side",
+      "title": "Families Rebuild Side by Side",
+      "reference": "Nehemiah 3:1-32",
+      "canonicalRef": "NEH.3.1-NEH.3.32",
+      "order": 4,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "eliashib",
+        "nehemiah"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-families-rebuild-side-by-side.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-jerusalem-walls-and-gates",
+      "places": [
+        "Sheep Gate",
+        "Valley Gate",
+        "Dung Gate",
+        "Fountain Gate",
+        "Water Gate"
+      ]
+    },
+    {
+      "id": "nehemiah-trowel-and-sword",
+      "title": "Trowel in One Hand, Sword in the Other",
+      "reference": "Nehemiah 4:1-23",
+      "canonicalRef": "NEH.4.1-NEH.4.23",
+      "order": 5,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "sanballat",
+        "tobiah"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-trowel-and-sword.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-yehud-and-neighbors",
+      "places": [
+        "Jerusalem",
+        "Samaria",
+        "Rabbah of Ammon"
+      ]
+    },
+    {
+      "id": "nehemiah-justice-for-the-poor",
+      "title": "Justice for the Poor",
+      "reference": "Nehemiah 5:1-19",
+      "canonicalRef": "NEH.5.1-NEH.5.19",
+      "order": 6,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-justice-for-the-poor.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-yehud-and-neighbors",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-the-wall-finished-in-52-days",
+      "title": "The Wall Finished in Fifty-Two Days",
+      "reference": "Nehemiah 6:1-19",
+      "canonicalRef": "NEH.6.1-NEH.6.19",
+      "order": 7,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "sanballat",
+        "tobiah",
+        "geshem"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-the-wall-finished-in-52-days.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-yehud-and-neighbors",
+      "places": [
+        "Jerusalem",
+        "Plain of Ono",
+        "Samaria"
+      ]
+    },
+    {
+      "id": "nehemiah-guarding-and-numbering-the-city",
+      "title": "Guarding and Numbering the City",
+      "reference": "Nehemiah 7:1-73",
+      "canonicalRef": "NEH.7.1-NEH.7.73",
+      "order": 8,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "hanani",
+        "hananiah"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-guarding-and-numbering-the-city.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-water-gate-renewal",
+      "places": [
+        "Jerusalem",
+        "Bethlehem",
+        "Jericho"
+      ]
+    },
+    {
+      "id": "nehemiah-ezra-reads-the-law",
+      "title": "Ezra Reads the Law at the Water Gate",
+      "reference": "Nehemiah 8:1-12",
+      "canonicalRef": "NEH.8.1-NEH.8.12",
+      "order": 9,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "ezra",
+        "nehemiah",
+        "jeshua-levite"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-ezra-reads-the-law.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-water-gate-renewal",
+      "places": [
+        "Water Gate",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-the-feast-of-booths",
+      "title": "The Feast of Booths",
+      "reference": "Nehemiah 8:13-18",
+      "canonicalRef": "NEH.8.13-NEH.8.18",
+      "order": 10,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "ezra"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-the-feast-of-booths.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-water-gate-renewal",
+      "places": [
+        "Water Gate",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-national-confession-and-prayer",
+      "title": "National Confession and Praise",
+      "reference": "Nehemiah 9:1-38",
+      "canonicalRef": "NEH.9.1-NEH.9.38",
+      "order": 11,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "jeshua-levite"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-national-confession-and-prayer.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-water-gate-renewal",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-the-sealed-covenant",
+      "title": "The Sealed Covenant",
+      "reference": "Nehemiah 10:1-39",
+      "canonicalRef": "NEH.10.1-NEH.10.39",
+      "order": 12,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "jeshua-levite"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-the-sealed-covenant.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-water-gate-renewal",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "nehemiah-repopulating-the-holy-city",
+      "title": "Repopulating the Holy City",
+      "reference": "Nehemiah 11:1-12:26",
+      "canonicalRef": "NEH.11.1-NEH.12.26",
+      "order": 13,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "eliashib",
+        "ezra"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-repopulating-the-holy-city.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-water-gate-renewal",
+      "places": [
+        "Jerusalem",
+        "Bethlehem",
+        "Mizpah"
+      ]
+    },
+    {
+      "id": "nehemiah-dedication-of-the-wall",
+      "title": "Joyful Dedication of the Wall",
+      "reference": "Nehemiah 12:27-47",
+      "canonicalRef": "NEH.12.27-NEH.12.47",
+      "order": 14,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "ezra"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-dedication-of-the-wall.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-jerusalem-walls-and-gates",
+      "places": [
+        "Valley Gate",
+        "Dung Gate",
+        "Fountain Gate",
+        "Water Gate",
+        "Sheep Gate"
+      ]
+    },
+    {
+      "id": "nehemiah-final-reforms",
+      "title": "Nehemiah's Final Reforms",
+      "reference": "Nehemiah 13:1-31",
+      "canonicalRef": "NEH.13.1-NEH.13.31",
+      "order": 15,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "nehemiah",
+        "eliashib",
+        "tobiah",
+        "sanballat"
+      ],
+      "thumbnail": "/art/nehemiah/nehemiah-final-reforms.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nehemiah-water-gate-renewal",
+      "places": [
+        "Jerusalem"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "call-from-susa",
+      "label": "Call & Return from Susa",
+      "fromSceneId": "nehemiah-prayer-in-susa"
+    },
+    {
+      "id": "rebuilding-the-wall",
+      "label": "Rebuilding Under Opposition",
+      "fromSceneId": "nehemiah-families-rebuild-side-by-side"
+    },
+    {
+      "id": "renewal-in-the-word",
+      "label": "Renewal in God's Word",
+      "fromSceneId": "nehemiah-guarding-and-numbering-the-city"
+    },
+    {
+      "id": "covenant-and-confession",
+      "label": "Confession & Sealed Covenant",
+      "fromSceneId": "nehemiah-national-confession-and-prayer"
+    },
+    {
+      "id": "dedication-and-reforms",
+      "label": "Dedication & Final Reforms",
+      "fromSceneId": "nehemiah-repopulating-the-holy-city"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-nehemiah-prayer-and-action",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Nehemiah prays for four months in Susa, shoots up a split-second prayer before the king, and still posts guards while building the wall. How do prayerful dependence and practical planning work together in your own life?"
+    },
+    {
+      "id": "scene-nehemiah-prayer-in-susa",
+      "draft": true,
+      "sceneId": "nehemiah-prayer-in-susa",
+      "prompt": "Notice that Nehemiah begins his prayer by confessing 'I and my father's house have sinned,' even though he was born long after the exile began. What changes when we pray with humble solidarity instead of pointing fingers?"
+    },
+    {
+      "id": "scene-nehemiah-trowel-and-sword",
+      "draft": true,
+      "sceneId": "nehemiah-trowel-and-sword",
+      "prompt": "Mockery and exhaustion hit hardest when the wall was only half built. What helps you keep going when a good work feels messy, slow, or criticized?"
+    },
+    {
+      "id": "scene-nehemiah-justice-for-the-poor",
+      "draft": true,
+      "sceneId": "nehemiah-justice-for-the-poor",
+      "prompt": "Nehemiah pauses the wall project to stop wealthy Judeans from exploiting their struggling neighbors. Why does God care just as much about how we treat people inside the community as what we build for Him?"
+    },
+    {
+      "id": "scene-nehemiah-ezra-reads-the-law",
+      "draft": true,
+      "sceneId": "nehemiah-ezra-reads-the-law",
+      "prompt": "When the people hear God's Word clearly, they weep—and Ezra and Nehemiah tell them, 'The joy of the LORD is your strength.' How can God's joy be a real source of strength even when His Word convicts us?"
+    },
+    {
+      "id": "scene-nehemiah-final-reforms",
+      "draft": true,
+      "sceneId": "nehemiah-final-reforms",
+      "prompt": "After all the triumph of chapters 8–12, chapter 13 ends with old compromises creeping back in. How does Nehemiah's final chapter point us to our need for a deeper heart renewal that only Jesus can give?"
+    }
+  ]
+}

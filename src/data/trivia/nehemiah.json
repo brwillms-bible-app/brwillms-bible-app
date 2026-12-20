@@ -1,0 +1,815 @@
+{
+  "slug": "nehemiah",
+  "book": "Nehemiah",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-nehemiah.json",
+  "questions": [
+    {
+      "id": "nehemiah-q01",
+      "chapter": 1,
+      "question": "What position did Nehemiah hold in the Persian court at Susa?",
+      "options": [
+        "Cupbearer to the king",
+        "Captain of the royal archers",
+        "Chief keeper of the treasury"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 1:11",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "At that time I was the cupbearer to the king."
+      },
+      "why": "Being the king's cupbearer placed Nehemiah in a trusted, daily role right beside Artaxerxes."
+    },
+    {
+      "id": "nehemiah-q02",
+      "chapter": 1,
+      "question": "What heartbreaking report did Hanani and the men from Judah bring to Nehemiah in Susa?",
+      "options": [
+        "A famine had dried up the Jordan River",
+        "The wall of Jerusalem was broken down and its gates burned with fire",
+        "The Temple altar had been carried back to Babylon"
+      ],
+      "answer": 1,
+      "reference": "Nehemiah 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "The wall of Jerusalem is broken down, and its gates have been burned with fire."
+      },
+      "why": "A city without walls had no security or honor, moving Nehemiah to weep, fast, and pray."
+    },
+    {
+      "id": "nehemiah-q03",
+      "chapter": 2,
+      "question": "What did Nehemiah do in the brief moment right after King Artaxerxes asked, 'What is your request?'",
+      "options": [
+        "He asked to leave the room until the next morning",
+        "He prayed to the God of heaven",
+        "He handed the king a sealed petition from Ezra"
+      ],
+      "answer": 1,
+      "reference": "Nehemiah 2:4",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "So I prayed to the God of heaven"
+      },
+      "why": "Months of private prayer prepared Nehemiah for an instant, silent arrow prayer in the throne room."
+    },
+    {
+      "id": "nehemiah-q04",
+      "chapter": 2,
+      "question": "At what time of day did Nehemiah first ride out to inspect the broken walls of Jerusalem?",
+      "options": [
+        "By night",
+        "At midday during the market",
+        "At dawn with a procession of priests"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 2:13",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "So I went out at night through the Valley Gate toward the Well of the Serpent and the Dung Gate, and I inspected the walls of Jerusalem that had been broken down and the gates that had been destroyed by fire."
+      },
+      "why": "Inspecting quietly at night let Nehemiah see the full extent of the ruin before opponents or rumors could interfere."
+    },
+    {
+      "id": "nehemiah-q05",
+      "chapter": 3,
+      "question": "Which gate did Eliashib the high priest and his fellow priests begin rebuilding in chapter 3?",
+      "options": [
+        "The Water Gate",
+        "The Sheep Gate",
+        "The Fish Gate"
+      ],
+      "answer": 1,
+      "reference": "Nehemiah 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "At the Sheep Gate, Eliashib the high priest and his fellow priests began rebuilding."
+      },
+      "why": "The rebuilding circuit began and ended at the Sheep Gate beside the Temple, showing leadership by example."
+    },
+    {
+      "id": "nehemiah-q06",
+      "chapter": 4,
+      "question": "How did Tobiah the Ammonite mock the stone wall the Jews were rebuilding?",
+      "options": [
+        "He claimed even a fox climbing on it would break down their wall of stones",
+        "He said the Persian army would knock it down at sunrise",
+        "He boasted that Ammon's walls were ten times taller"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 4:3",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Then Tobiah the Ammonite, who was beside him, said, “If even a fox were to climb up on what they are building, it would break down their wall of stones!”"
+      },
+      "why": "Tobiah used ridicule to dishearten the builders, yet they kept praying and laying stone."
+    },
+    {
+      "id": "nehemiah-q07",
+      "chapter": 4,
+      "question": "How did the laborers carry on their work while enemy threats surrounded Jerusalem?",
+      "options": [
+        "They worked only after midnight",
+        "They did the work with one hand and held a weapon with the other",
+        "They hired Persian mercenaries to build for them"
+      ],
+      "answer": 1,
+      "reference": "Nehemiah 4:17",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "who were rebuilding the wall. The laborers who carried materials worked with one hand and held a weapon with the other."
+      },
+      "why": "Trowel in one hand and weapon in the other became the lasting picture of faithful, vigilant rebuilding."
+    },
+    {
+      "id": "nehemiah-q08",
+      "chapter": 5,
+      "question": "How long did Nehemiah serve as governor in Judah without claiming the governor's food allowance?",
+      "options": [
+        "Two years",
+        "Seven years",
+        "Twelve years"
+      ],
+      "answer": 2,
+      "reference": "Nehemiah 5:14",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "Furthermore, from the day King Artaxerxes appointed me to be their governor in the land of Judah, from his twentieth year until his thirty-second year (twelve years total), neither I nor my brothers ate the food allotted to the governor."
+      },
+      "why": "Nehemiah refused to burden a struggling people, backing up his call for economic justice with his own generosity."
+    },
+    {
+      "id": "nehemiah-q09",
+      "chapter": 6,
+      "question": "How did Nehemiah answer Sanballat and Geshem when they tried to lure him away to the Plain of Ono?",
+      "options": [
+        "'I am doing a great work and cannot come down'",
+        "'Meet me at the Sheep Gate with ten elders'",
+        "'I will come after the autumn harvest'"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 6:3",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "I am doing a great work and cannot come down."
+      },
+      "why": "Nehemiah refused to let a trap disguise itself as a reasonable meeting."
+    },
+    {
+      "id": "nehemiah-q10",
+      "chapter": 6,
+      "question": "In how many days was the wall of Jerusalem finally completed?",
+      "options": [
+        "Forty days",
+        "Fifty-two days",
+        "Ninety days"
+      ],
+      "answer": 1,
+      "reference": "Nehemiah 6:15",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "So the wall was completed in fifty-two days, on the twenty-fifth of Elul."
+      },
+      "why": "Finishing the circuit in fifty-two days convinced even hostile neighbors that God Himself had helped them."
+    },
+    {
+      "id": "nehemiah-q11",
+      "chapter": 7,
+      "question": "Why did Nehemiah appoint Hananiah, commander of the citadel, alongside his brother Hanani to oversee Jerusalem?",
+      "options": [
+        "Because he was a wealthy merchant from Susa",
+        "Because he was a faithful man who feared God more than most",
+        "Because he was the oldest surviving priest"
+      ],
+      "answer": 1,
+      "reference": "Nehemiah 7:2",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Then I put my brother Hanani in charge of Jerusalem, along with Hananiah the commander of the fortress, because he was a faithful man who feared God more than most."
+      },
+      "why": "Nehemiah prioritized proven character and reverence for God above titles or influence."
+    },
+    {
+      "id": "nehemiah-q12",
+      "chapter": 8,
+      "question": "What reassuring truth did Nehemiah and the leaders tell the weeping people at the Water Gate?",
+      "options": [
+        "'The joy of the LORD is your strength'",
+        "'No enemy will ever approach these gates again'",
+        "'Tomorrow the king will send silver from Susa'"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 8:10",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Do not grieve, for the joy of the LORD is your strength."
+      },
+      "why": "God's joy—not crushing guilt—gives His people the strength to walk forward in renewal."
+    },
+    {
+      "id": "nehemiah-q13",
+      "chapter": 9,
+      "question": "In the Levites' great prayer of confession in chapter 9, how do they describe God's character despite Israel's rebellion?",
+      "options": [
+        "A forgiving God, gracious and compassionate, slow to anger and abounding in loving devotion",
+        "A distant king who waits for perfect obedience first",
+        "A ruler who forgets His earlier covenants"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 9:17",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "They refused to listen and failed to remember the wonders You performed among them. They stiffened their necks and appointed a leader to return them to their bondage in Egypt. But You are a forgiving God, gracious and compassionate, slow to anger and rich in loving devotion, and You did not forsake them."
+      },
+      "why": "Echoing Exodus 34:6, the prayer anchors Israel's hope in God's unchanging mercy."
+    },
+    {
+      "id": "nehemiah-q14",
+      "chapter": 12,
+      "question": "How did Nehemiah organize the musical celebration to dedicate Jerusalem's finished wall?",
+      "options": [
+        "He appointed two large choirs to give thanks atop the wall",
+        "He had a single trumpeter walk silently around the city",
+        "He held the entire service outside the city in Mizpah"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 12:31",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 31,
+        "verseEnd": 31,
+        "quote": "Then I brought the leaders of Judah up on the wall, and I appointed two great thanksgiving choirs. One was to proceed along the top of the wall to the right, toward the Dung Gate."
+      },
+      "why": "Two huge choirs marched in opposite directions atop the ramparts until they met in God's house in resounding praise."
+    },
+    {
+      "id": "nehemiah-q15",
+      "chapter": 13,
+      "question": "What practical step did Nehemiah take to stop merchants from profaning the Sabbath in Jerusalem?",
+      "options": [
+        "He ordered the city gates shut before the Sabbath began and posted guards",
+        "He doubled the tax on all fish and grain",
+        "He moved the market to the Temple courtyard"
+      ],
+      "answer": 0,
+      "reference": "Nehemiah 13:19",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "When the evening shadows began to fall on the gates of Jerusalem, just before the Sabbath, I ordered that the gates be shut and not opened until after the Sabbath. I posted some of my servants at the gates so that no load could enter on the Sabbath day."
+      },
+      "why": "Nehemiah protected Sabbath rest by closing the gates as twilight fell and stationing his own servants on watch."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "call-from-susa",
+      "title": "Call & Return from Susa",
+      "chapterStart": 1,
+      "chapterEnd": 2,
+      "lastSceneId": "nehemiah-night-inspection-of-the-walls",
+      "questions": [
+        {
+          "id": "nehemiah-cp1-01",
+          "chapter": 1,
+          "question": "Who came from Judah with news about the remnant and Jerusalem?",
+          "options": [
+            "Hanani, one of Nehemiah's brothers",
+            "Ezra the scribe",
+            "Eliashib the high priest"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 1:2",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Hanani, one of my brothers, arrived with men from Judah. So I questioned them about the remnant of the Jews who had survived the exile, and also about Jerusalem."
+          },
+          "why": "Hanani's honest report stirred Nehemiah's heart to pray and act."
+        },
+        {
+          "id": "nehemiah-cp1-02",
+          "chapter": 1,
+          "question": "What was Nehemiah's immediate response upon hearing of Jerusalem's ruin?",
+          "options": [
+            "He sat down and wept, mourned, fasted, and prayed",
+            "He immediately resigned from the palace",
+            "He sent silver to buy timber"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "When I heard these words, I sat down and wept. I mourned for days, fasting and praying before the God of heaven."
+          },
+          "why": "Nehemiah carried the burden to the God of heaven before speaking a word to the king."
+        },
+        {
+          "id": "nehemiah-cp1-03",
+          "chapter": 2,
+          "question": "In which month did Nehemiah bring wine before King Artaxerxes and look sad in his presence?",
+          "options": [
+            "The month of Nisan",
+            "The month of Elul",
+            "The month of Adar"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 2:1",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Now in the month of Nisan, in the twentieth year of King Artaxerxes, when wine was set before him, I took the wine and gave it to the king. I had never been sad in his presence,"
+          },
+          "why": "Four months passed between Chislev (ch. 1) and Nisan (ch. 2) while Nehemiah waited and prayed."
+        },
+        {
+          "id": "nehemiah-cp1-04",
+          "chapter": 2,
+          "question": "Who was keeper of the king's forest from whom Nehemiah requested timber for the gates and wall?",
+          "options": [
+            "Asaph",
+            "Geshem",
+            "Sanballat"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 2:8",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "And may I have a letter to Asaph, keeper of the king’s forest, so that he will give me timber to make beams for the gates of the citadel to the temple, for the city wall, and for the house I will occupy.” And because the gracious hand of my God was upon me, the king granted my requests."
+          },
+          "why": "Nehemiah had prayed and planned carefully enough to name the exact resource he needed."
+        },
+        {
+          "id": "nehemiah-cp1-05",
+          "chapter": 2,
+          "question": "What rallying cry did Nehemiah give the leaders of Jerusalem after his night inspection?",
+          "options": [
+            "'Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace'",
+            "'Let us wait until the Persian army arrives'",
+            "'Let us build a new city near Jericho'"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 2:17",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "Then I said to them, “You see the trouble we are in. Jerusalem lies in ruins, and its gates have been burned down. Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace.”"
+          },
+          "why": "Nehemiah spoke honestly about the ruin and invited the whole community into the work."
+        }
+      ]
+    },
+    {
+      "id": "rebuilding-the-wall",
+      "title": "Rebuilding Under Opposition",
+      "chapterStart": 3,
+      "chapterEnd": 6,
+      "lastSceneId": "nehemiah-the-wall-finished-in-52-days",
+      "questions": [
+        {
+          "id": "nehemiah-cp2-01",
+          "chapter": 3,
+          "question": "Which group from Tekoa refused to put their shoulders to the work under their supervisors?",
+          "options": [
+            "Their nobles",
+            "Their goldsmiths",
+            "Their gatekeepers"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 3:5",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Next to him, the Tekoites made repairs, but their nobles did not put their shoulders to the work under their supervisors."
+          },
+          "why": "Even when Tekoa's nobles held back, ordinary Tekoites stepped up and repaired two sections."
+        },
+        {
+          "id": "nehemiah-cp2-02",
+          "chapter": 4,
+          "question": "Why did the builders manage to join the entire wall together up to half its height?",
+          "options": [
+            "Because the people had a mind to work",
+            "Because Sanballat sent stonemasons to help",
+            "Because the old wall was still mostly standing"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 4:6",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "for the people had a mind to work."
+          },
+          "why": "Shared purpose and wholehearted effort carried the project through fierce ridicule."
+        },
+        {
+          "id": "nehemiah-cp2-03",
+          "chapter": 4,
+          "question": "What signal told the scattered builders where to rally if enemies attacked?",
+          "options": [
+            "The sound of the trumpet",
+            "A bonfire on the Temple roof",
+            "A runner waving a white cloth"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 4:20",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "Wherever you hear the sound of the horn, rally to us there. Our God will fight for us!”"
+          },
+          "why": "A trumpeter stayed beside Nehemiah so the whole city could rally in seconds."
+        },
+        {
+          "id": "nehemiah-cp2-04",
+          "chapter": 5,
+          "question": "What did Nehemiah demand the wealthy nobles and officials immediately return to their struggling fellow Jews?",
+          "options": [
+            "Their fields, vineyards, olive groves, houses, and the percentage of silver, grain, new wine, and oil",
+            "Only their livestock",
+            "A promise to cancel debts ten years later"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 5:11",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "Please restore to them immediately their fields, vineyards, olive groves, and houses, along with the percentage of the money, grain, new wine, and oil that you have been assessing them.”"
+          },
+          "why": "True covenant faithfulness required concrete restitution to the poor right away."
+        },
+        {
+          "id": "nehemiah-cp2-05",
+          "chapter": 6,
+          "question": "What did all the surrounding nations realize when Jerusalem's wall was finished in fifty-two days?",
+          "options": [
+            "That this work had been accomplished with the help of God",
+            "That Nehemiah had secretly hired Greek builders",
+            "That the wall was too thin to last"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 6:16",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "When all our enemies heard about this, all the surrounding nations were afraid and disheartened, for they realized that this task had been accomplished by our God."
+          },
+          "why": "Finishing against overwhelming odds pointed everyone directly to God's hand."
+        }
+      ]
+    },
+    {
+      "id": "renewal-in-the-word",
+      "title": "Renewal in God's Word",
+      "chapterStart": 7,
+      "chapterEnd": 8,
+      "lastSceneId": "nehemiah-the-feast-of-booths",
+      "questions": [
+        {
+          "id": "nehemiah-cp3-01",
+          "chapter": 7,
+          "question": "When did Nehemiah command the gates of Jerusalem to be opened each day?",
+          "options": [
+            "Not until the sun is hot",
+            "Before the first light of dawn",
+            "Only on market days"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 7:3",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "And I told them, “Do not open the gates of Jerusalem until the sun is hot. While the guards are on duty, keep the doors shut and securely fastened. And appoint the residents of Jerusalem as guards, some at their posts and some at their own homes.”"
+          },
+          "why": "Keeping the gates barred until broad daylight guarded the thinly populated city against surprise attack."
+        },
+        {
+          "id": "nehemiah-cp3-02",
+          "chapter": 8,
+          "question": "Where did all the people gather together as one to hear Ezra read the Book of the Law?",
+          "options": [
+            "In the square before the Water Gate",
+            "On the Plain of Ono",
+            "Outside the Dung Gate"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 8:1",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which the LORD had commanded for Israel."
+          },
+          "why": "The broad public square before the Water Gate welcomed men, women, and children alike."
+        },
+        {
+          "id": "nehemiah-cp3-03",
+          "chapter": 8,
+          "question": "What had been built specifically so Ezra could be seen and heard by the whole crowd?",
+          "options": [
+            "A wooden platform",
+            "A bronze balcony on the Sheep Gate",
+            "A stone tower by the Kidron"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 8:4",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Ezra the scribe stood on a high wooden platform built for this occasion. At his right side stood Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and Maaseiah, and at his left were Pedaiah, Mishael, Malchijah, Hashum, Hash-baddanah, Zechariah, and Meshullam."
+          },
+          "why": "A high wooden platform lifted God's Word visibly above the entire assembly."
+        },
+        {
+          "id": "nehemiah-cp3-04",
+          "chapter": 8,
+          "question": "What did the Levites do as the Book of the Law of God was read aloud?",
+          "options": [
+            "They explained the meaning so that the people could understand what was being read",
+            "They chanted quietly in the back courtyard",
+            "They collected taxes for the Persian king"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 8:8",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "So they read from the Book of the Law of God, explaining it and giving insight, so that the people could understand what was being read."
+          },
+          "why": "Public Scripture reading was paired with clear, plain-spoken explanation so everyone grasped it."
+        },
+        {
+          "id": "nehemiah-cp3-05",
+          "chapter": 8,
+          "question": "Since whose days had the Israelites not celebrated the Feast of Booths with such great joy?",
+          "options": [
+            "Since the days of Joshua son of Nun",
+            "Since the days of King Josiah",
+            "Since the days of Samuel"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 8:17",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "The whole assembly that had returned from exile made booths and lived in them. From the days of Joshua son of Nun until that day, the Israelites had not celebrated like this. And there was great rejoicing."
+          },
+          "why": "Discovering and immediately obeying God's Word brought historic, overflowing joy."
+        }
+      ]
+    },
+    {
+      "id": "covenant-and-confession",
+      "title": "Confession & Sealed Covenant",
+      "chapterStart": 9,
+      "chapterEnd": 10,
+      "lastSceneId": "nehemiah-the-sealed-covenant",
+      "questions": [
+        {
+          "id": "nehemiah-cp4-01",
+          "chapter": 9,
+          "question": "How did the Israelites divide their time during the solemn assembly in Nehemiah 9?",
+          "options": [
+            "A fourth of the day reading the Law, and a fourth in confession and worship",
+            "Half the day building booths and half resting",
+            "One hour of singing before returning home"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 9:3",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "While they stood in their places, they read from the Book of the Law of the LORD their God for a quarter of the day, and they spent another quarter of the day in confession and worship of the LORD their God."
+          },
+          "why": "Listening to God's Word naturally led into unhurried confession and worship."
+        },
+        {
+          "id": "nehemiah-cp4-02",
+          "chapter": 9,
+          "question": "How do the Levites begin their great prayer of praise in Nehemiah 9:6?",
+          "options": [
+            "'You alone are the LORD. You created the heavens...'",
+            "'Remember the walls we have built'",
+            "'Deliver us from the king of Persia'"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 9:6",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "You alone are the LORD. You created the heavens, the highest heavens with all their host, the earth and all that is on it, the seas and all that is in them. You give life to all things, and the host of heaven worships You."
+          },
+          "why": "The prayer starts by lifting eyes to God as the sole Creator and Sustainer of all life."
+        },
+        {
+          "id": "nehemiah-cp4-03",
+          "chapter": 9,
+          "question": "What concrete step did the people take at the end of their confession in chapter 9?",
+          "options": [
+            "They made a binding agreement in writing and sealed it with their leaders' names",
+            "They sent a petition to Samaria",
+            "They rebuilt the Dung Gate"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 9:38",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 38,
+            "verseEnd": 38,
+            "quote": "In view of all this, we make a binding agreement, putting it in writing and sealing it with the names of our leaders, Levites, and priests.”"
+          },
+          "why": "Repentance bore fruit in a clear, written commitment signed by leaders, Levites, and priests."
+        },
+        {
+          "id": "nehemiah-cp4-04",
+          "chapter": 10,
+          "question": "What did the people promise to do if neighboring peoples brought merchandise or grain to sell on the Sabbath?",
+          "options": [
+            "Not to buy from them on the Sabbath or on a holy day",
+            "To trade only before noon",
+            "To charge them an extra tithe"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 10:31",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "When the people of the land bring merchandise or any kind of grain to sell on the Sabbath day, we will not buy from them on a Sabbath or holy day. Every seventh year we will let the fields lie fallow and will cancel every debt."
+          },
+          "why": "Honoring the Sabbath meant saying no to business-as-usual even when convenient."
+        },
+        {
+          "id": "nehemiah-cp4-05",
+          "chapter": 10,
+          "question": "With what memorable vow does the sealed covenant in chapter 10 conclude?",
+          "options": [
+            "'Thus we will not neglect the house of our God'",
+            "'We will build a palace for the governor'",
+            "'We will never travel to Susa again'"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 10:39",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 39,
+            "verseEnd": 39,
+            "quote": "Thus we will not neglect the house of our God."
+          },
+          "why": "Caring faithfully for God's house summed up their renewed devotion."
+        }
+      ]
+    },
+    {
+      "id": "dedication-and-reforms",
+      "title": "Dedication & Final Reforms",
+      "chapterStart": 11,
+      "chapterEnd": 13,
+      "lastSceneId": "nehemiah-final-reforms",
+      "questions": [
+        {
+          "id": "nehemiah-cp5-01",
+          "chapter": 11,
+          "question": "How did the people decide who would move into Jerusalem to repopulate the holy city?",
+          "options": [
+            "They cast lots to bring one out of every ten to live in Jerusalem",
+            "Only priests were permitted inside",
+            "The Persian king chose families from Babylon"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 11:1",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Now the leaders of the people settled in Jerusalem, and the rest of the people cast lots to bring one out of ten to live in the holy city of Jerusalem, while the remaining nine were to dwell in their own towns."
+          },
+          "why": "Casting lots shared the sacrifice fairly across Judah, while volunteers were warmly blessed."
+        },
+        {
+          "id": "nehemiah-cp5-02",
+          "chapter": 12,
+          "question": "What does Nehemiah 12 say about the sound of Jerusalem's celebration on the day the wall was dedicated?",
+          "options": [
+            "The joy of Jerusalem could be heard from afar",
+            "Only the priests were allowed to sing",
+            "The celebration lasted a single hour"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 12:43",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 43,
+            "verseEnd": 43,
+            "quote": "On that day they offered great sacrifices, rejoicing because God had given them great joy. The women and children also rejoiced, so that the joy of Jerusalem was heard from afar."
+          },
+          "why": "Men, women, and children rejoiced so wholeheartedly that neighboring hills echoed with their praise."
+        },
+        {
+          "id": "nehemiah-cp5-03",
+          "chapter": 13,
+          "question": "What did Nehemiah do when he discovered Eliashib had given Tobiah a large room inside the Temple courts?",
+          "options": [
+            "He threw all of Tobiah's household goods out of the room",
+            "He let Tobiah stay until the end of the month",
+            "He asked Tobiah to pay rent to the Levites"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 13:8",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "And I was greatly displeased and threw all of Tobiah’s household goods out of the room."
+          },
+          "why": "Nehemiah acted decisively to restore God's storerooms to their sacred purpose."
+        },
+        {
+          "id": "nehemiah-cp5-04",
+          "chapter": 13,
+          "question": "Why had the Levites and singers left their Temple posts and gone back to their own fields?",
+          "options": [
+            "Because the portions assigned to the Levites had not been given to them",
+            "Because the Temple roof had collapsed",
+            "Because Ezra had dismissed them"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 13:10",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "I also learned that because the portions for the Levites had not been given to them, all the Levites and singers responsible for performing the service had gone back to their own fields."
+          },
+          "why": "When the community stopped giving faithfully, worship itself was neglected—just what they had vowed never to allow."
+        },
+        {
+          "id": "nehemiah-cp5-05",
+          "chapter": 13,
+          "question": "With what short, humble prayer does the Book of Nehemiah end?",
+          "options": [
+            "'Remember me with favor, O my God'",
+            "'Give me long life in Susa'",
+            "'May my name be carved on every gate'"
+          ],
+          "answer": 0,
+          "reference": "Nehemiah 13:31",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "I also arranged for contributions of wood at the appointed times, and for the firstfruits. Remember me, O my God, with favor."
+          },
+          "why": "Through every victory and disappointment, Nehemiah looked not to human applause, but to God's faithful remembrance."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "_note": "Galatians quiz and chapter checkpoints (15 main + 6 checkpoints x 5 = 45 verbatim BSB questions).",
+  "slug": "galatians",
+  "book": "Galatians",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-galatians.json",
+  "questions": [
+    {
+      "id": "gal-q01",
+      "chapter": 1,
+      "question": "According to Paul’s opening greeting, who sent him as an apostle?",
+      "options": [
+        "Jesus Christ and God the Father, who raised Him from the dead",
+        "The twelve apostles gathered in Jerusalem",
+        "The elders of the church in Syrian Antioch"
+      ],
+      "answer": 0,
+      "reference": "Galatians 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Paul, an apostle—sent not from men nor by man, but by Jesus Christ and God the Father, who raised Him from the dead—"
+      },
+      "why": "Paul stresses from the very first verse that his apostleship comes directly from Jesus Christ and God the Father, not from human authority.",
+      "topics": [
+        "paul",
+        "jesus-the-christ",
+        "god",
+        "galatia"
+      ]
+    },
+    {
+      "id": "gal-q02",
+      "chapter": 1,
+      "question": "Why does Paul say he is amazed at the Galatian churches?",
+      "options": [
+        "They built a new temple in Pisidian Antioch",
+        "They are so quickly deserting the One who called them by the grace of Christ for a different gospel",
+        "They refused to send financial aid to the believers in Judea"
+      ],
+      "answer": 1,
+      "reference": "Galatians 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "I am amazed how quickly you are deserting the One who called you by the grace of Christ and are turning to a different gospel—"
+      },
+      "why": "Instead of his usual thanksgiving, Paul expresses shock that the Galatians are turning away from Christ’s grace so soon.",
+      "topics": [
+        "backsliders",
+        "galatia",
+        "doctrines",
+        "instability"
+      ]
+    },
+    {
+      "id": "gal-q03",
+      "chapter": 1,
+      "question": "Where did Paul go right after God revealed His Son in him, before going up to Jerusalem?",
+      "options": [
+        "Directly to Rome to appeal to Caesar",
+        "To Alexandria in Egypt to study the Scriptures",
+        "Into Arabia, and later returned to Damascus"
+      ],
+      "answer": 2,
+      "reference": "Galatians 1:17",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "nor did I go up to Jerusalem to the apostles who came before me, but I went into Arabia and later returned to Damascus."
+      },
+      "why": "Paul shows his independence from human instruction by noting he went to Arabia and Damascus rather than rushing to Jerusalem.",
+      "topics": [
+        "damascus",
+        "paul",
+        "arabia",
+        "arabians"
+      ]
+    },
+    {
+      "id": "gal-q04",
+      "chapter": 2,
+      "question": "Which Greek companion traveled with Paul and Barnabas to Jerusalem and was not compelled to be circumcised?",
+      "options": [
+        "Titus",
+        "Timothy",
+        "Apollos"
+      ],
+      "answer": 0,
+      "reference": "Galatians 2:1-3",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Yet not even Titus, who was with me, was compelled to be circumcised, even though he was a Greek."
+      },
+      "why": "Titus’s uncircumcised welcome in Jerusalem confirmed that Gentile believers did not need to adopt circumcision.",
+      "topics": [
+        "barnabas",
+        "circumcision",
+        "titus",
+        "law"
+      ]
+    },
+    {
+      "id": "gal-q05",
+      "chapter": 2,
+      "question": "Who were the three leaders reputed to be pillars in Jerusalem who gave Paul and Barnabas the right hand of fellowship?",
+      "options": [
+        "Stephen, Philip, and Silas",
+        "James, Cephas, and John",
+        "Peter, Andrew, and Philip"
+      ],
+      "answer": 1,
+      "reference": "Galatians 2:9",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "And recognizing the grace that I had been given, James, Cephas, and John—those reputed to be pillars—gave me and Barnabas the right hand of fellowship"
+      },
+      "why": "James, Cephas (Peter), and John affirmed Paul and Barnabas’s mission to the Gentiles, asking only that they remember the poor.",
+      "topics": [
+        "barnabas",
+        "fellowship",
+        "james",
+        "john"
+      ]
+    },
+    {
+      "id": "gal-q06",
+      "chapter": 2,
+      "question": "Why did Paul oppose Cephas to his face when Cephas came to Antioch?",
+      "options": [
+        "He refused to preach about the resurrection of Jesus",
+        "He argued that Paul should stay permanently in Jerusalem",
+        "He began to draw back and separate himself from eating with Gentiles out of fear of the circumcision group"
+      ],
+      "answer": 2,
+      "reference": "Galatians 2:11-12",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "But when they arrived, he began to draw back and separate himself, for fear of those in the circumcision group."
+      },
+      "why": "Withdrawing from table fellowship with Gentile believers contradicted the truth that all are justified by faith in Christ.",
+      "topics": [
+        "antioch",
+        "james",
+        "cowardice",
+        "hypocrisy"
+      ]
+    },
+    {
+      "id": "gal-q07",
+      "chapter": 2,
+      "question": "How does Paul summarize his new life in Galatians 2:20?",
+      "options": [
+        "I have been crucified with Christ, and I no longer live, but Christ lives in me",
+        "I have kept every command of the law from my youth",
+        "I have climbed the ladder of wisdom by human effort"
+      ],
+      "answer": 0,
+      "reference": "Galatians 2:20",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "I have been crucified with Christ, and I no longer live, but Christ lives in me."
+      },
+      "why": "Paul lives not by law-keeping, but by faith in the Son of God who loved him and gave Himself up for him.",
+      "topics": [
+        "faith",
+        "jesus-the-christ",
+        "redemption",
+        "justification"
+      ]
+    },
+    {
+      "id": "gal-q08",
+      "chapter": 3,
+      "question": "According to Galatians 3:13, how did Christ redeem us from the curse of the law?",
+      "options": [
+        "By building a new altar in Galatia",
+        "By becoming a curse for us",
+        "By rewriting the law with fewer commands"
+      ],
+      "answer": 1,
+      "reference": "Galatians 3:13",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "Christ redeemed us from the curse of the law by becoming a curse for us."
+      },
+      "why": "Quoting Deuteronomy (‘Cursed is everyone who is hung on a tree’), Paul teaches that Christ bore the curse so Abraham’s blessing would reach the Gentiles.",
+      "topics": [
+        "faith",
+        "abraham",
+        "jesus-the-christ",
+        "atonement"
+      ]
+    },
+    {
+      "id": "gal-q09",
+      "chapter": 3,
+      "question": "What role did the law serve before faith in Christ came, according to Galatians 3:24?",
+      "options": [
+        "The permanent way to earn eternal life",
+        "A replacement that canceled God’s earlier promise to Abraham",
+        "Our guardian to lead us to Christ, that we might be justified by faith"
+      ],
+      "answer": 2,
+      "reference": "Galatians 3:24",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "So the law became our guardian to lead us to Christ, that we might be justified by faith."
+      },
+      "why": "Like a household guardian over a minor, the law had a temporary, purposeful role until Christ arrived.",
+      "topics": [
+        "faith",
+        "salvation",
+        "children",
+        "instruction"
+      ]
+    },
+    {
+      "id": "gal-q10",
+      "chapter": 3,
+      "question": "What unity does Paul proclaim in Galatians 3:28 for all who are in Christ Jesus?",
+      "options": [
+        "There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus",
+        "Only those born in Judea can be heirs of Abraham",
+        "Believers must form separate congregations by background"
+      ],
+      "answer": 0,
+      "reference": "Galatians 3:28",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus."
+      },
+      "why": "In Christ, every ethnic, social, and status barrier falls—all believers share one family and one inheritance.",
+      "topics": [
+        "faith",
+        "church",
+        "salvation",
+        "catholicity"
+      ]
+    },
+    {
+      "id": "gal-q11",
+      "chapter": 4,
+      "question": "Because believers are sons, what does the Spirit of God’s Son cry out in our hearts?",
+      "options": [
+        "“Remember Mount Sinai!”",
+        "“Abba, Father!”",
+        "“Master of the Law!”"
+      ],
+      "answer": 1,
+      "reference": "Galatians 4:6",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "And because you are sons, God sent the Spirit of His Son into our hearts, crying out, “Abba, Father!”"
+      },
+      "why": "Adoption brings intimate, childlike closeness to God—no longer slaves, but beloved sons and heirs.",
+      "topics": [
+        "god",
+        "adoption",
+        "heir",
+        "abba"
+      ]
+    },
+    {
+      "id": "gal-q12",
+      "chapter": 4,
+      "question": "In Paul’s illustration of the two covenants in Galatians 4, which woman stands for Mount Sinai and slavery?",
+      "options": [
+        "Sarah",
+        "Rebekah",
+        "Hagar"
+      ],
+      "answer": 2,
+      "reference": "Galatians 4:24-25",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "One covenant is from Mount Sinai and bears children into slavery: This is Hagar."
+      },
+      "why": "Paul contrasts Hagar (Sinai and slavery) with the free Jerusalem above, reminding believers they are children of promise like Isaac.",
+      "topics": [
+        "abraham",
+        "sinai",
+        "hagar",
+        "parables"
+      ]
+    },
+    {
+      "id": "gal-q13",
+      "chapter": 5,
+      "question": "According to Galatians 5:6, what truly matters in Christ Jesus rather than circumcision or uncircumcision?",
+      "options": [
+        "Faith expressing itself through love",
+        "Observing special days, months, and seasons",
+        "Boasting in outward religious credentials"
+      ],
+      "answer": 0,
+      "reference": "Galatians 5:6",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "For in Christ Jesus neither circumcision nor uncircumcision has any value. What matters is faith expressing itself through love."
+      },
+      "why": "Genuine faith is never cold or idle—it naturally pours out in active love for others.",
+      "topics": [
+        "faith",
+        "love",
+        "circumcision",
+        "backsliders"
+      ]
+    },
+    {
+      "id": "gal-q14",
+      "chapter": 5,
+      "question": "Which list gives the ninefold fruit of the Spirit in Galatians 5:22–23?",
+      "options": [
+        "Fasting, tithing, pilgrimage, silence, vows, festivals, sacrifices, washings, and robes",
+        "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control",
+        "Wealth, power, fame, victory, pride, status, knowledge, eloquence, and strength"
+      ],
+      "answer": 1,
+      "reference": "Galatians 5:22-23",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 22,
+        "verseEnd": 23,
+        "quote": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control."
+      },
+      "why": "Walking by the Spirit grows Christlike character from the inside out—and against such things there is no law.",
+      "topics": [
+        "love",
+        "faith",
+        "peace",
+        "joy"
+      ]
+    },
+    {
+      "id": "gal-q15",
+      "chapter": 6,
+      "question": "What does Paul say is the only thing he will ever boast in?",
+      "options": [
+        "His own scholarship in Judaism",
+        "The number of churches he founded in Anatolia",
+        "The cross of our Lord Jesus Christ"
+      ],
+      "answer": 2,
+      "reference": "Galatians 6:14",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "But as for me, may I never boast, except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world."
+      },
+      "why": "Paul closes by pointing away from outward badges to the cross and God’s new creation.",
+      "topics": [
+        "cross",
+        "humility",
+        "love",
+        "sanctification"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "gal-cp-1",
+      "title": "Chapter 1 Check",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "galatians-pauls-calling-and-arabia",
+      "questions": [
+        {
+          "id": "gal-cp1-1",
+          "chapter": 1,
+          "question": "Why did the Lord Jesus Christ give Himself for our sins, according to Galatians 1:4?",
+          "options": [
+            "To rescue us from the present evil age, according to the will of our God and Father",
+            "To establish a political empire in Galatia",
+            "To abolish the need for love and kindness"
+          ],
+          "answer": 0,
+          "reference": "Galatians 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "who gave Himself for our sins to rescue us from the present evil age, according to the will of our God and Father,"
+          },
+          "why": "Right in the greeting, Paul anchors the entire letter in Christ’s self-giving rescue.",
+          "topics": [
+            "jesus-the-christ",
+            "god",
+            "atonement",
+            "galatia"
+          ]
+        },
+        {
+          "id": "gal-cp1-2",
+          "chapter": 1,
+          "question": "What does Paul say should happen even if he or an angel from heaven preaches a contrary gospel?",
+          "options": [
+            "Ask him to debate before the Roman governor",
+            "Let him be under a curse",
+            "Give him a seat of honor in the church"
+          ],
+          "answer": 1,
+          "reference": "Galatians 1:8",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "But even if we or an angel from heaven should preach a gospel contrary to the one we preached to you, let him be under a curse!"
+          },
+          "why": "No messenger—not even an apostle or an angel—stands above the one gospel of grace.",
+          "topics": [
+            "prayer",
+            "doctrines",
+            "minister-christian",
+            "word-of-god"
+          ]
+        },
+        {
+          "id": "gal-cp1-3",
+          "chapter": 1,
+          "question": "How did Paul receive the gospel he preached to the Galatians?",
+          "options": [
+            "From a written handbook sent by the Jerusalem elders",
+            "Through a debate in the marketplace of Tarsus",
+            "By revelation from Jesus Christ"
+          ],
+          "answer": 2,
+          "reference": "Galatians 1:12",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "I did not receive it from any man, nor was I taught it; rather, I received it by revelation from Jesus Christ."
+          },
+          "why": "Paul’s gospel is divine revelation, not a human invention.",
+          "topics": [
+            "galatia",
+            "word-of-god"
+          ]
+        },
+        {
+          "id": "gal-cp1-4",
+          "chapter": 1,
+          "question": "How many days did Paul stay with Cephas on his first visit to Jerusalem after three years?",
+          "options": [
+            "Fifteen days",
+            "Forty days",
+            "Three months"
+          ],
+          "answer": 0,
+          "reference": "Galatians 1:18",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him fifteen days."
+          },
+          "why": "Paul met briefly with Cephas (and saw James, the Lord’s brother), underscoring that his message was already established.",
+          "topics": [
+            "paul",
+            "minister-christian",
+            "peter",
+            "galatia"
+          ]
+        },
+        {
+          "id": "gal-cp1-5",
+          "chapter": 1,
+          "question": "How did the churches of Judea respond when they heard their former persecutor was now preaching the faith?",
+          "options": [
+            "They refused to believe the report",
+            "They glorified God because of him",
+            "They sent letters warning Galatia to reject him"
+          ],
+          "answer": 1,
+          "reference": "Galatians 1:23-24",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "And they glorified God because of me."
+          },
+          "why": "Paul’s transformation from persecutor to preacher caused the Judean churches to praise God.",
+          "topics": [
+            "paul",
+            "minister-christian",
+            "glorifying-god",
+            "faith"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gal-cp-2",
+      "title": "Chapter 2 Check",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "galatians-jerusalem-pillars-and-antioch",
+      "questions": [
+        {
+          "id": "gal-cp2-1",
+          "chapter": 2,
+          "question": "How many years later did Paul go up again to Jerusalem with Barnabas and Titus?",
+          "options": [
+            "Seven years later",
+            "Fourteen years later",
+            "Two years later"
+          ],
+          "answer": 1,
+          "reference": "Galatians 2:1",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Fourteen years later I went up again to Jerusalem, accompanied by Barnabas. I took Titus along also."
+          },
+          "why": "Paul went in response to a revelation to lay out the gospel he preached among the Gentiles.",
+          "topics": [
+            "barnabas",
+            "titus",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "gal-cp2-2",
+          "chapter": 2,
+          "question": "What one thing did the Jerusalem leaders ask Paul and Barnabas to remember?",
+          "options": [
+            "To collect temple taxes",
+            "To translate the law into Latin",
+            "To remember the poor"
+          ],
+          "answer": 2,
+          "reference": "Galatians 2:10",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "They only asked us to remember the poor, the very thing I was eager to do."
+          },
+          "why": "They added no law requirements to Paul’s gospel—only practical care for the poor.",
+          "topics": [
+            "poor",
+            "alms",
+            "beneficence",
+            "church"
+          ]
+        },
+        {
+          "id": "gal-cp2-3",
+          "chapter": 2,
+          "question": "Who else was led astray by the hypocrisy of withdrawing from Gentile believers at Antioch?",
+          "options": [
+            "Even Barnabas",
+            "Titus",
+            "Timothy"
+          ],
+          "answer": 0,
+          "reference": "Galatians 2:13",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "The other Jews joined him in his hypocrisy, so that by their hypocrisy even Barnabas was led astray."
+          },
+          "why": "Social pressure was so strong that even Paul’s faithful partner Barnabas stumbled, requiring Paul to speak up openly.",
+          "topics": [
+            "antioch",
+            "hypocrisy",
+            "cowardice",
+            "opinion-public"
+          ]
+        },
+        {
+          "id": "gal-cp2-4",
+          "chapter": 2,
+          "question": "According to Galatians 2:16, how is a person justified?",
+          "options": [
+            "By belonging to a noble family",
+            "Not by works of the law, but by faith in Jesus Christ",
+            "By combining circumcision with good deeds"
+          ],
+          "answer": 1,
+          "reference": "Galatians 2:16",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "know that a man is not justified by works of the law, but by faith in Jesus Christ."
+          },
+          "why": "Paul states three times in a single verse that no one will be justified by works of the law.",
+          "topics": [
+            "faith",
+            "works",
+            "salvation",
+            "justification"
+          ]
+        },
+        {
+          "id": "gal-cp2-5",
+          "chapter": 2,
+          "question": "What would it mean if righteousness actually came through the law, according to Galatians 2:21?",
+          "options": [
+            "Then grace and law would share equal credit",
+            "Then only Gentiles would need Christ",
+            "Then Christ died for nothing"
+          ],
+          "answer": 2,
+          "reference": "Galatians 2:21",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "For if righteousness comes through the law, then Christ died for nothing."
+          },
+          "why": "Trying to earn righteousness by the law sets aside the grace of God and empties the cross.",
+          "topics": [
+            "justification",
+            "suffering",
+            "works",
+            "commandments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gal-cp-3",
+      "title": "Chapter 3 Check",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "galatians-promise-guardian-and-one-in-christ",
+      "questions": [
+        {
+          "id": "gal-cp3-1",
+          "chapter": 3,
+          "question": "What sharp question does Paul ask the Galatians in 3:2 about how they received the Spirit?",
+          "options": [
+            "Did you receive the Spirit in Jerusalem or in Damascus?",
+            "Did you receive the Spirit by fasting for forty days?",
+            "Did you receive the Spirit by works of the law, or by hearing with faith?"
+          ],
+          "answer": 2,
+          "reference": "Galatians 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Did you receive the Spirit by works of the law, or by hearing with faith?"
+          },
+          "why": "Their own experience of receiving the Holy Spirit proved that God works through faith, not law-keeping.",
+          "topics": [
+            "faith",
+            "holy-spirit",
+            "works",
+            "salvation"
+          ]
+        },
+        {
+          "id": "gal-cp3-2",
+          "chapter": 3,
+          "question": "Who does Paul say are the true sons of Abraham in Galatians 3:7?",
+          "options": [
+            "Those who have faith",
+            "Only those who live in Jerusalem",
+            "Those who memorize the entire Book of the Law"
+          ],
+          "answer": 0,
+          "reference": "Galatians 3:7",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Understand, then, that those who have faith are sons of Abraham."
+          },
+          "why": "Just as Abraham believed God and was credited with righteousness, everyone who has faith shares his blessing.",
+          "topics": [
+            "faith",
+            "abraham",
+            "salvation",
+            "works"
+          ]
+        },
+        {
+          "id": "gal-cp3-3",
+          "chapter": 3,
+          "question": "How many years after God’s promise to Abraham did the law come?",
+          "options": [
+            "100 years later",
+            "430 years later",
+            "40 years later"
+          ],
+          "answer": 1,
+          "reference": "Galatians 3:17",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "The law that came 430 years later does not revoke the covenant previously established by God, so as to nullify the promise."
+          },
+          "why": "A later law cannot cancel or amend an earlier ratified promise from God.",
+          "topics": [
+            "covenant",
+            "faith",
+            "abraham",
+            "salvation"
+          ]
+        },
+        {
+          "id": "gal-cp3-4",
+          "chapter": 3,
+          "question": "Who does Paul say is the singular ‘seed’ of Abraham to whom the promises were spoken?",
+          "options": [
+            "Moses",
+            "David",
+            "Christ"
+          ],
+          "answer": 2,
+          "reference": "Galatians 3:16",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "The Scripture does not say, “and to seeds,” meaning many, but “and to your seed,” meaning One, who is Christ."
+          },
+          "why": "God’s covenant promise to Abraham finds its fulfillment in Christ—and through Christ in all who belong to Him.",
+          "topics": [
+            "covenant",
+            "faith",
+            "abraham",
+            "jesus-the-christ"
+          ]
+        },
+        {
+          "id": "gal-cp3-5",
+          "chapter": 3,
+          "question": "What does Paul say all who were baptized into Christ have done in Galatians 3:27?",
+          "options": [
+            "Have clothed yourselves with Christ",
+            "Have placed themselves back under a guardian",
+            "Have become citizens of Rome"
+          ],
+          "answer": 0,
+          "reference": "Galatians 3:27",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 27,
+            "verseEnd": 27,
+            "quote": "For all of you who were baptized into Christ have clothed yourselves with Christ."
+          },
+          "why": "Believers wear Christ’s own identity as sons of God and heirs according to the promise.",
+          "topics": [
+            "faith",
+            "jesus-the-christ",
+            "baptism",
+            "covenant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gal-cp-4",
+      "title": "Chapter 4 Check",
+      "chapterStart": 4,
+      "chapterEnd": 4,
+      "lastSceneId": "galatians-adoption-as-sons-and-two-covenants",
+      "questions": [
+        {
+          "id": "gal-cp4-1",
+          "chapter": 4,
+          "question": "When the time had fully come, why did God send His Son, born of a woman and born under the law?",
+          "options": [
+            "To redeem those under the law, that we might receive our adoption as sons",
+            "To make the Galatian churches pay tribute to Jerusalem",
+            "To restore the old calendar of festivals and seasons"
+          ],
+          "answer": 0,
+          "reference": "Galatians 4:4-5",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "to redeem those under the law, that we might receive our adoption as sons."
+          },
+          "why": "Christ entered our condition under the law to buy our freedom and bring us into God’s family.",
+          "topics": [
+            "jesus-the-christ",
+            "atonement",
+            "adoption",
+            "god"
+          ]
+        },
+        {
+          "id": "gal-cp4-2",
+          "chapter": 4,
+          "question": "What religious observances worries Paul that the Galatians are turning back to in 4:10?",
+          "options": [
+            "Sharing meals with travelers",
+            "Special days and months and seasons and years",
+            "Singing hymns in the morning"
+          ],
+          "answer": 1,
+          "reference": "Galatians 4:10",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "You are observing special days and months and seasons and years!"
+          },
+          "why": "Paul fears they are trading their freedom as God’s children for old, enslaving religious calendars.",
+          "topics": [
+            "backsliders",
+            "instability",
+            "works",
+            "judaism"
+          ]
+        },
+        {
+          "id": "gal-cp4-3",
+          "chapter": 4,
+          "question": "Under what personal circumstance did Paul first preach the gospel to the Galatians?",
+          "options": [
+            "After winning a court case in Rome",
+            "While leading a large merchant caravan",
+            "Because of an illness"
+          ],
+          "answer": 2,
+          "reference": "Galatians 4:13",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "You know that it was because of an illness that I first preached the gospel to you."
+          },
+          "why": "Even though his illness was a trial, the Galatians originally welcomed Paul as if he were an angel of God or Christ Jesus Himself.",
+          "topics": [
+            "paul",
+            "love",
+            "minister-christian",
+            "judaism"
+          ]
+        },
+        {
+          "id": "gal-cp4-4",
+          "chapter": 4,
+          "question": "Which Jerusalem does Paul say is free and is ‘our mother’?",
+          "options": [
+            "The Jerusalem above",
+            "The present-day Jerusalem",
+            "The fortress of Mount Sinai"
+          ],
+          "answer": 0,
+          "reference": "Galatians 4:26",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "But the Jerusalem above is free, and she is our mother."
+          },
+          "why": "Believers belong to the heavenly city of promise and freedom, not to the slavery of Sinai.",
+          "topics": [
+            "abraham",
+            "church",
+            "parables",
+            "justification"
+          ]
+        },
+        {
+          "id": "gal-cp4-5",
+          "chapter": 4,
+          "question": "Like which son of Abraham does Paul say believers are ‘children of promise’?",
+          "options": [
+            "Esau",
+            "Isaac",
+            "Ishmael"
+          ],
+          "answer": 1,
+          "reference": "Galatians 4:28",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 28,
+            "verseEnd": 28,
+            "quote": "Now you, brothers, like Isaac, are children of promise."
+          },
+          "why": "We are not children of the slave woman, but of the free woman—born by God’s Spirit and promise.",
+          "topics": [
+            "abraham",
+            "isaac",
+            "parables",
+            "justification"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gal-cp-5",
+      "title": "Chapter 5 Check",
+      "chapterStart": 5,
+      "chapterEnd": 5,
+      "lastSceneId": "galatians-freedom-and-fruit-of-the-spirit",
+      "questions": [
+        {
+          "id": "gal-cp5-1",
+          "chapter": 5,
+          "question": "Why has Christ set us free, according to the opening sentence of Galatians 5?",
+          "options": [
+            "So that we can indulge the desires of the flesh",
+            "It is for freedom that Christ has set us free",
+            "So that we can take up a new yoke of slavery"
+          ],
+          "answer": 1,
+          "reference": "Galatians 5:1",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery."
+          },
+          "why": "Paul urges believers to hold fast to the freedom Christ won rather than slipping back into bondage.",
+          "topics": [
+            "commandments",
+            "decision",
+            "perseverance",
+            "faith"
+          ]
+        },
+        {
+          "id": "gal-cp5-2",
+          "chapter": 5,
+          "question": "What proverb does Paul use in Galatians 5:9 to warn how quickly false teaching spreads?",
+          "options": [
+            "A rolling stone gathers no moss",
+            "Too many shepherds scatter the flock",
+            "A little leaven works through the whole batch of dough"
+          ],
+          "answer": 2,
+          "reference": "Galatians 5:9",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "A little leaven works through the whole batch of dough."
+          },
+          "why": "Even a small compromise of grace eventually permeates the whole community.",
+          "topics": [
+            "leaven-yeast",
+            "circumcision",
+            "company",
+            "influence"
+          ]
+        },
+        {
+          "id": "gal-cp5-3",
+          "chapter": 5,
+          "question": "Instead of using freedom as an opportunity for the flesh, what should believers do?",
+          "options": [
+            "Serve one another in love",
+            "Withdraw from all contact with neighbors",
+            "Compete for status in the congregation"
+          ],
+          "answer": 0,
+          "reference": "Galatians 5:13",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "do not use your freedom as an opportunity for the flesh. Rather, serve one another in love."
+          },
+          "why": "True Christian freedom liberates us from selfishness so we can joyfully serve others.",
+          "topics": [
+            "love",
+            "servant",
+            "minister-christian",
+            "anarchy"
+          ]
+        },
+        {
+          "id": "gal-cp5-4",
+          "chapter": 5,
+          "question": "In what single decree does Paul say the entire law is fulfilled?",
+          "options": [
+            "“Never eat with strangers.”",
+            "“Love your neighbor as yourself.”",
+            "“Keep every festival in Jerusalem.”"
+          ],
+          "answer": 1,
+          "reference": "Galatians 5:14",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "The entire law is fulfilled in a single decree: “Love your neighbor as yourself.”"
+          },
+          "why": "Quoting Leviticus 19:18, Paul shows that Spirit-led love fulfills what the law was pointing toward all along.",
+          "topics": [
+            "love",
+            "neighbor",
+            "anarchy",
+            "golden-rule"
+          ]
+        },
+        {
+          "id": "gal-cp5-5",
+          "chapter": 5,
+          "question": "How does Paul say we can avoid gratifying the desires of the flesh?",
+          "options": [
+            "Rely on stricter outward ceremonies",
+            "Move away from all cities",
+            "Walk by the Spirit"
+          ],
+          "answer": 2,
+          "reference": "Galatians 5:16",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "So I say, walk by the Spirit, and you will not gratify the desires of the flesh."
+          },
+          "why": "Daily life guided by the Holy Spirit overcomes selfish impulses and produces good fruit.",
+          "topics": [
+            "commandments",
+            "self-denial",
+            "walking",
+            "holiness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gal-cp-6",
+      "title": "Chapter 6 Check",
+      "chapterStart": 6,
+      "chapterEnd": 6,
+      "lastSceneId": "galatians-carry-burdens-and-boast-in-the-cross",
+      "questions": [
+        {
+          "id": "gal-cp6-1",
+          "chapter": 6,
+          "question": "How should spiritual believers restore someone who is caught in a trespass?",
+          "options": [
+            "With harsh public shaming so others will be afraid",
+            "By ignoring the person completely",
+            "With a spirit of gentleness, watching themselves lest they also be tempted"
+          ],
+          "answer": 2,
+          "reference": "Galatians 6:1",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "you who are spiritual should restore him with a spirit of gentleness. But watch yourself, or you also may be tempted."
+          },
+          "why": "Restoration in Christ’s family is marked by humility, care, and awareness of our own weakness.",
+          "topics": [
+            "kindness",
+            "love",
+            "charitableness",
+            "church"
+          ]
+        },
+        {
+          "id": "gal-cp6-2",
+          "chapter": 6,
+          "question": "How do believers fulfill the law of Christ, according to Galatians 6:2?",
+          "options": [
+            "Carry one another’s burdens",
+            "Keep a list of everyone else’s faults",
+            "Avoid asking anyone for help"
+          ],
+          "answer": 0,
+          "reference": "Galatians 6:2",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Carry one another’s burdens, and in this way you will fulfill the law of Christ."
+          },
+          "why": "Stepping in to share a brother’s or sister’s heavy load puts Christ’s self-giving love into action.",
+          "topics": [
+            "love",
+            "burden",
+            "commandments",
+            "jesus-the-christ"
+          ]
+        },
+        {
+          "id": "gal-cp6-3",
+          "chapter": 6,
+          "question": "What harvest promise does Paul give in Galatians 6:9?",
+          "options": [
+            "Only apostles will see a harvest from their work",
+            "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up",
+            "Every good deed is rewarded before sunset"
+          ],
+          "answer": 1,
+          "reference": "Galatians 6:9",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up."
+          },
+          "why": "God sees quiet faithfulness and promises a harvest in His right timing for those who persevere.",
+          "topics": [
+            "patience",
+            "constancy",
+            "decision",
+            "diligence"
+          ]
+        },
+        {
+          "id": "gal-cp6-4",
+          "chapter": 6,
+          "question": "What personal detail does Paul point out in Galatians 6:11 as he writes the closing himself?",
+          "options": [
+            "See the gold seal I placed on this parchment!",
+            "See the map I drew in the margin!",
+            "See what large letters I am using to write to you with my own hand!"
+          ],
+          "answer": 2,
+          "reference": "Galatians 6:11",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "See what large letters I am using to write to you with my own hand!"
+          },
+          "why": "Taking the reed pen from his scribe, Paul writes the final summary himself in bold, unmistakable letters.",
+          "topics": [
+            "judaism",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "gal-cp6-5",
+          "chapter": 6,
+          "question": "Since neither circumcision nor uncircumcision means anything, what does Paul say truly counts?",
+          "options": [
+            "A new creation",
+            "Outward appearances",
+            "Ancestral pedigree"
+          ],
+          "answer": 0,
+          "reference": "Galatians 6:15",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "For neither circumcision nor uncircumcision means anything. What counts is a new creation."
+          },
+          "why": "The gospel is not cosmetic religion—it is God making all things new through the cross of Christ.",
+          "topics": [
+            "holiness",
+            "ordinance",
+            "regeneration",
+            "works"
+          ]
+        }
+      ]
+    }
+  ]
+}

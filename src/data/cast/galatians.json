@@ -1,0 +1,48 @@
+{
+  "_note": "People in Galatians (Narrator excluded per standing rule).",
+  "book": "Galatians",
+  "people": [
+    {
+      "id": "paul",
+      "name": "Paul the Apostle",
+      "role": "Apostle to the Gentiles & author of Galatians",
+      "cardId": "char-paul-galatians",
+      "firstSceneId": "galatians-no-other-gospel"
+    },
+    {
+      "id": "peter",
+      "name": "Simon Peter (Cephas)",
+      "role": "Apostle to the circumcised & Jerusalem pillar",
+      "cardId": "char-peter-galatians",
+      "firstSceneId": "galatians-pauls-calling-and-arabia"
+    },
+    {
+      "id": "barnabas",
+      "name": "Barnabas",
+      "role": "Paul’s mission partner from Cyprus",
+      "cardId": "char-barnabas-galatians",
+      "firstSceneId": "galatians-jerusalem-pillars-and-antioch"
+    },
+    {
+      "id": "titus",
+      "name": "Titus",
+      "role": "Uncircumcised Greek believer & coworker of Paul",
+      "cardId": "char-titus-galatians",
+      "firstSceneId": "galatians-jerusalem-pillars-and-antioch"
+    },
+    {
+      "id": "james-brother-of-jesus",
+      "name": "James, the Lord’s Brother",
+      "role": "Pillar of the Jerusalem church",
+      "cardId": "char-james-brother-of-jesus-galatians",
+      "firstSceneId": "galatians-pauls-calling-and-arabia"
+    },
+    {
+      "id": "abraham",
+      "name": "Abraham",
+      "role": "Patriarch & model of righteousness by faith",
+      "cardId": "char-abraham-galatians",
+      "firstSceneId": "galatians-faith-of-abraham-and-the-curse"
+    }
+  ]
+}

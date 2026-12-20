@@ -759,5 +759,112 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "gal-papyrus-p46-chester-beatty",
+    "book": "galatians",
+    "title": "Papyrus P46 (Chester Beatty II): Earliest Surviving Manuscript of Galatians",
+    "source": "Papyrus codex P46 (Chester Beatty Biblical Papyrus II, Dublin, and University of Michigan P.Mich. inv. 6238), published by Frederic G. Kenyon (1934–1936) and Henry A. Sanders (1935)",
+    "date": "c. AD 200 (late 2nd to early 3rd century AD)",
+    "summary": "The oldest substantial collection of Paul’s letters ever recovered includes virtually the entire text of Galatians (Galatians 1:1–6:18, with only minor edge damage). Copied roughly 150 years after Paul wrote, P46 shows that Galatians was already circulating together with Romans, Corinthians, Ephesians, and Philippians as part of an established Pauline letter collection.",
+    "limits": "P46 is a later copy rather than Paul’s original papyrus (Galatians 6:11) and does not settle whether Paul addressed northern or southern Galatia; it attests to the early, stable transmission of the letter’s text.",
+    "sceneIds": [
+      "galatians-no-other-gospel",
+      "galatians-carry-burdens-and-boast-in-the-cross"
+    ],
+    "personIds": [
+      "paul"
+    ],
+    "mapPins": [
+      "Pisidian Antioch",
+      "Iconium"
+    ]
+  },
+  {
+    "id": "gal-pisidian-antioch-and-via-sebaste",
+    "book": "galatians",
+    "title": "Pisidian Antioch & the Via Sebaste Milestones",
+    "source": "Excavations at Yalvaç (Colonia Caesarea Antiochia, founded by Emperor Augustus c. 25 BC) including Latin fragments of Augustus’s Res Gestae and milestones of the Via Sebaste built in 6 BC under governor Cornutus Aquila (CIL III 6974; studied by William M. Ramsay, David M. Robinson, and Stephen Mitchell)",
+    "date": "25 BC – 1st century AD",
+    "summary": "Augustus established Roman veteran colonies across southern Galatia—including Pisidian Antioch and Lystra—and linked them in 6 BC with the paved military highway called the Via Sebaste. The network of Roman roads and provincial cities explains how Paul could travel between Antioch, Iconium, Lystra, and Derbe and send a single circular letter ‘To the churches of Galatia’ (Galatians 1:2).",
+    "limits": "The road milestones and colony inscriptions illuminate Roman administration and travel in southern Galatia, though scholars still discuss whether Paul’s letter was addressed to these southern cities or to ethnic Galatia farther north.",
+    "sceneIds": [
+      "galatians-no-other-gospel",
+      "galatians-freedom-and-fruit-of-the-spirit"
+    ],
+    "personIds": [
+      "paul"
+    ],
+    "mapPins": [
+      "Pisidian Antioch",
+      "Iconium",
+      "Lystra"
+    ]
+  },
+  {
+    "id": "gal-lystra-and-derbe-inscriptions",
+    "book": "galatians",
+    "title": "Lystra & Derbe Boundary and Dedicatory Inscriptions",
+    "source": "Latin altar inscription naming ‘Lustra’ discovered by J. R. S. Sterrett at Zoldera near Hatunsaray (1885; CIL III 6786) and Greek dedicatory inscription naming ‘Derbe’ discovered by Michael H. Ballance at Kerti Höyük (1956, Anatolian Studies 7, 1957); geographic synthesis by Sir William M. Ramsay",
+    "date": "1st–2nd century AD (discovered 1885 and 1956)",
+    "summary": "For centuries the exact locations of Lystra and Derbe were uncertain until stone inscriptions pinpointed both sites in Lycaonia inside the Roman province of Galatia. Together with Iconium and Pisidian Antioch, these inscriptions ground the South Galatian cities in verified Roman-era geography.",
+    "limits": "The inscriptions identify the cities and their Roman civic status, not Paul’s visits or the house-churches themselves.",
+    "sceneIds": [
+      "galatians-promise-guardian-and-one-in-christ",
+      "galatians-carry-burdens-and-boast-in-the-cross"
+    ],
+    "personIds": [
+      "paul",
+      "barnabas"
+    ],
+    "mapPins": [
+      "Lystra",
+      "Derbe",
+      "Iconium"
+    ]
+  },
+  {
+    "id": "gal-gallio-inscription-delphi",
+    "book": "galatians",
+    "title": "The Gallio Inscription at Delphi & Pauline Chronology",
+    "source": "Nine limestone fragments of Emperor Claudius’s letter to Delphi naming Lucius Junius Gallio as proconsul of Achaia (SIG³ 801D; Delphi Museum, Greece), first published by Émile Bourguet (1905)",
+    "date": "AD 51–52 (Claudius’s 26th imperial acclamation)",
+    "summary": "Because Roman proconsuls normally served one-year terms beginning in early summer, Claudius’s letter naming Gallio as proconsul of Achaia fixes Paul’s trial in Corinth (Acts 18:12) to AD 51–52. Working backward and forward from this fixed anchor lets historians date Paul’s conversion, his three-year and fourteen-year intervals (Galatians 1:18; 2:1), and the writing of Galatians to the late AD 40s or early 50s.",
+    "limits": "The Delphi inscription does not mention Paul or Galatia directly; its value is fixing Gallio’s term in Achaia as the key chronological anchor for Paul’s letters and travels.",
+    "sceneIds": [
+      "galatians-pauls-calling-and-arabia",
+      "galatians-jerusalem-pillars-and-antioch"
+    ],
+    "personIds": [
+      "paul",
+      "peter",
+      "barnabas",
+      "titus"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Syrian Antioch"
+    ]
+  },
+  {
+    "id": "gal-syrian-antioch-diaspora-josephus",
+    "book": "galatians",
+    "title": "Syrian Antioch’s Jewish & Gentile Community in the 1st Century",
+    "source": "Flavius Josephus, Jewish War 7.43–45 and Antiquities 12.119–120 (late 1st century AD), alongside excavations of Antioch-on-the-Orontes (modern Antakya, Princeton University expeditions 1932–1939)",
+    "date": "1st century AD",
+    "summary": "Josephus notes that Antioch on the Orontes—the third-largest city of the Roman Empire—had a large, legally protected Jewish community that attracted many Greek ‘sympathizers’ to its worship. That mixed urban setting directly illuminates why shared meals between Jewish and Gentile believers in Antioch became a flashpoint when men came from James (Galatians 2:11–14).",
+    "limits": "Josephus describes the wider civic and Jewish community of Antioch rather than the Christian congregation; archaeological layers from the 1st century lie deep beneath later Roman and modern construction.",
+    "sceneIds": [
+      "galatians-jerusalem-pillars-and-antioch"
+    ],
+    "personIds": [
+      "paul",
+      "peter",
+      "barnabas",
+      "james-brother-of-jesus"
+    ],
+    "mapPins": [
+      "Syrian Antioch"
+    ]
   }
 ]

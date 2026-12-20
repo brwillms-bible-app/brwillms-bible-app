@@ -572,6 +572,15 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Galatians
+  "galatians-no-other-gospel": "city",
+  "galatians-pauls-calling-and-arabia": "desert",
+  "galatians-jerusalem-pillars-and-antioch": "city",
+  "galatians-faith-of-abraham-and-the-curse": "wilderness",
+  "galatians-promise-guardian-and-one-in-christ": "city",
+  "galatians-adoption-as-sons-and-two-covenants": "night",
+  "galatians-freedom-and-fruit-of-the-spirit": "garden",
+  "galatians-carry-burdens-and-boast-in-the-cross": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -1,0 +1,249 @@
+{
+  "_note": "Galatians book index (non-audio Definition of Done, hidden until audio).",
+  "id": "galatians",
+  "slug": "galatians",
+  "name": "Galatians",
+  "subtitle": "Freedom in Christ: Justified by Faith, Walking by the Spirit",
+  "introKey": "Galatians",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/galatians.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "Early church (c. AD 48–55)",
+  "overviewMapIds": [
+    "galatians-south-galatian-churches",
+    "galatians-syrian-antioch-and-cilicia",
+    "galatians-jerusalem-and-judea",
+    "galatians-arabia-damascus-and-sinai"
+  ],
+  "overviewRouteIds": [
+    "galatians-pauls-early-journeys",
+    "galatians-antioch-to-galatia-letter-route"
+  ],
+  "mapId": "galatians-south-galatian-churches",
+  "featuredSceneId": "galatians-freedom-and-fruit-of-the-spirit",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "The Apostle Paul, writing with his own hand at the close (Galatians 1:1; 6:11) to the churches of Galatia.",
+    "written": "Likely AD 48–49 (if addressed to the South Galatian churches before the Jerusalem Council) or the early-to-mid AD 50s; one of Paul’s earliest and most urgent letters.",
+    "focus": "When rival teachers pressure Gentile believers in Galatia to adopt circumcision and the Mosaic law to belong to God’s people, Paul defends the one true gospel of grace: we are justified by faith in Christ, adopted as God’s children, set free from slavery, and called to walk in step with the Spirit.",
+    "objectives": [
+      "There is only one gospel: God rescues and justifies people by grace through faith in Jesus Christ, not by works of the law.",
+      "Through faith in Christ, believers are adopted as sons and heirs of Abraham’s promise—one family with neither Jew nor Greek, slave nor free, male nor female.",
+      "Christian freedom is not license for selfishness; it is freedom to serve one another in love and bear the fruit of the Spirit.",
+      "Paul’s sole boast is the cross of our Lord Jesus Christ, through which God makes a new creation."
+    ]
+  },
+  "scenes": [
+    {
+      "id": "galatians-no-other-gospel",
+      "title": "No Other Gospel",
+      "reference": "Galatians 1:1-1:10",
+      "canonicalRef": "GAL.1.1-GAL.1.10",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul"
+      ],
+      "thumbnail": "/art/galatians/galatians-no-other-gospel.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-south-galatian-churches",
+      "places": [
+        "Galatia",
+        "Pisidian Antioch",
+        "Iconium"
+      ]
+    },
+    {
+      "id": "galatians-pauls-calling-and-arabia",
+      "title": "Called by Grace: Arabia, Damascus & Jerusalem",
+      "reference": "Galatians 1:11-1:24",
+      "canonicalRef": "GAL.1.11-GAL.1.24",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul",
+        "peter",
+        "james-brother-of-jesus"
+      ],
+      "thumbnail": "/art/galatians/galatians-pauls-calling-and-arabia.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-arabia-damascus-and-sinai",
+      "places": [
+        "Arabia",
+        "Damascus",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "galatians-jerusalem-pillars-and-antioch",
+      "title": "The Pillars in Jerusalem & Confrontation at Antioch",
+      "reference": "Galatians 2:1-2:21",
+      "canonicalRef": "GAL.2.1-GAL.2.21",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul",
+        "peter",
+        "barnabas",
+        "titus",
+        "james-brother-of-jesus"
+      ],
+      "thumbnail": "/art/galatians/galatians-jerusalem-pillars-and-antioch.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-syrian-antioch-and-cilicia",
+      "places": [
+        "Syrian Antioch",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "galatians-faith-of-abraham-and-the-curse",
+      "title": "Abraham’s Faith & Redeemed from the Curse",
+      "reference": "Galatians 3:1-3:14",
+      "canonicalRef": "GAL.3.1-GAL.3.14",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul",
+        "abraham"
+      ],
+      "thumbnail": "/art/galatians/galatians-faith-of-abraham-and-the-curse.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-jerusalem-and-judea",
+      "places": [
+        "Galatia",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "galatians-promise-guardian-and-one-in-christ",
+      "title": "The Promise, the Guardian & One in Christ",
+      "reference": "Galatians 3:15-3:29",
+      "canonicalRef": "GAL.3.15-GAL.3.29",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul",
+        "abraham"
+      ],
+      "thumbnail": "/art/galatians/galatians-promise-guardian-and-one-in-christ.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-south-galatian-churches",
+      "places": [
+        "Iconium",
+        "Lystra",
+        "Derbe"
+      ]
+    },
+    {
+      "id": "galatians-adoption-as-sons-and-two-covenants",
+      "title": "Adoption as Sons & Children of Promise",
+      "reference": "Galatians 4:1-4:31",
+      "canonicalRef": "GAL.4.1-GAL.4.31",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul",
+        "abraham"
+      ],
+      "thumbnail": "/art/galatians/galatians-adoption-as-sons-and-two-covenants.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-arabia-damascus-and-sinai",
+      "places": [
+        "Mount Sinai",
+        "Jerusalem",
+        "Galatia"
+      ]
+    },
+    {
+      "id": "galatians-freedom-and-fruit-of-the-spirit",
+      "title": "Freedom in Christ & the Fruit of the Spirit",
+      "reference": "Galatians 5:1-5:26",
+      "canonicalRef": "GAL.5.1-GAL.5.26",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul"
+      ],
+      "thumbnail": "/art/galatians/galatians-freedom-and-fruit-of-the-spirit.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-south-galatian-churches",
+      "places": [
+        "Pisidian Antioch",
+        "Iconium",
+        "Lystra"
+      ]
+    },
+    {
+      "id": "galatians-carry-burdens-and-boast-in-the-cross",
+      "title": "Carry One Another’s Burdens & Boast in the Cross",
+      "reference": "Galatians 6:1-6:18",
+      "canonicalRef": "GAL.6.1-GAL.6.18",
+      "order": 8,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul"
+      ],
+      "thumbnail": "/art/galatians/galatians-carry-burdens-and-boast-in-the-cross.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "galatians-south-galatian-churches",
+      "places": [
+        "Galatia",
+        "Lystra",
+        "Derbe"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-galatians-no-other-gospel",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul skips his usual opening thanksgiving and jumps straight into defending grace (Galatians 1:6–10). What subtle ways are people tempted today to add performance or status rules on top of trusting Jesus?"
+    },
+    {
+      "id": "book-galatians-crucified-with-christ",
+      "draft": true,
+      "scope": "book",
+      "prompt": "‘I have been crucified with Christ, and I no longer live, but Christ lives in me’ (Galatians 2:20). How does knowing the Son of God loved you and gave Himself up for you reshape how you face failure or fear of others’ opinions?"
+    },
+    {
+      "id": "book-galatians-one-in-christ",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul writes that in Christ ‘there is neither Jew nor Greek, slave nor free, male nor female’ (Galatians 3:28). Where could your church or circle of friends practice that shared table fellowship more visibly this month?"
+    },
+    {
+      "id": "book-galatians-fruit-of-the-spirit",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Unlike a checklist of rules, Paul speaks of the singular ‘fruit of the Spirit’—love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control (Galatians 5:22–23). Which part of that fruit do you sense God growing in you right now?"
+    },
+    {
+      "id": "book-galatians-carry-burdens",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Galatians 6:1–10, Paul urges believers to restore one another gently, carry one another’s burdens, and not grow weary in well-doing. Who around you is carrying a heavy burden that you could help shoulder this week?"
+    }
+  ]
+}

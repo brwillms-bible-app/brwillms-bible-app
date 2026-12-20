@@ -1,0 +1,293 @@
+{
+  "_note": "Geographically grounded maps and routes for Jeremiah. Each map shows 2–3 focusPlaces.",
+  "maps": {
+    "jeremiah-anathoth-and-jerusalem": {
+      "title": "Anathoth & Jerusalem",
+      "context": "Jeremiah grew up in the priestly village of Anathoth just three miles northeast of Jerusalem, walking down to preach at the Temple Gate, watch the potter near the Hinnom Valley, and later purchase a family field while confined in the Court of the Guard (Jeremiah 1, 7, 18, 32). Locations are approximate.",
+      "center": [
+        35.248,
+        31.792
+      ],
+      "zoom": 12,
+      "focusPlaces": [
+        "Anathoth",
+        "Temple Mount",
+        "Potter's Gate"
+      ],
+      "places": [
+        {
+          "name": "Anathoth",
+          "lng": 35.261,
+          "lat": 31.815,
+          "x": 68,
+          "y": 22,
+          "note": "Priestly town in Benjamin about three miles northeast of Jerusalem—Jeremiah's hometown and the site of the family field he bought in hope during the siege (Jeremiah 1:1; 32:7–9)."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.236,
+          "lat": 31.778,
+          "x": 42,
+          "y": 54,
+          "note": "Site of Solomon's Temple where Jeremiah delivered the Temple Sermon, faced Hananiah's broken yoke, and had Baruch read his scroll to the people (Jeremiah 7:2; 28:1; 36:10)."
+        },
+        {
+          "name": "Potter's Gate",
+          "lng": 35.232,
+          "lat": 31.769,
+          "x": 34,
+          "y": 72,
+          "note": "Southern gate overlooking the Valley of Ben-Hinnom near the clay workshops where Jeremiah watched the potter reshape clay and shattered a clay jar as a sign (Jeremiah 18:2; 19:2)."
+        },
+        {
+          "name": "Court of the Guard",
+          "lng": 35.235,
+          "lat": 31.774,
+          "x": 40,
+          "y": 62,
+          "note": "Royal palace prison courtyard where Jeremiah was held during the final siege, bought the field at Anathoth, and was rescued from Malchiah's muddy cistern (Jeremiah 32:2; 38:6–13)."
+        }
+      ]
+    },
+    "jeremiah-judah-under-siege": {
+      "title": "Judah Under Babylonian Siege",
+      "context": "By 588–586 BC, Nebuchadnezzar's army had overrun Judah until only Jerusalem, Lachish, and Azekah remained standing—a moment echoed outside the Bible by the famous Lachish Letters (Jeremiah 34:7; 39:1–14; 40:1). Locations are approximate.",
+      "center": [
+        35.06,
+        31.7
+      ],
+      "zoom": 9,
+      "focusPlaces": [
+        "Jerusalem",
+        "Lachish",
+        "Azekah"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 68,
+          "y": 36,
+          "note": "Capital of Judah besieged for eighteen months until Babylonian forces breached the northern wall in July 586 BC and burned the Temple (Jeremiah 39:1–8; 52:4–14)."
+        },
+        {
+          "name": "Lachish",
+          "lng": 34.849,
+          "lat": 31.565,
+          "x": 24,
+          "y": 76,
+          "note": "Major fortified city of the Judean Shephelah—one of the last two outposts still fighting alongside Jerusalem when Babylon closed in (Jeremiah 34:7)."
+        },
+        {
+          "name": "Azekah",
+          "lng": 34.936,
+          "lat": 31.7,
+          "x": 34,
+          "y": 52,
+          "note": "Hilltop fortress guarding the Elah Valley; Lachish Letter IV reports that its fire signals could no longer be seen as Babylon advanced (Jeremiah 34:7)."
+        },
+        {
+          "name": "Ramah",
+          "lng": 35.234,
+          "lat": 31.855,
+          "x": 68,
+          "y": 18,
+          "note": "Staging point five miles north of Jerusalem where Babylonian guards collected captives in chains and released Jeremiah to join Gedaliah (Jeremiah 40:1–5)."
+        }
+      ]
+    },
+    "jeremiah-mizpah-and-egypt": {
+      "title": "Mizpah & the Flight to Egypt",
+      "context": "After Jerusalem fell, Governor Gedaliah gathered the surviving remnant at Mizpah. Following his assassination, terrified leaders camped near Bethlehem and ignored God's warning, taking Jeremiah and Baruch down to Tahpanhes in Egypt (Jeremiah 40–44). Locations are approximate.",
+      "center": [
+        33.7,
+        31.3
+      ],
+      "zoom": 7,
+      "focusPlaces": [
+        "Mizpah",
+        "Bethlehem",
+        "Tahpanhes"
+      ],
+      "places": [
+        {
+          "name": "Mizpah",
+          "lng": 35.217,
+          "lat": 31.885,
+          "x": 78,
+          "y": 26,
+          "note": "Benjamite hilltop town north of Jerusalem where Gedaliah governed the surviving remnant until Ishmael assassinated him (Jeremiah 40:6–41:3)."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 76,
+          "y": 42,
+          "note": "At Geruth Chimham near Bethlehem, Johanan and the survivors asked Jeremiah to seek God's guidance—then rejected God's command to stay in Judah (Jeremiah 41:17–42:22)."
+        },
+        {
+          "name": "Tahpanhes",
+          "lng": 32.167,
+          "lat": 30.861,
+          "x": 20,
+          "y": 74,
+          "note": "Egyptian border fortress on the eastern Nile Delta where Jeremiah buried large stones in the brick pavement as a sign of Babylon's coming invasion (Jeremiah 43:7–10)."
+        }
+      ]
+    },
+    "jeremiah-exile-to-babylon": {
+      "title": "The Road to Babylon",
+      "context": "Deportees from Judah marched north along the Fertile Crescent through Riblah and Carchemish before descending the Euphrates to Babylon—the very land to which Jeremiah sent his letter of seventy-year hope and where Seraiah sank the scroll of Babylon's doom (Jeremiah 29; 39:5; 46:2; 51:59–64). Locations are approximate.",
+      "center": [
+        39.8,
+        33.8
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Jerusalem",
+        "Riblah",
+        "Babylon"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 16,
+          "y": 66,
+          "note": "Starting point of the Babylonian deportations in 597, 586, and 582 BC, and the city to which God promised to restore the exiles after seventy years (Jeremiah 29:10; 52:28–30)."
+        },
+        {
+          "name": "Riblah",
+          "lng": 36.554,
+          "lat": 34.448,
+          "x": 28,
+          "y": 38,
+          "note": "Nebuchadnezzar's Syrian field headquarters on the Orontes River, where captured King Zedekiah was brought for judgment (Jeremiah 39:5–7; 52:9–10)."
+        },
+        {
+          "name": "Carchemish",
+          "lng": 38.015,
+          "lat": 36.83,
+          "x": 42,
+          "y": 16,
+          "note": "Strategic Euphrates crossing where Nebuchadnezzar decisively defeated Pharaoh Neco of Egypt in 605 BC, shifting the ancient Near East under Babylon (Jeremiah 46:2)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 86,
+          "y": 58,
+          "note": "Imperial capital on the Euphrates where Judean exiles received Jeremiah's letter, Seraiah sank the scroll, and King Jehoiachin was later freed from prison (Jeremiah 29:1; 51:63; 52:31)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "jeremiah-exile-route-to-babylon": {
+      "title": "The Exile Road to Babylon",
+      "subtitle": "From Jerusalem through Riblah and Carchemish to the Euphrates",
+      "reference": "Jeremiah 29:1; 39:5–7; 52:27–31",
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 16,
+          "y": 66,
+          "note": "Deportees leave the ruined capital of Judah for seventy years in exile (Jeremiah 29:10; 52:27)."
+        },
+        {
+          "name": "Riblah",
+          "lng": 36.554,
+          "lat": 34.448,
+          "x": 28,
+          "y": 38,
+          "note": "Nebuchadnezzar's military headquarters in Hamath where Zedekiah and Judah's nobles were judged (Jeremiah 39:5–6)."
+        },
+        {
+          "name": "Carchemish",
+          "lng": 38.015,
+          "lat": 36.83,
+          "x": 42,
+          "y": 16,
+          "note": "Northern arc of the Fertile Crescent following water along the Euphrates valley (Jeremiah 46:2)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 86,
+          "y": 58,
+          "note": "Exiles settle, plant gardens, pray for the city's peace, and await God's promised return (Jeremiah 29:4–14)."
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.776
+        ],
+        [
+          36.554,
+          34.448
+        ],
+        [
+          38.015,
+          36.83
+        ],
+        [
+          44.421,
+          32.536
+        ]
+      ]
+    },
+    "jeremiah-flight-to-egypt-route": {
+      "title": "The Remnant's Flight to Egypt",
+      "subtitle": "From Mizpah through Bethlehem to Tahpanhes",
+      "reference": "Jeremiah 41:17–43:7",
+      "stops": [
+        {
+          "name": "Mizpah",
+          "lng": 35.217,
+          "lat": 31.885,
+          "x": 78,
+          "y": 26,
+          "note": "After Gedaliah's murder, Johanan rescues the survivors from Mizpah (Jeremiah 41:10–16)."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 76,
+          "y": 42,
+          "note": "Camping at Geruth Chimham near Bethlehem, the remnant asks Jeremiah to pray—then refuses to obey (Jeremiah 41:17–43:4)."
+        },
+        {
+          "name": "Tahpanhes",
+          "lng": 32.167,
+          "lat": 30.861,
+          "x": 20,
+          "y": 74,
+          "note": "Against God's word, the group drags Jeremiah and Baruch into Egypt's eastern border city (Jeremiah 43:6–7)."
+        }
+      ],
+      "path": [
+        [
+          35.217,
+          31.885
+        ],
+        [
+          35.202,
+          31.705
+        ],
+        [
+          32.167,
+          30.861
+        ]
+      ]
+    }
+  }
+}

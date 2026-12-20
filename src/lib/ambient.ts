@@ -533,6 +533,17 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // Song of Solomon
+  "song-of-solomon-vineyards-of-en-gedi": "garden",
+  "song-of-solomon-a-lily-among-thorns": "garden",
+  "song-of-solomon-winter-is-past": "garden",
+  "song-of-solomon-searching-through-the-night": "night",
+  "song-of-solomon-the-royal-wedding-procession": "city",
+  "song-of-solomon-the-walled-garden": "garden",
+  "song-of-solomon-the-knock-at-night": "night",
+  "song-of-solomon-beloved-among-the-lilies": "garden",
+  "song-of-solomon-morning-in-the-vineyards": "garden",
+  "song-of-solomon-love-strong-as-death": "wilderness",
   // Deuteronomy (v1.1, Dec 19, 2026): the whole book is Moses speaking to Israel camped on the plains of Moab, so the camp and assembly = wilderness.
   // The journeys retold from Horeb to Moab and the wilderness-road memories = desert; towns, city gates and cities of refuge = city;
   // the firstfruits harvest = garden; Mount Nebo and the land seen across the Jordan = wilderness.

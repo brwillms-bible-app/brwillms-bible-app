@@ -70,6 +70,7 @@ describe("In History historical witnesses & archaeology", () => {
       "deuteronomy",
       "joshua",
       "ruth",
+      "song-of-solomon",
       "luke",
       "john",
     ]);

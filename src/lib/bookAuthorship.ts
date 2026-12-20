@@ -65,6 +65,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It covers David’s reign (the date of writing is uncertain); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  "song-of-solomon": {
+    writtenBy: "Associated with King Solomon in its opening title ('Solomon's Song of Songs,' 1:1), reflecting Israel's royal wisdom and lyric tradition.",
+    transmitted:
+      "Rooted in Israel's united-kingdom era (c. 10th century BC) and preserved in the Hebrew Scriptures, including four Dead Sea Scrolls manuscripts from Qumran.",
+  },
   "1-kings": {
     writtenBy: "The author is not named; traditionally associated with later prophetic scribes.",
     transmitted:

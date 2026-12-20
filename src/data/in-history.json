@@ -759,5 +759,105 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "song-of-solomon-qumran-canticles",
+    "book": "song-of-solomon",
+    "title": "Dead Sea Scrolls Song of Songs Manuscripts (4QCant^a, 4QCant^b, 6QCant)",
+    "source": "Qumran Caves 4 and 6 manuscripts (Israel Antiquities Authority / Leon Levy Dead Sea Scrolls Digital Library)",
+    "date": "c. 50 BC – AD 50",
+    "summary": "Four Hebrew manuscript fragments of Song of Solomon discovered in Caves 4 and 6 at Qumran (4QCant^a, 4QCant^b, 4QCant^c, and 6QCant) preserve passages from chapters 1–7, demonstrating that the Song was copied, circulated, and treasured in Judea centuries before the medieval Masoretic codices.",
+    "limits": "Two of the Qumran scrolls appear to be abbreviated or liturgical excerpts rather than full manuscripts, and they date centuries after Solomon's reign.",
+    "sceneIds": [
+      "song-of-solomon-vineyards-of-en-gedi",
+      "song-of-solomon-winter-is-past",
+      "song-of-solomon-the-walled-garden"
+    ],
+    "mapPins": [
+      "En-gedi",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "song-of-solomon-en-gedi-balsam-oasis",
+    "book": "song-of-solomon",
+    "title": "Ancient En-gedi Oasis, Henna & Balsam Cultivation",
+    "source": "Tel Goren & En-gedi excavations (Benjamin Mazar, 1961–1965; Ephraim Stern & Yizhar Hirschfeld, 1990s–2000s)",
+    "date": "Iron Age II – Roman period (c. 7th century BC – 1st century AD)",
+    "summary": "Archaeological excavations at Tel Goren and the freshwater springs of En-gedi uncovered terraced irrigation systems, perfume workshops, and botanical evidence of aromatic spice and balsam cultivation on the western shore of the Dead Sea—matching the fragrant oasis imagery of 'the vineyards of En-gedi' in Song 1:14.",
+    "limits": "The main excavated perfume workshops at Tel Goren date to the late Judean monarchy and Second Temple periods rather than the 10th century BC.",
+    "sceneIds": [
+      "song-of-solomon-vineyards-of-en-gedi",
+      "song-of-solomon-love-strong-as-death"
+    ],
+    "personIds": [
+      "shulammite",
+      "solomon"
+    ],
+    "mapPins": [
+      "En-gedi"
+    ]
+  },
+  {
+    "id": "song-of-solomon-lebanon-cedar-trade",
+    "book": "song-of-solomon",
+    "title": "Phoenician Timber Trade & Cedars of Lebanon",
+    "source": "Iron Age cedar timber analyses in Judah/Jerusalem and Phoenician-Israelite trade records (Ramat Rahel & City of David botanical studies)",
+    "date": "c. 10th–7th century BC",
+    "summary": "Charred beams of Cedrus libani recovered from elite Iron Age buildings in Jerusalem and royal Judean sites confirm the long-distance import of prized Lebanon cedar—illuminating the Song's references to cedar beams (1:17) and Solomon's wedding carriage built 'out of the timber of Lebanon' (3:9).",
+    "limits": "Recovered cedar timbers confirm the prestige trade in Lebanon wood across royal Judean architecture rather than identifying Solomon's specific carriage.",
+    "sceneIds": [
+      "song-of-solomon-the-royal-wedding-procession",
+      "song-of-solomon-the-walled-garden"
+    ],
+    "personIds": [
+      "solomon"
+    ],
+    "mapPins": [
+      "Mount Lebanon",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "song-of-solomon-ancient-near-eastern-love-poetry",
+    "book": "song-of-solomon",
+    "title": "Ancient Egyptian & Near Eastern Love Lyrics",
+    "source": "New Kingdom Egyptian love poems (Papyrus Chester Beatty I, Papyrus Harris 500; British Museum & Chester Beatty Library)",
+    "date": "c. 1300–1150 BC",
+    "summary": "Ancient Egyptian love songs use remarkably similar literary conventions—calling a beloved 'sister' or 'brother' as terms of endearment, comparing lovers to gazelles and garden flowers, and alternating voices in dialogue—showing that Song of Solomon speaks in the authentic poetic idiom of the ancient Near East.",
+    "limits": "Shared poetic conventions illustrate the literary world of the ancient Near East rather than direct literary borrowing.",
+    "sceneIds": [
+      "song-of-solomon-a-lily-among-thorns",
+      "song-of-solomon-the-walled-garden",
+      "song-of-solomon-morning-in-the-vineyards"
+    ],
+    "personIds": [
+      "shulammite",
+      "solomon"
+    ],
+    "mapPins": [
+      "Plain of Sharon",
+      "Mount Carmel"
+    ]
+  },
+  {
+    "id": "song-of-solomon-israelite-signet-seals",
+    "book": "song-of-solomon",
+    "title": "Iron Age Hebrew Signet Seals ('A Seal Upon Your Heart')",
+    "source": "Excavated Iron Age Judahite and Israelite stone stamp seals from Jerusalem, Lachish, and Megiddo (Israel Museum)",
+    "date": "c. 9th–6th century BC",
+    "summary": "Hundreds of carved semi-precious stone signet seals worn on a cord over the chest or on the arm/hand have been excavated across ancient Israel and Judah. A seal carried its owner's unique name and legal authority—giving vivid historical weight to the bride's plea, 'Set me as a seal over your heart, as a seal upon your arm' (8:6).",
+    "limits": "Archaeological signet seals illustrate the everyday cultural symbol of personal identity and covenant permanence rather than belonging to a specific figure in the Song.",
+    "sceneIds": [
+      "song-of-solomon-love-strong-as-death"
+    ],
+    "personIds": [
+      "shulammite",
+      "solomon"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Mount Zion"
+    ]
   }
 ]

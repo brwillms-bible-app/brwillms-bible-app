@@ -1,0 +1,112 @@
+{
+  "_note": "Collectible character and promise cards for Daniel. Every portrait uses living biblical scenery; Narrator is never included.",
+  "bookId": "daniel",
+  "bookName": "Daniel",
+  "cards": [
+    {
+      "id": "char-daniel",
+      "title": "Daniel",
+      "type": "character",
+      "bookId": "daniel",
+      "sceneId": "daniel-lions-den",
+      "passageRef": "Daniel 1:6–12:13",
+      "blurb": "The Judean exile who resolved to honor God in Babylon, interpreted kings' dreams, prayed three times a day toward Jerusalem, and received visions of God's everlasting kingdom.",
+      "characterId": "daniel",
+      "portrait": "/art/vignettes/daniel/char-daniel.webp",
+      "keyMoment": "Prays with his windows open toward Jerusalem even after the decree is signed (6:10), and later hears, 'Daniel, you are a man who is highly precious' (10:11)."
+    },
+    {
+      "id": "char-shadrach-meshach-and-abednego",
+      "title": "Shadrach, Meshach, and Abednego",
+      "type": "character",
+      "bookId": "daniel",
+      "sceneId": "daniel-fiery-furnace",
+      "passageRef": "Daniel 1:6–3:30",
+      "blurb": "Daniel's three friends from Judah who stood together in the king's court and refused to bow to the golden statue, trusting God whether or not He delivered them.",
+      "characterId": "shadrach-meshach-and-abednego",
+      "portrait": "/art/vignettes/daniel/char-shadrach-meshach-and-abednego.webp",
+      "keyMoment": "'But even if He does not, let it be known to you, O king, that we will not serve your gods or worship the golden statue you have set up' (3:18)."
+    },
+    {
+      "id": "char-nebuchadnezzar",
+      "title": "King Nebuchadnezzar",
+      "type": "character",
+      "bookId": "daniel",
+      "sceneId": "daniel-humbling-of-nebuchadnezzar",
+      "passageRef": "Daniel 1:1–4:37",
+      "blurb": "The powerful king of Babylon who conquered Jerusalem, dreamed of a great statue and a great tree, and was humbled until he praised the King of heaven.",
+      "characterId": "nebuchadnezzar",
+      "portrait": "/art/vignettes/daniel/char-nebuchadnezzar.webp",
+      "keyMoment": "Restored, he declares: 'Now I, Nebuchadnezzar, praise and exalt and glorify the King of heaven' (4:37)."
+    },
+    {
+      "id": "char-belshazzar",
+      "title": "King Belshazzar",
+      "type": "character",
+      "bookId": "daniel",
+      "sceneId": "daniel-writing-on-the-wall",
+      "passageRef": "Daniel 5:1–30; 7:1; 8:1",
+      "blurb": "The king of Babylon whose feast used the temple vessels from Jerusalem, who saw a hand write on the wall, and who did not humble his heart.",
+      "characterId": "belshazzar",
+      "portrait": "/art/vignettes/daniel/char-belshazzar.webp",
+      "keyMoment": "Hears Daniel's verdict: 'you have been weighed on the scales and found deficient' (5:27)."
+    },
+    {
+      "id": "char-darius-the-mede",
+      "title": "Darius the Mede",
+      "type": "character",
+      "bookId": "daniel",
+      "sceneId": "daniel-lions-den",
+      "passageRef": "Daniel 5:31–6:28; 9:1",
+      "blurb": "The ruler who valued Daniel, was trapped by his own unchangeable decree, and hurried to the lions' den at dawn.",
+      "characterId": "darius-the-mede",
+      "portrait": "/art/vignettes/daniel/char-darius-the-mede.webp",
+      "keyMoment": "Cries out at the den, 'O Daniel, servant of the living God, has your God, whom you serve continually, been able to deliver you from the lions?' (6:20)."
+    },
+    {
+      "id": "char-gabriel",
+      "title": "Gabriel",
+      "type": "character",
+      "bookId": "daniel",
+      "sceneId": "daniel-ram-and-goat",
+      "passageRef": "Daniel 8:16–26; 9:21–27",
+      "blurb": "The heavenly messenger sent to explain Daniel's vision by the Ulai Canal and to give him insight into the seventy weeks.",
+      "characterId": "gabriel",
+      "portrait": "/art/vignettes/daniel/char-gabriel.webp",
+      "keyMoment": "Comes to Daniel 'in swift flight about the time of the evening sacrifice' and says, 'O Daniel, I have come now to give you insight and understanding' (9:21–22)."
+    },
+    {
+      "id": "promise-daniel-everlasting-kingdom",
+      "title": "An Everlasting Kingdom",
+      "type": "promise",
+      "bookId": "daniel",
+      "sceneId": "daniel-nebuchadnezzars-statue-dream",
+      "passageRef": "Daniel 2:44; 7:13–14",
+      "blurb": "Earthly empires rise and crumble, but the God of heaven will set up a kingdom that will never be destroyed.",
+      "portrait": "/art/vignettes/daniel/promise-daniel-everlasting-kingdom.webp",
+      "keyMoment": "In the days of those kings, the God of heaven will set up a kingdom that will never be destroyed... but will itself stand forever."
+    },
+    {
+      "id": "promise-daniel-delivered-from-furnace-and-lions",
+      "title": "Delivered from the Furnace & the Lions",
+      "type": "promise",
+      "bookId": "daniel",
+      "sceneId": "daniel-lions-den",
+      "passageRef": "Daniel 3:17–18; 6:22",
+      "blurb": "God is able to deliver His servants, and He sent His angel to shut the mouths of the lions.",
+      "portrait": "/art/vignettes/daniel/promise-daniel-delivered-from-furnace-and-lions.webp",
+      "keyMoment": "My God sent His angel and shut the mouths of the lions. They have not hurt me, for I was found innocent in His sight."
+    },
+    {
+      "id": "promise-daniel-shine-like-the-stars",
+      "title": "Shine Like the Stars",
+      "type": "promise",
+      "bookId": "daniel",
+      "sceneId": "daniel-time-of-the-end",
+      "passageRef": "Daniel 12:2–3",
+      "blurb": "Many who sleep in the dust will awake, and those who lead many to righteousness will shine like the stars forever and ever.",
+      "portrait": "/art/vignettes/daniel/promise-daniel-shine-like-the-stars.webp",
+      "keyMoment": "Then the wise will shine like the brightness of the heavens, and those who lead many to righteousness will shine like the stars forever and ever."
+    }
+  ]
+}

@@ -65,6 +65,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It covers David’s reign (the date of writing is uncertain); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  "daniel": {
+    writtenBy: "Traditionally attributed to Daniel, the Judean exile who served in the courts of Babylon and Persia; the book speaks of Daniel in the third person (chapters 1–6) and the first person (chapters 7–12).",
+    transmitted:
+      "Set across the Babylonian exile and early Persian period (c. 605–536 BC); written in Hebrew and Aramaic and preserved in the Hebrew Scriptures, with eight Daniel manuscripts found among the Dead Sea Scrolls at Qumran.",
+  },
   "1-kings": {
     writtenBy: "The author is not named; traditionally associated with later prophetic scribes.",
     transmitted:

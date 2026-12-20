@@ -533,6 +533,19 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // Daniel
+  "daniel-royal-court-resolve": "city",
+  "daniel-nebuchadnezzars-statue-dream": "night",
+  "daniel-fiery-furnace": "city",
+  "daniel-humbling-of-nebuchadnezzar": "city",
+  "daniel-writing-on-the-wall": "night",
+  "daniel-lions-den": "city",
+  "daniel-four-beasts-and-son-of-man": "sea",
+  "daniel-ram-and-goat": "river",
+  "daniel-seventy-weeks": "city",
+  "daniel-vision-by-the-tigris": "river",
+  "daniel-kings-of-the-south-and-north": "river",
+  "daniel-time-of-the-end": "river",
   // Deuteronomy (v1.1, Dec 19, 2026): the whole book is Moses speaking to Israel camped on the plains of Moab, so the camp and assembly = wilderness.
   // The journeys retold from Horeb to Moab and the wilderness-road memories = desert; towns, city gates and cities of refuge = city;
   // the firstfruits harvest = garden; Mount Nebo and the land seen across the Jordan = wilderness.

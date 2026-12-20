@@ -759,5 +759,142 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "daniel-babylonian-chronicles-jerusalem-597",
+    "book": "daniel",
+    "title": "Babylonian Chronicle: Nebuchadnezzar Captures Jerusalem (597 BC)",
+    "source": "Babylonian Chronicle tablet BM 21946 (British Museum); translation in A. K. Grayson, Assyrian and Babylonian Chronicles (1975)",
+    "date": "Written in the Neo-Babylonian/early Persian period; records events of 605–594 BC",
+    "summary": "A clay tablet in the Babylonian Chronicle series records that in Nebuchadnezzar's seventh year (597 BC) he marched to Judah, besieged 'the city of Judah,' captured it and its king, appointed a king of his choice, and took heavy tribute to Babylon. It is an outside Babylonian record of Nebuchadnezzar's campaigns against Jerusalem in the era when Daniel was taken to Babylon (Daniel 1:1–2).",
+    "limits": "The tablet describes the 597 BC capture under Jehoiachin, not the earlier third year of Jehoiakim (c. 605 BC) named in Daniel 1:1, and it does not mention Daniel or the temple vessels.",
+    "sceneIds": [
+      "daniel-royal-court-resolve"
+    ],
+    "personIds": [
+      "daniel",
+      "nebuchadnezzar"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Babylon"
+    ]
+  },
+  {
+    "id": "daniel-ishtar-gate-nebuchadnezzar-bricks",
+    "book": "daniel",
+    "title": "Ishtar Gate & Nebuchadnezzar II Building Inscriptions",
+    "source": "Babylon excavations by the Deutsche Orient-Gesellschaft (Robert Koldewey, 1899–1917); Ishtar Gate reconstructed in the Pergamon Museum, Berlin",
+    "date": "Reign of Nebuchadnezzar II (605–562 BC)",
+    "summary": "Excavators uncovered Babylon's blue-glazed Ishtar Gate and Processional Way decorated with lions, bulls, and dragons, along with thousands of bricks stamped with Nebuchadnezzar's name and building inscriptions in which the king boasts of the great works he built in Babylon—a fitting backdrop for his words, 'Is this not Babylon the Great, which I myself have built...?' (Daniel 4:30).",
+    "limits": "The inscriptions show Nebuchadnezzar's building program and royal pride in general; they do not record his illness or the events of Daniel 4.",
+    "sceneIds": [
+      "daniel-royal-court-resolve",
+      "daniel-humbling-of-nebuchadnezzar"
+    ],
+    "personIds": [
+      "nebuchadnezzar"
+    ],
+    "mapPins": [
+      "Babylon"
+    ]
+  },
+  {
+    "id": "daniel-prayer-of-nabonidus-4q242",
+    "book": "daniel",
+    "title": "Prayer of Nabonidus (4Q242) from Qumran",
+    "source": "Qumran Cave 4 Aramaic fragments (4Q242), Dead Sea Scrolls",
+    "date": "c. 1st century BC",
+    "summary": "An Aramaic text from Qumran tells of Nabonidus, king of Babylon, afflicted with a bad inflammation for seven years in Teima until a Jewish diviner told him to give honor to the name of the Most High God. It shows that a Jewish tradition of a Babylonian king humbled for seven years and restored through honoring the Most High circulated in the Second Temple period, echoing the seven times and the praise of the Most High in Daniel 4.",
+    "limits": "The text names Nabonidus rather than Nebuchadnezzar and is fragmentary and much later than the events; scholars debate how it relates to Daniel 4, so it is a parallel tradition, not a record of Nebuchadnezzar's illness.",
+    "sceneIds": [
+      "daniel-humbling-of-nebuchadnezzar"
+    ],
+    "personIds": [
+      "nebuchadnezzar",
+      "daniel"
+    ],
+    "mapPins": [
+      "Babylon"
+    ]
+  },
+  {
+    "id": "daniel-nabonidus-cylinder-belshazzar",
+    "book": "daniel",
+    "title": "Nabonidus Cylinders & the Nabonidus Chronicle: Belshazzar in Babylon",
+    "source": "Nabonidus cylinder inscriptions from Ur and Sippar, and the Nabonidus Chronicle (BM 35382), British Museum",
+    "date": "Reign of Nabonidus (556–539 BC)",
+    "summary": "Royal inscriptions of Nabonidus, the last king of Babylon, name his eldest son Belshazzar and pray for him, and the Nabonidus Chronicle reports that while Nabonidus stayed in the oasis of Teima for years, the crown prince was in Akkad (Babylonia). These finds established that Belshazzar was a real historical figure who exercised royal authority in Babylon—consistent with Belshazzar ruling in Babylon in Daniel 5 and offering Daniel the position of 'third highest ruler in the kingdom' (5:16).",
+    "limits": "The texts do not call Belshazzar 'king' in the full sense and do not describe the banquet or the writing on the wall; Daniel 5:2 calls Nebuchadnezzar Belshazzar's 'father,' which many scholars read as 'predecessor' or 'ancestor.'",
+    "sceneIds": [
+      "daniel-writing-on-the-wall"
+    ],
+    "personIds": [
+      "belshazzar",
+      "daniel"
+    ],
+    "mapPins": [
+      "Babylon"
+    ]
+  },
+  {
+    "id": "daniel-cyrus-cylinder-539",
+    "book": "daniel",
+    "title": "Cyrus Cylinder: The Fall of Babylon (539 BC)",
+    "source": "Cyrus Cylinder (BM 90920), British Museum; found at Babylon by Hormuzd Rassam in 1879",
+    "date": "c. 539–530 BC",
+    "summary": "A clay cylinder inscribed for Cyrus the Great describes how he entered Babylon without battle, and it says he allowed displaced peoples to return to their homelands. It gives a Persian-era witness to the fall of Babylon and the rise of Persian rule that Daniel places after Belshazzar's death, when 'Darius the Mede received the kingdom' and Daniel lived on 'until the first year of King Cyrus' (Daniel 5:30–31; 1:21; 6:28).",
+    "limits": "The cylinder is royal propaganda written for Cyrus and does not mention the Jews, Daniel, or Darius the Mede; the identity of Darius the Mede remains debated among historians.",
+    "sceneIds": [
+      "daniel-writing-on-the-wall",
+      "daniel-lions-den"
+    ],
+    "personIds": [
+      "darius-the-mede",
+      "daniel"
+    ],
+    "mapPins": [
+      "Babylon"
+    ]
+  },
+  {
+    "id": "daniel-qumran-daniel-manuscripts",
+    "book": "daniel",
+    "title": "Dead Sea Scrolls Manuscripts of Daniel (1QDan^a–b, 4QDan^a–e, 6QpapDan)",
+    "source": "Qumran Caves 1, 4, and 6 manuscripts, Israel Antiquities Authority / Leon Levy Dead Sea Scrolls Digital Library",
+    "date": "c. 125 BC – AD 50",
+    "summary": "Eight manuscripts of Daniel were found at Qumran, preserving portions of every chapter. They show the book switching from Hebrew to Aramaic at 2:4 and back to Hebrew at 8:1, just as in the later Masoretic text, and Daniel is quoted as a prophet in the Qumran text 4QFlorilegium—evidence that Daniel was copied and revered in Judea by the first century BC.",
+    "limits": "The Qumran copies date centuries after the exile and are fragmentary, so they witness the book's transmission rather than the events it describes.",
+    "sceneIds": [
+      "daniel-nebuchadnezzars-statue-dream",
+      "daniel-four-beasts-and-son-of-man",
+      "daniel-ram-and-goat"
+    ],
+    "personIds": [
+      "daniel"
+    ],
+    "mapPins": [
+      "Babylon"
+    ]
+  },
+  {
+    "id": "daniel-susa-palace-ulai",
+    "book": "daniel",
+    "title": "Susa, Citadel of Elam & the Ulai (Karkheh/Shaur) Waterways",
+    "source": "French excavations at Susa (Marcel Dieulafoy, 1880s; Jacques de Morgan and Roland de Mecquenem, 1897–1930s)",
+    "date": "Elamite through Achaemenid Persian periods (c. 6th–4th century BC)",
+    "summary": "Excavations at Susa uncovered the fortified citadel and the Achaemenid palace of Darius I with glazed brick reliefs, confirming Susa as a major royal center of Elam and Persia, the 'citadel of Susa, in the province of Elam' where Daniel saw himself beside the Ulai Canal (Daniel 8:2).",
+    "limits": "The excavated royal palace mainly dates to Darius I and later, after Daniel's lifetime, and the exact course of the ancient Ulai canal is debated.",
+    "sceneIds": [
+      "daniel-ram-and-goat"
+    ],
+    "personIds": [
+      "daniel",
+      "gabriel"
+    ],
+    "mapPins": [
+      "Susa",
+      "Ulai Canal"
+    ]
   }
 ]

@@ -1,0 +1,79 @@
+{
+  "_note": "Character cast for Daniel. Narrator is never included.",
+  "bookId": "daniel",
+  "people": [
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "role": "Judean exile, royal adviser & prophet",
+      "bio": "A young noble from Judah carried to Babylon (1:1–6), renamed Belteshazzar, who resolved not to defile himself with the king's food. God gave him insight into visions and dreams. He served under Nebuchadnezzar, Belshazzar, Darius, and Cyrus, survived the lions' den, prayed and confessed Israel's sin, and received visions of coming kingdoms and the time of the end.",
+      "sceneIds": [
+        "daniel-royal-court-resolve",
+        "daniel-nebuchadnezzars-statue-dream",
+        "daniel-humbling-of-nebuchadnezzar",
+        "daniel-writing-on-the-wall",
+        "daniel-lions-den",
+        "daniel-four-beasts-and-son-of-man",
+        "daniel-ram-and-goat",
+        "daniel-seventy-weeks",
+        "daniel-vision-by-the-tigris",
+        "daniel-kings-of-the-south-and-north",
+        "daniel-time-of-the-end"
+      ]
+    },
+    {
+      "id": "shadrach-meshach-and-abednego",
+      "name": "Shadrach, Meshach, and Abednego",
+      "role": "Daniel's three faithful friends (Hananiah, Mishael & Azariah)",
+      "bio": "Three young men of Judah taken to Babylon with Daniel and renamed by the chief official (1:6–7). They joined Daniel's ten-day vegetable test, prayed with him for the meaning of the king's dream, were appointed over the province of Babylon, and refused to worship Nebuchadnezzar's golden statue—trusting God even as they were thrown into the blazing furnace, where a fourth figure walked with them.",
+      "sceneIds": [
+        "daniel-royal-court-resolve",
+        "daniel-nebuchadnezzars-statue-dream",
+        "daniel-fiery-furnace"
+      ]
+    },
+    {
+      "id": "nebuchadnezzar",
+      "name": "King Nebuchadnezzar",
+      "role": "King of Babylon",
+      "bio": "The Babylonian king who besieged Jerusalem and carried off temple articles and young nobles (1:1–3). Troubled by dreams, he threatened his wise men, then confessed Daniel's God as 'the God of gods.' He built a golden statue, threw the three friends into the furnace, and later was humbled until he acknowledged 'that the Most High rules over the kingdom of mankind' (4:34–37).",
+      "sceneIds": [
+        "daniel-royal-court-resolve",
+        "daniel-nebuchadnezzars-statue-dream",
+        "daniel-fiery-furnace",
+        "daniel-humbling-of-nebuchadnezzar",
+        "daniel-writing-on-the-wall"
+      ]
+    },
+    {
+      "id": "belshazzar",
+      "name": "King Belshazzar",
+      "role": "King of Babylon at its fall",
+      "bio": "Ruler in Babylon who held a great feast for a thousand nobles and drank from the gold vessels taken from the temple in Jerusalem. A hand wrote on the plaster of the wall; Daniel read MENE, MENE, TEKEL, PARSIN, and that very night Belshazzar was slain (5:30).",
+      "sceneIds": [
+        "daniel-writing-on-the-wall",
+        "daniel-four-beasts-and-son-of-man"
+      ]
+    },
+    {
+      "id": "darius-the-mede",
+      "name": "Darius the Mede",
+      "role": "Ruler who received the kingdom after Babylon's fall",
+      "bio": "Darius the Mede received the kingdom at age sixty-two (5:31) and appointed Daniel among three administrators. Tricked into signing a decree forbidding petitions to any god, he was distressed but could not change it; he spent the night fasting, hurried to the den at dawn, and rejoiced that Daniel's God had delivered him.",
+      "sceneIds": [
+        "daniel-lions-den",
+        "daniel-seventy-weeks"
+      ]
+    },
+    {
+      "id": "gabriel",
+      "name": "Gabriel",
+      "role": "Heavenly messenger sent to give insight",
+      "bio": "A heavenly messenger named by a voice from between the banks of the Ulai: 'Gabriel, explain the vision to this man' (8:16). He explained the ram and goat vision and later came to Daniel in swift flight at the time of the evening sacrifice to give insight into the seventy weeks (9:21–27).",
+      "sceneIds": [
+        "daniel-ram-and-goat",
+        "daniel-seventy-weeks"
+      ]
+    }
+  ]
+}

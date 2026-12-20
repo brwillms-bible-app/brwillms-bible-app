@@ -1,0 +1,339 @@
+{
+  "_note": "Maps and routes for Philippians: Rome to Philippi, Roman colony of Philippi & Via Egnatia, Epaphroditus's courier journey, and Paul's Roman house arrest.",
+  "maps": {
+    "philippians-rome-to-philippi": {
+      "title": "From Rome to Philippi Across the Adriatic",
+      "context": "Paul wrote Philippians from Roman custody (around AD 60–62) to his dearest partner church in Macedonia—nearly 800 miles away along the Appian Way, across the Adriatic Sea, and eastward along the Via Egnatia. Locations are approximate.",
+      "center": [
+        18.5,
+        41.2
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Rome",
+        "Philippi",
+        "Thessalonica"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 20,
+          "y": 35,
+          "note": "Imperial capital where Paul wrote Philippians in chains under the watch of the palace guard (Philippians 1:13; 4:22)."
+        },
+        {
+          "name": "Brundisium",
+          "lng": 17.942,
+          "lat": 40.633,
+          "x": 47,
+          "y": 52,
+          "note": "Principal Italian Adriatic harbor at the end of the Appian Way for crossings to Greece and Macedonia."
+        },
+        {
+          "name": "Dyrrhachium",
+          "lng": 19.456,
+          "lat": 41.324,
+          "x": 56,
+          "y": 42,
+          "note": "Western Adriatic port where Rome's great military highway, the Via Egnatia, began its eastward march across Macedonia."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 74,
+          "y": 51,
+          "note": "Capital of Macedonia where the Philippians sent aid to Paul 'again and again' in the early days of the gospel (Philippians 4:16)."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.287,
+          "lat": 41.013,
+          "x": 84,
+          "y": 46,
+          "note": "Proud Roman colony in eastern Macedonia and Paul's first European church, partnered with him from the first day (Philippians 1:1, 5)."
+        }
+      ]
+    },
+    "philippians-philippi-colony": {
+      "title": "Philippi: Roman Colony on the Via Egnatia",
+      "context": "Refounded by Augustus for Roman military veterans with Latin civic status and Roman citizenship, Philippi sat on the Via Egnatia ten miles inland from its Aegean port at Neapolis—giving special resonance to Paul's reminder that 'our citizenship is in heaven' (3:20). Locations are approximate.",
+      "center": [
+        24.25,
+        40.98
+      ],
+      "zoom": 10,
+      "focusPlaces": [
+        "Philippi",
+        "Neapolis",
+        "Via Egnatia"
+      ],
+      "places": [
+        {
+          "name": "Philippi",
+          "lng": 24.287,
+          "lat": 41.013,
+          "x": 48,
+          "y": 42,
+          "note": "Roman colony (Colonia Iulia Augusta Philippensis) with a stone-paved forum, theater, and diverse house churches led by overseers and deacons (Philippians 1:1)."
+        },
+        {
+          "name": "Via Egnatia",
+          "lng": 24.18,
+          "lat": 41.025,
+          "x": 34,
+          "y": 38,
+          "note": "Paved Roman imperial highway running directly through Philippi's center, linking the Adriatic to Byzantium."
+        },
+        {
+          "name": "Neapolis",
+          "lng": 24.412,
+          "lat": 40.939,
+          "x": 68,
+          "y": 64,
+          "note": "Aegean seaport of Philippi (modern Kavala), where travelers and couriers like Epaphroditus embarked or landed ten miles from the city."
+        },
+        {
+          "name": "Amphipolis",
+          "lng": 23.846,
+          "lat": 40.822,
+          "x": 16,
+          "y": 78,
+          "note": "Major Way-station west along the Via Egnatia on the road toward Thessalonica."
+        }
+      ]
+    },
+    "philippians-epaphroditus-courier-route": {
+      "title": "Epaphroditus's Courier Journey",
+      "context": "Epaphroditus traveled roughly 800 miles from Philippi to Rome bearing the church's financial gift, fell gravely ill near death while ministering to Paul, and then carried this letter back across Italy, the Adriatic, and Macedonia (Philippians 2:25–30; 4:18). Locations are approximate.",
+      "center": [
+        18.5,
+        41
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Rome",
+        "Neapolis",
+        "Philippi"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 32,
+          "note": "Where Epaphroditus delivered Philippi's gift, nearly died of illness, and received Paul's letter to carry home."
+        },
+        {
+          "name": "Brundisium",
+          "lng": 17.942,
+          "lat": 40.633,
+          "x": 46,
+          "y": 54,
+          "note": "Adriatic ferry port connecting the Appian Way in Italy to Macedonia's Via Egnatia."
+        },
+        {
+          "name": "Dyrrhachium",
+          "lng": 19.456,
+          "lat": 41.324,
+          "x": 56,
+          "y": 42,
+          "note": "Landing port on the Illyrian coast leading onto the Via Egnatia."
+        },
+        {
+          "name": "Neapolis",
+          "lng": 24.412,
+          "lat": 40.939,
+          "x": 86,
+          "y": 50,
+          "note": "Port city serving Philippi for sea routes across the northern Aegean."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.287,
+          "lat": 41.013,
+          "x": 82,
+          "y": 44,
+          "note": "Home church eager to welcome Epaphroditus 'in the Lord with great joy' (Philippians 2:29)."
+        }
+      ]
+    },
+    "philippians-rome-house-arrest": {
+      "title": "Paul in Chains & Caesar's Household in Rome",
+      "context": "Held under Roman military custody awaiting trial before Caesar, Paul was guarded in shifts by soldiers of the Praetorian Guard—so his chains made Christ known across the palace guard and even among believers in Caesar's household (Philippians 1:13; 4:22). Locations are approximate.",
+      "center": [
+        12.495,
+        41.9
+      ],
+      "zoom": 12.5,
+      "focusPlaces": [
+        "Rome",
+        "Praetorian Camp"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.485,
+          "lat": 41.893,
+          "x": 42,
+          "y": 54,
+          "note": "Heart of the imperial city where Paul awaited Caesar's verdict in rented quarters under military guard."
+        },
+        {
+          "name": "Praetorian Camp",
+          "lng": 12.506,
+          "lat": 41.906,
+          "x": 68,
+          "y": 34,
+          "note": "Castra Praetoria, fortified barracks of the elite imperial guard whose soldiers rotated watch over Paul (Philippians 1:13)."
+        },
+        {
+          "name": "Palatine Hill",
+          "lng": 12.487,
+          "lat": 41.889,
+          "x": 46,
+          "y": 62,
+          "note": "Seat of the imperial residences and administration—home to the civil servants and staff known as 'the household of Caesar' (Philippians 4:22)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "philippians-epaphroditus-journey": {
+      "title": "Epaphroditus's Journey Between Rome and Philippi",
+      "subtitle": "From Rome down the Appian Way to Brundisium, across the Adriatic to Dyrrhachium, and east along the Via Egnatia to Philippi (Philippians 2:25–30).",
+      "color": "#6a7db8",
+      "overviewMapIds": [
+        "philippians-rome-to-philippi",
+        "philippians-epaphroditus-courier-route"
+      ],
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 32,
+          "note": "Paul entrusts his letter of gratitude and joy to the recovered Epaphroditus."
+        },
+        {
+          "name": "Brundisium",
+          "lng": 17.942,
+          "lat": 40.633,
+          "x": 46,
+          "y": 54,
+          "note": "Embarking across the Strait of Otranto at the foot of the Appian Way."
+        },
+        {
+          "name": "Dyrrhachium",
+          "lng": 19.456,
+          "lat": 41.324,
+          "x": 56,
+          "y": 42,
+          "note": "Entering Macedonia at the western terminus of the Via Egnatia."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 74,
+          "y": 51,
+          "note": "Passing through Macedonia's capital where Philippi had once supported Paul."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.287,
+          "lat": 41.013,
+          "x": 84,
+          "y": 46,
+          "note": "Delivering Paul's letter to the church and reuniting with his anxious home congregation."
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.902
+        ],
+        [
+          15.2,
+          41.1
+        ],
+        [
+          17.942,
+          40.633
+        ],
+        [
+          19.456,
+          41.324
+        ],
+        [
+          21.3,
+          41
+        ],
+        [
+          22.944,
+          40.64
+        ],
+        [
+          24.287,
+          41.013
+        ]
+      ]
+    },
+    "philippians-via-egnatia-macedonia": {
+      "title": "The Via Egnatia Through Philippi to Neapolis",
+      "subtitle": "Rome's paved imperial highway linking Amphipolis, the Roman colony of Philippi, and its Aegean harbor at Neapolis.",
+      "color": "#c0843c",
+      "overviewMapIds": [
+        "philippians-philippi-colony"
+      ],
+      "stops": [
+        {
+          "name": "Amphipolis",
+          "lng": 23.846,
+          "lat": 40.822,
+          "x": 16,
+          "y": 78,
+          "note": "Western approach along the Via Egnatia from Thessalonica."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.287,
+          "lat": 41.013,
+          "x": 48,
+          "y": 42,
+          "note": "Roman colony bisected by the Via Egnatia, where the gospel took root in Europe."
+        },
+        {
+          "name": "Neapolis",
+          "lng": 24.412,
+          "lat": 40.939,
+          "x": 68,
+          "y": 64,
+          "note": "Coastal port ten miles southeast of Philippi, linking the colony to Aegean sea lanes."
+        }
+      ],
+      "path": [
+        [
+          23.846,
+          40.822
+        ],
+        [
+          24.18,
+          41.025
+        ],
+        [
+          24.287,
+          41.013
+        ],
+        [
+          24.412,
+          40.939
+        ]
+      ]
+    }
+  }
+}

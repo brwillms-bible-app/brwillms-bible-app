@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Philippians (non-audio Definition of Done, Dec 20, 2026)
+  "philippians-thanksgiving-and-partnership": "city",
+  "philippians-chains-advance-the-gospel": "city",
+  "philippians-humility-and-exaltation-of-christ": "night",
+  "philippians-timothy-and-epaphroditus": "sea",
+  "philippians-counting-all-things-loss": "city",
+  "philippians-rejoice-and-gods-peace": "garden",
+  "philippians-contentment-and-gods-provision": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

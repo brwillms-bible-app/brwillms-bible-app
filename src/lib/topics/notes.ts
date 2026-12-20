@@ -18,11 +18,11 @@ export interface TopicNote {
 export const NOTE_REVERENCE =
   "In 1896 English, “fear” often meant reverence: awe and honor toward God (“the fear of the LORD”). This section gathers those verses, so it is about worship and trust more than being afraid.";
 export const NOTE_HOLY_SPIRIT =
-  "Nave's only entry under “Grief” is about grieving the Holy Spirit (Ephesians 4:30) and God being grieved by people (Hebrews 3), not about human sorrow. For comfort in grief, start with the “Start here” verses above, or see Sorrow and Afflictions and Adversities.";
+  "The classic 1896 subject index lists only one entry under “Grief”, and it is about grieving the Holy Spirit (Ephesians 4:30) and God being grieved by people (Hebrews 3), not about human sorrow. For comfort in grief, start with the “Start here” verses above, or see Sorrow and Afflictions and Adversities.";
 export const NOTE_ENEMY_OX =
-  "Nave placed the command to return an enemy's stray ox or donkey here as an example of kindness toward enemies. It is about doing good to someone who has wronged you, not about animals.";
+  "The classic 1896 subject index placed the command to return an enemy's stray ox or donkey here as an example of kindness toward enemies. It is about doing good to someone who has wronged you, not about animals.";
 export const NOTE_MISCELLANY =
-  "“Miscellany of Minor Sub-Topics” is Nave's 1896 heading for a group of smaller related notes that did not fit his other headings.";
+  "“Miscellany of Minor Sub-Topics” is a heading in the classic 1896 subject index for a group of smaller related notes that did not fit its other headings.";
 export const NOTE_TEMPTATION_JESUS =
   "This 1896 heading refers to the devil urging Jesus to throw himself down from the temple (Matthew 4:5–6; Luke 4:9–11). It is a record of that temptation in the story, not advice.";
 

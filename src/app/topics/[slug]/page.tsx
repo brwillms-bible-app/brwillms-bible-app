@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!topic) return { title: "Topic not found" };
   return {
     title: topic.title + " — Bible Subject",
-    description: "Scripture verses on " + topic.title + " from Nave's Topical Bible, linked into Emmaus.",
+    description: "Scripture verses on " + topic.title + ", linked into Emmaus.",
   };
 }
 
@@ -73,14 +73,14 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
         </div>
       ) : null}
 
-      <p className="home-hero-eyebrow">Nave&apos;s Topical Bible · Subject Guide</p>
+      <p className="home-hero-eyebrow">Subject Guide</p>
       <h1 className="topic-title" data-testid="topic-title">
         {topic.title}
       </h1>
       {!topic.openBibleOnly ? (
       <p className="topic-summary" data-testid="topic-summary">
         {topic.redirectedFrom ? (
-          <>Showing Nave&apos;s cross-referenced entry for <strong>{topic.redirectedFrom}</strong>. </>
+          <>Showing cross-referenced entry for <strong>{topic.redirectedFrom}</strong>. </>
         ) : null}
         {topic.refCount} mapped Scripture {topic.refCount === 1 ? "reference" : "references"}
         {" · "}
@@ -114,7 +114,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
 
       {topic.seeAlso.length > 0 ? (
         <section className="topic-seealso" aria-label="Related subjects" data-testid="topic-seealso">
-          <h2 className="topic-seealso-title">{topic.openBibleOnly ? "Related subjects in Nave's 1896 index" : "Related subjects"}</h2>
+          <h2 className="topic-seealso-title">Related subjects</h2>
           <ul className="topic-chips">
             {topic.seeAlso.map((rel) => (
               <li key={rel.slug}>
@@ -130,7 +130,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
 
       {topic.subtopics.length > 0 ? (
       <h2 className="topic-index-title" data-testid="topic-index-title">
-        Deep study: Nave&apos;s 1896 index
+        Deep study
       </h2>
       ) : null}
       {topic.subtopics.length > 0 ? (
@@ -154,7 +154,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
       {notes.length > 0 ? (
         <section className="topic-notes" aria-labelledby="topic-notes-title" data-testid="topic-notes">
           <h2 id="topic-notes-title" className="topic-notes-title">
-            Notes on Nave&apos;s 1896 index
+            Study notes
           </h2>
           <ol className="topic-notes-list">
             {notes.map((note) => (

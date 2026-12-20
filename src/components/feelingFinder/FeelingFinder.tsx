@@ -321,7 +321,7 @@ export function FeelingFinder({
               Browse or search by subject
             </h2>
             <p className="ff-subjects-intro">
-              Explore over 5,000 Bible subjects from Nave&apos;s Topical Bible — forgiveness, grief, prayer, courage,
+              Explore over 5,000 Bible subjects — forgiveness, grief, prayer, courage,
               faith, and more.
             </p>
           </div>

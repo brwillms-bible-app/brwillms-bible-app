@@ -1,0 +1,249 @@
+{
+  "_note": "Joel book index (non-audio Definition of Done, hidden until audio).",
+  "id": "joel",
+  "slug": "joel",
+  "name": "Joel",
+  "subtitle": "The Day of the LORD, Wholehearted Return & the Outpoured Spirit",
+  "introKey": "Joel",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/joel.json",
+  "timelineIds": [
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "Judah (date debated)",
+  "overviewMapIds": [
+    "joel-judah-and-mount-zion",
+    "joel-valley-of-jehoshaphat-and-kidron",
+    "joel-tyre-sidon-and-philistia",
+    "joel-judean-hills-and-valley-of-acacias"
+  ],
+  "overviewRouteIds": [
+    "joel-northern-army-driven-to-the-seas",
+    "joel-captives-sold-to-the-greeks"
+  ],
+  "mapId": "joel-judah-and-mount-zion",
+  "featuredSceneId": "joel-rend-your-hearts",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Joel son of Pethuel (Joel 1:1). Nothing else is recorded about him, and the date of his ministry is debated, ranging from the ninth century BC to the years after the exile.",
+    "written": "During Joel's prophetic ministry in Judah, centered on Jerusalem and the temple on Mount Zion; preserved among the Twelve Minor Prophets and attested in the Dead Sea Scrolls.",
+    "summary": "Joel turns a devastating locust plague into a wake-up call for Judah. Wave after wave of locusts stripped the vineyards and orchards, silenced the temple offerings, and left farmers, priests, and elders in mourning. Joel sees in the disaster a warning of the coming Day of the LORD and calls everyone—elders, priests, farmers, children, even bride and groom—to gather at the temple. At the heart of the book God pleads, 'Return to Me with all your heart... rend your hearts and not your garments,' because 'He is gracious and compassionate, slow to anger, abounding in loving devotion' (2:12–13). Then the LORD promises to restore 'the years eaten by locusts' (2:25), to pour out His Spirit on all people (2:28–29), and to save everyone who calls on His name (2:32). The book closes with the nations judged in the Valley of Jehoshaphat and the LORD dwelling in Zion, a refuge for His people.",
+    "themes": [
+      "The Day of the LORD: near, great, and very dreadful, yet a day of deliverance for those who turn to Him",
+      "Wholehearted repentance: 'Rend your hearts and not your garments' (2:12–13)",
+      "The gracious, compassionate, patient, and loving character of God (2:13)",
+      "Restoration of the years the locusts have eaten (2:25)",
+      "God's Spirit poured out on all people, and salvation for everyone who calls on the name of the LORD (2:28–32)"
+    ],
+    "keyPeople": [
+      "Joel son of Pethuel",
+      "Priests of the Temple",
+      "Elders of Judah",
+      "People of Zion"
+    ],
+    "keyPlaces": [
+      "Jerusalem",
+      "Mount Zion",
+      "Temple Mount",
+      "Kidron Valley",
+      "Valley of Jehoshaphat",
+      "Valley of Acacias",
+      "Tyre",
+      "Sidon",
+      "Philistia"
+    ],
+    "when": "During the divided kingdom era in Judah; the exact date of Joel's ministry is debated.",
+    "keyVerse": {
+      "ref": "Joel 2:13",
+      "text": "So rend your hearts and not your garments, and return to the LORD your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster."
+    },
+    "journey": "From locust-stripped vineyards and silent temple offerings in Judah, to a solemn assembly gathered between the temple portico and the altar, into the LORD's promise to restore the lost years, pour out His Spirit, and save all who call on His name, and finally to the Valley of Jehoshaphat where the LORD roars from Zion and a spring flows from His house."
+  },
+  "scenes": [
+    {
+      "id": "joel-the-locust-plague",
+      "title": "The Locust Plague",
+      "reference": "Joel 1:1-12",
+      "canonicalRef": "JOEL.1.1-JOEL.1.12",
+      "order": 1,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "joel-son-of-pethuel",
+        "elders-of-judah",
+        "priests-of-the-temple"
+      ],
+      "thumbnail": "/art/joel/joel-the-locust-plague.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "joel-judah-and-mount-zion",
+      "places": [
+        "Judah",
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "joel-call-to-solemn-fast",
+      "title": "A Call to Solemn Fasting",
+      "reference": "Joel 1:13-20",
+      "canonicalRef": "JOEL.1.13-JOEL.1.20",
+      "order": 2,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "joel-son-of-pethuel",
+        "priests-of-the-temple",
+        "elders-of-judah"
+      ],
+      "thumbnail": "/art/joel/joel-call-to-solemn-fast.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "joel-judah-and-mount-zion",
+      "places": [
+        "Jerusalem",
+        "Temple Mount",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "joel-blow-the-trumpet-in-zion",
+      "title": "Blow the Trumpet in Zion",
+      "reference": "Joel 2:1-11",
+      "canonicalRef": "JOEL.2.1-JOEL.2.11",
+      "order": 3,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "joel-son-of-pethuel",
+        "people-of-zion"
+      ],
+      "thumbnail": "/art/joel/joel-blow-the-trumpet-in-zion.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "joel-judah-and-mount-zion",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "joel-rend-your-hearts",
+      "title": "Rend Your Hearts, Not Your Garments",
+      "reference": "Joel 2:12-17",
+      "canonicalRef": "JOEL.2.12-JOEL.2.17",
+      "order": 4,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "priests-of-the-temple",
+        "people-of-zion",
+        "elders-of-judah"
+      ],
+      "thumbnail": "/art/joel/joel-rend-your-hearts.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "joel-judah-and-mount-zion",
+      "places": [
+        "Mount Zion",
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "joel-years-the-locusts-ate-restored",
+      "title": "The Years the Locusts Ate Restored",
+      "reference": "Joel 2:18-27",
+      "canonicalRef": "JOEL.2.18-JOEL.2.27",
+      "order": 5,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "people-of-zion",
+        "joel-son-of-pethuel"
+      ],
+      "thumbnail": "/art/joel/joel-years-the-locusts-ate-restored.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "joel-judah-and-mount-zion",
+      "places": [
+        "Judah",
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "joel-i-will-pour-out-my-spirit",
+      "title": "I Will Pour Out My Spirit",
+      "reference": "Joel 2:28-32",
+      "canonicalRef": "JOEL.2.28-JOEL.2.32",
+      "order": 6,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "people-of-zion",
+        "joel-son-of-pethuel"
+      ],
+      "thumbnail": "/art/joel/joel-i-will-pour-out-my-spirit.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "joel-judah-and-mount-zion",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "joel-valley-of-jehoshaphat",
+      "title": "The Valley of Jehoshaphat",
+      "reference": "Joel 3:1-21",
+      "canonicalRef": "JOEL.3.1-JOEL.3.21",
+      "order": 7,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "people-of-zion",
+        "joel-son-of-pethuel"
+      ],
+      "thumbnail": "/art/joel/joel-valley-of-jehoshaphat.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "joel-valley-of-jehoshaphat-and-kidron",
+      "places": [
+        "Valley of Jehoshaphat",
+        "Kidron Valley",
+        "Jerusalem",
+        "Mount Zion",
+        "Valley of Acacias"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-joel-locusts-wake-up",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Joel calls the elders to ask, 'Has anything like this ever happened in your days?' (1:2). How can a painful loss become a moment that wakes us up to God?"
+    },
+    {
+      "id": "book-joel-rend-hearts",
+      "draft": true,
+      "scope": "book",
+      "prompt": "God says, 'Rend your hearts and not your garments' (2:13). What is the difference between outward religious sorrow and a heart that truly turns back to Him?"
+    },
+    {
+      "id": "book-joel-restore-years",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The LORD promises, 'I will repay you for the years eaten by locusts' (2:25). Where have you seen God bring restoration after a season of loss?"
+    },
+    {
+      "id": "book-joel-call-on-the-name",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Everyone who calls on the name of the LORD will be saved' (2:32) is quoted by Peter at Pentecost and by Paul in Romans 10:13. What does it mean to call on the LORD's name today?"
+    }
+  ]
+}

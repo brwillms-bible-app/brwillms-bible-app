@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  "1-john": {
+    writtenBy: "Traditionally John, one of Jesus' twelve disciples, writing as an aged eyewitness of the Word of life (1:1–3); the letter itself does not name its author.",
+    transmitted:
+      "Likely written around AD 85–95, late in the first century; Polycarp's Letter to the Philippians (c. AD 110–135) echoes 1 John 4:2–3, and Papyrus P9 (3rd century) preserves 1 John 4:11–17.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

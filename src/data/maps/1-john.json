@@ -1,0 +1,356 @@
+{
+  "_note": "1 John geographic maps and routes (Ephesus, the churches of Asia Minor, the Aegean world, Jerusalem to Ephesus).",
+  "maps": {
+    "1-john-ephesus": {
+      "title": "Ephesus: City of John's Later Ministry",
+      "context": "Early church tradition (Irenaeus, Against Heresies 3.1.1, c. AD 180) says John lived in Ephesus until the time of Trajan, and 1 John is usually linked with the churches of Asia around Ephesus.",
+      "center": [
+        27.34,
+        37.94
+      ],
+      "zoom": 9.5,
+      "focusPlaces": [
+        "Ephesus",
+        "Harbor of Ephesus"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 50,
+          "y": 52,
+          "note": "Great port city of Roman Asia, traditionally the home of John's later ministry and the setting where 1 John was likely written."
+        },
+        {
+          "name": "Harbor of Ephesus",
+          "lng": 27.28,
+          "lat": 37.93,
+          "x": 34,
+          "y": 58,
+          "note": "Busy harbor on the Aegean coast, later silted up, through which goods and travelers from across the empire passed."
+        },
+        {
+          "name": "Temple of Artemis",
+          "lng": 27.36,
+          "lat": 37.95,
+          "x": 66,
+          "y": 40,
+          "note": "Famous sanctuary of Artemis, one of the wonders of the ancient world and a center of the city's civic and religious life (Acts 19)."
+        },
+        {
+          "name": "Mount Koressos",
+          "lng": 27.33,
+          "lat": 37.92,
+          "x": 48,
+          "y": 72,
+          "note": "Hill rising south of the city, part of the landscape around ancient Ephesus."
+        }
+      ]
+    },
+    "1-john-asia-minor-churches": {
+      "title": "The Churches of Asia Minor",
+      "context": "The seven churches addressed in Revelation 2–3 lay in western Asia Minor; 1 John was likely circulated among churches in this region that faced false teachers who had gone out from them (1 John 2:19; 4:1).",
+      "center": [
+        27.8,
+        38.4
+      ],
+      "zoom": 7.2,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Pergamum"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 38,
+          "y": 70,
+          "note": "Great port city of Roman Asia, traditionally the home of John's later ministry and the setting where 1 John was likely written."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.14,
+          "lat": 38.42,
+          "x": 30,
+          "y": 52,
+          "note": "Coastal city north of Ephesus, home to one of the seven churches of Revelation (Revelation 2:8)."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.18,
+          "lat": 39.13,
+          "x": 32,
+          "y": 22,
+          "note": "Hill city and former royal capital in the north, addressed in Revelation 2:12."
+        },
+        {
+          "name": "Thyatira",
+          "lng": 27.84,
+          "lat": 38.92,
+          "x": 56,
+          "y": 30,
+          "note": "Inland city on the road between Pergamum and Sardis, addressed in Revelation 2:18."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.49,
+          "x": 64,
+          "y": 48,
+          "note": "Ancient capital of Lydia on the Hermus valley, addressed in Revelation 3:1."
+        },
+        {
+          "name": "Philadelphia",
+          "lng": 28.52,
+          "lat": 38.35,
+          "x": 80,
+          "y": 54,
+          "note": "City in eastern Lydia named for a king who loved his brother, addressed in Revelation 3:7."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.11,
+          "lat": 37.84,
+          "x": 90,
+          "y": 74,
+          "note": "City in the Lycus valley near Colossae and Hierapolis, addressed in Revelation 3:14."
+        }
+      ]
+    },
+    "1-john-aegean-world": {
+      "title": "The Aegean World Around Ephesus",
+      "context": "Ephesus sat on sea routes linking Asia Minor with Greece, the islands, and Rome, a world of trade, temples, and traveling teachers.",
+      "center": [
+        26.5,
+        38.0
+      ],
+      "zoom": 5.6,
+      "focusPlaces": [
+        "Ephesus",
+        "Patmos",
+        "Corinth"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 66,
+          "y": 56,
+          "note": "Great port city of Roman Asia, traditionally the home of John's later ministry and the setting where 1 John was likely written."
+        },
+        {
+          "name": "Patmos",
+          "lng": 26.55,
+          "lat": 37.31,
+          "x": 48,
+          "y": 76,
+          "note": "Small Aegean island where John received the Revelation (Revelation 1:9)."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.28,
+          "lat": 37.53,
+          "x": 64,
+          "y": 70,
+          "note": "Harbor city south of Ephesus where Paul met the Ephesian elders (Acts 20:17)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.91,
+          "x": 14,
+          "y": 56,
+          "note": "Major city of Greece across the Aegean, linked to Asia by busy shipping lanes."
+        },
+        {
+          "name": "Athens",
+          "lng": 23.73,
+          "lat": 37.98,
+          "x": 22,
+          "y": 50,
+          "note": "Ancient city of Greece, a center of philosophy and learning."
+        }
+      ]
+    },
+    "1-john-jerusalem-to-ephesus": {
+      "title": "From Jerusalem to Ephesus",
+      "context": "John was among the apostles in Jerusalem in the early church (Acts 4; Galatians 2:9); tradition says he later settled in Ephesus, where the Johannine writings are placed.",
+      "center": [
+        31.0,
+        35.0
+      ],
+      "zoom": 5.0,
+      "focusPlaces": [
+        "Jerusalem",
+        "Antioch",
+        "Ephesus"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 84,
+          "y": 80,
+          "note": "City of Jesus' death and resurrection and the first church, where John was known as a pillar (Galatians 2:9)."
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.2,
+          "x": 90,
+          "y": 34,
+          "note": "Syrian city where believers were first called Christians (Acts 11:26), on the route between Judea and Asia Minor."
+        },
+        {
+          "name": "Tarsus",
+          "lng": 34.89,
+          "lat": 36.92,
+          "x": 74,
+          "y": 26,
+          "note": "City of Cilicia, Paul's hometown, on the road from Syria into Asia Minor."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 14,
+          "y": 22,
+          "note": "Great port city of Roman Asia, traditionally the home of John's later ministry and the setting where 1 John was likely written."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "1-john-letter-to-asia-churches": {
+      "title": "The Letter Circulates Among the Churches",
+      "subtitle": "From Ephesus to the Churches of Asia",
+      "reference": "1 John 2:19; 4:1",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 24,
+          "y": 76,
+          "note": "Great port city of Roman Asia, traditionally the home of John's later ministry and the setting where 1 John was likely written."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.14,
+          "lat": 38.42,
+          "x": 30,
+          "y": 48,
+          "note": "Northern coastal church likely within reach of the letter."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.18,
+          "lat": 39.13,
+          "x": 34,
+          "y": 16,
+          "note": "Northern church of Asia."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.49,
+          "x": 62,
+          "y": 44,
+          "note": "Church in the Hermus valley."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.11,
+          "lat": 37.84,
+          "x": 86,
+          "y": 70,
+          "note": "Church in the Lycus valley."
+        }
+      ],
+      "path": [
+        [
+          27.34,
+          37.94
+        ],
+        [
+          27.14,
+          38.42
+        ],
+        [
+          27.18,
+          39.13
+        ],
+        [
+          28.04,
+          38.49
+        ],
+        [
+          29.11,
+          37.84
+        ]
+      ]
+    },
+    "1-john-john-jerusalem-to-ephesus": {
+      "title": "John's Traditional Journey to Ephesus",
+      "subtitle": "From Jerusalem to Asia Minor",
+      "reference": "Galatians 2:9; Revelation 1:9",
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 84,
+          "y": 82,
+          "note": "John among the apostles in the early church."
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.2,
+          "x": 88,
+          "y": 34,
+          "note": "Stopping point on the road north through Syria."
+        },
+        {
+          "name": "Tarsus",
+          "lng": 34.89,
+          "lat": 36.92,
+          "x": 70,
+          "y": 24,
+          "note": "Through Cilicia into Asia Minor."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 14,
+          "y": 30,
+          "note": "Great port city of Roman Asia, traditionally the home of John's later ministry and the setting where 1 John was likely written."
+        }
+      ],
+      "path": [
+        [
+          35.23,
+          31.78
+        ],
+        [
+          36.16,
+          36.2
+        ],
+        [
+          34.89,
+          36.92
+        ],
+        [
+          27.34,
+          37.94
+        ]
+      ]
+    }
+  }
+}

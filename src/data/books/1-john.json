@@ -1,0 +1,335 @@
+{
+  "_note": "1 John book index (non-audio Definition of Done, hidden until audio).",
+  "id": "1-john",
+  "slug": "1-john",
+  "name": "1 John",
+  "subtitle": "Fellowship, Light, and Love in the Son of God",
+  "introKey": "1 John",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/1-john.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (late 1st century, c. AD 85–95)",
+  "overviewMapIds": [
+    "1-john-ephesus",
+    "1-john-asia-minor-churches",
+    "1-john-aegean-world",
+    "1-john-jerusalem-to-ephesus"
+  ],
+  "overviewRouteIds": [
+    "1-john-letter-to-asia-churches",
+    "1-john-john-jerusalem-to-ephesus"
+  ],
+  "mapId": "1-john-ephesus",
+  "featuredSceneId": "1-john-god-is-love",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "1 John, Fellowship, Light, and Love",
+    "tagline": "God is light, and God is love—walk in Him and know you have eternal life.",
+    "why": "An aged apostle writes as an eyewitness of Jesus to believers shaken by teachers who left the fellowship, so they can be sure of their fellowship with God, walk in the light, love one another, and know they have eternal life.",
+    "who": [
+      "John (the elder)",
+      "Jesus Christ, the Word of life",
+      "Cain",
+      "The believers John writes to"
+    ],
+    "where": [
+      "Ephesus",
+      "Asia Minor",
+      "Smyrna",
+      "Jerusalem"
+    ],
+    "what": "A pastoral letter of assurance that tests true faith by three marks: believing that Jesus is the Christ come in the flesh, walking in obedience to God's commands, and loving one another.",
+    "when": "Around AD 85–95, late in the first century, traditionally during John's later years in Ephesus.",
+    "journey": "From the Word of life heard, seen, and touched, through God as light and the call to love one another, to God is love and the assurance that those who believe in the Son have eternal life.",
+    "keyVerse": {
+      "ref": "1 John 4:8",
+      "text": "Whoever does not love does not know God, because God is love."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "Traditionally the apostle John, son of Zebedee, writing as an aged eyewitness of Jesus (1:1–3); the letter itself does not name its author.",
+    "written": "Around AD 85–95, late in the first century; early church tradition places John's later ministry in Ephesus, though the letter names no place.",
+    "summary": "First John reads less like a formal letter and more like a pastoral message from an elder to believers he calls 'little children' and 'beloved.' It begins with a testimony: the eternal life that was with the Father has been revealed, and the writer and his fellow witnesses heard, saw, gazed upon, and touched the Word of life (1:1–4). The message they announce is that God is light, with no darkness in Him, so those who claim fellowship with Him must walk in the light and confess their sins to the God who is faithful and just to forgive (1:5–10). Jesus Christ the Righteous One is the advocate before the Father and the atoning sacrifice for sins (2:1–2). John gives tests of genuine faith: keeping God's commandments, loving one's brother rather than hating like Cain, and confessing that Jesus is the Christ who has come in the flesh (2:3–11; 3:11–24; 4:1–6). He comforts believers of every stage—children, fathers, and young men—and warns them not to love the passing world (2:12–17). Some had left the community and denied that Jesus is the Christ; John calls them antichrists and urges the believers to let what they heard from the beginning remain in them (2:18–29). He celebrates the Father's love that makes us children of God (3:1–10) and declares that God is love, revealed when He sent His one and only Son as the atoning sacrifice for our sins; we love because He first loved us (4:7–21). Faith in Jesus as the Son of God overcomes the world, and God has given us eternal life in His Son (5:1–12). John states his purpose plainly: he writes so that those who believe in the name of the Son of God may know that they have eternal life (5:13). The letter ends with confident prayer, God's protection of those born of Him, and a final appeal: 'Little children, keep yourselves from idols' (5:14–21).",
+    "themes": [
+      "Fellowship with the Father and with His Son Jesus Christ (1:3)",
+      "God is light: walking in the light and confessing sin (1:5–9)",
+      "Jesus Christ our advocate and atoning sacrifice (2:1–2; 4:10)",
+      "Love one another in action and truth (2:9–11; 3:11–18)",
+      "Confessing that Jesus Christ has come in the flesh (2:22–23; 4:2–3)",
+      "God is love, and we love because He first loved us (4:8, 16, 19)",
+      "Assurance of eternal life for those who believe in the Son (5:11–13)"
+    ],
+    "keyPeople": [
+      "John (the elder)",
+      "Jesus Christ, the Word of life",
+      "Cain",
+      "The believers John writes to"
+    ],
+    "keyPlaces": [
+      "Ephesus",
+      "Asia Minor"
+    ],
+    "when": "c. AD 85–95, late in the first century",
+    "keyVerse": {
+      "ref": "1 John 4:8",
+      "text": "Whoever does not love does not know God, because God is love."
+    }
+  },
+  "scenes": [
+    {
+      "id": "1-john-the-word-of-life",
+      "title": "The Word of Life",
+      "reference": "1 John 1:1-1:4",
+      "canonicalRef": "1JN.1.1-1JN.1.4",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-the-word-of-life.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-ephesus",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-god-is-light",
+      "title": "God Is Light",
+      "reference": "1 John 1:5-1:10",
+      "canonicalRef": "1JN.1.5-1JN.1.10",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-god-is-light.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-ephesus",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-advocate-and-the-command-to-love",
+      "title": "Our Advocate and the Command to Love",
+      "reference": "1 John 2:1-2:11",
+      "canonicalRef": "1JN.2.1-1JN.2.11",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-advocate-and-the-command-to-love.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-ephesus",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-children-fathers-and-young-men",
+      "title": "Children, Fathers, and Young Men",
+      "reference": "1 John 2:12-2:17",
+      "canonicalRef": "1JN.2.12-1JN.2.17",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-children-fathers-and-young-men.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-asia-minor-churches",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-antichrists-and-remain-in-him",
+      "title": "Antichrists and Remaining in Him",
+      "reference": "1 John 2:18-2:29",
+      "canonicalRef": "1JN.2.18-1JN.2.29",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-antichrists-and-remain-in-him.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-asia-minor-churches",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-children-of-god",
+      "title": "See What Great Love: Children of God",
+      "reference": "1 John 3:1-3:10",
+      "canonicalRef": "1JN.3.1-1JN.3.10",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-children-of-god.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-ephesus",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-love-one-another-not-like-cain",
+      "title": "Love One Another, Not Like Cain",
+      "reference": "1 John 3:11-3:24",
+      "canonicalRef": "1JN.3.11-1JN.3.24",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "cain",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-love-one-another-not-like-cain.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-ephesus",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-test-the-spirits",
+      "title": "Test the Spirits",
+      "reference": "1 John 4:1-4:6",
+      "canonicalRef": "1JN.4.1-1JN.4.6",
+      "order": 8,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-test-the-spirits.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-asia-minor-churches",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-god-is-love",
+      "title": "God Is Love",
+      "reference": "1 John 4:7-4:21",
+      "canonicalRef": "1JN.4.7-1JN.4.21",
+      "order": 9,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-god-is-love.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-aegean-world",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-born-of-god-overcomes-the-world",
+      "title": "Born of God Overcomes the World",
+      "reference": "1 John 5:1-5:12",
+      "canonicalRef": "1JN.5.1-1JN.5.12",
+      "order": 10,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-born-of-god-overcomes-the-world.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-aegean-world",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-john-that-you-may-know",
+      "title": "That You May Know",
+      "reference": "1 John 5:13-5:21",
+      "canonicalRef": "1JN.5.13-1JN.5.21",
+      "order": 11,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "jesus-christ-the-word-of-life",
+        "the-believers-john-writes-to"
+      ],
+      "thumbnail": "/art/1-john/1-john-that-you-may-know.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-john-ephesus",
+      "places": [
+        "Ephesus"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-1-john-confession",
+      "draft": true,
+      "scope": "book",
+      "prompt": "John says, 'If we confess our sins, He is faithful and just to forgive us' (1 John 1:9). Why is honest confession better than denying or hiding sin?"
+    },
+    {
+      "id": "book-1-john-love-in-action",
+      "draft": true,
+      "scope": "book",
+      "prompt": "John urges, 'let us love not in word and speech, but in action and truth' (1 John 3:18). What would loving someone in action look like for you this week?"
+    },
+    {
+      "id": "book-1-john-assurance",
+      "draft": true,
+      "scope": "book",
+      "prompt": "John wrote 'so that you may know that you have eternal life' (1 John 5:13). What gives you confidence that you belong to God?"
+    }
+  ]
+}

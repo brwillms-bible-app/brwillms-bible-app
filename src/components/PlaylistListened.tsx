@@ -120,10 +120,12 @@ export function ListenedPlaylist({
                   {" · ✓ Listened"}
                 </span>
               ) : null}
+              {/* "This scene" sits on the passage line so the title keeps the full width and never wraps
+                  onto a second line on phones (Barry, Dec 20, 2026). */}
+              {current && variant === "rail" ? <span className="rail-playlist-now">This scene</span> : null}
             </span>
           </span>
           {isDone ? <span className="sr-only">Listened</span> : null}
-          {current && variant === "rail" ? <span className="rail-playlist-now">This scene</span> : null}
         </Link>
       </li>
     );

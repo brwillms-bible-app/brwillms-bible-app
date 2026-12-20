@@ -422,3 +422,67 @@ html[data-theme="night"] .playlist-listened-note { color: #7fd3a0; }
   .rail-playlist { width: 100%; }
   .rail-playlist-list { width: 100%; max-width: 100%; }
 }
+
+/* v5 (Barry, Dec 20, 2026): Meet Jesus pills stay on one line, and on short phones the Listen / View image
+   buttons sit fully above the fixed Previous/Next bar. */
+
+/* "This scene" now rides on the passage line, right-aligned, so the current track title keeps the full width. */
+.rail-playlist-passage:has(> .rail-playlist-now) {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rail-playlist-passage > .rail-playlist-now { margin-left: auto; }
+.rail-playlist-text > strong { white-space: nowrap; }
+
+/* Bottom "Next: <scene> →" button: keep the label and arrow on one line. */
+.rail-next-btn { white-space: nowrap; }
+@media (max-width: 400px) {
+  .rail-next-big { padding-left: 12px; padding-right: 12px; font-size: 1.08rem; }
+}
+
+/* Fixed Previous/Next bar on phones: slimmer side padding and gap, slightly tighter inner padding,
+   and titles kept on one line so the two pills stay the same compact height on every scene. */
+@media (max-width: 430px) {
+  .scene-page .story-step-nav { padding-left: 8px; padding-right: 8px; }
+  .scene-page .story-step-row { gap: 8px; }
+  .scene-page .story-step-btn { padding-left: 4px; padding-right: 4px; }
+  .scene-page .story-step-label { white-space: nowrap; }
+}
+
+/* Explore this scene → Who rows: long names ("The disciple whom Jesus loved") stay on one line at 360px. */
+@media (max-width: 380px) {
+  .scene-recap .glance-chips > li > .glance-chip { padding-left: 8px; padding-right: 6px; }
+}
+
+/* Short phone viewports: the Meet Jesus rail header (three stacked rows) pushes Listen / View image down
+   under the fixed Previous/Next bar. Tighten the header spacing and let the painting shrink with the
+   viewport so both buttons clear the bar, even when a long scene title wraps (Five Loaves and Two Fish at 360px). */
+@media (max-width: 860px) and (max-height: 780px) {
+  .scene-page:has(.rail-pill-row) > .scene-head { padding-top: 8px; padding-bottom: 10px; margin-bottom: 8px; }
+  .scene-page:has(.rail-pill-row) .art-frame-wrap { gap: 8px; }
+  .scene-page:has(.rail-pill-row) .art-frame {
+    height: clamp(84px, calc(100vh - 600px), 220px);
+    height: clamp(84px, calc(100dvh - 600px), 220px);
+    max-height: none;
+    width: 100%;
+    aspect-ratio: auto;
+  }
+  .scene-page:has(.rail-pill-row) .art-frame img { object-fit: cover; object-position: center 35%; }
+}
+
+/* Narrower phones (Barry's v5 nowrap keeps the two pills the same height): long Previous/Next titles
+   ("Five Loaves and Two Fish", "Jesus Washes Their Feet") are scaled down just enough to stay fully
+   inside their pill instead of spilling past its edges. 390px and wider are unchanged. */
+@media (max-width: 389px) {
+  .scene-page .story-step-label { font-size: 0.8rem; }
+}
+@media (max-width: 374px) {
+  .scene-page .story-step-label { font-size: 0.75rem; }
+}
+@media (max-width: 339px) {
+  .scene-page .story-step-label { font-size: 0.66rem; }
+  /* "View image" stays on one line so it matches the Listen button's height. */
+  .scene-page .art-controls .hub-btn { white-space: nowrap; padding-left: 10px; padding-right: 10px; }
+}

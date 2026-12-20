@@ -284,3 +284,40 @@
   color: var(--accent);
   white-space: nowrap;
 }
+
+/* Bottom-of-passage navigation (Barry, Dec 20, 2026): Previous / Next plus Back to Jesus playlist and Home. */
+.rail-footer-steps { display: grid; gap: 8px; }
+@media (min-width: 640px) {
+  .rail-footer-steps { grid-template-columns: 1fr 1fr; }
+  .rail-footer-steps.is-single { grid-template-columns: 1fr; }
+}
+.rail-footer-steps .hub-btn { text-align: center; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; }
+.rail-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 4px; }
+.rail-footer-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--accent); }
+.rail-complete-kicker { margin: 0; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.rail-complete-prev { justify-self: center; }
+
+/* Playlist listened indicators (Barry, Dec 20, 2026): subtle check + "Listened" pill and "n of 7 listened". */
+.playlist-progress { margin: 4px 0 0; font-size: 0.85rem; font-weight: 700; color: var(--text-secondary, var(--ink)); opacity: 0.85; text-align: left; }
+.rail-playlist .playlist-progress { padding: 6px 10px 0; }
+.playlist-listened {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--accent2, var(--accent)) 55%, transparent);
+  background: color-mix(in srgb, var(--accent2, var(--accent)) 12%, transparent);
+  color: var(--ink);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.playlist-listened + .rail-playlist-now { margin-left: 6px; }
+.meet-jesus-playlist-num.is-listened,
+.rail-playlist-num.is-listened {
+  color: var(--accent2, var(--accent));
+}
+.plan-day-list .playlist-listened { margin-left: 8px; }

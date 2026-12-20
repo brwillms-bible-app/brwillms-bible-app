@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import type { CollectionCard } from "@/lib/cards";
 import {
   UNLOCK_REVEAL_SAFETY_MS,
@@ -59,6 +60,11 @@ export function UnlockReveal({
   const [mode] = useState(() => revealMode(frozenStep));
   const [step, setStep] = useState<UnlockRevealStep>(frozenStep ?? (mode === "animated" ? "burst" : "added"));
   const announcement = unlockRevealAnnouncement(cards);
+  // Portal to <body>: in the Meet Jesus rail the scene-complete section sits inside the closed
+  // "More from this scene" <details>, which hid this dialog while its scroll lock still froze the page
+  // after the narration ended (Barry, Dec 20, 2026). Rendering on <body> keeps it visible and dismissible.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   const persistAndClose = useCallback(() => {
     persistUnlockedCards(cards);
@@ -107,7 +113,7 @@ export function UnlockReveal({
     };
   }, [persistAndClose]);
 
-  if (cards.length === 0) return null;
+  if (cards.length === 0 || !mounted) return null;
 
   const heading = cards.length === 1 ? "1 card earned" : `${cards.length} cards earned`;
   const className = [
@@ -119,7 +125,7 @@ export function UnlockReveal({
     .filter(Boolean)
     .join(" ");
 
-  return (
+  return createPortal(
     <div
       className={className}
       role="dialog"
@@ -206,6 +212,7 @@ export function UnlockReveal({
       <div id={announceId} className="sr-only" aria-live="polite" aria-atomic="true" data-testid="unlock-reveal-live">
         {announcement}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }

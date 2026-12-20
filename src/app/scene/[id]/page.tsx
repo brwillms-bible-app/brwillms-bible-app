@@ -37,7 +37,8 @@ import { EndOfBookCard } from "@/components/EndOfBookCard";
 import { endOfBookForScene } from "@/lib/endOfBook";
 import { isRailParam, meetJesusPosition, railFromValue, railHref } from "@/lib/meetJesusRail";
 import { SceneEscapeLinks } from "@/components/ReadingEscapeLinks";
-import { sceneSpanForId } from "@/lib/resumeChapter";
+import { chapterHrefForScene, sceneSpanForId } from "@/lib/resumeChapter";
+import { SceneBottomLinks } from "@/components/SceneBottomLinks";
 import {
   MeetJesusAudioNext,
   MeetJesusMore,
@@ -259,7 +260,7 @@ export default async function ScenePage({
         </>
       )}
       </div>
-      {inRail ? <MeetJesusRailFooter sceneId={id} /> : null}
+      {inRail ? <MeetJesusRailFooter sceneId={id} chapterHref={chapterHrefForScene(id)} /> : <SceneBottomLinks sceneId={id} prev={prev} next={next} />}
       {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
 
     </div>

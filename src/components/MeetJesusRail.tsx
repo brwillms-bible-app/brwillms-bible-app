@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { ListenedPlaylist } from "@/components/PlaylistListened";
 import {
   backToRailLabel,
   keepOnRail,
+  MEET_JESUS_INTRO_HREF,
   MEET_JESUS_STEPS,
   meetJesusPosition,
   nextButtonLabel,
@@ -41,30 +43,20 @@ export function MeetJesusPlaylist({ sceneId }: { sceneId: string }) {
       <summary className="rail-playlist-toggle" aria-label={`Playlist: all ${pos.total} Meet Jesus scenes`}>
         <span aria-hidden="true">☰</span> Playlist
       </summary>
-      <ol className="rail-playlist-list" aria-label="Meet Jesus playlist">
-        {MEET_JESUS_STEPS.map((step, i) => {
-          const current = step.id === sceneId;
-          return (
-            <li key={step.id}>
-              <Link
-                href={current ? railHref(step.id) : railHref(step.id, { play: "1" })}
-                className={"rail-playlist-track" + (current ? " is-current" : "")}
-                aria-current={current ? "step" : undefined}
-                data-testid={"rail-playlist-" + step.id}
-              >
-                <span className="rail-playlist-num" aria-hidden="true">
-                  {current ? "▶" : i + 1}
-                </span>
-                <span className="rail-playlist-text">
-                  <strong>{step.title}</strong>
-                  <span className="rail-playlist-passage">{step.passage}</span>
-                </span>
-                {current ? <span className="rail-playlist-now">This scene</span> : null}
-              </Link>
-            </li>
-          );
-        })}
-      </ol>
+      <ListenedPlaylist
+        tracks={MEET_JESUS_STEPS.map((step) => ({
+          id: step.id,
+          title: step.title,
+          passage: step.passage,
+          href: railHref(step.id, { play: "1" }),
+          currentHref: railHref(step.id),
+        }))}
+        currentId={sceneId}
+        variant="rail"
+        ariaLabel="Meet Jesus playlist"
+        testId="rail-playlist-list"
+        listClassName="rail-playlist-list"
+      />
     </details>
   );
 }
@@ -119,41 +111,76 @@ export function MeetJesusAudioNext({ sceneId, autoplay }: { sceneId: string; aut
   );
 }
 
-/** Bottom of every rail scene: one big Next button, or the warm completion card on scene 7. */
-export function MeetJesusRailFooter({ sceneId }: { sceneId: string }) {
+/** Quiet row under the rail footer buttons: always a way back to the playlist and Home. */
+function RailFooterLinks() {
+  return (
+    <div className="rail-footer-links" data-testid="rail-footer-links">
+      <Link href={MEET_JESUS_INTRO_HREF} className="rail-footer-link" data-testid="rail-back-to-playlist">
+        ← Back to Jesus playlist
+      </Link>
+      <Link href="/" className="rail-footer-link" data-testid="rail-footer-home">
+        Home
+      </Link>
+    </div>
+  );
+}
+
+/**
+ * Bottom of every rail scene: Previous and Next passage buttons, or the warm completion card on scene 7,
+ * plus "Back to Jesus playlist" and "Home" on every scene so the bottom is never a dead end
+ * (Barry, Dec 20, 2026: the last scene's only bottom link was back to "It Is Finished").
+ */
+export function MeetJesusRailFooter({ sceneId, chapterHref }: { sceneId: string; chapterHref?: string | null }) {
   const pos = meetJesusPosition(sceneId);
   if (!pos) return null;
   return (
     <nav className="rail-footer" aria-label="Meet Jesus scenes" data-testid="rail-footer" id="rail-complete">
-      {pos.prev ? (
-        <Link href={railHref(pos.prev.id)} className="rail-prev" data-testid="rail-prev">
-          ← Previous: {pos.prev.title}
-        </Link>
-      ) : null}
       {pos.next ? (
         <>
           <p className="rail-footer-count">{scenePillLabel(pos.number, pos.total)}</p>
-          <Link href={railHref(pos.next.id)} className="hub-btn primary rail-next-btn rail-next-big" data-testid="rail-next">
-            {nextButtonLabel(pos.next)}
-          </Link>
+          <div className={"rail-footer-steps" + (pos.prev ? "" : " is-single")}>
+            {pos.prev ? (
+              <Link href={railHref(pos.prev.id)} className="hub-btn secondary rail-prev-btn" data-testid="rail-prev">
+                ← Previous: {pos.prev.title}
+              </Link>
+            ) : null}
+            <Link href={railHref(pos.next.id)} className="hub-btn primary rail-next-btn rail-next-big" data-testid="rail-next">
+              {nextButtonLabel(pos.next)}
+            </Link>
+          </div>
         </>
       ) : (
         <section className="rail-complete" data-testid="rail-complete" aria-labelledby="rail-complete-title">
+          <p className="rail-complete-kicker">{scenePillLabel(pos.number, pos.total)} · Complete</p>
           <h2 id="rail-complete-title">You met Jesus</h2>
           <p>
-            You walked through seven scenes, from a wedding in Cana to the empty tomb. If you would like to keep going,
-            pick a short reading plan, or explore the other painted books.
+            You walked through all seven scenes, from a wedding in Cana to the empty tomb. Jesus is alive. If you would
+            like to keep going, read the full chapter, pick a short reading plan, or explore the other painted books.
           </p>
           <div className="rail-complete-actions">
-            <Link href="/plans" className="hub-btn primary" data-testid="rail-complete-plans">
-              Choose a reading plan
+            <Link href={MEET_JESUS_INTRO_HREF} className="hub-btn primary" data-testid="rail-complete-playlist">
+              Back to Jesus playlist
             </Link>
             <Link href="/" className="hub-btn secondary" data-testid="rail-complete-home">
-              Explore more books
+              Home
+            </Link>
+            {chapterHref ? (
+              <Link href={chapterHref} className="hub-btn secondary" data-testid="rail-complete-chapter">
+                Read the full chapter
+              </Link>
+            ) : null}
+            <Link href="/plans" className="hub-btn secondary" data-testid="rail-complete-plans">
+              Choose a reading plan
             </Link>
           </div>
+          {pos.prev ? (
+            <Link href={railHref(pos.prev.id)} className="rail-prev rail-complete-prev" data-testid="rail-prev">
+              ← Previous: {pos.prev.title}
+            </Link>
+          ) : null}
         </section>
       )}
+      {pos.next ? <RailFooterLinks /> : null}
     </nav>
   );
 }

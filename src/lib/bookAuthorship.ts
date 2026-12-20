@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  colossians: {
+    writtenBy: "The apostle Paul, joined in the opening greeting by 'Timothy our brother' (1:1), writing in chains (4:3, 18) to the believers in Colossae.",
+    transmitted:
+      "Written around AD 60–62 during Paul's Roman imprisonment; preserved almost intact in Papyrus 46 (P46, c. AD 175–225) and quoted by Justin Martyr, Irenaeus, and Tertullian.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

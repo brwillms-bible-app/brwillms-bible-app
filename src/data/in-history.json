@@ -759,5 +759,109 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "colossians-tell-of-colossae-lycus-valley",
+    "book": "colossians",
+    "title": "The Unexcavated Tell of Colossae & Neighboring Laodicea and Hierapolis",
+    "source": "Archaeological surface surveys of Colossae near modern Honaz, Turkey (Alan Cadwallader & Michael Trainor, Colossae in Space and Time, 2011), alongside extensive Turkish-led excavations at Laodicea (Celal Şimşek) and Italian-led excavations at Hierapolis (Francesco D'Andria)",
+    "date": "1st century AD (surveys & excavations ongoing)",
+    "summary": "Colossae's ancient acropolis mound (höyük) still rises beside the Lycus River just ten miles from richly excavated Laodicea and across the valley from Hierapolis—matching the close tri-city triangle Epaphras prayed for in Colossians 4:13. Surface finds confirm a Roman-era Phrygian town with a theater, coinage, and inscriptions along the east-west Anatolian road.",
+    "limits": "Because Colossae's main tell has not yet been systematically excavated, no first-century Christian building or inscription from inside Colossae itself has been unearthed.",
+    "sceneIds": [
+      "colossians-thanksgiving-and-prayer-for-wisdom",
+      "colossians-tychicus-onesimus-and-greetings"
+    ],
+    "personIds": [
+      "epaphras-of-colossae",
+      "nympha-and-archippus"
+    ],
+    "mapPins": [
+      "Colossae",
+      "Laodicea",
+      "Hierapolis"
+    ]
+  },
+  {
+    "id": "colossians-tacitus-lycus-valley-earthquake",
+    "book": "colossians",
+    "title": "Tacitus on the Lycus Valley Earthquake (AD 60–61)",
+    "source": "Tacitus, Annals 14.27 (written c. AD 116), corroborated by Eusebius, Chronicle (assigning a major Lycus Valley quake affecting Laodicea, Hierapolis, and Colossae to Nero's reign)",
+    "date": "AD 60–61",
+    "summary": "The Roman historian Tacitus records that in AD 60–61 'Laodicea, one of the famous cities of Asia, was laid in ruins by an earthquake, and recovered by its own resources without assistance from us.' The tremor shook the same Lycus Valley corridor around the very years Paul wrote Colossians from Roman imprisonment, illustrating the fragile, quake-prone world in which these house churches lived.",
+    "limits": "Tacitus names Laodicea specifically and does not mention the Christian communities or Paul's letter; historians debate whether Colossians was written just before or shortly after the quake.",
+    "sceneIds": [
+      "colossians-thanksgiving-and-prayer-for-wisdom",
+      "colossians-the-supremacy-of-christ"
+    ],
+    "personIds": [
+      "paul-the-prisoner",
+      "epaphras-of-colossae"
+    ],
+    "mapPins": [
+      "Colossae",
+      "Laodicea",
+      "Hierapolis"
+    ]
+  },
+  {
+    "id": "colossians-papyrus-p46-manuscript",
+    "book": "colossians",
+    "title": "Papyrus 46 (P46): Earliest Surviving Manuscript of Colossians",
+    "source": "Chester Beatty Biblical Papyrus II / University of Michigan Papyrus 6238 (P46), a single-quire papyrus codex of Paul's letters discovered in Egypt",
+    "date": "c. AD 175–225",
+    "summary": "Papyrus 46 preserves almost the entire text of Colossians—including the great Christ-hymn of Colossians 1:15–20—within roughly a century and a half of Paul's original letter. Together with early quotations by Justin Martyr, Irenaeus, and Tertullian, P46 shows Colossians circulating early and widely as part of the collected letters of Paul.",
+    "limits": "P46 is an early Egyptian copy rather than Paul's original parchment, and normal scribal variations exist across early manuscripts, though none alter the letter's core teaching.",
+    "sceneIds": [
+      "colossians-the-supremacy-of-christ",
+      "colossians-pauls-labor-and-christ-in-you"
+    ],
+    "personIds": [
+      "paul-the-prisoner"
+    ],
+    "mapPins": [
+      "Rome",
+      "Colossae"
+    ]
+  },
+  {
+    "id": "colossians-phrygian-angel-veneration-inscriptions",
+    "book": "colossians",
+    "title": "Angel-Veneration & Cosmic-Power Inscriptions in Roman Asia Minor",
+    "source": "Greek votive inscriptions and amulets from Phrygia, Lydia, and western Asia Minor (e.g., Stratonicea, Oenoanda, and the Phrygian Highlands; Clinton Arnold, The Colossian Syncretism, 1995)",
+    "date": "1st–3rd centuries AD",
+    "summary": "Inscriptions across Phrygia and neighboring regions of Roman Asia Minor invoke 'angels' (angeloi) and intermediary spirits for protection against fate, misfortune, and hostile cosmic powers. These local religious practices closely illuminate Paul's warning against 'the worship of angels' and submission to 'the spiritual forces of the world' in Colossians 2:8, 18, 20.",
+    "limits": "Most surviving inscriptions come from broader western Asia Minor and slightly later centuries rather than directly from first-century Colossae, so they provide regional background rather than a transcript of the exact Colossian opponents.",
+    "sceneIds": [
+      "colossians-alive-in-christ-and-freedom"
+    ],
+    "personIds": [
+      "paul-the-prisoner"
+    ],
+    "mapPins": [
+      "Colossae",
+      "Laodicea"
+    ]
+  },
+  {
+    "id": "colossians-nympha-house-churches-lycus-valley",
+    "book": "colossians",
+    "title": "Laodicean House Courtyards & First-Century Letter Circulation",
+    "source": "Excavated Roman-period peristyle houses and textile-guild inscriptions at Laodicea ad Lycum (Celal Şimşek, Laodikeia) alongside Greco-Roman epistolary evidence for public letter-reading",
+    "date": "1st century AD",
+    "summary": "Archaeology at Laodicea reveals prosperous courtyard homes and a thriving wool-and-textile economy connected by paved Roman roads to Colossae just ten miles east. That urban setting makes vivid how a patron like Nympha could welcome a local congregation into her house and pass Paul's scroll along the valley road for shared reading between Colossae and Laodicea (Colossians 4:15–16).",
+    "limits": "No excavated house at Laodicea can be identified specifically as Nympha's home, and the 'letter from Laodicea' mentioned in 4:16 has not been independently recovered.",
+    "sceneIds": [
+      "colossians-christian-households-and-prayer",
+      "colossians-tychicus-onesimus-and-greetings"
+    ],
+    "personIds": [
+      "nympha-and-archippus",
+      "tychicus-and-onesimus"
+    ],
+    "mapPins": [
+      "Laodicea",
+      "Colossae"
+    ]
   }
 ]

@@ -572,6 +572,23 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Jeremiah
+  "jeremiah-call-of-the-prophet": "garden",
+  "jeremiah-broken-cisterns": "desert",
+  "jeremiah-temple-sermon": "city",
+  "jeremiah-balm-in-gilead": "wilderness",
+  "jeremiah-the-potters-house": "city",
+  "jeremiah-fire-shut-up-in-my-bones": "night",
+  "jeremiah-the-righteous-branch": "garden",
+  "jeremiah-yoke-and-hananiah": "city",
+  "jeremiah-letter-to-the-exiles": "river",
+  "jeremiah-the-new-covenant": "garden",
+  "jeremiah-buying-the-field-at-anathoth": "city",
+  "jeremiah-baruchs-scroll-burned": "city",
+  "jeremiah-rescued-from-the-cistern": "city",
+  "jeremiah-fall-of-jerusalem": "night",
+  "jeremiah-flight-to-egypt": "desert",
+  "jeremiah-babylon-falls-and-jehoiachin-lifted": "river",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

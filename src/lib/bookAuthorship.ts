@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  jeremiah: {
+    writtenBy: "Prophet Jeremiah son of Hilkiah from Anathoth, dictated to and preserved by his faithful scribe Baruch son of Neriah (Jeremiah 1:1; 36:4, 32), with chapter 52 added as a historical epilogue.",
+    transmitted:
+      "Prophesied across c. 627–586 BC and compiled after King Jehoiachin's release in 561 BC; copied by scribes and preserved in the Hebrew Scriptures.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

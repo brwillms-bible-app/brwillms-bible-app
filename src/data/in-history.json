@@ -759,5 +759,112 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "jer-lachish-letters",
+    "book": "jeremiah",
+    "title": "The Lachish Letters (Ostraca, c. 588–586 BC)",
+    "source": "Excavated in the gatehouse burn layer at Tel Lachish (James Leslie Starkey, 1935; British Museum & Israel Museum)",
+    "date": "c. 588–586 BC (final Babylonian campaign against Judah)",
+    "summary": "Eighteen ink-on-pottery Hebrew military dispatches written just before Babylon overran Judah. Lachish Letter IV reports to the garrison commander: 'We are watching for the fire signals of Lachish, according to all the signs which my lord has given, for we cannot see Azekah'—matching Jeremiah 34:7, which names Lachish and Azekah as the last two fortified cities of Judah still standing alongside Jerusalem.",
+    "limits": "The ostraca confirm the exact military crisis and Hebrew scribal culture of Jeremiah's final years, though the unnamed 'prophet' mentioned in Letters III and XVI cannot be identified with certainty as Jeremiah himself.",
+    "sceneIds": [
+      "jeremiah-fall-of-jerusalem",
+      "jeremiah-rescued-from-the-cistern"
+    ],
+    "personIds": [
+      "jeremiah",
+      "zedekiah",
+      "nebuchadnezzar"
+    ],
+    "mapPins": [
+      "Lachish",
+      "Azekah",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "jer-jehucal-gedaliah-bullae",
+    "book": "jeremiah",
+    "title": "City of David Bullae of Jehucal & Gedaliah",
+    "source": "Excavated in Area G of the City of David, Jerusalem (Eilat Mazar, 2005 & 2008; Israel Antiquities Authority)",
+    "date": "Late 7th–early 6th century BC (c. 597–586 BC)",
+    "summary": "Two tiny clay seal impressions (bullae) unearthed only meters apart in stratified 586 BC destruction debris bear the paleo-Hebrew inscriptions 'Belonging to Jehucal son of Shelemiah son of Shovi' and 'Belonging to Gedaliah son of Pashhur.' Jeremiah 38:1 names those exact two royal officials together among the four princes who had Jeremiah lowered into the muddy cistern.",
+    "limits": "Clay bullae confirm the historical existence and high official rank of these two individuals in late-monarchic Jerusalem; they do not independently record the cistern episode itself.",
+    "sceneIds": [
+      "jeremiah-rescued-from-the-cistern"
+    ],
+    "personIds": [
+      "jeremiah",
+      "zedekiah",
+      "ebed-melech"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Court of the Guard"
+    ]
+  },
+  {
+    "id": "jer-babylonian-chronicles-jehoiachin",
+    "book": "jeremiah",
+    "title": "Babylonian Chronicles & Jehoiachin's Rations Tablets",
+    "source": "Nebuchadnezzar Chronicle (BM 21946, British Museum) & Babylon Palace Archive Rations Tablets (Pergamon Museum, Berlin)",
+    "date": "597 BC (capture of Jerusalem) and c. 592 BC (rations tablets)",
+    "summary": "Babylon's own royal chronicle records that in Nebuchadnezzar's seventh year he 'encamped against the city of Judah' (Jerusalem), captured it on the second of Adar (March 16, 597 BC), took its king captive, and appointed a king of his own choosing (Zedekiah). Separate cuneiform rations tablets from Babylon's Ishtar Gate archives list regular allotments of sesame oil and barley for 'Ya'ukinu, king of the land of Judah' and his five sons—echoing Jeremiah 52:31–34.",
+    "limits": "The surviving Babylonian Chronicles break off before 586 BC, and the rations tablets date to Nebuchadnezzar's reign rather than Evil-Merodach's later pardon in 561 BC, though they confirm Jehoiachin's historical royal household in Babylon.",
+    "sceneIds": [
+      "jeremiah-letter-to-the-exiles",
+      "jeremiah-babylon-falls-and-jehoiachin-lifted"
+    ],
+    "personIds": [
+      "nebuchadnezzar",
+      "zedekiah"
+    ],
+    "mapPins": [
+      "Babylon",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "jer-nebo-sarsekim-tablet",
+    "book": "jeremiah",
+    "title": "The Nebo-Sarsekim Cuneiform Tablet (BM 114789)",
+    "source": "Sippar Temple Archive, Babylonia; deciphered by Assyriologist Michael Jursa (2007, British Museum)",
+    "date": "595 BC (tenth year of King Nebuchadnezzar II)",
+    "summary": "A palm-sized Babylonian receipt records a gold gift to the temple of Esagila from 'Nabu-sharrussu-ukin, the chief eunuch' (rab-saris) of Nebuchadnezzar. Just nine years later, Jeremiah 39:3 lists 'Nebo-sarsekim the Rabsaris' among the Babylonian high officials who sat in Jerusalem's Middle Gate after the city fell.",
+    "limits": "Because the tablet dates from 595 BC in Babylonia, it confirms that a senior Babylonian official with this exact rare name and court title served Nebuchadnezzar in Jeremiah's era, rather than recording the 586 BC siege directly.",
+    "sceneIds": [
+      "jeremiah-fall-of-jerusalem"
+    ],
+    "personIds": [
+      "nebuchadnezzar",
+      "jeremiah"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Babylon"
+    ]
+  },
+  {
+    "id": "jer-586bc-burn-layer",
+    "book": "jeremiah",
+    "title": "Jerusalem's 586 BC Babylonian Destruction Layer",
+    "source": "City of David (Area G 'Burnt Room' & 'House of Bullae') and Jewish Quarter Excavations (Yigal Shiloh & Nahman Avigad, 1970s–1980s)",
+    "date": "c. 586 BC",
+    "summary": "Across Jerusalem's eastern slope and western hill, archaeologists uncovered a thick ash-and-charcoal burn stratum containing charred cedar beams, smashed storage jars, and distinctive bronze trilobate Scythian-Babylonian arrowheads—providing stark physical context for Jeremiah 39:8 and 52:13 ('He burned down the house of the LORD, the royal palace, and all the houses of Jerusalem').",
+    "limits": "Destruction layers verify a sudden, fierce siege and conflagration in early 6th-century BC Jerusalem; while unprovenanced antiquities-market bullae bearing Baruch's name have drawn scholarly debate, the stratified excavations themselves anchor the city's 586 BC collapse.",
+    "sceneIds": [
+      "jeremiah-fall-of-jerusalem",
+      "jeremiah-baruchs-scroll-burned"
+    ],
+    "personIds": [
+      "jeremiah",
+      "baruch",
+      "nebuchadnezzar"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Temple Mount"
+    ]
   }
 ]

@@ -1,0 +1,472 @@
+{
+  "_note": "Jeremiah book index (non-audio Definition of Done, hidden until audio).",
+  "id": "jeremiah",
+  "slug": "jeremiah",
+  "name": "Jeremiah",
+  "subtitle": "The Weeping Prophet & the New Covenant",
+  "introKey": "Jeremiah",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/jeremiah.json",
+  "timelineIds": [
+    "divided-kingdom",
+    "exile"
+  ],
+  "timelinePhrase": "before and during exile",
+  "overviewMapIds": [
+    "jeremiah-anathoth-and-jerusalem",
+    "jeremiah-judah-under-siege",
+    "jeremiah-mizpah-and-egypt",
+    "jeremiah-exile-to-babylon"
+  ],
+  "overviewRouteIds": [
+    "jeremiah-exile-route-to-babylon",
+    "jeremiah-flight-to-egypt-route"
+  ],
+  "mapId": "jeremiah-judah-under-siege",
+  "featuredSceneId": "jeremiah-the-new-covenant",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Prophet Jeremiah son of Hilkiah, a priest from Anathoth, dictated to and preserved by his faithful scribe Baruch son of Neriah (Jeremiah 1:1; 36:4, 32), with chapter 52 added as a historical epilogue.",
+    "written": "Prophesied from the thirteenth year of King Josiah (627 BC) past the fall of Jerusalem (586 BC) into Egypt, with the final epilogue completed after King Jehoiachin's release in 561 BC.",
+    "summary": "Called as a youth in Anathoth to speak God's unfiltered truth to a nation sliding toward ruin, Jeremiah weeps over Judah for more than forty years through five kings, prison stocks, a burned scroll, and a muddy cistern. Yet right in the darkest hour of Babylonian siege, God gives Jeremiah the brightest promise in the Old Testament: a New Covenant written on human hearts, where God forgives sin and remembers it no more.",
+    "themes": [
+      "Courageous faithfulness even when rejected",
+      "Forsaking broken cisterns for the Fountain of living water",
+      "God's sovereign patience like a potter at the wheel",
+      "Seeking the peace of the city even in exile",
+      "The New Covenant written on hearts and lasting hope"
+    ],
+    "keyPeople": [
+      "Jeremiah",
+      "Baruch the Scribe",
+      "Ebed-Melech the Cushite",
+      "King Josiah",
+      "King Jehoiakim",
+      "King Zedekiah",
+      "King Nebuchadnezzar",
+      "Gedaliah"
+    ],
+    "keyPlaces": [
+      "Anathoth",
+      "Jerusalem",
+      "Lachish",
+      "Mizpah",
+      "Tahpanhes",
+      "Babylon"
+    ],
+    "when": "c. 627–586 BC and shortly after, spanning Judah's last five kings from Josiah to Zedekiah and the Babylonian exile.",
+    "keyVerse": {
+      "ref": "Jeremiah 31:33",
+      "text": "“But this is the covenant I will make with the house of Israel after those days, declares the LORD. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people."
+    },
+    "journey": "From an almond branch in Anathoth to the Temple gate, the potter's wheel, a letter of hope to Babylon, a sealed field deed during siege, a muddy cistern rescue, Jerusalem's smoking walls, and a New Covenant that points straight to Jesus."
+  },
+  "scenes": [
+    {
+      "id": "jeremiah-call-of-the-prophet",
+      "title": "The Call of Jeremiah",
+      "reference": "Jeremiah 1:1-19",
+      "canonicalRef": "JER.1.1-JER.1.19",
+      "order": 1,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah",
+        "josiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-call-of-the-prophet.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Anathoth",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-broken-cisterns",
+      "title": "Forsaking the Fountain of Living Water",
+      "reference": "Jeremiah 2:1-13",
+      "canonicalRef": "JER.2.1-JER.2.13",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-broken-cisterns.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-temple-sermon",
+      "title": "The Sermon at the Temple Gate",
+      "reference": "Jeremiah 7:1-15",
+      "canonicalRef": "JER.7.1-JER.7.15",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah",
+        "jehoiakim"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-temple-sermon.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-balm-in-gilead",
+      "title": "Is There No Balm in Gilead?",
+      "reference": "Jeremiah 8:18-9:24",
+      "canonicalRef": "JER.8.18-JER.9.24",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-balm-in-gilead.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-the-potters-house",
+      "title": "Down at the Potter's House",
+      "reference": "Jeremiah 18:1-12",
+      "canonicalRef": "JER.18.1-JER.18.12",
+      "order": 5,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-the-potters-house.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Potter's Gate",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-fire-shut-up-in-my-bones",
+      "title": "Fire Shut Up in My Bones",
+      "reference": "Jeremiah 20:7-18",
+      "canonicalRef": "JER.20.7-JER.20.18",
+      "order": 6,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-fire-shut-up-in-my-bones.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-the-righteous-branch",
+      "title": "The Righteous Branch",
+      "reference": "Jeremiah 23:1-8",
+      "canonicalRef": "JER.23.1-JER.23.8",
+      "order": 7,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah",
+        "zedekiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-the-righteous-branch.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-judah-under-siege",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-yoke-and-hananiah",
+      "title": "The Wooden Yoke and the False Prophet",
+      "reference": "Jeremiah 28:1-17",
+      "canonicalRef": "JER.28.1-JER.28.17",
+      "order": 8,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah",
+        "zedekiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-yoke-and-hananiah.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-letter-to-the-exiles",
+      "title": "The Letter to the Exiles",
+      "reference": "Jeremiah 29:1-14",
+      "canonicalRef": "JER.29.1-JER.29.14",
+      "order": 9,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah",
+        "nebuchadnezzar"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-letter-to-the-exiles.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-exile-to-babylon",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "jeremiah-the-new-covenant",
+      "title": "The New Covenant Written on Hearts",
+      "reference": "Jeremiah 31:31-40",
+      "canonicalRef": "JER.31.31-JER.31.40",
+      "order": 10,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-the-new-covenant.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-buying-the-field-at-anathoth",
+      "title": "Buying the Field at Anathoth",
+      "reference": "Jeremiah 32:6-27",
+      "canonicalRef": "JER.32.6-JER.32.27",
+      "order": 11,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah",
+        "baruch",
+        "zedekiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-buying-the-field-at-anathoth.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Anathoth",
+        "Court of the Guard",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-baruchs-scroll-burned",
+      "title": "Baruch's Scroll Burned in the Brazier",
+      "reference": "Jeremiah 36:1-32",
+      "canonicalRef": "JER.36.1-JER.36.32",
+      "order": 12,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jeremiah",
+        "baruch",
+        "jehoiakim"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-baruchs-scroll-burned.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-anathoth-and-jerusalem",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-rescued-from-the-cistern",
+      "title": "Rescued from the Muddy Cistern",
+      "reference": "Jeremiah 38:1-13",
+      "canonicalRef": "JER.38.1-JER.38.13",
+      "order": 13,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah",
+        "ebed-melech",
+        "zedekiah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-rescued-from-the-cistern.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-judah-under-siege",
+      "places": [
+        "Court of the Guard",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "jeremiah-fall-of-jerusalem",
+      "title": "The Fall of Jerusalem",
+      "reference": "Jeremiah 39:1-18",
+      "canonicalRef": "JER.39.1-JER.39.18",
+      "order": 14,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah",
+        "zedekiah",
+        "nebuchadnezzar",
+        "ebed-melech",
+        "gedaliah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-fall-of-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-judah-under-siege",
+      "places": [
+        "Jerusalem",
+        "Lachish",
+        "Azekah",
+        "Ramah"
+      ]
+    },
+    {
+      "id": "jeremiah-flight-to-egypt",
+      "title": "Gedaliah at Mizpah & the Flight to Egypt",
+      "reference": "Jeremiah 42:1-43:13",
+      "canonicalRef": "JER.42.1-JER.43.13",
+      "order": 15,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah",
+        "baruch",
+        "gedaliah"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-flight-to-egypt.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-mizpah-and-egypt",
+      "places": [
+        "Mizpah",
+        "Bethlehem",
+        "Tahpanhes"
+      ]
+    },
+    {
+      "id": "jeremiah-babylon-falls-and-jehoiachin-lifted",
+      "title": "Babylon's Doom & Jehoiachin Lifted Up",
+      "reference": "Jeremiah 51:59-52:34",
+      "canonicalRef": "JER.51.59-JER.52.34",
+      "order": 16,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah",
+        "nebuchadnezzar"
+      ],
+      "thumbnail": "/art/jeremiah/jeremiah-babylon-falls-and-jehoiachin-lifted.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jeremiah-exile-to-babylon",
+      "places": [
+        "Babylon",
+        "Euphrates River",
+        "Jerusalem"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "call-and-warnings",
+      "label": "Call & Warnings to Judah (Ch. 1–20)",
+      "fromSceneId": "jeremiah-call-of-the-prophet"
+    },
+    {
+      "id": "kings-and-exiles",
+      "label": "Kings, False Prophets & Exiles (Ch. 21–29)",
+      "fromSceneId": "jeremiah-the-righteous-branch"
+    },
+    {
+      "id": "book-of-consolation",
+      "label": "Book of Consolation & New Covenant (Ch. 30–33)",
+      "fromSceneId": "jeremiah-the-new-covenant"
+    },
+    {
+      "id": "siege-and-fall",
+      "label": "Scroll, Cistern & Fall of Jerusalem (Ch. 34–45)",
+      "fromSceneId": "jeremiah-baruchs-scroll-burned"
+    },
+    {
+      "id": "nations-and-epilogue",
+      "label": "Oracles to the Nations & Epilogue (Ch. 46–52)",
+      "fromSceneId": "jeremiah-babylon-falls-and-jehoiachin-lifted"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-jeremiah-faithful-when-unheard",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Jeremiah preached for more than forty years and saw very few people listen in his lifetime, yet his words still comfort millions today. How does his perseverance reshape what 'success' looks like when we follow God?"
+    },
+    {
+      "id": "scene-jeremiah-call-of-the-prophet",
+      "draft": true,
+      "sceneId": "jeremiah-call-of-the-prophet",
+      "prompt": "When God calls Jeremiah, he immediately protests, 'I am only a child'—and God answers not by praising Jeremiah's resume, but by saying, 'I am with you.' Where in your life do you feel underqualified, and how does God's presence steady you?"
+    },
+    {
+      "id": "scene-jeremiah-broken-cisterns",
+      "draft": true,
+      "sceneId": "jeremiah-broken-cisterns",
+      "prompt": "God describes sin as leaving a 'fountain of living water' to dig 'broken cisterns that cannot hold water.' What modern 'broken cisterns' do people turn to for security or peace, and what draws you back to the living spring?"
+    },
+    {
+      "id": "scene-jeremiah-letter-to-the-exiles",
+      "draft": true,
+      "sceneId": "jeremiah-letter-to-the-exiles",
+      "prompt": "Jeremiah tells the exiles in Babylon to plant gardens, build homes, and 'seek the prosperity of the city' even while waiting seventy years for home. How can believers live with that same hopeful, neighbor-loving steadiness in an uncertain season?"
+    },
+    {
+      "id": "scene-jeremiah-the-new-covenant",
+      "draft": true,
+      "sceneId": "jeremiah-the-new-covenant",
+      "prompt": "Why wasn't stone tablets enough—why did God promise to write His law on human hearts and remember our sins no more? How do you see Jesus fulfilling Jeremiah 31 at the Last Supper?"
+    },
+    {
+      "id": "scene-jeremiah-rescued-from-the-cistern",
+      "draft": true,
+      "sceneId": "jeremiah-rescued-from-the-cistern",
+      "prompt": "While powerful princes lowered Jeremiah into the mud, an outsider—Ebed-Melech the Cushite—risked his life and even thought to pad the ropes with old rags. What does his quiet courage teach us about standing up for someone who is hurting?"
+    }
+  ]
+}

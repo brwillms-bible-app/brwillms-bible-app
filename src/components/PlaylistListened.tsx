@@ -2,23 +2,36 @@
 
 import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
+import { usePathname } from "next/navigation";
 import { LISTENING_EVENT, readListening, type ListeningProgress } from "@/lib/listeningProgress";
 
 /** Live view of the on-device listening history (pba.listening.v1); null until mounted so SSR and hydration match. */
 export function useListeningProgress(): ListeningProgress | null {
   const [progress, setProgress] = useState<ListeningProgress | null>(null);
+  const pathname = usePathname();
   useEffect(() => {
     const update = () => setProgress(readListening());
+    const onVisible = () => {
+      if (document.visibilityState === "visible") update();
+    };
     update();
     window.addEventListener(LISTENING_EVENT, update);
     window.addEventListener("storage", update);
+    // iOS Safari can restore a cached page (bfcache) or resume the app without remounting.
     window.addEventListener("pageshow", update);
+    window.addEventListener("focus", update);
+    window.addEventListener("popstate", update);
+    document.addEventListener("visibilitychange", onVisible);
     return () => {
       window.removeEventListener(LISTENING_EVENT, update);
       window.removeEventListener("storage", update);
       window.removeEventListener("pageshow", update);
+      window.removeEventListener("focus", update);
+      window.removeEventListener("popstate", update);
+      document.removeEventListener("visibilitychange", onVisible);
     };
-  }, []);
+    // Re-read after every client-side navigation too.
+  }, [pathname]);
   return progress;
 }
 
@@ -57,7 +70,7 @@ export interface PlaylistTrack {
   currentHref?: string;
 }
 
-/** Meet Jesus playlist (intro list or in-rail drawer) with a check + "Listened" pill on finished tracks. */
+/** Meet Jesus playlist (intro list or in-rail drawer) with the number badge turned into a green ✓ and a tiny "Listened" note on the passage line, so long titles never get crowded. */
 export function ListenedPlaylist({
   tracks,
   currentId,
@@ -91,14 +104,25 @@ export function ListenedPlaylist({
           data-testid={(variant === "intro" ? "meet-jesus-track-" : "rail-playlist-") + track.id}
           data-listened={isDone ? "true" : "false"}
         >
-          <span className={`${prefix}-num` + (isDone && !current ? " is-listened" : "")} aria-hidden="true">
-            {current ? "▶" : isDone ? "✓" : i + 1}
+          <span
+            className={`${prefix}-num` + (isDone ? " is-listened" : "")}
+            aria-hidden="true"
+            data-testid={isDone ? "playlist-listened-check" : undefined}
+          >
+            {isDone ? "✓" : current ? "▶" : i + 1}
           </span>
           <span className={`${prefix}-text`}>
             <strong>{track.title}</strong>
-            <span className={`${prefix}-passage`}>{track.passage}</span>
+            <span className={`${prefix}-passage`}>
+              {track.passage}
+              {isDone ? (
+                <span className="playlist-listened-note" data-testid="playlist-listened">
+                  {" · ✓ Listened"}
+                </span>
+              ) : null}
+            </span>
           </span>
-          {isDone ? <ListenedPill /> : null}
+          {isDone ? <span className="sr-only">Listened</span> : null}
           {current && variant === "rail" ? <span className="rail-playlist-now">This scene</span> : null}
         </Link>
       </li>

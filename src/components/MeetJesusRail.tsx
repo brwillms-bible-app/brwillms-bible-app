@@ -95,7 +95,9 @@ export function MeetJesusAudioNext({ sceneId, autoplay }: { sceneId: string; aut
     return () => window.clearTimeout(timer);
   }, [autoplay]);
 
-  if (!pos || !ended) return null;
+  // Scene 7 has no "next": its completion card ("You met Jesus") is already at the bottom, so no extra
+  // "You finished Meet Jesus" pill after the audio ends (Barry, Dec 20, 2026: two stacked completion messages).
+  if (!pos || !ended || !pos.next) return null;
   return (
     <div className="rail-audio-next" role="status" data-testid="rail-audio-next">
       {pos.next ? (
@@ -189,7 +191,12 @@ export function MeetJesusRailFooter({ sceneId, chapterHref }: { sceneId: string;
 export function MeetJesusMore({ children }: { children: ReactNode }) {
   return (
     <details className="rail-more" data-testid="rail-more">
-      <summary>More from this scene</summary>
+      <summary>
+        <span>More from this scene</span>
+        <span className="rail-more-chevron" aria-hidden="true">
+          ▾
+        </span>
+      </summary>
       <div className="rail-more-body">{children}</div>
     </details>
   );

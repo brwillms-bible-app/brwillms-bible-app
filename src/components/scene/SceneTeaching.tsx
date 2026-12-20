@@ -70,7 +70,9 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
                       aria-label={`View ${name} profile`}
                       data-testid={`recap-who-profile-${name}`}
                     >
-                      View profile
+                      <span aria-hidden="true" className="person-profile-chevron">
+                        ›
+                      </span>
                     </Link>
                   ) : null}
                 </li>

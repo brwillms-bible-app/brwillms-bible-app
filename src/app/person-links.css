@@ -35,3 +35,46 @@
 
 /* Album portrait tiles. */
 .album-portrait-meta .person-profile-link { align-self: flex-start; margin-top: 4px; }
+
+/* Scene "Explore this scene" Who list (Barry, Dec 20, 2026): every person is one uniform full-width row,
+   name on the left, a subtle chevron to the profile on the right, never wrapping under long names. */
+.scene-recap .glance-chips:has(> li.person-who-item) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+.scene-recap .glance-chips > li,
+.scene-recap .glance-chips > li.person-who-item {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: space-between;
+  width: 100%;
+  min-width: 0;
+  gap: 0;
+  border-radius: 14px;
+  border: 1px solid var(--era-pill-border, var(--soft-border));
+  background: var(--soft);
+  overflow: hidden;
+}
+.scene-recap .glance-chips > li > .glance-chip {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
+  justify-content: flex-start;
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.scene-recap .person-profile-link-scene {
+  flex: 0 0 auto;
+  min-width: 48px;
+  padding: 6px 14px;
+  border: 0;
+  border-left: 1px solid var(--era-pill-border, var(--soft-border));
+  border-radius: 0;
+  background: transparent;
+}
+.scene-recap .person-profile-chevron { font-size: 1.6rem; line-height: 1; font-weight: 700; }

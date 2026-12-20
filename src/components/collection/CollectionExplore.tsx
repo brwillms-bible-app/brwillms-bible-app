@@ -2,11 +2,9 @@
 
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ImageLightbox } from "@/components/ImageLightbox";
-import { MapPanel } from "@/components/MapPanel";
-import { RouteMapCard } from "@/components/RouteMapCard";
-import { NationsMap } from "@/components/scene/NationsMap";
+import { AlbumMapPopup } from "@/components/collection/AlbumMapPopup";
 import { CardSilhouette } from "@/components/collection/CardFrontArt";
 import { albumProfileHref } from "@/lib/personLinks";
 import "@/app/person-links.css";
@@ -28,7 +26,6 @@ import {
   unlockTarget,
   type CollectionCard,
 } from "@/lib/cards";
-import { maps, routes } from "@/lib/content";
 
 export type ExploreView = "home" | AlbumExploreView;
 
@@ -97,69 +94,111 @@ function PortraitTile({
   );
 }
 
-function AlbumMaps() {
+/** Find a map by its list id or its map id (deep links may use either). */
+export function findAlbumMap(books: ReturnType<typeof albumMapsByBook>, key: string | null | undefined): AlbumMapEntry | undefined {
+  if (!key) return undefined;
+  const all = books.flatMap((book) => book.maps);
+  return all.find((item) => item.id === key) ?? all.find((item) => item.mapId === key);
+}
+
+function mapKeyFromLocation(): string | null {
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get("map");
+  if (q) return q;
+  const hash = window.location.hash.replace(/^#/, "");
+  if (!hash) return null;
+  try {
+    return decodeURIComponent(hash);
+  } catch {
+    return hash;
+  }
+}
+
+export function AlbumMaps({ standalone = false }: { standalone?: boolean } = {}) {
   const books = useMemo(() => albumMapsByBook(), []);
-  const first = books[0]?.maps[0];
-  const [selectedId, setSelectedId] = useState<string | null>(first?.id ?? null);
-  const selected: AlbumMapEntry | undefined = books.flatMap((book) => book.maps).find((item) => item.id === selectedId);
+  const [openId, setOpenId] = useState<string | null>(null);
+  const pushedRef = useRef(false);
+  const openerRef = useRef<HTMLButtonElement | null>(null);
+  const open = findAlbumMap(books, openId);
+
+  // Deep links: /maps?map=<id>, /collection?tab=explore&view=maps&map=<id>, or #<id> opens that map's popup.
+  useEffect(() => {
+    const sync = () => {
+      const found = findAlbumMap(books, mapKeyFromLocation());
+      setOpenId(found ? found.id : null);
+    };
+    sync();
+    window.addEventListener("popstate", sync);
+    window.addEventListener("hashchange", sync);
+    return () => {
+      window.removeEventListener("popstate", sync);
+      window.removeEventListener("hashchange", sync);
+    };
+  }, [books]);
+
+  const openMap = (item: AlbumMapEntry, button: HTMLButtonElement) => {
+    openerRef.current = button;
+    setOpenId(item.id);
+    const url = new URL(window.location.href);
+    url.searchParams.set("map", item.id);
+    url.hash = "";
+    window.history.pushState({ albumMapPopup: true }, "", url);
+    pushedRef.current = true;
+  };
+
+  const closeMap = () => {
+    setOpenId(null);
+    if (pushedRef.current) {
+      pushedRef.current = false;
+      window.history.back();
+    } else {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("map");
+      url.hash = "";
+      window.history.replaceState(window.history.state, "", url);
+    }
+    const opener = openerRef.current;
+    if (opener && document.contains(opener)) window.setTimeout(() => opener.focus({ preventScroll: true }), 0);
+  };
+
+  const Heading = standalone ? "h1" : "h2";
 
   return (
-    <div className="album-maps" data-testid="album-explore-maps">
-      <h2 className="album-explore-heading" id="album-maps-heading">
+    <div className={`album-maps${standalone ? " album-maps-standalone" : ""}`} data-testid="album-explore-maps">
+      <Heading className="album-explore-heading" id="album-maps-heading">
         Maps
-      </h2>
+      </Heading>
       <p className="muted">
         All the book maps and journey routes, collected here so you can browse them apart from reading. Open a map, then jump to its book if you want to read beside it.
       </p>
-      <div className="album-maps-layout">
+      <div className="album-maps-layout is-popup-list">
         <ul className="album-map-list">
           {books.map((book) => (
             <li key={book.slug} className="album-map-book">
               <h3 className="album-map-book-title">{book.name}</h3>
               <ul>
-                {book.maps.map((item) => {
-                  const pressed = selected?.id === item.id;
-                  return (
-                    <li key={item.id}>
-                      <button
-                        type="button"
-                        className={`album-map-item${pressed ? " is-active" : ""}`}
-                        aria-pressed={pressed}
-                        data-testid={`album-map-pick-${item.id}`}
-                        onClick={() => setSelectedId(item.id)}
-                      >
-                        <strong>{item.title}</strong>
-                        {item.blurb ? <span className="muted">{item.blurb}</span> : null}
-                      </button>
-                    </li>
-                  );
-                })}
+                {book.maps.map((item) => (
+                  <li key={item.id} id={item.id}>
+                    <button
+                      type="button"
+                      className={`album-map-item${open?.id === item.id ? " is-active" : ""}`}
+                      aria-haspopup="dialog"
+                      aria-expanded={open?.id === item.id}
+                      data-testid={`album-map-pick-${item.id}`}
+                      onClick={(e) => openMap(item, e.currentTarget)}
+                    >
+                      <strong>{item.title}</strong>
+                      {item.blurb ? <span className="muted">{item.blurb}</span> : null}
+                    </button>
+                  </li>
+                ))}
               </ul>
             </li>
           ))}
         </ul>
-        {selected ? (
-          <div className="album-map-stage" data-testid="album-map-stage">
-            <h3 className="album-map-stage-title">{selected.title}</h3>
-            {selected.blurb ? <p className="muted">{selected.blurb}</p> : null}
-            {selected.mapId === "table-of-nations" ? (
-              <NationsMap />
-            ) : maps[selected.mapId] ? (
-              <MapPanel map={maps[selected.mapId]} mapId={selected.mapId} bookSlug={selected.bookSlug} />
-            ) : null}
-            {selected.routeIds.map((id) => (
-              <RouteMapCard key={id} route={routes[id]} journeyRouteId={id} bookSlug={selected.bookSlug} />
-            ))}
-            <p>
-              <Link href={`/book/${selected.bookSlug}#hub-map`} className="hub-link" data-testid="album-map-open-book">
-                Open the map in {selected.bookName}
-              </Link>
-            </p>
-          </div>
-        ) : (
-          <p className="muted">No maps are available yet.</p>
-        )}
+        {books.length === 0 ? <p className="muted">No maps are available yet.</p> : null}
       </div>
+      {open ? <AlbumMapPopup entry={open} onClose={closeMap} /> : null}
     </div>
   );
 }

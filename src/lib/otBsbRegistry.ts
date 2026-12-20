@@ -10,6 +10,8 @@ import samuel1Bsb from "@/data/bsb-1-samuel.json";
 import samuel2Bsb from "@/data/bsb-2-samuel.json";
 import kings1Bsb from "@/data/bsb-1-kings.json";
 
+import markBsb from "@/data/bsb-mark.json";
+
 export interface OtBsbEntry {
   slug: string;
   bsb: unknown;
@@ -26,6 +28,7 @@ const ALL: OtBsbEntry[] = [
   { slug: "1-samuel", bsb: samuel1Bsb },
   { slug: "2-samuel", bsb: samuel2Bsb },
   { slug: "1-kings", bsb: kings1Bsb },
+  { slug: "mark", bsb: markBsb },
 ];
 
 export const OT_BSB_REGISTRY: OtBsbEntry[] = ALL.filter((b) => OT_ENABLED_SLUGS.has(b.slug));

@@ -1,0 +1,605 @@
+{
+  "_note": "Playable Mark scene rows (same shape as src/data/scenes.json). Merged by src/lib/otContentRegistry.ts only when Mark is enabled.",
+  "scenes": [
+    {
+      "id": "mark-john-the-baptist",
+      "book": "Mark",
+      "title": "John the Baptist Prepares the Way",
+      "passage": "Mark 1:1-8",
+      "image": "/art/mark/mark-john-the-baptist.webp",
+      "duration": 61,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-the-baptism",
+      "book": "Mark",
+      "title": "The Baptism and Temptation of Jesus",
+      "passage": "Mark 1:9-13",
+      "image": "/art/mark/mark-the-baptism.webp",
+      "duration": 33,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-calling-the-first-disciples",
+      "book": "Mark",
+      "title": "Calling the First Disciples",
+      "passage": "Mark 1:14-20",
+      "image": "/art/mark/mark-calling-the-first-disciples.webp",
+      "duration": 48,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-ministry-in-capernaum",
+      "book": "Mark",
+      "title": "Authority in Capernaum",
+      "passage": "Mark 1:21-39",
+      "image": "/art/mark/mark-ministry-in-capernaum.webp",
+      "duration": 130,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-a-man-with-leprosy",
+      "book": "Mark",
+      "title": "A Man with Leprosy Cleansed",
+      "passage": "Mark 1:40-45",
+      "image": "/art/mark/mark-a-man-with-leprosy.webp",
+      "duration": 48,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-paralytic",
+      "book": "Mark",
+      "title": "Healing and Forgiving a Paralytic",
+      "passage": "Mark 2:1-12",
+      "image": "/art/mark/mark-the-paralytic.webp",
+      "duration": 91,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-calling-of-levi",
+      "book": "Mark",
+      "title": "The Calling of Levi",
+      "passage": "Mark 2:13-22",
+      "image": "/art/mark/mark-the-calling-of-levi.webp",
+      "duration": 99,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-lord-of-the-sabbath",
+      "book": "Mark",
+      "title": "Lord of the Sabbath",
+      "passage": "Mark 2:23-3:6",
+      "image": "/art/mark/mark-lord-of-the-sabbath.webp",
+      "duration": 90,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-twelve",
+      "book": "Mark",
+      "title": "Appointing the Twelve",
+      "passage": "Mark 3:7-19",
+      "image": "/art/mark/mark-the-twelve.webp",
+      "duration": 80,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-a-house-divided",
+      "book": "Mark",
+      "title": "A House Divided and Jesus' True Family",
+      "passage": "Mark 3:20-35",
+      "image": "/art/mark/mark-a-house-divided.webp",
+      "duration": 105,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-sower",
+      "book": "Mark",
+      "title": "The Parable of the Sower",
+      "passage": "Mark 4:1-20",
+      "image": "/art/mark/mark-the-sower.webp",
+      "duration": 154,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-parables-of-the-kingdom",
+      "book": "Mark",
+      "title": "Parables of the Growing Kingdom",
+      "passage": "Mark 4:21-34",
+      "image": "/art/mark/mark-parables-of-the-kingdom.webp",
+      "duration": 102,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-calming-the-storm",
+      "book": "Mark",
+      "title": "Jesus Calms the Storm",
+      "passage": "Mark 4:35-41",
+      "image": "/art/mark/mark-calming-the-storm.webp",
+      "duration": 52,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-legion",
+      "book": "Mark",
+      "title": "Healing the Gerasene Demoniac",
+      "passage": "Mark 5:1-20",
+      "image": "/art/mark/mark-legion.webp",
+      "duration": 150,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-jairus-and-the-woman",
+      "book": "Mark",
+      "title": "Jairus's Daughter and the Bleeding Woman",
+      "passage": "Mark 5:21-43",
+      "image": "/art/mark/mark-jairus-and-the-woman.webp",
+      "duration": 171,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-rejected-at-nazareth",
+      "book": "Mark",
+      "title": "Rejected at Nazareth",
+      "passage": "Mark 6:1-6",
+      "image": "/art/mark/mark-rejected-at-nazareth.webp",
+      "duration": 56,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-sending-the-twelve",
+      "book": "Mark",
+      "title": "Sending Out the Twelve",
+      "passage": "Mark 6:7-13",
+      "image": "/art/mark/mark-sending-the-twelve.webp",
+      "duration": 45,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-death-of-john",
+      "book": "Mark",
+      "title": "The Death of John the Baptist",
+      "passage": "Mark 6:14-29",
+      "image": "/art/mark/mark-the-death-of-john.webp",
+      "duration": 138,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-feeding-the-five-thousand",
+      "book": "Mark",
+      "title": "Feeding the Five Thousand",
+      "passage": "Mark 6:30-44",
+      "image": "/art/mark/mark-feeding-the-five-thousand.webp",
+      "duration": 116,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-walking-on-the-water",
+      "book": "Mark",
+      "title": "Jesus Walks on the Water",
+      "passage": "Mark 6:45-56",
+      "image": "/art/mark/mark-walking-on-the-water.webp",
+      "duration": 92,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-what-defiles",
+      "book": "Mark",
+      "title": "What Truly Defiles a Person",
+      "passage": "Mark 7:1-23",
+      "image": "/art/mark/mark-what-defiles.webp",
+      "duration": 168,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-syrophoenician-woman",
+      "book": "Mark",
+      "title": "The Syrophoenician Woman's Faith",
+      "passage": "Mark 7:24-30",
+      "image": "/art/mark/mark-the-syrophoenician-woman.webp",
+      "duration": 54,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-deaf-and-mute-man",
+      "book": "Mark",
+      "title": "Healing a Deaf and Mute Man",
+      "passage": "Mark 7:31-37",
+      "image": "/art/mark/mark-the-deaf-and-mute-man.webp",
+      "duration": 57,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-feeding-the-four-thousand",
+      "book": "Mark",
+      "title": "Feeding the Four Thousand",
+      "passage": "Mark 8:1-10",
+      "image": "/art/mark/mark-feeding-the-four-thousand.webp",
+      "duration": 80,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-leaven-of-the-pharisees",
+      "book": "Mark",
+      "title": "The Yeast of the Pharisees and Herod",
+      "passage": "Mark 8:11-21",
+      "image": "/art/mark/mark-the-leaven-of-the-pharisees.webp",
+      "duration": 80,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-the-blind-man-at-bethsaida",
+      "book": "Mark",
+      "title": "The Blind Man at Bethsaida",
+      "passage": "Mark 8:22-26",
+      "image": "/art/mark/mark-the-blind-man-at-bethsaida.webp",
+      "duration": 39,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-peters-confession",
+      "book": "Mark",
+      "title": "Peter's Confession of Christ",
+      "passage": "Mark 8:27-33",
+      "image": "/art/mark/mark-peters-confession.webp",
+      "duration": 58,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-take-up-your-cross",
+      "book": "Mark",
+      "title": "Take Up Your Cross and Follow Me",
+      "passage": "Mark 8:34-9:1",
+      "image": "/art/mark/mark-take-up-your-cross.webp",
+      "duration": 53,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-the-transfiguration",
+      "book": "Mark",
+      "title": "The Transfiguration",
+      "passage": "Mark 9:2-13",
+      "image": "/art/mark/mark-the-transfiguration.webp",
+      "duration": 91,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-the-boy-with-a-demon",
+      "book": "Mark",
+      "title": "Healing a Boy with an Unclean Spirit",
+      "passage": "Mark 9:14-29",
+      "image": "/art/mark/mark-the-boy-with-a-demon.webp",
+      "duration": 119,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-who-is-the-greatest",
+      "book": "Mark",
+      "title": "Who Is the Greatest?",
+      "passage": "Mark 9:30-37",
+      "image": "/art/mark/mark-who-is-the-greatest.webp",
+      "duration": 64,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-temptations-to-sin",
+      "book": "Mark",
+      "title": "Warning Against Causing Others to Stumble",
+      "passage": "Mark 9:38-50",
+      "image": "/art/mark/mark-temptations-to-sin.webp",
+      "duration": 93,
+      "palette": "gospels",
+      "mapId": "mark-galilee"
+    },
+    {
+      "id": "mark-teaching-on-divorce",
+      "book": "Mark",
+      "title": "Teaching on Marriage and Divorce",
+      "passage": "Mark 10:1-12",
+      "image": "/art/mark/mark-teaching-on-divorce.webp",
+      "duration": 73,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-the-little-children",
+      "book": "Mark",
+      "title": "Jesus Blesses the Little Children",
+      "passage": "Mark 10:13-16",
+      "image": "/art/mark/mark-the-little-children.webp",
+      "duration": 35,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-the-rich-young-man",
+      "book": "Mark",
+      "title": "The Rich Young Man",
+      "passage": "Mark 10:17-31",
+      "image": "/art/mark/mark-the-rich-young-man.webp",
+      "duration": 121,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-the-request-of-james-and-john",
+      "book": "Mark",
+      "title": "The Request of James and John",
+      "passage": "Mark 10:32-45",
+      "image": "/art/mark/mark-the-request-of-james-and-john.webp",
+      "duration": 120,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-blind-bartimaeus",
+      "book": "Mark",
+      "title": "Blind Bartimaeus Receives His Sight",
+      "passage": "Mark 10:46-52",
+      "image": "/art/mark/mark-blind-bartimaeus.webp",
+      "duration": 55,
+      "palette": "gospels",
+      "mapId": "mark-north-to-jericho"
+    },
+    {
+      "id": "mark-the-triumphal-entry",
+      "book": "Mark",
+      "title": "The Triumphal Entry",
+      "passage": "Mark 11:1-11",
+      "image": "/art/mark/mark-the-triumphal-entry.webp",
+      "duration": 85,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-fig-tree-and-the-temple",
+      "book": "Mark",
+      "title": "The Fig Tree and Clearing the Temple",
+      "passage": "Mark 11:12-26",
+      "image": "/art/mark/mark-the-fig-tree-and-the-temple.webp",
+      "duration": 121,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-by-what-authority",
+      "book": "Mark",
+      "title": "Jesus' Authority Questioned",
+      "passage": "Mark 11:27-33",
+      "image": "/art/mark/mark-by-what-authority.webp",
+      "duration": 55,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-parable-of-the-tenants",
+      "book": "Mark",
+      "title": "The Parable of the Tenants",
+      "passage": "Mark 12:1-12",
+      "image": "/art/mark/mark-the-parable-of-the-tenants.webp",
+      "duration": 91,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-paying-taxes-to-caesar",
+      "book": "Mark",
+      "title": "Paying Taxes to Caesar",
+      "passage": "Mark 12:13-17",
+      "image": "/art/mark/mark-paying-taxes-to-caesar.webp",
+      "duration": 44,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-resurrection-question",
+      "book": "Mark",
+      "title": "The Question About the Resurrection",
+      "passage": "Mark 12:18-27",
+      "image": "/art/mark/mark-the-resurrection-question.webp",
+      "duration": 77,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-greatest-commandment",
+      "book": "Mark",
+      "title": "The Greatest Commandment",
+      "passage": "Mark 12:28-34",
+      "image": "/art/mark/mark-the-greatest-commandment.webp",
+      "duration": 66,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-davids-son",
+      "book": "Mark",
+      "title": "Whose Son Is the Christ?",
+      "passage": "Mark 12:35-40",
+      "image": "/art/mark/mark-davids-son.webp",
+      "duration": 51,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-widows-offering",
+      "book": "Mark",
+      "title": "The Widow's Offering",
+      "passage": "Mark 12:41-44",
+      "image": "/art/mark/mark-the-widows-offering.webp",
+      "duration": 34,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-olivet-discourse",
+      "book": "Mark",
+      "title": "Signs of the End on the Mount of Olives",
+      "passage": "Mark 13:1-37",
+      "image": "/art/mark/mark-the-olivet-discourse.webp",
+      "duration": 278,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-anointing-at-bethany",
+      "book": "Mark",
+      "title": "The Anointing at Bethany",
+      "passage": "Mark 14:1-11",
+      "image": "/art/mark/mark-the-anointing-at-bethany.webp",
+      "duration": 92,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-last-supper",
+      "book": "Mark",
+      "title": "The Last Supper",
+      "passage": "Mark 14:12-26",
+      "image": "/art/mark/mark-the-last-supper.webp",
+      "duration": 118,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-peters-denial-foretold",
+      "book": "Mark",
+      "title": "Peter's Denial Foretold",
+      "passage": "Mark 14:27-31",
+      "image": "/art/mark/mark-peters-denial-foretold.webp",
+      "duration": 33,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-gethsemane",
+      "book": "Mark",
+      "title": "Prayer in Gethsemane",
+      "passage": "Mark 14:32-42",
+      "image": "/art/mark/mark-gethsemane.webp",
+      "duration": 81,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-arrest",
+      "book": "Mark",
+      "title": "The Betrayal and Arrest",
+      "passage": "Mark 14:43-52",
+      "image": "/art/mark/mark-the-arrest.webp",
+      "duration": 67,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-before-the-sanhedrin",
+      "book": "Mark",
+      "title": "Jesus Before the Sanhedrin",
+      "passage": "Mark 14:53-65",
+      "image": "/art/mark/mark-before-the-sanhedrin.webp",
+      "duration": 100,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-peter-denies-jesus",
+      "book": "Mark",
+      "title": "Peter Denies Jesus",
+      "passage": "Mark 14:66-72",
+      "image": "/art/mark/mark-peter-denies-jesus.webp",
+      "duration": 61,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-before-pilate",
+      "book": "Mark",
+      "title": "Jesus Before Pontius Pilate",
+      "passage": "Mark 15:1-15",
+      "image": "/art/mark/mark-before-pilate.webp",
+      "duration": 94,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-crucifixion",
+      "book": "Mark",
+      "title": "The Crucifixion",
+      "passage": "Mark 15:16-32",
+      "image": "/art/mark/mark-the-crucifixion.webp",
+      "duration": 114,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-death-of-jesus",
+      "book": "Mark",
+      "title": "The Death of Jesus",
+      "passage": "Mark 15:33-41",
+      "image": "/art/mark/mark-the-death-of-jesus.webp",
+      "duration": 72,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-burial",
+      "book": "Mark",
+      "title": "The Burial of Jesus",
+      "passage": "Mark 15:42-47",
+      "image": "/art/mark/mark-the-burial.webp",
+      "duration": 51,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-empty-tomb",
+      "book": "Mark",
+      "title": "The Empty Tomb",
+      "passage": "Mark 16:1-8",
+      "image": "/art/mark/mark-the-empty-tomb.webp",
+      "duration": 68,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    },
+    {
+      "id": "mark-the-longer-ending",
+      "book": "Mark",
+      "title": "The Risen Lord Appears and Commissions",
+      "passage": "Mark 16:9-20",
+      "image": "/art/mark/mark-the-longer-ending.webp",
+      "duration": 99,
+      "palette": "gospels",
+      "mapId": "mark-jerusalem-passion"
+    }
+  ]
+}

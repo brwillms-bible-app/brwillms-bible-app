@@ -759,5 +759,172 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "mark-capernaum-synagogue-peters-house",
+    "book": "mark",
+    "title": "Capernaum's 1st-Century Basalt Synagogue and Peter's House",
+    "source": "Franciscan archaeological excavations at Capernaum (Virgilio Corbo & Stanislao Loffreda, 1968–1986)",
+    "date": "1st century AD",
+    "summary": "Beneath the later white limestone synagogue at Capernaum lie the black basalt pavement and foundation walls of a 1st-century synagogue, and a short walk south stands a modest 1st-century courtyard house later venerated by early Christians as the house of Simon Peter.",
+    "limits": "Excavations confirm a 1st-century synagogue and an early venerated home at Capernaum, though no inscription from Jesus' lifetime names Simon Peter as the original owner.",
+    "sceneIds": [
+      "mark-ministry-in-capernaum",
+      "mark-the-paralytic",
+      "mark-jairus-and-the-woman"
+    ],
+    "personIds": [
+      "peter",
+      "jairus"
+    ],
+    "mapPins": [
+      "Capernaum"
+    ]
+  },
+  {
+    "id": "mark-sea-of-galilee-boat",
+    "book": "mark",
+    "title": "The 1st-Century Sea of Galilee Fishing Boat",
+    "source": "Israel Antiquities Authority excavation at Ginosar (Yigal Allon Centre, Kibbutz Ginosar, discovered 1986)",
+    "date": "c. 100 BC–AD 70 (radiocarbon & pottery dated)",
+    "summary": "A well-preserved 27-foot cedar-and-oak fishing boat unearthed in the mud near Gennesaret could carry about a dozen people plus nets, matching Mark's vivid details of Jesus and His disciples crossing the lake and sleeping on a cushion at the stern.",
+    "limits": "This boat illustrates the exact type and scale of Galilean fishing vessels in Jesus' era; it is not linked to any individual named in the Gospels.",
+    "sceneIds": [
+      "mark-calling-the-first-disciples",
+      "mark-the-sower",
+      "mark-calming-the-storm",
+      "mark-walking-on-the-water"
+    ],
+    "personIds": [
+      "peter",
+      "andrew",
+      "james",
+      "john"
+    ],
+    "mapPins": [
+      "Sea of Galilee",
+      "Gennesaret"
+    ]
+  },
+  {
+    "id": "mark-machaerus-josephus-john",
+    "book": "mark",
+    "title": "Machaerus Fortress and Josephus on John the Baptist",
+    "source": "Flavius Josephus, Jewish Antiquities 18.5.1–2 (c. AD 93–94) & excavations at Machaerus, Jordan (Győző Vörös et al.)",
+    "date": "c. AD 28–36 (fortress & events); written c. AD 93–94",
+    "summary": "The Jewish historian Josephus independently confirms that Herod Antipas ruled Galilee and Perea, married Herodias, feared John the Baptist's popular influence, and had John imprisoned and executed at the hilltop fortress of Machaerus east of the Dead Sea.",
+    "limits": "Josephus emphasizes Antipas's political fear of unrest rather than the banquet oath narrated in Mark 6, so the two accounts complement each other without repeating every detail.",
+    "sceneIds": [
+      "mark-john-the-baptist",
+      "mark-the-death-of-john"
+    ],
+    "personIds": [
+      "john_baptist",
+      "herod_antipas"
+    ],
+    "mapPins": [
+      "Jordan River"
+    ]
+  },
+  {
+    "id": "mark-caesarea-philippi-banias",
+    "book": "mark",
+    "title": "Caesarea Philippi (Banias) and the Rock Sanctuary of Pan",
+    "source": "Israel Antiquities Authority excavations at Banias / Caesarea Philippi (Vassilios Tzaferis, 1985–2000) & Josephus, Antiquities 18.2.1",
+    "date": "Late 1st century BC–1st century AD",
+    "summary": "Built by Herod's son Philip at the grotto springs of Mount Hermon around a famous pagan shrine to Pan and Augustus, Caesarea Philippi was a striking Greco-Roman backdrop for Peter's bold declaration that Jesus—not Caesar—is the Christ.",
+    "limits": "Archaeology illuminates the city's Herodian and Greco-Roman setting; Mark notes that Jesus' conversation took place on the road among the villages of Caesarea Philippi rather than inside the sanctuary itself.",
+    "sceneIds": [
+      "mark-peters-confession",
+      "mark-take-up-your-cross"
+    ],
+    "personIds": [
+      "peter"
+    ],
+    "mapPins": [
+      "Caesarea Philippi",
+      "Mount Hermon"
+    ]
+  },
+  {
+    "id": "mark-temple-mount-southern-steps",
+    "book": "mark",
+    "title": "The Herodian Temple Mount, Southern Steps, and Soreg Inscription",
+    "source": "Benjamin Mazar & Meir Ben-Dov excavations south of the Temple Mount (1968–1978); Greek Temple Warning Inscription (Istanbul Archaeology Museum)",
+    "date": "Late 1st century BC–AD 70",
+    "summary": "Massive Herodian limestone ashlars, the broad southern pilgrim steps, ritual immersion baths, and stone warning signs separating the outer Court of the Gentiles reflect the exact temple complex Jesus' disciples marveled at in Mark 13:1 before its destruction by Rome in AD 70.",
+    "limits": "The surviving masonry and warning inscriptions show the grandeur and layout of Herod's temple; the specific tables Jesus overturned left no physical trace.",
+    "sceneIds": [
+      "mark-the-fig-tree-and-the-temple",
+      "mark-the-widows-offering",
+      "mark-the-olivet-discourse"
+    ],
+    "personIds": [
+      "jesus"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Mount of Olives"
+    ]
+  },
+  {
+    "id": "mark-pilate-stone-tacitus",
+    "book": "mark",
+    "title": "The Pilate Stone and Tacitus on Jesus' Execution",
+    "source": "Pilate Inscription from Caesarea Maritima (excavated 1961, Israel Museum) & Roman historian Tacitus, Annals 15.44 (c. AD 116)",
+    "date": "AD 26–36 (inscription); c. AD 116 (Tacitus)",
+    "summary": "A carved limestone dedication from Caesarea names 'Pontius Pilate, Prefect of Judea,' and the Roman senator Tacitus records that Christ suffered the extreme penalty during the reign of Tiberius at the hands of Pontius Pilate.",
+    "limits": "These outside sources confirm Pilate's office and Jesus' Roman execution under him, while not recording the dialogue inside the Praetorium.",
+    "sceneIds": [
+      "mark-before-pilate",
+      "mark-the-crucifixion"
+    ],
+    "personIds": [
+      "pilate"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "mark-alexander-rufus-ossuary",
+    "book": "mark",
+    "title": "Cyrenian Jewish Burials in Jerusalem (Kidron Valley Ossuary)",
+    "source": "Avigad excavation of a 1st-century Kidron Valley burial cave, Jerusalem (1941; Hebrew University collection)",
+    "date": "1st century AD (before AD 70)",
+    "summary": "A 1st-century limestone bone box from Jerusalem's Kidron Valley bears Greek and Hebrew inscriptions reading 'Alexander, son of Simon' alongside references to Cyrene, showing that Jewish families from Cyrene really did live and bury relatives in 1st-century Jerusalem.",
+    "limits": "Simon and Alexander were common Jewish names, so scholars note this ossuary could belong to a different Cyrenian family rather than the exact Simon of Mark 15:21.",
+    "sceneIds": [
+      "mark-the-crucifixion"
+    ],
+    "personIds": [
+      "simon_of_cyrene"
+    ],
+    "mapPins": [
+      "Golgotha"
+    ]
+  },
+  {
+    "id": "mark-crucifixion-yehohanan",
+    "book": "mark",
+    "title": "1st-Century Roman Crucifixion Evidence and Rolling-Stone Tombs",
+    "source": "Giv'at ha-Mivtar burial cave excavation, north Jerusalem (Vassilios Tzaferis, 1968; Israel Museum)",
+    "date": "1st century AD",
+    "summary": "The heel bone of a 1st-century Jewish man named Yehohanan, still pierced by an iron crucifixion nail, shows both Roman crucifixion practice outside Jerusalem and that crucified victims could receive an honorable burial in a rock-cut family tomb.",
+    "limits": "The find belongs to another victim of Roman execution, not Jesus, and shows what was historically possible in 1st-century Judea rather than documenting Jesus' own tomb.",
+    "sceneIds": [
+      "mark-the-death-of-jesus",
+      "mark-the-burial",
+      "mark-the-empty-tomb"
+    ],
+    "personIds": [
+      "centurion",
+      "joseph_of_arimathea",
+      "mary_magdalene"
+    ],
+    "mapPins": [
+      "Golgotha",
+      "Jerusalem"
+    ]
   }
 ]

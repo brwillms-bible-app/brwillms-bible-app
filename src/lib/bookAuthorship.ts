@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  mark: {
+    writtenBy: "Traditionally John Mark, drawing on the eyewitness preaching of Peter.",
+    transmitted:
+      "Likely written around AD 55–68; preserved in early Greek manuscripts and counted among the four Gospels.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

@@ -13,6 +13,7 @@ import leviticusTrivia from "@/data/trivia/leviticus.json";
 import numbersTrivia from "@/data/trivia/numbers.json";
 import deuteronomyTrivia from "@/data/trivia/deuteronomy.json";
 import joshuaTrivia from "@/data/trivia/joshua.json";
+import markTrivia from "@/data/trivia/mark.json";
 import lukeTrivia from "@/data/trivia/luke.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import firstSamuelTrivia from "@/data/trivia/1-samuel.json";
@@ -58,6 +59,7 @@ const SETS: Record<string, TriviaSet> = {
   numbers: numbersTrivia as TriviaSet,
   deuteronomy: deuteronomyTrivia as TriviaSet,
   joshua: joshuaTrivia as TriviaSet,
+  mark: markTrivia as TriviaSet,
   luke: lukeTrivia as TriviaSet,
   ruth: ruthTrivia as TriviaSet,
   "1-samuel": firstSamuelTrivia as TriviaSet,

@@ -10,6 +10,8 @@ import samuel1Cards from "@/data/cards/1-samuel.json";
 import samuel2Cards from "@/data/cards/2-samuel.json";
 import kings1Cards from "@/data/cards/1-kings.json";
 
+import markCards from "@/data/cards/mark.json";
+
 export interface OtCardsEntry {
   slug: string;
   cards: unknown;
@@ -26,6 +28,7 @@ const ALL: OtCardsEntry[] = [
   { slug: "1-samuel", cards: samuel1Cards },
   { slug: "2-samuel", cards: samuel2Cards },
   { slug: "1-kings", cards: kings1Cards },
+  { slug: "mark", cards: markCards },
 ];
 
 export const OT_CARDS_REGISTRY: OtCardsEntry[] = ALL.filter((b) => OT_ENABLED_SLUGS.has(b.slug));

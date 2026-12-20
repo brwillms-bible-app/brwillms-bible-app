@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { artSrcSet } from "@/lib/artSrcSet";
 import { detectCrisis } from "@/lib/feelingFinder/crisis";
 import { respondToFeelingInput } from "@/lib/feelingFinder/match";
@@ -9,6 +9,7 @@ import type { FeelingPassage, FeelingState } from "@/lib/feelingFinder/states";
 import type { SceneBridge } from "@/lib/feelingFinder/types";
 import {
   FEATURED_SUBJECT_CHIPS,
+  FEATURED_SUBJECT_GROUPS,
   type ResolvedTopicDetail,
   type TopicSummary,
 } from "@/lib/topics/types";
@@ -20,6 +21,55 @@ const TONE_ORDER: Array<{ tone: FeelingState["tone"]; heading: string }> = [
   { tone: "searching", heading: "When you're searching or waiting" },
   { tone: "bright", heading: "When your heart is glad" },
 ];
+
+/** Collapsed-by-default accordion card shared by the mood groups and the featured subject groups. */
+function AccordionGroup({
+  id,
+  heading,
+  preview,
+  open,
+  onToggle,
+  children,
+}: {
+  id: string;
+  heading: string;
+  preview: string;
+  open: boolean;
+  onToggle: () => void;
+  children: ReactNode;
+}) {
+  const panelId = "ff-acc-panel-" + id;
+  return (
+    <section className={"ff-acc" + (open ? " is-open" : "")} data-testid={"ff-acc-" + id}>
+      <h2 className="ff-acc-heading" id={"ff-group-" + id}>
+        <button
+          type="button"
+          className="ff-acc-toggle"
+          aria-expanded={open}
+          aria-controls={panelId}
+          onClick={onToggle}
+          data-testid={"ff-acc-toggle-" + id}
+        >
+          <span className="ff-acc-text">
+            <span className="ff-acc-title">{heading}</span>
+            {!open && preview ? <span className="ff-acc-preview">{preview}</span> : null}
+          </span>
+          <span className="ff-acc-chevron" aria-hidden="true">
+            ▾
+          </span>
+        </button>
+      </h2>
+      <div id={panelId} className="ff-acc-panel" hidden={!open} role="region" aria-labelledby={"ff-group-" + id}>
+        {children}
+      </div>
+    </section>
+  );
+}
+
+function previewOf(labels: string[]): string {
+  const short = labels.slice(0, 3).map((l) => l.split(",")[0].trim());
+  return short.join(", ") + (labels.length > 3 ? "…" : "");
+}
 
 function PassageBlock({ passage }: { passage: FeelingPassage }) {
   return (
@@ -138,6 +188,8 @@ export function FeelingFinder({
   const [activeTopic, setActiveTopic] = useState<ResolvedTopicDetail | null>(null);
   const [loadingTopic, setLoadingTopic] = useState(false);
   const [tab, setTab] = useState<"feelings" | "subjects">("feelings");
+  // Accordion cards: collapsed by default; a manual tap wins until the selection or typed words change.
+  const [groupOverrides, setGroupOverrides] = useState<Record<string, boolean>>({});
   const topicPanelRef = useRef<HTMLDivElement>(null);
 
   // Crisis check runs FIRST on the unified search box, live, before feelings or subjects.
@@ -250,6 +302,23 @@ export function FeelingFinder({
   };
 
   const showTypedResults = !showCrisis && !selected && !activeTopic && !loadingTopic && typed.length > 0;
+
+  useEffect(() => {
+    setGroupOverrides({});
+  }, [selectedId, typed, activeTopic?.slug]);
+
+  const autoOpenTones = new Set<string>();
+  if (selected) autoOpenTones.add(selected.tone);
+  if (showTypedResults && response?.kind === "matches") {
+    for (const m of response.matches) autoOpenTones.add(m.state.tone);
+  }
+  const isGroupOpen = (key: string, auto: boolean) =>
+    Object.prototype.hasOwnProperty.call(groupOverrides, key) ? groupOverrides[key] : auto;
+  const toggleGroup = (key: string, auto: boolean) =>
+    setGroupOverrides((prev) => ({
+      ...prev,
+      [key]: !(Object.prototype.hasOwnProperty.call(prev, key) ? prev[key] : auto),
+    }));
 
   return (
     <div className="ff" data-testid="feeling-finder">
@@ -493,15 +562,21 @@ export function FeelingFinder({
               aria-labelledby="ff-tab-feelings"
               data-testid="ff-groups"
             >
-              {TONE_ORDER.map(({ tone, heading }) => (
-                <section key={tone} className="ff-group" aria-labelledby={"ff-group-" + tone}>
-                  <h2 id={"ff-group-" + tone} className="ff-group-title">
-                    {heading}
-                  </h2>
-                  <ul className="ff-chips">
-                    {states
-                      .filter((s) => s.tone === tone)
-                      .map((s) => (
+              {TONE_ORDER.map(({ tone, heading }) => {
+                const groupStates = states.filter((s) => s.tone === tone);
+                const auto = autoOpenTones.has(tone);
+                const open = isGroupOpen("tone-" + tone, auto);
+                return (
+                  <AccordionGroup
+                    key={tone}
+                    id={tone}
+                    heading={heading}
+                    preview={previewOf(groupStates.map((s) => s.label))}
+                    open={open}
+                    onToggle={() => toggleGroup("tone-" + tone, auto)}
+                  >
+                    <ul className="ff-chips">
+                      {groupStates.map((s) => (
                         <li key={s.id}>
                           <button
                             type="button"
@@ -514,9 +589,10 @@ export function FeelingFinder({
                           </button>
                         </li>
                       ))}
-                  </ul>
-                </section>
-              ))}
+                    </ul>
+                  </AccordionGroup>
+                );
+              })}
             </div>
           ) : (
             <section
@@ -529,21 +605,42 @@ export function FeelingFinder({
               <p className="ff-subjects-intro">
                 Type any of 5,000+ Bible subjects in the search box above, or start with one of these.
               </p>
-              <ul className="topic-chips" aria-label="Popular Bible subjects" data-testid="ff-subject-chips">
-                {FEATURED_SUBJECT_CHIPS.map((chip) => (
-                  <li key={chip.slug}>
-                    <button
-                      type="button"
-                      className={"topic-chip" + (activeTopic?.slug === chip.slug ? " is-active" : "")}
-                      aria-pressed={activeTopic?.slug === chip.slug}
-                      onClick={() => chooseSubject(chip.slug)}
-                      data-testid={"ff-subject-chip-" + chip.slug}
+              <div className="ff-groups ff-subject-groups" data-testid="ff-subject-chips">
+                {FEATURED_SUBJECT_GROUPS.map((group) => {
+                  const chips = group.slugs
+                    .map((slug) => FEATURED_SUBJECT_CHIPS.find((c) => c.slug === slug))
+                    .filter((c): c is (typeof FEATURED_SUBJECT_CHIPS)[number] => Boolean(c));
+                  const key = "subject-" + group.id;
+                  const auto = Boolean(activeTopic && group.slugs.includes(activeTopic.slug));
+                  const open = isGroupOpen(key, auto);
+                  return (
+                    <AccordionGroup
+                      key={group.id}
+                      id={key}
+                      heading={group.heading}
+                      preview={previewOf(chips.map((c) => c.label))}
+                      open={open}
+                      onToggle={() => toggleGroup(key, auto)}
                     >
-                      {chip.label}
-                    </button>
-                  </li>
-                ))}
-              </ul>
+                      <ul className="topic-chips" aria-label={group.heading}>
+                        {chips.map((chip) => (
+                          <li key={chip.slug}>
+                            <button
+                              type="button"
+                              className={"topic-chip" + (activeTopic?.slug === chip.slug ? " is-active" : "")}
+                              aria-pressed={activeTopic?.slug === chip.slug}
+                              onClick={() => chooseSubject(chip.slug)}
+                              data-testid={"ff-subject-chip-" + chip.slug}
+                            >
+                              {chip.label}
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </AccordionGroup>
+                  );
+                })}
+              </div>
             </section>
           )}
         </div>

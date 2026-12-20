@@ -121,3 +121,20 @@ export const FEATURED_SUBJECT_CHIPS: FeaturedSubjectChip[] = [
   { slug: "mercy", label: "Mercy" },
   { slug: "joy", label: "Joy" },
 ];
+
+/** Warm, reader-friendly browse groups for the featured subject chips on "What's on your mind today?". */
+export interface FeaturedSubjectGroup {
+  id: string;
+  heading: string;
+  slugs: string[];
+}
+
+export const FEATURED_SUBJECT_GROUPS: FeaturedSubjectGroup[] = [
+  { id: "faith", heading: "Faith & God's character", slugs: ["faith", "prayer", "love", "mercy", "hope", "joy"] },
+  {
+    id: "daily",
+    heading: "Daily life & relationships",
+    slugs: ["forgiveness", "wisdom", "patience", "thankfulness", "humility", "anger"],
+  },
+  { id: "hard", heading: "Hard seasons & guidance", slugs: ["grief", "courage", "fear", "peace"] },
+];

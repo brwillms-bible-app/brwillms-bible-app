@@ -184,10 +184,12 @@ function loadMaps(): MapRow[] {
       places.push(name);
     };
     let mapCount = 0;
+    let firstMapId: string | undefined;
     for (const id of ids) {
       const map = maps[id];
       if (!map) continue;
       mapCount++;
+      firstMapId ??= id;
       const title = mediaTitle.get(id) ?? map.title;
       for (const place of map.places ?? []) addPlace(place.name);
       out.push({
@@ -195,7 +197,8 @@ function loadMaps(): MapRow[] {
         title,
         book: book.name,
         detail: book.name + " map",
-        href,
+        // Open that one map in its popup on the Maps page, not the book's whole maps list.
+        href: "/maps?map=" + encodeURIComponent(book.slug + "/" + id),
         matchNorm: normText(title),
         isPlace: false,
       });
@@ -212,7 +215,8 @@ function loadMaps(): MapRow[] {
           title: name,
           book: book.name,
           detail: "On the " + book.name + " map",
-          href,
+          // Open the book main map in its popup on the Maps page rather than a list of maps.
+          href: firstMapId ? "/maps?map=" + encodeURIComponent(book.slug + "/" + firstMapId) : href,
           matchNorm: norm,
           isPlace: true,
         });
@@ -236,7 +240,7 @@ function allBookMaps(): MapHit[] {
   for (const m of loadMaps()) {
     if (m.isPlace || seen.has(m.book)) continue;
     seen.add(m.book);
-    out.push({ id: m.id, title: m.title, book: m.book, detail: m.detail, href: m.href });
+    out.push({ id: m.id, title: m.title, book: m.book, detail: m.detail, href: "/maps" });
   }
   return out;
 }

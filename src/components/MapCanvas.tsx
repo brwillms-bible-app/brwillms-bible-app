@@ -434,15 +434,9 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             popup.options.anchor = best.anchor;
             popup.setOffset(best.offset);
             place();
-            if (best.score > 0 && allowPan && !panned) {
-              panned = true;
-              popup.options.anchor = "bottom";
-              popup.setOffset(24);
-              node.style.translate = "none";
-              const room = node.getBoundingClientRect().top - frameEl.getBoundingClientRect().top - 6;
-              if (room < 0) m.panBy([0, room], { duration: 250 });
-              place();
-            }
+            // Never slide the map to make room for a card: panning pushed the pins out of the
+            // frame and the name pills bunched together. The card is capped to the frame height
+            // and scrolls inside instead, so the camera and pin spacing stay put.
           };
           apply();
           requestAnimationFrame(apply);

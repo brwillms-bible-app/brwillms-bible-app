@@ -5859,3 +5859,11 @@ html[data-theme="night"] .album-map-popup-book { color: var(--soft-border, #c9a2
     border-color: var(--soft-border, #c9a24a);
   }
 }
+
+/* Pin cards never grow taller than their map, so opening one never needs to move the map camera. */
+.map-popup-layer .maplibregl-popup-content,
+.map-popup .maplibregl-popup-content {
+  max-height: 296px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}

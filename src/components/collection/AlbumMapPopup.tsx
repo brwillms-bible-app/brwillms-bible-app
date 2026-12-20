@@ -4,14 +4,13 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { MapPanel } from "@/components/MapPanel";
-import { RouteMapCard } from "@/components/RouteMapCard";
 import { NationsMap } from "@/components/scene/NationsMap";
 import { trapTabKey } from "@/lib/focusTrap";
 import type { AlbumMapEntry } from "@/lib/albumMedia";
-import { maps, routes } from "@/lib/content";
+import { maps } from "@/lib/content";
 
 /**
- * Popup overlay that shows one book map (with its journey routes) right over the Maps list,
+ * Popup overlay that shows one book map right over the Maps list,
  * so readers never lose their place in the list. Closes with the × button, a backdrop tap,
  * or Escape, and hands focus back to the card that opened it.
  */
@@ -113,13 +112,10 @@ export function AlbumMapPopup({ entry, onClose }: { entry: AlbumMapEntry; onClos
           ) : maps[entry.mapId] ? (
             <MapPanel map={maps[entry.mapId]} mapId={entry.mapId} bookSlug={entry.bookSlug} />
           ) : null}
-          {entry.routeIds.map((id) => (
-            <RouteMapCard key={id} route={routes[id]} journeyRouteId={id} bookSlug={entry.bookSlug} />
-          ))}
-          {!hasMap && entry.routeIds.length === 0 ? <p className="muted">This map is not available yet.</p> : null}
+          {!hasMap ? <p className="muted">This map is not available yet.</p> : null}
           <p className="album-map-popup-read">
             <Link
-              href={`/book/${entry.bookSlug}#hub-map`}
+              href={`/book/${entry.bookSlug}`}
               className="hub-link"
               data-testid="album-map-open-book"
               onClick={onClose}

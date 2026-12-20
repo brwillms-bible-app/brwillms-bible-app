@@ -52,13 +52,13 @@ describe("jump search groups: Maps", () => {
   it("matches a key place and links to that book's map", () => {
     const r = keywordSearch("jericho");
     expect(r.maps.length).toBeGreaterThan(0);
-    expect(r.maps.some((m) => m.href === "/book/joshua#maps")).toBe(true);
-    for (const m of r.maps) expect(m.href).toMatch(/^\/book\/[a-z0-9-]+#maps$/);
+    expect(r.maps.some((m) => m.href.startsWith("/maps?map=joshua%2F"))).toBe(true);
+    for (const m of r.maps) expect(m.href).toMatch(/^\/maps\?map=/);
   });
 
   it("matches a map title", () => {
     const r = keywordSearch("table of nations");
-    expect(r.maps.some((m) => m.title === "The Table of Nations" && m.href === "/book/genesis#maps")).toBe(true);
+    expect(r.maps.some((m) => m.title === "The Table of Nations" && m.href === "/maps?map=genesis%2Ftable-of-nations")).toBe(true);
   });
 
   it('"map" and "maps" return the Maps group: one map link for each of the 8 open books', () => {
@@ -66,7 +66,7 @@ describe("jump search groups: Maps", () => {
       const r = keywordSearch(q);
       expect(r.maps.length, q).toBe(built.length);
       expect(r.maps.length, q).toBe(8);
-      for (const m of r.maps) expect(m.href).toMatch(/^\/book\/[a-z0-9-]+#maps$/);
+      for (const m of r.maps) expect(m.href).toMatch(/^\/maps$/);
       expect(new Set(r.maps.map((m) => m.book)).size).toBe(r.maps.length);
       expect(r.maps.some((m) => m.book === "Numbers")).toBe(false);
     }

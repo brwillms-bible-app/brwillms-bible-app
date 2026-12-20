@@ -98,7 +98,16 @@ function PortraitTile({
 export function findAlbumMap(books: ReturnType<typeof albumMapsByBook>, key: string | null | undefined): AlbumMapEntry | undefined {
   if (!key) return undefined;
   const all = books.flatMap((book) => book.maps);
-  return all.find((item) => item.id === key) ?? all.find((item) => item.mapId === key);
+  const direct = all.find((item) => item.id === key) ?? all.find((item) => item.mapId === key);
+  if (direct) return direct;
+  // Jump search links use "<bookSlug>/<mapId>".
+  const slash = key.indexOf("/");
+  if (slash > 0) {
+    const slug = key.slice(0, slash);
+    const mapId = key.slice(slash + 1);
+    return all.find((item) => item.bookSlug === slug && item.mapId === mapId);
+  }
+  return undefined;
 }
 
 function mapKeyFromLocation(): string | null {

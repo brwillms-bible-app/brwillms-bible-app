@@ -1,0 +1,780 @@
+{
+  "slug": "habakkuk",
+  "book": "Habakkuk",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-habakkuk.json",
+  "questions": [
+    {
+      "id": "habakkuk-q01",
+      "chapter": 1,
+      "question": "How does Habakkuk 1:1 describe what Habakkuk the prophet received?",
+      "options": [
+        "A burden received in a vision",
+        "A letter from the king",
+        "A dream about a statue"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the burden that Habakkuk the prophet received in a vision:"
+      },
+      "why": "The book opens by calling Habakkuk's message a burden received in a vision.",
+      "topics": [
+        "habakkuk",
+        "prophets",
+        "fish"
+      ]
+    },
+    {
+      "id": "habakkuk-q02",
+      "chapter": 1,
+      "question": "What does Habakkuk cry out to the LORD in his first complaint?",
+      "options": [
+        "“How long, O LORD, must I call for help but You do not hear”",
+        "“How long will the famine last?”",
+        "“How long will the temple lie in ruins?”"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "How long, O LORD, must I call for help but You do not hear, or cry out to You, “Violence!” but You do not save?"
+      },
+      "why": "Habakkuk asks how long he must call for help and cry out, 'Violence!'",
+      "topics": [
+        "prayer",
+        "god",
+        "minister-christian",
+        "punishment"
+      ]
+    },
+    {
+      "id": "habakkuk-q03",
+      "chapter": 1,
+      "question": "According to Habakkuk 1:4, what happens because the wicked hem in the righteous?",
+      "options": [
+        "The law is paralyzed, and justice is perverted",
+        "The harvest fails completely",
+        "The king repents"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Therefore the law is paralyzed, and justice never goes forth. For the wicked hem in the righteous, so that justice is perverted."
+      },
+      "why": "Habakkuk sees the law paralyzed and justice never going forth.",
+      "topics": [
+        "justice",
+        "wicked-people",
+        "god",
+        "punishment"
+      ]
+    },
+    {
+      "id": "habakkuk-q04",
+      "chapter": 1,
+      "question": "Which nation does the LORD say He is raising up?",
+      "options": [
+        "The Chaldeans",
+        "The Egyptians",
+        "The Philistines"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "For behold, I am raising up the Chaldeans—that ruthless and impetuous nation which marches through the breadth of the earth to seize dwellings not their own."
+      },
+      "why": "The LORD announces He is raising up the Chaldeans, a ruthless and impetuous nation.",
+      "topics": [
+        "chaldea",
+        "prophecy",
+        "babylon",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "habakkuk-q05",
+      "chapter": 1,
+      "question": "Swifter than what are the Chaldeans' horses?",
+      "options": [
+        "Leopards",
+        "Eagles",
+        "Deer"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:8",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Their horses are swifter than leopards, fiercer than wolves of the night. Their horsemen charge ahead, and their cavalry comes from afar. They fly like a vulture, swooping down to devour."
+      },
+      "why": "Their horses are swifter than leopards and fiercer than wolves of the night.",
+      "topics": [
+        "leopard",
+        "prophecy",
+        "babylon",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "habakkuk-q06",
+      "chapter": 1,
+      "question": "Like what do the Chaldeans' hordes advance?",
+      "options": [
+        "The east wind",
+        "A gentle rain",
+        "A rising river"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:9",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "All of them come bent on violence; their hordes advance like the east wind; they gather prisoners like sand."
+      },
+      "why": "Their hordes advance like the east wind and gather prisoners like sand.",
+      "topics": [
+        "prophecy",
+        "babylon",
+        "israel-prophecies-concerning",
+        "fish"
+      ]
+    },
+    {
+      "id": "habakkuk-q07",
+      "chapter": 1,
+      "question": "What do the Chaldeans build up to seize every fortress?",
+      "options": [
+        "Siege ramps",
+        "Bridges",
+        "Towers of cedar"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:10",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "They scoff at kings and make rulers an object of scorn. They laugh at every fortress and build up siege ramps to seize it."
+      },
+      "why": "They laugh at every fortress and build up siege ramps to seize it.",
+      "topics": [
+        "prophecy",
+        "babylon",
+        "israel-prophecies-concerning",
+        "fish"
+      ]
+    },
+    {
+      "id": "habakkuk-q08",
+      "chapter": 1,
+      "question": "What is the Chaldeans' god, according to Habakkuk 1:11?",
+      "options": [
+        "Their own strength",
+        "The sun",
+        "The sea"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:11",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "Then they sweep by like the wind and pass through. They are guilty; their own strength is their god.”"
+      },
+      "why": "They are guilty; their own strength is their god.",
+      "topics": [
+        "god",
+        "prophecy",
+        "babylon",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "habakkuk-q09",
+      "chapter": 1,
+      "question": "What does Habakkuk call the LORD in his second question, besides 'my God, my Holy One'?",
+      "options": [
+        "From everlasting",
+        "The King of Babylon",
+        "The God of the harvest"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:12",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Are You not from everlasting, O LORD, my God, my Holy One? We will not die. O LORD, You have appointed them to execute judgment; O Rock, You have established them for correction."
+      },
+      "why": "Habakkuk appeals to the LORD as from everlasting, his Holy One and his Rock.",
+      "topics": [
+        "god",
+        "faith",
+        "afflictions-and-adversities",
+        "holiness"
+      ]
+    },
+    {
+      "id": "habakkuk-q10",
+      "chapter": 1,
+      "question": "Like what of the sea has God made men, in Habakkuk's second complaint?",
+      "options": [
+        "The fish of the sea",
+        "The waves of the sea",
+        "The sand of the sea"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 1:14",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "You have made men like the fish of the sea, like creeping things that have no ruler."
+      },
+      "why": "Habakkuk says God has made men like fish of the sea, with no ruler.",
+      "topics": [
+        "fish",
+        "god",
+        "wicked-people"
+      ]
+    },
+    {
+      "id": "habakkuk-q11",
+      "chapter": 2,
+      "question": "Where does Habakkuk say he will stand to watch for God's answer?",
+      "options": [
+        "At my guard post... on the ramparts",
+        "At the city gate",
+        "On the temple steps"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 2:1",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "I will stand at my guard post and station myself on the ramparts. I will watch to see what He will say to me, and how I should answer when corrected."
+      },
+      "why": "Habakkuk stations himself on the ramparts to watch for what the LORD will say.",
+      "topics": [
+        "watchfulness",
+        "god",
+        "habakkuk",
+        "lord"
+      ]
+    },
+    {
+      "id": "habakkuk-q12",
+      "chapter": 2,
+      "question": "What does the LORD tell Habakkuk to do with the vision?",
+      "options": [
+        "Write down this vision and clearly inscribe it on tablets",
+        "Keep the vision secret",
+        "Sing the vision in the temple"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 2:2",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Then the LORD answered me: “Write down this vision and clearly inscribe it on tablets, so that a herald may run with it."
+      },
+      "why": "The vision is to be written clearly so that a herald may run with it.",
+      "topics": [
+        "table",
+        "vision",
+        "minister-christian",
+        "word-of-god"
+      ]
+    },
+    {
+      "id": "habakkuk-q13",
+      "chapter": 2,
+      "question": "What does the LORD say about the vision if it seems to linger?",
+      "options": [
+        "Though it lingers, wait for it",
+        "Though it lingers, forget it",
+        "Though it lingers, change it"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 2:3",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "For the vision awaits an appointed time; it testifies of the end and does not lie. Though it lingers, wait for it, since it will surely come and will not delay."
+      },
+      "why": "The vision awaits an appointed time and will surely come and will not delay.",
+      "topics": [
+        "faith",
+        "prophecy",
+        "waiting"
+      ]
+    },
+    {
+      "id": "habakkuk-q14",
+      "chapter": 2,
+      "question": "According to Habakkuk 2:4, how will the righteous live?",
+      "options": [
+        "By faith",
+        "By wealth",
+        "By strength"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 2:4",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Look at the proud one; his soul is not upright—but the righteous will live by faith—"
+      },
+      "why": "In contrast to the proud one, the righteous will live by faith.",
+      "topics": [
+        "faith",
+        "character",
+        "justification",
+        "pride"
+      ]
+    },
+    {
+      "id": "habakkuk-q15",
+      "chapter": 3,
+      "question": "From where does Habakkuk's prayer say God came?",
+      "options": [
+        "From Teman",
+        "From Babylon",
+        "From Egypt"
+      ],
+      "answer": 0,
+      "reference": "Habakkuk 3:3",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "God came from Teman, and the Holy One from Mount Paran. Selah His glory covered the heavens, and His praise filled the earth."
+      },
+      "why": "God came from Teman, and the Holy One from Mount Paran.",
+      "topics": [
+        "paran",
+        "teman",
+        "habakkuk",
+        "law"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "chapter-1-complaints-and-chaldeans",
+      "title": "Chapter 1: Habakkuk's Complaints & the Chaldeans (1)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "habakkuk-second-question-on-the-watchtower",
+      "questions": [
+        {
+          "id": "habakkuk-cp1-01",
+          "chapter": 1,
+          "question": "What does Habakkuk say is before him in Habakkuk 1:3?",
+          "options": [
+            "Destruction and violence",
+            "Peace and plenty",
+            "A great harvest"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 1:3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Why do You make me see iniquity? Why do You tolerate wrongdoing? Destruction and violence are before me. Strife is ongoing, and conflict abounds."
+          },
+          "why": "Habakkuk sees destruction and violence, with ongoing strife and conflict.",
+          "topics": [
+            "strife",
+            "god",
+            "minister-christian",
+            "punishment"
+          ]
+        },
+        {
+          "id": "habakkuk-cp1-02",
+          "chapter": 1,
+          "question": "What does the LORD say about the work He is doing in their days?",
+          "options": [
+            "You would never believe even if someone told you",
+            "Everyone already knows it",
+            "It will be forgotten quickly"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "“Look at the nations and observe—be utterly astounded! For I am doing a work in your days that you would never believe even if someone told you."
+          },
+          "why": "The LORD calls them to look at the nations and be utterly astounded.",
+          "topics": [
+            "babylon",
+            "faith",
+            "fish"
+          ]
+        },
+        {
+          "id": "habakkuk-cp1-03",
+          "chapter": 1,
+          "question": "Like what do the Chaldeans fly, swooping down to devour?",
+          "options": [
+            "A vulture",
+            "A dove",
+            "A sparrow"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 1:8",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Their horses are swifter than leopards, fiercer than wolves of the night. Their horsemen charge ahead, and their cavalry comes from afar. They fly like a vulture, swooping down to devour."
+          },
+          "why": "Their cavalry comes from afar and flies like a vulture swooping down to devour.",
+          "topics": [
+            "leopard",
+            "prophecy",
+            "babylon",
+            "israel-prophecies-concerning"
+          ]
+        },
+        {
+          "id": "habakkuk-cp1-04",
+          "chapter": 1,
+          "question": "How do the Chaldeans treat kings and rulers?",
+          "options": [
+            "They scoff at kings and make rulers an object of scorn",
+            "They honor kings and rulers",
+            "They serve kings and rulers"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 1:10",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "They scoff at kings and make rulers an object of scorn. They laugh at every fortress and build up siege ramps to seize it."
+          },
+          "why": "The Chaldeans scoff at kings and make rulers an object of scorn.",
+          "topics": [
+            "prophecy",
+            "babylon",
+            "israel-prophecies-concerning",
+            "fish"
+          ]
+        },
+        {
+          "id": "habakkuk-cp1-05",
+          "chapter": 1,
+          "question": "To what does the foe sacrifice, according to Habakkuk 1:16?",
+          "options": [
+            "His dragnet",
+            "His horse",
+            "His sword"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 1:16",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "Therefore he sacrifices to his dragnet and burns incense to his fishing net, for by these things his portion is sumptuous and his food is rich."
+          },
+          "why": "He sacrifices to his dragnet and burns incense to his fishing net.",
+          "topics": [
+            "idolatry",
+            "fish",
+            "covetousness",
+            "happiness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2-vision-and-woes",
+      "title": "Chapter 2: The Vision, the Five Woes & the Holy Temple (2)",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "habakkuk-five-woes-and-the-holy-temple",
+      "questions": [
+        {
+          "id": "habakkuk-cp2-01",
+          "chapter": 2,
+          "question": "Who may run with the vision once it is written on tablets?",
+          "options": [
+            "A herald",
+            "A king",
+            "A merchant"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 2:2",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Then the LORD answered me: “Write down this vision and clearly inscribe it on tablets, so that a herald may run with it."
+          },
+          "why": "The vision is inscribed clearly so that a herald may run with it.",
+          "topics": [
+            "table",
+            "vision",
+            "minister-christian",
+            "word-of-god"
+          ]
+        },
+        {
+          "id": "habakkuk-cp2-02",
+          "chapter": 2,
+          "question": "Like what does the arrogant man enlarge his appetite?",
+          "options": [
+            "Sheol",
+            "A lion's den",
+            "A king's storehouse"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 2:5",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "and wealth indeed betrays him. He is an arrogant man never at rest. He enlarges his appetite like Sheol, and like Death, he is never satisfied. He gathers all the nations to himself and collects all the peoples as his own."
+          },
+          "why": "He enlarges his appetite like Sheol, and like Death, he is never satisfied.",
+          "topics": [
+            "ambition",
+            "covetousness",
+            "hell",
+            "oppression"
+          ]
+        },
+        {
+          "id": "habakkuk-cp2-03",
+          "chapter": 2,
+          "question": "What will cry out from the wall against the one who builds by unjust gain?",
+          "options": [
+            "The stones",
+            "The guards",
+            "The trumpets"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 2:11",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "For the stones will cry out from the wall, and the rafters will echo it from the woodwork."
+          },
+          "why": "The stones will cry out from the wall, and the rafters will echo it.",
+          "topics": [
+            "sin",
+            "oppression",
+            "rulers"
+          ]
+        },
+        {
+          "id": "habakkuk-cp2-04",
+          "chapter": 2,
+          "question": "With what will the earth be filled?",
+          "options": [
+            "The knowledge of the glory of the LORD",
+            "The wealth of the nations",
+            "The armies of Babylon"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 2:14",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "For the earth will be filled with the knowledge of the glory of the LORD as the waters cover the sea."
+          },
+          "why": "The earth will be filled with the knowledge of the glory of the LORD as the waters cover the sea.",
+          "topics": [
+            "glory",
+            "church",
+            "jesus-the-christ"
+          ]
+        },
+        {
+          "id": "habakkuk-cp2-05",
+          "chapter": 2,
+          "question": "Where is the LORD, according to Habakkuk 2:20?",
+          "options": [
+            "In His holy temple",
+            "In Babylon",
+            "On Mount Lebanon"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 2:20",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "But the LORD is in His holy temple; let all the earth be silent before Him."
+          },
+          "why": "The LORD is in His holy temple; let all the earth be silent before Him.",
+          "topics": [
+            "worship",
+            "church",
+            "holiness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3-prayer-and-rejoicing",
+      "title": "Chapter 3: Habakkuk's Prayer & Joy in the LORD (3)",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "habakkuk-though-the-fig-tree-does-not-bud",
+      "questions": [
+        {
+          "id": "habakkuk-cp3-01",
+          "chapter": 3,
+          "question": "What does Habakkuk ask the LORD to remember in His wrath?",
+          "options": [
+            "Mercy",
+            "Gold",
+            "Victory"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "O LORD, I have heard the report of You; I stand in awe, O LORD, of Your deeds. Revive them in these years; make them known in these years. In Your wrath, remember mercy!"
+          },
+          "why": "Habakkuk prays, 'In Your wrath, remember mercy!'",
+          "topics": [
+            "revivals",
+            "habakkuk",
+            "desire",
+            "prophets"
+          ]
+        },
+        {
+          "id": "habakkuk-cp3-02",
+          "chapter": 3,
+          "question": "From which mountain does the Holy One come?",
+          "options": [
+            "Mount Paran",
+            "Mount Carmel",
+            "Mount Hermon"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 3:3",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "God came from Teman, and the Holy One from Mount Paran. Selah His glory covered the heavens, and His praise filled the earth."
+          },
+          "why": "God came from Teman, and the Holy One from Mount Paran.",
+          "topics": [
+            "paran",
+            "teman",
+            "law",
+            "readings-select"
+          ]
+        },
+        {
+          "id": "habakkuk-cp3-03",
+          "chapter": 3,
+          "question": "Whose tents and curtains trembled at God's appearing?",
+          "options": [
+            "The tents of Cushan and the curtains of Midian",
+            "The tents of Egypt and the curtains of Babylon",
+            "The tents of Tyre and the curtains of Sidon"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 3:7",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "I saw the tents of Cushan in distress; the curtains of Midian were trembling."
+          },
+          "why": "Habakkuk saw the tents of Cushan in distress and the curtains of Midian trembling.",
+          "topics": [
+            "tent",
+            "cushan",
+            "habakkuk",
+            "ethiopia"
+          ]
+        },
+        {
+          "id": "habakkuk-cp3-04",
+          "chapter": 3,
+          "question": "For what did the LORD go forth in Habakkuk 3:13?",
+          "options": [
+            "For the salvation of Your people, to save Your anointed",
+            "For the glory of Babylon",
+            "For the harvest of Judah"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 3:13",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "You went forth for the salvation of Your people, to save Your anointed. You crushed the head of the house of the wicked and stripped him from head to toe. Selah"
+          },
+          "why": "The LORD went forth to save His people and His anointed.",
+          "topics": [
+            "habakkuk",
+            "head",
+            "house",
+            "lord"
+          ]
+        },
+        {
+          "id": "habakkuk-cp3-05",
+          "chapter": 3,
+          "question": "Like whose feet does the Lord make Habakkuk's feet?",
+          "options": [
+            "Those of a deer",
+            "Those of a lion",
+            "Those of a horse"
+          ],
+          "answer": 0,
+          "reference": "Habakkuk 3:19",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "GOD the Lord is my strength; He makes my feet like those of a deer; He makes me walk upon the heights! For the choirmaster. With stringed instruments."
+          },
+          "why": "The Lord makes his feet like those of a deer and makes him walk upon the heights.",
+          "topics": [
+            "music",
+            "faith",
+            "habakkuk",
+            "blessing"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "_note": "3 John geographic maps and routes (Ephesus and the churches of Asia, traveling brothers on the roads of Asia, house churches of Roman Asia, Ephesus to Gaius). 3 John names no places; locations follow early church tradition that the Elder lived in Ephesus.",
+  "maps": {
+    "3-john-ephesus-and-the-churches-of-asia": {
+      "title": "Ephesus & the Churches of Roman Asia",
+      "context": "The Elder who writes to Gaius is traditionally placed in Ephesus in his later years, writing to believers in the churches of the Roman province of Asia (3 John 1:1).",
+      "center": [
+        27.3,
+        38.4
+      ],
+      "zoom": 7.6,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Pergamum"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 40,
+          "y": 72,
+          "note": "Aegean port and leading city of Roman Asia, where early tradition places the Elder's later ministry and the writing of his letters."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.142,
+          "lat": 38.419,
+          "x": 34,
+          "y": 46,
+          "note": "Coastal city about 35 miles north of Ephesus, home to one of the churches of Asia (Revelation 2:8)."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.184,
+          "lat": 39.132,
+          "x": 36,
+          "y": 14,
+          "note": "Northern city of Asia with one of the churches addressed in Revelation 2:12."
+        }
+      ]
+    },
+    "3-john-traveling-brothers-on-the-roads-of-asia": {
+      "title": "Traveling Brothers on the Roads of Asia",
+      "context": "The brothers 'went out on behalf of the Name, accepting nothing from the Gentiles' (3 John 1:7), traveling between churches and relying on believers like Gaius to welcome them and send them on.",
+      "center": [
+        27.6,
+        38.1
+      ],
+      "zoom": 7.4,
+      "focusPlaces": [
+        "Ephesus",
+        "Miletus",
+        "Sardis"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 30,
+          "y": 58,
+          "note": "Hub of the roads and sea lanes of Asia, starting point for traveling missionaries."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.276,
+          "lat": 37.53,
+          "x": 26,
+          "y": 84,
+          "note": "Harbor town south of Ephesus where Paul met the Ephesian elders (Acts 20:17)."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.488,
+          "x": 76,
+          "y": 34,
+          "note": "Inland city on the Royal Road east of Ephesus, one of the churches of Asia (Revelation 3:1)."
+        }
+      ]
+    },
+    "3-john-house-churches-of-roman-asia": {
+      "title": "House Churches of Roman Asia",
+      "context": "The Elder 'wrote to the church,' but Diotrephes refused to welcome the brothers and put out those who did (3 John 1:9–10); early churches met in homes and depended on hospitality.",
+      "center": [
+        27.3,
+        38.4
+      ],
+      "zoom": 7.2,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 42,
+          "y": 70,
+          "note": "City where believers met in homes, such as the church in the house of Aquila and Prisca (1 Corinthians 16:19)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.142,
+          "lat": 38.419,
+          "x": 34,
+          "y": 42,
+          "note": "Neighboring church of Asia, linked with Ephesus by the coastal road."
+        }
+      ]
+    },
+    "3-john-ephesus-to-gaius": {
+      "title": "Hoping to See Gaius Face to Face",
+      "context": "The Elder prefers not to write more with pen and ink, hoping 'to see you soon and speak with you face to face' (3 John 1:13–14).",
+      "center": [
+        27.3,
+        38.3
+      ],
+      "zoom": 6.8,
+      "focusPlaces": [
+        "Ephesus",
+        "Pergamum",
+        "Miletus"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 26,
+          "y": 66,
+          "note": "Where the Elder writes, hoping to visit Gaius soon."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.184,
+          "lat": 39.132,
+          "x": 22,
+          "y": 26,
+          "note": "Northern church of Asia on the road network used by travelers."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.276,
+          "lat": 37.53,
+          "x": 24,
+          "y": 86,
+          "note": "Harbor town south of Ephesus, a stop on the coastal routes of Asia (Acts 20:15–17)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "3-john-brothers-go-out-on-behalf-of-the-name": {
+      "title": "The Brothers Go Out on Behalf of the Name",
+      "subtitle": "Welcomed and Sent On by Faithful Hosts like Gaius",
+      "reference": "3 John 1:5–8",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 22,
+          "y": 58,
+          "note": "Traveling brothers set out on behalf of the Name (1:7)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.142,
+          "lat": 38.419,
+          "x": 20,
+          "y": 36,
+          "note": "Churches along the coast offered hospitality to traveling believers."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.488,
+          "x": 62,
+          "y": 34,
+          "note": "Inland churches reached by the roads of Asia."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.184,
+          "lat": 39.132,
+          "x": 24,
+          "y": 14,
+          "note": "Northern church of Asia along the missionary routes."
+        }
+      ],
+      "path": [
+        [
+          27.34,
+          37.94
+        ],
+        [
+          27.142,
+          38.419
+        ],
+        [
+          27.184,
+          39.132
+        ],
+        [
+          28.04,
+          38.488
+        ]
+      ]
+    },
+    "3-john-elder-hopes-to-come-to-gaius": {
+      "title": "The Elder Hopes to Come to Gaius",
+      "subtitle": "From Pen and Ink to Speaking Face to Face",
+      "reference": "3 John 1:10, 13–14",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 24,
+          "y": 60,
+          "note": "The Elder writes to Gaius and says, 'if I come' (1:10)."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.276,
+          "lat": 37.53,
+          "x": 22,
+          "y": 84,
+          "note": "Harbor south of Ephesus on the coastal routes."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.142,
+          "lat": 38.419,
+          "x": 20,
+          "y": 38,
+          "note": "Neighboring city where believers could host a visiting elder."
+        }
+      ],
+      "path": [
+        [
+          27.276,
+          37.53
+        ],
+        [
+          27.34,
+          37.94
+        ],
+        [
+          27.142,
+          38.419
+        ]
+      ]
+    }
+  }
+}

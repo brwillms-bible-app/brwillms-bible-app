@@ -29,6 +29,7 @@ describe("Walking through [Book] heading", () => {
         "exodus",
         "leviticus",
         "numbers",
+        "3-john",
         "deuteronomy",
         "joshua",
         "judges",

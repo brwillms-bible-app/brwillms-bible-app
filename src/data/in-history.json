@@ -759,5 +759,106 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "3-john-origen-eusebius-johannine-letters",
+    "book": "3-john",
+    "title": "Origen and Eusebius on the Letters of John",
+    "source": "Origen, as quoted by Eusebius, Ecclesiastical History 6.25.10; Eusebius, Ecclesiastical History 3.25.3",
+    "date": "c. AD 230 (Origen); c. AD 325 (Eusebius)",
+    "summary": "Origen wrote that John 'left an epistle of a very few lines' and 'perhaps also a second and third; for not all consider these to be genuine,' though 'both together do not contain a hundred lines.' Eusebius later listed 'the so-called second and third of John' among the disputed books that were nevertheless known to most church writers.",
+    "limits": "These writers record debates about authorship and reception; they do not name Gaius, Diotrephes, or Demetrius, and the letters were eventually received throughout the church.",
+    "sceneIds": [
+      "3-john-the-elder-to-beloved-gaius",
+      "3-john-demetrius-and-face-to-face"
+    ],
+    "personIds": [
+      "john-the-elder",
+      "gaius"
+    ],
+    "mapPins": [
+      "Ephesus"
+    ]
+  },
+  {
+    "id": "3-john-codex-sinaiticus-vaticanus",
+    "book": "3-john",
+    "title": "Codex Sinaiticus and Codex Vaticanus Preserve 3 John",
+    "source": "Codex Sinaiticus (British Library Add. MS 43725) and Codex Vaticanus (Vatican Library, Vat. gr. 1209), 4th-century Greek Bible manuscripts containing 3 John",
+    "date": "mid-4th century AD",
+    "summary": "Two of the oldest complete or nearly complete Greek Bibles, Codex Sinaiticus and Codex Vaticanus, include the short letter of 3 John among the New Testament writings, showing that it was copied and kept with the other apostolic books by the 4th century.",
+    "limits": "These manuscripts are copies made about 250 years after the letter was written, not the Elder's original, and their handwriting-based dating carries some uncertainty.",
+    "sceneIds": [
+      "3-john-the-elder-to-beloved-gaius",
+      "3-john-diotrephes-loves-to-be-first"
+    ],
+    "personIds": [
+      "john-the-elder",
+      "diotrephes"
+    ],
+    "mapPins": [
+      "Ephesus"
+    ]
+  },
+  {
+    "id": "3-john-pen-and-ink-papyrus-letters",
+    "book": "3-john",
+    "title": "Pen and Ink: Ancient Papyrus Letters",
+    "source": "Greek papyrus letters from Egypt, such as the letters of the soldier Apion to his father (BGU II 423, P.Mich. VIII 465–466), written with a reed pen (kalamos) and carbon ink (melan)",
+    "date": "2nd century AD",
+    "summary": "Thousands of private letters survive on papyrus, written with a split reed pen and ink, often closing with greetings to friends by name and a wish to meet in person. The Elder's words, 'I would prefer not to do so with pen and ink... I hope to see you soon and speak with you face to face' (3 John 1:13–14), fit these everyday letter conventions, and the Greek uses the same words for pen (kalamos) and ink (melan).",
+    "limits": "The surviving papyri come mostly from Egypt and are not copies of 3 John; they show the common letter-writing customs of the Roman world, not anything specific to the Elder or Gaius.",
+    "sceneIds": [
+      "3-john-the-elder-to-beloved-gaius",
+      "3-john-demetrius-and-face-to-face"
+    ],
+    "personIds": [
+      "john-the-elder",
+      "gaius"
+    ],
+    "mapPins": [
+      "Ephesus"
+    ]
+  },
+  {
+    "id": "3-john-didache-traveling-teachers",
+    "book": "3-john",
+    "title": "The Didache on Traveling Apostles and Teachers",
+    "source": "Didache (The Teaching of the Twelve Apostles) 11–12",
+    "date": "late 1st or early 2nd century AD",
+    "summary": "The Didache instructs churches how to receive traveling apostles and teachers: welcome them, but test them, and if a traveler stays more than two or three days or asks for money, treat him with caution. It also tells believers to help a fellow Christian who comes as a traveler. This fits the world of 3 John, where traveling brothers 'went out on behalf of the Name' and depended on hosts like Gaius to welcome them and send them on their way (1:5–8).",
+    "limits": "The Didache does not mention 3 John, Gaius, or Diotrephes; its date and place of writing are debated, and it describes general practice rather than the specific church in the letter.",
+    "sceneIds": [
+      "3-john-fellow-workers-for-the-truth",
+      "3-john-diotrephes-loves-to-be-first"
+    ],
+    "personIds": [
+      "gaius",
+      "diotrephes"
+    ],
+    "mapPins": [
+      "Ephesus",
+      "Smyrna"
+    ]
+  },
+  {
+    "id": "3-john-lucian-christian-hospitality",
+    "book": "3-john",
+    "title": "Lucian on Christian Care for Traveling Believers",
+    "source": "Lucian of Samosata, The Passing of Peregrinus 11–13",
+    "date": "c. AD 170",
+    "summary": "The satirist Lucian, no friend of Christians, mocked how generously Christians supported the traveling charlatan Peregrinus when he was imprisoned, sending messengers and bringing him food and gifts. His account confirms from an outsider that early Christian communities were known for generously caring for traveling fellow believers.",
+    "limits": "Lucian writes to ridicule, and Peregrinus was an impostor; the account is not about Gaius or the churches of 3 John, but it fits with the hospitality and support the letter commends.",
+    "sceneIds": [
+      "3-john-no-greater-joy",
+      "3-john-fellow-workers-for-the-truth"
+    ],
+    "personIds": [
+      "gaius"
+    ],
+    "mapPins": [
+      "Ephesus",
+      "Sardis"
+    ]
   }
 ]

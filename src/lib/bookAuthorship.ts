@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  "3-john": {
+    writtenBy: "The Elder (3 John 1:1), traditionally identified as John the apostle, writing to his beloved friend Gaius.",
+    transmitted:
+      "Likely written around AD 85–95 among the churches of Roman Asia; known to Origen and Eusebius among the letters of John, and preserved in Codex Sinaiticus and Codex Vaticanus (4th century).",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

@@ -1,0 +1,65 @@
+{
+  "_note": "3 John collectible character cards. Same-era reuse: the Elder of 3 John is the same 'elder' who writes 2 John, and this card keeps the likeness of 2 John's John the Elder card (newly painted scene, new card ID for this book). Promise-card check: the BSB text of 3 John 1:1–14 was reviewed verse by verse; it contains the Elder's prayer for Gaius (1:2), commendations, warnings, and the hope of a visit (1:14), but no landmark spoken promise of God, so promisesRequired is false and no promise cards are added (zero padding). Zero audio-guide figures among the cards.",
+  "cards": [
+    {
+      "id": "char-john-the-elder",
+      "title": "John the Elder",
+      "type": "character",
+      "bookId": "3-john",
+      "sceneId": "3-john-no-greater-joy",
+      "passageRef": "3 John 1:1, 4",
+      "blurb": "The Elder who writes to the beloved Gaius and rejoices most of all to hear that his children are walking in the truth.",
+      "keyMoment": "“I have no greater joy than to hear that my children are walking in the truth.” (3 John 1:4).",
+      "characterId": "john-the-elder",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/3-john/char-john-the-elder.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-gaius",
+      "title": "Gaius",
+      "type": "character",
+      "bookId": "3-john",
+      "sceneId": "3-john-fellow-workers-for-the-truth",
+      "passageRef": "3 John 1:1-6",
+      "blurb": "The beloved friend of the Elder, faithful in welcoming and helping the traveling brothers, even strangers to him.",
+      "keyMoment": "“Beloved, you are faithful in what you are doing for the brothers, and especially since they are strangers to you.” (3 John 1:5).",
+      "characterId": "gaius",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/3-john/char-gaius.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-diotrephes",
+      "title": "Diotrephes",
+      "type": "character",
+      "bookId": "3-john",
+      "sceneId": "3-john-diotrephes-loves-to-be-first",
+      "passageRef": "3 John 1:9-10",
+      "blurb": "A church leader who loves to be first, rejects the Elder's instruction, and refuses to welcome the traveling brothers.",
+      "keyMoment": "“I have written to the church about this, but Diotrephes, who loves to be first, will not accept our instruction.” (3 John 1:9).",
+      "characterId": "diotrephes",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/3-john/char-diotrephes.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-demetrius",
+      "title": "Demetrius",
+      "type": "character",
+      "bookId": "3-john",
+      "sceneId": "3-john-demetrius-and-face-to-face",
+      "passageRef": "3 John 1:12",
+      "blurb": "A believer with a good testimony from everyone and from the truth itself, commended by the Elder.",
+      "keyMoment": "“Demetrius has received a good testimony from everyone, and from the truth itself. We also testify for him, and you know that our testimony is true.” (3 John 1:12).",
+      "characterId": "demetrius",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/3-john/char-demetrius.webp",
+      "portraitPosition": "50% 18%"
+    }
+  ]
+}

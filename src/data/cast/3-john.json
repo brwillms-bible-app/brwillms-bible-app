@@ -1,0 +1,51 @@
+{
+  "_note": "Cast for the Book of 3 John. Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "john-the-elder",
+      "name": "John the Elder",
+      "role": "The Elder who writes to his beloved friend Gaius, rejoicing that his children walk in the truth, commending hospitality to traveling brothers, and opposing Diotrephes's love of first place.",
+      "firstAppearance": "3 John 1:1",
+      "sceneIds": [
+        "3-john-the-elder-to-beloved-gaius",
+        "3-john-no-greater-joy",
+        "3-john-diotrephes-loves-to-be-first",
+        "3-john-demetrius-and-face-to-face"
+      ],
+      "cardId": "char-john-the-elder"
+    },
+    {
+      "id": "gaius",
+      "name": "Gaius",
+      "role": "The beloved Gaius, loved in the truth, whose soul prospers and who faithfully welcomes and sends on the traveling brothers, even though they are strangers to him.",
+      "firstAppearance": "3 John 1:1",
+      "sceneIds": [
+        "3-john-the-elder-to-beloved-gaius",
+        "3-john-no-greater-joy",
+        "3-john-fellow-workers-for-the-truth",
+        "3-john-demetrius-and-face-to-face"
+      ],
+      "cardId": "char-gaius"
+    },
+    {
+      "id": "diotrephes",
+      "name": "Diotrephes",
+      "role": "A church leader 'who loves to be first,' who rejected the Elder's instruction, spread malicious slander, refused to welcome the brothers, and put out those who wanted to.",
+      "firstAppearance": "3 John 1:9",
+      "sceneIds": [
+        "3-john-diotrephes-loves-to-be-first"
+      ],
+      "cardId": "char-diotrephes"
+    },
+    {
+      "id": "demetrius",
+      "name": "Demetrius",
+      "role": "A believer commended by the Elder, who received a good testimony from everyone and from the truth itself, perhaps the carrier of the letter.",
+      "firstAppearance": "3 John 1:12",
+      "sceneIds": [
+        "3-john-demetrius-and-face-to-face"
+      ],
+      "cardId": "char-demetrius"
+    }
+  ]
+}

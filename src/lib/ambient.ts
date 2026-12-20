@@ -572,6 +572,16 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // James (non-audio Definition of Done, Dec 20, 2026)
+  "james-trials-wisdom-and-the-crown-of-life": "city",
+  "james-good-gifts-and-doers-of-the-word": "city",
+  "james-do-not-show-favoritism": "city",
+  "james-faith-without-deeds-is-dead": "city",
+  "james-taming-the-tongue": "sea",
+  "james-wisdom-from-above": "garden",
+  "james-submit-to-god-and-humble-yourselves": "city",
+  "james-warning-to-the-rich": "garden",
+  "james-patience-prayer-and-bringing-back-the-wanderer": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

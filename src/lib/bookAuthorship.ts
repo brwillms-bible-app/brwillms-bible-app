@@ -80,6 +80,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 85–95; copied in the early churches and preserved in the New Testament.",
   },
+  james: {
+    writtenBy: "James, 'a servant of God and of the Lord Jesus Christ' (James 1:1), traditionally James the brother of the Lord, a leader of the Jerusalem church (Acts 15:13; 21:18; Galatians 1:19).",
+    transmitted:
+      "Probably written in the AD 40s or 50s, before James's death in AD 62 (Josephus, Antiquities 20.9.1); circulated among Jewish believers of the Dispersion, preserved in early papyri from Oxyrhynchus (P20 and P23, 3rd century) and in Codex Sinaiticus and Codex Vaticanus (4th century).",
+  },
 };
 
 const OT_FALLBACK_TRANSMISSION =

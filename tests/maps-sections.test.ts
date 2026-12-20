@@ -195,3 +195,74 @@ describe("Maps testament switcher (All | Old Testament | New Testament)", () => 
     expect(comp).toContain('data-testid="maps-show-all-testaments"');
   });
 });
+
+import { MAP_SEARCH_HINTS, mapSearchHintText } from "@/lib/mapsSections";
+
+describe("Context-aware empty-state search hints", () => {
+  const sections = mapsByBibleSection();
+  const matchesIn = (term: string, filter: "all" | "Old Testament" | "New Testament") =>
+    countVisibleMaps(sectionsForTestament(filterMapsSections(sections, term), filter));
+
+  it("suggests only places that return maps within the active testament", () => {
+    for (const filter of ["all", "Old Testament", "New Testament"] as const) {
+      expect(MAP_SEARCH_HINTS[filter].length).toBeGreaterThanOrEqual(3);
+      for (const term of MAP_SEARCH_HINTS[filter]) expect(matchesIn(term, filter)).toBeGreaterThan(0);
+    }
+  });
+
+  it("never suggests the Old Testament place Sinai for New Testament", () => {
+    expect(MAP_SEARCH_HINTS["New Testament"]).not.toContain("Sinai");
+    expect(matchesIn("Sinai", "New Testament")).toBe(0);
+    expect(mapSearchHintText("New Testament")).toBe("Galilee, Jerusalem, Bethlehem, or Capernaum");
+    expect(mapSearchHintText("Old Testament")).toBe("Sinai, Egypt, or Canaan");
+    expect(mapSearchHintText("all")).toBe("Galilee, Sinai, or Egypt");
+  });
+
+  it("uses the context-aware hint in the empty state", () => {
+    const comp = read("src/components/maps/MapsSectionsPage.tsx");
+    expect(comp).toContain("Try a place like {mapSearchHintText(testament)}, or a book name.");
+    expect(comp).not.toContain("Try a place like Galilee, Sinai, or Egypt");
+  });
+});
+
+describe("My Album → Explore → Maps uses the grouped Maps layout", () => {
+  it("renders the shared grouped Maps component inside the Explore Maps view", () => {
+    const explore = read("src/components/collection/CollectionExplore.tsx");
+    expect(explore).toContain('{view === "maps" ? <MapsSectionsPage standalone={false} /> : null}');
+    expect(explore).toContain("album-explore-tab-${item.id}");
+    const comp = read("src/components/maps/MapsSectionsPage.tsx");
+    expect(comp).toContain('import "@/app/maps/maps-sections.css";');
+    expect(comp).toContain('const Heading = standalone ? "h1" : "h2";');
+    expect(comp).toContain('data-testid="album-explore-maps"');
+  });
+
+  it("caps the search field width on wide screens", () => {
+    const css = read("src/app/maps/maps-sections.css");
+    expect(css).toMatch(/@media \(min-width: 900px\) \{\s*\.maps-sections-search \{ flex: 0 1 640px; max-width: 640px; \}/);
+  });
+});
+
+describe("Coming-soon lists collapse on phones", () => {
+  it("renders a per-section toggle with the coming-soon book count", () => {
+    const comp = read("src/components/maps/MapsSectionsPage.tsx");
+    expect(comp).toContain("maps-coming-soon-toggle-${section.id}");
+    expect(comp).toContain("aria-controls={soonListId}");
+    expect(comp).toContain("const soonIsOpen = searching || soonOpen.has(section.id);");
+    expect(comp).toContain("({soonCount})");
+  });
+
+  it("hides the list only on narrow screens until opened, and always shows search matches", () => {
+    const css = read("src/app/maps/maps-sections.css");
+    expect(css).toContain(".maps-coming-soon-toggle { display: none; }");
+    expect(css).toMatch(/@media \(max-width: 759px\) \{[\s\S]*\.maps-coming-soon-group:not\(\.is-open\) > \.maps-coming-soon \{ display: none; \}/);
+    expect(css).toContain(".maps-coming-soon-group.is-searching > .maps-coming-soon-toggle { display: none; }");
+    // Never clip text as a band-aid.
+    expect(css).not.toMatch(/\.maps-coming-soon[^}]*overflow:\s*hidden/);
+  });
+
+  it("keeps every coming-soon book represented in the data", () => {
+    const books = mapsByBibleSection().flatMap((s) => s.books);
+    expect(books).toHaveLength(66);
+    expect(books.filter((b) => b.maps.length === 0).length).toBe(66 - albumMapsByBook().length);
+  });
+});

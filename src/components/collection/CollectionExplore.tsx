@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ImageLightbox } from "@/components/ImageLightbox";
 import { AlbumMapPopup } from "@/components/collection/AlbumMapPopup";
+import { MapsSectionsPage } from "@/components/maps/MapsSectionsPage";
 import { CardSilhouette } from "@/components/collection/CardFrontArt";
 import { albumProfileHref } from "@/lib/personLinks";
 import "@/app/person-links.css";
@@ -359,7 +360,7 @@ export function CollectionExplore({
         ))}
       </div>
       {view === "home" ? <ExploreHome onOpen={onViewChange} /> : null}
-      {view === "maps" ? <AlbumMaps /> : null}
+      {view === "maps" ? <MapsSectionsPage standalone={false} /> : null}
       {view === "timeline" ? (
         <div data-testid="album-explore-timeline">
           <BibleTimelineView variant="embedded" />

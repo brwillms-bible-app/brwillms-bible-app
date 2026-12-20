@@ -193,3 +193,20 @@ export function testamentFilterForDeepLink(
   const t = testamentOfBook(sections, bookSlug);
   return t && t !== filter ? t : filter;
 }
+
+/**
+ * Empty-state search suggestions, per testament filter. Each term is verified by
+ * tests/maps-sections.test.ts to return at least one map within that testament.
+ */
+export const MAP_SEARCH_HINTS: Record<TestamentFilter, string[]> = {
+  all: ["Galilee", "Sinai", "Egypt"],
+  "Old Testament": ["Sinai", "Egypt", "Canaan"],
+  "New Testament": ["Galilee", "Jerusalem", "Bethlehem", "Capernaum"],
+};
+
+/** "Galilee, Jerusalem, Bethlehem, or Capernaum" */
+export function mapSearchHintText(filter: TestamentFilter): string {
+  const hints = MAP_SEARCH_HINTS[filter];
+  if (hints.length <= 1) return hints.join("");
+  return `${hints.slice(0, -1).join(", ")}, or ${hints[hints.length - 1]}`;
+}

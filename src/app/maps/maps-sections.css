@@ -327,3 +327,44 @@ html[data-theme="night"] .maps-testament-option.is-selected {
   color: #1a1408;
 }
 html[data-theme="night"] .maps-show-all { border-color: var(--border, #3d4a3d); }
+
+/* Wide screens: keep the search field a comfortable reading width instead of stretching edge to edge. */
+@media (min-width: 900px) {
+  .maps-sections-search { flex: 0 1 640px; max-width: 640px; }
+}
+
+/* Coming-soon lists: a compact per-section toggle on phones (collapsed by default), plain list on wider screens. */
+.maps-coming-soon-toggle { display: none; }
+@media (max-width: 759px) {
+  .maps-coming-soon-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    margin: 6px 0 0;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px dashed var(--border, #c9b896);
+    background: transparent;
+    color: var(--text-secondary, var(--muted));
+    font: inherit;
+    font-size: 0.9rem;
+    font-style: italic;
+    cursor: pointer;
+  }
+  .maps-coming-soon-toggle:focus { outline: none; }
+  .maps-coming-soon-toggle:focus-visible {
+    outline: 3px solid var(--soft-border, #2f6f6a);
+    outline-offset: 2px;
+  }
+  .maps-coming-soon-chevron {
+    display: inline-block;
+    font-style: normal;
+    transition: transform 0.15s ease;
+  }
+  .maps-coming-soon-group.is-open .maps-coming-soon-chevron { transform: rotate(180deg); }
+  .maps-coming-soon-group:not(.is-open) > .maps-coming-soon { display: none; }
+  .maps-coming-soon-group.is-searching > .maps-coming-soon-toggle { display: none; }
+  .maps-section.is-coming-soon .maps-coming-soon-toggle { margin-top: 2px; }
+}
+html[data-theme="night"] .maps-coming-soon-toggle { border-color: var(--border, #3d4a3d); }

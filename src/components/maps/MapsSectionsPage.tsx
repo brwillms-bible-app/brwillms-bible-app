@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import "@/app/maps/maps-sections.css";
 import { AlbumMapPopup } from "@/components/collection/AlbumMapPopup";
 import { findAlbumMap } from "@/components/collection/CollectionExplore";
 import { albumMapsByBook, type AlbumMapEntry } from "@/lib/albumMedia";
@@ -11,6 +12,7 @@ import {
   filterMapsSections,
   firstBookWithMaps,
   mapCountsByTestament,
+  mapSearchHintText,
   mapsByBibleSection,
   sectionsForTestament,
   testamentFilterForDeepLink,
@@ -39,13 +41,17 @@ function mapCountLabel(n: number): string {
  * Genesis open by default, subtle "Maps coming soon" placeholders, and a search bar.
  * Each map card still opens that single map in the GB-360 popup.
  */
-export function MapsSectionsPage() {
+export function MapsSectionsPage({ standalone = true }: { standalone?: boolean } = {}) {
+  // Standalone /maps uses an h1; inside My Album → Explore the page already has its own heading level, so use h2.
+  const Heading = standalone ? "h1" : "h2";
   const books = useMemo(() => albumMapsByBook(), []);
   const sections = useMemo(() => mapsByBibleSection(books), [books]);
 
   const [query, setQuery] = useState("");
   const [expanded, setExpanded] = useState<Set<string>>(() => new Set([DEFAULT_EXPANDED_BOOK]));
   const [testament, setTestament] = useState<TestamentFilter>("all");
+  // "Coming soon" book lists: collapsed by default on phones (CSS), always shown on wider screens.
+  const [soonOpen, setSoonOpen] = useState<Set<string>>(() => new Set());
   const testamentCounts = useMemo(() => mapCountsByTestament(sections), [sections]);
   const searching = query.trim().length > 0;
   const searched = useMemo(() => filterMapsSections(sections, query), [sections, query]);
@@ -135,6 +141,14 @@ export function MapsSectionsPage() {
       return next;
     });
 
+  const toggleSoon = (id: string) =>
+    setSoonOpen((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+
   const allExpanded = shownBooksWithMaps.length > 0 && shownBooksWithMaps.every((slug) => expanded.has(slug));
   const toggleAll = () =>
     setExpanded((prev) => {
@@ -150,9 +164,9 @@ export function MapsSectionsPage() {
 
   return (
     <div className="album-maps album-maps-standalone maps-sections" data-testid="album-explore-maps">
-      <h1 className="album-explore-heading" id="album-maps-heading">
+      <Heading className="album-explore-heading" id="album-maps-heading">
         Maps
-      </h1>
+      </Heading>
       <p className="muted">
         Every book map and journey route, arranged like the Bible book list. Open a book to see its maps, then tap a map to view it.
       </p>
@@ -233,7 +247,7 @@ export function MapsSectionsPage() {
 
       {searching && filtered.length === 0 ? (
         <p className="maps-sections-empty muted" data-testid="maps-search-empty">
-          No {testament === "all" ? "" : `${testament} `}maps match “{query.trim()}”. Try a place like Galilee, Sinai, or Egypt, or a book name.
+          No {testament === "all" ? "" : `${testament} `}maps match “{query.trim()}”. Try a place like {mapSearchHintText(testament)}, or a book name.
         </p>
       ) : null}
       {searching && testament !== "all" && otherTestamentCount > 0 ? (
@@ -322,17 +336,43 @@ export function MapsSectionsPage() {
                     })}
                   </ul>
                 ) : null}
-                {comingSoon.length > 0 ? (
-                  <p className="maps-coming-soon" data-testid={`maps-coming-soon-${section.id}`}>
-                    {withMaps.length > 0 || section.mapCount > 0 ? <span className="maps-coming-soon-label">Maps coming soon: </span> : null}
-                    {comingSoon.map((b, i) => (
-                      <span key={b.slug} className="maps-coming-soon-book" data-testid={`maps-coming-soon-book-${b.slug}`}>
-                        {b.name}
-                        {i < comingSoon.length - 1 ? <span aria-hidden="true"> · </span> : null}
-                      </span>
-                    ))}
-                  </p>
-                ) : null}
+                {comingSoon.length > 0 ? (() => {
+                  const soonListId = `maps-coming-soon-list-${section.id}`;
+                  // While searching, matching coming-soon books always show so they surface clearly.
+                  const soonIsOpen = searching || soonOpen.has(section.id);
+                  const soonCount = `${comingSoon.length} ${comingSoon.length === 1 ? "book" : "books"}`;
+                  return (
+                    <div
+                      className={`maps-coming-soon-group${soonIsOpen ? " is-open" : ""}${searching ? " is-searching" : ""}`}
+                      data-testid={`maps-coming-soon-${section.id}`}
+                    >
+                      <button
+                        type="button"
+                        className="maps-coming-soon-toggle"
+                        aria-expanded={soonIsOpen}
+                        aria-controls={soonListId}
+                        onClick={() => toggleSoon(section.id)}
+                        data-testid={`maps-coming-soon-toggle-${section.id}`}
+                      >
+                        <span>
+                          {withMaps.length > 0 || section.mapCount > 0 ? "Maps coming soon" : "Coming soon"} ({soonCount})
+                        </span>
+                        <span className="maps-coming-soon-chevron" aria-hidden="true">
+                          ▾
+                        </span>
+                      </button>
+                      <p className="maps-coming-soon" id={soonListId} data-testid={soonListId}>
+                        {withMaps.length > 0 || section.mapCount > 0 ? <span className="maps-coming-soon-label maps-coming-soon-label-wide">Maps coming soon: </span> : null}
+                        {comingSoon.map((b, i) => (
+                          <span key={b.slug} className="maps-coming-soon-book" data-testid={`maps-coming-soon-book-${b.slug}`}>
+                            {b.name}
+                            {i < comingSoon.length - 1 ? <span aria-hidden="true"> · </span> : null}
+                          </span>
+                        ))}
+                      </p>
+                    </div>
+                  );
+                })() : null}
               </section>
             </div>
           );

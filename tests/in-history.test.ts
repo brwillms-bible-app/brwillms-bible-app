@@ -74,6 +74,7 @@ describe("In History historical witnesses & archaeology", () => {
       "matthew",
       "luke",
       "john",
+      "acts",
     ]);
     for (const book of IN_HISTORY_BOOKS) {
       const bookEntries = inHistoryForBook(book);

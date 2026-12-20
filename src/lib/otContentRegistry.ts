@@ -19,6 +19,8 @@ import samuel2Scenes from "@/data/ot-scenes/2-samuel.json";
 import samuel2Maps from "@/data/maps/2-samuel.json";
 import kings1Scenes from "@/data/ot-scenes/1-kings.json";
 import kings1Maps from "@/data/maps/1-kings.json";
+import actsScenes from "@/data/ot-scenes/acts.json";
+import actsMaps from "@/data/maps/acts.json";
 
 import matthewScenes from "@/data/ot-scenes/matthew.json";
 import matthewMaps from "@/data/maps/matthew.json";

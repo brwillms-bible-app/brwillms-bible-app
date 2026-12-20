@@ -9,6 +9,7 @@ import ruthCards from "@/data/cards/ruth.json";
 import samuel1Cards from "@/data/cards/1-samuel.json";
 import samuel2Cards from "@/data/cards/2-samuel.json";
 import kings1Cards from "@/data/cards/1-kings.json";
+import actsCards from "@/data/cards/acts.json";
 
 import matthewCards from "@/data/cards/matthew.json";
 

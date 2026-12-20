@@ -9,6 +9,7 @@ import ruthBsb from "@/data/bsb-ruth.json";
 import samuel1Bsb from "@/data/bsb-1-samuel.json";
 import samuel2Bsb from "@/data/bsb-2-samuel.json";
 import kings1Bsb from "@/data/bsb-1-kings.json";
+import actsBsb from "@/data/bsb-acts.json";
 
 import matthewBsb from "@/data/bsb-matthew.json";
 

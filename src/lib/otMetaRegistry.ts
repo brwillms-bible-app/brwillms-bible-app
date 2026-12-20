@@ -18,6 +18,8 @@ import samuel2Index from "@/data/books/2-samuel.json";
 import samuel2Cast from "@/data/cast/2-samuel.json";
 import kings1Index from "@/data/books/1-kings.json";
 import kings1Cast from "@/data/cast/1-kings.json";
+import actsIndex from "@/data/books/acts.json";
+import actsCast from "@/data/cast/acts.json";
 
 import matthewIndex from "@/data/books/matthew.json";
 import matthewCast from "@/data/cast/matthew.json";

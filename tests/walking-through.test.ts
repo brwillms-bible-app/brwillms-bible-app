@@ -39,6 +39,7 @@ describe("Walking through [Book] heading", () => {
         "matthew",
         "john",
         "luke",
+        "acts",
       ].sort(),
     );
     for (const book of books) {

@@ -9,6 +9,7 @@ import ruthScripts from "@/data/narration-scripts/ruth.json";
 import samuel1Scripts from "@/data/narration-scripts/1-samuel.json";
 import samuel2Scripts from "@/data/narration-scripts/2-samuel.json";
 import kings1Scripts from "@/data/narration-scripts/1-kings.json";
+import actsScripts from "@/data/narration-scripts/acts.json";
 
 import matthewScripts from "@/data/narration-scripts/matthew.json";
 

@@ -11,7 +11,8 @@ export type InHistoryBook =
   | "ruth"
   | "matthew"
   | "luke"
-  | "john";
+  | "john"
+  | "acts";
 
 export interface InHistoryEntry {
   id: string;
@@ -46,6 +47,7 @@ export const IN_HISTORY_BOOKS: readonly InHistoryBook[] = [
   "matthew",
   "luke",
   "john",
+  "acts",
 ] as const;
 
 export const IN_HISTORY_ENTRIES: readonly InHistoryEntry[] = rawEntries as InHistoryEntry[];

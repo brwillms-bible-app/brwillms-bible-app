@@ -1,0 +1,324 @@
+{
+  "_note": "Maps and routes for 2 Timothy: Paul's final Roman imprisonment, Timothy's ministry in Ephesus, Lystra and Timothy's home region, and the scattered coworkers of chapter 4.",
+  "maps": {
+    "2-timothy-rome-prison": {
+      "title": "Paul's Final Imprisonment in Rome",
+      "context": "In his last letter Paul writes as one chained 'like a criminal' (2 Timothy 2:9), longing for Timothy to come before winter (4:21). Early church tradition associates his final imprisonment and martyrdom with Rome under Nero, near the old state prison (the Tullianum) by the Forum. Locations are approximate.",
+      "center": [
+        12.49,
+        41.895
+      ],
+      "zoom": 13,
+      "focusPlaces": [
+        "Rome",
+        "Roman Forum",
+        "Ostian Way"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.49,
+          "lat": 41.895,
+          "x": 45,
+          "y": 50,
+          "note": "Imperial capital where Paul was held in his final imprisonment and, according to early tradition, martyred under Nero (2 Timothy 1:17; 4:6)."
+        },
+        {
+          "name": "Roman Forum",
+          "lng": 12.4853,
+          "lat": 41.8925,
+          "x": 38,
+          "y": 58,
+          "note": "Civic heart of Rome beside the old state prison, the Carcer Tullianum, which later tradition links with Paul's final days."
+        },
+        {
+          "name": "Ostian Way",
+          "lng": 12.47,
+          "lat": 41.86,
+          "x": 30,
+          "y": 82,
+          "note": "Road leading south from Rome toward Ostia; early tradition places Paul's burial along the Ostian Way."
+        },
+        {
+          "name": "Palatine Hill",
+          "lng": 12.4853,
+          "lat": 41.889,
+          "x": 52,
+          "y": 64,
+          "note": "Seat of the imperial palace of Nero, under whose reign Paul faced his final trial."
+        }
+      ]
+    },
+    "2-timothy-ephesus-timothy": {
+      "title": "Timothy's Ministry in Ephesus",
+      "context": "Paul had spent about three years teaching in Ephesus (Acts 20:31), and many scholars believe Timothy was leading the church there when he received this letter (compare 1 Timothy 1:3). Onesiphorus had ministered to Paul in Ephesus, and Tychicus was sent there (2 Timothy 1:18; 4:12). Locations are approximate.",
+      "center": [
+        27.34,
+        37.94
+      ],
+      "zoom": 11,
+      "focusPlaces": [
+        "Ephesus",
+        "Miletus",
+        "Troas"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.3417,
+          "lat": 37.9395,
+          "x": 45,
+          "y": 42,
+          "note": "Great port city of Asia where Paul taught and where Timothy likely served when Paul wrote (2 Timothy 1:18; 4:12)."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.2775,
+          "lat": 37.53,
+          "x": 40,
+          "y": 78,
+          "note": "Harbor city south of Ephesus where Paul left Trophimus sick (2 Timothy 4:20)."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.752,
+          "x": 18,
+          "y": 12,
+          "note": "Aegean port in the northwest where Paul left his cloak and parchments with Carpus (2 Timothy 4:13)."
+        }
+      ]
+    },
+    "2-timothy-lystra-timothy-home": {
+      "title": "Lystra: Timothy's Home & Paul's Sufferings",
+      "context": "Timothy was a disciple from Lystra, well spoken of by the believers there and in Iconium (Acts 16:1–2). Paul recalls the persecutions he suffered in Antioch, Iconium, and Lystra, from which the Lord rescued him (2 Timothy 3:11). Locations are approximate.",
+      "center": [
+        32.3,
+        37.9
+      ],
+      "zoom": 8,
+      "focusPlaces": [
+        "Lystra",
+        "Iconium",
+        "Antioch"
+      ],
+      "places": [
+        {
+          "name": "Lystra",
+          "lng": 32.338,
+          "lat": 37.6,
+          "x": 55,
+          "y": 70,
+          "note": "Timothy's hometown, where Lois and Eunice nurtured his faith and where Paul was stoned and left for dead (Acts 14:19; 16:1; 2 Timothy 3:11)."
+        },
+        {
+          "name": "Iconium",
+          "lng": 32.493,
+          "lat": 37.871,
+          "x": 62,
+          "y": 50,
+          "note": "City where Paul and Barnabas faced persecution and where Timothy was well regarded (Acts 14:1–6; 16:2)."
+        },
+        {
+          "name": "Antioch",
+          "lng": 31.189,
+          "lat": 38.306,
+          "x": 22,
+          "y": 22,
+          "note": "Pisidian Antioch, where Paul was driven out during his first missionary journey (Acts 13:50; 2 Timothy 3:11)."
+        }
+      ]
+    },
+    "2-timothy-paul-final-journeys": {
+      "title": "Coworkers Scattered Across the Empire",
+      "context": "In his closing chapter Paul names coworkers who had gone to Thessalonica, Galatia, Dalmatia, and Ephesus, and notes Erastus in Corinth and Trophimus in Miletus, while his cloak and parchments remained with Carpus at Troas (2 Timothy 4:10–13, 20). Locations are approximate.",
+      "center": [
+        20.5,
+        41.5
+      ],
+      "zoom": 4.5,
+      "focusPlaces": [
+        "Rome",
+        "Troas",
+        "Corinth"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 48,
+          "note": "Paul writes from prison, asking Timothy to come before winter (2 Timothy 4:9, 21)."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.752,
+          "x": 66,
+          "y": 62,
+          "note": "Where Paul's cloak, scrolls, and parchments were left with Carpus (2 Timothy 4:13)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.879,
+          "lat": 37.906,
+          "x": 54,
+          "y": 80,
+          "note": "Where Erastus remained (2 Timothy 4:20)."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 55,
+          "y": 54,
+          "note": "Where Demas went, in his love of this world (2 Timothy 4:10)."
+        },
+        {
+          "name": "Dalmatia",
+          "lng": 16.5,
+          "lat": 43.5,
+          "x": 32,
+          "y": 24,
+          "note": "Region across the Adriatic where Titus had gone (2 Timothy 4:10)."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.2775,
+          "lat": 37.53,
+          "x": 70,
+          "y": 82,
+          "note": "Where Paul left Trophimus sick (2 Timothy 4:20)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "2-timothy-timothy-journey-to-paul": {
+      "title": "Timothy's Journey to Paul Before Winter",
+      "subtitle": "Paul urges Timothy to come quickly, before winter, bringing Mark, the cloak, and the parchments (2 Timothy 4:9, 11, 13, 21).",
+      "color": "#b8744a",
+      "overviewMapIds": [
+        "2-timothy-ephesus-timothy",
+        "2-timothy-paul-final-journeys"
+      ],
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.3417,
+          "lat": 37.9395,
+          "x": 80,
+          "y": 70,
+          "note": "Timothy sets out from his ministry in Ephesus."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.752,
+          "x": 70,
+          "y": 40,
+          "note": "Stopping to collect the cloak and parchments left with Carpus."
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 48,
+          "note": "Arriving to be with Paul before winter."
+        }
+      ],
+      "path": [
+        [
+          27.3417,
+          37.9395
+        ],
+        [
+          26.158,
+          39.752
+        ],
+        [
+          24.0,
+          40.5
+        ],
+        [
+          22.944,
+          40.64
+        ],
+        [
+          19.456,
+          41.324
+        ],
+        [
+          17.942,
+          40.633
+        ],
+        [
+          12.496,
+          41.902
+        ]
+      ]
+    },
+    "2-timothy-coworkers-dispersal": {
+      "title": "Where Paul's Coworkers Went",
+      "subtitle": "Demas to Thessalonica, Crescens to Galatia, Titus to Dalmatia, and Tychicus to Ephesus (2 Timothy 4:10, 12).",
+      "color": "#5b8a8a",
+      "overviewMapIds": [
+        "2-timothy-paul-final-journeys"
+      ],
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 48,
+          "note": "Paul remains in prison with only Luke beside him."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 55,
+          "y": 54,
+          "note": "Demas went to Thessalonica."
+        },
+        {
+          "name": "Dalmatia",
+          "lng": 16.5,
+          "lat": 43.5,
+          "x": 32,
+          "y": 24,
+          "note": "Titus went to Dalmatia."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.3417,
+          "lat": 37.9395,
+          "x": 76,
+          "y": 72,
+          "note": "Tychicus was sent to Ephesus."
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.902
+        ],
+        [
+          16.5,
+          43.5
+        ],
+        [
+          22.944,
+          40.64
+        ],
+        [
+          27.3417,
+          37.9395
+        ]
+      ]
+    }
+  }
+}

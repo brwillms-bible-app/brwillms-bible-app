@@ -80,6 +80,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 85–95; copied in the early churches and preserved in the New Testament.",
   },
+  "2-timothy": {
+    writtenBy: "Paul the Apostle, writing from his final imprisonment in Rome to Timothy, his beloved child in the faith (2 Timothy 1:1–2, 8, 16–17).",
+    transmitted:
+      "Written around AD 64–67, near the end of Paul's life; echoed by Polycarp of Smyrna (c. AD 110–135) and preserved in Codex Sinaiticus and Codex Alexandrinus (4th–5th century), since the Pastoral Letters are missing from the surviving leaves of Papyrus 46.",
+  },
 };
 
 const OT_FALLBACK_TRANSMISSION =

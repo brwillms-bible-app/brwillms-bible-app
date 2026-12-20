@@ -572,6 +572,15 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // 2 Timothy (non-audio Definition of Done, Dec 20, 2026)
+  "2-timothy-sincere-faith-and-the-gift": "garden",
+  "2-timothy-not-ashamed-onesiphorus": "night",
+  "2-timothy-soldier-athlete-and-farmer": "city",
+  "2-timothy-approved-workman": "city",
+  "2-timothy-last-days": "city",
+  "2-timothy-continue-in-the-scriptures": "night",
+  "2-timothy-preach-the-word-poured-out": "night",
+  "2-timothy-come-before-winter": "sea",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

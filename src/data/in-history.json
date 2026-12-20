@@ -629,5 +629,107 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "1-chronicles-tel-dan-stele",
+    "book": "1-chronicles",
+    "title": "The Tel Dan Stele ('House of David')",
+    "source": "Israel Museum, Jerusalem (excavated at Tel Dan by Avraham Biran, 1993–1994)",
+    "date": "c. 840–830 BC",
+    "summary": "This broken black basalt inscription erected by an Aramean king (widely linked to Hazael of Damascus) mentions defeating a king of the 'House of David' (bytdwd)—the earliest undisputed extrabiblical witness to David's royal dynasty, written roughly a century and a half after his reign.",
+    "limits": "The stele shows that neighboring kingdoms recognized a ruling 'House of David' in Judah by the 9th century BC, though it does not recount specific scenes from David's life in 1 Chronicles.",
+    "sceneIds": [
+      "1-chronicles-david-crowned-at-hebron",
+      "1-chronicles-gods-covenant-with-david"
+    ],
+    "personIds": [
+      "david",
+      "nathan"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Hebron"
+    ]
+  },
+  {
+    "id": "1-chronicles-city-of-david-stepped-stone",
+    "book": "1-chronicles",
+    "title": "The Stepped Stone Structure & City of David Ridge",
+    "source": "Excavations on the eastern slope of the City of David (Kathleen Kenyon, 1961–1967; Yigal Shiloh, 1978–1985; Eilat Mazar, 2005–2010)",
+    "date": "c. 10th–9th century BC",
+    "summary": "Massive terraced limestone retaining walls (the Stepped Stone Structure) climb the eastern ridge of ancient Jerusalem above the Kidron Valley, supporting a monumental public building complex at the crest—matching the biblical description of David capturing the stronghold of Zion and building up the city from the supporting terraces (Millo) inward (1 Chronicles 11:7–8).",
+    "limits": "Archaeologists debate the exact dating of individual construction phases and whether the crest complex was David's palace or a slightly later Iron Age administrative building.",
+    "sceneIds": [
+      "1-chronicles-david-crowned-at-hebron",
+      "1-chronicles-david-established-in-jerusalem"
+    ],
+    "personIds": [
+      "david",
+      "joab"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "1-chronicles-kiriath-jearim-excavations",
+    "book": "1-chronicles",
+    "title": "Kiriath-jearim (Deir el-Azar) Hilltop Sanctuary Platform",
+    "source": "Joint Tel Aviv University & Collège de France excavations at Deir el-Azar (Israel Finkelstein, Thomas Römer, Christophe Nicolle, 2017–2019)",
+    "date": "Iron Age I–II (platform c. 8th–7th century BC, with earlier Iron Age occupation)",
+    "summary": "Excavations at the traditional site of Kiriath-jearim west of Jerusalem uncovered Iron Age settlement remains topped by an imposing elevated rectangular stone platform overlooking the hill country, highlighting the site's long-standing role as a prominent regional cultic landmark where 1 Chronicles 13 locates the Ark before David brought it to Zion.",
+    "limits": "The monumental retaining walls date later than David's 10th-century BC reign, and no inscription naming the Ark has been found at the site.",
+    "sceneIds": [
+      "1-chronicles-the-ark-from-kiriath-jearim"
+    ],
+    "personIds": [
+      "david",
+      "obed-edom"
+    ],
+    "mapPins": [
+      "Kiriath-jearim"
+    ]
+  },
+  {
+    "id": "1-chronicles-persian-yehud-context",
+    "book": "1-chronicles",
+    "title": "Persian-Period Yehud Administration & Gold Darics",
+    "source": "Yehud stamped jar handles and coins (Israel Antiquities Authority) & Elephantine Aramaic Papyri (Brooklyn Museum / Ägyptisches Museum Berlin)",
+    "date": "c. 5th–4th century BC",
+    "summary": "Stamps, coins, and Elephantine correspondence illuminate the Persian-era province of Yehud (Judah) in which the Chronicler compiled Israel's genealogies and temple records—a historical setting echoed even in 1 Chronicles 29:7, which translates David's ancient offerings into Persian 'darics' so post-exilic readers could grasp their value.",
+    "limits": "These Persian-period artifacts illuminate the world of the Chronicler's original post-exilic audience rather than directly documenting 10th-century BC royal archives.",
+    "sceneIds": [
+      "1-chronicles-from-adam-to-israel",
+      "1-chronicles-the-return-to-jerusalem",
+      "1-chronicles-davids-final-prayer"
+    ],
+    "personIds": [
+      "zadok"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "1-chronicles-iron-age-music-instruments",
+    "book": "1-chronicles",
+    "title": "Iron Age Levantine Lyres & Bronze Cymbals",
+    "source": "Excavated bronze cymbals from Megiddo, Hazor, and Tel Nami; lyre depictions from Megiddo ivories and Kuntillet Ajrud",
+    "date": "c. 12th–8th century BC",
+    "summary": "Archaeological finds across ancient Israel and the Levant—paired cast-bronze cymbals and carved depictions of wooden box-lyres (kinnor)—show the very kinds of handheld instruments Chronicles describes Asaph, Heman, and Levitical choirs playing before the Ark in Jerusalem (1 Chronicles 15:16–19; 25:1–6).",
+    "limits": "Surviving artifacts illustrate the musical culture of Iron Age Israel and its neighbors, but no surviving instrument can be tied directly to David's own Levitical musicians.",
+    "sceneIds": [
+      "1-chronicles-the-ark-enters-jerusalem",
+      "1-chronicles-davids-psalm-of-thanksgiving",
+      "1-chronicles-musicians-and-gatekeepers"
+    ],
+    "personIds": [
+      "asaph",
+      "heman",
+      "obed-edom"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
   }
 ]

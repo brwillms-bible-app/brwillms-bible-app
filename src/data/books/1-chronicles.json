@@ -1,0 +1,569 @@
+{
+  "_note": "1 Chronicles book index (non-audio Definition of Done, hidden until audio).",
+  "id": "1-chronicles",
+  "slug": "1-chronicles",
+  "name": "1 Chronicles",
+  "subtitle": "Worship, Promise & the Temple",
+  "introKey": "1 Chronicles",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/1-chronicles.json",
+  "timelineIds": [
+    "united-kingdom"
+  ],
+  "timelinePhrase": "from Adam to David's preparations for the Temple",
+  "overviewMapIds": [
+    "1-chronicles-judah-and-hebron",
+    "1-chronicles-ark-to-jerusalem",
+    "1-chronicles-kingdom-and-campaigns",
+    "1-chronicles-temple-mount-moriah"
+  ],
+  "overviewRouteIds": [
+    "1-chronicles-ark-procession",
+    "1-chronicles-hebron-to-moriah"
+  ],
+  "mapId": "1-chronicles-ark-to-jerusalem",
+  "featuredSceneId": "1-chronicles-gods-covenant-with-david",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "The author is not named; Jewish tradition associates Chronicles with Ezra or a post-exilic priestly scribe drawing on royal and prophetic records.",
+    "written": "Written after the return from Babylonian exile (likely 5th century BC) to remind God's people who they are and how He dwells among them.",
+    "focus": "These records retell David's story and the family lines of Israel, showing that the LORD has not forgotten His people. The heart of the book is worship: the LORD is worthy of a devoted king and a holy house.",
+    "objectives": [
+      "God remembers His people across every generation, from Adam to the return from exile.",
+      "True worship is joyful, reverent, and ordered according to God's word.",
+      "The LORD promises David an everlasting house and throne.",
+      "Seeking the LORD with a whole heart and a willing mind outlasts every earthly achievement."
+    ],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "glance": {
+    "title": "1 Chronicles, Worship & Promise",
+    "tagline": "Every generation remembered, a covenant kept, and a Temple prepared.",
+    "why": "Written for people rebuilding their lives after exile, 1 Chronicles traces God's faithfulness from Adam through David—centering everything on joyful worship, God's unbreakable promise to David's house, and wholehearted preparation for the Temple.",
+    "who": [
+      "David",
+      "Jabez",
+      "Asaph",
+      "Heman",
+      "Obed-edom",
+      "Nathan",
+      "Ornan",
+      "Zadok",
+      "Solomon"
+    ],
+    "what": "Traces Israel's family lines from Creation to the return from Babylon, then retells David's reign with special focus on bringing the Ark to Jerusalem, God's everlasting covenant, organizing Levitical worship, and preparing everything for the Temple.",
+    "where": [
+      "Hebron",
+      "Kiriath-jearim",
+      "Jerusalem",
+      "Gibeon",
+      "Ornan's Threshing Floor"
+    ],
+    "when": "Genealogies span from Adam to the post-exilic return; the narrative focuses on David's forty-year reign (c. 1010–970 BC).",
+    "keyVerse": {
+      "ref": "1 Chronicles 29:11",
+      "text": "Yours, O LORD, is the greatness and the power and the glory and the splendor and the majesty, for everything in heaven and on earth belongs to You. Yours, O LORD, is the kingdom, and You are exalted as head over all."
+    },
+    "journey": "From Adam's family line to Hebron's coronation, the Ark's joyful procession into Jerusalem, and David's final prayer on the threshold of the Temple."
+  },
+  "scenes": [
+    {
+      "id": "1-chronicles-from-adam-to-israel",
+      "title": "From Adam to the Twelve Tribes",
+      "reference": "1 Chronicles 1:1-2:55",
+      "canonicalRef": "1CH.1.1-1CH.2.55",
+      "order": 1,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-from-adam-to-israel.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-judah-and-hebron",
+      "places": [
+        "Hebron"
+      ]
+    },
+    {
+      "id": "1-chronicles-the-prayer-of-jabez",
+      "title": "The House of David and the Prayer of Jabez",
+      "reference": "1 Chronicles 3:1-4:43",
+      "canonicalRef": "1CH.3.1-1CH.4.43",
+      "order": 2,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "jabez",
+        "david",
+        "solomon"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-the-prayer-of-jabez.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-judah-and-hebron",
+      "places": [
+        "Hebron",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-tribes-and-levites",
+      "title": "The Tribes and the Servants of the Sanctuary",
+      "reference": "1 Chronicles 5:1-8:40",
+      "canonicalRef": "1CH.5.1-1CH.8.40",
+      "order": 3,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "heman",
+        "asaph",
+        "zadok",
+        "saul"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-tribes-and-levites.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-judah-and-hebron",
+      "places": [
+        "Jerusalem",
+        "Hebron"
+      ]
+    },
+    {
+      "id": "1-chronicles-the-return-to-jerusalem",
+      "title": "The Return to Jerusalem",
+      "reference": "1 Chronicles 9:1-44",
+      "canonicalRef": "1CH.9.1-1CH.9.44",
+      "order": 4,
+      "era": "Return from exile",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "zadok",
+        "saul"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-the-return-to-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-judah-and-hebron",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-the-death-of-saul",
+      "title": "The Fall of Saul on Mount Gilboa",
+      "reference": "1 Chronicles 10:1-14",
+      "canonicalRef": "1CH.10.1-1CH.10.14",
+      "order": 5,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "saul",
+        "david"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-the-death-of-saul.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-judah-and-hebron",
+      "places": [
+        "Mount Gilboa",
+        "Jabesh-gilead"
+      ]
+    },
+    {
+      "id": "1-chronicles-david-crowned-at-hebron",
+      "title": "David Crowned and the Capture of Zion",
+      "reference": "1 Chronicles 11:1-47",
+      "canonicalRef": "1CH.11.1-1CH.11.47",
+      "order": 6,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "joab",
+        "benaiah"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-david-crowned-at-hebron.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-judah-and-hebron",
+      "places": [
+        "Hebron",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-warriors-gather-to-david",
+      "title": "Warriors Gather to David",
+      "reference": "1 Chronicles 12:1-40",
+      "canonicalRef": "1CH.12.1-1CH.12.40",
+      "order": 7,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "zadok"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-warriors-gather-to-david.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-judah-and-hebron",
+      "places": [
+        "Ziklag",
+        "Hebron"
+      ]
+    },
+    {
+      "id": "1-chronicles-the-ark-from-kiriath-jearim",
+      "title": "The Ark Leaves Kiriath-jearim",
+      "reference": "1 Chronicles 13:1-14",
+      "canonicalRef": "1CH.13.1-1CH.13.14",
+      "order": 8,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "obed-edom"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-the-ark-from-kiriath-jearim.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-ark-to-jerusalem",
+      "places": [
+        "Kiriath-jearim",
+        "Perez-uzzah"
+      ]
+    },
+    {
+      "id": "1-chronicles-david-established-in-jerusalem",
+      "title": "David Established in Jerusalem",
+      "reference": "1 Chronicles 14:1-17",
+      "canonicalRef": "1CH.14.1-1CH.14.17",
+      "order": 9,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "hiram"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-david-established-in-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-ark-to-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Valley of Rephaim"
+      ]
+    },
+    {
+      "id": "1-chronicles-the-ark-enters-jerusalem",
+      "title": "The Ark Enters Jerusalem",
+      "reference": "1 Chronicles 15:1-29",
+      "canonicalRef": "1CH.15.1-1CH.15.29",
+      "order": 10,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "zadok",
+        "heman",
+        "asaph",
+        "obed-edom"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-the-ark-enters-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-ark-to-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-davids-psalm-of-thanksgiving",
+      "title": "David's Psalm of Thanksgiving",
+      "reference": "1 Chronicles 16:1-43",
+      "canonicalRef": "1CH.16.1-1CH.16.43",
+      "order": 11,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "asaph",
+        "obed-edom",
+        "zadok",
+        "heman"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-davids-psalm-of-thanksgiving.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-ark-to-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Gibeon"
+      ]
+    },
+    {
+      "id": "1-chronicles-gods-covenant-with-david",
+      "title": "God's Covenant with David",
+      "reference": "1 Chronicles 17:1-27",
+      "canonicalRef": "1CH.17.1-1CH.17.27",
+      "order": 12,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "nathan"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-gods-covenant-with-david.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-temple-mount-moriah",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-davids-victories",
+      "title": "David's Victories and Justice",
+      "reference": "1 Chronicles 18:1-20:8",
+      "canonicalRef": "1CH.18.1-1CH.20.8",
+      "order": 13,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "joab",
+        "benaiah",
+        "zadok"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-davids-victories.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-kingdom-and-campaigns",
+      "places": [
+        "Gath",
+        "Damascus",
+        "Rabbah",
+        "Valley of Salt",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-the-census-and-ornans-threshing-floor",
+      "title": "The Census and Ornan's Threshing Floor",
+      "reference": "1 Chronicles 21:1-30",
+      "canonicalRef": "1CH.21.1-1CH.21.30",
+      "order": 14,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "joab",
+        "ornan"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-the-census-and-ornans-threshing-floor.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-temple-mount-moriah",
+      "places": [
+        "Jerusalem",
+        "Ornan's Threshing Floor",
+        "Gibeon"
+      ]
+    },
+    {
+      "id": "1-chronicles-preparations-for-the-temple",
+      "title": "Preparations for the Temple",
+      "reference": "1 Chronicles 22:1-19",
+      "canonicalRef": "1CH.22.1-1CH.22.19",
+      "order": 15,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "solomon",
+        "hiram"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-preparations-for-the-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-temple-mount-moriah",
+      "places": [
+        "Ornan's Threshing Floor",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-organizing-the-levites-and-priests",
+      "title": "Organizing the Levites and Priests",
+      "reference": "1 Chronicles 23:1-24:31",
+      "canonicalRef": "1CH.23.1-1CH.24.31",
+      "order": 16,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "solomon",
+        "zadok"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-organizing-the-levites-and-priests.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-temple-mount-moriah",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-musicians-and-gatekeepers",
+      "title": "Musicians and Gatekeepers of the House",
+      "reference": "1 Chronicles 25:1-26:32",
+      "canonicalRef": "1CH.25.1-1CH.26.32",
+      "order": 17,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "asaph",
+        "heman",
+        "obed-edom"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-musicians-and-gatekeepers.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-temple-mount-moriah",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-stewards-of-the-kingdom",
+      "title": "Stewards and Commanders of the Kingdom",
+      "reference": "1 Chronicles 27:1-34",
+      "canonicalRef": "1CH.27.1-1CH.27.34",
+      "order": 18,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "joab",
+        "benaiah"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-stewards-of-the-kingdom.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-kingdom-and-campaigns",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "1-chronicles-the-plans-for-the-temple",
+      "title": "David Gives Solomon the Temple Plans",
+      "reference": "1 Chronicles 28:1-21",
+      "canonicalRef": "1CH.28.1-1CH.28.21",
+      "order": 19,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "solomon"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-the-plans-for-the-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-temple-mount-moriah",
+      "places": [
+        "Jerusalem",
+        "Ornan's Threshing Floor"
+      ]
+    },
+    {
+      "id": "1-chronicles-davids-final-prayer",
+      "title": "David's Final Prayer and Solomon Enthroned",
+      "reference": "1 Chronicles 29:1-30",
+      "canonicalRef": "1CH.29.1-1CH.29.30",
+      "order": 20,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "solomon",
+        "zadok",
+        "nathan"
+      ],
+      "thumbnail": "/art/1-chronicles/1-chronicles-davids-final-prayer.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-chronicles-temple-mount-moriah",
+      "places": [
+        "Jerusalem"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "genealogies",
+      "label": "From Adam to Jerusalem",
+      "fromSceneId": "1-chronicles-from-adam-to-israel"
+    },
+    {
+      "id": "david-king",
+      "label": "David Crowned King",
+      "fromSceneId": "1-chronicles-the-death-of-saul"
+    },
+    {
+      "id": "ark-and-covenant",
+      "label": "The Ark & the Covenant",
+      "fromSceneId": "1-chronicles-the-ark-from-kiriath-jearim"
+    },
+    {
+      "id": "temple-site",
+      "label": "The Threshing Floor & Materials",
+      "fromSceneId": "1-chronicles-the-census-and-ornans-threshing-floor"
+    },
+    {
+      "id": "worship-and-legacy",
+      "label": "Worship, Plans & Final Prayer",
+      "fromSceneId": "1-chronicles-organizing-the-levites-and-priests"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-1-chronicles-remembered-by-god",
+      "draft": true,
+      "scope": "book",
+      "prompt": "1 Chronicles opens with nine chapters of names—written for people who had just come back from exile wondering if they still mattered to God. How does knowing God remembers ordinary names and families across generations encourage you today?"
+    },
+    {
+      "id": "scene-1-chronicles-the-prayer-of-jabez",
+      "draft": true,
+      "sceneId": "1-chronicles-the-prayer-of-jabez",
+      "prompt": "Tucked inside a long family list, Jabez asks God to bless him, keep His hand with him, and guard him from harm. What makes a simple, honest prayer like Jabez's so different from trying to bargain with God?"
+    },
+    {
+      "id": "scene-1-chronicles-davids-psalm-of-thanksgiving",
+      "draft": true,
+      "sceneId": "1-chronicles-davids-psalm-of-thanksgiving",
+      "prompt": "When the Ark finally arrives in Jerusalem, David appoints musicians to give thanks every single day. What small habit helps keep gratitude alive in your ordinary week?"
+    },
+    {
+      "id": "scene-1-chronicles-gods-covenant-with-david",
+      "draft": true,
+      "sceneId": "1-chronicles-gods-covenant-with-david",
+      "prompt": "David wanted to build a house for God, and God answered by promising to build an everlasting house for David. How do you respond when God redirects a good plan of yours toward something larger than your own lifetime?"
+    },
+    {
+      "id": "scene-1-chronicles-davids-final-prayer",
+      "draft": true,
+      "sceneId": "1-chronicles-davids-final-prayer",
+      "prompt": "In 1 Chronicles 29:14, David marvels, 'Everything comes from You, and we have given You only what comes from Your hand.' How does seeing everything as a gift from God reshape generosity?"
+    }
+  ],
+  "media": []
+}

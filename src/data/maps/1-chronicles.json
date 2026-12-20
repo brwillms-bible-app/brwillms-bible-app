@@ -1,0 +1,325 @@
+{
+  "_note": "Maps and routes for 1 Chronicles. All coordinates are approximate ancient Near Eastern locations.",
+  "maps": {
+    "1-chronicles-judah-and-hebron": {
+      "title": "Judah, Gilboa & Hebron",
+      "context": "From the tragic fall of Saul on Mount Gilboa in the north to the gathering of all Israel's tribes at Ziklag and Hebron to crown David king (1 Chronicles 10–12). Locations are approximate.",
+      "center": [
+        35.2,
+        32
+      ],
+      "zoom": 7.5,
+      "focusPlaces": [
+        "Mount Gilboa",
+        "Hebron",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Mount Gilboa",
+          "lng": 35.417,
+          "lat": 32.499,
+          "x": 58,
+          "y": 20,
+          "note": "Limestone ridge overlooking the Jezreel Valley where Saul and his sons fell in battle against the Philistines (1 Chronicles 10:1–8)."
+        },
+        {
+          "name": "Jabesh-gilead",
+          "lng": 35.61,
+          "lat": 32.41,
+          "x": 74,
+          "y": 26,
+          "note": "Transjordan town whose valiant men recovered the bodies of Saul and his sons and buried them beneath the tamarisk tree (1 Chronicles 10:11–12)."
+        },
+        {
+          "name": "Ziklag",
+          "lng": 34.72,
+          "lat": 31.38,
+          "x": 20,
+          "y": 82,
+          "note": "Southern border town where mighty warriors from Benjamin, Gad, and Manasseh rallied to David while he was banished from Saul (1 Chronicles 12:1–22)."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.109,
+          "lat": 31.524,
+          "x": 42,
+          "y": 72,
+          "note": "Ancient hill-country city of Judah where all twelve tribes gathered to anoint David king over Israel and celebrated for three days (1 Chronicles 11:1–3; 12:38–40)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 50,
+          "y": 56,
+          "note": "Jebusite stronghold of Zion captured by David and Joab to become the City of David and Israel's worship center (1 Chronicles 11:4–9)."
+        }
+      ]
+    },
+    "1-chronicles-ark-to-jerusalem": {
+      "title": "The Ark's Journey to Jerusalem",
+      "context": "David brings the Ark of God from Kiriath-jearim—first pausing for three months at the house of Obed-edom, then carried joyfully on Levites' shoulders into the City of David while regular worship continues at Gibeon (1 Chronicles 13–16). Locations are approximate.",
+      "center": [
+        35.18,
+        31.8
+      ],
+      "zoom": 10.2,
+      "focusPlaces": [
+        "Kiriath-jearim",
+        "Jerusalem",
+        "Gibeon"
+      ],
+      "places": [
+        {
+          "name": "Kiriath-jearim",
+          "lng": 35.101,
+          "lat": 31.802,
+          "x": 20,
+          "y": 52,
+          "note": "Also called Baalah; Judean hill town where the Ark rested before David and all Israel came to bring it up (1 Chronicles 13:5–6)."
+        },
+        {
+          "name": "Perez-uzzah",
+          "lng": 35.15,
+          "lat": 31.79,
+          "x": 38,
+          "y": 56,
+          "note": "Threshing floor of Chidon along the road where Uzzah touched the Ark and died, prompting David to leave the Ark with Obed-edom (1 Chronicles 13:9–14). Approximate site."
+        },
+        {
+          "name": "Valley of Rephaim",
+          "lng": 35.21,
+          "lat": 31.755,
+          "x": 58,
+          "y": 70,
+          "note": "Broad valley southwest of Jerusalem where David inquired of God and twice defeated the Philistines (1 Chronicles 14:9–16)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 74,
+          "y": 60,
+          "note": "City of David where the consecrated Levites brought the Ark into David's pitched tent with music, dancing, and Asaph's psalm of thanksgiving (1 Chronicles 15–16)."
+        },
+        {
+          "name": "Gibeon",
+          "lng": 35.185,
+          "lat": 31.847,
+          "x": 52,
+          "y": 28,
+          "note": "Benjaminite high place where the bronze altar and tabernacle of Moses stood, served by Zadok the priest and Heman's musicians (1 Chronicles 16:39–42; 21:29)."
+        }
+      ]
+    },
+    "1-chronicles-kingdom-and-campaigns": {
+      "title": "David's Kingdom & Campaigns",
+      "context": "From Tyre in the north to Edom in the south and Rabbah across the Jordan, the LORD gave David victory wherever he went and brought cedar, bronze, and gold for the future Temple (1 Chronicles 14; 18–20). Locations are approximate.",
+      "center": [
+        35.6,
+        32.1
+      ],
+      "zoom": 6.7,
+      "focusPlaces": [
+        "Tyre",
+        "Jerusalem",
+        "Rabbah"
+      ],
+      "places": [
+        {
+          "name": "Tyre",
+          "lng": 35.203,
+          "lat": 33.27,
+          "x": 42,
+          "y": 12,
+          "note": "Phoenician coastal kingdom whose king Hiram sent cedar logs, stonemasons, and carpenters to build David's palace (1 Chronicles 14:1; 22:4)."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.306,
+          "lat": 33.513,
+          "x": 84,
+          "y": 10,
+          "note": "Aramean capital where David placed garrisons after defeating Hadadezer's alliance (1 Chronicles 18:5–6)."
+        },
+        {
+          "name": "Gath",
+          "lng": 34.847,
+          "lat": 31.699,
+          "x": 24,
+          "y": 64,
+          "note": "Philistine city subdued by David along with its surrounding villages (1 Chronicles 18:1; 20:6)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 44,
+          "y": 62,
+          "note": "David's capital where he dedicated captured gold, silver, and bronze to the LORD for the future Temple (1 Chronicles 18:7–11)."
+        },
+        {
+          "name": "Rabbah",
+          "lng": 35.933,
+          "lat": 31.954,
+          "x": 74,
+          "y": 54,
+          "note": "Royal city of the Ammonites besieged and captured by Joab and David (1 Chronicles 20:1–3)."
+        },
+        {
+          "name": "Valley of Salt",
+          "lng": 35.42,
+          "lat": 31.05,
+          "x": 52,
+          "y": 88,
+          "note": "Southern rift valley south of the Dead Sea where Abishai struck down eighteen thousand Edomites (1 Chronicles 18:12–13). Approximate site."
+        }
+      ]
+    },
+    "1-chronicles-temple-mount-moriah": {
+      "title": "Jerusalem & Ornan's Threshing Floor",
+      "context": "On the rocky ridge of Mount Moriah just north of the City of David, David purchased Ornan's threshing floor, built an altar where fire answered from heaven, and prepared the site for Solomon's Temple (1 Chronicles 21–29). Locations are approximate.",
+      "center": [
+        35.235,
+        31.776
+      ],
+      "zoom": 12.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "Ornan's Threshing Floor",
+        "Gibeon"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 46,
+          "y": 68,
+          "note": "The City of David where David gathered Israel's leaders, handed Solomon the Temple plans, and led the nation in joyful giving and praise (1 Chronicles 22–29)."
+        },
+        {
+          "name": "Ornan's Threshing Floor",
+          "lng": 35.236,
+          "lat": 31.778,
+          "x": 52,
+          "y": 44,
+          "note": "Limestone crest on Mount Moriah purchased by David for 600 shekels of gold; here the LORD answered with fire from heaven, marking the future Temple site (1 Chronicles 21:18–22:1)."
+        },
+        {
+          "name": "Gibeon",
+          "lng": 35.185,
+          "lat": 31.847,
+          "x": 24,
+          "y": 20,
+          "note": "High place northwest of Jerusalem where the tabernacle of the LORD and the bronze altar remained during David's reign (1 Chronicles 21:29)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "1-chronicles-ark-procession": {
+      "title": "The Ark's Procession to Zion",
+      "subtitle": "From Kiriath-jearim through Obed-edom's House to Jerusalem",
+      "reference": "1 Chronicles 13:5–15:29",
+      "stops": [
+        {
+          "name": "Kiriath-jearim",
+          "lng": 35.101,
+          "lat": 31.802,
+          "x": 18,
+          "y": 50,
+          "note": "David and all Israel assemble to bring up the Ark of God from the hill town of Kiriath-jearim (1 Chronicles 13:5–6)."
+        },
+        {
+          "name": "Perez-uzzah",
+          "lng": 35.15,
+          "lat": 31.79,
+          "x": 46,
+          "y": 56,
+          "note": "After Uzzah dies touching the Ark, David pauses in reverence and leaves the Ark at Obed-edom's home, which the LORD blesses for three months (1 Chronicles 13:9–14)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 82,
+          "y": 62,
+          "note": "Consecrated Levites carry the Ark on poles into the City of David amid music, singing, and thanksgiving (1 Chronicles 15:11–16:4)."
+        }
+      ],
+      "path": [
+        [
+          35.101,
+          31.802
+        ],
+        [
+          35.15,
+          31.79
+        ],
+        [
+          35.235,
+          31.773
+        ]
+      ]
+    },
+    "1-chronicles-hebron-to-moriah": {
+      "title": "From Hebron to the Temple Site",
+      "subtitle": "Anointed King, Capturing Zion & Preparing Mount Moriah",
+      "reference": "1 Chronicles 11:1–29:28",
+      "stops": [
+        {
+          "name": "Ziklag",
+          "lng": 34.72,
+          "lat": 31.38,
+          "x": 16,
+          "y": 82,
+          "note": "Warriors from across Israel rally to David while he waits in exile (1 Chronicles 12:1–22)."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.109,
+          "lat": 31.524,
+          "x": 44,
+          "y": 66,
+          "note": "All Israel anoints David king over the united kingdom (1 Chronicles 11:1–3; 12:38–40)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 72,
+          "y": 42,
+          "note": "David captures Zion, brings up the Ark, receives God's covenant, and organizes worship (1 Chronicles 11:4–17:27; 23–29)."
+        },
+        {
+          "name": "Ornan's Threshing Floor",
+          "lng": 35.236,
+          "lat": 31.778,
+          "x": 82,
+          "y": 28,
+          "note": "David buys the threshing floor on Mount Moriah and prepares materials and plans for Solomon's Temple (1 Chronicles 21:18–22:5)."
+        }
+      ],
+      "path": [
+        [
+          34.72,
+          31.38
+        ],
+        [
+          35.109,
+          31.524
+        ],
+        [
+          35.235,
+          31.773
+        ],
+        [
+          35.236,
+          31.778
+        ]
+      ]
+    }
+  }
+}

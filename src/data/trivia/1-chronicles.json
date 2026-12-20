@@ -1,0 +1,711 @@
+{
+  "slug": "1-chronicles",
+  "book": "1 Chronicles",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-1-chronicles.json",
+  "questions": [
+    {
+      "id": "1-chronicles-q01",
+      "chapter": 1,
+      "question": "With which person do the opening genealogies of 1 Chronicles begin?",
+      "options": [
+        "Adam",
+        "Abraham",
+        "David"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Adam, Seth, Enosh,"
+      },
+      "why": "The Chronicler anchors Israel's story all the way back to Creation, showing that God's plan spans all humanity."
+    },
+    {
+      "id": "1-chronicles-q02",
+      "chapter": 4,
+      "question": "In Judah's genealogy, what happened when Jabez called out to the God of Israel?",
+      "options": [
+        "He was made commander of Judah",
+        "God granted his request",
+        "He was sent to live in Egypt"
+      ],
+      "answer": 1,
+      "reference": "1 Chronicles 4:10",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "And God granted the request of Jabez."
+      },
+      "why": "Even inside a long family list, God notices and answers one earnest, humble prayer."
+    },
+    {
+      "id": "1-chronicles-q03",
+      "chapter": 9,
+      "question": "Why does 1 Chronicles 9 say Judah was exiled to Babylon?",
+      "options": [
+        "Because of a seven-year famine",
+        "Because of their unfaithfulness",
+        "Because they had no king"
+      ],
+      "answer": 1,
+      "reference": "1 Chronicles 9:1",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "But Judah was exiled to Babylon because of their unfaithfulness."
+      },
+      "why": "Chronicles states the cause of exile plainly so the returning community will seek the LORD wholeheartedly."
+    },
+    {
+      "id": "1-chronicles-q04",
+      "chapter": 10,
+      "question": "According to 1 Chronicles 10, why did Saul die and have his kingdom turned over to David?",
+      "options": [
+        "He was unfaithful to the LORD and did not inquire of Him",
+        "He refused to fight the Philistines",
+        "He tore down the altar at Gibeon"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 10:13–14",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 13,
+        "verseEnd": 14,
+        "quote": "So Saul died for his unfaithfulness to the LORD, because he did not keep the word of the LORD and even consulted a medium for guidance, and he failed to inquire of the LORD."
+      },
+      "why": "Seeking the LORD—rather than turning away from His word—is the defining theme of 1 Chronicles."
+    },
+    {
+      "id": "1-chronicles-q05",
+      "chapter": 11,
+      "question": "Who led the attack on Jebusite Jerusalem and became chief commander of David's army?",
+      "options": [
+        "Abner son of Ner",
+        "Joab son of Zeruiah",
+        "Benaiah son of Jehoiada"
+      ],
+      "answer": 1,
+      "reference": "1 Chronicles 11:6",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "And Joab son of Zeruiah went up first, and he became the chief."
+      },
+      "why": "David promised leadership to whoever first struck a Jebusite, and Joab led the way into Zion."
+    },
+    {
+      "id": "1-chronicles-q06",
+      "chapter": 12,
+      "question": "How does 1 Chronicles 12 describe the men of Issachar who came to support David at Hebron?",
+      "options": [
+        "Men who understood the times and knew what Israel should do",
+        "Men who could shoot arrows with either hand",
+        "Men who built chariots of iron"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 12:32",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 32,
+        "verseEnd": 32,
+        "quote": "From Issachar, men who understood the times and knew what Israel should do"
+      },
+      "why": "Every tribe brought its own strength to unite around God's chosen king."
+    },
+    {
+      "id": "1-chronicles-q07",
+      "chapter": 13,
+      "question": "Whose household did the LORD bless while the Ark of God stayed there for three months?",
+      "options": [
+        "The household of Abinadab",
+        "The household of Obed-edom",
+        "The household of Ornan"
+      ],
+      "answer": 1,
+      "reference": "1 Chronicles 13:14",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "Thus the ark of God remained with the family of Obed-edom in his house for three months, and the LORD blessed his household and everything he owned."
+      },
+      "why": "Welcoming God's presence with reverence brought rich blessing to Obed-edom's family."
+    },
+    {
+      "id": "1-chronicles-q08",
+      "chapter": 15,
+      "question": "When David brought the Ark into Jerusalem the second time, who alone was permitted to carry it?",
+      "options": [
+        "The Levites",
+        "The elders of Judah on a new ox cart",
+        "David's thirty Mighty Men"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 15:2",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "No one but the Levites may carry the ark of God, because the LORD has chosen them to carry the ark of the LORD and to minister before Him forever."
+      },
+      "why": "David learned from the Law of Moses that true zeal must follow God's instructions."
+    },
+    {
+      "id": "1-chronicles-q09",
+      "chapter": 16,
+      "question": "Whom did David first commit his song of thanksgiving to before the Ark?",
+      "options": [
+        "Asaph and his associates",
+        "Nathan and Gad",
+        "Joab and Abishai"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 16:7",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "On that day David first committed to Asaph and his associates this song of thanksgiving to the LORD:"
+      },
+      "why": "Asaph and his family led daily praise in Jerusalem so Israel would continually remember God's goodness."
+    },
+    {
+      "id": "1-chronicles-q10",
+      "chapter": 17,
+      "question": "What did the LORD promise David through Nathan about his royal descendant and throne?",
+      "options": [
+        "That David would build two temples",
+        "That God would set him over His house and kingdom forever and establish his throne forever",
+        "That the Ark would return to Shiloh"
+      ],
+      "answer": 1,
+      "reference": "1 Chronicles 17:14",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "But I will set him over My house and My kingdom forever, and his throne will be established forever."
+      },
+      "why": "God's covenant promise to David's dynasty points forward to Jesus, the eternal King."
+    },
+    {
+      "id": "1-chronicles-q11",
+      "chapter": 21,
+      "question": "Why did David insist on paying Ornan full price for his threshing floor on Mount Moriah?",
+      "options": [
+        "He refused to offer burnt offerings that cost him nothing",
+        "Ornan demanded silver instead of gold",
+        "Joab advised him to buy the whole hill"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 21:24",
+      "proof": {
+        "chapter": 21,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "I insist on paying the full price, for I will not take for the LORD what belongs to you, nor will I offer burnt offerings that cost me nothing."
+      },
+      "why": "True worship is willing and costly; that very threshing floor became the site of Solomon's Temple."
+    },
+    {
+      "id": "1-chronicles-q12",
+      "chapter": 22,
+      "question": "How did God describe Solomon when promising he would build the house for His Name?",
+      "options": [
+        "A man of rest, in whose days Israel would have peace and quiet",
+        "A mighty warrior who would conquer Tyre",
+        "A prophet from Gibeon"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 22:9",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "But a son will be born to you who will be a man of rest. I will give him rest from all his enemies on every side; for his name will be Solomon, and I will grant to Israel peace and quiet during his reign."
+      },
+      "why": "Even though Solomon would build it, David joyfully prepared abundant stone, timber, gold, and silver for his son."
+    },
+    {
+      "id": "1-chronicles-q13",
+      "chapter": 25,
+      "question": "How many trained and skillful musicians were set apart for the songs of the LORD?",
+      "options": [
+        "Seventy",
+        "Two hundred eighty-eight",
+        "Twelve thousand"
+      ],
+      "answer": 1,
+      "reference": "1 Chronicles 25:7",
+      "proof": {
+        "chapter": 25,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Together with their relatives, who were all trained and skillful in the songs of the LORD, they numbered 288."
+      },
+      "why": "David organized twenty-four rotations of skilled Levitical singers so praise would be woven into Temple life."
+    },
+    {
+      "id": "1-chronicles-q14",
+      "chapter": 28,
+      "question": "What promise did David give Solomon about seeking the LORD?",
+      "options": [
+        "If you seek Him, He will be found by you",
+        "Only priests may seek the LORD in the sanctuary",
+        "Seek Him only in times of war"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 28:9",
+      "proof": {
+        "chapter": 28,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "If you seek Him, He will be found by you; but if you forsake Him, He will reject you forever."
+      },
+      "why": "David reminded Solomon that wholehearted devotion matters far more than stone and gold."
+    },
+    {
+      "id": "1-chronicles-q15",
+      "chapter": 29,
+      "question": "In David's final prayer of praise, why did he marvel at the people's generous offerings?",
+      "options": [
+        "Because everything comes from God, and they gave from His own hand",
+        "Because foreign kings paid for the whole building",
+        "Because the offerings were collected by royal tax"
+      ],
+      "answer": 0,
+      "reference": "1 Chronicles 29:14",
+      "proof": {
+        "chapter": 29,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "For everything comes from You, and from Your own hand we have given to You."
+      },
+      "why": "Grateful generosity begins with recognizing that every good thing we hold already belongs to God."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "genealogies",
+      "title": "From Adam to Jerusalem",
+      "chapterStart": 1,
+      "chapterEnd": 9,
+      "lastSceneId": "1-chronicles-the-return-to-jerusalem",
+      "questions": [
+        {
+          "id": "1-chronicles-cp1-01",
+          "chapter": 2,
+          "question": "Which son of Jesse was David in the genealogy of Judah?",
+          "options": [
+            "The firstborn",
+            "The seventh",
+            "The third"
+          ],
+          "answer": 1,
+          "reference": "1 Chronicles 2:15",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Ozem sixth, and David seventh."
+          },
+          "why": "Chronicles highlights Judah's line straight to David, God's chosen shepherd-king."
+        },
+        {
+          "id": "1-chronicles-cp1-02",
+          "chapter": 4,
+          "question": "What did Jabez ask the God of Israel to do with His hand?",
+          "options": [
+            "May Your hand be with me and keep me from harm",
+            "Hide Your hand from my enemies",
+            "Write my name on stone"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 4:10",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "May Your hand be with me and keep me from harm, so that I will be free from pain."
+          },
+          "why": "Jabez asked for God's active presence and protection rather than mere status."
+        },
+        {
+          "id": "1-chronicles-cp1-03",
+          "chapter": 6,
+          "question": "Which tribe's genealogies sit at the center of chapters 1–9 and supply Israel's priests and temple musicians?",
+          "options": [
+            "Levi",
+            "Dan",
+            "Asher"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 6:31",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "These are the men David put in charge of the music in the house of the LORD after the ark rested there."
+          },
+          "why": "Placing Levi at the center of the tribes reflects the Chronicler's focus on worship."
+        },
+        {
+          "id": "1-chronicles-cp1-04",
+          "chapter": 9,
+          "question": "Who were the first to resettle their own property in their cities after the exile?",
+          "options": [
+            "Israelites, priests, Levites, and temple servants",
+            "Only the royal guards",
+            "Merchants from Tyre"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 9:2",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Now the first to resettle their own property in their cities were Israelites, priests, Levites, and temple servants."
+          },
+          "why": "The returning community rebuilt both daily life and the worship of God together."
+        },
+        {
+          "id": "1-chronicles-cp1-05",
+          "chapter": 5,
+          "question": "Why did God answer the prayers of the eastern tribes of Reuben, Gad, and half-Manasseh in battle?",
+          "options": [
+            "Because they cried out to God and put their trust in Him",
+            "Because they had twice as many chariots",
+            "Because they hired soldiers from Tyre"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 5:20",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "Because they put their trust in God, He answered their prayers."
+          },
+          "why": "Throughout Chronicles, crying out to God in trust brings His deliverance."
+        }
+      ]
+    },
+    {
+      "id": "david-king",
+      "title": "David Crowned King",
+      "chapterStart": 10,
+      "chapterEnd": 12,
+      "lastSceneId": "1-chronicles-warriors-gather-to-david",
+      "questions": [
+        {
+          "id": "1-chronicles-cp2-01",
+          "chapter": 10,
+          "question": "Where did the men of valor from Jabesh-gilead bury the bones of Saul and his sons?",
+          "options": [
+            "Under the oak in Jabesh",
+            "In the cave of Machpelah",
+            "On Mount Carmel"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 10:12",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "And they buried their bones under the oak in Jabesh and fasted seven days."
+          },
+          "why": "Even in tragedy, the men of Jabesh-gilead remembered Saul's earlier deliverance of their town."
+        },
+        {
+          "id": "1-chronicles-cp2-02",
+          "chapter": 11,
+          "question": "Where did all the elders of Israel gather to anoint David king over Israel?",
+          "options": [
+            "Hebron",
+            "Shiloh",
+            "Gibeon"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 11:3",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "So all the elders of Israel came to the king at Hebron, where David made a covenant with them before the LORD. And they anointed him king over Israel"
+          },
+          "why": "David was crowned in unity according to the word of the LORD through Samuel."
+        },
+        {
+          "id": "1-chronicles-cp2-03",
+          "chapter": 11,
+          "question": "What did David do with the water three of his Mighty Men risked their lives to bring from Bethlehem's well?",
+          "options": [
+            "He poured it out to the LORD",
+            "He drank it before the army",
+            "He stored it in the citadel"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 11:18",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "But he refused to drink it; instead, he poured it out to the LORD,"
+          },
+          "why": "David honored his men's devotion by treating their risked lives as sacred to God alone."
+        },
+        {
+          "id": "1-chronicles-cp2-04",
+          "chapter": 12,
+          "question": "How long did the warriors from every tribe eat and drink with David at Hebron?",
+          "options": [
+            "Three days",
+            "Seven weeks",
+            "One evening"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 12:39",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 39,
+            "verseEnd": 39,
+            "quote": "They spent three days there eating and drinking with David, for their relatives had provided for them."
+          },
+          "why": "Joy filled Israel when the tribes came together with undivided hearts."
+        },
+        {
+          "id": "1-chronicles-cp2-05",
+          "chapter": 12,
+          "question": "When the Spirit came upon Amasai at Ziklag, how did he greet David?",
+          "options": [
+            "“We are yours, O David! We are with you, O son of Jesse!”",
+            "“Return to Bethlehem before winter.”",
+            "“Give us half of Hebron.”"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 12:18",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "We are yours, O David! We are with you, O son of Jesse! Peace, peace to you, and peace to your helpers, for your God helps you."
+          },
+          "why": "Amasai's Spirit-led pledge assured David that these warriors came in peace and loyalty."
+        }
+      ]
+    },
+    {
+      "id": "ark-and-covenant",
+      "title": "The Ark & the Covenant",
+      "chapterStart": 13,
+      "chapterEnd": 20,
+      "lastSceneId": "1-chronicles-davids-victories",
+      "questions": [
+        {
+          "id": "1-chronicles-cp3-01",
+          "chapter": 13,
+          "question": "Why did David say Israel needed to bring back the Ark of God?",
+          "options": [
+            "Because they did not inquire of Him in the days of Saul",
+            "Because Kiriath-jearim was under siege",
+            "Because Hiram asked to see it"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 13:3",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Then let us bring back the ark of our God, for we did not inquire of Him in the days of Saul."
+          },
+          "why": "David made God's presence the first priority of his reign."
+        },
+        {
+          "id": "1-chronicles-cp3-02",
+          "chapter": 14,
+          "question": "What did David do before going out to fight the Philistines in the Valley of Rephaim?",
+          "options": [
+            "He inquired of God",
+            "He sent envoys to Egypt",
+            "He waited until winter"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 14:10",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "So David inquired of God, “Should I go up against the Philistines? Will You deliver them into my hand?”"
+          },
+          "why": "David sought God's guidance before each battle and obeyed His specific leading."
+        },
+        {
+          "id": "1-chronicles-cp3-03",
+          "chapter": 16,
+          "question": "What enduring refrain does David's psalm of thanksgiving repeat in 1 Chronicles 16:34?",
+          "options": [
+            "Give thanks to the LORD, for He is good; His loving devotion endures forever",
+            "The horse and rider He has thrown into the sea",
+            "Wait for the LORD in silence"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 16:34",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 34,
+            "verseEnd": 34,
+            "quote": "Give thanks to the LORD, for He is good; His loving devotion endures forever."
+          },
+          "why": "This refrain echoes through both books of Chronicles as Israel's song of covenant gratitude."
+        },
+        {
+          "id": "1-chronicles-cp3-04",
+          "chapter": 18,
+          "question": "What did King David do with the gold, silver, and bronze carried off from surrounding nations?",
+          "options": [
+            "He dedicated them to the LORD",
+            "He divided them among foreign merchants",
+            "He buried them in Hebron"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 18:11",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "and King David dedicated these to the LORD, along with the silver and gold he had carried off from all these nations"
+          },
+          "why": "David turned the spoils of victory into treasure set apart for God's future Temple."
+        },
+        {
+          "id": "1-chronicles-cp3-05",
+          "chapter": 17,
+          "question": "In David's prayer after receiving God's covenant promise, what did he confess about the LORD?",
+          "options": [
+            "There is none like You, and there is no God but You",
+            "No king will ever rival Israel's army",
+            "Build Your house in Hebron"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 17:20",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "O LORD, there is none like You, and there is no God but You"
+          },
+          "why": "God's unmatched promise moved David to humble adoration."
+        }
+      ]
+    },
+    {
+      "id": "temple-preparations",
+      "title": "Preparing the Temple",
+      "chapterStart": 21,
+      "chapterEnd": 29,
+      "lastSceneId": "1-chronicles-davids-final-prayer",
+      "questions": [
+        {
+          "id": "1-chronicles-cp4-01",
+          "chapter": 21,
+          "question": "How did the LORD answer David when he offered sacrifices on Ornan's threshing floor?",
+          "options": [
+            "With fire from heaven on the altar of burnt offering",
+            "With a rainbow over Mount Moriah",
+            "With thunder from Gibeon"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 21:26",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "He called upon the LORD, who answered him with fire from heaven on the altar of burnt offering."
+          },
+          "why": "The fire from heaven marked Ornan's threshing floor as the chosen site for the Temple."
+        },
+        {
+          "id": "1-chronicles-cp4-02",
+          "chapter": 24,
+          "question": "How were the twenty-four priestly divisions assigned their duties?",
+          "options": [
+            "They were divided by lot",
+            "By age alone",
+            "By royal appointment without lots"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 24:5",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Thus they were divided by lot, for there were officers of the sanctuary and officers of God among both Eleazar’s and Ithamar’s descendants."
+          },
+          "why": "Impartial lots honored every priestly family's place in serving God's house."
+        },
+        {
+          "id": "1-chronicles-cp4-03",
+          "chapter": 28,
+          "question": "Where did David say he received all the details of the Temple plan he handed to Solomon?",
+          "options": [
+            "The LORD made them clear to him in writing by His hand upon him",
+            "From the architects of Tyre",
+            "From scrolls found at Hebron"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 28:19",
+          "proof": {
+            "chapter": 28,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "the LORD has made clear to me in writing by His hand upon me."
+          },
+          "why": "Like Moses with the tabernacle, David passed down a God-given pattern for worship."
+        },
+        {
+          "id": "1-chronicles-cp4-04",
+          "chapter": 29,
+          "question": "How did the people feel after giving freely and wholeheartedly for the Temple?",
+          "options": [
+            "They rejoiced, and King David also rejoiced greatly",
+            "They worried they had given too much",
+            "They asked to delay the building"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 29:9",
+          "proof": {
+            "chapter": 29,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "And the people rejoiced at the willing response of their leaders, for they had given to the LORD freely and wholeheartedly. And King David also rejoiced greatly."
+          },
+          "why": "Willing, wholehearted giving produced deep joy across the entire assembly."
+        },
+        {
+          "id": "1-chronicles-cp4-05",
+          "chapter": 29,
+          "question": "In 1 Chronicles 29:11, what did David declare belongs to the LORD?",
+          "options": [
+            "Everything in heaven and on earth",
+            "Only the gold in the Temple treasury",
+            "Only the land of Judah"
+          ],
+          "answer": 0,
+          "reference": "1 Chronicles 29:11",
+          "proof": {
+            "chapter": 29,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "for everything in heaven and on earth belongs to You. Yours, O LORD, is the kingdom, and You are exalted as head over all."
+          },
+          "why": "David's doxology crowns the book with joyful praise of God's universal sovereignty."
+        }
+      ]
+    }
+  ]
+}

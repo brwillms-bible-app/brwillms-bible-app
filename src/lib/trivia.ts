@@ -15,6 +15,7 @@ import joshuaTrivia from "@/data/trivia/joshua.json";
 import lukeTrivia from "@/data/trivia/luke.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import firstSamuelTrivia from "@/data/trivia/1-samuel.json";
+import firstChroniclesTrivia from "@/data/trivia/1-chronicles.json";
 import johnTrivia from "@/data/trivia/john.json";
 
 export interface TriviaProof {
@@ -59,6 +60,7 @@ const SETS: Record<string, TriviaSet> = {
   luke: lukeTrivia as TriviaSet,
   ruth: ruthTrivia as TriviaSet,
   "1-samuel": firstSamuelTrivia as TriviaSet,
+  "1-chronicles": firstChroniclesTrivia as TriviaSet,
   john: johnTrivia as TriviaSet,
 };
 

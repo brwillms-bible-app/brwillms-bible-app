@@ -533,6 +533,28 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // 1 Chronicles
+  "1-chronicles-from-adam-to-israel": "desert",
+  "1-chronicles-the-prayer-of-jabez": "wilderness",
+  "1-chronicles-tribes-and-levites": "city",
+  "1-chronicles-the-return-to-jerusalem": "city",
+  "1-chronicles-the-death-of-saul": "desert",
+  "1-chronicles-david-crowned-at-hebron": "city",
+  "1-chronicles-warriors-gather-to-david": "wilderness",
+  "1-chronicles-the-ark-from-kiriath-jearim": "wilderness",
+  "1-chronicles-david-established-in-jerusalem": "city",
+  "1-chronicles-the-ark-enters-jerusalem": "city",
+  "1-chronicles-davids-psalm-of-thanksgiving": "city",
+  "1-chronicles-gods-covenant-with-david": "night",
+  "1-chronicles-davids-victories": "desert",
+  "1-chronicles-the-census-and-ornans-threshing-floor": "wilderness",
+  "1-chronicles-preparations-for-the-temple": "city",
+  "1-chronicles-organizing-the-levites-and-priests": "city",
+  "1-chronicles-musicians-and-gatekeepers": "city",
+  "1-chronicles-stewards-of-the-kingdom": "garden",
+  "1-chronicles-the-plans-for-the-temple": "city",
+  "1-chronicles-davids-final-prayer": "city",
+
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

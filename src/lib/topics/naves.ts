@@ -7,6 +7,7 @@ import { jumpBooks, jumpHref, type JumpBook } from "@/lib/verseJump";
 import { getTriviaSet, triviaSlugs, type TriviaProof } from "@/lib/trivia";
 import { CURATED_LOCKED_START_HERE, START_HERE_BY_SLUG, isLockedTopic } from "@/lib/topics/startHere";
 import { getOpenBibleTopic, rankedOpenBibleRefs, searchOpenBibleTopics } from "@/lib/topics/openbible";
+import { isExcludedKeyVerse, keyVerseContextNote } from "@/lib/topics/keyVerseReview";
 import { noteForHeading, noteForRef, type TopicNote } from "@/lib/topics/notes";
 import { detectCrisis } from "@/lib/feelingFinder/crisis";
 import type {
@@ -629,7 +630,7 @@ export function getTopicStudyBundle(topicSlug: string): TopicStudyBundle | null 
 }
 
 /** Suicide / self-harm topic slugs always show the 988/911 crisis help card first. */
-const CRISIS_TOPIC_SLUGS = new Set(["suicide", "self-harm", "self-murder"]);
+const CRISIS_TOPIC_SLUGS = new Set(["suicide", "self-harm", "self-murder", "taking-your-own-life", "taking-my-own-life", "killing-yourself", "committing-suicide", "assisted-suicide", "suicide-and-going-to-heaven", "thoughts-of-suicide"]);
 
 export function isCrisisTopicSlug(slug: string): boolean {
   const s = slug.toLowerCase().trim();
@@ -664,6 +665,11 @@ function overlaps(a: NavesRef, b: NavesRef): boolean {
   return aStart <= bEnd && bStart <= aEnd;
 }
 
+function withContextNote(v: ResolvedTopicVerse, slug: string): ResolvedTopicVerse {
+  const note = keyVerseContextNote(slug, v.ref);
+  return note ? { ...v, contextNote: note } : v;
+}
+
 function curatedLayer(spec: { intro: string; refs: NavesRef[] }, resolve: (x: NavesRef) => ResolvedTopicVerse | null): TopLayer | undefined {
   const refs = spec.refs.map(resolve).filter((v): v is ResolvedTopicVerse => v !== null);
   return refs.length ? { kind: "curated", title: "Start here", intro: spec.intro, refs } : undefined;
@@ -689,8 +695,10 @@ function buildTopLayer(args: {
     const spec = CURATED_LOCKED_START_HERE[args.slug] ?? CURATED_LOCKED_START_HERE[args.primarySlug];
     return spec ? curatedLayer(spec, args.resolve) : undefined;
   }
-  const candidates = rankedOpenBibleRefs(args.slug);
-  const fallback = candidates.length ? candidates : rankedOpenBibleRefs(args.primarySlug);
+  const slugForReview = args.slug;
+  const keep = (c: NavesRef) => !isExcludedKeyVerse(slugForReview, c) && !isExcludedKeyVerse(args.primarySlug, c);
+  const candidates = rankedOpenBibleRefs(args.slug).filter(keep);
+  const fallback = candidates.length ? candidates : rankedOpenBibleRefs(args.primarySlug).filter(keep);
   // Walk candidates in vote-rank order. Prefer verses not already listed in Nave's index below;
   // if fewer than 5 remain, backfill with the highest-ranked duplicates, keeping rank order.
   const ranked: Array<{ v: ResolvedTopicVerse; dup: boolean }> = [];
@@ -709,7 +717,7 @@ function buildTopLayer(args: {
     const backfill = new Set(ranked.filter((x) => x.dup).slice(0, need));
     chosen = ranked.filter((x) => !x.dup || backfill.has(x));
   }
-  const refs = chosen.slice(0, KEY_VERSES_MAX).map((x) => x.v);
+  const refs = chosen.slice(0, KEY_VERSES_MAX).map((x) => withContextNote(x.v, slugForReview));
   if (refs.length === 0) return undefined;
   return {
     kind: "openbible",
@@ -770,11 +778,11 @@ function getOpenBibleOnlyDetail(slug: string): ResolvedTopicDetail | null {
   } else {
     const refs: ResolvedTopicVerse[] = [];
     const seen: NavesRef[] = [];
-    for (const c of rankedOpenBibleRefs(s)) {
+    for (const c of rankedOpenBibleRefs(s).filter((c) => !isExcludedKeyVerse(s, c) && !isExcludedKeyVerse(ob.slug, c))) {
       if (seen.some((x) => overlaps(x, c))) continue;
       seen.push(c);
       const v = resolve(c);
-      if (v) refs.push(v);
+      if (v) refs.push(withContextNote(v, s));
       if (refs.length >= KEY_VERSES_MAX) break;
     }
     if (refs.length) topLayer = { kind: "openbible", title: "Key verses", intro: "Verses readers often turn to for this subject, chosen by relevance ranking.", refs };

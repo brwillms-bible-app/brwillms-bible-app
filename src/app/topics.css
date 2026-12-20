@@ -313,3 +313,12 @@ h3 .topic-note-peek, h4 .topic-note-peek { font-size: 0.92rem; }
 .verse-jump-crisis { margin: 0 0 12px; }
 
 .topic-context-reminder { margin: 2px 0 0; font-size: 0.88rem; font-style: italic; color: var(--muted); }
+
+/* Gentle plain-English context note beneath a Key verse (Pastoral SME review). */
+.topic-context-note {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--ink) 72%, var(--muted));
+  font-style: italic;
+}

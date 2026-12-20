@@ -327,6 +327,11 @@ export function FeelingFinder({
                         </span>
                       </div>
                       {v.text ? <p className="topic-verse-text">{v.text}</p> : null}
+                      {v.contextNote ? (
+                        <p className="topic-context-note" data-testid="ff-context-note">
+                          {v.contextNote}
+                        </p>
+                      ) : null}
                     </li>
                   ))}
                 </ul>
@@ -418,7 +423,12 @@ export function FeelingFinder({
               </div>
             ) : null}
 
-            {subjectSearching ? <p className="ff-subjects-intro">Searching subjects…</p> : null}
+            {subjectSearching ? (
+              <p className="ff-subjects-intro ff-subject-loading" role="status" data-testid="ff-subject-loading">
+                <span className="ff-loading-dot" aria-hidden="true" />
+                Searching subjects…
+              </p>
+            ) : null}
 
             {!subjectSearching && subjectHits.length > 0 ? (
               <div className="ff-subject-matches" data-testid="ff-subject-matches">

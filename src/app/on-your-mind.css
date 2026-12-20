@@ -228,3 +228,21 @@ html[data-theme="night"] .ff-crisis-911 { color: var(--ink); }
 .ff-subject-matches { margin-top: 14px; }
 .ff-subject-matches-heading { font-size: 1rem; }
 .ff-topic-result { margin-top: 4px; }
+
+/* Subtle inline loading indicator while live subject suggestions are fetching. */
+.ff-subject-loading { display: flex; align-items: center; gap: 8px; }
+.ff-loading-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent, #a5502e);
+  opacity: 0.75;
+  animation: ff-loading-pulse 1.2s ease-in-out infinite;
+}
+@keyframes ff-loading-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.85); }
+  50% { opacity: 0.9; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ff-loading-dot { animation: none; opacity: 0.7; }
+}

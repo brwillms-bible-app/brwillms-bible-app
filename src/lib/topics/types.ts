@@ -43,6 +43,8 @@ export interface ResolvedTopicVerse {
   /** Exact BSB Scripture excerpt for the referenced verse(s), when available. */
   text: string;
   subtopicLabel: string;
+  /** Gentle plain-English context note shown beneath the verse text in Key verses (Pastoral SME review). */
+  contextNote?: string;
 }
 
 export interface ResolvedTopicSubtopic {

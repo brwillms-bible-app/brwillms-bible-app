@@ -116,7 +116,7 @@ export const START_HERE_BY_SLUG: Record<string, StartHereSpec> = {
  */
 export const LOCKED_TOPIC_PATTERNS: RegExp[] = [
   /suicid/, /self-harm/, /self-injury/, /self-mutilation/, /self-murder/, /self-destruction/, /cutting/, /kill(ing)?-yourself/,
-  /abuse/, /domestic-violence/, /molest/, /rape/,
+  /own-life/, /abuse/, /domestic-violence/, /molest/, /rape/,
   /depress/, /grief|griev|mourning/, /despair|desponden|discourag|hopeless/, /anxiety|anxious|worry/, /^fear/, /forgiv/,
   /^care$/,
 ];
@@ -137,6 +137,9 @@ export const CURATED_LOCKED_START_HERE: Record<string, StartHereSpec> = {
   "emotional-abuse": ABUSE,
   "physical-abuse": ABUSE,
   suicide: CRISIS_COMFORT,
+  "taking-your-own-life": CRISIS_COMFORT,
+  "killing-yourself": CRISIS_COMFORT,
+  "committing-suicide": CRISIS_COMFORT,
   "self-harm": CRISIS_COMFORT,
   "self-injury": CRISIS_COMFORT,
   "self-murder": CRISIS_COMFORT,

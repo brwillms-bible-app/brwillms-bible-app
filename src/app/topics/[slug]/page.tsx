@@ -51,6 +51,11 @@ function VerseCard({ v, notes, startHere }: { v: ResolvedTopicVerse; notes: Topi
         </Link>
       </div>
       {v.text ? <p className="topic-verse-text">{v.text}</p> : null}
+      {v.contextNote ? (
+        <p className="topic-context-note" data-testid="topic-context-note">
+          {v.contextNote}
+        </p>
+      ) : null}
     </li>
   );
 }

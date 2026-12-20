@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Joel
+  "joel-the-locust-plague": "wilderness",
+  "joel-call-to-solemn-fast": "night",
+  "joel-blow-the-trumpet-in-zion": "city",
+  "joel-rend-your-hearts": "city",
+  "joel-years-the-locusts-ate-restored": "wilderness",
+  "joel-i-will-pour-out-my-spirit": "city",
+  "joel-valley-of-jehoshaphat": "wilderness",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

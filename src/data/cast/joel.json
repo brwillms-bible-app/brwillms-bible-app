@@ -1,0 +1,54 @@
+{
+  "_note": "Curated cast of biblical figures in Joel (excludes Narrator per Emmaus standing rule).",
+  "people": [
+    {
+      "id": "joel-son-of-pethuel",
+      "name": "Joel son of Pethuel",
+      "role": "The prophet who received the word of the LORD, called Judah's elders and people to remember the locust plague, summoned the priests to fasting, and announced both the Day of the LORD and God's promise of restoration and the outpoured Spirit.",
+      "firstAppearance": "Joel 1:1",
+      "sceneIds": [
+        "joel-the-locust-plague",
+        "joel-call-to-solemn-fast",
+        "joel-blow-the-trumpet-in-zion",
+        "joel-years-the-locusts-ate-restored",
+        "joel-i-will-pour-out-my-spirit",
+        "joel-valley-of-jehoshaphat"
+      ]
+    },
+    {
+      "id": "priests-of-the-temple",
+      "name": "Priests of the Temple",
+      "role": "The ministers of the altar in Jerusalem who mourn because grain and drink offerings are cut off, and who are called to weep between the portico and the altar, praying, 'Spare Your people, O LORD.'",
+      "firstAppearance": "Joel 1:9",
+      "sceneIds": [
+        "joel-the-locust-plague",
+        "joel-call-to-solemn-fast",
+        "joel-rend-your-hearts"
+      ]
+    },
+    {
+      "id": "elders-of-judah",
+      "name": "Elders of Judah",
+      "role": "The elders of the land addressed at the opening of Joel, called to hear, to pass the story to their children, and to gather with all the residents of the land at the house of the LORD.",
+      "firstAppearance": "Joel 1:2",
+      "sceneIds": [
+        "joel-the-locust-plague",
+        "joel-call-to-solemn-fast",
+        "joel-rend-your-hearts"
+      ]
+    },
+    {
+      "id": "people-of-zion",
+      "name": "People of Zion",
+      "role": "The assembled congregation of Judah—the aged, children, nursing infants, bride and bridegroom—gathered in Zion to return to the LORD, and later called 'children of Zion' who rejoice in His restoration.",
+      "firstAppearance": "Joel 2:1",
+      "sceneIds": [
+        "joel-blow-the-trumpet-in-zion",
+        "joel-rend-your-hearts",
+        "joel-years-the-locusts-ate-restored",
+        "joel-i-will-pour-out-my-spirit",
+        "joel-valley-of-jehoshaphat"
+      ]
+    }
+  ]
+}

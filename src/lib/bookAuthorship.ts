@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  joel: {
+    writtenBy: "Joel son of Pethuel (Joel 1:1); the date of his ministry in Judah is debated.",
+    transmitted:
+      "Preserved among the Twelve Minor Prophets, copied by scribes, and attested in Dead Sea Scrolls copies of the Minor Prophets (4QXIIc, 4QXIIg) and the Wadi Murabba'at scroll (Mur 88).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

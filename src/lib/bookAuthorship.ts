@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  lamentations: {
+    writtenBy: "Traditionally attributed to the prophet Jeremiah (2 Chronicles 35:25; Septuagint prologue), though the Hebrew text itself is anonymous—an eyewitness mourner of Jerusalem's 586 BC fall.",
+    transmitted:
+      "Composed shortly after the Babylonian destruction of Jerusalem (586 BC), preserved in the Writings (Megilloth), and attested among the Dead Sea Scrolls (3QLam, 4QLam, 5QLam).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

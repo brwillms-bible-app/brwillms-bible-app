@@ -759,5 +759,89 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "lam-586-destruction-ash-layer",
+    "book": "lamentations",
+    "title": "586 BC Babylonian Destruction Layer & Arrowheads in Jerusalem",
+    "source": "City of David Area G ('Burnt Room' & House of Ahiel), Yigal Shiloh, Hebrew University of Jerusalem (1978–1985); Mount Zion excavations (Shimon Gibson, 2019)",
+    "date": "586 BC",
+    "summary": "Excavations along Jerusalem's eastern slope (City of David Area G) and Mount Zion uncovered a thick layer of charred cedar beams, ash, smashed Iron Age II pottery, and trilobate bronze and iron Scythian-type arrowheads characteristic of Babylonian armies. The debris gives stark physical witness to the fiery siege and ruin mourned across Lamentations 1–5.",
+    "limits": "The destruction stratum confirms a fierce Babylonian-era burning of Jerusalem in the early 6th century BC, not the personal authorship of the poems in Lamentations.",
+    "sceneIds": [
+      "lamentations-lonely-city",
+      "lamentations-day-of-wrath",
+      "lamentations-tarnished-gold"
+    ],
+    "personIds": [
+      "jeremiah-weeping-prophet",
+      "daughter-zion"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Temple Mount"
+    ]
+  },
+  {
+    "id": "lam-dead-sea-scrolls-lamentations",
+    "book": "lamentations",
+    "title": "Dead Sea Scrolls Lamentations Manuscripts (3QLam, 4QLam, 5QLam)",
+    "source": "Qumran Caves 3, 4, and 5 (Discoveries in the Judaean Desert III & XVI, Oxford University Press, 1962 & 2000)",
+    "date": "1st century BC – 1st century AD",
+    "summary": "Four Hebrew manuscript copies of Lamentations survived among the Dead Sea Scrolls (3Q3, 4Q111, 5Q6, and 5Q7), preserving substantial portions of chapters 1, 2, 4, and 5. Their wording closely aligns with the traditional Hebrew Masoretic text and shows that Lamentations was already treasured and copied as Scripture centuries before the medieval manuscripts.",
+    "limits": "The Qumran scrolls are fragmentary and date several centuries after 586 BC, witnessing to early textual transmission rather than the original autograph.",
+    "sceneIds": [
+      "lamentations-daughter-zion-weeps",
+      "lamentations-restore-us-o-lord"
+    ],
+    "personIds": [
+      "jeremiah-weeping-prophet",
+      "remnant-of-jerusalem"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "lam-babylonian-chronicles-nebuchadnezzar",
+    "book": "lamentations",
+    "title": "The Babylonian Chronicles & Nebuchadnezzar's Campaigns in Judah",
+    "source": "British Museum tablet BM 21946 (Chronicle 5), published by D. J. Wiseman (1956)",
+    "date": "c. 605–595 BC",
+    "summary": "Clay cuneiform annals from Babylon record King Nebuchadnezzar II marching west to 'the city of Judah' (Jerusalem), capturing it on Adar 2 (March 16, 597 BC), deporting its king, and appointing a king of his own choice (Zedekiah). This independent imperial record establishes the exact political prelude to the 586 BC rebellion and destruction lamented in Lamentations.",
+    "limits": "The surviving Babylonian Chronicle tablets break off around 594 BC and do not preserve the 586 BC entry itself.",
+    "sceneIds": [
+      "lamentations-tarnished-gold",
+      "lamentations-restore-us-o-lord"
+    ],
+    "personIds": [
+      "king-zedekiah",
+      "remnant-of-jerusalem"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Babylon"
+    ]
+  },
+  {
+    "id": "lam-lachish-letters-588-bc",
+    "book": "lamentations",
+    "title": "The Lachish Letters (Ostraca) on the Eve of Jerusalem's Fall",
+    "source": "Tell ed-Duweir (ancient Lachish) gatehouse destruction layer, J. L. Starkey & Harry Torczyner (1935–1938)",
+    "date": "c. 588–586 BC",
+    "summary": "Twenty-one ink-inscribed Paleo-Hebrew pottery sherds recovered from the burned gatehouse of Lachish preserve urgent military dispatches sent during Babylon's final advance on Judah. Ostracon IV poignantly reports watching the fire-signals of Lachish because the signals of Azekah can no longer be seen—capturing the tightening siege atmosphere right before Jerusalem's fall.",
+    "limits": "The ostraca are military field letters from Judah's western foothills and do not mention the book of Lamentations directly.",
+    "sceneIds": [
+      "lamentations-lonely-city",
+      "lamentations-from-the-lowest-pit"
+    ],
+    "personIds": [
+      "elders-of-zion",
+      "remnant-of-jerusalem"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Mizpah"
+    ]
   }
 ]

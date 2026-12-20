@@ -572,6 +572,16 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Lamentations
+  "lamentations-lonely-city": "night",
+  "lamentations-daughter-zion-weeps": "city",
+  "lamentations-day-of-wrath": "city",
+  "lamentations-tears-like-a-river": "night",
+  "lamentations-man-of-affliction": "wilderness",
+  "lamentations-great-is-your-faithfulness": "wilderness",
+  "lamentations-from-the-lowest-pit": "night",
+  "lamentations-tarnished-gold": "city",
+  "lamentations-restore-us-o-lord": "night",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -1,0 +1,76 @@
+{
+  "_note": "Curated cast of biblical figures and poetic voices in Lamentations (excludes Narrator per Emmaus standing rule).",
+  "people": [
+    {
+      "id": "jeremiah-weeping-prophet",
+      "name": "Jeremiah, the Weeping Prophet",
+      "role": "Traditional eyewitness poet of Lamentations who weeps over fallen Jerusalem, speaks as the man who has seen affliction, and lifts his eyes to God's mercies that are new every morning.",
+      "firstAppearance": "Lamentations 1:1",
+      "sceneIds": [
+        "lamentations-lonely-city",
+        "lamentations-day-of-wrath",
+        "lamentations-tears-like-a-river",
+        "lamentations-man-of-affliction",
+        "lamentations-great-is-your-faithfulness",
+        "lamentations-from-the-lowest-pit",
+        "lamentations-tarnished-gold",
+        "lamentations-restore-us-o-lord"
+      ]
+    },
+    {
+      "id": "daughter-zion",
+      "name": "Daughter Zion",
+      "role": "The poetic personification of Jerusalem as a grieving widow and mother weeping through the night over her ruined walls, lost splendor, and exiled children.",
+      "firstAppearance": "Lamentations 1:1",
+      "sceneIds": [
+        "lamentations-lonely-city",
+        "lamentations-daughter-zion-weeps",
+        "lamentations-day-of-wrath",
+        "lamentations-tears-like-a-river",
+        "lamentations-tarnished-gold"
+      ]
+    },
+    {
+      "id": "elders-of-zion",
+      "name": "Elders of Zion",
+      "role": "The gray-haired civic and spiritual leaders of Jerusalem who sit silent on the ground in dust and sackcloth, no longer gathering at the city gate.",
+      "firstAppearance": "Lamentations 1:19",
+      "sceneIds": [
+        "lamentations-day-of-wrath",
+        "lamentations-restore-us-o-lord"
+      ]
+    },
+    {
+      "id": "remnant-of-jerusalem",
+      "name": "Remnant of Jerusalem",
+      "role": "The surviving families, widows, and orphans left in ruined Judah who confess their sins together and lift up the closing prayer, 'Restore us to Yourself, O LORD.'",
+      "firstAppearance": "Lamentations 1:3",
+      "sceneIds": [
+        "lamentations-lonely-city",
+        "lamentations-daughter-zion-weeps",
+        "lamentations-tears-like-a-river",
+        "lamentations-great-is-your-faithfulness",
+        "lamentations-from-the-lowest-pit",
+        "lamentations-restore-us-o-lord"
+      ]
+    },
+    {
+      "id": "king-zedekiah",
+      "name": "The Captured King",
+      "role": "Judah's final Davidic king—called 'the LORD's anointed, the breath of our life'—who fled Jerusalem as the walls fell and was captured in Babylonian pursuit.",
+      "firstAppearance": "Lamentations 4:20",
+      "sceneIds": [
+        "lamentations-tarnished-gold"
+      ]
+    },
+    {
+      "id": "daughter-of-edom",
+      "name": "Daughter of Edom",
+      "role": "Judah's southern neighbor dwelling in Edom and Uz who rejoiced over Jerusalem's fall and is warned that the cup of the LORD's justice will pass to her as well.",
+      "firstAppearance": "Lamentations 4:21",
+      "sceneIds": [
+        "lamentations-tarnished-gold"
+      ]
+    }
+  ]
+}

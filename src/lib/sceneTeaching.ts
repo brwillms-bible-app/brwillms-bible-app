@@ -11,6 +11,7 @@ import firstKings from "@/data/scene-teaching/1-kings.json";
 import secondSamuel from "@/data/scene-teaching/2-samuel.json";
 import firstSamuel from "@/data/scene-teaching/1-samuel.json";
 import judges from "@/data/scene-teaching/judges.json";
+import lamentations from "@/data/scene-teaching/lamentations.json";
 
 /** Our own words (commentary), never Scripture. Generated for OT books by scripts/books/build-teaching.py. */
 export interface SceneTeaching {

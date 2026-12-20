@@ -759,5 +759,103 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "nahum-babylonian-chronicle-fall-of-nineveh",
+    "book": "nahum",
+    "title": "The Babylonian Chronicle and the Fall of Nineveh (612 BC)",
+    "source": "Babylonian Chronicle ABC 3 (the 'Fall of Nineveh Chronicle'), British Museum tablet BM 21901, published by C. J. Gadd, 'The Fall of Nineveh' (British Museum, 1923); A. K. Grayson, Assyrian and Babylonian Chronicles (1975)",
+    "date": "Events of 616–609 BC; tablet copied in the late 6th century BC or later",
+    "summary": "This clay tablet records year by year the campaigns of Nabopolassar of Babylon. For his fourteenth year (612 BC) it describes how the Babylonian king and the Umman-manda (usually understood as the Medes) joined forces, marched along the Tigris, besieged Nineveh, and captured the city after heavy fighting, carrying off great plunder. It gives an outside historical witness to the fall of the city whose ruin Nahum announces (Nahum 2:6–9; 3:1).",
+    "limits": "The chronicle is a Babylonian royal record and never mentions Nahum or his prophecy; the identity of the Umman-manda and some details of the siege remain debated.",
+    "sceneIds": [
+      "nahum-siege-and-river-gates",
+      "nahum-end-of-ninevehs-tyranny"
+    ],
+    "personIds": [
+      "king-of-assyria",
+      "defenders-of-nineveh"
+    ],
+    "mapPins": [
+      "Nineveh",
+      "Tigris River"
+    ]
+  },
+  {
+    "id": "nahum-kouyunjik-halzi-gate-destruction",
+    "book": "nahum",
+    "title": "Burned Gates and Destruction Layers at Nineveh (Kouyunjik)",
+    "source": "Excavations at Kuyunjik (Nineveh) by Austen Henry Layard (1840s) and later British and Iraqi teams; University of California, Berkeley expedition at the Halzi Gate led by David Stronach (1987–1990)",
+    "date": "Destruction level dated to 612 BC",
+    "summary": "Excavations on the mound of Kuyunjik, ancient Nineveh, uncovered palaces of Sennacherib and Ashurbanipal with carved wall reliefs, including famous lion-hunt scenes. At the Halzi Gate on the city's eastern wall, archaeologists found skeletons, weapons, and thick ash and burned debris from a violent assault, matching the fiery end recorded for 612 BC and echoing Nahum's pictures of chariots reduced to cinders and fire consuming the bars of the gates (Nahum 2:13; 3:13).",
+    "limits": "The destruction layers show that Nineveh was violently burned, but archaeology cannot identify the attackers' motives or connect the event directly to Nahum's words.",
+    "sceneIds": [
+      "nahum-where-is-the-lions-den",
+      "nahum-end-of-ninevehs-tyranny"
+    ],
+    "personIds": [
+      "defenders-of-nineveh"
+    ],
+    "mapPins": [
+      "Nineveh"
+    ]
+  },
+  {
+    "id": "nahum-ashurbanipal-sack-of-thebes",
+    "book": "nahum",
+    "title": "Ashurbanipal's Sack of Thebes (663 BC)",
+    "source": "Royal inscriptions of Ashurbanipal (the Rassam Cylinder and related prisms), British Museum, from Kuyunjik (Nineveh); translated in D. D. Luckenbill, Ancient Records of Assyria and Babylonia (1927)",
+    "date": "663 BC",
+    "summary": "Assyrian royal inscriptions of Ashurbanipal boast that his army marched against Egypt, defeated the Kushite pharaoh Tantamani, and captured and plundered Ni'—Thebes, called No-amon in Hebrew. Nahum asks Nineveh, 'Are you better than Thebes...?' and recalls how she went into captivity (Nahum 3:8–10), so this well-dated event shows that Nahum spoke after 663 BC, while Thebes' fall was still remembered.",
+    "limits": "The inscriptions are royal propaganda written to glorify the Assyrian king, and they do not mention Nahum; the exact date of Nahum's ministry within the years after 663 BC is not known.",
+    "sceneIds": [
+      "nahum-woe-to-the-city-of-blood"
+    ],
+    "personIds": [
+      "king-of-assyria",
+      "nahum-of-elkosh"
+    ],
+    "mapPins": [
+      "Thebes",
+      "Nile River",
+      "Cush"
+    ]
+  },
+  {
+    "id": "nahum-assyrian-lion-imagery",
+    "book": "nahum",
+    "title": "Assyrian Kings, Lions, and the Lion-Hunt Reliefs",
+    "source": "Lion-hunt reliefs of Ashurbanipal from the North Palace at Nineveh, excavated by Hormuzd Rassam (1853–1854), now in the British Museum; Assyrian royal inscriptions describing kings as lions",
+    "date": "c. 645–635 BC (reliefs)",
+    "summary": "Assyrian kings presented themselves as powerful lions, and palace reliefs from Nineveh show the king hunting lions in ritual displays of royal strength. Nahum's taunt, 'Where is the lions' lair or the feeding ground of the young lions...?' (Nahum 2:11–12), uses this imagery of predatory power, and Assyrian records describe the tribute and plunder the empire gathered from conquered nations.",
+    "limits": "The link between the lion imagery in Nahum 2 and Assyrian royal symbolism is an interpretation shared by many commentators, but the text itself does not name the symbol's source.",
+    "sceneIds": [
+      "nahum-where-is-the-lions-den"
+    ],
+    "personIds": [
+      "king-of-assyria"
+    ],
+    "mapPins": [
+      "Nineveh"
+    ]
+  },
+  {
+    "id": "nahum-dead-sea-scrolls-pesher-nahum",
+    "book": "nahum",
+    "title": "The Pesher Nahum (4Q169) & the Minor Prophets Scroll from Wadi Murabba'at (Mur 88)",
+    "source": "Qumran Cave 4 Pesher Nahum, 4Q169 (4QpNah), published in Discoveries in the Judaean Desert V (Oxford University Press, 1968); Minor Prophets scroll Mur 88 from Wadi Murabba'at, published in DJD II (1961)",
+    "date": "c. 1st century BC – 2nd century AD",
+    "summary": "Among the Dead Sea Scrolls, the Pesher Nahum (4Q169) quotes and interprets portions of Nahum 1–3, applying them to groups of the commentator's own day, which shows that Nahum was read and studied as Scripture in the late Second Temple period. The Hebrew Minor Prophets scroll from Wadi Murabba'at (Mur 88) preserves part of Nahum in a text close to the traditional Masoretic text.",
+    "limits": "These manuscripts date several centuries after Nahum's lifetime and witness to how the book was copied and interpreted, not to the events of Nineveh's fall.",
+    "sceneIds": [
+      "nahum-slow-to-anger-and-stronghold",
+      "nahum-woe-to-the-city-of-blood"
+    ],
+    "personIds": [
+      "nahum-of-elkosh"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
   }
 ]

@@ -1,0 +1,916 @@
+{
+  "slug": "nahum",
+  "book": "Nahum",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-nahum.json",
+  "questions": [
+    {
+      "id": "nahum-q01",
+      "chapter": 1,
+      "question": "Against which city is Nahum's burden?",
+      "options": [
+        "Nineveh",
+        "Babylon",
+        "Damascus"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite:"
+      },
+      "why": "The book opens as 'the burden against Nineveh.'",
+      "topics": [
+        "nineveh",
+        "nahum",
+        "assyria",
+        "name"
+      ]
+    },
+    {
+      "id": "nahum-q02",
+      "chapter": 1,
+      "question": "How is Nahum described in Nahum 1:1?",
+      "options": [
+        "The Elkoshite",
+        "The shepherd of Tekoa",
+        "The priest of Anathoth"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite:"
+      },
+      "why": "Nahum is called 'Nahum the Elkoshite.'",
+      "topics": [
+        "nineveh",
+        "nahum",
+        "assyria",
+        "name"
+      ]
+    },
+    {
+      "id": "nahum-q03",
+      "chapter": 1,
+      "question": "What does Nahum 1:3 say about the LORD's anger?",
+      "options": [
+        "The LORD is slow to anger and great in power",
+        "The LORD is quick to anger",
+        "The LORD never shows anger"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "The LORD is slow to anger and great in power; the LORD will by no means leave the guilty unpunished. His path is in the whirlwind and storm, and clouds are the dust beneath His feet."
+      },
+      "why": "The LORD is patient, yet He will not leave the guilty unpunished.",
+      "topics": [
+        "god",
+        "anger",
+        "power",
+        "nahum"
+      ]
+    },
+    {
+      "id": "nahum-q04",
+      "chapter": 1,
+      "question": "Where is the LORD's path, according to Nahum 1:3?",
+      "options": [
+        "In the whirlwind and storm",
+        "In the quiet valley",
+        "Along the seashore"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "The LORD is slow to anger and great in power; the LORD will by no means leave the guilty unpunished. His path is in the whirlwind and storm, and clouds are the dust beneath His feet."
+      },
+      "why": "His path is in the whirlwind and storm, and clouds are the dust beneath His feet.",
+      "topics": [
+        "god",
+        "anger",
+        "power",
+        "nahum"
+      ]
+    },
+    {
+      "id": "nahum-q05",
+      "chapter": 1,
+      "question": "Which places wither when the LORD rebukes the sea?",
+      "options": [
+        "Bashan and Carmel",
+        "Moab and Edom",
+        "Egypt and Cush"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "He rebukes the sea and dries it up; He makes all the rivers run dry. Bashan and Carmel wither, and the flower of Lebanon wilts."
+      },
+      "why": "Bashan and Carmel wither, and the flower of Lebanon wilts.",
+      "topics": [
+        "bashan",
+        "lebanon",
+        "god",
+        "assyria"
+      ]
+    },
+    {
+      "id": "nahum-q06",
+      "chapter": 1,
+      "question": "How does Nahum 1:7 describe the LORD?",
+      "options": [
+        "Good, a stronghold in the day of distress",
+        "Distant and silent",
+        "Only angry"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+      },
+      "why": "The LORD is good, a stronghold in the day of distress, and cares for those who trust in Him.",
+      "topics": [
+        "faith",
+        "nahum",
+        "afflictions-and-adversities",
+        "fort"
+      ]
+    },
+    {
+      "id": "nahum-q07",
+      "chapter": 1,
+      "question": "What does the LORD promise to break from Judah's neck?",
+      "options": [
+        "Their yoke",
+        "Their crown",
+        "Their staff"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:13",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "For I will now break their yoke from your neck and tear away your shackles.”"
+      },
+      "why": "God promises to break Assyria's yoke from Judah's neck and tear away their shackles.",
+      "topics": [
+        "assyria",
+        "covenant",
+        "name",
+        "nineveh"
+      ]
+    },
+    {
+      "id": "nahum-q08",
+      "chapter": 1,
+      "question": "What do the feet of the one on the mountains bring?",
+      "options": [
+        "Good news, proclaiming peace",
+        "A message of war",
+        "A demand for tribute"
+      ],
+      "answer": 0,
+      "reference": "Nahum 1:15",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "Look to the mountains—the feet of one who brings good news, who proclaims peace! Celebrate your feasts, O Judah; fulfill your vows. For the wicked will never again march through you; they will be utterly cut off."
+      },
+      "why": "The messenger on the mountains brings good news and proclaims peace.",
+      "topics": [
+        "vows",
+        "joy",
+        "worship",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "nahum-q09",
+      "chapter": 2,
+      "question": "What will the LORD restore, according to Nahum 2:2?",
+      "options": [
+        "The splendor of Jacob",
+        "The walls of Nineveh",
+        "The throne of Assyria"
+      ],
+      "answer": 0,
+      "reference": "Nahum 2:2",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "For the LORD will restore the splendor of Jacob like the splendor of Israel, though destroyers have laid them waste and ruined the branches of their vine."
+      },
+      "why": "The LORD will restore the splendor of Jacob like the splendor of Israel.",
+      "topics": [
+        "nahum",
+        "assyria",
+        "nineveh"
+      ]
+    },
+    {
+      "id": "nahum-q10",
+      "chapter": 2,
+      "question": "What color are the shields of the mighty men?",
+      "options": [
+        "Red",
+        "Blue",
+        "White"
+      ],
+      "answer": 0,
+      "reference": "Nahum 2:3",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "The shields of his mighty men are red; the valiant warriors are dressed in scarlet. The fittings of the chariots flash like fire on the day they are prepared, and the spears of cypress have been brandished."
+      },
+      "why": "The shields of his mighty men are red.",
+      "topics": [
+        "chariot",
+        "shield",
+        "armies",
+        "colors"
+      ]
+    },
+    {
+      "id": "nahum-q11",
+      "chapter": 2,
+      "question": "What happens to the river gates of Nineveh?",
+      "options": [
+        "They are thrown open and the palace collapses",
+        "They are locked shut",
+        "They are rebuilt"
+      ],
+      "answer": 0,
+      "reference": "Nahum 2:6",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "The river gates are thrown open and the palace collapses."
+      },
+      "why": "The river gates are thrown open and the palace collapses.",
+      "topics": [
+        "palace",
+        "nineveh",
+        "assyria",
+        "nahum"
+      ]
+    },
+    {
+      "id": "nahum-q12",
+      "chapter": 2,
+      "question": "What does Nahum ask about in Nahum 2:11?",
+      "options": [
+        "Where is the lions' lair",
+        "Where is the king's throne",
+        "Where is the temple"
+      ],
+      "answer": 0,
+      "reference": "Nahum 2:11",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "Where is the lions’ lair or the feeding ground of the young lions, where the lion and lioness prowled with their cubs, with nothing to frighten them away?"
+      },
+      "why": "Nahum taunts the emptied lions' den of Assyria.",
+      "topics": [
+        "assyria",
+        "nahum",
+        "nineveh"
+      ]
+    },
+    {
+      "id": "nahum-q13",
+      "chapter": 3,
+      "question": "How does Nahum 3:1 describe Nineveh?",
+      "options": [
+        "The city of blood, full of lies, full of plunder",
+        "The city of peace",
+        "The city of refuge"
+      ],
+      "answer": 0,
+      "reference": "Nahum 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Woe to the city of blood, full of lies, full of plunder, never without prey."
+      },
+      "why": "Nineveh is called the city of blood, full of lies and plunder.",
+      "topics": [
+        "nineveh",
+        "nahum",
+        "dishonesty",
+        "falsehood"
+      ]
+    },
+    {
+      "id": "nahum-q14",
+      "chapter": 3,
+      "question": "Which city does Nahum compare Nineveh with, asking 'Are you better than...'?",
+      "options": [
+        "Thebes",
+        "Tyre",
+        "Samaria"
+      ],
+      "answer": 0,
+      "reference": "Nahum 3:8",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Are you better than Thebes, stationed by the Nile with water around her, whose rampart was the sea, whose wall was the water?"
+      },
+      "why": "Nahum compares Nineveh with Thebes, stationed by the Nile.",
+      "topics": [
+        "nineveh",
+        "nahum",
+        "no",
+        "assyria"
+      ]
+    },
+    {
+      "id": "nahum-q15",
+      "chapter": 3,
+      "question": "What does Nahum tell the king of Assyria about his shepherds?",
+      "options": [
+        "Your shepherds slumber",
+        "Your shepherds are faithful",
+        "Your shepherds gather the people"
+      ],
+      "answer": 0,
+      "reference": "Nahum 3:18",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 18,
+        "verseEnd": 18,
+        "quote": "O king of Assyria, your shepherds slumber; your officers sleep. Your people are scattered on the mountains with no one to gather them."
+      },
+      "why": "The king of Assyria's shepherds slumber and his officers sleep.",
+      "topics": [
+        "assyria",
+        "nahum",
+        "shepherd",
+        "nineveh"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "lord-slow-to-anger-and-stronghold",
+      "title": "The LORD, Slow to Anger & a Stronghold (1:1–8)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "nahum-slow-to-anger-and-stronghold",
+      "questions": [
+        {
+          "id": "nahum-cp1-01",
+          "chapter": 1,
+          "question": "What is the book of Nahum called?",
+          "options": [
+            "The book of the vision of Nahum the Elkoshite",
+            "The book of the kings",
+            "The book of the law"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite:"
+          },
+          "why": "Nahum 1:1 calls it the book of the vision of Nahum the Elkoshite.",
+          "topics": [
+            "nineveh",
+            "nahum",
+            "assyria",
+            "name"
+          ]
+        },
+        {
+          "id": "nahum-cp1-02",
+          "chapter": 1,
+          "question": "How does Nahum 1:2 describe the LORD?",
+          "options": [
+            "A jealous and avenging God",
+            "A God who forgets",
+            "A God who is far away"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:2",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "The LORD is a jealous and avenging God; the LORD is avenging and full of wrath. The LORD takes vengeance on His foes and reserves wrath for His enemies."
+          },
+          "why": "The LORD is a jealous and avenging God who reserves wrath for His enemies.",
+          "topics": [
+            "god",
+            "nahum",
+            "anger",
+            "wicked-people"
+          ]
+        },
+        {
+          "id": "nahum-cp1-03",
+          "chapter": 1,
+          "question": "What are the clouds beneath the LORD's feet?",
+          "options": [
+            "The dust beneath His feet",
+            "His throne",
+            "His chariot"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "The LORD is slow to anger and great in power; the LORD will by no means leave the guilty unpunished. His path is in the whirlwind and storm, and clouds are the dust beneath His feet."
+          },
+          "why": "Clouds are the dust beneath His feet.",
+          "topics": [
+            "god",
+            "anger",
+            "power",
+            "meteorology-and-celestial-phenomena"
+          ]
+        },
+        {
+          "id": "nahum-cp1-04",
+          "chapter": 1,
+          "question": "What happens to the mountains before the LORD?",
+          "options": [
+            "The mountains quake before Him",
+            "The mountains grow taller",
+            "The mountains are planted"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "The mountains quake before Him, and the hills melt away; the earth trembles at His presence—the world and all its dwellers."
+          },
+          "why": "The mountains quake before Him, and the hills melt away.",
+          "topics": [
+            "mountain",
+            "god",
+            "earthquakes",
+            "volcanoes"
+          ]
+        },
+        {
+          "id": "nahum-cp1-05",
+          "chapter": 1,
+          "question": "Whom does the LORD care for?",
+          "options": [
+            "Those who trust in Him",
+            "Those who plunder",
+            "Those who plot evil"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:7",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+          },
+          "why": "He cares for those who trust in Him.",
+          "topics": [
+            "faith",
+            "afflictions-and-adversities",
+            "fort",
+            "god"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "good-news-on-the-mountains",
+      "title": "Breaking the Yoke & Good News on the Mountains (1:9–15)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "nahum-good-news-on-the-mountains",
+      "questions": [
+        {
+          "id": "nahum-cp2-01",
+          "chapter": 1,
+          "question": "What will the LORD do to whatever is plotted against Him?",
+          "options": [
+            "He will bring it to an end",
+            "He will bless it",
+            "He will ignore it"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Whatever you plot against the LORD, He will bring to an end. Affliction will not rise up a second time."
+          },
+          "why": "Whatever is plotted against the LORD, He will bring to an end.",
+          "topics": [
+            "wicked-people",
+            "assyria",
+            "name",
+            "nineveh"
+          ]
+        },
+        {
+          "id": "nahum-cp2-02",
+          "chapter": 1,
+          "question": "Who comes forth from Nineveh?",
+          "options": [
+            "A plotter of evil against the LORD",
+            "A messenger of peace",
+            "A priest of the LORD"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:11",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "From you, O Nineveh, comes forth a plotter of evil against the LORD, a counselor of wickedness."
+          },
+          "why": "From Nineveh comes a plotter of evil against the LORD, a counselor of wickedness.",
+          "topics": [
+            "nineveh",
+            "assyria",
+            "name",
+            "nahum"
+          ]
+        },
+        {
+          "id": "nahum-cp2-03",
+          "chapter": 1,
+          "question": "What will happen to Nineveh's allies, though they are numerous?",
+          "options": [
+            "They will be cut down and pass away",
+            "They will rule forever",
+            "They will become kings"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:12",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "This is what the LORD says: “Though they are allied and numerous, yet they will be cut down and pass away. Though I have afflicted you, O Judah, I will afflict you no longer."
+          },
+          "why": "Though allied and numerous, they will be cut down and pass away.",
+          "topics": [
+            "nineveh",
+            "afflictions-and-adversities",
+            "god",
+            "assyria"
+          ]
+        },
+        {
+          "id": "nahum-cp2-04",
+          "chapter": 1,
+          "question": "What will the LORD prepare for Nineveh?",
+          "options": [
+            "Its grave",
+            "Its palace",
+            "Its feast"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:14",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "The LORD has issued a command concerning you, O Nineveh: “There will be no descendants to carry on your name. I will cut off the carved image and cast idol from the house of your gods; I will prepare your grave, for you are contemptible.”"
+          },
+          "why": "The LORD says He will prepare Nineveh's grave, for it is contemptible.",
+          "topics": [
+            "name",
+            "nineveh",
+            "idolatry",
+            "assyria"
+          ]
+        },
+        {
+          "id": "nahum-cp2-05",
+          "chapter": 1,
+          "question": "What is Judah told to celebrate?",
+          "options": [
+            "Its feasts",
+            "Its victories in war",
+            "Its new king"
+          ],
+          "answer": 0,
+          "reference": "Nahum 1:15",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Look to the mountains—the feet of one who brings good news, who proclaims peace! Celebrate your feasts, O Judah; fulfill your vows. For the wicked will never again march through you; they will be utterly cut off."
+          },
+          "why": "Judah is told to celebrate its feasts and fulfill its vows.",
+          "topics": [
+            "vows",
+            "joy",
+            "worship",
+            "minister-christian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "siege-of-nineveh",
+      "title": "The Siege of Nineveh & the Lions' Den (2)",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "nahum-where-is-the-lions-den",
+      "questions": [
+        {
+          "id": "nahum-cp3-01",
+          "chapter": 2,
+          "question": "What is Nineveh told to guard?",
+          "options": [
+            "The fortress",
+            "The temple",
+            "The market"
+          ],
+          "answer": 0,
+          "reference": "Nahum 2:1",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "One who scatters advances against you, O Nineveh. Guard the fortress! Watch the road! Brace yourselves! Summon all your strength!"
+          },
+          "why": "Nineveh is told, 'Guard the fortress! Watch the road!'",
+          "topics": [
+            "nineveh",
+            "armies",
+            "watchfulness",
+            "munitions"
+          ]
+        },
+        {
+          "id": "nahum-cp3-02",
+          "chapter": 2,
+          "question": "How do the chariots appear as they dash through the streets?",
+          "options": [
+            "Like torches, darting about like lightning",
+            "Like slow ox carts",
+            "Like ships on the sea"
+          ],
+          "answer": 0,
+          "reference": "Nahum 2:4",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "The chariots dash through the streets; they rush around the plazas, appearing like torches, darting about like lightning."
+          },
+          "why": "The chariots appear like torches, darting about like lightning.",
+          "topics": [
+            "chariot",
+            "lightning",
+            "assyria",
+            "nineveh"
+          ]
+        },
+        {
+          "id": "nahum-cp3-03",
+          "chapter": 2,
+          "question": "How do Nineveh's maidservants moan?",
+          "options": [
+            "Like doves",
+            "Like lions",
+            "Like thunder"
+          ],
+          "answer": 0,
+          "reference": "Nahum 2:7",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "It is decreed that the city be exiled and carried away; her maidservants moan like doves, and beat upon their breasts."
+          },
+          "why": "Her maidservants moan like doves and beat upon their breasts.",
+          "topics": [
+            "nineveh",
+            "huzzab",
+            "assyria",
+            "nahum"
+          ]
+        },
+        {
+          "id": "nahum-cp3-04",
+          "chapter": 2,
+          "question": "What are the plunderers told to plunder?",
+          "options": [
+            "The silver and the gold",
+            "The fields",
+            "The flocks"
+          ],
+          "answer": 0,
+          "reference": "Nahum 2:9",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "“Plunder the silver! Plunder the gold!” There is no end to the treasure, an abundance of every precious thing."
+          },
+          "why": "'Plunder the silver! Plunder the gold!'",
+          "topics": [
+            "assyria",
+            "nineveh",
+            "nahum"
+          ]
+        },
+        {
+          "id": "nahum-cp3-05",
+          "chapter": 2,
+          "question": "What does the LORD of Hosts declare to Nineveh?",
+          "options": [
+            "Behold, I am against you",
+            "Behold, I will bless you",
+            "Behold, I will spare you"
+          ],
+          "answer": 0,
+          "reference": "Nahum 2:13",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "“Behold, I am against you,” declares the LORD of Hosts. “I will reduce your chariots to cinders, and the sword will devour your young lions. I will cut off your prey from the earth, and the voices of your messengers will no longer be heard.”"
+          },
+          "why": "The LORD of Hosts declares, 'Behold, I am against you.'",
+          "topics": [
+            "nineveh",
+            "assyria",
+            "nahum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "woe-to-the-city-of-blood",
+      "title": "Woe to the City of Blood & the End of Nineveh (3)",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "nahum-end-of-ninevehs-tyranny",
+      "questions": [
+        {
+          "id": "nahum-cp4-01",
+          "chapter": 3,
+          "question": "Why does judgment come on Nineveh, according to Nahum 3:4?",
+          "options": [
+            "Because of the many harlotries of the harlot",
+            "Because of a famine",
+            "Because of an earthquake"
+          ],
+          "answer": 0,
+          "reference": "Nahum 3:4",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "because of the many harlotries of the harlot, the seductive mistress of sorcery, who betrays nations by her prostitution and clans by her witchcraft."
+          },
+          "why": "Judgment comes because of the many harlotries of the harlot who betrayed nations.",
+          "topics": [
+            "sorcery",
+            "nineveh",
+            "nahum",
+            "assyria"
+          ]
+        },
+        {
+          "id": "nahum-cp4-02",
+          "chapter": 3,
+          "question": "Where was Thebes stationed?",
+          "options": [
+            "By the Nile",
+            "By the Tigris",
+            "By the Jordan"
+          ],
+          "answer": 0,
+          "reference": "Nahum 3:8",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Are you better than Thebes, stationed by the Nile with water around her, whose rampart was the sea, whose wall was the water?"
+          },
+          "why": "Thebes was stationed by the Nile with water around her.",
+          "topics": [
+            "no",
+            "assyria",
+            "nineveh",
+            "nahum"
+          ]
+        },
+        {
+          "id": "nahum-cp4-03",
+          "chapter": 3,
+          "question": "Who were Thebes' boundless strength?",
+          "options": [
+            "Cush and Egypt",
+            "Assyria and Babylon",
+            "Edom and Moab"
+          ],
+          "answer": 0,
+          "reference": "Nahum 3:9",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Cush and Egypt were her boundless strength; Put and Libya were her allies."
+          },
+          "why": "Cush and Egypt were her boundless strength.",
+          "topics": [
+            "lubims",
+            "phut",
+            "assyria",
+            "nineveh"
+          ]
+        },
+        {
+          "id": "nahum-cp4-04",
+          "chapter": 3,
+          "question": "What are Nineveh's fortresses compared to?",
+          "options": [
+            "Fig trees with the first ripe figs",
+            "Cedars of Lebanon",
+            "Stone towers"
+          ],
+          "answer": 0,
+          "reference": "Nahum 3:12",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "All your fortresses are fig trees with the first ripe figs; when shaken, they fall into the mouth of the eater!"
+          },
+          "why": "All her fortresses are fig trees with the first ripe figs.",
+          "topics": [
+            "nineveh",
+            "assyria",
+            "nahum"
+          ]
+        },
+        {
+          "id": "nahum-cp4-05",
+          "chapter": 3,
+          "question": "Why do all who hear the news of Nineveh applaud its downfall?",
+          "options": [
+            "For who has not experienced your constant cruelty?",
+            "Because Nineveh was poor",
+            "Because Nineveh was peaceful"
+          ],
+          "answer": 0,
+          "reference": "Nahum 3:19",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "There is no healing for your injury; your wound is severe. All who hear the news of you applaud your downfall, for who has not experienced your constant cruelty?"
+          },
+          "why": "Nineveh's constant cruelty had touched everyone.",
+          "topics": [
+            "nineveh",
+            "pride",
+            "miracles",
+            "assyria"
+          ]
+        }
+      ]
+    }
+  ]
+}

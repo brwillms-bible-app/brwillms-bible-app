@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  nahum: {
+    writtenBy: "Nahum the Elkoshite (Nahum 1:1); nothing else is recorded about him, and the location of Elkosh is uncertain.",
+    transmitted:
+      "Written after Assyria's sack of Thebes in 663 BC and before the fall of Nineveh in 612 BC, preserved among the Book of the Twelve (Minor Prophets), and attested in the Qumran Pesher Nahum (4Q169) and the Wadi Murabba'at scroll (Mur 88).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

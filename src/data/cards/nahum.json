@@ -1,0 +1,91 @@
+{
+  "_note": "Collectible character and promise cards for Nahum (living biblical scenery; excludes Narrator).",
+  "cards": [
+    {
+      "id": "char-nahum-of-elkosh",
+      "title": "Nahum of Elkosh",
+      "type": "character",
+      "bookId": "nahum",
+      "sceneId": "nahum-slow-to-anger-and-stronghold",
+      "passageRef": "Nahum 1:1",
+      "blurb": "The prophet whose vision announced the fall of Nineveh and comforted Judah with the goodness of the LORD, a stronghold in the day of distress.",
+      "keyMoment": "“This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite:” (Nahum 1:1).",
+      "characterId": "nahum-of-elkosh",
+      "era": "Divided Kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/nahum/char-nahum-of-elkosh.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-king-of-assyria",
+      "title": "The King of Assyria",
+      "type": "character",
+      "bookId": "nahum",
+      "sceneId": "nahum-end-of-ninevehs-tyranny",
+      "passageRef": "Nahum 1:11; 3:18",
+      "blurb": "The ruler of Assyria at Nineveh, whose empire plotted evil against the LORD and spread constant cruelty, and whose shepherds slumber as his reign collapses.",
+      "keyMoment": "“O king of Assyria, your shepherds slumber; your officers sleep. Your people are scattered on the mountains with no one to gather them.” (Nahum 3:18).",
+      "characterId": "king-of-assyria",
+      "era": "Divided Kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/nahum/char-king-of-assyria.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-defenders-of-nineveh",
+      "title": "Defenders & Watchmen of Nineveh",
+      "type": "character",
+      "bookId": "nahum",
+      "sceneId": "nahum-siege-and-river-gates",
+      "passageRef": "Nahum 2:1, 5; 3:17",
+      "blurb": "The nobles, guards, and soldiers of Nineveh, summoned to defend the city but stumbling on their way to the wall, like locusts that fly away when the sun rises.",
+      "keyMoment": "“One who scatters advances against you, O Nineveh. Guard the fortress! Watch the road! Brace yourselves! Summon all your strength!” (Nahum 2:1).",
+      "characterId": "defenders-of-nineveh",
+      "era": "Divided Kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/nahum/char-defenders-of-nineveh.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-messengers-of-peace",
+      "title": "Messengers of Peace on Judah's Mountains",
+      "type": "character",
+      "bookId": "nahum",
+      "sceneId": "nahum-good-news-on-the-mountains",
+      "passageRef": "Nahum 1:15",
+      "blurb": "The messengers who run across the mountains of Judah bringing good news and proclaiming peace, announcing that the oppressor will never again march through the land.",
+      "keyMoment": "“Look to the mountains—the feet of one who brings good news, who proclaims peace! Celebrate your feasts, O Judah; fulfill your vows.” (Nahum 1:15).",
+      "characterId": "messengers-of-peace",
+      "era": "Divided Kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/nahum/char-messengers-of-peace.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "promise-nahum-lord-is-good-stronghold",
+      "title": "The LORD Is Good, a Stronghold in the Day of Distress",
+      "type": "promise",
+      "bookId": "nahum",
+      "sceneId": "nahum-slow-to-anger-and-stronghold",
+      "passageRef": "Nahum 1:7",
+      "blurb": "In the middle of a prophecy of judgment, God reveals His goodness: He is a safe refuge in the day of distress and cares personally for those who trust in Him.",
+      "keyMoment": "“The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him.” (Nahum 1:7).",
+      "era": "Divided Kingdom",
+      "portrait": "/art/vignettes/nahum/promise-nahum-lord-is-good-stronghold.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-nahum-feet-of-him-who-brings-good-news",
+      "title": "The Feet of Him Who Brings Good News",
+      "type": "promise",
+      "bookId": "nahum",
+      "sceneId": "nahum-good-news-on-the-mountains",
+      "passageRef": "Nahum 1:15",
+      "blurb": "God promises His people relief from oppression: a messenger brings good news of peace, and Judah is invited to celebrate, for the wicked will never again march through the land.",
+      "keyMoment": "“Look to the mountains—the feet of one who brings good news, who proclaims peace! Celebrate your feasts, O Judah; fulfill your vows. For the wicked will never again march through you; they will be utterly cut off.” (Nahum 1:15).",
+      "era": "Divided Kingdom",
+      "portrait": "/art/vignettes/nahum/promise-nahum-feet-of-him-who-brings-good-news.webp",
+      "portraitPosition": "50% 50%"
+    }
+  ]
+}

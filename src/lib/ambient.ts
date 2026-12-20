@@ -572,6 +572,13 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Nahum
+  "nahum-slow-to-anger-and-stronghold": "wilderness",
+  "nahum-good-news-on-the-mountains": "garden",
+  "nahum-siege-and-river-gates": "city",
+  "nahum-where-is-the-lions-den": "wilderness",
+  "nahum-woe-to-the-city-of-blood": "city",
+  "nahum-end-of-ninevehs-tyranny": "desert",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

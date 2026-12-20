@@ -1,0 +1,50 @@
+{
+  "_note": "Curated cast of biblical figures in Nahum (excludes Narrator per Emmaus standing rule).",
+  "people": [
+    {
+      "id": "nahum-of-elkosh",
+      "name": "Nahum of Elkosh",
+      "role": "The prophet whose 'book of the vision' carries the burden against Nineveh, proclaiming that the LORD is slow to anger yet just, and a stronghold for those who trust Him.",
+      "firstAppearance": "Nahum 1:1",
+      "sceneIds": [
+        "nahum-slow-to-anger-and-stronghold",
+        "nahum-good-news-on-the-mountains",
+        "nahum-woe-to-the-city-of-blood"
+      ]
+    },
+    {
+      "id": "king-of-assyria",
+      "name": "The King of Assyria",
+      "role": "The ruler of the Assyrian empire seated at Nineveh, the 'plotter of evil against the LORD,' whose shepherds slumber and whose officers sleep as his people scatter and his cruel reign comes to an end.",
+      "firstAppearance": "Nahum 1:11",
+      "sceneIds": [
+        "nahum-good-news-on-the-mountains",
+        "nahum-siege-and-river-gates",
+        "nahum-where-is-the-lions-den",
+        "nahum-woe-to-the-city-of-blood",
+        "nahum-end-of-ninevehs-tyranny"
+      ]
+    },
+    {
+      "id": "defenders-of-nineveh",
+      "name": "Defenders & Watchmen of Nineveh",
+      "role": "The nobles, guards, and troops of Nineveh who are told to guard the fortress, watch the road, and brace themselves, yet stumble as they race to the wall and vanish like locusts when the sun rises.",
+      "firstAppearance": "Nahum 2:1",
+      "sceneIds": [
+        "nahum-siege-and-river-gates",
+        "nahum-where-is-the-lions-den",
+        "nahum-end-of-ninevehs-tyranny"
+      ]
+    },
+    {
+      "id": "messengers-of-peace",
+      "name": "Messengers of Peace on Judah's Mountains",
+      "role": "The messenger whose feet are seen on the mountains bringing good news and proclaiming peace to Judah, and those who carry the news of Nineveh's fall that makes the nations applaud.",
+      "firstAppearance": "Nahum 1:15",
+      "sceneIds": [
+        "nahum-good-news-on-the-mountains",
+        "nahum-end-of-ninevehs-tyranny"
+      ]
+    }
+  ]
+}

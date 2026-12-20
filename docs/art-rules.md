@@ -36,3 +36,7 @@ Before painting or repainting any character portrait, research what the biblical
 - Note any role-based or regional clues to clothing and appearance.
 
 Record a short age-and-appearance note in the character's art brief, with the BSB references. The portrait must match it. Apply this rule to all new character art and to every repaint, and flag existing portraits that conflict with the text for review. Example: Ruth is a young widow of about 25 (Ruth 1:4, 2:5-6, 3:10, 4:13), not a teen. Naomi is a generation older (Ruth 1:12).
+
+## Living scenery for all portraits and cards (added Dec 20, 2026)
+- **No flat studio-style headshots or plain-backdrop portraits.** Every character portrait and card painting must depict the person in a living, story-rich biblical setting with real scenery and environmental action/context in the background.
+- Frame portraits vertically at `857×1200` (`5:7`) with a `480×672` `-phone.webp` companion, leaving generous headroom (head and shoulders comfortably below the top fifth) so card crops never clip the subject.

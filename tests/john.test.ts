@@ -357,7 +357,10 @@ describe("Jesus' words: bold blue like the LORD, with a small gold cross and por
     expect(exists(JESUS_PORTRAIT)).toBe(true);
     expect(exists(JESUS_AVATAR)).toBe(true);
     const meta = await sharp(path.join(root, "public", JESUS_PORTRAIT)).metadata();
-    expect(meta.width).toBe(meta.height);
+    expect(meta.width).toBe(857);
+    expect(meta.height).toBe(1200);
+    const avatarMeta = await sharp(path.join(root, "public", JESUS_AVATAR)).metadata();
+    expect(avatarMeta.width).toBe(avatarMeta.height);
     const css = read("src/app/globals.css");
     expect(css).toMatch(/\.jesus-cross \{[^}]*color: #a87d24/);
     expect(css).toMatch(/html\[data-theme="night"\] \.jesus-cross \{ color: #e2bd62; \}/);

@@ -13,6 +13,8 @@ import judgesScenes from "@/data/ot-scenes/judges.json";
 import judgesMaps from "@/data/maps/judges.json";
 import ruthScenes from "@/data/ot-scenes/ruth.json";
 import ruthMaps from "@/data/maps/ruth.json";
+import haggaiScenes from "@/data/ot-scenes/haggai.json";
+import haggaiMaps from "@/data/maps/haggai.json";
 import samuel1Scenes from "@/data/ot-scenes/1-samuel.json";
 import samuel1Maps from "@/data/maps/1-samuel.json";
 import samuel2Scenes from "@/data/ot-scenes/2-samuel.json";
@@ -34,6 +36,7 @@ const ALL: OtContentEntry[] = [
   { slug: "joshua", scenes: joshuaScenes, maps: joshuaMaps },
   { slug: "judges", scenes: judgesScenes, maps: judgesMaps },
   { slug: "ruth", scenes: ruthScenes, maps: ruthMaps },
+  { slug: "haggai", scenes: haggaiScenes, maps: haggaiMaps },
   { slug: "1-samuel", scenes: samuel1Scenes, maps: samuel1Maps },
   { slug: "2-samuel", scenes: samuel2Scenes, maps: samuel2Maps },
   { slug: "1-kings", scenes: kings1Scenes, maps: kings1Maps },

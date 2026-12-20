@@ -1,0 +1,204 @@
+{
+  "_note": "Haggai book index (non-audio Definition of Done, hidden until audio).",
+  "id": "haggai",
+  "slug": "haggai",
+  "name": "Haggai",
+  "subtitle": "Rebuild the House of the LORD: “I Am with You”",
+  "introKey": "Haggai",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/haggai.json",
+  "timelineIds": [
+    "return"
+  ],
+  "timelinePhrase": "Second year of Darius (520 BC)",
+  "overviewMapIds": [
+    "haggai-jerusalem-temple-mount",
+    "haggai-judean-hills-timber-and-stone",
+    "haggai-persian-province-of-yehud",
+    "haggai-babylon-to-jerusalem-return"
+  ],
+  "overviewRouteIds": [
+    "haggai-judean-hills-timber-to-temple",
+    "haggai-exiles-return-babylon-to-jerusalem"
+  ],
+  "mapId": "haggai-jerusalem-temple-mount",
+  "featuredSceneId": "haggai-be-strong-the-latter-glory",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Haggai the prophet, called ‘the messenger of the LORD’ (Haggai 1:13). Unlike most prophets, he dates his messages precisely, to the second year of King Darius (520 BC). He is also named alongside Zechariah in Ezra 5:1 and 6:14.",
+    "written": "The four messages of Haggai are dated between the sixth and ninth months of the second year of Darius I (520 BC), about eighteen years after the first exiles returned from Babylon. Copied by scribes and preserved among the Twelve Minor Prophets.",
+    "summary": "About eighteen years after returning from exile, the people of Judah had rebuilt their own homes but left the LORD’s temple in ruins, saying, ‘The time has not yet come to rebuild the house of the LORD’ (1:2). Haggai calls them to ‘consider carefully your ways’ (1:5): their harvests were small and their wages seemed to vanish. The leaders and the remnant obey, and the LORD assures them, ‘I am with you’ (1:13). When the new work looks like nothing compared with Solomon’s temple, God says, ‘Be strong... For I am with you’ (2:4), and promises, ‘The latter glory of this house will be greater than the former’ (2:9). On the day the foundation is laid, He promises, ‘from this day on, I will bless you’ (2:19), and He names Zerubbabel, His servant, as His chosen signet ring (2:23).",
+    "themes": [
+      "Put God’s house and God’s priorities before our own comfort (1:4, 9)",
+      "‘Consider carefully your ways’: God invites honest self-examination (1:5, 7; 2:15, 18)",
+      "‘I am with you, declares the LORD’: God’s presence strengthens His people for the work (1:13; 2:4–5)",
+      "The latter glory of God’s house will be greater than the former (2:6–9)",
+      "From the day of renewed obedience, God promises blessing (2:18–19)",
+      "God keeps His covenant promises through His chosen servant, the signet ring (2:23)"
+    ],
+    "keyPeople": [
+      "Haggai the Prophet",
+      "Zerubbabel, Governor of Judah",
+      "Joshua the High Priest",
+      "The Returned Remnant & Temple Builders"
+    ],
+    "keyPlaces": [
+      "Jerusalem",
+      "Temple Mount",
+      "Judean Hills",
+      "Yehud (Judah)",
+      "Babylon"
+    ],
+    "when": "The second year of the reign of Darius I of Persia, 520 BC, in the months of Elul, Tishri, and Kislev.",
+    "keyVerse": {
+      "ref": "Haggai 2:9",
+      "text": "The latter glory of this house will be greater than the former, says the LORD of Hosts. And in this place I will provide peace, declares the LORD of Hosts.”"
+    },
+    "journey": "From the ruined temple foundation on Mount Moriah, beside the paneled houses of the returned people, up into the Judean hills for timber, back to the building site where the remnant begins the work, through the discouragement of those who remembered the former glory, to the day the foundation is laid and the promise of blessing, and finally to Zerubbabel, chosen like the LORD’s signet ring."
+  },
+  "scenes": [
+    {
+      "id": "haggai-paneled-houses-while-my-house-lies-in-ruins",
+      "title": "Is It Time for Paneled Houses While My House Lies in Ruins?",
+      "reference": "Haggai 1:1-11",
+      "canonicalRef": "HAG.1.1-HAG.1.11",
+      "order": 1,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "haggai-the-prophet",
+        "zerubbabel-governor-of-judah",
+        "joshua-the-high-priest",
+        "returned-remnant-temple-builders"
+      ],
+      "thumbnail": "/art/haggai/haggai-paneled-houses-while-my-house-lies-in-ruins.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "haggai-jerusalem-temple-mount",
+      "places": [
+        "Jerusalem",
+        "Temple Mount",
+        "Judean Hills"
+      ]
+    },
+    {
+      "id": "haggai-the-people-obey-i-am-with-you",
+      "title": "The People Obey & “I Am with You”",
+      "reference": "Haggai 1:12-15",
+      "canonicalRef": "HAG.1.12-HAG.1.15",
+      "order": 2,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "zerubbabel-governor-of-judah",
+        "joshua-the-high-priest",
+        "returned-remnant-temple-builders",
+        "haggai-the-prophet"
+      ],
+      "thumbnail": "/art/haggai/haggai-the-people-obey-i-am-with-you.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "haggai-judean-hills-timber-and-stone",
+      "places": [
+        "Judean Hills",
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "haggai-be-strong-the-latter-glory",
+      "title": "Be Strong: The Latter Glory Will Be Greater",
+      "reference": "Haggai 2:1-9",
+      "canonicalRef": "HAG.2.1-HAG.2.9",
+      "order": 3,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "haggai-the-prophet",
+        "zerubbabel-governor-of-judah",
+        "joshua-the-high-priest",
+        "returned-remnant-temple-builders"
+      ],
+      "thumbnail": "/art/haggai/haggai-be-strong-the-latter-glory.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "haggai-jerusalem-temple-mount",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "haggai-from-this-day-on-i-will-bless-you",
+      "title": "From This Day On I Will Bless You",
+      "reference": "Haggai 2:10-19",
+      "canonicalRef": "HAG.2.10-HAG.2.19",
+      "order": 4,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "haggai-the-prophet",
+        "returned-remnant-temple-builders"
+      ],
+      "thumbnail": "/art/haggai/haggai-from-this-day-on-i-will-bless-you.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "haggai-persian-province-of-yehud",
+      "places": [
+        "Jerusalem",
+        "Mizpah",
+        "Ramat Rahel"
+      ]
+    },
+    {
+      "id": "haggai-zerubbabel-like-a-signet-ring",
+      "title": "Zerubbabel Chosen Like a Signet Ring",
+      "reference": "Haggai 2:20-23",
+      "canonicalRef": "HAG.2.20-HAG.2.23",
+      "order": 5,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "haggai-the-prophet",
+        "zerubbabel-governor-of-judah"
+      ],
+      "thumbnail": "/art/haggai/haggai-zerubbabel-like-a-signet-ring.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "haggai-babylon-to-jerusalem-return",
+      "places": [
+        "Babylon",
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-haggai-paneled-houses",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The people said, ‘The time has not yet come to rebuild the house of the LORD’ (Haggai 1:2), yet they lived in their own paneled houses. What good things can quietly take first place in our lives ahead of God?"
+    },
+    {
+      "id": "book-haggai-consider-your-ways",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Four times the LORD says, ‘Consider carefully’ (Haggai 1:5, 7; 2:15, 18). What might change if you paused to consider carefully where your time, work, and resources are going?"
+    },
+    {
+      "id": "book-haggai-i-am-with-you",
+      "draft": true,
+      "scope": "book",
+      "prompt": "‘Be strong... Work! For I am with you, declares the LORD of Hosts’ (Haggai 2:4). How does knowing God is with you help you keep going when a task feels small or discouraging?"
+    },
+    {
+      "id": "book-haggai-latter-glory",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Some who remembered Solomon’s temple saw the new work as ‘like nothing in comparison’ (Haggai 2:3). How does God’s promise of a greater latter glory (2:9) encourage us not to despise small beginnings?"
+    }
+  ]
+}

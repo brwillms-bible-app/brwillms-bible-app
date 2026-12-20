@@ -6,6 +6,7 @@ import deuteronomyCards from "@/data/cards/deuteronomy.json";
 import joshuaCards from "@/data/cards/joshua.json";
 import judgesCards from "@/data/cards/judges.json";
 import ruthCards from "@/data/cards/ruth.json";
+import haggaiCards from "@/data/cards/haggai.json";
 import samuel1Cards from "@/data/cards/1-samuel.json";
 import samuel2Cards from "@/data/cards/2-samuel.json";
 import kings1Cards from "@/data/cards/1-kings.json";
@@ -23,6 +24,7 @@ const ALL: OtCardsEntry[] = [
   { slug: "joshua", cards: joshuaCards },
   { slug: "judges", cards: judgesCards },
   { slug: "ruth", cards: ruthCards },
+  { slug: "haggai", cards: haggaiCards },
   { slug: "1-samuel", cards: samuel1Cards },
   { slug: "2-samuel", cards: samuel2Cards },
   { slug: "1-kings", cards: kings1Cards },

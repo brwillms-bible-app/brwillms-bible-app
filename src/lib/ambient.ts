@@ -572,6 +572,12 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Haggai
+  "haggai-paneled-houses-while-my-house-lies-in-ruins": "city",
+  "haggai-the-people-obey-i-am-with-you": "garden",
+  "haggai-be-strong-the-latter-glory": "city",
+  "haggai-from-this-day-on-i-will-bless-you": "garden",
+  "haggai-zerubbabel-like-a-signet-ring": "night",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -12,6 +12,8 @@ import judgesIndex from "@/data/books/judges.json";
 import judgesCast from "@/data/cast/judges.json";
 import ruthIndex from "@/data/books/ruth.json";
 import ruthCast from "@/data/cast/ruth.json";
+import haggaiIndex from "@/data/books/haggai.json";
+import haggaiCast from "@/data/cast/haggai.json";
 import samuel1Index from "@/data/books/1-samuel.json";
 import samuel1Cast from "@/data/cast/1-samuel.json";
 import samuel2Index from "@/data/books/2-samuel.json";
@@ -33,6 +35,7 @@ const ALL: OtMetaEntry[] = [
   { slug: "joshua", index: joshuaIndex, cast: joshuaCast },
   { slug: "judges", index: judgesIndex, cast: judgesCast },
   { slug: "ruth", index: ruthIndex, cast: ruthCast },
+  { slug: "haggai", index: haggaiIndex, cast: haggaiCast },
   { slug: "1-samuel", index: samuel1Index, cast: samuel1Cast },
   { slug: "2-samuel", index: samuel2Index, cast: samuel2Cast },
   { slug: "1-kings", index: kings1Index, cast: kings1Cast },

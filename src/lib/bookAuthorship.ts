@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  haggai: {
+    writtenBy: "Haggai the prophet, called ‘the messenger of the LORD’ (Haggai 1:13); his messages are precisely dated to the second year of King Darius, and Ezra 5:1 and 6:14 name him alongside Zechariah.",
+    transmitted:
+      "Delivered in 520 BC to the returned community in Jerusalem; copied by scribes and preserved among the Twelve Minor Prophets, attested in the Qumran scroll 4QXIIᵇ and the Wadi Murabba‘at scroll Mur 88.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

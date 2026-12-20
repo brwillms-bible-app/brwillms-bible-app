@@ -6,6 +6,7 @@ import deuteronomyScripts from "@/data/narration-scripts/deuteronomy.json";
 import joshuaScripts from "@/data/narration-scripts/joshua.json";
 import judgesScripts from "@/data/narration-scripts/judges.json";
 import ruthScripts from "@/data/narration-scripts/ruth.json";
+import haggaiScripts from "@/data/narration-scripts/haggai.json";
 import samuel1Scripts from "@/data/narration-scripts/1-samuel.json";
 import samuel2Scripts from "@/data/narration-scripts/2-samuel.json";
 import kings1Scripts from "@/data/narration-scripts/1-kings.json";
@@ -23,6 +24,7 @@ const ALL: OtScriptsEntry[] = [
   { slug: "joshua", scripts: joshuaScripts },
   { slug: "judges", scripts: judgesScripts },
   { slug: "ruth", scripts: ruthScripts },
+  { slug: "haggai", scripts: haggaiScripts },
   { slug: "1-samuel", scripts: samuel1Scripts },
   { slug: "2-samuel", scripts: samuel2Scripts },
   { slug: "1-kings", scripts: kings1Scripts },

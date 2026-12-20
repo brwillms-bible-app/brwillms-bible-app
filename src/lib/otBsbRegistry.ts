@@ -6,6 +6,7 @@ import deuteronomyBsb from "@/data/bsb-deuteronomy.json";
 import joshuaBsb from "@/data/bsb-joshua.json";
 import judgesBsb from "@/data/bsb-judges.json";
 import ruthBsb from "@/data/bsb-ruth.json";
+import haggaiBsb from "@/data/bsb-haggai.json";
 import samuel1Bsb from "@/data/bsb-1-samuel.json";
 import samuel2Bsb from "@/data/bsb-2-samuel.json";
 import kings1Bsb from "@/data/bsb-1-kings.json";
@@ -23,6 +24,7 @@ const ALL: OtBsbEntry[] = [
   { slug: "joshua", bsb: joshuaBsb },
   { slug: "judges", bsb: judgesBsb },
   { slug: "ruth", bsb: ruthBsb },
+  { slug: "haggai", bsb: haggaiBsb },
   { slug: "1-samuel", bsb: samuel1Bsb },
   { slug: "2-samuel", bsb: samuel2Bsb },
   { slug: "1-kings", bsb: kings1Bsb },

@@ -572,6 +572,18 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Micah (non-audio Definition of Done, Dec 20, 2026): storm-swept Shephelah hills, ruined towns and the mountains of the covenant lawsuit = wilderness;
+  // village fields, sheepfolds, vine and fig tree = garden; Jerusalem gates and markets = city; Bethlehem at twilight and Micah waiting for dawn = night.
+  "micah-the-lord-comes-down": "wilderness",
+  "micah-lament-over-the-shephelah": "wilderness",
+  "micah-woe-to-the-land-grabbers": "garden",
+  "micah-the-breaker-goes-before": "garden",
+  "micah-corrupt-leaders-and-zion": "city",
+  "micah-swords-into-plowshares": "garden",
+  "micah-ruler-from-bethlehem": "night",
+  "micah-the-lords-lawsuit": "wilderness",
+  "micah-what-does-the-lord-require": "city",
+  "micah-waiting-in-darkness": "night",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

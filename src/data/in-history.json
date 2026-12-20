@@ -759,5 +759,106 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "mic-lachish-reliefs-taylor-prism",
+    "book": "micah",
+    "title": "The Lachish Reliefs & Sennacherib's Taylor Prism",
+    "source": "Stone reliefs from Sennacherib's Southwest Palace at Nineveh (Austen Henry Layard, 1840s; British Museum) and the Taylor Prism (British Museum), clay prism recording Sennacherib's annals",
+    "date": "Campaign of 701 BC; reliefs and prism c. 691–689 BC",
+    "summary": "Assyrian palace reliefs show the siege and capture of Lachish, the great Shephelah fortress named in Micah 1:13, and the Taylor Prism records Sennacherib's claim to have taken 46 fortified cities of Judah and shut Hezekiah up in Jerusalem 'like a bird in a cage.' Together they illuminate the invasion that swept through the Shephelah towns of Micah's lament and reached 'the gate of Jerusalem' (Micah 1:9, 12).",
+    "limits": "The Assyrian records are royal propaganda and do not mention Micah; they describe the Assyrian campaign, not the reasons Micah gives for Judah's suffering, and Jerusalem itself was not captured.",
+    "sceneIds": [
+      "micah-the-lord-comes-down",
+      "micah-lament-over-the-shephelah",
+      "micah-ruler-from-bethlehem"
+    ],
+    "personIds": [
+      "micah-of-moresheth",
+      "hezekiah-king-of-judah"
+    ],
+    "mapPins": [
+      "Lachish",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "mic-hezekiahs-broad-wall-siloam-tunnel",
+    "book": "micah",
+    "title": "Hezekiah's Broad Wall & the Siloam Tunnel in Jerusalem",
+    "source": "Broad Wall in Jerusalem's Jewish Quarter (excavated by Nahman Avigad, 1969–1971) and the Siloam Tunnel with its Hebrew inscription (discovered 1880)",
+    "date": "Late 8th century BC (reign of Hezekiah)",
+    "summary": "A massive city wall about 7 meters thick in Jerusalem's Jewish Quarter, and a 533-meter water tunnel cut through rock beneath the City of David, show how Jerusalem prepared for Assyrian attack in Hezekiah's day. They fit the setting of Micah's warnings to Jerusalem's leaders and his hope for a day of 'rebuilding your walls' (Micah 3:10–12; 7:11).",
+    "limits": "The wall and tunnel are defensive works; they do not name Micah or Hezekiah, and the tunnel inscription records the moment the two digging teams met rather than who ordered the work.",
+    "sceneIds": [
+      "micah-corrupt-leaders-and-zion",
+      "micah-waiting-in-darkness"
+    ],
+    "personIds": [
+      "hezekiah-king-of-judah"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Mount Zion"
+    ]
+  },
+  {
+    "id": "mic-jeremiah-26-micah-of-moresheth",
+    "book": "micah",
+    "title": "Jeremiah 26:18–19 Recalls Micah of Moresheth",
+    "source": "Jeremiah 26:17–19, quoting Micah 3:12",
+    "date": "Early reign of Jehoiakim, c. 609 BC (recalling Hezekiah's reign, late 8th century BC)",
+    "summary": "When Jeremiah was threatened with death for prophesying against the temple, some elders of the land defended him by recalling that 'Micah the Moreshite prophesied in the days of Hezekiah king of Judah' that Zion would be plowed like a field. They remembered that Hezekiah feared the LORD and pleaded with Him, and the LORD relented. This is the only place in the Hebrew Bible outside the book that names Micah.",
+    "limits": "The account was written about a century after Micah and reports how later elders remembered the episode; it confirms Micah's reputation and message but does not describe his life in detail.",
+    "sceneIds": [
+      "micah-corrupt-leaders-and-zion"
+    ],
+    "personIds": [
+      "micah-of-moresheth",
+      "hezekiah-king-of-judah"
+    ],
+    "mapPins": [
+      "Mount Zion",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "mic-lmlk-jar-handles",
+    "book": "micah",
+    "title": "LMLK Royal Jar Handles from Judah & the Shephelah",
+    "source": "Stamped storage-jar handles reading 'lmlk' ('belonging to the king') with a four-winged scarab or two-winged sun disk, found at Lachish, Jerusalem and other Judean sites",
+    "date": "Late 8th century BC, around Hezekiah's reign and Sennacherib's campaign (701 BC)",
+    "summary": "Hundreds of jar handles stamped with the royal 'lmlk' seal and place names such as Hebron, Ziph, Socoh, and MMST have been found across Judah, many at Lachish. They point to a royal system of storing and distributing supplies in the years around the Assyrian invasion, the world of fortified towns and royal administration behind Micah's words to Judah.",
+    "limits": "The stamps are administrative marks; scholars debate their exact purpose and date range, and they do not mention Micah or confirm any particular prophecy.",
+    "sceneIds": [
+      "micah-lament-over-the-shephelah",
+      "micah-woe-to-the-land-grabbers"
+    ],
+    "personIds": [
+      "hezekiah-king-of-judah",
+      "elders-and-rulers-of-judah"
+    ],
+    "mapPins": [
+      "Lachish",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "mic-murabbaat-qumran-micah",
+    "book": "micah",
+    "title": "Wadi Murabba'at Scroll (Mur 88) & the Qumran Pesher on Micah (1QpMic)",
+    "source": "Minor Prophets scroll Mur 88 from Wadi Murabba'at and Pesher Micah (1QpMic) from Qumran Cave 1",
+    "date": "Mur 88 c. 2nd century AD; 1QpMic c. 1st century BC",
+    "summary": "The scroll Mur 88 preserves large portions of the Minor Prophets, including Micah, and the Qumran pesher 1QpMic comments on verses from Micah 1 and 6, applying them to the community's own time. They show that Micah was copied, read, and interpreted as Scripture centuries before the medieval Masoretic manuscripts.",
+    "limits": "The manuscripts are fragmentary, and the pesher is an interpretation rather than a historical record; they witness the transmission and use of Micah, not the events of the 8th century BC.",
+    "sceneIds": [
+      "micah-the-lord-comes-down",
+      "micah-the-lords-lawsuit",
+      "micah-waiting-in-darkness"
+    ],
+    "personIds": [
+      "micah-of-moresheth"
+    ],
+    "mapPins": []
   }
 ]

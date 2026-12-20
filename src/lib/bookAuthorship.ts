@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  micah: {
+    writtenBy: "Micah the Moreshite (Micah 1:1), a prophet from Moresheth in the Judean Shephelah; later disciples or scribes may have preserved and arranged his oracles.",
+    transmitted:
+      "Preached and written in the late 8th century BC, in the days of Jotham, Ahaz, and Hezekiah, kings of Judah (Micah 1:1), and recalled a century later in Jeremiah 26:18; part of the Book of the Twelve (Minor Prophets) and attested in ancient copies such as the Wadi Murabba'at scroll Mur 88.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

@@ -21,6 +21,7 @@ import songOfSolomonTrivia from "@/data/trivia/song-of-solomon.json";
 import firstSamuelTrivia from "@/data/trivia/1-samuel.json";
 import secondSamuelTrivia from "@/data/trivia/2-samuel.json";
 import johnTrivia from "@/data/trivia/john.json";
+import lamentationsTrivia from "@/data/trivia/lamentations.json";
 
 export interface TriviaProof {
   chapter: number;
@@ -72,6 +73,7 @@ const SETS: Record<string, TriviaSet> = {
   "1-samuel": firstSamuelTrivia as TriviaSet,
   "2-samuel": secondSamuelTrivia as TriviaSet,
   john: johnTrivia as TriviaSet,
+  lamentations: lamentationsTrivia as TriviaSet,
 };
 
 export const TRIVIA_OPTION_COUNT = 3;

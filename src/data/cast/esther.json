@@ -1,0 +1,106 @@
+{
+  "_note": "Character cast for Esther. Narrator is never included.",
+  "bookId": "esther",
+  "people": [
+    {
+      "id": "esther",
+      "name": "Esther (Hadassah)",
+      "role": "Queen of Persia",
+      "bio": "A young Jewish orphan raised by her cousin Mordecai in Susa. Chosen as queen after Vashti's deposition, she fasts for three days, risks her life to enter the king's inner court unsummoned, and wisely exposes Haman's plot to save her people.",
+      "sceneIds": [
+        "esther-chosen-as-queen",
+        "esther-mordecai-uncovers-a-plot",
+        "esther-for-such-a-time-as-this",
+        "esther-the-golden-scepter",
+        "esther-haman-exposed",
+        "esther-the-royal-counter-decree",
+        "esther-deliverance-and-purim"
+      ]
+    },
+    {
+      "id": "mordecai",
+      "name": "Mordecai",
+      "role": "Benjamite exile & royal official",
+      "bio": "Esther's older cousin from the tribe of Benjamin who sits at the king's gate in Susa. He uncovers an assassination plot against Xerxes, refuses to bow to Haman, challenges Esther to act 'for such a time as this,' and rises to second in the kingdom seeking the welfare of his people.",
+      "sceneIds": [
+        "esther-chosen-as-queen",
+        "esther-mordecai-uncovers-a-plot",
+        "esther-hamans-decree",
+        "esther-for-such-a-time-as-this",
+        "esther-hamans-gallows",
+        "esther-the-kings-sleepless-night",
+        "esther-the-royal-counter-decree",
+        "esther-deliverance-and-purim",
+        "esther-mordecais-greatness"
+      ]
+    },
+    {
+      "id": "xerxes",
+      "name": "King Xerxes (Ahasuerus)",
+      "role": "King of Persia and Media",
+      "bio": "Ruler of 127 provinces from India to Cush whose winter palace sits in the citadel of Susa. Impulsive and easily swayed by advisors, he yet becomes the unwitting instrument of deliverance through a sleepless night, a golden scepter, and a royal counter-decree.",
+      "sceneIds": [
+        "esther-xerxes-feast-and-vashti",
+        "esther-chosen-as-queen",
+        "esther-mordecai-uncovers-a-plot",
+        "esther-hamans-decree",
+        "esther-the-golden-scepter",
+        "esther-the-kings-sleepless-night",
+        "esther-haman-exposed",
+        "esther-the-royal-counter-decree",
+        "esther-deliverance-and-purim",
+        "esther-mordecais-greatness"
+      ]
+    },
+    {
+      "id": "vashti",
+      "name": "Queen Vashti",
+      "role": "Former Queen of Persia",
+      "bio": "Queen of Persia at the opening of the book who hosts a banquet for the women of the palace and refuses King Xerxes's drunken command to display her beauty before his male guests, leading to her removal and setting the stage for Esther's rise.",
+      "sceneIds": [
+        "esther-xerxes-feast-and-vashti"
+      ]
+    },
+    {
+      "id": "haman",
+      "name": "Haman the Agagite",
+      "role": "Highest noble & adversary of the Jews",
+      "bio": "Promoted above all the other princes by King Xerxes, Haman is consumed by wounded pride when Mordecai will not bow to him. He casts lots (pur) to schedule the annihilation of all Jews in the empire, only to be forced to honor Mordecai and hanged on the fifty-cubit gallows he built.",
+      "sceneIds": [
+        "esther-hamans-decree",
+        "esther-the-golden-scepter",
+        "esther-hamans-gallows",
+        "esther-the-kings-sleepless-night",
+        "esther-haman-exposed"
+      ]
+    },
+    {
+      "id": "hegai",
+      "name": "Hegai",
+      "role": "King's eunuch in charge of the women",
+      "bio": "The royal official overseeing the women's quarters in Susa who immediately favors Esther, provides her beauty treatments and seven attendants, and gives her wise counsel before she goes in to the king.",
+      "sceneIds": [
+        "esther-chosen-as-queen"
+      ]
+    },
+    {
+      "id": "hathach",
+      "name": "Hathach",
+      "role": "Royal eunuch attending Queen Esther",
+      "bio": "A trusted royal attendant appointed to serve Esther who carries urgent messages and a copy of Haman's decree between Esther inside the palace and Mordecai mourning outside the king's gate.",
+      "sceneIds": [
+        "esther-for-such-a-time-as-this"
+      ]
+    },
+    {
+      "id": "zeresh",
+      "name": "Zeresh",
+      "role": "Wife of Haman",
+      "bio": "Haman's wife who first advises him to build a fifty-cubit gallows for Mordecai so he can enjoy Esther's banquet, and the very next day warns him that since Mordecai is Jewish, Haman's downfall has already begun.",
+      "sceneIds": [
+        "esther-hamans-gallows",
+        "esther-the-kings-sleepless-night"
+      ]
+    }
+  ]
+}

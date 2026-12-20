@@ -55,6 +55,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "The exact date of writing is not known; copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  esther: {
+    writtenBy: "The author is not named; the vivid Susa court details point to a Jewish writer familiar with 5th-century BC Persian administration.",
+    transmitted:
+      "Set during the reign of King Xerxes (486–465 BC) and preserved in the Hebrew Scriptures alongside the annual remembrance of Purim.",
+  },
   "1-samuel": {
     writtenBy: "The author is not named; traditionally linked to prophets such as Samuel, Nathan, and Gad.",
     transmitted:

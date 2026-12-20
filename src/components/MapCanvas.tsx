@@ -14,6 +14,7 @@ import { areaCenter, areasToGeoJson, type MapArea } from "@/lib/mapAreas";
 import { popupShiftToFit } from "@/lib/mapPopupFrame";
 import { cardCoverage, cardNeedsBetterSide, type CoverTarget } from "@/lib/mapCardCoverage";
 import { mapClickIsTap, startMapTapGesture, trackMapTapGesture, type MapTapGesture } from "@/lib/mapPinTap";
+import { layerFitPlan } from "@/lib/mapLayerFit";
 
 /** Swappable vector tile style (public, safe for the browser). Default: OpenFreeMap "liberty" (free, no key). */
 export const MAP_STYLE_URL = process.env.NEXT_PUBLIC_MAP_STYLE_URL || "https://tiles.openfreemap.org/styles/liberty";
@@ -203,11 +204,25 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
   const densityRef = useRef(density);
   densityRef.current = density;
   const applyDensityRef = useRef<(() => void) | null>(null);
+  const fitLayerRef = useRef<(() => void) | null>(null);
+  const pendingLayerFitRef = useRef(false);
+  const lastLayerKeyRef = useRef<string | null>(null);
   const densityOn = Boolean(density);
   const densityLayerKey = density?.layerPlaces ? density.layerPlaces.join("|") : "";
   const densitySpotlight = density?.spotlight ?? null;
   useEffect(() => {
     applyDensityRef.current?.();
+    // Auto-fit only when the reader picks a different filter chip, never on a spotlight tap or re-render,
+    // so a manual zoom or pan afterwards stays exactly where the reader left it.
+    if (!densityOn) return;
+    if (lastLayerKeyRef.current === null) {
+      lastLayerKeyRef.current = densityLayerKey;
+      return;
+    }
+    if (lastLayerKeyRef.current === densityLayerKey) return;
+    lastLayerKeyRef.current = densityLayerKey;
+    if (fitLayerRef.current) fitLayerRef.current();
+    else pendingLayerFitRef.current = true;
   }, [densityOn, densityLayerKey, densitySpotlight]);
 
   useEffect(() => {
@@ -971,6 +986,39 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           });
         };
         applyDensityRef.current = applyDensity;
+        // Filter chip changed: fit the places that chip shows (or return to the opening framing for "All").
+        fitLayerRef.current = () => {
+          pendingLayerFitRef.current = false;
+          if (cancelled) return;
+          const plan = layerFitPlan({
+            places: markers,
+            layerPlaces: densityRef.current?.layerPlaces ?? null,
+            size: { width: root.clientWidth, height: root.clientHeight },
+            basePadding: padding,
+            baseMaxZoom: tight ? MAP_TIGHT_MAX_ZOOM : zoom ?? 7.5,
+          });
+          if (plan.kind === "none") return;
+          const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          const duration = reduce ? 0 : 650;
+          if (plan.kind === "all") {
+            if (points.length < 1) return;
+            const bounds = points.reduce(
+              (b, p) => b.extend(p),
+              new maplibregl.LngLatBounds(points[0], points[0]),
+            );
+            m.fitBounds(bounds, {
+              padding,
+              duration,
+              maxZoom: tight ? (points.length > 1 ? MAP_TIGHT_MAX_ZOOM : Math.max(zoom ?? 0, 10)) : zoom ?? 7.5,
+            });
+            return;
+          }
+          const bounds = plan.points.reduce(
+            (b, p) => b.extend(p),
+            new maplibregl.LngLatBounds(plan.points[0], plan.points[0]),
+          );
+          m.fitBounds(bounds, { padding: plan.padding, duration, maxZoom: plan.maxZoom });
+        };
         m.on("click", (event) => {
           const target = event.originalEvent?.target as HTMLElement | null;
           if (target?.closest?.(".map-pin, .map-place-pill")) return;
@@ -983,6 +1031,8 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
         m.on("render", updateLeaders);
         window.setTimeout(declutter, 0);
         window.setTimeout(() => applyDensityRef.current?.(), 0);
+        // A chip tapped while the map was still loading is fitted once the map exists.
+        if (pendingLayerFitRef.current) fitLayerRef.current();
         if (openedMarker) {
           const focus = openedMarker;
           raisePin(focus.pin);
@@ -1039,6 +1089,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
       resizeObserver?.disconnect();
       popupHost?.replaceChildren();
       applyDensityRef.current = null;
+      fitLayerRef.current = null;
       instance?.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

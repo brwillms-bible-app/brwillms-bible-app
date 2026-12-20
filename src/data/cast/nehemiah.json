@@ -1,0 +1,124 @@
+{
+  "_note": "Named biblical people in Nehemiah (Narrator is never included in cast or cards).",
+  "people": [
+    {
+      "id": "nehemiah",
+      "name": "Nehemiah",
+      "role": "Cupbearer to King Artaxerxes and governor of Judah who leads the rebuilding of Jerusalem's walls and covenant renewal.",
+      "firstAppearance": "Nehemiah 1:1",
+      "sceneIds": [
+        "nehemiah-prayer-in-susa",
+        "nehemiah-before-king-artaxerxes",
+        "nehemiah-night-inspection-of-the-walls",
+        "nehemiah-families-rebuild-side-by-side",
+        "nehemiah-trowel-and-sword",
+        "nehemiah-justice-for-the-poor",
+        "nehemiah-the-wall-finished-in-52-days",
+        "nehemiah-guarding-and-numbering-the-city",
+        "nehemiah-ezra-reads-the-law",
+        "nehemiah-the-sealed-covenant",
+        "nehemiah-repopulating-the-holy-city",
+        "nehemiah-dedication-of-the-wall",
+        "nehemiah-final-reforms"
+      ]
+    },
+    {
+      "id": "artaxerxes",
+      "name": "King Artaxerxes",
+      "role": "King of Persia at Susa who grants Nehemiah leave, royal letters, and timber to rebuild Jerusalem.",
+      "firstAppearance": "Nehemiah 2:1",
+      "sceneIds": [
+        "nehemiah-before-king-artaxerxes"
+      ]
+    },
+    {
+      "id": "hanani",
+      "name": "Hanani",
+      "role": "Nehemiah's brother who brings news of Jerusalem's broken walls to Susa and is later placed in charge of Jerusalem.",
+      "firstAppearance": "Nehemiah 1:2",
+      "sceneIds": [
+        "nehemiah-prayer-in-susa",
+        "nehemiah-guarding-and-numbering-the-city"
+      ]
+    },
+    {
+      "id": "eliashib",
+      "name": "Eliashib",
+      "role": "High priest of Jerusalem who leads the priests in rebuilding the Sheep Gate, though he later compromises by housing Tobiah in the Temple courts.",
+      "firstAppearance": "Nehemiah 3:1",
+      "sceneIds": [
+        "nehemiah-families-rebuild-side-by-side",
+        "nehemiah-repopulating-the-holy-city",
+        "nehemiah-final-reforms"
+      ]
+    },
+    {
+      "id": "sanballat",
+      "name": "Sanballat",
+      "role": "Sanballat the Horonite, regional opponent from Samaria who mocks the builders and schemes to halt Jerusalem's wall.",
+      "firstAppearance": "Nehemiah 2:10",
+      "sceneIds": [
+        "nehemiah-before-king-artaxerxes",
+        "nehemiah-night-inspection-of-the-walls",
+        "nehemiah-trowel-and-sword",
+        "nehemiah-the-wall-finished-in-52-days",
+        "nehemiah-final-reforms"
+      ]
+    },
+    {
+      "id": "tobiah",
+      "name": "Tobiah",
+      "role": "Tobiah the Ammonite official who joins Sanballat in ridiculing the wall and conspires with nobles inside Judah.",
+      "firstAppearance": "Nehemiah 2:10",
+      "sceneIds": [
+        "nehemiah-before-king-artaxerxes",
+        "nehemiah-night-inspection-of-the-walls",
+        "nehemiah-trowel-and-sword",
+        "nehemiah-the-wall-finished-in-52-days",
+        "nehemiah-final-reforms"
+      ]
+    },
+    {
+      "id": "geshem",
+      "name": "Geshem",
+      "role": "Geshem the Arab, ally of Sanballat and Tobiah who joins their coalition to intimidate Jerusalem and lure Nehemiah to the Plain of Ono.",
+      "firstAppearance": "Nehemiah 2:19",
+      "sceneIds": [
+        "nehemiah-night-inspection-of-the-walls",
+        "nehemiah-the-wall-finished-in-52-days"
+      ]
+    },
+    {
+      "id": "ezra",
+      "name": "Ezra",
+      "role": "Priest and scribe who reads the Book of the Law at the Water Gate and leads one of the two choirs dedicating the wall.",
+      "firstAppearance": "Nehemiah 8:1",
+      "sceneIds": [
+        "nehemiah-ezra-reads-the-law",
+        "nehemiah-the-feast-of-booths",
+        "nehemiah-repopulating-the-holy-city",
+        "nehemiah-dedication-of-the-wall"
+      ]
+    },
+    {
+      "id": "jeshua-levite",
+      "name": "Jeshua the Levite",
+      "role": "Levite teacher who helps the people understand the Law at the Water Gate and leads the great national prayer of confession.",
+      "firstAppearance": "Nehemiah 8:7",
+      "sceneIds": [
+        "nehemiah-ezra-reads-the-law",
+        "nehemiah-national-confession-and-prayer",
+        "nehemiah-the-sealed-covenant"
+      ]
+    },
+    {
+      "id": "hananiah",
+      "name": "Hananiah",
+      "role": "Commander of Jerusalem's citadel, chosen by Nehemiah to guard the city because he was a faithful man who feared God more than most.",
+      "firstAppearance": "Nehemiah 7:2",
+      "sceneIds": [
+        "nehemiah-guarding-and-numbering-the-city"
+      ]
+    }
+  ]
+}

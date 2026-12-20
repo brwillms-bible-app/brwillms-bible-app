@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  nehemiah: {
+    writtenBy: "Largely drawn from Nehemiah's own first-person memoirs (Nehemiah 1:1), preserved alongside Ezra as a unified Ezra–Nehemiah scroll in Hebrew tradition.",
+    transmitted:
+      "Compiled in the late 5th century BC after Jerusalem's walls were rebuilt under Artaxerxes I; copied by scribes and preserved in the Hebrew Scriptures.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

@@ -533,6 +533,22 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // Nehemiah
+  "nehemiah-prayer-in-susa": "night",
+  "nehemiah-before-king-artaxerxes": "city",
+  "nehemiah-night-inspection-of-the-walls": "night",
+  "nehemiah-families-rebuild-side-by-side": "city",
+  "nehemiah-trowel-and-sword": "city",
+  "nehemiah-justice-for-the-poor": "city",
+  "nehemiah-the-wall-finished-in-52-days": "city",
+  "nehemiah-guarding-and-numbering-the-city": "city",
+  "nehemiah-ezra-reads-the-law": "city",
+  "nehemiah-the-feast-of-booths": "garden",
+  "nehemiah-national-confession-and-prayer": "city",
+  "nehemiah-the-sealed-covenant": "city",
+  "nehemiah-repopulating-the-holy-city": "city",
+  "nehemiah-dedication-of-the-wall": "city",
+  "nehemiah-final-reforms": "night",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

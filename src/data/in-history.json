@@ -629,5 +629,115 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "nehemiah-elephantine-papyri-sanballat",
+    "book": "nehemiah",
+    "title": "The Elephantine Aramaic Papyri (Sanballat & Johanan)",
+    "source": "Ägyptisches Museum Berlin / Brooklyn Museum (excavated at Elephantine Island, Egypt, 1907; Letter TAD A4.7 / Cowley 30)",
+    "date": "407 BC",
+    "summary": "An Aramaic petition from the Jewish community at Elephantine in southern Egypt writes to Bagohi, governor of Judah, and explicitly mentions appealing to 'Jehohanan the high priest' in Jerusalem and to 'Delaiah and Shelemiah, the sons of Sanballat, governor of Samaria'—independently confirming both Sanballat's historical role in Samaria and the high-priestly line named in Nehemiah 2:10 and 12:22–23.",
+    "limits": "Written roughly a generation after Nehemiah's governorship (when Sanballat's sons were already handling correspondence), the papyrus does not mention Nehemiah himself or the rebuilding of Jerusalem's wall.",
+    "sceneIds": [
+      "nehemiah-before-king-artaxerxes",
+      "nehemiah-trowel-and-sword",
+      "nehemiah-the-wall-finished-in-52-days"
+    ],
+    "personIds": [
+      "sanballat",
+      "eliashib"
+    ],
+    "mapPins": [
+      "Samaria",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "nehemiah-susa-apadana-artaxerxes",
+    "book": "nehemiah",
+    "title": "The Apadana Royal Palace of Susa",
+    "source": "Louvre Museum, Paris & National Museum of Iran (excavated at Susa by Marcel Dieulafoy, 1884–1886, and Jacques de Morgan, 1897–1908)",
+    "date": "c. 521–424 BC (reigns of Darius I through Artaxerxes I)",
+    "summary": "Monumental fluted columns, glazed-brick archer and lion reliefs, and royal trilingual inscriptions at Susa reveal the exact Achaemenid winter citadel ('Susa the citadel,' Nehemiah 1:1) where King Artaxerxes I held court and where royal cupbearers served as trusted, high-ranking confidants close to the king.",
+    "limits": "Archaeology illuminates the Persian court setting and Artaxerxes I's reign, though no Susa palace tablet names Nehemiah personally.",
+    "sceneIds": [
+      "nehemiah-prayer-in-susa",
+      "nehemiah-before-king-artaxerxes"
+    ],
+    "personIds": [
+      "nehemiah",
+      "artaxerxes",
+      "hanani"
+    ],
+    "mapPins": [
+      "Susa"
+    ]
+  },
+  {
+    "id": "nehemiah-qedarite-geshem-silver-bowl",
+    "book": "nehemiah",
+    "title": "The Tell el-Maskhuta Silver Bowl of 'Geshem King of Qedar'",
+    "source": "Brooklyn Museum (discovered at Tell el-Maskhuta, eastern Nile Delta, 1947; published by Isaac Rabinowitz, 1956)",
+    "date": "Late 5th century BC",
+    "summary": "An inscribed silver libation bowl dedicated to the Arabian goddess Han-Ilat reads in Aramaic: 'That which Qainu son of Geshem, king of Qedar, brought in offering.' Along with a Dedanite inscription from al-'Ula naming 'Gashmu,' this witness aligns closely with the powerful Arab leader 'Geshem the Arab' who joined Sanballat and Tobiah against Nehemiah (Nehemiah 2:19; 6:1–6).",
+    "limits": "The bowl was dedicated by Geshem's son Qainu in northern Egypt rather than in Judah, and scholars note 'Geshem' could be a dynastic name, though the 5th-century BC date and Qedarite sphere match Nehemiah's timeframe closely.",
+    "sceneIds": [
+      "nehemiah-night-inspection-of-the-walls",
+      "nehemiah-the-wall-finished-in-52-days"
+    ],
+    "personIds": [
+      "geshem",
+      "sanballat"
+    ],
+    "mapPins": [
+      "Plain of Ono",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "nehemiah-jerusalem-eastern-slope-wall",
+    "book": "nehemiah",
+    "title": "Persian-Period Wall & Tower on Jerusalem's Eastern Slope",
+    "source": "City of David excavations, Jerusalem (Kathleen Kenyon, 1961–1967; Eilat Mazar, 2007–2008)",
+    "date": "5th century BC (debated Iron Age / Persian-period phases)",
+    "summary": "Excavations along the upper crest of Jerusalem's eastern ridge above the Kidron Valley uncovered a fortified wall line and northern tower standing over earlier collapsed rubble, where pottery, Persian-period Yehud seal impressions, and radiocarbon samples led excavator Eilat Mazar to link a hurried reconstruction phase with Nehemiah's wall.",
+    "limits": "Archaeologists actively debate whether portions of this masonry belong to the 5th century BC or to later Hasmonean (2nd century BC) repairs; no inscription on the stones names Nehemiah.",
+    "sceneIds": [
+      "nehemiah-night-inspection-of-the-walls",
+      "nehemiah-families-rebuild-side-by-side",
+      "nehemiah-dedication-of-the-wall"
+    ],
+    "personIds": [
+      "nehemiah",
+      "eliashib"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Water Gate",
+      "Sheep Gate"
+    ]
+  },
+  {
+    "id": "nehemiah-yehud-stamps-and-ammonite-tobiads",
+    "book": "nehemiah",
+    "title": "Persian-Period Yehud Seal Impressions & Tobiad Ostraca",
+    "source": "Israel Antiquities Authority (Yehud stamped jar handles from Ramat Rahel, Jerusalem & Mizpah) & Iraq el-Amir inscriptions, Jordan",
+    "date": "5th–3rd century BC",
+    "summary": "Hundreds of clay jar handles stamped 'Yehud' (the Aramaic name of Persian-period Judah) and 'phw' ('governor') document the small provincial tax-and-supply administration over which Nehemiah presided—while later monumental inscriptions bearing the family name 'Tobiah' in Ammonite Transjordan echo the entrenched influence of Tobiah's house (Nehemiah 2:10; 5:14–15; 13:4–8).",
+    "limits": "None of the surviving Yehud jar stamps bears Nehemiah's own name, and the carved 'Tobiah' rock inscriptions at Iraq el-Amir date to a later generation of the same regional family.",
+    "sceneIds": [
+      "nehemiah-justice-for-the-poor",
+      "nehemiah-guarding-and-numbering-the-city",
+      "nehemiah-final-reforms"
+    ],
+    "personIds": [
+      "nehemiah",
+      "tobiah"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Mizpah",
+      "Rabbah of Ammon"
+    ]
   }
 ]

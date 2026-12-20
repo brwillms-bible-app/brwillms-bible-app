@@ -55,7 +55,7 @@ export interface PersonRow {
 export function personRowsForBook(slug: string, people?: RowPerson[]): PersonRow[] {
   const cast = people ?? getRawBookIndex(slug)?.cast ?? [];
   const cards = characterCardsForJourney(slug);
-  return cast.map((person) => {
+  return cast.filter((person) => person.id !== "narrator").map((person) => {
     const card = cardForCastPerson(person, cards);
     return { person, card, portrait: portraitFor(card), initial: monogram(person.name), href: profileHref(slug, person.id) };
   });
@@ -137,6 +137,8 @@ export interface PersonProfile {
 export function personProfile(slug: string, personId: string): PersonProfile | undefined {
   const book = getRawBookIndex(slug);
   if (!book) return undefined;
+  // The Narrator is only the audio narration voice and has no person page (Barry, Dec 20 2026).
+  if (personId === "narrator") return undefined;
   const person = book.cast.find((p) => p.id === personId);
   if (!person) return undefined;
   const card = cardForCastPerson(person, characterCardsForJourney(slug));

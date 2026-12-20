@@ -49,7 +49,6 @@ export function scopeLabelForBook(slug: string): string {
 }
 
 export const V1_CARD_IDS = [
-  "char-narrator",
   "char-the_lord",
   "char-adam",
   "char-eve",

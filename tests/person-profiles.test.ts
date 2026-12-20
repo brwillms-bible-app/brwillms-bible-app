@@ -34,7 +34,7 @@ describe("people profiles: every book's cast follows the pattern", () => {
 
   it.each(SLUGS)("%s: every person has a profile with a name, bio, a portrait or monogram, and scene links", (slug) => {
     const book = getRawBookIndex(slug)!;
-    for (const person of book.cast) {
+    for (const person of book.cast.filter((p) => p.id !== "narrator")) {
       const profile = personProfile(slug, person.id);
       expect(profile, `${slug}/${person.id}`).toBeDefined();
       expect(profile!.person.name.length).toBeGreaterThan(0);
@@ -52,7 +52,7 @@ describe("people profiles: every book's cast follows the pattern", () => {
   });
 
   it.each(SLUGS)("%s: key verses are real references and BSB text is the unaltered bundled text", (slug) => {
-    for (const person of getRawBookIndex(slug)!.cast) {
+    for (const person of getRawBookIndex(slug)!.cast.filter((p) => p.id !== "narrator")) {
       const kv = personProfile(slug, person.id)!.keyVerse;
       if (!kv?.verses) continue;
       const official = versesForPassageLabel(kv.ref)!;
@@ -105,11 +105,17 @@ describe("Ruth profiles", () => {
     expect(monogram("Servant in charge of the reapers")).toBe("S");
   });
 
-  it("the shared Narrator and LORD cards never borrow another book's card text", () => {
-    const p = personProfile("ruth", "narrator")!;
+  it("the shared LORD card never borrows another book's card text", () => {
+    const p = personProfile("ruth", "the_lord")!;
     expect(p.sharedCard).toBe(true);
-    expect(p.bio).toEqual([getRawBookIndex("ruth")!.cast.find((x) => x.id === "narrator")!.role]);
-    expect(p.keyVerse?.ref).toBe("Ruth 1:1");
+    expect(p.bio).toEqual([getRawBookIndex("ruth")!.cast.find((x) => x.id === "the_lord")!.role]);
+  });
+
+  it("never gives the Narrator a person page or a People row (Barry, Dec 20 2026)", () => {
+    for (const slug of SLUGS) {
+      expect(personProfile(slug, "narrator"), slug).toBeUndefined();
+      expect(personRowsForBook(slug).some((r) => r.person.id === "narrator"), slug).toBe(false);
+    }
   });
 
   it("unknown people and books are not found", () => {

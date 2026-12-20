@@ -151,13 +151,13 @@ describe("Genesis 11–25 scenes", () => {
       }
     }
     const counts = collectionCounts(visibleCardsForBook("genesis"), completed);
-    expect(counts).toMatchObject({ earned: 60, collectible: 92, comingSoon: 0, total: 92 });
+    expect(counts).toMatchObject({ earned: 59, collectible: 91, comingSoon: 0, total: 91 });
   });
 
   it("computes dashboard totals from data when Genesis 1–25 is complete", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const through25 = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, V1_SCENE_IDS.indexOf("the-promise-renewed")), listening });
-    expect([through25.scenesDone, through25.scenesTotal, through25.cardsEarned, through25.cardsTotal]).toEqual([38, V1_SCENE_IDS.length, 60, albumCardCounts([]).total]);
+    expect([through25.scenesDone, through25.scenesTotal, through25.cardsEarned, through25.cardsTotal]).toEqual([38, V1_SCENE_IDS.length, 59, albumCardCounts([]).total]);
   });
 
   it("has a reflection prompt and a draft discussion prompt for each scene", () => {

@@ -33,7 +33,8 @@ describe("Deuteronomy cast data (enabled on this preview)", () => {
     expect(book!.scenes).toHaveLength(36);
     expect(cardsForBook("deuteronomy").filter((c) => c.type === "character")).toHaveLength(7);
     expect(characterCardsForJourney("deuteronomy").filter((c) => !["char-narrator", "char-the_lord"].includes(c.id))).toHaveLength(7);
-    expect(characterCardsForJourney("deuteronomy").map((c) => c.id).slice(0, 2)).toEqual(["char-narrator", "char-the_lord"]);
+    expect(characterCardsForJourney("deuteronomy").map((c) => c.id)[0]).toBe("char-the_lord");
+    expect(characterCardsForJourney("deuteronomy").some((c) => c.id === "char-narrator")).toBe(false);
   });
 });
 
@@ -55,7 +56,8 @@ describe("Luke cast list", () => {
     expect(people.some((p) => p.id === "narrator")).toBe(true);
     expect(people.some((p) => p.id === "the_lord")).toBe(true);
     expect(characterCardsForJourney("luke").filter((c) => !['char-narrator', 'char-the_lord'].includes(c.id))).toHaveLength(10);
-    expect(characterCardsForJourney("luke").map((c) => c.id).slice(0, 2)).toEqual(["char-narrator", "char-the_lord"]);
+    expect(characterCardsForJourney("luke").map((c) => c.id)[0]).toBe("char-the_lord");
+    expect(characterCardsForJourney("luke").some((c) => c.id === "char-narrator")).toBe(false);
   });
   it("keeps the intro portraits out of My Album; only Luke's promise cards (Dec 19, 2026) are collectible", () => {
     const visible = visibleCardsForBook("luke");

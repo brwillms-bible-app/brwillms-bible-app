@@ -177,6 +177,8 @@ export function chapterReaderDashData(slug: string, chapter: number): ChapterRea
   const seen = new Set<string>();
   // Keep book-cast order, but only people who appear in this chapter's scenes.
   for (const person of book.cast) {
+    // The Narrator is only the audio narration voice, never listed among the chapter's people (Barry, Dec 20 2026).
+    if (person.id === "narrator") continue;
     if (!wanted.has(person.id) || seen.has(person.id)) continue;
     seen.add(person.id);
     people.push(personFromCast(person));

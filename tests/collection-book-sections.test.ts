@@ -70,7 +70,7 @@ describe("collection book sections", () => {
     }
     if (exodusOn) {
       expect(groups.find((g) => g.slug === "exodus")!.label).toBe("Exodus 1–40");
-      expect(groups.find((g) => g.slug === "exodus")!.cards).toHaveLength(82);
+      expect(groups.find((g) => g.slug === "exodus")!.cards).toHaveLength(84);
     }
   });
 

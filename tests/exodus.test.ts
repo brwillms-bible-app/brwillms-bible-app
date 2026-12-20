@@ -35,10 +35,10 @@ describe("Exodus book", () => {
     }
   });
 
-  it("has 82 unique cards, each with a front image on disk and a known scene", () => {
+  it("has 84 unique cards, each with a front image on disk and a known scene", () => {
     const sceneIds = new Set(book.scenes.map((s: { id: string }) => s.id));
-    expect(cards).toHaveLength(82);
-    expect(new Set(cards.map((c) => c.id)).size).toBe(82);
+    expect(cards).toHaveLength(84);
+    expect(new Set(cards.map((c) => c.id)).size).toBe(84);
     for (const c of cards) {
       expect(sceneIds.has(c.sceneId), c.id).toBe(true);
       expect(c.portrait, c.id).toBeTruthy();

@@ -80,8 +80,8 @@ describe("album type chips", () => {
   });
 });
 
-describe("narrator and God cards are single, never double counted", () => {
-  it("has exactly one narrator card and one God card, and no card is listed twice on a shelf", () => {
+describe("God card is single, the narrator has no card, and cards are never double counted", () => {
+  it("has no narrator card and exactly one God card, and no card is listed twice on a shelf", () => {
     // Moses and Aaron have a card in Exodus and another in Leviticus (different scenes), so the same id can sit on two
     // different shelves. Within a book every id is unique, and every card lands on exactly one shelf.
     const perBook = allCards.map((card) => `${card.bookId}:${card.id}`);
@@ -90,11 +90,11 @@ describe("narrator and God cards are single, never double counted", () => {
       const ids = group.cards.map((card) => card.id);
       expect(new Set(ids).size, group.slug).toBe(ids.length);
     }
-    expect(allCards.filter((card) => card.characterId === "narrator")).toHaveLength(1);
+    expect(allCards.filter((card) => card.characterId === "narrator")).toHaveLength(0);
     expect(allCards.filter((card) => card.characterId === "the_lord")).toHaveLength(1);
     expect(groups.reduce((sum, group) => sum + group.cards.length, 0)).toBe(allCards.length);
     const shown = filterCardsByAlbumType(allCards, "characters").filter((card) => card.characterId === "narrator");
-    expect(shown).toHaveLength(1);
+    expect(shown).toHaveLength(0);
   });
 });
 

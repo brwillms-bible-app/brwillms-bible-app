@@ -54,7 +54,7 @@ describe("finding 19 part 2: every person page shows its scene list", () => {
   it.each(SLUGS)("%s: every cast person has at least one scene on their profile", (slug) => {
     const book = getRawBookIndex(slug)!;
     const ids = new Set(book.scenes.map((s) => s.id));
-    for (const person of book.cast) {
+    for (const person of book.cast.filter((p) => p.id !== "narrator")) {
       const profile = personProfile(slug, person.id)!;
       expect(profile.scenes.length, `${slug}/${person.id} has no scenes`).toBeGreaterThan(0);
       for (const s of profile.scenes) expect(ids.has(s.id)).toBe(true);
@@ -94,7 +94,7 @@ describe("finding 19 part 2: every person page shows its scene list", () => {
   it.each(SLUGS)("%s: people with an authored scene list keep it unchanged", (slug) => {
     const book = getRawBookIndex(slug)!;
     const ids = new Set(book.scenes.map((s) => s.id));
-    for (const person of book.cast) {
+    for (const person of book.cast.filter((p) => p.id !== "narrator")) {
       const authored = person.sceneIds.filter((id) => ids.has(id));
       if (authored.length === 0) continue;
       expect(personProfile(slug, person.id)!.scenes.map((s) => s.id), `${slug}/${person.id}`).toEqual(authored);

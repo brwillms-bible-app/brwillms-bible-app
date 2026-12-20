@@ -394,3 +394,31 @@ html[data-theme="night"] .playlist-listened-note { color: #7fd3a0; }
 }
 .rail-more[open] > summary .rail-more-chevron { transform: rotate(180deg); }
 @media (prefers-reduced-motion: reduce) { .rail-more-chevron { transition: none; } }
+
+/* Meet Jesus rail header on phones (Barry, Dec 20, 2026): "← Meet Jesus", the "Scene n of 7" pill and the
+   Playlist toggle become three matching full-width rows, so nothing wraps unevenly. */
+@media (max-width: 520px) {
+  .scene-page:has(> .scene-head .rail-pill-row) > .scene-head > .back-btn {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+  .scene-page:has(> .scene-head .rail-pill-row) > .scene-head > .rail-pill-row { flex: 1 1 100%; width: 100%; }
+  .rail-pill-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    width: 100%;
+  }
+  .rail-pill-row > .rail-pill,
+  .rail-playlist-toggle {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 44px;
+  }
+  .rail-playlist { width: 100%; }
+  .rail-playlist-list { width: 100%; max-width: 100%; }
+}

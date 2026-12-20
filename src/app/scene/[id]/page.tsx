@@ -18,6 +18,7 @@ import { SceneRecap, SceneSynopsis, SceneWhyItMatters } from "@/components/scene
 import { BackButton } from "@/components/BackButton";
 import { RecordLastScene } from "@/components/RecordLastScene";
 import { SceneScrollReset } from "@/components/SceneScrollReset";
+import { SceneWhoReturn } from "@/components/SceneWhoReturn";
 import { staticJourneyFile, staticMapFile, staticSpeechFile } from "@/lib/speech/audioMap";
 import { findSceneAudio } from "@/lib/speech/chapterClip";
 import {
@@ -209,7 +210,16 @@ export default async function ScenePage({
             teaching && teaching.whyItMatters ? (
               <>
                 <SceneWhyItMatters text={teaching.whyItMatters} />
-                <SceneRecap teaching={teaching} bookSlug={bookSlug} sceneId={id} />
+                <SceneRecap
+                  teaching={teaching}
+                  bookSlug={bookSlug}
+                  sceneId={id}
+                  railContext={{
+                    rail: inRail,
+                    railFrom: (Array.isArray(query.railFrom) ? query.railFrom[0] : query.railFrom) ?? null,
+                  }}
+                />
+                <SceneWhoReturn sceneId={id} />
               </>
             ) : undefined
           }

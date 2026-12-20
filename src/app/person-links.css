@@ -78,3 +78,49 @@
   background: transparent;
 }
 .scene-recap .person-profile-chevron { font-size: 1.6rem; line-height: 1; font-weight: 700; }
+
+/* Back from a character profile to the scene's Who list (Barry, Dec 20, 2026). */
+.back-btn.person-back-who {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 8px 18px;
+  font-weight: 800;
+  white-space: normal;
+  text-align: left;
+}
+#explore-who, #explore-this-scene { scroll-margin-top: 12px; }
+
+/* Character card opened from a scene's Who list: clear way back, plus the full profile. */
+.glance-overlay-who-return {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+}
+.glance-overlay-back-who {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 2px solid var(--accent);
+  background: var(--soft);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.glance-overlay-profile-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 12px;
+  font-weight: 700;
+  color: var(--accent2, var(--accent));
+}
+.glance-overlay-back-who:focus-visible, .glance-overlay-profile-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }

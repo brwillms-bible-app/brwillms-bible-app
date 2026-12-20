@@ -11,14 +11,15 @@ import { paletteForBookSlug } from "@/lib/palette";
 import { bsbTextNotesForPassage } from "@/lib/scripture/bsbGenesis";
 import { personProfile } from "@/lib/personProfile";
 import { personBackTarget } from "@/lib/personBack";
-import { personBackWithRail } from "@/lib/meetJesusRail";
+import { personBackWithRail, personSceneWithRail } from "@/lib/meetJesusRail";
+import { PersonScenesList } from "@/components/person/PersonScenesList";
+import { sceneWhoReturnHref, WHO_PANEL_VALUE } from "@/lib/personBack";
 import { inHistoryForPerson } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
 import "@/app/person-profile.css";
 
 export const dynamic = "force-dynamic";
 
-const VISIBLE_SCENES = 8;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; id: string }> }) {
   const { slug, id } = await params;
@@ -31,7 +32,12 @@ export default async function PersonPage({
   searchParams,
 }: {
   params: Promise<{ slug: string; id: string }>;
-  searchParams?: Promise<{ from?: string | string[]; railFrom?: string | string[] }>;
+  searchParams?: Promise<{
+    from?: string | string[];
+    railFrom?: string | string[];
+    panel?: string | string[];
+    rail?: string | string[];
+  }>;
 }) {
   const { slug, id } = await params;
   const query = await searchParams;
@@ -41,30 +47,47 @@ export default async function PersonPage({
   const { person, card, keyVerse, scenes } = profile;
   const historyEntries = inHistoryForPerson(slug, person.id);
   // Back goes where the reader came from (?from=), otherwise to the book's People section.
-  const back = personBackTarget(from, { slug, name: profile.bookName });
+  const back = personBackTarget(from, { slug, name: profile.bookName }, {
+    panel: query?.panel,
+    rail: query?.rail,
+    railFrom: query?.railFrom,
+  });
   // Opened from the guided Meet Jesus rail (?railFrom=): Back returns to the scene still in rail mode.
   back.href = personBackWithRail(back.href, query?.railFrom);
-  const shownScenes = scenes.slice(0, VISIBLE_SCENES);
-  const moreScenes = scenes.slice(VISIBLE_SCENES);
-
-  const sceneLink = (s: (typeof scenes)[number]) =>
-    s.built ? (
-      <Link href={personBackWithRail(`/scene/${s.id}`, query?.railFrom)} className="person-scene-link" data-testid={`person-scene-${s.id}`}>
-        <span className="person-scene-title">{s.title}</span>
-        <span className="person-scene-ref">{s.reference}</span>
-      </Link>
-    ) : (
-      <span className="person-scene-link is-soon" data-testid={`person-scene-${s.id}`}>
-        <span className="person-scene-title">{s.title}</span>
-        <span className="person-scene-ref">{s.reference} · coming soon</span>
-      </span>
-    );
+  const first = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
+  const fromSceneId =
+    back.origin === "scene" && typeof first(from) === "string" ? first(from)!.trim().slice("scene:".length) : null;
+  const fromWho = Boolean(fromSceneId) && first(query?.panel) === WHO_PANEL_VALUE;
+  const sceneItems = scenes.map((sc) => {
+    // The scene this profile was opened from (via its Who list): return to that Who list, not the top.
+    const href =
+      fromWho && sc.id === fromSceneId
+        ? sceneWhoReturnHref(sc.id, {
+            rail: first(query?.rail) === "meet-jesus",
+            railFrom: first(query?.railFrom) ?? null,
+          })
+        : personSceneWithRail(`/scene/${sc.id}`, query?.rail, query?.railFrom);
+    return { id: sc.id, title: sc.title, reference: sc.reference, built: sc.built, href };
+  });
 
   return (
     <div className="person-page" data-testid="person-page" data-book={slug} data-person={person.id}>
       <SetWalkingThrough bookName={profile.bookName} />
       <SetPalette palette={paletteForBookSlug(slug)} />
-      <BackButton href={back.href} label={back.label} />
+      {fromWho ? (
+        // Opened from a scene's Who list: a clear, thumb-friendly way back to that list.
+        <Link
+          href={back.href}
+          className="back-btn person-back-who"
+          data-testid="back-button"
+          data-who-return="true"
+          aria-label={back.label}
+        >
+          <span aria-hidden="true">←</span> {back.label}
+        </Link>
+      ) : (
+        <BackButton href={back.href} label={back.label} />
+      )}
 
       <header className="person-head">
         <PersonPortrait row={profile} className="person-portrait" />
@@ -123,21 +146,7 @@ export default async function PersonPage({
       {scenes.length > 0 ? (
         <section className="person-section" aria-labelledby="person-scenes" data-testid="person-scenes">
           <h2 id="person-scenes">{scenes.length === 1 ? "Scene" : "Scenes"} with {person.name}</h2>
-          <ul className="person-scenes">
-            {shownScenes.map((s) => (
-              <li key={s.id}>{sceneLink(s)}</li>
-            ))}
-          </ul>
-          {moreScenes.length > 0 ? (
-            <details className="person-more">
-              <summary>Show {moreScenes.length} more scenes</summary>
-              <ul className="person-scenes">
-                {moreScenes.map((s) => (
-                  <li key={s.id}>{sceneLink(s)}</li>
-                ))}
-              </ul>
-            </details>
-          ) : null}
+          <PersonScenesList scenes={sceneItems} />
         </section>
       ) : null}
 

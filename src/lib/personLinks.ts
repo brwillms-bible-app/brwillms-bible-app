@@ -4,7 +4,7 @@
  */
 import { getRawBookIndex, listBookSlugs, type CastPerson } from "@/lib/books";
 import { bookSlugForCard, type CollectionCard } from "@/lib/cards";
-import { personHrefFrom, sceneFromValue } from "@/lib/personBack";
+import { personHrefFrom, sceneFromValue, withWhoReturn, type SceneReturnContext } from "@/lib/personBack";
 
 export interface PersonRef {
   slug: string;
@@ -93,7 +93,13 @@ export function personForWhoName(bookSlug: string, sceneId: string, name: string
   return undefined;
 }
 
-export function sceneProfileHref(bookSlug: string, sceneId: string, name: string): string | undefined {
+export function sceneProfileHref(
+  bookSlug: string,
+  sceneId: string,
+  name: string,
+  ctx: SceneReturnContext = {},
+): string | undefined {
   const ref = personForWhoName(bookSlug, sceneId, name);
-  return ref ? personHrefFrom(ref.slug, ref.personId, sceneFromValue(sceneId)) : undefined;
+  // ?panel=who tells the profile to send the reader back to this scene's Who list (Barry, Dec 20, 2026).
+  return ref ? withWhoReturn(personHrefFrom(ref.slug, ref.personId, sceneFromValue(sceneId)), ctx) : undefined;
 }

@@ -1,0 +1,65 @@
+{
+  "_note": "2 John collectible character cards. Promise-card check: the BSB text of 2 John 1:1–13 was reviewed verse by verse; it contains the elder's greeting and blessing of grace, mercy, and peace (1:3), exhortations, warnings, and the hope of a visit (1:12), and the statement that the truth 'will be with us forever' (1:2), but no landmark spoken promise of God, so promisesRequired is false and no promise cards are added (zero padding). No Narrator card.",
+  "cards": [
+    {
+      "id": "char-john-the-elder",
+      "title": "John the Elder",
+      "type": "character",
+      "bookId": "2-john",
+      "sceneId": "2-john-the-elder-to-the-chosen-lady",
+      "passageRef": "2 John 1:1-4, 12",
+      "blurb": "The elder who writes to the chosen lady and her children in truth and love, warns against deceivers, and hopes to speak with them face to face.",
+      "keyMoment": "“The elder, To the chosen lady and her children, whom I love in the truth—and not I alone, but also all who know the truth—” (2 John 1:1).",
+      "characterId": "john-the-elder",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/2-john/char-john-the-elder.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-the-chosen-lady",
+      "title": "The Chosen Lady & Her Children",
+      "type": "character",
+      "bookId": "2-john",
+      "sceneId": "2-john-do-not-receive-him",
+      "passageRef": "2 John 1:1, 5, 10",
+      "blurb": "The lady addressed by the elder, urged to love one another and to guard her household against teachers who do not bring the teaching of Christ.",
+      "keyMoment": "“And now I urge you, dear lady—not as a new commandment to you, but one we have had from the beginning—that we love one another.” (2 John 1:5).",
+      "characterId": "the-chosen-lady",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/2-john/char-the-chosen-lady.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-children-of-the-chosen-lady",
+      "title": "The Children of the Chosen Lady",
+      "type": "character",
+      "bookId": "2-john",
+      "sceneId": "2-john-walking-in-truth-and-love",
+      "passageRef": "2 John 1:1, 4",
+      "blurb": "Believers of the chosen lady's household or church, some of whom the elder rejoiced to find walking in the truth.",
+      "keyMoment": "“I was overjoyed to find some of your children walking in the truth, just as the Father has commanded us.” (2 John 1:4).",
+      "characterId": "children-of-the-chosen-lady",
+      "era": "Early church",
+      "age": "child",
+      "portrait": "/art/vignettes/2-john/char-children-of-the-chosen-lady.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-children-of-the-elect-sister",
+      "title": "The Children of Your Elect Sister",
+      "type": "character",
+      "bookId": "2-john",
+      "sceneId": "2-john-face-to-face",
+      "passageRef": "2 John 1:13",
+      "blurb": "Believers of a sister church or household who send their greetings to the chosen lady at the end of the letter.",
+      "keyMoment": "“The children of your elect sister send you greetings.” (2 John 1:13).",
+      "characterId": "children-of-the-elect-sister",
+      "era": "Early church",
+      "age": "child",
+      "portrait": "/art/vignettes/2-john/char-children-of-the-elect-sister.webp",
+      "portraitPosition": "50% 18%"
+    }
+  ]
+}

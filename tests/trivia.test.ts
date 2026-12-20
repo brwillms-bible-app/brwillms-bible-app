@@ -190,7 +190,7 @@ describe("John trivia data", () => {
 
 describe("trivia button placement", () => {
   it("shows on every available book page: Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Ruth, Luke and John", () => {
-    expect(triviaSlugs().sort()).toEqual(["1-samuel", "deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "numbers", "ruth"]);
+    expect(triviaSlugs().sort()).toEqual(["1-samuel", "2-john", "deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "numbers", "ruth"]);
     expect(hasTrivia("ruth")).toBe(true);
     expect(hasTrivia("john")).toBe(true);
     expect(hasTrivia("genesis")).toBe(true);

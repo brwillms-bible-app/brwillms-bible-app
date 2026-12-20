@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  "2-john": {
+    writtenBy: "'The elder' (2 John 1:1), traditionally identified as the apostle John, writing to 'the chosen lady and her children.'",
+    transmitted:
+      "Likely written in the late 1st century AD (c. AD 85–95), probably from Ephesus; quoted by Irenaeus (c. AD 180), preserved in Codex Sinaiticus and Codex Vaticanus (4th century), and received among the Catholic Epistles.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

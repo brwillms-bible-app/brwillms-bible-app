@@ -1,0 +1,1867 @@
+{
+  "_note": "Complete multi-voice BSB narration script for Ezekiel curated scenes (speaker-check --strict clean; zero ElevenLabs calls).",
+  "scenes": [
+    {
+      "sceneId": "ezekiel-chariot-throne-by-chebar",
+      "passage": "Ezekiel 1:1-28",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 3882,
+        "narrator": 3882
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "1-4",
+          "quoted": false,
+          "text": "In the thirtieth year, on the fifth day of the fourth month, while I was among the exiles by the River Kebar, the heavens opened and I saw visions of God. On the fifth day of the month—it was the fifth year of the exile of King Jehoiachin— the word of the LORD came directly to Ezekiel the priest, the son of Buzi, in the land of the Chaldeans by the River Kebar. And there the LORD’s hand was upon him. I looked and saw a whirlwind coming from the north, a great cloud with fire flashing back and forth and brilliant light all around it. In the center of the fire was a gleam like amber,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "5-10",
+          "quoted": false,
+          "text": "and within it was the form of four living creatures. And this was their appearance: They had a human form, but each had four faces and four wings. Their legs were straight, and the soles of their feet were like the hooves of a calf, gleaming like polished bronze. Under their wings on their four sides they had human hands. All four living creatures had faces and wings, and their wings were touching one another. They did not turn as they moved; each one went straight ahead. The form of their faces was that of a man, and each of the four had the face of a lion on the right side, the face of an ox on the left side, and also the face of an eagle."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "11-14",
+          "quoted": false,
+          "text": "Such were their faces. Their wings were spread upward; each had two wings touching the wings of the creature on either side, and two wings covering its body. Each creature went straight ahead. Wherever the spirit would go, they would go, without turning as they moved. In the midst of the living creatures was the appearance of glowing coals of fire, or of torches. Fire moved back and forth between the living creatures; it was bright, and lightning flashed out of it. The creatures were darting back and forth as quickly as flashes of lightning."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "15-19",
+          "quoted": false,
+          "text": "When I looked at the living creatures, I saw a wheel on the ground beside each creature with its four faces. The workmanship of the wheels looked like the gleam of beryl, and all four had the same likeness. Their workmanship looked like a wheel within a wheel. As they moved, they went in any of the four directions, without pivoting as they moved. Their rims were high and awesome, and all four rims were full of eyes all around. So as the living creatures moved, the wheels moved beside them, and when the creatures rose from the ground, the wheels also rose."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "20-23",
+          "quoted": false,
+          "text": "Wherever the spirit would go, they would go, and the wheels would rise alongside them, because the spirit of the living creatures was in the wheels. When the creatures moved, the wheels moved; when the creatures stood still, the wheels stood still; and when the creatures rose from the ground, the wheels rose alongside them, because the spirit of the living creatures was in the wheels. Spread out above the heads of the living creatures was the likeness of an awesome expanse, gleaming like crystal. And under the expanse, their wings stretched out toward one another. Each one also had two wings covering its body."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "24-26",
+          "quoted": false,
+          "text": "When the creatures moved, I heard the sound of their wings like the roar of many waters, like the voice of the Almighty, like the tumult of an army. When they stood still, they lowered their wings. And there came a voice from above the expanse over their heads as they stood still with their wings lowered. Above the expanse over their heads was the likeness of a throne with the appearance of sapphire, and on the throne high above was a figure like that of a man."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "27-28",
+          "quoted": false,
+          "text": "From what seemed to be His waist up, I saw a gleam like amber, with what looked like fire within it all around. And from what seemed to be His waist down, I saw what looked like fire; and brilliant light surrounded Him. The appearance of the brilliant light all around Him was like that of a rainbow in a cloud on a rainy day. This was the appearance of the likeness of the glory of the LORD. And when I saw it, I fell facedown and heard a voice speaking."
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-call-and-the-scroll",
+      "passage": "Ezekiel 2:1-3:15",
+      "speakers": [
+        "the_lord",
+        "narrator"
+      ],
+      "characters": {
+        "total": 3174,
+        "the_lord": 2193,
+        "narrator": 981
+      },
+      "segments": [
+        {
+          "speaker": "the_lord",
+          "chapter": 2,
+          "verses": "1",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "1",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 2,
+          "verses": "1",
+          "quoted": true,
+          "text": "“stand up on your feet and I will speak to you.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "2",
+          "quoted": false,
+          "text": "And as He spoke to me, the Spirit entered me and set me on my feet, and I heard Him speaking to me."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 2,
+          "verses": "3",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "3",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 2,
+          "verses": "3-5",
+          "quoted": true,
+          "text": "“I am sending you to the Israelites, to a rebellious nation that has rebelled against Me. To this very day they and their fathers have rebelled against Me. They are obstinate and stubborn children. I am sending you to them, and you are to say to them, ‘This is what the Lord GOD says.’ And whether they listen or refuse to listen—for they are a rebellious house—they will know that a prophet has been among them."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 2,
+          "verses": "6-8",
+          "quoted": true,
+          "text": "But you, son of man, do not be afraid of them or their words. Do not be afraid, though briers and thorns surround you, and you dwell among scorpions. Do not be afraid of their words or dismayed by their presence, though they are a rebellious house. But speak My words to them, whether they listen or refuse to listen, for they are rebellious. And you, son of man, listen to what I tell you. Do not be rebellious like that rebellious house. Open your mouth and eat what I give you.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "9-10",
+          "quoted": false,
+          "text": "Then I looked and saw a hand reaching out to me, and in it was a scroll, which He unrolled before me. And written on the front and back of it were words of lamentation, mourning, and woe."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "1",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "1",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "1",
+          "quoted": true,
+          "text": "“eat what you find here. Eat this scroll, then go and speak to the house of Israel.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "2",
+          "quoted": false,
+          "text": "So I opened my mouth, and He fed me the scroll."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "3",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "3",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "3",
+          "quoted": true,
+          "text": "“eat and fill your stomach with this scroll I am giving you.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "3-4",
+          "quoted": false,
+          "text": "So I ate, and it was as sweet as honey in my mouth. Then He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "4-8",
+          "quoted": true,
+          "text": "“Son of man, go now to the house of Israel and speak My words to them. For you are not being sent to a people of unfamiliar speech or difficult language, but to the house of Israel— not to the many peoples of unfamiliar speech and difficult language whose words you cannot understand. Surely if I had sent you to them, they would have listened to you. But the house of Israel will be unwilling to listen to you, since they are unwilling to listen to Me. For the whole house of Israel is hard-headed and hard-hearted. Behold, I will make your face as hard as their faces, and your forehead as hard as their foreheads."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "9-10",
+          "quoted": true,
+          "text": "I will make your forehead like a diamond, harder than flint. Do not be afraid of them or dismayed at their presence, even though they are a rebellious house.” “Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "10",
+          "quoted": false,
+          "text": "He added,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "10-11",
+          "quoted": true,
+          "text": "“listen carefully to all the words I speak to you, and take them to heart. Go to your people, the exiles; speak to them and tell them, ‘This is what the Lord GOD says,’ whether they listen or refuse to listen.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "12",
+          "quoted": false,
+          "text": "Then the Spirit lifted me up, and I heard a great rumbling sound behind me:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "12",
+          "quoted": true,
+          "text": "“Blessed be the glory of the LORD in His dwelling place!”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "13-15",
+          "quoted": false,
+          "text": "It was the sound of the wings of the living creatures brushing against one another and the sound of the wheels beside them, a great rumbling sound. So the Spirit lifted me up and took me away, and I went in bitterness and in the anger of my spirit, with the strong hand of the LORD upon me. I came to the exiles at Tel-abib who dwelt by the River Kebar. And for seven days I sat where they sat and remained there among them, overwhelmed."
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-watchman-and-siege-signs",
+      "passage": "Ezekiel 3:16-4:17",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "ezekiel"
+      ],
+      "characters": {
+        "total": 4267,
+        "narrator": 415,
+        "the_lord": 3291,
+        "ezekiel": 561
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "16",
+          "quoted": false,
+          "text": "At the end of seven days the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "17-19",
+          "quoted": true,
+          "text": "“Son of man, I have made you a watchman for the house of Israel. Whenever you hear a word from My mouth, give them a warning from Me. If I say to the wicked man, ‘You will surely die,’ but you do not warn him or speak out to warn him from his wicked way to save his life, that wicked man will die in his iniquity, and I will hold you responsible for his blood. But if you warn a wicked man and he does not turn from his wickedness and his wicked way, he will die in his iniquity, but you will have saved yourself."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "20-21",
+          "quoted": true,
+          "text": "Now if a righteous man turns from his righteousness and commits iniquity, and I put a stumbling block before him, he will die. If you did not warn him, he will die in his sin, and the righteous acts he did will not be remembered. And I will hold you responsible for his blood. But if you warn the righteous man not to sin, and he does not sin, he will indeed live because he heeded your warning, and you will have saved yourself.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": false,
+          "text": "And there the hand of the LORD was upon me, and He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": true,
+          "text": "“Get up, go out to the plain, and there I will speak with you.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "23-24",
+          "quoted": false,
+          "text": "So I got up and went out to the plain, and behold, the glory of the LORD was present there, like the glory I had seen by the River Kebar, and I fell facedown. Then the Spirit entered me and set me on my feet. He spoke with me and said,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "24-27",
+          "quoted": true,
+          "text": "“Go, shut yourself inside your house. And you, son of man, they will tie with ropes, and you will be bound so that you cannot go out among the people. I will make your tongue stick to the roof of your mouth, and you will be silent and unable to rebuke them, though they are a rebellious house. But when I speak with you, I will open your mouth, and you are to tell them, ‘This is what the Lord GOD says.’ Whoever listens, let him listen; and whoever refuses, let him refuse, for they are a rebellious house."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 4,
+          "verses": "1-4",
+          "quoted": true,
+          "text": "“Now you, son of man, take a brick, place it before you, and draw on it the city of Jerusalem. Then lay siege against it: Construct a siege wall, build a ramp to it, set up camps against it, and place battering rams around it on all sides. Then take an iron plate and set it up as an iron wall between yourself and the city. Turn your face toward it so that it is under siege, and besiege it. This will be a sign to the house of Israel. Then lie down on your left side and place the iniquity of the house of Israel upon yourself. You are to bear their iniquity for the number of days you lie on your side."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 4,
+          "verses": "5-8",
+          "quoted": true,
+          "text": "For I have assigned to you 390 days, according to the number of years of their iniquity. So you shall bear the iniquity of the house of Israel. When you have completed these days, lie down again, but on your right side, and bear the iniquity of the house of Judah. I have assigned to you 40 days, a day for each year. You must turn your face toward the siege of Jerusalem with your arm bared, and prophesy against it. Now behold, I will tie you up with ropes so you cannot turn from side to side until you have finished the days of your siege."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 4,
+          "verses": "9-12",
+          "quoted": true,
+          "text": "But take wheat, barley, beans, lentils, millet, and spelt; put them in a single container and make them into bread for yourself. This is what you are to eat during the 390 days you lie on your side. You are to weigh out twenty shekels of food to eat each day, and you are to eat it at set times. You are also to measure out a sixth of a hin of water to drink, and you are to drink it at set times. And you shall eat the food as you would a barley cake, after you bake it over dried human excrement in the sight of the people.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "13",
+          "quoted": false,
+          "text": "Then the LORD said,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 4,
+          "verses": "13",
+          "quoted": true,
+          "text": "“This is how the Israelites will eat their defiled bread among the nations to which I will banish them.”"
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 4,
+          "verses": "14",
+          "quoted": true,
+          "text": "“Ah, Lord GOD,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "14",
+          "quoted": false,
+          "text": "I said,"
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 4,
+          "verses": "14-15",
+          "quoted": true,
+          "text": "“I have never defiled myself. From my youth until now I have not eaten anything found dead or mauled by wild beasts. No unclean meat has ever entered my mouth.” “Look,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "15",
+          "quoted": false,
+          "text": "He replied,"
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 4,
+          "verses": "15",
+          "quoted": true,
+          "text": "“I will let you use cow dung instead of human excrement, and you may bake your bread over that.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "16",
+          "quoted": false,
+          "text": "Then He told me,"
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 4,
+          "verses": "16-17",
+          "quoted": true,
+          "text": "“Son of man, I am going to cut off the supply of food in Jerusalem. They will anxiously eat bread rationed by weight, and in despair they will drink water by measure. So they will lack food and water; they will be appalled at the sight of one another wasting away in their iniquity."
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-visions-of-temple-idolatry",
+      "passage": "Ezekiel 8:1-18",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 2976,
+        "narrator": 1864,
+        "the_lord": 1112
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "In the sixth year, on the fifth day of the sixth month, I was sitting in my house, and the elders of Judah were sitting before me; and there the hand of the Lord GOD fell upon me. Then I looked and saw a figure like that of a man. From His waist down His appearance was like fire, and from His waist up He was as bright as the gleam of amber. He stretched out what looked like a hand and took me by the hair of my head. Then the Spirit lifted me up between earth and heaven and carried me in visions of God to Jerusalem, to the entrance of the north gate of the inner court, where the idol that provokes jealousy was seated."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "4",
+          "quoted": false,
+          "text": "And there I saw the glory of the God of Israel, like the vision I had seen in the plain."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "5",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "5",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "5",
+          "quoted": true,
+          "text": "“now lift up your eyes to the north.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "5",
+          "quoted": false,
+          "text": "So I lifted up my eyes to the north, and in the entrance north of the Altar Gate I saw this idol of jealousy."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "6",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "6",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "6",
+          "quoted": true,
+          "text": "“do you see what they are doing—the great abominations that the house of Israel is committing—to drive Me far from My sanctuary? Yet you will see even greater abominations.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "7",
+          "quoted": false,
+          "text": "Then He brought me to the entrance to the court, and I looked and saw a hole in the wall."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "8",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "8",
+          "quoted": false,
+          "text": "He told me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "8",
+          "quoted": true,
+          "text": "“dig through the wall.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "8-9",
+          "quoted": false,
+          "text": "So I dug through the wall and discovered a doorway. Then He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "9",
+          "quoted": true,
+          "text": "“Go in and see the wicked abominations they are committing here.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "So I went in and looked, and engraved all around the wall was every kind of crawling creature and detestable beast, along with all the idols of the house of Israel. Before them stood seventy elders of the house of Israel, with Jaazaniah son of Shaphan standing among them. Each had a censer in his hand, and a fragrant cloud of incense was rising."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "12",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "12",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "12",
+          "quoted": true,
+          "text": "“do you see what the elders of the house of Israel are doing in the darkness, each at the shrine of his own idol? For they are saying, ‘The LORD does not see us; the LORD has forsaken the land.’”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "13",
+          "quoted": false,
+          "text": "Again, He told me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "13",
+          "quoted": true,
+          "text": "“You will see them committing even greater abominations.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "14",
+          "quoted": false,
+          "text": "Then He brought me to the entrance of the north gate of the house of the LORD, and I saw women sitting there, weeping for Tammuz."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "15",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "15",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "15",
+          "quoted": true,
+          "text": "“do you see this? Yet you will see even greater abominations than these.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "16",
+          "quoted": false,
+          "text": "So He brought me to the inner court of the house of the LORD, and there at the entrance to the temple of the LORD, between the portico and the altar, were about twenty-five men with their backs to the temple of the LORD and their faces toward the east; and they were bowing to the east in worship of the sun."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "17",
+          "quoted": true,
+          "text": "“Son of man,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "17",
+          "quoted": false,
+          "text": "He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 8,
+          "verses": "17-18",
+          "quoted": true,
+          "text": "“do you see this? Is it not enough for the house of Judah to commit the abominations they are practicing here, that they must also fill the land with violence and continually provoke Me to anger? Look, they are even putting the branch to their nose! Therefore I will respond with wrath. I will not look on them with pity, nor will I spare them. Although they shout loudly in My ears, I will not listen to them.”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-glory-departs-the-temple",
+      "passage": "Ezekiel 10:1-11:25",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "ezekiel"
+      ],
+      "characters": {
+        "total": 6449,
+        "narrator": 3752,
+        "the_lord": 2626,
+        "ezekiel": 71
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "And I looked and saw above the expanse, above the heads of the cherubim, the likeness of a throne of sapphire. And the LORD said to the man clothed in linen,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 10,
+          "verses": "2",
+          "quoted": true,
+          "text": "“Go inside the wheelwork beneath the cherubim. Fill your hands with burning coals from among the cherubim and scatter them over the city.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "2-6",
+          "quoted": false,
+          "text": "And as I watched, he went in. Now when the man went in, the cherubim were standing on the south side of the temple, and a cloud filled the inner court. Then the glory of the LORD rose from above the cherubim and stood over the threshold of the temple. The temple was filled with the cloud, and the court was filled with the brightness of the glory of the LORD. The sound of the wings of the cherubim could be heard as far as the outer court, like the voice of God Almighty when He speaks. When the LORD commanded the man clothed in linen, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 10,
+          "verses": "6",
+          "quoted": true,
+          "text": "“Take fire from within the wheelwork, from among the cherubim,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "6-10",
+          "quoted": false,
+          "text": "the man went in and stood beside a wheel. Then one of the cherubim reached out his hand and took some of the fire that was among them. And he put it into the hands of the man clothed in linen, who received it and went out. (The cherubim appeared to have the form of human hands under their wings.) Then I looked and saw four wheels beside the cherubim, one wheel beside each cherub. And the wheels gleamed like a beryl stone. As for their appearance, all four had the same form, like a wheel within a wheel."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "11-13",
+          "quoted": false,
+          "text": "When they moved, they would go in any of the four directions, without turning as they moved. For wherever the head faced, the cherubim would go in that direction, without turning as they moved. Their entire bodies, including their backs, hands, and wings, were full of eyes all around, as were their four wheels. I heard the wheels being called"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 10,
+          "verses": "13",
+          "quoted": true,
+          "text": "“the whirling wheels.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "14-17",
+          "quoted": false,
+          "text": "Each of the cherubim had four faces: the first face was that of a cherub, the second that of a man, the third that of a lion, and the fourth that of an eagle. Then the cherubim rose upward. These were the living creatures I had seen by the River Kebar. When the cherubim moved, the wheels moved beside them, and even when they spread their wings to rise from the ground, the wheels did not veer away from their side. When the cherubim stood still, the wheels also stood still, and when they ascended, the wheels ascended with them, for the spirit of the living creatures was in the wheels."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "18-21",
+          "quoted": false,
+          "text": "Then the glory of the LORD moved away from the threshold of the temple and stood above the cherubim. As I watched, the cherubim lifted their wings and rose up from the ground, with the wheels beside them as they went. And they stopped at the entrance of the east gate of the house of the LORD, with the glory of the God of Israel above them. These were the living creatures I had seen beneath the God of Israel by the River Kebar, and I knew that they were cherubim. Each had four faces and four wings, with what looked like human hands under their wings."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "22",
+          "quoted": false,
+          "text": "Their faces looked like the faces I had seen by the River Kebar. Each creature went straight ahead."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Then the Spirit lifted me up and brought me to the gate of the house of the LORD that faces east. And there at the entrance of the gate were twenty-five men. Among them I saw Jaazaniah son of Azzur and Pelatiah son of Benaiah, who were leaders of the people. And the LORD said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "2-4",
+          "quoted": true,
+          "text": "“Son of man, these are the men who plot evil and give wicked counsel in this city. They are saying, ‘Is not the time near to build houses? The city is the cooking pot, and we are the meat.’ Therefore prophesy against them; prophesy, O son of man!”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "5",
+          "quoted": false,
+          "text": "And the Spirit of the LORD fell upon me and told me to declare that this is what the LORD says:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "5-9",
+          "quoted": true,
+          "text": "“That is what you are thinking, O house of Israel; and I know the thoughts that arise in your minds. You have multiplied those you killed in this city and filled its streets with the dead. Therefore this is what the Lord GOD says: The slain you have laid within this city are the meat, and the city is the pot; but I will remove you from it. You fear the sword, so I will bring the sword against you, declares the Lord GOD. I will bring you out of the city and deliver you into the hands of foreigners, and I will execute judgments against you."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "10-12",
+          "quoted": true,
+          "text": "You will fall by the sword, and I will judge you even to the borders of Israel. Then you will know that I am the LORD. The city will not be a pot for you, nor will you be the meat within it. I will judge you even to the borders of Israel. Then you will know that I am the LORD. For you have neither followed My statutes nor practiced My ordinances, but you have conformed to the ordinances of the nations around you.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "13",
+          "quoted": false,
+          "text": "Now as I was prophesying, Pelatiah son of Benaiah died. Then I fell facedown and cried out in a loud voice,"
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 11,
+          "verses": "13",
+          "quoted": true,
+          "text": "“Oh, Lord GOD, will You bring the remnant of Israel to a complete end?”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "14",
+          "quoted": false,
+          "text": "Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "15-16",
+          "quoted": true,
+          "text": "“Son of man, your brothers—your relatives, your fellow exiles, and the whole house of Israel—are those of whom the people of Jerusalem have said, ‘They are far away from the LORD; this land has been given to us as a possession.’ Therefore declare that this is what the Lord GOD says: ‘Although I sent them far away among the nations and scattered them among the countries, yet for a little while I have been a sanctuary for them in the countries to which they have gone.’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "17-20",
+          "quoted": true,
+          "text": "Therefore declare that this is what the Lord GOD says: ‘I will gather you from the peoples and assemble you from the countries to which you have been scattered, and I will give back to you the land of Israel.’ When they return to it, they will remove all its detestable things and all its abominations. And I will give them singleness of heart and put a new spirit within them; I will remove their heart of stone and give them a heart of flesh, so that they may follow My statutes, keep My ordinances, and practice them. Then they will be My people, and I will be their God."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "21",
+          "quoted": true,
+          "text": "But as for those whose hearts pursue detestable things and abominations, I will bring their conduct down upon their own heads, declares the Lord GOD.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "22-25",
+          "quoted": false,
+          "text": "Then the cherubim, with the wheels beside them, spread their wings, and the glory of the God of Israel was above them. And the glory of the LORD rose up from within the city and stood over the mountain east of the city. And the Spirit lifted me up and carried me back to Chaldea, to the exiles in the vision given by the Spirit of God. After the vision had gone up from me, I told the exiles everything the LORD had shown me."
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-exiles-baggage-and-false-prophets",
+      "passage": "Ezekiel 12:1-13:16",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 6057,
+        "narrator": 498,
+        "the_lord": 5559
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "2-5",
+          "quoted": true,
+          "text": "“Son of man, you are living in a rebellious house. They have eyes to see but do not see, and ears to hear but do not hear, for they are a rebellious house. Therefore, son of man, pack your bags for exile. In broad daylight, set out from your place and go to another as they watch. Perhaps they will understand, though they are a rebellious house. Bring out your baggage for exile by day, as they watch. Then in the evening, as they watch, go out like those who go into exile. As they watch, dig through the wall and carry your belongings out through it."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "6",
+          "quoted": true,
+          "text": "And as they watch, lift your bags to your shoulder and take them out at dusk; cover your face so that you cannot see the land. For I have made you a sign to the house of Israel.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "7-8",
+          "quoted": false,
+          "text": "So I did as I was commanded. I brought out my bags for exile by day, and in the evening I dug through the wall by hand. I took my belongings out at dusk, carrying them on my shoulder as they watched. And in the morning the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "9-12",
+          "quoted": true,
+          "text": "“Son of man, hasn’t the rebellious house of Israel asked you, ‘What are you doing?’ Tell them that this is what the Lord GOD says: ‘This burden concerns the prince in Jerusalem and all the house of Israel who are there.’ You are to say, ‘I am a sign to you.’ Just as it happened here, so will it be done to them; they will go into exile as captives. And at dusk the prince among them will lift his bags to his shoulder and go out. They will dig through the wall to bring him out. He will cover his face so he cannot see the land."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "13-16",
+          "quoted": true,
+          "text": "But I will spread My net over him, and he will be caught in My snare. I will bring him to Babylon, the land of the Chaldeans; yet he will not see it, and there he will die. And I will scatter to every wind all the attendants around him and all his troops, and I will draw a sword to chase after them. And they will know that I am the LORD, when I disperse them among the nations and scatter them throughout the countries. But I will spare a few of them from sword and famine and plague, so that in the nations to which they go, they can recount all their abominations. Then they will know that I am the LORD.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "17",
+          "quoted": false,
+          "text": "Moreover, the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "18-20",
+          "quoted": true,
+          "text": "“Son of man, eat your bread with trembling, and drink your water with quivering and anxiety. Then tell the people of the land that this is what the Lord GOD says about those living in Jerusalem and in the land of Israel: ‘They will eat their bread with anxiety and drink their water in dread, for their land will be stripped of everything in it because of the violence of all who dwell in it. The inhabited cities will be laid waste, and the land will become desolate. Then you will know that I am the LORD.’”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "21",
+          "quoted": false,
+          "text": "Again the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "22-25",
+          "quoted": true,
+          "text": "“Son of man, what is this proverb that you have in the land of Israel: ‘The days go by, and every vision fails’? Therefore tell them that this is what the Lord GOD says: ‘I will put an end to this proverb, and in Israel they will no longer recite it.’ But say to them: ‘The days are at hand when every vision will be fulfilled. For there will be no more false visions or flattering divinations within the house of Israel, because I, the LORD, will speak whatever word I speak, and it will be fulfilled without delay. For in your days, O rebellious house, I will speak a message and bring it to pass, declares the Lord GOD.’”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "26",
+          "quoted": false,
+          "text": "Furthermore, the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "27-28",
+          "quoted": true,
+          "text": "“Son of man, take note that the house of Israel is saying, ‘The vision that he sees is for many years from now; he prophesies about the distant future.’ Therefore tell them that this is what the Lord GOD says: ‘None of My words will be delayed any longer. The message I speak will be fulfilled, declares the Lord GOD.’”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 13,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 13,
+          "verses": "2-6",
+          "quoted": true,
+          "text": "“Son of man, prophesy against the prophets of Israel who are now prophesying. Tell those who prophesy out of their own imagination: Hear the word of the LORD! This is what the Lord GOD says: Woe to the foolish prophets who follow their own spirit yet have seen nothing. Your prophets, O Israel, are like foxes among the ruins. You did not go up to the gaps or restore the wall around the house of Israel so that it would stand in the battle on the Day of the LORD. They see false visions and speak lying divinations. They claim, ‘Thus declares the LORD,’ when the LORD did not send them; yet they wait for the fulfillment of their message."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 13,
+          "verses": "7-9",
+          "quoted": true,
+          "text": "Haven’t you seen a false vision and spoken a lying divination when you proclaim, ‘Thus declares the LORD,’ even though I have not spoken? Therefore this is what the Lord GOD says: Because you have uttered vain words and seen false visions, I am against you, declares the Lord GOD. My hand will be against the prophets who see false visions and speak lying divinations. They will not belong to the council of My people or be recorded in the register of the house of Israel, nor will they enter the land of Israel. Then you will know that I am the Lord GOD."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 13,
+          "verses": "10-13",
+          "quoted": true,
+          "text": "Because they have led My people astray, saying, ‘Peace,’ when there is no peace, and whitewashing any flimsy wall that is built, tell those whitewashing the wall that it will fall. Rain will come in torrents, I will send hailstones plunging down, and a windstorm will burst forth. Surely when the wall has fallen, you will not be asked, ‘Where is the whitewash with which you covered it?’ Therefore this is what the Lord GOD says: In My wrath I will release a windstorm, and in My anger torrents of rain and hail will fall with destructive fury."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 13,
+          "verses": "14-16",
+          "quoted": true,
+          "text": "I will tear down the wall you whitewashed and level it to the ground, so that its foundation is exposed. The city will fall, and you will be destroyed within it. Then you will know that I am the LORD. And after I have vented My wrath against the wall and against those who whitewashed it, I will say to you: ‘The wall is gone, and so are those who whitewashed it— those prophets of Israel who prophesied to Jerusalem and saw a vision of peace for her when there was no peace, declares the Lord GOD.’"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-two-eagles-and-cedar",
+      "passage": "Ezekiel 17:1-24",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 3730,
+        "narrator": 89,
+        "the_lord": 3641
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "1",
+          "quoted": false,
+          "text": "Now the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "2-5",
+          "quoted": true,
+          "text": "“Son of man, pose a riddle; speak a parable to the house of Israel and tell them that this is what the Lord GOD says: ‘A great eagle with great wings and long pinions, full of feathers of many colors, came to Lebanon and took away the top of the cedar. He plucked off its topmost shoot, carried it to the land of merchants, and planted it in a city of traders. He took some of the seed of the land and planted it in fertile soil; he placed it by abundant waters and set it out like a willow."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "6-8",
+          "quoted": true,
+          "text": "It sprouted and became a spreading vine, low in height, with branches turned toward him; yet its roots remained where it stood. So it became a vine and yielded branches and sent out shoots. But there was another great eagle with great wings and many feathers. And behold, this vine bent its roots toward him. It stretched out its branches to him from its planting bed, so that he might water it. It had been planted in good soil by abundant waters in order to yield branches and bear fruit and become a splendid vine.’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "9-10",
+          "quoted": true,
+          "text": "So you are to tell them that this is what the Lord GOD says: ‘Will it flourish? Will it not be uprooted and stripped of its fruit so that it shrivels? All its foliage will wither! It will not take a strong arm or many people to pull it up by its roots. Even if it is transplanted, will it flourish? Will it not completely wither when the east wind strikes? It will wither on the bed where it sprouted.’”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "11",
+          "quoted": false,
+          "text": "Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "12-14",
+          "quoted": true,
+          "text": "“Now say to this rebellious house: ‘Do you not know what these things mean?’ Tell them, ‘Behold, the king of Babylon came to Jerusalem, carried off its king and officials, and brought them back with him to Babylon. He took a member of the royal family and made a covenant with him, putting him under oath. Then he carried away the leading men of the land, so that the kingdom would be brought low, unable to lift itself up, surviving only by keeping his covenant."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "15-18",
+          "quoted": true,
+          "text": "But this king rebelled against Babylon by sending his envoys to Egypt to ask for horses and a large army. Will he flourish? Will the one who does such things escape? Can he break a covenant and yet escape?’ ‘As surely as I live,’ declares the Lord GOD, ‘he will die in Babylon, in the land of the king who enthroned him, whose oath he despised and whose covenant he broke. Pharaoh with his mighty army and vast horde will not help him in battle, when ramps are built and siege walls constructed to destroy many lives. He despised the oath by breaking the covenant. Seeing that he gave his hand in pledge yet did all these things, he will not escape!’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "19-21",
+          "quoted": true,
+          "text": "Therefore this is what the Lord GOD says: ‘As surely as I live, I will bring down upon his head My oath that he despised and My covenant that he broke. I will spread My net over him and catch him in My snare. I will bring him to Babylon and execute judgment upon him there for the treason he committed against Me. All his choice troops will fall by the sword, and those who survive will be scattered to every wind. Then you will know that I, the LORD, have spoken.’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "22-23",
+          "quoted": true,
+          "text": "This is what the Lord GOD says: ‘I will take a shoot from the lofty top of the cedar, and I will set it out. I will pluck a tender sprig from its topmost shoots, and I will plant it on a high and lofty mountain. I will plant it on the mountain heights of Israel so that it will bear branches; it will yield fruit and become a majestic cedar. Birds of every kind will nest under it, taking shelter in the shade of its branches."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "24",
+          "quoted": true,
+          "text": "Then all the trees of the field will know that I am the LORD. I bring the tall tree down and make the low tree tall. I dry up the green tree and make the withered tree flourish. I, the LORD, have spoken, and I have done it.’”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-the-soul-who-sins",
+      "passage": "Ezekiel 18:1-32",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 4504,
+        "narrator": 45,
+        "the_lord": 4459
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "2-6",
+          "quoted": true,
+          "text": "“What do you people mean by quoting this proverb about the land of Israel: ‘The fathers have eaten sour grapes, and the teeth of the children are set on edge’? As surely as I live, declares the Lord GOD, you will no longer quote this proverb in Israel. Behold, every soul belongs to Me; both father and son are Mine. The soul who sins is the one who will die. Now suppose a man is righteous and does what is just and right: He does not eat at the mountain or look to the idols of the house of Israel. He does not defile his neighbor’s wife or approach a woman during her period."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "7-11",
+          "quoted": true,
+          "text": "He does not oppress another, but restores the pledge to the debtor. He does not commit robbery, but gives his bread to the hungry and covers the naked with clothing. He does not engage in usury or take excess interest, but he withholds his hand from iniquity and executes true justice between men. He follows My statutes and faithfully keeps My ordinances. That man is righteous; surely he will live, declares the Lord GOD. Now suppose that man has a violent son, who sheds blood or does any of these things, though the father has done none of them: Indeed, the son eats at the mountain and defiles his neighbor’s wife."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "12-15",
+          "quoted": true,
+          "text": "He oppresses the poor and needy; he commits robbery and does not restore a pledge. He lifts his eyes to idols; he commits abominations. He engages in usury and takes excess interest. Will this son live? He will not! Since he has committed all these abominations, he will surely die; his blood will be on his own head. Now suppose this son has a son who sees all the sins his father has committed, considers them, and does not do likewise: He does not eat at the mountain or look to the idols of the house of Israel. He does not defile his neighbor’s wife."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "16-18",
+          "quoted": true,
+          "text": "He does not oppress another, or retain a pledge, or commit robbery. He gives his bread to the hungry and covers the naked with clothing. He withholds his hand from harming the poor and takes no interest or usury. He keeps My ordinances and follows My statutes. Such a man will not die for his father’s iniquity. He will surely live. As for his father, he will die for his own iniquity, because he practiced extortion, robbed his brother, and did what was wrong among his people."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "19-21",
+          "quoted": true,
+          "text": "Yet you may ask, ‘Why shouldn’t the son bear the iniquity of his father?’ Since the son has done what is just and right, carefully observing all My statutes, he will surely live. The soul who sins is the one who will die. A son will not bear the iniquity of his father, and a father will not bear the iniquity of his son. The righteousness of the righteous man will fall upon him, and the wickedness of the wicked man will fall upon him. But if the wicked man turns from all the sins he has committed, keeps all My statutes, and does what is just and right, he will surely live; he will not die."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "22-24",
+          "quoted": true,
+          "text": "None of the transgressions he has committed will be held against him. Because of the righteousness he has practiced, he will live. Do I take any pleasure in the death of the wicked? declares the Lord GOD. Wouldn’t I prefer that he turn from his ways and live? But if a righteous man turns from his righteousness and practices iniquity, committing the same abominations as the wicked, will he live? None of the righteous acts he did will be remembered. Because of the unfaithfulness and sin he has committed, he will die."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "25-28",
+          "quoted": true,
+          "text": "Yet you say, ‘The way of the Lord is not just.’ Hear now, O house of Israel: Is it My way that is unjust? Is it not your ways that are unjust? If a righteous man turns from his righteousness and practices iniquity, he will die for this. He will die because of the iniquity he has committed. But if a wicked man turns from the wickedness he has committed and does what is just and right, he will save his life. Because he considered and turned from all the transgressions he had committed, he will surely live; he will not die."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "29-32",
+          "quoted": true,
+          "text": "Yet the house of Israel says, ‘The way of the Lord is not just.’ Are My ways unjust, O house of Israel? Is it not your ways that are unjust? Therefore, O house of Israel, I will judge you, each according to his ways, declares the Lord GOD. Repent and turn from all your transgressions, so that your iniquity will not become your downfall. Cast away from yourselves all the transgressions you have committed, and fashion for yourselves a new heart and a new spirit. Why should you die, O house of Israel? For I take no pleasure in anyone’s death, declares the Lord GOD. So repent and live!"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-sign-of-ezekiels-wife",
+      "passage": "Ezekiel 24:1-27",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "people_of_israel",
+        "ezekiel"
+      ],
+      "characters": {
+        "total": 3487,
+        "narrator": 311,
+        "the_lord": 2005,
+        "people_of_israel": 63,
+        "ezekiel": 1108
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 24,
+          "verses": "1",
+          "quoted": false,
+          "text": "In the ninth year, on the tenth day of the tenth month, the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 24,
+          "verses": "2-6",
+          "quoted": true,
+          "text": "“Son of man, write down today’s date, for on this very day the king of Babylon has laid siege to Jerusalem. Now speak a parable to this rebellious house and tell them that this is what the Lord GOD says: ‘Put the pot on the fire; put it on and pour in the water. Put in the pieces of meat, every good piece—thigh and shoulder—fill it with choice bones. Take the choicest of the flock and pile the fuel beneath it. Bring it to a boil and cook the bones in it.’ Therefore this is what the Lord GOD says: ‘Woe to the city of bloodshed, to the pot now rusted, whose rust will not come off! Empty it piece by piece; cast no lots for its contents."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 24,
+          "verses": "7-11",
+          "quoted": true,
+          "text": "For the blood she shed is still within her; she poured it out on the bare rock; she did not pour it on the ground to cover it with dust. In order to stir up wrath and take vengeance, I have placed her blood on the bare rock, so that it would not be covered.’ Yes, this is what the Lord GOD says: ‘Woe to the city of bloodshed! I, too, will pile the kindling high. Pile on the logs and kindle the fire; cook the meat well and mix in the spices; let the bones be burned. Set the empty pot on its coals until it becomes hot and its copper glows. Then its impurity will melt within; its rust will be consumed."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 24,
+          "verses": "12-14",
+          "quoted": true,
+          "text": "It has frustrated every effort; its thick rust has not been removed, even by the fire. Because of the indecency of your uncleanness I tried to cleanse you, but you would not be purified from your filthiness. You will not be pure again until My wrath against you has subsided. I, the LORD, have spoken; the time is coming, and I will act. I will not refrain or show pity, nor will I relent. I will judge you according to your ways and deeds,’ declares the Lord GOD.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 24,
+          "verses": "15",
+          "quoted": false,
+          "text": "Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 24,
+          "verses": "16-17",
+          "quoted": true,
+          "text": "“Son of man, behold, I am about to take away the desire of your eyes with a fatal blow. But you must not mourn or weep or let your tears flow. Groan quietly; do not mourn for the dead. Put on your turban and strap your sandals on your feet; do not cover your lips or eat the bread of mourners.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 24,
+          "verses": "18-19",
+          "quoted": false,
+          "text": "So I spoke to the people in the morning, and in the evening my wife died. And the next morning I did as I had been commanded. Then the people asked me,"
+        },
+        {
+          "speaker": "people_of_israel",
+          "chapter": 24,
+          "verses": "19",
+          "quoted": true,
+          "text": "“Won’t you tell us what these things you are doing mean to us?”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 24,
+          "verses": "20",
+          "quoted": false,
+          "text": "So I answered them,"
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 24,
+          "verses": "20-23",
+          "quoted": true,
+          "text": "“The word of the LORD came to me, saying: Tell the house of Israel that this is what the Lord GOD says: ‘I am about to desecrate My sanctuary, the pride of your power, the desire of your eyes, and the delight of your soul. And the sons and daughters you left behind will fall by the sword.’ Then you will do as I have done: You will not cover your lips or eat the bread of mourners. Your turbans will remain on your heads and your sandals on your feet. You will not mourn or weep, but you will waste away because of your sins, and you will groan among yourselves."
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 24,
+          "verses": "24-27",
+          "quoted": true,
+          "text": "‘Thus Ezekiel will be a sign for you; you will do everything that he has done. When this happens, you will know that I am the Lord GOD.’ And you, son of man, know that on the day I take away their stronghold, their pride and joy—the desire of their eyes which uplifted their souls—and their sons and daughters as well, on that day a fugitive will come and tell you the news. On that day your mouth will be opened to him who has escaped; you will speak and no longer be mute. So you will be a sign to them, and they will know that I am the LORD.”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-lament-over-tyre",
+      "passage": "Ezekiel 28:1-19",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 2607,
+        "narrator": 90,
+        "the_lord": 2517
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 28,
+          "verses": "1",
+          "quoted": false,
+          "text": "And the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 28,
+          "verses": "2-6",
+          "quoted": true,
+          "text": "“Son of man, tell the ruler of Tyre that this is what the Lord GOD says: Your heart is proud, and you have said, ‘I am a god; I sit in the seat of gods in the heart of the sea.’ Yet you are a man and not a god, though you have regarded your heart as that of a god. Behold, you are wiser than Daniel; no secret is hidden from you! By your wisdom and understanding you have gained your wealth and amassed gold and silver for your treasuries. By your great skill in trading you have increased your wealth, but your heart has grown proud because of it. Therefore this is what the Lord GOD says: Because you regard your heart as the heart of a god,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 28,
+          "verses": "7-10",
+          "quoted": true,
+          "text": "behold, I will bring foreigners against you, the most ruthless of nations. They will draw their swords against the beauty of your wisdom and will defile your splendor. They will bring you down to the Pit, and you will die a violent death in the heart of the seas. Will you still say, ‘I am a god,’ in the presence of those who slay you? You will be only a man, not a god, in the hands of those who wound you. You will die the death of the uncircumcised at the hands of foreigners. For I have spoken, declares the Lord GOD.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 28,
+          "verses": "11",
+          "quoted": false,
+          "text": "Again the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 28,
+          "verses": "12-14",
+          "quoted": true,
+          "text": "“Son of man, take up a lament for the king of Tyre and tell him that this is what the Lord GOD says: ‘You were the seal of perfection, full of wisdom and perfect in beauty. You were in Eden, the garden of God. Every kind of precious stone adorned you: ruby, topaz, and diamond, beryl, onyx, and jasper, sapphire, turquoise, and emerald. Your mountings and settings were crafted in gold, prepared on the day of your creation. You were anointed as a guardian cherub, for I had ordained you. You were on the holy mountain of God; you walked among the fiery stones."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 28,
+          "verses": "15-17",
+          "quoted": true,
+          "text": "From the day you were created you were blameless in your ways—until wickedness was found in you. By the vastness of your trade, you were filled with violence, and you sinned. So I drove you in disgrace from the mountain of God, and I banished you, O guardian cherub, from among the fiery stones. Your heart grew proud of your beauty; you corrupted your wisdom because of your splendor; so I cast you to the earth; I made you a spectacle before kings."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 28,
+          "verses": "18-19",
+          "quoted": true,
+          "text": "By the multitude of your iniquities and the dishonesty of your trading you have profaned your sanctuaries. So I made fire come from within you, and it consumed you. I reduced you to ashes on the ground in the eyes of all who saw you. All the nations who know you are appalled over you. You have come to a horrible end and will be no more.’”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-oracle-against-egypt",
+      "passage": "Ezekiel 29:1-21",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 3303,
+        "narrator": 203,
+        "the_lord": 3100
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 29,
+          "verses": "1",
+          "quoted": false,
+          "text": "In the tenth year, on the twelfth day of the tenth month, the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 29,
+          "verses": "2-4",
+          "quoted": true,
+          "text": "“Son of man, set your face against Pharaoh king of Egypt and prophesy against him and against all Egypt. Speak to him and tell him that this is what the Lord GOD says: Behold, I am against you, O Pharaoh king of Egypt, O great monster who lies among his rivers, who says, ‘The Nile is mine; I made it myself.’ But I will put hooks in your jaws and cause the fish of your streams to cling to your scales. I will haul you up out of your rivers, and all the fish of your streams will cling to your scales."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 29,
+          "verses": "5-8",
+          "quoted": true,
+          "text": "I will leave you in the desert, you and all the fish of your streams. You will fall on the open field and will not be taken away or gathered for burial. I have given you as food to the beasts of the earth and the birds of the air. Then all the people of Egypt will know that I am the LORD. For you were only a staff of reeds to the house of Israel. When Israel took hold of you with their hands, you splintered, tearing all their shoulders; when they leaned on you, you broke, and their backs were wrenched. Therefore this is what the Lord GOD says: I will bring a sword against you and cut off from you man and beast."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 29,
+          "verses": "9-12",
+          "quoted": true,
+          "text": "The land of Egypt will become a desolate wasteland. Then they will know that I am the LORD. Because you said, ‘The Nile is mine; I made it,’ therefore I am against you and against your rivers. I will turn the land of Egypt into a ruin, a desolate wasteland from Migdol to Syene, and as far as the border of Cush. No foot of man or beast will pass through, and it will be uninhabited for forty years. I will make the land of Egypt a desolation among desolate lands, and her cities will lie desolate for forty years among the ruined cities. And I will disperse the Egyptians among the nations and scatter them throughout the countries."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 29,
+          "verses": "13-16",
+          "quoted": true,
+          "text": "For this is what the Lord GOD says: At the end of forty years I will gather the Egyptians from the nations to which they were scattered. I will restore Egypt from captivity and bring them back to the land of Pathros, the land of their origin. There they will be a lowly kingdom. Egypt will be the lowliest of kingdoms and will never again exalt itself above the nations. For I will diminish Egypt so that it will never again rule over the nations. Egypt will never again be an object of trust for the house of Israel, but will remind them of their iniquity in turning to the Egyptians. Then they will know that I am the Lord GOD.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 29,
+          "verses": "17",
+          "quoted": false,
+          "text": "In the twenty-seventh year, on the first day of the first month, the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 29,
+          "verses": "18-20",
+          "quoted": true,
+          "text": "“Son of man, Nebuchadnezzar king of Babylon caused his army to labor strenuously against Tyre. Every head was made bald and every shoulder made raw. But he and his army received no wages from Tyre for the labor they expended on it. Therefore this is what the Lord GOD says: I will give the land of Egypt to Nebuchadnezzar king of Babylon, who will carry off its wealth, seize its spoil, and remove its plunder. This will be the wages for his army. I have given him the land of Egypt as the reward for his labor, because it was done for Me, declares the Lord GOD."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 29,
+          "verses": "21",
+          "quoted": true,
+          "text": "In that day I will cause a horn to sprout for the house of Israel, and I will open your mouth to speak among them. Then they will know that I am the LORD.”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-watchman-and-fall-of-jerusalem",
+      "passage": "Ezekiel 33:1-33",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 5328,
+        "narrator": 405,
+        "the_lord": 4923
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 33,
+          "verses": "1",
+          "quoted": false,
+          "text": "Again the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "2-5",
+          "quoted": true,
+          "text": "“Son of man, speak to your people and tell them: ‘Suppose I bring the sword against a land, and the people of that land choose a man from among them, appointing him as their watchman, and he sees the sword coming against that land and blows the ram’s horn to warn the people. Then if anyone hears the sound of the horn but fails to heed the warning, and the sword comes and takes him away, his blood will be on his own head. Since he heard the sound of the horn but failed to heed the warning, his blood will be on his own head. If he had heeded the warning, he would have saved his life."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "6-8",
+          "quoted": true,
+          "text": "But if the watchman sees the sword coming and fails to blow the horn to warn the people, and the sword comes and takes away a life, then that one will be taken away in his iniquity, but I will hold the watchman accountable for his blood.’ As for you, O son of man, I have made you a watchman for the house of Israel; so hear the word from My mouth and give them the warning from Me. If I say to the wicked, ‘O wicked man, you will surely die,’ but you do not speak out to dissuade him from his way, then that wicked man will die in his iniquity, yet I will hold you accountable for his blood."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "9-11",
+          "quoted": true,
+          "text": "But if you warn the wicked man to turn from his way, and he does not turn from it, he will die in his iniquity, but you will have saved your life. Now as for you, son of man, tell the house of Israel that this is what they have said: ‘Our transgressions and our sins are heavy upon us, and we are wasting away because of them! How can we live?’ Say to them: ‘As surely as I live, declares the Lord GOD, I take no pleasure in the death of the wicked, but rather that the wicked should turn from their ways and live. Turn! Turn from your evil ways! For why should you die, O house of Israel?’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "12-13",
+          "quoted": true,
+          "text": "Therefore, son of man, say to your people: ‘The righteousness of the righteous man will not deliver him in the day of his transgression; neither will the wickedness of the wicked man cause him to stumble on the day he turns from his wickedness. Nor will the righteous man be able to survive by his righteousness on the day he sins.’ If I tell the righteous man that he will surely live, but he then trusts in his righteousness and commits iniquity, then none of his righteous works will be remembered; he will die because of the iniquity he has committed."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "14-18",
+          "quoted": true,
+          "text": "But if I tell the wicked man, ‘You will surely die,’ and he turns from his sin and does what is just and right— if he restores a pledge, makes restitution for what he has stolen, and walks in the statutes of life without practicing iniquity—then he will surely live; he will not die. None of the sins he has committed will be held against him. He has done what is just and right; he will surely live. Yet your people say, ‘The way of the Lord is not just.’ But it is their way that is not just. If a righteous man turns from his righteousness and commits iniquity, he will die for it."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "19-20",
+          "quoted": true,
+          "text": "But if a wicked man turns from his wickedness and does what is just and right, he will live because of this. Yet you say, ‘The way of the Lord is not just.’ But I will judge each of you according to his ways, O house of Israel.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 33,
+          "verses": "21",
+          "quoted": false,
+          "text": "In the twelfth year of our exile, on the fifth day of the tenth month, a fugitive from Jerusalem came to me and reported,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "21",
+          "quoted": true,
+          "text": "“The city has been taken!”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 33,
+          "verses": "22-23",
+          "quoted": false,
+          "text": "Now the evening before the fugitive arrived, the hand of the LORD was upon me, and He opened my mouth before the man came to me in the morning. So my mouth was opened and I was no longer mute. Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "24-26",
+          "quoted": true,
+          "text": "“Son of man, those living in the ruins in the land of Israel are saying, ‘Abraham was only one man, yet he possessed the land. But we are many; surely the land has been given to us as a possession.’ Therefore tell them that this is what the Lord GOD says: ‘You eat meat with the blood in it, lift up your eyes to your idols, and shed blood. Should you then possess the land? You have relied on your swords, you have committed detestable acts, and each of you has defiled his neighbor’s wife. Should you then possess the land?’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "27-29",
+          "quoted": true,
+          "text": "Tell them that this is what the Lord GOD says: ‘As surely as I live, those in the ruins will fall by the sword, those in the open field I will give to be devoured by wild animals, and those in the strongholds and caves will die by plague. I will make the land a desolate waste, and the pride of her strength will come to an end. The mountains of Israel will become desolate, so that no one will pass through. Then they will know that I am the LORD, when I have made the land a desolate waste because of all the abominations they have committed.’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "30-32",
+          "quoted": true,
+          "text": "As for you, son of man, your people are talking about you near the city walls and in the doorways of their houses. One speaks to another, each saying to his brother, ‘Come and hear the message that has come from the LORD!’ So My people come to you as usual, sit before you, and hear your words; but they do not put them into practice. Although they express love with their mouths, their hearts pursue dishonest gain. Indeed, you are to them like a singer of love songs with a beautiful voice, who skillfully plays an instrument. They hear your words but do not put them into practice."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 33,
+          "verses": "33",
+          "quoted": true,
+          "text": "So when it comes to pass—and surely it will come—then they will know that a prophet has been among them.”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-shepherds-and-the-true-shepherd",
+      "passage": "Ezekiel 34:1-31",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 4413,
+        "narrator": 45,
+        "the_lord": 4368
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 34,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "2-5",
+          "quoted": true,
+          "text": "“Son of man, prophesy against the shepherds of Israel. Prophesy and tell them that this is what the Lord GOD says: ‘Woe to the shepherds of Israel, who only feed themselves! Should not the shepherds feed their flock? You eat the fat, wear the wool, and butcher the fattened sheep, but you do not feed the flock. You have not strengthened the weak, healed the sick, bound up the injured, brought back the strays, or searched for the lost. Instead, you have ruled them with violence and cruelty. They were scattered for lack of a shepherd, and when they were scattered they became food for all the wild beasts."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "6-9",
+          "quoted": true,
+          "text": "My flock went astray on all the mountains and every high hill. They were scattered over the face of all the earth, with no one to search for them or seek them out.’ Therefore, you shepherds, hear the word of the LORD: ‘As surely as I live, declares the Lord GOD, because My flock lacks a shepherd and has become prey and food for every wild beast, and because My shepherds did not search for My flock but fed themselves instead, therefore, you shepherds, hear the word of the LORD!’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "10-12",
+          "quoted": true,
+          "text": "This is what the Lord GOD says: ‘Behold, I am against the shepherds, and I will demand from them My flock and remove them from tending the flock, so that they can no longer feed themselves. For I will deliver My flock from their mouths, and it will no longer be food for them.’ For this is what the Lord GOD says: ‘Behold, I Myself will search for My flock and seek them out. As a shepherd looks for his scattered sheep when he is among the flock, so I will look for My flock. I will rescue them from all the places to which they were scattered on a day of clouds and darkness."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "13-16",
+          "quoted": true,
+          "text": "I will bring them out from the peoples, gather them from the countries, and bring them into their own land. I will feed them on the mountains of Israel, in the ravines, and in all the settlements of the land. I will feed them in good pasture, and the lofty mountains of Israel will be their grazing land. There they will lie down in a good grazing land; they will feed in rich pasture on the mountains of Israel. I will tend My flock and make them lie down, declares the Lord GOD. I will seek the lost, bring back the strays, bind up the broken, and strengthen the weak; but the sleek and strong I will destroy. I will shepherd them with justice.’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "17-20",
+          "quoted": true,
+          "text": "This is what the Lord GOD says to you, My flock: ‘I will judge between one sheep and another, between the rams and the goats. Is it not enough for you to feed on the good pasture? Must you also trample the rest of the pasture with your feet? Is it not enough for you to drink the clear waters? Must you also muddy the rest with your feet? Why must My flock feed on what your feet have trampled, and drink what your feet have muddied?’ Therefore this is what the Lord GOD says to them: ‘Behold, I Myself will judge between the fat sheep and the lean sheep."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "21-25",
+          "quoted": true,
+          "text": "Since you shove with flank and shoulder, butting all the weak ones with your horns until you have scattered them abroad, I will save My flock, and they will no longer be prey. I will judge between one sheep and another. I will appoint over them one shepherd, My servant David, and he will feed them. He will feed them and be their shepherd. I, the LORD, will be their God, and My servant David will be a prince among them. I, the LORD, have spoken. I will make with them a covenant of peace and rid the land of wild animals, so that they may dwell securely in the wilderness and sleep in the forest."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "26-28",
+          "quoted": true,
+          "text": "I will make them and the places around My hill a blessing. I will send down showers in season—showers of blessing. The trees of the field will give their fruit, and the land will yield its produce; My flock will be secure in their land. Then they will know that I am the LORD, when I have broken the bars of their yoke and delivered them from the hands that enslaved them. They will no longer be prey for the nations, and the beasts of the earth will not consume them. They will dwell securely, and no one will frighten them."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 34,
+          "verses": "29-31",
+          "quoted": true,
+          "text": "And I will raise up for them a garden of renown, and they will no longer be victims of famine in the land or bear the scorn of the nations. Then they will know that I, the LORD their God, am with them, and that they, the house of Israel, are My people,’ declares the Lord GOD. ‘You are My flock, the sheep of My pasture, My people, and I am your God,’ declares the Lord GOD.”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-new-heart-and-new-spirit",
+      "passage": "Ezekiel 36:16-38",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 3332,
+        "narrator": 46,
+        "the_lord": 3286
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 36,
+          "verses": "16",
+          "quoted": false,
+          "text": "Again the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 36,
+          "verses": "17-20",
+          "quoted": true,
+          "text": "“Son of man, when the people of Israel lived in their land, they defiled it by their own ways and deeds. Their behavior before Me was like the uncleanness of a woman’s impurity. So I poured out My wrath upon them because of the blood they had shed on the land, and because they had defiled it with their idols. I dispersed them among the nations, and they were scattered throughout the lands. I judged them according to their ways and deeds. And wherever they went among the nations, they profaned My holy name, because it was said of them, ‘These are the people of the LORD, yet they had to leave His land.’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 36,
+          "verses": "21-23",
+          "quoted": true,
+          "text": "But I had concern for My holy name, which the house of Israel had profaned among the nations to which they had gone. Therefore tell the house of Israel that this is what the Lord GOD says: It is not for your sake that I will act, O house of Israel, but for My holy name, which you profaned among the nations to which you went. I will show the holiness of My great name, which has been profaned among the nations—the name you have profaned among them. Then the nations will know that I am the LORD, declares the Lord GOD, when I show My holiness in you before their eyes."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 36,
+          "verses": "24-28",
+          "quoted": true,
+          "text": "For I will take you from among the nations and gather you out of all the countries, and I will bring you back into your own land. I will also sprinkle clean water on you, and you will be clean. I will cleanse you from all your impurities and all your idols. I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. And I will put My Spirit within you and cause you to walk in My statutes and to carefully observe My ordinances. Then you will live in the land that I gave your forefathers; you will be My people, and I will be your God."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 36,
+          "verses": "29-32",
+          "quoted": true,
+          "text": "I will save you from all your uncleanness. I will summon the grain and make it plentiful, and I will not bring famine upon you. I will also make the fruit of the trees and the crops of the field plentiful, so that you will no longer bear reproach among the nations on account of famine. Then you will remember your evil ways and wicked deeds, and you will loathe yourselves for your iniquities and abominations. It is not for your sake that I will act, declares the Lord GOD—let it be known to you. Be ashamed and disgraced for your ways, O house of Israel!"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 36,
+          "verses": "33-36",
+          "quoted": true,
+          "text": "This is what the Lord GOD says: On the day I cleanse you from all your iniquities, I will cause the cities to be resettled and the ruins to be rebuilt. The desolate land will be cultivated instead of lying desolate in the sight of all who pass through. Then they will say, ‘This land that was desolate has become like the garden of Eden. The cities that were once ruined, desolate, and destroyed are now fortified and inhabited.’ Then the nations around you that remain will know that I, the LORD, have rebuilt what was destroyed, and I have replanted what was desolate. I, the LORD, have spoken, and I will do it."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 36,
+          "verses": "37-38",
+          "quoted": true,
+          "text": "This is what the Lord GOD says: Once again I will hear the plea of the house of Israel and do for them this: I will multiply their people like a flock. Like the numerous flocks for sacrifices at Jerusalem during her appointed feasts, so the ruined cities will be filled with flocks of people. Then they will know that I am the LORD.”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-valley-of-dry-bones",
+      "passage": "Ezekiel 37:1-28",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "ezekiel"
+      ],
+      "characters": {
+        "total": 4207,
+        "narrator": 775,
+        "the_lord": 3416,
+        "ezekiel": 16
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 37,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "The hand of the LORD was upon me, and He brought me out by His Spirit and set me down in the middle of the valley, and it was full of bones. He led me all around among them, and I saw a great many bones on the floor of the valley, and indeed, they were very dry. Then He asked me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "3",
+          "quoted": true,
+          "text": "“Son of man, can these bones come to life?”“O Lord GOD,”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 37,
+          "verses": "3",
+          "quoted": false,
+          "text": "I replied,"
+        },
+        {
+          "speaker": "ezekiel",
+          "chapter": 37,
+          "verses": "3",
+          "quoted": true,
+          "text": "“only You know.”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 37,
+          "verses": "4",
+          "quoted": false,
+          "text": "And He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "4-6",
+          "quoted": true,
+          "text": "“Prophesy concerning these bones and tell them, ‘Dry bones, hear the word of the LORD! This is what the Lord GOD says to these bones: I will cause breath to enter you, and you will come to life. I will attach tendons to you and make flesh grow upon you and cover you with skin. I will put breath within you so that you will come to life. Then you will know that I am the LORD.’”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 37,
+          "verses": "7-9",
+          "quoted": false,
+          "text": "So I prophesied as I had been commanded. And as I prophesied, there was suddenly a noise, a rattling, and the bones came together, bone to bone. As I looked on, tendons appeared on them, flesh grew, and skin covered them; but there was no breath in them. Then He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "9",
+          "quoted": true,
+          "text": "“Prophesy to the breath; prophesy, son of man, and tell the breath that this is what the Lord GOD says: Come from the four winds, O breath, and breathe into these slain, so that they may live!”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 37,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "So I prophesied as He had commanded me, and the breath entered them, and they came to life and stood on their feet—a vast army. Then He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "11-14",
+          "quoted": true,
+          "text": "“Son of man, these bones are the whole house of Israel. Look, they are saying, ‘Our bones are dried up, and our hope has perished; we are cut off.’ Therefore prophesy and tell them that this is what the Lord GOD says: ‘O My people, I will open your graves and bring you up from them, and I will bring you back to the land of Israel. Then you, My people, will know that I am the LORD, when I open your graves and bring you up from them. I will put My Spirit in you and you will live, and I will settle you in your own land. Then you will know that I, the LORD, have spoken, and I will do it, declares the LORD.’”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 37,
+          "verses": "15",
+          "quoted": false,
+          "text": "Again the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "16-18",
+          "quoted": true,
+          "text": "“And you, son of man, take a single stick and write on it: ‘Belonging to Judah and to the Israelites associated with him.’ Then take another stick and write on it: ‘Belonging to Joseph—the stick of Ephraim—and to all the house of Israel associated with him.’ Then join them together into one stick, so that they become one in your hand. When your people ask you, ‘Won’t you explain to us what you mean by these?’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "19-21",
+          "quoted": true,
+          "text": "you are to tell them that this is what the Lord GOD says: ‘I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel associated with him, and I will put them together with the stick of Judah. I will make them into a single stick, and they will become one in My hand.’ When the sticks on which you write are in your hand and in full view of the people, you are to tell them that this is what the Lord GOD says: ‘I will take the Israelites out of the nations to which they have gone, and I will gather them from all around and bring them into their own land."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "22-24",
+          "quoted": true,
+          "text": "I will make them one nation in the land, on the mountains of Israel, and one king will rule over all of them. Then they will no longer be two nations and will never again be divided into two kingdoms. They will no longer defile themselves with their idols or detestable images, or with any of their transgressions. I will save them from all their apostasies by which they sinned, and I will cleanse them. Then they will be My people, and I will be their God. My servant David will be king over them, and there will be one shepherd for all of them. They will follow My ordinances and keep and observe My statutes."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 37,
+          "verses": "25-28",
+          "quoted": true,
+          "text": "They will live in the land that I gave to My servant Jacob, where your fathers lived. They will live there forever with their children and grandchildren, and My servant David will be their prince forever. And I will make a covenant of peace with them; it will be an everlasting covenant. I will establish them and multiply them, and I will set My sanctuary among them forever. My dwelling place will be with them; I will be their God, and they will be My people. Then the nations will know that I the LORD sanctify Israel, when My sanctuary is among them forever.’”"
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-gog-of-magog",
+      "passage": "Ezekiel 38:1-23",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 3679,
+        "narrator": 44,
+        "the_lord": 3635
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 38,
+          "verses": "1",
+          "quoted": false,
+          "text": "And the word of the LORD came to me, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 38,
+          "verses": "2-6",
+          "quoted": true,
+          "text": "“Son of man, set your face against Gog of the land of Magog, the chief prince of Meshech and Tubal. Prophesy against him and declare that this is what the Lord GOD says: Behold, I am against you, O Gog, chief prince of Meshech and Tubal. I will turn you around, put hooks in your jaws, and bring you out with all your army—your horses, your horsemen in full armor, and a great company armed with shields and bucklers, all brandishing their swords. Persia, Cush, and Put will accompany them, all with shields and helmets, as well as Gomer with all its troops, and Beth-togarmah from the far north with all its troops—the many nations with you."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 38,
+          "verses": "7-10",
+          "quoted": true,
+          "text": "Get ready; prepare yourself, you and all your company gathered around you; you will be their guard. After a long time you will be summoned. In the latter years you will enter a land that has recovered from war, whose people were gathered from many nations to the mountains of Israel, which had long been desolate. They had been brought out from the nations, and all now dwell securely. You and all your troops, and many peoples with you will go up, advancing like a thunderstorm; you will be like a cloud covering the land. This is what the Lord GOD says: On that day, thoughts will arise in your mind, and you will devise an evil plan."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 38,
+          "verses": "11-12",
+          "quoted": true,
+          "text": "You will say, ‘I will go up against a land of unwalled villages; I will come against a quiet people who dwell securely, all of them living without walls or bars or gates— in order to seize the spoil and carry off the plunder, to turn a hand against the desolate places now inhabited and against a people gathered from the nations, who have acquired livestock and possessions and who live at the center of the land.’"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 38,
+          "verses": "13-15",
+          "quoted": true,
+          "text": "Sheba and Dedan and the merchants of Tarshish with all its villages will ask, ‘Have you come to capture the plunder? Have you assembled your hordes to carry away loot, to make off with silver and gold, to take cattle and goods, to seize great spoil?’ Therefore prophesy, son of man, and tell Gog that this is what the Lord GOD says: On that day when My people Israel are dwelling securely, will you not take notice of this? And you will come from your place out of the far north—you and many peoples with you, all riding horses—a mighty horde, a huge army."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 38,
+          "verses": "16-18",
+          "quoted": true,
+          "text": "You will advance against My people Israel like a cloud covering the land. It will happen in the latter days, O Gog, that I will bring you against My land, so that the nations may know Me when I show Myself holy in you before their eyes. This is what the Lord GOD says: Are you the one of whom I have spoken in former days through My servants, the prophets of Israel, who in those times prophesied for years that I would bring you against them? Now on that day when Gog comes against the land of Israel, declares the Lord GOD, My wrath will flare up."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 38,
+          "verses": "19-21",
+          "quoted": true,
+          "text": "In My zeal and fiery rage I proclaim that on that day there will be a great earthquake in the land of Israel. The fish of the sea, the birds of the air, the beasts of the field, every creature that crawls upon the ground, and all mankind on the face of the earth will tremble at My presence. The mountains will be thrown down, the cliffs will collapse, and every wall will fall to the ground. And I will summon a sword against Gog on all My mountains, declares the Lord GOD, and every man’s sword will be against his brother."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 38,
+          "verses": "22-23",
+          "quoted": true,
+          "text": "I will execute judgment upon him with plague and bloodshed. I will pour out torrents of rain, hailstones, fire, and sulfur on him and on his troops and on the many nations with him. I will magnify and sanctify Myself, and I will reveal Myself in the sight of many nations. Then they will know that I am the LORD."
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-glory-returns-to-the-temple",
+      "passage": "Ezekiel 43:1-12",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1922,
+        "narrator": 648,
+        "the_lord": 1274
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 43,
+          "verses": "1-7",
+          "quoted": false,
+          "text": "Then the man brought me back to the gate that faces east, and I saw the glory of the God of Israel coming from the east. His voice was like the roar of many waters, and the earth shone with His glory. The vision I saw was like the vision I had seen when He came to destroy the city and like the visions I had seen by the River Kebar. I fell facedown, and the glory of the LORD entered the temple through the gate facing east. Then the Spirit lifted me up and brought me into the inner court, and the glory of the LORD filled the temple. While the man was standing beside me, I heard someone speaking to me from inside the temple, and He said to me,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 43,
+          "verses": "7-8",
+          "quoted": true,
+          "text": "“Son of man, this is the place of My throne and the place for the soles of My feet, where I will dwell among the Israelites forever. The house of Israel will never again defile My holy name—neither they nor their kings—by their prostitution and by the funeral offerings for their kings at their deaths. When they placed their threshold next to My threshold and their doorposts beside My doorposts, with only a wall between Me and them, they defiled My holy name by the abominations they committed. Therefore I have consumed them in My anger."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 43,
+          "verses": "9-11",
+          "quoted": true,
+          "text": "Now let them remove far from Me their prostitution and the funeral offerings for their kings, and I will dwell among them forever. As for you, son of man, describe the temple to the people of Israel, so that they may be ashamed of their iniquities. Let them measure the plan, and if they are ashamed of all they have done, then make known to them the design of the temple—its arrangement and its exits and entrances—its whole design along with all its statutes, forms, and laws. Write it down in their sight, so that they may keep its complete design and all its statutes and may carry them out."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 43,
+          "verses": "12",
+          "quoted": true,
+          "text": "This is the law of the temple: All its surrounding territory on top of the mountain will be most holy. Yes, this is the law of the temple."
+        }
+      ]
+    },
+    {
+      "sceneId": "ezekiel-river-of-life-and-lord-is-there",
+      "passage": "Ezekiel 47:1-12",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "bronze_guide"
+      ],
+      "characters": {
+        "total": 1924,
+        "narrator": 1048,
+        "the_lord": 30,
+        "bronze_guide": 846
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Then the man brought me back to the entrance of the temple, and I saw water flowing from under the threshold of the temple toward the east (for the temple faced east). The water was coming down from under the south side of the temple, south of the altar. Next he brought me out through the north gate and led me around the outside to the outer gate facing east, and there I saw the water trickling out from the south side. As the man went eastward with a measuring line in his hand, he measured off a thousand cubits and led me through ankle-deep water."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "4-5",
+          "quoted": false,
+          "text": "Then he measured off a thousand cubits and led me through knee-deep water. Again he measured a thousand cubits and led me through waist-deep water. Once again he measured off a thousand cubits, but now it was a river that I could not cross, because the water had risen and was deep enough for swimming—a river that could not be crossed on foot."
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 47,
+          "verses": "6",
+          "quoted": true,
+          "text": "“Son of man, do you see this?”"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 47,
+          "verses": "6-8",
+          "quoted": false,
+          "text": "he asked. Then he led me back to the bank of the river. When I arrived, I saw a great number of trees along both banks of the river. And he said to me,"
+        },
+        {
+          "speaker": "bronze_guide",
+          "chapter": 47,
+          "verses": "8-11",
+          "quoted": true,
+          "text": "“This water flows out to the eastern region and goes down into the Arabah. When it empties into the Dead Sea, the water there becomes fresh. Wherever the river flows, there will be swarms of living creatures and a great number of fish, because it flows there and makes the waters fresh; so wherever the river flows, everything will flourish. Fishermen will stand by the shore; from En-gedi to En-eglaim they will spread their nets to catch fish of many kinds, like the fish of the Great Sea. But the swamps and marshes will not become fresh; they will be left for salt."
+        },
+        {
+          "speaker": "bronze_guide",
+          "chapter": 47,
+          "verses": "12",
+          "quoted": true,
+          "text": "Along both banks of the river, fruit trees of all kinds will grow. Their leaves will not wither, and their fruit will not fail. Each month they will bear fruit, because the water from the sanctuary flows to them. Their fruit will be used for food and their leaves for healing.”"
+        }
+      ]
+    }
+  ]
+}

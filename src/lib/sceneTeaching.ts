@@ -6,6 +6,7 @@ import leviticus from "@/data/scene-teaching/leviticus.json";
 import numbers from "@/data/scene-teaching/numbers.json";
 import deuteronomy from "@/data/scene-teaching/deuteronomy.json";
 import ruth from "@/data/scene-teaching/ruth.json";
+import zephaniahTeaching from "@/data/scene-teaching/zephaniah.json";
 import joshua from "@/data/scene-teaching/joshua.json";
 import firstKings from "@/data/scene-teaching/1-kings.json";
 import secondSamuel from "@/data/scene-teaching/2-samuel.json";
@@ -34,6 +35,7 @@ const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
   numbers: (numbers as { scenes: Record<string, SceneTeaching> }).scenes,
   deuteronomy: (deuteronomy as { scenes: Record<string, SceneTeaching> }).scenes,
   ruth: (ruth as { scenes: Record<string, SceneTeaching> }).scenes,
+  zephaniah: (zephaniahTeaching as { scenes: Record<string, SceneTeaching> }).scenes,
   joshua: (joshua as { scenes: Record<string, SceneTeaching> }).scenes,
   "1-kings": (firstKings as { scenes: Record<string, SceneTeaching> }).scenes,
   "2-samuel": (secondSamuel as { scenes: Record<string, SceneTeaching> }).scenes,

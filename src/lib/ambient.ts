@@ -572,6 +572,13 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Zephaniah
+  "zephaniah-sweeping-judgment-idolatry-in-judah": "city",
+  "zephaniah-day-of-the-lord-fish-gate-wail": "night",
+  "zephaniah-gather-seek-humility": "garden",
+  "zephaniah-oracles-against-the-nations": "sea",
+  "zephaniah-woe-rebellious-city-pure-lips": "city",
+  "zephaniah-sing-daughter-of-zion": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

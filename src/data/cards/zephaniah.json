@@ -1,0 +1,91 @@
+{
+  "_note": "Collectible character and promise cards for Zephaniah (living biblical scenery; excludes Narrator).",
+  "cards": [
+    {
+      "id": "char-zephaniah-son-of-cushi",
+      "title": "Zephaniah son of Cushi",
+      "type": "character",
+      "bookId": "zephaniah",
+      "sceneId": "zephaniah-sweeping-judgment-idolatry-in-judah",
+      "passageRef": "Zephaniah 1:1",
+      "blurb": "The prophet who received the word of the LORD in the days of King Josiah. From a Jerusalem rooftop stairway, with incense smoke rising from idol worship, he announces that the Day of the LORD is near—and that the same LORD will one day rejoice over His people with singing.",
+      "keyMoment": "“This is the word of the LORD that came to Zephaniah son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah son of Amon king of Judah:” (Zephaniah 1:1).",
+      "characterId": "zephaniah-son-of-cushi",
+      "era": "Divided kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/zephaniah/char-zephaniah-son-of-cushi.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-josiah-king-of-judah",
+      "title": "King Josiah of Judah",
+      "type": "character",
+      "bookId": "zephaniah",
+      "sceneId": "zephaniah-sweeping-judgment-idolatry-in-judah",
+      "passageRef": "Zephaniah 1:1",
+      "blurb": "The young king of Judah, son of Amon, in whose reign Zephaniah prophesied. Josiah sought the LORD and led reforms that removed idols and pagan priests from Judah (2 Kings 22–23), the setting for Zephaniah's call to turn back to the LORD.",
+      "keyMoment": "“…in the days of Josiah son of Amon king of Judah:” (Zephaniah 1:1).",
+      "characterId": "josiah-king-of-judah",
+      "era": "Divided kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/zephaniah/char-josiah-king-of-judah.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-humble-remnant-of-israel",
+      "title": "The Humble Remnant of Israel",
+      "type": "character",
+      "bookId": "zephaniah",
+      "sceneId": "zephaniah-gather-seek-humility",
+      "passageRef": "Zephaniah 2:3; 3:12–13",
+      "blurb": "The humble of the earth who carry out God's justice. Called to seek the LORD, righteousness, and humility, they become the meek and humble people God leaves in Jerusalem, who trust in His name, feed and lie down with no one to make them tremble, and sing for joy.",
+      "keyMoment": "“But I will leave within you a meek and humble people, and they will trust in the name of the LORD.” (Zephaniah 3:12).",
+      "characterId": "humble-remnant-of-israel",
+      "era": "Divided kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/zephaniah/char-humble-remnant-of-israel.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-complacent-officials-merchants-of-jerusalem",
+      "title": "The Complacent Officials & Merchants of Jerusalem",
+      "type": "character",
+      "bookId": "zephaniah",
+      "sceneId": "zephaniah-day-of-the-lord-fish-gate-wail",
+      "passageRef": "Zephaniah 1:8–12",
+      "blurb": "The princes, royal sons, and merchants of Jerusalem's market district who grew settled and complacent, trusting wealth and saying the LORD would do nothing. The LORD warned He would search Jerusalem with lamps and that neither silver nor gold could deliver them.",
+      "keyMoment": "“And at that time I will search Jerusalem with lamps and punish the men settled in complacency, who say to themselves, ‘The LORD will do nothing, either good or bad.’” (Zephaniah 1:12).",
+      "characterId": "complacent-officials-merchants-of-jerusalem",
+      "era": "Divided kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/zephaniah/char-complacent-officials-merchants-of-jerusalem.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "promise-zephaniah-seek-righteousness-seek-humility",
+      "title": "Seek Righteousness, Seek Humility",
+      "type": "promise",
+      "bookId": "zephaniah",
+      "sceneId": "zephaniah-gather-seek-humility",
+      "passageRef": "Zephaniah 2:3",
+      "blurb": "Before the Day of the LORD's anger, God invites the humble to seek Him. Those who seek righteousness and humility are offered shelter—hope held out even in the middle of warning.",
+      "keyMoment": "“Seek the LORD, all you humble of the earth who carry out His justice. Seek righteousness; seek humility. Perhaps you will be sheltered on the day of the LORD’s anger.” (Zephaniah 2:3).",
+      "era": "Divided kingdom",
+      "portrait": "/art/vignettes/zephaniah/promise-zephaniah-seek-righteousness-seek-humility.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-zephaniah-lord-rejoices-over-you-with-singing",
+      "title": "The LORD Rejoices Over You with Singing",
+      "type": "promise",
+      "bookId": "zephaniah",
+      "sceneId": "zephaniah-sing-daughter-of-zion",
+      "passageRef": "Zephaniah 3:17",
+      "blurb": "Zephaniah's darkest warnings give way to one of Scripture's most tender promises: God Himself is among His people, mighty to save, quieting them with His love and rejoicing over them with singing.",
+      "keyMoment": "“The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.” (Zephaniah 3:17).",
+      "era": "Divided kingdom",
+      "portrait": "/art/vignettes/zephaniah/promise-zephaniah-lord-rejoices-over-you-with-singing.webp",
+      "portraitPosition": "50% 50%"
+    }
+  ]
+}

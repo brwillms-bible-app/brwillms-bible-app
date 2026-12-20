@@ -55,6 +55,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "The exact date of writing is not known; copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  zephaniah: {
+    writtenBy: "Zephaniah son of Cushi, traced back four generations to Hezekiah; the book opens, 'This is the word of the LORD that came to Zephaniah son of Cushi' (Zephaniah 1:1).",
+    transmitted:
+      "Dated 'in the days of Josiah son of Amon king of Judah' (late 7th century BC); copied by scribes and preserved among the Twelve Minor Prophets, attested in the Qumran scrolls 4QXII-b, 4QXII-c and 4QXII-g, the Zephaniah commentaries 1QpZeph and 4QpZeph, and the Wadi Murabba'at scroll Mur 88.",
+  },
   "1-samuel": {
     writtenBy: "The author is not named; traditionally linked to prophets such as Samuel, Nathan, and Gad.",
     transmitted:

@@ -11,6 +11,7 @@ import firstKings from "@/data/scene-teaching/1-kings.json";
 import secondSamuel from "@/data/scene-teaching/2-samuel.json";
 import firstSamuel from "@/data/scene-teaching/1-samuel.json";
 import judges from "@/data/scene-teaching/judges.json";
+import firstPeter from "@/data/scene-teaching/1-peter.json";
 
 /** Our own words (commentary), never Scripture. Generated for OT books by scripts/books/build-teaching.py. */
 export interface SceneTeaching {
@@ -39,6 +40,7 @@ const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
   "2-samuel": (secondSamuel as { scenes: Record<string, SceneTeaching> }).scenes,
   "1-samuel": (firstSamuel as { scenes: Record<string, SceneTeaching> }).scenes,
   "judges": (judges as { scenes: Record<string, SceneTeaching> }).scenes,
+  "1-peter": (firstPeter as unknown as { scenes: Record<string, SceneTeaching> }).scenes,
 };
 
 /** Books whose scenes show the new synopsis, "Why it matters", and recap sections. */

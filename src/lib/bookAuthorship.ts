@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  "1-peter": {
+    writtenBy: "The apostle Peter, who calls himself 'an apostle of Jesus Christ' (1:1) and 'a fellow elder, a witness of Christ's sufferings' (5:1), writing through Silvanus (5:12) to believers scattered across Asia Minor.",
+    transmitted:
+      "Written around AD 62–64, likely from Rome ('Babylon', 5:13); Papyrus 72 (Bodmer VII/VIII, 3rd–4th century) preserves 1 Peter nearly complete, and the letter was known to early writers such as Polycarp and received among the New Testament letters.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

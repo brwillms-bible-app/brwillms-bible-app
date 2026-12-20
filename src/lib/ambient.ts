@@ -533,6 +533,29 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // 2 Samuel (Dec 20, 2026): Judean hills, battlefields, Bahurim ridge, forest of Ephraim and Gibeah rock = wilderness;
+  // Hebron, Jerusalem palace, gates and Ark procession = city; Mount of Olives = garden;
+  // Jordan ferry crossing at Gilgal = river; David's night rooftop & secret counsel = night.
+  "2-samuel-david-mourns-saul-and-jonathan": "wilderness",
+  "2-samuel-david-king-of-judah": "city",
+  "2-samuel-abner-and-joab": "city",
+  "2-samuel-the-murder-of-ish-bosheth": "city",
+  "2-samuel-king-over-all-israel": "city",
+  "2-samuel-the-ark-comes-to-jerusalem": "city",
+  "2-samuel-gods-covenant-with-david": "city",
+  "2-samuel-kindness-to-mephibosheth": "city",
+  "2-samuel-david-and-bathsheba": "night",
+  "2-samuel-nathan-rebukes-david": "city",
+  "2-samuel-amnon-and-tamar": "city",
+  "2-samuel-absalom-returns": "city",
+  "2-samuel-absaloms-conspiracy": "garden",
+  "2-samuel-shimei-curses-david": "wilderness",
+  "2-samuel-hushai-and-ahithophel": "night",
+  "2-samuel-the-death-of-absalom": "wilderness",
+  "2-samuel-david-returns-to-jerusalem": "river",
+  "2-samuel-rizpah-and-the-gibeonites": "wilderness",
+  "2-samuel-davids-song-of-deliverance": "wilderness",
+  "2-samuel-the-census-and-the-threshing-floor": "wilderness",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

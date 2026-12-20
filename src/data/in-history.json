@@ -629,5 +629,151 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "2-samuel-tel-dan-stele",
+    "book": "2-samuel",
+    "title": "The Tel Dan Stele (“House of David”)",
+    "source": "Aramaic victory stele discovered by Avraham Biran's team at Tel Dan (1993–1994), Israel Museum, Jerusalem",
+    "date": "c. 9th century BC",
+    "summary": "This broken black basalt inscription erected by an Aramean king (widely linked to Hazael of Damascus) boasts of defeating both a 'king of Israel' and a king of the 'House of David' (bytdwd)—the earliest undisputed extrabiblical reference to David's royal dynasty, written roughly a century and a half after his reign.",
+    "limits": "The stele confirms that neighboring kingdoms recognized a ruling 'House of David' in Judah by the 9th century BC, but it does not recount specific events from David's own life in 2 Samuel.",
+    "sceneIds": [
+      "2-samuel-king-over-all-israel",
+      "2-samuel-gods-covenant-with-david"
+    ],
+    "personIds": [
+      "david",
+      "nathan"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Hebron"
+    ]
+  },
+  {
+    "id": "2-samuel-city-of-david-stepped-stone",
+    "book": "2-samuel",
+    "title": "The Stepped Stone Structure & Large Stone Structure in the City of David",
+    "source": "Excavations on the eastern slope of the City of David (Kathleen Kenyon, 1961–1967; Yigal Shiloh, 1978–1985; Eilat Mazar, 2005–2010)",
+    "date": "c. 10th–9th century BC",
+    "summary": "Monumental terraced limestone retaining walls (the Stepped Stone Structure) rise steeply along the eastern ridge of ancient Jerusalem overlooking the Kidron Valley, supporting a massive public building complex (the Large Stone Structure) at the crest—matching the biblical notice that David took the fortress of Zion and built it up 'from the supporting terraces inward' (2 Samuel 5:9).",
+    "limits": "Archaeologists continue to debate the exact construction dates of individual phases and whether the Large Stone Structure was David's own palace or a slightly later Iron Age II administrative complex.",
+    "sceneIds": [
+      "2-samuel-king-over-all-israel",
+      "2-samuel-david-and-bathsheba",
+      "2-samuel-nathan-rebukes-david"
+    ],
+    "personIds": [
+      "david",
+      "joab",
+      "bathsheba"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2-samuel-warrens-shaft-gihon",
+    "book": "2-samuel",
+    "title": "Jerusalem's Ancient Water System & the Gihon Spring",
+    "source": "Surveys and excavations of the Gihon Spring & Warren's Shaft system (Charles Warren, 1867; Ronny Reich & Eli Shukron, 1995–2010)",
+    "date": "c. Middle Bronze Age–Iron Age II",
+    "summary": "Beneath the eastern slope of the City of David, rock-cut tunnels and fortified towers protected Jerusalem's sole perennial water source, the Gihon Spring. The fortified subterranean water access illuminates the cryptic reference in 2 Samuel 5:8 to reaching the Jebusite stronghold 'up the water shaft' (tzinnor).",
+    "limits": "Scholars debate both the exact meaning of the Hebrew word tzinnor and whether the natural vertical chimney (Warren's Shaft) was passable in David's time, so the water system illustrates the fortress's engineering rather than proving a single tactical route.",
+    "sceneIds": [
+      "2-samuel-king-over-all-israel"
+    ],
+    "personIds": [
+      "david",
+      "joab"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2-samuel-pool-of-gibeon",
+    "book": "2-samuel",
+    "title": "The Rock-Cut Pool of Gibeon (el-Jib)",
+    "source": "University of Pennsylvania excavations at el-Jib (James B. Pritchard, 1956–1962)",
+    "date": "c. Iron Age I–II (11th–7th century BC)",
+    "summary": "Excavators at el-Jib—positively identified as biblical Gibeon by dozens of stamped jar handles reading gb'n—uncovered a huge cylindrical shaft cut 11 meters wide and over 24 meters deep into solid limestone with a spiral staircase down to the water table, evoking the landmark 'pool of Gibeon' where Abner's and Joab's men met in 2 Samuel 2:13.",
+    "limits": "The exact century in which the great shaft was first quarried is debated by archaeologists, and no inscription at Gibeon mentions the battle between Abner and Joab.",
+    "sceneIds": [
+      "2-samuel-david-king-of-judah",
+      "2-samuel-abner-and-joab",
+      "2-samuel-rizpah-and-the-gibeonites"
+    ],
+    "personIds": [
+      "abner",
+      "joab"
+    ],
+    "mapPins": [
+      "Gibeon"
+    ]
+  },
+  {
+    "id": "2-samuel-khirbet-qeiyafa",
+    "book": "2-samuel",
+    "title": "Khirbet Qeiyafa & Early Judean Fortifications",
+    "source": "Hebrew University excavations at Khirbet Qeiyafa in the Elah Valley (Yosef Garfinkel & Saar Ganor, 2007–2013)",
+    "date": "c. 1020–980 BC (radiocarbon-dated olive pits)",
+    "summary": "A heavily fortified casemate-walled city overlooking the Valley of Elah yielded radiocarbon dates right at the turn of the 10th century BC, two monumental gates, an early Proto-Canaanite ink ostracon, and an absence of pig bones—evidence of centralized urban administration in Judah during the era attributed to Saul and David.",
+    "limits": "Archaeologists debate whether Khirbet Qeiyafa belonged to David's early kingdom, Saul's realm, or a local Canaanite/Philistine polity; no royal name has been found at the site.",
+    "sceneIds": [
+      "2-samuel-david-king-of-judah",
+      "2-samuel-king-over-all-israel"
+    ],
+    "personIds": [
+      "david"
+    ],
+    "mapPins": [
+      "Hebron",
+      "Ziklag"
+    ]
+  },
+  {
+    "id": "2-samuel-mesha-stele-transjordan",
+    "book": "2-samuel",
+    "title": "The Mesha Stele & Iron Age Kingdoms East of the Jordan",
+    "source": "Black basalt stele of King Mesha of Moab discovered at Dhiban (1868), Louvre Museum, Paris",
+    "date": "c. 840 BC",
+    "summary": "Moab's royal victory inscription confirms the political geography of Iron Age Transjordan—Moab, Ammon, and Israelite towns east of the Jordan—matching the regional landscape of 2 Samuel 8–12 (David's wars with Moab and Ammon at Rabbah) and David's refuge in Gilead at Mahanaim during Absalom's revolt. Several epigraphers also read 'House of David' in line 31.",
+    "limits": "The stele dates to the 9th century BC (King Ahab's era) rather than David's own lifetime, and the damaged reading of 'House of David' in line 31 remains debated among epigraphers.",
+    "sceneIds": [
+      "2-samuel-david-and-bathsheba",
+      "2-samuel-hushai-and-ahithophel",
+      "2-samuel-the-death-of-absalom"
+    ],
+    "personIds": [
+      "david",
+      "joab",
+      "uriah",
+      "absalom"
+    ],
+    "mapPins": [
+      "Rabbah",
+      "Mahanaim"
+    ]
+  },
+  {
+    "id": "2-samuel-mount-moriah-threshing-floor",
+    "book": "2-samuel",
+    "title": "Hilltop Threshing Floors & the Ridge Above the City of David",
+    "source": "Historical topography of Jerusalem's eastern ridge and comparative Iron Age Levantine agriculture",
+    "date": "Iron Age II (c. 10th century BC)",
+    "summary": "Ancient Near Eastern threshing floors were deliberately placed on flat, wind-swept limestone crests outside city walls so afternoon breezes would blow chaff away from winnowed grain. Immediately north and uphill from the narrow City of David ridge rises the broad bedrock plateau of Mount Moriah—matching Gad's instruction to 'go up' to Araunah's threshing floor (2 Samuel 24:18), later identified in 2 Chronicles 3:1 as the site of Solomon's Temple.",
+    "limits": "Because the Temple Mount / Haram al-Sharif plateau cannot be excavated, no direct Iron Age I–II archaeological remains of Araunah's threshing floor or David's altar have been uncovered.",
+    "sceneIds": [
+      "2-samuel-the-census-and-the-threshing-floor"
+    ],
+    "personIds": [
+      "david",
+      "gad"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
   }
 ]

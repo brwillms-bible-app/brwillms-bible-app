@@ -1,0 +1,712 @@
+{
+  "_note": "2 Samuel quiz (15 questions) + 4 section checkpoints (20 questions). Every proof quote is verified verbatim against src/data/bsb-2-samuel.json.",
+  "slug": "2-samuel",
+  "book": "2 Samuel",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-2-samuel.json",
+  "questions": [
+    {
+      "id": "2-samuel-q01",
+      "chapter": 1,
+      "question": "What famous refrain does David repeat in his lament for Saul and Jonathan?",
+      "options": [
+        "How the mighty have fallen!",
+        "The LORD is my shepherd!",
+        "Who can stand before the LORD?"
+      ],
+      "answer": 0,
+      "reference": "2 Samuel 1:19",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "Your glory, O Israel, lies slain on your heights. How the mighty have fallen!"
+      },
+      "why": "Even though Saul had hunted David for years, David honored Saul as the LORD's anointed and grieved deeply for his friend Jonathan."
+    },
+    {
+      "id": "2-samuel-q02",
+      "chapter": 2,
+      "question": "To which city of Judah did the LORD tell David to go after Saul's death, where he was anointed king over Judah?",
+      "options": [
+        "Bethlehem",
+        "Hebron",
+        "Shiloh"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 2:1",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Then David asked, “Where should I go?” “To Hebron,” replied the LORD."
+      },
+      "why": "David inquired of the LORD before making his move and reigned in Hebron for seven years and six months."
+    },
+    {
+      "id": "2-samuel-q03",
+      "chapter": 3,
+      "question": "Who killed Saul's former commander Abner in the gateway of Hebron to avenge his brother Asahel?",
+      "options": [
+        "Joab",
+        "Abishai",
+        "Ish-bosheth"
+      ],
+      "answer": 0,
+      "reference": "2 Samuel 3:27",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 27,
+        "verseEnd": 27,
+        "quote": "Joab pulled him aside into the gateway, as if to speak to him privately, and there Joab stabbed him in the stomach. So Abner died on account of the blood of Joab’s brother Asahel."
+      },
+      "why": "David publicly mourned Abner so all Israel would know the king had no part in Joab's treacherous act."
+    },
+    {
+      "id": "2-samuel-q04",
+      "chapter": 5,
+      "question": "How old was David when he became king, and how many years did he reign in total?",
+      "options": [
+        "Twenty-five years old, and he reigned thirty years",
+        "Thirty years old, and he reigned forty years",
+        "Forty years old, and he reigned twenty years"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 5:4",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "David was thirty years old when he became king, and he reigned forty years."
+      },
+      "why": "David reigned seven and a half years in Hebron over Judah and thirty-three years in Jerusalem over all Israel and Judah."
+    },
+    {
+      "id": "2-samuel-q05",
+      "chapter": 5,
+      "question": "What Jebusite fortress did David capture and name the City of David?",
+      "options": [
+        "The fortress of Zion",
+        "The citadel of Rabbah",
+        "The tower of Shechem"
+      ],
+      "answer": 0,
+      "reference": "2 Samuel 5:7",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Nevertheless, David captured the fortress of Zion (that is, the City of David)."
+      },
+      "why": "Jerusalem sat on the border between Judah and Benjamin, making it a unifying neutral capital for all twelve tribes."
+    },
+    {
+      "id": "2-samuel-q06",
+      "chapter": 6,
+      "question": "What was David wearing as he danced with all his might before the LORD when the Ark entered Jerusalem?",
+      "options": [
+        "A bronze breastplate",
+        "A royal purple cloak",
+        "A linen ephod"
+      ],
+      "answer": 2,
+      "reference": "2 Samuel 6:14",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "And David, wearing a linen ephod, danced with all his might before the LORD,"
+      },
+      "why": "David laid aside royal pomp to rejoice humbly before God as the Ark arrived in Jerusalem."
+    },
+    {
+      "id": "2-samuel-q07",
+      "chapter": 7,
+      "question": "When David wanted to build a temple for God, what everlasting promise did the LORD make to David through Nathan?",
+      "options": [
+        "That David's house, kingdom, and throne would endure forever",
+        "That Israel would never face another battle",
+        "That David would live for a hundred years"
+      ],
+      "answer": 0,
+      "reference": "2 Samuel 7:16",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 16,
+        "verseEnd": 16,
+        "quote": "Your house and kingdom will endure forever before Me, and your throne will be established forever.”"
+      },
+      "why": "The Davidic covenant is one of the great turning points of the Bible, pointing forward to Jesus, the eternal Son of David."
+    },
+    {
+      "id": "2-samuel-q08",
+      "chapter": 9,
+      "question": "To whom did David restore all of Saul's land and invite to always eat at the king's table for Jonathan's sake?",
+      "options": [
+        "Ziba",
+        "Mephibosheth",
+        "Ish-bosheth"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 9:7",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "I will restore to you all the land of your grandfather Saul, and you will always eat at my table.”"
+      },
+      "why": "In the ancient world, new kings often eliminated the previous dynasty; David instead kept his covenant oath to Jonathan with lavish grace."
+    },
+    {
+      "id": "2-samuel-q09",
+      "chapter": 11,
+      "question": "Why did Uriah the Hittite refuse to go home to sleep in comfort while on leave from the siege of Rabbah?",
+      "options": [
+        "He had been ordered by Joab to guard the palace gate",
+        "He refused comfort while the Ark, Israel, and his fellow soldiers were camped in the open field",
+        "He was planning to return to Rabbah that very night"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 11:11",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "The ark and Israel and Judah are dwelling in tents, and my master Joab and his soldiers are camped in the open field. How can I go to my house to eat and drink and sleep with my wife?"
+      },
+      "why": "Uriah's steadfast loyalty and honor stand in painful contrast to David's betrayal."
+    },
+    {
+      "id": "2-samuel-q10",
+      "chapter": 12,
+      "question": "How did David respond the moment Nathan told him, “You are that man!”?",
+      "options": [
+        "He ordered Nathan to leave the palace",
+        "He blamed Joab for Uriah's death",
+        "He confessed, “I have sinned against the LORD.”"
+      ],
+      "answer": 2,
+      "reference": "2 Samuel 12:13",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "Then David said to Nathan, “I have sinned against the LORD.” “The LORD has taken away your sin,” Nathan replied. “You will not die."
+      },
+      "why": "David's immediate, excuse-free confession met God's forgiveness, even though painful consequences still followed."
+    },
+    {
+      "id": "2-samuel-q11",
+      "chapter": 15,
+      "question": "Which hill east of Jerusalem did David climb weeping and barefoot when fleeing from Absalom's conspiracy?",
+      "options": [
+        "Mount Carmel",
+        "The Mount of Olives",
+        "Mount Gilboa"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 15:30",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 30,
+        "verseEnd": 30,
+        "quote": "But David continued up the Mount of Olives, weeping as he went up. His head was covered, and he was walking barefoot."
+      },
+      "why": "A thousand years later, another Son of David would weep on the very same Mount of Olives."
+    },
+    {
+      "id": "2-samuel-q12",
+      "chapter": 17,
+      "question": "Whose counsel did Absalom and the men of Israel choose instead of Ahithophel's, because the LORD purposed to thwart Ahithophel?",
+      "options": [
+        "Hushai the Archite",
+        "Zadok the priest",
+        "Barzillai the Gileadite"
+      ],
+      "answer": 0,
+      "reference": "2 Samuel 17:14",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "Then Absalom and all the men of Israel said, “The advice of Hushai the Archite is better than that of Ahithophel.”"
+      },
+      "why": "Hushai's counsel answered David's prayer on the Mount of Olives and gave David time to cross the Jordan safely."
+    },
+    {
+      "id": "2-samuel-q13",
+      "chapter": 18,
+      "question": "How was Absalom caught during the battle in the forest of Ephraim?",
+      "options": [
+        "His chariot wheel sank in the mud",
+        "His head was caught fast in the thick branches of a large oak while his mule ran on",
+        "He was trapped inside the gates of Mahanaim"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 18:9",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "as the mule went under the thick branches of a large oak, Absalom’s head was caught fast in the tree. The mule under him kept going, so that he was suspended in midair."
+      },
+      "why": "Despite David's explicit plea to deal gently with Absalom, Joab thrust three spears through Absalom's heart."
+    },
+    {
+      "id": "2-samuel-q14",
+      "chapter": 21,
+      "question": "Who spread sackcloth on a rock from harvest until the rains to keep birds and wild beasts off the slain sons of Saul's house?",
+      "options": [
+        "Michal",
+        "Rizpah",
+        "Abigail"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 21:10",
+      "proof": {
+        "chapter": 21,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "And Rizpah the daughter of Aiah took sackcloth and spread it out for herself on a rock. From the beginning of the harvest until the rain from heaven poured down on the bodies, she did not allow the birds of the air to rest on them by day, nor the beasts of the field by night."
+      },
+      "why": "Rizpah's fierce motherly devotion moved David to gather the bones of Saul, Jonathan, and their sons for an honorable burial."
+    },
+    {
+      "id": "2-samuel-q15",
+      "chapter": 24,
+      "question": "Why did David insist on paying Araunah the Jebusite full price for the threshing floor and oxen?",
+      "options": [
+        "Because Araunah refused to give them away",
+        "Because David would not offer the LORD burnt offerings that cost him nothing",
+        "Because Joab advised him to buy the whole hilltop"
+      ],
+      "answer": 1,
+      "reference": "2 Samuel 24:24",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "I will not offer to the LORD my God burnt offerings that cost me nothing."
+      },
+      "why": "David's altar on Araunah's threshing floor stopped the plague and became the future site of Solomon's Temple."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "hebron-to-covenant",
+      "title": "Hebron, Jerusalem & the Covenant",
+      "chapterStart": 1,
+      "chapterEnd": 7,
+      "lastSceneId": "2-samuel-gods-covenant-with-david",
+      "questions": [
+        {
+          "id": "2-samuel-cp1-01",
+          "chapter": 2,
+          "question": "How long did David reign in Hebron over the house of Judah?",
+          "options": [
+            "Two years",
+            "Seven years and six months",
+            "Twelve years"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 2:11",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "And the length of time that David was king in Hebron over the house of Judah was seven years and six months."
+          },
+          "why": "David waited patiently in Judah until all the northern tribes came to anoint him king over all Israel."
+        },
+        {
+          "id": "2-samuel-cp1-02",
+          "chapter": 3,
+          "question": "As the long war between the house of Saul and the house of David went on, what happened?",
+          "options": [
+            "David grew stronger and stronger, while the house of Saul grew weaker and weaker",
+            "Both houses agreed to split the kingdom permanently",
+            "The Philistines conquered Hebron"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 3:1",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "And David grew stronger and stronger, while the house of Saul grew weaker and weaker."
+          },
+          "why": "God's promise to establish David's kingship steadily unfolded despite years of civil conflict."
+        },
+        {
+          "id": "2-samuel-cp1-03",
+          "chapter": 4,
+          "question": "How did David respond when Rechab and Baanah murdered Ish-bosheth and brought news to him?",
+          "options": [
+            "He rewarded them with gold",
+            "He condemned them for killing a righteous man in his own house",
+            "He made them commanders over Benjamin"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 4:11",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "when wicked men kill a righteous man in his own house and on his own bed, shall I not now require his blood from your hands"
+          },
+          "why": "David refused to climb to the throne through assassination or bloodshed."
+        },
+        {
+          "id": "2-samuel-cp1-04",
+          "chapter": 6,
+          "question": "Why was Uzzah struck down beside the Ark of God during its first journey toward Jerusalem?",
+          "options": [
+            "For his irreverence in reaching out to touch the Ark",
+            "For refusing to march with the Levites",
+            "For speaking harshly against David"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 6:7",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "And the anger of the LORD burned against Uzzah, and God struck him down on the spot for his irreverence, and he died there beside the ark of God."
+          },
+          "why": "The episode reminded Israel that the LORD's holy presence must be approached with reverence and obedience."
+        },
+        {
+          "id": "2-samuel-cp1-05",
+          "chapter": 7,
+          "question": "How did David begin his prayer of awe after hearing Nathan deliver God's covenant promise?",
+          "options": [
+            "“How great You are, O Lord GOD! For there is none like You”",
+            "“Give me wisdom to judge this great people”",
+            "“Deliver me from all my enemies around me”"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 7:22",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "How great You are, O Lord GOD! For there is none like You, and there is no God but You"
+          },
+          "why": "David sat before the LORD in humble gratitude, overwhelmed by God's unmerited grace."
+        }
+      ]
+    },
+    {
+      "id": "kindness-and-fall",
+      "title": "Mephibosheth, Bathsheba & Nathan",
+      "chapterStart": 9,
+      "chapterEnd": 12,
+      "lastSceneId": "2-samuel-nathan-rebukes-david",
+      "questions": [
+        {
+          "id": "2-samuel-cp2-01",
+          "chapter": 9,
+          "question": "In which town was Jonathan's son Mephibosheth living when David sent for him?",
+          "options": [
+            "Lo-debar",
+            "Ziklag",
+            "Gilgal"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 9:4",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "And Ziba said, “Indeed, he is in Lo-debar at the house of Machir son of Ammiel.”"
+          },
+          "why": "David actively searched out Jonathan's forgotten son from a remote town east of the Jordan."
+        },
+        {
+          "id": "2-samuel-cp2-02",
+          "chapter": 10,
+          "question": "What encouraging words did Joab speak to his brother Abishai before facing the Arameans and Ammonites?",
+          "options": [
+            "“Be strong and let us fight bravely for our people and for the cities of our God.”",
+            "“Retreat to Hebron until the king arrives.”",
+            "“Send messengers to make peace with Rabbah.”"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 10:12",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Be strong and let us fight bravely for our people and for the cities of our God. May the LORD do what is good in His sight.”"
+          },
+          "why": "Even when surrounded on two fronts, Israel's commanders entrusted the outcome to the LORD."
+        },
+        {
+          "id": "2-samuel-cp2-03",
+          "chapter": 11,
+          "question": "Where was David when Israel's army marched out in the spring to besiege Rabbah?",
+          "options": [
+            "Leading the siege at Rabbah",
+            "Remaining in Jerusalem",
+            "Visiting Hebron"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 11:1",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "They destroyed the Ammonites and besieged Rabbah, but David remained in Jerusalem."
+          },
+          "why": "The narrator quietly flags David's absence from the front as the backdrop to his fateful fall."
+        },
+        {
+          "id": "2-samuel-cp2-04",
+          "chapter": 12,
+          "question": "What story did Nathan use to expose David's sin without immediately naming him?",
+          "options": [
+            "A parable about two men in a city, one rich and the other poor",
+            "A riddle about a lion and honey",
+            "A fable about trees choosing a king"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 12:1",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "he said, “There were two men in a certain city, one rich and the other poor."
+          },
+          "why": "Nathan's story bypassed David's defenses so the king's own sense of justice convicted his heart."
+        },
+        {
+          "id": "2-samuel-cp2-05",
+          "chapter": 12,
+          "question": "What was the name of the son born to David and Bathsheba after they grieved their firstborn?",
+          "options": [
+            "Absalom",
+            "Solomon",
+            "Adonijah"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 12:24",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "So she gave birth to a son, and they named him Solomon. Now the LORD loved the child"
+          },
+          "why": "Out of David's deepest failure and repentance, God's grace raised up the next king of Israel."
+        }
+      ]
+    },
+    {
+      "id": "absaloms-revolt",
+      "title": "Tamar, Absalom & David's Flight",
+      "chapterStart": 13,
+      "chapterEnd": 18,
+      "lastSceneId": "2-samuel-the-death-of-absalom",
+      "questions": [
+        {
+          "id": "2-samuel-cp3-01",
+          "chapter": 13,
+          "question": "How did Tamar plead with Amnon when he tried to force her?",
+          "options": [
+            "“Do not violate me, for such a thing should never be done in Israel.”",
+            "“Ask our brother Absalom first.”",
+            "“Wait until the feast of sheep-shearing.”"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 13:12",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "“No, my brother!” she cried. “Do not violate me, for such a thing should never be done in Israel. Do not do this disgraceful thing!"
+          },
+          "why": "Tamar's courageous words stand as a moral indictment of Amnon's crime."
+        },
+        {
+          "id": "2-samuel-cp3-02",
+          "chapter": 15,
+          "question": "How did Absalom steal the hearts of the men of Israel before launching his rebellion?",
+          "options": [
+            "By leading the army against the Philistines",
+            "By greeting people coming to the king for justice and promising he would hear their cases",
+            "By building a new altar in Hebron"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 15:6",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Absalom did this to all the Israelites who came to the king for justice. In this way he stole the hearts of the men of Israel."
+          },
+          "why": "Absalom used flattery and charm at the city gate to turn public loyalty away from his father."
+        },
+        {
+          "id": "2-samuel-cp3-03",
+          "chapter": 15,
+          "question": "What short prayer did David pray when he heard that Ahithophel had joined Absalom's conspiracy?",
+          "options": [
+            "“O LORD, please turn the counsel of Ahithophel into foolishness!”",
+            "“O LORD, send fire from heaven upon Hebron!”",
+            "“O LORD, strike down the conspirators before dawn!”"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 15:31",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "So David pleaded, “O LORD, please turn the counsel of Ahithophel into foolishness!”"
+          },
+          "why": "Almost immediately, Hushai appeared at the summit of the Mount of Olives as God's answer to that prayer."
+        },
+        {
+          "id": "2-samuel-cp3-04",
+          "chapter": 16,
+          "question": "How did David respond when Shimei cursed him and threw stones along the road at Bahurim?",
+          "options": [
+            "He let Abishai strike Shimei down",
+            "He told his men to leave Shimei alone, entrusting his affliction to the LORD",
+            "He turned back to arrest Shimei's household"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 16:11",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "Leave him alone and let him curse me, for the LORD has told him so."
+          },
+          "why": "In his hour of humiliation, David showed remarkable humility and restraint."
+        },
+        {
+          "id": "2-samuel-cp3-05",
+          "chapter": 18,
+          "question": "What was David's reaction when he heard that his rebellious son Absalom had been killed?",
+          "options": [
+            "He celebrated the victory at the city gate",
+            "He wept bitterly, crying, “O my son Absalom!… If only I had died instead of you!”",
+            "He immediately marched back to Jerusalem"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 18:33",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 33,
+            "verseEnd": 33,
+            "quote": "he cried out, “O my son Absalom! My son, my son Absalom! If only I had died instead of you, O Absalom, my son, my son!”"
+          },
+          "why": "David's grief revealed a father's heartbroken love even for a son who had tried to destroy him."
+        }
+      ]
+    },
+    {
+      "id": "return-song-altar",
+      "title": "Return, Song & the Threshing Floor",
+      "chapterStart": 19,
+      "chapterEnd": 24,
+      "lastSceneId": "2-samuel-the-census-and-the-threshing-floor",
+      "questions": [
+        {
+          "id": "2-samuel-cp4-01",
+          "chapter": 19,
+          "question": "What did Shimei ask of David when he hurried down to the Jordan to meet the returning king?",
+          "options": [
+            "To be made governor of Benjamin",
+            "Not to hold him guilty or remember his wrongdoing on the day David left Jerusalem",
+            "To join David's personal bodyguard"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 19:19",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "“My lord, do not hold me guilty, and do not remember your servant’s wrongdoing on the day my lord the king left Jerusalem."
+          },
+          "why": "David chose mercy on the day of his return, refusing to stain his restoration with vengeance."
+        },
+        {
+          "id": "2-samuel-cp4-02",
+          "chapter": 19,
+          "question": "Who was the wealthy eighty-year-old Gileadite who had provided for David while he stayed in Mahanaim?",
+          "options": [
+            "Barzillai",
+            "Machir",
+            "Ziba"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 19:32",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 32,
+            "verseEnd": 32,
+            "quote": "Barzillai was quite old, eighty years of age, and since he was a very wealthy man, he had provided for the king while he stayed in Mahanaim."
+          },
+          "why": "Barzillai's quiet generosity in David's darkest hour stands as a model of faithful friendship."
+        },
+        {
+          "id": "2-samuel-cp4-03",
+          "chapter": 22,
+          "question": "In David's song of deliverance (chapter 22), what images does he use to describe the LORD?",
+          "options": [
+            "My rock, my fortress, and my deliverer",
+            "My crown, my palace, and my army",
+            "My sword, my chariot, and my horse"
+          ],
+          "answer": 0,
+          "reference": "2 Samuel 22:2",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "The LORD is my rock, my fortress, and my deliverer."
+          },
+          "why": "This grand hymn (paralleled in Psalm 18) sums up David's life as a testimony to God's rescuing faithfulness."
+        },
+        {
+          "id": "2-samuel-cp4-04",
+          "chapter": 24,
+          "question": "What happened to David's conscience right after he numbered the fighting men of Israel?",
+          "options": [
+            "He felt proud of Israel's vast army",
+            "David's heart struck him, and he confessed to the LORD that he had sinned greatly",
+            "He ordered Joab to count the tribes a second time"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 24:10",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "After David had numbered the troops, his conscience was stricken and he said to the LORD, “I have sinned greatly in what I have done."
+          },
+          "why": "Counting the army in self-reliant pride shifted trust from the LORD to military numbers—and David owned his sin."
+        },
+        {
+          "id": "2-samuel-cp4-05",
+          "chapter": 24,
+          "question": "Where did the prophet Gad instruct David to build an altar to the LORD?",
+          "options": [
+            "At the summit of Mount Tabor",
+            "On the threshing floor of Araunah the Jebusite",
+            "By the oak of Mamre in Hebron"
+          ],
+          "answer": 1,
+          "reference": "2 Samuel 24:18",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Go up and build an altar to the LORD on the threshing floor of Araunah the Jebusite."
+          },
+          "why": "2 Samuel closes with mercy triumphing over judgment on the very hilltop where Solomon's Temple would rise."
+        }
+      ]
+    }
+  ]
+}

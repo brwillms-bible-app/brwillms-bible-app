@@ -17,6 +17,7 @@ import {
 } from "./audioMap";
 import { resolveVoice } from "./voices";
 import { routes } from "@/lib/content";
+import { ttsRequestBody } from "./pronunciationDictionary";
 
 const BSB_CACHE = "public, max-age=3600, s-maxage=86400";
 const TTS_MODEL = "eleven_multilingual_v2";
@@ -76,7 +77,7 @@ async function elevenLabsMpeg(voiceId: string, text: string, key: string): Promi
         Accept: "audio/mpeg",
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ text, model_id: TTS_MODEL }),
+      body: JSON.stringify(ttsRequestBody(text, TTS_MODEL)),
     });
   } catch {
     return jsonNoStore({ error: "upstream_error", message: "Could not reach the speech service." }, 502);

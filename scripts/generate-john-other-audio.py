@@ -27,6 +27,9 @@ REJECTED = {"".join(["hfqsl1", "OMbiWsgPpht3el"]), "".join(["iP95p4", "xoKVk53Go
 KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from pronunciation_dictionary import tts_body  # shared biblical pronunciation dictionary (no network)
+
 def env_chain(role: str) -> list[str]:
     chain: list[str] = []
     cfg = VOICES.get(role) or VOICES.get(ALIASES.get(role, ""))
@@ -58,7 +61,7 @@ stop_event = threading.Event()
 
 def tts(voice: str, text: str, dest: Path) -> int:
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice}"
-    body = json.dumps({"text": text, "model_id": MODEL}).encode()
+    body = json.dumps(tts_body(text, MODEL)).encode()  # adds pronunciation_dictionary_locators once the shared dictionary is uploaded
     for attempt in range(5):
         if stop_event.is_set():
             raise Stop("stopped")

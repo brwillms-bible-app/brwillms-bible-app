@@ -66,9 +66,12 @@ BOOKS = [
 ]
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from pronunciation_dictionary import tts_body  # shared biblical pronunciation dictionary (no network)
+
 def eleven_tts(text: str, dest_mp3: Path) -> tuple[int, str | None]:
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}"
-    body = json.dumps({"text": text, "model_id": MODEL}).encode("utf-8")
+    body = json.dumps(tts_body(text, MODEL)).encode("utf-8")  # adds pronunciation_dictionary_locators once the shared dictionary is uploaded
     last_err = None
     for attempt in range(5):
         req = urllib.request.Request(

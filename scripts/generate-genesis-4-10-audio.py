@@ -36,6 +36,9 @@ class Stop(Exception):
     pass
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from pronunciation_dictionary import tts_body  # shared biblical pronunciation dictionary (no network)
+
 def load_voice_map() -> dict[str, str]:
     roles = json.loads(VOICES.read_text())["roles"]
     narrator = (roles["narrator"].get("defaultVoiceId") or "").strip()
@@ -62,7 +65,7 @@ def eleven_tts(text: str, voice_id: str, dest: Path) -> tuple[int, str | None]:
     if voice_id == KAI_ID:
         raise Stop("refusing to use Kai")
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}"
-    body = json.dumps({"text": text, "model_id": MODEL}).encode("utf-8")
+    body = json.dumps(tts_body(text, MODEL)).encode("utf-8")  # adds pronunciation_dictionary_locators once the shared dictionary is uploaded
     last = None
     for attempt in range(4):
         req = urllib.request.Request(

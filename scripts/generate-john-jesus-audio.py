@@ -26,9 +26,12 @@ KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 class Stop(Exception):
     pass
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from pronunciation_dictionary import tts_body  # shared biblical pronunciation dictionary (no network)
+
 def tts(text: str, dest: Path) -> tuple[int, str | None]:
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}"
-    body = json.dumps({"text": text, "model_id": MODEL}).encode()
+    body = json.dumps(tts_body(text, MODEL)).encode()  # adds pronunciation_dictionary_locators once the shared dictionary is uploaded
     for attempt in range(4):
         req = urllib.request.Request(url, data=body, method="POST", headers={
             "xi-api-key": KEY, "Accept": "audio/mpeg", "Content-Type": "application/json"})

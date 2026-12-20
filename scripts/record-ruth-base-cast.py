@@ -16,6 +16,9 @@ sys.path.insert(0, str(WT / "scripts"))
 from level_chapter import stitch_levelled, SR
 OUT.mkdir(parents=True, exist_ok=True)
 LOG = OUT / "record-ruth-base.log"; USAGE = OUT / "usage-ruth-base.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from pronunciation_dictionary import tts_body  # shared biblical pronunciation dictionary (no network)
+
 def log(m):
     print(m, flush=True)
     with open(LOG, "a") as f: f.write(m + "\n")
@@ -41,7 +44,7 @@ usage = json.load(open(USAGE)) if USAGE.exists() else {"clips": {}, "chars_sent"
 def persist():
     t = USAGE.with_suffix(".tmp"); t.write_text(json.dumps(usage, indent=1)); t.replace(USAGE)
 def tts(vid, text, dest):
-    body = json.dumps({"text": text, "model_id": MODEL}).encode()
+    body = json.dumps(tts_body(text, MODEL)).encode()  # adds pronunciation_dictionary_locators once the shared dictionary is uploaded
     for attempt in range(8):
         req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}", data=body, method="POST", headers={"xi-api-key": KEY, "Accept": "audio/mpeg", "Content-Type": "application/json"})
         try:

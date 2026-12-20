@@ -25,6 +25,9 @@ EXODUS_FEMALE = {"midwives", "pharaohs_daughter", "miriam", "zipporah", "jethros
 EXODUS_KEEP = {"narrator": "narrator", "the_lord": "the_lord"}
 # Previous per-character cast (Dec 12 audit, superseded): kept for the record only, not used.
 SUPERSEDED_OVERRIDES = {"pharaoh": "exodus_pharaoh", "joseph": "governor_joseph", "the_people": "crowd", "heralds": "exodus_heralds"}
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from pronunciation_dictionary import tts_body  # shared biblical pronunciation dictionary (no network)
+
 def base_role(speaker):
     if speaker in EXODUS_KEEP: return EXODUS_KEEP[speaker]
     return "generic_female" if speaker in EXODUS_FEMALE else "generic_male"
@@ -63,7 +66,7 @@ for sc in script["scenes"]:
 
 def tts(voice_id, text, dest):
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}"
-    body = json.dumps({"text": tts_text(text), "model_id": MODEL}).encode()
+    body = json.dumps(tts_body(tts_text(text), MODEL)).encode()  # adds pronunciation_dictionary_locators once the shared dictionary is uploaded
     last = ""
     for attempt in range(10):
         req = urllib.request.Request(url, data=body, method="POST", headers={"xi-api-key": KEY, "Accept": "audio/mpeg", "Content-Type": "application/json"})

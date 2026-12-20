@@ -1,0 +1,1619 @@
+{
+  "_note": "Emmaus biblical pronunciation guide. GENERATED from data/pronunciation-dictionary.tsv by scripts/build-pronunciation-dictionary.mjs; edit the TSV, not this file. Mirrors data/elevenlabs-biblical-pronunciation.pls one-for-one (same graphemes, same order). 'say' = reader-friendly syllables with the stressed syllable in CAPS; 'alias' = the respelling sent to ElevenLabs; 'ipa' = reference pronunciation (American English). Matching is case sensitive and whole-word.",
+  "version": 1,
+  "source": "data/pronunciation-dictionary.tsv",
+  "pls": "data/elevenlabs-biblical-pronunciation.pls",
+  "count": 226,
+  "entries": [
+    {
+      "term": "kilometers",
+      "say": "KIL-uh-mee-terz (American, stress on the first syllable)",
+      "alias": "KILL uh meeters",
+      "ipa": "/kɪˈlɑmɪtərz/",
+      "group": "standing",
+      "note": "Standing rule: American English, never British ki-LOM-i-ters"
+    },
+    {
+      "term": "kilometer",
+      "say": "KIL-uh-mee-ter (American, stress on the first syllable)",
+      "alias": "KILL uh meeter",
+      "ipa": "/kɪˈlɑmɪtər/",
+      "group": "standing",
+      "note": "Standing rule: American English"
+    },
+    {
+      "term": "kilometres",
+      "say": "KIL-uh-mee-terz (American, stress on the first syllable)",
+      "alias": "KILL uh meeters",
+      "ipa": "/kɪˈlɑmɪtərz/",
+      "group": "standing",
+      "note": "British spelling, same American pronunciation"
+    },
+    {
+      "term": "kilometre",
+      "say": "KIL-uh-mee-ter (American, stress on the first syllable)",
+      "alias": "KILL uh meeter",
+      "ipa": "/kɪˈlɑmɪtər/",
+      "group": "standing",
+      "note": "British spelling, same American pronunciation"
+    },
+    {
+      "term": "km",
+      "say": "KIL-uh-mee-terz (American)",
+      "alias": "KILL uh meeters",
+      "ipa": "/kɪˈlɑmɪtərz/",
+      "group": "standing",
+      "note": "Map route text says \"(650 km)\"; the voice expands it as kilometers"
+    },
+    {
+      "term": "Job’s",
+      "say": "JOHBZ (long O, rhymes with robes)",
+      "alias": "Jobe’s",
+      "ipa": "/dʒoʊbz/",
+      "group": "standing",
+      "note": "Standing rule: Job rhymes with robe"
+    },
+    {
+      "term": "Job's",
+      "say": "JOHBZ (long O, rhymes with robes)",
+      "alias": "Jobe's",
+      "ipa": "/dʒoʊbz/",
+      "group": "standing",
+      "note": "Straight-apostrophe variant"
+    },
+    {
+      "term": "Job",
+      "say": "JOHB (long O, rhymes with robe)",
+      "alias": "Jobe",
+      "ipa": "/dʒoʊb/",
+      "group": "standing",
+      "note": "Standing rule (Barry, Dec 12 and Dec 20, 2026): long O, never like the word for work. Whole-word, case-sensitive, so \"Jobab\" and lowercase \"job\" are untouched"
+    },
+    {
+      "term": "Maher-shalal-hash-baz",
+      "say": "MAY-her-SHAL-al-HASH-baz",
+      "alias": "MAY her SHAL al HASH baz",
+      "ipa": "/ˌmeɪhər ˌʃælæl ˌhæʃ ˈbæz/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Caesarea Philippi",
+      "say": "sess-uh-REE-uh fih-LIP-eye",
+      "alias": "sess uh REE uh fih LIP eye",
+      "ipa": "/ˌsɛsəˈriə fɪˈlɪpaɪ/",
+      "group": "nt-gospels-acts",
+      "note": "Phrase first so it wins before the single word Caesarea"
+    },
+    {
+      "term": "Talitha koum",
+      "say": "TAL-ih-thuh KOOM",
+      "alias": "TAL ih thuh KOOM",
+      "ipa": "/ˈtælɪθə ˈkum/",
+      "group": "nt-gospels-acts",
+      "note": "Aramaic, Mark 5:41"
+    },
+    {
+      "term": "Eloi, Eloi, lema sabachthani",
+      "say": "EH-loy, EH-loy, LEH-mah sah-BAHK-thah-nee",
+      "alias": "EH loy, EH loy, LEH mah sah BAHK thah nee",
+      "ipa": "/ˈiloʊaɪ ˈiloʊaɪ ˈlɛmə səˈbækθəni/",
+      "group": "nt-gospels-acts",
+      "note": "Aramaic, Mark 15:34; the phrase keeps the commas"
+    },
+    {
+      "term": "sabachthani",
+      "say": "sah-BAHK-thah-nee",
+      "alias": "sah BAHK thah nee",
+      "ipa": "/səˈbækθəni/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Sergius Paulus",
+      "say": "SUR-jee-us PAW-lus",
+      "alias": "SUR jee us PAW lus",
+      "ipa": "/ˈsɜrdʒiəs ˈpɔləs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Pisidian Antioch",
+      "say": "pih-SID-ee-un AN-tee-ok",
+      "alias": "pih SID ee un AN tee ok",
+      "ipa": "/paɪˈsɪdiən ˈæntiɑk/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Herod Agrippa",
+      "say": "HAIR-ud uh-GRIP-uh",
+      "alias": "HAIR ud uh GRIP uh",
+      "ipa": "/ˈhɛrəd əˈɡrɪpə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Melchizedek",
+      "say": "mel-KIZ-eh-dek",
+      "alias": "mel KIZ eh dek",
+      "ipa": "/mɛlˈkɪzədɛk/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Chedorlaomer",
+      "say": "ked-or-LAY-oh-mer",
+      "alias": "ked or LAY oh mer",
+      "ipa": "/ˌkɛdɔrˈleɪoʊmər/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Abimelech",
+      "say": "uh-BIM-eh-lek",
+      "alias": "uh BIM eh lek",
+      "ipa": "/əˈbɪməlɛk/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Beersheba",
+      "say": "beer-SHEE-buh",
+      "alias": "beer SHEE buh",
+      "ipa": "/bɪrˈʃibə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Peniel",
+      "say": "peh-NY-el",
+      "alias": "peh NY el",
+      "ipa": "/pəˈnaɪəl/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Penuel",
+      "say": "peh-NYOO-el",
+      "alias": "peh NYOO el",
+      "ipa": "/pəˈnjuəl/",
+      "group": "ot-pentateuch-history",
+      "note": "Genesis 32:31 spelling variant"
+    },
+    {
+      "term": "Ephrathah",
+      "say": "EF-ruh-thuh",
+      "alias": "EF ruh thuh",
+      "ipa": "/ˈɛfrəθə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Zipporah",
+      "say": "zih-POH-ruh",
+      "alias": "zih POH ruh",
+      "ipa": "/zɪˈpoʊrə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Bezalel",
+      "say": "BEZ-uh-lel",
+      "alias": "BEZ uh lel",
+      "ipa": "/ˈbɛzəlɛl/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Oholiab",
+      "say": "oh-HOH-lee-ab",
+      "alias": "oh HOH lee ab",
+      "ipa": "/oʊˈhoʊliæb/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Balaam",
+      "say": "BAY-lum",
+      "alias": "BAY lum",
+      "ipa": "/ˈbeɪləm/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Balak",
+      "say": "BAY-lak",
+      "alias": "BAY lak",
+      "ipa": "/ˈbeɪlæk/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Zelophehad",
+      "say": "zeh-LOH-feh-had",
+      "alias": "zeh LOH feh had",
+      "ipa": "/zəˈloʊfəhæd/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Phinehas",
+      "say": "FIN-ee-us",
+      "alias": "FIN ee us",
+      "ipa": "/ˈfɪniəs/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Rahab",
+      "say": "RAY-hab",
+      "alias": "RAY hab",
+      "ipa": "/ˈreɪhæb/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Achan",
+      "say": "AY-kan",
+      "alias": "AY kan",
+      "ipa": "/ˈeɪkæn/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Gibeon",
+      "say": "GIB-ee-un",
+      "alias": "GIB ee un",
+      "ipa": "/ˈɡɪbiən/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Ai",
+      "say": "AY-eye (two syllables)",
+      "alias": "AY eye",
+      "ipa": "/ˈeɪaɪ/",
+      "group": "ot-pentateuch-history",
+      "note": "The Canaanite city; case-sensitive whole word"
+    },
+    {
+      "term": "Deborah",
+      "say": "DEB-or-uh",
+      "alias": "DEB or uh",
+      "ipa": "/ˈdɛbərə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Barak",
+      "say": "BAIR-ak",
+      "alias": "BAIR ak",
+      "ipa": "/ˈbɛræk/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Sisera",
+      "say": "SIS-er-uh",
+      "alias": "SIS er uh",
+      "ipa": "/ˈsɪsərə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Jephthah",
+      "say": "JEF-thuh",
+      "alias": "JEF thuh",
+      "ipa": "/ˈdʒɛfθə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Boaz",
+      "say": "BOH-az",
+      "alias": "BOH az",
+      "ipa": "/ˈboʊæz/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Naomi",
+      "say": "nay-OH-mee",
+      "alias": "nay OH mee",
+      "ipa": "/neɪˈoʊmi/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Elimelech",
+      "say": "ih-LIM-eh-lek",
+      "alias": "eh LIM eh lek",
+      "ipa": "/ɪˈlɪməlɛk/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Mahlon",
+      "say": "MAH-lahn",
+      "alias": "MAH lon",
+      "ipa": "/ˈmɑlɑn/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Chilion",
+      "say": "KIL-ee-on",
+      "alias": "KIL ee on",
+      "ipa": "/ˈkɪliɑn/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Orpah",
+      "say": "OR-puh",
+      "alias": "OR puh",
+      "ipa": "/ˈɔrpə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Hannah",
+      "say": "HAN-uh",
+      "alias": "HAN uh",
+      "ipa": "/ˈhænə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Elkanah",
+      "say": "el-KAY-nuh",
+      "alias": "el KAY nuh",
+      "ipa": "/ɛlˈkeɪnə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Ichabod",
+      "say": "IK-uh-bod",
+      "alias": "IK uh bod",
+      "ipa": "/ˈɪkəbɑd/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Mephibosheth",
+      "say": "meh-FIB-oh-sheth",
+      "alias": "meh FIB oh sheth",
+      "ipa": "/məˈfɪbəʃɛθ/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Bathsheba",
+      "say": "bath-SHEE-buh",
+      "alias": "bath SHEE buh",
+      "ipa": "/bæθˈʃibə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Ahithophel",
+      "say": "uh-HITH-uh-fel",
+      "alias": "uh HITH oh fel",
+      "ipa": "/əˈhɪθəfɛl/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Absalom",
+      "say": "AB-suh-lum",
+      "alias": "AB suh lum",
+      "ipa": "/ˈæbsəlɑm/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Joab",
+      "say": "JOH-ab",
+      "alias": "JOH ab",
+      "ipa": "/ˈdʒoʊæb/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Adonijah",
+      "say": "ad-uh-NY-juh",
+      "alias": "ad oh NY juh",
+      "ipa": "/ˌædəˈnaɪdʒə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Rehoboam",
+      "say": "ree-uh-BOH-um",
+      "alias": "ree uh BOH um",
+      "ipa": "/ˌriəˈboʊəm/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Jeroboam",
+      "say": "jair-uh-BOH-um",
+      "alias": "jair uh BOH um",
+      "ipa": "/ˌdʒɛrəˈboʊəm/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Ahab",
+      "say": "AY-hab",
+      "alias": "AY hab",
+      "ipa": "/ˈeɪhæb/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Jezebel",
+      "say": "JEZ-uh-bel",
+      "alias": "JEZ uh bel",
+      "ipa": "/ˈdʒɛzəbɛl/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Elijah",
+      "say": "ih-LY-juh",
+      "alias": "ee LY juh",
+      "ipa": "/ɪˈlaɪdʒə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Elisha",
+      "say": "ih-LY-shuh",
+      "alias": "ee LY shuh",
+      "ipa": "/ɪˈlaɪʃə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Naaman",
+      "say": "NAY-uh-mun",
+      "alias": "NAY uh mun",
+      "ipa": "/ˈneɪəmən/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Gehazi",
+      "say": "gih-HAY-zye",
+      "alias": "geh HAY zye",
+      "ipa": "/ɡəˈheɪzaɪ/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Hazael",
+      "say": "HAZ-ay-el",
+      "alias": "HAZ ay el",
+      "ipa": "/ˈhæzeɪɛl/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Jehu",
+      "say": "JEE-hyoo",
+      "alias": "JEE hyoo",
+      "ipa": "/ˈdʒihju/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Hezekiah",
+      "say": "hez-eh-KY-uh",
+      "alias": "hez eh KY uh",
+      "ipa": "/ˌhɛzəˈkaɪə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Sennacherib",
+      "say": "seh-NAK-er-ib",
+      "alias": "seh NAK er ib",
+      "ipa": "/səˈnækərɪb/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Manasseh",
+      "say": "muh-NASS-uh",
+      "alias": "muh NASS uh",
+      "ipa": "/məˈnæsə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Josiah",
+      "say": "joh-SY-uh",
+      "alias": "joh SY uh",
+      "ipa": "/dʒoʊˈsaɪə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Zerubbabel",
+      "say": "zeh-RUB-uh-bul",
+      "alias": "zeh RUB uh bul",
+      "ipa": "/zəˈrʌbəbəl/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Artaxerxes",
+      "say": "ar-tuh-ZURK-seez",
+      "alias": "ar tuh ZURK seez",
+      "ipa": "/ˌɑrtəˈzɜrksiz/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Xerxes",
+      "say": "ZURK-seez",
+      "alias": "ZURK seez",
+      "ipa": "/ˈzɜrksiz/",
+      "group": "ot-pentateuch-history",
+      "note": "BSB uses Xerxes where some translations use Ahasuerus (Ezra 4:6)"
+    },
+    {
+      "term": "Ahasuerus",
+      "say": "uh-haz-yoo-EER-us",
+      "alias": "uh haz yoo EER us",
+      "ipa": "/əˌhæzjuˈɪrəs/",
+      "group": "ot-pentateuch-history",
+      "note": "Not used in the BSB text; kept for authored notes"
+    },
+    {
+      "term": "Sanballat",
+      "say": "san-BAL-ut",
+      "alias": "san BAL ut",
+      "ipa": "/sænˈbælət/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Tobiah",
+      "say": "toh-BY-uh",
+      "alias": "toh BY uh",
+      "ipa": "/toʊˈbaɪə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Mordecai",
+      "say": "MOR-deh-kye",
+      "alias": "MOR deh kye",
+      "ipa": "/ˈmɔrdəkaɪ/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Haman",
+      "say": "HAY-mun",
+      "alias": "HAY mun",
+      "ipa": "/ˈheɪmən/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Vashti",
+      "say": "VASH-tye",
+      "alias": "VASH tye",
+      "ipa": "/ˈvæʃtaɪ/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Shushan",
+      "say": "SHOO-shan",
+      "alias": "SHOO shan",
+      "ipa": "/ˈʃuʃæn/",
+      "group": "ot-pentateuch-history",
+      "note": "Not used in the BSB text (BSB says Susa)"
+    },
+    {
+      "term": "Susa",
+      "say": "SOO-suh",
+      "alias": "SOO suh",
+      "ipa": "/ˈsusə/",
+      "group": "ot-pentateuch-history"
+    },
+    {
+      "term": "Elihu",
+      "say": "ih-LY-hyoo",
+      "alias": "ee LY hyoo",
+      "ipa": "/ɪˈlaɪhju/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Eliphaz",
+      "say": "EL-ih-faz",
+      "alias": "EL ih faz",
+      "ipa": "/ˈɛlɪfæz/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Bildad",
+      "say": "BIL-dad",
+      "alias": "BIL dad",
+      "ipa": "/ˈbɪldæd/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Zophar",
+      "say": "ZOH-far",
+      "alias": "ZOH far",
+      "ipa": "/ˈzoʊfɑr/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Behemoth",
+      "say": "bih-HEE-muth",
+      "alias": "beh HEE muth",
+      "ipa": "/bɪˈhiməθ/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Leviathan",
+      "say": "leh-VY-uh-thun",
+      "alias": "leh VY uh thun",
+      "ipa": "/lɪˈvaɪəθən/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Selah",
+      "say": "SEE-luh",
+      "alias": "SEE luh",
+      "ipa": "/ˈsilə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Higgaion",
+      "say": "hig-AY-on",
+      "alias": "hig AY on",
+      "ipa": "/hɪˈɡeɪɑn/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Shear-jashub",
+      "say": "shee-AR-JASH-ub",
+      "alias": "SHEE ar JASH ub",
+      "ipa": "/ˌʃiɑr ˈdʒæʃəb/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Immanuel",
+      "say": "ih-MAN-yoo-el",
+      "alias": "ih MAN yoo el",
+      "ipa": "/ɪˈmænjuɛl/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Cyrus",
+      "say": "SY-rus",
+      "alias": "SY rus",
+      "ipa": "/ˈsaɪrəs/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Nebuchadnezzar",
+      "say": "neb-yuh-kud-NEZ-er",
+      "alias": "neb yuh kud NEZ er",
+      "ipa": "/ˌnɛbjəkədˈnɛzər/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Nebuzaradan",
+      "say": "neb-yoo-zar-AY-dun",
+      "alias": "neb yoo zar AY dun",
+      "ipa": "/ˌnɛbjuzərˈeɪdən/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Baruch",
+      "say": "BAIR-uk",
+      "alias": "BAIR uk",
+      "ipa": "/ˈbɛrək/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Gedaliah",
+      "say": "ged-uh-LY-uh",
+      "alias": "ged uh LY uh",
+      "ipa": "/ˌɡɛdəˈlaɪə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Zedekiah",
+      "say": "zed-eh-KY-uh",
+      "alias": "zed eh KY uh",
+      "ipa": "/ˌzɛdəˈkaɪə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Jehoiakim",
+      "say": "jih-HOY-uh-kim",
+      "alias": "jeh HOY uh kim",
+      "ipa": "/dʒəˈhɔɪəkɪm/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Jehoiachin",
+      "say": "jih-HOY-uh-kin",
+      "alias": "jeh HOY uh kin",
+      "ipa": "/dʒəˈhɔɪəkɪn/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Ezekiel",
+      "say": "ih-ZEE-kee-ul",
+      "alias": "ee ZEE kee ul",
+      "ipa": "/ɪˈzikiəl/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Kebar",
+      "say": "KEE-bar",
+      "alias": "KEE bar",
+      "ipa": "/ˈkibɑr/",
+      "group": "ot-poetry-prophets",
+      "note": "BSB spelling of the river Chebar (Ezekiel 1:1)"
+    },
+    {
+      "term": "Chebar",
+      "say": "KEE-bar",
+      "alias": "KEE bar",
+      "ipa": "/ˈkibɑr/",
+      "group": "ot-poetry-prophets",
+      "note": "Traditional spelling; BSB uses Kebar"
+    },
+    {
+      "term": "Shadrach",
+      "say": "SHAD-rak",
+      "alias": "SHAD rak",
+      "ipa": "/ˈʃædræk/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Meshach",
+      "say": "MEE-shak",
+      "alias": "MEE shak",
+      "ipa": "/ˈmiʃæk/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Abednego",
+      "say": "uh-BED-nih-goh",
+      "alias": "uh BED nih goh",
+      "ipa": "/əˈbɛdnɪɡoʊ/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Belshazzar",
+      "say": "bel-SHAZ-er",
+      "alias": "bel SHAZ er",
+      "ipa": "/bɛlˈʃæzər/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Darius",
+      "say": "duh-RY-us",
+      "alias": "duh RY us",
+      "ipa": "/dəˈraɪəs/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Hosea",
+      "say": "hoh-ZAY-uh",
+      "alias": "hoh ZAY uh",
+      "ipa": "/hoʊˈzeɪə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Gomer",
+      "say": "GOH-mer",
+      "alias": "GOH mer",
+      "ipa": "/ˈɡoʊmər/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Jezreel",
+      "say": "JEZ-ree-ul",
+      "alias": "JEZ ree el",
+      "ipa": "/ˈdʒɛzriəl/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Lo-ruhamah",
+      "say": "loh-roo-HAH-muh",
+      "alias": "loh roo HAH muh",
+      "ipa": "/ˌloʊ ruˈhɑmə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Lo-ammi",
+      "say": "loh-AM-eye",
+      "alias": "loh AM eye",
+      "ipa": "/ˌloʊ ˈæmaɪ/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Habakkuk",
+      "say": "HAB-uh-kuk",
+      "alias": "HAB uh kuk",
+      "ipa": "/ˈhæbəkʊk/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Zephaniah",
+      "say": "zef-uh-NY-uh",
+      "alias": "zef uh NY uh",
+      "ipa": "/ˌzɛfəˈnaɪə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Haggai",
+      "say": "HAG-eye",
+      "alias": "HAG eye",
+      "ipa": "/ˈhæɡaɪ/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Zechariah",
+      "say": "zek-uh-RY-uh",
+      "alias": "zek uh RY uh",
+      "ipa": "/ˌzɛkəˈraɪə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Malachi",
+      "say": "MAL-uh-kye",
+      "alias": "MAL uh kye",
+      "ipa": "/ˈmæləkaɪ/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Nineveh",
+      "say": "NIN-uh-vuh",
+      "alias": "NIN eh vuh",
+      "ipa": "/ˈnɪnəvə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Chaldeans",
+      "say": "kal-DEE-unz",
+      "alias": "kal DEE unz",
+      "ipa": "/kælˈdiənz/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Chaldean",
+      "say": "kal-DEE-un",
+      "alias": "kal DEE un",
+      "ipa": "/kælˈdiən/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Euphrates",
+      "say": "yoo-FRAY-teez",
+      "alias": "yoo FRAY teez",
+      "ipa": "/juˈfreɪtiz/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Tigris",
+      "say": "TY-gris",
+      "alias": "TY gris",
+      "ipa": "/ˈtaɪɡrɪs/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Assyria",
+      "say": "uh-SEER-ee-uh",
+      "alias": "uh SEER ee uh",
+      "ipa": "/əˈsɪriə/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Philistines",
+      "say": "FIL-ih-steenz",
+      "alias": "FIL ih steenz",
+      "ipa": "/ˈfɪləstinz/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Philistine",
+      "say": "FIL-ih-steen",
+      "alias": "FIL ih steen",
+      "ipa": "/ˈfɪləstin/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Amalekites",
+      "say": "uh-MAL-uh-kites",
+      "alias": "uh MAL eh kites",
+      "ipa": "/əˈmæləkaɪts/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Amalekite",
+      "say": "uh-MAL-uh-kite",
+      "alias": "uh MAL eh kite",
+      "ipa": "/əˈmæləkaɪt/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Jebusites",
+      "say": "JEB-yuh-sites",
+      "alias": "JEB yuh sites",
+      "ipa": "/ˈdʒɛbjəsaɪts/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Hittites",
+      "say": "HIT-ites",
+      "alias": "HIT ites",
+      "ipa": "/ˈhɪtaɪts/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Perizzites",
+      "say": "PAIR-ih-zites",
+      "alias": "PAIR ih zites",
+      "ipa": "/ˈpɛrɪzaɪts/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Hivites",
+      "say": "HY-vites",
+      "alias": "HY vites",
+      "ipa": "/ˈhaɪvaɪts/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Amorites",
+      "say": "AM-uh-rites",
+      "alias": "AM uh rites",
+      "ipa": "/ˈæməraɪts/",
+      "group": "ot-poetry-prophets"
+    },
+    {
+      "term": "Nazareth",
+      "say": "NAZ-uh-reth",
+      "alias": "NAZ uh reth",
+      "ipa": "/ˈnæzərəθ/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Capernaum",
+      "say": "kuh-PUR-nay-um",
+      "alias": "kuh PUR nay um",
+      "ipa": "/kəˈpɜrneɪəm/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Bethsaida",
+      "say": "beth-SAY-ih-duh",
+      "alias": "beth SAY ih duh",
+      "ipa": "/bɛθˈseɪədə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Chorazin",
+      "say": "koh-RAY-zin",
+      "alias": "koh RAY zin",
+      "ipa": "/koʊˈreɪzɪn/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Gennesaret",
+      "say": "geh-NESS-uh-ret",
+      "alias": "geh NESS uh ret",
+      "ipa": "/ɡəˈnɛsərɛt/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Decapolis",
+      "say": "dih-KAP-uh-lis",
+      "alias": "dih KAP oh lis",
+      "ipa": "/dɪˈkæpəlɪs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Caesarea",
+      "say": "sess-uh-REE-uh",
+      "alias": "sess uh REE uh",
+      "ipa": "/ˌsɛsəˈriə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Syrophoenician",
+      "say": "sy-roh-fih-NISH-un",
+      "alias": "sy roh fih NISH un",
+      "ipa": "/ˌsaɪroʊfəˈnɪʃən/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Nicodemus",
+      "say": "nik-uh-DEE-mus",
+      "alias": "nik uh DEE mus",
+      "ipa": "/ˌnɪkəˈdiməs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Zacchaeus",
+      "say": "za-KEE-us",
+      "alias": "za KEE us",
+      "ipa": "/zæˈkiəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Bartimaeus",
+      "say": "bar-tih-MEE-us",
+      "alias": "bar tih MEE us",
+      "ipa": "/ˌbɑrtəˈmiəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Caiaphas",
+      "say": "KY-uh-fus",
+      "alias": "KY uh fus",
+      "ipa": "/ˈkaɪəfəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Annas",
+      "say": "AN-us",
+      "alias": "AN us",
+      "ipa": "/ˈænəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Barabbas",
+      "say": "buh-RAB-us",
+      "alias": "buh RAB us",
+      "ipa": "/bəˈræbəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Golgotha",
+      "say": "GOL-guh-thuh",
+      "alias": "GOL guh thuh",
+      "ipa": "/ˈɡɑlɡəθə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Gethsemane",
+      "say": "geth-SEM-uh-nee",
+      "alias": "geth SEM uh nee",
+      "ipa": "/ɡɛθˈsɛməni/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Arimathea",
+      "say": "air-ih-muh-THEE-uh",
+      "alias": "air ih muh THEE uh",
+      "ipa": "/ˌɛrəməˈθiə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Cyrene",
+      "say": "sy-REE-nee",
+      "alias": "sy REE nee",
+      "ipa": "/saɪˈrini/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Emmaus",
+      "say": "eh-MAY-us",
+      "alias": "eh MAY us",
+      "ipa": "/ɪˈmeɪəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Cleopas",
+      "say": "KLEE-oh-pus",
+      "alias": "KLEE oh pus",
+      "ipa": "/ˈkliəpəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Gamaliel",
+      "say": "guh-MAY-lee-ul",
+      "alias": "guh MAY lee ul",
+      "ipa": "/ɡəˈmeɪliəl/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Ananias",
+      "say": "an-uh-NY-us",
+      "alias": "an uh NY us",
+      "ipa": "/ˌænəˈnaɪəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Sapphira",
+      "say": "suh-FY-ruh",
+      "alias": "suh FY ruh",
+      "ipa": "/səˈfaɪrə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Barnabas",
+      "say": "BAR-nuh-bus",
+      "alias": "BAR nuh bus",
+      "ipa": "/ˈbɑrnəbəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Aeneas",
+      "say": "ih-NEE-us",
+      "alias": "ih NEE us",
+      "ipa": "/ɪˈniəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Dorcas",
+      "say": "DOR-kus",
+      "alias": "DOR kus",
+      "ipa": "/ˈdɔrkəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Tabitha",
+      "say": "TAB-ih-thuh",
+      "alias": "TAB ih thuh",
+      "ipa": "/ˈtæbɪθə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Cornelius",
+      "say": "kor-NEE-lee-us",
+      "alias": "kor NEE lee us",
+      "ipa": "/kɔrˈniliəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Agrippa",
+      "say": "uh-GRIP-uh",
+      "alias": "uh GRIP uh",
+      "ipa": "/əˈɡrɪpə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Iconium",
+      "say": "eye-KOH-nee-um",
+      "alias": "eye KOH nee um",
+      "ipa": "/aɪˈkoʊniəm/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Lystra",
+      "say": "LISS-truh",
+      "alias": "LISS truh",
+      "ipa": "/ˈlɪstrə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Derbe",
+      "say": "DUR-bee",
+      "alias": "DUR bee",
+      "ipa": "/ˈdɜrbi/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Philippi",
+      "say": "fih-LIP-eye",
+      "alias": "fih LIP eye",
+      "ipa": "/fɪˈlɪpaɪ/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Thessalonica",
+      "say": "thess-uh-loh-NY-kuh",
+      "alias": "thess uh loh NY kuh",
+      "ipa": "/ˌθɛsələˈnaɪkə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Berea",
+      "say": "beh-REE-uh",
+      "alias": "beh REE uh",
+      "ipa": "/bəˈriə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Areopagus",
+      "say": "air-ee-OP-uh-gus",
+      "alias": "air ee OP uh gus",
+      "ipa": "/ˌɛriˈɑpəɡəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Corinth",
+      "say": "KOR-inth",
+      "alias": "KOR inth",
+      "ipa": "/ˈkɔrɪnθ/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Aquila",
+      "say": "AK-wih-luh",
+      "alias": "AK wih luh",
+      "ipa": "/ˈækwɪlə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Priscilla",
+      "say": "prih-SIL-uh",
+      "alias": "prih SIL uh",
+      "ipa": "/prɪˈsɪlə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Apollos",
+      "say": "uh-POL-us",
+      "alias": "uh POL us",
+      "ipa": "/əˈpɑləs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Ephesus",
+      "say": "EF-uh-sus",
+      "alias": "EF eh sus",
+      "ipa": "/ˈɛfəsəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Demetrius",
+      "say": "dih-MEE-tree-us",
+      "alias": "dih MEE tree us",
+      "ipa": "/dɪˈmitriəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Eutychus",
+      "say": "YOO-tih-kus",
+      "alias": "YOO tih kus",
+      "ipa": "/ˈjutɪkəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Miletus",
+      "say": "my-LEE-tus",
+      "alias": "my LEE tus",
+      "ipa": "/maɪˈlitəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Felix",
+      "say": "FEE-liks",
+      "alias": "FEE liks",
+      "ipa": "/ˈfilɪks/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Festus",
+      "say": "FESS-tus",
+      "alias": "FESS tus",
+      "ipa": "/ˈfɛstəs/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Bernice",
+      "say": "bur-NY-see",
+      "alias": "bur NY see",
+      "ipa": "/bərˈnaɪsi/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Malta",
+      "say": "MAWL-tuh",
+      "alias": "MAWL tuh",
+      "ipa": "/ˈmɔltə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Melita",
+      "say": "MEL-ih-tuh",
+      "alias": "MEL ih tuh",
+      "ipa": "/ˈmɛlɪtə/",
+      "group": "nt-gospels-acts",
+      "note": "Older name of Malta; BSB uses Malta"
+    },
+    {
+      "term": "Puteoli",
+      "say": "pyoo-TEE-oh-lye",
+      "alias": "pyoo TEE oh lye",
+      "ipa": "/pjuˈtioʊlaɪ/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Pharisees",
+      "say": "FAIR-ih-seez",
+      "alias": "FAIR ih seez",
+      "ipa": "/ˈfɛrəsiz/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Pharisee",
+      "say": "FAIR-ih-see",
+      "alias": "FAIR ih see",
+      "ipa": "/ˈfɛrəsi/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Sadducees",
+      "say": "SAD-juh-seez",
+      "alias": "SAD yoo seez",
+      "ipa": "/ˈsædʒəsiz/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Sadducee",
+      "say": "SAD-juh-see",
+      "alias": "SAD yoo see",
+      "ipa": "/ˈsædʒəsi/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Sanhedrin",
+      "say": "san-HEE-drin",
+      "alias": "san HEE drin",
+      "ipa": "/sænˈhidrɪn/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "centurion",
+      "say": "sen-TYOOR-ee-un",
+      "alias": "sen TYOOR ee un",
+      "ipa": "/sɛnˈtjʊriən/",
+      "group": "nt-gospels-acts",
+      "note": "Common noun; BSB writes it lowercase"
+    },
+    {
+      "term": "Centurion",
+      "say": "sen-TYOOR-ee-un",
+      "alias": "sen TYOOR ee un",
+      "ipa": "/sɛnˈtjʊriən/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "tetrarch",
+      "say": "TET-rark",
+      "alias": "TET rark",
+      "ipa": "/ˈtɛtrɑrk/",
+      "group": "nt-gospels-acts",
+      "note": "Common noun; BSB writes it lowercase"
+    },
+    {
+      "term": "Tetrarch",
+      "say": "TET-rark",
+      "alias": "TET rark",
+      "ipa": "/ˈtɛtrɑrk/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Hosanna",
+      "say": "hoh-ZAN-uh",
+      "alias": "hoh ZAN uh",
+      "ipa": "/hoʊˈzænə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Maranatha",
+      "say": "mair-uh-NATH-uh",
+      "alias": "mair uh NATH uh",
+      "ipa": "/ˌmɛrəˈnæθə/",
+      "group": "nt-gospels-acts",
+      "note": "Not in the BSB text (1 Corinthians 16:22 reads \"Come, O Lord!\"); kept for authored notes"
+    },
+    {
+      "term": "Abba",
+      "say": "AH-buh",
+      "alias": "AH buh",
+      "ipa": "/ˈɑbə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Talitha",
+      "say": "TAL-ih-thuh",
+      "alias": "TAL ih thuh",
+      "ipa": "/ˈtælɪθə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Ephphatha",
+      "say": "EF-uh-thuh",
+      "alias": "EF uh thuh",
+      "ipa": "/ˈɛfəθə/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Eloi",
+      "say": "EH-loy",
+      "alias": "EH loy",
+      "ipa": "/ˈiloʊaɪ/",
+      "group": "nt-gospels-acts"
+    },
+    {
+      "term": "Phoebe",
+      "say": "FEE-bee",
+      "alias": "FEE bee",
+      "ipa": "/ˈfibi/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Epaphras",
+      "say": "EP-uh-fras",
+      "alias": "EP uh fras",
+      "ipa": "/ˈɛpəfræs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Epaphroditus",
+      "say": "ih-paf-roh-DY-tus",
+      "alias": "eh paf roh DY tus",
+      "ipa": "/ɪˌpæfrəˈdaɪtəs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Onesimus",
+      "say": "oh-NESS-ih-mus",
+      "alias": "oh NESS ih mus",
+      "ipa": "/oʊˈnɛsɪməs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Onesiphorus",
+      "say": "on-uh-SIF-or-us",
+      "alias": "on eh SIF or us",
+      "ipa": "/ˌɑnəˈsɪfərəs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Philemon",
+      "say": "fih-LEE-mun",
+      "alias": "fih LEE mun",
+      "ipa": "/fɪˈlimən/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Archippus",
+      "say": "ar-KIP-us",
+      "alias": "ar KIP us",
+      "ipa": "/ɑrˈkɪpəs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Tychicus",
+      "say": "TIK-ih-kus",
+      "alias": "TIK ih kus",
+      "ipa": "/ˈtɪkɪkəs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Euodia",
+      "say": "yoo-OH-dee-uh",
+      "alias": "yoo OH dee uh",
+      "ipa": "/juˈoʊdiə/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Syntyche",
+      "say": "SIN-tih-kee",
+      "alias": "SIN tih kee",
+      "ipa": "/ˈsɪntɪki/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Silvanus",
+      "say": "sil-VAY-nus",
+      "alias": "sil VAY nus",
+      "ipa": "/sɪlˈveɪnəs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Demas",
+      "say": "DEE-mus",
+      "alias": "DEE mus",
+      "ipa": "/ˈdiməs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Diotrephes",
+      "say": "dy-OT-ruh-feez",
+      "alias": "dy OT reh feez",
+      "ipa": "/daɪˈɑtrəfiz/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Laodicea",
+      "say": "lay-od-ih-SEE-uh",
+      "alias": "lay od ih SEE uh",
+      "ipa": "/leɪˌɑdəˈsiə/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Hierapolis",
+      "say": "hy-er-AP-uh-lis",
+      "alias": "hy er AP oh lis",
+      "ipa": "/ˌhaɪərˈæpəlɪs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Colossae",
+      "say": "kuh-LOSS-ee",
+      "alias": "koh LOSS ee",
+      "ipa": "/kəˈlɑsi/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Thyatira",
+      "say": "thy-uh-TY-ruh",
+      "alias": "thy uh TY ruh",
+      "ipa": "/ˌθaɪəˈtaɪrə/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Pergamum",
+      "say": "PUR-guh-mum",
+      "alias": "PUR guh mum",
+      "ipa": "/ˈpɜrɡəməm/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Pergamos",
+      "say": "PUR-guh-mos",
+      "alias": "PUR guh mos",
+      "ipa": "/ˈpɜrɡəmɑs/",
+      "group": "nt-epistles-revelation",
+      "note": "Older spelling; BSB uses Pergamum"
+    },
+    {
+      "term": "Smyrna",
+      "say": "SMUR-nuh",
+      "alias": "SMUR nuh",
+      "ipa": "/ˈsmɜrnə/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Sardis",
+      "say": "SAR-dis",
+      "alias": "SAR dis",
+      "ipa": "/ˈsɑrdɪs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Philadelphia",
+      "say": "fil-uh-DEL-fee-uh",
+      "alias": "fil uh DEL fee uh",
+      "ipa": "/ˌfɪləˈdɛlfiə/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Patmos",
+      "say": "PAT-mos",
+      "alias": "PAT mos",
+      "ipa": "/ˈpætmɑs/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Nicolaitans",
+      "say": "nik-uh-LAY-ih-tunz",
+      "alias": "nik oh LAY ih tunz",
+      "ipa": "/ˌnɪkəˈleɪətənz/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Armageddon",
+      "say": "ar-muh-GED-un",
+      "alias": "ar muh GED un",
+      "ipa": "/ˌɑrməˈɡɛdən/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Abaddon",
+      "say": "uh-BAD-un",
+      "alias": "uh BAD un",
+      "ipa": "/əˈbædən/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "Apollyon",
+      "say": "uh-POL-ee-un",
+      "alias": "uh POL ee un",
+      "ipa": "/əˈpɑliən/",
+      "group": "nt-epistles-revelation"
+    },
+    {
+      "term": "chalcedony",
+      "say": "kal-SED-uh-nee",
+      "alias": "kal SED uh nee",
+      "ipa": "/kælˈsɛdəni/",
+      "group": "nt-epistles-revelation",
+      "note": "Gemstone, Revelation 21:19; BSB writes it lowercase"
+    },
+    {
+      "term": "chrysoprase",
+      "say": "KRIS-uh-prayz",
+      "alias": "KRIS oh prayz",
+      "ipa": "/ˈkrɪsəpreɪz/",
+      "group": "nt-epistles-revelation",
+      "note": "Gemstone, Revelation 21:20; BSB writes it lowercase"
+    },
+    {
+      "term": "sardonyx",
+      "say": "SAR-duh-niks",
+      "alias": "SAR duh niks",
+      "ipa": "/ˈsɑrdənɪks/",
+      "group": "nt-epistles-revelation",
+      "note": "Gemstone, Revelation 21:20; BSB writes it lowercase"
+    },
+    {
+      "term": "beryl",
+      "say": "BAIR-ul",
+      "alias": "BAIR ul",
+      "ipa": "/ˈbɛrəl/",
+      "group": "nt-epistles-revelation",
+      "note": "Gemstone; BSB writes it lowercase"
+    },
+    {
+      "term": "jacinth",
+      "say": "JAY-sinth",
+      "alias": "JAY sinth",
+      "ipa": "/ˈdʒeɪsɪnθ/",
+      "group": "nt-epistles-revelation",
+      "note": "Gemstone, Revelation 21:20; BSB writes it lowercase"
+    }
+  ]
+}

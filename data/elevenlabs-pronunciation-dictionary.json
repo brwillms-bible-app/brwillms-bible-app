@@ -1,0 +1,9 @@
+{
+  "_note": "ElevenLabs pronunciation dictionary ids for data/elevenlabs-biblical-pronunciation.pls. Written by scripts/upload-pronunciation-dictionary.mjs --upload (run only after credits reset, Mon Dec 21, 2026, 8:02 PM CT). While the ids are empty, every ElevenLabs request body stays exactly {text, model_id}. Env overrides: ELEVENLABS_PRONUNCIATION_DICTIONARY_ID and ELEVENLABS_PRONUNCIATION_DICTIONARY_VERSION_ID. These ids are not secrets.",
+  "name": "Emmaus Biblical Pronunciation Dictionary",
+  "pls": "data/elevenlabs-biblical-pronunciation.pls",
+  "pronunciation_dictionary_id": "",
+  "version_id": "",
+  "uploaded_at": "",
+  "rules": 0
+}

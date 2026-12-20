@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // 1 Thessalonians
+  "1-thessalonians-faith-that-rang-out": "sea",
+  "1-thessalonians-gentle-ministry-and-labor": "city",
+  "1-thessalonians-timothy-sent-from-athens": "city",
+  "1-thessalonians-walking-to-please-god": "garden",
+  "1-thessalonians-hope-at-the-lords-coming": "night",
+  "1-thessalonians-children-of-light": "night",
+  "1-thessalonians-rejoice-pray-and-give-thanks": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

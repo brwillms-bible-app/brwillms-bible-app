@@ -17,6 +17,7 @@ import lukeTrivia from "@/data/trivia/luke.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import firstSamuelTrivia from "@/data/trivia/1-samuel.json";
 import johnTrivia from "@/data/trivia/john.json";
+import firstThessaloniansTrivia from "@/data/trivia/1-thessalonians.json";
 
 export interface TriviaProof {
   chapter: number;
@@ -64,6 +65,7 @@ const SETS: Record<string, TriviaSet> = {
   ruth: ruthTrivia as TriviaSet,
   "1-samuel": firstSamuelTrivia as TriviaSet,
   john: johnTrivia as TriviaSet,
+  "1-thessalonians": firstThessaloniansTrivia as TriviaSet,
 };
 
 export const TRIVIA_OPTION_COUNT = 3;

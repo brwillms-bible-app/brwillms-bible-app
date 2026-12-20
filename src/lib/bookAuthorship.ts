@@ -80,6 +80,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 85–95; copied in the early churches and preserved in the New Testament.",
   },
+  "1-thessalonians": {
+    writtenBy: "The apostle Paul, joined in the opening greeting by Silvanus (Silas) and Timothy (1:1), writing from Corinth to the young church in Thessalonica.",
+    transmitted:
+      "Written around AD 50–51—one of the earliest surviving New Testament letters; preserved in early papyri P46 (c. AD 175–225) and P65 (3rd century AD) as well as the 4th-century codices.",
+  },
 };
 
 const OT_FALLBACK_TRANSMISSION =

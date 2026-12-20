@@ -533,6 +533,30 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // 1 Kings (Dec 20, 2026): Jerusalem palaces, Temple, Shechem, Bethel, Samaria = city;
+  // Gibeon & second Temple vision = night; Carmel, Horeb, Ramoth-gilead = wilderness;
+  // Kerith brook = river; Zarephath coast = sea; Abel-meholah fields & Naboth's vineyard = garden.
+  "1-kings-solomon-is-made-king": "city",
+  "1-kings-davids-charge-to-solomon": "city",
+  "1-kings-solomon-secures-the-throne": "city",
+  "1-kings-solomon-asks-for-wisdom": "night",
+  "1-kings-the-wise-ruling": "city",
+  "1-kings-solomons-wisdom-and-splendor": "city",
+  "1-kings-building-the-temple": "city",
+  "1-kings-the-glory-fills-the-temple": "city",
+  "1-kings-solomons-prayer-of-dedication": "city",
+  "1-kings-the-lord-appears-to-solomon-again": "night",
+  "1-kings-the-queen-of-sheba": "city",
+  "1-kings-solomons-heart-turns": "city",
+  "1-kings-the-kingdom-divides": "city",
+  "1-kings-jeroboams-golden-calves": "city",
+  "1-kings-elijah-and-the-ravens": "river",
+  "1-kings-the-widow-of-zarephath": "sea",
+  "1-kings-elijah-on-mount-carmel": "wilderness",
+  "1-kings-the-gentle-whisper": "wilderness",
+  "1-kings-elisha-is-called": "garden",
+  "1-kings-naboths-vineyard": "garden",
+  "1-kings-micaiah-and-ahabs-death": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -629,5 +629,144 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "1ki-six-chambered-gates",
+    "book": "1-kings",
+    "title": "Six-Chambered Fortified Gates at Hazor, Megiddo, and Gezer",
+    "source": "Excavations at Tel Hazor (Yigael Yadin, 1957), Tel Megiddo (Oriental Institute), and Tel Gezer (William Dever)",
+    "date": "c. 10th–9th century BC (Iron Age IIA)",
+    "summary": "Archaeologists uncovered monumental six-chambered city gates of nearly identical design at Hazor, Megiddo, and Gezer—the very three cities 1 Kings 9:15 lists as fortified by Solomon.",
+    "limits": "Scholars actively debate whether these gates date to Solomon's reign in the 10th century BC or slightly later in the early 9th century BC, and none carries a royal inscription naming Solomon.",
+    "sceneIds": [
+      "1-kings-solomons-wisdom-and-splendor",
+      "1-kings-the-lord-appears-to-solomon-again"
+    ],
+    "personIds": [
+      "solomon"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "1ki-shoshenq-karnak",
+    "book": "1-kings",
+    "title": "Pharaoh Shoshenq I's Karnak Relief (Bubastite Portal)",
+    "source": "Temple of Amun at Karnak, Egypt — Bubastite Portal topographical campaign list of Shoshenq I",
+    "date": "c. 925 BC",
+    "summary": "A monumental Egyptian wall relief at Karnak records Pharaoh Shoshenq I's military campaign into Canaan, listing towns in both Judah and Israel—broadly matching 1 Kings 14:25–26's account of Pharaoh Shishak's invasion in Rehoboam's fifth year.",
+    "limits": "Jerusalem itself is not preserved among the readable town names on the damaged relief, and Egyptian propaganda lists do not mention Temple tribute.",
+    "sceneIds": [
+      "1-kings-the-kingdom-divides"
+    ],
+    "personIds": [
+      "rehoboam",
+      "jeroboam"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Shechem"
+    ]
+  },
+  {
+    "id": "1ki-tel-dan-high-place",
+    "book": "1-kings",
+    "title": "Iron Age Sacred Precinct ('High Place') at Tel Dan",
+    "source": "Hebrew Union College excavations at Tel Dan, northern Israel (Avraham Biran, 1966–1999)",
+    "date": "c. 10th–8th century BC",
+    "summary": "Excavations at Tel Dan uncovered a large raised stone platform (bamah), steps, courtyard altar area, and cultic vessels at Israel's northernmost border city—fitting 1 Kings 12:29–31's description of a royal sanctuary at Dan.",
+    "limits": "No golden calf statue or inscription naming Jeroboam has been found there, and the sanctuary was rebuilt in several phases across the Iron Age.",
+    "sceneIds": [
+      "1-kings-jeroboams-golden-calves"
+    ],
+    "personIds": [
+      "jeroboam"
+    ],
+    "mapPins": [
+      "Dan"
+    ]
+  },
+  {
+    "id": "1ki-mesha-stele-omri",
+    "book": "1-kings",
+    "title": "The Mesha Stele (Moabite Stone) Naming King Omri",
+    "source": "Basalt stele of King Mesha of Moab, found at Dhiban, Jordan (1868; Louvre Museum, Paris)",
+    "date": "c. 840 BC",
+    "summary": "Inscribed by King Mesha of Moab, this royal monument explicitly names 'Omri, king of Israel,' notes Israel's dominance over Moab during his dynasty, and contains one of the earliest extra-biblical references to the divine name YHWH.",
+    "limits": "The stele reflects Moab's perspective after Ahab's reign and does not narrate the domestic events of 1 Kings.",
+    "sceneIds": [
+      "1-kings-elijah-and-the-ravens",
+      "1-kings-naboths-vineyard"
+    ],
+    "personIds": [
+      "ahab"
+    ],
+    "mapPins": [
+      "Samaria"
+    ]
+  },
+  {
+    "id": "1ki-samaria-ivories-palace",
+    "book": "1-kings",
+    "title": "Omride Royal Acropolis and Carved Ivories of Samaria",
+    "source": "Harvard & Joint British-Hebrew University excavations at Sebastia / Ancient Samaria (1908–1935)",
+    "date": "c. 9th–8th century BC",
+    "summary": "Excavations on the hilltop of Samaria revealed finely dressed ashlar masonry of a royal palace complex alongside hundreds of Phoenician-style carved ivory furniture inlays—echoing 1 Kings 16:24 and 22:39's mention of Ahab's 'house of ivory.'",
+    "limits": "Many of the Samaria ivories were found in later destruction debris from the 8th century BC, so individual pieces cannot be dated exclusively to Ahab's lifetime.",
+    "sceneIds": [
+      "1-kings-elijah-and-the-ravens",
+      "1-kings-naboths-vineyard",
+      "1-kings-micaiah-and-ahabs-death"
+    ],
+    "personIds": [
+      "ahab",
+      "jezebel"
+    ],
+    "mapPins": [
+      "Samaria"
+    ]
+  },
+  {
+    "id": "1ki-kurkh-monolith-ahab",
+    "book": "1-kings",
+    "title": "The Kurkh Monolith Naming 'Ahab the Israelite'",
+    "source": "Assyrian limestone stele of King Shalmaneser III, found at Kurkh, Turkey (1861; British Museum)",
+    "date": "853 BC",
+    "summary": "Shalmaneser III's inscription lists 'Ahab the Israelite' (A-ha-ab-bu Sir-i-la-a-a) as a major regional ruler who brought 2,000 chariots and 10,000 infantry to a coalition fighting Assyria at the Battle of Qarqar.",
+    "limits": "The Battle of Qarqar is not mentioned in 1 Kings, and Assyrian royal inscriptions routinely round or inflate enemy troop numbers.",
+    "sceneIds": [
+      "1-kings-elijah-on-mount-carmel",
+      "1-kings-micaiah-and-ahabs-death"
+    ],
+    "personIds": [
+      "ahab",
+      "elijah"
+    ],
+    "mapPins": [
+      "Samaria",
+      "Ramoth-gilead"
+    ]
+  },
+  {
+    "id": "1ki-jezreel-enclosure",
+    "book": "1-kings",
+    "title": "Iron Age Royal Compound at Tel Jezreel",
+    "source": "Tel Aviv University & British School of Archaeology excavations at Tel Jezreel (David Ussishkin & John Woodhead, 1990–1996)",
+    "date": "c. 9th century BC",
+    "summary": "Excavations at Tel Jezreel uncovered a large 9th-century BC fortified royal enclosure with casemate walls, corner towers, and a rock-cut moat overlooking the valley—consistent with 1 Kings's portrait of Jezreel as a major Omride royal residence.",
+    "limits": "Archaeology reveals the military and royal compound and nearby ancient winepresses, not Naboth's specific vineyard or private legal dispute.",
+    "sceneIds": [
+      "1-kings-elijah-on-mount-carmel",
+      "1-kings-naboths-vineyard"
+    ],
+    "personIds": [
+      "ahab",
+      "jezebel",
+      "naboth"
+    ],
+    "mapPins": [
+      "Jezreel"
+    ]
   }
 ]

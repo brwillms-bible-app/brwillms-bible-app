@@ -190,14 +190,15 @@ describe("John trivia data", () => {
 
 describe("trivia button placement", () => {
   it("shows on every available book page: Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Ruth, Luke and John", () => {
-    expect(triviaSlugs().sort()).toEqual(["1-samuel", "deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "ruth"]);
+    expect(triviaSlugs().sort()).toEqual(["1-kings", "1-samuel", "deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "ruth"]);
     expect(hasTrivia("ruth")).toBe(true);
     expect(hasTrivia("john")).toBe(true);
     expect(hasTrivia("genesis")).toBe(true);
     // Books that are not enabled for readers have no quiz yet.
     // 1 Samuel has a quiz set (built to its non-audio Definition of Done) but stays disabled for readers.
     expect(hasTrivia("1-samuel")).toBe(true);
-    for (const slug of ["numbers", "judges", "2-samuel", "1-kings"]) expect(hasTrivia(slug)).toBe(false);
+    expect(hasTrivia("1-kings")).toBe(true);
+    for (const slug of ["numbers", "judges", "2-samuel"]) expect(hasTrivia(slug)).toBe(false);
     expect(getRawBookIndex("ruth")).toBeTruthy();
     expect(getRawBookIndex("john")).toBeTruthy();
     expect(getRawBookIndex("genesis")).toBeTruthy();

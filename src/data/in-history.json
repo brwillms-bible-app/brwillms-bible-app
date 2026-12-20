@@ -759,5 +759,113 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "hebrews-papyrus-p46",
+    "book": "hebrews",
+    "title": "Papyrus P46: One of the Oldest Copies of Hebrews",
+    "source": "Papyrus 46 (P46), part of the Chester Beatty biblical papyri found in Egypt; Hebrews follows Romans in this codex of Paul's letters",
+    "date": "c. AD 175–225",
+    "summary": "P46 is one of the earliest surviving manuscripts of Hebrews, copied into a collection of letters associated with Paul. It shows that Hebrews was treasured and circulated among early Christians within about two centuries of its writing, and that many early readers linked it with Paul's letters.",
+    "limits": "P46 is a copy made well after Hebrews was written, and placing it among Paul's letters reflects how some early churches grouped it; it does not settle who wrote Hebrews or exactly when.",
+    "sceneIds": [
+      "hebrews-god-has-spoken-by-his-son",
+      "hebrews-mediator-of-a-new-covenant"
+    ],
+    "personIds": [
+      "jesus-great-high-priest"
+    ],
+    "mapPins": []
+  },
+  {
+    "id": "hebrews-clement-of-rome",
+    "book": "hebrews",
+    "title": "Clement of Rome's Letter and the Early Use of Hebrews",
+    "source": "1 Clement, a letter from the church in Rome to the church in Corinth, which echoes and weaves in many passages from Hebrews (for example 1 Clement 36)",
+    "date": "c. AD 95–96",
+    "summary": "Within a generation or two of the apostles, the church at Rome was drawing on Hebrews to encourage believers in Corinth. This is the earliest clear witness that Hebrews was known, valued, and read as authoritative Christian teaching.",
+    "limits": "Clement never names Hebrews or its author, so his letter shows early use and honor, not authorship; scholars also debate the exact date of 1 Clement.",
+    "sceneIds": [
+      "hebrews-god-has-spoken-by-his-son",
+      "hebrews-outside-the-camp"
+    ],
+    "personIds": [
+      "timothy-hebrews"
+    ],
+    "mapPins": [
+      "Rome"
+    ]
+  },
+  {
+    "id": "hebrews-origen-authorship",
+    "book": "hebrews",
+    "title": "Origen on the Unknown Author of Hebrews",
+    "source": "Origen of Alexandria, quoted by Eusebius in Ecclesiastical History 6.25, discussing the style and authorship of Hebrews",
+    "date": "early 3rd century AD (Eusebius, c. AD 325)",
+    "summary": "Origen noted that the Greek style of Hebrews differs from Paul's letters, while affirming that its thoughts are worthy of an apostle. He concluded that who wrote the epistle, 'in truth God knows,' a careful judgment still widely respected today.",
+    "limits": "Origen's remark records an ancient uncertainty; it does not identify the author, and later church tradition often associated Hebrews with Paul.",
+    "sceneIds": [
+      "hebrews-outside-the-camp"
+    ],
+    "personIds": [],
+    "mapPins": []
+  },
+  {
+    "id": "hebrews-11q13-melchizedek",
+    "book": "hebrews",
+    "title": "The Qumran Melchizedek Scroll (11Q13)",
+    "source": "11QMelchizedek (11Q13), a fragmentary Hebrew scroll from Cave 11 at Qumran near the Dead Sea, portraying Melchizedek as a heavenly deliverer who proclaims liberty",
+    "date": "1st century BC",
+    "summary": "This scroll shows that some Jews before and around the time of Jesus reflected deeply on Melchizedek as a figure of rescue and judgment. It helps readers see that Hebrews 7 spoke into a world already interested in Melchizedek's mysterious priesthood.",
+    "limits": "The scroll is fragmentary and does not mention Jesus or Hebrews; it shows shared interest in Melchizedek, not that Hebrews depended on the Qumran community.",
+    "sceneIds": [
+      "hebrews-melchizedek-and-a-better-priesthood",
+      "hebrews-high-priest-called-by-god"
+    ],
+    "personIds": [
+      "melchizedek-king-of-salem",
+      "abraham-hebrews"
+    ],
+    "mapPins": [
+      "Salem"
+    ]
+  },
+  {
+    "id": "hebrews-jerusalem-temple-and-arch-of-titus",
+    "book": "hebrews",
+    "title": "The Jerusalem Temple and Its Destruction in AD 70",
+    "source": "Josephus, The Jewish War (books 5–6), describes the temple and its burning by Roman forces under Titus; the Arch of Titus in Rome (c. AD 81) depicts soldiers carrying the temple menorah",
+    "date": "AD 70 (arch, c. AD 81)",
+    "summary": "Hebrews speaks of priests who 'offer gifts according to the law' (8:4) and of daily sacrifices (10:11), which many readers take as a sign that the temple still stood. The destruction of the temple in AD 70 ended those sacrifices, underlining the letter's message that Jesus's one sacrifice is once for all.",
+    "limits": "Hebrews never mentions the temple's destruction, and some scholars date the letter after AD 70, reading its present-tense descriptions as referring to the tabernacle in Scripture; the date remains debated.",
+    "sceneIds": [
+      "hebrews-the-heavenly-sanctuary",
+      "hebrews-one-sacrifice-once-for-all"
+    ],
+    "personIds": [
+      "jesus-great-high-priest"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Rome"
+    ]
+  },
+  {
+    "id": "hebrews-warning-inscription",
+    "book": "hebrews",
+    "title": "The Temple Warning Inscription",
+    "source": "Greek warning inscription from the Jerusalem temple barrier, discovered by Charles Clermont-Ganneau in 1871 and now in the Istanbul Archaeology Museums; a second partial copy was found in 1935",
+    "date": "1st century AD (before AD 70)",
+    "summary": "The inscription warned Gentiles not to pass beyond the barrier into the temple courts on pain of death. It gives a vivid picture of the restricted, guarded access to the holy places that Hebrews contrasts with the 'new and living way' opened into God's presence through Jesus (10:19–22).",
+    "limits": "The inscription concerns the temple courts, not the Most Holy Place itself, and Hebrews does not refer to it; the link is a background illustration of restricted access.",
+    "sceneIds": [
+      "hebrews-one-sacrifice-once-for-all",
+      "hebrews-the-heavenly-sanctuary"
+    ],
+    "personIds": [],
+    "mapPins": [
+      "Jerusalem",
+      "Mount Zion"
+    ]
   }
 ]

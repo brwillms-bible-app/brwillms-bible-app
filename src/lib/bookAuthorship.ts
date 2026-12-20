@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  hebrews: {
+    writtenBy: "Unknown. Hebrews never names its writer; early Christians suggested Paul, Barnabas, Apollos, and others, and Origen concluded that who wrote it 'in truth God knows.'",
+    transmitted:
+      "Probably written in the AD 60s; quoted extensively by Clement of Rome (c. AD 95–96), preserved in Papyrus 46 (c. AD 200), and received into the New Testament.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

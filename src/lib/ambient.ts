@@ -572,6 +572,20 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Hebrews
+  "hebrews-god-has-spoken-by-his-son": "night",
+  "hebrews-so-great-a-salvation": "sea",
+  "hebrews-jesus-greater-than-moses": "wilderness",
+  "hebrews-a-sabbath-rest-remains": "wilderness",
+  "hebrews-high-priest-called-by-god": "city",
+  "hebrews-an-anchor-for-the-soul": "sea",
+  "hebrews-melchizedek-and-a-better-priesthood": "garden",
+  "hebrews-mediator-of-a-new-covenant": "wilderness",
+  "hebrews-the-heavenly-sanctuary": "night",
+  "hebrews-one-sacrifice-once-for-all": "city",
+  "hebrews-by-faith": "night",
+  "hebrews-run-with-endurance": "garden",
+  "hebrews-outside-the-camp": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

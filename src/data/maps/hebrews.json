@@ -1,0 +1,269 @@
+{
+  "_note": "Hebrews geographic maps and routes (Jerusalem and the temple, the wilderness journey, Salem and the patriarchs, Rome and Italy).",
+  "maps": {
+    "hebrews-jerusalem-and-the-temple": {
+      "title": "Jerusalem, Mount Zion & the Temple",
+      "context": "Hebrews contrasts earthly Jerusalem and its temple worship with 'Mount Zion... the city of the living God, the heavenly Jerusalem' (Hebrews 12:22), and recalls that Jesus suffered outside the city gate (13:12).",
+      "center": [
+        35.232,
+        31.776
+      ],
+      "zoom": 12.5,
+      "focusPlaces": [
+        "Jerusalem",
+        "Mount Zion",
+        "Mount of Olives"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 60,
+          "y": 48,
+          "note": "The holy city and temple where the priests served, which Hebrews presents as a copy and shadow of the heavenly sanctuary (8:5; 9:24)."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.229,
+          "lat": 31.772,
+          "x": 44,
+          "y": 62,
+          "note": "Ancient Jerusalem's southern hill, used in Hebrews 12:22 as the name of the heavenly city of the living God."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.245,
+          "lat": 31.778,
+          "x": 80,
+          "y": 44,
+          "note": "Ridge east of Jerusalem overlooking the temple; a reminder of Jesus's prayers 'with loud cries and tears' (5:7)."
+        }
+      ]
+    },
+    "hebrews-wilderness-and-promised-rest": {
+      "title": "The Wilderness & the Promised Rest",
+      "context": "Hebrews 3–4 retells the wilderness generation who heard God's voice, rebelled, and could not enter His rest, while Joshua later led Israel across the Jordan (Hebrews 3:16–19; 4:8).",
+      "center": [
+        34.6,
+        29.6
+      ],
+      "zoom": 6.6,
+      "focusPlaces": [
+        "Mount Sinai",
+        "Kadesh",
+        "Jordan River"
+      ],
+      "places": [
+        {
+          "name": "Mount Sinai",
+          "lng": 33.975,
+          "lat": 28.539,
+          "x": 30,
+          "y": 82,
+          "note": "The mountain that could be touched, burning with fire, where the law was given and the pattern of the tabernacle shown (8:5; 12:18–21)."
+        },
+        {
+          "name": "Kadesh",
+          "lng": 34.4,
+          "lat": 30.65,
+          "x": 42,
+          "y": 50,
+          "note": "Desert oasis near the southern edge of Canaan where Israel refused to enter the land and began forty years of wandering (3:17)."
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.55,
+          "lat": 31.86,
+          "x": 74,
+          "y": 32,
+          "note": "The river Israel crossed to enter Canaan; yet Hebrews says Joshua did not give them the final rest (4:8)."
+        }
+      ]
+    },
+    "hebrews-salem-and-the-patriarchs": {
+      "title": "Salem & the Patriarchs' Canaan",
+      "context": "Melchizedek, king of Salem and priest of God Most High, met Abraham returning from battle (Hebrews 7:1); the patriarchs lived in tents in the promised land as strangers, looking for a heavenly country (11:9–16).",
+      "center": [
+        35.2,
+        31.7
+      ],
+      "zoom": 8.6,
+      "focusPlaces": [
+        "Salem",
+        "Hebron",
+        "Beersheba"
+      ],
+      "places": [
+        {
+          "name": "Salem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 62,
+          "y": 40,
+          "note": "Traditionally identified with Jerusalem (Psalm 76:2), the city of Melchizedek (7:1–2)."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.099,
+          "lat": 31.532,
+          "x": 44,
+          "y": 64,
+          "note": "Hill-country town where Abraham settled by the oaks of Mamre and bought the cave of Machpelah."
+        },
+        {
+          "name": "Beersheba",
+          "lng": 34.84,
+          "lat": 31.245,
+          "x": 26,
+          "y": 82,
+          "note": "Southern town of the patriarchs' wanderings in the Negev, where Abraham and Isaac lived in tents."
+        }
+      ]
+    },
+    "hebrews-rome-and-italy": {
+      "title": "Italy & the Early Churches",
+      "context": "The letter closes, 'Those from Italy send you greetings' (Hebrews 13:24), and it was known and used in Rome by Clement of Rome around AD 95–96.",
+      "center": [
+        25.0,
+        38.5
+      ],
+      "zoom": 4.6,
+      "focusPlaces": [
+        "Rome",
+        "Jerusalem",
+        "Puteoli"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 26,
+          "note": "Capital of the empire, where believers suffered public shame and confiscation of property (10:32–34), and where 1 Clement later quoted Hebrews."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 24,
+          "y": 38,
+          "note": "Italian port on the Bay of Naples where Paul landed on his way to Rome (Acts 28:13)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 80,
+          "y": 70,
+          "note": "The holy city and temple where the priests served, which Hebrews presents as a copy and shadow of the heavenly sanctuary (8:5; 9:24)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "hebrews-patriarchs-journey-of-faith": {
+      "title": "Abraham's Journey of Faith",
+      "subtitle": "From Ur and Haran to Canaan, Living in Tents",
+      "reference": "Hebrews 11:8–10",
+      "stops": [
+        {
+          "name": "Ur",
+          "lng": 46.1,
+          "lat": 30.96,
+          "x": 90,
+          "y": 70,
+          "note": "Abraham's homeland, which he left at God's call."
+        },
+        {
+          "name": "Haran",
+          "lng": 39.03,
+          "lat": 36.86,
+          "x": 66,
+          "y": 24,
+          "note": "Stopping place on the way to Canaan (Genesis 11:31)."
+        },
+        {
+          "name": "Salem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 44,
+          "y": 62,
+          "note": "Where Melchizedek blessed Abraham (7:1)."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.099,
+          "lat": 31.532,
+          "x": 40,
+          "y": 68,
+          "note": "Where Abraham lived in tents as a stranger (11:9)."
+        }
+      ],
+      "path": [
+        [
+          46.1,
+          30.96
+        ],
+        [
+          39.03,
+          36.86
+        ],
+        [
+          35.234,
+          31.778
+        ],
+        [
+          35.099,
+          31.532
+        ]
+      ]
+    },
+    "hebrews-timothy-journey-to-the-readers": {
+      "title": "Timothy's Release & Planned Visit",
+      "subtitle": "'If He Arrives Soon, I Will Come with Him to See You'",
+      "reference": "Hebrews 13:23–24",
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 26,
+          "note": "Timothy is announced as released (13:23)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 24,
+          "y": 38,
+          "note": "Italian port for eastbound travel."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 80,
+          "y": 70,
+          "note": "One proposed destination of the letter, whose readers knew Timothy (13:23)."
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.902
+        ],
+        [
+          14.122,
+          40.822
+        ],
+        [
+          35.234,
+          31.778
+        ]
+      ]
+    }
+  }
+}

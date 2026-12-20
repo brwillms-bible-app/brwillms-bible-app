@@ -1,0 +1,224 @@
+{
+  "_note": "1 Timothy non-audio Definition of Done (Dec 20, 2026). Hidden (enabled: false, textOnly: true) until audio is recorded. Promise cards verified against the BSB: promisesRequired true, 3 landmark promises (1:15; 4:8-10; 6:17-19).",
+  "id": "1-timothy",
+  "slug": "1-timothy",
+  "name": "1 Timothy",
+  "subtitle": "Guard the Gospel and Fight the Good Fight",
+  "introKey": "1 Timothy",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/1-timothy.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church",
+  "mapId": "1-timothy-ephesus-and-macedonia",
+  "overviewMapIds": [
+    "1-timothy-ephesus-and-macedonia",
+    "1-timothy-ephesus-city",
+    "1-timothy-lystra-to-ephesus",
+    "1-timothy-caesarea-and-pilate"
+  ],
+  "overviewRouteIds": [
+    "1-timothy-paul-to-macedonia",
+    "1-timothy-timothy-journey"
+  ],
+  "featuredSceneId": "1-timothy-godliness-with-contentment",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Paul the Apostle, writing to Timothy, his true child in the faith (1 Timothy 1:1-2)",
+    "written": "Probably the mid-60s AD, after Paul’s release from his first Roman imprisonment, while Timothy stayed on at Ephesus",
+    "focus": "Leaving Timothy in charge of the church at Ephesus, Paul writes to guide him in guarding sound teaching, ordering public worship and prayer, choosing godly leaders, caring for widows, and pursuing godliness with contentment.",
+    "objectives": [
+      "The goal of instruction is love from a pure heart, a clear conscience, and a sincere faith (1 Timothy 1:5).",
+      "Christ Jesus came into the world to save sinners, and God wants everyone to be saved (1 Timothy 1:15; 2:4).",
+      "The church is the household of God, the pillar and foundation of the truth (1 Timothy 3:15).",
+      "Godliness with contentment is great gain; fight the good fight of the faith (1 Timothy 6:6, 12)."
+    ],
+    "color": "#8a6f4d",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "1 Timothy, Guard the Gospel and Fight the Good Fight",
+    "tagline": "Paul’s fatherly charge to a young leader in Ephesus.",
+    "why": "It shows how a church can stay rooted in sound teaching, prayer, godly leadership, and generous care.",
+    "who": [
+      "Paul the Apostle",
+      "Timothy, True Child in the Faith",
+      "The Church in Ephesus",
+      "Hymenaeus and Alexander"
+    ],
+    "where": [
+      "Ephesus",
+      "Macedonia",
+      "Lystra",
+      "Caesarea Maritima"
+    ],
+    "what": "Paul urges Timothy to stay in Ephesus and stop false teaching, calls the church to pray for everyone through the one mediator Christ Jesus, sets out qualifications for overseers and deacons, tells Timothy to train for godliness and set an example, gives guidance for widows and elders, and calls for contentment and the good fight of faith.",
+    "when": "Probably the mid-60s AD, after Paul left Timothy at Ephesus on his way to Macedonia.",
+    "keyVerse": {
+      "ref": "1 Timothy 1:15",
+      "text": "This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst."
+    },
+    "journey": "From the charge to guard sound teaching and Paul’s testimony of mercy, through prayer and the one mediator, godly leaders, training for godliness, and care for widows and elders, to contentment, the good fight, and guarding what has been entrusted."
+  },
+  "scenes": [
+    {
+      "id": "1-timothy-charge-to-guard-the-gospel",
+      "title": "Charge to Guard the Gospel",
+      "reference": "1 Timothy 1:1-20",
+      "canonicalRef": "1TI.1.1-1TI.1.20",
+      "order": 1,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-timothy",
+        "timothy-true-child-in-the-faith",
+        "church-in-ephesus"
+      ],
+      "thumbnail": "/art/1-timothy/1-timothy-charge-to-guard-the-gospel.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "1-timothy-ephesus-and-macedonia",
+      "places": [
+        "Ephesus",
+        "Macedonia"
+      ]
+    },
+    {
+      "id": "1-timothy-prayer-for-all-and-one-mediator",
+      "title": "Prayer for All & the One Mediator",
+      "reference": "1 Timothy 2:1-15",
+      "canonicalRef": "1TI.2.1-1TI.2.15",
+      "order": 2,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-timothy",
+        "timothy-true-child-in-the-faith",
+        "church-in-ephesus"
+      ],
+      "thumbnail": "/art/1-timothy/1-timothy-prayer-for-all-and-one-mediator.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "1-timothy-ephesus-and-macedonia",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-timothy-overseers-deacons-and-godly-conduct",
+      "title": "Overseers, Deacons & the Household of God",
+      "reference": "1 Timothy 3:1-16",
+      "canonicalRef": "1TI.3.1-1TI.3.16",
+      "order": 3,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "timothy-true-child-in-the-faith",
+        "church-in-ephesus"
+      ],
+      "thumbnail": "/art/1-timothy/1-timothy-overseers-deacons-and-godly-conduct.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "1-timothy-ephesus-city",
+      "places": [
+        "Ephesus",
+        "Smyrna"
+      ]
+    },
+    {
+      "id": "1-timothy-train-yourself-for-godliness",
+      "title": "Train Yourself for Godliness",
+      "reference": "1 Timothy 4:1-16",
+      "canonicalRef": "1TI.4.1-1TI.4.16",
+      "order": 4,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-timothy",
+        "timothy-true-child-in-the-faith",
+        "church-in-ephesus"
+      ],
+      "thumbnail": "/art/1-timothy/1-timothy-train-yourself-for-godliness.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "1-timothy-ephesus-city",
+      "places": [
+        "Ephesus",
+        "Miletus"
+      ]
+    },
+    {
+      "id": "1-timothy-widows-elders-and-the-household",
+      "title": "Honor Widows, Elders & One Another",
+      "reference": "1 Timothy 5:1-25",
+      "canonicalRef": "1TI.5.1-1TI.5.25",
+      "order": 5,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-timothy",
+        "timothy-true-child-in-the-faith",
+        "church-in-ephesus"
+      ],
+      "thumbnail": "/art/1-timothy/1-timothy-widows-elders-and-the-household.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "1-timothy-lystra-to-ephesus",
+      "places": [
+        "Lystra",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-timothy-godliness-with-contentment",
+      "title": "Godliness with Contentment & the Good Fight",
+      "reference": "1 Timothy 6:1-21",
+      "canonicalRef": "1TI.6.1-1TI.6.21",
+      "order": 6,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-timothy",
+        "timothy-true-child-in-the-faith",
+        "church-in-ephesus"
+      ],
+      "thumbnail": "/art/1-timothy/1-timothy-godliness-with-contentment.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "1-timothy-caesarea-and-pilate",
+      "places": [
+        "Ephesus",
+        "Caesarea Maritima"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-1-timothy-goal-is-love",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul says 'The goal of our instruction is the love that comes from a pure heart, a clear conscience, and a sincere faith' (1:5). How can you tell when teaching or correction in your own life is aimed at love rather than argument?"
+    },
+    {
+      "id": "book-1-timothy-set-an-example",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul tells Timothy, 'Let no one despise your youth, but set an example for the believers in speech, in conduct, in love, in faith, in purity' (4:12). Which of these areas is God inviting you to grow in right now, whatever your age?"
+    },
+    {
+      "id": "book-1-timothy-godliness-with-contentment",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Of course, godliness with contentment is great gain' (6:6). What helps you practice contentment in a culture that keeps pushing for more?"
+    },
+    {
+      "id": "book-1-timothy-fight-the-good-fight",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul urges Timothy to 'pursue righteousness, godliness, faith, love, perseverance, and gentleness' and to 'Fight the good fight of the faith' (6:11–12). What does fighting the good fight look like in an ordinary week for you?"
+    }
+  ]
+}

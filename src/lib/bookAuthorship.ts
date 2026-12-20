@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  "1-timothy": {
+    writtenBy: "Paul the Apostle, writing to Timothy, his true child in the faith, whom he left in charge of the church at Ephesus (1 Timothy 1:1-3).",
+    transmitted:
+      "Probably written in the mid-60s AD after Paul went on to Macedonia; known to early churches, echoed by Polycarp of Smyrna (early 2nd century), and preserved in the major fourth-century codices.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

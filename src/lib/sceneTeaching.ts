@@ -11,6 +11,7 @@ import firstKings from "@/data/scene-teaching/1-kings.json";
 import secondSamuel from "@/data/scene-teaching/2-samuel.json";
 import firstSamuel from "@/data/scene-teaching/1-samuel.json";
 import judges from "@/data/scene-teaching/judges.json";
+import timothy1 from "@/data/scene-teaching/1-timothy.json";
 
 /** Our own words (commentary), never Scripture. Generated for OT books by scripts/books/build-teaching.py. */
 export interface SceneTeaching {
@@ -27,6 +28,7 @@ export interface SceneTeaching {
 
 const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
   john: (john as { scenes: Record<string, SceneTeaching> }).scenes,
+  "1-timothy": (timothy1 as { scenes: Record<string, SceneTeaching> }).scenes,
   genesis: (genesis as { scenes: Record<string, SceneTeaching> }).scenes,
   luke: (luke as { scenes: Record<string, SceneTeaching> }).scenes,
   exodus: (exodus as { scenes: Record<string, SceneTeaching> }).scenes,

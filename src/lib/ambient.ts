@@ -571,6 +571,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "the-song-of-moses": "wilderness",
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
+  // 1 Timothy (non-audio Definition of Done, Dec 20, 2026): Ephesus streets, households & teaching halls = city;
+  // house-church prayer garden = garden; caring for widows at dusk = night.
+  "1-timothy-charge-to-guard-the-gospel": "city",
+  "1-timothy-prayer-for-all-and-one-mediator": "garden",
+  "1-timothy-overseers-deacons-and-godly-conduct": "city",
+  "1-timothy-train-yourself-for-godliness": "city",
+  "1-timothy-widows-elders-and-the-household": "night",
+  "1-timothy-godliness-with-contentment": "city",
   "the-death-of-moses": "wilderness",
 };
 

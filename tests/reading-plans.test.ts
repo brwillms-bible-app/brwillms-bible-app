@@ -59,6 +59,7 @@ describe("reading plans catalog", () => {
       "gospels-in-30-days",
       "psalms-of-comfort",
       "bible-in-a-year",
+      "bible-in-a-year-blend",
     ]);
     expect(getReadingPlan("bible-in-a-year")?.days).toHaveLength(365);
     expect(getReadingPlan("gospels-in-30-days")?.days).toHaveLength(30);

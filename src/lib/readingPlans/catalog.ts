@@ -1,6 +1,9 @@
 import { BOOKS, findBook } from "@/lib/bible/books";
 import { getRawBookIndex } from "@/lib/books";
-import type { PlanBookStep, ReadingDay, ReadingPassage, ReadingPlan } from "./types";
+import { BIBLE_IN_A_YEAR_BLEND_ID, buildBibleInAYearBlendDays } from "./bibleInAYearBlend";
+import type { PlanBookStep, PlanCategory, ReadingDay, ReadingPassage, ReadingPlan } from "./types";
+
+export { BIBLE_IN_A_YEAR_BLEND_ID, buildBibleInAYearBlendDays };
 
 export const START_WITH_JOHN_ID = "start-with-john";
 export const START_WITH_JOHN_DESCRIPTION = "Getting to know who Jesus is. A whole-Bible, chapter-a-day walk.";
@@ -588,14 +591,18 @@ function buildPlans(): ReadingPlan[] {
       title: "Start with John",
       description: START_WITH_JOHN_DESCRIPTION,
       lengthLabel: `About ${startWithJohnLength.toLocaleString("en-US")} days, roughly 3 years, one chapter a day`,
-      days: startWithJohnDays,
+      category: "self-paced",
+      tier: "free",
       path: START_WITH_JOHN_PATH,
+      days: startWithJohnDays,
     },
     {
       id: "life-of-jesus",
       title: "A week with Jesus in John",
       description: "Seven scenes from the Gospel of John.",
       lengthLabel: "7 days",
+      category: "targeted",
+      tier: "free",
       days: buildLifeOfJesusDays(),
     },
     {
@@ -603,6 +610,8 @@ function buildPlans(): ReadingPlan[] {
       title: "The story of Genesis",
       description: "The beginning of the story, in two weeks.",
       lengthLabel: "14 days",
+      category: "targeted",
+      tier: "free",
       days: buildGenesisStoryDays(),
     },
     {
@@ -610,6 +619,8 @@ function buildPlans(): ReadingPlan[] {
       title: "The Gospels in 30 days",
       description: "Matthew, Mark, Luke, and John in a month.",
       lengthLabel: "30 days",
+      category: "targeted",
+      tier: "free",
       days: buildGospelsIn30Days(),
     },
     {
@@ -617,6 +628,8 @@ function buildPlans(): ReadingPlan[] {
       title: "Psalms of comfort",
       description: "Fourteen psalms for weary days.",
       lengthLabel: "14 days",
+      category: "targeted",
+      tier: "free",
       days: buildPsalmsOfComfortDays(),
     },
     {
@@ -624,7 +637,19 @@ function buildPlans(): ReadingPlan[] {
       title: "Bible in a Year",
       description: "The whole Bible, one day at a time.",
       lengthLabel: "365 days",
+      category: "bible-in-a-year",
+      tier: "free",
       days: buildBibleInAYearDays(),
+    },
+    {
+      id: BIBLE_IN_A_YEAR_BLEND_ID,
+      title: "Bible in a Year (Everyday Blend)",
+      description: "Old Testament, New Testament, a Psalm, and a Proverb each day.",
+      lengthLabel: "365 days · ~10–12 min/day",
+      category: "bible-in-a-year",
+      blended: true,
+      tier: "free",
+      days: buildBibleInAYearBlendDays(),
     },
   ];
 }
@@ -640,6 +665,34 @@ export function getReadingDay(plan: ReadingPlan, day: number): ReadingDay | unde
   return plan.days.find((entry) => entry.day === day);
 }
 
+export interface PlanCategoryMeta {
+  id: PlanCategory;
+  label: string;
+  shortLabel: string;
+  description: string;
+}
+
+export const PLAN_CATEGORIES: readonly PlanCategoryMeta[] = [
+  {
+    id: "bible-in-a-year",
+    label: "Bible in a Year",
+    shortLabel: "Bible in a Year",
+    description: "Read the whole Bible in 365 days — either as a daily blend or straight through.",
+  },
+  {
+    id: "targeted",
+    label: "Targeted & short plans",
+    shortLabel: "Targeted",
+    description: "Focused 7- to 30-day walks through Jesus's life, Genesis, the Gospels, or Psalms.",
+  },
+  {
+    id: "self-paced",
+    label: "Whole Bible at your own pace",
+    shortLabel: "Self-paced",
+    description: "One unhurried chapter a day, beginning with the Gospel of John.",
+  },
+];
+
 /**
  * Display order for /plans: the approachable short plans (7-day John, 14-day Genesis) first,
  * then the other plans, with the long whole-Bible-from-John (about 3 years) plan last.
@@ -650,6 +703,7 @@ const LISTING_ORDER = [
   "story-of-genesis",
   "gospels-in-30-days",
   "psalms-of-comfort",
+  BIBLE_IN_A_YEAR_BLEND_ID,
   "bible-in-a-year",
   START_WITH_JOHN_ID,
 ];
@@ -660,4 +714,8 @@ export function plansForListing(): ReadingPlan[] {
     return i < 0 ? LISTING_ORDER.length : i;
   };
   return [...READING_PLANS].sort((a, b) => rank(a.id) - rank(b.id));
+}
+
+export function plansByCategory(category: PlanCategory): ReadingPlan[] {
+  return plansForListing().filter((plan) => plan.category === category);
 }

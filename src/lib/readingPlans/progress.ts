@@ -79,9 +79,14 @@ function uniqueKeys(keys: readonly string[]): string[] {
   return out;
 }
 
-/** Stable id for a main-path passage. Scene-backed readings stay distinct even on the same chapter. */
+/** Stable id for a main-path passage. Scene-backed, verse-sliced, and repeated daily slots stay distinct. */
 export function passageKey(passage: ReadingPassage): string {
-  return passage.sceneId ? `${passage.book} ${passage.chapter}#${passage.sceneId}` : `${passage.book} ${passage.chapter}`;
+  const base = `${passage.book} ${passage.chapter}`;
+  const range =
+    passage.startVerse != null && passage.endVerse != null ? `:${passage.startVerse}-${passage.endVerse}` : "";
+  const scene = passage.sceneId ? `#${passage.sceneId}` : "";
+  const slot = passage.slotKey ? `@${passage.slotKey}` : "";
+  return `${base}${range}${scene}${slot}`;
 }
 
 export function dayPassageKeys(day: ReadingDay): string[] {
@@ -436,7 +441,7 @@ export function completedWholeChapters(state: ReadingPlanState, plan: ReadingPla
   const seen = new Set<string>();
   const out: string[] = [];
   for (const key of keys) {
-    const chapter = key.includes("#") ? key.slice(0, key.indexOf("#")) : key;
+    const chapter = key.replace(/[#@:].*$/, "");
     if (!chapter || seen.has(chapter)) continue;
     seen.add(chapter);
     out.push(chapter);

@@ -1,0 +1,815 @@
+{
+  "_note": "Playable Matthew scene rows (same shape as src/data/scenes.json). Merged by src/lib/otContentRegistry.ts when enabled.",
+  "scenes": [
+    {
+      "id": "matthew-the-genealogy",
+      "book": "Matthew",
+      "title": "The Genealogy of Jesus",
+      "passage": "Matthew 1:1-17",
+      "image": "/art/matthew/matthew-the-genealogy.webp",
+      "duration": 121,
+      "mapId": "matthew-bethlehem-egypt",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-birth-of-jesus",
+      "book": "Matthew",
+      "title": "The Birth of Jesus",
+      "passage": "Matthew 1:18-25",
+      "image": "/art/matthew/matthew-the-birth-of-jesus.webp",
+      "duration": 75,
+      "mapId": "matthew-bethlehem-egypt",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-magi",
+      "book": "Matthew",
+      "title": "The Visit of the Magi",
+      "passage": "Matthew 2:1-12",
+      "image": "/art/matthew/matthew-the-magi.webp",
+      "duration": 104,
+      "mapId": "matthew-bethlehem-egypt",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-flight-to-egypt",
+      "book": "Matthew",
+      "title": "The Flight to Egypt",
+      "passage": "Matthew 2:13-23",
+      "image": "/art/matthew/matthew-the-flight-to-egypt.webp",
+      "duration": 107,
+      "mapId": "matthew-bethlehem-egypt",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-john-the-baptist",
+      "book": "Matthew",
+      "title": "John the Baptist",
+      "passage": "Matthew 3:1-12",
+      "image": "/art/matthew/matthew-john-the-baptist.webp",
+      "duration": 101,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-baptism",
+      "book": "Matthew",
+      "title": "The Baptism of Jesus",
+      "passage": "Matthew 3:13-17",
+      "image": "/art/matthew/matthew-the-baptism.webp",
+      "duration": 45,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-temptation",
+      "book": "Matthew",
+      "title": "The Temptation",
+      "passage": "Matthew 4:1-11",
+      "image": "/art/matthew/matthew-the-temptation.webp",
+      "duration": 77,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-ministry-in-galilee",
+      "book": "Matthew",
+      "title": "Ministry in Galilee",
+      "passage": "Matthew 4:12-25",
+      "image": "/art/matthew/matthew-ministry-in-galilee.webp",
+      "duration": 112,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-beatitudes",
+      "book": "Matthew",
+      "title": "The Beatitudes",
+      "passage": "Matthew 5:1-16",
+      "image": "/art/matthew/matthew-the-beatitudes.webp",
+      "duration": 100,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-antitheses",
+      "book": "Matthew",
+      "title": "The Antitheses",
+      "passage": "Matthew 5:17-48",
+      "image": "/art/matthew/matthew-the-antitheses.webp",
+      "duration": 267,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-giving-prayer-and-treasure",
+      "book": "Matthew",
+      "title": "Giving, Prayer, and Treasure",
+      "passage": "Matthew 6:1-34",
+      "image": "/art/matthew/matthew-giving-prayer-and-treasure.webp",
+      "duration": 275,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-two-ways",
+      "book": "Matthew",
+      "title": "The Two Ways",
+      "passage": "Matthew 7:1-29",
+      "image": "/art/matthew/matthew-the-two-ways.webp",
+      "duration": 212,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-a-man-with-leprosy",
+      "book": "Matthew",
+      "title": "A Man with Leprosy",
+      "passage": "Matthew 8:1-4",
+      "image": "/art/matthew/matthew-a-man-with-leprosy.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-centurions-servant",
+      "book": "Matthew",
+      "title": "The Centurion’s Servant",
+      "passage": "Matthew 8:5-13",
+      "image": "/art/matthew/matthew-the-centurions-servant.webp",
+      "duration": 72,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-peters-mother-in-law",
+      "book": "Matthew",
+      "title": "Peter’s Mother-in-Law",
+      "passage": "Matthew 8:14-17",
+      "image": "/art/matthew/matthew-peters-mother-in-law.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-cost-of-following",
+      "book": "Matthew",
+      "title": "The Cost of Following Jesus",
+      "passage": "Matthew 8:18-22",
+      "image": "/art/matthew/matthew-the-cost-of-following.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-calming-the-storm",
+      "book": "Matthew",
+      "title": "Calming the Storm",
+      "passage": "Matthew 8:23-27",
+      "image": "/art/matthew/matthew-calming-the-storm.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-gadarene-demoniacs",
+      "book": "Matthew",
+      "title": "The Gadarene Demoniacs",
+      "passage": "Matthew 8:28-34",
+      "image": "/art/matthew/matthew-the-gadarene-demoniacs.webp",
+      "duration": 56,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-paralytic",
+      "book": "Matthew",
+      "title": "The Paralytic",
+      "passage": "Matthew 9:1-8",
+      "image": "/art/matthew/matthew-the-paralytic.webp",
+      "duration": 54,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-calling-of-matthew",
+      "book": "Matthew",
+      "title": "The Calling of Matthew",
+      "passage": "Matthew 9:9-13",
+      "image": "/art/matthew/matthew-the-calling-of-matthew.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-a-question-about-fasting",
+      "book": "Matthew",
+      "title": "A Question about Fasting",
+      "passage": "Matthew 9:14-17",
+      "image": "/art/matthew/matthew-a-question-about-fasting.webp",
+      "duration": 46,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-jairus-and-the-woman",
+      "book": "Matthew",
+      "title": "Jairus’ Daughter and the Woman Who Touched Jesus",
+      "passage": "Matthew 9:18-26",
+      "image": "/art/matthew/matthew-jairus-and-the-woman.webp",
+      "duration": 63,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-two-blind-men",
+      "book": "Matthew",
+      "title": "Two Blind Men and a Mute Man",
+      "passage": "Matthew 9:27-34",
+      "image": "/art/matthew/matthew-two-blind-men.webp",
+      "duration": 56,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-harvest-is-plentiful",
+      "book": "Matthew",
+      "title": "The Harvest Is Plentiful",
+      "passage": "Matthew 9:35-38",
+      "image": "/art/matthew/matthew-the-harvest-is-plentiful.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-sending-the-twelve",
+      "book": "Matthew",
+      "title": "Sending the Twelve",
+      "passage": "Matthew 10:1-42",
+      "image": "/art/matthew/matthew-sending-the-twelve.webp",
+      "duration": 316,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-johns-question",
+      "book": "Matthew",
+      "title": "John’s Question",
+      "passage": "Matthew 11:1-19",
+      "image": "/art/matthew/matthew-johns-question.webp",
+      "duration": 140,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-come-to-me",
+      "book": "Matthew",
+      "title": "Come to Me",
+      "passage": "Matthew 11:20-30",
+      "image": "/art/matthew/matthew-come-to-me.webp",
+      "duration": 96,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-lord-of-the-sabbath",
+      "book": "Matthew",
+      "title": "Lord of the Sabbath",
+      "passage": "Matthew 12:1-14",
+      "image": "/art/matthew/matthew-lord-of-the-sabbath.webp",
+      "duration": 100,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-chosen-servant",
+      "book": "Matthew",
+      "title": "The Chosen Servant",
+      "passage": "Matthew 12:15-21",
+      "image": "/art/matthew/matthew-the-chosen-servant.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-a-house-divided",
+      "book": "Matthew",
+      "title": "A House Divided",
+      "passage": "Matthew 12:22-37",
+      "image": "/art/matthew/matthew-a-house-divided.webp",
+      "duration": 134,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-sign-of-jonah",
+      "book": "Matthew",
+      "title": "The Sign of Jonah",
+      "passage": "Matthew 12:38-45",
+      "image": "/art/matthew/matthew-the-sign-of-jonah.webp",
+      "duration": 85,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-jesus-mother-and-brothers",
+      "book": "Matthew",
+      "title": "Jesus’ Mother and Brothers",
+      "passage": "Matthew 12:46-50",
+      "image": "/art/matthew/matthew-jesus-mother-and-brothers.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-sower",
+      "book": "Matthew",
+      "title": "The Parable of the Sower",
+      "passage": "Matthew 13:1-23",
+      "image": "/art/matthew/matthew-the-sower.webp",
+      "duration": 185,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-weeds-and-the-mustard-seed",
+      "book": "Matthew",
+      "title": "The Weeds, the Mustard Seed, and the Leaven",
+      "passage": "Matthew 13:24-35",
+      "image": "/art/matthew/matthew-the-weeds-and-the-mustard-seed.webp",
+      "duration": 105,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-parables-in-the-house",
+      "book": "Matthew",
+      "title": "Parables in the House",
+      "passage": "Matthew 13:36-52",
+      "image": "/art/matthew/matthew-parables-in-the-house.webp",
+      "duration": 131,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-rejected-at-nazareth",
+      "book": "Matthew",
+      "title": "Rejected at Nazareth",
+      "passage": "Matthew 13:53-58",
+      "image": "/art/matthew/matthew-rejected-at-nazareth.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-death-of-john",
+      "book": "Matthew",
+      "title": "The Death of John",
+      "passage": "Matthew 14:1-12",
+      "image": "/art/matthew/matthew-the-death-of-john.webp",
+      "duration": 76,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-feeding-the-five-thousand",
+      "book": "Matthew",
+      "title": "Feeding the Five Thousand",
+      "passage": "Matthew 14:13-21",
+      "image": "/art/matthew/matthew-feeding-the-five-thousand.webp",
+      "duration": 74,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-walking-on-the-water",
+      "book": "Matthew",
+      "title": "Walking on the Water",
+      "passage": "Matthew 14:22-36",
+      "image": "/art/matthew/matthew-walking-on-the-water.webp",
+      "duration": 101,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-clean-and-unclean",
+      "book": "Matthew",
+      "title": "Clean and Unclean",
+      "passage": "Matthew 15:1-20",
+      "image": "/art/matthew/matthew-clean-and-unclean.webp",
+      "duration": 123,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-canaanite-woman",
+      "book": "Matthew",
+      "title": "The Canaanite Woman",
+      "passage": "Matthew 15:21-28",
+      "image": "/art/matthew/matthew-the-canaanite-woman.webp",
+      "duration": 55,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-feeding-the-four-thousand",
+      "book": "Matthew",
+      "title": "Feeding the Four Thousand",
+      "passage": "Matthew 15:29-39",
+      "image": "/art/matthew/matthew-feeding-the-four-thousand.webp",
+      "duration": 93,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-leaven-of-the-pharisees",
+      "book": "Matthew",
+      "title": "The Leaven of the Pharisees",
+      "passage": "Matthew 16:1-12",
+      "image": "/art/matthew/matthew-the-leaven-of-the-pharisees.webp",
+      "duration": 95,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-peters-confession",
+      "book": "Matthew",
+      "title": "Peter’s Confession",
+      "passage": "Matthew 16:13-20",
+      "image": "/art/matthew/matthew-peters-confession.webp",
+      "duration": 60,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-take-up-your-cross",
+      "book": "Matthew",
+      "title": "Take Up Your Cross",
+      "passage": "Matthew 16:21-28",
+      "image": "/art/matthew/matthew-take-up-your-cross.webp",
+      "duration": 78,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-transfiguration",
+      "book": "Matthew",
+      "title": "The Transfiguration",
+      "passage": "Matthew 17:1-13",
+      "image": "/art/matthew/matthew-the-transfiguration.webp",
+      "duration": 97,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-boy-with-a-demon",
+      "book": "Matthew",
+      "title": "The Boy with a Demon",
+      "passage": "Matthew 17:14-23",
+      "image": "/art/matthew/matthew-the-boy-with-a-demon.webp",
+      "duration": 74,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-temple-tax",
+      "book": "Matthew",
+      "title": "The Temple Tax",
+      "passage": "Matthew 17:24-27",
+      "image": "/art/matthew/matthew-the-temple-tax.webp",
+      "duration": 45,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-greatest-in-the-kingdom",
+      "book": "Matthew",
+      "title": "The Greatest in the Kingdom",
+      "passage": "Matthew 18:1-20",
+      "image": "/art/matthew/matthew-the-greatest-in-the-kingdom.webp",
+      "duration": 173,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-unforgiving-servant",
+      "book": "Matthew",
+      "title": "The Unforgiving Servant",
+      "passage": "Matthew 18:21-35",
+      "image": "/art/matthew/matthew-the-unforgiving-servant.webp",
+      "duration": 115,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-divorce-and-the-children",
+      "book": "Matthew",
+      "title": "Divorce and the Little Children",
+      "passage": "Matthew 19:1-15",
+      "image": "/art/matthew/matthew-divorce-and-the-children.webp",
+      "duration": 120,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-rich-young-man",
+      "book": "Matthew",
+      "title": "The Rich Young Man",
+      "passage": "Matthew 19:16-30",
+      "image": "/art/matthew/matthew-the-rich-young-man.webp",
+      "duration": 121,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-workers-in-the-vineyard",
+      "book": "Matthew",
+      "title": "The Workers in the Vineyard",
+      "passage": "Matthew 20:1-16",
+      "image": "/art/matthew/matthew-the-workers-in-the-vineyard.webp",
+      "duration": 118,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-request-of-james-and-john",
+      "book": "Matthew",
+      "title": "The Request of James and John",
+      "passage": "Matthew 20:17-28",
+      "image": "/art/matthew/matthew-the-request-of-james-and-john.webp",
+      "duration": 99,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-two-blind-men-at-jericho",
+      "book": "Matthew",
+      "title": "Two Blind Men at Jericho",
+      "passage": "Matthew 20:29-34",
+      "image": "/art/matthew/matthew-two-blind-men-at-jericho.webp",
+      "duration": 45,
+      "mapId": "matthew-land",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-triumphal-entry",
+      "book": "Matthew",
+      "title": "The Triumphal Entry",
+      "passage": "Matthew 21:1-11",
+      "image": "/art/matthew/matthew-the-triumphal-entry.webp",
+      "duration": 81,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-cleansing-the-temple",
+      "book": "Matthew",
+      "title": "Cleansing the Temple",
+      "passage": "Matthew 21:12-17",
+      "image": "/art/matthew/matthew-cleansing-the-temple.webp",
+      "duration": 55,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-fig-tree",
+      "book": "Matthew",
+      "title": "The Fig Tree",
+      "passage": "Matthew 21:18-22",
+      "image": "/art/matthew/matthew-the-fig-tree.webp",
+      "duration": 45,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-by-what-authority",
+      "book": "Matthew",
+      "title": "By What Authority",
+      "passage": "Matthew 21:23-46",
+      "image": "/art/matthew/matthew-by-what-authority.webp",
+      "duration": 217,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-wedding-banquet",
+      "book": "Matthew",
+      "title": "The Wedding Banquet",
+      "passage": "Matthew 22:1-14",
+      "image": "/art/matthew/matthew-the-wedding-banquet.webp",
+      "duration": 99,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-paying-taxes-to-caesar",
+      "book": "Matthew",
+      "title": "Paying Taxes to Caesar",
+      "passage": "Matthew 22:15-22",
+      "image": "/art/matthew/matthew-paying-taxes-to-caesar.webp",
+      "duration": 55,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-resurrection-question",
+      "book": "Matthew",
+      "title": "The Resurrection Question",
+      "passage": "Matthew 22:23-33",
+      "image": "/art/matthew/matthew-the-resurrection-question.webp",
+      "duration": 76,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-greatest-commandment",
+      "book": "Matthew",
+      "title": "The Greatest Commandment",
+      "passage": "Matthew 22:34-46",
+      "image": "/art/matthew/matthew-the-greatest-commandment.webp",
+      "duration": 68,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-woe-to-the-pharisees",
+      "book": "Matthew",
+      "title": "Woe to the Pharisees",
+      "passage": "Matthew 23:1-39",
+      "image": "/art/matthew/matthew-woe-to-the-pharisees.webp",
+      "duration": 302,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-signs-of-the-end",
+      "book": "Matthew",
+      "title": "Signs of the End",
+      "passage": "Matthew 24:1-28",
+      "image": "/art/matthew/matthew-signs-of-the-end.webp",
+      "duration": 189,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-coming-of-the-son-of-man",
+      "book": "Matthew",
+      "title": "The Coming of the Son of Man",
+      "passage": "Matthew 24:29-51",
+      "image": "/art/matthew/matthew-the-coming-of-the-son-of-man.webp",
+      "duration": 182,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-ten-virgins",
+      "book": "Matthew",
+      "title": "The Ten Virgins",
+      "passage": "Matthew 25:1-13",
+      "image": "/art/matthew/matthew-the-ten-virgins.webp",
+      "duration": 77,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-talents",
+      "book": "Matthew",
+      "title": "The Parable of the Talents",
+      "passage": "Matthew 25:14-30",
+      "image": "/art/matthew/matthew-the-talents.webp",
+      "duration": 154,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-sheep-and-the-goats",
+      "book": "Matthew",
+      "title": "The Sheep and the Goats",
+      "passage": "Matthew 25:31-46",
+      "image": "/art/matthew/matthew-the-sheep-and-the-goats.webp",
+      "duration": 130,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-plot-and-the-anointing",
+      "book": "Matthew",
+      "title": "The Plot and the Anointing",
+      "passage": "Matthew 26:1-16",
+      "image": "/art/matthew/matthew-the-plot-and-the-anointing.webp",
+      "duration": 100,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-last-supper",
+      "book": "Matthew",
+      "title": "The Last Supper",
+      "passage": "Matthew 26:17-30",
+      "image": "/art/matthew/matthew-the-last-supper.webp",
+      "duration": 106,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-gethsemane",
+      "book": "Matthew",
+      "title": "Gethsemane",
+      "passage": "Matthew 26:31-46",
+      "image": "/art/matthew/matthew-gethsemane.webp",
+      "duration": 124,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-arrest",
+      "book": "Matthew",
+      "title": "The Arrest",
+      "passage": "Matthew 26:47-56",
+      "image": "/art/matthew/matthew-the-arrest.webp",
+      "duration": 83,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-before-the-council",
+      "book": "Matthew",
+      "title": "Before the Council",
+      "passage": "Matthew 26:57-68",
+      "image": "/art/matthew/matthew-before-the-council.webp",
+      "duration": 95,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-peter-denies-jesus",
+      "book": "Matthew",
+      "title": "Peter Denies Jesus",
+      "passage": "Matthew 26:69-75",
+      "image": "/art/matthew/matthew-peter-denies-jesus.webp",
+      "duration": 55,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-death-of-judas",
+      "book": "Matthew",
+      "title": "The Death of Judas",
+      "passage": "Matthew 27:1-10",
+      "image": "/art/matthew/matthew-the-death-of-judas.webp",
+      "duration": 77,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-before-pilate",
+      "book": "Matthew",
+      "title": "Before Pilate",
+      "passage": "Matthew 27:11-26",
+      "image": "/art/matthew/matthew-before-pilate.webp",
+      "duration": 120,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-crucifixion",
+      "book": "Matthew",
+      "title": "The Crucifixion",
+      "passage": "Matthew 27:27-56",
+      "image": "/art/matthew/matthew-the-crucifixion.webp",
+      "duration": 213,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-burial",
+      "book": "Matthew",
+      "title": "The Burial",
+      "passage": "Matthew 27:57-66",
+      "image": "/art/matthew/matthew-the-burial.webp",
+      "duration": 75,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-empty-tomb",
+      "book": "Matthew",
+      "title": "The Empty Tomb",
+      "passage": "Matthew 28:1-10",
+      "image": "/art/matthew/matthew-the-empty-tomb.webp",
+      "duration": 71,
+      "mapId": "matthew-jerusalem",
+      "palette": "gospels"
+    },
+    {
+      "id": "matthew-the-great-commission",
+      "book": "Matthew",
+      "title": "The Great Commission",
+      "passage": "Matthew 28:11-20",
+      "image": "/art/matthew/matthew-the-great-commission.webp",
+      "duration": 75,
+      "mapId": "matthew-galilee",
+      "palette": "gospels"
+    }
+  ]
+}

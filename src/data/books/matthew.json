@@ -1,0 +1,1619 @@
+{
+  "id": "matthew",
+  "slug": "matthew",
+  "name": "Matthew",
+  "subtitle": "The King and His Kingdom",
+  "introKey": "Matthew",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/matthew.json",
+  "timelineIds": [
+    "life-of-jesus"
+  ],
+  "timelinePhrase": "in the life of Jesus",
+  "mapId": "matthew-land",
+  "overviewMapIds": [
+    "matthew-land",
+    "matthew-bethlehem-egypt",
+    "matthew-galilee",
+    "matthew-jerusalem"
+  ],
+  "overviewRouteIds": [
+    "matthew-flight-to-egypt",
+    "matthew-galilee-to-jerusalem"
+  ],
+  "featuredSceneId": "matthew-the-beatitudes",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Traditionally Matthew (Levi), the tax collector called to be one of the Twelve",
+    "written": "Likely around AD 60–85",
+    "focus": "Matthew shows that Jesus is the promised Messiah, the son of David and Abraham, who fulfills the Scriptures, brings the kingdom of heaven, and sends His followers to all nations.",
+    "objectives": [
+      "Jesus fulfills God's ancient promises to Abraham and David.",
+      "In the Sermon on the Mount, Jesus teaches the heart of life in God's kingdom.",
+      "Jesus shows divine authority over sickness, storms, sin, and death.",
+      "The risen King is with His disciples always as they go to all nations."
+    ],
+    "color": "#5b8fa8",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "Matthew, the King and His Kingdom",
+    "tagline": "Where God's ancient promises come true in Jesus the King.",
+    "why": "Matthew opens the New Testament by connecting Jesus directly to Abraham, David, and the prophets, showing that He is the promised Messiah whose kingdom welcomes every nation.",
+    "who": [
+      "Jesus",
+      "Joseph and Mary",
+      "The Magi",
+      "Herod the Great",
+      "John the Baptist",
+      "Simon Peter and Andrew",
+      "Matthew",
+      "Judas Iscariot",
+      "Caiaphas",
+      "Pontius Pilate",
+      "Mary Magdalene"
+    ],
+    "what": "Matthew traces Jesus from His genealogy and birth in Bethlehem through His baptism, the Sermon on the Mount, miracles and parables across Galilee, Peter's confession, the final week in Jerusalem, the cross, the empty tomb, and the Great Commission.",
+    "where": [
+      "Bethlehem and Egypt",
+      "Nazareth and Capernaum",
+      "The Sea of Galilee",
+      "Caesarea Philippi",
+      "Jerusalem and the Mount of Olives"
+    ],
+    "when": "From Jesus' birth in the days of King Herod the Great (around 6–4 BC) through His ministry, crucifixion, and resurrection under Pontius Pilate (around AD 30). Scholars generally date Matthew's Gospel to AD 60–85.",
+    "keyVerse": {
+      "ref": "Matthew 28:20",
+      "text": "And surely I am with you always, even to the end of the age."
+    },
+    "journey": "From the opening promise of Immanuel — 'God with us' — to the closing promise 'I am with you always,' Matthew invites readers into the kingdom of heaven."
+  },
+  "media": [
+    {
+      "id": "matthew-map-land",
+      "kind": "map",
+      "title": "Galilee and Judea in Matthew",
+      "blurb": "Where Jesus proclaimed the kingdom of heaven, from Bethlehem and Nazareth to Capernaum, Caesarea Philippi, and Jerusalem.",
+      "mapId": "matthew-land",
+      "routeIds": [
+        "matthew-galilee-to-jerusalem"
+      ]
+    },
+    {
+      "id": "matthew-map-bethlehem-egypt",
+      "kind": "map",
+      "title": "Bethlehem, Jerusalem, and the Flight to Egypt",
+      "blurb": "The Magi's visit to Bethlehem, Joseph's flight to Egypt from Herod, and the return to Nazareth.",
+      "mapId": "matthew-bethlehem-egypt",
+      "routeIds": [
+        "matthew-flight-to-egypt"
+      ]
+    },
+    {
+      "id": "matthew-map-galilee",
+      "kind": "map",
+      "title": "Galilee and the Sea of Galilee",
+      "blurb": "Capernaum, the lake, Gadara, Tyre and Sidon, and Caesarea Philippi.",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-map-jerusalem",
+      "kind": "map",
+      "title": "Jerusalem, Bethany, and the Mount of Olives",
+      "blurb": "The triumphal entry, Temple courts, Gethsemane, the cross, and the empty tomb.",
+      "mapId": "matthew-jerusalem"
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "birth",
+      "label": "Birth and infancy",
+      "fromSceneId": "matthew-the-genealogy"
+    },
+    {
+      "id": "preparation",
+      "label": "Baptism and temptation",
+      "fromSceneId": "matthew-john-the-baptist"
+    },
+    {
+      "id": "sermon",
+      "label": "The Sermon on the Mount",
+      "fromSceneId": "matthew-the-beatitudes"
+    },
+    {
+      "id": "miracles",
+      "label": "Miracles and mission",
+      "fromSceneId": "matthew-a-man-with-leprosy"
+    },
+    {
+      "id": "parables",
+      "label": "Parables and opposition",
+      "fromSceneId": "matthew-johns-question"
+    },
+    {
+      "id": "road",
+      "label": "Confession and road to Jerusalem",
+      "fromSceneId": "matthew-peters-confession"
+    },
+    {
+      "id": "temple",
+      "label": "Final week in Jerusalem",
+      "fromSceneId": "matthew-the-triumphal-entry"
+    },
+    {
+      "id": "passion",
+      "label": "Cross and resurrection",
+      "fromSceneId": "matthew-the-plot-and-the-anointing"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "matthew-the-genealogy",
+      "title": "The Genealogy of Jesus",
+      "reference": "Matthew 1:1-17",
+      "canonicalRef": "MAT.1.1-MAT.1.17",
+      "order": 1,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "joseph_of_nazareth",
+        "mary"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-genealogy.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-bethlehem-egypt"
+    },
+    {
+      "id": "matthew-the-birth-of-jesus",
+      "title": "The Birth of Jesus",
+      "reference": "Matthew 1:18-25",
+      "canonicalRef": "MAT.1.18-MAT.1.25",
+      "order": 2,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "joseph_of_nazareth",
+        "mary",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-birth-of-jesus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-bethlehem-egypt"
+    },
+    {
+      "id": "matthew-the-magi",
+      "title": "The Visit of the Magi",
+      "reference": "Matthew 2:1-12",
+      "canonicalRef": "MAT.2.1-MAT.2.12",
+      "order": 3,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "herod_the_great",
+        "the_magi",
+        "mary",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-magi.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-bethlehem-egypt"
+    },
+    {
+      "id": "matthew-the-flight-to-egypt",
+      "title": "The Flight to Egypt",
+      "reference": "Matthew 2:13-23",
+      "canonicalRef": "MAT.2.13-MAT.2.23",
+      "order": 4,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "joseph_of_nazareth",
+        "mary",
+        "jesus",
+        "herod_the_great"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-flight-to-egypt.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-bethlehem-egypt"
+    },
+    {
+      "id": "matthew-john-the-baptist",
+      "title": "John the Baptist",
+      "reference": "Matthew 3:1-12",
+      "canonicalRef": "MAT.3.1-MAT.3.12",
+      "order": 5,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "john_baptist"
+      ],
+      "thumbnail": "/art/matthew/matthew-john-the-baptist.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-the-baptism",
+      "title": "The Baptism of Jesus",
+      "reference": "Matthew 3:13-17",
+      "canonicalRef": "MAT.3.13-MAT.3.17",
+      "order": 6,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "john_baptist",
+        "the_lord"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-baptism.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-the-temptation",
+      "title": "The Temptation",
+      "reference": "Matthew 4:1-11",
+      "canonicalRef": "MAT.4.1-MAT.4.11",
+      "order": 7,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "satan"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-temptation.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-ministry-in-galilee",
+      "title": "Ministry in Galilee",
+      "reference": "Matthew 4:12-25",
+      "canonicalRef": "MAT.4.12-MAT.4.25",
+      "order": 8,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter",
+        "andrew",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/matthew/matthew-ministry-in-galilee.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-beatitudes",
+      "title": "The Beatitudes",
+      "reference": "Matthew 5:1-16",
+      "canonicalRef": "MAT.5.1-MAT.5.16",
+      "order": 9,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-beatitudes.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-antitheses",
+      "title": "The Antitheses",
+      "reference": "Matthew 5:17-48",
+      "canonicalRef": "MAT.5.17-MAT.5.48",
+      "order": 10,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-antitheses.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-giving-prayer-and-treasure",
+      "title": "Giving, Prayer, and Treasure",
+      "reference": "Matthew 6:1-34",
+      "canonicalRef": "MAT.6.1-MAT.6.34",
+      "order": 11,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-giving-prayer-and-treasure.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-two-ways",
+      "title": "The Two Ways",
+      "reference": "Matthew 7:1-29",
+      "canonicalRef": "MAT.7.1-MAT.7.29",
+      "order": 12,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-two-ways.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-a-man-with-leprosy",
+      "title": "A Man with Leprosy",
+      "reference": "Matthew 8:1-4",
+      "canonicalRef": "MAT.8.1-MAT.8.4",
+      "order": 13,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-a-man-with-leprosy.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-centurions-servant",
+      "title": "The Centurion’s Servant",
+      "reference": "Matthew 8:5-13",
+      "canonicalRef": "MAT.8.5-MAT.8.13",
+      "order": 14,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-centurions-servant.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-peters-mother-in-law",
+      "title": "Peter’s Mother-in-Law",
+      "reference": "Matthew 8:14-17",
+      "canonicalRef": "MAT.8.14-MAT.8.17",
+      "order": 15,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-peters-mother-in-law.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-cost-of-following",
+      "title": "The Cost of Following Jesus",
+      "reference": "Matthew 8:18-22",
+      "canonicalRef": "MAT.8.18-MAT.8.22",
+      "order": 16,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-cost-of-following.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-calming-the-storm",
+      "title": "Calming the Storm",
+      "reference": "Matthew 8:23-27",
+      "canonicalRef": "MAT.8.23-MAT.8.27",
+      "order": 17,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-calming-the-storm.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-gadarene-demoniacs",
+      "title": "The Gadarene Demoniacs",
+      "reference": "Matthew 8:28-34",
+      "canonicalRef": "MAT.8.28-MAT.8.34",
+      "order": 18,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-gadarene-demoniacs.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-paralytic",
+      "title": "The Paralytic",
+      "reference": "Matthew 9:1-8",
+      "canonicalRef": "MAT.9.1-MAT.9.8",
+      "order": 19,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-paralytic.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-calling-of-matthew",
+      "title": "The Calling of Matthew",
+      "reference": "Matthew 9:9-13",
+      "canonicalRef": "MAT.9.9-MAT.9.13",
+      "order": 20,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "matthew"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-calling-of-matthew.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-a-question-about-fasting",
+      "title": "A Question about Fasting",
+      "reference": "Matthew 9:14-17",
+      "canonicalRef": "MAT.9.14-MAT.9.17",
+      "order": 21,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-a-question-about-fasting.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-jairus-and-the-woman",
+      "title": "Jairus’ Daughter and the Woman Who Touched Jesus",
+      "reference": "Matthew 9:18-26",
+      "canonicalRef": "MAT.9.18-MAT.9.26",
+      "order": 22,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-jairus-and-the-woman.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-two-blind-men",
+      "title": "Two Blind Men and a Mute Man",
+      "reference": "Matthew 9:27-34",
+      "canonicalRef": "MAT.9.27-MAT.9.34",
+      "order": 23,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-two-blind-men.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-harvest-is-plentiful",
+      "title": "The Harvest Is Plentiful",
+      "reference": "Matthew 9:35-38",
+      "canonicalRef": "MAT.9.35-MAT.9.38",
+      "order": 24,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-harvest-is-plentiful.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-sending-the-twelve",
+      "title": "Sending the Twelve",
+      "reference": "Matthew 10:1-42",
+      "canonicalRef": "MAT.10.1-MAT.10.42",
+      "order": 25,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter",
+        "andrew",
+        "matthew",
+        "judas",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/matthew/matthew-sending-the-twelve.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-johns-question",
+      "title": "John’s Question",
+      "reference": "Matthew 11:1-19",
+      "canonicalRef": "MAT.11.1-MAT.11.19",
+      "order": 26,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-johns-question.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-come-to-me",
+      "title": "Come to Me",
+      "reference": "Matthew 11:20-30",
+      "canonicalRef": "MAT.11.20-MAT.11.30",
+      "order": 27,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-come-to-me.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-lord-of-the-sabbath",
+      "title": "Lord of the Sabbath",
+      "reference": "Matthew 12:1-14",
+      "canonicalRef": "MAT.12.1-MAT.12.14",
+      "order": 28,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-lord-of-the-sabbath.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-chosen-servant",
+      "title": "The Chosen Servant",
+      "reference": "Matthew 12:15-21",
+      "canonicalRef": "MAT.12.15-MAT.12.21",
+      "order": 29,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_lord"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-chosen-servant.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-a-house-divided",
+      "title": "A House Divided",
+      "reference": "Matthew 12:22-37",
+      "canonicalRef": "MAT.12.22-MAT.12.37",
+      "order": 30,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-a-house-divided.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-sign-of-jonah",
+      "title": "The Sign of Jonah",
+      "reference": "Matthew 12:38-45",
+      "canonicalRef": "MAT.12.38-MAT.12.45",
+      "order": 31,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-sign-of-jonah.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-jesus-mother-and-brothers",
+      "title": "Jesus’ Mother and Brothers",
+      "reference": "Matthew 12:46-50",
+      "canonicalRef": "MAT.12.46-MAT.12.50",
+      "order": 32,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "mary",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/matthew/matthew-jesus-mother-and-brothers.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-sower",
+      "title": "The Parable of the Sower",
+      "reference": "Matthew 13:1-23",
+      "canonicalRef": "MAT.13.1-MAT.13.23",
+      "order": 33,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-sower.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-weeds-and-the-mustard-seed",
+      "title": "The Weeds, the Mustard Seed, and the Leaven",
+      "reference": "Matthew 13:24-35",
+      "canonicalRef": "MAT.13.24-MAT.13.35",
+      "order": 34,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-weeds-and-the-mustard-seed.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-parables-in-the-house",
+      "title": "Parables in the House",
+      "reference": "Matthew 13:36-52",
+      "canonicalRef": "MAT.13.36-MAT.13.52",
+      "order": 35,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-parables-in-the-house.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-rejected-at-nazareth",
+      "title": "Rejected at Nazareth",
+      "reference": "Matthew 13:53-58",
+      "canonicalRef": "MAT.13.53-MAT.13.58",
+      "order": 36,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-rejected-at-nazareth.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-death-of-john",
+      "title": "The Death of John",
+      "reference": "Matthew 14:1-12",
+      "canonicalRef": "MAT.14.1-MAT.14.12",
+      "order": 37,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "john_baptist"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-death-of-john.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-feeding-the-five-thousand",
+      "title": "Feeding the Five Thousand",
+      "reference": "Matthew 14:13-21",
+      "canonicalRef": "MAT.14.13-MAT.14.21",
+      "order": 38,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-feeding-the-five-thousand.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-walking-on-the-water",
+      "title": "Walking on the Water",
+      "reference": "Matthew 14:22-36",
+      "canonicalRef": "MAT.14.22-MAT.14.36",
+      "order": 39,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-walking-on-the-water.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-clean-and-unclean",
+      "title": "Clean and Unclean",
+      "reference": "Matthew 15:1-20",
+      "canonicalRef": "MAT.15.1-MAT.15.20",
+      "order": 40,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-clean-and-unclean.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-canaanite-woman",
+      "title": "The Canaanite Woman",
+      "reference": "Matthew 15:21-28",
+      "canonicalRef": "MAT.15.21-MAT.15.28",
+      "order": 41,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-canaanite-woman.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-feeding-the-four-thousand",
+      "title": "Feeding the Four Thousand",
+      "reference": "Matthew 15:29-39",
+      "canonicalRef": "MAT.15.29-MAT.15.39",
+      "order": 42,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-feeding-the-four-thousand.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-leaven-of-the-pharisees",
+      "title": "The Leaven of the Pharisees",
+      "reference": "Matthew 16:1-12",
+      "canonicalRef": "MAT.16.1-MAT.16.12",
+      "order": 43,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-leaven-of-the-pharisees.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-peters-confession",
+      "title": "Peter’s Confession",
+      "reference": "Matthew 16:13-20",
+      "canonicalRef": "MAT.16.13-MAT.16.20",
+      "order": 44,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-peters-confession.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-take-up-your-cross",
+      "title": "Take Up Your Cross",
+      "reference": "Matthew 16:21-28",
+      "canonicalRef": "MAT.16.21-MAT.16.28",
+      "order": 45,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-take-up-your-cross.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-transfiguration",
+      "title": "The Transfiguration",
+      "reference": "Matthew 17:1-13",
+      "canonicalRef": "MAT.17.1-MAT.17.13",
+      "order": 46,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus",
+        "peter",
+        "the_lord"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-transfiguration.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-boy-with-a-demon",
+      "title": "The Boy with a Demon",
+      "reference": "Matthew 17:14-23",
+      "canonicalRef": "MAT.17.14-MAT.17.23",
+      "order": 47,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-boy-with-a-demon.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-temple-tax",
+      "title": "The Temple Tax",
+      "reference": "Matthew 17:24-27",
+      "canonicalRef": "MAT.17.24-MAT.17.27",
+      "order": 48,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-temple-tax.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-greatest-in-the-kingdom",
+      "title": "The Greatest in the Kingdom",
+      "reference": "Matthew 18:1-20",
+      "canonicalRef": "MAT.18.1-MAT.18.20",
+      "order": 49,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-greatest-in-the-kingdom.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-the-unforgiving-servant",
+      "title": "The Unforgiving Servant",
+      "reference": "Matthew 18:21-35",
+      "canonicalRef": "MAT.18.21-MAT.18.35",
+      "order": 50,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-unforgiving-servant.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    },
+    {
+      "id": "matthew-divorce-and-the-children",
+      "title": "Divorce and the Little Children",
+      "reference": "Matthew 19:1-15",
+      "canonicalRef": "MAT.19.1-MAT.19.15",
+      "order": 51,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-divorce-and-the-children.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-the-rich-young-man",
+      "title": "The Rich Young Man",
+      "reference": "Matthew 19:16-30",
+      "canonicalRef": "MAT.19.16-MAT.19.30",
+      "order": 52,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-rich-young-man.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-the-workers-in-the-vineyard",
+      "title": "The Workers in the Vineyard",
+      "reference": "Matthew 20:1-16",
+      "canonicalRef": "MAT.20.1-MAT.20.16",
+      "order": 53,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-workers-in-the-vineyard.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-the-request-of-james-and-john",
+      "title": "The Request of James and John",
+      "reference": "Matthew 20:17-28",
+      "canonicalRef": "MAT.20.17-MAT.20.28",
+      "order": 54,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-request-of-james-and-john.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-two-blind-men-at-jericho",
+      "title": "Two Blind Men at Jericho",
+      "reference": "Matthew 20:29-34",
+      "canonicalRef": "MAT.20.29-MAT.20.34",
+      "order": 55,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-two-blind-men-at-jericho.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-land"
+    },
+    {
+      "id": "matthew-the-triumphal-entry",
+      "title": "The Triumphal Entry",
+      "reference": "Matthew 21:1-11",
+      "canonicalRef": "MAT.21.1-MAT.21.11",
+      "order": 56,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-triumphal-entry.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-cleansing-the-temple",
+      "title": "Cleansing the Temple",
+      "reference": "Matthew 21:12-17",
+      "canonicalRef": "MAT.21.12-MAT.21.17",
+      "order": 57,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-cleansing-the-temple.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-fig-tree",
+      "title": "The Fig Tree",
+      "reference": "Matthew 21:18-22",
+      "canonicalRef": "MAT.21.18-MAT.21.22",
+      "order": 58,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-fig-tree.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-by-what-authority",
+      "title": "By What Authority",
+      "reference": "Matthew 21:23-46",
+      "canonicalRef": "MAT.21.23-MAT.21.46",
+      "order": 59,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-by-what-authority.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-wedding-banquet",
+      "title": "The Wedding Banquet",
+      "reference": "Matthew 22:1-14",
+      "canonicalRef": "MAT.22.1-MAT.22.14",
+      "order": 60,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-wedding-banquet.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-paying-taxes-to-caesar",
+      "title": "Paying Taxes to Caesar",
+      "reference": "Matthew 22:15-22",
+      "canonicalRef": "MAT.22.15-MAT.22.22",
+      "order": 61,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-paying-taxes-to-caesar.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-resurrection-question",
+      "title": "The Resurrection Question",
+      "reference": "Matthew 22:23-33",
+      "canonicalRef": "MAT.22.23-MAT.22.33",
+      "order": 62,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-resurrection-question.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-greatest-commandment",
+      "title": "The Greatest Commandment",
+      "reference": "Matthew 22:34-46",
+      "canonicalRef": "MAT.22.34-MAT.22.46",
+      "order": 63,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-greatest-commandment.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-woe-to-the-pharisees",
+      "title": "Woe to the Pharisees",
+      "reference": "Matthew 23:1-39",
+      "canonicalRef": "MAT.23.1-MAT.23.39",
+      "order": 64,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-woe-to-the-pharisees.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-signs-of-the-end",
+      "title": "Signs of the End",
+      "reference": "Matthew 24:1-28",
+      "canonicalRef": "MAT.24.1-MAT.24.28",
+      "order": 65,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-signs-of-the-end.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-coming-of-the-son-of-man",
+      "title": "The Coming of the Son of Man",
+      "reference": "Matthew 24:29-51",
+      "canonicalRef": "MAT.24.29-MAT.24.51",
+      "order": 66,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-coming-of-the-son-of-man.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-ten-virgins",
+      "title": "The Ten Virgins",
+      "reference": "Matthew 25:1-13",
+      "canonicalRef": "MAT.25.1-MAT.25.13",
+      "order": 67,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-ten-virgins.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-talents",
+      "title": "The Parable of the Talents",
+      "reference": "Matthew 25:14-30",
+      "canonicalRef": "MAT.25.14-MAT.25.30",
+      "order": 68,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-talents.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-sheep-and-the-goats",
+      "title": "The Sheep and the Goats",
+      "reference": "Matthew 25:31-46",
+      "canonicalRef": "MAT.25.31-MAT.25.46",
+      "order": 69,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-sheep-and-the-goats.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-plot-and-the-anointing",
+      "title": "The Plot and the Anointing",
+      "reference": "Matthew 26:1-16",
+      "canonicalRef": "MAT.26.1-MAT.26.16",
+      "order": 70,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus",
+        "judas",
+        "caiaphas"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-plot-and-the-anointing.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-last-supper",
+      "title": "The Last Supper",
+      "reference": "Matthew 26:17-30",
+      "canonicalRef": "MAT.26.17-MAT.26.30",
+      "order": 71,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "jesus",
+        "judas"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-last-supper.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-gethsemane",
+      "title": "Gethsemane",
+      "reference": "Matthew 26:31-46",
+      "canonicalRef": "MAT.26.31-MAT.26.46",
+      "order": 72,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/matthew/matthew-gethsemane.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-arrest",
+      "title": "The Arrest",
+      "reference": "Matthew 26:47-56",
+      "canonicalRef": "MAT.26.47-MAT.26.56",
+      "order": 73,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "judas",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-arrest.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-before-the-council",
+      "title": "Before the Council",
+      "reference": "Matthew 26:57-68",
+      "canonicalRef": "MAT.26.57-MAT.26.68",
+      "order": 74,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "caiaphas",
+        "jesus"
+      ],
+      "thumbnail": "/art/matthew/matthew-before-the-council.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-peter-denies-jesus",
+      "title": "Peter Denies Jesus",
+      "reference": "Matthew 26:69-75",
+      "canonicalRef": "MAT.26.69-MAT.26.75",
+      "order": 75,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "peter"
+      ],
+      "thumbnail": "/art/matthew/matthew-peter-denies-jesus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-death-of-judas",
+      "title": "The Death of Judas",
+      "reference": "Matthew 27:1-10",
+      "canonicalRef": "MAT.27.1-MAT.27.10",
+      "order": 76,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "judas"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-death-of-judas.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-before-pilate",
+      "title": "Before Pilate",
+      "reference": "Matthew 27:11-26",
+      "canonicalRef": "MAT.27.11-MAT.27.26",
+      "order": 77,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "pilate"
+      ],
+      "thumbnail": "/art/matthew/matthew-before-pilate.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-crucifixion",
+      "title": "The Crucifixion",
+      "reference": "Matthew 27:27-56",
+      "canonicalRef": "MAT.27.27-MAT.27.56",
+      "order": 78,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "pilate",
+        "mary_magdalene"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-crucifixion.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-burial",
+      "title": "The Burial",
+      "reference": "Matthew 27:57-66",
+      "canonicalRef": "MAT.27.57-MAT.27.66",
+      "order": 79,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "pilate",
+        "jesus",
+        "mary_magdalene"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-burial.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-empty-tomb",
+      "title": "The Empty Tomb",
+      "reference": "Matthew 28:1-10",
+      "canonicalRef": "MAT.28.1-MAT.28.10",
+      "order": 80,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "mary_magdalene"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-empty-tomb.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-jerusalem"
+    },
+    {
+      "id": "matthew-the-great-commission",
+      "title": "The Great Commission",
+      "reference": "Matthew 28:11-20",
+      "canonicalRef": "MAT.28.11-MAT.28.20",
+      "order": 81,
+      "era": "Life of Jesus",
+      "timelineId": "life-of-jesus",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/matthew/matthew-the-great-commission.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "matthew-galilee"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "matthew-disc-1",
+      "draft": false,
+      "scope": "book",
+      "prompt": "Matthew begins with 'God with us' (1:23) and ends with 'I am with you always' (28:20). How does that frame everything Jesus says and does in between?"
+    },
+    {
+      "id": "matthew-disc-2",
+      "draft": false,
+      "sceneId": "matthew-the-beatitudes",
+      "prompt": "Which Beatitude in Matthew 5 surprises you most, and why does it turn ordinary ideas of greatness upside down?"
+    },
+    {
+      "id": "matthew-disc-3",
+      "draft": false,
+      "sceneId": "matthew-peters-confession",
+      "prompt": "When Jesus asks, 'Who do you say I am?' (Matthew 16:15), how does Peter's answer change everything that follows?"
+    }
+  ]
+}

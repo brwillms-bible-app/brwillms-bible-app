@@ -71,6 +71,7 @@ describe("In History historical witnesses & archaeology", () => {
       "joshua",
       "judges",
       "ruth",
+      "matthew",
       "luke",
       "john",
     ]);

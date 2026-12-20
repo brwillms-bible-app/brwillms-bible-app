@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  matthew: {
+    writtenBy: "Traditionally Matthew (Levi), the tax collector called to be one of the Twelve, writing especially for readers steeped in Israel’s Scriptures.",
+    transmitted:
+      "Likely written around AD 60–85; preserved in early Greek manuscripts and placed first in the New Testament.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

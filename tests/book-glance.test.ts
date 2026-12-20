@@ -99,7 +99,9 @@ describe("Book Media section", () => {
 
 describe("OT book registry scaffolding", () => {
   it("registers all ten next books with their own file set", () => {
-    expect(OT_REGISTRY_ALL.map((b) => b.slug)).toEqual(OT_SLUGS);
+    // Matthew (a hidden Gospel built to its non-audio Definition of Done) is registered through the same shared registry.
+    expect(OT_REGISTRY_ALL.map((b) => b.slug)).toEqual([...OT_SLUGS, "matthew"]);
+    expect(OT_REGISTRY.map((b) => b.slug)).not.toContain("matthew");
     for (const slug of OT_SLUGS) {
       for (const rel of [
         `src/data/books/${slug}.json`,

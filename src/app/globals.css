@@ -1265,6 +1265,14 @@ details[data-testid="map-legend"]:not([open])::details-content { content-visibil
 /* Place pills (map place standard; Table of Nations shows only its 2–3 focus pills): the bordered
    .map-label inside keeps the look, and the 44px wrapper stays tappable. */
 .map-place-pill { pointer-events: auto; }
+
+/* Map leader lines: tie a name pill that was moved away from its pin back to its exact pin dot. */
+.map-leader-lines { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; z-index: 0; }
+.map-leader-lines line { pointer-events: none; stroke-linecap: round; fill: none; }
+.map-leader-halo { stroke: #fbf4e1; stroke-width: 4; opacity: 0.85; }
+.map-leader-core { stroke: #2f6f6a; stroke-width: 1.5; opacity: 0.8; }
+html[data-theme="night"] .map-leader-halo { stroke: #16110c; opacity: 0.8; }
+html[data-theme="night"] .map-leader-core { stroke: #e0b080; stroke-width: 1.5; opacity: 0.85; }
 .map-area-label { font-family: Georgia, "Palatino Linotype", Palatino, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; white-space: nowrap; text-shadow: 0 0 3px #fbf4e1, 0 0 3px #fbf4e1, 0 0 6px #fbf4e1; pointer-events: none; }
 .nations-map-legend { margin-top: 12px; }
 .nations-map-legend .map-legend-heading,

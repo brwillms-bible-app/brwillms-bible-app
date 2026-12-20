@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MapRegion } from "@/lib/content";
 import { PIN_HIT_RADIUS, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
+import { labelConnector } from "@/lib/mapLabelConnectors";
 import { mapPinHasPopupContent } from "@/lib/mapPinPopup";
 import type { InHistoryEntry } from "@/lib/inHistory";
 import "@/app/in-history.css";
@@ -760,6 +761,82 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
 
         // Nudge pins that land on top of each other, and place the shared bordered
         // pills so they do not cover pins, each other, or the map controls.
+        // Leader lines: when a name pill has been moved away from its pin to avoid collisions,
+        // a thin line ties the pill back to its exact pin dot so the two do not read as two places.
+        const SVG_NS = "http://www.w3.org/2000/svg";
+        const leaderSvg = document.createElementNS(SVG_NS, "svg");
+        leaderSvg.classList.add("map-leader-lines");
+        leaderSvg.setAttribute("aria-hidden", "true");
+        leaderSvg.setAttribute("focusable", "false");
+        // MapLibre's canvas container has no height of its own (markers are placed against the map
+        // root), so the overlay lives on the map root, right after the canvas container: above the
+        // basemap tiles, below the pins and pills (z-index 1-2) and the controls.
+        const markerHost = m.getCanvasContainer();
+        const mapRoot = m.getContainer();
+        mapRoot.insertBefore(leaderSvg, markerHost.nextSibling);
+        const leaderLines = new Map<HTMLElement, { halo: SVGLineElement; core: SVGLineElement }>();
+        const setLine = (line: SVGLineElement, c: { x1: number; y1: number; x2: number; y2: number }) => {
+          line.setAttribute("x1", String(c.x1));
+          line.setAttribute("y1", String(c.y1));
+          line.setAttribute("x2", String(c.x2));
+          line.setAttribute("y2", String(c.y2));
+        };
+        const updateLeaders = () => {
+          if (cancelled || !leaderSvg.isConnected) return;
+          const host = mapRoot.getBoundingClientRect();
+          leaderSvg.setAttribute("width", String(host.width));
+          leaderSvg.setAttribute("height", String(host.height));
+          const seen = new Set<HTMLElement>();
+          for (const item of placed) {
+            const lab = item.labelEl;
+            if (!lab || !item.labelMarker || !item.pill) continue;
+            const pillWrap = item.labelMarker.getElement();
+            const hidden =
+              !lab.isConnected ||
+              !item.el.isConnected ||
+              lab.style.visibility === "hidden" ||
+              pillWrap.style.display === "none" ||
+              getComputedStyle(lab).visibility === "hidden" ||
+              lab.getClientRects().length === 0;
+            const pinBox = item.el.getBoundingClientRect();
+            const labBox = lab.getBoundingClientRect();
+            const line = hidden
+              ? null
+              : labelConnector(
+                  { x: pinBox.left + pinBox.width / 2 - host.left, y: pinBox.top + pinBox.height / 2 - host.top },
+                  { left: labBox.left - host.left, top: labBox.top - host.top, right: labBox.right - host.left, bottom: labBox.bottom - host.top },
+                );
+            let entry = leaderLines.get(lab);
+            if (!line) {
+              if (entry) {
+                entry.halo.remove();
+                entry.core.remove();
+                leaderLines.delete(lab);
+              }
+              continue;
+            }
+            seen.add(lab);
+            if (!entry) {
+              const halo = document.createElementNS(SVG_NS, "line");
+              halo.classList.add("map-leader-halo");
+              const core = document.createElementNS(SVG_NS, "line");
+              core.classList.add("map-leader-core");
+              leaderSvg.append(halo, core);
+              entry = { halo, core };
+              leaderLines.set(lab, entry);
+            }
+            setLine(entry.halo, line);
+            setLine(entry.core, line);
+          }
+          for (const [lab, entry] of leaderLines) {
+            if (!seen.has(lab)) {
+              entry.halo.remove();
+              entry.core.remove();
+              leaderLines.delete(lab);
+            }
+          }
+          leaderSvg.setAttribute("data-count", String(leaderLines.size));
+        };
         const declutter = () => {
           if (cancelled || placed.length === 0) return;
           const canvas = m.getCanvas();
@@ -811,10 +888,13 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             const node = open?.isOpen() ? open.getElement() : null;
             if (node) keepPopupInFrame(node, open ?? undefined);
           }
+          updateLeaders();
         };
         m.on("moveend", declutter);
         m.on("resize", declutter);
         m.on("load", declutter);
+        // Pins and pills move every frame while panning or zooming; keep the leaders glued to them.
+        m.on("render", updateLeaders);
         window.setTimeout(declutter, 0);
         if (openedMarker) {
           const focus = openedMarker;

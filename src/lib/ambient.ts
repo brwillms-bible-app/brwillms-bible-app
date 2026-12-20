@@ -572,6 +572,16 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Jonah (non-audio Definition of Done, Dec 20, 2026): Joppa harbor, storm at sea, the deep, and the shoreline = sea;
+  // streets and gates of Nineveh = city; dry hillside shelter east of the city = wilderness; withered plant under the scorching east wind = desert.
+  "jonah-fleeing-to-tarshish": "sea",
+  "jonah-storm-on-the-sea": "sea",
+  "jonah-cast-into-the-sea": "sea",
+  "jonah-prayer-from-the-deep": "sea",
+  "jonah-vomited-onto-dry-land": "sea",
+  "jonah-nineveh-repents": "city",
+  "jonah-anger-and-the-shade-plant": "wilderness",
+  "jonah-withered-plant-and-scorching-wind": "desert",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

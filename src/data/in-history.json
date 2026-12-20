@@ -759,5 +759,98 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "jon-nineveh-kouyunjik-nebi-yunus",
+    "book": "jonah",
+    "title": "Excavations of Ancient Nineveh at Kouyunjik & Nebi Yunus",
+    "source": "Mounds of Kouyunjik and Nebi Yunus, Mosul; excavations by Austen Henry Layard (1840s), Hormuzd Rassam, and later Iraqi, British, and American teams; Sennacherib's Southwest Palace and Ashurbanipal's library",
+    "date": "City at its height in the 8th–7th centuries BC; excavated from the 1840s onward",
+    "summary": "The twin mounds of Kouyunjik and Nebi Yunus preserve ancient Nineveh, a great Assyrian city with monumental mudbrick walls, fifteen gates, and royal palaces. Sennacherib's inscriptions call Nineveh the city he enlarged and adorned, and Ashurbanipal's palace yielded thousands of cuneiform tablets. This fits with the book's picture of Nineveh as 'an exceedingly great city' (Jonah 1:2; 3:3).",
+    "limits": "The palaces and library mostly date to the century after Jonah (Sennacherib and Ashurbanipal, c. 705–627 BC), and no inscription mentions Jonah or the city's repentance; the finds show Nineveh's size and importance, not the events of the book.",
+    "sceneIds": [
+      "jonah-nineveh-repents",
+      "jonah-withered-plant-and-scorching-wind"
+    ],
+    "personIds": [
+      "people-of-nineveh",
+      "king-of-nineveh"
+    ],
+    "mapPins": [
+      "Nineveh",
+      "Tigris River"
+    ]
+  },
+  {
+    "id": "jon-jaffa-harbor-excavations",
+    "book": "jonah",
+    "title": "Jaffa (Joppa) Harbor Excavations",
+    "source": "Tel Yafo (Jaffa), excavations by Jacob Kaplan, Ze'ev Herzog, and the Jaffa Cultural Heritage Project (Aaron Burke and Martin Peilstöcker)",
+    "date": "Late Bronze Age Egyptian fortress gate (reign of Ramesses II, 13th century BC); Iron Age harbor town",
+    "summary": "Excavations at Jaffa uncovered a fortified port town on a rocky hill above a natural anchorage, including a monumental gate from an Egyptian garrison in the Late Bronze Age and later Iron Age remains. They confirm Joppa was a long-established coastal harbor, fitting the setting where Jonah 'found a ship bound for Tarshish' (Jonah 1:3).",
+    "limits": "No find at Jaffa names Jonah or his ship; the archaeology illuminates the port and its long maritime role, not the voyage itself.",
+    "sceneIds": [
+      "jonah-fleeing-to-tarshish"
+    ],
+    "personIds": [
+      "jonah",
+      "sailors-of-joppa"
+    ],
+    "mapPins": [
+      "Joppa"
+    ]
+  },
+  {
+    "id": "jon-gath-hepher-jeroboam-ii",
+    "book": "jonah",
+    "title": "Jonah Son of Amittai from Gath-hepher in the Days of Jeroboam II",
+    "source": "2 Kings 14:25; surveys of Galilean sites near el-Meshed (Mashhad) traditionally linked with Gath-hepher",
+    "date": "Reign of Jeroboam II of Israel (c. 793–753 BC)",
+    "summary": "2 Kings 14:25 names 'Jonah son of Amittai, the prophet from Gath-hepher,' who announced that Jeroboam II would restore Israel's borders. This places the prophet of the book in the northern kingdom in the 8th century BC and identifies his hometown in Galilee.",
+    "limits": "2 Kings is a biblical historical notice rather than an outside witness, and it does not mention Nineveh; the precise identification of ancient Gath-hepher is traditional rather than confirmed by inscription.",
+    "sceneIds": [
+      "jonah-fleeing-to-tarshish"
+    ],
+    "personIds": [
+      "jonah"
+    ],
+    "mapPins": [
+      "Gath-hepher"
+    ]
+  },
+  {
+    "id": "jon-assyrian-royal-decrees-fasting",
+    "book": "jonah",
+    "title": "Assyrian Royal Decrees & Penitential Prayers",
+    "source": "Neo-Assyrian royal inscriptions and administrative texts; Mesopotamian penitential prayers (šuillas and eršaḫuĝas) and the Babylonian poem Ludlul bēl nēmeqi",
+    "date": "9th–7th centuries BC",
+    "summary": "Neo-Assyrian kings issued proclamations in the name of the king and his officials, and Mesopotamian literature includes prayers pleading that an angry god might relent. This fits with the cultural setting of a king of Nineveh issuing a decree calling everyone to fast, wear sackcloth, and hope that 'God may turn and relent' (Jonah 3:7–9).",
+    "limits": "No Assyrian text records a citywide repentance in response to a Hebrew prophet, and later traditions are not contemporary evidence; these sources only show that royal decrees and penitential appeals were familiar in Mesopotamia.",
+    "sceneIds": [
+      "jonah-nineveh-repents"
+    ],
+    "personIds": [
+      "king-of-nineveh",
+      "people-of-nineveh"
+    ],
+    "mapPins": [
+      "Nineveh"
+    ]
+  },
+  {
+    "id": "jon-minor-prophets-scrolls",
+    "book": "jonah",
+    "title": "Jonah in the Minor Prophets Scrolls: Murabba'at Mur 88 & Qumran",
+    "source": "Wadi Murabba'at scroll Mur 88 (Minor Prophets); Qumran Cave 4 manuscripts of the Twelve, including 4QXIIa and 4QXIIg",
+    "date": "Qumran copies c. 150–25 BC; Mur 88 c. AD 100–135",
+    "summary": "Hebrew copies of the Twelve Minor Prophets from the Judean Desert preserve Jonah alongside the other prophetic books. The Murabba'at scroll Mur 88 and fragments from Qumran show that Jonah was transmitted as part of the Book of the Twelve centuries before the medieval Masoretic manuscripts.",
+    "limits": "The surviving fragments are partial and confirm the book's transmission and text, not the historical events it narrates; readings can differ in small details from later manuscripts.",
+    "sceneIds": [
+      "jonah-prayer-from-the-deep"
+    ],
+    "personIds": [
+      "jonah"
+    ],
+    "mapPins": []
   }
 ]

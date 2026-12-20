@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  jonah: {
+    writtenBy: "Anonymous narrative about Jonah son of Amittai (Jonah 1:1), the prophet from Gath-hepher in the days of Jeroboam II of Israel (2 Kings 14:25); the date and author are debated.",
+    transmitted:
+      "Set in the 8th century BC; preserved among the Book of the Twelve (Minor Prophets) and attested in Dead Sea Scrolls and Judean Desert copies of the Twelve (4QXIIa, 4QXIIg, Mur 88).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

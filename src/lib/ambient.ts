@@ -572,6 +572,25 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Romans (non-audio Definition of Done, Dec 20, 2026): Corinth & Rome house-churches/forum = city;
+  // Abraham under the stars & inner struggle = night; peace garden & olive tree = garden;
+  // baptism = river; creation groaning & messengers on hills = wilderness; Corinth/Cenchreae/Spain voyage = sea.
+  "romans-not-ashamed-of-the-gospel": "city",
+  "romans-gods-impartial-judgment": "city",
+  "romans-justified-freely-by-grace": "city",
+  "romans-abraham-believed-god": "night",
+  "romans-peace-with-god": "garden",
+  "romans-dead-to-sin-alive-in-christ": "river",
+  "romans-the-struggle-within": "night",
+  "romans-nothing-can-separate-us": "wilderness",
+  "romans-gods-sovereign-mercy": "city",
+  "romans-confess-and-beautiful-feet": "wilderness",
+  "romans-the-grafted-olive-tree": "garden",
+  "romans-a-living-sacrifice": "city",
+  "romans-love-fulfills-the-law": "city",
+  "romans-welcoming-the-weak-in-faith": "city",
+  "romans-hope-for-the-nations": "sea",
+  "romans-phoebe-and-greetings-in-rome": "sea",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

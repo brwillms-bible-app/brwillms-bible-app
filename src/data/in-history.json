@@ -759,5 +759,108 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "rom-erastus-inscription-corinth",
+    "book": "romans",
+    "title": "The Erastus Pavement Inscription at Corinth",
+    "source": "Latin limestone pavement inscription near the theater of ancient Corinth (excavated by T. Leslie Shear, 1929): 'ERASTVS PRO AEDILITATE S P STRAVIT' ('Erastus, in return for his aedileship, laid [the pavement] at his own expense')",
+    "date": "Mid-1st century AD",
+    "summary": "At the close of Romans, written from Corinth, Paul sends greetings from 'Erastus, the city treasurer' (Greek oikonomos, Romans 16:23). A prominent Latin inscription carved into the plaza northeast of Corinth's theater records a civic official named Erastus who paid for the stone paving in return for the office of aedile, matching the social world of Corinth's Roman colony in Paul's decade.",
+    "limits": "Scholars debate whether the Latin office of aedile is the exact equivalent of the Greek title oikonomos ('city treasurer' or 'steward'), and Erastus was a known name in the Roman world; the inscription does not mention Paul or Christianity, so identification with the Erastus of Romans 16:23 is plausible rather than certain.",
+    "sceneIds": [
+      "romans-phoebe-and-greetings-in-rome"
+    ],
+    "personIds": [
+      "paul-the-apostle",
+      "tertius-the-scribe"
+    ],
+    "mapPins": [
+      "Corinth"
+    ]
+  },
+  {
+    "id": "rom-claudius-expulsion-suetonius",
+    "book": "romans",
+    "title": "Suetonius on Claudius's Expulsion of Jews from Rome",
+    "source": "Suetonius, Life of Claudius 25.4 ('Since the Jews constantly made disturbances at the instigation of Chrestus, he expelled them from Rome'), alongside Orosius, History Against the Pagans 7.6.15–16 (dating the edict to Claudius's ninth year, AD 49)",
+    "date": "Event c. AD 49; Suetonius wrote c. AD 121",
+    "summary": "Acts 18:2 records that Paul first met Aquila and Priscilla in Corinth after Emperor Claudius commanded all Jews to leave Rome. By the time Paul writes Romans (c. AD 57, after Claudius's death in AD 54 allowed the edict to lapse), Prisca and Aquila have returned to Rome and host a church in their house (Romans 16:3–5). Suetonius's notice illuminates both the early presence of Christ-followers in Rome's synagogues and the Jewish–Gentile tensions Paul addresses in Romans 14–15.",
+    "limits": "Suetonius wrote decades later and spells the name 'Chrestus' (a common misspelling or confusion of 'Christus'); historians debate the scope of Claudius's expulsion, and Suetonius does not mention Paul or Prisca and Aquila.",
+    "sceneIds": [
+      "romans-welcoming-the-weak-in-faith",
+      "romans-phoebe-and-greetings-in-rome"
+    ],
+    "personIds": [
+      "priscilla-and-aquila",
+      "believers-in-rome"
+    ],
+    "mapPins": [
+      "Rome",
+      "Trastevere"
+    ]
+  },
+  {
+    "id": "rom-papyrus-46-chester-beatty",
+    "book": "romans",
+    "title": "Papyrus 46 (P46): Earliest Extensive Manuscript of Romans",
+    "source": "Chester Beatty Biblical Papyrus II (Dublin) and University of Michigan Papyrus 6238 (Ann Arbor), codex of Paul's letters opening with Romans",
+    "date": "c. AD 175–225 (copied roughly 120–170 years after Paul's letter)",
+    "summary": "Papyrus 46 is the oldest surviving extensive collection of Paul's letters, preserving large sections of Romans from chapter 5 through chapter 16 (including the closing doxology). It shows that Romans was copied, circulated, and placed first in an early codex of Paul's epistles well before the fourth-century parchment Bibles.",
+    "limits": "The first several leaves of P46 are lost (so Romans 1:1–5:16 is missing in this manuscript), and P46 places the closing doxology (16:25–27) at the end of chapter 15—illustrating real textual history in how Romans circulated in antiquity.",
+    "sceneIds": [
+      "romans-nothing-can-separate-us",
+      "romans-phoebe-and-greetings-in-rome"
+    ],
+    "personIds": [
+      "paul-the-apostle",
+      "tertius-the-scribe"
+    ],
+    "mapPins": [
+      "Corinth",
+      "Rome"
+    ]
+  },
+  {
+    "id": "rom-cenchreae-harbor-excavations",
+    "book": "romans",
+    "title": "Excavations at Cenchreae, Corinth's Eastern Port",
+    "source": "American School of Classical Studies excavations at Kenchreai (University of Chicago & Indiana University, 1963–1968, directed by Robert Scranton)",
+    "date": "1st century BC – 6th century AD harbor installations (including 1st-century Roman moles and warehouses)",
+    "summary": "Archaeological work at Cenchreae on the Saronic Gulf uncovered the stone harbor moles, warehouses, and waterfront structures of Corinth's eastern port. The finds confirm Cenchreae was a major commercial gateway linking Corinth with eastern and Mediterranean sea lanes—the real harbor community where Phoebe served as deacon and from which she traveled toward Rome (Romans 16:1–2).",
+    "limits": "The excavations illuminate the port's trade and architecture; no surviving first-century inscription from Cenchreae names Phoebe or the Christian congregation there.",
+    "sceneIds": [
+      "romans-phoebe-and-greetings-in-rome"
+    ],
+    "personIds": [
+      "phoebe-of-cenchreae"
+    ],
+    "mapPins": [
+      "Cenchreae",
+      "Corinth"
+    ]
+  },
+  {
+    "id": "rom-roman-house-churches-trastevere",
+    "book": "romans",
+    "title": "First-Century Roman House Churches, Insulae & Trastevere",
+    "source": "Roman urban archaeology (multi-story insula tenements in Rome and Ostia, first-century Jewish catacombs and synagogue inscriptions in Rome, and Philo, Embassy to Gaius 155 on the Jewish quarter across the Tiber)",
+    "date": "1st century AD",
+    "summary": "Philo describes a large Jewish community living across the Tiber in Trastevere, while archaeology in Rome and Ostia shows ordinary tradespeople living and working in ground-floor shops (tabernae) and multi-story apartment blocks (insulae). This urban fabric matches Romans 16, which greets not a single cathedral congregation but scattered household gatherings across Rome—such as the church meeting in Prisca and Aquila's home and believers in the households of Aristobulus and Narcissus.",
+    "limits": "No physical first-century church building survives in Rome (early Christians met in ordinary homes and workspaces), so archaeology illuminates the social setting rather than identifying exact street addresses.",
+    "sceneIds": [
+      "romans-a-living-sacrifice",
+      "romans-welcoming-the-weak-in-faith",
+      "romans-phoebe-and-greetings-in-rome"
+    ],
+    "personIds": [
+      "priscilla-and-aquila",
+      "believers-in-rome"
+    ],
+    "mapPins": [
+      "Rome",
+      "Trastevere",
+      "Appian Way"
+    ]
   }
 ]

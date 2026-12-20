@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  romans: {
+    writtenBy: "Paul the Apostle (Romans 1:1), dictated to his scribe Tertius in Corinth (Romans 16:22) and likely carried to Rome by Phoebe of Cenchreae (Romans 16:1–2).",
+    transmitted:
+      "Written around AD 57 during Paul's winter stay in Corinth before carrying the relief gift to Jerusalem; copied early across the Mediterranean churches and preserved in Papyrus 46 (c. AD 175–225) and the major fourth-century codices.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

@@ -759,5 +759,106 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "oba-arad-ostracon-24",
+    "book": "obadiah",
+    "title": "Arad Ostracon 24: 'Lest Edom Come There'",
+    "source": "Tel Arad fortress archive, excavated by Yohanan Aharoni (1960s); Hebrew ink ostracon published in Aharoni's Arad Inscriptions (1981)",
+    "date": "Late 7th–early 6th century BC",
+    "summary": "A Hebrew military letter from the Judean fort at Arad orders reinforcements to be sent to Ramat-negeb, 'lest Edom come there.' It shows Edomite pressure on Judah's southern frontier in the final decades of the kingdom, the tense border setting behind Obadiah's charge against Edom.",
+    "limits": "The ostracon is a routine military order; it does not mention Obadiah or describe Edom's actions at Jerusalem's fall, and the exact date of the letter is debated.",
+    "sceneIds": [
+      "obadiah-violence-against-brother-jacob"
+    ],
+    "personIds": [
+      "edomites-sons-of-esau",
+      "house-of-jacob-exiles"
+    ],
+    "mapPins": [
+      "Negev",
+      "Mount Seir"
+    ]
+  },
+  {
+    "id": "oba-horvat-uza-edomite-ostracon",
+    "book": "obadiah",
+    "title": "The Horvat 'Uza Edomite Ostracon",
+    "source": "Horvat 'Uza, an eastern Negev fortress, excavated by Itzhaq Beit-Arieh; Edomite letter published by Beit-Arieh and Bruce Cresson (1985)",
+    "date": "Late 7th–early 6th century BC",
+    "summary": "An ostracon written in the Edomite script and language, found at a Judean fort in the eastern Negev, records a greeting in the name of Qos, Edom's national god, and instructions about food. It is outside evidence of Edomite presence and influence along Judah's southern border near the end of the monarchy.",
+    "limits": "The letter concerns supplies and greetings; it does not record violence against Judah, and scholars debate exactly how Edomites came to be at the site.",
+    "sceneIds": [
+      "obadiah-edom-stripped-by-betraying-allies",
+      "obadiah-violence-against-brother-jacob"
+    ],
+    "personIds": [
+      "edomites-sons-of-esau"
+    ],
+    "mapPins": [
+      "Negev"
+    ]
+  },
+  {
+    "id": "oba-buseirah-bozrah-and-sela",
+    "book": "obadiah",
+    "title": "Buseirah (Bozrah) & Umm el-Biyara near Sela: Edom's Highland Strongholds",
+    "source": "Excavations by Crystal-M. Bennett at Umm el-Biyara near Petra (1960–1965) and at Buseirah, ancient Bozrah (1971–1974, 1980)",
+    "date": "Mainly 8th–6th century BC occupation",
+    "summary": "Excavations uncovered Edomite settlements on high, steep-sided sites: a fortified acropolis at Buseirah, ancient Bozrah, and houses on the rock summit of Umm el-Biyara above the Petra valley near Sela. These hilltop strongholds illustrate the mountain setting Obadiah describes as 'the clefts of the rocks' and 'the heights' (Obadiah 1:3).",
+    "limits": "Archaeology shows where and how Edomites lived; it cannot identify the specific places Obadiah had in mind, and the identification of biblical Sela is debated.",
+    "sceneIds": [
+      "obadiah-pride-in-the-clefts-of-the-rock",
+      "obadiah-edom-stripped-by-betraying-allies"
+    ],
+    "personIds": [
+      "edomites-sons-of-esau"
+    ],
+    "mapPins": [
+      "Bozrah",
+      "Sela",
+      "Mount Seir"
+    ]
+  },
+  {
+    "id": "oba-edomites-into-southern-judah-idumea",
+    "book": "obadiah",
+    "title": "Edomites Move into Southern Judah: The Rise of Idumea",
+    "source": "Archaeological surveys and Edomite-style shrines and ostraca in the Beer-sheba–Arad valley (e.g., Horvat Qitmit); later references in 1 Esdras 4:45, 50 and Diodorus Siculus (1st century BC)",
+    "date": "6th–4th century BC",
+    "summary": "After Jerusalem's fall, Edomites increasingly settled in the Negev and southern Judah, a region later called Idumea. This shift, alongside the decline of Edom's own highland centers and the later arrival of Arab groups such as the Nabataeans in Transjordan, forms the historical backdrop to Obadiah's words about Edom being 'cut off' and the mountains of Esau being possessed (Obadiah 1:10, 19).",
+    "limits": "The pace and causes of these population shifts are debated, and later writers such as Diodorus describe events long after Obadiah; archaeology traces settlement changes rather than proving the prophecy.",
+    "sceneIds": [
+      "obadiah-violence-against-brother-jacob",
+      "obadiah-deliverance-on-mount-zion"
+    ],
+    "personIds": [
+      "edomites-sons-of-esau",
+      "house-of-jacob-exiles"
+    ],
+    "mapPins": [
+      "Negev",
+      "Mount Seir",
+      "Bozrah"
+    ]
+  },
+  {
+    "id": "oba-murabbaat-mur88-minor-prophets",
+    "book": "obadiah",
+    "title": "The Wadi Murabba'at Minor Prophets Scroll (Mur 88)",
+    "source": "Wadi Murabba'at caves in the Judean Desert, discovered 1951–1952; published by J. T. Milik in Discoveries in the Judaean Desert II (1961)",
+    "date": "c. 2nd century AD",
+    "summary": "A Hebrew scroll of the Twelve Minor Prophets from the Judean Desert preserves portions of Obadiah within the collected Book of the Twelve. Its text closely matches the later Masoretic tradition, showing how carefully Obadiah was copied and handed down.",
+    "limits": "The scroll is fragmentary and centuries later than Obadiah's composition, so it witnesses to the book's transmission rather than to its original date or setting.",
+    "sceneIds": [
+      "obadiah-pride-in-the-clefts-of-the-rock",
+      "obadiah-deliverance-on-mount-zion"
+    ],
+    "personIds": [
+      "obadiah-the-prophet"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
   }
 ]

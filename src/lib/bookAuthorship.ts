@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  obadiah: {
+    writtenBy: "Obadiah ('servant of the LORD'), a prophet otherwise unknown in Scripture; the book opens, 'This is the vision of Obadiah' (Obadiah 1:1).",
+    transmitted:
+      "Most commonly dated shortly after Babylon's destruction of Jerusalem in 586 BC (the date is debated); copied by scribes and preserved among the Twelve Minor Prophets, attested in the Wadi Murabba'at scroll Mur 88.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

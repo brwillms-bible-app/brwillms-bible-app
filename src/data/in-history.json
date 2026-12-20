@@ -629,5 +629,102 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "ezra-cyrus-cylinder",
+    "book": "ezra",
+    "title": "The Cyrus Cylinder",
+    "source": "British Museum, London (excavated at Babylon by Hormuzd Rassam, 1879)",
+    "date": "c. 539–538 BC",
+    "summary": "This baked-clay barrel inscription records Cyrus the Great's peaceful entry into Babylon and his imperial policy of returning displaced peoples to their homelands and restoring ruined local sanctuaries—closely matching the historical setting of Ezra 1.",
+    "limits": "The cylinder speaks of Mesopotamian cities and shrines in general and never names Judah, Jerusalem, or the LORD; it corroborates Cyrus's broader repatriation policy rather than reproducing the specific decree of Ezra 1:2–4.",
+    "sceneIds": [
+      "ezra-cyrus-decree-and-return"
+    ],
+    "personIds": [
+      "cyrus"
+    ],
+    "mapPins": [
+      "Babylon"
+    ]
+  },
+  {
+    "id": "ezra-behistun-and-archives",
+    "book": "ezra",
+    "title": "The Behistun Inscription & Persian Royal Archives",
+    "source": "Mount Behistun relief (western Iran) and Persepolis Fortification Tablets (University of Chicago Oriental Institute / National Museum of Iran)",
+    "date": "c. 520–494 BC",
+    "summary": "King Darius I's trilingual Behistun relief and thousands of Persepolis administrative tablets confirm Darius's accession, the Persian satrapy system, and centralized record-keeping across royal treasuries like Babylon, Susa, and Ecbatana—fitting the archive search in Ezra 6:1–2.",
+    "limits": "These Persian royal inscriptions document imperial bureaucracy and taxation across the empire rather than mentioning the Jerusalem Temple directly.",
+    "sceneIds": [
+      "ezra-darius-decree-and-temple-dedication"
+    ],
+    "personIds": [
+      "darius"
+    ],
+    "mapPins": [
+      "Ecbatana",
+      "Susa"
+    ]
+  },
+  {
+    "id": "ezra-tattenai-tablet",
+    "book": "ezra",
+    "title": "Babylonian Tablet Naming 'Tattannu, Governor of Across-the-River'",
+    "source": "Vorderasiatisches Museum, Berlin (VAT 455, Babylonian cuneiform promissory note dated June 5, 502 BC)",
+    "date": "502 BC (20th year of Darius I)",
+    "summary": "A dated Babylonian business tablet mentions a servant of 'Tattannu, governor of Ebir-Nari' ('Across-the-River' / west of the Euphrates)—matching the exact name, office, and era of Governor Tattenai in Ezra 5:3 and 6:6.",
+    "limits": "The tablet is a private commercial contract from Babylon, not a report about Jerusalem, so it confirms Tattenai as a real Persian official without recording his correspondence with Darius.",
+    "sceneIds": [
+      "ezra-haggai-zechariah-and-tattenai",
+      "ezra-darius-decree-and-temple-dedication"
+    ],
+    "personIds": [
+      "tattenai"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "ezra-yehud-coins-and-bullae",
+    "book": "ezra",
+    "title": "Persian-Period 'Yehud' Stamp Impressions & Coins",
+    "source": "Israel Museum & excavations in Jerusalem, Ramat Rahel, and Judah",
+    "date": "5th–4th centuries BC",
+    "summary": "Hundreds of jar-handle seal impressions and tiny silver coins stamped with the Aramaic name 'Yehud' (Judah) confirm that Judah functioned as an official Persian sub-province with local governors and treasurers—matching the Aramaic province name used in Ezra 5:1, 5:8, and 7:14.",
+    "limits": "Most surviving Yehud coins date from the 4th century BC, slightly after Ezra's lifetime, though earlier Yehud jar stamps begin in the late 6th and 5th centuries BC.",
+    "sceneIds": [
+      "ezra-the-exiles-who-returned",
+      "ezra-opposition-and-halted-work"
+    ],
+    "personIds": [
+      "zerubbabel"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Samaria"
+    ]
+  },
+  {
+    "id": "ezra-elephantine-papyri",
+    "book": "ezra",
+    "title": "The Elephantine Aramaic Papyri",
+    "source": "Egyptian Museum, Berlin & Brooklyn Museum (excavated on Elephantine Island, Egypt)",
+    "date": "c. 495–399 BC",
+    "summary": "Aramaic letters written by a Jewish community in Persian-controlled Egypt use the same Imperial Aramaic diplomatic formulas found in Ezra 4–7 and address the high priest and governor in Jerusalem about rebuilding a sanctuary and keeping Passover.",
+    "limits": "The main Elephantine letters were written a generation after Ezra's arrival (419–407 BC) and reflect a diaspora military colony rather than directly naming Ezra or Nehemiah.",
+    "sceneIds": [
+      "ezra-comes-to-jerusalem",
+      "ezra-prayer-of-confession"
+    ],
+    "personIds": [
+      "ezra",
+      "artaxerxes"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Babylon"
+    ]
   }
 ]

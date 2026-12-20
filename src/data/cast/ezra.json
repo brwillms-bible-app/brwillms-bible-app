@@ -1,0 +1,110 @@
+{
+  "_note": "Cast profiles for Ezra. Narrator is never included.",
+  "bookId": "ezra",
+  "bookName": "Ezra",
+  "people": [
+    {
+      "id": "cyrus",
+      "name": "Cyrus",
+      "role": "King of Persia whose spirit the LORD stirred to decree the return of the exiles and the rebuilding of the Temple in Jerusalem.",
+      "firstAppearance": "Ezra 1:1",
+      "sceneIds": [
+        "ezra-cyrus-decree-and-return"
+      ]
+    },
+    {
+      "id": "zerubbabel",
+      "name": "Zerubbabel",
+      "role": "Leader of Judah from David's royal line who guided the first wave of returnees, rebuilt the altar, and laid the Temple foundation.",
+      "firstAppearance": "Ezra 2:2",
+      "sceneIds": [
+        "ezra-the-exiles-who-returned",
+        "ezra-altar-and-temple-foundation",
+        "ezra-opposition-and-halted-work",
+        "ezra-haggai-zechariah-and-tattenai"
+      ]
+    },
+    {
+      "id": "jeshua",
+      "name": "Jeshua",
+      "role": "High priest son of Jozadak who stood beside Zerubbabel to restore the altar, daily burnt offerings, and Temple construction.",
+      "firstAppearance": "Ezra 2:2",
+      "sceneIds": [
+        "ezra-the-exiles-who-returned",
+        "ezra-altar-and-temple-foundation",
+        "ezra-opposition-and-halted-work",
+        "ezra-haggai-zechariah-and-tattenai"
+      ]
+    },
+    {
+      "id": "haggai",
+      "name": "Haggai",
+      "role": "Prophet who spoke in the name of the God of Israel, stirring Zerubbabel, Jeshua, and the elders to resume building the Temple.",
+      "firstAppearance": "Ezra 5:1",
+      "sceneIds": [
+        "ezra-haggai-zechariah-and-tattenai",
+        "ezra-darius-decree-and-temple-dedication"
+      ]
+    },
+    {
+      "id": "zechariah",
+      "name": "Zechariah",
+      "role": "Prophet son of Iddo who ministered alongside Haggai, encouraging the returning community to finish the house of the LORD.",
+      "firstAppearance": "Ezra 5:1",
+      "sceneIds": [
+        "ezra-haggai-zechariah-and-tattenai",
+        "ezra-darius-decree-and-temple-dedication"
+      ]
+    },
+    {
+      "id": "tattenai",
+      "name": "Tattenai",
+      "role": "Persian governor of the province west of the Euphrates who investigated the Temple work fairly, wrote to Darius, and carried out the royal decree.",
+      "firstAppearance": "Ezra 5:3",
+      "sceneIds": [
+        "ezra-haggai-zechariah-and-tattenai",
+        "ezra-darius-decree-and-temple-dedication"
+      ]
+    },
+    {
+      "id": "darius",
+      "name": "Darius",
+      "role": "King of Persia who searched the royal archives at Ecbatana, confirmed Cyrus's original decree, and funded the completion of the Temple.",
+      "firstAppearance": "Ezra 4:5",
+      "sceneIds": [
+        "ezra-darius-decree-and-temple-dedication"
+      ]
+    },
+    {
+      "id": "artaxerxes",
+      "name": "Artaxerxes",
+      "role": "King of Persia who granted Ezra every request, sending him with silver, gold, and royal authority to teach God's Law in Jerusalem.",
+      "firstAppearance": "Ezra 4:7",
+      "sceneIds": [
+        "ezra-opposition-and-halted-work",
+        "ezra-comes-to-jerusalem"
+      ]
+    },
+    {
+      "id": "ezra",
+      "name": "Ezra",
+      "role": "Priest and scribe skilled in the Law of Moses who set his heart to study, practice, and teach God's Word and led Israel in confession.",
+      "firstAppearance": "Ezra 7:1",
+      "sceneIds": [
+        "ezra-comes-to-jerusalem",
+        "ezra-fasting-by-the-ahava-canal",
+        "ezra-prayer-of-confession",
+        "ezra-covenant-renewal-in-the-rain"
+      ]
+    },
+    {
+      "id": "shecaniah",
+      "name": "Shecaniah",
+      "role": "Son of Jehiel from the clan of Elam who spoke up during Ezra's confession, declaring that there is still hope for Israel.",
+      "firstAppearance": "Ezra 10:2",
+      "sceneIds": [
+        "ezra-covenant-renewal-in-the-rain"
+      ]
+    }
+  ]
+}

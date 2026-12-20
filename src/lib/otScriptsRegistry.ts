@@ -9,6 +9,7 @@ import ruthScripts from "@/data/narration-scripts/ruth.json";
 import samuel1Scripts from "@/data/narration-scripts/1-samuel.json";
 import samuel2Scripts from "@/data/narration-scripts/2-samuel.json";
 import kings1Scripts from "@/data/narration-scripts/1-kings.json";
+import ezraScripts from "@/data/narration-scripts/ezra.json";
 
 export interface OtScriptsEntry {
   slug: string;
@@ -26,6 +27,7 @@ const ALL: OtScriptsEntry[] = [
   { slug: "1-samuel", scripts: samuel1Scripts },
   { slug: "2-samuel", scripts: samuel2Scripts },
   { slug: "1-kings", scripts: kings1Scripts },
+  { slug: "ezra", scripts: ezraScripts },
 ];
 
 export const OT_SCRIPTS_REGISTRY: OtScriptsEntry[] = ALL.filter((b) => OT_ENABLED_SLUGS.has(b.slug));

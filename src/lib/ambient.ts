@@ -533,6 +533,17 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // Ezra
+  "ezra-cyrus-decree-and-return": "city",
+  "ezra-the-exiles-who-returned": "desert",
+  "ezra-altar-and-temple-foundation": "city",
+  "ezra-opposition-and-halted-work": "city",
+  "ezra-haggai-zechariah-and-tattenai": "city",
+  "ezra-darius-decree-and-temple-dedication": "city",
+  "ezra-comes-to-jerusalem": "city",
+  "ezra-fasting-by-the-ahava-canal": "river",
+  "ezra-prayer-of-confession": "night",
+  "ezra-covenant-renewal-in-the-rain": "night",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

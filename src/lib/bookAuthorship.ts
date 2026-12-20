@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  ezra: {
+    writtenBy: "Historically attributed to Ezra the priest and scribe, drawing on royal Persian decrees, temple records, and his own memoirs.",
+    transmitted:
+      "Compiled in the mid-5th century BC after the return from Babylonian exile; copied by scribes and preserved in the Hebrew Scriptures.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

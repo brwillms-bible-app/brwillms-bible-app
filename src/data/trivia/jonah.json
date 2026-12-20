@@ -1,0 +1,885 @@
+{
+  "slug": "jonah",
+  "book": "Jonah",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-jonah.json",
+  "questions": [
+    {
+      "id": "jonah-q01",
+      "chapter": 1,
+      "question": "Whose son was Jonah, according to Jonah 1:1?",
+      "options": [
+        "Amittai",
+        "Beeri",
+        "Pethuel"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Now the word of the LORD came to Jonah son of Amittai, saying,"
+      },
+      "why": "The book opens by naming Jonah son of Amittai as the one who received the word of the LORD.",
+      "topics": [
+        "jonah",
+        "amittai",
+        "minister-christian",
+        "nineveh"
+      ]
+    },
+    {
+      "id": "jonah-q02",
+      "chapter": 1,
+      "question": "Where did the LORD tell Jonah to go and preach?",
+      "options": [
+        "The great city of Nineveh",
+        "The city of Tarshish",
+        "The city of Babylon"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“Get up! Go to the great city of Nineveh and preach against it, because its wickedness has come up before Me.”"
+      },
+      "why": "The LORD sent Jonah to Nineveh because its wickedness had come up before Him.",
+      "topics": [
+        "minister-christian",
+        "jonah",
+        "nineveh",
+        "sin"
+      ]
+    },
+    {
+      "id": "jonah-q03",
+      "chapter": 1,
+      "question": "Where did Jonah go down to find a ship bound for Tarshish?",
+      "options": [
+        "Joppa",
+        "Tyre",
+        "Sidon"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Jonah, however, got up to flee to Tarshish, away from the presence of the LORD. He went down to Joppa and found a ship bound for Tarshish. So he paid the fare and went aboard to sail for Tarshish, away from the presence of the LORD."
+      },
+      "why": "Jonah went down to the port of Joppa and paid the fare to sail for Tarshish.",
+      "topics": [
+        "ship",
+        "jonah",
+        "tarshish",
+        "joppa"
+      ]
+    },
+    {
+      "id": "jonah-q04",
+      "chapter": 1,
+      "question": "What did the LORD hurl upon the sea?",
+      "options": [
+        "A great wind",
+        "A shower of hail",
+        "A burning fire"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Then the LORD hurled a great wind upon the sea, and such a violent storm arose that the ship was in danger of breaking apart."
+      },
+      "why": "The great wind became a violent storm that threatened to break the ship apart.",
+      "topics": [
+        "jonah",
+        "confidence",
+        "god",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "jonah-q05",
+      "chapter": 1,
+      "question": "Where was Jonah when the captain approached him during the storm?",
+      "options": [
+        "In the lowest part of the vessel, in a deep sleep",
+        "At the helm steering the ship",
+        "On deck helping throw cargo overboard"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "The sailors were afraid, and each cried out to his own god. And they threw the ship’s cargo into the sea to lighten the load. But Jonah had gone down to the lowest part of the vessel, where he lay down and fell into a deep sleep."
+      },
+      "why": "While the sailors cried out and threw cargo overboard, Jonah slept below deck.",
+      "topics": [
+        "jonah",
+        "minister-christian",
+        "idolatry",
+        "mariners-sailors"
+      ]
+    },
+    {
+      "id": "jonah-q06",
+      "chapter": 1,
+      "question": "How did the sailors find out who was responsible for the calamity?",
+      "options": [
+        "They cast lots, and the lot fell on Jonah",
+        "The captain accused Jonah by name",
+        "Jonah confessed before anyone asked"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "“Come!” said the sailors to one another. “Let us cast lots to find out who is responsible for this calamity that is upon us.” So they cast lots, and the lot fell on Jonah."
+      },
+      "why": "Casting lots was a way of seeking a divine answer, and the lot fell on Jonah.",
+      "topics": [
+        "jonah",
+        "lot-the",
+        "superstition",
+        "disobedience-to-god"
+      ]
+    },
+    {
+      "id": "jonah-q07",
+      "chapter": 1,
+      "question": "How did Jonah describe the LORD when the sailors questioned him?",
+      "options": [
+        "The God of the heavens, who made the sea and the dry land",
+        "The god of the mountains of Israel",
+        "A god who lives only in the temple"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:9",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "“I am a Hebrew,” replied Jonah. “I worship the LORD, the God of the heavens, who made the sea and the dry land.”"
+      },
+      "why": "Jonah confessed the LORD as Creator of sea and land, even while fleeing from Him.",
+      "topics": [
+        "hebrew",
+        "jonah",
+        "god",
+        "converts"
+      ]
+    },
+    {
+      "id": "jonah-q08",
+      "chapter": 1,
+      "question": "What happened to the sea after the sailors cast Jonah into it?",
+      "options": [
+        "The raging sea grew calm",
+        "The storm grew even stronger",
+        "The ship broke apart"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:15",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "Then they picked up Jonah and cast him into the sea, and the raging sea grew calm."
+      },
+      "why": "Once Jonah was thrown overboard, the storm that pursued him ceased.",
+      "topics": [
+        "miracles",
+        "jonah",
+        "superstition",
+        "disobedience-to-god"
+      ]
+    },
+    {
+      "id": "jonah-q09",
+      "chapter": 1,
+      "question": "How long did Jonah spend in the belly of the fish?",
+      "options": [
+        "Three days and three nights",
+        "Seven days and seven nights",
+        "Forty days and forty nights"
+      ],
+      "answer": 0,
+      "reference": "Jonah 1:17",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "Now the LORD had appointed a great fish to swallow Jonah, and Jonah spent three days and three nights in the belly of the fish."
+      },
+      "why": "The LORD appointed a great fish to swallow Jonah for three days and three nights.",
+      "topics": [
+        "fish",
+        "jonah",
+        "miracles",
+        "god"
+      ]
+    },
+    {
+      "id": "jonah-q10",
+      "chapter": 2,
+      "question": "What did Jonah declare about salvation at the end of his prayer?",
+      "options": [
+        "Salvation is from the LORD!",
+        "Salvation belongs to the strong.",
+        "Salvation comes from the sea."
+      ],
+      "answer": 0,
+      "reference": "Jonah 2:9",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!”"
+      },
+      "why": "Jonah's prayer ends by confessing that rescue comes from the LORD alone.",
+      "topics": [
+        "afflictions-and-adversities",
+        "jonah",
+        "faith",
+        "praise"
+      ]
+    },
+    {
+      "id": "jonah-q11",
+      "chapter": 3,
+      "question": "What did Jonah proclaim on the first day of his journey into Nineveh?",
+      "options": [
+        "Forty more days and Nineveh will be overturned!",
+        "Nineveh will rule over all the nations!",
+        "Leave Nineveh and flee to the mountains!"
+      ],
+      "answer": 0,
+      "reference": "Jonah 3:4",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "On the first day of his journey, Jonah set out into the city and proclaimed, “Forty more days and Nineveh will be overturned!”"
+      },
+      "why": "Jonah's message gave Nineveh forty days before the threatened overthrow.",
+      "topics": [
+        "nineveh",
+        "forty",
+        "jonah",
+        "day"
+      ]
+    },
+    {
+      "id": "jonah-q12",
+      "chapter": 3,
+      "question": "How did the Ninevites respond when they believed God?",
+      "options": [
+        "They proclaimed a fast and dressed in sackcloth, from the greatest to the least",
+        "They drove Jonah out of the city",
+        "They prepared their army for battle"
+      ],
+      "answer": 0,
+      "reference": "Jonah 3:5",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "And the Ninevites believed God. They proclaimed a fast and dressed in sackcloth, from the greatest of them to the least."
+      },
+      "why": "The whole city, from greatest to least, humbled itself in fasting and sackcloth.",
+      "topics": [
+        "faith",
+        "fasting",
+        "obedience",
+        "repentance"
+      ]
+    },
+    {
+      "id": "jonah-q13",
+      "chapter": 3,
+      "question": "What did the king of Nineveh do when word of Jonah's message reached him?",
+      "options": [
+        "He got up from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes",
+        "He ordered Jonah to be imprisoned",
+        "He sent messengers to ask Egypt for help"
+      ],
+      "answer": 0,
+      "reference": "Jonah 3:6",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "When word reached the king of Nineveh, he got up from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes."
+      },
+      "why": "The king humbled himself publicly, leaving his throne to sit in ashes.",
+      "topics": [
+        "ashes",
+        "jonah",
+        "nineveh",
+        "obedience"
+      ]
+    },
+    {
+      "id": "jonah-q14",
+      "chapter": 4,
+      "question": "Why did Jonah say he had been so quick to flee toward Tarshish?",
+      "options": [
+        "He knew the LORD is a gracious and compassionate God, slow to anger, abounding in loving devotion",
+        "He feared the long journey to Nineveh",
+        "He wanted to preach to the people of Tarshish"
+      ],
+      "answer": 0,
+      "reference": "Jonah 4:2",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "So he prayed to the LORD, saying, “O LORD, is this not what I said while I was still in my own country? This is why I was so quick to flee toward Tarshish. I knew that You are a gracious and compassionate God, slow to anger, abounding in loving devotion—One who relents from sending disaster."
+      },
+      "why": "Jonah knew God's merciful character and did not want Nineveh spared.",
+      "topics": [
+        "anger",
+        "tarshish",
+        "god",
+        "presumption"
+      ]
+    },
+    {
+      "id": "jonah-q15",
+      "chapter": 4,
+      "question": "What question does the LORD ask at the end of the book?",
+      "options": [
+        "Should I not care about the great city of Nineveh?",
+        "Why did you sleep through the storm?",
+        "Will you go to Tarshish again?"
+      ],
+      "answer": 0,
+      "reference": "Jonah 4:11",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?”"
+      },
+      "why": "The book ends with God's question about His compassion for Nineveh's people and animals.",
+      "topics": [
+        "animals",
+        "nineveh",
+        "god",
+        "parables"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "jonah-cp1",
+      "title": "Fleeing to Tarshish & the Storm at Sea (1)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "jonah-cast-into-the-sea",
+      "questions": [
+        {
+          "id": "jonah-cp1-01",
+          "chapter": 1,
+          "question": "What did the captain tell Jonah to do?",
+          "options": [
+            "Get up and call upon your God",
+            "Take the helm of the ship",
+            "Throw the cargo into the sea"
+          ],
+          "answer": 0,
+          "reference": "Jonah 1:6",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "The captain approached him and said, “How can you sleep? Get up and call upon your God. Perhaps this God will consider us, so that we may not perish.”"
+          },
+          "why": "The captain hoped Jonah's God would consider them so they would not perish.",
+          "topics": [
+            "jonah",
+            "minister-christian",
+            "converts",
+            "prayerlessness"
+          ]
+        },
+        {
+          "id": "jonah-cp1-02",
+          "chapter": 1,
+          "question": "What did the sailors say to one another before casting lots?",
+          "options": [
+            "Come! Let us cast lots to find out who is responsible for this calamity that is upon us.",
+            "Come! Let us sail back to Joppa.",
+            "Come! Let us throw Jonah overboard at once."
+          ],
+          "answer": 0,
+          "reference": "Jonah 1:7",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "“Come!” said the sailors to one another. “Let us cast lots to find out who is responsible for this calamity that is upon us.” So they cast lots, and the lot fell on Jonah."
+          },
+          "why": "The sailors sought to learn who had brought the calamity upon them.",
+          "topics": [
+            "jonah",
+            "lot-the",
+            "superstition",
+            "disobedience-to-god"
+          ]
+        },
+        {
+          "id": "jonah-cp1-03",
+          "chapter": 1,
+          "question": "What did Jonah tell the sailors to do to him so the sea would quiet down?",
+          "options": [
+            "Pick me up and cast me into the sea",
+            "Tie me to the mast",
+            "Return me to Joppa"
+          ],
+          "answer": 0,
+          "reference": "Jonah 1:12",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "“Pick me up,” he answered, “and cast me into the sea, so it may quiet down for you. For I know that I am to blame for this violent storm that has come upon you.”"
+          },
+          "why": "Jonah admitted he was to blame for the violent storm.",
+          "topics": [
+            "jonah",
+            "superstition",
+            "unselfishness",
+            "miracles"
+          ]
+        },
+        {
+          "id": "jonah-cp1-04",
+          "chapter": 1,
+          "question": "What did the sailors try to do before throwing Jonah overboard?",
+          "options": [
+            "They rowed hard to get back to dry land",
+            "They sailed on toward Tarshish",
+            "They abandoned the ship in small boats"
+          ],
+          "answer": 0,
+          "reference": "Jonah 1:13",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "Nevertheless, the men rowed hard to get back to dry land, but they could not, for the sea was raging against them more and more."
+          },
+          "why": "The sailors tried to save Jonah, but the sea raged more and more.",
+          "topics": [
+            "jonah",
+            "ship",
+            "superstition",
+            "unselfishness"
+          ]
+        },
+        {
+          "id": "jonah-cp1-05",
+          "chapter": 1,
+          "question": "What did the sailors ask of the LORD before casting Jonah into the sea?",
+          "options": [
+            "Not to let them perish on account of this man's life or charge them with innocent blood",
+            "To send them safely to Tarshish with their cargo",
+            "To give them a sign in the sky"
+          ],
+          "answer": 0,
+          "reference": "Jonah 1:14",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "So they cried out to the LORD: “Please, O LORD, do not let us perish on account of this man’s life! Do not charge us with innocent blood! For You, O LORD, have done as You pleased.”"
+          },
+          "why": "The sailors prayed to the LORD, acknowledging that He had done as He pleased.",
+          "topics": [
+            "prayer",
+            "jonah",
+            "miracles",
+            "afflictions-and-adversities"
+          ]
+        },
+        {
+          "id": "jonah-cp1-06",
+          "chapter": 1,
+          "question": "What did the men do after the sea grew calm?",
+          "options": [
+            "They feared the LORD greatly, offered a sacrifice to the LORD, and made vows to Him",
+            "They returned to worship their own gods",
+            "They threw Jonah's belongings into the sea"
+          ],
+          "answer": 0,
+          "reference": "Jonah 1:16",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "Then the men feared the LORD greatly, and they offered a sacrifice to the LORD and made vows to Him."
+          },
+          "why": "The storm led the pagan sailors to fear and worship the LORD.",
+          "topics": [
+            "miracles",
+            "converts",
+            "conviction",
+            "jonah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jonah-cp2",
+      "title": "Prayer from the Deep & Nineveh's Repentance (2–3)",
+      "chapterStart": 2,
+      "chapterEnd": 3,
+      "lastSceneId": "jonah-nineveh-repents",
+      "questions": [
+        {
+          "id": "jonah-cp2-01",
+          "chapter": 2,
+          "question": "From where did Jonah pray to the LORD his God?",
+          "options": [
+            "From inside the fish",
+            "From the deck of the ship",
+            "From the streets of Nineveh"
+          ],
+          "answer": 0,
+          "reference": "Jonah 2:1",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "From inside the fish, Jonah prayed to the LORD his God,"
+          },
+          "why": "Jonah prayed from inside the fish that the LORD had appointed.",
+          "topics": [
+            "prayer",
+            "afflictions-and-adversities",
+            "fish",
+            "jonah"
+          ]
+        },
+        {
+          "id": "jonah-cp2-02",
+          "chapter": 2,
+          "question": "What wrapped around Jonah's head in the deep?",
+          "options": [
+            "The seaweed",
+            "A fishing net",
+            "A sail"
+          ],
+          "answer": 0,
+          "reference": "Jonah 2:5",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "The waters engulfed me to take my life; the watery depths closed around me; the seaweed wrapped around my head."
+          },
+          "why": "Jonah described sinking to the depths where seaweed wrapped around his head.",
+          "topics": [
+            "afflictions-and-adversities",
+            "jonah",
+            "faith",
+            "repentance"
+          ]
+        },
+        {
+          "id": "jonah-cp2-03",
+          "chapter": 2,
+          "question": "What did Jonah do as his life was fading away?",
+          "options": [
+            "He remembered the LORD, and his prayer went up to God's holy temple",
+            "He cursed the sailors who threw him overboard",
+            "He vowed never to pray again"
+          ],
+          "answer": 0,
+          "reference": "Jonah 2:7",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "As my life was fading away, I remembered the LORD. My prayer went up to You, to Your holy temple."
+          },
+          "why": "In his distress Jonah remembered the LORD and prayed toward His temple.",
+          "topics": [
+            "prayer",
+            "afflictions-and-adversities",
+            "jonah",
+            "faith"
+          ]
+        },
+        {
+          "id": "jonah-cp2-04",
+          "chapter": 2,
+          "question": "What happened after the LORD commanded the fish?",
+          "options": [
+            "It vomited Jonah onto dry land",
+            "It carried Jonah to Nineveh",
+            "It swam back to Joppa"
+          ],
+          "answer": 0,
+          "reference": "Jonah 2:10",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "And the LORD commanded the fish, and it vomited Jonah onto dry land."
+          },
+          "why": "God's command brought Jonah safely back to dry land.",
+          "topics": [
+            "afflictions-and-adversities",
+            "fish",
+            "jonah",
+            "miracles"
+          ]
+        },
+        {
+          "id": "jonah-cp2-05",
+          "chapter": 3,
+          "question": "What did the LORD tell Jonah the second time?",
+          "options": [
+            "Get up! Go to the great city of Nineveh and proclaim to it the message that I give you.",
+            "Stay where you are and wait.",
+            "Go to Tarshish and preach there."
+          ],
+          "answer": 0,
+          "reference": "Jonah 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "“Get up! Go to the great city of Nineveh and proclaim to it the message that I give you.”"
+          },
+          "why": "God graciously gave the runaway prophet a second call.",
+          "topics": [
+            "prophets",
+            "jonah",
+            "nineveh",
+            "assyria"
+          ]
+        },
+        {
+          "id": "jonah-cp2-06",
+          "chapter": 3,
+          "question": "What did the king's decree call everyone to do?",
+          "options": [
+            "Turn from his evil ways and from the violence in his hands",
+            "Build a new temple to their gods",
+            "Prepare the city walls for war"
+          ],
+          "answer": 0,
+          "reference": "Jonah 3:8",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Furthermore, let both man and beast be covered with sackcloth, and have everyone call out earnestly to God. Let each one turn from his evil ways and from the violence in his hands."
+          },
+          "why": "Nineveh's repentance included turning from evil and violence.",
+          "topics": [
+            "repentance",
+            "sackcloth",
+            "nineveh",
+            "obedience"
+          ]
+        },
+        {
+          "id": "jonah-cp2-07",
+          "chapter": 3,
+          "question": "What did God do when He saw that the Ninevites had turned from their evil ways?",
+          "options": [
+            "He relented from the disaster He had threatened to bring upon them",
+            "He destroyed the city after forty days",
+            "He sent Jonah away without a word"
+          ],
+          "answer": 0,
+          "reference": "Jonah 3:10",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "When God saw their actions—that they had turned from their evil ways—He relented from the disaster He had threatened to bring upon them."
+          },
+          "why": "God responded to Nineveh's repentance with mercy.",
+          "topics": [
+            "repentance",
+            "nineveh",
+            "god",
+            "obedience"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jonah-cp3",
+      "title": "Jonah's Anger & the Lesson of the Plant (4)",
+      "chapterStart": 4,
+      "chapterEnd": 4,
+      "lastSceneId": "jonah-withered-plant-and-scorching-wind",
+      "questions": [
+        {
+          "id": "jonah-cp3-01",
+          "chapter": 4,
+          "question": "How did Jonah feel when God relented from the disaster?",
+          "options": [
+            "Greatly displeased and angry",
+            "Joyful and thankful",
+            "Afraid and silent"
+          ],
+          "answer": 0,
+          "reference": "Jonah 4:1",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Jonah, however, was greatly displeased, and he became angry."
+          },
+          "why": "Jonah was angry that God had shown mercy to Nineveh.",
+          "topics": [
+            "anger",
+            "presumption",
+            "mercy",
+            "murmuring"
+          ]
+        },
+        {
+          "id": "jonah-cp3-02",
+          "chapter": 4,
+          "question": "What did Jonah ask the LORD to do?",
+          "options": [
+            "Take my life from me, for it is better for me to die than to live",
+            "Send fire on Nineveh",
+            "Let me return to the fish"
+          ],
+          "answer": 0,
+          "reference": "Jonah 4:3",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "And now, O LORD, please take my life from me, for it is better for me to die than to live.”"
+          },
+          "why": "In his anger Jonah asked God to take his life.",
+          "topics": [
+            "despondency",
+            "presumption",
+            "murmuring"
+          ]
+        },
+        {
+          "id": "jonah-cp3-03",
+          "chapter": 4,
+          "question": "Where did Jonah sit after leaving the city?",
+          "options": [
+            "East of the city, under a shelter he made",
+            "Inside the king's palace",
+            "On the shore at Joppa"
+          ],
+          "answer": 0,
+          "reference": "Jonah 4:5",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Then Jonah left the city and sat down east of it, where he made himself a shelter and sat in its shade to see what would happen to the city."
+          },
+          "why": "Jonah waited east of Nineveh to see what would happen to the city.",
+          "topics": [
+            "presumption",
+            "booth",
+            "murmuring"
+          ]
+        },
+        {
+          "id": "jonah-cp3-04",
+          "chapter": 4,
+          "question": "What did God appoint at dawn the next day?",
+          "options": [
+            "A worm that attacked the plant so that it withered",
+            "A great fish to swallow Jonah again",
+            "A flood to cover the city"
+          ],
+          "answer": 0,
+          "reference": "Jonah 4:7",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "When dawn came the next day, God appointed a worm that attacked the plant so that it withered."
+          },
+          "why": "God appointed a worm to wither the plant that shaded Jonah.",
+          "topics": [
+            "worm",
+            "miracles",
+            "presumption",
+            "gourd"
+          ]
+        },
+        {
+          "id": "jonah-cp3-05",
+          "chapter": 4,
+          "question": "What did God appoint as the sun was rising?",
+          "options": [
+            "A scorching east wind",
+            "A gentle rain",
+            "A cool breeze from the sea"
+          ],
+          "answer": 0,
+          "reference": "Jonah 4:8",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "As the sun was rising, God appointed a scorching east wind, and the sun beat down on Jonah’s head so that he grew faint and wished to die, saying, “It is better for me to die than to live.”"
+          },
+          "why": "The scorching east wind and sun made Jonah faint and wish to die.",
+          "topics": [
+            "wind",
+            "death",
+            "despondency",
+            "life"
+          ]
+        },
+        {
+          "id": "jonah-cp3-06",
+          "chapter": 4,
+          "question": "How did Jonah answer when God asked if he had a right to be angry about the plant?",
+          "options": [
+            "I do. I am angry enough to die!",
+            "No, I have no right to be angry.",
+            "I will go back to Nineveh."
+          ],
+          "answer": 0,
+          "reference": "Jonah 4:9",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Then God asked Jonah, “Have you any right to be angry about the plant?” “I do,” he replied. “I am angry enough to die!”"
+          },
+          "why": "Jonah insisted on his anger over the plant, setting up the LORD's final lesson.",
+          "topics": [
+            "anger",
+            "life",
+            "gourd",
+            "murmuring"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "_note": "Geographically grounded maps and routes for Jonah.",
+  "maps": {
+    "jonah-gath-hepher-and-galilee": {
+      "title": "Gath-hepher & Galilee: Jonah's Homeland",
+      "context": "Jonah son of Amittai came from Gath-hepher in Galilee, near Nazareth, and prophesied in the days of Jeroboam II of Israel (2 Kings 14:25; Jonah 1:1). Locations are approximate.",
+      "center": [
+        35.3,
+        32.7
+      ],
+      "zoom": 9.0,
+      "focusPlaces": [
+        "Gath-hepher",
+        "Nazareth",
+        "Jezreel"
+      ],
+      "places": [
+        {
+          "name": "Gath-hepher",
+          "lng": 35.323,
+          "lat": 32.741,
+          "x": 50,
+          "y": 30,
+          "note": "Town in the territory of Zebulun in Galilee, the hometown of 'Jonah son of Amittai, the prophet from Gath-hepher' who foretold the restoration of Israel's borders under Jeroboam II (2 Kings 14:25)."
+        },
+        {
+          "name": "Nazareth",
+          "lng": 35.298,
+          "lat": 32.702,
+          "x": 44,
+          "y": 48,
+          "note": "Galilee village about 4 km southwest of Gath-hepher; the region is the setting of Jonah's 'own country' (Jonah 4:2)."
+        },
+        {
+          "name": "Jezreel",
+          "lng": 35.329,
+          "lat": 32.557,
+          "x": 56,
+          "y": 80,
+          "note": "Royal city in the broad valley south of Galilee, in the northern kingdom Jonah served during Jeroboam II's reign."
+        }
+      ]
+    },
+    "jonah-joppa-and-the-great-sea": {
+      "title": "Joppa & the Great Sea",
+      "context": "From Joppa, Israel's main Mediterranean port, Jonah boarded a ship bound for Tarshish, away from Nineveh; the LORD hurled a great wind upon the sea and appointed a great fish to swallow Jonah (Jonah 1:3–4, 17). Locations are approximate.",
+      "center": [
+        34.6,
+        32.0
+      ],
+      "zoom": 8.0,
+      "focusPlaces": [
+        "Joppa",
+        "Jerusalem",
+        "Mediterranean Sea"
+      ],
+      "places": [
+        {
+          "name": "Joppa",
+          "lng": 34.752,
+          "lat": 32.054,
+          "x": 48,
+          "y": 44,
+          "note": "Mediterranean port where Jonah 'went down to Joppa and found a ship bound for Tarshish', paid the fare, and went aboard (Jonah 1:3)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 74,
+          "y": 72,
+          "note": "City of the LORD's 'holy temple', toward which Jonah said he would look once more from the deep (Jonah 2:4, 7)."
+        },
+        {
+          "name": "Mediterranean Sea",
+          "lng": 34.1,
+          "lat": 32.3,
+          "x": 18,
+          "y": 30,
+          "note": "The 'great sea' where the storm raged, the sailors cast Jonah overboard, and the LORD appointed a great fish (Jonah 1:4, 15–17)."
+        }
+      ]
+    },
+    "jonah-nineveh-on-the-tigris": {
+      "title": "Nineveh on the Tigris River",
+      "context": "Nineveh, capital of the Assyrian Empire in its later greatness, lay on the east bank of the Tigris; Jonah walked into the city proclaiming judgment, the city repented, and Jonah sat east of it under a shelter (Jonah 3:3–10; 4:5). Locations are approximate.",
+      "center": [
+        43.15,
+        36.36
+      ],
+      "zoom": 9.5,
+      "focusPlaces": [
+        "Nineveh",
+        "Tigris River",
+        "Calah"
+      ],
+      "places": [
+        {
+          "name": "Nineveh",
+          "lng": 43.152,
+          "lat": 36.359,
+          "x": 64,
+          "y": 40,
+          "note": "Great Assyrian city on the east bank of the Tigris, 'an exceedingly great city, requiring a three-day journey', where Jonah proclaimed, 'Forty more days and Nineveh will be overturned!' (Jonah 1:2; 3:3–4)."
+        },
+        {
+          "name": "Tigris River",
+          "lng": 43.12,
+          "lat": 36.37,
+          "x": 44,
+          "y": 58,
+          "note": "Great river flowing along the western side of Nineveh, part of the land 'between the rivers' of Mesopotamia."
+        },
+        {
+          "name": "Calah",
+          "lng": 43.329,
+          "lat": 36.099,
+          "x": 74,
+          "y": 78,
+          "note": "Assyrian royal city (Nimrud) about 35 km southeast of Nineveh, part of the 'great city' region described in Genesis 10:11–12."
+        }
+      ]
+    },
+    "jonah-tarshish-and-assyria": {
+      "title": "Tarshish & Assyria: Two Directions",
+      "context": "Jonah fled west across the Mediterranean toward Tarshish, the far destination of trading ships, instead of going east to Nineveh in Assyria as the LORD commanded (Jonah 1:2–3; 3:3). Locations are approximate.",
+      "center": [
+        38.0,
+        34.5
+      ],
+      "zoom": 4.2,
+      "focusPlaces": [
+        "Joppa",
+        "Tarshish",
+        "Nineveh"
+      ],
+      "places": [
+        {
+          "name": "Joppa",
+          "lng": 34.752,
+          "lat": 32.054,
+          "x": 46,
+          "y": 62,
+          "note": "Mediterranean port where Jonah 'went down to Joppa and found a ship bound for Tarshish', paid the fare, and went aboard (Jonah 1:3)."
+        },
+        {
+          "name": "Tarshish",
+          "lng": -6.0,
+          "lat": 36.9,
+          "x": 8,
+          "y": 40,
+          "note": "Distant western destination associated with long-distance sea trade, the direction Jonah chose to flee 'away from the presence of the LORD' (Jonah 1:3)."
+        },
+        {
+          "name": "Nineveh",
+          "lng": 43.152,
+          "lat": 36.359,
+          "x": 84,
+          "y": 36,
+          "note": "Great Assyrian city on the east bank of the Tigris, 'an exceedingly great city, requiring a three-day journey', where Jonah proclaimed, 'Forty more days and Nineveh will be overturned!' (Jonah 1:2; 3:3–4)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "jonah-flight-to-tarshish": {
+      "title": "Jonah's Flight to Tarshish",
+      "subtitle": "From Gath-hepher down to Joppa and out to sea",
+      "reference": "Jonah 1:1-3",
+      "stops": [
+        {
+          "name": "Gath-hepher",
+          "lng": 35.323,
+          "lat": 32.741,
+          "x": 62,
+          "y": 24,
+          "note": "Town in the territory of Zebulun in Galilee, the hometown of 'Jonah son of Amittai, the prophet from Gath-hepher' who foretold the restoration of Israel's borders under Jeroboam II (2 Kings 14:25)."
+        },
+        {
+          "name": "Joppa",
+          "lng": 34.752,
+          "lat": 32.054,
+          "x": 52,
+          "y": 50,
+          "note": "Jonah 'went down to Joppa and found a ship bound for Tarshish' (Jonah 1:3)."
+        },
+        {
+          "name": "The Great Sea",
+          "lng": 30.0,
+          "lat": 33.5,
+          "x": 32,
+          "y": 42,
+          "note": "The LORD hurled a great wind upon the sea, and the storm arose (Jonah 1:4)."
+        },
+        {
+          "name": "Toward Tarshish",
+          "lng": 18.0,
+          "lat": 35.5,
+          "x": 12,
+          "y": 34,
+          "note": "The direction of Jonah's flight 'away from the presence of the LORD' (Jonah 1:3)."
+        }
+      ],
+      "path": [
+        [
+          35.323,
+          32.741
+        ],
+        [
+          34.752,
+          32.054
+        ],
+        [
+          30.0,
+          33.5
+        ],
+        [
+          18.0,
+          35.5
+        ]
+      ]
+    },
+    "jonah-road-to-nineveh": {
+      "title": "The Road to Nineveh",
+      "subtitle": "Jonah's overland journey to the great city on the Tigris",
+      "reference": "Jonah 3:1-4",
+      "stops": [
+        {
+          "name": "Israel",
+          "lng": 35.25,
+          "lat": 32.3,
+          "x": 12,
+          "y": 66,
+          "note": "Jonah's 'own country', where he first heard the call to go to Nineveh (Jonah 1:2; 4:2)."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.3,
+          "lat": 33.51,
+          "x": 28,
+          "y": 50,
+          "note": "Aramean city on the northern route from Israel toward Mesopotamia."
+        },
+        {
+          "name": "Along the Euphrates",
+          "lng": 39.8,
+          "lat": 35.6,
+          "x": 50,
+          "y": 36,
+          "note": "River corridor leading east across upper Mesopotamia."
+        },
+        {
+          "name": "Nineveh",
+          "lng": 43.152,
+          "lat": 36.359,
+          "x": 84,
+          "y": 32,
+          "note": "'This time Jonah got up and went to Nineveh, in accordance with the word of the LORD' (Jonah 3:3)."
+        }
+      ],
+      "path": [
+        [
+          35.25,
+          32.3
+        ],
+        [
+          36.3,
+          33.51
+        ],
+        [
+          39.8,
+          35.6
+        ],
+        [
+          43.152,
+          36.359
+        ]
+      ]
+    }
+  }
+}

@@ -572,6 +572,12 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Philemon
+  "philemon-greeting-from-chains": "night",
+  "philemon-thanksgiving-for-philemons-love": "garden",
+  "philemon-appeal-for-onesimus": "night",
+  "philemon-receive-him-as-you-would-receive-me": "city",
+  "philemon-prepare-a-guest-room": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

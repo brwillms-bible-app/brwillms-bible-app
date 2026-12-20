@@ -1,0 +1,52 @@
+{
+  "_note": "Cast for the Book of Philemon (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "paul-the-aged-prisoner",
+      "name": "Paul the Aged Prisoner",
+      "role": "Apostle writing from chains, now aged, who appeals to Philemon on the basis of love to receive Onesimus back as a beloved brother and offers to repay any debt himself.",
+      "firstAppearance": "Philemon 1:1",
+      "sceneIds": [
+        "philemon-greeting-from-chains",
+        "philemon-thanksgiving-for-philemons-love",
+        "philemon-appeal-for-onesimus",
+        "philemon-receive-him-as-you-would-receive-me",
+        "philemon-prepare-a-guest-room"
+      ],
+      "cardId": "char-paul-the-aged-prisoner"
+    },
+    {
+      "id": "philemon",
+      "name": "Philemon",
+      "role": "Paul's beloved fellow worker in Colossae, whose home hosted the church and whose love refreshed the hearts of the saints; the one asked to welcome Onesimus back as a brother.",
+      "firstAppearance": "Philemon 1:1",
+      "sceneIds": [
+        "philemon-thanksgiving-for-philemons-love",
+        "philemon-receive-him-as-you-would-receive-me",
+        "philemon-prepare-a-guest-room"
+      ],
+      "cardId": "char-philemon"
+    },
+    {
+      "id": "onesimus",
+      "name": "Onesimus",
+      "role": "A member of Philemon's household, separated from him for a while, who came to faith through Paul in chains and is sent back as Paul's very heart, no longer only a slave but a beloved brother.",
+      "firstAppearance": "Philemon 1:10",
+      "sceneIds": [
+        "philemon-appeal-for-onesimus",
+        "philemon-receive-him-as-you-would-receive-me"
+      ],
+      "cardId": "char-onesimus"
+    },
+    {
+      "id": "apphia-and-archippus",
+      "name": "Apphia & Archippus",
+      "role": "Apphia, greeted as 'our sister,' and Archippus, 'our fellow soldier,' named alongside Philemon in the letter's opening to the church that met in the house.",
+      "firstAppearance": "Philemon 1:2",
+      "sceneIds": [
+        "philemon-prepare-a-guest-room"
+      ],
+      "cardId": "char-apphia-and-archippus"
+    }
+  ]
+}

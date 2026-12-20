@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  philemon: {
+    writtenBy: "The apostle Paul, joined in the opening greeting by 'Timothy our brother' (1:1), writing as 'a prisoner of Christ Jesus' (1:1, 9) to Philemon and the church that met in his house.",
+    transmitted:
+      "Written around AD 60–62 during Paul's Roman imprisonment; preserved in Papyrus 46 (c. AD 175–225) and in the fragment Papyrus 87 (early 3rd century), and received among Paul's letters by the early church.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

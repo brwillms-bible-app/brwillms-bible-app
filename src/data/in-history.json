@@ -759,5 +759,109 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "philemon-pliny-letter-to-sabinianus",
+    "book": "philemon",
+    "title": "Pliny the Younger's Plea for a Runaway Freedman",
+    "source": "Pliny the Younger, Letters 9.21 (to Sabinianus) and 9.24 (thanking Sabinianus for relenting)",
+    "date": "c. AD 108–109",
+    "summary": "The Roman senator Pliny writes to his friend Sabinianus pleading for a freedman of Sabinianus's household who had fled and come to Pliny in fear; Pliny asks Sabinianus to be gentle, to forgive, and to receive the man back kindly. It is a striking Roman parallel to Paul's appeal to receive back someone from his household with mercy.",
+    "limits": "Pliny was not a Christian and writes about a freedman, not Onesimus; the letter shows the social world Paul wrote in and fits with the situation, but it is not a reference to Philemon.",
+    "sceneIds": [
+      "philemon-appeal-for-onesimus",
+      "philemon-receive-him-as-you-would-receive-me"
+    ],
+    "personIds": [
+      "paul-the-aged-prisoner",
+      "onesimus",
+      "philemon"
+    ],
+    "mapPins": [
+      "Rome"
+    ]
+  },
+  {
+    "id": "philemon-tacitus-lycus-valley-earthquake",
+    "book": "philemon",
+    "title": "Tacitus on the Lycus Valley Earthquake",
+    "source": "Tacitus, Annals 14.27 (written c. AD 116), with Eusebius, Chronicle, placing a quake affecting Laodicea, Hierapolis, and Colossae in Nero's reign",
+    "date": "AD 60–61",
+    "summary": "Tacitus records that in AD 60–61 'Laodicea, one of the famous cities of Asia, was laid in ruins by an earthquake' and rebuilt itself without imperial help. The quake struck the Lycus Valley near Colossae around the years Paul is thought to have written Philemon from Rome.",
+    "limits": "Tacitus names Laodicea and does not mention Colossae, Philemon, or the Christian community; scholars debate whether the letter was written just before or after the earthquake.",
+    "sceneIds": [
+      "philemon-thanksgiving-for-philemons-love",
+      "philemon-prepare-a-guest-room"
+    ],
+    "personIds": [
+      "philemon",
+      "apphia-and-archippus"
+    ],
+    "mapPins": [
+      "Colossae",
+      "Laodicea",
+      "Hierapolis"
+    ]
+  },
+  {
+    "id": "philemon-papyrus-p87",
+    "book": "philemon",
+    "title": "Papyrus 87 (P87): An Early Manuscript of Philemon",
+    "source": "Papyrus Köln Theol. 12, an early Christian papyrus codex fragment from Egypt preserving portions of Philemon 13–15 and 24–25",
+    "date": "early 3rd century AD",
+    "summary": "Papyrus 87 preserves parts of Philemon, including Paul's words about Onesimus and the closing greetings, showing that this short personal letter was copied and treasured by Christians within about a century and a half of its writing. Philemon is also preserved in the earlier Papyrus 46 collection of Paul's letters.",
+    "limits": "P87 is a fragmentary copy, not Paul's original, and its early 3rd-century dating is based on handwriting analysis, which carries some uncertainty.",
+    "sceneIds": [
+      "philemon-appeal-for-onesimus",
+      "philemon-prepare-a-guest-room"
+    ],
+    "personIds": [
+      "paul-the-aged-prisoner",
+      "onesimus"
+    ],
+    "mapPins": [
+      "Rome",
+      "Colossae"
+    ]
+  },
+  {
+    "id": "philemon-ignatius-onesimus-of-ephesus",
+    "book": "philemon",
+    "title": "Ignatius on Onesimus, Bishop of Ephesus",
+    "source": "Ignatius of Antioch, Letter to the Ephesians 1–2, 6 (written on his journey to Rome)",
+    "date": "c. AD 107–110",
+    "summary": "Ignatius greets the Ephesian church and warmly praises their bishop Onesimus, calling him a man of inexpressible love. Some early Christians and later scholars have wondered whether this Onesimus is the same man Paul wrote about in Philemon.",
+    "limits": "The identification of Ignatius's Bishop Onesimus with Philemon's Onesimus is a possibility, not established; the name was common, and Ignatius does not mention Philemon.",
+    "sceneIds": [
+      "philemon-receive-him-as-you-would-receive-me"
+    ],
+    "personIds": [
+      "onesimus"
+    ],
+    "mapPins": [
+      "Ephesus",
+      "Colossae"
+    ]
+  },
+  {
+    "id": "philemon-roman-household-slavery",
+    "book": "philemon",
+    "title": "Slavery & Manumission Records in the Roman World",
+    "source": "Roman legal texts (e.g., the Digest of Justinian, drawing on earlier jurists) and countless Greek and Latin manumission and funerary inscriptions naming slaves and freedmen",
+    "date": "1st–3rd centuries AD",
+    "summary": "Roman law treated slaves as members of a household under the master's authority, and inscriptions across the empire show slaves and freed slaves working in homes, shops, and administration. This background helps readers understand why Onesimus's return to Philemon's household was a serious matter and why Paul's request to receive him 'as a beloved brother' was so striking.",
+    "limits": "These sources describe Roman slavery in general; none names Onesimus or Philemon, and scholars differ on whether Onesimus had run away or had sought Paul out as an intermediary.",
+    "sceneIds": [
+      "philemon-appeal-for-onesimus",
+      "philemon-receive-him-as-you-would-receive-me"
+    ],
+    "personIds": [
+      "onesimus",
+      "philemon"
+    ],
+    "mapPins": [
+      "Rome",
+      "Colossae"
+    ]
   }
 ]

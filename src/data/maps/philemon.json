@@ -1,0 +1,295 @@
+{
+  "_note": "Philemon geographic maps and routes (Rome house arrest, Rome to Colossae, Lycus Valley, Colossae house church).",
+  "maps": {
+    "philemon-rome-house-arrest": {
+      "title": "Paul's House Arrest in Rome",
+      "context": "Paul writes as 'a prisoner of Christ Jesus' (Philemon 1:1, 9), most likely during the two years he lived in his own rented house in Rome, welcoming all who came to him (Acts 28:30–31).",
+      "center": [
+        13.3,
+        41.4
+      ],
+      "zoom": 7.2,
+      "focusPlaces": [
+        "Rome",
+        "Puteoli"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 46,
+          "y": 34,
+          "note": "Imperial capital where Paul, a prisoner in chains, wrote to Philemon with Timothy and fellow workers nearby (1:1, 23–24)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 62,
+          "y": 66,
+          "note": "Harbor on the Bay of Naples where Paul landed on his voyage to Rome as a prisoner (Acts 28:13)."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 25,
+          "lat": 37.8,
+          "x": 88,
+          "y": 84,
+          "note": "Sea lanes linking Italy with the ports of Roman Asia on the way toward Colossae."
+        }
+      ]
+    },
+    "philemon-rome-to-colossae": {
+      "title": "From Rome to Colossae: Onesimus Sent Back",
+      "context": "Paul sends Onesimus back to Philemon (Philemon 1:12); Colossians 4:7–9 says Onesimus traveled with Tychicus, who carried Paul's letter to the Colossians.",
+      "center": [
+        21,
+        39.5
+      ],
+      "zoom": 4.5,
+      "focusPlaces": [
+        "Rome",
+        "Ephesus",
+        "Colossae"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 16,
+          "y": 28,
+          "note": "Starting point: Paul sends Onesimus back from his imprisonment (1:12)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 24,
+          "y": 40,
+          "note": "Italian port linking Rome to eastern Mediterranean shipping."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 25,
+          "lat": 37.8,
+          "x": 64,
+          "y": 66,
+          "note": "Sea corridor crossed by travelers bound for Roman Asia."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 74,
+          "y": 64,
+          "note": "Aegean port of Roman Asia and gateway to the inland road toward the Lycus Valley."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 84,
+          "y": 68,
+          "note": "Destination: Philemon's home and the church that met in his house (1:2)."
+        }
+      ]
+    },
+    "philemon-lycus-valley": {
+      "title": "The Lycus Valley: Colossae & Its Neighbors",
+      "context": "Colossae, Laodicea, and Hierapolis stood close together in the Lycus Valley of Phrygia; Epaphras, named in Philemon 1:23, labored for all three (Colossians 4:12–13).",
+      "center": [
+        29.18,
+        37.84
+      ],
+      "zoom": 10.2,
+      "focusPlaces": [
+        "Colossae",
+        "Laodicea",
+        "Hierapolis"
+      ],
+      "places": [
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 68,
+          "y": 66,
+          "note": "Phrygian town on the Lycus River, most likely home of Philemon and the church meeting in his house (1:2)."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 34,
+          "y": 50,
+          "note": "Prosperous neighboring city about ten miles west of Colossae."
+        },
+        {
+          "name": "Hierapolis",
+          "lng": 29.126,
+          "lat": 37.926,
+          "x": 42,
+          "y": 22,
+          "note": "Thermal-spring city on the northern edge of the Lycus Valley."
+        },
+        {
+          "name": "Mount Cadmus",
+          "lng": 29.28,
+          "lat": 37.68,
+          "x": 74,
+          "y": 86,
+          "note": "Mountain ridge rising south of Colossae."
+        }
+      ]
+    },
+    "philemon-colossae-house-church": {
+      "title": "The Church That Meets at Your House",
+      "context": "Paul addresses 'the church that meets at your house' (Philemon 1:2)—a congregation gathered in a household in Colossae, beside the Lycus River.",
+      "center": [
+        29.25,
+        37.78
+      ],
+      "zoom": 11.5,
+      "focusPlaces": [
+        "Colossae",
+        "Lycus River"
+      ],
+      "places": [
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 52,
+          "y": 56,
+          "note": "Home of Philemon, Apphia, and Archippus, where believers gathered in the house (1:1–2)."
+        },
+        {
+          "name": "Lycus River",
+          "lng": 29.2,
+          "lat": 37.81,
+          "x": 36,
+          "y": 34,
+          "note": "River that gave the Lycus Valley its name, flowing past Colossae toward Laodicea."
+        },
+        {
+          "name": "Mount Cadmus",
+          "lng": 29.28,
+          "lat": 37.68,
+          "x": 66,
+          "y": 82,
+          "note": "Mountain rising south of the town."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "philemon-onesimus-returns-to-colossae": {
+      "title": "Onesimus Returns to Colossae",
+      "subtitle": "Sent Back with Paul's Letter of Appeal",
+      "reference": "Philemon 1:12; Colossians 4:7–9",
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 12,
+          "y": 28,
+          "note": "Paul sends Onesimus back, calling him 'my very heart' (1:12)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 24,
+          "y": 40,
+          "note": "Harbor where travelers left Italy for the east."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 74,
+          "y": 64,
+          "note": "Port of Roman Asia and start of the inland road."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 84,
+          "y": 68,
+          "note": "Onesimus arrives to be received by Philemon as a beloved brother (1:16–17)."
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.902
+        ],
+        [
+          14.122,
+          40.822
+        ],
+        [
+          25,
+          37.8
+        ],
+        [
+          27.34,
+          37.94
+        ],
+        [
+          29.261,
+          37.786
+        ]
+      ]
+    },
+    "philemon-lycus-valley-sister-churches": {
+      "title": "Sister Churches of the Lycus Valley",
+      "subtitle": "Colossae, Laodicea & Hierapolis",
+      "reference": "Philemon 1:2, 23; Colossians 4:13",
+      "stops": [
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 72,
+          "y": 64,
+          "note": "The church that meets in Philemon's house hears Paul's letter read aloud."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 30,
+          "y": 48,
+          "note": "Neighboring church about ten miles west, linked with Colossae by shared letters (Colossians 4:16)."
+        },
+        {
+          "name": "Hierapolis",
+          "lng": 29.126,
+          "lat": 37.926,
+          "x": 40,
+          "y": 20,
+          "note": "Sister church across the valley, part of Epaphras's labors (Colossians 4:13)."
+        }
+      ],
+      "path": [
+        [
+          29.261,
+          37.786
+        ],
+        [
+          29.108,
+          37.835
+        ],
+        [
+          29.126,
+          37.926
+        ]
+      ]
+    }
+  }
+}

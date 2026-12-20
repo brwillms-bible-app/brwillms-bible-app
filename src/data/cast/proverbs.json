@@ -1,0 +1,97 @@
+{
+  "_note": "Curated cast of biblical figures in Proverbs (excludes Narrator per Emmaus standing rule).",
+  "people": [
+    {
+      "id": "solomon",
+      "name": "King Solomon",
+      "role": "Son of David and king of Israel, famed for God-given wisdom and primary author and collector of the Book of Proverbs.",
+      "firstAppearance": "Proverbs 1:1",
+      "sceneIds": [
+        "proverbs-beginning-of-knowledge",
+        "proverbs-trust-in-the-lord",
+        "proverbs-guard-your-heart",
+        "proverbs-ant-and-diligence",
+        "proverbs-lady-wisdom-at-the-gate",
+        "proverbs-words-of-life",
+        "proverbs-pride-and-humility",
+        "proverbs-good-name-and-training",
+        "proverbs-thirty-sayings-of-the-wise",
+        "proverbs-rescue-and-vineyard",
+        "proverbs-hezekiahs-scribes",
+        "proverbs-iron-sharpens-iron",
+        "proverbs-righteous-leadership"
+      ]
+    },
+    {
+      "id": "wise-father",
+      "name": "The Wise Father",
+      "role": "The covenant father of Proverbs 1–7 and 22–24 who tenderly instructs his son in the fear of the LORD, honesty, diligence, and guarding the heart.",
+      "firstAppearance": "Proverbs 1:8",
+      "sceneIds": [
+        "proverbs-beginning-of-knowledge",
+        "proverbs-trust-in-the-lord",
+        "proverbs-guard-your-heart",
+        "proverbs-ant-and-diligence",
+        "proverbs-good-name-and-training",
+        "proverbs-thirty-sayings-of-the-wise",
+        "proverbs-rescue-and-vineyard"
+      ]
+    },
+    {
+      "id": "lady-wisdom",
+      "name": "Lady Wisdom",
+      "role": "God's wisdom personified, standing at Jerusalem's city gates and crossroads to summon everyone to understanding, righteousness, and life.",
+      "firstAppearance": "Proverbs 1:20",
+      "sceneIds": [
+        "proverbs-lady-wisdom-at-the-gate"
+      ]
+    },
+    {
+      "id": "hezekiah",
+      "name": "King Hezekiah",
+      "role": "Faithful king of Judah (c. 715–686 BC) whose royal scribes copied and preserved five additional chapters of Solomon's proverbs.",
+      "firstAppearance": "Proverbs 25:1",
+      "sceneIds": [
+        "proverbs-hezekiahs-scribes",
+        "proverbs-iron-sharpens-iron",
+        "proverbs-righteous-leadership"
+      ]
+    },
+    {
+      "id": "agur",
+      "name": "Agur son of Jakeh",
+      "role": "Humble sage whose oracle in Proverbs 30 confesses human limits, trusts every flawless word of God, and prays for neither poverty nor riches.",
+      "firstAppearance": "Proverbs 30:1",
+      "sceneIds": [
+        "proverbs-agurs-prayer"
+      ]
+    },
+    {
+      "id": "lemuel",
+      "name": "King Lemuel",
+      "role": "Young monarch whose mother's oracle in Proverbs 31 charges him to rule with sobriety, speak up for the voiceless, and defend the poor.",
+      "firstAppearance": "Proverbs 31:1",
+      "sceneIds": [
+        "proverbs-king-lemuel-and-noble-wife"
+      ]
+    },
+    {
+      "id": "lemuels-mother",
+      "name": "King Lemuel's Mother",
+      "role": "Wise queen mother who teaches her son King Lemuel righteous kingship and praises the woman who fears the LORD.",
+      "firstAppearance": "Proverbs 31:1",
+      "sceneIds": [
+        "proverbs-king-lemuel-and-noble-wife"
+      ]
+    },
+    {
+      "id": "noble-wife",
+      "name": "The Noble Wife",
+      "role": "The valiant, industrious, generous woman of Proverbs 31:10–31 whose fear of the LORD shines through her household care, trade, and mercy to the poor.",
+      "firstAppearance": "Proverbs 31:10",
+      "sceneIds": [
+        "proverbs-king-lemuel-and-noble-wife"
+      ]
+    }
+  ]
+}

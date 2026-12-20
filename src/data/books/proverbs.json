@@ -1,0 +1,444 @@
+{
+  "_note": "Proverbs book index (non-audio Definition of Done, hidden until audio).",
+  "id": "proverbs",
+  "slug": "proverbs",
+  "name": "Proverbs",
+  "subtitle": "The Fear of the LORD & Skillful Daily Living",
+  "introKey": "Proverbs",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/proverbs.json",
+  "timelineIds": [
+    "united-kingdom",
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "Solomon to Hezekiah's scribes",
+  "overviewMapIds": [
+    "proverbs-jerusalem-gates-and-court",
+    "proverbs-judah-solomon-to-hezekiah",
+    "proverbs-wisdom-crossroads-egypt-to-judah",
+    "proverbs-arabia-and-massa-trade-roads"
+  ],
+  "overviewRouteIds": [
+    "proverbs-wisdom-corridor-egypt-to-jerusalem",
+    "proverbs-arabian-incense-road-to-judah"
+  ],
+  "mapId": "proverbs-jerusalem-gates-and-court",
+  "featuredSceneId": "proverbs-lady-wisdom-at-the-gate",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Principally King Solomon son of David (Proverbs 1:1; 10:1; 25:1), alongside the Sayings of the Wise (22:17–24:34), a collection copied by the scribes of King Hezekiah of Judah (25:1–29:27), and the concluding oracles of Agur son of Jakeh (30:1) and King Lemuel's mother (31:1).",
+    "written": "Rooted in Solomon's reign (c. 970–931 BC), expanded under King Hezekiah's royal scribes (c. 715–686 BC), and compiled into its final canonical form in Israel's Wisdom Literature.",
+    "summary": "Proverbs is Israel's practical guidebook for living skillfully in God's world. Opening with a father's urgent counsel and Lady Wisdom calling aloud at Jerusalem's city gates, the book gathers centuries of crisp, memorable sayings on speech, friendship, diligence, honesty, humility, and justice—showing that true wisdom always begins with the fear of the LORD and culminates in everyday faithfulness like the noble woman of Proverbs 31.",
+    "themes": [
+      "The fear of the LORD as the beginning of wisdom",
+      "Trusting God's guidance over our own understanding",
+      "The power of words to heal or wound",
+      "Diligence, integrity, and faithful friendship",
+      "Humility, justice for the poor, and wisdom lived out at home"
+    ],
+    "keyPeople": [
+      "King Solomon",
+      "Lady Wisdom",
+      "King Hezekiah",
+      "Agur son of Jakeh",
+      "King Lemuel",
+      "The Noble Wife"
+    ],
+    "keyPlaces": [
+      "Jerusalem",
+      "City Gate",
+      "Temple Mount",
+      "Gezer",
+      "Lachish",
+      "Massa"
+    ],
+    "when": "From Solomon's united kingdom (c. 970–931 BC) through King Hezekiah's Judah (c. 715–686 BC).",
+    "keyVerse": {
+      "ref": "Proverbs 3:5–6",
+      "text": "Trust in the LORD with all your heart, and lean not on your own understanding; in all your ways acknowledge Him, and He will make your paths straight."
+    },
+    "journey": "From a father's porch and Lady Wisdom's cry at Jerusalem's city gate, through Solomon's crisp two-line maxims, the Sayings of the Wise, Hezekiah's royal scriptorium, Agur's humble prayer, and the lantern-lit household of Proverbs 31."
+  },
+  "scenes": [
+    {
+      "id": "proverbs-beginning-of-knowledge",
+      "title": "The Beginning of Knowledge",
+      "reference": "Proverbs 1:1-19",
+      "canonicalRef": "PRO.1.1-PRO.1.19",
+      "order": 1,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "wise-father"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-beginning-of-knowledge.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-jerusalem-gates-and-court",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "proverbs-trust-in-the-lord",
+      "title": "Trust in the LORD",
+      "reference": "Proverbs 3:1-18",
+      "canonicalRef": "PRO.3.1-PRO.3.18",
+      "order": 2,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "wise-father"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-trust-in-the-lord.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-judah-solomon-to-hezekiah",
+      "places": [
+        "Jerusalem",
+        "Hebron"
+      ]
+    },
+    {
+      "id": "proverbs-guard-your-heart",
+      "title": "Guard Your Heart",
+      "reference": "Proverbs 4:10-27",
+      "canonicalRef": "PRO.4.10-PRO.4.27",
+      "order": 3,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "wise-father"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-guard-your-heart.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-jerusalem-gates-and-court",
+      "places": [
+        "Jerusalem",
+        "Gihon Spring"
+      ]
+    },
+    {
+      "id": "proverbs-ant-and-diligence",
+      "title": "Go to the Ant",
+      "reference": "Proverbs 6:1-19",
+      "canonicalRef": "PRO.6.1-PRO.6.19",
+      "order": 4,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "wise-father"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-ant-and-diligence.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-judah-solomon-to-hezekiah",
+      "places": [
+        "Jerusalem",
+        "Bethlehem"
+      ]
+    },
+    {
+      "id": "proverbs-lady-wisdom-at-the-gate",
+      "title": "Lady Wisdom at the Gate",
+      "reference": "Proverbs 8:1-36",
+      "canonicalRef": "PRO.8.1-PRO.8.36",
+      "order": 5,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "lady-wisdom"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-lady-wisdom-at-the-gate.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-jerusalem-gates-and-court",
+      "places": [
+        "Jerusalem",
+        "City Gate"
+      ]
+    },
+    {
+      "id": "proverbs-words-of-life",
+      "title": "Words of Life & a Gentle Answer",
+      "reference": "Proverbs 15:1-23",
+      "canonicalRef": "PRO.15.1-PRO.15.23",
+      "order": 6,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-words-of-life.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-jerusalem-gates-and-court",
+      "places": [
+        "Jerusalem",
+        "City Gate"
+      ]
+    },
+    {
+      "id": "proverbs-pride-and-humility",
+      "title": "The LORD Directs Our Steps",
+      "reference": "Proverbs 16:1-24",
+      "canonicalRef": "PRO.16.1-PRO.16.24",
+      "order": 7,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-pride-and-humility.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-jerusalem-gates-and-court",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "proverbs-good-name-and-training",
+      "title": "A Good Name & Training a Child",
+      "reference": "Proverbs 22:1-16",
+      "canonicalRef": "PRO.22.1-PRO.22.16",
+      "order": 8,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "wise-father"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-good-name-and-training.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-judah-solomon-to-hezekiah",
+      "places": [
+        "Jerusalem",
+        "Gezer"
+      ]
+    },
+    {
+      "id": "proverbs-thirty-sayings-of-the-wise",
+      "title": "Incline Your Ear to the Wise",
+      "reference": "Proverbs 22:17-29",
+      "canonicalRef": "PRO.22.17-PRO.22.29",
+      "order": 9,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "wise-father"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-thirty-sayings-of-the-wise.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-wisdom-crossroads-egypt-to-judah",
+      "places": [
+        "Jerusalem",
+        "Thebes"
+      ]
+    },
+    {
+      "id": "proverbs-rescue-and-vineyard",
+      "title": "Wisdom Builds a House",
+      "reference": "Proverbs 24:1-14",
+      "canonicalRef": "PRO.24.1-PRO.24.14",
+      "order": 10,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "wise-father"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-rescue-and-vineyard.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-judah-solomon-to-hezekiah",
+      "places": [
+        "Jerusalem",
+        "Hebron"
+      ]
+    },
+    {
+      "id": "proverbs-hezekiahs-scribes",
+      "title": "Apples of Gold & Kindness to Enemies",
+      "reference": "Proverbs 25:1-22",
+      "canonicalRef": "PRO.25.1-PRO.25.22",
+      "order": 11,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "solomon"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-hezekiahs-scribes.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-judah-solomon-to-hezekiah",
+      "places": [
+        "Jerusalem",
+        "Lachish"
+      ]
+    },
+    {
+      "id": "proverbs-iron-sharpens-iron",
+      "title": "Iron Sharpens Iron",
+      "reference": "Proverbs 27:1-17",
+      "canonicalRef": "PRO.27.1-PRO.27.17",
+      "order": 12,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "solomon"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-iron-sharpens-iron.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-judah-solomon-to-hezekiah",
+      "places": [
+        "Jerusalem",
+        "Bethlehem"
+      ]
+    },
+    {
+      "id": "proverbs-righteous-leadership",
+      "title": "Where There Is No Vision",
+      "reference": "Proverbs 29:1-18",
+      "canonicalRef": "PRO.29.1-PRO.29.18",
+      "order": 13,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "solomon"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-righteous-leadership.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-jerusalem-gates-and-court",
+      "places": [
+        "Jerusalem",
+        "City Gate"
+      ]
+    },
+    {
+      "id": "proverbs-agurs-prayer",
+      "title": "Agur's Prayer of Humility",
+      "reference": "Proverbs 30:1-33",
+      "canonicalRef": "PRO.30.1-PRO.30.33",
+      "order": 14,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "agur"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-agurs-prayer.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-arabia-and-massa-trade-roads",
+      "places": [
+        "Massa",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "proverbs-king-lemuel-and-noble-wife",
+      "title": "King Lemuel & the Noble Wife",
+      "reference": "Proverbs 31:1-31",
+      "canonicalRef": "PRO.31.1-PRO.31.31",
+      "order": 15,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "lemuel",
+        "lemuels-mother",
+        "noble-wife"
+      ],
+      "thumbnail": "/art/proverbs/proverbs-king-lemuel-and-noble-wife.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "proverbs-arabia-and-massa-trade-roads",
+      "places": [
+        "Massa",
+        "Jerusalem"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "fathers-counsel",
+      "label": "Prologue & Father's Counsel (1–9)",
+      "fromSceneId": "proverbs-beginning-of-knowledge"
+    },
+    {
+      "id": "proverbs-of-solomon",
+      "label": "Proverbs of Solomon (10–22:16)",
+      "fromSceneId": "proverbs-words-of-life"
+    },
+    {
+      "id": "sayings-of-the-wise",
+      "label": "Sayings of the Wise (22:17–24)",
+      "fromSceneId": "proverbs-thirty-sayings-of-the-wise"
+    },
+    {
+      "id": "hezekiahs-collection",
+      "label": "Hezekiah's Collection (25–29)",
+      "fromSceneId": "proverbs-hezekiahs-scribes"
+    },
+    {
+      "id": "agur-and-lemuel",
+      "label": "Agur, Lemuel & the Noble Wife (30–31)",
+      "fromSceneId": "proverbs-agurs-prayer"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-proverbs-fear-of-the-lord",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Proverbs repeats that 'the fear of the LORD is the beginning of knowledge' (1:7; 9:10). How does reverent awe toward God actually make everyday decisions clearer and freer rather than anxious?"
+    },
+    {
+      "id": "scene-proverbs-trust-in-the-lord",
+      "draft": true,
+      "sceneId": "proverbs-trust-in-the-lord",
+      "prompt": "Proverbs 3:5–6 contrasts trusting the LORD with leaning on our own understanding. Where in your life right now are you tempted to rely on your own control instead of acknowledging Him?"
+    },
+    {
+      "id": "scene-proverbs-lady-wisdom-at-the-gate",
+      "draft": true,
+      "sceneId": "proverbs-lady-wisdom-at-the-gate",
+      "prompt": "Lady Wisdom doesn't hide in a private library—she calls out at the bustling city gates and crossroads (Proverbs 8:1–3). What does it mean that God's wisdom is meant for public, ordinary life?"
+    },
+    {
+      "id": "scene-proverbs-words-of-life",
+      "draft": true,
+      "sceneId": "proverbs-words-of-life",
+      "prompt": "'A gentle answer turns away wrath, but a harsh word stirs up anger' (Proverbs 15:1). Can you remember a tense moment where a calm, gentle response changed the whole direction of a conversation?"
+    },
+    {
+      "id": "scene-proverbs-iron-sharpens-iron",
+      "draft": true,
+      "sceneId": "proverbs-iron-sharpens-iron",
+      "prompt": "Proverbs 27 pairs 'faithful are the wounds of a friend' (v. 6) with 'as iron sharpens iron, so one man sharpens another' (v. 17). What makes honest correction from a friend build us up rather than tear us down?"
+    },
+    {
+      "id": "scene-proverbs-king-lemuel-and-noble-wife",
+      "draft": true,
+      "sceneId": "proverbs-king-lemuel-and-noble-wife",
+      "prompt": "Proverbs closes by moving from Lady Wisdom's poetic call (ch. 8) to a flesh-and-blood woman who fears the LORD, works creatively, and opens her hand to the poor (31:10–31). How does she embody wisdom in concrete action?"
+    }
+  ]
+}

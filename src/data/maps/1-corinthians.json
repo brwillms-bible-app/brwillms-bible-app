@@ -1,0 +1,313 @@
+{
+  "_note": "Geographically grounded maps and routes for 1 Corinthians.",
+  "maps": {
+    "1-corinthians-corinth-and-isthmus": {
+      "title": "Corinth, Cenchreae & the Isthmian Sanctuary",
+      "context": "Roman Corinth sat at the narrow Isthmus linking mainland Greece and the Peloponnese, with twin harbors at Lechaeum and Cenchreae, a bustling meat market (macellum), and the nearby Isthmian Games stadium (9:24–27). Locations are approximate.",
+      "center": [
+        22.93,
+        37.91
+      ],
+      "zoom": 11,
+      "focusPlaces": [
+        "Corinth",
+        "Isthmia",
+        "Cenchreae"
+      ],
+      "places": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 34,
+          "y": 52,
+          "note": "Prosperous Roman colony and commercial crossroads where Paul planted the church (1:2; 3:6)."
+        },
+        {
+          "name": "Acrocorinth",
+          "lng": 22.87,
+          "lat": 37.89,
+          "x": 30,
+          "y": 66,
+          "note": "Towering limestone citadel overlooking the Corinthian forum and marketplace."
+        },
+        {
+          "name": "Isthmia",
+          "lng": 22.993,
+          "lat": 37.916,
+          "x": 68,
+          "y": 44,
+          "note": "Sanctuary hosting the biennial Isthmian Games—source of Paul's footrace and imperishable-crown imagery (9:24–27)."
+        },
+        {
+          "name": "Cenchreae",
+          "lng": 22.99,
+          "lat": 37.883,
+          "x": 67,
+          "y": 68,
+          "note": "Corinth's eastern harbor opening directly onto the Saronic Gulf and the sea lane to Ephesus."
+        }
+      ]
+    },
+    "1-corinthians-ephesus-to-corinth-aegean": {
+      "title": "Ephesus & the Aegean Crossing to Corinth",
+      "context": "Paul wrote 1 Corinthians from Ephesus around AD 53–55 ('I will stay in Ephesus until Pentecost, because a great door for effective work has opened to me,' 16:8–9) while Chloe's household and Stephanas's delegation sailed across the Aegean.",
+      "center": [
+        25.1,
+        37.95
+      ],
+      "zoom": 6.4,
+      "focusPlaces": [
+        "Ephesus",
+        "Aegean Sea",
+        "Corinth"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 78,
+          "y": 48,
+          "note": "Leading port of Roman Asia where Paul wrote 1 Corinthians and greeted the Corinthians with Aquila and Priscilla (16:8, 19)."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 25.2,
+          "lat": 37.8,
+          "x": 50,
+          "y": 54,
+          "note": "Busy sea corridor connecting Roman Asia and Achaia, crossed by messengers bearing letters and reports (1:11; 16:17)."
+        },
+        {
+          "name": "Cenchreae",
+          "lng": 22.99,
+          "lat": 37.883,
+          "x": 26,
+          "y": 52,
+          "note": "Eastern port of Corinth where ships arriving from Ephesus docked."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 22,
+          "y": 48,
+          "note": "Destination of Paul's letter calling the church to unity in Christ crucified and risen."
+        }
+      ]
+    },
+    "1-corinthians-macedonia-and-troas-corridor": {
+      "title": "Paul's Planned Journey Through Macedonia",
+      "context": "In chapter 16 Paul outlines his travel plans: leaving Ephesus after Pentecost, traveling north past Troas and across Macedonia (Philippi and Thessalonica) to spend the winter in Corinth (16:5–9), while sending Timothy ahead (4:17; 16:10).",
+      "center": [
+        24.6,
+        39.4
+      ],
+      "zoom": 5.8,
+      "focusPlaces": [
+        "Ephesus",
+        "Macedonia",
+        "Corinth"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 78,
+          "y": 72,
+          "note": "Paul's base in Asia until Pentecost (16:8)."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.16,
+          "lat": 39.75,
+          "x": 64,
+          "y": 38,
+          "note": "Aegean port linking Roman Asia to the crossing into Macedonia."
+        },
+        {
+          "name": "Macedonia",
+          "lng": 23,
+          "lat": 40.65,
+          "x": 34,
+          "y": 22,
+          "note": "Northern Greek province Paul plans to pass through on his way to Corinth (16:5)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 30,
+          "y": 74,
+          "note": "Where Paul hopes to stay for a while—perhaps even for the winter (16:6)."
+        }
+      ]
+    },
+    "1-corinthians-jerusalem-collection-mediterranean": {
+      "title": "The Collection for the Saints in Jerusalem",
+      "context": "Paul instructs the Corinthians—just as he directed the churches of Galatia—to set aside a weekly gift on the first day of every week so approved messengers can carry their generosity to Jerusalem (16:1–4).",
+      "center": [
+        29.2,
+        35.8
+      ],
+      "zoom": 4.8,
+      "focusPlaces": [
+        "Corinth",
+        "Ephesus",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 20,
+          "y": 36,
+          "note": "Gentile-majority church in Achaia joining the collection for poor believers in Judea (16:1–3)."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 42,
+          "y": 36,
+          "note": "Regional hub in Asia where churches greeted Corinth and shared in the gospel mission (16:19)."
+        },
+        {
+          "name": "Galatia",
+          "lng": 32.85,
+          "lat": 39.92,
+          "x": 68,
+          "y": 22,
+          "note": "Anatolian churches that received the same weekly-giving instructions (16:1)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 82,
+          "y": 78,
+          "note": "Mother church where Paul and approved Corinthian delegates would deliver the gift (16:3–4)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "1-corinthians-ephesus-to-corinth-letter-route": {
+      "title": "Letter & Messenger Route Across the Aegean",
+      "subtitle": "From Paul in Ephesus to the Church in Corinth",
+      "reference": "1 Corinthians 1:11; 16:8, 17–19",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 78,
+          "y": 48,
+          "note": "Paul and Sosthenes write 1 Corinthians and send greetings from Aquila and Priscilla (1:1; 16:8, 19)."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 25.2,
+          "lat": 37.8,
+          "x": 50,
+          "y": 54,
+          "note": "Direct sea lane across the central Aegean between Asia and Achaia."
+        },
+        {
+          "name": "Cenchreae",
+          "lng": 22.99,
+          "lat": 37.883,
+          "x": 26,
+          "y": 52,
+          "note": "Corinth's eastern harbor receiving messengers and letters from Asia."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 22,
+          "y": 48,
+          "note": "The Corinthian believers gather to hear Paul's letter read aloud."
+        }
+      ],
+      "path": [
+        [
+          27.34,
+          37.94
+        ],
+        [
+          25.2,
+          37.8
+        ],
+        [
+          22.99,
+          37.883
+        ],
+        [
+          22.88,
+          37.906
+        ]
+      ]
+    },
+    "1-corinthians-macedonia-to-jerusalem-route": {
+      "title": "Macedonia Visit & Jerusalem Collection Route",
+      "subtitle": "Paul's Planned Journey to Corinth and Onward to Jerusalem",
+      "reference": "1 Corinthians 16:1–9",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 52,
+          "y": 42,
+          "note": "Paul plans to remain in Ephesus until Pentecost (16:8)."
+        },
+        {
+          "name": "Macedonia",
+          "lng": 23,
+          "lat": 40.65,
+          "x": 24,
+          "y": 20,
+          "note": "Paul intends to pass through Macedonia before reaching Achaia (16:5)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 22,
+          "y": 44,
+          "note": "Winter stay in Corinth to gather the church's weekly gift (16:2–6)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 84,
+          "y": 78,
+          "note": "Delivery of the collection for the saints in Jerusalem (16:3–4)."
+        }
+      ],
+      "path": [
+        [
+          27.34,
+          37.94
+        ],
+        [
+          23,
+          40.65
+        ],
+        [
+          22.88,
+          37.906
+        ],
+        [
+          35.23,
+          31.78
+        ]
+      ]
+    }
+  }
+}

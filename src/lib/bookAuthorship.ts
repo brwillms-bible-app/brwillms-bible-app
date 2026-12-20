@@ -80,6 +80,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 85–95; copied in the early churches and preserved in the New Testament.",
   },
+  "1-corinthians": {
+    writtenBy: "The apostle Paul, joined in the opening greeting by 'our brother Sosthenes' (1:1), writing from Ephesus to the church in Corinth.",
+    transmitted:
+      "Written around AD 53–55; explicitly quoted by Clement of Rome around AD 96 (1 Clement 47) and preserved nearly intact in Papyrus 46 (P46, c. AD 175–225).",
+  },
 };
 
 const OT_FALLBACK_TRANSMISSION =

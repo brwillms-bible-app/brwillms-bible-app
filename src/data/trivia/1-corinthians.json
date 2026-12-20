@@ -1,0 +1,917 @@
+{
+  "slug": "1-corinthians",
+  "book": "1 Corinthians",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-1-corinthians.json",
+  "questions": [
+    {
+      "id": "1-corinthians-q01",
+      "chapter": 1,
+      "question": "Which brother is named alongside Paul in the opening greeting of 1 Corinthians?",
+      "options": [
+        "Sosthenes",
+        "Silas",
+        "Barnabas"
+      ],
+      "answer": 0,
+      "reference": "1 Corinthians 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Paul, called to be an apostle of Christ Jesus by the will of God, and our brother Sosthenes,"
+      },
+      "why": "1 Corinthians 1:1 opens: 'Paul, called to be an apostle of Christ Jesus by the will of God, and our brother Sosthenes.'",
+      "topics": [
+        "call",
+        "paul",
+        "sosthenes",
+        "jesus-the-christ"
+      ]
+    },
+    {
+      "id": "1-corinthians-q02",
+      "chapter": 1,
+      "question": "What does Paul say the message of the cross is to those who are being saved?",
+      "options": [
+        "A hidden riddle",
+        "The power of God",
+        "A sign of earthly status"
+      ],
+      "answer": 1,
+      "reference": "1 Corinthians 1:18",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 18,
+        "verseEnd": 18,
+        "quote": "For the message of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God."
+      },
+      "why": "1 Corinthians 1:18 declares that to those who are being saved, the message of the cross is 'the power of God.'",
+      "topics": [
+        "cross",
+        "power",
+        "god",
+        "word-of-god"
+      ]
+    },
+    {
+      "id": "1-corinthians-q03",
+      "chapter": 2,
+      "question": "What did Paul decide to know nothing of while he was with the Corinthians except?",
+      "options": [
+        "The wisdom of Greek philosophers",
+        "The law of Moses",
+        "Jesus Christ and Him crucified"
+      ],
+      "answer": 2,
+      "reference": "1 Corinthians 2:2",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "For I resolved to know nothing while I was with you except Jesus Christ and Him crucified."
+      },
+      "why": "In 1 Corinthians 2:2, Paul says, 'I decided to know nothing while I was with you except Jesus Christ and Him crucified.'",
+      "topics": [
+        "jesus-the-christ",
+        "minister-christian",
+        "humility",
+        "wisdom"
+      ]
+    },
+    {
+      "id": "1-corinthians-q04",
+      "chapter": 3,
+      "question": "In 1 Corinthians 3:6, who planted the seed, who watered it, and who made it grow?",
+      "options": [
+        "Paul planted, Apollos watered, and God made it grow",
+        "Apollos planted, Cephas watered, and Paul made it grow",
+        "Cephas planted, Timothy watered, and Apollos made it grow"
+      ],
+      "answer": 0,
+      "reference": "1 Corinthians 3:6",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "I planted the seed and Apollos watered it, but God made it grow."
+      },
+      "why": "Paul writes in 1 Corinthians 3:6: 'I planted the seed and Apollos watered it, but God made it grow.'",
+      "topics": [
+        "apollos",
+        "power",
+        "regeneration",
+        "works"
+      ]
+    },
+    {
+      "id": "1-corinthians-q05",
+      "chapter": 3,
+      "question": "What is the only foundation that can be laid for God's building in 1 Corinthians 3:11?",
+      "options": [
+        "The traditions of the elders",
+        "Jesus Christ",
+        "Human wisdom"
+      ],
+      "answer": 1,
+      "reference": "1 Corinthians 3:11",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "For no one can lay a foundation other than the one already laid, which is Jesus Christ."
+      },
+      "why": "1 Corinthians 3:11 states: 'For no one can lay a foundation other than the one already laid, which is Jesus Christ.'",
+      "topics": [
+        "church",
+        "cornerstone",
+        "doctrines",
+        "house"
+      ]
+    },
+    {
+      "id": "1-corinthians-q06",
+      "chapter": 5,
+      "question": "Who does Paul say has been sacrificed as our Passover lamb in 1 Corinthians 5:7?",
+      "options": [
+        "John the Baptist",
+        "Christ",
+        "Melchizedek"
+      ],
+      "answer": 1,
+      "reference": "1 Corinthians 5:7",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed."
+      },
+      "why": "In 1 Corinthians 5:7, Paul writes: 'For Christ, our Passover lamb, has been sacrificed.'",
+      "topics": [
+        "passover",
+        "leaven-yeast",
+        "corinth",
+        "jesus-the-christ"
+      ]
+    },
+    {
+      "id": "1-corinthians-q07",
+      "chapter": 6,
+      "question": "Why does Paul urge believers to glorify God with their bodies in 1 Corinthians 6:19–20?",
+      "options": [
+        "Because their body is a temple of the Holy Spirit and they were bought at a price",
+        "Because physical strength wins favor in Roman courts",
+        "Because the body needs no spiritual discipline"
+      ],
+      "answer": 0,
+      "reference": "1 Corinthians 6:19-20",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 19,
+        "verseEnd": 20,
+        "quote": "Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have received from God? You are not your own; you were bought at a price. Therefore glorify God with your body."
+      },
+      "why": "1 Corinthians 6:19–20 reminds believers that their body is a temple of the Holy Spirit and they were bought at a price.",
+      "topics": [
+        "holiness",
+        "holy-spirit",
+        "god",
+        "body"
+      ]
+    },
+    {
+      "id": "1-corinthians-q08",
+      "chapter": 8,
+      "question": "How does Paul contrast knowledge and love in 1 Corinthians 8:1?",
+      "options": [
+        "Knowledge builds up, but love puffs up",
+        "Knowledge puffs up, but love builds up",
+        "Knowledge endures, but love fades"
+      ],
+      "answer": 1,
+      "reference": "1 Corinthians 8:1",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Now about food sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up."
+      },
+      "why": "1 Corinthians 8:1 teaches: 'Knowledge puffs up, but love builds up.'",
+      "topics": [
+        "love",
+        "idolatry",
+        "wisdom",
+        "commandments"
+      ]
+    },
+    {
+      "id": "1-corinthians-q09",
+      "chapter": 9,
+      "question": "What kind of crown do believers compete for, in contrast to athletes in the games?",
+      "options": [
+        "A crown of silver",
+        "A crown that is imperishable",
+        "A crown of olive branches"
+      ],
+      "answer": 1,
+      "reference": "1 Corinthians 9:25",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 25,
+        "verseEnd": 25,
+        "quote": "Everyone who competes in the games trains with strict discipline. They do it for a crown that is perishable, but we do it for a crown that is imperishable."
+      },
+      "why": "In 1 Corinthians 9:25, Paul says athletes train for a perishable crown, 'but we do it for a crown that is imperishable.'",
+      "topics": [
+        "crown",
+        "war",
+        "self-denial",
+        "temperance"
+      ]
+    },
+    {
+      "id": "1-corinthians-q10",
+      "chapter": 10,
+      "question": "What does 1 Corinthians 10:13 promise that a faithful God will provide when you are tempted?",
+      "options": [
+        "An escape, so that you can stand up under it",
+        "Immediate earthly riches",
+        "Exemption from all trials"
+      ],
+      "answer": 0,
+      "reference": "1 Corinthians 10:13",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "No temptation has seized you except what is common to man. And God is faithful; He will not let you be tempted beyond what you can bear. But when you are tempted, He will also provide an escape, so that you can stand up under it."
+      },
+      "why": "1 Corinthians 10:13 promises that God is faithful and 'will also provide an escape, so that you can stand up under it.'",
+      "topics": [
+        "temptation",
+        "god",
+        "grace-of-god",
+        "backsliders"
+      ]
+    },
+    {
+      "id": "1-corinthians-q11",
+      "chapter": 11,
+      "question": "What do believers proclaim every time they eat the bread and drink the cup of the Lord's Supper?",
+      "options": [
+        "The Lord's death until He comes",
+        "The founding of Corinth",
+        "The end of the Mosaic calendar"
+      ],
+      "answer": 0,
+      "reference": "1 Corinthians 11:26",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 26,
+        "verseEnd": 26,
+        "quote": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes."
+      },
+      "why": "1 Corinthians 11:26 says: 'For as often as you eat this bread and drink this cup, you proclaim the Lord's death until He comes.'",
+      "topics": [
+        "eucharist-the-lords-supper",
+        "corinth",
+        "memorial",
+        "faith"
+      ]
+    },
+    {
+      "id": "1-corinthians-q12",
+      "chapter": 12,
+      "question": "To what does Paul compare Christ and the church with its many different gifts in 1 Corinthians 12:12?",
+      "options": [
+        "A single stone pillar",
+        "One body composed of many parts",
+        "A fleet of separate ships"
+      ],
+      "answer": 1,
+      "reference": "1 Corinthians 12:12",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "The body is a unit, though it is composed of many parts. And although its parts are many, they all form one body. So it is with Christ."
+      },
+      "why": "1 Corinthians 12:12 explains that the body is a unit composed of many parts, and 'So it is with Christ.'",
+      "topics": [
+        "church",
+        "communion",
+        "fellowship",
+        "righteous"
+      ]
+    },
+    {
+      "id": "1-corinthians-q13",
+      "chapter": 13,
+      "question": "Of faith, hope, and love in 1 Corinthians 13:13, which does Paul say is the greatest?",
+      "options": [
+        "Faith",
+        "Hope",
+        "Love"
+      ],
+      "answer": 2,
+      "reference": "1 Corinthians 13:13",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "And now these three remain: faith, hope, and love; but the greatest of these is love."
+      },
+      "why": "1 Corinthians 13:13 concludes: 'And now these three remain: faith, hope, and love; but the greatest of these is love.'",
+      "topics": [
+        "hope",
+        "love",
+        "charitableness",
+        "readings-select"
+      ]
+    },
+    {
+      "id": "1-corinthians-q14",
+      "chapter": 15,
+      "question": "What did Paul pass on 'as of first importance' in 1 Corinthians 15:3–4?",
+      "options": [
+        "That Christ died for our sins, was buried, and was raised on the third day according to the Scriptures",
+        "That believers should memorize Greek rhetoric",
+        "That every church should build a stone basilica"
+      ],
+      "answer": 0,
+      "reference": "1 Corinthians 15:3-4",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 3,
+        "verseEnd": 4,
+        "quote": "For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,"
+      },
+      "why": "1 Corinthians 15:3–4 summarizes the core gospel: Christ died for our sins, was buried, and was raised on the third day according to the Scriptures.",
+      "topics": [
+        "jesus-the-christ",
+        "word-of-god",
+        "zeal-religious",
+        "atonement"
+      ]
+    },
+    {
+      "id": "1-corinthians-q15",
+      "chapter": 16,
+      "question": "In which city does Paul say he will stay until Pentecost while writing 1 Corinthians?",
+      "options": [
+        "Athens",
+        "Ephesus",
+        "Rome"
+      ],
+      "answer": 1,
+      "reference": "1 Corinthians 16:8",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "But I will stay in Ephesus until Pentecost,"
+      },
+      "why": "In 1 Corinthians 16:8, Paul writes: 'But I will stay in Ephesus until Pentecost.'",
+      "topics": [
+        "paul",
+        "pentecost",
+        "communion"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cross-and-unity-cp",
+      "title": "The Cross & Unity (Chapters 1–4)",
+      "chapterStart": 1,
+      "chapterEnd": 4,
+      "lastSceneId": "1-corinthians-servants-and-stewards-of-christ",
+      "questions": [
+        {
+          "id": "1-corinthians-cp1-01",
+          "chapter": 1,
+          "question": "According to the Scripture Paul quotes in 1 Corinthians 1:31, in whom should the one who boasts boast?",
+          "options": [
+            "In the Lord",
+            "In his teacher",
+            "In his wealth"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 1:31",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 31,
+            "verseEnd": 31,
+            "quote": "Therefore, as it is written: “Let him who boasts boast in the Lord.”"
+          },
+          "why": "1 Corinthians 1:31 quotes Jeremiah 9:24: 'Let him who boasts boast in the Lord.'",
+          "topics": [
+            "boasting",
+            "jesus-the-christ"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp1-02",
+          "chapter": 2,
+          "question": "How has God revealed to believers what no eye has seen and no ear has heard?",
+          "options": [
+            "Through royal decrees",
+            "By His Spirit",
+            "Through earthly signs alone"
+          ],
+          "answer": 1,
+          "reference": "1 Corinthians 2:9-10",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 9,
+            "verseEnd": 10,
+            "quote": "Rather, as it is written: “No eye has seen, no ear has heard, no heart has imagined, what God has prepared for those who love Him.” But God has revealed it to us by the Spirit. The Spirit searches all things, even the deep things of God."
+          },
+          "why": "1 Corinthians 2:10 says: 'But God has revealed it to us by the Spirit.'",
+          "topics": [
+            "wisdom",
+            "god",
+            "holy-spirit",
+            "ignorance"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp1-03",
+          "chapter": 3,
+          "question": "What does Paul remind the Corinthian believers that they collectively are in 1 Corinthians 3:16?",
+          "options": [
+            "God's temple, where God's Spirit dwells",
+            "An independent guild",
+            "A philosophical academy"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 3:16",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?"
+          },
+          "why": "1 Corinthians 3:16 asks: 'Do you not know that you yourselves are God's temple, and that God's Spirit dwells in you?'",
+          "topics": [
+            "temple",
+            "holy-spirit",
+            "holiness",
+            "body"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp1-04",
+          "chapter": 4,
+          "question": "Whom did Paul send to Corinth to remind them of his way of life in Christ Jesus?",
+          "options": [
+            "Timothy",
+            "Mark",
+            "Luke"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 4:17",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "That is why I have sent you Timothy, my beloved and faithful child in the Lord. He will remind you of my way of life in Christ Jesus, which is exactly what I teach everywhere in every church."
+          },
+          "why": "In 1 Corinthians 4:17, Paul says he sent Timothy, his beloved and faithful child in the Lord.",
+          "topics": [
+            "timothy",
+            "zeal-religious",
+            "faith",
+            "love"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp1-05",
+          "chapter": 4,
+          "question": "According to 1 Corinthians 4:20, the kingdom of God is not a matter of talk, but of what?",
+          "options": [
+            "Power",
+            "Debate",
+            "Status"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 4:20",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "For the kingdom of God is not a matter of talk but of power."
+          },
+          "why": "1 Corinthians 4:20 states: 'For the kingdom of God is not a matter of talk but of power.'",
+          "topics": [
+            "power",
+            "gospel",
+            "righteousness",
+            "zeal-religious"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holiness-and-freedom-cp",
+      "title": "Holiness, Calling & Freedom (Chapters 5–9)",
+      "chapterStart": 5,
+      "chapterEnd": 9,
+      "lastSceneId": "1-corinthians-running-for-an-imperishable-crown",
+      "questions": [
+        {
+          "id": "1-corinthians-cp2-01",
+          "chapter": 5,
+          "question": "What everyday baking image does Paul use in 1 Corinthians 5:6 to warn about tolerating sin in the church?",
+          "options": [
+            "A little leaven works through the whole batch of dough",
+            "Water cools a hot oven",
+            "Salt melts in rainwater"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 5:6",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Your boasting is not good. Do you not know that a little leaven works through the whole batch of dough?"
+          },
+          "why": "1 Corinthians 5:6 warns: 'Do you not know that a little leaven works through the whole batch of dough?'",
+          "topics": [
+            "leaven-yeast",
+            "church",
+            "sin",
+            "corinth"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp2-02",
+          "chapter": 6,
+          "question": "In 1 Corinthians 6:11, what three things does Paul say happened to the believers in the name of the Lord Jesus Christ and by the Spirit?",
+          "options": [
+            "They were washed, sanctified, and justified",
+            "They were crowned, promoted, and enriched",
+            "They were exiled, tested, and forgotten"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 6:11",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "And that is what some of you were. But you were washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by the Spirit of our God."
+          },
+          "why": "1 Corinthians 6:11 declares: 'But you were washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by the Spirit of our God.'",
+          "topics": [
+            "holy-spirit",
+            "corinth",
+            "salvation",
+            "sin"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp2-03",
+          "chapter": 7,
+          "question": "What general rule does Paul give in 1 Corinthians 7:17 for all the churches regarding one's life situation?",
+          "options": [
+            "Each one should lead the life that the Lord has assigned to him and to which God has called him",
+            "Everyone must relocate to Jerusalem",
+            "Everyone must abandon their trade immediately"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 7:17",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "Regardless, each one should lead the life that the Lord has assigned to him and to which God has called him. This is what I prescribe in all the churches."
+          },
+          "why": "1 Corinthians 7:17 instructs each believer to lead the life the Lord assigned and to which God called them.",
+          "topics": [
+            "church",
+            "contentment",
+            "divorce",
+            "marriage"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp2-04",
+          "chapter": 8,
+          "question": "What is Paul willing to do if what he eats causes his brother to stumble?",
+          "options": [
+            "Argue his right in public",
+            "Never eat meat again",
+            "Leave the church"
+          ],
+          "answer": 1,
+          "reference": "1 Corinthians 8:13",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "Therefore, if what I eat causes my brother to stumble, I will never eat meat again, so that I will not cause him to stumble."
+          },
+          "why": "In 1 Corinthians 8:13, Paul writes: 'Therefore, if what I eat causes my brother to stumble, I will never eat meat again.'",
+          "topics": [
+            "evil",
+            "idolatry",
+            "temptation",
+            "commandments"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp2-05",
+          "chapter": 9,
+          "question": "Why did Paul become 'all things to all men' in 1 Corinthians 9:22?",
+          "options": [
+            "So that by all possible means he might save some",
+            "To win popularity in Corinth",
+            "To avoid traveling"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 9:22",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "To the weak I became weak, to win the weak. I have become all things to all people so that by all possible means I might save some."
+          },
+          "why": "1 Corinthians 9:22 says: 'I have become all things to all men, so that by all possible means I might save some.'",
+          "topics": [
+            "minister-christian",
+            "diplomacy",
+            "tact",
+            "unselfishness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table-body-and-love-cp",
+      "title": "The Lord's Table, One Body & Love (Chapters 10–14)",
+      "chapterStart": 10,
+      "chapterEnd": 14,
+      "lastSceneId": "1-corinthians-building-up-the-church-in-worship",
+      "questions": [
+        {
+          "id": "1-corinthians-cp3-01",
+          "chapter": 10,
+          "question": "Who does Paul say the spiritual rock that accompanied Israel in the wilderness was?",
+          "options": [
+            "Moses",
+            "Christ",
+            "Aaron"
+          ],
+          "answer": 1,
+          "reference": "1 Corinthians 10:4",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "and drank the same spiritual drink; for they drank from the spiritual rock that accompanied them, and that rock was Christ."
+          },
+          "why": "1 Corinthians 10:4 explains: 'for they drank from the spiritual rock that accompanied them, and that rock was Christ.'",
+          "topics": [
+            "rock",
+            "symbols-and-similitudes",
+            "jesus-the-christ",
+            "backsliders"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp3-02",
+          "chapter": 11,
+          "question": "When Jesus broke the bread on the night He was betrayed, what did He say it represented?",
+          "options": [
+            "'This is My body, which is for you; do this in remembrance of Me.'",
+            "'This is the harvest of Judea.'",
+            "'This is the bread of the wilderness.'"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 11:24",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.”"
+          },
+          "why": "1 Corinthians 11:24 records Jesus's words: 'This is My body, which is for you; do this in remembrance of Me.'",
+          "topics": [
+            "bread",
+            "corinth",
+            "prayer",
+            "eucharist-the-lords-supper"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp3-03",
+          "chapter": 12,
+          "question": "According to 1 Corinthians 12:26, what happens when one part of the body suffers?",
+          "options": [
+            "The other parts ignore it",
+            "Every part suffers with it",
+            "It is removed from the body"
+          ],
+          "answer": 1,
+          "reference": "1 Corinthians 12:26",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "If one part suffers, every part suffers with it; if one part is honored, every part rejoices with it."
+          },
+          "why": "1 Corinthians 12:26 says: 'If one part suffers, every part suffers with it; if one part is honored, every part rejoices with it.'",
+          "topics": [
+            "church",
+            "joy",
+            "charism"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp3-04",
+          "chapter": 13,
+          "question": "With which two qualities does Paul open his description of love in 1 Corinthians 13:4?",
+          "options": [
+            "Love is patient, love is kind",
+            "Love is loud, love is swift",
+            "Love is proud, love is strict"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 13:4",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Love is patient, love is kind. It does not envy, it does not boast, it is not proud."
+          },
+          "why": "1 Corinthians 13:4 begins: 'Love is patient, love is kind.'",
+          "topics": [
+            "love",
+            "envy",
+            "humility",
+            "kindness"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp3-05",
+          "chapter": 14,
+          "question": "How does Paul instruct that everything in the worship gathering be done in 1 Corinthians 14:40?",
+          "options": [
+            "In a fitting and orderly way",
+            "As quickly as possible",
+            "In complete silence"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 14:40",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 40,
+            "verseEnd": 40,
+            "quote": "But everything must be done in a proper and orderly manner."
+          },
+          "why": "1 Corinthians 14:40 concludes: 'But everything must be done in a fitting and orderly way.'",
+          "topics": [
+            "corinth",
+            "church",
+            "worship",
+            "language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resurrection-and-love-cp",
+      "title": "Resurrection Victory & Stand Firm (Chapters 15–16)",
+      "chapterStart": 15,
+      "chapterEnd": 16,
+      "lastSceneId": "1-corinthians-generosity-ephesus-and-stand-firm",
+      "questions": [
+        {
+          "id": "1-corinthians-cp4-01",
+          "chapter": 15,
+          "question": "To how many brothers at the same time did the risen Christ appear in 1 Corinthians 15:6?",
+          "options": [
+            "Twelve",
+            "Seventy",
+            "More than five hundred"
+          ],
+          "answer": 2,
+          "reference": "1 Corinthians 15:6",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "After that, He appeared to more than five hundred brothers at once, most of whom are still living, though some have fallen asleep."
+          },
+          "why": "1 Corinthians 15:6 records that He appeared to more than five hundred brothers at once, most of whom were still alive.",
+          "topics": [
+            "jesus-the-christ",
+            "death",
+            "zeal-religious",
+            "resurrection"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp4-02",
+          "chapter": 15,
+          "question": "What is the last enemy to be destroyed according to 1 Corinthians 15:26?",
+          "options": [
+            "Death",
+            "Famine",
+            "Exile"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 15:26",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "The last enemy to be destroyed is death."
+          },
+          "why": "1 Corinthians 15:26 declares: 'The last enemy to be destroyed is death.'",
+          "topics": [
+            "death",
+            "jesus-the-christ",
+            "resurrection",
+            "body"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp4-03",
+          "chapter": 15,
+          "question": "Because of the resurrection, what assurance does Paul give believers in 1 Corinthians 15:58?",
+          "options": [
+            "Their labor in the Lord is not in vain",
+            "They will never face hardship",
+            "They will rule earthly kingdoms"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 15:58",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 58,
+            "verseEnd": 58,
+            "quote": "Therefore, my beloved brothers, be steadfast and immovable. Always excel in the work of the Lord, because you know that your labor in the Lord is not in vain."
+          },
+          "why": "1 Corinthians 15:58 encourages believers to stand firm, 'because you know that your labor in the Lord is not in vain.'",
+          "topics": [
+            "diligence",
+            "perseverance",
+            "stability",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp4-04",
+          "chapter": 16,
+          "question": "On which day of the week did Paul instruct each believer to set aside a sum of money for the collection?",
+          "options": [
+            "On the first day of every week",
+            "On the last day of each month",
+            "Once a year at Passover"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 16:2",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "On the first day of every week, each of you should set aside a portion of his income, saving it up, so that when I come no collections will be needed."
+          },
+          "why": "1 Corinthians 16:2 instructs: 'On the first day of every week, each of you should set aside a portion of his income.'",
+          "topics": [
+            "alms",
+            "beneficence",
+            "blessing",
+            "god"
+          ]
+        },
+        {
+          "id": "1-corinthians-cp4-05",
+          "chapter": 16,
+          "question": "With what short command does Paul sum up his closing charge in 1 Corinthians 16:14?",
+          "options": [
+            "Do everything in love",
+            "Speak only in parables",
+            "Keep to yourselves"
+          ],
+          "answer": 0,
+          "reference": "1 Corinthians 16:13-14",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 13,
+            "verseEnd": 14,
+            "quote": "Be on the alert. Stand firm in the faith. Be men of courage. Be strong. Do everything in love."
+          },
+          "why": "1 Corinthians 16:13–14 charges: 'Be on the alert. Stand firm in the faith. Be men of courage. Be strong. Do everything in love.'",
+          "topics": [
+            "courage",
+            "love",
+            "commandments",
+            "war"
+          ]
+        }
+      ]
+    }
+  ]
+}

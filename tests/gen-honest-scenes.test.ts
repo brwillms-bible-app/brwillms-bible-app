@@ -27,12 +27,12 @@ function officialGenesis(): Map<string, string> {
 }
 
 describe("honest-preview Genesis 1–50", () => {
-  it("scopes v1 to Genesis 1–50 with 74 scenes and 92 cards", () => {
+  it("scopes v1 to Genesis 1–50 with 74 scenes and 91 cards", () => {
     expect(GENESIS_RANGE.chapters).toEqual([1, 50]);
     expect(SCOPE_LABEL).toBe("Genesis 1–50");
     expect(V1_SCENE_IDS).toHaveLength(74);
-    expect(V1_CARD_IDS).toHaveLength(92);
-    expect(visibleCardsForBook("genesis")).toHaveLength(92);
+    expect(V1_CARD_IDS).toHaveLength(91);
+    expect(visibleCardsForBook("genesis")).toHaveLength(91);
   });
 
   it("chains prev/next with no scene-level skips from Day One through Meant for Good", () => {

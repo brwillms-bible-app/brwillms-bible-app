@@ -72,13 +72,13 @@ describe("My Album as the media home (version A)", () => {
     expect(books.every((book) => book.maps.length > 0)).toBe(true);
   });
 
-  it("lists character portraits once for the narrator, the LORD, and Jesus", () => {
+  it("lists character portraits once for the LORD and Jesus, and never the narrator", () => {
     const portraits = albumPortraitCards();
     expect(portraits.length).toBeGreaterThan(0);
     expect(portraits.every((card) => card.type === "character")).toBe(true);
     expect(portraits.every((card) => cardFrontVisual(card).kind === "photo")).toBe(true);
     const byPerson = (id: string) => portraits.filter((card) => card.characterId === id);
-    expect(byPerson("narrator")).toHaveLength(1);
+    expect(byPerson("narrator")).toHaveLength(0);
     expect(byPerson("the_lord")).toHaveLength(1);
     expect(byPerson("jesus")).toHaveLength(1);
     expect(portraits.some((card) => card.characterId === "adam" || card.id === "char-adam")).toBe(true);

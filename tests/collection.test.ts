@@ -55,7 +55,6 @@ describe("Genesis collection cards", () => {
     }
     const characterIds = characterCards(bookId).map((c) => c.characterId);
     for (const id of [
-      "narrator",
       "the_lord",
       "adam",
       "eve",

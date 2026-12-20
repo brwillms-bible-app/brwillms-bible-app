@@ -34,7 +34,7 @@ describe("Emmaus Genesis 1–50 scope (v1 Genesis 1–3 plus 4–10 plus 11–25
   it("defines a Genesis 1–50 range and keeps paused cards instead of deleting them", () => {
     expect(GENESIS_RANGE).toEqual({ book: "genesis", chapters: [1, 50] });
     expect(SCOPE_LABEL).toBe("Genesis 1–50");
-    expect(V1_CARD_IDS).toHaveLength(92);
+    expect(V1_CARD_IDS).toHaveLength(91);
     expect(V1_SCENE_IDS).toHaveLength(74);
     expect(V1_SCENE_IDS[0]).toBe("creation-light");
     expect(V1_SCENE_IDS.at(-1)).toBe("meant-for-good");
@@ -51,7 +51,7 @@ describe("Emmaus Genesis 1–50 scope (v1 Genesis 1–3 plus 4–10 plus 11–25
     if (!raw) throw new Error("missing raw genesis");
     expect(raw.scenes).toHaveLength(74);
     expect(raw.scenes.map((s) => s.id)).toEqual(expect.arrayContaining(["tower-of-babel", "abram-called", "jacob-wrestles", "joseph-to-egypt"]));
-    expect(cardsForBook("genesis")).toHaveLength(93);
+    expect(cardsForBook("genesis")).toHaveLength(92);
     expect(cardsForBook("genesis").map((c) => c.id)).toEqual(
       expect.arrayContaining(["char-cain", "place-babel", "promise-meant-for-good", "journey-haran-to-canaan"]),
     );

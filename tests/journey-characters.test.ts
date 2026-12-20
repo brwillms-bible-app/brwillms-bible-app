@@ -60,7 +60,8 @@ describe("Journey character cards are scoped to the open book", () => {
     expect(exodusJourney.map((item) => item.id)).toContain("char-moses-test");
     const shared = new Set(["char-narrator", "char-the_lord"]);
     expect(exodusJourney.every((item) => bookSlugForCard(item) === "exodus" || shared.has(item.id))).toBe(true);
-    expect(exodusJourney.map((item) => item.id)).toEqual(expect.arrayContaining(["char-narrator", "char-the_lord"]));
+    expect(exodusJourney.map((item) => item.id)).toEqual(expect.arrayContaining(["char-the_lord"]));
+    expect(exodusJourney.map((item) => item.id)).not.toContain("char-narrator");
 
     // My Collection is the full archive and is not filtered by the Journey book.
     const collection = visibleCardsForBook("genesis");

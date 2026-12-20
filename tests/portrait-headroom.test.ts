@@ -13,7 +13,6 @@ describe("character portrait headroom", () => {
   it("keeps Barry's reported standing portraits focused near the top of the frame", () => {
     // Jacob is given extra top padding (16%) at Barry's request.
     const expected: Record<string, { maxY: number }> = {
-      "char-narrator": { maxY: 16 },
       "char-adam": { maxY: 26 },
       "char-jacob": { maxY: 16 },
       "char-moses": { maxY: 1 },

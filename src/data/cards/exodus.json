@@ -572,6 +572,20 @@
       "portraitPosition": "50% 12%"
     },
     {
+      "id": "char-oholiab",
+      "title": "Oholiab",
+      "type": "character",
+      "bookId": "exodus",
+      "sceneId": "exodus-bezalel-and-oholiab",
+      "passageRef": "Exodus 35:34",
+      "blurb": "A craftsman of the tribe of Dan, a skilled engraver, designer, and weaver of blue, purple, and scarlet yarn, who works and teaches beside Bezalel.",
+      "keyMoment": "And the LORD has given both him and Oholiab son of Ahisamach, of the tribe of Dan, the ability to teach others. (Exodus 35:34)",
+      "era": "Sinai",
+      "characterId": "oholiab",
+      "portrait": "/art/vignettes/exodus/char-oholiab.webp",
+      "portraitPosition": "50% 4%"
+    },
+    {
       "id": "moment-the-golden-calf",
       "title": "The Golden Calf",
       "type": "moment",
@@ -790,6 +804,20 @@
       "portrait": "/art/vignettes/exodus/char-miriam.webp",
       "portraitPosition": "50% 0%",
       "reuseNote": "Same person as Miriam in Numbers; this portrait is shared across both books."
+    },
+    {
+      "id": "char-pharaohs-daughter",
+      "title": "Pharaoh's daughter",
+      "type": "character",
+      "bookId": "exodus",
+      "sceneId": "exodus-the-birth-of-moses",
+      "passageRef": "Exodus 2:5",
+      "blurb": "The Egyptian princess who finds baby Moses in a basket among the reeds, has compassion on him, and raises him as her own son.",
+      "keyMoment": "When she opened it, she saw the child, and behold, the little boy was crying. So she had compassion on him and said, “This is one of the Hebrew children.” (Exodus 2:6)",
+      "era": "Egypt",
+      "characterId": "pharaohs-daughter",
+      "portrait": "/art/vignettes/exodus/char-pharaohs-daughter.webp",
+      "portraitPosition": "50% 4%"
     },
     {
       "id": "char-pharaoh-exodus",

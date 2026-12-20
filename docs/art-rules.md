@@ -40,3 +40,7 @@ Record a short age-and-appearance note in the character's art brief, with the BS
 ## Living scenery for all portraits and cards (added Dec 20, 2026)
 - **No flat studio-style headshots or plain-backdrop portraits.** Every character portrait and card painting must depict the person in a living, story-rich biblical setting with real scenery and environmental action/context in the background.
 - Frame portraits vertically at `857×1200` (`5:7`) with a `480×672` `-phone.webp` companion, leaving generous headroom (head and shoulders comfortably below the top fifth) so card crops never clip the subject.
+
+## The Narrator is not a person or a card (added Dec 20, 2026)
+- The Narrator ("Narrator guide", `char-narrator`) is only the audio narration voice. It never appears in any book's People/Cast lists, My Album, Portraits, or collectible character cards, and has no person page.
+- The narrator roster entry stays in `src/data/cast/*.json` and the narration/voice data so audio narration and the speaker check keep working unchanged.

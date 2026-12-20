@@ -4,19 +4,6 @@
   "bookName": "Genesis",
   "cards": [
     {
-      "id": "char-narrator",
-      "title": "Narrator guide",
-      "type": "character",
-      "bookId": "genesis",
-      "sceneId": "creation-light",
-      "passageRef": "Genesis 1:1",
-      "blurb": "A friendly modern guide who walks with you through the story, starting at the very first verse.",
-      "keyMoment": "He helps you begin at Genesis 1:1, when God creates the heavens and the earth.",
-      "characterId": "narrator",
-      "era": "Guide",
-      "reuseNote": "Same character as the narrator guide in Numbers and the other books; this portrait is shared with Numbers and the other books."
-    },
-    {
       "id": "char-the_lord",
       "title": "The LORD",
       "type": "character",

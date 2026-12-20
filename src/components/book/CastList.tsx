@@ -59,25 +59,8 @@ function CastTradingInner({
         <p className="muted" data-testid="journey-characters-empty">No characters for this book yet.</p>
       ) : (
         <ul className="cast-card-grid">
-          {(() => {
-            const narrator = cards.find((card) => card.characterId === "narrator");
-            if (!narrator) return null;
-            const state = cardState(narrator, completedSceneIds, scenes);
-            const scene = sceneForCard(narrator, scenesForEvaluatingCard(narrator, scenes));
-            return (
-              <li key={narrator.id}>
-                <TradingCard
-                  card={narrator}
-                  state={state}
-                  sceneTitle={scene?.title}
-                  sceneHref={scene?.status === "built" ? `/scene/${scene.id}` : undefined}
-                  onActivate={() => onHighlightScenes?.(scene ? [scene.id] : [])}
-                />
-              </li>
-            );
-          })()}
           {people.map((person) => {
-            // The narrator card is always shown first (above), so skip a roster entry for it.
+            // The Narrator is only the audio narration voice, never a card in People/Cast (Barry, Dec 20 2026).
             if (person.id === "narrator") return null;
             const card = personCard(person, cards);
             if (!card) return null;

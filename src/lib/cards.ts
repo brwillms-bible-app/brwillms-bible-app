@@ -525,6 +525,8 @@ export function cardForCastPerson(
   person: { id: string; cardId?: string },
   bookCards: CollectionCard[],
 ): CollectionCard | undefined {
+  // The Narrator is only the audio narration voice, never a People/Cast entry or collectible card (Barry, Dec 20 2026).
+  if (person.id === "narrator") return undefined;
   const sharedId = sharedCastCardId(person.id, person.cardId);
   if (sharedId) return getCollectionCard(sharedId) ?? bookCards.find((card) => card.id === sharedId);
   return bookCards.find((card) => card.characterId === person.id);
@@ -541,6 +543,7 @@ export function characterCardsForJourney(
   const seen = new Set(bookCards.map((card) => card.id));
   const shared: CollectionCard[] = [];
   for (const person of people) {
+    if (person.id === "narrator") continue;
     const sharedId = sharedCastCardId(person.id, person.cardId);
     if (!sharedId || seen.has(sharedId)) continue;
     const card = getCollectionCard(sharedId) ?? cards.find((c) => c.id === sharedId);

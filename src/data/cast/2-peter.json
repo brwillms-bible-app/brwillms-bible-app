@@ -1,0 +1,52 @@
+{
+  "_note": "Cast for the Book of 2 Peter (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "simon-peter-apostle",
+      "name": "Simon Peter",
+      "role": "Servant and apostle of Jesus Christ, eyewitness of Christ's majesty on the holy mountain, who writes near the end of his life to stir believers to remember the truth, grow in godliness, and hold fast against false teachers and scoffers.",
+      "firstAppearance": "2 Peter 1:1",
+      "sceneIds": [
+        "2-peter-greeting-and-precious-promises",
+        "2-peter-make-every-effort-to-grow",
+        "2-peter-eyewitnesses-of-his-majesty",
+        "2-peter-false-teachers-and-gods-judgment",
+        "2-peter-the-way-of-balaam",
+        "2-peter-scoffers-and-the-day-of-the-lord",
+        "2-peter-new-heaven-and-new-earth"
+      ],
+      "cardId": "char-simon-peter-apostle"
+    },
+    {
+      "id": "noah-preacher-of-righteousness",
+      "name": "Noah",
+      "role": "Preacher of righteousness whom God preserved with his family, eight in all, when He brought the flood on the ancient ungodly world—Peter's example that the Lord knows how to rescue the godly.",
+      "firstAppearance": "2 Peter 2:5",
+      "sceneIds": [
+        "2-peter-false-teachers-and-gods-judgment",
+        "2-peter-scoffers-and-the-day-of-the-lord"
+      ],
+      "cardId": "char-noah-preacher-of-righteousness"
+    },
+    {
+      "id": "lot-rescued-from-sodom",
+      "name": "Lot",
+      "role": "A righteous man living in Sodom, distressed by the lawless deeds he saw and heard, whom God rescued when He condemned Sodom and Gomorrah to destruction.",
+      "firstAppearance": "2 Peter 2:7",
+      "sceneIds": [
+        "2-peter-false-teachers-and-gods-judgment"
+      ],
+      "cardId": "char-lot-rescued-from-sodom"
+    },
+    {
+      "id": "balaam-son-of-beor",
+      "name": "Balaam son of Beor",
+      "role": "The prophet who loved the wages of wickedness and was rebuked for his wrongdoing by his donkey; Peter names the false teachers' greed as following 'the way of Balaam.'",
+      "firstAppearance": "2 Peter 2:15",
+      "sceneIds": [
+        "2-peter-the-way-of-balaam"
+      ],
+      "cardId": "char-balaam-son-of-beor"
+    }
+  ]
+}

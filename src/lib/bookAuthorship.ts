@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  "2-peter": {
+    writtenBy: "Simon Peter, 'a servant and apostle of Jesus Christ' (1:1), an eyewitness of Christ's majesty on the holy mountain (1:16–18), writing near the end of his life (1:14).",
+    transmitted:
+      "Written around AD 64–68; Papyrus 72 (P72, Bodmer VIII, 3rd–4th century) is the oldest surviving copy of 2 Peter, and the letter was received into the New Testament canon.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

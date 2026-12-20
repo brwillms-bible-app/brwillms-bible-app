@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // 2 Peter
+  "2-peter-greeting-and-precious-promises": "city",
+  "2-peter-make-every-effort-to-grow": "city",
+  "2-peter-eyewitnesses-of-his-majesty": "wilderness",
+  "2-peter-false-teachers-and-gods-judgment": "city",
+  "2-peter-the-way-of-balaam": "wilderness",
+  "2-peter-scoffers-and-the-day-of-the-lord": "city",
+  "2-peter-new-heaven-and-new-earth": "sea",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -169,6 +169,13 @@ interface Props {
    * such as the Sea of Galilee is framed with its shoreline towns instead of open water.
    */
   frame?: [number, number][];
+  /**
+   * Option 4 (crowded maps): quiet micro-dots. Unselected pins shrink to small, low-contrast dots with no
+   * name pills. `layerPlaces` lists the active story layer's places, which show as full-color dots; null or
+   * undefined (the "All" chip) keeps every unselected pin quiet. Tapping a pin spotlights it: gold halo pin,
+   * crisp name pill (with its connector line when the pill is moved), and `onSpotlight` tells the parent.
+   */
+  density?: { layerPlaces?: string[] | null; spotlight?: string | null; onSpotlight?: (name: string | null) => void };
 }
 
 const DEFAULT_ROUTE_COLOR = "#a5502e";
@@ -189,10 +196,19 @@ function collapseAttribution(container: HTMLElement) {
 }
 
 /** MapLibre GL JS map with markers and one or more dashed route lines. */
-export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame }: Props) {
+export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame, density }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const popupLayer = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
+  const densityRef = useRef(density);
+  densityRef.current = density;
+  const applyDensityRef = useRef<(() => void) | null>(null);
+  const densityOn = Boolean(density);
+  const densityLayerKey = density?.layerPlaces ? density.layerPlaces.join("|") : "";
+  const densitySpotlight = density?.spotlight ?? null;
+  useEffect(() => {
+    applyDensityRef.current?.();
+  }, [densityOn, densityLayerKey, densitySpotlight]);
 
   useEffect(() => {
     if (!container.current) return;
@@ -552,6 +568,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           return popup.setDOMContent(box);
         };
         const placed: {
+          name?: string;
           marker: import("maplibre-gl").Marker;
           labelMarker?: import("maplibre-gl").Marker;
           labelEl?: HTMLElement;
@@ -673,14 +690,24 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             },
             true,
           );
+          if (densityRef.current) {
+            el.dataset.place = p.name;
+            el.addEventListener("click", (event) => {
+              if (!clickIsTap(el, event)) return;
+              const current = densityRef.current?.spotlight ?? null;
+              densityRef.current?.onSpotlight?.(current === p.name ? null : p.name);
+            });
+          }
           el.addEventListener("mouseenter", () => raisePin(pin));
           el.addEventListener("focus", () => raisePin(pin));
           // Every place gets a pill (map place standard), unless the map names its 2–3 focus pills
           // (Table of Nations); then other pins stay pin-only and their card shows the name.
-          const showPill = !pillPlaces?.length || pillPlaces.includes(p.name);
-          const popup = showPill
-            ? makePopup(p.name, p.note, p.action, p.scenes)
-            : makePopup(p.name, p.note, p.action, p.scenes, true);
+          const showPill = !pillPlaces?.length || pillPlaces.includes(p.name) || Boolean(densityRef.current);
+          const popup = densityRef.current
+            ? null
+            : showPill
+              ? makePopup(p.name, p.note, p.action, p.scenes)
+              : makePopup(p.name, p.note, p.action, p.scenes, true);
           const marker = new maplibregl.Marker({ element: pin })
             .setLngLat([p.lng, p.lat])
             .addTo(m);
@@ -712,6 +739,11 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             if (!clickIsTap(pill, event)) return;
             // Open the card directly. Forwarding a synthetic click to the pin does not work after a
             // real press, because MapLibre drops clicks that follow a press it did not see end on the map.
+            if (densityRef.current) {
+              const current = densityRef.current.spotlight ?? null;
+              densityRef.current.onSpotlight?.(current === p.name ? null : p.name);
+              return;
+            }
             const own = marker.getPopup();
             if (!own) return;
             if (own.isOpen()) own.remove();
@@ -731,13 +763,13 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           label.style.zIndex = "1";
           const labelMarker = new maplibregl.Marker({ element: label, anchor: "top", offset: [0, 10] }).setLngLat([p.lng, p.lat]).addTo(m);
           label.tabIndex = -1;
-          placed.push({ marker, labelMarker, labelEl: lab, el, pill, lng: p.lng, lat: p.lat });
+          placed.push({ name: p.name, marker, labelMarker, labelEl: lab, el, pill, lng: p.lng, lat: p.lat });
           } else {
             if (popup) {
               popup.on("open", () => selectPlaced(marker));
               popup.on("close", () => el.setAttribute("aria-expanded", "false"));
             }
-            placed.push({ marker, el, lng: p.lng, lat: p.lat });
+            placed.push({ name: p.name, marker, el, lng: p.lng, lat: p.lat });
           }
         }
 
@@ -864,7 +896,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           const labelOffsets = placeLabels(
             finalPins,
             placed.map((item) =>
-              item.labelEl && item.pill
+              item.labelEl && item.pill && !(densityRef.current && item.labelMarker?.getElement().style.display === "none")
                 ? { width: Math.max(item.labelEl.offsetWidth, item.pill.offsetWidth) || 60, height: Math.max(item.labelEl.offsetHeight, item.pill.offsetHeight) || 18 }
                 : { width: 0, height: 0 },
             ),
@@ -872,6 +904,21 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             frame,
             reserved,
           );
+          // Option 4: keep the one visible spotlight pill fully inside the map frame.
+          if (densityRef.current?.spotlight) {
+            placed.forEach((item, i) => {
+              if (!item.labelEl || !item.labelMarker || item.name !== densityRef.current?.spotlight) return;
+              const w = item.pill?.offsetWidth || item.labelEl.offsetWidth;
+              if (!w) return;
+              const off = labelOffsets[i] ?? [0, PIN_HIT_RADIUS];
+              const half = w / 2;
+              let dx = off[0];
+              const cx = finalPins[i].x + dx;
+              if (cx + half > frame.width - 4) dx = frame.width - 4 - half - finalPins[i].x;
+              if (finalPins[i].x + dx - half < 4) dx = 4 + half - finalPins[i].x;
+              labelOffsets[i] = [dx, off[1]];
+            });
+          }
           placed.forEach((item, i) => {
             if (!item.labelEl || !item.labelMarker) return;
             const offset = labelOffsets[i];
@@ -890,12 +937,52 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           }
           updateLeaders();
         };
+        // Option 4: quiet micro-dots, layer highlight, and the tapped place's spotlight.
+        const applyDensity = () => {
+          const d = densityRef.current;
+          if (cancelled || !d) return;
+          const layer = d.layerPlaces ?? null;
+          const spot = d.spotlight ?? null;
+          for (const item of placed) {
+            const name = item.name ?? "";
+            const isSpot = Boolean(spot) && name === spot;
+            const inLayer = !layer || layer.includes(name);
+            item.el.classList.toggle("is-spotlight", isSpot);
+            item.el.classList.toggle("is-quiet", !isSpot && !inLayer ? true : !isSpot && !layer);
+            item.el.classList.toggle("is-layer", !isSpot && Boolean(layer) && inLayer);
+            item.el.dataset.density = isSpot ? "spotlight" : !layer || !inLayer ? "quiet" : "layer";
+            item.el.setAttribute("aria-pressed", isSpot ? "true" : "false");
+            if (item.pill && item.labelMarker) {
+              const wrap = item.labelMarker.getElement();
+              wrap.style.display = isSpot ? "" : "none";
+              item.pill.tabIndex = isSpot ? 0 : -1;
+              item.pill.setAttribute("aria-hidden", isSpot ? "false" : "true");
+              item.pill.classList.toggle("is-spotlight-pill", isSpot);
+              if (item.labelEl) item.labelEl.classList.toggle("is-selected", isSpot);
+            }
+            item.marker.getElement().style.zIndex = isSpot ? String(MAP_PIN_Z_MAX + 2) : "2";
+          }
+          mapRoot.dataset.density = "on";
+          mapRoot.dataset.spotlight = spot ?? "";
+          declutter();
+          // The newly shown spotlight pill may not have been laid out yet; place it again next frame.
+          requestAnimationFrame(() => {
+            if (!cancelled) declutter();
+          });
+        };
+        applyDensityRef.current = applyDensity;
+        m.on("click", (event) => {
+          const target = event.originalEvent?.target as HTMLElement | null;
+          if (target?.closest?.(".map-pin, .map-place-pill")) return;
+          if (densityRef.current?.spotlight) densityRef.current.onSpotlight?.(null);
+        });
         m.on("moveend", declutter);
         m.on("resize", declutter);
         m.on("load", declutter);
         // Pins and pills move every frame while panning or zooming; keep the leaders glued to them.
         m.on("render", updateLeaders);
         window.setTimeout(declutter, 0);
+        window.setTimeout(() => applyDensityRef.current?.(), 0);
         if (openedMarker) {
           const focus = openedMarker;
           raisePin(focus.pin);
@@ -951,6 +1038,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
       cancelled = true;
       resizeObserver?.disconnect();
       popupHost?.replaceChildren();
+      applyDensityRef.current = null;
       instance?.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

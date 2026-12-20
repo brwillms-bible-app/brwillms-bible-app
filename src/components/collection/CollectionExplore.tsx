@@ -145,7 +145,7 @@ function AlbumMaps() {
             {selected.mapId === "table-of-nations" ? (
               <NationsMap />
             ) : maps[selected.mapId] ? (
-              <MapPanel map={maps[selected.mapId]} mapId={selected.mapId} bookSlug={selected.bookSlug} />
+              <MapPanel map={maps[selected.mapId]} mapId={selected.mapId} bookSlug={selected.bookSlug} browseAllPlaces />
             ) : null}
             {selected.routeIds.map((id) => (
               <RouteMapCard key={id} route={routes[id]} journeyRouteId={id} bookSlug={selected.bookSlug} />

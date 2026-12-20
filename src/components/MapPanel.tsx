@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import type { MapInfo, MapRegion } from "@/lib/content";
 import { maps, routes } from "@/lib/content";
 import { overviewRouteColor, routesDrawnOnMap } from "@/lib/mapRoutes";
@@ -11,6 +11,8 @@ import { applyRouteStopKinds, includeDrawnRoutePlaces, selectMapPlaces } from "@
 import { MapLegend } from "@/components/MapLegend";
 import { inHistoryForMapPin, inHistoryForMapPlaces } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
+import { MapLayerChips, MapSpotlightStrip } from "@/components/MapDensityControls";
+import { ALL_LAYER_ID, eraLayersForMap } from "@/lib/mapDensity";
 
 /** Offline SVG fallback: every pin shows its place name; names stay available to screen readers. */
 function MapFallbackSvg({ title, places }: { title: string; places: { name: string; x: number; y: number }[] }) {
@@ -62,13 +64,21 @@ function MapFallbackSvg({ title, places }: { title: string; places: { name: stri
 }
 
 /** Context map for a scene: MapLibre GL with a simple SVG fallback when WebGL/tiles are unavailable. */
-export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: { map?: MapInfo; listenSrc?: string; mapId?: string; preferredPlaces?: string[]; bookSlug: string }) {
+export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, browseAllPlaces = false }: { map?: MapInfo; listenSrc?: string; mapId?: string; preferredPlaces?: string[]; bookSlug: string; /** Browsing maps (My Album, /maps): show every place, with Option 4 on Genesis and crowded maps. */ browseAllPlaces?: boolean }) {
   const [closeUpId, setCloseUpId] = useState<string | null>(null);
+  const [layerId, setLayerId] = useState<string>(ALL_LAYER_ID);
+  const [spotlight, setSpotlight] = useState<string | null>(null);
+  const onSpotlight = useCallback((name: string | null) => setSpotlight(name), []);
   const closeUp = closeUpId ? maps[closeUpId] : undefined;
   const activeMap = closeUp ?? map;
   const visiblePlaces = useMemo(
-    () => (activeMap ? selectMapPlaces(activeMap.places, { preferred: preferredPlaces, focus: activeMap.focusPlaces }) : []),
-    [activeMap, preferredPlaces],
+    () =>
+      activeMap
+        ? browseAllPlaces
+          ? activeMap.places
+          : selectMapPlaces(activeMap.places, { preferred: preferredPlaces, focus: activeMap.focusPlaces })
+        : [],
+    [activeMap, preferredPlaces, browseAllPlaces],
   );
 
   if (!map || !activeMap) return null;
@@ -92,6 +102,16 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
     coordinates: entry.route.path!,
   }));
 
+  // Option 4 applies to browsed Genesis maps and any browsed book map with more than 12 places.
+  const densityLayers = browseAllPlaces ? eraLayersForMap(bookSlug, activeId ?? mapId, displayPlaces) : null;
+  const densityOn = Boolean(densityLayers) || (browseAllPlaces && displayPlaces.length > 12);
+  const activeLayer = densityLayers?.find((layer) => layer.id === layerId);
+  const panelMarkers = markersWithScenes(applyRouteStopKinds(displayPlaces, visibleRoutes), bookSlug).map((m) => ({
+    ...m,
+    inHistory: inHistoryForMapPin(bookSlug, m.name),
+  }));
+  const spotlightMarker = spotlight ? panelMarkers.find((m) => m.name === spotlight) ?? null : null;
+
   const openRegion = (region: MapRegion) => {
     if (region.openMapId && maps[region.openMapId]) setCloseUpId(region.openMapId);
   };
@@ -106,12 +126,29 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
           </button>
         </p>
       ) : null}
+      {densityLayers ? (
+        <MapLayerChips
+          layers={densityLayers}
+          activeId={layerId}
+          onChange={(id) => {
+            setLayerId(id);
+            setSpotlight(null);
+          }}
+          label="Filter by story era"
+        />
+      ) : null}
       <MapCanvas
         key={closeUpId ?? mapId ?? activeMap.title}
-        markers={markersWithScenes(applyRouteStopKinds(displayPlaces, visibleRoutes), bookSlug).map((m) => ({
-          ...m,
-          inHistory: inHistoryForMapPin(bookSlug, m.name),
-        }))}
+        markers={panelMarkers}
+        density={
+          densityOn
+            ? {
+                layerPlaces: activeLayer && activeLayer.id !== ALL_LAYER_ID ? activeLayer.places : null,
+                spotlight,
+                onSpotlight,
+              }
+            : undefined
+        }
         paths={routePaths}
         regions={activeMap.regions}
         onOpenRegion={openRegion}
@@ -122,6 +159,9 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug }: {
         label={`Map: ${activeMap.title}`}
         fallback={fallback}
       />
+      {densityOn ? (
+        <MapSpotlightStrip marker={spotlightMarker} layers={densityLayers} onClear={() => setSpotlight(null)} />
+      ) : null}
       <MapLegend
         speech={{
           title: activeMap.title,

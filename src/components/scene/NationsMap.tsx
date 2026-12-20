@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { GENESIS_10_REGIONS } from "@/lib/scenes/genesisExtras";
 import { maps } from "@/lib/content";
 import { markersWithScenes } from "@/lib/placeScenes";
@@ -8,6 +8,8 @@ import { selectMapPlaces } from "@/lib/mapPoints";
 import type { MapArea } from "@/lib/mapAreas";
 import { LazyMapCanvas as MapCanvas } from "@/components/LazyMapCanvas";
 import { MapLegend } from "@/components/MapLegend";
+import { MapLayerChips, MapSpotlightStrip } from "@/components/MapDensityControls";
+import { ALL_LAYER_ID, nationsLayers } from "@/lib/mapDensity";
 
 const NATIONS_MAP_ID = "table-of-nations";
 
@@ -37,6 +39,25 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
     const plain = map.places.map((place) => ({ ...place, name: plainName(place.name) }));
     return markersWithScenes(plain, bookSlug);
   }, [map, bookSlug]);
+  // Option 4: All · Shem · Ham · Japheth chips, quiet micro-dots, and a tapped place spotlight.
+  const layers = useMemo(
+    () =>
+      map
+        ? nationsLayers(map.places.map((place) => place.name)).map((layer) => ({
+            ...layer,
+            places: layer.places.map((name) => plainName(name)),
+          }))
+        : [],
+    [map],
+  );
+  const [layerId, setLayerId] = useState<string>(ALL_LAYER_ID);
+  const [spotlight, setSpotlight] = useState<string | null>(null);
+  const activeLayer = layers.find((layer) => layer.id === layerId);
+  const spotlightMarker = spotlight ? markers.find((marker) => marker.name === spotlight) ?? null : null;
+  const spotlightLineage = spotlight
+    ? layers.find((layer) => layer.id !== ALL_LAYER_ID && layer.places.includes(spotlight))?.label
+    : undefined;
+
   // Same 2–3 visible names as other maps: the focus places, capped by selectMapPlaces.
   const pillPlaces = useMemo(
     () => (map ? selectMapPlaces(map.places, { focus: map.focusPlaces }).map((place) => plainName(place.name)) : []),
@@ -46,12 +67,20 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
   return (
     <section className="card map nations-map" data-testid="nations-map" aria-labelledby="nations-map-heading">
       <h3 id="nations-map-heading">🗺️ Where Noah&apos;s families spread</h3>
+      {layers.length > 1 ? (
+        <MapLayerChips layers={layers} activeId={layerId} onChange={setLayerId} label="Filter by family" />
+      ) : null}
       {map ? (
         <MapCanvas
           markers={markers}
           areas={areas}
           pillPlaces={pillPlaces}
-          crowded
+          density={{
+          layerPlaces: activeLayer && activeLayer.id !== ALL_LAYER_ID ? activeLayer.places : null,
+          spotlight,
+          onSpotlight: setSpotlight,
+        }}
+        crowded
           center={map.center}
           zoom={map.zoom}
           height={380}
@@ -66,6 +95,21 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
           }
         />
       ) : null}
+      <MapSpotlightStrip
+        marker={
+          spotlightMarker
+            ? {
+                ...spotlightMarker,
+                note: [spotlightLineage ? `${spotlightLineage}'s family` : "", spotlightMarker.note]
+                  .filter(Boolean)
+                  .join(" · "),
+              }
+            : null
+        }
+        layers={null}
+        onClear={() => setSpotlight(null)}
+        testId="nations-spotlight-strip"
+      />
       <MapLegend
         className="nations-map-legend"
         speech={{

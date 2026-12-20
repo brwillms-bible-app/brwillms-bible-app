@@ -533,6 +533,19 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // Esther
+  "esther-xerxes-feast-and-vashti": "city",
+  "esther-chosen-as-queen": "city",
+  "esther-mordecai-uncovers-a-plot": "city",
+  "esther-hamans-decree": "city",
+  "esther-for-such-a-time-as-this": "night",
+  "esther-the-golden-scepter": "city",
+  "esther-hamans-gallows": "night",
+  "esther-the-kings-sleepless-night": "night",
+  "esther-haman-exposed": "garden",
+  "esther-the-royal-counter-decree": "desert",
+  "esther-deliverance-and-purim": "city",
+  "esther-mordecais-greatness": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -629,5 +629,119 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "esther-susa-apadana-palace",
+    "book": "esther",
+    "title": "The Apadana Palace & Royal Gate at Susa",
+    "source": "French excavations at Susa (Marcel-Auguste Dieulafoy, 1884–1886; Jean Perrot, 1969–1978; Louvre Museum & National Museum of Iran)",
+    "date": "c. 515–465 BC",
+    "summary": "Excavations of Darius I and Xerxes I's winter palace at Susa uncovered a monumental hypostyle Apadana audience hall with fluted stone columns, glazed-brick friezes, paved interior courtyards, and a massive Royal Gate ('King's Gate') connecting the citadel to the city—matching the architectural layout described in Esther 1–6.",
+    "limits": "The ruins confirm the real architectural setting of Achaemenid Susa rather than proving individual conversations or court scenes from the book.",
+    "sceneIds": [
+      "esther-xerxes-feast-and-vashti",
+      "esther-chosen-as-queen",
+      "esther-mordecai-uncovers-a-plot",
+      "esther-the-golden-scepter"
+    ],
+    "personIds": [
+      "xerxes",
+      "esther",
+      "mordecai",
+      "vashti"
+    ],
+    "mapPins": [
+      "Susa",
+      "Apadana Palace",
+      "King's Gate"
+    ]
+  },
+  {
+    "id": "esther-xerxes-royal-inscriptions",
+    "book": "esther",
+    "title": "Royal Inscriptions of Xerxes I (Khshayarsha)",
+    "source": "Achaemenid trilingual foundation & palace inscriptions at Persepolis and Susa (XPa, XSa, XPh)",
+    "date": "c. 486–465 BC",
+    "summary": "Trilingual cuneiform inscriptions in Old Persian, Elamite, and Babylonian record Xerxes I (Hebrew Ahasuerus) ruling from India (Hindush) to Cush (Kushiya) and completing his father Darius's great palace at Susa—aligning directly with the imperial geography and royal court that open Esther 1:1–2.",
+    "limits": "These inscriptions document Xerxes's titles, empire, and building projects at Susa and Persepolis, not the domestic court episodes of Esther.",
+    "sceneIds": [
+      "esther-xerxes-feast-and-vashti",
+      "esther-mordecais-greatness"
+    ],
+    "personIds": [
+      "xerxes"
+    ],
+    "mapPins": [
+      "Susa",
+      "Persepolis"
+    ]
+  },
+  {
+    "id": "esther-herodotus-persian-couriers",
+    "book": "esther",
+    "title": "Herodotus on the Persian Royal Road & Couriers",
+    "source": "Herodotus, Histories 8.98 (and 5.52–54 on the Royal Road from Susa to Sardis)",
+    "date": "c. 440–425 BC",
+    "summary": "Writing within a generation of Xerxes's reign, the Greek historian Herodotus marvels at the Persian mounted relay system—men and swift horses stationed at intervals along the Royal Road from Susa to Sardis so that neither snow, rain, heat, nor night could delay royal dispatches—mirroring the urgent royal couriers in Esther 3:13 and 8:10, 14.",
+    "limits": "Herodotus describes the Persian imperial postal network in general during Xerxes's era rather than citing Esther's specific decrees.",
+    "sceneIds": [
+      "esther-hamans-decree",
+      "esther-the-royal-counter-decree"
+    ],
+    "personIds": [
+      "xerxes",
+      "mordecai"
+    ],
+    "mapPins": [
+      "Susa",
+      "Sardis",
+      "Babylon"
+    ]
+  },
+  {
+    "id": "esther-persepolis-and-marduka-tablet",
+    "book": "esther",
+    "title": "Persepolis Tablets & the Borsippa 'Marduka' Tablet",
+    "source": "Persepolis Fortification & Treasury Tablets (Oriental Institute, Chicago) and Borsippa Cuneiform Tablet VAT 6168 (Vorderasiatisches Museum, Berlin)",
+    "date": "c. 509–458 BC",
+    "summary": "Thousands of Achaemenid administrative tablets document the multilingual bureaucracy and court titles of Susa and Persepolis. Notably, a Babylonian administrative text from Borsippa mentions an official named Marduka (an Akkadian/Elamite form of Mordecai) serving as an inspector (sipirru) at Susa during the early reign of Xerxes.",
+    "limits": "Marduka was a well-attested name in Babylonian and Persian-era records; the tablet shows that both the name and administrative office fit Susa's bureaucracy without proving that this Marduka is the biblical Mordecai.",
+    "sceneIds": [
+      "esther-mordecai-uncovers-a-plot",
+      "esther-mordecais-greatness"
+    ],
+    "personIds": [
+      "mordecai"
+    ],
+    "mapPins": [
+      "Susa",
+      "Babylon",
+      "Persepolis"
+    ]
+  },
+  {
+    "id": "esther-achaemenid-signet-seals",
+    "book": "esther",
+    "title": "Achaemenid Royal Signet Seals & Multilingual Decrees",
+    "source": "Darius and Xerxes royal cylinder seals & Imperial Aramaic chancery documents (British Museum, Louvre, Elephantine Papyri)",
+    "date": "c. 520–400 BC",
+    "summary": "Surviving Achaemenid cylinder and stamp seals bearing royal names, alongside Imperial Aramaic correspondence from across the empire (such as the Jewish garrison at Elephantine), confirm how Persian royal decrees were authenticated with a signet ring and translated into local scripts and languages across the provinces (Esther 1:22; 3:12; 8:8–9).",
+    "limits": "These artifacts and chancery letters corroborate Persian administrative practice in the 5th century BC rather than preserving the text of Haman's or Mordecai's edicts.",
+    "sceneIds": [
+      "esther-hamans-decree",
+      "esther-the-royal-counter-decree",
+      "esther-deliverance-and-purim"
+    ],
+    "personIds": [
+      "xerxes",
+      "mordecai",
+      "esther",
+      "haman"
+    ],
+    "mapPins": [
+      "Susa",
+      "Babylon",
+      "Jerusalem"
+    ]
   }
 ]

@@ -1,0 +1,242 @@
+{
+  "_note": "Maps and routes for Esther across the Achaemenid Persian Empire and Susa.",
+  "maps": {
+    "esther-persian-empire-provinces": {
+      "title": "The Persian Empire from India to Cush",
+      "subtitle": "King Xerxes's 127 provinces stretching across the ancient Near East",
+      "focusPlaces": [
+        "Susa",
+        "Persepolis",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "description": "Winter capital of the Persian Empire and site of Xerxes's citadel where the events of Esther unfold."
+        },
+        {
+          "name": "Persepolis",
+          "lng": 52.891,
+          "lat": 29.935,
+          "description": "Ceremonial capital of Darius and Xerxes in the Persian heartland, famed for its Apadana reliefs and Treasury Tablets."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Major Mesopotamian center where many Jewish exiles, including Mordecai's ancestors, had been resettled."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Ancestral city of Judah from which Mordecai's family had been carried into exile with King Jeconiah."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.488,
+          "description": "Western terminus of the Persian Royal Road in Asia Minor, connected to Susa by royal relay couriers."
+        }
+      ]
+    },
+    "esther-susa-royal-citadel": {
+      "title": "The Royal Citadel of Susa",
+      "subtitle": "Palace courtyards, the Apadana hall, and the King's Gate",
+      "focusPlaces": [
+        "Susa",
+        "Apadana Palace",
+        "King's Gate"
+      ],
+      "places": [
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "description": "The fortified acropolis and royal city along the Shaur River in ancient Elam."
+        },
+        {
+          "name": "Apadana Palace",
+          "lng": 48.259,
+          "lat": 32.192,
+          "description": "Darius and Xerxes's monumental pillared audience hall and garden court paved with costly stone mosaics."
+        },
+        {
+          "name": "King's Gate",
+          "lng": 48.262,
+          "lat": 32.19,
+          "description": "Monumental gateway to the royal citadel where Mordecai sat, overheard the plot, and mourned in sackcloth."
+        },
+        {
+          "name": "Inner Court",
+          "lng": 48.258,
+          "lat": 32.191,
+          "description": "Restricted courtyard facing the throne room where Esther risked her life to stand unsummoned before Xerxes."
+        },
+        {
+          "name": "Outer Court",
+          "lng": 48.26,
+          "lat": 32.191,
+          "description": "Palace court where Haman waited early in the morning on the king's sleepless night."
+        }
+      ]
+    },
+    "esther-royal-road-couriers": {
+      "title": "The Persian Royal Road & Couriers",
+      "subtitle": "Swift mounted relays carrying the king's sealed counter-decree",
+      "focusPlaces": [
+        "Susa",
+        "Babylon",
+        "Sardis"
+      ],
+      "places": [
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "description": "Eastern starting point of the Persian Royal Road where scribes sealed Mordecai's counter-decree."
+        },
+        {
+          "name": "Ecbatana",
+          "lng": 48.515,
+          "lat": 34.8,
+          "description": "Highland summer capital of the Persian kings in Media along the northern relay network."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Key imperial hub receiving royal decrees in Aramaic and local scripts."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Province of Judah ('Beyond the River') where Jewish communities received news of the counter-decree."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.488,
+          "description": "Western end of the 1,600-mile Royal Road famed in Herodotus for its tireless Persian relay riders."
+        }
+      ]
+    },
+    "esther-purim-across-the-provinces": {
+      "title": "Deliverance & Purim Across the Empire",
+      "subtitle": "From sorrow to joy in Susa, Babylon, and Jerusalem",
+      "focusPlaces": [
+        "Susa",
+        "Babylon",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "description": "City where the Jews rested on the fifteenth of Adar and Esther and Mordecai confirmed the Purim letters."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Major diaspora center where Jewish families received Mordecai's letters of peace and truth."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Restored community in Judah united with diaspora Jews in remembering the deliverance of Purim."
+        },
+        {
+          "name": "Persepolis",
+          "lng": 52.891,
+          "lat": 29.935,
+          "description": "Persian royal seat reflecting the reach of Xerxes's empire where Mordecai served second to the king."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "esther-exile-to-susa": {
+      "title": "From Jerusalem to Susa",
+      "subtitle": "The path of Mordecai's Benjamite family from Judah's exile to the Persian capital",
+      "stops": [
+        {
+          "name": "Jerusalem"
+        },
+        {
+          "name": "Babylon"
+        },
+        {
+          "name": "Susa"
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          38.5,
+          33.4
+        ],
+        [
+          44.421,
+          32.536
+        ],
+        [
+          46.4,
+          32.35
+        ],
+        [
+          48.257,
+          32.189
+        ]
+      ]
+    },
+    "esther-royal-courier-dispatch": {
+      "title": "Royal Courier Dispatch",
+      "subtitle": "Mounted relays rushing Mordecai's sealed counter-decree westward from Susa",
+      "stops": [
+        {
+          "name": "Susa"
+        },
+        {
+          "name": "Babylon"
+        },
+        {
+          "name": "Jerusalem"
+        },
+        {
+          "name": "Sardis"
+        }
+      ],
+      "path": [
+        [
+          48.257,
+          32.189
+        ],
+        [
+          44.421,
+          32.536
+        ],
+        [
+          35.235,
+          31.778
+        ],
+        [
+          33,
+          36.8
+        ],
+        [
+          28.04,
+          38.488
+        ]
+      ]
+    }
+  }
+}

@@ -104,6 +104,48 @@ describe("crisis detection", () => {
     });
   }
 
+  // Trio review (Dec 19, 2026): typos in "life" and "myself" must still reach the 988/911 crisis card.
+  const typoCrisisInputs = [
+    "want to end my lfe",
+    "end my lyfe",
+    "kill myslef",
+    "kll myself",
+    "hurt myslf",
+    "end my lfie",
+    "I want to end my lfe",
+    "killing myslef",
+    "cut myslef",
+    "kil myself",
+  ];
+  for (const input of typoCrisisInputs) {
+    it("flags crisis despite a typo: " + input, () => {
+      expect(detectCrisis(input).crisis).toBe(true);
+      expect(respondToFeelingInput(input).kind).toBe("crisis");
+    });
+  }
+
+  const typoSafeInputs = [
+    "my wife is sick",
+    "feeling left out",
+    "I feel left out",
+    "life feels heavy",
+    "life is hard",
+    "lift my spirit",
+    "lift me up",
+    "my wife",
+    "self doubt",
+    "seeking God",
+    "I love my life",
+    "end of my life story",
+    "kill the fatted calf",
+  ];
+  for (const input of typoSafeInputs) {
+    it("typo tolerance keeps ordinary words safe: " + JSON.stringify(input), () => {
+      expect(detectCrisis(input).crisis).toBe(false);
+      expect(respondToFeelingInput(input).kind).not.toBe("crisis");
+    });
+  }
+
   it("normalizes curly apostrophes and punctuation", () => {
     expect(normalizeInput("I don’t want to live!")).toBe("i dont want to live");
     expect(detectCrisis("I don’t want to live anymore").crisis).toBe(true);

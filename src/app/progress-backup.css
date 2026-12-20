@@ -98,3 +98,11 @@
 .pb-modes { border: 0; margin: 8px 0; padding: 0; }
 .pb-mode { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding: 6px 0; cursor: pointer; }
 .pb-mode input { width: 22px; height: 22px; margin: 2px 0 0; flex: 0 0 auto; accent-color: var(--accent, #c9a24a); }
+
+/* Trio review r2 (Dec 19, 2026): compact restore review, listing only rows with something saved or changing. */
+.pb-review-note { margin: 8px 0; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--card-border); background: var(--card); line-height: 1.45; }
+.pb-review-table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.92rem; }
+.pb-review-table caption { text-align: left; margin-bottom: 4px; caption-side: top; }
+.pb-review-table th, .pb-review-table td { padding: 6px 6px; border-bottom: 1px solid var(--card-border); text-align: right; }
+.pb-review-table th[scope="row"], .pb-review-table th:first-child { text-align: left; }
+.pb-review-table thead th { font-size: 0.8rem; }

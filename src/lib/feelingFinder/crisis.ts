@@ -99,6 +99,94 @@ const PHRASES: Array<{ kind: CrisisKind; re: RegExp }> = [
   { kind: "emergency", re: /\bkill (him|her|them|someone|somebody|you)\b/ },
 ];
 
+/**
+ * Typo tolerance (Trio review, Dec 19, 2026): "want to end my lfe", "end my lyfe", "kill myslef".
+ * Optimal string alignment distance: like Levenshtein, but a swap of two neighbouring letters
+ * ("lfie" for "life") also counts as one edit.
+ */
+function editDistance(a: string, b: string): number {
+  const d: number[][] = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0));
+  for (let i = 0; i <= a.length; i += 1) d[i]![0] = i;
+  for (let j = 0; j <= b.length; j += 1) d[0]![j] = j;
+  for (let i = 1; i <= a.length; i += 1) {
+    for (let j = 1; j <= b.length; j += 1) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      let v = Math.min(d[i - 1]![j]! + 1, d[i]![j - 1]! + 1, d[i - 1]![j - 1]! + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, d[i - 2]![j - 2]! + 1);
+      d[i]![j] = v;
+    }
+  }
+  return d[a.length]![b.length]!;
+}
+
+/** Ordinary words that sit one edit away from a crisis word and must never be "corrected". */
+const TYPO_NEVER_CORRECT = new Set([
+  "wife", "wives", "lift", "lifts", "lifted", "like", "liked", "likes", "live", "lived", "lives", "line", "lines",
+  "lite", "lied", "lies", "left", "lobe", "lone", "love", "lose", "lost", "fine", "fire", "five", "give", "lime",
+  "self", "shelf", "belief", "relief", "diet", "died", "dies", "dye", "dyeing", "lying", "doing",
+  "hut", "shot", "shut", "hart", "hirt", "kurt", "hill", "kilo", "kilt", "will", "bill", "fill", "till",
+  "hangs", "hung", "hand", "bang", "gang", "jump", "jumps", "pump",
+]);
+
+/**
+ * True when `word` is `target` or a one-edit typo of it. Only words of 4+ letters are fuzzily matched
+ * (3-letter words like "die" are too close to ordinary words), and the first letter must agree.
+ */
+function nearWord(word: string, target: string): boolean {
+  if (word === target) return true;
+  // Short targets ("life", "kill") may lose a letter ("lfe", "kll"); 3-letter targets like "die" stay exact.
+  if (target.length < 4 || word.length < 3) return false;
+  if (word.length < 4 && !(target.length === 4 && word.length === 3)) return false;
+  if (TYPO_NEVER_CORRECT.has(word)) return false;
+  if (word[0] !== target[0]) return false;
+  if (Math.abs(word.length - target.length) > 1) return false;
+  return editDistance(word, target) <= 1;
+}
+
+const nearAny = (word: string, targets: readonly string[]) => targets.some((t) => nearWord(word, t));
+
+const END_VERBS = ["end", "ends", "ending", "ended"];
+const TAKE_VERBS = ["take", "taking", "took"];
+const SELF_HARM_VERBS = ["kill", "killing", "hurt", "hurting", "harm", "harming", "cut", "cutting", "injure", "injuring"];
+const LIFE_WORDS = ["life", "lives"];
+const MYSELF_WORDS = ["myself", "meself"];
+
+/**
+ * Context-aware typo pass. A misspelled crisis word only counts inside a crisis phrase
+ * ("end my ___", "take my own ___" for life; "kill/hurt/cut ___" for myself), so ordinary
+ * sentences such as "my wife is sick" or "lift my spirit" are never flagged.
+ */
+function detectTypoCrisis(text: string, kinds: Set<CrisisKind>): void {
+  const w = text.split(" ").filter(Boolean);
+  for (const word of w) {
+    if (TYPO_NEVER_CORRECT.has(word)) continue;
+    if (word.length >= 6 && word[0] === "s" && (nearWord(word, "suicide") || nearWord(word, "suicidal"))) kinds.add("suicide");
+    if (word.length >= 6 && nearWord(word, "overdose")) kinds.add("emergency");
+  }
+  for (let i = 0; i < w.length; i += 1) {
+    const word = w[i]!;
+    const prev = w[i - 1] ?? "";
+    const prev2 = w[i - 2] ?? "";
+    const next = w[i + 1] ?? "";
+    // "end my lfe", "ending my own lyfe", "take my lfie"
+    if (nearAny(word, LIFE_WORDS)) {
+      if (prev === "my" && (END_VERBS.includes(prev2) || TAKE_VERBS.includes(prev2))) kinds.add("suicide");
+      if (prev === "own" && prev2 === "my" && (END_VERBS.includes(w[i - 3] ?? "") || TAKE_VERBS.includes(w[i - 3] ?? ""))) {
+        kinds.add("suicide");
+      }
+    }
+    // "kill myslef", "kll myself", "hurt myslf"
+    if (nearAny(word, MYSELF_WORDS) || (word === "my" && next === "self")) {
+      if (nearAny(prev, ["kill", "killing"])) kinds.add("suicide");
+      else if (nearAny(prev, SELF_HARM_VERBS.filter((v) => v !== "kill" && v !== "killing"))) kinds.add("self-harm");
+    }
+    // "want to dye"? no: only clear misspellings of dying next to "want to".
+    if ((nearWord(word, "dying")) && word !== "dying" && prev === "to" && ["want", "wanna", "wish", "going", "gonna"].includes(prev2)) {
+      kinds.add("suicide");
+    }
+  }
+}
+
 export function detectCrisis(raw: string): CrisisResult {
   const text = normalizeInput(raw);
   const kinds = new Set<CrisisKind>();
@@ -111,5 +199,6 @@ export function detectCrisis(raw: string): CrisisResult {
   for (const { kind, re } of PHRASES) {
     if (re.test(text)) kinds.add(kind);
   }
+  detectTypoCrisis(text, kinds);
   return { crisis: kinds.size > 0, kinds: [...kinds] };
 }

@@ -393,7 +393,7 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
                     </section>
                   ) : null}
                   {results && (results.passages?.length ?? 0) > 0 ? (
-                    <section aria-label="Curated passages" data-testid="verse-jump-passages">
+                    <section aria-label="Curated passages" className="verse-jump-passages" data-testid="verse-jump-passages">
                       <h3 className="verse-jump-section">Curated passages</h3>
                       <ul className="verse-jump-list">
                         {results.passages.map((c) => (

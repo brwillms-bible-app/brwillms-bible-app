@@ -166,3 +166,11 @@ html[data-theme="night"] .ff-crisis-911 { color: var(--ink); }
   .on-your-mind { max-width: 860px; }
   .ff-quote { font-size: 1.4rem; }
 }
+
+/* Trio review r2 (Dec 19, 2026): keep "▶ Listen to this scene" on one line on phones. */
+.ff-scene-cta { white-space: nowrap; }
+@media (max-width: 420px) {
+  .ff-scene { gap: 10px; }
+  .ff-scene img { width: 88px; height: 60px; }
+  .ff-scene-cta { font-size: 0.95rem; }
+}

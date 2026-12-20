@@ -232,3 +232,13 @@ body.verse-jump-open { overflow: hidden; }
   100% { background: transparent; box-shadow: none; }
 }
 @media (prefers-reduced-motion: reduce) { .chapter-page li.is-jump-target { animation-duration: 3.2s; } }
+
+/* Trio review r2 (Dec 19, 2026): a curated passage reference (e.g. "Luke 6:20-26") is always shown in full,
+   never cut mid-number with an ellipsis. */
+.verse-jump-passages .verse-jump-hit .verse-jump-hit-sub {
+  white-space: nowrap;
+  overflow: visible;
+  text-overflow: clip;
+  flex-shrink: 0;
+  max-width: 100%;
+}

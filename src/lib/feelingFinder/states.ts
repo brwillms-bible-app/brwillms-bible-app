@@ -76,7 +76,7 @@ export const FEELING_STATES: FeelingState[] = [
         "reference": "Psalm 34:18",
         "book": "Psalm",
         "chapter": 34,
-        "leadIn": "A song of David, written after he escaped danger by pretending to be insane.",
+        "leadIn": "A psalm of David, sung after God rescued him from a season of deep danger and fear.",
         "verses": [
           {
             "verse": 18,
@@ -621,7 +621,7 @@ export const FEELING_STATES: FeelingState[] = [
         "reference": "Psalm 34:18",
         "book": "Psalm",
         "chapter": 34,
-        "leadIn": "A song of David, written after he escaped danger by pretending to be insane.",
+        "leadIn": "A psalm of David, sung after God rescued him from a season of deep danger and fear.",
         "verses": [
           {
             "verse": 18,
@@ -1604,7 +1604,7 @@ export const CRISIS_PASSAGES: FeelingPassage[] = [
     "reference": "Psalm 34:18",
     "book": "Psalm",
     "chapter": 34,
-    "leadIn": "A song of David, written after he escaped danger by pretending to be insane.",
+    "leadIn": "A psalm of David, sung after God rescued him from a season of deep danger and fear.",
     "verses": [
       {
         "verse": 18,

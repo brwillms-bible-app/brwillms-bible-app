@@ -242,4 +242,14 @@
     padding-right: max(calc((100% - 2000px) / 2 + 20px), env(safe-area-inset-right, 0px));
   }
   :root body:has(.home-top) .settings-panel { right: calc((100% - 2000px) / 2 + 20px); }
+
+  /* Trio review r2 (Dec 19, 2026): on ultra-wide Home the quick-link chips sat alone on the left while Verse of the
+     Day floated in the far-right column. Put Verse of the Day directly beside the chips, and give the chips room so
+     "What's on your mind?" stays on one line. */
+    :root .home-top > .home-quick-links { grid-column: 1 / span 2; grid-row: 3; align-self: center; }
+    :root .home-top > .home-votd { grid-column: 3; grid-row: 3; align-self: center; }
+    :root .home-top > .dash[data-has-progress="true"] { grid-column: 3; grid-row: 4; }
+    :root .home-top > .home-quick-links ul { display: flex; flex-wrap: wrap; gap: 10px; }
+    :root .home-top > .home-quick-links li { flex: 1 1 auto; }
+    :root .home-top > .home-quick-links a { padding-left: 16px; padding-right: 16px; white-space: nowrap; }
 }

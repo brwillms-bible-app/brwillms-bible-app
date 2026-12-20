@@ -223,7 +223,26 @@ function loadMaps(): MapRow[] {
   return out;
 }
 
+/** "map" / "maps" (or "bible maps", "show maps") asks for the Maps group: one map row per open book. */
+function isMapsQuery(words: string[]): boolean {
+  const filler = new Set(["bible", "the", "show", "see", "view", "open", "all", "find"]);
+  const core = words.filter((w) => !filler.has(w));
+  return core.length === 1 && (core[0] === "map" || core[0] === "maps");
+}
+
+function allBookMaps(): MapHit[] {
+  const out: MapHit[] = [];
+  const seen = new Set<string>();
+  for (const m of loadMaps()) {
+    if (m.isPlace || seen.has(m.book)) continue;
+    seen.add(m.book);
+    out.push({ id: m.id, title: m.title, book: m.book, detail: m.detail, href: m.href });
+  }
+  return out;
+}
+
 function searchMaps(words: string[], phrase: string, limit = 5): MapHit[] {
+  if (isMapsQuery(words)) return allBookMaps();
   const hits = loadMaps()
     .map((m) => {
       if (!wordsMatch(m.matchNorm, words)) return null;

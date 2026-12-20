@@ -61,6 +61,17 @@ describe("jump search groups: Maps", () => {
     expect(r.maps.some((m) => m.title === "The Table of Nations" && m.href === "/book/genesis#maps")).toBe(true);
   });
 
+  it('"map" and "maps" return the Maps group: one map link for each of the 8 open books', () => {
+    for (const q of ["map", "maps", "Map", "Maps", "bible maps"]) {
+      const r = keywordSearch(q);
+      expect(r.maps.length, q).toBe(built.length);
+      expect(r.maps.length, q).toBe(8);
+      for (const m of r.maps) expect(m.href).toMatch(/^\/book\/[a-z0-9-]+#maps$/);
+      expect(new Set(r.maps.map((m) => m.book)).size).toBe(r.maps.length);
+      expect(r.maps.some((m) => m.book === "Numbers")).toBe(false);
+    }
+  });
+
   it("shows at most one map row per book", () => {
     for (const q of ["bethlehem", "sinai", "jerusalem", "jordan"]) {
       const booksSeen = keywordSearch(q).maps.map((m) => m.book);
@@ -123,5 +134,24 @@ describe("jump search: existing behavior kept", () => {
     const src = fs.readFileSync(path.join(root, "src/components/VerseJump.tsx"), "utf8");
     for (const label of ["People", "Maps", "Curated passages"]) expect(src).toContain('aria-label="' + label + '"');
     expect(src).toContain("ArrowDown");
+  });
+});
+
+describe("jump search: curated passage references are never cut off", () => {
+  it("beatitudes returns the full Luke 6:20-26 reference", () => {
+    const r = keywordSearch("beatitudes");
+    expect(r.passages.map((p) => p.reference)).toContain("Luke 6:20-26");
+  });
+
+  it("the reference under a curated passage can never be clipped with an ellipsis", () => {
+    const css = fs.readFileSync(path.join(root, "src/app/verse-jump.css"), "utf8");
+    const rule = /\.verse-jump-passages [^{]*\.verse-jump-hit-sub[^{]*\{([^}]*)\}/.exec(css);
+    expect(rule, "passage reference rule").not.toBeNull();
+    expect(rule![1]).toMatch(/white-space:\s*nowrap/);
+    expect(rule![1]).toMatch(/overflow:\s*visible/);
+    expect(rule![1]).not.toMatch(/text-overflow:\s*ellipsis/);
+    const src = fs.readFileSync(path.join(root, "src/components/VerseJump.tsx"), "utf8");
+    expect(src).toContain('data-testid="verse-jump-passages"');
+    expect(src).toMatch(/\{c\.reference\}/);
   });
 });

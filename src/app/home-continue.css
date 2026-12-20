@@ -167,3 +167,8 @@ html[data-theme="night"] .home-votd-kicker,
 html[data-theme="night"] .home-votd-link { color: #9dc0be; }
 html[data-theme="night"] .home-votd-text { color: #f3ead8; }
 html[data-theme="night"] .home-top .plan-choice .hub-btn.primary { background: #2a2118; color: #f3ead8; border-color: #9dc0be; }
+
+/* Trio review r2 (Dec 19, 2026): "What's on your mind?" stays on one line on desktop and ultra-wide chips. */
+@media (min-width: 900px) {
+  .home-quick-links a[data-testid="home-link-on-your-mind"] { white-space: nowrap; }
+}

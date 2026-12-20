@@ -2052,3 +2052,16 @@ html[data-theme="night"] .trade-card-flip-badge {
     overflow-wrap: break-word;
     text-wrap: balance;
   }
+
+/* Trio review r2 (Dec 19, 2026): locked-card scene labels (e.g. "Be Strong and Courageous") were cut with "…"
+   on narrow cards. Let them wrap in full; the plate already grows with its content, and cards in a row stretch
+   to the same height, so the grid stays neat. */
+.trade-card-front .trade-card-plate .trade-card-locked-scene {
+  display: block;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: break-word;
+  max-width: 100%;
+  text-wrap: balance;
+}

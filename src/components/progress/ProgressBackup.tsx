@@ -31,25 +31,92 @@ function plural(n: number, one: string, many: string): string {
   return n + " " + (n === 1 ? one : many);
 }
 
-function SummaryList({ s, label }: { s: BackupSummary; label: string }) {
-  const rows: [string, number][] = [
-    ["Scenes finished", s.scenesFinished],
-    ["Chapters finished", s.chaptersFinished],
-    ["Maps opened", s.mapsOpened],
-    ["Favorite verses", s.favorites],
-    ["Reflections & notes", s.reflections],
-    ["Reading-plan parts done", s.planDaysDone],
-    ["Books with quiz results", s.quizBooks],
+type SummaryRow = [string, number, number, number];
+
+function summaryRows(backup: BackupSummary, here: BackupSummary, after: BackupSummary): SummaryRow[] {
+  const rows: SummaryRow[] = [
+    ["Scenes finished", backup.scenesFinished, here.scenesFinished, after.scenesFinished],
+    ["Chapters finished", backup.chaptersFinished, here.chaptersFinished, after.chaptersFinished],
+    ["Maps opened", backup.mapsOpened, here.mapsOpened, after.mapsOpened],
+    ["Favorite verses", backup.favorites, here.favorites, after.favorites],
+    ["Reflections & notes", backup.reflections, here.reflections, after.reflections],
+    ["Reading-plan parts done", backup.planDaysDone, here.planDaysDone, after.planDaysDone],
+    ["Books with quiz results", backup.quizBooks, here.quizBooks, after.quizBooks],
   ];
+  // Only rows that hold something, or that change, so the review is not a wall of zeros.
+  return rows.filter(([, b, h, a]) => b !== 0 || h !== 0 || a !== 0 || b !== h || h !== a);
+}
+
+function isEmptySummary(s: BackupSummary): boolean {
   return (
-    <dl className="pb-summary" aria-label={label}>
-      {rows.map(([name, n]) => (
-        <div key={name} className="pb-summary-row">
-          <dt>{name}</dt>
-          <dd>{n}</dd>
-        </div>
-      ))}
-    </dl>
+    s.scenesFinished === 0 &&
+    s.chaptersFinished === 0 &&
+    s.mapsOpened === 0 &&
+    s.favorites === 0 &&
+    s.reflections === 0 &&
+    s.planDaysDone === 0 &&
+    s.quizBooks === 0
+  );
+}
+
+function sameSummary(a: BackupSummary, b: BackupSummary): boolean {
+  return (
+    a.scenesFinished === b.scenesFinished &&
+    a.chaptersFinished === b.chaptersFinished &&
+    a.mapsOpened === b.mapsOpened &&
+    a.favorites === b.favorites &&
+    a.reflections === b.reflections &&
+    a.planDaysDone === b.planDaysDone &&
+    a.quizBooks === b.quizBooks
+  );
+}
+
+/** Plain-English line for a backup that is empty or already matches this device. */
+export function restoreReviewNote(backup: BackupSummary, here: BackupSummary, after: BackupSummary): string | null {
+  if (isEmptySummary(backup) && isEmptySummary(here)) {
+    return "This backup has no saved progress, and nothing is saved on this device yet. There is nothing to restore.";
+  }
+  if (isEmptySummary(backup)) {
+    return "This backup has no saved progress. Merge keeps what is saved on this device; Replace would clear it.";
+  }
+  if (sameSummary(backup, here) && sameSummary(here, after)) {
+    return "This backup matches what is already saved on this device, so restoring it changes nothing.";
+  }
+  return null;
+}
+
+function ReviewCompare({ backup, here, after }: { backup: BackupSummary; here: BackupSummary; after: BackupSummary }) {
+  const note = restoreReviewNote(backup, here, after);
+  const rows = summaryRows(backup, here, after);
+  if (note || rows.length === 0) {
+    return (
+      <p className="pb-review-note" data-testid="backup-review-note">
+        {note ?? "There is nothing saved in this backup or on this device yet."}
+      </p>
+    );
+  }
+  return (
+    <table className="pb-review-table" data-testid="backup-review-table">
+      <caption className="pb-fine">Only the items that are saved or would change are listed.</caption>
+      <thead>
+        <tr>
+          <th scope="col">Item</th>
+          <th scope="col">In the backup</th>
+          <th scope="col">On this device now</th>
+          <th scope="col">After restore</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map(([name, b, h, a]) => (
+          <tr key={name}>
+            <th scope="row">{name}</th>
+            <td>{b}</td>
+            <td>{h}</td>
+            <td>{a}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   );
 }
 
@@ -286,20 +353,7 @@ export function ProgressBackup() {
               : "Backup ready."}{" "}
             Nothing changes until you tap Restore.
           </p>
-          <div className="pb-compare">
-            <div>
-              <h4 className="pb-compare-title">In the backup</h4>
-              <SummaryList s={backupSummary} label="In the backup" />
-            </div>
-            <div>
-              <h4 className="pb-compare-title">On this device now</h4>
-              <SummaryList s={summarizeSnapshot(current)} label="On this device now" />
-            </div>
-            <div>
-              <h4 className="pb-compare-title">After restore</h4>
-              <SummaryList s={after} label="After restore" />
-            </div>
-          </div>
+          <ReviewCompare backup={backupSummary} here={summarizeSnapshot(current)} after={after} />
           <fieldset className="pb-modes">
             <legend className="pb-label">How should it be restored?</legend>
             <label className="pb-mode">

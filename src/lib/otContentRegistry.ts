@@ -19,6 +19,8 @@ import samuel2Scenes from "@/data/ot-scenes/2-samuel.json";
 import samuel2Maps from "@/data/maps/2-samuel.json";
 import kings1Scenes from "@/data/ot-scenes/1-kings.json";
 import kings1Maps from "@/data/maps/1-kings.json";
+import psalmsScenes from "@/data/ot-scenes/psalms.json";
+import psalmsMaps from "@/data/maps/psalms.json";
 
 export interface OtContentEntry {
   slug: string;
@@ -37,6 +39,7 @@ const ALL: OtContentEntry[] = [
   { slug: "1-samuel", scenes: samuel1Scenes, maps: samuel1Maps },
   { slug: "2-samuel", scenes: samuel2Scenes, maps: samuel2Maps },
   { slug: "1-kings", scenes: kings1Scenes, maps: kings1Maps },
+  { slug: "psalms", scenes: psalmsScenes, maps: psalmsMaps },
 ];
 
 export const OT_CONTENT_REGISTRY: OtContentEntry[] = ALL.filter((b) => OT_ENABLED_SLUGS.has(b.slug));

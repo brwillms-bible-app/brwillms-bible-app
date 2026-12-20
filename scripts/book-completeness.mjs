@@ -238,16 +238,17 @@ function checkBook(b) {
     if (!bsb.size) a.gaps.push("no bundled BSB text (src/data/bsb-" + slug + "*.json)");
     else if (!official.size) a.manual.push("data/bsb-official.txt missing; cannot compare");
     else {
+      const bsbName = ({ Psalms: "Psalm", "Song of Songs": "Song of Solomon" })[name] || name;
       let n = 0; const diff = [], unknown = [], seen = new Set();
       for (const [ch, verses] of bsb) for (const v of verses) {
         n++;
-        const k = name + " " + ch + ":" + v.verse;
+        const k = bsbName + " " + ch + ":" + v.verse;
         seen.add(k);
         const o = official.get(k);
         if (o === undefined) unknown.push(k);
         else if (o !== String(v.text).trim()) diff.push(k);
       }
-      const officialCount = [...official.keys()].filter((k) => k.startsWith(name + " ") && /^\d+:\d+$/.test(k.slice(name.length + 1))).length;
+      const officialCount = [...official.keys()].filter((k) => k.startsWith(bsbName + " ") && /^\d+:\d+$/.test(k.slice(bsbName.length + 1))).length;
       if (diff.length) a.gaps.push(diff.length + " verse(s) differ from the official BSB: " + diff.slice(0, 5).join(", "));
       if (unknown.length) a.gaps.push(unknown.length + " verse(s) not in the official BSB: " + unknown.slice(0, 5).join(", "));
       const missing = officialCount - [...seen].filter((k) => official.has(k)).length;

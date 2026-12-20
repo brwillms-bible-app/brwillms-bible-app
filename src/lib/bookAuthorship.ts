@@ -55,6 +55,12 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "The exact date of writing is not known; copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  psalms: {
+    writtenBy:
+      "A five-book anthology led by King David (73 psalms), alongside Asaph, the Sons of Korah, Solomon, Moses, Heman, and Ethan.",
+    transmitted:
+      "Composed across roughly a millennium from Moses to the post-exilic Temple, gathered into five books and preserved in the Hebrew Scriptures.",
+  },
   "1-samuel": {
     writtenBy: "The author is not named; traditionally linked to prophets such as Samuel, Nathan, and Gad.",
     transmitted:

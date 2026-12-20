@@ -572,6 +572,27 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Psalms
+  "psalms-the-two-ways": "garden",
+  "psalms-majesty-under-the-stars": "night",
+  "psalms-the-heavens-declare": "wilderness",
+  "psalms-my-god-my-god": "night",
+  "psalms-the-lord-is-my-shepherd": "garden",
+  "psalms-the-lord-is-my-light": "city",
+  "psalms-as-the-deer-pants": "river",
+  "psalms-god-is-our-refuge": "city",
+  "psalms-create-in-me-a-clean-heart": "night",
+  "psalms-the-righteous-king": "city",
+  "psalms-until-i-entered-the-sanctuary": "city",
+  "psalms-how-lovely-is-your-dwelling": "city",
+  "psalms-from-everlasting-to-everlasting": "desert",
+  "psalms-shadow-of-the-almighty": "wilderness",
+  "psalms-bless-the-lord-o-my-soul": "garden",
+  "psalms-a-lamp-to-my-feet": "night",
+  "psalms-i-lift-up-my-eyes": "wilderness",
+  "psalms-by-the-rivers-of-babylon": "river",
+  "psalms-fearfully-and-wonderfully-made": "wilderness",
+  "psalms-everything-that-has-breath": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

@@ -533,6 +533,36 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // 1 Samuel (Dec 20, 2026): Shiloh sanctuary, towns, Philistine cities and royal courts = city;
+  // night calls, secret escapes and Endor = night; hill ridges, Elah, caves and wilderness = wilderness;
+  // Bethlehem terraced hills and Abigail's Carmel slopes = garden; En-gedi springs = river.
+  "1-samuel-hannahs-prayer": "city",
+  "1-samuel-hannahs-song": "city",
+  "1-samuel-elis-wicked-sons": "city",
+  "1-samuel-the-lord-calls-samuel": "night",
+  "1-samuel-the-ark-is-captured": "wilderness",
+  "1-samuel-the-ark-among-the-philistines": "city",
+  "1-samuel-ebenezer": "wilderness",
+  "1-samuel-israel-asks-for-a-king": "city",
+  "1-samuel-saul-is-anointed": "city",
+  "1-samuel-saul-becomes-king": "wilderness",
+  "1-samuel-samuels-farewell": "wilderness",
+  "1-samuel-sauls-unlawful-sacrifice": "wilderness",
+  "1-samuel-jonathans-bold-attack": "wilderness",
+  "1-samuel-saul-is-rejected": "wilderness",
+  "1-samuel-david-is-anointed": "garden",
+  "1-samuel-david-plays-for-saul": "city",
+  "1-samuel-david-and-goliath": "wilderness",
+  "1-samuel-david-and-jonathan": "city",
+  "1-samuel-saul-tries-to-kill-david": "night",
+  "1-samuel-jonathans-arrows": "wilderness",
+  "1-samuel-david-at-nob": "city",
+  "1-samuel-david-spares-saul-in-the-cave": "river",
+  "1-samuel-abigail": "garden",
+  "1-samuel-david-spares-saul-again": "night",
+  "1-samuel-saul-and-the-medium": "night",
+  "1-samuel-david-at-ziklag": "wilderness",
+  "1-samuel-the-death-of-saul": "wilderness",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

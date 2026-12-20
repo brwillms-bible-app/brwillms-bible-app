@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { getTriviaSet, checkpointsOf, TRIVIA_OPTION_COUNT } from "@/lib/trivia";
+import { inHistoryForBook } from "@/lib/inHistory";
+import { SCENE_AMBIENT_TYPE } from "@/lib/ambient";
 
 const root = path.resolve(__dirname, "..");
 const readJson = <T,>(rel: string): T => JSON.parse(fs.readFileSync(path.join(root, rel), "utf8")) as T;
@@ -129,6 +131,46 @@ describe("1 Samuel non-audio Definition of Done", () => {
         .join(" ");
       expect(text, q.id).toContain(q.proof.quote);
       expect(q.proof.quote, q.id).not.toMatch(/["']/);
+    }
+  });
+  it("excludes Narrator from cast and collectible character cards", () => {
+    const castFile = readJson<{ people: { id: string; name: string }[] }>("src/data/cast/1-samuel.json");
+    for (const p of castFile.people) {
+      expect(p.id).not.toMatch(/narrator/i);
+      expect(p.name).not.toMatch(/narrator/i);
+    }
+    for (const c of cardsFile.cards) {
+      expect(c.id).not.toMatch(/narrator/i);
+      expect(c.title).not.toMatch(/narrator/i);
+    }
+  });
+
+  it("includes a complete speaker-tagged narration script for all 27 scenes", () => {
+    const script = readJson<{ translation: string; scenes: { sceneId: string; segments: { speaker: string; text: string }[] }[] }>(
+      "src/data/narration-scripts/1-samuel.json",
+    );
+    expect(script.translation).toBe("BSB");
+    expect(script.scenes).toHaveLength(27);
+    const scriptIds = new Set(script.scenes.map((s) => s.sceneId));
+    for (const s of book.scenes) expect(scriptIds.has(s.id), s.id).toBe(true);
+    for (const s of script.scenes) expect(s.segments.length, s.sceneId).toBeGreaterThan(0);
+  });
+
+  it("tags all 27 scenes with ambient soundscapes and wires verified In History entries", () => {
+    for (const s of book.scenes) {
+      expect(SCENE_AMBIENT_TYPE[s.id], s.id).toBeTruthy();
+    }
+    const hist = inHistoryForBook("1-samuel");
+    expect(hist.length).toBeGreaterThanOrEqual(7);
+    const sceneIds = new Set(book.scenes.map((s) => s.id));
+    const castIds = new Set(readJson<{ people: { id: string }[] }>("src/data/cast/1-samuel.json").people.map((p) => p.id));
+    const placeNames = new Set(Object.values(mapsFile.maps).flatMap((m) => m.places.map((p) => p.name)));
+    for (const entry of hist) {
+      expect(entry.title).not.toMatch(/\bproof\b/i);
+      expect(entry.limits.length).toBeGreaterThan(10);
+      for (const sid of entry.sceneIds ?? []) expect(sceneIds.has(sid), `${entry.id}: ${sid}`).toBe(true);
+      for (const pid of entry.personIds ?? []) expect(castIds.has(pid), `${entry.id}: ${pid}`).toBe(true);
+      for (const pin of entry.mapPins ?? []) expect(placeNames.has(pin), `${entry.id}: ${pin}`).toBe(true);
     }
   });
 });

@@ -629,5 +629,158 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "1-samuel-tel-shiloh",
+    "book": "1-samuel",
+    "title": "Tel Shiloh Sanctuary & Iron I Destruction",
+    "source": "Danish Expeditions (1922–1932), Israel Finkelstein (1981–1984), and Associates for Biblical Research excavations at Khirbet Seilun (2017–present)",
+    "date": "c. 12th–11th century BC",
+    "summary": "Excavations at Tel Shiloh in the Ephraim hill country uncovered massive Iron Age I public storage rooms, bone deposits matching sacrificial animals, and a sharp destruction layer around the mid-11th century BC—fitting Shiloh's role as Israel's central sanctuary under Eli and Samuel before the ark was captured at Aphek.",
+    "limits": "No inscription naming Eli, Samuel, or the tabernacle has been found at Shiloh, and archaeologists debate whether the exact footprint of the sanctuary structure has been identified.",
+    "sceneIds": [
+      "1-samuel-hannahs-prayer",
+      "1-samuel-elis-wicked-sons",
+      "1-samuel-the-lord-calls-samuel",
+      "1-samuel-the-ark-is-captured"
+    ],
+    "personIds": [
+      "hannah",
+      "eli",
+      "samuel"
+    ],
+    "mapPins": [
+      "Shiloh"
+    ]
+  },
+  {
+    "id": "1-samuel-philistine-pentapolis-gath",
+    "book": "1-samuel",
+    "title": "Philistine Pentapolis & the Tell es-Safi (Gath) Ostracon",
+    "source": "Excavations at Ashdod (Moshe Dothan), Ekron / Tel Miqne (Seymour Gitin & Trude Dothan), and Gath / Tell es-Safi (Aren Maeir, 1996–present)",
+    "date": "c. 12th–10th century BC",
+    "summary": "Excavations across the coastal Philistine cities reveal a powerful Iron Age I urban culture with Aegean-style pottery, advanced metalworking, and massive fortifications. At Tell es-Safi (ancient Gath), archaeologists uncovered a 10th/9th-century BC pottery shard inscribed with two Indo-European names (ALWT and WLT) etymologically related to the name Goliath.",
+    "limits": "The Tell es-Safi ostracon does not refer to the biblical Goliath himself, only showing that names of the same Philistine linguistic type were in use at Gath during this era.",
+    "sceneIds": [
+      "1-samuel-the-ark-among-the-philistines",
+      "1-samuel-david-and-goliath"
+    ],
+    "personIds": [
+      "the-philistines",
+      "goliath",
+      "david"
+    ],
+    "mapPins": [
+      "Ashdod",
+      "Gath",
+      "Ekron"
+    ]
+  },
+  {
+    "id": "1-samuel-khirbet-qeiyafa-elah",
+    "book": "1-samuel",
+    "title": "Khirbet Qeiyafa Overlooking the Valley of Elah",
+    "source": "Hebrew University & Southern Adventist University excavations (Yosef Garfinkel & Saar Ganor, 2007–2013)",
+    "date": "c. 1020–980 BC (radiocarbon)",
+    "summary": "Directly overlooking the Valley of Elah where David faced Goliath, Khirbet Qeiyafa was a short-lived, heavily fortified Iron IIA border town with two monumental gates (matching Hebrew Shaaraim, 'two gates,' in 1 Samuel 17:52), no pig bones, and an early paleo-Hebrew ostracon.",
+    "limits": "Scholars debate whether Khirbet Qeiyafa was a royal Judahite outpost of Saul or David, a local Canaanite/Benjaminite site, or specifically the biblical Shaaraim.",
+    "sceneIds": [
+      "1-samuel-david-and-goliath"
+    ],
+    "personIds": [
+      "david",
+      "goliath",
+      "saul"
+    ],
+    "mapPins": [
+      "Valley of Elah"
+    ]
+  },
+  {
+    "id": "1-samuel-tel-dan-stele",
+    "book": "1-samuel",
+    "title": "The Tel Dan Stele ('House of David')",
+    "source": "Basalt victory stele discovered by Avraham Biran's team at Tel Dan (1993–1994), Israel Museum, Jerusalem",
+    "date": "c. 840–800 BC",
+    "summary": "An Aramaic royal inscription erected by an Aramean king (likely Hazael of Damascus) boasts of defeating kings of Israel and the 'House of David' (bytdwd)—the earliest known extrabiblical reference to David's dynasty, confirming David as a historical founding ruler of Judah.",
+    "limits": "Written roughly a century and a half after David's lifetime, the stele confirms a royal dynasty named after David rather than the specific boyhood or wilderness episodes of 1 Samuel.",
+    "sceneIds": [
+      "1-samuel-david-is-anointed",
+      "1-samuel-david-and-goliath",
+      "1-samuel-david-spares-saul-in-the-cave"
+    ],
+    "personIds": [
+      "david",
+      "jesse"
+    ],
+    "mapPins": [
+      "Bethlehem"
+    ]
+  },
+  {
+    "id": "1-samuel-tell-el-ful-gibeah",
+    "book": "1-samuel",
+    "title": "Tell el-Ful (Gibeah of Saul)",
+    "source": "Excavations by W. F. Albright (1922–1923, 1933) and Paul Lapp (1964) north of Jerusalem",
+    "date": "c. 11th–10th century BC",
+    "summary": "Excavations on the hilltop of Tell el-Ful just north of Jerusalem revealed an Iron Age I–II fortress with casemate walls and a watchtower—a modest highland stronghold widely identified with Gibeah of Benjamin, Saul's home and royal seat.",
+    "limits": "No inscription at Tell el-Ful names Saul, and some archaeologists debate the precise dating of the earliest fortress phase and whether Gibeah lay at Tell el-Ful or nearby Jaba.",
+    "sceneIds": [
+      "1-samuel-saul-becomes-king",
+      "1-samuel-david-plays-for-saul",
+      "1-samuel-saul-tries-to-kill-david"
+    ],
+    "personIds": [
+      "saul",
+      "jonathan",
+      "michal"
+    ],
+    "mapPins": [
+      "Gibeah"
+    ]
+  },
+  {
+    "id": "1-samuel-iron-i-hill-country",
+    "book": "1-samuel",
+    "title": "Iron Age I Highland Villages of Benjamin & Ephraim",
+    "source": "Regional archaeological surveys of the central hill country (Israel Finkelstein, Adam Zertal, Avi Ofer)",
+    "date": "c. 1200–1000 BC",
+    "summary": "Surveys across the hills around Ramah, Mizpah, Bethel, and Bethlehem document a sudden surge of small, unfortified terraced villages with cisterns, grain silos, and four-room houses—reflecting the rural, clan-based highland society that asked Samuel for a king to unite them against Philistine pressure.",
+    "limits": "Regional surveys illuminate daily life, agriculture, and population shifts across the central hills, but cannot verify individual speeches or covenant assemblies.",
+    "sceneIds": [
+      "1-samuel-ebenezer",
+      "1-samuel-israel-asks-for-a-king",
+      "1-samuel-samuels-farewell"
+    ],
+    "personIds": [
+      "samuel",
+      "saul"
+    ],
+    "mapPins": [
+      "Ramah",
+      "Mizpah",
+      "Bethel"
+    ]
+  },
+  {
+    "id": "1-samuel-beth-shan-sanctuary",
+    "book": "1-samuel",
+    "title": "Tel Beth-shan Iron Age Temples & Garrison",
+    "source": "University of Pennsylvania Museum (1921–1933) and Hebrew University (Amihai Mazar, 1989–1996) excavations at Tel Beth-shan",
+    "date": "c. 12th–11th century BC",
+    "summary": "Situated directly east of Mount Gilboa overlooking the Jordan Valley, Tel Beth-shan preserved monumental Iron Age I temples and Canaanite-Philistine cultic objects—matching the geographic and religious setting where the Philistines hung Saul's body on the wall of Beth-shan and placed his armor in the temple of Ashtoreth.",
+    "limits": "Archaeologists debate the exact extent of Philistine versus local Canaanite control at Beth-shan in the late 11th century BC, and no artifact directly records the battle of Mount Gilboa.",
+    "sceneIds": [
+      "1-samuel-the-death-of-saul"
+    ],
+    "personIds": [
+      "saul",
+      "jonathan",
+      "the-philistines"
+    ],
+    "mapPins": [
+      "Mount Gilboa",
+      "Beth-shan"
+    ]
   }
 ]

@@ -1,0 +1,293 @@
+{
+  "_note": "Maps and routes for Job. Ancient Near Eastern locations such as Uz, Teman, Shuah, Naamah, and Buz are approximate.",
+  "maps": {
+    "job-land-of-uz-and-east": {
+      "title": "The Land of Uz & the Eastern World",
+      "context": "Job lived in the land of Uz among 'the people of the East'—commonly associated with the borderlands of Edom and northern Arabia (cf. Lamentations 4:21)—amid desert trade lanes reaching toward Sheba, Chaldea, and Ophir. Locations are approximate.",
+      "center": [
+        37.8,
+        30.2
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Land of Uz",
+        "Teman",
+        "Chaldea"
+      ],
+      "places": [
+        {
+          "name": "Land of Uz",
+          "lng": 36.2,
+          "lat": 30.3,
+          "x": 42,
+          "y": 52,
+          "note": "Job's homeland among 'the people of the East' (Job 1:1–3), linked in Lamentations 4:21 with Edom and northern Arabia (location approximate)."
+        },
+        {
+          "name": "Teman",
+          "lng": 35.6,
+          "lat": 30.1,
+          "x": 34,
+          "y": 56,
+          "note": "Wisdom center in Edom and homeland of Eliphaz the Temanite (Job 2:11; cf. Jeremiah 49:7)."
+        },
+        {
+          "name": "Sheba",
+          "lng": 40.5,
+          "lat": 26.5,
+          "x": 68,
+          "y": 82,
+          "note": "Southern/northern Arabian trade people whose raiders struck Job's oxen and donkeys (Job 1:15)."
+        },
+        {
+          "name": "Chaldea",
+          "lng": 44.3,
+          "lat": 31.4,
+          "x": 86,
+          "y": 44,
+          "note": "Mesopotamian homeland of the three Chaldean raiding bands that carried off Job's camels (Job 1:17)."
+        },
+        {
+          "name": "Ophir",
+          "lng": 39.2,
+          "lat": 24.8,
+          "x": 62,
+          "y": 90,
+          "note": "Famed ancient gold region invoked in Job 22:24 and 28:16 as a benchmark of treasure surpassed by wisdom (location approximate)."
+        },
+        {
+          "name": "Eastern Wilderness",
+          "lng": 37.5,
+          "lat": 31,
+          "x": 54,
+          "y": 46,
+          "note": "The sweeping desert plateau east of the Jordan from which the desert wind and the whirlwind arose (Job 1:19; 38:1)."
+        },
+        {
+          "name": "Jordan Valley",
+          "lng": 35.55,
+          "lat": 31.8,
+          "x": 30,
+          "y": 38,
+          "note": "The rushing river mentioned in the portrait of Behemoth ('even if the Jordan surges against his mouth', Job 40:23)."
+        }
+      ]
+    },
+    "job-friends-homelands": {
+      "title": "Homelands of Job's Four Visitors",
+      "context": "Eliphaz (Teman), Bildad (Shuah), Zophar (Naamah), and young Elihu (Buz) came from Edomite, Aramean, and northern Arabian tribal regions around Uz to sit with Job. Locations are approximate.",
+      "center": [
+        37.4,
+        31
+      ],
+      "zoom": 6,
+      "focusPlaces": [
+        "Land of Uz",
+        "Teman",
+        "Buz"
+      ],
+      "places": [
+        {
+          "name": "Land of Uz",
+          "lng": 36.2,
+          "lat": 30.3,
+          "x": 38,
+          "y": 58,
+          "note": "Meeting place where Eliphaz, Bildad, and Zophar agreed to come together to sympathize with Job (Job 2:11)."
+        },
+        {
+          "name": "Teman",
+          "lng": 35.6,
+          "lat": 30.1,
+          "x": 26,
+          "y": 62,
+          "note": "Southern Edomite region renowned for sages; home of Eliphaz the Temanite (Job 2:11)."
+        },
+        {
+          "name": "Shuah",
+          "lng": 39.8,
+          "lat": 34.4,
+          "x": 78,
+          "y": 22,
+          "note": "Tribal land associated with Abraham's son Shuah along the Middle Euphrates (Assyrian Suhu); home of Bildad (Job 2:11)."
+        },
+        {
+          "name": "Naamah",
+          "lng": 35.9,
+          "lat": 29.4,
+          "x": 32,
+          "y": 74,
+          "note": "Probable Edomite or northern Arabian settlement; home of Zophar the Naamathite (Job 2:11; location approximate)."
+        },
+        {
+          "name": "Buz",
+          "lng": 38.6,
+          "lat": 29.9,
+          "x": 68,
+          "y": 64,
+          "note": "Northern Arabian tribal district (cf. Genesis 22:21; Jeremiah 25:23; Assyrian Bazu); home of Elihu the Buzite (Job 32:2)."
+        }
+      ]
+    },
+    "job-ash-heap-and-courtyard": {
+      "title": "Job's Household, Gate & Ash Heap in Uz",
+      "context": "The intimate local setting of Job's story: his family courtyard and altar, the city gate where elders once rose to honor him (Job 29:7–8), and the ash heap outside town where he sat scraping his sores (Job 2:8). Schematic local layout.",
+      "center": [
+        36.2,
+        30.3
+      ],
+      "zoom": 12,
+      "focusPlaces": [
+        "Job's Courtyard",
+        "Ash Heap",
+        "City Gate of Uz"
+      ],
+      "places": [
+        {
+          "name": "Job's Courtyard",
+          "lng": 36.202,
+          "lat": 30.304,
+          "x": 34,
+          "y": 42,
+          "note": "Job's estate where his family feasted and where his brothers, sisters, and acquaintances later dined with him after his restoration (Job 1:4; 42:11)."
+        },
+        {
+          "name": "Stone Altar of Uz",
+          "lng": 36.206,
+          "lat": 30.306,
+          "x": 52,
+          "y": 30,
+          "note": "Where Job rose early to offer burnt offerings for his children and later prayed while his three friends offered seven bulls and seven rams (Job 1:5; 42:8)."
+        },
+        {
+          "name": "City Gate of Uz",
+          "lng": 36.196,
+          "lat": 30.3,
+          "x": 24,
+          "y": 60,
+          "note": "Civic square where Job once took his seat among the elders and defended the orphan and widow (Job 29:7–17)."
+        },
+        {
+          "name": "Ash Heap",
+          "lng": 36.212,
+          "lat": 30.295,
+          "x": 74,
+          "y": 68,
+          "note": "The refuse mound outside the settlement where afflicted Job sat in ashes with a potsherd and debated his friends (Job 2:8)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "job-friends-journey-to-uz": {
+      "title": "The Three Friends' Journey to Uz",
+      "subtitle": "From Teman, Shuah & Naamah to Mourn with Job",
+      "reference": "Job 2:11–13",
+      "stops": [
+        {
+          "name": "Shuah",
+          "lng": 39.8,
+          "lat": 34.4,
+          "x": 78,
+          "y": 22,
+          "note": "Bildad sets out from the northern Aramean-Euphrates region of Shuah."
+        },
+        {
+          "name": "Buz",
+          "lng": 38.6,
+          "lat": 29.9,
+          "x": 66,
+          "y": 60,
+          "note": "Desert crossroads in northern Arabia, homeland of young Elihu."
+        },
+        {
+          "name": "Teman",
+          "lng": 35.6,
+          "lat": 30.1,
+          "x": 26,
+          "y": 62,
+          "note": "Eliphaz departs from the wisdom center of Teman in Edom."
+        },
+        {
+          "name": "Land of Uz",
+          "lng": 36.2,
+          "lat": 30.3,
+          "x": 38,
+          "y": 58,
+          "note": "The friends meet by appointment, weep aloud from afar, and sit seven days in silence."
+        }
+      ],
+      "path": [
+        [
+          39.8,
+          34.4
+        ],
+        [
+          38.6,
+          29.9
+        ],
+        [
+          36.2,
+          30.3
+        ],
+        [
+          35.6,
+          30.1
+        ],
+        [
+          36.2,
+          30.3
+        ]
+      ]
+    },
+    "job-raiders-from-sheba-and-chaldea": {
+      "title": "Raids on Job's Flocks",
+      "subtitle": "Sabean & Chaldean Incursions into Uz",
+      "reference": "Job 1:14–17",
+      "stops": [
+        {
+          "name": "Chaldea",
+          "lng": 44.3,
+          "lat": 31.4,
+          "x": 86,
+          "y": 44,
+          "note": "Three Chaldean bands sweep west from Mesopotamia to seize Job's 3,000 camels."
+        },
+        {
+          "name": "Sheba",
+          "lng": 40.5,
+          "lat": 26.5,
+          "x": 68,
+          "y": 82,
+          "note": "Sabean raiders strike from Arabian trade routes to take Job's oxen and donkeys."
+        },
+        {
+          "name": "Land of Uz",
+          "lng": 36.2,
+          "lat": 30.3,
+          "x": 42,
+          "y": 52,
+          "note": "Four messengers arrive back-to-back at Job's estate on a single catastrophic day."
+        }
+      ],
+      "path": [
+        [
+          44.3,
+          31.4
+        ],
+        [
+          39.5,
+          31
+        ],
+        [
+          36.2,
+          30.3
+        ],
+        [
+          40.5,
+          26.5
+        ]
+      ]
+    }
+  }
+}

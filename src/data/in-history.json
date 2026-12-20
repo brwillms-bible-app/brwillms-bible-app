@@ -629,5 +629,122 @@
       "Capernaum",
       "Sea of Galilee"
     ]
+  },
+  {
+    "id": "2ch-karnak-shoshenq-relief",
+    "book": "2-chronicles",
+    "title": "Pharaoh Shoshenq I's Bubastite Portal Relief at Karnak",
+    "source": "Triumphal wall relief of Shoshenq I (22nd Dynasty) at the Temple of Amun, Karnak, Egypt",
+    "date": "c. 925 BC",
+    "summary": "A monumental stone relief carved at Karnak lists more than 150 towns in Canaan and Judah—including Gibeon, Megiddo, Beth-horon, and sites in the Negev—conquered during Pharaoh Shoshenq I's campaign. This provides an independent Egyptian witness to the invasion 2 Chronicles 12 attributes to 'Shishak king of Egypt' in Rehoboam's fifth year.",
+    "limits": "The surviving damaged section of the Karnak list does not preserve the name 'Jerusalem' (which may have paid tribute or been lost in a broken register), nor does it name King Rehoboam or mention the prophet Shemaiah.",
+    "sceneIds": [
+      "2-chronicles-shishak-invades-judah"
+    ],
+    "personIds": [
+      "rehoboam"
+    ],
+    "mapPins": [
+      "Jerusalem",
+      "Hebron"
+    ]
+  },
+  {
+    "id": "2ch-tel-dan-house-of-david",
+    "book": "2-chronicles",
+    "title": "The Tel Dan Stele ('House of David')",
+    "source": "Aramaic basalt inscription excavated at Tel Dan, northern Israel (Avraham Biran, 1993–1994; Israel Museum)",
+    "date": "c. 840–800 BC",
+    "summary": "Fragments of a royal Aramean victory monument boast of defeating kings of Israel and the 'House of David' (bytdwd). This is the earliest known extra-biblical reference to David's royal dynasty, confirming that the southern Judean kings chronicled throughout 2 Chronicles were recognized by neighboring powers as an established Davidic house.",
+    "limits": "The stele is broken and reflects an Aramean king's perspective (likely Hazael) on northern border conflicts; it confirms the existence of the Davidic dynasty rather than every detail of Judah's internal court narratives.",
+    "sceneIds": [
+      "2-chronicles-jehoshaphat-and-micaiah",
+      "2-chronicles-joash-crowned-king"
+    ],
+    "personIds": [
+      "jehoshaphat",
+      "joash"
+    ],
+    "mapPins": [
+      "Ramoth-gilead",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2ch-siloam-tunnel-inscription",
+    "book": "2-chronicles",
+    "title": "Hezekiah's Water Tunnel and the Siloam Inscription",
+    "source": "533-meter bedrock tunnel beneath Jerusalem's City of David & Paleo-Hebrew inscription (discovered 1880; Istanbul Archaeology Museums)",
+    "date": "c. 701 BC",
+    "summary": "An S-shaped water tunnel carved from both ends through solid limestone channels water from the Gihon Spring inside Jerusalem's walls to the Pool of Siloam, and its carved inscription celebrates the moment the two stonecutter teams heard each other's pickaxes break through. This closely matches 2 Chronicles 32:30's record that Hezekiah blocked the upper outlet of Gihon and channeled the water straight down to the west side of the City of David.",
+    "limits": "The Siloam Inscription itself does not name King Hezekiah, though its Paleo-Hebrew script and radiometric dating of tunnel plaster fit the late eighth century BC.",
+    "sceneIds": [
+      "2-chronicles-deliverance-from-sennacherib"
+    ],
+    "personIds": [
+      "hezekiah"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2ch-hezekiah-broad-wall-bulla",
+    "book": "2-chronicles",
+    "title": "Hezekiah's Broad Wall and Royal Clay Seal (Bulla)",
+    "source": "Broad Wall excavated in Jerusalem's Jewish Quarter (Nahman Avigad, 1970s) & Ophel royal bulla (Eilat Mazar, 2015)",
+    "date": "c. 715–686 BC",
+    "summary": "Archaeologists uncovered a 7-meter-thick defensive wall hurriedly built straight through earlier houses in Jerusalem's western quarter, along with a tiny clay seal impression reading 'Belonging to Hezekiah, son of Ahaz, king of Judah.' Together they corroborate 2 Chronicles 32:5's description of Hezekiah fortifying Jerusalem's walls ahead of the Assyrian threat.",
+    "limits": "Physical fortifications and royal seals verify Hezekiah's historical reign and emergency defense works, not the theological speeches or miraculous details recorded in the text.",
+    "sceneIds": [
+      "2-chronicles-hezekiah-cleanses-the-temple",
+      "2-chronicles-deliverance-from-sennacherib"
+    ],
+    "personIds": [
+      "hezekiah"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2ch-sennacherib-prism-lachish",
+    "book": "2-chronicles",
+    "title": "Sennacherib's Prism and the Lachish Palace Reliefs",
+    "source": "Taylor & Oriental Institute Prisms (Nineveh; British Museum & Chicago) and Room XXXVI Lachish Wall Reliefs (British Museum)",
+    "date": "c. 701–691 BC",
+    "summary": "Assyrian cuneiform annals boast that Sennacherib captured 46 fortified Judean towns and shut 'Hezekiah the Judahite' in Jerusalem 'like a caged bird,' while huge stone panels from Nineveh depict the siege and fall of Lachish. Remarkably, despite vivid claims of victory elsewhere, Sennacherib's prism never claims to have captured Jerusalem—echoing 2 Chronicles 32's account that the city survived.",
+    "limits": "Assyrian royal annals were written as imperial propaganda and never mention a miraculous angel or catastrophic camp loss; they simply record Hezekiah's heavy tribute and Sennacherib's return to Nineveh.",
+    "sceneIds": [
+      "2-chronicles-deliverance-from-sennacherib"
+    ],
+    "personIds": [
+      "hezekiah",
+      "sennacherib"
+    ],
+    "mapPins": [
+      "Lachish",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "2ch-cyrus-cylinder",
+    "book": "2-chronicles",
+    "title": "The Cyrus Cylinder and Persian Return Policy",
+    "source": "Baked-clay Akkadian barrel cylinder excavated at Babylon (Hormuzd Rassam, 1879; British Museum)",
+    "date": "c. 539–538 BC",
+    "summary": "After conquering Babylon, Cyrus the Great inscribed his royal policy of returning displaced peoples to their homelands and funding the restoration of their ruined sanctuaries. While written for a Babylonian audience honoring Marduk, the cylinder independently confirms the exact imperial policy behind Cyrus's decree in 2 Chronicles 36:22–23 permitting Jewish exiles to return and rebuild Jerusalem's Temple.",
+    "limits": "The Cyrus Cylinder does not specifically mention Jerusalem, Judah, or the LORD by name; it documents the broader Persian policy into which the biblical edict fits.",
+    "sceneIds": [
+      "2-chronicles-cyrus-decree",
+      "2-chronicles-fall-of-jerusalem"
+    ],
+    "personIds": [
+      "cyrus"
+    ],
+    "mapPins": [
+      "Babylon",
+      "Jerusalem"
+    ]
   }
 ]

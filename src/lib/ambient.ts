@@ -533,6 +533,30 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "joshua-the-altar-by-the-jordan": "river",
   "joshua-joshuas-farewell": "wilderness",
   "joshua-choose-this-day": "city",
+  // 2 Chronicles (Dec 20, 2026): Gibeon night prayer & Manasseh prison night = night;
+  // Jerusalem Temple, Shechem, Samaria, Babylon = city;
+  // Mareshah hills, Tekoa/Beracah wilderness, Megiddo plain = wilderness.
+  "2-chronicles-solomon-asks-for-wisdom": "night",
+  "2-chronicles-building-the-temple": "city",
+  "2-chronicles-glory-fills-the-temple": "city",
+  "2-chronicles-solomons-prayer-and-fire": "city",
+  "2-chronicles-queen-of-sheba": "city",
+  "2-chronicles-kingdom-divides": "city",
+  "2-chronicles-shishak-invades-judah": "city",
+  "2-chronicles-asas-prayer-and-reform": "wilderness",
+  "2-chronicles-jehoshaphat-and-micaiah": "city",
+  "2-chronicles-choir-before-battle": "wilderness",
+  "2-chronicles-joash-crowned-king": "city",
+  "2-chronicles-joash-repairs-the-temple": "city",
+  "2-chronicles-uzziahs-pride": "city",
+  "2-chronicles-hezekiah-cleanses-the-temple": "city",
+  "2-chronicles-hezekiahs-passover": "city",
+  "2-chronicles-deliverance-from-sennacherib": "city",
+  "2-chronicles-manassehs-repentance": "night",
+  "2-chronicles-book-of-the-law-found": "city",
+  "2-chronicles-josiahs-passover": "city",
+  "2-chronicles-fall-of-jerusalem": "city",
+  "2-chronicles-cyrus-decree": "city",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

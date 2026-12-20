@@ -572,6 +572,21 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Hosea (non-audio Definition of Done, Dec 20, 2026): village homes, olive groves, vineyards, harvest fields and restored gardens = garden;
+  // hilltop shrines, Samaria palace and market = city; dry hills and storm-swept fields = wilderness; Valley of Achor = desert; Bethel at night = night.
+  "hosea-hosea-and-gomer": "garden",
+  "hosea-rebuke-your-mother": "wilderness",
+  "hosea-valley-of-achor": "desert",
+  "hosea-redeeming-gomer": "city",
+  "hosea-case-against-israel": "city",
+  "hosea-hear-this-o-priests": "wilderness",
+  "hosea-desire-mercy": "garden",
+  "hosea-silly-dove": "city",
+  "hosea-sow-the-wind": "wilderness",
+  "hosea-harvest-and-vineyard": "garden",
+  "hosea-out-of-egypt-i-called-my-son": "garden",
+  "hosea-jacob-at-bethel": "night",
+  "hosea-return-like-the-dew": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

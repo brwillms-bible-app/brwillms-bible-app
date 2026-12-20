@@ -1,0 +1,454 @@
+{
+  "_note": "Hosea book index (non-audio Definition of Done, hidden until audio).",
+  "id": "hosea",
+  "slug": "hosea",
+  "name": "Hosea",
+  "subtitle": "A Love That Will Not Let Go: Judgment, Mercy & Healing",
+  "introKey": "Hosea",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/hosea.json",
+  "timelineIds": [
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "the last decades of Israel",
+  "timelineSections": [
+    {
+      "id": "hosea-marriage-of-signs",
+      "label": "Hosea, Gomer & the Children of Signs",
+      "fromSceneId": "hosea-hosea-and-gomer"
+    },
+    {
+      "id": "hosea-love-that-pursues",
+      "label": "A Husband's Love That Pursues",
+      "fromSceneId": "hosea-rebuke-your-mother"
+    },
+    {
+      "id": "hosea-redeeming-love",
+      "label": "Redeeming Love",
+      "fromSceneId": "hosea-redeeming-gomer"
+    },
+    {
+      "id": "hosea-lawsuit",
+      "label": "The LORD's Lawsuit Against Israel",
+      "fromSceneId": "hosea-case-against-israel"
+    },
+    {
+      "id": "hosea-fading-loyalty",
+      "label": "Loyalty Like the Morning Mist",
+      "fromSceneId": "hosea-desire-mercy"
+    },
+    {
+      "id": "hosea-harvest-judgment",
+      "label": "Sowing the Wind & Reaping Judgment",
+      "fromSceneId": "hosea-sow-the-wind"
+    },
+    {
+      "id": "hosea-fathers-heart",
+      "label": "A Father's Heart for Ephraim",
+      "fromSceneId": "hosea-out-of-egypt-i-called-my-son"
+    },
+    {
+      "id": "hosea-return-and-healing",
+      "label": "Return & Healing Like the Dew",
+      "fromSceneId": "hosea-return-like-the-dew"
+    }
+  ],
+  "overviewMapIds": [
+    "hosea-samaria-and-northern-israel",
+    "hosea-jezreel-valley-and-galilee",
+    "hosea-bethel-gilgal-and-benjamin",
+    "hosea-assyria-and-egypt"
+  ],
+  "overviewRouteIds": [
+    "hosea-ephraim-tribute-road-to-assyria",
+    "hosea-israel-flight-toward-egypt"
+  ],
+  "mapId": "hosea-samaria-and-northern-israel",
+  "featuredSceneId": "hosea-valley-of-achor",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Hosea son of Beeri (Hosea 1:1), a prophet to the northern kingdom of Israel in the 8th century BC.",
+    "written": "During the reigns of Uzziah, Jotham, Ahaz, and Hezekiah of Judah and Jeroboam son of Jehoash (Jeroboam II) of Israel (c. 755–715 BC), in the prosperous but spiritually unfaithful last decades before Assyria conquered Samaria in 722 BC.",
+    "summary": "Hosea opens the Book of the Twelve. God asks the prophet to marry Gomer and give his children names that announce judgment—Jezreel, Lo-ruhamah ('No Compassion'), and Lo-ammi ('Not My People')—because Israel has chased other gods like an unfaithful spouse. Through courtroom charges, vivid pictures of a stubborn heifer, a heated oven, a senseless dove, and a luxuriant vine, Hosea exposes Israel's idolatry, corrupt priests, and desperate alliances with Assyria and Egypt. Yet at the heart of the book the LORD's own compassion is stirred: 'How could I give you up, O Ephraim?' (11:8). The book ends with a call to return and a promise of healing: 'I will heal their apostasy; I will freely love them' (14:4).",
+    "themes": [
+      "God's covenant love (hesed) that pursues an unfaithful people",
+      "The danger of forgetting the LORD in times of prosperity",
+      "Mercy and the knowledge of God rather than empty religious ritual (6:6)",
+      "The LORD's tender, fatherly compassion that refuses to give up His children (11:1–9)",
+      "A call to return, repent, and be healed like dew on a blossoming land (14:1–8)"
+    ],
+    "keyPeople": [
+      "Hosea son of Beeri",
+      "Gomer daughter of Diblaim",
+      "Hosea's Children (Jezreel, Lo-ruhamah & Lo-ammi)",
+      "King Jeroboam II of Israel",
+      "Priests of Israel"
+    ],
+    "keyPlaces": [
+      "Samaria",
+      "Jezreel Valley",
+      "Bethel (Beth-aven)",
+      "Gilgal",
+      "Valley of Achor",
+      "Assyria",
+      "Egypt"
+    ],
+    "when": "The 8th century BC, from the prosperous reign of Jeroboam II to the eve of Samaria's fall to Assyria (722 BC).",
+    "keyVerse": {
+      "ref": "Hosea 6:6",
+      "text": "For I desire mercy, not sacrifice, and the knowledge of God rather than burnt offerings."
+    },
+    "journey": "From a prophet's costly marriage and three children named as signs, through the LORD's courtroom charges against Israel's priests and kings, past shallow repentance and frantic alliances, to the Father's aching compassion in chapter 11 and the final invitation to return and blossom like the lily."
+  },
+  "glance": {
+    "who": [
+      "Hosea son of Beeri",
+      "Gomer daughter of Diblaim",
+      "Hosea's Children (Jezreel, Lo-ruhamah & Lo-ammi)",
+      "King Jeroboam II of Israel",
+      "Priests of Israel"
+    ],
+    "what": "A northern prophet's marriage becomes a living picture of the LORD's faithful love for unfaithful Israel—judgment announced, mercy promised, and a call to return.",
+    "where": [
+      "Samaria",
+      "Jezreel Valley",
+      "Bethel (Beth-aven)",
+      "Gilgal",
+      "Valley of Achor"
+    ],
+    "when": "The 8th century BC, in the last decades of the northern kingdom of Israel before Samaria fell to Assyria in 722 BC.",
+    "keyVerse": {
+      "ref": "Hosea 6:6",
+      "text": "For I desire mercy, not sacrifice, and the knowledge of God rather than burnt offerings."
+    },
+    "journey": "From the children of signs in chapter 1, through the Valley of Achor and Gomer's redemption, the LORD's lawsuit and Ephraim's fading loyalty, to a Father's compassion and healing like the dew."
+  },
+  "scenes": [
+    {
+      "id": "hosea-hosea-and-gomer",
+      "title": "Hosea, Gomer & the Children of Signs",
+      "reference": "Hosea 1:1-11",
+      "canonicalRef": "HOS.1.1-HOS.1.11",
+      "order": 1,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "gomer",
+        "hoseas-children",
+        "jeroboam-ii"
+      ],
+      "thumbnail": "/art/hosea/hosea-hosea-and-gomer.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-jezreel-valley-and-galilee",
+      "places": [
+        "Jezreel Valley",
+        "Samaria",
+        "Israel"
+      ]
+    },
+    {
+      "id": "hosea-rebuke-your-mother",
+      "title": "Rebuke Your Mother: Israel Forgets Her Husband",
+      "reference": "Hosea 2:1-13",
+      "canonicalRef": "HOS.2.1-HOS.2.13",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "gomer"
+      ],
+      "thumbnail": "/art/hosea/hosea-rebuke-your-mother.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-samaria-and-northern-israel",
+      "places": [
+        "Samaria",
+        "Israel",
+        "Hilltop shrines"
+      ]
+    },
+    {
+      "id": "hosea-valley-of-achor",
+      "title": "The Valley of Achor: A Gateway of Hope",
+      "reference": "Hosea 2:14-23",
+      "canonicalRef": "HOS.2.14-HOS.2.23",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "gomer",
+        "hoseas-children"
+      ],
+      "thumbnail": "/art/hosea/hosea-valley-of-achor.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-bethel-gilgal-and-benjamin",
+      "places": [
+        "Valley of Achor",
+        "Wilderness",
+        "Jezreel"
+      ]
+    },
+    {
+      "id": "hosea-redeeming-gomer",
+      "title": "Go Show Love to Your Wife Again",
+      "reference": "Hosea 3:1-5",
+      "canonicalRef": "HOS.3.1-HOS.3.5",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "gomer"
+      ],
+      "thumbnail": "/art/hosea/hosea-redeeming-gomer.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-samaria-and-northern-israel",
+      "places": [
+        "Samaria",
+        "Israel"
+      ]
+    },
+    {
+      "id": "hosea-case-against-israel",
+      "title": "The LORD's Case Against Israel",
+      "reference": "Hosea 4:1-19",
+      "canonicalRef": "HOS.4.1-HOS.4.19",
+      "order": 5,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "priests-of-israel"
+      ],
+      "thumbnail": "/art/hosea/hosea-case-against-israel.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-bethel-gilgal-and-benjamin",
+      "places": [
+        "Israel",
+        "Gilgal",
+        "Beth-aven",
+        "Hilltop shrines"
+      ]
+    },
+    {
+      "id": "hosea-hear-this-o-priests",
+      "title": "Hear This, O Priests: Like a Lion to Ephraim",
+      "reference": "Hosea 5:1-15",
+      "canonicalRef": "HOS.5.1-HOS.5.15",
+      "order": 6,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "priests-of-israel"
+      ],
+      "thumbnail": "/art/hosea/hosea-hear-this-o-priests.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-bethel-gilgal-and-benjamin",
+      "places": [
+        "Mizpah",
+        "Mount Tabor",
+        "Gibeah",
+        "Ramah",
+        "Assyria"
+      ]
+    },
+    {
+      "id": "hosea-desire-mercy",
+      "title": "Let Us Return: I Desire Mercy, Not Sacrifice",
+      "reference": "Hosea 6:1-11",
+      "canonicalRef": "HOS.6.1-HOS.6.11",
+      "order": 7,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "priests-of-israel"
+      ],
+      "thumbnail": "/art/hosea/hosea-desire-mercy.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-samaria-and-northern-israel",
+      "places": [
+        "Israel",
+        "Gilead",
+        "Shechem"
+      ]
+    },
+    {
+      "id": "hosea-silly-dove",
+      "title": "Like a Silly Dove: Ephraim Between Egypt and Assyria",
+      "reference": "Hosea 7:1-16",
+      "canonicalRef": "HOS.7.1-HOS.7.16",
+      "order": 8,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "jeroboam-ii"
+      ],
+      "thumbnail": "/art/hosea/hosea-silly-dove.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-assyria-and-egypt",
+      "places": [
+        "Samaria",
+        "Egypt",
+        "Assyria"
+      ]
+    },
+    {
+      "id": "hosea-sow-the-wind",
+      "title": "They Sow the Wind: The Calf of Samaria",
+      "reference": "Hosea 8:1-14",
+      "canonicalRef": "HOS.8.1-HOS.8.14",
+      "order": 9,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "priests-of-israel",
+        "jeroboam-ii"
+      ],
+      "thumbnail": "/art/hosea/hosea-sow-the-wind.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-samaria-and-northern-israel",
+      "places": [
+        "Samaria",
+        "Assyria",
+        "Egypt"
+      ]
+    },
+    {
+      "id": "hosea-harvest-and-vineyard",
+      "title": "Failed Harvest & the Luxuriant Vine",
+      "reference": "Hosea 9:1-10:15",
+      "canonicalRef": "HOS.9.1-HOS.10.15",
+      "order": 10,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "priests-of-israel"
+      ],
+      "thumbnail": "/art/hosea/hosea-harvest-and-vineyard.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-bethel-gilgal-and-benjamin",
+      "places": [
+        "Gilgal",
+        "Beth-aven",
+        "Samaria",
+        "Gibeah",
+        "Bethel",
+        "Assyria"
+      ]
+    },
+    {
+      "id": "hosea-out-of-egypt-i-called-my-son",
+      "title": "Out of Egypt I Called My Son",
+      "reference": "Hosea 11:1-12",
+      "canonicalRef": "HOS.11.1-HOS.11.12",
+      "order": 11,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea"
+      ],
+      "thumbnail": "/art/hosea/hosea-out-of-egypt-i-called-my-son.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-assyria-and-egypt",
+      "places": [
+        "Egypt",
+        "Israel",
+        "Assyria"
+      ]
+    },
+    {
+      "id": "hosea-jacob-at-bethel",
+      "title": "Jacob at Bethel & the Fall of Samaria",
+      "reference": "Hosea 12:1-13:16",
+      "canonicalRef": "HOS.12.1-HOS.13.16",
+      "order": 12,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "jeroboam-ii"
+      ],
+      "thumbnail": "/art/hosea/hosea-jacob-at-bethel.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-bethel-gilgal-and-benjamin",
+      "places": [
+        "Bethel",
+        "Gilead",
+        "Gilgal",
+        "Egypt",
+        "Samaria"
+      ]
+    },
+    {
+      "id": "hosea-return-like-the-dew",
+      "title": "Return, O Israel: Healing Like the Dew",
+      "reference": "Hosea 14:1-9",
+      "canonicalRef": "HOS.14.1-HOS.14.9",
+      "order": 13,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hosea",
+        "gomer",
+        "hoseas-children"
+      ],
+      "thumbnail": "/art/hosea/hosea-return-like-the-dew.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "hosea-samaria-and-northern-israel",
+      "places": [
+        "Israel",
+        "Assyria",
+        "Lebanon"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-hosea-love-not-returned",
+      "draft": true,
+      "scope": "book",
+      "prompt": "God asked Hosea to keep loving Gomer even when his love was not returned (3:1). What does Hosea's costly love teach you about how the LORD loves His people?"
+    },
+    {
+      "id": "book-hosea-mercy-not-sacrifice",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The LORD says, 'I desire mercy, not sacrifice, and the knowledge of God rather than burnt offerings' (6:6). Where can religious routine replace real love and knowing God in everyday life?"
+    },
+    {
+      "id": "book-hosea-how-could-i-give-you-up",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Hosea 11:8 the LORD asks, 'How could I give you up, O Ephraim?' How does seeing God's heart as a loving parent change the way you hear His warnings?"
+    },
+    {
+      "id": "book-hosea-return",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Hosea ends with 'Return, O Israel, to the LORD your God' (14:1). What words of honest confession (14:2–3) might help you turn back to God today?"
+    }
+  ],
+  "media": []
+}

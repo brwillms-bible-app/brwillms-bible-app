@@ -759,5 +759,105 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "hos-samaria-ostraca",
+    "book": "hosea",
+    "title": "Samaria Ostraca: Wine & Oil Records from Jeroboam II's Era",
+    "source": "Harvard Samaria excavations (George Reisner, 1908–1910); about 60 inscribed pottery sherds from the royal acropolis of Samaria",
+    "date": "Early–mid 8th century BC (often linked to the reign of Jeroboam II)",
+    "summary": "Dozens of ink-inscribed ostraca from Samaria record deliveries of aged wine and fine oil from surrounding districts and clan estates to the capital, naming officials and clans of Manasseh. They give a glimpse of the prosperous agricultural economy and royal administration of the northern kingdom in Hosea's day, the same abundance Hosea says Israel credited to Baal (Hosea 2:8) and used to boast, 'How rich I have become!' (Hosea 12:8).",
+    "limits": "The ostraca are administrative receipts, not prophetic texts; their exact regnal years are debated, and they do not mention Hosea or confirm any specific oracle.",
+    "sceneIds": [
+      "hosea-hosea-and-gomer",
+      "hosea-rebuke-your-mother",
+      "hosea-jacob-at-bethel"
+    ],
+    "personIds": [
+      "jeroboam-ii",
+      "hosea"
+    ],
+    "mapPins": [
+      "Samaria"
+    ]
+  },
+  {
+    "id": "hos-shema-seal-megiddo",
+    "book": "hosea",
+    "title": "Seal of 'Shema, Servant of Jeroboam' from Megiddo",
+    "source": "Megiddo, found by Gottlieb Schumacher (1904); jasper seal with a roaring lion",
+    "date": "8th century BC",
+    "summary": "A finely carved jasper seal found at Megiddo shows a roaring lion and reads 'belonging to Shema, servant of Jeroboam.' It is widely associated with Jeroboam II, the king named in Hosea 1:1, and reflects the strength and royal administration of the northern kingdom near the Jezreel Valley during Hosea's ministry.",
+    "limits": "The seal does not name which Jeroboam it served—Jeroboam I or Jeroboam II—though its style and find context lead many scholars to prefer Jeroboam II; it says nothing directly about Hosea's prophecies.",
+    "sceneIds": [
+      "hosea-hosea-and-gomer",
+      "hosea-silly-dove"
+    ],
+    "personIds": [
+      "jeroboam-ii"
+    ],
+    "mapPins": [
+      "Jezreel",
+      "Samaria"
+    ]
+  },
+  {
+    "id": "hos-assyrian-annals-samaria",
+    "book": "hosea",
+    "title": "Assyrian Royal Inscriptions on Tribute from Israel & the Fall of Samaria",
+    "source": "Annals and summary inscriptions of Tiglath-Pileser III, Shalmaneser V (Babylonian Chronicle), and Sargon II (Khorsabad annals and Nimrud inscriptions)",
+    "date": "c. 738–720 BC",
+    "summary": "Assyrian royal inscriptions record King Menahem of Israel paying tribute to Tiglath-Pileser III (compare 2 Kings 15:19–20), Tiglath-Pileser's campaigns that reduced Israel's territory, and the conquest of Samaria. Sargon II claims to have conquered Samaria and deported 27,290 of its inhabitants. These records are outside witnesses to the Assyrian pressure, tribute, and conquest that Hosea warned would come when Ephraim 'turned to Assyria and sent to the great king' (Hosea 5:13; 10:6; 13:16).",
+    "limits": "The inscriptions reflect Assyrian royal propaganda and do not always agree on which king captured Samaria; they describe political events, not the theological meaning Hosea gives them.",
+    "sceneIds": [
+      "hosea-hear-this-o-priests",
+      "hosea-sow-the-wind",
+      "hosea-harvest-and-vineyard",
+      "hosea-jacob-at-bethel"
+    ],
+    "personIds": [
+      "hosea",
+      "jeroboam-ii"
+    ],
+    "mapPins": [
+      "Samaria",
+      "Assyria"
+    ]
+  },
+  {
+    "id": "hos-kuntillet-ajrud-inscriptions",
+    "book": "hosea",
+    "title": "Kuntillet 'Ajrud Inscriptions: 'Yahweh of Samaria'",
+    "source": "Kuntillet 'Ajrud (Horvat Teiman), northeastern Sinai, excavated by Zeev Meshel (1975–1976); pithos and plaster inscriptions",
+    "date": "Late 9th–early 8th century BC",
+    "summary": "Storage jars and wall plaster from this remote desert waystation carry blessings invoking 'Yahweh of Samaria and his asherah' and 'Yahweh of Teman.' They show the name of Israel's God being linked with a northern regional title and with 'asherah,' illustrating the mixed, syncretistic religious world of the northern kingdom that Hosea confronted when Israel burned incense to the Baals (Hosea 2:13; 4:12–13).",
+    "limits": "Scholars debate whether 'asherah' here means a goddess, a cult object, or a sacred tree, and the site's occupants and purpose are disputed; the inscriptions do not directly describe the shrines Hosea names.",
+    "sceneIds": [
+      "hosea-rebuke-your-mother",
+      "hosea-case-against-israel"
+    ],
+    "personIds": [
+      "priests-of-israel"
+    ],
+    "mapPins": [
+      "Samaria"
+    ]
+  },
+  {
+    "id": "hos-qumran-minor-prophets",
+    "book": "hosea",
+    "title": "Dead Sea Scrolls Copies of the Twelve Prophets (4QXIIc, 4QXIId, 4QXIIg)",
+    "source": "Qumran Cave 4 (Discoveries in the Judaean Desert XV, Oxford University Press, 1997)",
+    "date": "c. 2nd–1st century BC",
+    "summary": "Several manuscripts of the Twelve Minor Prophets found in Qumran Cave 4 preserve portions of Hosea, including 4QXIIc, 4QXIId, and 4QXIIg. They show that Hosea was copied and treasured as part of the Book of the Twelve centuries before the medieval Masoretic manuscripts, and their Hebrew text is largely close to the Masoretic tradition.",
+    "limits": "The scrolls are fragmentary, and some readings differ in spelling or wording; they witness the transmission of Hosea, not the events of the 8th century BC.",
+    "sceneIds": [
+      "hosea-hosea-and-gomer",
+      "hosea-return-like-the-dew"
+    ],
+    "personIds": [
+      "hosea"
+    ],
+    "mapPins": []
   }
 ]

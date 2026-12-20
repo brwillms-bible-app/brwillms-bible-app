@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  hosea: {
+    writtenBy: "Hosea son of Beeri (Hosea 1:1), a prophet to the northern kingdom of Israel; later disciples or scribes may have preserved and arranged his oracles.",
+    transmitted:
+      "Preached and written in the 8th century BC, from the reign of Jeroboam II to the years before Samaria fell to Assyria (722 BC); placed first among the Book of the Twelve (Minor Prophets) and attested in Dead Sea Scrolls copies (4QXIIc, 4QXIId, 4QXIIg).",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

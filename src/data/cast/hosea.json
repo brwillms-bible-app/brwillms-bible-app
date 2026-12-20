@@ -1,0 +1,75 @@
+{
+  "_note": "Curated cast of biblical figures in Hosea (excludes Narrator per Emmaus standing rule).",
+  "people": [
+    {
+      "id": "hosea",
+      "name": "Hosea son of Beeri",
+      "role": "The 8th-century BC prophet to the northern kingdom whose marriage and children became living signs of the LORD's faithful love for unfaithful Israel.",
+      "firstAppearance": "Hosea 1:1",
+      "sceneIds": [
+        "hosea-hosea-and-gomer",
+        "hosea-rebuke-your-mother",
+        "hosea-valley-of-achor",
+        "hosea-redeeming-gomer",
+        "hosea-case-against-israel",
+        "hosea-hear-this-o-priests",
+        "hosea-desire-mercy",
+        "hosea-silly-dove",
+        "hosea-sow-the-wind",
+        "hosea-harvest-and-vineyard",
+        "hosea-out-of-egypt-i-called-my-son",
+        "hosea-jacob-at-bethel",
+        "hosea-return-like-the-dew"
+      ]
+    },
+    {
+      "id": "gomer",
+      "name": "Gomer daughter of Diblaim",
+      "role": "Hosea's wife, whom the LORD told him to love again and redeem, picturing Israel loved by God though she turned to other gods.",
+      "firstAppearance": "Hosea 1:3",
+      "sceneIds": [
+        "hosea-hosea-and-gomer",
+        "hosea-rebuke-your-mother",
+        "hosea-valley-of-achor",
+        "hosea-redeeming-gomer",
+        "hosea-return-like-the-dew"
+      ]
+    },
+    {
+      "id": "hoseas-children",
+      "name": "Hosea's Children (Jezreel, Lo-ruhamah & Lo-ammi)",
+      "role": "Hosea and Gomer's three children, named by the LORD as signs of judgment—Jezreel, Lo-ruhamah ('No Compassion'), and Lo-ammi ('Not My People')—whose names are later reversed into hope.",
+      "firstAppearance": "Hosea 1:4",
+      "sceneIds": [
+        "hosea-hosea-and-gomer",
+        "hosea-valley-of-achor",
+        "hosea-return-like-the-dew"
+      ]
+    },
+    {
+      "id": "jeroboam-ii",
+      "name": "King Jeroboam II of Israel",
+      "role": "Son of Jehoash and king of Israel during Hosea's early ministry, whose prosperous reign masked the idolatry and injustice Hosea confronted.",
+      "firstAppearance": "Hosea 1:1",
+      "sceneIds": [
+        "hosea-hosea-and-gomer",
+        "hosea-silly-dove",
+        "hosea-sow-the-wind",
+        "hosea-jacob-at-bethel"
+      ]
+    },
+    {
+      "id": "priests-of-israel",
+      "name": "Priests of Israel",
+      "role": "The priests of the northern kingdom, including those serving at Bethel and Samaria, charged with feeding on the people's sins and failing to teach the knowledge of God.",
+      "firstAppearance": "Hosea 4:6",
+      "sceneIds": [
+        "hosea-case-against-israel",
+        "hosea-hear-this-o-priests",
+        "hosea-desire-mercy",
+        "hosea-sow-the-wind",
+        "hosea-harvest-and-vineyard"
+      ]
+    }
+  ]
+}

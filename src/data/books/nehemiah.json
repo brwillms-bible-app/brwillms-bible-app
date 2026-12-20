@@ -5,13 +5,13 @@
   "name": "Nehemiah",
   "subtitle": "Rebuilding the Walls & Renewing the Covenant",
   "introKey": "Nehemiah",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/nehemiah.json",
   "timelineIds": [
     "return"
   ],
-  "timelinePhrase": "from Susa's royal court to Jerusalem's rebuilt walls and renewed covenant",
+  "timelinePhrase": "rebuilding Jerusalem's walls",
   "overviewMapIds": [
     "nehemiah-susa-to-jerusalem",
     "nehemiah-jerusalem-walls-and-gates",
@@ -459,5 +459,31 @@
       "sceneId": "nehemiah-final-reforms",
       "prompt": "After all the triumph of chapters 8–12, chapter 13 ends with old compromises creeping back in. How does Nehemiah's final chapter point us to our need for a deeper heart renewal that only Jesus can give?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Nehemiah, Rebuilding the Walls and the People",
+    "tagline": "The joy of the LORD is your strength.",
+    "why": "Nehemiah leaves the Persian palace to rebuild Jerusalem’s ruined walls in fifty-two days and lead the returned exiles back to Scripture and covenant faithfulness.",
+    "who": [
+      "Nehemiah",
+      "Ezra",
+      "King Artaxerxes",
+      "Sanballat",
+      "Tobiah",
+      "Geshem"
+    ],
+    "what": "Facing mockery, threats, and internal injustice, Nehemiah prays and organizes families side by side to rebuild the walls, then joins Ezra in public Scripture reading and renewal.",
+    "where": [
+      "Susa",
+      "Jerusalem",
+      "The city walls",
+      "The Water Gate"
+    ],
+    "when": "Mid-fifth century BC, beginning in the twentieth year of Artaxerxes (around 445 BC).",
+    "journey": "Nehemiah closes the Old Testament’s historical narrative with Jerusalem rebuilt and waiting—setting the stage for the Messiah’s arrival.",
+    "keyVerse": {
+      "ref": "Nehemiah 8:10",
+      "text": "Then Nehemiah told them, “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of the LORD is your strength.”"
+    }
+  }
 }

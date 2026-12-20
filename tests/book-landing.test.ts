@@ -45,13 +45,13 @@ const LANDING_FILES = [
 describe("book landing: every live book", () => {
   it("every live book uses the Listen, Learn, Look landing page", () => {
     expect([...LANDING_BOOK_SLUGS].sort()).toEqual(
-      ["deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "ruth"],
+      ["1-chronicles","1-kings","1-samuel","2-chronicles","2-kings","2-samuel","acts","amos","daniel","deuteronomy","ecclesiastes","esther","exodus","ezekiel","ezra","genesis","habakkuk","hosea","isaiah","jeremiah","job","joel","john","jonah","joshua","judges","lamentations","leviticus","luke","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","proverbs","psalms","ruth","song-of-solomon"],
     );
     for (const slug of LANDING_BOOK_SLUGS) expect(hasLandingPage(slug)).toBe(true);
     // Any book the app lists must have a landing page (a new enabled book fails here until it is added).
     for (const slug of listBookSlugs()) expect(hasLandingPage(slug), slug).toBe(true);
     // Books that are not enabled stay off.
-    for (const slug of ["numbers", "judges", "1-samuel", "2-samuel", "1-kings"]) expect(listBookSlugs()).not.toContain(slug);
+    for (const slug of ["zephaniah", "haggai", "zechariah", "malachi", "romans"]) expect(listBookSlugs()).not.toContain(slug);
     expect(hasLandingPage(undefined)).toBe(false);
   });
 

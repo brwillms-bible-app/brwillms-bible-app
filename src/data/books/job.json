@@ -5,7 +5,7 @@
   "name": "Job",
   "subtitle": "Suffering, Wisdom & the Whirlwind",
   "introKey": "Job",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/job.json",
   "timelineIds": [
@@ -44,26 +44,28 @@
   "glance": {
     "who": [
       "Job",
-      "Job's Wife",
+      "Job’s wife",
       "Eliphaz",
       "Bildad",
       "Zophar",
-      "Elihu"
+      "Elihu",
+      "The LORD"
     ],
-    "what": "A poetic masterpiece framed by prose prologue and epilogue, wrestling with innocent suffering, the limits of human wisdom, and the sovereign majesty of God.",
+    "what": "Stripped of children, wealth, and health, righteous Job endures his friends’ accusations and cries out to God until the LORD speaks from the whirlwind and restores him.",
     "where": [
-      "Land of Uz",
-      "Teman",
-      "Shuah",
-      "Naamah",
-      "Buz"
+      "The land of Uz",
+      "The ash heap",
+      "The heavenly court"
     ],
-    "when": "Set in the patriarchal age east of the Jordan, when heads of households offered family sacrifices and wealth was measured in flocks and kesitah pieces of silver.",
+    "when": "Set in the patriarchal age; the exact dates of the events and composition are not given.",
     "keyVerse": {
       "ref": "Job 19:25",
       "text": "But I know that my Redeemer lives, and in the end He will stand upon the earth."
     },
-    "journey": "From morning sacrifices in Uz to the ash heap, three rounds of debate, Elihu's storm-watch, the LORD's voice from the whirlwind, and Job's prayer of restoration."
+    "journey": "Job’s longing for a heavenly mediator and living Redeemer points forward to Jesus, who enters human suffering himself and triumphs over death.",
+    "title": "Job, Faith in the Whirlwind",
+    "tagline": "I know that my Redeemer lives.",
+    "why": "Job wrestles honestly with innocent suffering, dismantling shallow formulas and leading readers to awe before the sovereign, compassionate Creator."
   },
   "scenes": [
     {

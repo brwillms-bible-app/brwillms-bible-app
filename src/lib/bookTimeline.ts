@@ -108,7 +108,7 @@ export const TIMELINE_BOOKS: readonly { slug: string; name: string }[] = [
   { slug: "psalms", name: "Psalms" },
   { slug: "proverbs", name: "Proverbs" },
   { slug: "ecclesiastes", name: "Ecclesiastes" },
-  { slug: "song-of-songs", name: "Song of Songs" },
+  { slug: "song-of-solomon", name: "Song of Songs" },
   { slug: "isaiah", name: "Isaiah" },
   { slug: "jeremiah", name: "Jeremiah" },
   { slug: "lamentations", name: "Lamentations" },
@@ -158,9 +158,9 @@ export const TIMELINE_BOOKS: readonly { slug: string; name: string }[] = [
 /** Alternate keys that still resolve to a book in TIMELINE_BOOKS. */
 const TIMELINE_BOOK_ALIASES: Record<string, string> = {
   psalm: "psalms",
-  "song-of-solomon": "song-of-songs",
-  "song of solomon": "song-of-songs",
-  songs: "song-of-songs",
+  "song-of-solomon": "song-of-solomon",
+  "song of solomon": "song-of-solomon",
+  songs: "song-of-solomon",
 };
 
 /** Resolve a slug or display name (or a known alias) to the canonical book. */

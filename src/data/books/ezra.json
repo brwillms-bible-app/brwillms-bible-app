@@ -5,13 +5,13 @@
   "name": "Ezra",
   "subtitle": "Return, Temple & Renewal",
   "introKey": "Ezra",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/ezra.json",
   "timelineIds": [
     "return"
   ],
-  "timelinePhrase": "from Cyrus's decree to the rebuilt Temple and covenant renewal",
+  "timelinePhrase": "return and rebuilt temple",
   "overviewMapIds": [
     "ezra-persian-empire-return",
     "ezra-yehud-and-samaria",
@@ -41,18 +41,16 @@
   "glance": {
     "title": "Ezra, Return & Renewal",
     "tagline": "A royal decree, a rebuilt Temple, and a people called back to God's Word.",
-    "why": "After seventy years of Babylonian exile, God stirs King Cyrus to send His people home. Ezra shows both halves of restoration: rebuilding the physical Temple through Zerubbabel and Jeshua, and renewing the people's hearts through Ezra the scribe.",
+    "why": "Ezra records God keeping his word after seventy years of exile—bringing Judah home to rebuild the temple and renew covenant faithfulness.",
     "who": [
-      "Cyrus",
+      "Ezra",
       "Zerubbabel",
       "Jeshua",
-      "Haggai",
-      "Zechariah",
-      "Tattenai",
+      "Cyrus",
       "Darius",
       "Artaxerxes",
-      "Ezra",
-      "Shecaniah"
+      "Haggai",
+      "Zechariah"
     ],
     "what": "Follows two waves of return from Babylon to Jerusalem: first to rebuild the altar and Second Temple despite local opposition and Persian inquiries, and decades later to teach the Law of Moses and renew the covenant.",
     "where": [
@@ -287,33 +285,6 @@
         "Jerusalem",
         "Temple Mount"
       ]
-    }
-  ],
-  "timelineSections": [
-    {
-      "id": "cyrus-and-return",
-      "label": "Cyrus's Decree & Return",
-      "fromSceneId": "ezra-cyrus-decree-and-return"
-    },
-    {
-      "id": "foundation-and-opposition",
-      "label": "Altar, Foundation & Opposition",
-      "fromSceneId": "ezra-altar-and-temple-foundation"
-    },
-    {
-      "id": "temple-rebuilt",
-      "label": "Prophets & the Finished Temple",
-      "fromSceneId": "ezra-haggai-zechariah-and-tattenai"
-    },
-    {
-      "id": "ezras-journey",
-      "label": "Ezra's Journey from Babylon",
-      "fromSceneId": "ezra-comes-to-jerusalem"
-    },
-    {
-      "id": "confession-and-renewal",
-      "label": "Confession & Covenant Renewal",
-      "fromSceneId": "ezra-prayer-of-confession"
     }
   ],
   "discussions": [

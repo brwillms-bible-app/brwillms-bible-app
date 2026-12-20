@@ -18,7 +18,7 @@ const root = path.resolve(__dirname, "..");
 describe("2 Kings non-audio Book Definition of Done", () => {
   it("stays hidden until audio is recorded (enabled: false, textOnly: true)", () => {
     expect(book.slug).toBe("2-kings");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(book.promisesRequired).toBe(true);
   });

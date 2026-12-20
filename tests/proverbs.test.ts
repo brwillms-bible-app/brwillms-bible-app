@@ -18,7 +18,7 @@ import { getTriviaSet, hasTrivia } from "@/lib/trivia";
 describe("Proverbs non-audio Definition of Done", () => {
   it("keeps Proverbs disabled and textOnly until audio is recorded", () => {
     expect(book.slug).toBe("proverbs");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

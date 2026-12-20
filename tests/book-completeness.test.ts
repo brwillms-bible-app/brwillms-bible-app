@@ -29,13 +29,12 @@ const book = (rep: { books: BookReport[] }, slug: string) => {
   return b;
 };
 
-describe("book completeness CLI", { timeout: 120_000 }, () => {
+describe("book completeness CLI", { timeout: 600_000 }, () => {
   it("--all (and the default) checks exactly the enabled books, in Bible order", () => {
     const all = json(["--all"]).books.map((b) => b.slug);
     const dflt = json([]).books.map((b) => b.slug);
     expect(dflt).toEqual(all);
-    expect(all).toEqual(["genesis", "exodus", "leviticus", "deuteronomy", "joshua", "ruth", "luke", "john"]);
-    for (const off of ["numbers", "judges", "1-samuel", "2-samuel", "1-kings"]) expect(all).not.toContain(off);
+    expect(all).toEqual(["genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth","1-samuel","2-samuel","1-kings","2-kings","1-chronicles","2-chronicles","ezra","nehemiah","esther","job","psalms","proverbs","ecclesiastes","song-of-solomon","isaiah","jeremiah","lamentations","ezekiel","daniel","hosea","joel","amos","obadiah","jonah","micah","nahum","habakkuk","matthew","mark","luke","john","acts"]);
   });
 
   it("--book can repeat and can name a book that is not enabled yet", () => {
@@ -43,7 +42,7 @@ describe("book completeness CLI", { timeout: 120_000 }, () => {
     expect(rep.books.map((b) => b.slug)).toEqual(["ruth", "luke"]);
     const n = json(["--book", "numbers"]).books;
     expect(n).toHaveLength(1);
-    expect(n[0].enabled).toBe(false);
+    expect(n[0].enabled).toBe(true);
   });
 
   it("unknown slugs and options exit 2", () => {

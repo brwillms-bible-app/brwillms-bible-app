@@ -5,14 +5,14 @@
   "name": "2 Kings",
   "subtitle": "Prophets, Kings, and the Road to Exile",
   "introKey": "2 Kings",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/2-kings.json",
   "timelineIds": [
     "divided-kingdom",
     "exile"
   ],
-  "timelinePhrase": "from Elijah's ascent to the Babylonian exile",
+  "timelinePhrase": "from Elijah to the exile",
   "overviewRouteIds": [
     "2-kings-elijah-to-babylon"
   ],
@@ -45,14 +45,12 @@
   "glance": {
     "title": "2 Kings, Prophets, Kings, and the Road to Exile",
     "tagline": "When kingdoms fall—and God's promise still outlives the ruins.",
-    "why": "2 Kings follows Israel and Judah from Elijah's whirlwind ascent and Elisha's miracles through the fall of Samaria and Jerusalem, showing that the LORD keeps both His warnings and His covenant mercy.",
+    "why": "2 Kings follows Elijah’s successor Elisha and the kings of Israel and Judah through reform, rebellion, and exile, proving God’s word never fails.",
     "who": [
       "Elijah",
       "Elisha",
-      "Shunammite Woman",
       "Naaman",
       "Jehu",
-      "Joash",
       "Hezekiah",
       "Isaiah",
       "Josiah",
@@ -62,11 +60,9 @@
     "where": [
       "Jordan River",
       "Samaria",
-      "Shunem",
-      "Damascus",
-      "Jezreel",
       "Jerusalem",
-      "Lachish",
+      "Shunem",
+      "Assyria",
       "Babylon"
     ],
     "when": "From the end of Elijah's ministry through the fall of Samaria (722 BC), the fall of Jerusalem (586 BC), and Jehoiachin's release in Babylon (561 BC). Dates are approximate.",

@@ -5,13 +5,13 @@
   "name": "1 Chronicles",
   "subtitle": "Worship, Promise & the Temple",
   "introKey": "1 Chronicles",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/1-chronicles.json",
   "timelineIds": [
     "united-kingdom"
   ],
-  "timelinePhrase": "from Adam to David's preparations for the Temple",
+  "timelinePhrase": "from Adam to King David",
   "overviewMapIds": [
     "1-chronicles-judah-and-hebron",
     "1-chronicles-ark-to-jerusalem",
@@ -42,17 +42,16 @@
   "glance": {
     "title": "1 Chronicles, Worship & Promise",
     "tagline": "Every generation remembered, a covenant kept, and a Temple prepared.",
-    "why": "Written for people rebuilding their lives after exile, 1 Chronicles traces God's faithfulness from Adam through David—centering everything on joyful worship, God's unbreakable promise to David's house, and wholehearted preparation for the Temple.",
+    "why": "1 Chronicles retells Israel’s story from Adam through King David to remind returning exiles of God’s covenant, true worship, and enduring kingdom promise.",
     "who": [
-      "David",
-      "Jabez",
-      "Asaph",
-      "Heman",
-      "Obed-edom",
+      "King David",
+      "Solomon",
+      "Samuel",
+      "Saul",
+      "Jonathan",
       "Nathan",
-      "Ornan",
-      "Zadok",
-      "Solomon"
+      "Joab",
+      "Asaph"
     ],
     "what": "Traces Israel's family lines from Creation to the return from Babylon, then retells David's reign with special focus on bringing the Ark to Jerusalem, God's everlasting covenant, organizing Levitical worship, and preparing everything for the Temple.",
     "where": [

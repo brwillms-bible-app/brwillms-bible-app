@@ -104,7 +104,8 @@ describe("/read back label follows where the reader came from", () => {
     expect(readBackTarget(undefined, { slug: "matthew", name: "Matthew" }, false)).toEqual({ href: "/", label: "Home", origin: "book" });
     expect(readBackTarget("bad", psalm, false).href).toBe("/");
     expect(readBackTarget("album", psalm, false).href).toBe("/collection");
-    expect(hasBookPage("matthew")).toBe(false);
+    expect(hasBookPage("matthew")).toBe(true);
+    expect(hasBookPage("romans")).toBe(false);
     expect(hasBookPage("psalm")).toBe(false);
     expect(hasBookPage("genesis")).toBe(true);
     expect(hasBookPage("luke")).toBe(true);
@@ -117,7 +118,7 @@ describe("/read back label follows where the reader came from", () => {
     expect(read).toContain("redirect(`/book/${book.slug}/${n}` + readFromSuffix(from))");
     expect(hasBundledChapterPage("Genesis", 2)).toBe(true);
     for (const name of ["Ruth", "Luke", "John", "Joshua", "Exodus"]) expect(hasBundledChapterPage(name, 1)).toBe(true);
-    for (const name of ["Matthew", "Psalms", "Romans"]) expect(hasBundledChapterPage(name, 1)).toBe(false);
+    for (const name of ["Romans", "Hebrews", "Revelation"]) expect(hasBundledChapterPage(name, 1)).toBe(false);
     // Books without scenes keep the same shell, with progress tracking, and no scene or panel areas.
     expect(read).toContain("<RecordChapterFinished");
     expect(read).toContain("<EndOfBookCard");

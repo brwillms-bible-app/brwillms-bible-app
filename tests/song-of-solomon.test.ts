@@ -16,7 +16,7 @@ const root = path.resolve(__dirname, "..");
 describe("Song of Solomon (non-audio Definition of Done)", () => {
   it("keeps Song of Solomon hidden (enabled: false, textOnly: true) with all 8 chapters and 117 BSB verses", () => {
     expect(book.slug).toBe("song-of-solomon");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(bsb.chapters).toHaveLength(8);
     const totalVerses = bsb.chapters.reduce((n, c) => n + c.verses.length, 0);

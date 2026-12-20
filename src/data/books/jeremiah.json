@@ -5,7 +5,7 @@
   "name": "Jeremiah",
   "subtitle": "The Weeping Prophet & the New Covenant",
   "introKey": "Jeremiah",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/jeremiah.json",
   "timelineIds": [
@@ -468,5 +468,33 @@
       "sceneId": "jeremiah-rescued-from-the-cistern",
       "prompt": "While powerful princes lowered Jeremiah into the mud, an outsider—Ebed-Melech the Cushite—risked his life and even thought to pad the ropes with old rags. What does his quiet courage teach us about standing up for someone who is hurting?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Jeremiah, the Weeping Prophet of the New Covenant",
+    "tagline": "I will put my law in their minds and write it on their hearts.",
+    "why": "Across forty turbulent years leading up to Jerusalem’s fall, Jeremiah warns Judah to repent and announces God’s promise of a new covenant.",
+    "who": [
+      "Jeremiah",
+      "Baruch",
+      "King Josiah",
+      "King Jehoiakim",
+      "King Zedekiah",
+      "Ebed-Melech",
+      "Nebuchadnezzar"
+    ],
+    "what": "Rejected and imprisoned for speaking hard truth, Jeremiah watches Babylon destroy Jerusalem yet buys a field in hope, promising Israel’s return and a heart-written covenant.",
+    "where": [
+      "Anathoth",
+      "Jerusalem",
+      "The temple",
+      "Babylon",
+      "Egypt"
+    ],
+    "when": "From the thirteenth year of Josiah (627 BC) through Jerusalem’s fall (586 BC) and exile to Egypt.",
+    "journey": "At the Last Supper, Jesus lifts the cup and announces the 'new covenant in my blood'—fulfilling Jeremiah 31’s promise of forgiven sin and renewed hearts.",
+    "keyVerse": {
+      "ref": "Jeremiah 31:33",
+      "text": "“But this is the covenant I will make with the house of Israel after those days, declares the LORD. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people."
+    }
+  }
 }

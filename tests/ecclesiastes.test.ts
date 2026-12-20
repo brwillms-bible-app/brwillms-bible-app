@@ -55,7 +55,7 @@ describe("Ecclesiastes non-audio Definition of Done", () => {
 
   it("is registered as enabled: false and textOnly: true with 12 scenes", () => {
     expect(book.slug).toBe("ecclesiastes");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(book.scenes).toHaveLength(12);
     expect(otScenes.scenes).toHaveLength(12);

@@ -5,7 +5,7 @@
   "name": "1 Kings",
   "subtitle": "Wisdom and a Divided Kingdom",
   "introKey": "1 Kings",
-  "enabled": false,
+  "enabled": true,
   "castFile": "src/data/cast/1-kings.json",
   "timelineIds": [
     "united-kingdom"
@@ -623,27 +623,24 @@
   "glance": {
     "title": "1 Kings, Wisdom, the Temple, and a Divided Kingdom",
     "tagline": "Where glory rises—and prophets call wandering hearts back.",
-    "why": "1 Kings traces Israel from Solomon's God-given wisdom and the splendor of the Temple to the heartbreak of a split kingdom, showing that the LORD alone is God even when kings fail.",
+    "why": "1 Kings traces Israel from Solomon’s glorious temple to the divided kingdoms, showing that faithfulness brings blessing while idolatry fractures the nation.",
     "who": [
-      "Solomon",
-      "Bathsheba",
+      "King Solomon",
+      "David",
       "Queen of Sheba",
       "Rehoboam",
       "Jeroboam",
       "Elijah",
       "Ahab",
-      "Jezebel",
-      "Elisha",
-      "Micaiah"
+      "Jezebel"
     ],
     "what": "David passes the throne to Solomon, who asks God for wisdom and builds the Temple in Jerusalem. When Solomon's heart turns to foreign idols, the kingdom divides into Judah and Israel, and God raises up Elijah to confront Baal worship and defend the faithful.",
     "where": [
       "Jerusalem",
-      "Gibeon",
-      "Shechem",
-      "Bethel & Dan",
+      "Solomon’s temple",
       "Samaria",
       "Mount Carmel",
+      "Brook Cherith",
       "Mount Horeb"
     ],
     "when": "From the final days of King David through the reigns of Solomon, Rehoboam, Jeroboam, and Ahab (roughly 970–850 BC). Dates are approximate.",

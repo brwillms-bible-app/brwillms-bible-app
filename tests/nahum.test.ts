@@ -21,7 +21,7 @@ describe("Nahum book data (non-audio Definition of Done)", () => {
   it("keeps book disabled & textOnly until audio is recorded", () => {
     expect(book.id).toBe("nahum");
     expect(book.slug).toBe("nahum");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

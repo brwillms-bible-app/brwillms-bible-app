@@ -21,7 +21,7 @@ describe("Amos book data (non-audio Definition of Done)", () => {
   it("keeps book disabled & textOnly until audio is recorded", () => {
     expect(book.id).toBe("amos");
     expect(book.slug).toBe("amos");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

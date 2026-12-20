@@ -21,7 +21,7 @@ describe("Habakkuk book data (non-audio Definition of Done)", () => {
   it("keeps book disabled & textOnly until audio is recorded", () => {
     expect(book.id).toBe("habakkuk");
     expect(book.slug).toBe("habakkuk");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

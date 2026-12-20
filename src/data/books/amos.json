@@ -5,7 +5,7 @@
   "name": "Amos",
   "subtitle": "The Shepherd of Tekoa, Justice Like a River & David's Restored Tent",
   "introKey": "Amos",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/amos.json",
   "timelineIds": [
@@ -325,5 +325,29 @@
       "scope": "book",
       "prompt": "Amos pleads, 'Lord GOD, please forgive! How will Jacob survive, since he is so small?' (7:2), and the LORD relents. What does this teach about prayer, and how does the book's ending in 9:11–15 shape its message of judgment?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Amos, the Shepherd Prophet of Justice",
+    "tagline": "Let justice roll on like a river.",
+    "why": "God sends a Judean shepherd north to confront wealthy, complacent Israel: hollow worship cannot hide oppression of the poor, yet God promises restoration.",
+    "who": [
+      "Amos",
+      "King Jeroboam II",
+      "Amaziah the priest",
+      "King Uzziah"
+    ],
+    "what": "Amos pronounces judgment on surrounding nations and on Israel’s own injustice, delivers five stark visions of coming exile, and ends with God’s promise to rebuild David’s fallen shelter.",
+    "where": [
+      "Tekoa",
+      "Bethel",
+      "Samaria",
+      "Dan"
+    ],
+    "when": "During the reigns of Uzziah in Judah and Jeroboam II in Israel, around 760–750 BC.",
+    "journey": "Amos’s closing promise to restore David’s fallen tent is quoted by James in Acts 15 as the Gentiles are welcomed into God’s people.",
+    "keyVerse": {
+      "ref": "Amos 5:24",
+      "text": "But let justice roll on like a river, and righteousness like an ever-flowing stream."
+    }
+  }
 }

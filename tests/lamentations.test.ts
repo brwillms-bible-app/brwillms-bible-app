@@ -21,7 +21,7 @@ describe("Lamentations book data (non-audio Definition of Done)", () => {
   it("keeps book disabled & textOnly until audio is recorded", () => {
     expect(book.id).toBe("lamentations");
     expect(book.slug).toBe("lamentations");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

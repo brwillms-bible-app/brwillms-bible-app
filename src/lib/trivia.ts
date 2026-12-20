@@ -1,27 +1,43 @@
-/**
- * Book trivia: an optional, skippable multiple-choice quiz. Per book: the before-reading quiz can be taken once
- * (then it locks), and the after-reading quiz can be retaken without limit, reshuffled each time (best score kept).
- * All logic is keyed by book slug, so every book with a set inherits it.
- * It never gates reading or the card album. Attempts live on this device only (localStorage, no accounts).
- *
- * To add a book: drop a set in src/data/trivia/<slug>.json (same shape as ruth.json) and register it below.
- * tests/trivia.test.ts checks every proof quote is an exact substring of that book's BSB text.
- */
-import genesisTrivia from "@/data/trivia/genesis.json";
-import exodusTrivia from "@/data/trivia/exodus.json";
-import leviticusTrivia from "@/data/trivia/leviticus.json";
-import numbersTrivia from "@/data/trivia/numbers.json";
+import chronicles1Trivia from "@/data/trivia/1-chronicles.json";
+import kings1Trivia from "@/data/trivia/1-kings.json";
+import samuel1Trivia from "@/data/trivia/1-samuel.json";
+import chronicles2Trivia from "@/data/trivia/2-chronicles.json";
+import kings2Trivia from "@/data/trivia/2-kings.json";
+import samuel2Trivia from "@/data/trivia/2-samuel.json";
+import actsTrivia from "@/data/trivia/acts.json";
+import amosTrivia from "@/data/trivia/amos.json";
+import danielTrivia from "@/data/trivia/daniel.json";
 import deuteronomyTrivia from "@/data/trivia/deuteronomy.json";
+import ecclesiastesTrivia from "@/data/trivia/ecclesiastes.json";
+import estherTrivia from "@/data/trivia/esther.json";
+import exodusTrivia from "@/data/trivia/exodus.json";
+import ezekielTrivia from "@/data/trivia/ezekiel.json";
+import ezraTrivia from "@/data/trivia/ezra.json";
+import genesisTrivia from "@/data/trivia/genesis.json";
+import habakkukTrivia from "@/data/trivia/habakkuk.json";
+import hoseaTrivia from "@/data/trivia/hosea.json";
+import isaiahTrivia from "@/data/trivia/isaiah.json";
+import jeremiahTrivia from "@/data/trivia/jeremiah.json";
+import jobTrivia from "@/data/trivia/job.json";
+import joelTrivia from "@/data/trivia/joel.json";
+import johnTrivia from "@/data/trivia/john.json";
+import jonahTrivia from "@/data/trivia/jonah.json";
 import joshuaTrivia from "@/data/trivia/joshua.json";
 import judgesTrivia from "@/data/trivia/judges.json";
+import lamentationsTrivia from "@/data/trivia/lamentations.json";
+import leviticusTrivia from "@/data/trivia/leviticus.json";
 import lukeTrivia from "@/data/trivia/luke.json";
-import actsTrivia from "@/data/trivia/acts.json";
+import markTrivia from "@/data/trivia/mark.json";
+import matthewTrivia from "@/data/trivia/matthew.json";
+import micahTrivia from "@/data/trivia/micah.json";
+import nahumTrivia from "@/data/trivia/nahum.json";
+import nehemiahTrivia from "@/data/trivia/nehemiah.json";
+import numbersTrivia from "@/data/trivia/numbers.json";
+import obadiahTrivia from "@/data/trivia/obadiah.json";
+import proverbsTrivia from "@/data/trivia/proverbs.json";
+import psalmsTrivia from "@/data/trivia/psalms.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import songOfSolomonTrivia from "@/data/trivia/song-of-solomon.json";
-import firstSamuelTrivia from "@/data/trivia/1-samuel.json";
-import secondSamuelTrivia from "@/data/trivia/2-samuel.json";
-import johnTrivia from "@/data/trivia/john.json";
-import lamentationsTrivia from "@/data/trivia/lamentations.json";
 
 export interface TriviaProof {
   chapter: number;
@@ -59,21 +75,46 @@ export interface TriviaSet {
 }
 
 const SETS: Record<string, TriviaSet> = {
-  genesis: genesisTrivia as TriviaSet,
-  exodus: exodusTrivia as TriviaSet,
-  leviticus: leviticusTrivia as TriviaSet,
-  numbers: numbersTrivia as TriviaSet,
+  "1-chronicles": chronicles1Trivia as TriviaSet,
+  "1-kings": kings1Trivia as TriviaSet,
+  "1-samuel": samuel1Trivia as TriviaSet,
+  "2-chronicles": chronicles2Trivia as TriviaSet,
+  "2-kings": kings2Trivia as TriviaSet,
+  "2-samuel": samuel2Trivia as TriviaSet,
+  acts: actsTrivia as TriviaSet,
+  amos: amosTrivia as TriviaSet,
+  daniel: danielTrivia as TriviaSet,
   deuteronomy: deuteronomyTrivia as TriviaSet,
+  ecclesiastes: ecclesiastesTrivia as TriviaSet,
+  esther: estherTrivia as TriviaSet,
+  exodus: exodusTrivia as TriviaSet,
+  ezekiel: ezekielTrivia as TriviaSet,
+  ezra: ezraTrivia as TriviaSet,
+  genesis: genesisTrivia as TriviaSet,
+  habakkuk: habakkukTrivia as TriviaSet,
+  hosea: hoseaTrivia as TriviaSet,
+  isaiah: isaiahTrivia as TriviaSet,
+  jeremiah: jeremiahTrivia as TriviaSet,
+  job: jobTrivia as TriviaSet,
+  joel: joelTrivia as TriviaSet,
+  john: johnTrivia as TriviaSet,
+  jonah: jonahTrivia as TriviaSet,
   joshua: joshuaTrivia as TriviaSet,
   judges: judgesTrivia as TriviaSet,
+  lamentations: lamentationsTrivia as TriviaSet,
+  leviticus: leviticusTrivia as TriviaSet,
   luke: lukeTrivia as TriviaSet,
-  acts: actsTrivia as TriviaSet,
+  mark: markTrivia as TriviaSet,
+  matthew: matthewTrivia as TriviaSet,
+  micah: micahTrivia as TriviaSet,
+  nahum: nahumTrivia as TriviaSet,
+  nehemiah: nehemiahTrivia as TriviaSet,
+  numbers: numbersTrivia as TriviaSet,
+  obadiah: obadiahTrivia as TriviaSet,
+  proverbs: proverbsTrivia as TriviaSet,
+  psalms: psalmsTrivia as TriviaSet,
   ruth: ruthTrivia as TriviaSet,
   "song-of-solomon": songOfSolomonTrivia as TriviaSet,
-  "1-samuel": firstSamuelTrivia as TriviaSet,
-  "2-samuel": secondSamuelTrivia as TriviaSet,
-  john: johnTrivia as TriviaSet,
-  lamentations: lamentationsTrivia as TriviaSet,
 };
 
 export const TRIVIA_OPTION_COUNT = 3;

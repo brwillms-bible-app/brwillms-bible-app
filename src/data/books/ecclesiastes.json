@@ -5,7 +5,7 @@
   "name": "Ecclesiastes",
   "subtitle": "Meaning Under the Sun & the Fear of God",
   "introKey": "Ecclesiastes",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/ecclesiastes.json",
   "timelineIds": [
@@ -44,24 +44,26 @@
   },
   "glance": {
     "who": [
-      "The Teacher (Qoheleth / Solomon)",
-      "King David",
-      "The Poor Wise Man",
-      "The Wise Frame-Scribe"
+      "The Teacher (Qoheleth)",
+      "King Solomon",
+      "The wise",
+      "The poor wise man"
     ],
-    "what": "A candid royal wisdom meditation testing pleasure, wealth, toil, and human knowledge 'under the sun,' leading readers from fleeting illusions to daily gratitude and the fear of God.",
+    "what": "Through honest reflection on time, labor, injustice, and mortality, the Teacher strips away empty illusions and concludes that meaning rests in fearing God.",
     "where": [
       "Jerusalem",
-      "Solomon's Pools & Royal Gardens",
-      "Judean Hills",
-      "Joppa & Mediterranean Coast"
+      "Royal gardens",
+      "The house of God"
     ],
-    "when": "Set in Jerusalem during the era of the son of David, king in Jerusalem (c. 970–931 BC), reflecting across the seasons of a full life.",
+    "when": "Associated with Solomon’s court in Jerusalem; scholars debate its final date of composition.",
     "keyVerse": {
       "ref": "Ecclesiastes 12:13",
       "text": "When all has been heard, the conclusion of the matter is this: Fear God and keep His commandments, because this is the whole duty of man."
     },
-    "journey": "From the palace terrace of 'futility of futilities' through royal gardens, appointed seasons, companions on the road, the House of God, and sea-trade ventures to remembering your Creator."
+    "journey": "Ecclesiastes prepares the heart for the gospel by showing that nothing 'under the sun' can satisfy the eternity God has placed in human hearts.",
+    "title": "Ecclesiastes, Wisdom Under the Sun",
+    "tagline": "Fear God and keep his commandments.",
+    "why": "The Teacher tests pleasure, wealth, and toil under the sun, exposing life’s fleeting vapor and calling readers to enjoy God’s gifts with reverence."
   },
   "scenes": [
     {

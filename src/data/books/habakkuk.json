@@ -5,7 +5,7 @@
   "name": "Habakkuk",
   "subtitle": "Honest Questions, Patient Faith & Joy in the LORD",
   "introKey": "Habakkuk",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/habakkuk.json",
   "timelineIds": [
@@ -245,5 +245,29 @@
       "scope": "book",
       "prompt": "'Though the fig tree does not bud... yet I will exult in the LORD' (3:17–18). How can we rejoice in God even when circumstances are hard?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Habakkuk, Faith on the Watchtower",
+    "tagline": "The righteous will live by faith.",
+    "why": "Habakkuk brings raw questions about injustice and Babylon’s rise straight to God, learning to wait in steadfast trust and rejoice even in scarcity.",
+    "who": [
+      "Habakkuk",
+      "The LORD",
+      "The Chaldeans (Babylonians)",
+      "The faithful remnant"
+    ],
+    "what": "In two candid dialogues with God, five woes against tyranny, and a closing hymn of trust, Habakkuk moves from anxious lament to unshakable joy in the LORD.",
+    "where": [
+      "Judah",
+      "Jerusalem",
+      "The watchtower",
+      "Teman and Mount Paran"
+    ],
+    "when": "Late seventh century BC, shortly before Babylon invaded Judah around 605 BC.",
+    "journey": "God’s answer to Habakkuk—'the righteous will live by his faith'—becomes a cornerstone of the New Testament gospel in Romans, Galatians, and Hebrews.",
+    "keyVerse": {
+      "ref": "Habakkuk 2:4",
+      "text": "Look at the proud one; his soul is not upright—but the righteous will live by faith—"
+    }
+  }
 }

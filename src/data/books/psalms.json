@@ -5,7 +5,7 @@
   "name": "Psalms",
   "subtitle": "Songs of Lament, Trust & Praise",
   "introKey": "Psalms",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/psalms.json",
   "timelineIds": [
@@ -13,7 +13,7 @@
     "exile",
     "return"
   ],
-  "timelinePhrase": "across Israel's history—from Moses to David, the Temple, exile, and return",
+  "timelinePhrase": "Israel's songs across the ages",
   "overviewMapIds": [
     "psalms-mount-zion-jerusalem",
     "psalms-judean-wilderness-shepherd-hills",
@@ -45,7 +45,7 @@
   "glance": {
     "title": "Psalms, Israel's Prayer Book & Hymnal",
     "tagline": "Every human emotion brought honestly into the presence of a faithful God.",
-    "why": "Arranged into five books echoing the five books of Moses, the 150 Psalms give believers words when we have none—teaching us to lament without despair, repent without hiding, and praise with everything that has breath.",
+    "why": "Psalms is Israel’s inspired prayerbook and hymnal—teaching believers to bring praise, honest lament, repentance, and unshakable trust to the LORD.",
     "who": [
       "King David",
       "Asaph",
@@ -56,17 +56,16 @@
     ],
     "what": "One hundred fifty inspired songs of wisdom, royal trust, honest lament, repentance, pilgrimage, and doxology sung by Israel from the wilderness to Mount Zion and beyond.",
     "where": [
-      "Mount Zion",
       "Jerusalem",
-      "Bethlehem",
-      "Judean Wilderness",
-      "En Gedi",
-      "Mount Hermon",
-      "Babylon"
+      "Mount Zion",
+      "The temple",
+      "Judean wilderness",
+      "Babylon",
+      "The nations"
     ],
     "when": "Composed from the days of Moses (c. 1400 BC) through David and Solomon (c. 1000 BC) to the exile and return (6th–5th centuries BC).",
     "keyVerse": {
-      "ref": "Psalms 23:1",
+      "ref": "Psalm 23:1",
       "text": "A Psalm of David. The LORD is my shepherd; I shall not want."
     },
     "journey": "Through all five books of the Psalter—from the tree by streams in Psalm 1 to the Good Shepherd, the sanctuary of Asaph, the pilgrimage Songs of Ascents, and the grand crescendo of Psalm 150."

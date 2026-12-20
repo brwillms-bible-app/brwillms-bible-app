@@ -93,6 +93,11 @@ export default async function ChapterPage({
           {/* Inline scene prototype: the scene headings now sit inside the chapter, so the duplicate top pill is hidden on all 8 built books. */}
           {inlineSceneHeadingsEnabled(book.slug) ? null : <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />}
           <ChapterTimelineLink bookSlug={book.slug} hidden={inRail} />
+          {index.textOnly && !chapterAudio ? (
+            <span className="pill" data-testid="read-only-badge">
+              Read only · Audio coming soon
+            </span>
+          ) : null}
         </div>
         {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
         <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />

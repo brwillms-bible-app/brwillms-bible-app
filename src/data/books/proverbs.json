@@ -5,7 +5,7 @@
   "name": "Proverbs",
   "subtitle": "The Fear of the LORD & Skillful Daily Living",
   "introKey": "Proverbs",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/proverbs.json",
   "timelineIds": [
@@ -440,5 +440,30 @@
       "sceneId": "proverbs-king-lemuel-and-noble-wife",
       "prompt": "Proverbs closes by moving from Lady Wisdom's poetic call (ch. 8) to a flesh-and-blood woman who fears the LORD, works creatively, and opens her hand to the poor (31:10–31). How does she embody wisdom in concrete action?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Proverbs, Wisdom for Everyday Life",
+    "tagline": "The fear of the LORD is the beginning of knowledge.",
+    "why": "Proverbs gathers timeless, practical wisdom for speech, work, friendship, and integrity—teaching that true skill in living begins with reverent trust in the LORD.",
+    "who": [
+      "King Solomon",
+      "Lady Wisdom",
+      "Agur",
+      "King Lemuel",
+      "The noble wife"
+    ],
+    "what": "Opening with a father’s appeals to pursue wisdom over folly, Proverbs offers hundreds of sharp, memorable sayings and closes with a portrait of faithful character.",
+    "where": [
+      "Jerusalem",
+      "The city gates",
+      "The marketplace",
+      "The home"
+    ],
+    "when": "Rooted in Solomon’s reign (around 970–931 BC), with later sayings compiled under Hezekiah (around 700 BC).",
+    "journey": "In the New Testament, Jesus is revealed as 'the wisdom of God'—embodying the righteousness, humility, and life that Proverbs calls readers to seek.",
+    "keyVerse": {
+      "ref": "Proverbs 3:5-6",
+      "text": "Trust in the LORD with all your heart, and lean not on your own understanding; in all your ways acknowledge Him, and He will make your paths straight."
+    }
+  }
 }

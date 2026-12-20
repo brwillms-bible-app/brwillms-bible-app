@@ -39,7 +39,7 @@ describe("1 Samuel non-audio Definition of Done", () => {
 
   it("keeps textOnly=true and enabled=false while audio is held, with 31 BSB chapters and 27 scenes", () => {
     expect(bsb.chapters).toHaveLength(31);
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(book.scenes).toHaveLength(27);
     expect(otScenes.scenes).toHaveLength(27);

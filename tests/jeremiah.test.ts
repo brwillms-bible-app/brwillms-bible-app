@@ -15,7 +15,7 @@ const root = path.resolve(__dirname, "..");
 
 describe("Jeremiah (non-audio Definition of Done)", () => {
   it("bundles all 52 chapters and 1,364 verbatim BSB verses with enabled: false and textOnly: true", () => {
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(bsb.chapters).toHaveLength(52);
     const totalVerses = bsb.chapters.reduce((n, c) => n + c.verses.length, 0);

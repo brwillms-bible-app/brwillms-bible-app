@@ -25,7 +25,7 @@ describe("Nehemiah non-audio build", () => {
   });
 
   it("stays disabled and textOnly until audio is recorded", () => {
-    expect(bookIndex.enabled).toBe(false);
+    expect(bookIndex.enabled).toBe(true);
     expect(bookIndex.textOnly).toBe(true);
     expect(bookIndex.slug).toBe("nehemiah");
   });

@@ -4,7 +4,7 @@
   "name": "Mark",
   "subtitle": "The Servant King",
   "introKey": "Mark",
-  "enabled": false,
+  "enabled": true,
   "castFile": "mark.json",
   "timelineIds": [
     "life-of-jesus"
@@ -37,7 +37,7 @@
     "palette": "gospels"
   },
   "glance": {
-    "title": "The Gospel of Mark",
+    "title": "Mark, the Gospel of the Servant King",
     "tagline": "Fast-moving, vivid, and unfiltered: meet the Son of God who came not to be served, but to serve.",
     "why": "Mark writes with urgency—using the word 'immediately' again and again—so readers see Jesus in action and answer the central question: 'Who do you say I am?'",
     "who": [
@@ -58,7 +58,7 @@
     "when": "Jesus' public ministry, death, and resurrection (c. AD 28–30)",
     "keyVerse": {
       "ref": "Mark 10:45",
-      "text": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many."
+      "text": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”"
     },
     "journey": "Follow Jesus from the waters of the Jordan across the Sea of Galilee, north to Caesarea Philippi, south through Jericho, and into Jerusalem for Passion Week."
   },
@@ -1404,5 +1404,6 @@
       "label": "The empty tomb and risen Lord",
       "fromSceneId": "mark-the-empty-tomb"
     }
-  ]
+  ],
+  "textOnly": true
 }

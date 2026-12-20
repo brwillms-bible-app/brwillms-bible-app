@@ -5,7 +5,7 @@
   "name": "Obadiah",
   "subtitle": "Edom's Pride Brought Low & Deliverance on Mount Zion",
   "introKey": "Obadiah",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/obadiah.json",
   "timelineIds": [
@@ -196,5 +196,29 @@
       "scope": "book",
       "prompt": "Obadiah ends with the words, 'And the kingdom will belong to the LORD' (1:21). How does that final promise shape the way you face proud powers and painful seasons now?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Obadiah, Pride Brought Low and the Kingdom of the LORD",
+    "tagline": "The kingdom will belong to the LORD.",
+    "why": "The shortest Old Testament book rebukes Edom for gloating over brother Judah’s fall and promises that God’s justice and kingdom will prevail.",
+    "who": [
+      "Obadiah",
+      "The LORD",
+      "Edom (descendants of Esau)",
+      "Judah (house of Jacob)"
+    ],
+    "what": "Addressing Edom’s mountain fortresses, Obadiah warns that pride and betrayal bring judgment, and ends with hope that deliverers will rise on Mount Zion.",
+    "where": [
+      "Mount Seir (Edom)",
+      "Petra / Sela",
+      "Jerusalem",
+      "Mount Zion"
+    ],
+    "when": "Likely soon after Jerusalem’s fall to Babylon in 586 BC (some scholars date it earlier).",
+    "journey": "Obadiah’s closing proclamation—'the kingdom will belong to the LORD'—anticipates the reign of Christ announced across the Gospels and Revelation.",
+    "keyVerse": {
+      "ref": "Obadiah 1:21",
+      "text": "The deliverers will ascend Mount Zion to rule over the mountains of Esau. And the kingdom will belong to the LORD."
+    }
+  }
 }

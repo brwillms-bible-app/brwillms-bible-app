@@ -5,7 +5,7 @@
   "name": "Song of Solomon",
   "subtitle": "Covenant Love, Delight & Steadfast Devotion",
   "introKey": "Song of Solomon",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/song-of-solomon.json",
   "timelineIds": [
@@ -287,5 +287,29 @@
       "prompt": "Chapter 8 compares covenant love to a signet seal on the heart and a flame that mighty waters cannot quench and wealth cannot buy. How does that vision challenge modern ideas of love?"
     }
   ],
-  "media": []
+  "media": [],
+  "glance": {
+    "title": "Song of Solomon, the Beauty of Covenant Love",
+    "tagline": "Love is as strong as death.",
+    "why": "Song of Solomon celebrates the joy, longing, and faithfulness of married love as a good gift from the Creator in a garden world.",
+    "who": [
+      "The Shulammite",
+      "The Beloved (Solomon)",
+      "Daughters of Jerusalem",
+      "The watchmen"
+    ],
+    "what": "Through vivid poetic dialogues set among vineyards, gardens, and Jerusalem’s streets, a bride and groom delight in one another’s devotion and guard love until its proper time.",
+    "where": [
+      "Jerusalem",
+      "Engedi",
+      "Sharon",
+      "Lebanon"
+    ],
+    "when": "Associated with Solomon’s era (tenth century BC); exact date of composition is debated.",
+    "journey": "Celebrating God’s design for covenant love, the Song also echoes the wider biblical image of Christ’s faithful love for his bride, the church.",
+    "keyVerse": {
+      "ref": "Song of Solomon 8:6",
+      "text": "Set me as a seal over your heart, as a seal upon your arm. For love is as strong as death, its jealousy as unrelenting as Sheol. Its sparks are fiery flames, the fiercest blaze of all."
+    }
+  }
 }

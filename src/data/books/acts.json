@@ -4,7 +4,7 @@
   "name": "Acts",
   "subtitle": "Witnesses to the Ends of the Earth",
   "introKey": "Acts",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/acts.json",
   "timelineIds": [
@@ -43,26 +43,33 @@
   "glance": {
     "title": "Acts, Witnesses to the Ends of the Earth",
     "tagline": "How the Holy Spirit carried the good news of the risen Jesus from Jerusalem to Rome.",
-    "why": "Acts bridges the Gospels and the New Testament letters, showing how the early church was born at Pentecost, welcomed all nations at the Jerusalem Council, and carried Jesus' message across the Roman world.",
+    "why": "Acts tells how the risen Jesus pours out the Holy Spirit so his witnesses carry the good news from Jerusalem to Rome.",
     "who": [
-      "Jesus (Risen & Ascended)",
-      "Simon Peter",
+      "Peter",
       "John",
       "Stephen",
-      "Philip the Evangelist",
+      "Philip",
+      "Paul",
       "Barnabas",
-      "Paul (Saul of Tarsus)",
       "Cornelius",
-      "James, Brother of Jesus",
-      "Silas",
-      "Timothy",
-      "Lydia",
-      "Priscilla and Aquila",
-      "Apollos",
-      "King Herod Agrippa II"
+      "Silas"
     ],
     "what": "Beginning with Jesus' ascension and the outpouring of the Spirit at Pentecost, Acts traces the early church through bold preaching in Jerusalem, Stephen's martyrdom, Philip in Samaria, Saul's conversion on the Damascus road, Peter's visit to Cornelius, the Jerusalem Council, Paul's three missionary journeys across Asia Minor and Greece, and his storm-tossed voyage as a prisoner to preach unhindered in Rome.",
-    "timeline": "Roughly 30 years of early church history, from Jesus' ascension (~AD 30) to Paul's two years in Rome (~AD 62)."
+    "timeline": "Roughly 30 years of early church history, from Jesus' ascension (~AD 30) to Paul's two years in Rome (~AD 62).",
+    "where": [
+      "Jerusalem",
+      "Samaria",
+      "Damascus",
+      "Antioch",
+      "Philippi",
+      "Rome"
+    ],
+    "when": "From Jesus’ ascension to Paul’s house arrest in Rome, roughly AD 30–62.",
+    "journey": "Acts bridges the Gospels and the New Testament letters, showing the gospel crossing every ethnic and geographic boundary to the ends of the earth.",
+    "keyVerse": {
+      "ref": "Acts 1:8",
+      "text": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”"
+    }
   },
   "media": [
     {

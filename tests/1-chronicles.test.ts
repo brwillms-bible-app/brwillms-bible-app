@@ -46,7 +46,7 @@ describe("1 Chronicles non-audio Definition of Done", () => {
 
   it("keeps textOnly=true and enabled=false while audio is held, with 29 BSB chapters and 20 scenes", () => {
     expect(book.slug).toBe("1-chronicles");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(bsb.book).toBe("1 Chronicles");
     expect(bsb.chapters).toHaveLength(29);

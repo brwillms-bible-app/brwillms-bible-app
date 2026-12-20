@@ -57,6 +57,6 @@ describe("whole-Bible timeline orders books inside each era chronologically", ()
       expect(slugs, era.period.label).toEqual([...slugs].sort(compareBooksChronologically));
     }
     const conquest = eras.find((e) => e.period.label === "Conquest and judges");
-    expect(conquest!.books.map((b) => b.slug)).toEqual(["joshua", "ruth"]);
+    expect(conquest!.books.map((b) => b.slug)).toEqual(["joshua", "judges", "ruth"]);
   });
 });

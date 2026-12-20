@@ -23,28 +23,7 @@ function bookDataFiles(): { slug: string; name: string }[] {
 describe("Walking through [Book] heading", () => {
   it("builds the heading from each book's display name in book data", () => {
     const books = bookDataFiles();
-    expect(books.map((b) => b.slug).sort()).toEqual(
-      [
-        "genesis",
-        "job",
-        "exodus",
-        "leviticus",
-        "numbers",
-        "deuteronomy",
-        "joshua",
-        "judges",
-        "ruth",
-        "habakkuk",
-        "1-samuel",
-        "2-samuel",
-        "1-kings",
-        "matthew",
-        "john",
-        "jonah",
-        "luke",
-        "acts",
-      ].sort(),
-    );
+    expect(books.map((b) => b.slug).sort()).toEqual(["1-chronicles","1-kings","1-samuel","2-chronicles","2-kings","2-samuel","acts","amos","daniel","deuteronomy","ecclesiastes","esther","exodus","ezekiel","ezra","genesis","habakkuk","hosea","isaiah","jeremiah","job","joel","john","jonah","joshua","judges","lamentations","leviticus","luke","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","proverbs","psalms","ruth","song-of-solomon"]);
     for (const book of books) {
       expect(walkingThroughTitle(book.name)).toBe(`Walking through the book of ${book.name}`);
     }

@@ -5,7 +5,7 @@
   "name": "Nahum",
   "subtitle": "The LORD Is Good, a Stronghold in Distress & the Fall of Nineveh",
   "introKey": "Nahum",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/nahum.json",
   "timelineIds": [
@@ -218,5 +218,29 @@
       "scope": "book",
       "prompt": "Nahum ends by asking, 'who has not experienced your constant cruelty?' (Nahum 3:19). How does God's promise to end cruelty and oppression give hope to people who suffer under violence or injustice today?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Nahum, Comfort for the Oppressed",
+    "tagline": "The LORD is good, a stronghold in the day of distress.",
+    "why": "A century after Jonah, Nahum announces that Nineveh’s brutal empire will fall, comforting Judah that God is slow to anger yet will not ignore cruelty forever.",
+    "who": [
+      "Nahum",
+      "The LORD",
+      "The people of Judah",
+      "The king of Assyria"
+    ],
+    "what": "Opening with a hymn to God’s justice and refuge, Nahum vividly foretells the siege and collapse of mighty Nineveh, freeing the nations from Assyrian terror.",
+    "where": [
+      "Elkosh",
+      "Judah",
+      "Nineveh",
+      "Thebes"
+    ],
+    "when": "Between the fall of Thebes (663 BC) and the fall of Nineveh (612 BC).",
+    "journey": "Nahum’s vision of the messenger on the mountains bringing peace (Nahum 1:15) echoes Isaiah and foreshadows the gospel of peace in Christ.",
+    "keyVerse": {
+      "ref": "Nahum 1:7",
+      "text": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+    }
+  }
 }

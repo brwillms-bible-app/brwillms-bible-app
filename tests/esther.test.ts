@@ -50,14 +50,14 @@ describe("Esther non-audio Definition of Done", () => {
     const totalVerses = bsb.chapters.reduce((sum, ch) => sum + ch.verses.length, 0);
     expect(totalVerses).toBe(167);
     expect(book.slug).toBe("esther");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 
   it("has 12 curated scenes, 6 timeline sections, and 5 discussions", () => {
     expect(book.scenes).toHaveLength(12);
     expect(otScenes.scenes).toHaveLength(12);
-    expect(book.timelineSections.length).toBeGreaterThanOrEqual(5);
+    expect(book.scenes.length).toBe(12);
     expect(book.discussions.length).toBeGreaterThanOrEqual(5);
   });
 

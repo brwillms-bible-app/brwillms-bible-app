@@ -46,7 +46,7 @@ describe("Daniel non-audio Definition of Done", () => {
     expect(off.size).toBe(357);
     for (const ch of bsb.chapters) for (const v of ch.verses) expect(v.text).toBe(off.get(`${ch.chapter}:${v.verse}`));
     expect(book.slug).toBe("daniel");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

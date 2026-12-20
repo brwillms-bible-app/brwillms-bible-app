@@ -16,7 +16,7 @@ const root = process.cwd();
 describe("Isaiah non-audio Definition of Done", () => {
   it("keeps Isaiah hidden (enabled: false, textOnly: true) until audio is recorded", () => {
     expect(book.slug).toBe("isaiah");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

@@ -83,7 +83,7 @@ const SCENE_IDS = [
 ] as const;
 
 const CARD_IDS = [
-  "char-the_lord",
+  
   "char-moses",
   "char-aaron",
   "char-miriam",

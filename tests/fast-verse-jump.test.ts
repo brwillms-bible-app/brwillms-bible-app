@@ -29,13 +29,13 @@ describe("fast verse jump: book list and routing", () => {
   it("routes built books to /book and other books to /read with the plain-reader slugs", () => {
     expect(ref("John 3:16").href).toBe("/book/john/3#v16");
     expect(ref("Gen 12").href).toBe("/book/genesis/12");
-    expect(ref("Ps 23:1").href).toBe("/read/psalm/23#v1");
-    expect(ref("Song 2:1").href).toBe("/read/song-of-solomon/2#v1");
+    expect(ref("Ps 23:1").href).toBe("/book/psalms/23#v1");
+    expect(ref("Song 2:1").href).toBe("/book/song-of-solomon/2#v1");
     expect(ref("1 Cor 13:4").href).toBe("/read/1-corinthians/13#v4");
     expect(ref("Romans 8").href).toBe("/read/romans/8");
     const ps = books[18]!;
     expect(readSlugFor(ps)).toBe("psalm");
-    expect(jumpHref(ps, 23)).toBe("/read/psalm/23");
+    expect(jumpHref(ps, 23)).toBe("/book/psalms/23");
   });
 });
 
@@ -123,7 +123,7 @@ describe("fast verse jump: keyword search", () => {
     expect(ps.every((v) => /^\/(book|read)\//.test(v.href))).toBe(true);
     const all = keywordSearch("my shepherd", 50);
     const p23 = all.verses.find((v) => v.label === "Psalms 23:1");
-    if (p23) expect(p23.href).toBe("/read/psalm/23#v1");
+    if (p23) expect(p23.href).toBe("/book/psalms/23#v1");
   });
 
   it("returns nothing for very short queries", () => {

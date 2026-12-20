@@ -5,13 +5,13 @@
   "name": "Esther",
   "subtitle": "Courage, Providence & Deliverance",
   "introKey": "Esther",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/esther.json",
   "timelineIds": [
     "return"
   ],
-  "timelinePhrase": "in the Persian Empire under King Xerxes",
+  "timelinePhrase": "in the Persian royal court",
   "overviewMapIds": [
     "esther-persian-empire-provinces",
     "esther-susa-royal-citadel",
@@ -42,7 +42,7 @@
   "glance": {
     "title": "Esther, Courage & Hidden Providence",
     "tagline": "When God's name is never spoken, His rescuing hand is everywhere.",
-    "why": "Set far from Jerusalem in the Persian winter capital of Susa, Esther shows a scattered, vulnerable people that they are never forgotten—and that quiet courage at the right moment can turn a death sentence into deliverance.",
+    "why": "Esther reveals God’s unseen providence protecting his people from annihilation in Persia through an orphaned Jewish queen raised up for such a time as this.",
     "who": [
       "Esther",
       "Mordecai",
@@ -336,38 +336,6 @@
         "Susa",
         "Persepolis"
       ]
-    }
-  ],
-  "timelineSections": [
-    {
-      "id": "royal-court",
-      "label": "The Royal Court at Susa",
-      "fromSceneId": "esther-xerxes-feast-and-vashti"
-    },
-    {
-      "id": "queen-and-plot",
-      "label": "A Queen Crowned & a Plot Uncovered",
-      "fromSceneId": "esther-chosen-as-queen"
-    },
-    {
-      "id": "hamans-decree",
-      "label": "Haman's Decree & Esther's Fast",
-      "fromSceneId": "esther-hamans-decree"
-    },
-    {
-      "id": "the-reversal",
-      "label": "The Golden Scepter & Sleepless Night",
-      "fromSceneId": "esther-the-golden-scepter"
-    },
-    {
-      "id": "exposure-and-counter-decree",
-      "label": "Haman Exposed & the Counter-Decree",
-      "fromSceneId": "esther-haman-exposed"
-    },
-    {
-      "id": "purim-and-peace",
-      "label": "Purim & Mordecai's Legacy",
-      "fromSceneId": "esther-deliverance-and-purim"
     }
   ],
   "discussions": [

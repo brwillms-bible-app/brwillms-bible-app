@@ -26,10 +26,11 @@ export const SCOPE_LABEL = `Genesis ${GENESIS_RANGE.chapters[0]}–${GENESIS_RAN
 /** Canonical collection and hub order: Genesis, then the OT registry (Exodus through 1 Kings), then John. */
 export const COLLECTION_BOOK_ORDER: readonly string[] = [
   "genesis",
-  ...OT_META_REGISTRY_ALL.map((book) => book.slug),
+  ...OT_META_REGISTRY_ALL.map((book) => book.slug).filter((s) => s !== "acts"),
   // Luke's promise cards (Dec 19, 2026) give Luke its own album shelf, ahead of John.
   "luke",
   "john",
+  ...OT_META_REGISTRY_ALL.map((book) => book.slug).filter((s) => s === "acts"),
 ];
 
 /** Section / hub label for a book, e.g. "Genesis 1–50", "Ruth 1–4", "John 1–21". */
@@ -40,7 +41,7 @@ export function scopeLabelForBook(slug: string): string {
   const entry = OT_META_REGISTRY_ALL.find((book) => book.slug === slug);
   const index = entry?.index as { name?: string } | undefined;
   const name = index?.name ?? slug;
-  const info = BOOKS.find((b) => b.name === name);
+  const info = BOOKS.find((b) => b.name === name || (name === "Psalms" && b.name === "Psalm") || (name === "Song of Solomon" && b.name === "Song of Songs"));
   if (info && info.chapterVerses.length > 0) {
     const last = info.chapterVerses.length;
     return last === 1 ? name + " 1" : name + " 1\u2013" + last;
@@ -416,7 +417,8 @@ export function isGenesisPassageInV1Scope(passage: string): boolean {
   return chapters.every((ch) => ch >= start && ch <= end);
 }
 
-export function isCardInV1Scope(card: Pick<CollectionCard, "id">): boolean {
+export function isCardInV1Scope(card: Pick<CollectionCard, "id"> & { bookId?: string }): boolean {
+  if (card.bookId === "luke") return LUKE_PROMISE_CARD_IDS.includes(card.id);
   return V1_CARD_ID_SET.has(card.id);
 }
 
@@ -484,7 +486,7 @@ export function applyV1ScopeToBook(book: BookIndex): BookIndex {
     .map((period) =>
       period.id === "primeval" ? { ...period, caption: V1_PRIMEVAL_CAPTION } : period,
     );
-  const discussions: DiscussionPrompt[] = book.discussions.filter(
+  const discussions: DiscussionPrompt[] = (book.discussions ?? []).filter(
     (prompt) => !prompt.sceneId || sceneIds.has(prompt.sceneId),
   );
   // Luke has no earnable scenes yet, so its roster (intro portraits, sceneIds: []) is kept as is.

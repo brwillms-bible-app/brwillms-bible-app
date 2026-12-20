@@ -5,7 +5,7 @@
   "name": "Hosea",
   "subtitle": "A Love That Will Not Let Go: Judgment, Mercy & Healing",
   "introKey": "Hosea",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/hosea.json",
   "timelineIds": [
@@ -104,26 +104,30 @@
   },
   "glance": {
     "who": [
-      "Hosea son of Beeri",
-      "Gomer daughter of Diblaim",
-      "Hosea's Children (Jezreel, Lo-ruhamah & Lo-ammi)",
-      "King Jeroboam II of Israel",
-      "Priests of Israel"
+      "Hosea",
+      "Gomer",
+      "Jezreel",
+      "Lo-Ruhamah",
+      "Lo-Ammi",
+      "King Jeroboam II"
     ],
-    "what": "A northern prophet's marriage becomes a living picture of the LORD's faithful love for unfaithful Israel—judgment announced, mercy promised, and a call to return.",
+    "what": "Hosea’s own family becomes a living parable of God pursuing wayward Israel—calling the northern kingdom back from empty alliances to wholehearted faithfulness.",
     "where": [
+      "Northern Israel",
       "Samaria",
-      "Jezreel Valley",
-      "Bethel (Beth-aven)",
-      "Gilgal",
-      "Valley of Achor"
+      "Jezreel",
+      "Bethel",
+      "Wilderness"
     ],
-    "when": "The 8th century BC, in the last decades of the northern kingdom of Israel before Samaria fell to Assyria in 722 BC.",
+    "when": "Mid-to-late eighth century BC, before Assyria conquered the northern kingdom in 722 BC.",
     "keyVerse": {
       "ref": "Hosea 6:6",
       "text": "For I desire mercy, not sacrifice, and the knowledge of God rather than burnt offerings."
     },
-    "journey": "From the children of signs in chapter 1, through the Valley of Achor and Gomer's redemption, the LORD's lawsuit and Ephraim's fading loyalty, to a Father's compassion and healing like the dew."
+    "journey": "Jesus quotes Hosea 6:6 ('I desire mercy, not sacrifice'), and Paul cites Hosea to celebrate God calling a people who were 'not my people' his beloved.",
+    "title": "Hosea, the Prophet of Steadfast Love",
+    "tagline": "I desire mercy, not sacrifice.",
+    "why": "Through Hosea’s heartbreak and loyal marriage to unfaithful Gomer, God displays both his grief over Israel’s idolatry and his relentless covenant love."
   },
   "scenes": [
     {

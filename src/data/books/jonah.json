@@ -5,7 +5,7 @@
   "name": "Jonah",
   "subtitle": "The Runaway Prophet & the God Who Cares for All",
   "introKey": "Jonah",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/jonah.json",
   "timelineIds": [
@@ -118,25 +118,27 @@
   },
   "glance": {
     "who": [
-      "Jonah son of Amittai",
-      "The Ship's Captain",
-      "The Sailors of Joppa",
-      "The King of Nineveh",
-      "The People of Nineveh"
+      "Jonah",
+      "The sailors",
+      "The king of Nineveh",
+      "The people of Nineveh"
     ],
-    "what": "A prophet runs from God's call to warn Nineveh, is rescued from the sea, sees the city repent, and learns that God's compassion reaches everyone.",
+    "what": "Running from God’s call, Jonah is swallowed and delivered by a great fish, preaches to Nineveh, watches the city repent, and learns of God’s mercy beneath a shade plant.",
     "where": [
-      "Gath-hepher",
       "Joppa",
-      "Mediterranean Sea (toward Tarshish)",
-      "Nineveh on the Tigris River"
+      "The Mediterranean Sea",
+      "Nineveh",
+      "East of Nineveh"
     ],
-    "when": "The 8th century BC, during the reign of Jeroboam II of Israel.",
+    "when": "Eighth century BC, during the era of Jeroboam II (2 Kings 14:25).",
     "keyVerse": {
       "ref": "Jonah 2:9",
       "text": "But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!”"
     },
-    "journey": "From Joppa and the storm, to the belly of the fish, the streets of repentant Nineveh, and the shelter east of the city."
+    "journey": "Jesus points to 'the sign of Jonah'—three days and nights in the depths—as a picture of his own death, resurrection, and mercy to the nations.",
+    "title": "Jonah, the Reluctant Prophet of Mercy",
+    "tagline": "Salvation comes from the LORD.",
+    "why": "Jonah’s flight from Nineveh exposes narrow human prejudice and highlights God’s startling compassion for every city and nation that repents."
   },
   "scenes": [
     {

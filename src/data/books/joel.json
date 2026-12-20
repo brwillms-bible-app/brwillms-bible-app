@@ -5,7 +5,7 @@
   "name": "Joel",
   "subtitle": "The Day of the LORD, Wholehearted Return & the Outpoured Spirit",
   "introKey": "Joel",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/joel.json",
   "timelineIds": [
@@ -245,5 +245,29 @@
       "scope": "book",
       "prompt": "'Everyone who calls on the name of the LORD will be saved' (2:32) is quoted by Peter at Pentecost and by Paul in Romans 10:13. What does it mean to call on the LORD's name today?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Joel, the Day of the LORD and the Outpoured Spirit",
+    "tagline": "I will pour out my Spirit on all people.",
+    "why": "When a devastating locust plague strips Judah bare, Joel calls the nation to rend its heart and promises God’s Spirit poured out on all flesh.",
+    "who": [
+      "Joel",
+      "Elders of Judah",
+      "Priests of the LORD",
+      "The people of Zion"
+    ],
+    "what": "Using a catastrophic locust invasion as a wake-up call, Joel summons Judah to genuine repentance and unveils God’s promise to restore the years the locusts ate.",
+    "where": [
+      "Judah",
+      "Jerusalem",
+      "Mount Zion",
+      "Valley of Jehoshaphat"
+    ],
+    "when": "Exact date is debated by scholars (ranging from the ninth to the fifth century BC).",
+    "journey": "On Pentecost morning in Acts 2, Peter stands up and declares that Joel’s prophecy of the outpoured Spirit has begun to be fulfilled.",
+    "keyVerse": {
+      "ref": "Joel 2:28",
+      "text": "And afterward, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your old men will dream dreams, your young men will see visions."
+    }
+  }
 }

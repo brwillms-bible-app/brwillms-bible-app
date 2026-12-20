@@ -5,7 +5,7 @@
   "name": "2 Samuel",
   "subtitle": "David the King",
   "introKey": "2 Samuel",
-  "enabled": false,
+  "enabled": true,
   "castFile": "src/data/cast/2-samuel.json",
   "timelineIds": [
     "united-kingdom"
@@ -502,7 +502,22 @@
       "Bathsheba",
       "Uriah",
       "Absalom"
-    ]
+    ],
+    "where": [
+      "Hebron",
+      "Jerusalem",
+      "Mount Zion",
+      "Rabbah",
+      "Mahanaim",
+      "Araunah’s threshing floor"
+    ],
+    "what": "After Saul’s death, David becomes king over all Israel, brings the ark to Jerusalem, and receives God’s promise of an everlasting dynasty, even as his own sin brings deep family sorrow.",
+    "when": "David’s forty-year reign over Judah and Israel, traditionally dated around 1010–970 BC.",
+    "journey": "God’s covenant with David in 2 Samuel 7 anchors the entire Old Testament hope for an eternal King—fulfilled in Jesus, the Son of David.",
+    "keyVerse": {
+      "ref": "2 Samuel 7:16",
+      "text": "Your house and kingdom will endure forever before Me, and your throne will be established forever.”"
+    }
   },
   "overviewMapIds": [
     "2-samuel-hebron-and-judah",

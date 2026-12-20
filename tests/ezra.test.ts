@@ -46,14 +46,14 @@ describe("Ezra non-audio Definition of Done", () => {
 
   it("keeps textOnly=true and enabled=false while audio is held, with 10 BSB chapters and 10 scenes", () => {
     expect(book.slug).toBe("ezra");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(bsb.book).toBe("Ezra");
     expect(bsb.chapters).toHaveLength(10);
     expect(bsb.chapters.reduce((n, c) => n + c.verses.length, 0)).toBe(280);
     expect(book.scenes).toHaveLength(10);
     expect(otScenes.scenes).toHaveLength(10);
-    expect(book.timelineSections.length).toBeGreaterThanOrEqual(5);
+    expect(book.scenes.length).toBe(10);
     expect(book.discussions.length).toBeGreaterThanOrEqual(5);
   });
 

@@ -9,7 +9,35 @@ export type InHistoryBook =
   | "joshua"
   | "judges"
   | "ruth"
+  | "1-samuel"
+  | "2-samuel"
+  | "1-kings"
+  | "2-kings"
+  | "1-chronicles"
+  | "2-chronicles"
+  | "ezra"
+  | "nehemiah"
+  | "esther"
+  | "job"
+  | "psalms"
+  | "proverbs"
+  | "ecclesiastes"
+  | "song-of-solomon"
+  | "isaiah"
+  | "jeremiah"
+  | "lamentations"
+  | "ezekiel"
+  | "daniel"
+  | "hosea"
+  | "joel"
+  | "amos"
+  | "obadiah"
+  | "jonah"
+  | "micah"
+  | "nahum"
+  | "habakkuk"
   | "matthew"
+  | "mark"
   | "luke"
   | "john"
   | "acts";
@@ -44,7 +72,35 @@ export const IN_HISTORY_BOOKS: readonly InHistoryBook[] = [
   "joshua",
   "judges",
   "ruth",
+  "1-samuel",
+  "2-samuel",
+  "1-kings",
+  "2-kings",
+  "1-chronicles",
+  "2-chronicles",
+  "ezra",
+  "nehemiah",
+  "esther",
+  "job",
+  "psalms",
+  "proverbs",
+  "ecclesiastes",
+  "song-of-solomon",
+  "isaiah",
+  "jeremiah",
+  "lamentations",
+  "ezekiel",
+  "daniel",
+  "hosea",
+  "joel",
+  "amos",
+  "obadiah",
+  "jonah",
+  "micah",
+  "nahum",
+  "habakkuk",
   "matthew",
+  "mark",
   "luke",
   "john",
   "acts",

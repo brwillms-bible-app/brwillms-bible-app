@@ -69,7 +69,7 @@ describe("end-of-book card data", () => {
   it("finds the next open book for /read books that are not open in the app", () => {
     expect(nextOpenBook("numbers")?.href).toBe("/book/deuteronomy");
     expect(nextOpenBook("judges")?.href).toBe("/book/ruth");
-    expect(nextOpenBook("psalm")?.href).toBe("/book/luke");
+    expect(nextOpenBook("psalm")?.href).toBe("/book/proverbs");
     expect(nextOpenBook("revelation")).toBeUndefined();
     expect(endOfBookCardData("psalm", "Psalms").title).toBe("You finished Psalms");
   });
@@ -109,10 +109,10 @@ describe("end-of-book card markup and wiring", () => {
     expect(luke).toContain('href="/collection"');
     expect(luke).toContain('href="/"');
 
-    const john = renderToStaticMarkup(createElement(EndOfBookCard, { data: endOfBookCardData("john") }));
-    expect(john).toContain("You finished John");
-    expect(john).not.toContain("end-of-book-next");
-    expect(john).toContain('href="/trivia/john"');
+    const acts = renderToStaticMarkup(createElement(EndOfBookCard, { data: endOfBookCardData("acts") }));
+    expect(acts).toContain("You finished Acts");
+    expect(acts).not.toContain("end-of-book-next");
+    expect(acts).toContain('href="/trivia/acts"');
   });
 
   it("is placed on scene pages and both chapter readers", () => {

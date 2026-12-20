@@ -41,7 +41,7 @@ describe("2 Chronicles non-audio Definition of Done", () => {
 
   it("keeps textOnly=true and enabled=false while audio is held, with 36 BSB chapters and 21 scenes", () => {
     expect(bsb.chapters).toHaveLength(36);
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(book.scenes).toHaveLength(21);
     expect(otScenes.scenes).toHaveLength(21);

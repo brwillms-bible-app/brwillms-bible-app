@@ -5,7 +5,7 @@
   "name": "Lamentations",
   "subtitle": "Grief Over Fallen Jerusalem & Mercies New Every Morning",
   "introKey": "Lamentations",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/lamentations.json",
   "timelineIds": [
@@ -285,5 +285,28 @@
       "scope": "book",
       "prompt": "The book closes with a prayer—'Restore us to Yourself, O LORD, so we may return' (5:21)—even while the city still lies in ruins. What does it look like to pray for renewal before you can see it?"
     }
-  ]
+  ],
+  "glance": {
+    "title": "Lamentations, Grief and Mercy in the Ruins",
+    "tagline": "Great is your faithfulness.",
+    "why": "Five poetic laments grieve Jerusalem’s destruction in 586 BC without hiding the pain, yet anchor hope in the LORD’s unfailing, every-morning mercies.",
+    "who": [
+      "The poet (traditionally Jeremiah)",
+      "Daughter Zion",
+      "The survivors of Jerusalem",
+      "The LORD"
+    ],
+    "what": "Arranged as carefully crafted Hebrew acrostics, these five poems pour out sorrow over the fallen city, confess Judah’s sin, and cling to God’s compassion at the book’s center.",
+    "where": [
+      "Jerusalem",
+      "Mount Zion",
+      "The ruined temple"
+    ],
+    "when": "Composed shortly after Babylon destroyed Jerusalem in 586 BC.",
+    "journey": "Lamentations teaches believers how to bring honest grief to God—pointing ahead to Jesus, who wept over Jerusalem and bore our sorrow on the cross.",
+    "keyVerse": {
+      "ref": "Lamentations 3:22-23",
+      "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!"
+    }
+  }
 }

@@ -5,7 +5,7 @@
   "name": "Ezekiel",
   "subtitle": "The Glory of the LORD, New Hearts & Living Water",
   "introKey": "Ezekiel",
-  "enabled": false,
+  "enabled": true,
   "textOnly": true,
   "castFile": "src/data/cast/ezekiel.json",
   "timelineIds": [
@@ -486,5 +486,31 @@
         "Dead Sea"
       ]
     }
-  ]
+  ],
+  "discussions": [],
+  "glance": {
+    "title": "Ezekiel, Visions of Glory and Renewal",
+    "tagline": "I will give you a new heart and put a new spirit within you.",
+    "why": "Writing to exiles in Babylon, Ezekiel explains why God’s glory departed from Jerusalem’s temple and promises a new heart, living Spirit, and restored dwelling.",
+    "who": [
+      "Ezekiel",
+      "King Jehoiachin",
+      "King Zedekiah",
+      "Nebuchadnezzar",
+      "Elders of Israel"
+    ],
+    "what": "Through dramatic visions—the fiery chariot, the departing glory, the valley of dry bones, and a renewed temple—Ezekiel proclaims that the LORD alone is God.",
+    "where": [
+      "Kebar River in Babylon",
+      "Jerusalem",
+      "The temple",
+      "Valley of dry bones"
+    ],
+    "when": "During the Babylonian exile, dated by Ezekiel’s own visions from 593 to 571 BC.",
+    "journey": "Ezekiel’s promises of the Good Shepherd, the new heart, and living water flowing from the temple find their fulfillment in Jesus and the Spirit.",
+    "keyVerse": {
+      "ref": "Ezekiel 36:26",
+      "text": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh."
+    }
+  }
 }

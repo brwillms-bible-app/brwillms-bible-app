@@ -16,7 +16,7 @@ const root = process.cwd();
 describe("Psalms non-audio Definition of Done", () => {
   it("keeps Psalms hidden (enabled: false, textOnly: true) until audio is recorded", () => {
     expect(book.slug).toBe("psalms");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

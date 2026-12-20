@@ -56,7 +56,7 @@ describe("Job non-audio Definition of Done", () => {
 
   it("is registered as enabled: false and textOnly: true", () => {
     expect(book.slug).toBe("job");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(book.scenes).toHaveLength(14);
     expect(otScenes.scenes).toHaveLength(14);

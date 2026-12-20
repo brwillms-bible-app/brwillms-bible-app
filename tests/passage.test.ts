@@ -54,10 +54,10 @@ describe("/api/passage (provider-agnostic proxy)", () => {
   });
 
   it("BSB still marks references outside the bundled Genesis, John, and Luke excerpts as placeholders", async () => {
-    const body = await (await handlePassageRequest(req("Mark 1:1-2"))).json();
+    const body = await (await handlePassageRequest(req("Romans 8:1-2"))).json();
     expect(body.verses).toEqual([
-      { number: 1, text: "[Placeholder — BSB text for Mark 1:1 coming soon]" },
-      { number: 2, text: "[Placeholder — BSB text for Mark 1:2 coming soon]" },
+      { number: 1, text: "[Placeholder — BSB text for Romans 8:1 coming soon]" },
+      { number: 2, text: "[Placeholder — BSB text for Romans 8:2 coming soon]" },
     ]);
     expect(body.stub).toBe(true);
   });

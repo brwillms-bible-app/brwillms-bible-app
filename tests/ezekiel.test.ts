@@ -18,7 +18,7 @@ import { getTriviaSet, hasTrivia } from "@/lib/trivia";
 describe("Ezekiel non-audio Definition of Done", () => {
   it("keeps Ezekiel disabled and textOnly until audio is recorded", () => {
     expect(book.slug).toBe("ezekiel");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

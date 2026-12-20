@@ -1,0 +1,79 @@
+{
+  "_note": "Titus geographic maps and travel routes (Crete, Cretan harbor towns, eastern Mediterranean, Crete to Nicopolis).",
+  "maps": {
+    "titus-crete": {
+      "title": "Crete: Island of the Churches Titus Set in Order",
+      "context": "Crete, the large island south of the Aegean, was where Paul left Titus to set the churches in order and appoint elders in every town (Titus 1:5).",
+      "center": [24.9, 35.2],
+      "zoom": 7.6,
+      "focusPlaces": ["Crete", "Gortyn", "Knossos"],
+      "places": [
+        { "name": "Crete", "lng": 24.9, "lat": 35.25, "x": 50, "y": 48, "note": "Roman province island where Titus was left to finish organizing the young churches (1:5)." },
+        { "name": "Gortyn", "lng": 24.947, "lat": 35.063, "x": 52, "y": 66, "note": "Capital of the Roman province of Crete and Cyrene, on the fertile Mesara plain in south-central Crete." },
+        { "name": "Knossos", "lng": 25.163, "lat": 35.298, "x": 60, "y": 40, "note": "Ancient city near the north coast, refounded as a Roman colony; home in tradition of the poet-seer Epimenides." },
+        { "name": "Mount Ida", "lng": 24.77, "lat": 35.227, "x": 44, "y": 46, "note": "Highest mountain of Crete, rising above the island's central ranges." }
+      ]
+    },
+    "titus-crete-harbor-towns": {
+      "title": "Harbor Towns of Southern Crete",
+      "context": "Crete's southern coast held small harbors such as Fair Havens and Phoenix, known from Paul's voyage to Rome (Acts 27:8, 12) and typical of the island towns where elders were to be appointed.",
+      "center": [24.4, 35.0],
+      "zoom": 8.4,
+      "focusPlaces": ["Fair Havens", "Phoenix", "Gortyn"],
+      "places": [
+        { "name": "Fair Havens", "lng": 24.81, "lat": 34.93, "x": 66, "y": 70, "note": "Harbor on Crete's south coast near Lasea where Paul's ship stopped on the way to Rome (Acts 27:8)." },
+        { "name": "Phoenix", "lng": 24.17, "lat": 35.2, "x": 28, "y": 44, "note": "Harbor on the southwest coast of Crete that the sailors hoped to reach for the winter (Acts 27:12)." },
+        { "name": "Gortyn", "lng": 24.947, "lat": 35.063, "x": 74, "y": 52, "note": "Roman provincial capital inland from the southern harbors." }
+      ]
+    },
+    "titus-eastern-mediterranean": {
+      "title": "The Eastern Mediterranean: Crete Between East and West",
+      "context": "Crete lay on the sea lanes linking Syria, Asia Minor, Greece, and Rome, so its harbor towns met travelers, traders, and teachers from across the empire.",
+      "center": [24.5, 36.5],
+      "zoom": 5.2,
+      "focusPlaces": ["Crete", "Ephesus", "Corinth"],
+      "places": [
+        { "name": "Crete", "lng": 24.9, "lat": 35.25, "x": 56, "y": 76, "note": "Island where Titus served the churches (1:5)." },
+        { "name": "Ephesus", "lng": 27.34, "lat": 37.94, "x": 80, "y": 34, "note": "Major port of Roman Asia where Paul spent several years teaching (Acts 19:10)." },
+        { "name": "Corinth", "lng": 22.88, "lat": 37.91, "x": 30, "y": 34, "note": "Greek city where Titus had earlier carried Paul's letters and gathered the collection (2 Corinthians 7:6–7; 8:6)." },
+        { "name": "Athens", "lng": 23.73, "lat": 37.98, "x": 40, "y": 32, "note": "Greek city on the route between Corinth and the Aegean islands." }
+      ]
+    },
+    "titus-crete-to-nicopolis": {
+      "title": "From Crete to Nicopolis in Epirus",
+      "context": "Paul asked Titus to make every effort to come to him at Nicopolis, where he had decided to spend the winter (Titus 3:12).",
+      "center": [22.8, 37.2],
+      "zoom": 5.6,
+      "focusPlaces": ["Crete", "Nicopolis", "Corinth"],
+      "places": [
+        { "name": "Crete", "lng": 24.9, "lat": 35.25, "x": 74, "y": 80, "note": "Titus's post among the Cretan churches (1:5)." },
+        { "name": "Nicopolis", "lng": 20.734, "lat": 39.015, "x": 20, "y": 22, "note": "City in Epirus on the Ambracian Gulf, founded by Augustus after his victory at Actium; Paul's planned winter quarters (3:12)." },
+        { "name": "Corinth", "lng": 22.88, "lat": 37.91, "x": 48, "y": 40, "note": "Port city on the route westward from the Aegean toward Epirus." }
+      ]
+    }
+  },
+  "routes": {
+    "titus-zenas-apollos-journey": {
+      "title": "Zenas & Apollos on Their Journey",
+      "subtitle": "Equipped by the Cretan Churches",
+      "reference": "Titus 3:13–14",
+      "stops": [
+        { "name": "Gortyn", "lng": 24.947, "lat": 35.063, "x": 70, "y": 70, "note": "Titus and the believers are urged to equip Zenas and Apollos for their journey (3:13–14)." },
+        { "name": "Crete", "lng": 24.2, "lat": 35.4, "x": 58, "y": 62, "note": "Travel across and beyond the island." },
+        { "name": "Ephesus", "lng": 27.34, "lat": 37.94, "x": 84, "y": 24, "note": "Apollos had earlier taught in Ephesus (Acts 18:24)." }
+      ],
+      "path": [[24.947, 35.063], [24.2, 35.4], [27.34, 37.94]]
+    },
+    "titus-titus-to-nicopolis": {
+      "title": "Titus's Journey to Nicopolis",
+      "subtitle": "Joining Paul for the Winter",
+      "reference": "Titus 3:12",
+      "stops": [
+        { "name": "Crete", "lng": 24.9, "lat": 35.25, "x": 78, "y": 78, "note": "Titus leaves Crete once Artemas or Tychicus arrives (3:12)." },
+        { "name": "Corinth", "lng": 22.88, "lat": 37.91, "x": 50, "y": 40, "note": "Stopping point on the westward journey through Greece." },
+        { "name": "Nicopolis", "lng": 20.734, "lat": 39.015, "x": 18, "y": 22, "note": "Paul's winter quarters, where Titus was to meet him (3:12)." }
+      ],
+      "path": [[24.9, 35.25], [22.88, 37.91], [20.734, 39.015]]
+    }
+  }
+}

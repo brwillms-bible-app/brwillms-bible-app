@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  titus: {
+    writtenBy: "The apostle Paul, writing to Titus, his 'true child in our common faith' (1:1, 4), whom he had left in Crete to set the churches in order (1:5).",
+    transmitted:
+      "Written around AD 62–66; Papyrus 32 (P32, late 2nd century) preserves Titus 1:11–15 and 2:3–8, and the letter was received among Paul's letters by the early church.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

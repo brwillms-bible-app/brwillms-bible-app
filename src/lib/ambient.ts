@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Titus
+  "titus-greeting-to-titus": "city",
+  "titus-elders-in-every-town": "city",
+  "titus-rebuking-false-teachers": "sea",
+  "titus-sound-doctrine-for-the-household": "city",
+  "titus-the-grace-of-god-has-appeared": "sea",
+  "titus-saved-by-mercy-for-good-deeds": "city",
+  "titus-nicopolis-and-final-greetings": "sea",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

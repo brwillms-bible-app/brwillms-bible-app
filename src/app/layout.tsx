@@ -17,6 +17,8 @@ import "./onboarding.css";
 import "./escape-links.css";
 import "./inline-scene-headings.css";
 import "./verse-jump.css";
+import "./on-your-mind.css";
+import "./topics.css";
 import { FloatingPlayControl } from "@/components/FloatingPlayControl";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";

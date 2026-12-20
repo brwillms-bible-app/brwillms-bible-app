@@ -34,7 +34,9 @@ export function NationsMap({ bookSlug = "genesis" }: { bookSlug?: string }) {
   );
   const markers = useMemo(() => {
     if (!map) return [];
-    const plain = map.places.map((place) => ({ ...place, name: plainName(place.name) }));
+    // 2-3 points max (map place standard): only the focus places get pins; the shaded family
+    // lands and the legend still show where every family spread.
+    const plain = selectMapPlaces(map.places, { focus: map.focusPlaces }).map((place) => ({ ...place, name: plainName(place.name) }));
     return markersWithScenes(plain, bookSlug);
   }, [map, bookSlug]);
   // Same 2–3 visible names as other maps: the focus places, capped by selectMapPlaces.

@@ -13,7 +13,7 @@ const src = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 describe("Table of Nations is one interactive map", () => {
   const nations = src("src/components/scene/NationsMap.tsx");
 
-  it("draws the map with MapCanvas, shaded areas, and the thirteen pins from maps.json", () => {
+  it("draws the map with MapCanvas and shaded areas; maps.json keeps all thirteen places", () => {
     expect(nations).toContain("<MapCanvas");
     expect(nations).toContain("areas={areas}");
     expect(nations).toContain("pillPlaces={pillPlaces}");
@@ -48,7 +48,7 @@ describe("Table of Nations is one interactive map", () => {
     for (const region of GENESIS_10_REGIONS) expect(region.outline.length).toBeGreaterThanOrEqual(3);
   });
 
-  it("keeps all thirteen pins but only the 2–3 focus-place pills, and no pill look on background names", () => {
+  it("shows only the 2–3 focus-place pins and pills, and no pill look on background names", () => {
     const map = maps["table-of-nations"];
     const pills = selectMapPlaces(map.places, { focus: map.focusPlaces }).map((place) =>
       place.name.replace(/\s*\((Japheth|Ham|Shem)\)$/, ""),
@@ -56,6 +56,7 @@ describe("Table of Nations is one interactive map", () => {
     expect(pills).toEqual(["Javan", "Canaan", "Aram"]);
     expect(pills.length).toBeLessThanOrEqual(3);
     expect(nations).toContain("selectMapPlaces");
+    expect(nations).toContain("selectMapPlaces(map.places, { focus: map.focusPlaces }).map");
     expect(nations).toContain("pillPlaces={pillPlaces}");
     const canvas = src("src/components/MapCanvas.tsx");
     const css = src("src/app/globals.css");

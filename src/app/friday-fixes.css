@@ -175,9 +175,12 @@ main {
   .scene-page .scene-head { max-width: 920px; margin: 0 auto; }
   .scene-page .scene-pin-nav { max-width: 920px; margin-left: auto; margin-right: auto; }
 }
-/* Widescreen: art column (sticky) with synopsis/why/recap under it; reading on the right. */
+/* Widescreen: art column with synopsis/why/recap under it; reading on the right.
+   The painting is NOT sticky (Trio review, Dec 19, 2026): the synopsis, "Why it matters", recap, "In History"
+   and map sit in the same left column right under it, and the sticky painting slid down over them as the page
+   scrolled. It now scrolls away with its column, so it never covers the notes, "In History" or the map. */
 @media (min-width: 1280px) {
-  .scene-layout .art-frame-wrap { grid-column: 1; grid-row: 1; position: sticky; top: 72px; }
+  .scene-layout .art-frame-wrap { grid-column: 1; grid-row: 1; position: static; top: auto; }
   .scene-layout .art-frame { position: relative; top: auto; }
   .scene-layout .scene-synopsis,
   .scene-layout .scene-why,
@@ -2031,4 +2034,34 @@ html[data-theme="night"] .trade-card-flip-badge {
 .btl-track-wrap.has-more::after {
   width: 14px;
   background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent2, #2f6f6a) 22%, var(--btl-bg)));
+}
+
+/* ---------- Trio review fixes (Dec 19, 2026) ---------- */
+/* My Album: long Promise titles (e.g. "The LORD Is with You Wherever You Go") were cut to two lines with an
+   ellipsis on phones, and on the narrow desktop cards too. Let the title wrap in full at every width; the plate
+   keeps its reserved height as a minimum and grows only when a title needs it, and cards in the same row still
+   stretch to the same height. */
+  .trade-card-front .trade-card-plate {
+    height: auto;
+    max-height: none;
+  }
+  .trade-card-front .trade-card-title {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+/* Trio review r2 (Dec 19, 2026): locked-card scene labels (e.g. "Be Strong and Courageous") were cut with "…"
+   on narrow cards. Let them wrap in full; the plate already grows with its content, and cards in a row stretch
+   to the same height, so the grid stays neat. */
+.trade-card-front .trade-card-plate .trade-card-locked-scene {
+  display: block;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: break-word;
+  max-width: 100%;
+  text-wrap: balance;
 }

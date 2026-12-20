@@ -70,7 +70,7 @@ export function homePaintingStrip(): SceneRow[] {
   );
 }
 
-export const MEET_JESUS_INTRO_LINE = "Jesus is God come close. Watch how He treats ordinary people.";
+export const MEET_JESUS_INTRO_LINE = "Jesus is God coming close. Watch how He treats ordinary people.";
 
 export function meetJesusIndex(sceneId: string): number {
   return MEET_JESUS_STEPS.findIndex((step) => step.id === sceneId);

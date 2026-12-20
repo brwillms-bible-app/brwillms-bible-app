@@ -572,6 +572,24 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Isaiah
+  "isaiah-come-let-us-reason": "city",
+  "isaiah-here-am-i-send-me": "city",
+  "isaiah-sign-of-immanuel": "city",
+  "isaiah-unto-us-a-child-is-born": "night",
+  "isaiah-shoot-from-the-stump-of-jesse": "garden",
+  "isaiah-fall-of-babylon-and-morning-star": "desert",
+  "isaiah-feast-and-death-swallowed-up": "city",
+  "isaiah-perfect-peace-in-the-rock": "night",
+  "isaiah-precious-cornerstone-in-zion": "city",
+  "isaiah-highway-of-holiness": "wilderness",
+  "isaiah-sennacheribs-siege-and-hezekiahs-prayer": "night",
+  "isaiah-comfort-and-wings-like-eagles": "wilderness",
+  "isaiah-cyrus-and-no-other-god": "city",
+  "isaiah-the-suffering-servant": "night",
+  "isaiah-come-all-who-are-thirsty": "river",
+  "isaiah-spirit-of-the-sovereign-lord": "garden",
+  "isaiah-new-heavens-and-new-earth": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

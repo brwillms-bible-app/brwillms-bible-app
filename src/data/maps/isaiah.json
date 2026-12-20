@@ -1,0 +1,238 @@
+{
+  "_note": "Geographically grounded maps and routes for Isaiah.",
+  "maps": {
+    "isaiah-jerusalem-and-hezekiahs-tunnel": {
+      "title": "Jerusalem, Mount Zion & Hezekiah's Tunnel",
+      "subtitle": "The temple sanctuary, Upper Pool conduit, and fortified waterworks at the center of Isaiah's ministry",
+      "focusPlaces": [
+        "Mount Zion",
+        "Jerusalem",
+        "Upper Pool Conduit"
+      ],
+      "places": [
+        {
+          "name": "Mount Zion",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "The Temple Mount ridge where Isaiah beheld the LORD's throne in chapter 6 and where Hezekiah spread Sennacherib's letter."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.231,
+          "lat": 31.776,
+          "description": "Judah's royal capital, strengthened by Hezekiah's Broad Wall and preserved during the Assyrian siege of 701 BC."
+        },
+        {
+          "name": "Upper Pool Conduit",
+          "lng": 35.237,
+          "lat": 31.772,
+          "description": "The Gihon Spring waterworks and Siloam tunnel cut beneath the City of David; Isaiah met Ahaz here (Isa 7:3) and the Rabshakeh stood here (Isa 36:2)."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "description": "Town of Jesse five miles south of Jerusalem, ancestral home of David's dynasty from which the Shoot of Jesse springs (Isa 11:1)."
+        }
+      ]
+    },
+    "isaiah-lachish-and-assyrian-invasion": {
+      "title": "Lachish & Sennacherib's 701 BC Invasion of Judah",
+      "subtitle": "The Assyrian siege of Judah's Shephelah fortress and the diplomatic march up to Jerusalem's walls (Isaiah 36–37)",
+      "focusPlaces": [
+        "Lachish",
+        "Jerusalem",
+        "Libnah"
+      ],
+      "places": [
+        {
+          "name": "Lachish",
+          "lng": 34.849,
+          "lat": 31.565,
+          "description": "Judah's second-most important fortified city in the Shephelah foothills, captured by Sennacherib's siege ramp in 701 BC and depicted on his Nineveh palace reliefs."
+        },
+        {
+          "name": "Libnah",
+          "lng": 34.87,
+          "lat": 31.63,
+          "description": "Fortified Judean border town north of Lachish where the Rabshakeh rejoined Sennacherib's main army (Isaiah 37:8)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.231,
+          "lat": 31.776,
+          "description": "Perched on the central ridge twenty-five miles northeast of Lachish, spared when the Assyrian force withdrew."
+        },
+        {
+          "name": "Nineveh",
+          "lng": 43.153,
+          "lat": 36.359,
+          "description": "Sennacherib's capital on the Tigris River in Assyria, where the king returned and later died (Isaiah 37:37-38)."
+        }
+      ]
+    },
+    "isaiah-judah-israel-and-empires": {
+      "title": "Judah, Israel & the Great Empires (Assyria, Babylon, Persia)",
+      "subtitle": "The international horizon of Isaiah's oracles from Galilee and Damascus to Nineveh, Babylon, and Pasargadae",
+      "focusPlaces": [
+        "Jerusalem",
+        "Nineveh",
+        "Babylon"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.231,
+          "lat": 31.776,
+          "description": "Small hill-country capital caught between Egypt, Aram, Assyria, and later Babylon."
+        },
+        {
+          "name": "Galilee",
+          "lng": 35.53,
+          "lat": 32.82,
+          "description": "Northern tribal lands of Zebulun and Naphtali devastated by Assyria, promised a 'great light' in Isaiah 9:1-2."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.292,
+          "lat": 33.513,
+          "description": "Aramean capital that allied with northern Israel against King Ahaz in the Syro-Ephraimite crisis (Isaiah 7)."
+        },
+        {
+          "name": "Nineveh",
+          "lng": 43.153,
+          "lat": 36.359,
+          "description": "Heart of the Neo-Assyrian Empire during Isaiah's lifetime."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Mesopotamian superpower whose rise, pride, and sudden fall Isaiah foretells (Isaiah 13–14, 39, 46–47)."
+        },
+        {
+          "name": "Pasargadae",
+          "lng": 53.179,
+          "lat": 30.194,
+          "description": "Royal Persian capital of Cyrus the Great, named by Isaiah as the LORD's instrument to release the exiles (Isaiah 44–45)."
+        }
+      ]
+    },
+    "isaiah-wilderness-highway-to-zion": {
+      "title": "The Wilderness Highway to Zion",
+      "subtitle": "Desert roads leveled into a highway of holiness and homecoming in Isaiah 35, 40, and 55",
+      "focusPlaces": [
+        "Judean Wilderness",
+        "Jericho",
+        "Mount Zion"
+      ],
+      "places": [
+        {
+          "name": "Judean Wilderness",
+          "lng": 35.36,
+          "lat": 31.75,
+          "description": "Rugged limestone desert descending east from Jerusalem toward the Dead Sea, pictured bursting into streams and crocus blossoms (Isaiah 35 & 40)."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.45,
+          "lat": 31.866,
+          "description": "Oasis gateway in the Jordan Valley on the eastern approach toward the Judean hills."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Destination of the ransomed returning with everlasting joy upon their heads (Isaiah 35:10)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "isaiah-assyrian-invasion-route": {
+      "title": "Sennacherib's 701 BC Campaign Route",
+      "subtitle": "Assyrian advance from Nineveh down the Levant coast to Lachish and up toward Jerusalem",
+      "stops": [
+        {
+          "name": "Nineveh"
+        },
+        {
+          "name": "Damascus"
+        },
+        {
+          "name": "Lachish"
+        },
+        {
+          "name": "Jerusalem"
+        }
+      ],
+      "path": [
+        [
+          43.153,
+          36.359
+        ],
+        [
+          39,
+          35.8
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          35,
+          32.3
+        ],
+        [
+          34.849,
+          31.565
+        ],
+        [
+          35.231,
+          31.776
+        ]
+      ]
+    },
+    "isaiah-return-highway-to-zion": {
+      "title": "The Return Highway from Babylon to Zion",
+      "subtitle": "The promised road of comfort and homecoming heralded in Isaiah 35 and 40",
+      "stops": [
+        {
+          "name": "Babylon"
+        },
+        {
+          "name": "Judean Wilderness"
+        },
+        {
+          "name": "Mount Zion"
+        }
+      ],
+      "path": [
+        [
+          44.421,
+          32.536
+        ],
+        [
+          41,
+          34.4
+        ],
+        [
+          37.2,
+          34
+        ],
+        [
+          35.45,
+          31.866
+        ],
+        [
+          35.36,
+          31.75
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ]
+    }
+  }
+}

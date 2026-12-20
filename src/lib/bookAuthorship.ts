@@ -15,6 +15,10 @@ export interface BookAuthorship {
  * and transmission notes where those fields were missing or too brief.
  */
 export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
+  isaiah: {
+    writtenBy: "Isaiah son of Amoz, court prophet of Judah across the reigns of Uzziah, Jotham, Ahaz, and Hezekiah (Isaiah 1:1).",
+    transmitted: "Composed in the late 8th–early 7th century BC, copied by scribes (including the complete Great Isaiah Scroll 1QIsa^a from Qumran, c. 125 BC), and preserved in the Hebrew Scriptures.",
+  },
   genesis: {
     writtenBy: "Traditionally Moses, writing for the people leaving Egypt.",
     transmitted:

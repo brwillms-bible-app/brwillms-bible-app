@@ -759,5 +759,130 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "isa-great-isaiah-scroll",
+    "book": "isaiah",
+    "title": "The Great Isaiah Scroll (1QIsa^a) from Qumran",
+    "source": "Dead Sea Scrolls, Cave 1 at Qumran (discovered 1947; housed at the Shrine of the Book, Israel Museum, Jerusalem)",
+    "date": "c. 125 BC (radiocarbon & paleographic dating)",
+    "summary": "Measuring 7.34 meters (24 feet) across 17 sewn parchment sheets, 1QIsa^a is the only complete biblical book scroll preserved from Qumran, containing all 66 chapters of Isaiah a full millennium earlier than the medieval Masoretic manuscripts and showing remarkable textual continuity.",
+    "limits": "The scroll dates to the late second century BC rather than Isaiah's own eighth-century lifetime, and it contains minor spelling and scribal variants compared with the later Masoretic text.",
+    "sceneIds": [
+      "isaiah-here-am-i-send-me",
+      "isaiah-comfort-and-wings-like-eagles",
+      "isaiah-the-suffering-servant"
+    ],
+    "personIds": [
+      "isaiah"
+    ],
+    "mapPins": [
+      "Judean Wilderness",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "isa-taylor-prism",
+    "book": "isaiah",
+    "title": "Sennacherib's Annals (The Taylor & Oriental Institute Prisms)",
+    "source": "Hexagonal clay cuneiform prisms from Nineveh (British Museum & University of Chicago ISAC)",
+    "date": "c. 691–689 BC",
+    "summary": "King Sennacherib's royal annals recount his 701 BC campaign against Judah, claiming he besieged 46 fortified Judean towns and shut up 'Hezekiah the Judahite' inside Jerusalem 'like a bird in a cage'—notably matching Isaiah 36–37 in never claiming that Assyria actually captured Jerusalem.",
+    "limits": "Royal Assyrian inscriptions were state propaganda that magnified tribute and routinely omitted military setbacks, so the prism gives Sennacherib's spin rather than mentioning the nocturnal disaster in Isaiah 37:36.",
+    "sceneIds": [
+      "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+    ],
+    "personIds": [
+      "sennacherib",
+      "hezekiah",
+      "rabshakeh"
+    ],
+    "mapPins": [
+      "Nineveh",
+      "Jerusalem",
+      "Lachish"
+    ]
+  },
+  {
+    "id": "isa-lachish-reliefs",
+    "book": "isaiah",
+    "title": "The Lachish Siege Reliefs from Nineveh & Tel Lachish Excavations",
+    "source": "Sennacherib's Southwest Palace at Nineveh (British Museum) & Tel Lachish archaeological excavations",
+    "date": "701 BC (reliefs carved c. 700–692 BC)",
+    "summary": "Massive carved alabaster wall panels from Sennacherib's palace vividly depict the Assyrian assault ramp, battering rams, and capture of Lachish—the exact Judean fortress where Isaiah 36:2 and 37:8 place Sennacherib when he sent the Rabshakeh to Jerusalem. Excavations at Tel Lachish uncovered the stone siege ramp itself, arrowheads, and sling stones.",
+    "limits": "The reliefs and Tel Lachish remains confirm the brutal 701 BC Assyrian siege of Lachish, not the private speeches or temple prayers recorded inside Jerusalem.",
+    "sceneIds": [
+      "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+    ],
+    "personIds": [
+      "sennacherib",
+      "rabshakeh"
+    ],
+    "mapPins": [
+      "Lachish",
+      "Nineveh"
+    ]
+  },
+  {
+    "id": "isa-hezekiah-tunnel-siloam",
+    "book": "isaiah",
+    "title": "Hezekiah's Tunnel (Siloam Tunnel) & Broad Wall in Jerusalem",
+    "source": "City of David & Jewish Quarter excavations, Jerusalem; Siloam Inscription (Istanbul Archaeology Museums)",
+    "date": "Late 8th century BC (c. 705–701 BC)",
+    "summary": "Cut 533 meters through solid bedrock from the Gihon Spring to the Pool of Siloam inside Jerusalem's walls, the tunnel—together with the 7-meter-thick Broad Wall excavated in the Jewish Quarter—matches the urgent water and wall fortifications described in Isaiah 22:9–11 and 2 Kings 20:20 ahead of Sennacherib's siege.",
+    "limits": "The Paleo-Hebrew Siloam Inscription describes the two tunneling teams meeting underground but does not name King Hezekiah directly, though stratigraphy and pottery firmly anchor the works to his reign.",
+    "sceneIds": [
+      "isaiah-sign-of-immanuel",
+      "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+    ],
+    "personIds": [
+      "hezekiah",
+      "ahaz"
+    ],
+    "mapPins": [
+      "Upper Pool Conduit",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "isa-hezekiah-and-isaiah-bullae",
+    "book": "isaiah",
+    "title": "Royal Seal Impression of King Hezekiah & the Ophel 'Isaiah' Bulla",
+    "source": "Ophel excavations south of the Temple Mount, Jerusalem (Eilat Mazar, 2009; published 2015 & 2018)",
+    "date": "Late 8th–early 7th century BC",
+    "summary": "A clay seal impression (bulla) unearthed in controlled excavations reads 'Belonging to Hezekiah [son of] Ahaz, king of Judah' with a winged sun disk. Found just three meters away was a damaged bulla reading 'Belonging to Isaiah' followed by the letters n-v-y (which could be reconstructed as 'the prophet' if a missing final aleph broke off).",
+    "limits": "Hezekiah's royal bulla is universally accepted, whereas the adjacent 'Isaiah' bulla is broken at the edge; many epigraphers caution that without the missing final letter, n-v-y could also be a family or place name rather than definitely proving it belonged to the biblical prophet.",
+    "sceneIds": [
+      "isaiah-here-am-i-send-me",
+      "isaiah-sennacheribs-siege-and-hezekiahs-prayer"
+    ],
+    "personIds": [
+      "hezekiah",
+      "isaiah",
+      "ahaz"
+    ],
+    "mapPins": [
+      "Mount Zion",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "isa-cyrus-cylinder",
+    "book": "isaiah",
+    "title": "The Cyrus Cylinder from Babylon",
+    "source": "Excavated at Babylon by Hormuzd Rassam (1879; British Museum, BM 90920)",
+    "date": "539–538 BC",
+    "summary": "This barrel-shaped Akkadian clay cylinder records Cyrus the Great's peaceful entry into Babylon and his imperial policy of repatriating displaced peoples and restoring their local sanctuaries—matching the historical backdrop of Isaiah 44:28–45:13 and Ezra 1.",
+    "limits": "The cylinder specifically names Mesopotamian shrines and peoples rather than mentioning Judah or Jerusalem by name, illustrating Cyrus's broader policy rather than serving as the Judean decree itself.",
+    "sceneIds": [
+      "isaiah-cyrus-and-no-other-god"
+    ],
+    "personIds": [
+      "cyrus"
+    ],
+    "mapPins": [
+      "Babylon",
+      "Pasargadae"
+    ]
   }
 ]

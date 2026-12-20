@@ -23,3 +23,13 @@ Emmaus integrates **Nave's Topical Bible** to power subject and topic lookup acr
 - `GET /api/topics?q=forgiveness` — topic search endpoint.
 - `GET /api/topics/[slug]` — resolved topic detail endpoint.
 - `/topics/[slug]` — dedicated server-rendered subject page.
+
+## v3: OpenBible.info modern relevance layer (Barry approved, Dec 20, 2026)
+
+- Source: OpenBible.info `topic-votes.txt` (generated 2026-12-14), **CC BY 4.0**. Only topic names, verse references and vote scores are imported — **no ESV text**. All verse wording is Emmaus's own BSB text.
+- Build: `node scripts/build-openbible-topics.mjs` writes `data/openbible-topics.json` (server-only). High-vote filter: votes >= max(10, 15% of the topic's top score); up to 16 ranked candidates kept, 5–8 shown.
+- Two layers only: one top box (**Start here** = pastor-curated verses on locked sensitive/crisis topics; **Key verses** = top 5–8 OpenBible.info verses elsewhere, deduplicated against Nave's below), then **Deep study: Nave's 1896 index** intact with study notes. Reminder: "Tap any verse to read it in its full chapter."
+- Locked topics (suicide, self-harm, abuse, depression, grief, despair/despondency, anxiety/care, fear, forgiveness): votes never choose the top verses. Suicide/self-harm keep the 988/911 card first.
+- Vote counts are never shown. Modern subjects (loneliness, depression, stress, addiction, burnout -> weary) are searchable in Jump and /on-your-mind and open /topics/<slug> with Key verses + related Nave's subjects.
+- Review queue: `docs/openbible-review-queue.md` (`node scripts/build-openbible-review-queue.mjs`).
+- Attribution footer: OpenBible.info Topical Bible (CC BY 4.0, filtered/adapted), Brady Stephenson's BibleData (CC BY 4.0), Orville J. Nave (1896, public domain). Free tier, no gating.

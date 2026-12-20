@@ -307,3 +307,5 @@ h3 .topic-note-peek, h4 .topic-note-peek { font-size: 0.92rem; }
 [id^="naves-ref-"], [id^="naves-sub-"] { scroll-margin-top: 80px; }
 .topic-crisis .ff-crisis { margin: 0; }
 .verse-jump-crisis { margin: 0 0 12px; }
+
+.topic-context-reminder { margin: 2px 0 0; font-size: 0.88rem; font-style: italic; color: var(--muted); }

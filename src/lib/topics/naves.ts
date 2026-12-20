@@ -5,7 +5,8 @@ import { findBook } from "@/lib/bible/books";
 import { builtBookSlugs } from "@/lib/bookSwitcher";
 import { jumpBooks, jumpHref, type JumpBook } from "@/lib/verseJump";
 import { getTriviaSet, triviaSlugs, type TriviaProof } from "@/lib/trivia";
-import { START_HERE_BY_SLUG } from "@/lib/topics/startHere";
+import { CURATED_LOCKED_START_HERE, START_HERE_BY_SLUG, isLockedTopic } from "@/lib/topics/startHere";
+import { getOpenBibleTopic, rankedOpenBibleRefs, searchOpenBibleTopics } from "@/lib/topics/openbible";
 import { noteForHeading, noteForRef, type TopicNote } from "@/lib/topics/notes";
 import { detectCrisis } from "@/lib/feelingFinder/crisis";
 import type {
@@ -303,7 +304,7 @@ export function searchTopics(query: string, limit = 8): TopicSummary[] {
     }
   }
 
-  return [...scored.values()]
+  const navesHits = [...scored.values()]
     .sort((a, b) => {
       if (a.score !== b.score) return a.score - b.score;
       const aRefs = effectiveTopicFor(a.topic, bySlug).refCount;
@@ -313,6 +314,32 @@ export function searchTopics(query: string, limit = 8): TopicSummary[] {
     })
     .slice(0, limit)
     .map(({ topic }) => toSummary(topic, books, bySlug));
+
+  // Modern everyday subjects from OpenBible.info (e.g. loneliness, depression, stress, burnout) that
+  // have no Nave's headword, or whose OpenBible name differs. Crisis queries never reach topic results
+  // in the UI (the 988/911 card takes priority), but skip them here too for safety.
+  if (detectCrisis(query).crisis) return navesHits;
+  const modern: TopicSummary[] = [];
+  for (const ob of searchOpenBibleTopics(query, 4)) {
+    if (navesHits.some((t) => t.slug === ob.slug) || bySlug.has(ob.slug)) continue;
+    const detail = getOpenBibleOnlyDetail(ob.slug);
+    if (!detail) continue;
+    modern.push({
+      slug: ob.slug,
+      title: ob.title,
+      section: ob.title[0]!.toUpperCase(),
+      refCount: detail.topLayer?.refs.length ?? 0,
+      openBookRefCount: detail.topLayer?.refs.filter((v) => v.isOpenBook).length ?? 0,
+      subtopicCount: 0,
+      seeAlso: detail.seeAlso.map((x) => x.slug),
+      href: "/topics/" + ob.slug,
+    });
+  }
+  // Exact modern match first (e.g. "loneliness"), otherwise after Nave's hits.
+  const exactModern = modern.filter((m) => m.slug === norm || m.title.toLowerCase() === norm);
+  const restModern = modern.filter((m) => !exactModern.includes(m));
+  // Never surface a dead-end subject with no verses at all (e.g. Nave's "Comfort" is only a "See ..." pointer).
+  return [...exactModern, ...navesHits, ...restModern].filter((t) => t.refCount > 0).slice(0, limit);
 }
 
 /**
@@ -327,7 +354,7 @@ export function getTopicDetail(
   const ds = loadDataset();
   const bySlug = getBySlugMap();
   const raw = bySlug.get(slug.toLowerCase());
-  if (!raw) return null;
+  if (!raw) return getOpenBibleOnlyDetail(slug);
 
   const books = bookMap();
   const verseMap = loadBsbVerseMap();
@@ -405,6 +432,17 @@ export function getTopicDetail(
       }
     : undefined;
 
+  const topLayer = buildTopLayer({
+    slug: raw.slug,
+    primarySlug: primary.slug,
+    startHere,
+    navesRefs: primary.subtopics.flatMap((st) => st.refs),
+    resolve: (x) => {
+      const v = resolveRef(stripVotes(x), "Key verses");
+      return v ? { ...v, text: bsbFullFor(x, verseMap) } : null;
+    },
+  });
+
   // Study notes: number markers in reading order; identical note texts share one number.
   const notes: TopicNote[] = [];
   const noteIndex = new Map<string, TopicNote>();
@@ -451,6 +489,8 @@ export function getTopicDetail(
     subtopics,
     seeAlso,
     ...(startHere && startHere.refs.length > 0 ? { startHere } : {}),
+    ...(topLayer ? { topLayer } : {}),
+    locked: isLockedTopic(raw.slug) || isLockedTopic(primary.slug),
     ...(notes.length > 0 ? { notes } : {}),
     ...(isCrisisTopicSlug(raw.slug) || isCrisisTopicSlug(primary.slug) ? { crisis: true } : {}),
     ...(redirectedFrom ? { redirectedFrom } : {}),
@@ -564,3 +604,161 @@ export function isCrisisTopicSlug(slug: string): boolean {
 export function isCrisisQuery(query: string): boolean {
   return detectCrisis(query).crisis;
 }
+
+export interface TopLayer {
+  kind: "curated" | "openbible";
+  title: string;
+  intro: string;
+  refs: ResolvedTopicVerse[];
+}
+
+const KEY_VERSES_MAX = 8;
+const KEY_VERSES_MIN = 5;
+
+function stripVotes(x: NavesRef): NavesRef {
+  return { b: x.b, c: x.c, ...(x.vs != null ? { vs: x.vs } : {}), ...(x.ve != null ? { ve: x.ve } : {}) };
+}
+
+function overlaps(a: NavesRef, b: NavesRef): boolean {
+  if (a.b !== b.b || a.c !== b.c) return false;
+  const aStart = a.vs ?? 1;
+  const aEnd = a.vs == null ? Number.MAX_SAFE_INTEGER : (a.ve ?? a.vs);
+  const bStart = b.vs ?? 1;
+  const bEnd = b.vs == null ? Number.MAX_SAFE_INTEGER : (b.ve ?? b.vs);
+  return aStart <= bEnd && bStart <= aEnd;
+}
+
+function curatedLayer(spec: { intro: string; refs: NavesRef[] }, resolve: (x: NavesRef) => ResolvedTopicVerse | null): TopLayer | undefined {
+  const refs = spec.refs.map(resolve).filter((v): v is ResolvedTopicVerse => v !== null);
+  return refs.length ? { kind: "curated", title: "Start here", intro: spec.intro, refs } : undefined;
+}
+
+/**
+ * Builds the single top layer. Locked sensitive/crisis topics use pastoral curation only (never votes).
+ * Other topics use the top 5-8 high-vote OpenBible.info verses, skipping ones already in Nave's index below
+ * (then backfilling from skipped ones only if fewer than 5 remain).
+ */
+function buildTopLayer(args: {
+  slug: string;
+  primarySlug: string;
+  startHere?: { intro: string; refs: ResolvedTopicVerse[] };
+  navesRefs: NavesRef[];
+  resolve: (x: NavesRef) => ResolvedTopicVerse | null;
+}): TopLayer | undefined {
+  const locked = isLockedTopic(args.slug) || isLockedTopic(args.primarySlug);
+  if (args.startHere && args.startHere.refs.length > 0) {
+    return { kind: "curated", title: "Start here", intro: args.startHere.intro, refs: args.startHere.refs };
+  }
+  if (locked) {
+    const spec = CURATED_LOCKED_START_HERE[args.slug] ?? CURATED_LOCKED_START_HERE[args.primarySlug];
+    return spec ? curatedLayer(spec, args.resolve) : undefined;
+  }
+  const candidates = rankedOpenBibleRefs(args.slug);
+  const fallback = candidates.length ? candidates : rankedOpenBibleRefs(args.primarySlug);
+  // Walk candidates in vote-rank order. Prefer verses not already listed in Nave's index below;
+  // if fewer than 5 remain, backfill with the highest-ranked duplicates, keeping rank order.
+  const ranked: Array<{ v: ResolvedTopicVerse; dup: boolean }> = [];
+  const seen: NavesRef[] = [];
+  for (const c of fallback) {
+    if (seen.some((s) => overlaps(s, c))) continue;
+    seen.push(c);
+    const v = args.resolve(c);
+    if (!v) continue;
+    ranked.push({ v, dup: args.navesRefs.some((nr) => overlaps(nr, c)) });
+  }
+  const freshCount = ranked.filter((x) => !x.dup).length;
+  let chosen = ranked.filter((x) => !x.dup);
+  if (freshCount < KEY_VERSES_MIN) {
+    const need = KEY_VERSES_MIN - freshCount;
+    const backfill = new Set(ranked.filter((x) => x.dup).slice(0, need));
+    chosen = ranked.filter((x) => !x.dup || backfill.has(x));
+  }
+  const refs = chosen.slice(0, KEY_VERSES_MAX).map((x) => x.v);
+  if (refs.length === 0) return undefined;
+  return {
+    kind: "openbible",
+    title: "Key verses",
+    intro: "Verses readers often turn to for this subject, chosen by relevance ranking.",
+    refs: refs.slice(0, KEY_VERSES_MAX),
+  };
+}
+
+/** Related Nave's headwords for an OpenBible-only topic (modern word -> classic index). */
+function relatedNavesFor(slug: string, title: string): TopicCrossRef[] {
+  const bySlugMap = getBySlugMap();
+  const words = (slug + " " + title.toLowerCase()).split(/[^a-z]+/).filter((w) => w.length >= 4);
+  const aliasTargets = MODERN_ALIASES[slug] ?? [];
+  const out: TopicCrossRef[] = [];
+  const add = (s: string) => {
+    const t = bySlugMap.get(s);
+    if (t && !out.some((o) => o.slug === s)) {
+      out.push({ slug: t.slug, title: t.title, href: "/topics/" + t.slug, refCount: effectiveTopicFor(t, bySlugMap).refCount });
+    }
+  };
+  for (const s of aliasTargets) add(s);
+  for (const t of loadDataset().topics) {
+    if (out.length >= 6) break;
+    if (words.some((w) => t.slug === w || t.slug.startsWith(w + "-") || t.slug.startsWith(w.slice(0, Math.max(4, w.length - 2))))) add(t.slug);
+  }
+  return out.slice(0, 6);
+}
+
+/** Topic page for a modern OpenBible.info subject that has no Nave's headword (e.g. loneliness, depression, burnout). */
+function getOpenBibleOnlyDetail(slug: string): ResolvedTopicDetail | null {
+  const s = slug.toLowerCase().trim();
+  const ob = getOpenBibleTopic(s);
+  if (!ob) return null;
+  const books = bookMap();
+  const verseMap = loadBsbVerseMap();
+  const resolve = (x: NavesRef): ResolvedTopicVerse | null => {
+    const book = books.get(x.b);
+    if (!book) return null;
+    return {
+      ref: stripVotes(x),
+      label: formatNavesRef(x, book),
+      bookSlug: book.slug,
+      bookName: book.name,
+      isOpenBook: book.built,
+      href: jumpHref(book, x.c, x.vs),
+      text: bsbFullFor(x, verseMap),
+      subtopicLabel: "Key verses",
+    };
+  };
+  const title = s.replace(/-/g, " ").replace(/(^|\s)([a-z])/g, (_, p, ch) => p + ch.toUpperCase());
+  const related = relatedNavesFor(s, ob.title);
+  const locked = isLockedTopic(s) || isLockedTopic(ob.slug);
+  let topLayer: TopLayer | undefined;
+  if (locked) {
+    const spec = CURATED_LOCKED_START_HERE[s] ?? CURATED_LOCKED_START_HERE[ob.slug];
+    topLayer = spec ? curatedLayer(spec, resolve) : undefined;
+  } else {
+    const refs: ResolvedTopicVerse[] = [];
+    const seen: NavesRef[] = [];
+    for (const c of rankedOpenBibleRefs(s)) {
+      if (seen.some((x) => overlaps(x, c))) continue;
+      seen.push(c);
+      const v = resolve(c);
+      if (v) refs.push(v);
+      if (refs.length >= KEY_VERSES_MAX) break;
+    }
+    if (refs.length) topLayer = { kind: "openbible", title: "Key verses", intro: "Verses readers often turn to for this subject, chosen by relevance ranking.", refs };
+  }
+  const crisis = isCrisisTopicSlug(s) || isCrisisTopicSlug(ob.slug) || /self-harm|self-injury|self-mutilation|killing-yourself/.test(s);
+  return {
+    slug: s,
+    title,
+    section: title[0]!.toUpperCase(),
+    refCount: topLayer?.refs.length ?? 0,
+    openBookRefCount: topLayer?.refs.filter((v) => v.isOpenBook).length ?? 0,
+    comingSoonRefCount: topLayer?.refs.filter((v) => !v.isOpenBook).length ?? 0,
+    subtopics: [],
+    seeAlso: related,
+    ...(topLayer ? { topLayer } : {}),
+    locked,
+    openBibleOnly: true,
+    ...(crisis ? { crisis: true } : {}),
+    attribution: loadDataset().meta.source,
+  };
+}
+
+export { searchOpenBibleTopics };

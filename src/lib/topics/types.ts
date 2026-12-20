@@ -82,6 +82,17 @@ export interface ResolvedTopicDetail {
   notes?: import("@/lib/topics/notes").TopicNote[];
   /** True for suicide / self-harm topics: show the 988/911 crisis help card first. */
   crisis?: boolean;
+  /** Single top layer: curated "Start here" (locked/core topics) or OpenBible.info "Key verses". Never both. */
+  topLayer?: {
+    kind: "curated" | "openbible";
+    title: string;
+    intro: string;
+    refs: ResolvedTopicVerse[];
+  };
+  /** Sensitive/crisis topic locked to pastoral curation. */
+  locked?: boolean;
+  /** Modern OpenBible.info subject with no Nave's headword; related Nave's topics are in seeAlso. */
+  openBibleOnly?: boolean;
 }
 
 export interface FeaturedSubjectChip {

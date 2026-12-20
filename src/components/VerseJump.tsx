@@ -417,7 +417,7 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
                   ) : null}
                   {results && (results.topics?.length ?? 0) > 0 ? (
                     <section aria-label="Topics and subjects" data-testid="verse-jump-topics">
-                      <h3 className="verse-jump-section">Topics &amp; subjects (Nave&apos;s)</h3>
+                      <h3 className="verse-jump-section">Topics &amp; subjects</h3>
                       <ul className="verse-jump-list">
                         {results.topics!.map((t) => (
                           <li key={t.slug}>

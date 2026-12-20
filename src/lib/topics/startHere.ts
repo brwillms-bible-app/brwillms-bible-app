@@ -53,6 +53,38 @@ const DESPAIR: StartHereSpec = {
   ],
 };
 
+const DEPRESSION: StartHereSpec = {
+  intro: "When everything feels heavy and dark, these verses are a gentle place to begin.",
+  refs: [
+    { b: "psalms", c: 34, vs: 18 },
+    { b: "psalms", c: 42, vs: 11 },
+    { b: "isaiah", c: 41, vs: 10 },
+    { b: "matthew", c: 11, vs: 28 },
+    { b: "2-corinthians", c: 1, vs: 3, ve: 4 },
+  ],
+};
+
+const ABUSE: StartHereSpec = {
+  intro: "If someone is hurting you, you matter to God. These verses are a gentle place to begin, and please reach out to someone safe.",
+  refs: [
+    { b: "psalms", c: 9, vs: 9 },
+    { b: "psalms", c: 34, vs: 18 },
+    { b: "psalms", c: 27, vs: 10 },
+    { b: "isaiah", c: 43, vs: 2 },
+  ],
+};
+
+/** Shown under the 988/911 crisis card on suicide / self-harm topics. */
+const CRISIS_COMFORT: StartHereSpec = {
+  intro: "You are deeply loved. These verses are here whenever you are ready.",
+  refs: [
+    { b: "psalms", c: 34, vs: 18 },
+    { b: "psalms", c: 46, vs: 1 },
+    { b: "romans", c: 8, vs: 38, ve: 39 },
+    { b: "matthew", c: 11, vs: 28 },
+  ],
+};
+
 const FORGIVENESS: StartHereSpec = {
   intro: "Whether you need to be forgiven or to forgive, these verses are a good place to start.",
   refs: [
@@ -76,4 +108,36 @@ export const START_HERE_BY_SLUG: Record<string, StartHereSpec> = {
   discouragement: DESPAIR,
   despondency: DESPAIR,
   forgiveness: FORGIVENESS,
+};
+
+/**
+ * Sensitive / crisis topics locked to pastoral curation (OpenBible.info votes never choose their top verses).
+ * Matched on the slug the reader opened and on the Nave's headword shown.
+ */
+export const LOCKED_TOPIC_PATTERNS: RegExp[] = [
+  /suicid/, /self-harm/, /self-injury/, /self-mutilation/, /self-murder/, /self-destruction/, /cutting/, /kill(ing)?-yourself/,
+  /abuse/, /domestic-violence/, /molest/, /rape/,
+  /depress/, /grief|griev|mourning/, /despair|desponden|discourag|hopeless/, /anxiety|anxious|worry/, /^fear/, /forgiv/,
+  /^care$/,
+];
+
+export function isLockedTopic(slug: string): boolean {
+  const s = slug.toLowerCase();
+  return LOCKED_TOPIC_PATTERNS.some((re) => re.test(s));
+}
+
+export const CURATED_LOCKED_START_HERE: Record<string, StartHereSpec> = {
+  depression: DEPRESSION,
+  depressed: DEPRESSION,
+  "being-depressed": DEPRESSION,
+  "anxiety-and-depression": DEPRESSION,
+  abuse: ABUSE,
+  "domestic-abuse": ABUSE,
+  "child-abuse": ABUSE,
+  "emotional-abuse": ABUSE,
+  "physical-abuse": ABUSE,
+  suicide: CRISIS_COMFORT,
+  "self-harm": CRISIS_COMFORT,
+  "self-injury": CRISIS_COMFORT,
+  "self-murder": CRISIS_COMFORT,
 };

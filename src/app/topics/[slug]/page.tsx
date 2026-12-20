@@ -77,6 +77,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
       <h1 className="topic-title" data-testid="topic-title">
         {topic.title}
       </h1>
+      {!topic.openBibleOnly ? (
       <p className="topic-summary" data-testid="topic-summary">
         {topic.redirectedFrom ? (
           <>Showing Nave&apos;s cross-referenced entry for <strong>{topic.redirectedFrom}</strong>. </>
@@ -87,24 +88,33 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
         {" · "}
         {topic.comingSoonRefCount} in coming-soon books (plain BSB text)
       </p>
+      ) : null}
 
-      {topic.startHere ? (
-        <section className="topic-start-here" aria-labelledby="topic-start-here-title" data-testid="topic-start-here">
+      {topic.topLayer ? (
+        <section
+          className="topic-start-here"
+          aria-labelledby="topic-start-here-title"
+          data-testid="topic-top-layer"
+          data-top-kind={topic.topLayer.kind}
+        >
           <h2 id="topic-start-here-title" className="topic-start-here-title">
-            Start here
+            {topic.topLayer.title}
           </h2>
-          <p className="topic-start-here-intro">{topic.startHere.intro}</p>
+          <p className="topic-start-here-intro">{topic.topLayer.intro}</p>
           <ul className="topic-verse-list">
-            {topic.startHere.refs.map((v) => (
+            {topic.topLayer.refs.map((v) => (
               <VerseCard key={v.label} v={v} notes={notes} startHere />
             ))}
           </ul>
+          <p className="topic-context-reminder" data-testid="topic-context-reminder">
+            Tap any verse to read it in its full chapter.
+          </p>
         </section>
       ) : null}
 
       {topic.seeAlso.length > 0 ? (
         <section className="topic-seealso" aria-label="Related subjects" data-testid="topic-seealso">
-          <h2 className="topic-seealso-title">Related subjects</h2>
+          <h2 className="topic-seealso-title">{topic.openBibleOnly ? "Related subjects in Nave's 1896 index" : "Related subjects"}</h2>
           <ul className="topic-chips">
             {topic.seeAlso.map((rel) => (
               <li key={rel.slug}>
@@ -118,9 +128,12 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
         </section>
       ) : null}
 
+      {topic.subtopics.length > 0 ? (
       <h2 className="topic-index-title" data-testid="topic-index-title">
-        Full 1896 Nave&apos;s index
+        Deep study: Nave&apos;s 1896 index
       </h2>
+      ) : null}
+      {topic.subtopics.length > 0 ? (
       <div className="topic-subtopics" data-testid="topic-subtopics">
         {topic.subtopics.map((st, idx) => (
           <section key={st.label + "-" + idx} className="topic-subtopic" data-testid="topic-subtopic">
@@ -136,6 +149,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
           </section>
         ))}
       </div>
+      ) : null}
 
       {notes.length > 0 ? (
         <section className="topic-notes" aria-labelledby="topic-notes-title" data-testid="topic-notes">
@@ -156,6 +170,19 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
       ) : null}
 
       <p className="topic-attribution" data-testid="topic-attribution">
+        {topic.topLayer?.kind === "openbible" ? (
+          <>
+            Key verses:{" "}
+            <a href="https://www.openbible.info/topics/" rel="noopener noreferrer" target="_blank">
+              OpenBible.info Topical Bible
+            </a>
+            , licensed under{" "}
+            <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener noreferrer" target="_blank">
+              CC BY 4.0
+            </a>{" "}
+            (filtered and adapted; verse text from the BSB).{" "}
+          </>
+        ) : null}
         Subject index: Orville J. Nave, <em>Nave&apos;s Topical Bible</em> (1896), public domain. Structured dataset:{" "}
         <a href="https://github.com/BradyStephenson/bible-data" rel="noopener noreferrer" target="_blank">
           BibleData

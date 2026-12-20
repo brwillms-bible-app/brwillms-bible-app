@@ -409,12 +409,12 @@ export function FeelingFinder({
                 {activeTopic.comingSoonRefCount} in coming-soon books
               </p>
 
-              {activeTopic.startHere ? (
+              {activeTopic.topLayer ? (
                 <div className="topic-start-here" data-testid="ff-topic-start-here">
-                  <h4 className="topic-start-here-title">Start here</h4>
-                  <p className="topic-start-here-intro">{activeTopic.startHere.intro}</p>
+                  <h4 className="topic-start-here-title">{activeTopic.topLayer.title}</h4>
+                  <p className="topic-start-here-intro">{activeTopic.topLayer.intro}</p>
                   <ul className="topic-verse-list">
-                    {activeTopic.startHere.refs.map((v) => (
+                    {activeTopic.topLayer.refs.map((v) => (
                       <li
                         key={"start-" + v.label}
                         className={"topic-verse-card " + (v.isOpenBook ? "is-open-book" : "is-coming-soon")}

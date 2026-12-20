@@ -759,5 +759,161 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "matthew-herod-the-great-temple",
+    "book": "matthew",
+    "title": "Herod the Great, Herodium & the Rebuilt Temple",
+    "source": "Josephus, Antiquities of the Jews 15.11 & 17.6–8; excavations at Herodium (south of Bethlehem) and Jerusalem's Western Wall retaining stones",
+    "date": "Reigned 37–4 BC; Temple rebuilding begun c. 20 BC",
+    "summary": "Roman-era inscriptions, massive Jerusalem Temple retaining masonry, and Herod's fortress-palace at Herodium (visible from Bethlehem) confirm Herod the Great's vast building program and ruthless paranoia late in his reign, matching the political world of Matthew 2.",
+    "limits": "Outside historical sources do not record the specific visit of the Magi or the local massacre of Bethlehem's boys, which would have been small in scale compared with Herod's other executions.",
+    "sceneIds": [
+      "matthew-the-magi",
+      "matthew-the-flight-to-egypt"
+    ],
+    "personIds": [
+      "herod_the_great"
+    ],
+    "mapPins": [
+      "Bethlehem",
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "matthew-nazareth-village",
+    "book": "matthew",
+    "title": "First-Century Nazareth Village & Rock-Cut Dwellings",
+    "source": "Israel Antiquities Authority excavations in Nazareth (2009 first-century house; agricultural terraces and tombs); Caesarea Maritima priestly-course inscription (3rd–4th century AD)",
+    "date": "1st century BC – 1st century AD",
+    "summary": "Excavations in modern Nazareth have uncovered first-century Judean stone houses, cisterns, grain silos, and rock-cut tombs consistent with a small, quiet Galilean farming village of a few hundred residents where Joseph and Mary settled (Matthew 2:23).",
+    "limits": "Archaeology confirms Nazareth existed as a small first-century Jewish village, not the identity of any individual household such as Joseph's workshop.",
+    "sceneIds": [
+      "matthew-the-birth-of-jesus",
+      "matthew-the-flight-to-egypt",
+      "matthew-rejected-at-nazareth"
+    ],
+    "personIds": [
+      "joseph_of_nazareth",
+      "mary"
+    ],
+    "mapPins": [
+      "Nazareth"
+    ]
+  },
+  {
+    "id": "matthew-john-baptist-machaerus",
+    "book": "matthew",
+    "title": "Josephus on John the Baptist & Machaerus Fortress",
+    "source": "Josephus, Antiquities of the Jews 18.5.2; excavations at Mukawir (Machaerus), Jordan",
+    "date": "Events c. AD 28–30; Josephus writing c. AD 93–94",
+    "summary": "The Jewish historian Josephus independently describes John the Baptist as a righteous preacher who baptized crowds in Judea and was imprisoned and executed by Herod Antipas at the hilltop fortress of Machaerus east of the Dead Sea.",
+    "limits": "Josephus emphasizes Antipas's political fear of John's large crowds rather than the family banquet intrigue involving Herodias's daughter recounted in Matthew 14.",
+    "sceneIds": [
+      "matthew-john-the-baptist",
+      "matthew-the-death-of-john"
+    ],
+    "personIds": [
+      "john_baptist"
+    ],
+    "mapPins": [
+      "Jordan River"
+    ]
+  },
+  {
+    "id": "matthew-capernaum-synagogue-peters-house",
+    "book": "matthew",
+    "title": "Capernaum Basalt Synagogue & Insula Sacra ('Peter's House')",
+    "source": "Franciscan excavations at Capernaum (V. Corbo & S. Loffreda, 1968–1986)",
+    "date": "1st century AD (basalt foundation under the later 4th–5th century limestone synagogue; 1st-century house venerated by early Christians)",
+    "summary": "Excavations at Capernaum uncovered a first-century black-basalt synagogue foundation directly beneath the later white synagogue, plus a first-century lakeside courtyard house plastered and used as a Christian gathering place by the late first century—long associated with Peter's house.",
+    "limits": "While early Christian graffiti and pilgrim reports link the house to Peter, no first-century inscription names Peter as the original homeowner.",
+    "sceneIds": [
+      "matthew-ministry-in-galilee",
+      "matthew-peters-mother-in-law",
+      "matthew-the-calling-of-matthew"
+    ],
+    "personIds": [
+      "peter",
+      "matthew"
+    ],
+    "mapPins": [
+      "Capernaum"
+    ]
+  },
+  {
+    "id": "matthew-sea-of-galilee-boat",
+    "book": "matthew",
+    "title": "First-Century Sea of Galilee Fishing Boat",
+    "source": "Yigal Allon Museum, Ginosar (discovered 1986 along the northwest shore of the Sea of Galilee)",
+    "date": "Radiocarbon dated c. 100 BC – AD 70",
+    "summary": "A preserved 27-foot cedar-and-oak fishing boat excavated from Lake Kinneret mud matches the exact size and construction of first-century Galilean boats capable of carrying roughly a dozen passengers plus crew across the lake, illuminating Matthew 8 and 14.",
+    "limits": "The boat illustrates the exact type of vessel Jesus and His fishermen disciples used, though there is no evidence connecting this specific hull to Jesus or His disciples.",
+    "sceneIds": [
+      "matthew-calming-the-storm",
+      "matthew-walking-on-the-water"
+    ],
+    "personIds": [
+      "peter",
+      "andrew"
+    ],
+    "mapPins": [
+      "Sea of Galilee"
+    ]
+  },
+  {
+    "id": "matthew-caesarea-philippi-banias",
+    "book": "matthew",
+    "title": "Caesarea Philippi (Banias) Rock Sanctuary",
+    "source": "Excavations at Banias / Paneas (V. Tzaferis & J. Wilson); Josephus, Antiquities 18.2.1",
+    "date": "Founded by Herod Philip c. 2 BC – AD 4",
+    "summary": "At the foot of Mount Hermon, Herod Philip expanded the spring-fed cliff sanctuary of Pan into Caesarea Philippi—complete with niches carved into a massive limestone cliff face and a temple built by Herod the Great—providing the dramatic backdrop for Peter's confession in Matthew 16.",
+    "limits": "Excavations illuminate the dramatic pagan and imperial setting of the district; Matthew notes Jesus spoke in the villages around Caesarea Philippi rather than pinpointing an exact spot.",
+    "sceneIds": [
+      "matthew-peters-confession"
+    ],
+    "personIds": [
+      "peter"
+    ],
+    "mapPins": [
+      "Caesarea Philippi"
+    ]
+  },
+  {
+    "id": "matthew-caiaphas-ossuary",
+    "book": "matthew",
+    "title": "The Caiaphas Family Ossuary",
+    "source": "Israel Museum, Jerusalem (discovered 1990 in Peace Forest burial cave south of Jerusalem); Josephus, Antiquities 18.2.2",
+    "date": "1st century AD (Caiaphas served as High Priest AD 18–36)",
+    "summary": "An ornate limestone bone box inscribed in Aramaic 'Joseph son of Caiaphas' (the full name Josephus gives for High Priest Caiaphas) contained the remains of a man around sixty years old, confirming the historical priestly family that presided over Jesus' trial in Matthew 26.",
+    "limits": "Most scholars identify the tomb as the high priest's family burial cave, though a minority note that the Aramaic spelling could belong to a closely related family member.",
+    "sceneIds": [
+      "matthew-before-the-council"
+    ],
+    "personIds": [
+      "caiaphas"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
+  },
+  {
+    "id": "matthew-pilate-stone",
+    "book": "matthew",
+    "title": "The Pilate Stone at Caesarea Maritima",
+    "source": "Israel Museum, Jerusalem (discovered 1961 in the Roman theater at Caesarea Maritima); Tacitus, Annals 15.44",
+    "date": "AD 26–36 (Pilate's term as Prefect of Judea); Tacitus writing c. AD 116",
+    "summary": "A carved limestone dedication block naming 'Pontius Pilatus, Prefect of Judea' confirms Pilate's exact name and Roman title, while Roman historian Tacitus independently records that Christ suffered the extreme penalty under Pontius Pilate during Tiberius's reign.",
+    "limits": "The inscription confirms Pilate's governorship and Tacitus confirms the crucifixion under him, without detailing the trial dialogue or hand-washing scene in Matthew 27.",
+    "sceneIds": [
+      "matthew-before-pilate",
+      "matthew-the-crucifixion"
+    ],
+    "personIds": [
+      "pilate"
+    ],
+    "mapPins": [
+      "Jerusalem"
+    ]
   }
 ]

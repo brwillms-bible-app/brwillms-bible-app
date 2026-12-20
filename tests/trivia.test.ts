@@ -190,7 +190,9 @@ describe("John trivia data", () => {
 
 describe("trivia button placement", () => {
   it("shows on every available book page: Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Ruth, Luke and John", () => {
-    expect(triviaSlugs().sort()).toEqual(["1-samuel", "deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "numbers", "ruth"]);
+    expect(triviaSlugs().sort()).toEqual(["1-samuel", "deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "matthew", "numbers", "ruth"]);
+    // Matthew has a quiz set (built to its non-audio Definition of Done) but stays disabled (hidden) for readers.
+    expect(hasTrivia("matthew")).toBe(true);
     expect(hasTrivia("ruth")).toBe(true);
     expect(hasTrivia("john")).toBe(true);
     expect(hasTrivia("genesis")).toBe(true);

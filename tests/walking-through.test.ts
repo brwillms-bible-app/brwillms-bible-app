@@ -33,6 +33,7 @@ describe("Walking through [Book] heading", () => {
         "joshua",
         "judges",
         "ruth",
+        "habakkuk",
         "1-samuel",
         "2-samuel",
         "1-kings",

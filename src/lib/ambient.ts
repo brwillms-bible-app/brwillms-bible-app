@@ -572,6 +572,14 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Habakkuk
+  "habakkuk-how-long-o-lord": "city",
+  "habakkuk-raising-up-the-chaldeans": "desert",
+  "habakkuk-second-question-on-the-watchtower": "night",
+  "habakkuk-write-the-vision": "city",
+  "habakkuk-five-woes-and-the-holy-temple": "city",
+  "habakkuk-prayer-from-teman-and-paran": "wilderness",
+  "habakkuk-though-the-fig-tree-does-not-bud": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

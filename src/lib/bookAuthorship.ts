@@ -70,6 +70,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "It tells of Solomon and the divided kingdoms (the date of writing is debated); copied by scribes and preserved in the Hebrew Scriptures.",
   },
+  habakkuk: {
+    writtenBy: "Habakkuk the prophet (Habakkuk 1:1; 3:1), usually dated to the late seventh century BC as Babylon rose to power.",
+    transmitted:
+      "Preserved among the Twelve Minor Prophets, copied by scribes, and attested by the Qumran Pesher Habakkuk (1QpHab), a commentary on Habakkuk 1–2 found in 1947, and by Dead Sea Scrolls copies of the Minor Prophets.",
+  },
   luke: {
     writtenBy: "Luke, a doctor and travel companion of Paul, writing for Theophilus and the wider church.",
     transmitted:

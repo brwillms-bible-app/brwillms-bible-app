@@ -1,0 +1,242 @@
+/* Nave's Topical Bible subject pages & inline subject browser (light & dark safe). */
+
+.topic-page {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 12px 4px 36px;
+  display: grid;
+  gap: 16px;
+}
+.topic-title {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.15;
+}
+.topic-summary {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.topic-seealso {
+  display: grid;
+  gap: 8px;
+}
+.topic-seealso-title {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.topic-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.topic-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--soft-border, var(--line));
+  background: var(--soft, var(--card));
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.topic-chip:hover { filter: brightness(0.96); }
+.topic-chip:focus-visible { outline: 3px solid var(--accent2); outline-offset: 1px; }
+.topic-chip.is-active {
+  border-color: var(--accent, var(--accent2));
+  background: var(--card);
+}
+.topic-chip-count {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.topic-subtopics {
+  display: grid;
+  gap: 18px;
+}
+.topic-subtopic {
+  display: grid;
+  gap: 10px;
+}
+.topic-subtopic-title {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+}
+.topic-verse-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.topic-verse-card {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+}
+.topic-verse-card.is-coming-soon {
+  opacity: 0.92;
+}
+.topic-verse-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.topic-verse-ref {
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.topic-verse-ref:hover { color: var(--accent2, var(--ink)); }
+.topic-book-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+}
+.topic-book-badge.is-open {
+  background: var(--soft, var(--card));
+  color: var(--ink);
+}
+.topic-book-badge.is-soon {
+  background: transparent;
+  color: var(--muted);
+}
+.topic-verse-text {
+  margin: 0;
+  font-family: var(--font-emmaus-display), Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.topic-attribution {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.topic-nav-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Inline Nave's subject browser inside /on-your-mind */
+.ff-subjects {
+  display: grid;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 2px solid var(--line);
+}
+.ff-subjects-head {
+  display: grid;
+  gap: 4px;
+}
+.ff-subjects-title {
+  margin: 0;
+  font-size: 1.35rem;
+}
+.ff-subjects-intro {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+  font-size: 0.96rem;
+}
+.ff-subject-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.ff-subject-hit {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.ff-subject-hit:hover { filter: brightness(0.97); }
+.ff-subject-hit:focus-visible { outline: 3px solid var(--accent2); outline-offset: 1px; }
+.ff-subject-hit-title { font-weight: 700; }
+.ff-subject-hit-meta { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
+
+.ff-topic-panel {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+}
+.ff-topic-panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.ff-topic-panel-title {
+  margin: 0;
+  font-size: 1.35rem;
+}
+.ff-topic-panel-close {
+  border: 1.5px solid var(--line);
+  background: var(--soft, var(--card));
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  min-height: 36px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ff-topic-panel-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.ff-topic-full-link {
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

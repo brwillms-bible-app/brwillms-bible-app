@@ -36,12 +36,21 @@ export interface PassageHit {
   href: string;
   sceneHref?: string;
 }
+/** A Nave's Topical Bible subject/topic match; opens /topics/<slug>. */
+export interface TopicHit {
+  slug: string;
+  title: string;
+  refCount: number;
+  openBookRefCount: number;
+  href: string;
+}
 export interface KeywordResults {
   query: string;
   scenes: SceneHit[];
   people: PersonHit[];
   maps: MapHit[];
   passages: PassageHit[];
+  topics?: TopicHit[];
   verses: VerseHit[];
   verseTotal: number;
 }

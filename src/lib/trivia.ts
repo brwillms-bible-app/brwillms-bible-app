@@ -39,6 +39,8 @@ export interface TriviaQuestion {
   proof: TriviaProof;
   /** One line on why the answer is right (team-written, not Scripture). */
   why: string;
+  /** Canonical Nave’s Topical Bible topic slugs for subject-based study and quiz building. */
+  topics?: string[];
 }
 
 export interface TriviaSet {

@@ -284,7 +284,7 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
             autoCorrect="off"
             autoCapitalize="none"
             spellCheck={false}
-            placeholder="John 3:16, Ps 23, or a word"
+            placeholder="John 3:16, forgiveness, or a word"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             data-testid="verse-jump-input"
@@ -409,6 +409,29 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
                       </ul>
                     </section>
                   ) : null}
+                  {results && (results.topics?.length ?? 0) > 0 ? (
+                    <section aria-label="Topics and subjects" data-testid="verse-jump-topics">
+                      <h3 className="verse-jump-section">Topics &amp; subjects (Nave&apos;s)</h3>
+                      <ul className="verse-jump-list">
+                        {results.topics!.map((t) => (
+                          <li key={t.slug}>
+                            <button
+                              type="button"
+                              className="verse-jump-hit"
+                              onClick={() => go(t.href)}
+                              data-testid={"verse-jump-topic-" + t.slug}
+                            >
+                              <span className="verse-jump-hit-title">{t.title}</span>
+                              <span className="verse-jump-hit-sub">
+                                {t.refCount} {t.refCount === 1 ? "reference" : "references"}
+                                {t.openBookRefCount > 0 ? " · " + t.openBookRefCount + " in open books" : ""}
+                              </span>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  ) : null}
                   {results && results.verses.length > 0 ? (
                     <section aria-label="Verses">
                       <h3 className="verse-jump-section">
@@ -433,6 +456,7 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
                   (results.people?.length ?? 0) === 0 &&
                   (results.maps?.length ?? 0) === 0 &&
                   (results.passages?.length ?? 0) === 0 &&
+                  (results.topics?.length ?? 0) === 0 &&
                   results.verses.length === 0 &&
                   suggestions.length === 0 ? (
                     <p className="verse-jump-note" data-testid="verse-jump-none">

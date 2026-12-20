@@ -14,6 +14,7 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
    - Every quote is exact BSB.
    - The set is registered in `src/lib/trivia.ts`, so the Quizzes hub, the book intro button and the end-of-book card all pick it up.
    - The shuffled before-and-after retake and "send score to a friend" come from the shared quiz code.
+   - Every question (main quiz and section checkpoints) in `src/data/trivia/<book>.json` is tagged with canonical Nave's Topical Bible topic slugs (`topics: string[]`) via `node scripts/tag-trivia-topics.mjs`.
 
 3. **Section checkpoints**
    - The book has section checkpoints in its trivia file, each with 5 to 8 questions in the same format as the quiz.

@@ -1,11 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { artSrcSet } from "@/lib/artSrcSet";
+import { detectCrisis } from "@/lib/feelingFinder/crisis";
 import { respondToFeelingInput } from "@/lib/feelingFinder/match";
 import type { FeelingPassage, FeelingState } from "@/lib/feelingFinder/states";
 import type { SceneBridge } from "@/lib/feelingFinder/types";
+import {
+  FEATURED_SUBJECT_CHIPS,
+  type ResolvedTopicDetail,
+  type TopicSummary,
+} from "@/lib/topics/types";
 
 export type FeelingStateView = FeelingState & { bridge: SceneBridge };
 
@@ -127,19 +133,85 @@ export function FeelingFinder({
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const resultRef = useRef<HTMLDivElement>(null);
 
-  // Deep link: /on-your-mind?feeling=grief opens that state. Read on the client so the page stays static.
+  // Nave's Topical Bible subject browser state
+  const [subjectQuery, setSubjectQuery] = useState("");
+  const [subjectHits, setSubjectHits] = useState<TopicSummary[]>([]);
+  const [subjectSearching, setSubjectSearching] = useState(false);
+  const [activeTopic, setActiveTopic] = useState<ResolvedTopicDetail | null>(null);
+  const [loadingTopic, setLoadingTopic] = useState(false);
+  const topicPanelRef = useRef<HTMLDivElement>(null);
+
+  // Crisis check runs FIRST on both the feeling input and the subject search input.
+  const subjectCrisis = useMemo(() => detectCrisis(subjectQuery).crisis, [subjectQuery]);
+
+  const loadTopic = useCallback((slug: string) => {
+    setLoadingTopic(true);
+    fetch("/api/topics/" + encodeURIComponent(slug) + "?maxRefs=24")
+      .then((r) => (r.ok ? (r.json() as Promise<ResolvedTopicDetail>) : null))
+      .then((data) => {
+        setActiveTopic(data);
+        setLoadingTopic(false);
+        if (data) {
+          window.setTimeout(() => {
+            topicPanelRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+          }, 30);
+        }
+      })
+      .catch(() => setLoadingTopic(false));
+  }, []);
+
+  // Deep links: /on-your-mind?feeling=grief or /on-your-mind?topic=forgiveness
   useEffect(() => {
-    const id = new URLSearchParams(window.location.search).get("feeling");
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("feeling");
     if (id && states.some((s) => s.id === id)) setSelectedId(id);
-  }, [states]);
+    const topicSlug = params.get("topic");
+    if (topicSlug) loadTopic(topicSlug);
+  }, [states, loadTopic]);
+
+  // Live Nave's subject search (strictly skipped if crisis phrase detected)
+  useEffect(() => {
+    if (subjectCrisis) {
+      setSubjectHits([]);
+      setActiveTopic(null);
+      setSubjectSearching(false);
+      return;
+    }
+    const q = subjectQuery.trim();
+    if (q.length < 2) {
+      setSubjectHits([]);
+      setSubjectSearching(false);
+      return;
+    }
+    const controller = new AbortController();
+    setSubjectSearching(true);
+    const t = window.setTimeout(() => {
+      fetch("/api/topics?q=" + encodeURIComponent(q) + "&limit=8", { signal: controller.signal })
+        .then((r) => (r.ok ? (r.json() as Promise<{ topics: TopicSummary[] }>) : null))
+        .then((data) => {
+          if (!controller.signal.aborted) {
+            setSubjectHits(data?.topics ?? []);
+            setSubjectSearching(false);
+          }
+        })
+        .catch(() => {
+          if (!controller.signal.aborted) setSubjectSearching(false);
+        });
+    }, 160);
+    return () => {
+      controller.abort();
+      window.clearTimeout(t);
+    };
+  }, [subjectQuery, subjectCrisis]);
 
   const byId = useMemo(() => new Map(states.map((s) => [s.id, s])), [states]);
   const response = submitted === null ? null : respondToFeelingInput(submitted);
   const selected = selectedId ? byId.get(selectedId) : undefined;
+  const showCrisis = response?.kind === "crisis" || subjectCrisis;
 
   useEffect(() => {
-    if (response || selected) resultRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
-  }, [response, selected]);
+    if (showCrisis || response || selected) resultRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
+  }, [showCrisis, response, selected]);
 
   const submit = (event: React.FormEvent) => {
     event.preventDefault();
@@ -152,8 +224,6 @@ export function FeelingFinder({
     setSubmitted(null);
     setText("");
   };
-
-  const showCrisis = response?.kind === "crisis";
 
   return (
     <div className="ff" data-testid="feeling-finder">
@@ -198,8 +268,8 @@ export function FeelingFinder({
         {!showCrisis && response?.kind === "none" ? (
           <div className="ff-none" data-testid="ff-none">
             <p className="ff-results-heading">
-              We couldn&apos;t match those words to a feeling yet. You can choose one below, or simply sit with one of
-              these:
+              We couldn&apos;t match those words to a feeling yet. You can choose one below, search by Bible subject
+              further down, or sit with one of these:
             </p>
             <div className="ff-match-list">
               {response.suggestions.map((s) => {
@@ -242,6 +312,155 @@ export function FeelingFinder({
             </section>
           ))}
         </div>
+      ) : null}
+
+      {!showCrisis ? (
+        <section className="ff-subjects" aria-labelledby="ff-subjects-heading" data-testid="ff-subjects">
+          <div className="ff-subjects-head">
+            <h2 id="ff-subjects-heading" className="ff-subjects-title">
+              Browse or search by subject
+            </h2>
+            <p className="ff-subjects-intro">
+              Explore over 5,000 Bible subjects from Nave&apos;s Topical Bible — forgiveness, grief, prayer, courage,
+              faith, and more.
+            </p>
+          </div>
+
+          <div className="ff-input-row">
+            <label htmlFor="ff-subject-input" className="sr-only">
+              Search Bible subjects
+            </label>
+            <input
+              id="ff-subject-input"
+              type="search"
+              className="ff-input"
+              value={subjectQuery}
+              onChange={(e) => setSubjectQuery(e.target.value)}
+              placeholder="Search a subject: forgiveness, prayer, courage, faith…"
+              autoComplete="off"
+              data-testid="ff-subject-input"
+            />
+          </div>
+
+          {subjectSearching ? <p className="ff-subjects-intro">Searching subjects…</p> : null}
+
+          {!subjectSearching && subjectHits.length > 0 ? (
+            <ul className="ff-subject-results" data-testid="ff-subject-results">
+              {subjectHits.map((t) => (
+                <li key={t.slug}>
+                  <button
+                    type="button"
+                    className="ff-subject-hit"
+                    onClick={() => loadTopic(t.slug)}
+                    data-testid={"ff-subject-hit-" + t.slug}
+                  >
+                    <span className="ff-subject-hit-title">{t.title}</span>
+                    <span className="ff-subject-hit-meta">
+                      {t.refCount} {t.refCount === 1 ? "ref" : "refs"}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+
+          {!subjectSearching && subjectQuery.trim().length >= 2 && subjectHits.length === 0 ? (
+            <p className="ff-subjects-intro" data-testid="ff-subject-empty">
+              No subjects matched &ldquo;{subjectQuery.trim()}&rdquo;. Try a broader word like forgiveness, prayer, or
+              hope.
+            </p>
+          ) : null}
+
+          <ul className="topic-chips" aria-label="Popular Bible subjects" data-testid="ff-subject-chips">
+            {FEATURED_SUBJECT_CHIPS.map((chip) => (
+              <li key={chip.slug}>
+                <button
+                  type="button"
+                  className={"topic-chip" + (activeTopic?.slug === chip.slug ? " is-active" : "")}
+                  onClick={() => loadTopic(chip.slug)}
+                  data-testid={"ff-subject-chip-" + chip.slug}
+                >
+                  {chip.label}
+                </button>
+              </li>
+            ))}
+          </ul>
+
+          {loadingTopic ? <p className="ff-subjects-intro">Loading verses…</p> : null}
+
+          {!loadingTopic && activeTopic ? (
+            <div ref={topicPanelRef} className="ff-topic-panel" data-testid="ff-topic-panel" data-topic-slug={activeTopic.slug}>
+              <div className="ff-topic-panel-head">
+                <h3 className="ff-topic-panel-title">{activeTopic.title}</h3>
+                <button
+                  type="button"
+                  className="ff-topic-panel-close"
+                  onClick={() => setActiveTopic(null)}
+                  data-testid="ff-topic-close"
+                >
+                  Close
+                </button>
+              </div>
+              <p className="topic-summary">
+                {activeTopic.refCount} mapped Scripture {activeTopic.refCount === 1 ? "reference" : "references"}
+                {activeTopic.openBookRefCount > 0 ? <> · {activeTopic.openBookRefCount} shown in open Emmaus books</> : null}
+              </p>
+
+              {activeTopic.seeAlso.length > 0 ? (
+                <ul className="topic-chips" aria-label="Related subjects">
+                  {activeTopic.seeAlso.slice(0, 6).map((rel) => (
+                    <li key={rel.slug}>
+                      <button
+                        type="button"
+                        className="topic-chip"
+                        onClick={() => loadTopic(rel.slug)}
+                        data-testid={"ff-topic-seealso-" + rel.slug}
+                      >
+                        See also: {rel.title}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+
+              <div className="topic-subtopics">
+                {activeTopic.subtopics.slice(0, 4).map((st, idx) => (
+                  <div key={st.label + "-" + idx} className="topic-subtopic">
+                    <h4 className="topic-subtopic-title">{st.label}</h4>
+                    <ul className="topic-verse-list">
+                      {st.refs.slice(0, 4).map((v) => (
+                        <li
+                          key={v.bookSlug + "-" + v.label + "-" + idx}
+                          className={"topic-verse-card " + (v.isOpenBook ? "is-open-book" : "is-coming-soon")}
+                        >
+                          <div className="topic-verse-head">
+                            <Link href={v.href} className="topic-verse-ref">
+                              {v.label}
+                            </Link>
+                            <span className={"topic-book-badge " + (v.isOpenBook ? "is-open" : "is-soon")}>
+                              {v.isOpenBook ? "Open in Emmaus" : "Coming soon · BSB text"}
+                            </span>
+                          </div>
+                          {v.text ? <p className="topic-verse-text">{v.text}</p> : null}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+
+              <div className="ff-topic-panel-actions">
+                <Link
+                  href={"/topics/" + activeTopic.slug}
+                  className="ff-topic-full-link"
+                  data-testid="ff-topic-view-all"
+                >
+                  View all {activeTopic.refCount} references for {activeTopic.title} →
+                </Link>
+              </div>
+            </div>
+          ) : null}
+        </section>
       ) : null}
 
       <aside className="ff-support" data-testid="ff-support-note">

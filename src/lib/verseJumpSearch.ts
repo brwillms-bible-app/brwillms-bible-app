@@ -10,9 +10,10 @@ import { maps, routes } from "@/lib/content";
 import { hasLandingPage } from "@/lib/bookLanding";
 import { profileHref } from "@/lib/personHrefs";
 import { CURATED_PASSAGES } from "@/lib/curatedPassages";
+import { searchTopics } from "@/lib/topics/naves";
 
-import type { KeywordResults, MapHit, PassageHit, PersonHit, SceneHit, VerseHit } from "@/lib/verseJumpTypes";
-export type { KeywordResults, MapHit, PassageHit, PersonHit, SceneHit, VerseHit };
+import type { KeywordResults, MapHit, PassageHit, PersonHit, SceneHit, TopicHit, VerseHit } from "@/lib/verseJumpTypes";
+export type { KeywordResults, MapHit, PassageHit, PersonHit, SceneHit, TopicHit, VerseHit };
 
 interface VerseRow {
   book: JumpBook;
@@ -319,7 +320,7 @@ function searchPassages(words: string[], phrase: string, limit = 6): PassageHit[
 export function keywordSearch(query: string, limit = 12): KeywordResults {
   const q = query.trim().slice(0, 80);
   const words = tokens(q);
-  if (words.length === 0 || q.length < 2) return { query: q, scenes: [], people: [], maps: [], passages: [], verses: [], verseTotal: 0 };
+  if (words.length === 0 || q.length < 2) return { query: q, scenes: [], people: [], maps: [], passages: [], topics: [], verses: [], verseTotal: 0 };
   const phrase = words.join(" ");
 
   const scenes = loadScenes()
@@ -353,6 +354,13 @@ export function keywordSearch(query: string, limit = 12): KeywordResults {
     people: searchPeople(words, phrase),
     maps: searchMaps(words, phrase),
     passages: searchPassages(words, phrase),
+    topics: searchTopics(q, 5).map((t) => ({
+      slug: t.slug,
+      title: t.title,
+      refCount: t.refCount,
+      openBookRefCount: t.openBookRefCount,
+      href: t.href,
+    })),
     verses,
     verseTotal: matches.length,
   };

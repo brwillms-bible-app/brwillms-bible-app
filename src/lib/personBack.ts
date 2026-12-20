@@ -101,7 +101,7 @@ export function personBackTarget(
       const rail = firstValue(ret.rail) === "meet-jesus";
       return {
         href: sceneWhoReturnHref(sceneId, { rail, railFrom: firstValue(ret.railFrom) }),
-        label: `Back to ${title} · Who`,
+        label: `Back to ${title}`,
         origin: "scene",
       };
     }

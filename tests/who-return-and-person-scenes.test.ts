@@ -50,7 +50,7 @@ describe("scene Who -> character profile links carry the return context", () => 
   it("profile Back and the origin scene link return to the Who list, keeping the rail", () => {
     const back = personBackTarget("scene:the-empty-tomb", { slug: "john", name: "John" }, { panel: "who", rail: "meet-jesus" });
     expect(back.href).toBe("/scene/the-empty-tomb?rail=meet-jesus&panel=who#explore-who");
-    expect(back.label).toBe("Back to The Empty Tomb · Who");
+    expect(back.label).toBe("Back to The Empty Tomb");
     const plain = personBackTarget("scene:the-empty-tomb", { slug: "john", name: "John" }, { panel: "who" });
     expect(plain.href).toBe("/scene/the-empty-tomb?panel=who#explore-who");
     // Older links without panel keep the old behavior.

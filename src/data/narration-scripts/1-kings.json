@@ -1,4 +1,3239 @@
 {
-  "_note": "Speaker-marked BSB lines for 1 Kings (styling only: the LORD in bold blue). Never sent to ElevenLabs.",
-  "scenes": []
+  "_note": "Speaker-marked BSB narration script for 1 Kings (non-audio Definition of Done). Never sent to ElevenLabs until approved.",
+  "translation": "BSB",
+  "scenes": [
+    {
+      "sceneId": "1-kings-solomon-is-made-king",
+      "passage": "1 Kings 1:1-53",
+      "speakers": [
+        "narrator",
+        "davids_servants",
+        "adonijah",
+        "nathan",
+        "david",
+        "bathsheba",
+        "benaiah",
+        "the_people",
+        "joab",
+        "jonathan_son_of_abiathar",
+        "messenger",
+        "solomon"
+      ],
+      "characters": {
+        "total": 7142,
+        "narrator": 3019,
+        "davids_servants": 154,
+        "adonijah": 82,
+        "nathan": 965,
+        "david": 762,
+        "bathsheba": 748,
+        "benaiah": 198,
+        "the_people": 23,
+        "joab": 38,
+        "jonathan_son_of_abiathar": 850,
+        "messenger": 167,
+        "solomon": 136
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Now King David was old and well along in years, and though they covered him with blankets, he could not keep warm. So his servants said to him,"
+        },
+        {
+          "speaker": "davids_servants",
+          "chapter": 1,
+          "verses": "2",
+          "quoted": true,
+          "text": "Let us search for a young virgin for our lord the king, to attend to him and care for him and lie by his side to keep him warm."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "3-5",
+          "quoted": false,
+          "text": "Then they searched throughout Israel for a beautiful girl, and they found Abishag the Shunammite and brought her to the king. The girl was unsurpassed in beauty; she cared for the king and served him, but he had no relations with her. At that time Adonijah, David’s son by Haggith, began to exalt himself, saying,"
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 1,
+          "verses": "5",
+          "quoted": true,
+          "text": "I will be king!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "5-11",
+          "quoted": false,
+          "text": "And he acquired chariots and horsemen and fifty men to run ahead of him. (His father had never once reprimanded him by saying, “Why do you act this way?” Adonijah was also very handsome, born next after Absalom.) So Adonijah conferred with Joab son of Zeruiah and with Abiathar the priest, who supported him. But Zadok the priest, Benaiah son of Jehoiada, Nathan the prophet, Shimei, Rei, and David’s mighty men would not join Adonijah. And Adonijah sacrificed sheep, oxen, and fattened calves near the stone of Zoheleth, which is next to En-rogel. He invited all his royal brothers and all the men of Judah who were servants of the king. But he did not invite Nathan the prophet, Benaiah, the mighty men, or his brother Solomon. Then Nathan said to Bathsheba the mother of Solomon,"
+        },
+        {
+          "speaker": "nathan",
+          "chapter": 1,
+          "verses": "11-13",
+          "quoted": true,
+          "text": "Have you not heard that Adonijah son of Haggith has become king, and our lord David does not know it? Now please, come and let me advise you. Save your own life and the life of your son Solomon. Go at once to King David and say, ‘My lord the king, did you not swear to your maidservant, “Surely your son Solomon will reign after me, and he will sit on my throne"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "13-16",
+          "quoted": false,
+          "text": "? Why then has Adonijah become king?’ Then, while you are still there speaking with the king, I will come in after you and confirm your words.” So Bathsheba went to see the king in his bedroom. Since the king was very old, Abishag the Shunammite was serving him. And Bathsheba bowed down in homage to the king, who asked,"
+        },
+        {
+          "speaker": "david",
+          "chapter": 1,
+          "verses": "16",
+          "quoted": true,
+          "text": "What is your desire?"
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 1,
+          "verses": "17",
+          "quoted": true,
+          "text": "My lord,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "17",
+          "quoted": false,
+          "text": "she replied,"
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 1,
+          "verses": "17-21",
+          "quoted": true,
+          "text": "you yourself swore to your maidservant by the LORD your God: ‘Surely your son Solomon will reign after me, and he will sit on my throne.’ But now, behold, Adonijah has become king, and you, my lord the king, do not know it. And he has sacrificed an abundance of oxen, fattened calves, and sheep, and has invited all the other sons of the king, as well as Abiathar the priest and Joab the commander of the army. But he has not invited your servant Solomon. And as for you, my lord the king, the eyes of all Israel are upon you to tell them who will sit on the throne of my lord the king after him. Otherwise, when my lord the king rests with his fathers, I and my son Solomon will be counted as criminals."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "22-23",
+          "quoted": false,
+          "text": "And just then, while Bathsheba was still speaking with the king, Nathan the prophet arrived. So the king was told,"
+        },
+        {
+          "speaker": "davids_servants",
+          "chapter": 1,
+          "verses": "23",
+          "quoted": true,
+          "text": "Nathan the prophet is here."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "23",
+          "quoted": false,
+          "text": "And Nathan went in and bowed facedown before the king."
+        },
+        {
+          "speaker": "nathan",
+          "chapter": 1,
+          "verses": "24",
+          "quoted": true,
+          "text": "My lord the king,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "24",
+          "quoted": false,
+          "text": "said Nathan,"
+        },
+        {
+          "speaker": "nathan",
+          "chapter": 1,
+          "verses": "24-27",
+          "quoted": true,
+          "text": "did you say, ‘Adonijah will reign after me, and he will sit on my throne’? For today he has gone down and sacrificed an abundance of oxen, fattened calves, and sheep, and has invited all the sons of the king, the commanders of the army, and Abiathar the priest. And behold, they are eating and drinking before him, saying, ‘Long live King Adonijah!’ But me your servant he has not invited, nor Zadok the priest, nor Benaiah son of Jehoiada, nor your servant Solomon. Has my lord the king let this happen without informing your servant who should sit on the throne after my lord the king?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "28",
+          "quoted": false,
+          "text": "Then King David said,"
+        },
+        {
+          "speaker": "david",
+          "chapter": 1,
+          "verses": "28",
+          "quoted": true,
+          "text": "Call in Bathsheba for me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "28-29",
+          "quoted": false,
+          "text": "So she came into the king’s presence and stood before him. And the king swore an oath, saying,"
+        },
+        {
+          "speaker": "david",
+          "chapter": 1,
+          "verses": "29-30",
+          "quoted": true,
+          "text": "As surely as the LORD lives, who has redeemed my life from all distress, I will carry out this very day exactly what I swore to you by the LORD, the God of Israel: Surely your son Solomon will reign after me, and he will sit on my throne in my place."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "31",
+          "quoted": false,
+          "text": "Bathsheba bowed facedown in homage to the king and said,"
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 1,
+          "verses": "31",
+          "quoted": true,
+          "text": "May my lord King David live forever!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "32",
+          "quoted": false,
+          "text": "Then King David said,"
+        },
+        {
+          "speaker": "david",
+          "chapter": 1,
+          "verses": "32",
+          "quoted": true,
+          "text": "Call in for me Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "32",
+          "quoted": false,
+          "text": "So they came before the king."
+        },
+        {
+          "speaker": "david",
+          "chapter": 1,
+          "verses": "33",
+          "quoted": true,
+          "text": "Take my servants with you,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "33",
+          "quoted": false,
+          "text": "said the king."
+        },
+        {
+          "speaker": "david",
+          "chapter": 1,
+          "verses": "33-35",
+          "quoted": true,
+          "text": "Set my son Solomon on my own mule and take him down to Gihon. There Zadok the priest and Nathan the prophet are to anoint him king over Israel. You are to blow the ram’s horn and declare, ‘Long live King Solomon!’ Then you shall go up with him, and he is to come and sit on my throne and reign in my place. For I have appointed him ruler over Israel and Judah."
+        },
+        {
+          "speaker": "benaiah",
+          "chapter": 1,
+          "verses": "36",
+          "quoted": true,
+          "text": "Amen,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "36",
+          "quoted": false,
+          "text": "replied Benaiah son of Jehoiada."
+        },
+        {
+          "speaker": "benaiah",
+          "chapter": 1,
+          "verses": "36-37",
+          "quoted": true,
+          "text": "May the LORD, the God of my lord the king, so declare it. Just as the LORD was with my lord the king, so may He be with Solomon and make his throne even greater than that of my lord King David."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "38-39",
+          "quoted": false,
+          "text": "Then Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada, along with the Cherethites and Pelethites, went down and set Solomon on King David’s mule, and they escorted him to Gihon. Zadok the priest took the horn of oil from the tabernacle and anointed Solomon. Then they blew the ram’s horn, and all the people proclaimed,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 1,
+          "verses": "39",
+          "quoted": true,
+          "text": "Long live King Solomon!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "40-41",
+          "quoted": false,
+          "text": "All the people followed him, playing flutes and rejoicing with such a great joy that the earth was split by the sound. Now Adonijah and all his guests were finishing their feast when they heard the sound of the ram’s horn."
+        },
+        {
+          "speaker": "joab",
+          "chapter": 1,
+          "verses": "41",
+          "quoted": true,
+          "text": "Why is the city in such a loud uproar?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "41-42",
+          "quoted": false,
+          "text": "asked Joab. As he was speaking, suddenly Jonathan the son of Abiathar the priest arrived."
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 1,
+          "verses": "42",
+          "quoted": true,
+          "text": "Come in,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "42",
+          "quoted": false,
+          "text": "said Adonijah,"
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 1,
+          "verses": "42",
+          "quoted": true,
+          "text": "for you are a man of valor. You must be bringing good news."
+        },
+        {
+          "speaker": "jonathan_son_of_abiathar",
+          "chapter": 1,
+          "verses": "43",
+          "quoted": true,
+          "text": "Not at all,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "43",
+          "quoted": false,
+          "text": "Jonathan replied."
+        },
+        {
+          "speaker": "jonathan_son_of_abiathar",
+          "chapter": 1,
+          "verses": "43-48",
+          "quoted": true,
+          "text": "Our lord King David has made Solomon king. And with Solomon, the king has sent Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada, along with the Cherethites and Pelethites, and they have set him on the king’s mule. Zadok the priest and Nathan the prophet have anointed him king at Gihon, and they have gone up from there with rejoicing that rings out in the city. That is the noise you hear. Moreover, Solomon has taken his seat on the royal throne. The king’s servants have also gone to congratulate our lord King David, saying, ‘May your God make the name of Solomon more famous than your own name, and may He make his throne greater than your throne.’ And the king has bowed in worship on his bed, saying, ‘Blessed be the LORD, the God of Israel! Today He has provided one to sit on my throne, and my eyes have seen it.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "49-51",
+          "quoted": false,
+          "text": "At this, all the guests of Adonijah arose in terror and scattered. But Adonijah, in fear of Solomon, got up and went to take hold of the horns of the altar. It was reported to Solomon:"
+        },
+        {
+          "speaker": "messenger",
+          "chapter": 1,
+          "verses": "51",
+          "quoted": true,
+          "text": "Behold, Adonijah fears King Solomon, and he has taken hold of the horns of the altar, saying, ‘Let King Solomon first swear to me not to put his servant to the sword.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "52",
+          "quoted": false,
+          "text": "And Solomon replied,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 1,
+          "verses": "52",
+          "quoted": true,
+          "text": "If he is a man of character, not a single hair of his will fall to the ground. But if evil is found in him, he will die."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "53",
+          "quoted": false,
+          "text": "So King Solomon summoned Adonijah down from the altar, and he came and bowed down before King Solomon, who said to him,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 1,
+          "verses": "53",
+          "quoted": true,
+          "text": "Go to your home."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-davids-charge-to-solomon",
+      "passage": "1 Kings 2:1-12",
+      "speakers": [
+        "narrator",
+        "david"
+      ],
+      "characters": {
+        "total": 1831,
+        "narrator": 343,
+        "david": 1488
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "1",
+          "quoted": false,
+          "text": "As the time drew near for David to die, he charged his son Solomon,"
+        },
+        {
+          "speaker": "david",
+          "chapter": 2,
+          "verses": "2-9",
+          "quoted": true,
+          "text": "I am about to go the way of all the earth. So be strong and prove yourself a man. And keep the charge of the LORD your God to walk in His ways and to keep His statutes, commandments, ordinances, and decrees, as written in the Law of Moses, so that you may prosper in all you do and wherever you turn, and so that the LORD may fulfill His promise to me: ‘If your descendants take heed to walk faithfully before Me with all their heart and soul, you will never fail to have a man on the throne of Israel.’ Moreover, you know what Joab son of Zeruiah did to me—what he did to Abner son of Ner and Amasa son of Jether, the two commanders of the armies of Israel. He killed them in peacetime to avenge the blood of war. He stained with the blood of war the belt around his waist and the sandals on his feet. So act according to your wisdom, and do not let his gray head go down to Sheol in peace. But show loving devotion to the sons of Barzillai the Gileadite, and let them be among those who eat at your table, because they stood by me when I fled from your brother Absalom. Keep an eye on Shimei the son of Gera, the Benjamite from Bahurim who is with you. He called down bitter curses against me on the day I went to Mahanaim, but when he came down to meet me at the Jordan, I swore to him by the LORD: ‘I will never put you to the sword.’ Now therefore, do not hold him guiltless, for you are a wise man. You know what you ought to do to him to bring his gray head down to Sheol in blood."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "10-12",
+          "quoted": false,
+          "text": "Then David rested with his fathers and was buried in the City of David. The length of David’s reign over Israel was forty years—seven years in Hebron and thirty-three years in Jerusalem. So Solomon sat on the throne of his father David, and his kingdom was firmly established."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-solomon-secures-the-throne",
+      "passage": "1 Kings 2:13-46",
+      "speakers": [
+        "narrator",
+        "bathsheba",
+        "adonijah",
+        "solomon",
+        "messenger",
+        "benaiah",
+        "joab",
+        "shimei"
+      ],
+      "characters": {
+        "total": 5009,
+        "narrator": 2090,
+        "bathsheba": 215,
+        "adonijah": 368,
+        "solomon": 2092,
+        "messenger": 96,
+        "benaiah": 55,
+        "joab": 20,
+        "shimei": 73
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "13",
+          "quoted": false,
+          "text": "Now Adonijah son of Haggith went to Bathsheba the mother of Solomon, and she asked,"
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "13",
+          "quoted": true,
+          "text": "Do you come in peace?"
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 2,
+          "verses": "13",
+          "quoted": true,
+          "text": "Yes, in peace,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "13-14",
+          "quoted": false,
+          "text": "he replied. Then he said,"
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 2,
+          "verses": "14",
+          "quoted": true,
+          "text": "I have something to tell you."
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "14",
+          "quoted": true,
+          "text": "Say it,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "14",
+          "quoted": false,
+          "text": "she answered."
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 2,
+          "verses": "15",
+          "quoted": true,
+          "text": "You know that the kingship was mine,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "15",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 2,
+          "verses": "15-16",
+          "quoted": true,
+          "text": "All Israel expected that I should reign, but the kingship has turned to my brother, for it has come to him from the LORD. So now I have just one request of you; do not deny me."
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "16",
+          "quoted": true,
+          "text": "State your request,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "16-17",
+          "quoted": false,
+          "text": "she told him. Adonijah replied,"
+        },
+        {
+          "speaker": "adonijah",
+          "chapter": 2,
+          "verses": "17",
+          "quoted": true,
+          "text": "Please speak to King Solomon, since he will not turn you down. Let him give me Abishag the Shunammite as my wife."
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "18",
+          "quoted": true,
+          "text": "Very well,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "18",
+          "quoted": false,
+          "text": "Bathsheba replied."
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "18",
+          "quoted": true,
+          "text": "I will speak to the king for you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "19",
+          "quoted": false,
+          "text": "So Bathsheba went to King Solomon to speak to him for Adonijah. The king stood up to greet her, bowed to her, and sat down on his throne. Then the king had a throne brought for his mother, who sat down at his right hand."
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "20",
+          "quoted": true,
+          "text": "I have just one small request of you,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "20",
+          "quoted": false,
+          "text": "she said."
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "20",
+          "quoted": true,
+          "text": "Do not deny me."
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "20",
+          "quoted": true,
+          "text": "Make your request, my mother,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "20",
+          "quoted": false,
+          "text": "the king replied,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "20",
+          "quoted": true,
+          "text": "for I will not deny you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "21",
+          "quoted": false,
+          "text": "So Bathsheba said,"
+        },
+        {
+          "speaker": "bathsheba",
+          "chapter": 2,
+          "verses": "21",
+          "quoted": true,
+          "text": "Let Abishag the Shunammite be given to your brother Adonijah as his wife."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "22",
+          "quoted": false,
+          "text": "King Solomon answered his mother,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "22",
+          "quoted": true,
+          "text": "Why do you request Abishag the Shunammite for Adonijah? Since he is my older brother, you might as well request the kingdom for him and for Abiathar the priest and for Joab son of Zeruiah!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "23",
+          "quoted": false,
+          "text": "Then King Solomon swore by the LORD:"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "23-24",
+          "quoted": true,
+          "text": "May God punish me, and ever so severely, if Adonijah has not made this request at the expense of his life. And now, as surely as the LORD lives—the One who established me, who set me on the throne of my father David, and who founded for me a dynasty as He promised—surely Adonijah shall be put to death today!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "25-26",
+          "quoted": false,
+          "text": "So King Solomon gave orders to Benaiah son of Jehoiada, and he struck down Adonijah and he died. Then the king said to Abiathar the priest,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "26",
+          "quoted": true,
+          "text": "Go back to your fields in Anathoth. Even though you deserve to die, I will not put you to death at this time, since you carried the ark of the Lord GOD before my father David, and you suffered through all that my father suffered."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "27-29",
+          "quoted": false,
+          "text": "So Solomon banished Abiathar from the priesthood of the LORD and thus fulfilled the word that the LORD had spoken at Shiloh against the house of Eli. When the news reached Joab, who had conspired with Adonijah but not with Absalom, he fled to the tent of the LORD and took hold of the horns of the altar. It was reported to King Solomon:"
+        },
+        {
+          "speaker": "messenger",
+          "chapter": 2,
+          "verses": "29",
+          "quoted": true,
+          "text": "Joab has fled to the tent of the LORD and is now beside the altar."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "29",
+          "quoted": false,
+          "text": "So Solomon sent Benaiah son of Jehoiada, saying,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "29",
+          "quoted": true,
+          "text": "Go, strike him down!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "30",
+          "quoted": false,
+          "text": "And Benaiah entered the tent of the LORD and said to Joab,"
+        },
+        {
+          "speaker": "benaiah",
+          "chapter": 2,
+          "verses": "30",
+          "quoted": true,
+          "text": "The king says, ‘Come out!’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "30",
+          "quoted": false,
+          "text": "But Joab replied,"
+        },
+        {
+          "speaker": "joab",
+          "chapter": 2,
+          "verses": "30",
+          "quoted": true,
+          "text": "No, I will die here."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "30",
+          "quoted": false,
+          "text": "So Benaiah relayed the message to the king, saying,"
+        },
+        {
+          "speaker": "benaiah",
+          "chapter": 2,
+          "verses": "30",
+          "quoted": true,
+          "text": "This is how Joab answered me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "31",
+          "quoted": false,
+          "text": "And the king replied,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "31-33",
+          "quoted": true,
+          "text": "Do just as he says. Strike him down and bury him, and so remove from me and from the house of my father the innocent blood that Joab shed. The LORD will bring his bloodshed back upon his own head, for without the knowledge of my father David he struck down two men more righteous and better than he when he put to the sword Abner son of Ner, commander of Israel’s army, and Amasa son of Jether, commander of Judah’s army. Their blood will come back upon the heads of Joab and his descendants forever; but for David, his descendants, his house, and his throne, there shall be peace from the LORD forever."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "34-36",
+          "quoted": false,
+          "text": "So Benaiah son of Jehoiada went up, struck down Joab, and killed him. He was buried at his own home in the wilderness. And the king appointed Benaiah son of Jehoiada in Joab’s place over the army, and he appointed Zadok the priest in Abiathar’s place. Then the king summoned Shimei and said to him,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "36-37",
+          "quoted": true,
+          "text": "Build a house for yourself in Jerusalem and live there, but do not go anywhere else. On the day you go out and cross the Kidron Valley, know for sure that you will die; your blood will be on your own head."
+        },
+        {
+          "speaker": "shimei",
+          "chapter": 2,
+          "verses": "38",
+          "quoted": true,
+          "text": "The sentence is fair,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "38",
+          "quoted": false,
+          "text": "Shimei replied."
+        },
+        {
+          "speaker": "shimei",
+          "chapter": 2,
+          "verses": "38",
+          "quoted": true,
+          "text": "Your servant will do as my lord the king has spoken."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "38-39",
+          "quoted": false,
+          "text": "And Shimei lived in Jerusalem for a long time. After three years, however, two of Shimei’s slaves ran away to Achish son of Maacah, king of Gath. And Shimei was told,"
+        },
+        {
+          "speaker": "messenger",
+          "chapter": 2,
+          "verses": "39",
+          "quoted": true,
+          "text": "Look, your slaves are in Gath."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "40-42",
+          "quoted": false,
+          "text": "So Shimei saddled his donkey and set out to Achish at Gath in search of his slaves, and he brought them back from Gath. When Solomon was told that Shimei had gone from Jerusalem to Gath and had returned, the king summoned Shimei and said to him,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "42-43",
+          "quoted": true,
+          "text": "Did I not make you swear by the LORD and warn you, ‘On the day you leave and go elsewhere, know for sure that you will die’? And you told me, ‘The sentence is fair; I will comply.’ So why have you not kept your oath to the LORD and the command that I gave you?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "44",
+          "quoted": false,
+          "text": "The king also said,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 2,
+          "verses": "44-45",
+          "quoted": true,
+          "text": "You know in your heart all the evil that you did to my father David. Therefore the LORD will bring your evil back upon your head. But King Solomon will be blessed and David’s throne will remain secure before the LORD forever."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "46",
+          "quoted": false,
+          "text": "Then the king commanded Benaiah son of Jehoiada, and he went out and struck Shimei down, and he died. Thus the kingdom was firmly established in the hand of Solomon."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-solomon-asks-for-wisdom",
+      "passage": "1 Kings 3:1-15",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "solomon"
+      ],
+      "characters": {
+        "total": 2334,
+        "narrator": 1038,
+        "the_lord": 626,
+        "solomon": 670
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "1-5",
+          "quoted": false,
+          "text": "Later, Solomon formed an alliance with Pharaoh king of Egypt by marrying his daughter. Solomon brought her to the City of David until he had finished building his palace and the house of the LORD, as well as the wall around Jerusalem. The people, however, were still sacrificing on the high places because a house for the Name of the LORD had not yet been built. And Solomon loved the LORD and walked in the statutes of his father David, except that he sacrificed and burned incense on the high places. Now the king went to Gibeon to sacrifice there, for it was the great high place. Solomon offered a thousand burnt offerings on the altar there. One night at Gibeon the LORD appeared to Solomon in a dream, and God said,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "5",
+          "quoted": true,
+          "text": "Ask, and I will give it to you!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "6",
+          "quoted": false,
+          "text": "Solomon replied,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 3,
+          "verses": "6-9",
+          "quoted": true,
+          "text": "You have shown much loving devotion to Your servant, my father David, because he walked before You in faithfulness, righteousness, and uprightness of heart. And You have maintained this loving devotion by giving him a son to sit on his throne this very day. And now, O LORD my God, You have made Your servant king in my father David’s place. But I am only a little child, not knowing how to go out or come in. Your servant is here among the people You have chosen, a people too numerous to count or number. Therefore give Your servant an understanding heart to judge Your people and to discern between good and evil. For who is able to govern this great people of Yours?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "Now it pleased the Lord that Solomon had made this request. So God said to him,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 3,
+          "verses": "11-14",
+          "quoted": true,
+          "text": "Since you have asked for this instead of requesting long life or wealth for yourself or death for your enemies—but you have asked for discernment to administer justice— behold, I will do what you have asked. I will give you a wise and discerning heart, so that there will never have been another like you, nor will there ever be. Moreover, I will give you what you did not request—both riches and honor—so that during all your days no man in any kingdom will be your equal. So if you walk in My ways and keep My statutes and commandments, just as your father David did, I will prolong your days."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "15",
+          "quoted": false,
+          "text": "Then Solomon awoke, and indeed it had been a dream. So he returned to Jerusalem, stood before the ark of the covenant of the Lord, and offered burnt offerings and peace offerings. Then he held a feast for all his servants."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-the-wise-ruling",
+      "passage": "1 Kings 3:16-28",
+      "speakers": [
+        "narrator",
+        "first_mother",
+        "second_mother",
+        "solomon"
+      ],
+      "characters": {
+        "total": 1684,
+        "narrator": 575,
+        "first_mother": 706,
+        "second_mother": 107,
+        "solomon": 296
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "16-17",
+          "quoted": false,
+          "text": "At that time two prostitutes came to the king and stood before him. One woman said,"
+        },
+        {
+          "speaker": "first_mother",
+          "chapter": 3,
+          "verses": "17-21",
+          "quoted": true,
+          "text": "Please, my lord, this woman and I live in the same house, and I gave birth while she was in the house. On the third day after I gave birth, this woman also had a baby. We were alone, with no one in the house but the two of us. During the night this woman’s son died because she rolled over on him. So she got up in the middle of the night and took my son from my side while I was asleep. She laid him in her bosom and put her dead son at my bosom. The next morning, when I got up to nurse my son, I discovered he was dead. But when I examined him, I realized that he was not the son I had borne."
+        },
+        {
+          "speaker": "second_mother",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": true,
+          "text": "No,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": false,
+          "text": "said the other woman,"
+        },
+        {
+          "speaker": "second_mother",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": true,
+          "text": "the living one is my son and the dead one is your son."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": false,
+          "text": "But the first woman insisted,"
+        },
+        {
+          "speaker": "first_mother",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": true,
+          "text": "No, the dead one is yours and the living one is mine."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "22-23",
+          "quoted": false,
+          "text": "So they argued before the king. Then the king replied,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 3,
+          "verses": "23",
+          "quoted": true,
+          "text": "This woman says, ‘My son is alive and yours is dead,’ but that woman says, ‘No, your son is dead and mine is alive.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "24",
+          "quoted": false,
+          "text": "The king continued,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 3,
+          "verses": "24",
+          "quoted": true,
+          "text": "Bring me a sword."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "24-25",
+          "quoted": false,
+          "text": "So they brought him a sword, and the king declared,"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 3,
+          "verses": "25",
+          "quoted": true,
+          "text": "Cut the living child in two and give half to one and half to the other."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "26",
+          "quoted": false,
+          "text": "Then the woman whose son was alive spoke to the king because she yearned with compassion for her son."
+        },
+        {
+          "speaker": "first_mother",
+          "chapter": 3,
+          "verses": "26",
+          "quoted": true,
+          "text": "Please, my lord,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "26",
+          "quoted": false,
+          "text": "she said,"
+        },
+        {
+          "speaker": "first_mother",
+          "chapter": 3,
+          "verses": "26",
+          "quoted": true,
+          "text": "give her the living baby. Do not kill him!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "26",
+          "quoted": false,
+          "text": "But the other woman said,"
+        },
+        {
+          "speaker": "second_mother",
+          "chapter": 3,
+          "verses": "26",
+          "quoted": true,
+          "text": "He will be neither mine nor yours. Cut him in two!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "27",
+          "quoted": false,
+          "text": "Then the king gave his ruling:"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 3,
+          "verses": "27",
+          "quoted": true,
+          "text": "Give the living baby to the first woman. By no means should you kill him; she is his mother."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "28",
+          "quoted": false,
+          "text": "When all Israel heard of the judgment the king had given, they stood in awe of him, for they saw that the wisdom of God was in him to administer justice."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-solomons-wisdom-and-splendor",
+      "passage": "1 Kings 4:20-34",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 1866,
+        "narrator": 1866
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "20-34",
+          "quoted": false,
+          "text": "The people of Judah and Israel were as numerous as the sand on the seashore, and they were eating and drinking and rejoicing. And Solomon reigned over all the kingdoms from the Euphrates to the land of the Philistines, as far as the border of Egypt. These kingdoms offered tribute and served Solomon all the days of his life. Solomon’s provisions for a single day were thirty cors of fine flour, sixty cors of meal, ten fat oxen, twenty range oxen, and a hundred sheep, as well as deer, gazelles, roebucks, and fattened poultry. For Solomon had dominion over everything west of the Euphrates—over all the kingdoms from Tiphsah to Gaza—and he had peace on all sides. Throughout the days of Solomon, Judah and Israel dwelt securely from Dan to Beersheba, each man under his own vine and his own fig tree. Solomon had 4,000 stalls for his chariot horses and 12,000 horses. Each month the governors in turn provided food for King Solomon and all who came to his table. They saw to it that nothing was lacking. Each one also brought to the required place their quotas of barley and straw for the chariot horses and other horses. And God gave Solomon wisdom, exceedingly deep insight, and understanding beyond measure, like the sand on the seashore. Solomon’s wisdom was greater than that of all the men of the East, greater than all the wisdom of Egypt. He was wiser than all men—wiser than Ethan the Ezrahite, and wiser than Heman, Calcol, and Darda, the sons of Mahol. And his fame spread throughout the surrounding nations. Solomon composed three thousand proverbs, and his songs numbered a thousand and five. He spoke of trees, from the cedar in Lebanon to the hyssop growing in the wall, and he taught about animals, birds, reptiles, and fish. So men of all nations came to listen to Solomon’s wisdom, sent by all the kings of the earth, who had heard of his wisdom."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-building-the-temple",
+      "passage": "1 Kings 6:1-38",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 4795,
+        "narrator": 4512,
+        "the_lord": 283
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "1-11",
+          "quoted": false,
+          "text": "In the four hundred and eightieth year after the Israelites had come out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month of Ziv, the second month, he began to build the house of the LORD. The house that King Solomon built for the LORD was sixty cubits long, twenty cubits wide, and thirty cubits high. The portico at the front of the main hall of the temple was twenty cubits long, extending across the width of the temple and projecting out ten cubits in front of the temple. He also had narrow windows framed high in the temple. Against the walls of the temple and the inner sanctuary, Solomon built a chambered structure around the temple, in which he constructed the side rooms. The bottom floor was five cubits wide, the middle floor six cubits, and the third floor seven cubits. He also placed offset ledges around the outside of the temple, so that nothing would be inserted into its walls. The temple was constructed using finished stones cut at the quarry, so that no hammer or chisel or any other iron tool was heard in the temple while it was being built. The entrance to the bottom floor was on the south side of the temple. A stairway led up to the middle level, and from there to the third floor. So Solomon built the temple and finished it, roofing it with beams and planks of cedar. He built chambers all along the temple, each five cubits high and attached to the temple with beams of cedar. Then the word of the LORD came to Solomon, saying:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 6,
+          "verses": "12-13",
+          "quoted": true,
+          "text": "As for this temple you are building, if you walk in My statutes, carry out My ordinances, and keep all My commandments by walking in them, I will fulfill through you the promise I made to your father David. And I will dwell among the Israelites and will not abandon My people Israel."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "14-38",
+          "quoted": false,
+          "text": "So Solomon built the temple and finished it. He lined the interior walls with cedar paneling from the floor of the temple to the ceiling, and he covered the floor with cypress boards. He partitioned off the twenty cubits at the rear of the temple with cedar boards from floor to ceiling to form within the temple an inner sanctuary, the Most Holy Place. And the main hall in front of this room was forty cubits long. The cedar paneling inside the temple was carved with gourds and open flowers. Everything was cedar; not a stone could be seen. Solomon also prepared the inner sanctuary within the temple to set the ark of the covenant of the LORD there. The inner sanctuary was twenty cubits long, twenty cubits wide, and twenty cubits high. He overlaid the inside with pure gold, and he also overlaid the altar of cedar. So Solomon overlaid the inside of the temple with pure gold, and he extended gold chains across the front of the inner sanctuary, which was overlaid with gold. So he overlaid with gold the whole interior of the temple, until everything was completely finished. He also overlaid with gold the entire altar that belonged to the inner sanctuary. In the inner sanctuary he made two cherubim, each ten cubits high, out of olive wood. One wing of the first cherub was five cubits long, and the other wing was five cubits long as well. So the full wingspan was ten cubits. The second cherub also measured ten cubits; both cherubim had the same size and shape, and the height of each cherub was ten cubits. And he placed the cherubim inside the innermost room of the temple. Since their wings were spread out, the wing of the first cherub touched one wall, while the wing of the second cherub touched the other wall, and in the middle of the room their wingtips touched. He also overlaid the cherubim with gold. Then he carved the walls all around the temple, in both the inner and outer sanctuaries, with carved engravings of cherubim, palm trees, and open flowers. And he overlaid the temple floor with gold in both the inner and outer sanctuaries. For the entrance to the inner sanctuary, Solomon constructed doors of olive wood with five-sided doorposts. The double doors were made of olive wood, and he carved into them cherubim, palm trees, and open flowers and overlaid the cherubim and palm trees with hammered gold. In the same way he made four-sided doorposts of olive wood for the sanctuary entrance. The two doors were made of cypress wood, and each had two folding panels. He carved into them cherubim, palm trees, and open flowers, and he overlaid them with gold hammered evenly over the carvings. Solomon built the inner courtyard with three rows of dressed stone and one row of trimmed cedar beams. The foundation of the house of the LORD was laid in the fourth year of Solomon’s reign, in the month of Ziv. In the eleventh year, in the month of Bul, the eighth month, the temple was finished in every detail and according to every specification. So he built the temple in seven years."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-the-glory-fills-the-temple",
+      "passage": "1 Kings 8:1-21",
+      "speakers": [
+        "narrator",
+        "solomon"
+      ],
+      "characters": {
+        "total": 2929,
+        "narrator": 1708,
+        "solomon": 1221
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "1-12",
+          "quoted": false,
+          "text": "At that time Solomon assembled before him in Jerusalem the elders of Israel—all the tribal heads and family leaders of the Israelites—to bring up the ark of the covenant of the LORD from Zion, the City of David. And all the men of Israel came together to King Solomon at the feast in the seventh month, the month of Ethanim. When all the elders of Israel had arrived, the priests took up the ark, and they brought up the ark of the LORD and the Tent of Meeting with all its sacred furnishings. So the priests and Levites carried them up. There, before the ark, King Solomon and the whole congregation of Israel who had assembled with him sacrificed so many sheep and oxen that they could not be counted or numbered. Then the priests brought the ark of the covenant of the LORD to its place in the inner sanctuary of the temple, the Most Holy Place, beneath the wings of the cherubim. For the cherubim spread their wings over the place of the ark and overshadowed the ark and its poles. The poles extended far enough that their ends were visible from the Holy Place in front of the inner sanctuary, but not from outside the Holy Place; and they are there to this day. There was nothing in the ark except the two stone tablets that Moses had placed in it at Horeb, where the LORD had made a covenant with the Israelites after they had come out of the land of Egypt. And when the priests came out of the Holy Place, the cloud filled the house of the LORD so that the priests could not stand there to minister because of the cloud. For the glory of the LORD filled the house of the LORD. Then Solomon declared:"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 8,
+          "verses": "12-13",
+          "quoted": true,
+          "text": "The LORD has said that He would dwell in the thick cloud. I have indeed built You an exalted house, a place for You to dwell forever."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "14-15",
+          "quoted": false,
+          "text": "And as the whole assembly of Israel stood there, the king turned around and blessed them all and said:"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 8,
+          "verses": "15-21",
+          "quoted": true,
+          "text": "Blessed be the LORD, the God of Israel, who has fulfilled with His own hand what He spoke with His mouth to my father David, saying, ‘Since the day I brought My people Israel out of Egypt, I have not chosen a city from any tribe of Israel in which to build a house so that My Name would be there. But I have chosen David to be over My people Israel.’ Now it was in the heart of my father David to build a house for the Name of the LORD, the God of Israel. But the LORD said to my father David, ‘Since it was in your heart to build a house for My Name, you have done well to have this in your heart. Nevertheless, you are not the one to build it; but your son, your own offspring, will build the house for My Name.’ Now the LORD has fulfilled the word that He spoke. I have succeeded my father David, and I sit on the throne of Israel, as the LORD promised. I have built the house for the Name of the LORD, the God of Israel. And there I have provided a place for the ark, which contains the covenant of the LORD that He made with our fathers when He brought them out of the land of Egypt."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-solomons-prayer-of-dedication",
+      "passage": "1 Kings 8:22-66",
+      "speakers": [
+        "narrator",
+        "solomon"
+      ],
+      "characters": {
+        "total": 7403,
+        "narrator": 1334,
+        "solomon": 6069
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "22-23",
+          "quoted": false,
+          "text": "Then Solomon stood before the altar of the LORD in front of the whole assembly of Israel, spread out his hands toward heaven, and said:"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 8,
+          "verses": "23-53",
+          "quoted": true,
+          "text": "O LORD, God of Israel, there is no God like You in heaven above or on earth below, keeping Your covenant of loving devotion with Your servants who walk before You with all their hearts. You have kept Your promise to Your servant, my father David. What You spoke with Your mouth You have fulfilled with Your hand this day. Therefore now, O LORD, God of Israel, keep for Your servant, my father David, what You promised when You said: ‘You will never fail to have a man to sit before Me on the throne of Israel, if only your descendants guard their way to walk before Me as you have done.’ And now, O God of Israel, please confirm what You promised to Your servant, my father David. But will God indeed dwell upon the earth? The heavens, even the highest heavens, cannot contain You, much less this temple I have built. Yet regard the prayer and plea of Your servant, O LORD my God, so that You may hear the cry and the prayer that Your servant is praying before You today. May Your eyes be open toward this temple night and day, toward the place of which You said, ‘My Name shall be there,’ so that You may hear the prayer that Your servant prays toward this place. Hear the plea of Your servant and of Your people Israel when they pray toward this place. May You hear from heaven, Your dwelling place. May You hear and forgive. When a man sins against his neighbor and is required to take an oath, and he comes to take an oath before Your altar in this temple, then may You hear from heaven and act. May You judge Your servants, condemning the wicked man by bringing down on his own head what he has done, and justifying the righteous man by rewarding him according to his righteousness. When Your people Israel are defeated before an enemy because they have sinned against You, and they return to You and confess Your name, praying and pleading with You in this temple, then may You hear from heaven and forgive the sin of Your people Israel. May You restore them to the land You gave to their fathers. When the skies are shut and there is no rain because Your people have sinned against You, and they pray toward this place and confess Your name, and they turn from their sins because You have afflicted them, then may You hear from heaven and forgive the sin of Your servants, Your people Israel, so that You may teach them the good way in which they should walk. May You send rain on the land that You gave Your people as an inheritance. When famine or plague comes upon the land, or blight or mildew or locusts or grasshoppers, or when their enemy besieges them in their cities, whatever plague or sickness may come, then may whatever prayer or petition Your people Israel make—each knowing his own afflictions and spreading out his hands toward this temple— be heard by You from heaven, Your dwelling place. And may You forgive and act, and repay each man according to all his ways, since You know his heart—for You alone know the hearts of all men— so that they may fear You all the days they live in the land that You gave to our fathers. And as for the foreigner who is not of Your people Israel but has come from a distant land because of Your name— for they will hear of Your great name and mighty hand and outstretched arm—when he comes and prays toward this temple, then may You hear from heaven, Your dwelling place, and do according to all for which the foreigner calls to You. Then all the peoples of the earth will know Your name and fear You, as do Your people Israel, and they will know that this house I have built is called by Your Name. When Your people go to war against their enemies, wherever You send them, and when they pray to the LORD in the direction of the city You have chosen and the house I have built for Your Name, then may You hear from heaven their prayer and their plea, and may You uphold their cause. When they sin against You—for there is no one who does not sin—and You become angry with them and deliver them to an enemy who takes them as captives to his own land, whether far or near, and when they come to their senses in the land to which they were taken, and they repent and plead with You in the land of their captors, saying, ‘We have sinned and done wrong; we have acted wickedly,’ and when they return to You with all their heart and soul in the land of the enemies who took them captive, and when they pray to You in the direction of the land that You gave to their fathers, the city You have chosen, and the house I have built for Your Name, then may You hear from heaven, Your dwelling place, their prayer and petition, and may You uphold their cause. May You forgive Your people who have sinned against You and all the transgressions they have committed against You, and may You grant them compassion in the eyes of their captors to show them mercy. For they are Your people and Your inheritance; You brought them out of Egypt, out of the furnace for iron. May Your eyes be open to the pleas of Your servant and of Your people Israel, and may You listen to them whenever they call to You. For You, O Lord GOD, have set them apart from all the peoples of the earth as Your inheritance, as You spoke through Your servant Moses when You brought our fathers out of Egypt."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "54-55",
+          "quoted": false,
+          "text": "Now when Solomon had finished praying this entire prayer and petition to the LORD, he got up before the altar of the LORD, where he had been kneeling with his hands spread out toward heaven. And he stood and blessed the whole assembly of Israel in a loud voice, saying:"
+        },
+        {
+          "speaker": "solomon",
+          "chapter": 8,
+          "verses": "56-61",
+          "quoted": true,
+          "text": "Blessed be the LORD, who has given rest to His people Israel according to all that He promised. Not one word has failed of all the good promises He made through His servant Moses. May the LORD our God be with us, as He was with our fathers. May He never leave us or forsake us. May He incline our hearts to Himself, to walk in all His ways and to keep the commandments and statutes and ordinances He commanded our fathers. And may these words with which I have made my petition before the LORD be near to the LORD our God day and night, so that He may uphold the cause of His servant and of His people Israel as each day requires, so that all the peoples of the earth may know that the LORD is God. There is no other! So let your heart be fully devoted to the LORD our God, as it is this day, to walk in His statutes and to keep His commandments."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "62-66",
+          "quoted": false,
+          "text": "Then the king and all Israel with him offered sacrifices before the LORD. And Solomon offered as peace offerings to the LORD 22,000 oxen and 120,000 sheep. So the king and all the Israelites dedicated the house of the LORD. On that same day the king consecrated the middle of the courtyard in front of the house of the LORD, and there he offered the burnt offerings, the grain offerings, and the fat of the peace offerings, since the bronze altar before the LORD was too small to contain all these offerings. So at that time Solomon and all Israel with him—a great assembly of people from Lebo-hamath to the Brook of Egypt—kept the feast before the LORD our God for seven days and seven more days—fourteen days in all. On the fifteenth day Solomon sent the people away. So they blessed the king and went home, joyful and glad in heart for all the good things that the LORD had done for His servant David and for His people Israel."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-the-lord-appears-to-solomon-again",
+      "passage": "1 Kings 9:1-9",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1596,
+        "narrator": 233,
+        "the_lord": 1363
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Now when Solomon had finished building the house of the LORD and the royal palace, and had achieved all that he had desired to do, the LORD appeared to him a second time, as He had appeared to him at Gibeon. And the LORD said to him:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 9,
+          "verses": "3-9",
+          "quoted": true,
+          "text": "I have heard your prayer and petition before Me. I have consecrated this temple, which you have built, by putting My Name there forever; My eyes and My heart will be there for all time. And as for you, if you walk before Me as your father David walked, with a heart of integrity and uprightness, doing all I have commanded you, and if you keep My statutes and ordinances, then I will establish your royal throne over Israel forever, as I promised your father David when I said, ‘You will never fail to have a man on the throne of Israel.’ But if indeed you or your sons turn away from following Me and do not keep the commandments and statutes I have set before you, and if you go off to serve and worship other gods, then I will cut off Israel from the land that I have given them, and I will banish from My presence this temple I have sanctified for My Name. Then Israel will become an object of scorn and ridicule among all peoples. And when this temple has become a heap of rubble, all who pass by it will be appalled and will hiss and say, ‘Why has the LORD done such a thing to this land and to this temple?’ And others will answer, ‘Because they have forsaken the LORD their God who brought their fathers out of the land of Egypt, and have embraced other gods, worshiping and serving them—because of this, the LORD has brought all this disaster upon them.’"
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-the-queen-of-sheba",
+      "passage": "1 Kings 10:1-13",
+      "speakers": [
+        "narrator",
+        "queen_of_sheba"
+      ],
+      "characters": {
+        "total": 2036,
+        "narrator": 1466,
+        "queen_of_sheba": 570
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "1-6",
+          "quoted": false,
+          "text": "Now when the queen of Sheba heard about the fame of Solomon concerning the name of the LORD, she came to test him with difficult questions. She arrived in Jerusalem with a very large caravan—with camels bearing spices, gold in great abundance, and precious stones. And she came to Solomon and spoke to him all that was on her mind. And Solomon answered all her questions; nothing was too difficult for the king to explain. When the queen of Sheba saw all the wisdom of Solomon, the palace he had built, the food at his table, the seating of his servants, the service and attire of his attendants, his cupbearers, and the burnt offerings he presented at the house of the LORD, it took her breath away. She said to the king,"
+        },
+        {
+          "speaker": "queen_of_sheba",
+          "chapter": 10,
+          "verses": "6-9",
+          "quoted": true,
+          "text": "The report I heard in my own country about your words and wisdom is true. But I did not believe these things until I came and saw with my own eyes. Indeed, not even half was told to me. Your wisdom and prosperity have far exceeded the report I heard. How blessed are your men! How blessed are these servants of yours who stand continually before you and hear your wisdom! Blessed be the LORD your God, who has delighted in you to set you on the throne of Israel. Because of the LORD’s eternal love for Israel, He has made you king to carry out justice and righteousness."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "10-13",
+          "quoted": false,
+          "text": "Then she gave the king 120 talents of gold, a great quantity of spices, and precious stones. Never again were spices in such abundance brought in as those the queen of Sheba gave to King Solomon. (The fleet of Hiram that brought gold from Ophir also brought from Ophir a great cargo of almug wood and precious stones. The king made the almug wood into steps for the house of the LORD and for the king’s palace, and into lyres and harps for the singers. Never before had such almug wood been brought in, nor has such been seen again to this day.) King Solomon gave the queen of Sheba all she desired—whatever she asked—besides what he had given her out of his royal bounty. Then she left and returned to her own country, along with her servants."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-solomons-heart-turns",
+      "passage": "1 Kings 11:1-43",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "hadad",
+        "pharaoh",
+        "ahijah"
+      ],
+      "characters": {
+        "total": 6372,
+        "narrator": 4120,
+        "the_lord": 562,
+        "hadad": 76,
+        "pharaoh": 88,
+        "ahijah": 1526
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "King Solomon, however, loved many foreign women along with the daughter of Pharaoh—women of Moab, Ammon, Edom, and Sidon, as well as Hittite women. These women were from the nations about which the LORD had told the Israelites,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "2",
+          "quoted": true,
+          "text": "You must not intermarry with them, for surely they will turn your hearts after their gods."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "2-11",
+          "quoted": false,
+          "text": "Yet Solomon clung to these women in love. He had seven hundred wives of royal birth and three hundred concubines—and his wives turned his heart away. For when Solomon grew old, his wives turned his heart after other gods, and he was not wholeheartedly devoted to the LORD his God, as his father David had been. Solomon followed Ashtoreth the goddess of the Sidonians and Milcom the abomination of the Ammonites. So Solomon did evil in the sight of the LORD; unlike his father David, he did not follow the LORD completely. At that time on a hill east of Jerusalem, Solomon built a high place for Chemosh the abomination of Moab and for Molech the abomination of the Ammonites. He did the same for all his foreign wives, who burned incense and sacrificed to their gods. Now the LORD grew angry with Solomon, because his heart had turned away from the LORD, the God of Israel, who had appeared to him twice. Although He had warned Solomon explicitly not to follow other gods, Solomon did not keep the LORD’s command. Then the LORD said to Solomon,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 11,
+          "verses": "11-13",
+          "quoted": true,
+          "text": "Because you have done this and have not kept My covenant and My statutes, which I have commanded you, I will tear the kingdom away from you and give it to your servant. Nevertheless, for the sake of your father David, I will not do it during your lifetime; I will tear it out of the hand of your son. Yet I will not tear the whole kingdom away from him. I will give one tribe to your son for the sake of My servant David and for the sake of Jerusalem, which I have chosen."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "14-21",
+          "quoted": false,
+          "text": "Then the LORD raised up against Solomon an adversary, Hadad the Edomite, from the royal line of Edom. Earlier, when David was in Edom, Joab the commander of the army had gone to bury the dead and had struck down every male in Edom. Joab and all Israel had stayed there six months, until he had killed every male in Edom. But Hadad, still just a young boy, had fled to Egypt, along with some Edomites who were servants of his father. Hadad and his men set out from Midian and went to Paran. They took men from Paran with them and went to Egypt, to Pharaoh king of Egypt, who gave Hadad a house and land and provided him with food. There Hadad found such great favor in the sight of Pharaoh that he gave to him in marriage the sister of Queen Tahpenes, his own wife. And the sister of Tahpenes bore Hadad a son named Genubath. Tahpenes herself weaned him in Pharaoh’s palace, and Genubath lived there among the sons of Pharaoh. When Hadad heard in Egypt that David had rested with his fathers and that Joab, the commander of the army, was dead, he said to Pharaoh,"
+        },
+        {
+          "speaker": "hadad",
+          "chapter": 11,
+          "verses": "21",
+          "quoted": true,
+          "text": "Let me go, that I may return to my own country."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "22",
+          "quoted": false,
+          "text": "But Pharaoh asked him,"
+        },
+        {
+          "speaker": "pharaoh",
+          "chapter": 11,
+          "verses": "22",
+          "quoted": true,
+          "text": "What have you lacked here with me that you suddenly want to go back to your own country?"
+        },
+        {
+          "speaker": "hadad",
+          "chapter": 11,
+          "verses": "22",
+          "quoted": true,
+          "text": "Nothing,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "22",
+          "quoted": false,
+          "text": "Hadad replied,"
+        },
+        {
+          "speaker": "hadad",
+          "chapter": 11,
+          "verses": "22",
+          "quoted": true,
+          "text": "but please let me go."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "23-31",
+          "quoted": false,
+          "text": "And God raised up against Solomon another adversary, Rezon the son of Eliada, who had fled from his master, Hadadezer king of Zobah, and had gathered men to himself. When David killed the Zobaites, Rezon captained a band of raiders and went to Damascus, where they settled and gained control. Rezon was Israel’s enemy throughout the days of Solomon, adding to the trouble caused by Hadad. So Rezon ruled over Aram with hostility toward Israel. Now Jeroboam son of Nebat was an Ephraimite from Zeredah whose mother was a widow named Zeruah. Jeroboam was a servant of Solomon, but he rebelled against the king, and this is the account of his rebellion against the king. Solomon had built the supporting terraces and repaired the gap in the wall of the city of his father David. Now Jeroboam was a mighty man of valor. So when Solomon noticed that the young man was industrious, he put him in charge of the whole labor force of the house of Joseph. During that time, the prophet Ahijah the Shilonite met Jeroboam on the road as he was going out of Jerusalem. Now Ahijah had wrapped himself in a new cloak, and the two of them were alone in the open field. And Ahijah took hold of the new cloak he was wearing, tore it into twelve pieces, and said to Jeroboam,"
+        },
+        {
+          "speaker": "ahijah",
+          "chapter": 11,
+          "verses": "31-39",
+          "quoted": true,
+          "text": "Take ten pieces for yourself, for this is what the LORD, the God of Israel, says: ‘Behold, I will tear the kingdom out of the hand of Solomon, and I will give you ten tribes. But one tribe will remain for the sake of My servant David and for the sake of Jerusalem, the city I have chosen out of all the tribes of Israel. For they have forsaken Me to worship Ashtoreth the goddess of the Sidonians, Chemosh the god of the Moabites, and Milcom the god of the Ammonites. They have not walked in My ways, nor done what is right in My eyes, nor kept My statutes and judgments, as Solomon’s father David did. Nevertheless, I will not take the whole kingdom out of Solomon’s hand, because I have made him ruler all the days of his life for the sake of David My servant, whom I chose because he kept My commandments and statutes. But I will take ten tribes of the kingdom from the hand of his son and give them to you. I will give one tribe to his son, so that My servant David will always have a lamp before Me in Jerusalem, the city where I chose to put My Name. But as for you, I will take you, and you shall reign over all that your heart desires, and you will be king over Israel. If you listen to all that I command you, walk in My ways, and do what is right in My sight in order to keep My statutes and commandments as My servant David did, then I will be with you. I will build you a lasting dynasty just as I built for David, and I will give Israel to you. Because of this, I will humble David’s descendants—but not forever.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "40-43",
+          "quoted": false,
+          "text": "Solomon therefore sought to kill Jeroboam. But Jeroboam arose and fled to Egypt, to Shishak king of Egypt, where he remained until the death of Solomon. As for the rest of the acts of Solomon—all that he did, as well as his wisdom—are they not written in the Book of the Acts of Solomon? Thus the time that Solomon reigned in Jerusalem over all Israel was forty years. And Solomon rested with his fathers and was buried in the city of his father David. And his son Rehoboam reigned in his place."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-the-kingdom-divides",
+      "passage": "1 Kings 12:1-24",
+      "speakers": [
+        "narrator",
+        "the_people",
+        "rehoboam",
+        "elders_of_israel",
+        "young_advisors",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 3526,
+        "narrator": 2049,
+        "the_people": 289,
+        "rehoboam": 401,
+        "elders_of_israel": 157,
+        "young_advisors": 366,
+        "the_lord": 264
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Then Rehoboam went to Shechem, for all Israel had gone there to make him king. When Jeroboam son of Nebat heard about this, he was still in Egypt where he had fled from King Solomon and had been living ever since. So they sent for Jeroboam, and he and the whole assembly of Israel came to Rehoboam and said,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 12,
+          "verses": "4",
+          "quoted": true,
+          "text": "Your father put a heavy yoke on us. But now you must lighten the burden of your father’s service and the heavy yoke he put on us, and we will serve you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "5",
+          "quoted": false,
+          "text": "Rehoboam answered,"
+        },
+        {
+          "speaker": "rehoboam",
+          "chapter": 12,
+          "verses": "5",
+          "quoted": true,
+          "text": "Go away for three days and then return to me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "5-6",
+          "quoted": false,
+          "text": "So the people departed. Then King Rehoboam consulted with the elders who had served his father Solomon during his lifetime."
+        },
+        {
+          "speaker": "rehoboam",
+          "chapter": 12,
+          "verses": "6",
+          "quoted": true,
+          "text": "How do you advise me to respond to these people?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "6-7",
+          "quoted": false,
+          "text": "he asked. They replied,"
+        },
+        {
+          "speaker": "elders_of_israel",
+          "chapter": 12,
+          "verses": "7",
+          "quoted": true,
+          "text": "If you will be a servant to these people and serve them this day, and if you will respond by speaking kind words to them, they will be your servants forever."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "8-9",
+          "quoted": false,
+          "text": "But Rehoboam rejected the advice of the elders; instead, he consulted the young men who had grown up with him and served him. He asked them,"
+        },
+        {
+          "speaker": "rehoboam",
+          "chapter": 12,
+          "verses": "9",
+          "quoted": true,
+          "text": "What message do you advise that we send back to these people who have spoken to me, saying, ‘Lighten the yoke your father put on us’?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "10",
+          "quoted": false,
+          "text": "The young men who had grown up with him replied,"
+        },
+        {
+          "speaker": "young_advisors",
+          "chapter": 12,
+          "verses": "10-11",
+          "quoted": true,
+          "text": "This is how you should answer these people who said to you, ‘Your father made our yoke heavy, but you must make it lighter.’ This is what you should tell them: ‘My little finger is thicker than my father’s waist! Whereas my father burdened you with a heavy yoke, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "12",
+          "quoted": false,
+          "text": "After three days, Jeroboam and all the people returned to Rehoboam, since the king had said,"
+        },
+        {
+          "speaker": "rehoboam",
+          "chapter": 12,
+          "verses": "12",
+          "quoted": true,
+          "text": "Come back to me on the third day."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "13-14",
+          "quoted": false,
+          "text": "And the king answered the people harshly. He rejected the advice of the elders and spoke to them as the young men had advised, saying,"
+        },
+        {
+          "speaker": "rehoboam",
+          "chapter": 12,
+          "verses": "14",
+          "quoted": true,
+          "text": "Whereas my father made your yoke heavy, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "15-16",
+          "quoted": false,
+          "text": "So the king did not listen to the people, and indeed this turn of events was from the LORD, to fulfill the word He had spoken to Jeroboam son of Nebat through Ahijah the Shilonite. When all Israel saw that the king had refused to listen to them, they answered the king:"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 12,
+          "verses": "16",
+          "quoted": true,
+          "text": "What portion do we have in David, and what inheritance in the son of Jesse? To your tents, O Israel! Look now to your own house, O David!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "16-22",
+          "quoted": false,
+          "text": "So the Israelites went home, but Rehoboam still reigned over the Israelites living in the cities of Judah. Then King Rehoboam sent out Adoram, who was in charge of the forced labor, but all Israel stoned him to death. And King Rehoboam mounted his chariot in haste and escaped to Jerusalem. So to this day Israel has been in rebellion against the house of David. When all Israel heard that Jeroboam had returned, they summoned him to the assembly and made him king over all Israel. Only the tribe of Judah followed the house of David. And when Rehoboam arrived in Jerusalem, he mobilized the whole house of Judah and the tribe of Benjamin—180,000 chosen warriors—to fight against the house of Israel and restore the kingdom to Rehoboam son of Solomon. But the word of God came to Shemaiah the man of God:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 12,
+          "verses": "23-24",
+          "quoted": true,
+          "text": "Tell Rehoboam son of Solomon king of Judah, all the house of Judah and Benjamin, and the rest of the people that this is what the LORD says: ‘You are not to go up and fight against your brothers, the Israelites. Each of you must return home, for this is My doing.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "24",
+          "quoted": false,
+          "text": "So they listened to the word of the LORD and turned back according to the word of the LORD."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-jeroboams-golden-calves",
+      "passage": "1 Kings 12:25-33",
+      "speakers": [
+        "narrator",
+        "jeroboam"
+      ],
+      "characters": {
+        "total": 1390,
+        "narrator": 1015,
+        "jeroboam": 375
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "25-26",
+          "quoted": false,
+          "text": "Then Jeroboam built Shechem in the hill country of Ephraim and lived there. And from there he went out and built Penuel. Jeroboam said in his heart,"
+        },
+        {
+          "speaker": "jeroboam",
+          "chapter": 12,
+          "verses": "26-27",
+          "quoted": true,
+          "text": "Now the kingdom might revert to the house of David. If these people go up to offer sacrifices in the house of the LORD at Jerusalem, their hearts will return to their lord, Rehoboam king of Judah; then they will kill me and return to Rehoboam king of Judah."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "28",
+          "quoted": false,
+          "text": "After seeking advice, the king made two golden calves and said to the people,"
+        },
+        {
+          "speaker": "jeroboam",
+          "chapter": 12,
+          "verses": "28",
+          "quoted": true,
+          "text": "Going up to Jerusalem is too much for you. Here, O Israel, are your gods, who brought you up out of the land of Egypt."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "29-33",
+          "quoted": false,
+          "text": "One calf he set up in Bethel, and the other in Dan. And this thing became a sin; the people walked as far as Dan to worship before one of the calves. Jeroboam also built shrines on the high places and appointed from every class of people priests who were not Levites. And Jeroboam ordained a feast on the fifteenth day of the eighth month, like the feast that was in Judah, and he offered sacrifices on the altar; he made this offering in Bethel to sacrifice to the calves he had set up, and he installed priests in Bethel for the high places he had set up. On the fifteenth day of the eighth month, a month of his own choosing, Jeroboam offered sacrifices on the altar he had set up in Bethel. So he ordained a feast for the Israelites, offered sacrifices on the altar, and burned incense."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-elijah-and-the-ravens",
+      "passage": "1 Kings 17:1-7",
+      "speakers": [
+        "narrator",
+        "elijah",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 740,
+        "narrator": 425,
+        "elijah": 138,
+        "the_lord": 177
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "1",
+          "quoted": false,
+          "text": "Now Elijah the Tishbite, who was among the settlers of Gilead, said to Ahab,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "1",
+          "quoted": true,
+          "text": "As surely as the LORD, the God of Israel, lives, before whom I stand, there will be neither dew nor rain in these years except at my word!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "2",
+          "quoted": false,
+          "text": "Then a revelation from the LORD came to Elijah:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "3-4",
+          "quoted": true,
+          "text": "Leave here, turn eastward, and hide yourself by the Brook of Cherith, east of the Jordan. And you are to drink from the brook, and I have commanded the ravens to feed you there."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "5-7",
+          "quoted": false,
+          "text": "So Elijah did what the LORD had told him, and he went and lived by the Brook of Cherith, east of the Jordan. The ravens would bring him bread and meat in the morning and evening, and he would drink from the brook. Some time later, however, the brook dried up because there had been no rain in the land."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-the-widow-of-zarephath",
+      "passage": "1 Kings 17:8-24",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "elijah",
+        "widow_of_zarephath"
+      ],
+      "characters": {
+        "total": 2417,
+        "narrator": 1190,
+        "the_lord": 111,
+        "elijah": 674,
+        "widow_of_zarephath": 442
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "8",
+          "quoted": false,
+          "text": "Then the word of the LORD came to Elijah:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 17,
+          "verses": "9",
+          "quoted": true,
+          "text": "Get up and go to Zarephath of Sidon, and stay there. Behold, I have commanded a widow there to provide for you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "10",
+          "quoted": false,
+          "text": "So Elijah got up and went to Zarephath. When he arrived at the city gate, there was a widow gathering sticks. Elijah called to her and said,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "10",
+          "quoted": true,
+          "text": "Please bring me a little water in a cup, so that I may drink."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "11",
+          "quoted": false,
+          "text": "And as she was going to get it, he called to her and said,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "11",
+          "quoted": true,
+          "text": "Please bring me a piece of bread."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "12",
+          "quoted": false,
+          "text": "But she replied,"
+        },
+        {
+          "speaker": "widow_of_zarephath",
+          "chapter": 17,
+          "verses": "12",
+          "quoted": true,
+          "text": "As surely as the LORD your God lives, I have no bread—only a handful of flour in a jar and a little oil in a jug. Look, I am gathering a couple of sticks to take home and prepare a meal for myself and my son, so that we may eat it and die."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "13",
+          "quoted": true,
+          "text": "Do not be afraid,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "13",
+          "quoted": false,
+          "text": "Elijah said to her."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "13-14",
+          "quoted": true,
+          "text": "Go and do as you have said. But first make me a small cake of bread from what you have, and bring it out to me. Afterward, make some for yourself and your son, for this is what the LORD, the God of Israel, says: ‘The jar of flour will not be exhausted and the jug of oil will not run dry until the day the LORD sends rain upon the face of the earth.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "15-17",
+          "quoted": false,
+          "text": "So she went and did according to the word of Elijah, and there was food every day for Elijah and the woman and her household. The jar of flour was not exhausted and the jug of oil did not run dry, according to the word that the LORD had spoken through Elijah. Later, the son of the woman who owned the house became ill, and his sickness grew worse and worse, until no breath remained in him."
+        },
+        {
+          "speaker": "widow_of_zarephath",
+          "chapter": 17,
+          "verses": "18",
+          "quoted": true,
+          "text": "O man of God,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "18",
+          "quoted": false,
+          "text": "said the woman to Elijah,"
+        },
+        {
+          "speaker": "widow_of_zarephath",
+          "chapter": 17,
+          "verses": "18",
+          "quoted": true,
+          "text": "what have you done to me? Have you come to remind me of my iniquity and cause the death of my son?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "19",
+          "quoted": false,
+          "text": "But Elijah said to her,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "19",
+          "quoted": true,
+          "text": "Give me your son."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "19-20",
+          "quoted": false,
+          "text": "So he took him from her arms, carried him to the upper room where he was staying, and laid him on his own bed. Then he cried out to the LORD,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "20",
+          "quoted": true,
+          "text": "O LORD my God, have You also brought tragedy on this widow who has opened her home to me, by causing her son to die?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "21",
+          "quoted": false,
+          "text": "Then he stretched himself out over the child three times and cried out to the LORD,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "21",
+          "quoted": true,
+          "text": "O LORD my God, please let this boy’s life return to him!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "22-23",
+          "quoted": false,
+          "text": "And the LORD listened to the voice of Elijah, and the child’s life returned to him, and he lived. Then Elijah took the child, brought him down from the upper room into the house, and gave him to his mother."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 17,
+          "verses": "23",
+          "quoted": true,
+          "text": "Look, your son is alive,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 17,
+          "verses": "23-24",
+          "quoted": false,
+          "text": "Elijah declared. Then the woman said to Elijah,"
+        },
+        {
+          "speaker": "widow_of_zarephath",
+          "chapter": 17,
+          "verses": "24",
+          "quoted": true,
+          "text": "Now I know that you are a man of God and that the word of the LORD from your mouth is truth."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-elijah-on-mount-carmel",
+      "passage": "1 Kings 18:1-46",
+      "speakers": [
+        "narrator",
+        "the_lord",
+        "ahab",
+        "obadiah",
+        "elijah",
+        "the_people",
+        "prophets_of_baal",
+        "elijahs_servant"
+      ],
+      "characters": {
+        "total": 6517,
+        "narrator": 3216,
+        "the_lord": 107,
+        "ahab": 203,
+        "obadiah": 868,
+        "elijah": 1958,
+        "the_people": 62,
+        "prophets_of_baal": 18,
+        "elijahs_servant": 85
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "1",
+          "quoted": false,
+          "text": "After a long time, in the third year of the drought, the word of the LORD came to Elijah:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "1",
+          "quoted": true,
+          "text": "Go and present yourself to Ahab, and I will send rain upon the face of the earth."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "2-5",
+          "quoted": false,
+          "text": "So Elijah went to present himself to Ahab. The famine was severe in Samaria, and Ahab summoned Obadiah, who was in charge of the palace. (Now Obadiah greatly feared the LORD, for when Jezebel had slaughtered the prophets of the LORD, Obadiah had taken a hundred prophets and hidden them, fifty men per cave, providing them with food and water.) Then Ahab said to Obadiah,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 18,
+          "verses": "5",
+          "quoted": true,
+          "text": "Go throughout the land to every spring and every valley. Perhaps we will find grass to keep the horses and mules alive so that we will not have to destroy any livestock."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "6-7",
+          "quoted": false,
+          "text": "So they divided the land to explore. Ahab went one way by himself, and Obadiah went the other way by himself. Now as Obadiah went on his way, Elijah suddenly met him. When Obadiah recognized him, he fell facedown and said,"
+        },
+        {
+          "speaker": "obadiah",
+          "chapter": 18,
+          "verses": "7",
+          "quoted": true,
+          "text": "Is it you, my lord Elijah?"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "8",
+          "quoted": true,
+          "text": "It is I,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "8",
+          "quoted": false,
+          "text": "he answered."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "8",
+          "quoted": true,
+          "text": "Go tell your master, ‘Elijah is here!’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "9",
+          "quoted": false,
+          "text": "But Obadiah replied,"
+        },
+        {
+          "speaker": "obadiah",
+          "chapter": 18,
+          "verses": "9-14",
+          "quoted": true,
+          "text": "How have I sinned, that you are handing your servant over to Ahab to put me to death? As surely as the LORD your God lives, there is no nation or kingdom where my lord has not sent someone to search for you. When they said, ‘He is not here,’ he made that kingdom or nation swear that they had not found you. And now you say, ‘Go tell your master that Elijah is here!’ I do not know where the Spirit of the LORD may carry you off when I leave you. Then when I go and tell Ahab and he does not find you, he will kill me. But I, your servant, have feared the LORD from my youth. Was it not reported to my lord what I did when Jezebel slaughtered the prophets of the LORD? I hid a hundred prophets of the LORD, fifty men per cave, and I provided them with food and water. And now you say, ‘Go tell your lord that Elijah is here!’ He will kill me!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "15",
+          "quoted": false,
+          "text": "Then Elijah said,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "15",
+          "quoted": true,
+          "text": "As surely as the LORD of Hosts lives, before whom I stand, I will present myself to Ahab today."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "16-17",
+          "quoted": false,
+          "text": "So Obadiah went to inform Ahab, who went to meet Elijah. When Ahab saw Elijah, he said to him,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 18,
+          "verses": "17",
+          "quoted": true,
+          "text": "Is that you, O troubler of Israel?"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "18",
+          "quoted": true,
+          "text": "I have not troubled Israel,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "18",
+          "quoted": false,
+          "text": "Elijah replied,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "18-19",
+          "quoted": true,
+          "text": "but you and your father’s house have, for you have forsaken the commandments of the LORD and have followed the Baals. Now summon all Israel to meet me on Mount Carmel, along with the four hundred and fifty prophets of Baal and the four hundred prophets of Asherah who eat at Jezebel’s table."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "20-21",
+          "quoted": false,
+          "text": "So Ahab summoned all the Israelites and assembled the prophets on Mount Carmel. Then Elijah approached all the people and said,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "21",
+          "quoted": true,
+          "text": "How long will you waver between two opinions? If the LORD is God, follow Him. But if Baal is God, follow him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "21-22",
+          "quoted": false,
+          "text": "But the people did not answer a word. Then Elijah said to the people,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "22-24",
+          "quoted": true,
+          "text": "I am the only remaining prophet of the LORD, but Baal has four hundred and fifty prophets. Get two bulls for us. Let the prophets of Baal choose one bull for themselves, cut it into pieces, and place it on the wood but not light the fire. And I will prepare the other bull and place it on the wood but not light the fire. Then you may call on the name of your god, and I will call on the name of the LORD. The God who answers by fire, He is God."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "24",
+          "quoted": false,
+          "text": "And all the people answered,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 18,
+          "verses": "24",
+          "quoted": true,
+          "text": "What you say is good."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "25",
+          "quoted": false,
+          "text": "Then Elijah said to the prophets of Baal,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "25",
+          "quoted": true,
+          "text": "Since you are so numerous, choose for yourselves one bull and prepare it first. Then call on the name of your god, but do not light the fire."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "26",
+          "quoted": false,
+          "text": "And they took the bull that was given them, prepared it, and called on the name of Baal from morning until noon, shouting,"
+        },
+        {
+          "speaker": "prophets_of_baal",
+          "chapter": 18,
+          "verses": "26",
+          "quoted": true,
+          "text": "O Baal, answer us!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "26-27",
+          "quoted": false,
+          "text": "But there was no sound, and no one answered as they leaped around the altar they had made. At noon Elijah began to taunt them, saying,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "27",
+          "quoted": true,
+          "text": "Shout louder, for he is a god! Perhaps he is deep in thought, or occupied, or on a journey. Perhaps he is sleeping and must be awakened!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "28-30",
+          "quoted": false,
+          "text": "So they shouted louder and cut themselves with knives and lances, as was their custom, until the blood gushed over them. Midday passed, and they kept on raving until the time of the evening sacrifice. But there was no response; no one answered, no one paid attention. Then Elijah said to all the people,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "30",
+          "quoted": true,
+          "text": "Come near to me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "30-31",
+          "quoted": false,
+          "text": "So all the people approached him, and he repaired the altar of the LORD that had been torn down. And Elijah took twelve stones, one for each tribe of the sons of Jacob, to whom the word of the LORD had come and said,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 18,
+          "verses": "31",
+          "quoted": true,
+          "text": "Israel shall be your name."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "32-34",
+          "quoted": false,
+          "text": "And with the stones, Elijah built an altar in the name of the LORD. Then he dug a trench around the altar large enough to hold two seahs of seed. Next, he arranged the wood, cut up the bull, placed it on the wood, and said,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "34",
+          "quoted": true,
+          "text": "Fill four waterpots and pour the water on the offering and on the wood."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "34",
+          "quoted": true,
+          "text": "Do it a second time,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "34",
+          "quoted": false,
+          "text": "he said, and they did it a second time."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "34",
+          "quoted": true,
+          "text": "Do it a third time,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "34-36",
+          "quoted": false,
+          "text": "he said, and they did it a third time. So the water ran down around the altar and even filled the trench. At the time of the evening sacrifice, Elijah the prophet approached the altar and said,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "36-37",
+          "quoted": true,
+          "text": "O LORD, God of Abraham, Isaac, and Israel, let it be known this day that You are God in Israel and that I am Your servant and have done all these things at Your command. Answer me, O LORD! Answer me, so that this people will know that You, the LORD, are God, and that You have turned their hearts back again."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "38-39",
+          "quoted": false,
+          "text": "Then the fire of the LORD fell and consumed the sacrifice, the wood, the stones, and the dust, and it licked up the water in the trench. When all the people saw this, they fell facedown and said,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 18,
+          "verses": "39",
+          "quoted": true,
+          "text": "The LORD, He is God! The LORD, He is God!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "40",
+          "quoted": false,
+          "text": "Then Elijah ordered them,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "40",
+          "quoted": true,
+          "text": "Seize the prophets of Baal! Do not let a single one escape."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "40-41",
+          "quoted": false,
+          "text": "So they seized them, and Elijah brought them down to the Kishon Valley and slaughtered them there. And Elijah said to Ahab,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "41",
+          "quoted": true,
+          "text": "Go up, eat and drink, for there is the sound of a heavy rain."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "42",
+          "quoted": false,
+          "text": "So Ahab went up to eat and drink. But Elijah climbed to the summit of Carmel, bent down on the ground, and put his face between his knees."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "43",
+          "quoted": true,
+          "text": "Go and look toward the sea,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "43",
+          "quoted": false,
+          "text": "he said to his servant. So the servant went and looked, and he said,"
+        },
+        {
+          "speaker": "elijahs_servant",
+          "chapter": 18,
+          "verses": "43",
+          "quoted": true,
+          "text": "There is nothing there."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "43",
+          "quoted": false,
+          "text": "Seven times Elijah said,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "43",
+          "quoted": true,
+          "text": "Go back."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "44",
+          "quoted": false,
+          "text": "On the seventh time the servant reported,"
+        },
+        {
+          "speaker": "elijahs_servant",
+          "chapter": 18,
+          "verses": "44",
+          "quoted": true,
+          "text": "There is a cloud as small as a man’s hand rising from the sea."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "44",
+          "quoted": false,
+          "text": "And Elijah replied,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 18,
+          "verses": "44",
+          "quoted": true,
+          "text": "Go and tell Ahab, ‘Prepare your chariot and go down before the rain stops you.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 18,
+          "verses": "45-46",
+          "quoted": false,
+          "text": "Meanwhile, the sky grew dark with clouds and wind, and a heavy rain began to fall. So Ahab rode away and went to Jezreel. And the hand of the LORD came upon Elijah, and he tucked his cloak into his belt and ran ahead of Ahab all the way to Jezreel."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-the-gentle-whisper",
+      "passage": "1 Kings 19:1-18",
+      "speakers": [
+        "narrator",
+        "jezebel",
+        "elijah",
+        "angel_of_the_lord",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 2878,
+        "narrator": 1473,
+        "jezebel": 135,
+        "elijah": 531,
+        "angel_of_the_lord": 71,
+        "the_lord": 668
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Now Ahab told Jezebel everything that Elijah had done and how he had killed all the prophets with the sword. So Jezebel sent a messenger to Elijah, saying,"
+        },
+        {
+          "speaker": "jezebel",
+          "chapter": 19,
+          "verses": "2",
+          "quoted": true,
+          "text": "May the gods deal with me, and ever so severely, if by this time tomorrow I have not made your life like the lives of those you killed!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "3-4",
+          "quoted": false,
+          "text": "And Elijah was afraid and ran for his life. When he came to Beersheba in Judah, he left his servant there, while he himself went a day’s journey into the wilderness. He sat down under a broom tree and prayed that he might die."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "4",
+          "quoted": true,
+          "text": "I have had enough, LORD,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "4",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "4",
+          "quoted": true,
+          "text": "Take my life, for I am no better than my fathers."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "5",
+          "quoted": false,
+          "text": "Then he lay down under the broom tree and fell asleep. Suddenly an angel touched him and said,"
+        },
+        {
+          "speaker": "angel_of_the_lord",
+          "chapter": 19,
+          "verses": "5",
+          "quoted": true,
+          "text": "Get up and eat."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "6-7",
+          "quoted": false,
+          "text": "And he looked around, and there by his head was a cake of bread baked over hot coals, and a jar of water. So he ate and drank and lay down again. A second time the angel of the LORD returned and touched him, saying,"
+        },
+        {
+          "speaker": "angel_of_the_lord",
+          "chapter": 19,
+          "verses": "7",
+          "quoted": true,
+          "text": "Get up and eat, or the journey will be too much for you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "8-9",
+          "quoted": false,
+          "text": "So he got up and ate and drank. And strengthened by that food, he walked forty days and forty nights until he reached Horeb, the mountain of God. There Elijah entered a cave and spent the night. And the word of the LORD came to him, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 19,
+          "verses": "9",
+          "quoted": true,
+          "text": "What are you doing here, Elijah?"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "10",
+          "quoted": true,
+          "text": "I have been very zealous for the LORD, the God of Hosts,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "10",
+          "quoted": false,
+          "text": "he replied,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "10",
+          "quoted": true,
+          "text": "but the Israelites have forsaken Your covenant, torn down Your altars, and killed Your prophets with the sword. I am the only one left, and they are seeking my life as well."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "11",
+          "quoted": false,
+          "text": "Then the LORD said,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 19,
+          "verses": "11",
+          "quoted": true,
+          "text": "Go out and stand on the mountain before the LORD. Behold, the LORD is about to pass by."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "11-13",
+          "quoted": false,
+          "text": "And a great and mighty wind tore into the mountains and shattered the rocks before the LORD, but the LORD was not in the wind. After the wind there was an earthquake, but the LORD was not in the earthquake. After the earthquake there was a fire, but the LORD was not in the fire. And after the fire came a still, small voice. When Elijah heard it, he wrapped his face in his cloak and went out and stood at the mouth of the cave. Suddenly a voice came to him and said,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 19,
+          "verses": "13",
+          "quoted": true,
+          "text": "What are you doing here, Elijah?"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "14",
+          "quoted": true,
+          "text": "I have been very zealous for the LORD, the God of Hosts,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "14",
+          "quoted": false,
+          "text": "he replied,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "14",
+          "quoted": true,
+          "text": "but the Israelites have forsaken Your covenant, torn down Your altars, and killed Your prophets with the sword. I am the only one left, and they are seeking my life as well."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "15",
+          "quoted": false,
+          "text": "Then the LORD said to him,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 19,
+          "verses": "15-18",
+          "quoted": true,
+          "text": "Go back by the way you came, and go to the Desert of Damascus. When you arrive, you are to anoint Hazael as king over Aram. You are also to anoint Jehu son of Nimshi as king over Israel and Elisha son of Shaphat from Abel-meholah to succeed you as prophet. Then Jehu will put to death whoever escapes the sword of Hazael, and Elisha will put to death whoever escapes the sword of Jehu. Nevertheless, I have reserved seven thousand in Israel—all whose knees have not bowed to Baal and whose mouths have not kissed him."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-elisha-is-called",
+      "passage": "1 Kings 19:19-21",
+      "speakers": [
+        "narrator",
+        "elisha",
+        "elijah"
+      ],
+      "characters": {
+        "total": 580,
+        "narrator": 465,
+        "elisha": 76,
+        "elijah": 39
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "19-20",
+          "quoted": false,
+          "text": "So Elijah departed and found Elisha son of Shaphat. He was plowing with twelve teams of oxen, and he was with the twelfth team. Elijah passed by him and threw his cloak around him. So Elisha left the oxen, ran after Elijah, and said,"
+        },
+        {
+          "speaker": "elisha",
+          "chapter": 19,
+          "verses": "20",
+          "quoted": true,
+          "text": "Please let me kiss my father and mother goodbye, and then I will follow you."
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "20",
+          "quoted": true,
+          "text": "Go on back,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "20",
+          "quoted": false,
+          "text": "Elijah replied,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 19,
+          "verses": "20",
+          "quoted": true,
+          "text": "for what have I done to you?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 19,
+          "verses": "21",
+          "quoted": false,
+          "text": "So Elisha turned back from him, took his pair of oxen, and slaughtered them. Using the oxen’s equipment for fuel, he cooked the meat and gave it to the people, and they ate. Then he set out to follow and serve Elijah."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-naboths-vineyard",
+      "passage": "1 Kings 21:1-29",
+      "speakers": [
+        "narrator",
+        "ahab",
+        "naboth",
+        "jezebel",
+        "false_witnesses",
+        "elders_of_jezreel",
+        "the_lord",
+        "elijah"
+      ],
+      "characters": {
+        "total": 4142,
+        "narrator": 1742,
+        "ahab": 423,
+        "naboth": 119,
+        "jezebel": 531,
+        "false_witnesses": 40,
+        "elders_of_jezreel": 32,
+        "the_lord": 611,
+        "elijah": 644
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Some time after these events, Naboth the Jezreelite owned a vineyard in Jezreel next to the palace of Ahab king of Samaria. So Ahab said to Naboth,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 21,
+          "verses": "2",
+          "quoted": true,
+          "text": "Give me your vineyard to use as a vegetable garden, since it is next to my palace. I will give you a better vineyard in its place—or if you prefer, I will give you its value in silver."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "3",
+          "quoted": false,
+          "text": "But Naboth replied,"
+        },
+        {
+          "speaker": "naboth",
+          "chapter": 21,
+          "verses": "3",
+          "quoted": true,
+          "text": "The LORD forbid that I should give you the inheritance of my fathers."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "4",
+          "quoted": false,
+          "text": "So Ahab went to his palace, sullen and angry because Naboth the Jezreelite had told him,"
+        },
+        {
+          "speaker": "naboth",
+          "chapter": 21,
+          "verses": "4",
+          "quoted": true,
+          "text": "I will not give you the inheritance of my fathers."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "4-5",
+          "quoted": false,
+          "text": "He lay down on his bed, turned his face away, and refused to eat. Soon his wife Jezebel came in and asked,"
+        },
+        {
+          "speaker": "jezebel",
+          "chapter": 21,
+          "verses": "5",
+          "quoted": true,
+          "text": "Why are you so sullen that you refuse to eat?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "6",
+          "quoted": false,
+          "text": "Ahab answered,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 21,
+          "verses": "6",
+          "quoted": true,
+          "text": "Because I spoke to Naboth the Jezreelite and told him, ‘Give me your vineyard for silver, or if you wish, I will give you another vineyard in its place.’ And he replied, ‘I will not give you my vineyard!’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "7",
+          "quoted": false,
+          "text": "But his wife Jezebel said to him,"
+        },
+        {
+          "speaker": "jezebel",
+          "chapter": 21,
+          "verses": "7",
+          "quoted": true,
+          "text": "Do you not reign over Israel? Get up, eat some food, and be cheerful, for I will get you the vineyard of Naboth the Jezreelite."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "8-9",
+          "quoted": false,
+          "text": "Then Jezebel wrote letters in Ahab’s name, sealed them with his seal, and sent them to the elders and nobles who lived with Naboth in his city. In the letters she wrote:"
+        },
+        {
+          "speaker": "jezebel",
+          "chapter": 21,
+          "verses": "9-10",
+          "quoted": true,
+          "text": "Proclaim a fast and give Naboth a seat of honor among the people. But seat two scoundrels opposite him and have them testify, ‘You have cursed both God and the king!’ Then take him out and stone him to death."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "11-13",
+          "quoted": false,
+          "text": "So the elders and nobles who lived in Naboth’s city did as Jezebel had instructed in the letters she had written to them. They proclaimed a fast and gave Naboth a seat of honor among the people. And the two scoundrels came in and sat opposite Naboth, and these men testified against him before the people, saying,"
+        },
+        {
+          "speaker": "false_witnesses",
+          "chapter": 21,
+          "verses": "13",
+          "quoted": true,
+          "text": "Naboth has cursed both God and the king!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "13-14",
+          "quoted": false,
+          "text": "So they took him outside the city and stoned him to death. Then they sent word to Jezebel:"
+        },
+        {
+          "speaker": "elders_of_jezreel",
+          "chapter": 21,
+          "verses": "14",
+          "quoted": true,
+          "text": "Naboth has been stoned to death."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "15",
+          "quoted": false,
+          "text": "When Jezebel heard that Naboth had been stoned to death, she said to Ahab,"
+        },
+        {
+          "speaker": "jezebel",
+          "chapter": 21,
+          "verses": "15",
+          "quoted": true,
+          "text": "Get up and take possession of the vineyard of Naboth the Jezreelite, who refused to give it to you for silver. For Naboth is no longer alive, but dead."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "16-17",
+          "quoted": false,
+          "text": "And when Ahab heard that Naboth was dead, he got up and went down to take possession of the vineyard of Naboth the Jezreelite. Then the word of the LORD came to Elijah the Tishbite, saying,"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 21,
+          "verses": "18-19",
+          "quoted": true,
+          "text": "Get up and go down to meet Ahab king of Israel, who is in Samaria. See, he is in the vineyard of Naboth, where he has gone to take possession of it. Tell him that this is what the LORD says: ‘Have you not murdered a man and seized his land?’ Then tell him that this is also what the LORD says: ‘In the place where the dogs licked up the blood of Naboth, there also the dogs will lick up your blood—yes, yours!’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "20",
+          "quoted": false,
+          "text": "When Elijah arrived, Ahab said to him,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 21,
+          "verses": "20",
+          "quoted": true,
+          "text": "So you have found me out, my enemy."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "20",
+          "quoted": false,
+          "text": "He replied,"
+        },
+        {
+          "speaker": "elijah",
+          "chapter": 21,
+          "verses": "20-24",
+          "quoted": true,
+          "text": "I have found you out because you have sold yourself to do evil in the sight of the LORD. This is what the LORD says: ‘I will bring calamity on you and consume your descendants; I will cut off from Ahab every male in Israel, both slave and free. I will make your house like that of Jeroboam son of Nebat and like that of Baasha son of Ahijah, because you have provoked My anger and caused Israel to sin.’ And the LORD also speaks concerning Jezebel: ‘The dogs will devour Jezebel by the wall of Jezreel.’ Anyone belonging to Ahab who dies in the city will be eaten by dogs, and anyone who dies in the field will be eaten by the birds of the air."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 21,
+          "verses": "25-28",
+          "quoted": false,
+          "text": "(Surely there was never one like Ahab, who sold himself to do evil in the sight of the LORD, incited by his wife Jezebel. He committed the most detestable acts by going after idols, just like the Amorites whom the LORD had driven out before the Israelites.) When Ahab heard these words, he tore his clothes, put on sackcloth, and fasted. He lay down in sackcloth and walked around meekly. Then the word of the LORD came to Elijah the Tishbite, saying:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 21,
+          "verses": "29",
+          "quoted": true,
+          "text": "Have you seen how Ahab has humbled himself before Me? Because he has humbled himself before Me, I will not bring the calamity during his days, but I will bring it upon his house in the days of his son."
+        }
+      ]
+    },
+    {
+      "sceneId": "1-kings-micaiah-and-ahabs-death",
+      "passage": "1 Kings 22:1-40",
+      "speakers": [
+        "narrator",
+        "ahab",
+        "jehoshaphat",
+        "court_prophets",
+        "zedekiah_prophet",
+        "messenger",
+        "micaiah",
+        "king_of_aram",
+        "aramean_commanders",
+        "the_people"
+      ],
+      "characters": {
+        "total": 5683,
+        "narrator": 2666,
+        "ahab": 1025,
+        "jehoshaphat": 218,
+        "court_prophets": 152,
+        "zedekiah_prophet": 180,
+        "messenger": 142,
+        "micaiah": 1141,
+        "king_of_aram": 68,
+        "aramean_commanders": 34,
+        "the_people": 57
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Then three years passed without war between Aram and Israel. However, in the third year, Jehoshaphat king of Judah went down to visit the king of Israel, who said to his servants,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "3",
+          "quoted": true,
+          "text": "Do you not know that Ramoth-gilead is ours, but we have failed to take it from the hand of the king of Aram?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "4",
+          "quoted": false,
+          "text": "So he asked Jehoshaphat,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "4",
+          "quoted": true,
+          "text": "Will you go with me to fight against Ramoth-gilead?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "4",
+          "quoted": false,
+          "text": "Jehoshaphat answered the king of Israel,"
+        },
+        {
+          "speaker": "jehoshaphat",
+          "chapter": 22,
+          "verses": "4",
+          "quoted": true,
+          "text": "I am as you are, my people are your people, and my horses are your horses."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "5",
+          "quoted": false,
+          "text": "But Jehoshaphat also said to the king of Israel,"
+        },
+        {
+          "speaker": "jehoshaphat",
+          "chapter": 22,
+          "verses": "5",
+          "quoted": true,
+          "text": "Please inquire first for the word of the LORD."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "6",
+          "quoted": false,
+          "text": "So the king of Israel assembled the prophets, about four hundred men, and asked them,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "6",
+          "quoted": true,
+          "text": "Should I go to war against Ramoth-gilead, or should I refrain?"
+        },
+        {
+          "speaker": "court_prophets",
+          "chapter": 22,
+          "verses": "6",
+          "quoted": true,
+          "text": "Go up,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "6",
+          "quoted": false,
+          "text": "they replied,"
+        },
+        {
+          "speaker": "court_prophets",
+          "chapter": 22,
+          "verses": "6",
+          "quoted": true,
+          "text": "and the Lord will deliver it into the hand of the king."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "7",
+          "quoted": false,
+          "text": "But Jehoshaphat asked,"
+        },
+        {
+          "speaker": "jehoshaphat",
+          "chapter": 22,
+          "verses": "7",
+          "quoted": true,
+          "text": "Is there not still a prophet of the LORD here of whom we can inquire?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "8",
+          "quoted": false,
+          "text": "The king of Israel answered,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "8",
+          "quoted": true,
+          "text": "There is still one man through whom we can inquire of the LORD, but I hate him because he never prophesies anything good for me, but only bad. He is Micaiah son of Imlah."
+        },
+        {
+          "speaker": "jehoshaphat",
+          "chapter": 22,
+          "verses": "8",
+          "quoted": true,
+          "text": "The king should not say that!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "8-9",
+          "quoted": false,
+          "text": "Jehoshaphat replied. So the king of Israel called one of his officials and said,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "9",
+          "quoted": true,
+          "text": "Bring Micaiah son of Imlah at once."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "Dressed in royal attire, the king of Israel and Jehoshaphat king of Judah were sitting on their thrones at the threshing floor by the entrance of the gate of Samaria, with all the prophets prophesying before them. Now Zedekiah son of Chenaanah had made for himself iron horns and declared,"
+        },
+        {
+          "speaker": "zedekiah_prophet",
+          "chapter": 22,
+          "verses": "11",
+          "quoted": true,
+          "text": "This is what the LORD says: ‘With these you shall gore the Arameans until they are finished off.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "12",
+          "quoted": false,
+          "text": "And all the prophets were prophesying the same, saying,"
+        },
+        {
+          "speaker": "court_prophets",
+          "chapter": 22,
+          "verses": "12",
+          "quoted": true,
+          "text": "Go up to Ramoth-gilead and triumph, for the LORD will deliver it into the hand of the king."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "13",
+          "quoted": false,
+          "text": "Then the messenger who had gone to call Micaiah instructed him,"
+        },
+        {
+          "speaker": "messenger",
+          "chapter": 22,
+          "verses": "13",
+          "quoted": true,
+          "text": "Behold now, with one accord the words of the prophets are favorable to the king. So please let your words be like theirs, and speak favorably."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "14",
+          "quoted": false,
+          "text": "But Micaiah said,"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "14",
+          "quoted": true,
+          "text": "As surely as the LORD lives, I will speak whatever the LORD tells me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "15",
+          "quoted": false,
+          "text": "When Micaiah arrived, the king asked him,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "15",
+          "quoted": true,
+          "text": "Micaiah, should we go to war against Ramoth-gilead, or should we refrain?"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "15",
+          "quoted": true,
+          "text": "Go up and triumph,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "15",
+          "quoted": false,
+          "text": "Micaiah replied,"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "15",
+          "quoted": true,
+          "text": "for the LORD will deliver it into the hand of the king."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "16",
+          "quoted": false,
+          "text": "But the king said to him,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "16",
+          "quoted": true,
+          "text": "How many times must I make you swear not to tell me anything but the truth in the name of the LORD?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "17",
+          "quoted": false,
+          "text": "So Micaiah declared:"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "17",
+          "quoted": true,
+          "text": "I saw all Israel scattered on the hills like sheep without a shepherd. And the LORD said, ‘These people have no master; let each one return home in peace.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "18",
+          "quoted": false,
+          "text": "Then the king of Israel said to Jehoshaphat,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "18",
+          "quoted": true,
+          "text": "Did I not tell you that he never prophesies good for me, but only bad?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "19",
+          "quoted": false,
+          "text": "Micaiah continued,"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "19-23",
+          "quoted": true,
+          "text": "Therefore hear the word of the LORD: I saw the LORD sitting on His throne, and all the host of heaven standing by Him on His right and on His left. And the LORD said, ‘Who will entice Ahab to march up and fall at Ramoth-gilead?’ And one suggested this, and another that. Then a spirit came forward, stood before the LORD, and said, ‘I will entice him.’ ‘By what means?’ asked the LORD. And he replied, ‘I will go out and be a lying spirit in the mouths of all his prophets.’ ‘You will surely entice him and prevail,’ said the LORD. ‘Go and do it.’ So you see, the LORD has put a lying spirit in the mouths of all these prophets of yours, and the LORD has pronounced disaster against you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "24",
+          "quoted": false,
+          "text": "Then Zedekiah son of Chenaanah went up, struck Micaiah in the face, and demanded,"
+        },
+        {
+          "speaker": "zedekiah_prophet",
+          "chapter": 22,
+          "verses": "24",
+          "quoted": true,
+          "text": "Which way did the Spirit of the LORD go when He departed from me to speak with you?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "25",
+          "quoted": false,
+          "text": "Micaiah replied,"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "25",
+          "quoted": true,
+          "text": "You will soon see, on that day when you go and hide in an inner room."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "26",
+          "quoted": false,
+          "text": "And the king of Israel declared,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "26-27",
+          "quoted": true,
+          "text": "Take Micaiah and return him to Amon the governor of the city and to Joash the king’s son, and tell them that this is what the king says: ‘Put this man in prison and feed him only bread and water until I return safely.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "28",
+          "quoted": false,
+          "text": "But Micaiah replied,"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "28",
+          "quoted": true,
+          "text": "If you ever return safely, the LORD has not spoken through me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "28",
+          "quoted": false,
+          "text": "Then he added,"
+        },
+        {
+          "speaker": "micaiah",
+          "chapter": 22,
+          "verses": "28",
+          "quoted": true,
+          "text": "Take heed, all you people!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "29-30",
+          "quoted": false,
+          "text": "So the king of Israel and Jehoshaphat king of Judah went up to Ramoth-gilead. And the king of Israel said to Jehoshaphat,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "30",
+          "quoted": true,
+          "text": "I will disguise myself and go into battle, but you wear your royal robes."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "30-31",
+          "quoted": false,
+          "text": "So the king of Israel disguised himself and went into battle. Now the king of Aram had ordered his thirty-two chariot commanders,"
+        },
+        {
+          "speaker": "king_of_aram",
+          "chapter": 22,
+          "verses": "31",
+          "quoted": true,
+          "text": "Do not fight with anyone, small or great, except the king of Israel."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "32",
+          "quoted": false,
+          "text": "When the chariot commanders saw Jehoshaphat, they said,"
+        },
+        {
+          "speaker": "aramean_commanders",
+          "chapter": 22,
+          "verses": "32",
+          "quoted": true,
+          "text": "Surely this is the king of Israel!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "32-34",
+          "quoted": false,
+          "text": "So they turned to fight against him, but Jehoshaphat cried out. And when the chariot commanders saw that he was not the king of Israel, they turned back from pursuing him. However, a certain man drew his bow without taking special aim, and he struck the king of Israel between the joints of his armor. So the king said to his charioteer,"
+        },
+        {
+          "speaker": "ahab",
+          "chapter": 22,
+          "verses": "34",
+          "quoted": true,
+          "text": "Turn around and take me out of the battle, for I am badly wounded!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "35-36",
+          "quoted": false,
+          "text": "The battle raged throughout that day, and the king was propped up in his chariot facing the Arameans. And the blood from his wound ran out onto the floor of the chariot, and that evening he died. As the sun was setting, the cry rang out in the army:"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 22,
+          "verses": "36",
+          "quoted": true,
+          "text": "Every man to his own city, and every man to his own land!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 22,
+          "verses": "37-40",
+          "quoted": false,
+          "text": "So the king died and was brought to Samaria, where they buried him. And the chariot was washed at the pool of Samaria where the prostitutes bathed, and the dogs licked up Ahab’s blood, according to the word that the LORD had spoken. As for the rest of the acts of Ahab, along with all his accomplishments and the ivory palace and all the cities he built, are they not written in the Book of the Chronicles of the Kings of Israel? And Ahab rested with his fathers, and his son Ahaziah reigned in his place."
+        }
+      ]
+    }
+  ]
 }

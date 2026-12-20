@@ -1,0 +1,712 @@
+{
+  "_note": "1 Kings trivia & section checkpoints. Every proof.quote is verified verbatim against src/data/bsb-1-kings.json.",
+  "slug": "1-kings",
+  "book": "1 Kings",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-1-kings.json",
+  "questions": [
+    {
+      "id": "1-kings-01",
+      "chapter": 1,
+      "question": "Who took the horn of oil from the tabernacle and anointed Solomon king?",
+      "options": [
+        "Zadok the priest",
+        "Abiathar the priest",
+        "Joab the commander"
+      ],
+      "answer": 0,
+      "reference": "1 Kings 1:39",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 39,
+        "verseEnd": 39,
+        "quote": "Zadok the priest took the horn of oil from the tabernacle and anointed Solomon."
+      },
+      "why": "At the Gihon Spring, Zadok anointed Solomon while the people blew the ram's horn and cheered."
+    },
+    {
+      "id": "1-kings-02",
+      "chapter": 3,
+      "question": "When the LORD appeared to Solomon at Gibeon, what did Solomon ask for?",
+      "options": [
+        "Long life and victory over enemies",
+        "An understanding heart to judge God's people",
+        "Great riches to build a palace"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 3:9",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Therefore give Your servant an understanding heart to judge Your people and to discern between good and evil."
+      },
+      "why": "Solomon asked for wisdom to govern Israel well rather than asking for personal wealth or power."
+    },
+    {
+      "id": "1-kings-03",
+      "chapter": 3,
+      "question": "How did Solomon recognize the true mother of the living baby?",
+      "options": [
+        "She showed a birthmark on the child",
+        "She begged Solomon to give the living baby to the other woman rather than kill him",
+        "Neighbors testified on her behalf"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 3:26",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 26,
+        "verseEnd": 26,
+        "quote": "“Please, my lord,” she said, “give her the living baby. Do not kill him!”"
+      },
+      "why": "Her compassion to save her child's life even at the cost of losing him revealed she was the real mother."
+    },
+    {
+      "id": "1-kings-04",
+      "chapter": 4,
+      "question": "How many proverbs did Solomon compose according to 1 Kings 4?",
+      "options": [
+        "Three hundred",
+        "One thousand",
+        "Three thousand"
+      ],
+      "answer": 2,
+      "reference": "1 Kings 4:32",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 32,
+        "verseEnd": 32,
+        "quote": "Solomon composed three thousand proverbs, and his songs numbered a thousand and five."
+      },
+      "why": "Solomon's wisdom overflowed into thousands of proverbs and over a thousand songs."
+    },
+    {
+      "id": "1-kings-05",
+      "chapter": 6,
+      "question": "How many years did it take Solomon to build the Temple of the LORD?",
+      "options": [
+        "Seven years",
+        "Three years",
+        "Twenty years"
+      ],
+      "answer": 0,
+      "reference": "1 Kings 6:38",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 38,
+        "verseEnd": 38,
+        "quote": "So he built the temple in seven years."
+      },
+      "why": "The Temple was completed in every detail over seven years of careful work."
+    },
+    {
+      "id": "1-kings-06",
+      "chapter": 8,
+      "question": "What filled the house of the LORD when the priests came out of the Holy Place?",
+      "options": [
+        "A rushing wind",
+        "The cloud of the LORD's glory",
+        "A chorus of angels"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 8:10",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "And when the priests came out of the Holy Place, the cloud filled the house of the LORD"
+      },
+      "why": "Just as at the tabernacle in Exodus, the cloud of God's glory visibly filled the new Temple."
+    },
+    {
+      "id": "1-kings-07",
+      "chapter": 10,
+      "question": "What did the Queen of Sheba say after seeing Solomon's wisdom and prosperity with her own eyes?",
+      "options": [
+        "“Indeed, not even half was told to me.”",
+        "“The reports in my land were exaggerated.”",
+        "“My own kingdom is greater than yours.”"
+      ],
+      "answer": 0,
+      "reference": "1 Kings 10:7",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Indeed, not even half was told to me. Your wisdom and prosperity have far exceeded the report I heard."
+      },
+      "why": "She came to test Solomon with hard questions and left marveling and blessing the LORD."
+    },
+    {
+      "id": "1-kings-08",
+      "chapter": 11,
+      "question": "What turned Solomon's heart away from wholehearted devotion to the LORD in his old age?",
+      "options": [
+        "His foreign wives turned his heart after other gods",
+        "A famine drove him to Egypt",
+        "His army commanders rebelled"
+      ],
+      "answer": 0,
+      "reference": "1 Kings 11:4",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "For when Solomon grew old, his wives turned his heart after other gods, and he was not wholeheartedly devoted to the LORD his God, as his father David had been."
+      },
+      "why": "Small compromises in marriage and worship gradually divided Solomon's heart."
+    },
+    {
+      "id": "1-kings-09",
+      "chapter": 12,
+      "question": "Whose advice did Rehoboam follow at Shechem, causing ten tribes to break away?",
+      "options": [
+        "The elders who had served Solomon",
+        "The young men who had grown up with him",
+        "The prophet Ahijah"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 12:14",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "and spoke to them as the young men had advised, saying, “Whereas my father made your yoke heavy, I will add to your yoke."
+      },
+      "why": "Rehoboam rejected the elders' call to servant leadership and threatened harsher burdens instead."
+    },
+    {
+      "id": "1-kings-10",
+      "chapter": 12,
+      "question": "Where did Jeroboam set up his two golden calves in the northern kingdom?",
+      "options": [
+        "Samaria and Jezreel",
+        "Bethel and Dan",
+        "Hebron and Shiloh"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 12:29",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 29,
+        "verseEnd": 29,
+        "quote": "One calf he set up in Bethel, and the other in Dan."
+      },
+      "why": "Jeroboam placed shrines at the southern and northern ends of his kingdom so people would not go up to Jerusalem."
+    },
+    {
+      "id": "1-kings-11",
+      "chapter": 17,
+      "question": "How did the LORD feed Elijah while he hid by the Brook of Kerith?",
+      "options": [
+        "Ravens brought him bread and meat morning and evening",
+        "Shepherds shared their flocks with him",
+        "Manna fell on the ground each dawn"
+      ],
+      "answer": 0,
+      "reference": "1 Kings 17:6",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "The ravens would bring him bread and meat in the morning and evening, and he would drink from the brook."
+      },
+      "why": "God cared for His prophet daily in the wilderness even during a severe drought."
+    },
+    {
+      "id": "1-kings-12",
+      "chapter": 18,
+      "question": "After fire from the LORD consumed Elijah's offering on Mount Carmel, what did the people cry out?",
+      "options": [
+        "“Elijah is our king!”",
+        "“The LORD, He is God! The LORD, He is God!”",
+        "“Let us rebuild the Temple!”"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 18:39",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 39,
+        "verseEnd": 39,
+        "quote": "When all the people saw this, they fell facedown and said, “The LORD, He is God! The LORD, He is God!”"
+      },
+      "why": "The undeniable answer by fire turned the people's hearts back to confess the LORD alone."
+    },
+    {
+      "id": "1-kings-13",
+      "chapter": 19,
+      "question": "At Mount Horeb, after the wind, earthquake, and fire, how did the LORD speak to Elijah?",
+      "options": [
+        "In a booming thunderclap",
+        "In a still, small voice",
+        "Through a written tablet"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 19:12",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "After the earthquake there was a fire, but the LORD was not in the fire. And after the fire came a still, small voice."
+      },
+      "why": "God met an exhausted, discouraged prophet not with spectacle but with a quiet, steady word."
+    },
+    {
+      "id": "1-kings-14",
+      "chapter": 21,
+      "question": "Why did Naboth refuse to sell or trade his vineyard in Jezreel to King Ahab?",
+      "options": [
+        "He wanted a higher price",
+        "It was the ancestral inheritance of his fathers",
+        "He had already promised it to Elijah"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 21:3",
+      "proof": {
+        "chapter": 21,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "But Naboth replied, “The LORD forbid that I should give you the inheritance of my fathers.”"
+      },
+      "why": "Under God's law, family land in Israel was a sacred trust meant to stay within the family line."
+    },
+    {
+      "id": "1-kings-15",
+      "chapter": 22,
+      "question": "How was disguised King Ahab fatally wounded in the battle at Ramoth-gilead?",
+      "options": [
+        "In single combat with the king of Aram",
+        "A man drew his bow at random and struck him between the joints of his armor",
+        "His chariot overturned on a rocky slope"
+      ],
+      "answer": 1,
+      "reference": "1 Kings 22:34",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 34,
+        "verseEnd": 34,
+        "quote": "However, a certain man drew his bow without taking special aim, and he struck the king of Israel between the joints of his armor."
+      },
+      "why": "Ahab's disguise could not outrun the word the LORD had spoken through Micaiah."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "solomon-wisdom",
+      "title": "Solomon's Rise & Wisdom",
+      "chapterStart": 1,
+      "chapterEnd": 4,
+      "lastSceneId": "1-kings-solomons-wisdom-and-splendor",
+      "questions": [
+        {
+          "id": "1-kings-cp1-01",
+          "chapter": 1,
+          "question": "Which of David's sons exalted himself saying, “I will be king!” before Solomon was anointed?",
+          "options": [
+            "Adonijah",
+            "Absalom",
+            "Amnon"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "At that time Adonijah, David’s son by Haggith, began to exalt himself, saying, “I will be king!”"
+          },
+          "why": "Adonijah tried to claim the throne without David's blessing, prompting Nathan and Bathsheba to act."
+        },
+        {
+          "id": "1-kings-cp1-02",
+          "chapter": 2,
+          "question": "In David's final charge, what did he urge Solomon to keep so he would prosper?",
+          "options": [
+            "The charge of the LORD his God as written in the Law of Moses",
+            "A treaty with Egypt",
+            "A secret treasury in Hebron"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 2:3",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "And keep the charge of the LORD your God to walk in His ways and to keep His statutes, commandments, ordinances, and decrees, as written in the Law of Moses"
+          },
+          "why": "David reminded Solomon that true royal strength begins with faithful obedience to God's word."
+        },
+        {
+          "id": "1-kings-cp1-03",
+          "chapter": 2,
+          "question": "How many years in total did David reign over Israel?",
+          "options": [
+            "Twenty years",
+            "Forty years",
+            "Fifty years"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 2:11",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "The length of David’s reign over Israel was forty years—seven years in Hebron and thirty-three years in Jerusalem."
+          },
+          "why": "David reigned seven years in Hebron and thirty-three years in Jerusalem before resting with his fathers."
+        },
+        {
+          "id": "1-kings-cp1-04",
+          "chapter": 3,
+          "question": "Where did the LORD appear to Solomon in a dream by night and say, “Ask, and I will give it to you!”?",
+          "options": [
+            "Gibeon",
+            "Shiloh",
+            "Carmel"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 3:5",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "One night at Gibeon the LORD appeared to Solomon in a dream, and God said, “Ask, and I will give it to you!”"
+          },
+          "why": "Gibeon was the great high place where Solomon had offered sacrifices at the start of his reign."
+        },
+        {
+          "id": "1-kings-cp1-05",
+          "chapter": 4,
+          "question": "Alongside three thousand proverbs, how many songs did Solomon write?",
+          "options": [
+            "One hundred fifty",
+            "Five hundred",
+            "A thousand and five"
+          ],
+          "answer": 2,
+          "reference": "1 Kings 4:32",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 32,
+            "verseEnd": 32,
+            "quote": "Solomon composed three thousand proverbs, and his songs numbered a thousand and five."
+          },
+          "why": "Solomon's God-given wisdom reached into poetry, music, and the study of the natural world."
+        }
+      ]
+    },
+    {
+      "id": "temple-and-splendor",
+      "title": "The Temple & Splendor",
+      "chapterStart": 5,
+      "chapterEnd": 11,
+      "lastSceneId": "1-kings-solomons-heart-turns",
+      "questions": [
+        {
+          "id": "1-kings-cp2-01",
+          "chapter": 5,
+          "question": "From which region did Solomon request cedar timber for building the Temple?",
+          "options": [
+            "Lebanon",
+            "Moab",
+            "Edom"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 5:6",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Now therefore, order that cedars of Lebanon be cut down for me."
+          },
+          "why": "King Hiram of Tyre supplied famed Lebanon cedars and skilled builders for the Temple."
+        },
+        {
+          "id": "1-kings-cp2-02",
+          "chapter": 6,
+          "question": "In which year of Solomon's reign did he begin building the house of the LORD?",
+          "options": [
+            "The first year",
+            "The fourth year",
+            "The twelfth year"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 6:1",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "in the fourth year of Solomon’s reign over Israel, in the month of Ziv, the second month, he began to build the house of the LORD."
+          },
+          "why": "Solomon began the Temple in his fourth year and finished it seven years later."
+        },
+        {
+          "id": "1-kings-cp2-03",
+          "chapter": 8,
+          "question": "In his dedication prayer, what did Solomon acknowledge about the heavens and the Temple?",
+          "options": [
+            "The highest heavens cannot contain God, much less the Temple",
+            "God would live only inside Jerusalem's walls",
+            "The Temple was larger than heaven"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 8:27",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 27,
+            "verseEnd": 27,
+            "quote": "The heavens, even the highest heavens, cannot contain You, much less this temple I have built."
+          },
+          "why": "Solomon knew the Temple was a gracious meeting place for God's Name, never a box that could contain Him."
+        },
+        {
+          "id": "1-kings-cp2-04",
+          "chapter": 9,
+          "question": "When the LORD appeared to Solomon a second time, what did He promise to put in the Temple forever?",
+          "options": [
+            "A golden ark",
+            "His Name, His eyes, and His heart",
+            "An eternal army"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 9:3",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "I have consecrated this temple, which you have built, by putting My Name there forever; My eyes and My heart will be there for all time."
+          },
+          "why": "God welcomed Solomon's prayer while also warning him to remain faithful."
+        },
+        {
+          "id": "1-kings-cp2-05",
+          "chapter": 10,
+          "question": "Why did the Queen of Sheba travel to Jerusalem to meet Solomon?",
+          "options": [
+            "To test him with difficult questions after hearing of his fame",
+            "To collect tribute from Judah",
+            "To flee a war in her homeland"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 10:1",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Now when the queen of Sheba heard about the fame of Solomon concerning the name of the LORD, she came to test him with difficult questions."
+          },
+          "why": "She heard of Solomon's wisdom in connection with the LORD's name and came to see for herself."
+        }
+      ]
+    },
+    {
+      "id": "divided-kingdom",
+      "title": "The Divided Kingdom & Elijah's Rise",
+      "chapterStart": 12,
+      "chapterEnd": 18,
+      "lastSceneId": "1-kings-elijah-on-mount-carmel",
+      "questions": [
+        {
+          "id": "1-kings-cp3-01",
+          "chapter": 12,
+          "question": "To which city did Rehoboam go where all Israel had gathered to make him king?",
+          "options": [
+            "Shechem",
+            "Beersheba",
+            "Jericho"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 12:1",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Then Rehoboam went to Shechem, for all Israel had gone there to make him king."
+          },
+          "why": "Shechem in the central hill country was the historic assembly place where the northern tribes met Rehoboam."
+        },
+        {
+          "id": "1-kings-cp3-02",
+          "chapter": 16,
+          "question": "Which king bought the hill of Samaria from Shemer and built the city of Samaria?",
+          "options": [
+            "Omri",
+            "Jeroboam",
+            "Asa"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 16:24",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "He bought the hill of Samaria from Shemer for two talents of silver and built a city there, calling it Samaria after the name of Shemer, who had owned the hill."
+          },
+          "why": "Omri established Samaria as the fortified northern capital that Ahab later expanded."
+        },
+        {
+          "id": "1-kings-cp3-03",
+          "chapter": 17,
+          "question": "What happened to the widow of Zarephath's jar of flour and jug of oil during the drought?",
+          "options": [
+            "They spoiled after three days",
+            "They were not exhausted and did not run dry",
+            "They turned into silver"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 17:16",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "The jar of flour was not exhausted and the jug of oil did not run dry, according to the word that the LORD had spoken through Elijah."
+          },
+          "why": "God provided daily for the widow, her son, and Elijah throughout the famine."
+        },
+        {
+          "id": "1-kings-cp3-04",
+          "chapter": 18,
+          "question": "How many prophets of the LORD did Obadiah hide in caves when Jezebel hunted them?",
+          "options": [
+            "Twelve",
+            "Fifty",
+            "A hundred"
+          ],
+          "answer": 2,
+          "reference": "1 Kings 18:4",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Obadiah had taken a hundred prophets and hidden them, fifty men per cave, providing them with food and water."
+          },
+          "why": "Obadiah quietly risked his life inside Ahab's palace to protect God's faithful servants."
+        },
+        {
+          "id": "1-kings-cp3-05",
+          "chapter": 18,
+          "question": "On Mount Carmel, what did the fire of the LORD consume when it fell from heaven?",
+          "options": [
+            "Only the wood",
+            "The sacrifice, wood, stones, dust, and the water in the trench",
+            "Only the prophets of Baal's altar"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 18:38",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 38,
+            "verseEnd": 38,
+            "quote": "Then the fire of the LORD fell and consumed the sacrifice, the wood, the stones, and the dust, and it licked up the water in the trench."
+          },
+          "why": "Even the water-soaked altar and trench were completely consumed, leaving no doubt who answered."
+        }
+      ]
+    },
+    {
+      "id": "horeb-to-ramoth",
+      "title": "Horeb, Naboth & Micaiah",
+      "chapterStart": 19,
+      "chapterEnd": 22,
+      "lastSceneId": "1-kings-micaiah-and-ahabs-death",
+      "questions": [
+        {
+          "id": "1-kings-cp4-01",
+          "chapter": 19,
+          "question": "How long did Elijah walk on the strength of the food the angel gave him to reach Mount Horeb?",
+          "options": [
+            "Seven days and nights",
+            "Forty days and forty nights",
+            "Three months"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 19:8",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "And strengthened by that food, he walked forty days and forty nights until he reached Horeb, the mountain of God."
+          },
+          "why": "God sustained Elijah across the wilderness all the way to the mountain where Moses had met Him."
+        },
+        {
+          "id": "1-kings-cp4-02",
+          "chapter": 19,
+          "question": "When Elijah felt completely alone, how many faithful Israelites did the LORD say He had reserved?",
+          "options": [
+            "Seven hundred",
+            "Seven thousand",
+            "Seventy thousand"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 19:18",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Nevertheless, I have reserved seven thousand in Israel—all whose knees have not bowed to Baal and whose mouths have not kissed him.”"
+          },
+          "why": "God reassured Elijah that His faithful remnant was far larger than Elijah could see."
+        },
+        {
+          "id": "1-kings-cp4-03",
+          "chapter": 19,
+          "question": "What was Elisha doing when Elijah passed by and threw his cloak around him?",
+          "options": [
+            "Tending sheep on Mount Carmel",
+            "Plowing with twelve teams of oxen",
+            "Harvesting grapes in Jezreel"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 19:19",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "He was plowing with twelve teams of oxen, and he was with the twelfth team. Elijah passed by him and threw his cloak around him."
+          },
+          "why": "Elisha was working in the fields of Abel-meholah when God called him to become Elijah's successor."
+        },
+        {
+          "id": "1-kings-cp4-04",
+          "chapter": 22,
+          "question": "What did King Jehoshaphat urge Ahab to do before marching to battle at Ramoth-gilead?",
+          "options": [
+            "Inquire first for the word of the LORD",
+            "Send gifts to the king of Aram",
+            "Wait until spring"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 22:5",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "But Jehoshaphat also said to the king of Israel, “Please inquire first for the word of the LORD.”"
+          },
+          "why": "Jehoshaphat was not satisfied with flattering court prophets and asked for a true prophet of the LORD."
+        },
+        {
+          "id": "1-kings-cp4-05",
+          "chapter": 22,
+          "question": "What did Micaiah swear he would speak before King Ahab despite pressure to flatter the king?",
+          "options": [
+            "Whatever the elders approved",
+            "Whatever the LORD tells him",
+            "Only words of peace"
+          ],
+          "answer": 1,
+          "reference": "1 Kings 22:14",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "But Micaiah said, “As surely as the LORD lives, I will speak whatever the LORD tells me.”"
+          },
+          "why": "Micaiah chose faithfulness to God's word even when it meant imprisonment."
+        }
+      ]
+    }
+  ]
+}

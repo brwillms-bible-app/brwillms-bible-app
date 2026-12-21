@@ -6,6 +6,7 @@ import { createPortal } from "react-dom";
 import { artSrcSet } from "@/lib/artSrcSet";
 import { trapTabKey } from "@/lib/unlockReveal";
 import type { InlineSceneHeading, InlineSceneStyle } from "@/lib/inlineSceneHeadings";
+import { STUDY_SCENE_SELECT_EVENT } from "@/components/ChapterStudyContext";
 
 /**
  * Inline scene subheadings prototype (all 8 built books), three trio directions selectable with ?style=:

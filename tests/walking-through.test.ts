@@ -25,25 +25,20 @@ describe("Walking through [Book] heading", () => {
     const books = bookDataFiles();
     expect(books.map((b) => b.slug).sort()).toEqual(["1-chronicles","1-corinthians","1-john","1-kings","1-peter","1-samuel","1-thessalonians","1-timothy","2-chronicles","2-corinthians","2-john","2-kings","2-peter","2-samuel","2-thessalonians","2-timothy","3-john","acts","amos","colossians","daniel","deuteronomy","ecclesiastes","ephesians","esther","exodus","ezekiel","ezra","galatians","genesis","habakkuk","haggai","hebrews","hosea","isaiah","james","jeremiah","job","joel","john","jonah","joshua","jude","judges","lamentations","leviticus","luke","malachi","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","philemon","philippians","proverbs","psalms","revelation","romans","ruth","song-of-solomon","titus","zechariah","zephaniah"]);
     for (const book of books) {
-      const expected =
-        book.name === "Psalms"
-          ? "Walking through Psalms"
-          : book.name === "Song of Solomon"
-            ? "Walking through the Song of Solomon"
-            : `Walking through the book of ${book.name}`;
+      const expected = book.name;
       expect(walkingThroughTitle(book.name)).toBe(expected);
     }
-    expect(walkingThroughTitle("Genesis")).toBe("Walking through the book of Genesis");
-    expect(walkingThroughTitle("John")).toBe("Walking through the book of John");
-    expect(walkingThroughTitle("Exodus")).toBe("Walking through the book of Exodus");
-    expect(walkingThroughTitle("Luke")).toBe("Walking through the book of Luke");
-    expect(walkingThroughTitle("1 Kings")).toBe("Walking through the book of 1 Kings");
+    expect(walkingThroughTitle("Genesis")).toBe("Genesis");
+    expect(walkingThroughTitle("John")).toBe("John");
+    expect(walkingThroughTitle("Exodus")).toBe("Exodus");
+    expect(walkingThroughTitle("Luke")).toBe("Luke");
+    expect(walkingThroughTitle("1 Kings")).toBe("1 Kings");
   });
 
   it("uses only the book name, with no chapter number", () => {
     expect(walkingThroughTitle("Genesis")).not.toMatch(/Chapter/);
     const helper = src("src/lib/walkingThrough.ts");
-    expect(helper).toContain("Walking through the book of ${name}");
+    expect(helper).toContain("return bookName.trim();");
     expect(helper).not.toMatch(/chapter/i);
     const component = src("src/components/book/WalkingThrough.tsx");
     expect(component).toContain("walkingThroughTitle(bookName)");
@@ -57,7 +52,7 @@ describe("Walking through [Book] heading", () => {
       .filter((b): b is BookIndex => Boolean(b));
     expect(indexed).toHaveLength(6);
     for (const book of indexed) {
-      expect(walkingThroughTitle(book.name)).toBe(`Walking through the book of ${book.name}`);
+      expect(walkingThroughTitle(book.name)).toBe(book.name);
     }
   });
 

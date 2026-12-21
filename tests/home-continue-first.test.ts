@@ -117,21 +117,20 @@ describe("Home Continue-first: layout order and no second hero", () => {
       "<ContinueListeningBar",
       "<TodayReadingCard",
       "<HomeContinueCard",
-      "<HomeQuickLinks",
       "<FirstVisitChoice",
       "<HomeVerseCard",
+      "<HomeCommandCenter",
       "<HomeDashboard",
     ].map((token) => focus.indexOf(token));
     expect(order.every((i) => i > -1)).toBe(true);
     expect(focus).not.toContain("BrowseAllScenes");
-    // TodayReadingCard and HomeContinueCard are alternatives in one slot; the rest are strictly ordered.
-    const [listen, today, resume, links, choice, verse, dash] = order;
+    const [listen, today, resume, choice, verse, cc, dash] = order;
     expect(listen).toBeLessThan(today!);
     expect(today).toBeLessThan(resume!);
-    expect(resume).toBeLessThan(links!);
-    expect(links).toBeLessThan(choice!);
+    expect(resume).toBeLessThan(choice!);
     expect(choice).toBeLessThan(verse!);
-    expect(verse).toBeLessThan(dash!);
+    expect(verse).toBeLessThan(cc!);
+    expect(cc).toBeLessThan(dash!);
   });
 
   it("progress and the Go to panel are on the page lower down, and Quick settings live only in Settings", () => {

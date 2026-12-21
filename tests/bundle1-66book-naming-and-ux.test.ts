@@ -61,15 +61,15 @@ describe("All-66-book naming & header consistency (Bundle 1)", () => {
   });
 
   it("produces natural Walking through... headers for all 66 books", () => {
-    expect(walkingThroughTitle("Psalms")).toBe("Walking through Psalms");
-    expect(walkingThroughTitle("Song of Solomon")).toBe("Walking through the Song of Solomon");
-    expect(walkingThroughTitle("Genesis")).toBe("Walking through the book of Genesis");
+    expect(walkingThroughTitle("Psalms")).toBe("Psalms");
+    expect(walkingThroughTitle("Song of Solomon")).toBe("Song of Solomon");
+    expect(walkingThroughTitle("Genesis")).toBe("Genesis");
     for (const book of allBooks) {
       const title = walkingThroughTitle(book.name);
       expect(title).not.toContain("book of Psalms");
       expect(title).not.toContain("book of Song of Solomon");
       expect(title).not.toContain("Song of Songs");
-      expect(title.startsWith("Walking through ")).toBe(true);
+      expect(title).toBe(book.name);
     }
   });
 });

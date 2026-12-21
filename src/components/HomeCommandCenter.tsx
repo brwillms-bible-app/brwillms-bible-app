@@ -1,0 +1,399 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState, type ReactNode } from "react";
+import { artSrcSet } from "@/lib/artSrcSet";
+import { homePaintingStrip } from "@/lib/meetJesusRail";
+import { OT_BOOKS } from "@/lib/otBooks";
+import { NT_BOOKS } from "@/lib/ntBooks";
+import { BOOKS } from "@/lib/bible/books";
+import { FEELING_STATES } from "@/lib/feelingFinder/states";
+import { HomeContinueCard, useContinueChoice } from "@/components/ContinueCard";
+import { ContinueListeningBar } from "@/components/ContinueListeningBar";
+import { HomeVerseCard } from "@/components/HomeVerseCard";
+import { TodayReadingCard } from "@/components/plans/TodayReadingCard";
+import { useReadingPlan } from "@/components/plans/useReadingPlan";
+import { FALLBACK_FIRST_SCENE, type ActiveBook } from "@/lib/activeBook";
+import { BookSwitcherTrigger } from "@/components/book/BookSwitcher";
+
+interface PickerBook {
+  slug: string;
+  name: string;
+  section: string;
+  synopsis: string;
+  testament: "ot" | "nt";
+  chapters: number;
+}
+
+function chapterCountFor(name: string): number {
+  const canonical = name === "Psalms" ? "Psalm" : name;
+  const found = BOOKS.find(
+    (b) => b.name.toLowerCase() === canonical.toLowerCase() || b.name.toLowerCase() === name.toLowerCase(),
+  );
+  return found?.chapterVerses.length ?? 1;
+}
+
+const ALL_PICKER_BOOKS: PickerBook[] = [
+  ...OT_BOOKS.map((b) => ({
+    slug: b.slug,
+    name: b.name,
+    section: b.section,
+    synopsis: b.synopsis,
+    testament: "ot" as const,
+    chapters: chapterCountFor(b.name),
+  })),
+  ...NT_BOOKS.map((b) => ({
+    slug: b.slug,
+    name: b.name,
+    section: b.section,
+    synopsis: b.synopsis,
+    testament: "nt" as const,
+    chapters: chapterCountFor(b.name),
+  })),
+];
+
+const FEATURED_FEELING_IDS = [
+  "anxious",
+  "grief",
+  "lonely",
+  "tired",
+  "guidance",
+  "grateful",
+  "hopeless",
+  "afraid",
+];
+
+export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; dailySlot?: ReactNode }) {
+  const scenes = useMemo(() => homePaintingStrip(), []);
+  const [activeSceneIdx, setActiveSceneIdx] = useState(0);
+  const activeScene = scenes[activeSceneIdx] ?? scenes[0];
+
+  const [testament, setTestament] = useState<"ot" | "nt">("ot");
+  const [query, setQuery] = useState("");
+  const [selectedSlug, setSelectedSlug] = useState<string>("genesis");
+
+  const featuredFeelings = useMemo(() => {
+    const picked = FEATURED_FEELING_IDS.map((id) => FEELING_STATES.find((s) => s.id === id)).filter(
+      (s): s is (typeof FEELING_STATES)[number] => Boolean(s),
+    );
+    return picked.length >= 4 ? picked : FEELING_STATES.slice(0, 6);
+  }, []);
+  const [activeFeelingId, setActiveFeelingId] = useState<string>(featuredFeelings[0]?.id ?? "grief");
+  const activeFeeling =
+    featuredFeelings.find((f) => f.id === activeFeelingId) ?? featuredFeelings[0];
+
+  const filteredBooks = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (q) {
+      return ALL_PICKER_BOOKS.filter(
+        (b) =>
+          b.name.toLowerCase().includes(q) ||
+          b.section.toLowerCase().includes(q) ||
+          (q.includes("song of songs") && b.slug === "song-of-solomon") ||
+          (q.includes("canticles") && b.slug === "song-of-solomon"),
+      );
+    }
+    return ALL_PICKER_BOOKS.filter((b) => b.testament === testament);
+  }, [query, testament]);
+
+  const selectedBook =
+    ALL_PICKER_BOOKS.find((b) => b.slug === selectedSlug) ??
+    filteredBooks[0] ??
+    ALL_PICKER_BOOKS[0];
+
+  const previewChapters = useMemo(() => {
+    const total = selectedBook.chapters;
+    const cap = Math.min(total, 24);
+    return Array.from({ length: cap }, (_, i) => i + 1);
+  }, [selectedBook]);
+
+  const { ready: planReady, todayReading } = useReadingPlan();
+  const planActive =
+    planReady &&
+    (todayReading.kind === "today" ||
+      todayReading.kind === "keep-reading" ||
+      todayReading.kind === "finished");
+  const continueChoice = useContinueChoice(book.firstScene ?? FALLBACK_FIRST_SCENE);
+
+  const feelingPassage = activeFeeling?.passages[0];
+  const feelingPassageHref = feelingPassage
+    ? `/book/${feelingPassage.book.toLowerCase().replace(/^psalm$/, "psalms").replace(/\s+/g, "-")}/${feelingPassage.chapter}?from=home`
+    : "/on-your-mind";
+
+  return (
+    <div className="b3-home-cc" data-testid="home-command-center">
+      {/* Row 1: Daily Workspace + Interactive Painted Story Switcher */}
+      <section className="b3-home-row-top" aria-label="Daily workspace">
+        {/* Left: Continue Reading / Today's Plan + Verse of the Day */}
+        <div className="b3-home-card b3-home-daily">
+          <div className="b3-home-card-head">
+            <span className="b3-home-eyebrow">Your Daily Workspace</span>
+            <h2 className="b3-home-heading">Walk through Scripture at your own pace</h2>
+          </div>
+
+          {dailySlot ?? (
+            <>
+              <ContinueListeningBar />
+              {planActive ? (
+                <div className="b3-home-resume" data-testid="home-today">
+                  <TodayReadingCard />
+                </div>
+              ) : continueChoice.kind !== "start" && book.firstScene ? (
+                <div className="b3-home-resume" data-testid="home-continue">
+                  <HomeContinueCard fallback={book.firstScene} />
+                </div>
+              ) : (
+                <div className="b3-home-start-box" data-testid="home-hero">
+                  <p className="b3-home-lead">
+                    Open any chapter in the Study Dashboard—read Scripture beside live paintings, interactive maps,
+                    people, historical witnesses, and quick quizzes.
+                  </p>
+                  <div className="b3-home-cta-row">
+                    <Link href="/book/genesis/1?from=home" className="b3-btn-primary">
+                      Open Genesis 1
+                    </Link>
+                    <Link href="/plans" className="b3-btn-secondary">
+                      Start a Reading Plan
+                    </Link>
+                  </div>
+                </div>
+              )}
+              <div className="b3-home-votd-wrap">
+                <HomeVerseCard />
+              </div>
+            </>
+          )}
+        </div>
+
+        {/* Right: Live Interactive Painted Story Switcher */}
+        {activeScene ? (
+          <div className="b3-home-card b3-home-story" data-testid="home-painting-strip">
+            <div className="b3-home-card-head b3-home-story-head">
+              <div>
+                <span className="b3-home-eyebrow">Meet Jesus · 7 Painted Stories</span>
+                <h2 className="b3-home-heading">{activeScene.title}</h2>
+              </div>
+              <span className="b3-home-story-ref">{activeScene.passage}</span>
+            </div>
+
+            <div className="b3-home-stage">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={activeScene.image}
+                srcSet={artSrcSet(activeScene.image)}
+                sizes="(min-width: 1200px) 640px, 94vw"
+                alt={"Illustration: " + activeScene.title}
+                className="b3-home-stage-img"
+              />
+            </div>
+
+            <div className="b3-home-cta-row b3-home-story-actions">
+              <Link
+                href={"/scene/" + activeScene.id + "?from=%2F"}
+                className="b3-btn-primary"
+                data-testid={"home-strip-" + activeScene.id}
+              >
+                Read &amp; Listen
+              </Link>
+              <Link href="/meet-jesus" className="b3-btn-secondary">
+                All 7 scenes →
+              </Link>
+            </div>
+
+            <div className="b3-home-scene-picker" role="tablist" aria-label="Choose a painted story">
+              {scenes.map((scene, idx) => {
+                const isSelected = idx === activeSceneIdx;
+                return (
+                  <button
+                    key={scene.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    className={"b3-home-scene-chip" + (isSelected ? " is-active" : "")}
+                    onClick={() => setActiveSceneIdx(idx)}
+                    data-testid={"home-story-pick-" + scene.id}
+                  >
+                    {scene.title}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ) : null}
+      </section>
+
+      {/* Row 2: Live Book & Chapter Picker + Interactive "What's on your mind?" & Shortcuts */}
+      <section className="b3-home-row-mid" aria-label="Bible launcher and guided help">
+        {/* Left: Live Book & Chapter Picker */}
+        <div className="b3-home-card b3-home-picker" data-testid="home-book-picker">
+          <div className="b3-home-card-head b3-home-picker-head">
+            <div>
+              <span className="b3-home-eyebrow">All 66 Books</span>
+              <h2 className="b3-home-heading">Jump into any chapter</h2>
+            </div>
+            <BookSwitcherTrigger bookName={null} className="b3-btn-ghost" testId="home-link-choose-book">
+              All 66 list
+            </BookSwitcherTrigger>
+          </div>
+
+          <div className="b3-picker-controls">
+            <div className="b3-picker-tabs" role="tablist" aria-label="Testament">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={testament === "ot" && !query.trim()}
+                className={"b3-picker-tab" + (testament === "ot" && !query.trim() ? " is-active" : "")}
+                onClick={() => {
+                  setTestament("ot");
+                  setQuery("");
+                }}
+              >
+                Old Testament (39)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={testament === "nt" && !query.trim()}
+                className={"b3-picker-tab" + (testament === "nt" && !query.trim() ? " is-active" : "")}
+                onClick={() => {
+                  setTestament("nt");
+                  setQuery("");
+                }}
+              >
+                New Testament (27)
+              </button>
+            </div>
+            <input
+              type="search"
+              className="b3-picker-search"
+              placeholder="Filter books (e.g. Romans, Psalms, Song of Solomon)..."
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              aria-label="Filter 66 Bible books"
+              data-testid="home-book-filter"
+            />
+          </div>
+
+          <div className="b3-picker-split">
+            <div className="b3-picker-book-list" role="listbox" aria-label="Bible books">
+              {filteredBooks.map((b) => {
+                const isSelected = b.slug === selectedBook.slug;
+                return (
+                  <button
+                    key={b.slug}
+                    type="button"
+                    role="option"
+                    aria-selected={isSelected}
+                    className={"b3-picker-book-pill" + (isSelected ? " is-active" : "")}
+                    onClick={() => setSelectedSlug(b.slug)}
+                  >
+                    {b.name}
+                  </button>
+                );
+              })}
+              {filteredBooks.length === 0 ? (
+                <p className="b3-pane-muted">No matching books found.</p>
+              ) : null}
+            </div>
+
+            <div className="b3-picker-preview" data-testid="home-book-preview">
+              <div className="b3-picker-preview-head">
+                <div>
+                  <span className="b3-home-eyebrow">{selectedBook.section}</span>
+                  <h3 className="b3-picker-preview-title">{selectedBook.name}</h3>
+                </div>
+                <Link href={"/book/" + selectedBook.slug} className="b3-inline-action">
+                  Overview →
+                </Link>
+              </div>
+              <p className="b3-picker-preview-desc">{selectedBook.synopsis}</p>
+              <div className="b3-picker-ch-grid" aria-label={selectedBook.name + " chapters"}>
+                {previewChapters.map((c) => (
+                  <Link
+                    key={c}
+                    href={"/book/" + selectedBook.slug + "/" + c + "?from=home"}
+                    className="b3-picker-ch-pill"
+                  >
+                    {c}
+                  </Link>
+                ))}
+                {selectedBook.chapters > 24 ? (
+                  <Link href={"/book/" + selectedBook.slug} className="b3-picker-ch-more">
+                    +{selectedBook.chapters - 24} more
+                  </Link>
+                ) : null}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Right: Interactive "What's on your mind?" + Workspace Shortcuts */}
+        <div className="b3-home-card b3-home-feelings">
+          <div className="b3-home-card-head">
+            <span className="b3-home-eyebrow">Pastoral Guide</span>
+            <h2 className="b3-home-heading">What&apos;s on your mind today?</h2>
+          </div>
+
+          <div className="b3-feeling-chips" role="tablist" aria-label="Choose how you feel">
+            {featuredFeelings.map((state) => {
+              const isSelected = state.id === activeFeeling?.id;
+              return (
+                <button
+                  key={state.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  className={"b3-feeling-chip" + (isSelected ? " is-active" : "")}
+                  onClick={() => setActiveFeelingId(state.id)}
+                  data-testid={"home-feeling-" + state.id}
+                >
+                  {state.label}
+                </button>
+              );
+            })}
+          </div>
+
+          {activeFeeling && feelingPassage ? (
+            <div className="b3-feeling-preview" data-testid="home-feeling-preview">
+              <p className="b3-feeling-lead">{feelingPassage.leadIn}</p>
+              <blockquote className="b3-feeling-quote">
+                &ldquo;{feelingPassage.verses.map((v) => v.text).join(" ")}&rdquo;
+                <footer>— {feelingPassage.reference}</footer>
+              </blockquote>
+              <p className="b3-feeling-reflection">{activeFeeling.reflection}</p>
+              <div className="b3-home-cta-row">
+                <Link href={feelingPassageHref} className="b3-btn-secondary">
+                  Read in context
+                </Link>
+                <Link href="/on-your-mind" className="b3-inline-action" data-testid="home-link-on-your-mind">
+                  Full guide &amp; crisis care →
+                </Link>
+              </div>
+            </div>
+          ) : null}
+
+          <nav className="b3-home-shortcuts" aria-label="Explore workspaces" data-testid="home-quick-links">
+            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps">
+              Maps
+            </Link>
+            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans">
+              Reading plans
+            </Link>
+            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes">
+              Quizzes
+            </Link>
+            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link">
+              Timeline
+            </Link>
+            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album">
+              My Album
+            </Link>
+            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress">
+              Progress
+            </Link>
+          </nav>
+        </div>
+      </section>
+    </div>
+  );
+}

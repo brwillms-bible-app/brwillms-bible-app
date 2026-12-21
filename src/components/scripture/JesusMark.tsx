@@ -115,15 +115,13 @@ export function DivineSpeechLegend({
     <p className="speech-red-letter-note" data-testid="red-letter-legend">
       {hasLord ? (
         <>
-          * The LORD&apos;s words appear in <span className="speech-red-letter">bold blue</span>, marked with a small ring
-          of light.
+          * The LORD&apos;s words appear in <span className="speech-red-letter">warm crimson</span>, marked with a small ring of light.
         </>
       ) : null}
       {hasLord && hasJesus ? " " : null}
       {hasJesus ? (
         <span data-testid="jesus-legend">
-          * Jesus&apos; words appear in <span className="speech-red-letter">bold blue</span>, marked with a small gold
-          cross and His picture.
+          * Jesus&apos; words appear in <span className="speech-red-letter">warm crimson</span>, marked with a small gold cross and His picture.
         </span>
       ) : null}
       {(hasLord || hasJesus) && hasWord ? " " : null}

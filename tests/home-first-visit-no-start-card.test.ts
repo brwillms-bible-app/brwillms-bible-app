@@ -35,7 +35,7 @@ describe("Home first visit: no competing Genesis Start here card (Barry, Dec 19,
   it("hides both the Start card and the active-book start CTA while the continue choice is start", () => {
     const focus = src("src/components/HomeStoryFocus.tsx");
     expect(focus).toMatch(
-      /planActive \? \(\s*<div className="home-continue" data-testid="home-today">\s*<TodayReadingCard \/>\s*<\/div>\s*\) : continueChoice\.kind === "start" \? \([\s\S]*?null\s*\) : book\.firstScene \? \(/,
+      /planActive \? \(\s*<div className="home-continue" data-testid="home-today">\s*<TodayReadingCard \/>\s*<\/div>\s*\) : continueChoice\.kind === "start" \? \([\s\S]*?data-testid="home-hero"[\s\S]*?\) : book\.firstScene \? \(/,
     );
     // The start guard comes before the firstScene and home-active-head branches.
     const guard = focus.indexOf('continueChoice.kind === "start" ? (');

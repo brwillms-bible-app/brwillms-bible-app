@@ -75,12 +75,10 @@ describe("clean Home bottom (trio recommendation, Dec 19 2026)", () => {
 
   it("keeps the hero, painted scenes, continue cards, quick links, verse card and progress", () => {
     for (const kept of [
-      "<HomeFirstVisitHero",
-      "<HomePaintingStrip",
+      "<HomeCommandCenter",
       "<ContinueListeningBar",
       "<HomeContinueCard",
       "<TodayReadingCard",
-      "<HomeQuickLinks",
       "<HomeVerseCard",
       "<HomeDashboard",
     ]) {

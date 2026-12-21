@@ -26,6 +26,7 @@ import "./back-navigation.css";
 import "./map-dashboard.css";
 import "./bundle1-ux.css";
 import "./bundle2-bigscreen.css";
+import "./dashboard-redesign.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";

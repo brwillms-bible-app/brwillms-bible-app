@@ -19,9 +19,8 @@ import { EndOfBookCard } from "@/components/EndOfBookCard";
 import { endOfBookForChapter } from "@/lib/endOfBook";
 import { paletteForBookSlug } from "@/lib/palette";
 import { readBackTarget, readFromSuffix } from "@/lib/readBack";
-import { ChapterFocusToggle, ChapterLeftRail, ChapterRightRail } from "@/components/ChapterSideRails";
-import { bookSynopsisBySlug } from "@/lib/bookSynopsis";
-import { getTriviaSet } from "@/lib/trivia";
+import { ChapterStudyWorkspace } from "@/components/ChapterStudyWorkspace";
+import { buildChapterStudyData } from "@/lib/chapterStudyData";
 
 export const dynamic = "force-dynamic";
 
@@ -65,7 +64,7 @@ export default async function PlainChapterPage({
   // that has no book page (/book/<slug> would be a 404).
   const back = readBackTarget(from, book, hasBookPage(book.slug), via);
   const fromSuffix = readFromSuffix(from);
-  const railsData = {
+  const studyData = buildChapterStudyData({
     slug: book.slug,
     bookName: displayBookName(book.name),
     chapter: n,
@@ -75,10 +74,8 @@ export default async function PlainChapterPage({
     hasAudio: false,
     textOnly: true,
     hasBookHub: hasBookPage(book.slug),
-    hasQuiz: Boolean(getTriviaSet(book.slug)?.questions.length),
-    synopsis: bookSynopsisBySlug(book.slug),
     scenes: [],
-  };
+  });
 
   return (
     <><SetPalette palette={paletteForBookSlug(book.slug)} />
@@ -87,13 +84,7 @@ export default async function PlainChapterPage({
     <RecordLastScene bookSlug={book.slug} chapter={n} href={`/read/${book.slug}/${n}`} />
     <RecordChapterFinished slug={book.slug} chapter={n} lastVerse={verses.length} />
     <div className="chapter-page read-page" data-testid="plain-chapter-page" data-book={book.slug} data-chapter={n}>
-      <div className="b2-chapter-topbar">
-        <BackButton href={back.href} label={back.label} />
-        <ChapterFocusToggle />
-      </div>
-      <div className="b2-chapter-shell">
-        <ChapterLeftRail data={railsData} />
-        <div className="b2-chapter-center">
+      <ChapterStudyWorkspace data={studyData} back={<BackButton href={back.href} label={back.label} />}>
           <header className="chapter-head">
             <SectionHeader as="div" title={heading} bookSwitcher={displayBookName(book.name)} />
             <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} />
@@ -107,9 +98,7 @@ export default async function PlainChapterPage({
             prev={prev ? { href: `/read/${book.slug}/${prev}` + readFromSuffix(from), label: `${displayBookName(book.name)} ${prev}` } : undefined}
             next={next ? { href: `/read/${book.slug}/${next}` + readFromSuffix(from), label: `${displayBookName(book.name)} ${next}` } : undefined}
           />
-        </div>
-        <ChapterRightRail data={railsData} />
-      </div>
+      </ChapterStudyWorkspace>
     </div>
     </>
   );

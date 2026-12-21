@@ -654,17 +654,17 @@ export function FeelingFinder({
       ) : null}
 
       <aside className="ff-support" data-testid="ff-support-note">
-        <p>
-          If you are in crisis or thinking about suicide, you can call or text{" "}
-          <a href="tel:988" data-testid="ff-support-988">
-            988
-          </a>{" "}
-          (US Suicide &amp; Crisis Lifeline). If you are in immediate danger, call{" "}
-          <a href="tel:911" data-testid="ff-support-911">
-            911
-          </a>
-          .
+        <p className="ff-support-copy">
+          If you are in crisis or thinking about suicide, free, confidential help is available 24/7.
         </p>
+        <div className="ff-crisis-strip" role="group" aria-label="Crisis support contacts">
+          <a href="tel:988" className="ff-crisis-pill" data-testid="ff-support-988">
+            Call or text 988 (US Lifeline)
+          </a>
+          <a href="tel:911" className="ff-crisis-pill" data-testid="ff-support-911">
+            Call 911 (Immediate danger)
+          </a>
+        </div>
       </aside>
     </div>
   );

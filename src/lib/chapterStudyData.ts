@@ -1,0 +1,249 @@
+import { getBookIndex } from "@/lib/books";
+import { bookSynopsisBySlug } from "@/lib/bookSynopsis";
+import { cardFrontVisual, cardsForBook, getCollectionCard } from "@/lib/cards";
+import { getScene, maps, type MapInfo } from "@/lib/content";
+import { inHistoryForBook, type InHistoryEntry } from "@/lib/inHistory";
+import type { InlineSceneHeading } from "@/lib/inlineSceneHeadings";
+import { getTriviaSet, type TriviaQuestion } from "@/lib/trivia";
+
+/** Character ids that must never be shown with a human portrait. God appears only as light, cloud, or voice. */
+const LIGHT_ONLY_IDS = new Set(["the_lord", "god", "yhwh", "the-lord"]);
+
+/** Narrator rule (Barry, Dec 20, 2026): never include Narrator in any People/Cast list or cards. */
+function isNarratorId(id: string, name?: string): boolean {
+  const normId = id.trim().toLowerCase();
+  const normName = (name ?? "").trim().toLowerCase();
+  return (
+    normId === "narrator" ||
+    normId === "char-narrator" ||
+    normId.endsWith("-narrator") ||
+    normName === "narrator" ||
+    normName === "narrator guide"
+  );
+}
+
+export interface StudyPerson {
+  id: string;
+  name: string;
+  role: string;
+  blurb?: string;
+  keyMoment?: string;
+  passageRef?: string;
+  portrait?: { src: string; objectPosition: string };
+  asLight?: boolean;
+  inChapter?: boolean;
+}
+
+export interface StudyQuizQuestion {
+  id: string;
+  question: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
+  verseRef: string;
+}
+
+export interface ChapterStudyData {
+  slug: string;
+  bookName: string;
+  chapter: number;
+  lastChapter: number;
+  baseHref: string;
+  fromSuffix: string;
+  hasAudio: boolean;
+  textOnly: boolean;
+  hasBookHub: boolean;
+  synopsis?: string;
+  scenes: InlineSceneHeading[];
+  map?: MapInfo;
+  mapId?: string;
+  mapPreferredPlaces: string[];
+  people: StudyPerson[];
+  history: InHistoryEntry[];
+  quizTitle?: string;
+  quizQuestions: StudyQuizQuestion[];
+  totalQuizQuestions: number;
+}
+
+function findPortrait(id: string): { src: string; objectPosition: string } | undefined {
+  if (LIGHT_ONLY_IDS.has(id)) return undefined;
+  const candidates = [
+    id,
+    `char-${id}`,
+    `char-${id.replace(/_/g, "-")}`,
+    `char-${id.replace(/-/g, "_")}`,
+  ];
+  for (const key of candidates) {
+    const card = getCollectionCard(key);
+    if (!card) continue;
+    const visual = cardFrontVisual(card);
+    if (visual.kind === "photo") {
+      return { src: visual.src, objectPosition: visual.objectPosition };
+    }
+  }
+  return undefined;
+}
+
+function resolveBookMap(slug: string, scenes: InlineSceneHeading[]): { map?: MapInfo; mapId?: string; preferredPlaces: string[] } {
+  const index = getBookIndex(slug);
+  const preferredPlaces: string[] = [];
+  const seenPlaces = new Set<string>();
+
+  let chosenMapId: string | undefined;
+  for (const s of scenes) {
+    const full = getScene(s.id);
+    if (!chosenMapId && full?.mapId && maps[full.mapId]) {
+      chosenMapId = full.mapId;
+    }
+    const places = [...(s.where ?? [])];
+    for (const p of places) {
+      const key = p.trim().toLowerCase();
+      if (key && !seenPlaces.has(key)) {
+        seenPlaces.add(key);
+        preferredPlaces.push(p.trim());
+      }
+    }
+  }
+
+  if (!chosenMapId && index?.mapId && maps[index.mapId]) {
+    chosenMapId = index.mapId;
+  }
+
+  if (!chosenMapId) {
+    // Fallback: match any map in maps whose key starts with slug or matches book slug
+    const slugDash = slug.toLowerCase();
+    const mapKeys = Object.keys(maps);
+    chosenMapId =
+      mapKeys.find((k) => k.toLowerCase() === slugDash || k.toLowerCase() === `${slugDash}-overview` || k.toLowerCase() === `${slugDash}-journey`) ??
+      mapKeys.find((k) => k.toLowerCase().startsWith(`${slugDash}-`));
+  }
+
+  const map = chosenMapId ? maps[chosenMapId] : undefined;
+  return { map, mapId: chosenMapId, preferredPlaces };
+}
+
+function resolveBookPeople(slug: string, scenes: InlineSceneHeading[]): StudyPerson[] {
+  const index = getBookIndex(slug);
+  const chapterWhoNames = new Set<string>();
+  for (const s of scenes) {
+    for (const w of s.who ?? []) {
+      chapterWhoNames.add(w.trim().toLowerCase());
+    }
+  }
+
+  const people: StudyPerson[] = [];
+  const seen = new Set<string>();
+
+  // 1. Cast entries from the book index
+  for (const person of index?.cast ?? []) {
+    if (isNarratorId(person.id, person.name)) continue;
+    const normKey = person.name.trim().toLowerCase();
+    if (seen.has(normKey)) continue;
+    seen.add(normKey);
+
+    const card =
+      getCollectionCard(`char-${person.id}`) ??
+      getCollectionCard(`char-${person.id.replace(/_/g, "-")}`) ??
+      getCollectionCard(person.id);
+    const asLight = LIGHT_ONLY_IDS.has(person.id.toLowerCase());
+
+    people.push({
+      id: person.id,
+      name: person.name,
+      role: person.role,
+      blurb: card?.blurb,
+      keyMoment: card?.keyMoment,
+      passageRef: card?.passageRef,
+      portrait: asLight ? undefined : findPortrait(person.id),
+      asLight: asLight || undefined,
+      inChapter: chapterWhoNames.has(normKey),
+    });
+  }
+
+  // 2. Character cards from the book's card file (covers text-only books like Romans!)
+  for (const card of cardsForBook(slug)) {
+    if (card.type !== "character") continue;
+    if (isNarratorId(card.id, card.title) || (card.characterId && isNarratorId(card.characterId, card.title))) continue;
+    const normKey = card.title.trim().toLowerCase();
+    if (seen.has(normKey)) continue;
+    seen.add(normKey);
+
+    const baseId = (card.characterId ?? card.id.replace(/^char-/, "")).toLowerCase();
+    const asLight = LIGHT_ONLY_IDS.has(baseId);
+    const visual = asLight ? undefined : cardFrontVisual(card);
+
+    people.push({
+      id: card.id,
+      name: card.title,
+      role: card.era || "In this book",
+      blurb: card.blurb,
+      keyMoment: card.keyMoment,
+      passageRef: card.passageRef,
+      portrait: visual && visual.kind === "photo" ? { src: visual.src, objectPosition: visual.objectPosition } : undefined,
+      asLight: asLight || undefined,
+      inChapter: chapterWhoNames.has(normKey),
+    });
+  }
+
+  // Sort people mentioned in this chapter first
+  people.sort((a, b) => Number(Boolean(b.inChapter)) - Number(Boolean(a.inChapter)));
+  return people;
+}
+
+function resolveBookHistory(slug: string, scenes: InlineSceneHeading[]): InHistoryEntry[] {
+  const all = inHistoryForBook(slug);
+  if (scenes.length === 0) return all;
+  const sceneIds = new Set(scenes.map((s) => s.id));
+  const matched = all.filter((e) => e.sceneIds?.some((id) => sceneIds.has(id)));
+  const rest = all.filter((e) => !matched.includes(e));
+  return [...matched, ...rest];
+}
+
+function resolveQuiz(slug: string, chapter: number): { title?: string; questions: StudyQuizQuestion[]; total: number } {
+  const set = getTriviaSet(slug);
+  if (!set || !set.questions?.length) return { questions: [], total: 0 };
+  const ordered = [
+    ...set.questions.filter((q) => q.chapter === chapter),
+    ...set.questions.filter((q) => q.chapter !== chapter),
+  ];
+  const mapped: StudyQuizQuestion[] = ordered.slice(0, 5).map((q: TriviaQuestion) => ({
+    id: q.id,
+    question: q.question,
+    options: [...q.options],
+    correctIndex: q.answer,
+    explanation: q.why,
+    verseRef: q.reference,
+  }));
+  return { title: set.book, questions: mapped, total: set.questions.length };
+}
+
+export function buildChapterStudyData(input: {
+  slug: string;
+  bookName: string;
+  chapter: number;
+  lastChapter: number;
+  baseHref: string;
+  fromSuffix: string;
+  hasAudio: boolean;
+  textOnly: boolean;
+  hasBookHub: boolean;
+  scenes: InlineSceneHeading[];
+}): ChapterStudyData {
+  const { map, mapId, preferredPlaces } = resolveBookMap(input.slug, input.scenes);
+  const people = resolveBookPeople(input.slug, input.scenes);
+  const history = resolveBookHistory(input.slug, input.scenes);
+  const quiz = resolveQuiz(input.slug, input.chapter);
+
+  return {
+    ...input,
+    synopsis: bookSynopsisBySlug(input.slug),
+    map,
+    mapId,
+    mapPreferredPlaces: preferredPlaces,
+    people,
+    history,
+    quizTitle: quiz.title,
+    quizQuestions: quiz.questions,
+    totalQuizQuestions: quiz.total,
+  };
+}

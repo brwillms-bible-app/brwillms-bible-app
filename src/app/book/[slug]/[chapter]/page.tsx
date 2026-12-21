@@ -28,9 +28,8 @@ import { endOfBookForChapter } from "@/lib/endOfBook";
 import { ChapterTimelineLink } from "@/components/ReadingEscapeLinks";
 import { isRailParam } from "@/lib/meetJesusRail";
 import { inlineSceneHeadings, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
-import { ChapterFocusToggle, ChapterLeftRail, ChapterRightRail } from "@/components/ChapterSideRails";
-import { bookSynopsisBySlug } from "@/lib/bookSynopsis";
-import { getTriviaSet } from "@/lib/trivia";
+import { ChapterStudyWorkspace } from "@/components/ChapterStudyWorkspace";
+import { buildChapterStudyData } from "@/lib/chapterStudyData";
 
 export const dynamic = "force-dynamic";
 
@@ -82,7 +81,7 @@ export default async function ChapterPage({
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, book.name);
   const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;
   const inlineScenes = inlineSceneHeadings(book.slug, n, book.counts[n]);
-  const railsData = {
+  const studyData = buildChapterStudyData({
     slug: book.slug,
     bookName: book.name,
     chapter: n,
@@ -92,10 +91,8 @@ export default async function ChapterPage({
     hasAudio: Boolean(chapterAudio && chapterAudioSrc),
     textOnly: Boolean(index.textOnly),
     hasBookHub: true,
-    hasQuiz: Boolean(getTriviaSet(book.slug)?.questions.length),
-    synopsis: bookSynopsisBySlug(book.slug),
     scenes: inlineScenes,
-  };
+  });
 
   return (
     <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug} data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}>
@@ -104,13 +101,7 @@ export default async function ChapterPage({
       <RecordLastScene bookSlug={book.slug} chapter={n} />
       <RecordChapterFinished slug={book.slug} chapter={n} lastVerse={book.counts[n] ?? verses.length} />
       <SetWalkingThrough bookName={index.name} />
-      <div className="b2-chapter-topbar">
-        <BackButton href={back.href} label={back.label} />
-        <ChapterFocusToggle />
-      </div>
-      <div className="b2-chapter-shell">
-        <ChapterLeftRail data={railsData} />
-        <div className="b2-chapter-center">
+      <ChapterStudyWorkspace data={studyData} back={<BackButton href={back.href} label={back.label} />}>
           <header className="chapter-head">
             <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
             <div className="chapter-view-row">
@@ -157,9 +148,7 @@ export default async function ChapterPage({
             prev={prev ? { href: `${hub}/${prev}` + fromSuffix, label: `${book.name} ${prev}` } : undefined}
             next={next ? { href: `${hub}/${next}` + fromSuffix, label: `${book.name} ${next}` } : undefined}
           />
-        </div>
-        <ChapterRightRail data={railsData} />
-      </div>
+      </ChapterStudyWorkspace>
     </div>
   );
 }

@@ -36,7 +36,7 @@ export function firstSceneForPassage(passage: ReadingPassage): { id: string; tit
       }
     }
   }
-  const slug = bookSlug(passage.book);
+  const slug = appSlugForPlanBook(passage.book);
   const book = getRawBookIndex(slug) ?? getBookIndex(slug);
   if (!book) return undefined;
   const match = book.scenes
@@ -50,8 +50,14 @@ export function firstSceneForPassage(passage: ReadingPassage): { id: string; tit
   return { id: match.id, title: match.title, image: match.thumbnail };
 }
 
-export function hasBundledChapterPage(bookName: string, chapter: number): boolean {
+/** The app slug for a plan's book name. Plans name the Psalter "Psalm"; its app slug is "psalms". */
+export function appSlugForPlanBook(bookName: string): string {
   const slug = bookSlug(bookName);
+  return slug === "psalm" ? "psalms" : slug;
+}
+
+export function hasBundledChapterPage(bookName: string, chapter: number): boolean {
+  const slug = appSlugForPlanBook(bookName);
   const bundled = bundledBookBySlug(slug);
   const index = getBookIndex(slug);
   return Boolean(bundled && index && chapter >= 1 && chapter <= bundled.lastChapter);
@@ -75,7 +81,7 @@ export function resolveBlendedPassageLink(passage: Pick<ReadingPassage, "book" |
   if (!hasBundledChapterPage(passage.book, passage.chapter)) {
     return { live: false, href: null };
   }
-  const slug = bookSlug(passage.book);
+  const slug = appSlugForPlanBook(passage.book);
   return { live: true, href: `/book/${slug}/${passage.chapter}` };
 }
 
@@ -91,7 +97,7 @@ export function resolveReadingHref(passage: ReadingPassage): ReadingHref {
       image: scene.image,
     };
   }
-  const slug = bookSlug(passage.book);
+  const slug = appSlugForPlanBook(passage.book);
   if (hasBundledChapterPage(passage.book, passage.chapter)) {
     return {
       href: `/book/${slug}/${passage.chapter}`,
@@ -116,7 +122,7 @@ export function resolveDayHref(passages: ReadingPassage[]): ReadingHref {
 
 /** Always the full chapter page, never a scene slice. */
 export function resolveChapterPageHref(passage: Pick<ReadingPassage, "book" | "chapter" | "label">): ReadingHref {
-  const slug = bookSlug(passage.book);
+  const slug = appSlugForPlanBook(passage.book);
   if (hasBundledChapterPage(passage.book, passage.chapter)) {
     return { href: `/book/${slug}/${passage.chapter}`, kind: "chapter", title: passage.label };
   }

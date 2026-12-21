@@ -8,7 +8,7 @@ import {
   READING_PLAN_EVENT,
   activePlanFromState,
   completedChapterKeys,
-  bookSlug,
+  appSlugForPlanBook,
   chapterForwardLabel,
   finishedChapterLabel,
   readTheRestLabel,
@@ -107,7 +107,7 @@ export function PlanReadingEnd(location: ReadingLocation & { chapterHref?: strin
       const restHref =
         location.chapterHref ||
         (location.book && location.chapter != null
-          ? `/book/${bookSlug(location.book)}/${location.chapter}`
+          ? `/book/${appSlugForPlanBook(location.book)}/${location.chapter}`
           : null);
       setPlanId(plan.id);
       setDay(found);

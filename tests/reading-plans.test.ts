@@ -25,6 +25,8 @@ import {
   isDayComplete,
   readButtonLabel,
   resolveReadingHref,
+  resolveChapterPageHref,
+  resolveBlendedPassageLink,
   resolveTodayReading,
   slicePlanDays,
   planMonthStart,
@@ -208,9 +210,15 @@ describe("reading plans catalog", () => {
     )).toBe(false);
   });
 
-  it("links unbuilt books to the plain BSB reader", () => {
+  it("links Psalms (named \"Psalm\" by the plans) inside Emmaus now that all 66 books are live", () => {
+    // Psalm 23 opens its illustrated scene; a psalm without a scene opens the /book/psalms chapter page.
     const href = resolveReadingHref({ book: "Psalm", chapter: 23, label: "Psalm 23" });
-    expect(href).toMatchObject({ href: "/read/psalm/23", kind: "read" });
+    expect(href).toMatchObject({ href: "/scene/psalms-the-lord-is-my-shepherd", kind: "scene" });
+    expect(resolveChapterPageHref({ book: "Psalm", chapter: 4, label: "Psalm 4" })).toMatchObject({
+      href: "/book/psalms/4",
+      kind: "chapter",
+    });
+    expect(resolveBlendedPassageLink({ book: "Psalm", chapter: 4 })).toEqual({ live: true, href: "/book/psalms/4" });
     expect(bookSlug("1 Samuel")).toBe("1-samuel");
     expect(resolveReadingHref({ book: "John", chapter: 3, label: "John 3" })).toMatchObject({ href: "/scene/nicodemus-at-night", kind: "scene" });
   });

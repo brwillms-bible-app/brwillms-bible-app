@@ -2,9 +2,9 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { PD_TRANSLATION_IDS, versesForTranslation } from "@/lib/scripture/pdGenesis";
-import { bsbBookRange } from "@/lib/scripture/bsbGenesis";
+import { bsbBookRange, bundledBookBySlug } from "@/lib/scripture/bsbGenesis";
+import { BOOKS } from "@/lib/bible/books";
 import {
-  bibleHubBsbHref,
   bundledVerseText,
   chicagoDateString,
   dayNumberFromStamp,
@@ -19,6 +19,7 @@ import {
   verseRefForDate,
   votdContextLink,
   votdIndexForDate,
+  votdSharePayload,
   votdShareText,
   VOTD_CYCLE_MULTIPLIER,
   VOTD_EPOCH,
@@ -142,10 +143,12 @@ describe("verse of the day", () => {
     }
   });
 
-  it("links Genesis and John in-app and other books to the BibleHub BSB chapter used by the reading plan", () => {
+  it("links every Verse of the Day entry in-app, for all 66 books, with no outside Bible website", () => {
     expect(inAppChapterPath("Genesis", 1, 1)).toBe("/book/genesis/1#v1");
     expect(inAppChapterPath("John", 3, 16)).toBe("/book/john/3#v16");
-    expect(inAppChapterPath("Romans", 8, 28)).toBeNull();
+    expect(inAppChapterPath("Romans", 8, 28)).toBe("/book/romans/8#v28");
+    expect(inAppChapterPath("Psalm", 121, 7)).toBe("/book/psalms/121#v7");
+    expect(inAppChapterPath("Psalms", 23, 1)).toBe("/book/psalms/23#v1");
     expect(votdContextLink("Genesis 1:1")).toEqual({
       href: "/book/genesis/1#v1",
       inApp: true,
@@ -160,12 +163,74 @@ describe("verse of the day", () => {
       chapter: 3,
       startVerse: 16,
     });
-    expect(bibleHubBsbHref("Romans", 8)).toBe("https://biblehub.com/bsb/romans/8.htm");
-    expect(bibleHubBsbHref("Psalm", 23)).toBe("https://biblehub.com/bsb/psalms/23.htm");
-    expect(bibleHubBsbHref("Song of Solomon", 8)).toBe("https://biblehub.com/bsb/songs/8.htm");
-    expect(bibleHubBsbHref("1 Samuel", 16)).toBe("https://biblehub.com/bsb/1_samuel/16.htm");
-    expect(votdContextLink("Romans 8:28")?.href).toBe("https://biblehub.com/bsb/romans/8.htm");
-    expect(votdContextLink("Psalm 23:1")?.inApp).toBe(false);
+    expect(votdContextLink("Romans 8:28")?.href).toBe("/book/romans/8#v28");
+    expect(votdContextLink("Psalm 121:7")).toEqual({
+      href: "/book/psalms/121#v7",
+      inApp: true,
+      book: "Psalm",
+      chapter: 121,
+      startVerse: 7,
+    });
+
+    // Every pooled verse: internal route, valid slug, chapter and verse inside the book's range.
+    const slugs = new Set<string>();
+    for (const verse of VOTD_POOL) {
+      const link = votdContextLink(verse.ref);
+      expect(link, verse.ref).toBeTruthy();
+      if (!link) continue;
+      expect(link.inApp, verse.ref).toBe(true);
+      expect(link.href, verse.ref).not.toMatch(/^https?:/i);
+      const m = /^\/book\/([a-z0-9-]+)\/(\d+)#v(\d+)$/.exec(link.href);
+      expect(m, verse.ref + " -> " + link.href).toBeTruthy();
+      if (!m) continue;
+      const book = bundledBookBySlug(m[1]);
+      expect(book, verse.ref + " slug " + m[1]).toBeTruthy();
+      if (!book) continue;
+      const chapter = Number(m[2]);
+      const v = Number(m[3]);
+      expect(chapter, verse.ref).toBe(link.chapter);
+      expect(chapter, verse.ref).toBeGreaterThanOrEqual(1);
+      expect(chapter, verse.ref).toBeLessThanOrEqual(book.lastChapter);
+      expect(v, verse.ref).toBe(link.startVerse);
+      expect(v, verse.ref).toBeLessThanOrEqual(book.counts[chapter]);
+      slugs.add(m[1]);
+    }
+    expect(slugs.has("psalms")).toBe(true);
+  });
+
+  it("resolves a first chapter and verse of every one of the 66 books to its internal chapter page", () => {
+    expect(BOOKS).toHaveLength(66);
+    for (const info of BOOKS) {
+      const path = inAppChapterPath(info.name, 1, 1);
+      expect(path, info.name).toBeTruthy();
+      const m = /^\/book\/([a-z0-9-]+)\/1#v1$/.exec(path ?? "");
+      expect(m, info.name + " -> " + path).toBeTruthy();
+      expect(bundledBookBySlug(m![1]), info.name).toBeTruthy();
+      // Last chapter of each book resolves too; one past the end does not.
+      const last = info.chapterVerses.length;
+      expect(inAppChapterPath(info.name, last, 1), info.name).toBe("/book/" + m![1] + "/" + last + "#v1");
+      expect(inAppChapterPath(info.name, last + 1, 1), info.name).toBeNull();
+    }
+    expect(inAppChapterPath("Psalm", 151, 1)).toBeNull();
+    expect(inAppChapterPath("Psalm", 117, 3)).toBeNull();
+    expect(votdContextLink("Not A Book 1:1")).toBeNull();
+  });
+
+  it("shares an internal Emmaus link, never an outside Bible website", () => {
+    const psalm = verseFromPool("Psalm 121:7") ?? VOTD_POOL.find((v) => v.ref.startsWith("Psalm "))!;
+    const payload = votdSharePayload(psalm, "https://example.com/");
+    expect(payload.url).toMatch(/^https:\/\/example\.com\/book\/psalms\/\d+#v\d+$/);
+    for (const verse of VOTD_POOL) {
+      expect(votdSharePayload(verse, "https://example.com").url, verse.ref).not.toMatch(/biblehub|biblegateway|bible\.com/i);
+    }
+  });
+
+  it("renders Read in context as an internal Next link only (no target=_blank fallback)", () => {
+    const src = fs.readFileSync(path.join(root, "src/components/HomeVerseCard.tsx"), "utf8");
+    expect(src).not.toContain("_blank");
+    expect(src).not.toContain("biblehub");
+    const core = fs.readFileSync(path.join(root, "src/lib/votdCore.ts"), "utf8");
+    expect(core).not.toContain("biblehub.com");
   });
 
   it("builds a share payload from the official text and does not change the wording", () => {

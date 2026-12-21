@@ -25,8 +25,13 @@ export const BSB_LUKE_CHAPTER_COUNTS = {
 } as const;
 export const BSB_LUKE_LAST_CHAPTER = 24;
 
+/**
+ * The canonical verse-count table names the Psalter "Psalm"; the Psalms book index (and the app slug
+ * "psalms") calls it "Psalms". Match either so Psalms is never dropped from the bundled book list.
+ */
 function countsFromBookInfo(name: string): { lastChapter: number; counts: Record<number, number> } | undefined {
-  const info = BOOKS.find((b) => b.name === name);
+  const canonical = name === "Psalms" ? "Psalm" : name;
+  const info = BOOKS.find((b) => b.name === canonical);
   if (!info) return undefined;
   return {
     lastChapter: info.chapterVerses.length,

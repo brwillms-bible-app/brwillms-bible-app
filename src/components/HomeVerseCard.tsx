@@ -73,15 +73,9 @@ export function HomeVerseCard() {
       <blockquote className="home-votd-text">{verse.text}</blockquote>
       <div className="home-votd-actions">
         {context ? (
-          context.inApp ? (
-            <Link href={context.href} className="home-votd-link" data-testid="votd-context">
-              Read in context
-            </Link>
-          ) : (
-            <a href={context.href} className="home-votd-link" data-testid="votd-context" target="_blank" rel="noopener noreferrer">
-              Read in context
-            </a>
-          )
+          <Link href={context.href} className="home-votd-link" data-testid="votd-context">
+            Read in context
+          </Link>
         ) : null}
         <button
           type="button"

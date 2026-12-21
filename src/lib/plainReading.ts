@@ -43,5 +43,6 @@ export function readableTextHref(slug: string, chapter: number): string | undefi
 }
 
 export function readableTextHrefForBook(bookName: string, chapter: number): string | undefined {
-  return readableTextHref(bookSlug(bookName), chapter);
+  const slug = bookSlug(bookName);
+  return readableTextHref(slug === "psalm" ? "psalms" : slug, chapter);
 }

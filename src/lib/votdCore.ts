@@ -202,40 +202,43 @@ export function parseVotdRef(ref: string): ParsedVotdRef | null {
   return { book, chapter, startVerse, endVerse };
 }
 
-/** BibleHub BSB chapter URL, matching the reading-plan pattern. */
-export function bibleHubBsbHref(book: string, chapter: number): string {
-  const display = book === "Psalm" ? "Psalms" : book === "Song of Solomon" ? "Song of Songs" : book;
-  const hubSlug = display === "Song of Songs" ? "songs" : display.toLowerCase().replace(/\s+/g, "_");
-  return `https://biblehub.com/bsb/${hubSlug}/${chapter}.htm`;
+/**
+ * Book names as the Verse of the Day pool spells them, mapped to the bundled book list's keys.
+ * The pool uses "Psalm" (the canonical name); the bundled list keys the book as "Psalms".
+ */
+const VOTD_BOOK_ALIASES: Record<string, string> = { Psalm: "Psalms", Psalms: "Psalms" };
+
+function bundledBookFor(book: string) {
+  return BUNDLED_BSB_BOOKS[book] ?? BUNDLED_BSB_BOOKS[VOTD_BOOK_ALIASES[book] ?? ""];
 }
 
+/**
+ * Internal Emmaus chapter path for a reference, with the verse anchor (#vN), e.g. /book/psalms/121#v7.
+ * Every one of the 66 books is bundled, so this resolves internally for all of them. Returns null only
+ * for an unknown book or a chapter/verse outside the book's range.
+ */
 export function inAppChapterPath(book: string, chapter: number, verse: number): string | null {
-  const bundled = BUNDLED_BSB_BOOKS[book];
+  const bundled = bundledBookFor(book);
   if (!bundled || chapter < 1 || chapter > bundled.lastChapter) return null;
+  const verseCount = bundled.counts[chapter] ?? 0;
+  if (verse < 1 || verse > verseCount) return null;
   return `/book/${bundled.slug}/${chapter}#v${verse}`;
 }
 
 /**
- * "Read in context" target. Genesis and John open the in-app chapter (with a verse anchor).
- * Every other book uses the reading plan's BibleHub BSB chapter link.
+ * "Read in context" target. Every book opens the in-app chapter (with a verse anchor); Scripture links
+ * never leave Emmaus for an outside Bible website (Barry, Dec 21, 2026). The app-wide return-origin
+ * keeper adds ?from= on the click, so the chapter's Back button returns to the page the reader came from.
  */
 export function votdContextLink(ref: string, origin = ""): VotdContextLink | null {
   const parsed = parseVotdRef(ref);
   if (!parsed) return null;
   const path = inAppChapterPath(parsed.book, parsed.chapter, parsed.startVerse);
-  if (path) {
-    const root = origin.replace(/\/$/, "");
-    return {
-      href: root ? `${root}${path}` : path,
-      inApp: true,
-      book: parsed.book,
-      chapter: parsed.chapter,
-      startVerse: parsed.startVerse,
-    };
-  }
+  if (!path) return null;
+  const root = origin.replace(/\/$/, "");
   return {
-    href: bibleHubBsbHref(parsed.book, parsed.chapter),
-    inApp: false,
+    href: root ? `${root}${path}` : path,
+    inApp: true,
     book: parsed.book,
     chapter: parsed.chapter,
     startVerse: parsed.startVerse,

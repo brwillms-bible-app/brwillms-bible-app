@@ -5003,7 +5003,8 @@ html[data-theme="night"] .map-place-detail-step { background: #2a221b; border-co
   .album-map-popup .map-layer-chips-wrap { margin: 2px 0 6px; }
   .album-map-popup .nations-map .map-frame { height: 336px !important; }
 }
-.map-place-detail.map-spotlight-strip { position: relative; padding-right: 48px; }
+/* v7: no right padding reserved for the close button here; it now sits in .map-place-detail-body, so the top Prev / Next bar is centered. */
+.map-place-detail.map-spotlight-strip { position: relative; padding-right: 12px; }
 .map-place-detail .map-spotlight-close { position: absolute; top: 2px; right: 2px; }
 .map-place-detail .map-spotlight-dot { display: none; }
 @media (max-width: 600px) {

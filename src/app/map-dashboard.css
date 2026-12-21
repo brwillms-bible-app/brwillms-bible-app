@@ -66,15 +66,16 @@
   /* ---------- Ultra-wide 3-column ---------- */
   @media (min-width: 1680px) {
     .hub-map:not(.is-map-dashboard) {
-      grid-template-columns: minmax(250px, 310px) minmax(0, 1fr) minmax(340px, 420px);
-      column-gap: 26px;
+      grid-template-columns: minmax(250px, 310px) auto minmax(340px, 420px);
+      column-gap: 20px;
+      justify-content: center;
     }
     .hub-map:not(.is-map-dashboard) > .map-rail-left { grid-column: 1; grid-row: 3; }
     .hub-map:not(.is-map-dashboard) > .map-rail-legend { grid-column: 1; grid-row: 4; }
     .hub-map:not(.is-map-dashboard) .map-frame {
       grid-column: 2;
       aspect-ratio: 4 / 3;
-      width: min(100%, calc(min(84dvh, 960px) * 4 / 3));
+      width: min(1280px, calc(100vw - 310px - 420px - 120px), calc(min(84dvh, 960px) * 4 / 3));
       height: auto !important;
       max-height: min(84dvh, 960px);
       justify-self: center;
@@ -277,5 +278,39 @@
     height: auto !important;
     aspect-ratio: 16 / 10;
     max-height: min(80dvh, 700px);
+  }
+}
+
+/* Back buttons stand out from the parchment background (Barry, Dec 21, 2026: "the back button is the same
+   color as the background and that might make it hard to see"). Deep teal fill, warm cream text, soft shadow. */
+.floating-back,
+.maps-page > .back-btn {
+  background: #274f4c;
+  border-color: #1d3d3a;
+  color: #fbf4e1;
+  box-shadow: 0 6px 18px rgba(20, 30, 28, 0.35), 0 0 0 2px rgba(251, 244, 225, 0.9);
+}
+.floating-back:hover,
+.maps-page > .back-btn:hover { background: #1f4340; filter: none; }
+.floating-back:focus-visible { outline: 3px solid #d4a017; outline-offset: 2px; }
+html[data-theme="night"] .floating-back,
+html[data-theme="night"] .maps-page > .back-btn {
+  background: #8fd0c9;
+  border-color: #b8e6e0;
+  color: #14211f;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6), 0 0 0 2px rgba(20, 30, 28, 0.9);
+}
+@media (min-width: 1200px) {
+  .hub-map.is-map-dashboard .map-dashboard-close {
+    background: #274f4c;
+    border-color: #1d3d3a;
+    color: #fbf4e1;
+    box-shadow: 0 4px 12px rgba(20, 30, 28, 0.3);
+  }
+  .hub-map.is-map-dashboard .map-dashboard-close:hover { background: #1f4340; }
+  html[data-theme="night"] .hub-map.is-map-dashboard .map-dashboard-close {
+    background: #8fd0c9;
+    border-color: #b8e6e0;
+    color: #14211f;
   }
 }

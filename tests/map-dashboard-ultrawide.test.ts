@@ -63,3 +63,23 @@ describe("Widescreen + ultra-wide Maps: side-anchored layout and Map Dashboard (
     expect(css).toMatch(/\.map-dashboard-launch,[\s\S]{0,400}font-size: 16px/);
   });
 });
+
+describe("Wide-screen map framing (Barry, Dec 21, 2026: 'Should it be that zoomed out as a default?')", () => {
+  const canvas = readFileSync("src/components/MapCanvas.tsx", "utf8");
+  it("lets region overviews fit their places on viewports >= 1200px only", () => {
+    expect(canvas).toContain("export const WIDE_OVERVIEW_MAX_ZOOM = 8;");
+    expect(canvas).toContain("window.innerWidth >= 1200");
+    expect(canvas).toContain(": zoom ?? 7.5");
+  });
+  it("re-fits after the frame resizes (dashboard open/close) unless the reader moved the camera", () => {
+    expect(canvas).toContain("wideRefitRef.current?.();");
+    expect(canvas).toContain("if (!wideFraming() || readerMovedCamera");
+  });
+});
+
+describe("High-contrast Back buttons (Barry, Dec 21, 2026)", () => {
+  it("gives the floating Back button and Close map dashboard a deep teal fill with cream text", () => {
+    expect(css).toMatch(/\.floating-back,\s*\.maps-page > \.back-btn \{[^}]*background: #274f4c;[^}]*color: #fbf4e1;/);
+    expect(css).toMatch(/\.hub-map\.is-map-dashboard \.map-dashboard-close \{[^}]*background: #274f4c;/);
+  });
+});

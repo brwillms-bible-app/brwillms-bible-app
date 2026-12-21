@@ -38,3 +38,16 @@ Barry: maps on his ultra-wide monitor were stretched into a skinny ribbon, and b
 | U5 | Pastor / Small-Group Leader | Optional Presentation / Hide-sidebars toggle. | open for review | Not built; future option for teaching on a big screen. |
 | U6 | Ethical Subscription Strategist | Keep the Map Dashboard and larger buttons 100% Free. | decided | No gating added. |
 | U7 | Ethical Subscription Strategist | Future Pro/Church teaching slide/handout export or saved leader pins. | open for review | Future idea only. |
+
+## 2026-12-21 — Map framing on wide screens + high-contrast Back buttons (branch `fix-ultrawide-maps`)
+
+Barry asked of the ultra-wide Map Dashboard: "Should it be that zoomed out as a default?" and later: "Also the back button is the same color as the background and that might make it hard to see."
+Review panel now has 8 members: Biblical / Pastoral SME, UX Designer, Product / Everyday Reader, Pastor / Small-Group Leader, Ethical Subscription Strategist, Workflow Expert, Educational Expert, Older / Less Tech-Savvy Reader.
+
+| # | Reviewer | Point | Status | Notes |
+|---|----------|-------|--------|-------|
+| U8 | Barry | Genesis overview was zoomed out on wide screens and in the Map Dashboard (pins filled only ~15–26% of the frame). | in progress | On viewports >= 1200px, region overviews now fit their places and routes (max zoom 8) and re-fit after the dashboard opens or closes unless the reader panned or zoomed. Phone framing unchanged. |
+| U9 | Older / Less Tech-Savvy Reader | Floating Back button and "Close map dashboard" blended into the parchment background. | in progress | Deep teal fill (#274f4c) with cream text (#fbf4e1), contrast 8.3:1; night mode uses light teal (#8fd0c9) with dark ink (9.5:1). |
+| U10 | Workflow Expert | Closing the dashboard or using Back must return to the exact previous spot without hunting for the button. | in progress | Scroll position is restored on close; Back is now easy to spot. |
+| U11 | Educational Expert | A closer default framing helps learners see the journey from Egypt to Canaan to Haran and Ur as one connected route. | in progress | Covered by the wide-screen re-fit. |
+| U12 | UX Designer | Tighten the gap between the left rail and the centered inline map on ultra-wide. | in progress | Columns now size to the map and center as a group, 20px gaps (measured 20px). |

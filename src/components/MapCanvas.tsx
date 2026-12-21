@@ -36,6 +36,8 @@ export function regionPaddingForSize(width: number) {
 export const MAP_TIGHT_PADDING = { top: 36, bottom: 52, left: 44, right: 60 };
 /** Close-up maps zoom in as far as this while still showing every pin. */
 export const MAP_TIGHT_MAX_ZOOM = 14;
+/** Wide screens (>= 1200px): region overviews may zoom in this far to fit their places and routes. */
+export const WIDE_OVERVIEW_MAX_ZOOM = 8;
 /** Pill overlays center on one place at this zoom (or the map's own zoom if tighter). */
 export const MAP_PLACE_FOCUS_ZOOM = 9.5;
 /** Crowded maps keep pins this far apart (the compact tap area is 36px), so neighboring taps never overlap. */
@@ -305,6 +307,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
   densityRef.current = density;
   const applyDensityRef = useRef<(() => void) | null>(null);
   const fitLayerRef = useRef<(() => void) | null>(null);
+  const wideRefitRef = useRef<(() => void) | null>(null);
   const pendingLayerFitRef = useRef(false);
   const lastLayerKeyRef = useRef<string | null>(null);
   const densityOn = Boolean(density);
@@ -422,7 +425,9 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
         }
         instance = m;
         resizeObserver = new ResizeObserver(() => {
-          if (!cancelled) m.resize();
+          if (cancelled) return;
+          m.resize();
+          wideRefitRef.current?.();
         });
         resizeObserver.observe(root);
         m.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
@@ -473,6 +478,25 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           : tight && pinPoints.length >= 1
             ? [...pinPoints, ...(frame ?? []), ...drawn.flatMap((route) => route.coordinates)]
           : [...drawn.flatMap((route) => route.coordinates), ...pinPoints, ...(frame ?? [])];
+        // Wide screens / Map Dashboard (Barry, Dec 21, 2026: "Should it be that zoomed out as a default?"):
+        // region overviews capped their fitBounds at the map's own `zoom` (e.g. 4), which was tuned for a small
+        // phone frame; on a 1280-1974px frame that same zoom shows Europe to India. On viewports >= 1200px let
+        // the overview fit its places and routes, and re-fit after the frame is resized (dashboard open/close)
+        // unless the reader has panned or zoomed by hand. Phones and tablets keep the original framing.
+        const wideFraming = () => typeof window !== "undefined" && window.innerWidth >= 1200;
+        let readerMovedCamera = false;
+        const markReaderMove = (e: { originalEvent?: unknown }) => {
+          if (e?.originalEvent) readerMovedCamera = true;
+        };
+        m.on("movestart", markReaderMove);
+        m.on("zoomstart", markReaderMove);
+        const overviewMaxZoom = () => (wideFraming() ? Math.max(zoom ?? 0, WIDE_OVERVIEW_MAX_ZOOM) : zoom ?? 7.5);
+        const widePadding = () => {
+          if (!wideFraming() || tight || drawn.length === 0 && !regions?.length) return padding;
+          const side = Math.round(Math.min(140, Math.max(96, root.clientWidth * 0.09)));
+          const vert = Math.round(Math.min(120, Math.max(72, root.clientHeight * 0.09)));
+          return { top: vert, bottom: vert + 12, left: side, right: side };
+        };
         const applyCamera = () => {
           if (points.length >= 1) {
             const bounds = points.reduce(
@@ -480,12 +504,23 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
               new maplibregl.LngLatBounds(points[0], points[0]),
             );
             m.fitBounds(bounds, {
-              padding,
+              padding: widePadding(),
               duration: 0,
-              maxZoom: tight ? (points.length > 1 ? MAP_TIGHT_MAX_ZOOM : Math.max(zoom ?? 0, 10)) : zoom ?? 7.5,
+              maxZoom: tight ? (points.length > 1 ? MAP_TIGHT_MAX_ZOOM : Math.max(zoom ?? 0, 10)) : overviewMaxZoom(),
             });
           }
           keepCollapsed();
+        };
+        let wideSize = { w: root.clientWidth, h: root.clientHeight };
+        wideRefitRef.current = () => {
+          const size = { w: root.clientWidth, h: root.clientHeight };
+          if (size.w === wideSize.w && size.h === wideSize.h) return;
+          wideSize = size;
+          if (!wideFraming() || readerMovedCamera || size.w < 4 || size.h < 4) return;
+          if (focusPoints.length === 1 && !singleFrameOnly) return;
+          window.setTimeout(() => {
+            if (!cancelled) applyCamera();
+          }, 0);
         };
         // A single openPlace focus is framed later by its reveal (which also opens its card).
         // A single framing-only focus has no reveal, so fit the camera here instead.
@@ -1230,8 +1265,8 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             places: markers,
             layerPlaces: densityRef.current?.layerPlaces ?? null,
             size: { width: root.clientWidth, height: root.clientHeight },
-            basePadding: padding,
-            baseMaxZoom: tight ? MAP_TIGHT_MAX_ZOOM : zoom ?? 7.5,
+            basePadding: widePadding(),
+            baseMaxZoom: tight ? MAP_TIGHT_MAX_ZOOM : overviewMaxZoom(),
           });
           if (plan.kind === "none") return;
           const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1326,6 +1361,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
       popupHost?.replaceChildren();
       applyDensityRef.current = null;
       fitLayerRef.current = null;
+      wideRefitRef.current = null;
       instance?.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

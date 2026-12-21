@@ -18,9 +18,9 @@ import { getTriviaSet, hasTrivia } from "@/lib/trivia";
 const ROOT = path.resolve(__dirname, "..");
 
 describe("2 Corinthians (non-audio Definition of Done)", () => {
-  it("keeps enabled: false and textOnly: true with all 13 BSB chapters (257 verses)", () => {
+  it("keeps enabled: true and textOnly: true with all 13 BSB chapters (257 verses)", () => {
     expect(bookIndex.slug).toBe("2-corinthians");
-    expect(bookIndex.enabled).toBe(false);
+    expect(bookIndex.enabled).toBe(true);
     expect(bookIndex.textOnly).toBe(true);
     expect(bsb.book).toBe("2 Corinthians");
     expect(bsb.chapters).toHaveLength(13);

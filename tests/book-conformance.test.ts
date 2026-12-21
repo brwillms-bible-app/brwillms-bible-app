@@ -52,7 +52,8 @@ describe("per-book hub conformance", () => {
 
   it("lists the illustrated books that are currently enabled", () => {
     expect(books.map((b) => b.slug)).toEqual(["genesis", "john", "luke", ...OT_REGISTRY.map((b) => b.slug)]);
-    expect(books.length).toBe(40);
+    // All 66 books are live since the unified 66-book release (Dec 20, 2026).
+    expect(books.length).toBe(66);
   });
 
   it.each(books.map((b) => [b.slug, b] as const))("%s glance is present and follows the template", (_slug, book) => {

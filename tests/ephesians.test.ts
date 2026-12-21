@@ -17,9 +17,9 @@ import { ambientTypeForScene } from "@/lib/ambient";
 const PUBLIC_DIR = path.join(process.cwd(), "public");
 
 describe("Ephesians non-audio Definition of Done", () => {
-  it("keeps Ephesians hidden and marked textOnly until audio is recorded", () => {
+  it("keeps Ephesians live (enabled: true) and marked textOnly until audio is recorded", () => {
     expect(book.slug).toBe("ephesians");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

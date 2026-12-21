@@ -31,12 +31,11 @@ describe("whole-Bible progress: the 66 books", () => {
     expect(real.books[65]).toMatchObject({ name: "Revelation", chapters: 22, section: "Prophecy", testament: "New Testament" });
   });
 
-  it("marks only the books that open today as available, and Numbers is not one of them yet", () => {
+  it("marks all 66 books as available now that the whole Bible is live (since Dec 20, 2026)", () => {
     const open = real.books.filter((b) => b.available).map((b) => b.slug);
-    expect(open).toEqual(expect.arrayContaining(["genesis", "john", "luke"]));
-    expect(open.length).toBeGreaterThanOrEqual(3);
-    expect(open.length).toBeLessThan(66);
-    expect(real.books.find((b) => b.slug === "revelation")!.available).toBe(false);
+    expect(open).toEqual(expect.arrayContaining(["genesis", "john", "luke", "numbers", "revelation"]));
+    expect(open.length).toBe(66);
+    expect(open).toEqual(real.books.map((b) => b.slug));
   });
 
   it("groups into Law, History, Poetry and Wisdom, the prophets, Gospels, Acts, letters and Revelation", () => {
@@ -163,7 +162,10 @@ describe("whole-Bible progress: labels", () => {
 
   it("names each book's state: coming soon, not started, reading, finished", () => {
     const p = computeBibleProgress(real, { completedChapterKeys: ["john:1"], completedSceneIds: [] });
-    expect(bookStatus(bySlug(p, "revelation"))).toBe("coming-soon");
+    // Every book is live now, so an unopened book is "not-started"; "coming-soon" only applies to a book that is not available.
+    expect(bookStatus(bySlug(p, "revelation"))).toBe("not-started");
+    const revelation = bySlug(p, "revelation");
+    expect(bookStatus({ ...revelation, book: { ...revelation.book, available: false } })).toBe("coming-soon");
     expect(bookStatus(bySlug(p, "genesis"))).toBe("not-started");
     expect(bookStatus(bySlug(p, "john"))).toBe("reading");
   });

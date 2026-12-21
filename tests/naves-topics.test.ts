@@ -19,6 +19,12 @@ import { BOOKS } from "@/lib/bible/books";
 import { jumpBooks } from "@/lib/verseJump";
 import { builtBookSlugs } from "@/lib/bookSwitcher";
 
+/** Single-verse labels whose bundled BSB text is empty because the verse is not in the earliest manuscripts. */
+const OMITTED_IN_BSB = new Set([
+  "Matthew 17:21", "Matthew 18:11", "Matthew 23:14", "Mark 7:16", "Mark 9:44", "Mark 9:46", "Mark 11:26", "Mark 15:28",
+  "Luke 17:36", "Luke 23:17", "John 5:4", "Acts 8:37", "Acts 15:34", "Acts 24:7", "Acts 28:29", "Romans 16:24",
+]);
+
 describe("Nave's Topical Bible dataset & reference parsing", () => {
   it("loads the full normalized public-domain dataset with attribution", () => {
     const meta = getNavesMeta();
@@ -37,23 +43,23 @@ describe("Nave's Topical Bible dataset & reference parsing", () => {
     expect(formatNavesRef({ b: "philemon", c: 1, vs: 10, ve: 18 }, books.get("philemon"))).toBe("Philemon 10–18");
   });
 
-  it("resolves open-book refs into /book/ reader links and coming-soon refs into /read/ links with BSB text", () => {
+  it("resolves every ref into a /book/ reader link with BSB text now that all 66 books are live", () => {
     const detail = getTopicDetail("forgiveness");
     expect(detail).not.toBeNull();
     expect(detail!.title).toBe("Forgiveness");
     expect(detail!.openBookRefCount).toBeGreaterThan(0);
-    expect(detail!.comingSoonRefCount).toBeGreaterThan(0);
+    // No book is coming soon any more, so nothing should be flagged or routed to the plain /read reader.
+    expect(detail!.comingSoonRefCount).toBe(0);
 
     const allVerses = detail!.subtopics.flatMap((st) => st.refs);
-    const openRef = allVerses.find((v) => v.isOpenBook);
-    const soonRef = allVerses.find((v) => !v.isOpenBook);
-    expect(openRef).toBeDefined();
-    expect(openRef!.href).toMatch(/^\/book\//);
-    expect(openRef!.text.length).toBeGreaterThan(10);
-
-    expect(soonRef).toBeDefined();
-    expect(soonRef!.href).toMatch(/^\/read\//);
-    expect(soonRef!.text.length).toBeGreaterThan(10);
+    expect(allVerses.length).toBeGreaterThan(0);
+    expect(allVerses.filter((v) => !v.isOpenBook)).toEqual([]);
+    for (const v of allVerses) {
+      expect(v.href, v.label).toMatch(/^\/book\//);
+      // Verses the BSB leaves empty (not in the earliest manuscripts, e.g. Mark 11:26) carry no text; the topic page hides an empty text.
+      if (OMITTED_IN_BSB.has(v.label)) expect(v.text, v.label).toBe("");
+      else expect(v.text.length, v.label).toBeGreaterThan(10);
+    }
   });
 
   it("follows cross-references cleanly for pointer topics like anxiety and grief", () => {

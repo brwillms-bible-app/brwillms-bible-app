@@ -101,7 +101,7 @@ describe("every book's last scene and last chapter get the card", () => {
 });
 
 describe("end-of-book card markup and wiring", () => {
-  it("renders the title and actions, leaving out Next book when there is none", () => {
+  it("renders the title and actions, including Next book, and leaves out Next book on Revelation", () => {
     const luke = renderToStaticMarkup(createElement(EndOfBookCard, { data: endOfBookCardData("luke") }));
     expect(luke).toContain("You finished Luke");
     expect(luke).toContain('href="/book/john"');
@@ -109,10 +109,19 @@ describe("end-of-book card markup and wiring", () => {
     expect(luke).toContain('href="/collection"');
     expect(luke).toContain('href="/"');
 
+    // Acts used to be the last open book; since the 66-book release its Next book is Romans.
     const acts = renderToStaticMarkup(createElement(EndOfBookCard, { data: endOfBookCardData("acts") }));
     expect(acts).toContain("You finished Acts");
-    expect(acts).not.toContain("end-of-book-next");
+    expect(acts).toContain('data-testid="end-of-book-next"');
+    expect(acts).toContain('href="/book/romans"');
+    expect(acts).toContain("Next book: Romans");
     expect(acts).toContain('href="/trivia/acts"');
+
+    // Revelation is the last book of the Bible, so it has no Next book.
+    const revelation = renderToStaticMarkup(createElement(EndOfBookCard, { data: endOfBookCardData("revelation") }));
+    expect(revelation).toContain("You finished Revelation");
+    expect(revelation).not.toContain("end-of-book-next");
+    expect(revelation).toContain('href="/trivia/revelation"');
   });
 
   it("is placed on scene pages and both chapter readers", () => {

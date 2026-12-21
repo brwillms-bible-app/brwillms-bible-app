@@ -17,9 +17,9 @@ import { ambientTypeForScene } from "@/lib/ambient";
 const PUBLIC_DIR = path.join(process.cwd(), "public");
 
 describe("1 Timothy non-audio Definition of Done", () => {
-  it("keeps 1 Timothy hidden and marked textOnly until audio is recorded", () => {
+  it("keeps 1 Timothy live (enabled: true) and marked textOnly until audio is recorded", () => {
     expect(book.slug).toBe("1-timothy");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

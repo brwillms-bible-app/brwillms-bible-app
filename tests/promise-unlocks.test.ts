@@ -143,9 +143,10 @@ describe("promise card unlocks (5 Dec 2026 decision)", () => {
     }
   });
 
-  it("books not yet in the app have no promise cards, so none show locked or unlockable", () => {
-    for (const bookId of ["zephaniah", "haggai", "zechariah", "malachi", "romans"]) {
-      expect(promises().filter((card) => card.bookId === bookId), bookId).toHaveLength(0);
+  it("books added in the 66-book release are in the app and carry their own promise cards", () => {
+    const expected: Record<string, number> = { zephaniah: 2, haggai: 3, zechariah: 4, malachi: 3, romans: 4 };
+    for (const [bookId, count] of Object.entries(expected)) {
+      expect(promises().filter((card) => card.bookId === bookId), bookId).toHaveLength(count);
     }
   });
 

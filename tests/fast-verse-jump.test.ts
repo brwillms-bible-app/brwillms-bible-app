@@ -31,8 +31,9 @@ describe("fast verse jump: book list and routing", () => {
     expect(ref("Gen 12").href).toBe("/book/genesis/12");
     expect(ref("Ps 23:1").href).toBe("/book/psalms/23#v1");
     expect(ref("Song 2:1").href).toBe("/book/song-of-solomon/2#v1");
-    expect(ref("1 Cor 13:4").href).toBe("/read/1-corinthians/13#v4");
-    expect(ref("Romans 8").href).toBe("/read/romans/8");
+    // Every book is built now, so every reference opens the /book reader.
+    expect(ref("1 Cor 13:4").href).toBe("/book/1-corinthians/13#v4");
+    expect(ref("Romans 8").href).toBe("/book/romans/8");
     const ps = books[18]!;
     expect(readSlugFor(ps)).toBe("psalm");
     expect(jumpHref(ps, 23)).toBe("/book/psalms/23");

@@ -17,9 +17,9 @@ import { getTriviaSet } from "@/lib/trivia";
 const ROOT = path.resolve(__dirname, "..");
 
 describe("James non-audio Definition of Done", () => {
-  it("stays hidden (enabled: false, textOnly: true) until audio is recorded", () => {
+  it("is live (enabled: true) and stays textOnly (Read only / Audio coming soon) until audio is recorded", () => {
     expect(book.slug).toBe("james");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

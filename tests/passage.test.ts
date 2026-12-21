@@ -53,13 +53,14 @@ describe("/api/passage (provider-agnostic proxy)", () => {
     expect(body.verses.some((v: { text: string }) => v.text.includes("Placeholder"))).toBe(false);
   });
 
-  it("BSB still marks references outside the bundled Genesis, John, and Luke excerpts as placeholders", async () => {
+  it("BSB serves official text for books beyond Genesis, John, and Luke now that all 66 are bundled", async () => {
     const body = await (await handlePassageRequest(req("Romans 8:1-2"))).json();
     expect(body.verses).toEqual([
-      { number: 1, text: "[Placeholder — BSB text for Romans 8:1 coming soon]" },
-      { number: 2, text: "[Placeholder — BSB text for Romans 8:2 coming soon]" },
+      { number: 1, text: "Therefore, there is now no condemnation for those who are in Christ Jesus." },
+      { number: 2, text: "For in Christ Jesus the law of the Spirit of life set you free from the law of sin and death." },
     ]);
-    expect(body.stub).toBe(true);
+    expect(body.stub).toBe(false);
+    expect(body.verses.some((v: { text: string }) => v.text.includes("Placeholder"))).toBe(false);
   });
 
   it("serves official BSB Luke 2:8-9 without placeholders", async () => {

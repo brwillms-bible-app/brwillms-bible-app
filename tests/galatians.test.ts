@@ -13,8 +13,8 @@ import inHistory from "@/data/in-history.json";
 const root = path.resolve(__dirname, "..");
 
 describe("Galatians non-audio Definition of Done", () => {
-  it("stays hidden and textOnly until audio is recorded", () => {
-    expect(book.enabled).toBe(false);
+  it("is live (enabled: true) and stays textOnly (Read only / Audio coming soon) until audio is recorded", () => {
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
     expect(book.timelinePhrase.length).toBeLessThanOrEqual(35);
   });

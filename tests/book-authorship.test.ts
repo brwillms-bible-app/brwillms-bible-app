@@ -18,8 +18,9 @@ describe("Book at a Glance author credit", () => {
       expect(row.transmitted.trim().length, row.slug).toBeGreaterThan(20);
       expect(row.writtenBy.length, `${row.slug} writtenBy too long`).toBeLessThanOrEqual(180);
       expect(row.transmitted.length, `${row.slug} transmitted too long`).toBeLessThanOrEqual(200);
-      expect(row.writtenBy.endsWith(".")).toBe(true);
-      expect(row.transmitted.endsWith(".")).toBe(true);
+      // A line may close a quotation after its final period, e.g. Hebrews: ... 'in truth God knows.'
+      expect(/\.[”’"']?$/.test(row.writtenBy), `${row.slug} writtenBy should end with a period`).toBe(true);
+      expect(/\.[”’"']?$/.test(row.transmitted), `${row.slug} transmitted should end with a period`).toBe(true);
     }
   });
 

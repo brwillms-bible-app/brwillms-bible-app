@@ -100,12 +100,13 @@ describe("/read back label follows where the reader came from", () => {
     expect(readBackTarget("plan:psalms-of-comfort", { slug: "genesis", name: "Genesis" }).href).toBe("/plans/psalms-of-comfort");
   });
 
-  it("a book with no book page defaults to Home, never to a /book/<slug> that 404s", () => {
+  it("a slug with no book page defaults to Home, never to a /book/<slug> that 404s", () => {
     expect(readBackTarget(undefined, { slug: "matthew", name: "Matthew" }, false)).toEqual({ href: "/", label: "Home", origin: "book" });
     expect(readBackTarget("bad", psalm, false).href).toBe("/");
     expect(readBackTarget("album", psalm, false).href).toBe("/collection");
     expect(hasBookPage("matthew")).toBe(true);
-    expect(hasBookPage("romans")).toBe(false);
+    // Romans is live with its own book page since the 66-book release.
+    expect(hasBookPage("romans")).toBe(true);
     expect(hasBookPage("psalm")).toBe(false);
     expect(hasBookPage("genesis")).toBe(true);
     expect(hasBookPage("luke")).toBe(true);
@@ -118,7 +119,8 @@ describe("/read back label follows where the reader came from", () => {
     expect(read).toContain("redirect(`/book/${book.slug}/${n}` + readFromSuffix(from))");
     expect(hasBundledChapterPage("Genesis", 2)).toBe(true);
     for (const name of ["Ruth", "Luke", "John", "Joshua", "Exodus"]) expect(hasBundledChapterPage(name, 1)).toBe(true);
-    for (const name of ["Romans", "Hebrews", "Revelation"]) expect(hasBundledChapterPage(name, 1)).toBe(false);
+    // Romans, Hebrews, and Revelation have bundled chapter pages since the 66-book release.
+    for (const name of ["Romans", "Hebrews", "Revelation"]) expect(hasBundledChapterPage(name, 1)).toBe(true);
     // Books without scenes keep the same shell, with progress tracking, and no scene or panel areas.
     expect(read).toContain("<RecordChapterFinished");
     expect(read).toContain("<EndOfBookCard");

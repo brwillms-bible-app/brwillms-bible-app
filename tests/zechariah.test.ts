@@ -17,8 +17,8 @@ import { inHistoryForBook } from "@/lib/inHistory";
 const root = path.resolve(__dirname, "..");
 
 describe("Zechariah (non-audio Definition of Done)", () => {
-  it("keeps enabled: false and textOnly: true until audio recording", () => {
-    expect(zechariahBook.enabled).toBe(false);
+  it("keeps enabled: true and textOnly: true until audio recording", () => {
+    expect(zechariahBook.enabled).toBe(true);
     expect(zechariahBook.textOnly).toBe(true);
   });
 

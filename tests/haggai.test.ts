@@ -18,10 +18,10 @@ import { ambientTypeForScene } from "@/lib/ambient";
 const ROOT = path.resolve(__dirname, "..");
 
 describe("Haggai book data (non-audio Definition of Done)", () => {
-  it("keeps book disabled & textOnly until audio is recorded", () => {
+  it("keeps book enabled (live since the 66-book release) & textOnly until audio is recorded", () => {
     expect(book.id).toBe("haggai");
     expect(book.slug).toBe("haggai");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

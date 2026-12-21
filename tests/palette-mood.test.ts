@@ -383,7 +383,8 @@ describe("scene override caption: only where a scene differs from its book", () 
       expect(sceneOverrideCaption(s) !== null).toBe(differs);
     }
     expect(withCaption).toBeGreaterThan(15);
-  });
+    // Scans every scene of all 66 books; allow headroom over the 5 s default when the machine is busy.
+  }, 30000);
 
   it("renders the line under the back pill and above the title, never inside it", () => {
     const page = read("src/app/scene/[id]/page.tsx");

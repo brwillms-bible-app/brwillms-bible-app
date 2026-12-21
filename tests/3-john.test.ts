@@ -33,8 +33,8 @@ function parseRange(ref: string): [number, number] {
 }
 
 describe("3 John (non-audio Definition of Done)", () => {
-  it("stays hidden and textOnly until audio is recorded", () => {
-    expect(bookIndex.enabled).toBe(false);
+  it("is live (enabled: true) and stays textOnly (Read only / Audio coming soon) until audio is recorded", () => {
+    expect(bookIndex.enabled).toBe(true);
     expect(bookIndex.textOnly).toBe(true);
   });
 

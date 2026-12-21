@@ -98,9 +98,10 @@ describe("Book Media section", () => {
 });
 
 describe("OT book registry scaffolding", () => {
-  it("registers all ten next books with their own file set", () => {
-    // Matthew (a hidden Gospel built to its non-audio Definition of Done) is registered through the same shared registry.
-    expect(OT_REGISTRY_ALL.map((b) => b.slug).length).toBe(37);
+  it("registers every book besides Genesis, John, and Luke with its own file set", () => {
+    // The shared registry now holds every book besides Genesis, John, and Luke: 63 books, all live since Dec 20, 2026.
+    expect(OT_REGISTRY_ALL.map((b) => b.slug).length).toBe(63);
+    expect(OT_REGISTRY.map((b) => b.slug).length).toBe(63);
     expect(OT_REGISTRY.map((b) => b.slug)).toContain("matthew");
     for (const slug of OT_SLUGS) {
       for (const rel of [

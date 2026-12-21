@@ -17,9 +17,9 @@ import { ambientTypeForScene } from "@/lib/ambient";
 const PUBLIC_DIR = path.join(process.cwd(), "public");
 
 describe("2 Thessalonians non-audio Definition of Done", () => {
-  it("keeps 2 Thessalonians hidden and marked textOnly until audio is recorded", () => {
+  it("keeps 2 Thessalonians live (enabled: true) and marked textOnly until audio is recorded", () => {
     expect(book.slug).toBe("2-thessalonians");
-    expect(book.enabled).toBe(false);
+    expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
   });
 

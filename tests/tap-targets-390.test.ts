@@ -123,6 +123,9 @@ describe("tap targets at 390px", () => {
       if (!seenPaths.has(target.path)) {
         await page.goto(base + target.path, { waitUntil: "domcontentloaded", timeout: 90000 });
         await page.waitForTimeout(800);
+        // Client-only controls (My Album renders "Loading your album…" until hydration) can take longer than
+        // 800 ms now that the album holds every book's cards; wait for the control itself, then measure.
+        await page.waitForSelector(target.sel, { state: "visible", timeout: 30000 }).catch(() => undefined);
         seenPaths.add(target.path);
       }
       const boxes = await page.$$eval(target.sel, (nodes) =>

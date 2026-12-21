@@ -19,7 +19,7 @@ describe("/quizzes hub", () => {
   it("lists exactly the quizzes that exist, each linking to /trivia/<slug>", () => {
     const available = new Set(listBookSlugs());
     const existing = triviaSlugs().filter((slug) => available.has(slug) && (getTriviaSet(slug)?.questions.length ?? 0) > 0);
-    expect(existing.sort()).toEqual(["1-chronicles","1-kings","1-samuel","2-chronicles","2-kings","2-samuel","acts","amos","daniel","deuteronomy","ecclesiastes","esther","exodus","ezekiel","ezra","genesis","habakkuk","hosea","isaiah","jeremiah","job","joel","john","jonah","joshua","judges","lamentations","leviticus","luke","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","proverbs","psalms","ruth","song-of-solomon"]);
+    expect(existing.sort()).toEqual(["1-chronicles","1-corinthians","1-john","1-kings","1-peter","1-samuel","1-thessalonians","1-timothy","2-chronicles","2-corinthians","2-john","2-kings","2-peter","2-samuel","2-thessalonians","2-timothy","3-john","acts","amos","colossians","daniel","deuteronomy","ecclesiastes","ephesians","esther","exodus","ezekiel","ezra","galatians","genesis","habakkuk","haggai","hebrews","hosea","isaiah","james","jeremiah","job","joel","john","jonah","joshua","jude","judges","lamentations","leviticus","luke","malachi","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","philemon","philippians","proverbs","psalms","revelation","romans","ruth","song-of-solomon","titus","zechariah","zephaniah"]);
     const listed = [...html.matchAll(/data-testid="quiz-hub-card-([a-z0-9-]+)"/g)].map((m) => m[1]).sort();
     expect(listed).toEqual(existing.sort());
     expect(listQuizHubEntries().map((q) => q.slug).sort()).toEqual(existing.sort());
@@ -28,9 +28,9 @@ describe("/quizzes hub", () => {
       expect(html).toContain(`${getTriviaSet(slug)!.questions.length} questions`);
     }
     // Books in the app's book order.
-    expect(listQuizHubEntries().length).toBe(40);
+    expect(listQuizHubEntries().length).toBe(66);
     expect(listQuizHubEntries()[0].book).toBe("Genesis");
-    expect(listQuizHubEntries()[listQuizHubEntries().length - 1].book).toBe("Acts");
+    expect(listQuizHubEntries()[listQuizHubEntries().length - 1].book).toBe("Revelation");
   });
 
   it("has no stale coming-soon copy", () => {

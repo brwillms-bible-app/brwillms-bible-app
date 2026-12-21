@@ -17,9 +17,9 @@ import { ambientTypeForScene } from "@/lib/ambient";
 const root = path.resolve(__dirname, "..");
 
 describe("1 Thessalonians non-audio Definition of Done", () => {
-  it("keeps 1 Thessalonians hidden (enabled: false, textOnly: true) with exact BSB 5-chapter verse counts", () => {
+  it("keeps 1 Thessalonians live (enabled: true) and textOnly with exact BSB 5-chapter verse counts", () => {
     expect(bookIndex.slug).toBe("1-thessalonians");
-    expect(bookIndex.enabled).toBe(false);
+    expect(bookIndex.enabled).toBe(true);
     expect(bookIndex.textOnly).toBe(true);
     expect(bookIndex.timelinePhrase.length).toBeLessThanOrEqual(35);
 

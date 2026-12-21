@@ -61,14 +61,15 @@ describe("jump search groups: Maps", () => {
     expect(r.maps.some((m) => m.title === "The Table of Nations" && m.href === "/maps?map=genesis%2Ftable-of-nations")).toBe(true);
   });
 
-  it('"map" and "maps" return the Maps group: one map link for each of the 8 open books', () => {
+  it('"map" and "maps" return the Maps group: one map link for each of the 66 live books', () => {
     for (const q of ["map", "maps", "Map", "Maps", "bible maps"]) {
       const r = keywordSearch(q);
       expect(r.maps.length, q).toBe(built.length);
-      expect(r.maps.length, q).toBe(40);
+      expect(r.maps.length, q).toBe(66);
       for (const m of r.maps) expect(m.href).toMatch(/^\/maps$/);
       expect(new Set(r.maps.map((m) => m.book)).size).toBe(r.maps.length);
-      expect(r.maps.some((m) => m.book === "Romans")).toBe(false);
+      // Romans was not open before the 66-book release; it is live now, so it gets its own map row.
+      expect(r.maps.some((m) => m.book === "Romans")).toBe(true);
     }
   });
 

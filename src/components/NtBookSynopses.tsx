@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { NT_BOOK_COUNT, ntBooksBySection } from "@/lib/ntBooks";
 import { HomeBookNameLink } from "@/components/HomeBookNameLink";
 
@@ -8,6 +8,24 @@ import { HomeBookNameLink } from "@/components/HomeBookNameLink";
 
 export function NtBookSynopses() {
   const [open, setOpen] = useState(false);
+
+  // Big-screen dashboard (A4): open all 66 books automatically at >= 1200px so readers see them at a glance.
+  useEffect(() => {
+    if (typeof window === "undefined" || !window.matchMedia) return;
+    if (window.matchMedia("(min-width: 1200px)").matches) {
+      setOpen(true);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!open || typeof window === "undefined" || !window.matchMedia) return;
+    if (!window.matchMedia("(min-width: 1200px)").matches) return;
+    const panel = document.getElementById("nt-books-panel");
+    if (!panel) return;
+    panel.querySelectorAll<HTMLDetailsElement>("details.ot-books-group").forEach((el) => {
+      el.open = true;
+    });
+  }, [open]);
   const groups = ntBooksBySection();
   return (
     <section className={open ? "ot-books nt-books is-open" : "ot-books nt-books"} aria-label="New Testament" data-testid="nt-books">

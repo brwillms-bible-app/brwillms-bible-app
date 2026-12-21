@@ -45,6 +45,24 @@ export function OtBookSynopses() {
   const [playingAll, setPlayingAll] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [open, setOpen] = useState(false);
+
+  // Big-screen dashboard (A4): open all 66 books automatically at >= 1200px so readers see them at a glance.
+  useEffect(() => {
+    if (typeof window === "undefined" || !window.matchMedia) return;
+    if (window.matchMedia("(min-width: 1200px)").matches) {
+      setOpen(true);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!open || typeof window === "undefined" || !window.matchMedia) return;
+    if (!window.matchMedia("(min-width: 1200px)").matches) return;
+    const panel = document.getElementById("ot-books-panel");
+    if (!panel) return;
+    panel.querySelectorAll<HTMLDetailsElement>("details.ot-books-group").forEach((el) => {
+      el.open = true;
+    });
+  }, [open]);
   const listen = useListeningTracker("ot-books");
 
   useEffect(() => {

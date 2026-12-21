@@ -91,6 +91,7 @@ export function PlanList() {
   const { ready, state } = useReadingPlan();
   const listening = useDeviceListening();
   const [selectedCategory, setSelectedCategory] = useState<FilterValue>("all");
+  const [previewPlanId, setPreviewPlanId] = useState<string | null>(null);
 
   const activePlan = ready ? activePlanFromState(state) : undefined;
   const activeDone = activePlan ? completedDayNumbers(state, activePlan).length : 0;
@@ -124,6 +125,11 @@ export function PlanList() {
     selectedCategory === "all"
       ? PLAN_CATEGORIES
       : PLAN_CATEGORIES.filter((cat) => cat.id === selectedCategory);
+  const previewPlan =
+    listed.find((p) => p.id === previewPlanId) ??
+    (activePlan ? listed.find((p) => p.id === activePlan.id) : undefined) ??
+    listed[0];
+  const previewDone = previewPlan && ready ? new Set(completedDayNumbers(state, previewPlan)) : new Set<number>();
 
   const renderPlanCard = (plan: ReadingPlan) => {
     const active = ready && state.path === "plan" && state.planId === plan.id;
@@ -137,7 +143,8 @@ export function PlanList() {
         className={
           "plan-card plan-card-compact" +
           (active ? " is-active" : "") +
-          (status.completed ? " is-completed" : "")
+          (status.completed ? " is-completed" : "") +
+          (previewPlan?.id === plan.id ? " is-b2-selected" : "")
         }
         data-testid={`plan-card-${plan.id}`}
       >
@@ -180,6 +187,14 @@ export function PlanList() {
           <Link href={`/plans/${plan.id}`} className="hub-btn secondary" data-testid={`plan-details-${plan.id}`}>
             See the path
           </Link>
+          <button
+            type="button"
+            className="hub-link plan-b2-preview-btn"
+            onClick={() => setPreviewPlanId(plan.id)}
+            aria-pressed={previewPlan?.id === plan.id}
+          >
+            {previewPlan?.id === plan.id ? "Showing schedule" : "Preview days"}
+          </button>
         </div>
       </li>
     );
@@ -267,6 +282,8 @@ export function PlanList() {
         })}
       </div>
 
+      <div className="plans-b2-split" data-testid="plans-b2-split">
+        <div className="plans-b2-left">
       <div className="plan-category-groups">
         {visibleCategories.map((category) => {
           const plans = listed.filter((plan) => plan.category === category.id);
@@ -288,6 +305,58 @@ export function PlanList() {
             </section>
           );
         })}
+      </div>
+
+        </div>
+        {previewPlan ? (
+          <aside className="plans-b2-right" aria-label={`${previewPlan.title} schedule`} data-testid="plans-b2-schedule">
+            <div className="plans-b2-schedule-head">
+              <div>
+                <p className="home-hero-eyebrow">Day-by-day schedule</p>
+                <h2 className="plans-b2-schedule-title">{previewPlan.title}</h2>
+                <p className="plans-b2-schedule-desc">{previewPlan.description}</p>
+                <p className="plans-b2-schedule-meta">
+                  {previewPlan.lengthLabel}
+                  {previewDone.size > 0 ? ` · ${previewDone.size} of ${previewPlan.days.length} days done` : ""}
+                </p>
+              </div>
+              <div className="plans-b2-schedule-actions">
+                <button
+                  type="button"
+                  className="hub-btn primary"
+                  onClick={() => startPlan(previewPlan.id)}
+                >
+                  {ready && state.path === "plan" && state.planId === previewPlan.id ? "Continue plan" : "Start this plan"}
+                </button>
+                <Link href={`/plans/${previewPlan.id}`} className="hub-btn secondary">
+                  Full plan page →
+                </Link>
+              </div>
+            </div>
+            <ol className="plans-b2-day-grid">
+              {previewPlan.days.map((day) => {
+                const doneDay = previewDone.has(day.day);
+                const href = previewPlan.blended
+                  ? (day.passages.map((p) => resolveBlendedPassageLink(p)).find((r) => r.live && r.href)?.href ?? `/plans/${previewPlan.id}`)
+                  : resolveDayHref(day.passages).href;
+                const targetHref = href.startsWith("/plans/") ? href : withReadFrom(href, planFromValue(previewPlan.id));
+                return (
+                  <li key={day.day} className={"plans-b2-day-card" + (doneDay ? " is-done" : "")}>
+                    <Link href={targetHref} className="plans-b2-day-link">
+                      <span className="plans-b2-day-num">
+                        Day {day.day}{doneDay ? " ✓" : ""}
+                      </span>
+                      <strong className="plans-b2-day-title">{day.title}</strong>
+                      <span className="plans-b2-day-passages">
+                        {day.passages.map((p) => p.label).join(" · ")}
+                      </span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ol>
+          </aside>
+        ) : null}
       </div>
 
       <div className="plan-explore-block plan-explore-compact">

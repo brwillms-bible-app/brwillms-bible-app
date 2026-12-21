@@ -28,6 +28,9 @@ import { endOfBookForChapter } from "@/lib/endOfBook";
 import { ChapterTimelineLink } from "@/components/ReadingEscapeLinks";
 import { isRailParam } from "@/lib/meetJesusRail";
 import { inlineSceneHeadings, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
+import { ChapterFocusToggle, ChapterLeftRail, ChapterRightRail } from "@/components/ChapterSideRails";
+import { bookSynopsisBySlug } from "@/lib/bookSynopsis";
+import { getTriviaSet } from "@/lib/trivia";
 
 export const dynamic = "force-dynamic";
 
@@ -78,6 +81,21 @@ export default async function ChapterPage({
   const fromSuffix = readFromSuffix(from);
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, book.name);
   const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;
+  const inlineScenes = inlineSceneHeadings(book.slug, n, book.counts[n]);
+  const railsData = {
+    slug: book.slug,
+    bookName: book.name,
+    chapter: n,
+    lastChapter: book.lastChapter,
+    baseHref: hub,
+    fromSuffix,
+    hasAudio: Boolean(chapterAudio && chapterAudioSrc),
+    textOnly: Boolean(index.textOnly),
+    hasBookHub: true,
+    hasQuiz: Boolean(getTriviaSet(book.slug)?.questions.length),
+    synopsis: bookSynopsisBySlug(book.slug),
+    scenes: inlineScenes,
+  };
 
   return (
     <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug} data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}>
@@ -86,53 +104,62 @@ export default async function ChapterPage({
       <RecordLastScene bookSlug={book.slug} chapter={n} />
       <RecordChapterFinished slug={book.slug} chapter={n} lastVerse={book.counts[n] ?? verses.length} />
       <SetWalkingThrough bookName={index.name} />
-      <BackButton href={back.href} label={back.label} />
-      <header className="chapter-head">
-        <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
-        <div className="chapter-view-row">
-          {/* Inline scene prototype: the scene headings now sit inside the chapter, so the duplicate top pill is hidden on all 8 built books. */}
-          {inlineSceneHeadingsEnabled(book.slug) ? null : <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />}
-          <ChapterTimelineLink bookSlug={book.slug} hidden={inRail} />
-          {index.textOnly && !chapterAudio ? (
-            <span className="pill" data-testid="read-only-badge">
-              Read only · Audio coming soon
-            </span>
-          ) : null}
+      <div className="b2-chapter-topbar">
+        <BackButton href={back.href} label={back.label} />
+        <ChapterFocusToggle />
+      </div>
+      <div className="b2-chapter-shell">
+        <ChapterLeftRail data={railsData} />
+        <div className="b2-chapter-center">
+          <header className="chapter-head">
+            <SectionHeader as="div" title={`${book.name} ${n}`} bookSwitcher={index.name} />
+            <div className="chapter-view-row">
+              {/* Inline scene prototype: the scene headings now sit inside the chapter, so the duplicate top pill is hidden on all 8 built books. */}
+              {inlineSceneHeadingsEnabled(book.slug) ? null : <ChapterSceneChip scenes={scenesForChapter(book.slug, n)} />}
+              <ChapterTimelineLink bookSlug={book.slug} hidden={inRail} />
+              {index.textOnly && !chapterAudio ? (
+                <span className="pill" data-testid="read-only-badge">
+                  Read only · Audio coming soon
+                </span>
+              ) : null}
+            </div>
+            {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
+            <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />
+          </header>
+          <ChapterScripture
+            book={book.name}
+            inlineScenes={inlineScenes}
+            inlineStyle={parseInlineSceneStyle(query?.style)}
+            chapter={n}
+            verses={verses}
+            audio={
+              chapterAudio && chapterAudioSrc
+                ? {
+                    id: chapterAudio.id,
+                    src: chapterAudioSrc,
+                    segments: chapterAudio.segments,
+                    measuredTimings: chapterAudio.measuredTimings,
+                  }
+                : undefined
+            }
+            segments={speakerSegmentsForChapter(
+              n,
+              verses.map((verse) => ({ number: verse.verse, text: verse.text })),
+              book.name,
+            )}
+          />
+          <PlanReadingEnd book={book.name} chapter={n} />
+          {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
+          {readerDash ? <ChapterReaderDash data={readerDash} /> : null}
+          <StoryStepNav
+            testId="chapter-nav"
+            ariaLabel="Chapter"
+            prev={prev ? { href: `${hub}/${prev}` + fromSuffix, label: `${book.name} ${prev}` } : undefined}
+            next={next ? { href: `${hub}/${next}` + fromSuffix, label: `${book.name} ${next}` } : undefined}
+          />
         </div>
-        {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
-        <BsbTextNotes notes={bsbTextNotes(book.name, [n, 1], [n, book.counts[n]])} />
-      </header>
-      <ChapterScripture
-        book={book.name}
-        inlineScenes={inlineSceneHeadings(book.slug, n, book.counts[n])}
-        inlineStyle={parseInlineSceneStyle(query?.style)}
-        chapter={n}
-        verses={verses}
-        audio={
-          chapterAudio && chapterAudioSrc
-            ? {
-                id: chapterAudio.id,
-                src: chapterAudioSrc,
-                segments: chapterAudio.segments,
-                measuredTimings: chapterAudio.measuredTimings,
-              }
-            : undefined
-        }
-        segments={speakerSegmentsForChapter(
-          n,
-          verses.map((verse) => ({ number: verse.verse, text: verse.text })),
-          book.name,
-        )}
-      />
-      <PlanReadingEnd book={book.name} chapter={n} />
-      {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
-      {readerDash ? <ChapterReaderDash data={readerDash} /> : null}
-      <StoryStepNav
-        testId="chapter-nav"
-        ariaLabel="Chapter"
-        prev={prev ? { href: `${hub}/${prev}` + fromSuffix, label: `${book.name} ${prev}` } : undefined}
-        next={next ? { href: `${hub}/${next}` + fromSuffix, label: `${book.name} ${next}` } : undefined}
-      />
+        <ChapterRightRail data={railsData} />
+      </div>
     </div>
   );
 }

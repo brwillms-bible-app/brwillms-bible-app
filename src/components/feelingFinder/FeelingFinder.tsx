@@ -321,7 +321,7 @@ export function FeelingFinder({
     }));
 
   return (
-    <div className="ff" data-testid="feeling-finder">
+    <div className="ff ff-b2-split" data-testid="feeling-finder">
       <form className="ff-form" onSubmit={submit} role="search" aria-label="What's on your mind today?">
         <label htmlFor="ff-input" className="ff-label">
           Tell us what&apos;s on your mind, or search any Bible subject.
@@ -349,6 +349,13 @@ export function FeelingFinder({
       </form>
 
       <div ref={resultRef} className="ff-results" aria-live="polite">
+        {!showCrisis && !selected && !loadingTopic && !activeTopic && !showTypedResults && states[0] ? (
+          <div className="ff-b2-default-preview" data-testid="ff-b2-default-preview">
+            <p className="ff-b2-preview-kicker">Select any feeling or subject on the left — or start here</p>
+            <StateCard state={states[0]} />
+          </div>
+        ) : null}
+
         {showCrisis ? <CrisisNote passages={crisisPassages} bridge={crisisBridge} /> : null}
 
         {!showCrisis && selected ? <StateCard state={selected} onBack={reset} /> : null}

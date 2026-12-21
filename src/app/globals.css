@@ -1273,6 +1273,11 @@ details[data-testid="map-legend"]:not([open])::details-content { content-visibil
 .map-leader-core { stroke: #2f6f6a; stroke-width: 1.5; opacity: 0.8; }
 html[data-theme="night"] .map-leader-halo { stroke: #16110c; opacity: 0.8; }
 html[data-theme="night"] .map-leader-core { stroke: #e0b080; stroke-width: 1.5; opacity: 0.85; }
+/* Maps v5: the selected place's leader line is gold, thicker, and drawn above the other lines. */
+.map-leader-halo.is-selected-leader { stroke: #fff6d8; stroke-width: 6.5; opacity: 1; }
+.map-leader-core.is-selected-leader, .map-canvas.has-compact-pills .map-leader-core.is-selected-leader { stroke: #d4a017; stroke-width: 3; opacity: 1; }
+html[data-theme="night"] .map-leader-halo.is-selected-leader { stroke: #3a2c10; stroke-width: 6.5; opacity: 1; }
+html[data-theme="night"] .map-leader-core.is-selected-leader { stroke: #f2c14e; stroke-width: 3; opacity: 1; }
 .map-area-label { font-family: Georgia, "Palatino Linotype", Palatino, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; white-space: nowrap; text-shadow: 0 0 3px #fbf4e1, 0 0 3px #fbf4e1, 0 0 6px #fbf4e1; pointer-events: none; }
 .nations-map-legend { margin-top: 12px; }
 .nations-map-legend .map-legend-heading,
@@ -4816,6 +4821,15 @@ html[data-theme="night"] .glance-overlay-panel {
 .map-pin.is-quiet::after { width: 8px; height: 8px; border-width: 1.5px; opacity: 0.55; box-shadow: none; }
 .map-pin.is-layer::after { width: 14px; height: 14px; }
 .map-pin.is-spotlight::after { width: 18px; height: 18px; background: #d9a52a; border: 3px solid #fff8e6; box-shadow: 0 0 0 5px rgba(217, 165, 42, 0.38), 0 0 0 11px rgba(217, 165, 42, 0.18), 0 1px 4px #0006; }
+/* Maps v6 (Barry, Dec 20, 2026): Prev / 1 / N / Next bar at the TOP of the detail card, directly under the
+   fixed-height map, so the buttons stay at the same vertical position on every stop and stay reachable
+   without scrolling on iPhone Safari. A subtle divider separates the bar from the place details below. */
+.map-place-detail.map-spotlight-strip { flex-direction: column; align-items: stretch; gap: 6px; padding-right: 12px; }
+.map-place-detail-body { position: relative; display: flex; align-items: flex-start; gap: 10px; min-width: 0; padding-right: 44px; }
+.map-place-detail .map-place-detail-nav { flex: 0 0 auto; width: 100%; margin: 0; padding: 0 0 6px; border-top: none; border-bottom: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail.is-empty .map-place-detail-nav { padding-bottom: 6px; border-bottom: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail .map-spotlight-close { top: -4px; }
+
 .map-place-pill.is-spotlight-pill .map-label { border-color: #b8860b; box-shadow: 0 1px 6px #0005; }
 .map-spotlight-strip { display: flex; align-items: flex-start; gap: 10px; margin: 10px 0 4px; padding: 10px 12px; border: 2px solid #c9a24a; border-radius: 12px; background: #fbf4e1; color: #3b2f25; }
 .map-spotlight-dot { flex: 0 0 auto; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: #d9a52a; border: 3px solid #fff8e6; box-shadow: 0 0 0 4px rgba(217, 165, 42, 0.3); }
@@ -4958,6 +4972,57 @@ html[data-theme="night"] .album-map-popup-book { color: var(--soft-border, #c9a2
 
 /* Pin cards never grow taller than their map, so opening one never needs to move the map camera. */
 .map-popup-layer .maplibregl-popup-content,
+
+/* Map standard (Barry, Dec 20, 2026): pills always visible; tapped place's details in a card below the map. */
+.map-with-detail { display: flex; flex-direction: column; min-width: 0; }
+.map-place-detail { margin: 8px 0 2px; }
+.map-place-detail.is-empty { padding: 10px 12px; border: 2px dashed #c9a24a; border-radius: 12px; background: rgba(251, 244, 225, 0.6); color: #3b2f25; }
+.map-place-detail-prompt { margin: 0; font-size: 14px; font-weight: 600; }
+.map-place-detail-scenes { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.map-place-detail-history { font-size: 13px; margin-top: 4px; }
+.map-place-detail .map-popup-action { align-self: flex-start; min-height: 44px; margin-top: 4px; }
+html[data-theme="night"] .map-place-detail.is-empty { background: #2a221b; border-color: #b08d3c; color: #f3e6cc; }
+/* Dense phone maps: compact pills in tidy edge columns. */
+.map-place-pill.is-compact { min-width: 0; min-height: 0; padding: 1px; }
+.map-place-pill.is-compact .map-label { font-size: 10px; padding: 2px 5px; border-width: 1.5px; }
+.map-canvas.has-compact-pills .map-leader-core { stroke-width: 1.2px; }
+.map-place-detail { flex-wrap: wrap; }
+.map-place-detail.is-empty { display: flex; flex-direction: column; gap: 6px; }
+.map-place-detail-nav { flex: 1 0 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail.is-empty .map-place-detail-nav { margin-top: 0; }
+.map-place-detail-step { min-height: 44px; min-width: 88px; padding: 6px 14px; border-radius: 999px; border: 2px solid #2f5d5a; background: #fbf4e1; color: #2f5d5a; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
+.map-place-detail-step:focus-visible { outline: 3px solid #d4a017; outline-offset: 2px; }
+.map-place-detail-count { font-weight: 700; font-size: 14px; white-space: nowrap; }
+html[data-theme="night"] .map-place-detail-step { background: #2a221b; border-color: #6fb3ad; color: #8fd0c9; }
+/* Phone: keep the map and the detail card below it together on screen. */
+@media (max-width: 600px) {
+  .album-map-popup .card.map > h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .album-map-popup .card.map { position: relative; }
+  .album-map-popup-blurb { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .album-map-popup .map-layer-hint { font-size: 12px; margin-top: 4px; }
+  .album-map-popup .map-layer-chips-wrap { margin: 2px 0 6px; }
+  .album-map-popup .nations-map .map-frame { height: 336px !important; }
+}
+/* v7: no right padding reserved for the close button here; it now sits in .map-place-detail-body, so the top Prev / Next bar is centered. */
+.map-place-detail.map-spotlight-strip { position: relative; padding-right: 12px; }
+.map-place-detail .map-spotlight-close { position: absolute; top: 2px; right: 2px; }
+.map-place-detail .map-spotlight-dot { display: none; }
+@media (max-width: 600px) {
+  .map-place-detail .map-spotlight-note { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .map-place-detail-history { display: none; }
+  .map-place-detail-step { min-height: 40px; }
+}
+.map-place-detail .map-spotlight-link { white-space: normal; }
+.map-place-detail .map-spotlight-link span { white-space: nowrap; }
+.map-place-detail .map-spotlight-link .map-place-detail-link-tail { white-space: nowrap; }
+@media (max-width: 600px) {
+  .album-map-popup .map-layer-chips { flex-wrap: nowrap; overflow-x: auto; padding: 3px 2px 5px; scrollbar-width: none; }
+  .album-map-popup .map-layer-chip { flex: 0 0 auto; min-height: 40px; }
+  .album-map-popup .map-layer-hint { display: none; }
+  .album-map-popup .map-frame { height: 336px !important; }
+  .album-map-popup .nations-map .map-frame { height: 336px !important; }
+}
+.map-place-pill.is-spotlight-pill .map-label { border-color: #b8860b; border-width: 2.5px; background: #f6d77a; color: #2b2118; box-shadow: 0 0 0 3px rgba(217, 165, 42, 0.35), 0 1px 6px #0005; }
 
 @media (min-width: 1280px) {
   main { max-width: 1480px; }

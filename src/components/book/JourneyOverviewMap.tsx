@@ -23,7 +23,7 @@ import { bookTimelineHref, hasBookTimeline } from "@/lib/bookTimeline";
 import { recordOpenedMaps } from "@/lib/collectionProgressStore";
 import { inHistoryForMapPin, inHistoryForMapPlaces } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
-import { MapLayerChips, MapSpotlightStrip } from "@/components/MapDensityControls";
+import { MapLayerChips } from "@/components/MapDensityControls";
 import { ALL_LAYER_ID, eraLayersForMap } from "@/lib/mapDensity";
 
 const MapCanvas = dynamic(() => import("@/components/LazyMapCanvas").then((m) => m.LazyMapCanvas), {
@@ -188,15 +188,9 @@ export function JourneyOverviewMap({
         fit={showingCloseUp ? "tight" : "default"}
         frame={activeMap.places.map((p) => [p.lng, p.lat] as [number, number])}
         label={showingCloseUp ? `Map: ${activeMap.title}` : `Map of every journey: ${activeMap.title}`}
+        signaturePlaces={activeMap.focusPlaces}
         fallback={fallback}
       />
-      {densityOn ? (
-        <MapSpotlightStrip
-          marker={spotlight ? markers.find((m) => m.name === spotlight) ?? null : null}
-          layers={densityLayers}
-          onClear={() => setSpotlight(null)}
-        />
-      ) : null}
       <MapLegend
         speech={{
           title: activeMap.title,

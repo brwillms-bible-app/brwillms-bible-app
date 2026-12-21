@@ -153,7 +153,9 @@ describe("pin popups open related scenes", () => {
     const canvas = src("src/components/MapCanvas.tsx");
     expect(canvas).toContain("map-pin-popup-scenes");
     expect(canvas).toContain('link.href = `/scene/${encodeURIComponent(scene.id)}`');
-    expect(canvas).toContain("makePopup(p.name, p.note, p.action, p.scenes)");
+    // Map standard (Dec 20, 2026): a tapped pin's details, including its scene links, show below the map.
+    expect(canvas).toContain("placeInfoByName[p.name] = { name: p.name, note: p.note, scenes: p.scenes");
+    expect(canvas).toContain('data-testid="map-place-detail-scene-link"');
     expect(canvas).toContain("Open the close-up map");
     expect(canvas).toContain("MAP_POPUP_Z_INDEX = 30");
     expect(canvas).toContain("MAP_PIN_Z_MAX = 8");

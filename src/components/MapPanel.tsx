@@ -11,7 +11,7 @@ import { applyRouteStopKinds, includeDrawnRoutePlaces, selectMapPlaces } from "@
 import { MapLegend } from "@/components/MapLegend";
 import { inHistoryForMapPin, inHistoryForMapPlaces } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
-import { MapLayerChips, MapSpotlightStrip } from "@/components/MapDensityControls";
+import { MapLayerChips } from "@/components/MapDensityControls";
 import { ALL_LAYER_ID, eraLayersForMap } from "@/lib/mapDensity";
 
 /** Offline SVG fallback: every pin shows its place name; names stay available to screen readers. */
@@ -110,7 +110,6 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, bro
     ...m,
     inHistory: inHistoryForMapPin(bookSlug, m.name),
   }));
-  const spotlightMarker = spotlight ? panelMarkers.find((m) => m.name === spotlight) ?? null : null;
 
   const openRegion = (region: MapRegion) => {
     if (region.openMapId && maps[region.openMapId]) setCloseUpId(region.openMapId);
@@ -157,11 +156,9 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, bro
         fit={closeUp || !activeMap.regions?.length ? "tight" : "default"}
         frame={activeMap.places.map((p) => [p.lng, p.lat] as [number, number])}
         label={`Map: ${activeMap.title}`}
+        signaturePlaces={activeMap.focusPlaces}
         fallback={fallback}
       />
-      {densityOn ? (
-        <MapSpotlightStrip marker={spotlightMarker} layers={densityLayers} onClear={() => setSpotlight(null)} />
-      ) : null}
       <MapLegend
         speech={{
           title: activeMap.title,

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MapRegion } from "@/lib/content";
 import { PIN_HIT_RADIUS, placeLabels, shortMapLabel, shortRegionLabel, spreadPinsFully } from "@/lib/mapDeclutter";
@@ -124,6 +125,15 @@ export interface MapRoutePath {
   coordinates: [number, number][];
 }
 
+/** Details for one place, shown in the card below the map when its pin or pill is tapped. */
+interface PlaceInfo {
+  name: string;
+  note?: string;
+  scenes?: MapPlaceScene[];
+  inHistory?: InHistoryEntry[];
+  action?: { label: string; onClick: () => void };
+}
+
 interface Props {
   markers: MapMarker[];
   /** Optional single route polyline as [lng, lat] pairs (scene journey cards). */
@@ -177,9 +187,99 @@ interface Props {
    * crisp name pill (with its connector line when the pill is moved), and `onSpotlight` tells the parent.
    */
   density?: { layerPlaces?: string[] | null; spotlight?: string | null; onSpotlight?: (name: string | null) => void };
+  /**
+   * Signature places in priority order (usually the map's focus places). On load, and whenever the active
+   * filter chip changes, the first of these in the active filter is pre-selected so the detail card below
+   * the map never starts blank. Falls back to the first place in the active filter.
+   */
+  signaturePlaces?: string[];
 }
 
 const DEFAULT_ROUTE_COLOR = "#a5502e";
+
+/** Dense phone maps: short pill text ("Peniel / Jabbok" → "Peniel", "Mizpah (Gilead)" → "Mizpah", "Ai (traditional site)" → "Ai"). */
+export function compactMapLabel(name: string): string {
+  let text = shortMapLabel(name).replace(/\s*\([^)]*\)\s*/g, " ").trim();
+  if (text.includes(" / ")) text = text.split(" / ")[0]!.trim();
+  return text || shortMapLabel(name);
+}
+
+/**
+ * Dense phone maps: stack the compact name pills in tidy columns down the left and right edges of the
+ * map, each side ordered top-to-bottom by its pin, with leader lines back to the pins. Keeps pills from
+ * piling on each other or covering the middle of the map. Returns offsets [dx, dy] from each pin to its
+ * pill's top-center (same convention as placeLabels), or null when the pills cannot fit.
+ */
+/** Minimum clear gap (px) between neighbouring pills stacked in an edge column. */
+export const MIN_COLUMN_GAP = 8;
+/** Largest gap (px) between neighbouring pills in an edge column, so short columns stay grouped. */
+export const MAX_COLUMN_GAP = 22;
+
+/**
+ * Maps standard v5 stepping order (Barry + Fab Five, Dec 20, 2026): down the left column (or left half)
+ * top-to-bottom, then down the right column (or right half) top-to-bottom. x/y are each pill's visual
+ * center; ties on y break by x ascending. Stop 1 / N is the first entry (the top-left pill).
+ */
+export function visualStepOrder(
+  pills: { name: string; x: number; y: number }[],
+  frameWidth: number,
+): string[] {
+  const mid = frameWidth / 2;
+  const byPos = (a: { x: number; y: number }, b: { x: number; y: number }) => a.y - b.y || a.x - b.x;
+  const left = pills.filter((p) => p.x < mid).sort(byPos);
+  const right = pills.filter((p) => p.x >= mid).sort(byPos);
+  return [...left, ...right].map((p) => p.name);
+}
+
+export function edgeColumnLabels(
+  pins: { x: number; y: number }[],
+  boxes: { width: number; height: number }[],
+  frame: { width: number; height: number },
+  obstacles: { left: number; top: number; right: number; bottom: number }[] = [],
+): ([number, number] | null)[] | null {
+  const n = pins.length;
+  if (n === 0) return null;
+  const margin = 3;
+  const idx = pins.map((_, i) => i).sort((a, b) => pins[a].x - pins[b].x || pins[a].y - pins[b].y);
+  const sides: number[][] = [idx.slice(0, Math.ceil(n / 2)), idx.slice(Math.ceil(n / 2))];
+  const out: ([number, number] | null)[] = pins.map(() => null);
+  for (let side = 0; side < 2; side++) {
+    const list = sides[side].slice().sort((a, b) => pins[a].y - pins[b].y);
+    if (list.length === 0) continue;
+    const colW = Math.max(...list.map((i) => boxes[i].width));
+    if (colW > frame.width / 2 - margin * 2) return null;
+    const cx = side === 0 ? margin + colW / 2 : frame.width - margin - colW / 2;
+    const colL = cx - colW / 2;
+    const colR = cx + colW / 2;
+    // Vertical room: stay clear of controls (zoom buttons, attribution) that sit in this edge column.
+    let top = margin;
+    let bottom = frame.height - margin;
+    for (const o of obstacles) {
+      if (o.right < colL || o.left > colR) continue;
+      if ((o.top + o.bottom) / 2 < frame.height / 2) top = Math.max(top, o.bottom + 2);
+      else bottom = Math.min(bottom, o.top - 2);
+    }
+    const hs = list.map((i) => boxes[i].height);
+    const sumH = hs.reduce((a, b) => a + b, 0);
+    const gaps = list.length - 1;
+    const avail = bottom - top;
+    if (sumH + MIN_COLUMN_GAP * gaps > avail) return null;
+    // Spread the pills evenly down the whole usable column height, so neighbouring pills always keep a
+    // comfortable, even gap instead of bunching up next to clustered pins.
+    const step = gaps > 0 ? Math.min((avail - sumH) / gaps, sumH / list.length + MAX_COLUMN_GAP) : 0;
+    const used = sumH + step * gaps;
+    let y = top + (avail - used) / 2;
+    const tops: number[] = [];
+    list.forEach((i, k) => {
+      tops.push(y);
+      y += hs[k] + step;
+    });
+    list.forEach((i, k) => {
+      out[i] = [Math.round(cx - pins[i].x), Math.round(tops[k] - pins[i].y)];
+    });
+  }
+  return out;
+}
 
 function routesToDraw(path?: [number, number][], paths?: MapRoutePath[]): MapRoutePath[] {
   if (paths && paths.length > 0) return paths.filter((route) => route.coordinates.length > 1);
@@ -197,7 +297,7 @@ function collapseAttribution(container: HTMLElement) {
 }
 
 /** MapLibre GL JS map with markers and one or more dashed route lines. */
-export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame, density }: Props) {
+export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, crowded, onOpenRegion, center, zoom, height = 320, label, fallback, openPlace, openPlaces, fit = "default", frame, density, signaturePlaces }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const popupLayer = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
@@ -210,6 +310,76 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
   const densityOn = Boolean(density);
   const densityLayerKey = density?.layerPlaces ? density.layerPlaces.join("|") : "";
   const densitySpotlight = density?.spotlight ?? null;
+  // Every map (Barry's map standard, Dec 20, 2026): place pills stay visible all the time, and tapping a
+  // pin or pill shows that place's details in a card BELOW the map picture, never in a popup over the art.
+  // Tapping another pin switches the card; tapping the selected pin or pill again keeps it open.
+  const [picked, setPicked] = useState<string | null>(null);
+  const [placeInfos, setPlaceInfos] = useState<Record<string, PlaceInfo>>({});
+  const selectedName = density ? densitySpotlight : picked;
+  // Visual stepping order of the pills as laid out on the map (left column/half top-to-bottom, then right).
+  const [visualOrder, setVisualOrder] = useState<string[]>([]);
+  const setVisualOrderRef = useRef(setVisualOrder);
+  setVisualOrderRef.current = setVisualOrder;
+  const visualKey = visualOrder.join("|");
+  const selectedRef = useRef<string | null>(selectedName);
+  selectedRef.current = selectedName;
+  const highlightRef = useRef<(() => void) | null>(null);
+  const updateLeadersRef = useRef<(() => void) | null>(null);
+  // While the selection is still the automatic default (top-left stop), follow the visual order if the
+  // layout settles differently (late tiles, resize, camera fit). Any tap, step, or close ends that.
+  const autoDefaultRef = useRef(false);
+  const choosePlace = (name: string | null) => {
+    autoDefaultRef.current = false;
+    if (densityRef.current) densityRef.current.onSpotlight?.(name);
+    else setPicked(name);
+  };
+  const choosePlaceRef = useRef(choosePlace);
+  choosePlaceRef.current = choosePlace;
+  useEffect(() => {
+    highlightRef.current?.();
+  }, [selectedName]);
+  // Places shown in the detail card's Prev / Next order: the active filter's places, in map order.
+  const layerPlaces = density?.layerPlaces ?? null;
+  const layerPlacesKey = layerPlaces ? layerPlaces.join("|") : "";
+  const allPlaceNames = Object.keys(placeInfos);
+  void signaturePlaces;
+  const orderedNames = visualOrder.length > 0 ? [...visualOrder, ...allPlaceNames.filter((n) => !visualOrder.includes(n))] : allPlaceNames;
+  const navPlaces = layerPlaces ? orderedNames.filter((n) => layerPlaces.includes(n)) : orderedNames;
+  const defaultKeyRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (allPlaceNames.length === 0 || visualOrder.length === 0) return;
+    const key = layerPlacesKey;
+    if (defaultKeyRef.current === key) return;
+    const first = defaultKeyRef.current === null;
+    defaultKeyRef.current = key;
+    // A deep link that opens one place keeps that place on first load.
+    if (first && openPlace && allPlaceNames.includes(openPlace)) {
+      choosePlaceRef.current(openPlace);
+      return;
+    }
+    // Start 1 / N at the top-left stop of the active filter's visual stepping order.
+    const pool = navPlaces.length > 0 ? navPlaces : allPlaceNames;
+    choosePlaceRef.current(pool[0] ?? null);
+    autoDefaultRef.current = true;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [placeInfos, layerPlacesKey, visualKey]);
+  const navKey = navPlaces.join("|");
+  const navPlacesRef = useRef(navPlaces);
+  navPlacesRef.current = navPlaces;
+  useEffect(() => {
+    if (!autoDefaultRef.current || visualOrder.length === 0) return;
+    const pool = navPlacesRef.current;
+    if (pool.length > 0 && selectedRef.current !== pool[0]) choosePlaceRef.current(pool[0]);
+    autoDefaultRef.current = true;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [visualKey, navKey]);
+  const stepPlace = (dir: 1 | -1) => {
+    const list = navPlaces.length > 0 ? navPlaces : allPlaceNames;
+    if (list.length === 0) return;
+    const at = selectedName ? list.indexOf(selectedName) : -1;
+    const next = at < 0 ? (dir === 1 ? 0 : list.length - 1) : (at + dir + list.length) % list.length;
+    choosePlaceRef.current(list[next]);
+  };
   useEffect(() => {
     applyDensityRef.current?.();
     // Auto-fit only when the reader picks a different filter chip, never on a spotlight tap or re-render,
@@ -576,6 +746,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           }
           return popup.setDOMContent(box);
         };
+        const placeInfoByName: Record<string, PlaceInfo> = {};
         const placed: {
           name?: string;
           marker: import("maplibre-gl").Marker;
@@ -699,24 +870,22 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             },
             true,
           );
-          if (densityRef.current) {
-            el.dataset.place = p.name;
-            el.addEventListener("click", (event) => {
-              if (!clickIsTap(el, event)) return;
-              const current = densityRef.current?.spotlight ?? null;
-              densityRef.current?.onSpotlight?.(current === p.name ? null : p.name);
-            });
-          }
+          el.dataset.place = p.name;
+          el.addEventListener("click", (event) => {
+            if (!clickIsTap(el, event)) return;
+            // Select (or switch to) this place; tapping the already selected pin keeps its details open.
+            choosePlaceRef.current(p.name);
+          });
           el.addEventListener("mouseenter", () => raisePin(pin));
           el.addEventListener("focus", () => raisePin(pin));
           // Every place gets a pill (map place standard), unless the map names its 2–3 focus pills
           // (Table of Nations); then other pins stay pin-only and their card shows the name.
-          const showPill = !pillPlaces?.length || pillPlaces.includes(p.name) || Boolean(densityRef.current);
-          const popup = densityRef.current
-            ? null
-            : showPill
-              ? makePopup(p.name, p.note, p.action, p.scenes)
-              : makePopup(p.name, p.note, p.action, p.scenes, true);
+          // Place pills stay visible on every map, all the time (focus-pill lists no longer hide names).
+          const showPill = true;
+          void pillPlaces;
+          // Details render below the map, never in a popup covering the map.
+          const popup = null as ReturnType<typeof makePopup>;
+          placeInfoByName[p.name] = { name: p.name, note: p.note, scenes: p.scenes, inHistory: historyByPlace.get(p.name), action: p.action };
           const marker = new maplibregl.Marker({ element: pin })
             .setLngLat([p.lng, p.lat])
             .addTo(m);
@@ -734,9 +903,16 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           pill.title = el.title;
           const lab = document.createElement("span");
           lab.className = "map-label";
+          const denseNarrow = unified.length >= 8 && m.getContainer().clientWidth < 520;
           lab.textContent = p.action && !markers.some((place) => place.name === p.name)
             ? shortRegionLabel(p.name)
-            : shortMapLabel(p.name);
+            : denseNarrow
+              ? compactMapLabel(p.name)
+              : shortMapLabel(p.name);
+          if (denseNarrow) {
+            pill.classList.add("is-compact");
+            m.getContainer().classList.add("has-compact-pills");
+          }
           lab.setAttribute("aria-hidden", "true");
           lab.style.visibility = "visible";
           pill.appendChild(lab);
@@ -748,19 +924,8 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             if (!clickIsTap(pill, event)) return;
             // Open the card directly. Forwarding a synthetic click to the pin does not work after a
             // real press, because MapLibre drops clicks that follow a press it did not see end on the map.
-            if (densityRef.current) {
-              const current = densityRef.current.spotlight ?? null;
-              densityRef.current.onSpotlight?.(current === p.name ? null : p.name);
-              return;
-            }
-            const own = marker.getPopup();
-            if (!own) return;
-            if (own.isOpen()) own.remove();
-            else {
-              // Same as MapLibre's own marker toggle: place the card on the pin before adding it.
-              own.setLngLat(marker.getLngLat());
-              own.addTo(m);
-            }
+            // Select this place (or keep it selected); its details show below the map.
+            choosePlaceRef.current(p.name);
           });
           pill.addEventListener("pointerdown", () => raisePin(pin));
           watchTap(pill);
@@ -868,6 +1033,11 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             }
             setLine(entry.halo, line);
             setLine(entry.core, line);
+            const isSel = Boolean(selectedRef.current) && item.name === selectedRef.current;
+            entry.halo.classList.toggle("is-selected-leader", isSel);
+            entry.core.classList.toggle("is-selected-leader", isSel);
+            // Draw the selected place's gold leader line above every unselected line.
+            if (isSel) leaderSvg.append(entry.halo, entry.core);
           }
           for (const [lab, entry] of leaderLines) {
             if (!seen.has(lab)) {
@@ -878,6 +1048,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           }
           leaderSvg.setAttribute("data-count", String(leaderLines.size));
         };
+        updateLeadersRef.current = updateLeaders;
         const declutter = () => {
           if (cancelled || placed.length === 0) return;
           const canvas = m.getCanvas();
@@ -906,13 +1077,50 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             finalPins,
             placed.map((item) =>
               item.labelEl && item.pill && !(densityRef.current && item.labelMarker?.getElement().style.display === "none")
-                ? { width: Math.max(item.labelEl.offsetWidth, item.pill.offsetWidth) || 60, height: Math.max(item.labelEl.offsetHeight, item.pill.offsetHeight) || 18 }
+                ? item.pill.classList.contains("is-compact")
+                  ? { width: (item.labelEl.offsetWidth || 50) + 2, height: (item.labelEl.offsetHeight || 18) + 2 }
+                  : { width: Math.max(item.labelEl.offsetWidth, item.pill.offsetWidth) || 60, height: Math.max(item.labelEl.offsetHeight, item.pill.offsetHeight) || 18 }
                 : { width: 0, height: 0 },
             ),
             undefined,
             frame,
             reserved,
           );
+          // Dense narrow (phone) maps: tidy edge columns instead of scattered, overlapping pills.
+          const pillCount = placed.filter((item) => item.labelEl && item.pill).length;
+          if (pillCount >= 8 && frame.width < 520) {
+            const boxes = placed.map((item) =>
+              item.labelEl && item.pill
+                ? { width: (item.labelEl.offsetWidth || 50) + 2, height: (item.labelEl.offsetHeight || 18) + 2 }
+                : { width: 0, height: 0 },
+            );
+            const cols = edgeColumnLabels(finalPins, boxes, frame, controlObstacles(m, canvas));
+            if (cols) cols.forEach((c, i) => { if (c && placed[i].pill) labelOffsets[i] = c; });
+          }
+          // Keep every visible pill fully inside the map frame.
+          placed.forEach((item, i) => {
+            if (!item.labelEl || !item.labelMarker || !item.pill) return;
+            const w = item.pill.classList.contains("is-compact") ? item.labelEl.offsetWidth || item.pill.offsetWidth : item.pill.offsetWidth || item.labelEl.offsetWidth;
+            if (!w) return;
+            const off = labelOffsets[i];
+            if (!off) return;
+            const half = w / 2;
+            let dx = off[0];
+            const cx = finalPins[i].x + dx;
+            if (cx + half > frame.width - 3) dx = frame.width - 3 - half - finalPins[i].x;
+            if (finalPins[i].x + dx - half < 3) dx = 3 + half - finalPins[i].x;
+            let dy = off[1];
+            if (item.pill.classList.contains("is-compact")) {
+              // Compact pills: the marker is top-anchored, so keep the visible label inside the frame vertically.
+              const pillH = item.pill.offsetHeight || 20;
+              const labH = item.labelEl.offsetHeight || 18;
+              const inset = Math.max(0, (pillH - labH) / 2);
+              const top = finalPins[i].y + dy + inset;
+              if (top + labH > frame.height - 3) dy -= top + labH - (frame.height - 3);
+              if (finalPins[i].y + dy + inset < 3) dy = 3 - inset - finalPins[i].y;
+            }
+            labelOffsets[i] = [dx, dy];
+          });
           // Option 4: keep the one visible spotlight pill fully inside the map frame.
           if (densityRef.current?.spotlight) {
             placed.forEach((item, i) => {
@@ -945,6 +1153,20 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             if (node) keepPopupInFrame(node, open ?? undefined);
           }
           updateLeaders();
+          // Record the visual stepping order from the pills' actual on-screen positions.
+          const rootBox = mapRoot.getBoundingClientRect();
+          const pillSpots: { name: string; x: number; y: number }[] = [];
+          for (const item of placed) {
+            if (!item.name || !item.labelEl || !item.pill || !item.labelMarker) continue;
+            if (item.labelMarker.getElement().style.display === "none") continue;
+            const r = item.labelEl.getBoundingClientRect();
+            if (r.width === 0 && r.height === 0) continue;
+            pillSpots.push({ name: item.name, x: (r.left + r.right) / 2 - rootBox.left, y: (r.top + r.bottom) / 2 - rootBox.top });
+          }
+          if (pillSpots.length > 0) {
+            const order = visualStepOrder(pillSpots, rootBox.width || frame.width);
+            setVisualOrderRef.current((prev) => (prev.join("|") === order.join("|") ? prev : order));
+          }
         };
         // Option 4: quiet micro-dots, layer highlight, and the tapped place's spotlight.
         const applyDensity = () => {
@@ -957,15 +1179,17 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             const isSpot = Boolean(spot) && name === spot;
             const inLayer = !layer || layer.includes(name);
             item.el.classList.toggle("is-spotlight", isSpot);
-            item.el.classList.toggle("is-quiet", !isSpot && !inLayer ? true : !isSpot && !layer);
+            // "All" keeps every pin at full size (readable on load); a story-era chip quiets places outside it.
+            item.el.classList.toggle("is-quiet", !isSpot && Boolean(layer) && !inLayer);
             item.el.classList.toggle("is-layer", !isSpot && Boolean(layer) && inLayer);
             item.el.dataset.density = isSpot ? "spotlight" : !layer || !inLayer ? "quiet" : "layer";
             item.el.setAttribute("aria-pressed", isSpot ? "true" : "false");
             if (item.pill && item.labelMarker) {
               const wrap = item.labelMarker.getElement();
-              wrap.style.display = isSpot ? "" : "none";
-              item.pill.tabIndex = isSpot ? 0 : -1;
-              item.pill.setAttribute("aria-hidden", isSpot ? "false" : "true");
+              // Pills stay visible at all times; the selected place's pill is highlighted.
+              wrap.style.display = "";
+              item.pill.tabIndex = 0;
+              item.pill.setAttribute("aria-hidden", "false");
               item.pill.classList.toggle("is-spotlight-pill", isSpot);
               if (item.labelEl) item.labelEl.classList.toggle("is-selected", isSpot);
             }
@@ -980,6 +1204,24 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           });
         };
         applyDensityRef.current = applyDensity;
+        setPlaceInfos({ ...placeInfoByName });
+        // Highlight the selected place's pill and pin on every map (density maps also do it in applyDensity).
+        highlightRef.current = () => {
+          if (cancelled) return;
+          const spot = selectedRef.current;
+          for (const item of placed) {
+            const isSel = Boolean(spot) && item.name === spot;
+            if (item.pill) {
+              item.pill.classList.toggle("is-spotlight-pill", isSel);
+              item.pill.setAttribute("aria-expanded", isSel ? "true" : "false");
+              item.labelEl?.classList.toggle("is-selected", isSel);
+            }
+            item.el.setAttribute("aria-expanded", isSel ? "true" : "false");
+            if (!densityRef.current) item.el.classList.toggle("is-spotlight", isSel);
+          }
+          updateLeadersRef.current?.();
+        };
+        highlightRef.current();
         // Filter chip changed: fit the places that chip shows (or return to the opening framing for "All").
         fitLayerRef.current = () => {
           pendingLayerFitRef.current = false;
@@ -1016,7 +1258,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
         m.on("click", (event) => {
           const target = event.originalEvent?.target as HTMLElement | null;
           if (target?.closest?.(".map-pin, .map-place-pill")) return;
-          if (densityRef.current?.spotlight) densityRef.current.onSpotlight?.(null);
+          // Tapping empty map canvas leaves the details open; the card's × closes them.
         });
         m.on("moveend", declutter);
         m.on("resize", declutter);
@@ -1090,10 +1332,118 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
   }, []);
 
   if (failed) return <>{fallback}</>;
+  const info = selectedName ? placeInfos[selectedName] : undefined;
   return (
-    <div className="map-frame" style={{ height }} aria-label={label} role="region">
-      <div ref={container} className="map-canvas" />
-      <div ref={popupLayer} className="map-popup-layer" />
+    <div className="map-with-detail" data-selected={selectedName ?? ""}>
+      <div className="map-frame" style={{ height }} aria-label={label} role="region">
+        <div ref={container} className="map-canvas" />
+        <div ref={popupLayer} className="map-popup-layer" />
+      </div>
+      <MapPlaceDetail
+        info={info ?? null}
+        selectedName={selectedName}
+        onClose={() => choosePlaceRef.current(null)}
+        nav={
+          navPlaces.length > 1
+            ? {
+                index: selectedName ? navPlaces.indexOf(selectedName) : -1,
+                total: navPlaces.length,
+                onPrev: () => stepPlace(-1),
+                onNext: () => stepPlace(1),
+              }
+            : null
+        }
+      />
     </div>
   );
 }
+
+/** Detail card docked directly below the map picture (never over it). */
+function MapPlaceDetail({
+  info,
+  selectedName,
+  onClose,
+  nav,
+}: {
+  info: PlaceInfo | null;
+  selectedName: string | null;
+  onClose: () => void;
+  nav: { index: number; total: number; onPrev: () => void; onNext: () => void } | null;
+}) {
+  const navRow = nav ? (
+    <div className="map-place-detail-nav" data-testid="map-place-detail-nav">
+      <button type="button" className="map-place-detail-step" onClick={nav.onPrev} aria-label="Previous place" data-testid="map-place-prev">
+        <span aria-hidden="true">←</span> Prev
+      </button>
+      <span className="map-place-detail-count" data-testid="map-place-count" aria-live="polite">
+        {nav.index >= 0 ? nav.index + 1 : "–"} / {nav.total}
+      </span>
+      <button type="button" className="map-place-detail-step" onClick={nav.onNext} aria-label="Next place" data-testid="map-place-next">
+        Next <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  ) : null;
+  if (!selectedName || !info) {
+    return (
+      <div className="map-place-detail is-empty" data-testid="map-place-detail" data-place="" aria-live="polite">
+        {navRow}
+        <p className="map-place-detail-prompt">Tap any place pill or pin on the map to see its details here.</p>
+      </div>
+    );
+  }
+  const history = info.inHistory?.[0];
+  return (
+    <div
+      className="map-place-detail map-spotlight-strip"
+      data-testid="map-place-detail"
+      data-place={info.name}
+      role="region"
+      aria-label={`${info.name} details`}
+      aria-live="polite"
+    >
+      {/* v6: Prev / Next sit at the top of the card, right under the fixed-height map, so they never move between stops. */}
+      {navRow}
+      <div className="map-place-detail-body">
+      <span className="map-spotlight-dot" aria-hidden="true" />
+      <div className="map-spotlight-text">
+        <strong className="map-spotlight-name">{info.name}</strong>
+        {info.note ? <span className="map-spotlight-note">{info.note}</span> : null}
+        {info.scenes && info.scenes.length > 0 ? (
+          <span className="map-place-detail-scenes">
+            {info.scenes.slice(0, 1).map((scene) => (
+              <Link key={scene.id} href={`/scene/${scene.id}`} className="map-spotlight-link" data-testid="map-place-detail-scene-link">
+                {(() => {
+                  const text = "Read " + scene.title;
+                  const cut = text.lastIndexOf(" ");
+                  return (
+                    <>
+                      {text.slice(0, cut + 1)}
+                      <span className="map-place-detail-link-tail">
+                        {text.slice(cut + 1)}{"\u00A0\u2192"}
+                      </span>
+                    </>
+                  );
+                })()}
+              </Link>
+            ))}
+          </span>
+        ) : null}
+        {history ? (
+          <span className="map-place-detail-history" data-testid="map-place-detail-in-history">
+            <span className="map-popup-history-badge">In History</span> {history.title} · {history.source} · {history.date}
+          </span>
+        ) : null}
+        {info.action ? (
+          <button type="button" className="map-popup-action" onClick={() => info.action?.onClick()}>
+            {info.action.label}
+          </button>
+        ) : null}
+      </div>
+      <button type="button" className="map-spotlight-close" onClick={onClose} aria-label={`Close ${info.name} details`} data-testid="map-place-detail-close">
+        <span aria-hidden="true">×</span>
+      </button>
+      </div>
+    </div>
+  );
+}
+

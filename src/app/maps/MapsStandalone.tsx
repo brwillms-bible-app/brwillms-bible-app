@@ -1,6 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useRef } from "react";
+import { AlbumMapPopup } from "@/components/collection/AlbumMapPopup";
+import { resolveReturnOrigin } from "@/lib/returnOrigin";
 import { useEffect, useMemo, useState } from "react";
 import { MapPanel } from "@/components/MapPanel";
 import { NationsMap } from "@/components/scene/NationsMap";
@@ -50,7 +53,7 @@ function pickDefaultMap(books: ReturnType<typeof albumMapsByBook>): AlbumMapEntr
 type MapFilter = "all" | "ot" | "nt" | "journeys";
 
 /** Standalone /maps master-detail workspace: searchable book & journey rail + live interactive map on load. */
-export function MapsStandalone() {
+function MapsWorkspace() {
   const books = useMemo(() => albumMapsByBook(), []);
   const defaultEntry = useMemo(() => pickDefaultMap(books), [books]);
   const [selectedId, setSelectedId] = useState<string | null>(() => defaultEntry?.id ?? null);
@@ -277,5 +280,120 @@ export function MapsStandalone() {
         </section>
       </div>
     </div>
+  );
+}
+
+/** Standalone /maps page: every book map and journey route, each opening in an accessible popup. */
+/** Production /maps list (phone & narrow screens < 1200px): every book map and journey route, each opening in the accessible popup. */
+function MapsPhoneList() {
+  const books = useMemo(() => albumMapsByBook(), []);
+  const [openId, setOpenId] = useState<string | null>(null);
+  const pushedRef = useRef(false);
+  const openerRef = useRef<HTMLButtonElement | null>(null);
+  const open = findStandaloneMap(books, openId);
+
+  useEffect(() => {
+    const sync = () => {
+      const found = findStandaloneMap(books, mapKeyFromLocation());
+      setOpenId(found ? found.id : null);
+    };
+    sync();
+    window.addEventListener("popstate", sync);
+    window.addEventListener("hashchange", sync);
+    return () => {
+      window.removeEventListener("popstate", sync);
+      window.removeEventListener("hashchange", sync);
+    };
+  }, [books]);
+
+  const openMap = (item: AlbumMapEntry, button: HTMLButtonElement) => {
+    openerRef.current = button;
+    setOpenId(item.id);
+    const url = new URL(window.location.href);
+    url.searchParams.set("map", item.id);
+    url.hash = "";
+    window.history.pushState({ albumMapPopup: true }, "", url);
+    pushedRef.current = true;
+  };
+
+  const closeMap = () => {
+    if (!pushedRef.current && typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      const from = params.get("from");
+      const target = from ? resolveReturnOrigin(from, params.get("via")) : undefined;
+      if (target && target.href.split(/[?#]/)[0] !== window.location.pathname) {
+        setOpenId(null);
+        window.location.assign(target.href);
+        return;
+      }
+    }
+    setOpenId(null);
+    if (pushedRef.current) {
+      pushedRef.current = false;
+      window.history.back();
+    } else {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("map");
+      url.hash = "";
+      window.history.replaceState(window.history.state, "", url);
+    }
+    const opener = openerRef.current;
+    if (opener && document.contains(opener)) window.setTimeout(() => opener.focus({ preventScroll: true }), 0);
+  };
+
+  return (
+    <div className="album-maps album-maps-standalone" data-testid="album-explore-maps">
+      <h1 className="album-explore-heading" id="album-maps-heading">
+        Maps
+      </h1>
+      <p className="muted">
+        All the book maps and journey routes, collected here so you can browse them apart from reading. Open a map, then jump to its book if you want to read beside it.
+      </p>
+      <div className="album-maps-layout is-popup-list">
+        <ul className="album-map-list">
+          {books.map((book) => (
+            <li key={book.slug} className="album-map-book">
+              <h2 className="album-map-book-title">{book.name}</h2>
+              <ul>
+                {book.maps.map((item) => (
+                  <li key={item.id} id={item.id}>
+                    <button
+                      type="button"
+                      className={`album-map-item${open?.id === item.id ? " is-active" : ""}`}
+                      aria-haspopup="dialog"
+                      aria-expanded={open?.id === item.id}
+                      data-testid={`album-map-pick-${item.id}`}
+                      onClick={(e) => openMap(item, e.currentTarget)}
+                    >
+                      <strong>{item.title}</strong>
+                      {item.blurb ? <span className="muted">{item.blurb}</span> : null}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+        {books.length === 0 ? <p className="muted">No maps are available yet.</p> : null}
+      </div>
+      {open ? <AlbumMapPopup entry={open} onClose={closeMap} /> : null}
+    </div>
+  );
+}
+
+/**
+ * /maps: below 1200px the calm production map list (Barry, Dec 21, 2026: only wide and ultra-wide
+ * formats change for now); at >= 1200px the live master-detail Maps workspace.
+ */
+export function MapsStandalone() {
+  return (
+    <>
+      <div className="phone-prod-only maps-phone-prod" data-testid="maps-phone-prod">
+        <MapsPhoneList />
+      </div>
+      <div className="wide-dash-only maps-wide-dash" data-testid="maps-wide-dash">
+        <MapsWorkspace />
+      </div>
+    </>
   );
 }

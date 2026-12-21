@@ -20,7 +20,13 @@ describe("/quizzes hub", () => {
     const available = new Set(listBookSlugs());
     const existing = triviaSlugs().filter((slug) => available.has(slug) && (getTriviaSet(slug)?.questions.length ?? 0) > 0);
     expect(existing.sort()).toEqual(["1-chronicles","1-corinthians","1-john","1-kings","1-peter","1-samuel","1-thessalonians","1-timothy","2-chronicles","2-corinthians","2-john","2-kings","2-peter","2-samuel","2-thessalonians","2-timothy","3-john","acts","amos","colossians","daniel","deuteronomy","ecclesiastes","ephesians","esther","exodus","ezekiel","ezra","galatians","genesis","habakkuk","haggai","hebrews","hosea","isaiah","james","jeremiah","job","joel","john","jonah","joshua","jude","judges","lamentations","leviticus","luke","malachi","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","philemon","philippians","proverbs","psalms","revelation","romans","ruth","song-of-solomon","titus","zechariah","zephaniah"]);
-    const listed = [...html.matchAll(/data-testid="quiz-hub-card-([a-z0-9-]+)"/g)].map((m) => m[1]).sort();
+    // The production phone hub (< 1200px) and the wide workspace (>= 1200px) are both in the HTML;
+    // each must list every quiz exactly once.
+    const phoneHtml = html.slice(html.indexOf("quizzes-phone-prod"), html.indexOf("quizzes-wide-dash"));
+    const wideHtml = html.slice(html.indexOf("quizzes-wide-dash"));
+    const listed = [...phoneHtml.matchAll(/data-testid="quiz-hub-card-([a-z0-9-]+)"/g)].map((m) => m[1]).sort();
+    const listedWide = [...wideHtml.matchAll(/data-testid="quiz-hub-card-([a-z0-9-]+)"/g)].map((m) => m[1]).sort();
+    expect(listedWide).toEqual(existing.sort());
     expect(listed).toEqual(existing.sort());
     expect(listQuizHubEntries().map((q) => q.slug).sort()).toEqual(existing.sort());
     for (const slug of existing) {

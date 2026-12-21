@@ -7,6 +7,7 @@ import { DEFAULT_PALETTE } from "@/lib/palette";
 import { getTopicDetail } from "@/lib/topics/naves";
 import { getChapterContext } from "@/lib/scripture/chapterContext";
 import { SubjectGuideWorkspace } from "@/components/topics/SubjectGuideWorkspace";
+import { TopicProductionBody } from "@/components/topics/TopicProductionBody";
 import { CrisisNote } from "@/components/feelingFinder/FeelingFinder";
 import { buildFeelingFinderData } from "@/lib/feelingFinder/server";
 
@@ -41,6 +42,13 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
         </div>
       ) : null}
 
+      {/* Phone & narrow screens (< 1200px): the calm production Subject Guide page (Barry, Dec 21, 2026). */}
+      <div className="phone-prod-only topics-phone-prod">
+        <TopicProductionBody topic={topic} />
+      </div>
+
+      {/* Wide & ultra-wide (>= 1200px): the live 3-pane Subject Guide workspace. */}
+      <div className="wide-dash-only topics-wide-dash">
       <header className="ws-topic-slug-head">
         <p className="home-hero-eyebrow">Subject Guide</p>
         <h1 className="topic-title" data-testid="topic-title">
@@ -78,6 +86,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
           ← What&apos;s on your mind today?
         </Link>
         <TopicBottomBack />
+      </div>
       </div>
     </div>
   );

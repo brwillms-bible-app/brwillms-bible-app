@@ -18,7 +18,11 @@ describe("Phase 2 Interactive Master-Detail Workspaces (B5–B7)", () => {
     expect(src).toContain('data-testid="maps-live-stage"');
     expect(src).toContain("<MapPanel");
     expect(src).toContain("pickDefaultMap");
-    expect(src).not.toContain("AlbumMapPopup");
+    // The wide workspace itself never opens the popup; AlbumMapPopup belongs only to the restored
+    // production phone list (< 1200px, Barry Dec 21, 2026).
+    const workspace = src.slice(src.indexOf("function MapsWorkspace"), src.indexOf("function MapsPhoneList"));
+    expect(workspace).not.toContain("AlbumMapPopup");
+    expect(src).toContain("phone-prod-only maps-phone-prod");
   });
 
   it("B6: /quizzes renders a live quiz runner right in the workspace", () => {
@@ -45,7 +49,10 @@ describe("Phase 2 Interactive Master-Detail Workspaces (B5–B7)", () => {
     expect(html).toContain('data-testid="topics-rail"');
     expect(html).toContain('data-testid="topics-chapter-context"');
     expect(html).toContain('data-testid="topics-chapter-verses"');
-    expect(html).not.toContain("Open in Emmaus");
+    // "Open in Emmaus" badges belong only to the restored production phone Subject Guide (< 1200px).
+    const wideStart = html.indexOf("topics-wide-dash");
+    expect(wideStart).toBeGreaterThan(0);
+    expect(html.slice(wideStart)).not.toContain("Open in Emmaus");
     const footerStart = html.indexOf('data-testid="topic-attribution"');
     expect(footerStart).toBeGreaterThan(0);
     const before = html.slice(0, footerStart);

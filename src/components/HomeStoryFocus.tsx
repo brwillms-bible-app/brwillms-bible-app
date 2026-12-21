@@ -14,6 +14,9 @@ import { readableTextHref } from "@/lib/plainReading";
 import { withReadFrom } from "@/lib/readBack";
 import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
 import { HomeCommandCenter } from "@/components/HomeCommandCenter";
+import { HomeQuickLinks } from "@/components/HomeQuickLinks";
+import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
+import { HomePaintingStrip } from "@/components/HomePaintingStrip";
 import { useFirstVisit } from "@/components/HomeQuickLinks";
 import {
   type ActiveBook,
@@ -126,7 +129,45 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
       data-top-state={topState}
     >
       <div className="home-top">
-        <HomeCommandCenter book={book} dailySlot={dailySlot} />
+        {/* Phone & narrow screens (< 1200px): the calm production Home (Barry, Dec 21, 2026). */}
+        <div className="home-phone-prod" data-testid="home-phone-prod">
+          <HomeFirstVisitHero />
+          <HomePaintingStrip />
+          <ContinueListeningBar />
+          {planActive ? (
+            <div className="home-continue" data-testid="home-today">
+              <TodayReadingCard />
+            </div>
+          ) : continueChoice.kind === "start" ? (
+            // Brand-new visitor (Barry, Dec 19, 2026): no Genesis "Start here" card, so Meet Jesus and the
+            // Painted scenes own the first screen.
+            null
+          ) : book.firstScene ? (
+            <div className="home-continue" data-testid="home-continue">
+              <HomeContinueCard fallback={book.firstScene} />
+            </div>
+          ) : book.hasScenes || book.hasChapterReader || readHref ? (
+            <div className="home-active-head">
+              <h2 id="home-active-book-heading" className="home-active-book" data-testid="home-active-book">
+                {headingName}
+              </h2>
+              <Link
+                href={book.hasScenes || book.hasChapterReader ? book.ctaHref : readHref!}
+                className="hub-btn primary home-start-the-story"
+                data-testid="home-start-the-story"
+              >
+                {book.hasScenes || book.hasChapterReader ? book.ctaLabel : `Begin with ${book.name}`}
+              </Link>
+            </div>
+          ) : null}
+          <HomeQuickLinks />
+          {showFirstVisitChoice ? <FirstVisitChoice /> : null}
+          <HomeVerseCard />
+        </div>
+        {/* Wide & ultra-wide (>= 1200px): the live Home Command Center. */}
+        <div className="home-wide-dash" data-testid="home-wide-dash">
+          <HomeCommandCenter book={book} dailySlot={dailySlot} />
+        </div>
         <HomeDashboard />
       </div>
       {children}

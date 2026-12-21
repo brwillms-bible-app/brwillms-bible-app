@@ -69,7 +69,8 @@ export function HeaderWalkingThrough() {
   return (
     <p className="logo-walking" data-testid="walking-through">
       <BookSwitcherTrigger bookName={bookName} className="book-switch-header" testId="book-switcher-header">
-        {walkingThroughTitle(bookName)}
+        <span className="walking-label-prod">Walking through the book of {bookName}</span>
+        <span className="walking-label-wide">{walkingThroughTitle(bookName)}</span>
       </BookSwitcherTrigger>
     </p>
   );

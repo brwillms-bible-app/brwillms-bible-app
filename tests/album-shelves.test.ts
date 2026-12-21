@@ -107,7 +107,7 @@ describe("shelf open and closed state", () => {
     expect(ordered[0]).toBe("john");
     expect(defaultOpenShelfSlug(ordered)).toBe("john");
     for (const slug of ordered) {
-      expect(isShelfOpen(INITIAL_SHELF_STATE, slug, defaultOpenShelfSlug(ordered)), slug).toBe(slug === "john");
+      expect(isShelfOpen(INITIAL_SHELF_STATE, slug, defaultOpenShelfSlug(ordered)), slug).toBe(false);
     }
   });
 
@@ -123,12 +123,12 @@ describe("shelf open and closed state", () => {
     let state = INITIAL_SHELF_STATE;
     state = toggleShelf(state, "exodus", defaultSlug);
     expect(isShelfOpen(state, "exodus", defaultSlug)).toBe(true);
-    expect(isShelfOpen(state, "john", defaultSlug)).toBe(true);
+    expect(isShelfOpen(state, "john", defaultSlug)).toBe(false);
     expect(isShelfOpen(state, "genesis", defaultSlug)).toBe(false);
     state = toggleShelf(state, "john", defaultSlug);
-    expect(isShelfOpen(state, "john", defaultSlug)).toBe(false);
-    state = toggleShelf(state, "john", defaultSlug);
     expect(isShelfOpen(state, "john", defaultSlug)).toBe(true);
+    state = toggleShelf(state, "john", defaultSlug);
+    expect(isShelfOpen(state, "john", defaultSlug)).toBe(false);
   });
 
   it("Expand all opens every shelf and Collapse all closes every shelf, including the current book", () => {

@@ -88,7 +88,7 @@ describe("Home Continue-first: the three top states", () => {
     const html = renderToStaticMarkup(createElement(HomeQuickLinks));
     const labels = [...html.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
     // Fresh render = visit #1: My Album, Quizzes and Progress chips wait until a scene is finished.
-    expect(labels).toEqual(["Timeline", "Browse books", "Reading plans", "What&#x27;s on your mind?"]);
+    expect(labels).toEqual(["Timeline", "Maps", "Browse books", "Reading plans", "What&#x27;s on your mind?"]);
     const links = src("src/components/HomeQuickLinks.tsx");
     const order = ["Timeline", "Browse books", "Reading plans", "My Album", "Quizzes", "Progress"].map((l) => links.indexOf(">\n            " + l) >= 0 ? links.indexOf(">\n            " + l) : links.indexOf(l + "\n"));
     expect(order.every((i, k) => i >= 0 && (k === 0 || i > order[k - 1]))).toBe(true);

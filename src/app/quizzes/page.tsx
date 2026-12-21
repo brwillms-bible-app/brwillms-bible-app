@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
-import { QuizHubScore } from "@/components/quizzes/QuizHubScore";
+import { QuizzesHubList } from "@/components/quizzes/QuizzesHubList";
 import { listQuizHubEntries } from "@/lib/quizHub";
 import { PageBack } from "@/components/PageBack";
 import "./quizzes.css";
@@ -19,11 +19,6 @@ export default function QuizzesPage() {
   return (
     <div className="card prose quiz-hub" data-testid="quiz-hub">
       <PageBack selfPath="/quizzes" />
-      <nav className="hub-crumb" aria-label="Breadcrumb">
-        <Link href="/">Home</Link>
-        <span aria-hidden="true"> / </span>
-        <span aria-current="page">Quizzes</span>
-      </nav>
       <SectionHeader
         as="div"
         title="Quizzes"
@@ -34,25 +29,7 @@ export default function QuizzesPage() {
         }
       />
       {count > 0 ? (
-        <ul className="quiz-hub-list" data-testid="quiz-hub-list">
-          {quizzes.map((quiz) => (
-            <li key={quiz.slug} className="card quiz-hub-card" data-testid={`quiz-hub-card-${quiz.slug}`}>
-              <h2 className="quiz-hub-book">{quiz.book}</h2>
-              <p className="quiz-hub-meta">
-                {quiz.questions} {quiz.questions === 1 ? "question" : "questions"}
-              </p>
-              <QuizHubScore slug={quiz.slug} />
-              <div className="quiz-hub-actions">
-                <Link href={quiz.href} className="hub-btn secondary quiz-hub-open" data-testid={`quiz-hub-open-${quiz.slug}`}>
-                  Open the {quiz.book} quiz
-                </Link>
-                <Link href={quiz.bookHref} className="hub-link quiz-hub-book-link">
-                  {quiz.book}
-                </Link>
-              </div>
-            </li>
-          ))}
-        </ul>
+        <QuizzesHubList quizzes={quizzes} />
       ) : (
         <p data-testid="quiz-hub-empty">No book quizzes are ready yet.</p>
       )}

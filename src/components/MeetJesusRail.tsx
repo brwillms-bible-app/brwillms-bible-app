@@ -86,11 +86,7 @@ export function MeetJesusAudioNext({ sceneId, autoplay }: { sceneId: string; aut
       const button = document.querySelector<HTMLButtonElement>('[data-testid="scene-start"]');
       if (!button) return;
       button.click();
-      // Browsers may block playback that did not start from a tap; then the Listen button is simply ready.
-      window.setTimeout(() => {
-        const audio = document.querySelector<HTMLAudioElement>('[data-testid="speech-controls"] audio');
-        if (audio && audio.paused) button.scrollIntoView({ block: "center", behavior: "smooth" });
-      }, 600);
+      // Browsers may block playback that did not start from a tap; leave scroll at the top so Back and art stay visible.
     }, 250);
     return () => window.clearTimeout(timer);
   }, [autoplay]);

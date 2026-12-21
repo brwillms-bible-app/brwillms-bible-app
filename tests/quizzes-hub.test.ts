@@ -73,7 +73,7 @@ describe("links to /quizzes", () => {
   it("on a fresh install (visit #1) the empty-room chips are hidden and the onward links stay", () => {
     // Onboarding bundle (Dec 18 2026): visit #1 hides My Album, Quizzes and Progress until a scene is finished.
     const labels = [...home.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
-    expect(labels).toEqual(["Timeline", "Browse books", "Reading plans", "What&#x27;s on your mind?"]);
+    expect(labels).toEqual(["Timeline", "Maps", "Browse books", "Reading plans", "What&#x27;s on your mind?"]);
     const links = src("src/components/HomeQuickLinks.tsx");
     for (const chip of ['href="/collection"', 'href="/quizzes"', 'href="/progress"']) expect(links).toContain(chip);
   });

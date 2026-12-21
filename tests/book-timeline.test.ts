@@ -39,8 +39,8 @@ describe("book timeline heading rule", () => {
     expect(timelineHeading("Judges")).toBe("The Book of Judges timeline");
     expect(timelineHeading("1 Kings")).toBe("The Book of 1 Kings timeline");
     expect(timelineHeading("Psalms")).toBe("The Book of Psalms timeline");
-    expect(timelineHeading("Song of Songs")).toBe("The Book of Song of Songs timeline");
-    expect(timelineHeading("song-of-solomon")).toBe("The Book of Song of Songs timeline");
+    expect(timelineHeading("Song of Songs")).toBe("The Book of Song of Solomon timeline");
+    expect(timelineHeading("song-of-solomon")).toBe("The Book of Song of Solomon timeline");
     expect(timelineHeading("2 Thessalonians")).toBe("The Book of 2 Thessalonians timeline");
     expect(timelineHeading("Romans")).toBe("The Book of Romans timeline");
     expect(bookHeading({ name: "Psalms", media: [{ id: "x", kind: "timeline", title: "Anything hand-written", blurb: "b" }] }).heading).toBe("The Book of Psalms timeline");

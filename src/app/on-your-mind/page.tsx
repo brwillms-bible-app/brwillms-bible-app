@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { PageBack } from "@/components/PageBack";
 import { SetPalette } from "@/components/SetPalette";
 import { DEFAULT_PALETTE } from "@/lib/palette";
@@ -24,11 +23,6 @@ export default function OnYourMindPage() {
         joy. Choose what is true for you today.
       </p>
       <FeelingFinder states={data.states} crisisPassages={data.crisisPassages} crisisBridge={data.crisisBridge} />
-      <p>
-        <Link href="/" className="meet-jesus-intro-home">
-          ← Back to Home
-        </Link>
-      </p>
     </div>
   );
 }

@@ -49,11 +49,6 @@ export default function MeetJesusIntroPage() {
         testId="meet-jesus-playlist"
         listClassName="meet-jesus-intro-list meet-jesus-playlist"
       />
-      <p>
-        <Link href="/" className="meet-jesus-intro-home">
-          ← Back to Home
-        </Link>
-      </p>
     </div>
   );
 }

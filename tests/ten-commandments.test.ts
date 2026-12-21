@@ -331,8 +331,8 @@ describe("Ten Commandments: wiring", () => {
   });
 
   it("highlights Home in the top bar (it is part of reading Exodus) and opens the dashboard group from a hash", () => {
-    expect(navSectionForPath("/ten-commandments")).toBe("scenes");
-    expect(navSectionForPath("/ten-commandments/")).toBe("scenes");
+    expect(navSectionForPath("/ten-commandments")).toBeNull();
+    expect(navSectionForPath("/ten-commandments/")).toBeNull();
     expect(groupForHash("#ten-commandments")).toBe("commandments");
     expect(groupForHash("commandments")).toBe("commandments");
   });

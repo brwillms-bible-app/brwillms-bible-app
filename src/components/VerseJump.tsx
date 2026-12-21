@@ -188,10 +188,48 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
     [onClose],
   );
 
+  
+function firstKeywordHref(data: KeywordResults | null): string | null {
+  if (!data) return null;
+  if (data.scenes.length > 0) return data.scenes[0]!.href;
+  if (data.people && data.people.length > 0) return data.people[0]!.href;
+  if (data.maps && data.maps.length > 0) return data.maps[0]!.href;
+  if (data.topics && data.topics.length > 0) return data.topics[0]!.href;
+  if (data.passages && data.passages.length > 0) return data.passages[0]!.href;
+  if (data.verses.length > 0) return data.verses[0]!.href;
+  return null;
+}
+
+  const topKeywordHref = parsed.kind === "keyword" ? firstKeywordHref(results) : null;
+  const canSubmitKeyword = parsed.kind === "keyword" && (Boolean(topKeywordHref) || suggestions.length > 0 || keyword.length >= 2);
+
   const onSubmit = (e: FormEvent) => {
     e.preventDefault();
-    if (parsed.kind === "reference") go(parsed.target.href);
-    else if (parsed.kind === "book") pickBook(parsed.book);
+    if (parsed.kind === "reference") {
+      go(parsed.target.href);
+    } else if (parsed.kind === "book") {
+      pickBook(parsed.book);
+    } else if (parsed.kind === "keyword") {
+      if (topKeywordHref) {
+        go(topKeywordHref);
+        return;
+      }
+      if (suggestions.length > 0) {
+        pickBook(suggestions[0]!);
+        return;
+      }
+      if (keyword.length >= 2) {
+        fetch(`/api/verse-search?q=${encodeURIComponent(keyword)}`)
+          .then((r) => (r.ok ? (r.json() as Promise<KeywordResults>) : null))
+          .then((data) => {
+            if (!data) return;
+            setResults(data);
+            const href = firstKeywordHref(data);
+            if (href) go(href);
+          })
+          .catch(() => {});
+      }
+    }
   };
 
   // ArrowDown from the search box moves to the first result; ArrowUp/ArrowDown walk the results;
@@ -312,7 +350,7 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
           <button
             type="submit"
             className="verse-jump-go"
-            disabled={parsed.kind !== "reference" && parsed.kind !== "book"}
+            disabled={parsed.kind !== "reference" && parsed.kind !== "book" && !canSubmitKeyword}
             data-testid="verse-jump-go"
           >
             Go

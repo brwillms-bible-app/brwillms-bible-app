@@ -234,7 +234,7 @@ describe("book switcher: where it appears and how it behaves", () => {
     const wt = src("src/components/book/WalkingThrough.tsx");
     expect(wt).toContain("walkingThroughTitle(bookName)");
     expect(wt).toContain("<BookSwitcherTrigger");
-    expect(wt).toContain('pathname !== "/"');
+    expect(wt).toContain('data-testid="walking-through-books"');
     expect(wt).toContain("Books");
     const layout = src("src/app/layout.tsx");
     expect(layout).toContain("<BookSwitcherHost");

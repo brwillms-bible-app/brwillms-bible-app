@@ -1,14 +1,44 @@
+"use client";
+
 import Link from "next/link";
+import { Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import { MEET_JESUS_INTRO_HREF, meetJesusPosition } from "@/lib/meetJesusRail";
+import { resolveReturnOrigin } from "@/lib/returnOrigin";
 
 interface Step {
   id: string;
   title: string;
 }
 
+function SceneBottomBackLink({ sceneId }: { sceneId: string }) {
+  const params = useSearchParams();
+  const origin = resolveReturnOrigin(params?.get("from") ?? undefined, params?.get("via") ?? undefined);
+  if (origin) {
+    return (
+      <Link href={origin.href} className="rail-footer-link" data-testid="scene-bottom-origin">
+        ← {origin.label}
+      </Link>
+    );
+  }
+  const inMeetJesus = meetJesusPosition(sceneId) !== null;
+  return (
+    <>
+      {inMeetJesus ? (
+        <Link href={MEET_JESUS_INTRO_HREF} className="rail-footer-link" data-testid="scene-bottom-playlist">
+          ← Back to Jesus playlist
+        </Link>
+      ) : null}
+      <Link href="/" className="rail-footer-link" data-testid="scene-bottom-home">
+        Home
+      </Link>
+    </>
+  );
+}
+
 /**
- * Bottom of a regular (non-rail) scene page: Previous / Next passage plus Home, and "Back to Jesus playlist"
- * for the seven Meet Jesus scenes, so the end of a passage is never a dead end (Barry, Dec 20, 2026).
+ * Bottom of a regular (non-rail) scene page: Previous / Next passage plus an origin-aware Back link
+ * (honoring ?from= when opened from Home or another page) so the end of a passage is never a dead end.
  */
 export function SceneBottomLinks({
   sceneId,
@@ -19,7 +49,6 @@ export function SceneBottomLinks({
   prev?: Step;
   next?: Step;
 }) {
-  const inMeetJesus = meetJesusPosition(sceneId) !== null;
   return (
     <nav className="rail-footer scene-bottom-links" aria-label="Passage navigation" data-testid="scene-bottom-links">
       {prev || next ? (
@@ -37,14 +66,15 @@ export function SceneBottomLinks({
         </div>
       ) : null}
       <div className="rail-footer-links">
-        {inMeetJesus ? (
-          <Link href={MEET_JESUS_INTRO_HREF} className="rail-footer-link" data-testid="scene-bottom-playlist">
-            ← Back to Jesus playlist
-          </Link>
-        ) : null}
-        <Link href="/" className="rail-footer-link" data-testid="scene-bottom-home">
-          Home
-        </Link>
+        <Suspense
+          fallback={
+            <Link href="/" className="rail-footer-link" data-testid="scene-bottom-home">
+              Home
+            </Link>
+          }
+        >
+          <SceneBottomBackLink sceneId={sceneId} />
+        </Suspense>
       </div>
     </nav>
   );

@@ -36,6 +36,7 @@ function mapKeyFromLocation(): string | null {
 export function MapsStandalone() {
   const books = useMemo(() => albumMapsByBook(), []);
   const [openId, setOpenId] = useState<string | null>(null);
+  const [activeGroup, setActiveGroup] = useState<string>("all");
   const pushedRef = useRef(false);
   const openerRef = useRef<HTMLButtonElement | null>(null);
   const open = findStandaloneMap(books, openId);
@@ -97,10 +98,33 @@ export function MapsStandalone() {
       <p className="muted">
         All the book maps and journey routes, collected here so you can browse them apart from reading. Open a map, then jump to its book if you want to read beside it.
       </p>
+      {books.length > 1 ? (
+        <nav className="list-jump-chips" aria-label="Filter maps by book" data-testid="maps-jump-chips">
+          <button
+            type="button"
+            className={"list-jump-chip" + (activeGroup === "all" ? " is-active" : "")}
+            aria-pressed={activeGroup === "all"}
+            onClick={() => setActiveGroup("all")}
+          >
+            All books ({books.length})
+          </button>
+          {books.map((book) => (
+            <button
+              key={book.slug}
+              type="button"
+              className={"list-jump-chip" + (activeGroup === book.slug ? " is-active" : "")}
+              aria-pressed={activeGroup === book.slug}
+              onClick={() => setActiveGroup(book.slug)}
+            >
+              {book.name}
+            </button>
+          ))}
+        </nav>
+      ) : null}
       <div className="album-maps-layout is-popup-list">
         <ul className="album-map-list">
-          {books.map((book) => (
-            <li key={book.slug} className="album-map-book">
+          {(activeGroup === "all" ? books : books.filter((b) => b.slug === activeGroup)).map((book) => (
+            <li key={book.slug} id={"maps-book-" + book.slug} className="album-map-book">
               <h2 className="album-map-book-title">{book.name}</h2>
               <ul>
                 {book.maps.map((item) => (

@@ -14,7 +14,7 @@ export function HomePaintingStrip() {
       <ul className="home-paint-strip-row">
         {scenes.map((scene) => (
           <li key={scene.id}>
-            <Link href={"/scene/" + scene.id} className="home-paint-strip-card" data-testid={"home-strip-" + scene.id}>
+            <Link href={"/scene/" + scene.id + "?from=%2F"} className="home-paint-strip-card" data-testid={"home-strip-" + scene.id}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={scene.image}

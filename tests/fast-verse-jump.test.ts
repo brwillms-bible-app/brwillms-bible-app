@@ -23,7 +23,7 @@ describe("fast verse jump: book list and routing", () => {
   it("lists all 66 books with the app's display names", () => {
     expect(books).toHaveLength(66);
     expect(books[18]!.name).toBe("Psalms");
-    expect(books[21]!.name).toBe("Song of Songs");
+    expect(books[21]!.name).toBe("Song of Solomon");
   });
 
   it("routes built books to /book and other books to /read with the plain-reader slugs", () => {
@@ -56,9 +56,9 @@ describe("fast verse jump: typed references", () => {
     ["1 Cor. 13:4", "1 Corinthians 13:4"],
     ["I Cor 13:4", "1 Corinthians 13:4"],
     ["I Cor 13.4", "1 Corinthians 13:4"],
-    ["Song 2:1", "Song of Songs 2:1"],
-    ["Song of Songs 2:1", "Song of Songs 2:1"],
-    ["Song of Solomon 2:1", "Song of Songs 2:1"],
+    ["Song 2:1", "Song of Solomon 2:1"],
+    ["Song of Songs 2:1", "Song of Solomon 2:1"],
+    ["Song of Solomon 2:1", "Song of Solomon 2:1"],
     ["2 Sam 7", "2 Samuel 7"],
     ["Romans 8", "Romans 8"],
     ["John 3:16-18", "John 3:16-18"],

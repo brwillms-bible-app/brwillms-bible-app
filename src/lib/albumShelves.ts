@@ -48,7 +48,7 @@ export function shelfHeadingText(label: string, counts: { earned: number; total:
  */
 export type ShelfOpenState = { mode: "default" | "all" | "none"; manual: Record<string, boolean> };
 
-export const INITIAL_SHELF_STATE: ShelfOpenState = { mode: "default", manual: {} };
+export const INITIAL_SHELF_STATE: ShelfOpenState = { mode: "none", manual: {} };
 
 /** Groups arrive with the current book already moved to the top, so the default shelf is simply the first one shown. */
 export function defaultOpenShelfSlug(visibleSlugs: readonly string[]): string | undefined {

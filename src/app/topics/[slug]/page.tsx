@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageBack } from "@/components/PageBack";
+import { TopicBottomBack } from "@/components/topics/TopicBottomBack";
 import { notFound } from "next/navigation";
 import { SetPalette } from "@/components/SetPalette";
 import { DEFAULT_PALETTE } from "@/lib/palette";
@@ -203,9 +204,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
         <Link href="/on-your-mind" className="meet-jesus-intro-home">
           ← What&apos;s on your mind today?
         </Link>
-        <Link href="/" className="meet-jesus-intro-home">
-          ← Back to Home
-        </Link>
+        <TopicBottomBack />
       </div>
     </div>
   );

@@ -10,11 +10,11 @@ import { OT_BOOKS } from "@/lib/otBooks";
 
 export interface JumpBook {
   number: number;
-  /** Name shown in the app ("Psalms", "Song of Songs"). */
+  /** Name shown in the app ("Psalms", "Song of Solomon"). */
   name: string;
   /** Canonical name in bible/books.ts ("Psalm", "Song of Solomon"). */
   canonicalName: string;
-  /** Switcher / hub slug ("psalms", "song-of-songs"). */
+  /** Switcher / hub slug ("psalms", "song-of-solomon"). */
   slug: string;
   /** /book/<slug> chapter reader opens for this book. */
   built: boolean;
@@ -49,7 +49,7 @@ export function readSlugFor(book: Pick<JumpBook, "canonicalName">): string {
 
 /**
  * Where a jump lands: built books open /book/<slug>/<chapter>, every other book /read/<readSlug>/<chapter>
- * (Psalms is /read/psalm, Song of Songs is /read/song-of-solomon). A verse adds the #vN anchor.
+ * (Psalms is /read/psalm, Song of Solomon is /read/song-of-solomon). A verse adds the #vN anchor.
  */
 export function jumpHref(book: JumpBook, chapter: number, verse?: number | null): string {
   const base = book.built ? `/book/${book.slug}/${chapter}` : `/read/${readSlugFor(book)}/${chapter}`;

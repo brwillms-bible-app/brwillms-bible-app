@@ -46,7 +46,7 @@ describe("main nav active section mapping", () => {
     ["progress", "/progress"],
     ["quizzes hub", "/quizzes"],
   ])("%s %s highlights Home", (_kind, route) => {
-    expect(navSectionForPath(route)).toBe("scenes");
+    expect(navSectionForPath(route)).toBeNull();
   });
 
   it.each(["/collection", "/collection/", "/collection?tab=family-tree", "/collection?tab=explore&view=maps"])(

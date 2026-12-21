@@ -24,7 +24,7 @@ describe("My Album as the media home (version A)", () => {
     expect(MAIN_NAV.map((item) => item.id)).toEqual(["scenes", "collection"]);
     expect(MAIN_NAV.some((item) => /media/i.test(item.label) || (item.id as string) === "media")).toBe(false);
     expect(navSectionForPath("/collection?tab=explore&view=maps")).toBe("collection");
-    expect(navSectionForPath("/timeline")).toBe("scenes");
+    expect(navSectionForPath("/timeline")).toBeNull();
   });
 
   it("adds an Explore section in My Album, separate from earned cards", () => {

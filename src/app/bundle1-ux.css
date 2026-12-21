@@ -1,0 +1,283 @@
+/* ==========================================================================
+   Bundle 1 (Dec 21, 2026): Ease of use, Navigation, Back-Nav, Tap Targets,
+   Contrast, Phone Chapter Reader Space, Nested Scroll Boxes, Phone Lists.
+   ========================================================================== */
+
+/* ---------- A8: Unmistakable "Books" button in header + labeled phone Search ---------- */
+.topbar .logo-books {
+  margin-top: 4px;
+}
+.topbar .logo-books .book-switch-trigger {
+  margin-block: 0;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.5px solid currentColor;
+  background: color-mix(in srgb, var(--topbar-fg, #fbf4e1) 14%, transparent);
+  color: var(--topbar-fg);
+  font-style: normal;
+  font-weight: 800;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+}
+.topbar .logo-books .book-switch-trigger .book-switch-text {
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .topbar .logo-books .book-switch-trigger:hover {
+    background: color-mix(in srgb, var(--topbar-fg, #fbf4e1) 24%, transparent);
+  }
+}
+
+/* Keep the phone Search / Jump button clearly labeled (never an unlabeled magnifier icon). */
+@media (max-width: 420px) {
+  .topbar .verse-jump-trigger {
+    padding: 0 11px;
+    gap: 5px;
+  }
+  .topbar .verse-jump-trigger span {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: nowrap;
+    font-size: 0.88rem;
+  }
+}
+
+/* Home quick-links Choose a book button matches quick-link chip styling. */
+.home-quick-links .home-quick-books-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+/* ---------- A5 & A12: Phone text-only chapter bottom clearance (no overlap with Prev/Next or footer) ---------- */
+@media (max-width: 860px) {
+  /* Text-only chapters (no data-reader="fixed"): keep Previous/Next in normal flow so it never covers
+     Scripture on load (e.g., Romans 8:3, Psalm 119:4-5) and never collides with FloatingBack or footer. */
+  .chapter-page:not([data-reader="fixed"]) .story-step-nav,
+  .read-page .story-step-nav {
+    position: static;
+    margin-top: 24px;
+    border-radius: 16px;
+    border: 1.5px solid var(--border);
+    box-shadow: none;
+  }
+  body:has(.chapter-page:not([data-reader="fixed"])) > main,
+  body:has(.read-page) > main {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+  }
+  body:has(.chapter-page:not([data-reader="fixed"])) > .footer,
+  body:has(.read-page) > .footer {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  }
+  /* Because text-only Prev/Next is static, FloatingBack sits cleanly at the bottom-left with no collision. */
+  body:has(.chapter-page:not([data-reader="fixed"]) .story-step-nav) .floating-back,
+  body:has(.read-page .story-step-nav) .floating-back {
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ---------- A6: Phone chapter reader vertical space (compact 1-row topbar while reading a chapter) ---------- */
+@media (max-width: 700px) {
+  body:has(.chapter-page) > .topbar {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "brand nav gear";
+    row-gap: 0;
+    column-gap: 6px;
+    padding-top: calc(6px + env(safe-area-inset-top, 0px));
+    padding-bottom: 6px;
+    padding-left: max(10px, env(safe-area-inset-left, 0px));
+    padding-right: max(10px, env(safe-area-inset-right, 0px));
+  }
+  body:has(.chapter-page) > .topbar .logo-tagline,
+  body:has(.chapter-page) > .topbar .logo-walking {
+    display: none;
+  }
+  body:has(.chapter-page) > .topbar .logo-name {
+    font-size: 1.15rem;
+  }
+  body:has(.chapter-page) > .topbar > nav {
+    justify-content: flex-end;
+    gap: 4px 8px;
+  }
+  body:has(.chapter-page) > .topbar nav a {
+    margin-left: 0;
+    font-size: 0.88rem;
+    padding: 0 4px;
+  }
+  body:has(.chapter-page[data-reader="fixed"]) > main {
+    padding-top: 4px;
+  }
+  .chapter-page[data-reader="fixed"] > .scripture-text {
+    margin: 4px 0;
+    padding: 8px 12px 8px;
+  }
+  .chapter-page[data-reader="fixed"] > .story-step-nav {
+    padding-top: 4px;
+    padding-bottom: calc(6px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ---------- A11: Phone scene floating Back + floating Audio player clearance ---------- */
+@media (max-width: 860px) {
+  /* Give scene pages extra bottom padding when audio is playing so neither FloatingBack nor FloatPlay
+     ever covers verses or "Why it matters" at the bottom of scroll. */
+  html[data-float-play="on"] .scene-page {
+    padding-bottom: calc(210px + env(safe-area-inset-bottom, 0px));
+  }
+  /* Keep FloatingBack compact on narrow phones so it never collides with the bottom-right FloatPlay pill. */
+  html[data-float-play="on"] .floating-back {
+    max-width: min(46vw, 180px);
+    padding: 8px 10px;
+    font-size: 0.88rem;
+  }
+  /* When a scene page has a fixed bottom Prev/Next bar and FloatPlay is active, lift both evenly above it. */
+  body:has(.scene-page .story-step-nav) .floating-back {
+    bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ---------- A13: Tap targets >= 44x44px ---------- */
+/* 988 / 911 crisis links (inline support footer & crisis banner) */
+[data-testid="ff-support-988"],
+[data-testid="ff-support-911"],
+.ff-crisis-call {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 14px;
+  margin: 2px 4px;
+  border-radius: 999px;
+  border: 2px solid var(--accent2, #274f4c);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+html[data-theme="night"] [data-testid="ff-support-988"],
+html[data-theme="night"] [data-testid="ff-support-911"] {
+  background: #24302d;
+  border-color: #8fd0c9;
+  color: #f7efdc;
+}
+
+/* Reading plan day links >= 44px tall */
+.plan-day-list li a,
+.plan-blend-day a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 2px;
+  box-sizing: border-box;
+}
+
+/* Audio speed chips >= 44x44px (remove 32px narrow squeeze) */
+.reader-bar-speeds {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.reader-bar-speed {
+  min-width: 44px !important;
+  min-height: 44px !important;
+  padding: 0 8px !important;
+  box-sizing: border-box;
+}
+
+/* Book-hub verse links (e.g. Genesis 1:1) >= 44px tall */
+.landing-verse-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 6px 8px;
+  box-sizing: border-box;
+}
+
+/* Home book names >= 44px tall */
+.ot-book-focus,
+a.ot-book-focus {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 6px 4px;
+  box-sizing: border-box;
+}
+
+/* ---------- A14: Active "Feelings" tab contrast >= 4.5:1 (8.3:1 light / 9.5:1 night) ---------- */
+.ff-tab.is-active {
+  background: #274f4c;
+  color: #fbf4e1;
+  border-color: #274f4c;
+}
+html[data-theme="night"] .ff-tab.is-active {
+  background: #8fd0c9;
+  color: #141a14;
+  border-color: #8fd0c9;
+}
+
+/* ---------- A17: Remove unnecessary nested scroll boxes on desktop scene text & Bible-in-a-Year ---------- */
+.scene-page .scripture-passage-scroll,
+.scene-page .speech-verses,
+.plan-day-list {
+  max-height: none;
+  overflow: visible;
+}
+
+/* ---------- A18: Jump chips for long phone lists (Maps, Quizzes) ---------- */
+.list-jump-chips {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px 2px 10px;
+  margin: 0 0 12px;
+}
+@media (min-width: 768px) {
+  .list-jump-chips {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
+.list-jump-chip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong, #c9b896);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.list-jump-chip.is-active {
+  background: #274f4c;
+  color: #fbf4e1;
+  border-color: #274f4c;
+}
+html[data-theme="night"] .list-jump-chip.is-active {
+  background: #8fd0c9;
+  color: #141a14;
+  border-color: #8fd0c9;
+}

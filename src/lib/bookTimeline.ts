@@ -84,7 +84,7 @@ export type TimelineSource = Pick<BookIndex, "slug" | "name" | "scenes" | "timel
 
 /**
  * All 66 books in print order, with the slug and display name the app uses
- * (Song of Songs, not Song of Solomon; Psalms, not Psalm).
+ * (Song of Solomon, not Song of Songs; Psalms, not Psalm).
  */
 export const TIMELINE_BOOKS: readonly { slug: string; name: string }[] = [
   { slug: "genesis", name: "Genesis" },
@@ -108,7 +108,7 @@ export const TIMELINE_BOOKS: readonly { slug: string; name: string }[] = [
   { slug: "psalms", name: "Psalms" },
   { slug: "proverbs", name: "Proverbs" },
   { slug: "ecclesiastes", name: "Ecclesiastes" },
-  { slug: "song-of-solomon", name: "Song of Songs" },
+  { slug: "song-of-solomon", name: "Song of Solomon" },
   { slug: "isaiah", name: "Isaiah" },
   { slug: "jeremiah", name: "Jeremiah" },
   { slug: "lamentations", name: "Lamentations" },
@@ -160,6 +160,9 @@ const TIMELINE_BOOK_ALIASES: Record<string, string> = {
   psalm: "psalms",
   "song-of-solomon": "song-of-solomon",
   "song of solomon": "song-of-solomon",
+  "song of songs": "song-of-solomon",
+  "song-of-songs": "song-of-solomon",
+  canticles: "song-of-solomon",
   songs: "song-of-solomon",
 };
 

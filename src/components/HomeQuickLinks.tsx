@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
+import { BookSwitcherTrigger } from "@/components/book/BookSwitcher";
 
 /**
  * Visit #1 (no scenes finished yet): hide the My Album, Quizzes and Progress chips, which only lead to
@@ -35,6 +36,16 @@ export function HomeQuickLinks() {
         <li>
           <Link href="/timeline" data-testid="home-timeline-link">
             Timeline
+          </Link>
+        </li>
+        <li>
+          <BookSwitcherTrigger bookName={null} className="home-quick-books-btn" testId="home-link-choose-book">
+            Choose a book
+          </BookSwitcherTrigger>
+        </li>
+        <li>
+          <Link href="/maps" data-testid="home-link-maps">
+            Maps
           </Link>
         </li>
         <li>

@@ -8,7 +8,6 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { usePathname } from "next/navigation";
 import { walkingThroughTitle } from "@/lib/walkingThrough";
 import { BookSwitcherProvider, BookSwitcherTrigger } from "@/components/book/BookSwitcher";
 import type { SwitcherGroup } from "@/lib/bookSwitcherHelpers";
@@ -58,9 +57,7 @@ export function SetWalkingThrough({ bookName }: { bookName: string }) {
  */
 export function HeaderWalkingThrough() {
   const bookName = useContext(WalkingThroughContext)?.bookName;
-  const pathname = usePathname();
   if (!bookName) {
-    if (pathname !== "/") return null;
     return (
       <p className="logo-walking logo-books" data-testid="walking-through-books">
         <BookSwitcherTrigger bookName={null} className="book-switch-header" testId="book-switcher-home">

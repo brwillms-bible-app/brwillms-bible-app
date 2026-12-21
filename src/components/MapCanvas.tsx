@@ -210,6 +210,27 @@ export function compactMapLabel(name: string): string {
  * piling on each other or covering the middle of the map. Returns offsets [dx, dy] from each pin to its
  * pill's top-center (same convention as placeLabels), or null when the pills cannot fit.
  */
+/** Minimum clear gap (px) between neighbouring pills stacked in an edge column. */
+export const MIN_COLUMN_GAP = 8;
+/** Largest gap (px) between neighbouring pills in an edge column, so short columns stay grouped. */
+export const MAX_COLUMN_GAP = 22;
+
+/**
+ * Maps standard v5 stepping order (Barry + Fab Five, Dec 20, 2026): down the left column (or left half)
+ * top-to-bottom, then down the right column (or right half) top-to-bottom. x/y are each pill's visual
+ * center; ties on y break by x ascending. Stop 1 / N is the first entry (the top-left pill).
+ */
+export function visualStepOrder(
+  pills: { name: string; x: number; y: number }[],
+  frameWidth: number,
+): string[] {
+  const mid = frameWidth / 2;
+  const byPos = (a: { x: number; y: number }, b: { x: number; y: number }) => a.y - b.y || a.x - b.x;
+  const left = pills.filter((p) => p.x < mid).sort(byPos);
+  const right = pills.filter((p) => p.x >= mid).sort(byPos);
+  return [...left, ...right].map((p) => p.name);
+}
+
 export function edgeColumnLabels(
   pins: { x: number; y: number }[],
   boxes: { width: number; height: number }[],
@@ -240,20 +261,18 @@ export function edgeColumnLabels(
     }
     const hs = list.map((i) => boxes[i].height);
     const sumH = hs.reduce((a, b) => a + b, 0);
-    // Tighten the gaps (down to 1px) before giving up on the column layout.
-    let gap = 3;
-    while (gap > 1 && sumH + gap * (list.length - 1) > bottom - top) gap -= 1;
-    const total = sumH + gap * (list.length - 1);
-    if (total > bottom - top) return null;
-    const extra = (bottom - top - total) / (list.length + 1);
-    // Spread evenly, but keep each pill near its pin's height when there is room.
-    let y = top + extra;
+    const gaps = list.length - 1;
+    const avail = bottom - top;
+    if (sumH + MIN_COLUMN_GAP * gaps > avail) return null;
+    // Spread the pills evenly down the whole usable column height, so neighbouring pills always keep a
+    // comfortable, even gap instead of bunching up next to clustered pins.
+    const step = gaps > 0 ? Math.min((avail - sumH) / gaps, sumH / list.length + MAX_COLUMN_GAP) : 0;
+    const used = sumH + step * gaps;
+    let y = top + (avail - used) / 2;
     const tops: number[] = [];
     list.forEach((i, k) => {
-      const want = pins[i].y - hs[k] / 2;
-      const t = Math.max(y, Math.min(want, bottom - (hs.slice(k).reduce((a, b) => a + b, 0) + gap * (hs.length - k - 1))));
-      tops.push(t);
-      y = t + hs[k] + gap + extra * 0.5;
+      tops.push(y);
+      y += hs[k] + step;
     });
     list.forEach((i, k) => {
       out[i] = [Math.round(cx - pins[i].x), Math.round(tops[k] - pins[i].y)];
@@ -297,10 +316,20 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
   const [picked, setPicked] = useState<string | null>(null);
   const [placeInfos, setPlaceInfos] = useState<Record<string, PlaceInfo>>({});
   const selectedName = density ? densitySpotlight : picked;
+  // Visual stepping order of the pills as laid out on the map (left column/half top-to-bottom, then right).
+  const [visualOrder, setVisualOrder] = useState<string[]>([]);
+  const setVisualOrderRef = useRef(setVisualOrder);
+  setVisualOrderRef.current = setVisualOrder;
+  const visualKey = visualOrder.join("|");
   const selectedRef = useRef<string | null>(selectedName);
   selectedRef.current = selectedName;
   const highlightRef = useRef<(() => void) | null>(null);
+  const updateLeadersRef = useRef<(() => void) | null>(null);
+  // While the selection is still the automatic default (top-left stop), follow the visual order if the
+  // layout settles differently (late tiles, resize, camera fit). Any tap, step, or close ends that.
+  const autoDefaultRef = useRef(false);
   const choosePlace = (name: string | null) => {
+    autoDefaultRef.current = false;
     if (densityRef.current) densityRef.current.onSpotlight?.(name);
     else setPicked(name);
   };
@@ -313,12 +342,13 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
   const layerPlaces = density?.layerPlaces ?? null;
   const layerPlacesKey = layerPlaces ? layerPlaces.join("|") : "";
   const allPlaceNames = Object.keys(placeInfos);
-  const navPlaces = layerPlaces ? allPlaceNames.filter((n) => layerPlaces.includes(n)) : allPlaceNames;
-  const signatureKey = signaturePlaces ? signaturePlaces.join("|") : "";
+  void signaturePlaces;
+  const orderedNames = visualOrder.length > 0 ? [...visualOrder, ...allPlaceNames.filter((n) => !visualOrder.includes(n))] : allPlaceNames;
+  const navPlaces = layerPlaces ? orderedNames.filter((n) => layerPlaces.includes(n)) : orderedNames;
   const defaultKeyRef = useRef<string | null>(null);
   useEffect(() => {
-    if (allPlaceNames.length === 0) return;
-    const key = layerPlacesKey + "#" + signatureKey;
+    if (allPlaceNames.length === 0 || visualOrder.length === 0) return;
+    const key = layerPlacesKey;
     if (defaultKeyRef.current === key) return;
     const first = defaultKeyRef.current === null;
     defaultKeyRef.current = key;
@@ -327,11 +357,22 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
       choosePlaceRef.current(openPlace);
       return;
     }
+    // Start 1 / N at the top-left stop of the active filter's visual stepping order.
     const pool = navPlaces.length > 0 ? navPlaces : allPlaceNames;
-    const signature = (signaturePlaces ?? []).find((n) => pool.includes(n));
-    choosePlaceRef.current(signature ?? pool[0] ?? null);
+    choosePlaceRef.current(pool[0] ?? null);
+    autoDefaultRef.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [placeInfos, layerPlacesKey, signatureKey]);
+  }, [placeInfos, layerPlacesKey, visualKey]);
+  const navKey = navPlaces.join("|");
+  const navPlacesRef = useRef(navPlaces);
+  navPlacesRef.current = navPlaces;
+  useEffect(() => {
+    if (!autoDefaultRef.current || visualOrder.length === 0) return;
+    const pool = navPlacesRef.current;
+    if (pool.length > 0 && selectedRef.current !== pool[0]) choosePlaceRef.current(pool[0]);
+    autoDefaultRef.current = true;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [visualKey, navKey]);
   const stepPlace = (dir: 1 | -1) => {
     const list = navPlaces.length > 0 ? navPlaces : allPlaceNames;
     if (list.length === 0) return;
@@ -998,6 +1039,11 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             }
             setLine(entry.halo, line);
             setLine(entry.core, line);
+            const isSel = Boolean(selectedRef.current) && item.name === selectedRef.current;
+            entry.halo.classList.toggle("is-selected-leader", isSel);
+            entry.core.classList.toggle("is-selected-leader", isSel);
+            // Draw the selected place's gold leader line above every unselected line.
+            if (isSel) leaderSvg.append(entry.halo, entry.core);
           }
           for (const [lab, entry] of leaderLines) {
             if (!seen.has(lab)) {
@@ -1008,6 +1054,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
           }
           leaderSvg.setAttribute("data-count", String(leaderLines.size));
         };
+        updateLeadersRef.current = updateLeaders;
         const declutter = () => {
           if (cancelled || placed.length === 0) return;
           const canvas = m.getCanvas();
@@ -1112,6 +1159,20 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             if (node) keepPopupInFrame(node, open ?? undefined);
           }
           updateLeaders();
+          // Record the visual stepping order from the pills' actual on-screen positions.
+          const rootBox = mapRoot.getBoundingClientRect();
+          const pillSpots: { name: string; x: number; y: number }[] = [];
+          for (const item of placed) {
+            if (!item.name || !item.labelEl || !item.pill || !item.labelMarker) continue;
+            if (item.labelMarker.getElement().style.display === "none") continue;
+            const r = item.labelEl.getBoundingClientRect();
+            if (r.width === 0 && r.height === 0) continue;
+            pillSpots.push({ name: item.name, x: (r.left + r.right) / 2 - rootBox.left, y: (r.top + r.bottom) / 2 - rootBox.top });
+          }
+          if (pillSpots.length > 0) {
+            const order = visualStepOrder(pillSpots, rootBox.width || frame.width);
+            setVisualOrderRef.current((prev) => (prev.join("|") === order.join("|") ? prev : order));
+          }
         };
         // Option 4: quiet micro-dots, layer highlight, and the tapped place's spotlight.
         const applyDensity = () => {
@@ -1164,6 +1225,7 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
             item.el.setAttribute("aria-expanded", isSel ? "true" : "false");
             if (!densityRef.current) item.el.classList.toggle("is-spotlight", isSel);
           }
+          updateLeadersRef.current?.();
         };
         highlightRef.current();
         // Filter chip changed: fit the places that chip shows (or return to the opening framing for "All").
@@ -1353,8 +1415,18 @@ function MapPlaceDetail({
           <span className="map-place-detail-scenes">
             {info.scenes.slice(0, 1).map((scene) => (
               <Link key={scene.id} href={`/scene/${scene.id}`} className="map-spotlight-link" data-testid="map-place-detail-scene-link">
-                Read {scene.title}{" "}
-                <span aria-hidden="true">→</span>
+                {(() => {
+                  const text = "Read " + scene.title;
+                  const cut = text.lastIndexOf(" ");
+                  return (
+                    <>
+                      {text.slice(0, cut + 1)}
+                      <span className="map-place-detail-link-tail">
+                        {text.slice(cut + 1)}{"\u00A0\u2192"}
+                      </span>
+                    </>
+                  );
+                })()}
               </Link>
             ))}
           </span>

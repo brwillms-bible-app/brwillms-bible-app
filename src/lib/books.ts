@@ -51,6 +51,10 @@ export interface CastPerson {
   sceneIds: string[];
   /** Shared album card to show for this person (same card id everywhere; never a per-book copy). */
   cardId?: string;
+  /** Note documenting why this cast entry reuses a portrait card from another book (same biblical person). */
+  reuseNote?: string;
+  /** Unnamed or group minor role (kept for audio/speaker alignment; excluded from People portrait grids). */
+  minorRole?: boolean;
 }
 
 export interface TimelinePeriod {

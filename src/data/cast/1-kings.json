@@ -85,7 +85,9 @@
       "firstAppearance": "1 Kings 2:13-46",
       "sceneIds": [
         "1-kings-solomon-secures-the-throne"
-      ]
+      ],
+      "cardId": "char-shimei",
+      "reuseNote": "Same biblical person as Shimei son of Gera (2 Samuel)."
     },
     {
       "id": "benaiah",
@@ -94,7 +96,9 @@
       "firstAppearance": "1 Kings 2:13-46",
       "sceneIds": [
         "1-kings-solomon-secures-the-throne"
-      ]
+      ],
+      "cardId": "char-benaiah",
+      "reuseNote": "Same biblical person as Benaiah son of Jehoiada (1 Chronicles)."
     },
     {
       "id": "two-mothers",
@@ -103,7 +107,8 @@
       "firstAppearance": "1 Kings 3:16-28",
       "sceneIds": [
         "1-kings-the-wise-ruling"
-      ]
+      ],
+      "minorRole": true
     },
     {
       "id": "the-queen-of-sheba",
@@ -185,7 +190,8 @@
       "firstAppearance": "1 Kings 18:1-46",
       "sceneIds": [
         "1-kings-elijah-on-mount-carmel"
-      ]
+      ],
+      "minorRole": true
     },
     {
       "id": "jezebel",

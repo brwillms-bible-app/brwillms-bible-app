@@ -41,7 +41,7 @@ export function portraitFor(card: CollectionCard | undefined): PersonPortrait | 
   return visual.kind === "photo" ? { src: visual.src, objectPosition: visual.objectPosition } : undefined;
 }
 
-export type RowPerson = Pick<CastPerson, "id" | "name" | "role" | "cardId">;
+export type RowPerson = Pick<CastPerson, "id" | "name" | "role" | "cardId" | "minorRole">;
 
 export interface PersonRow {
   person: RowPerson;
@@ -55,7 +55,7 @@ export interface PersonRow {
 export function personRowsForBook(slug: string, people?: RowPerson[]): PersonRow[] {
   const cast = people ?? getRawBookIndex(slug)?.cast ?? [];
   const cards = characterCardsForJourney(slug);
-  return cast.filter((person) => person.id !== "narrator").map((person) => {
+  return cast.filter((person) => person.id !== "narrator" && !person.minorRole).map((person) => {
     const card = cardForCastPerson(person, cards);
     return { person, card, portrait: portraitFor(card), initial: monogram(person.name), href: profileHref(slug, person.id) };
   });

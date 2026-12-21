@@ -160,8 +160,8 @@ export function BookLanding({
         sections={sections}
         narratedChapters={narratedChapters}
         scenes={scenes.map((s) => ({ id: s.id, title: s.title, reference: s.reference, thumbnail: s.thumbnail, status: s.status }))}
-        people={book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId }))}
-        personRows={personRowsForBook(book.slug, book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId })))}
+        people={book.cast.filter((p) => !p.minorRole).map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId, minorRole: p.minorRole }))}
+        personRows={personRowsForBook(book.slug, book.cast.map((p) => ({ id: p.id, name: p.name, role: p.role, cardId: p.cardId, minorRole: p.minorRole })))}
         mapIds={overviewMaps.length ? overviewMaps.map((m) => m.id) : mapItems.map((m) => m.mapId).filter((id): id is string => Boolean(id))}
         mapsMeta={mapsMeta}
         mapsContent={

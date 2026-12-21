@@ -1,27 +1,18 @@
-import { getBookIndex, getRawBookIndex } from "@/lib/books";
+import { getBookIndex } from "@/lib/books";
 import { bundledBookBySlug } from "@/lib/scripture/bundledBooksMeta";
 import { BOOKS } from "@/lib/bible/books";
 import { bookSlug } from "@/lib/readingPlans/catalog";
+import { chapterStudyScenes } from "@/lib/inlineSceneHeadings";
 
 export const ILLUSTRATED_SCENES_COMING_NOTE =
   "Read along in the text today; illustrated scenes for this book are coming.";
 
-function parseChapterFromReference(reference: string): number | undefined {
-  const canonical = /^[A-Z0-9]+\.(\d+)\./.exec(reference);
-  if (canonical) return Number(canonical[1]);
-  const named = /\s+(\d+)/.exec(reference);
-  if (named) return Number(named[1]);
-  return undefined;
-}
-
+/**
+ * True when any built, non-hidden scene covers this chapter (including multi-chapter scenes
+ * that started in an earlier chapter and continue into this one).
+ */
 export function chapterHasBuiltScene(slug: string, chapter: number): boolean {
-  const book = getRawBookIndex(slug) ?? getBookIndex(slug);
-  if (!book) return false;
-  return book.scenes.some((scene) => {
-    if (scene.status !== "built") return false;
-    const ref = scene.canonicalRef ?? scene.reference ?? "";
-    return parseChapterFromReference(ref) === chapter;
-  });
+  return chapterStudyScenes(slug, chapter).length > 0;
 }
 
 /** True when /book/<slug> (the book page) exists, i.e. the book has scenes and book data. */

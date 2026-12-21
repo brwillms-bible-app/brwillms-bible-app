@@ -208,6 +208,75 @@ function sceneArtIndex() {
 }
 const sceneArtByHash = sceneArtIndex();
 
+// Global character card index (by id and by characterId) for cross-book cardId verification.
+const allCharCardsById = new Map();
+const allCharCardsByCharId = new Map();
+for (const b of catalog) {
+  const f = "src/data/cards/" + b.slug + ".json";
+  if (!exists(f)) continue;
+  for (const c of readJson(f).cards || []) {
+    if (c.type !== "character") continue;
+    if (!allCharCardsById.has(c.id)) allCharCardsById.set(c.id, { slug: b.slug, card: c });
+    if (c.characterId) {
+      if (!allCharCardsByCharId.has(c.characterId)) allCharCardsByCharId.set(c.characterId, []);
+      allCharCardsByCharId.get(c.characterId).push({ slug: b.slug, card: c });
+    }
+  }
+}
+
+// Named biblical figures + heavenly figures explicitly awaiting new commissioned portrait cards (Dec 21, 2026 audit).
+// Any cast member without a card NOT in this list (and not marked minorRole: true) fails --strict.
+const PENDING_PORTRAIT_ALLOWLIST = new Set([
+  // 25 distinct named biblical people awaiting portraits
+  "genesis:manasseh",
+  "genesis:ephraim",
+  "judges:eglon",
+  "judges:manoah-and-his-wife",
+  "1-samuel:elkanah",
+  "1-samuel:jesse",
+  "1-samuel:ahimelech",
+  "1-samuel:nabal",
+  "2-samuel:rechab",
+  "2-samuel:baanah",
+  "2-samuel:jonadab",
+  "1-kings:abiathar",
+  "2-kings:ahaziah_israel",
+  "2-kings:jehoram_israel",
+  "2-kings:hazael",
+  "2-kings:jehoash_israel",
+  "2-kings:amaziah",
+  "2-kings:jotham",
+  "2-kings:hoshea",
+  "2-kings:jehoiachin",
+  "2-chronicles:shemaiah",
+  "2-chronicles:azariah-priest",
+  "2-chronicles:hilkiah",
+  "2-chronicles:shaphan",
+  "john:philip",
+  // 2 heavenly figures awaiting light-only styling confirmation
+  "joshua:the-commander-of-the-lords-army",
+  "judges:the-angel-of-the-lord",
+]);
+
+// Verify chapter-reader painting & plain-reading wiring globally so multi-chapter / non-inline books never regress.
+const chapterWiringGaps = [];
+{
+  const plainSrc = exists("src/lib/plainReading.ts") ? fs.readFileSync(P("src/lib/plainReading.ts"), "utf8") : "";
+  if (!plainSrc.includes("chapterStudyScenes")) {
+    chapterWiringGaps.push("src/lib/plainReading.ts: chapterHasBuiltScene must use chapterStudyScenes (multi-chapter range check)");
+  }
+  for (const routeFile of ["src/app/book/[slug]/[chapter]/page.tsx", "src/app/read/[slug]/[chapter]/page.tsx"]) {
+    const rSrc = exists(routeFile) ? fs.readFileSync(P(routeFile), "utf8") : "";
+    if (!rSrc.includes("chapterStudyScenes")) {
+      chapterWiringGaps.push(routeFile + " does not wire chapterStudyScenes for chapter artwork");
+    }
+    if (!rSrc.includes("chapterHasBuiltScene")) {
+      chapterWiringGaps.push(routeFile + " does not gate ILLUSTRATED_SCENES_COMING_NOTE with chapterHasBuiltScene");
+    }
+  }
+}
+
+
 // ---------------------------------------------------------------- checks
 const AREAS = [
   ["text", "BSB text"],
@@ -382,7 +451,25 @@ function checkBook(b) {
     }
     if (legacy.length) a.gaps.push(legacy.length + " scene painting(s) not WebP (legacy JPEG; media standard is WebP)");
     if (noPhone.length) a.gaps.push(noPhone.length + " scene painting(s) without a phone-sized version");
-    a.summary = scenes.filter((s) => s.thumbnail && fileOk(s.thumbnail)).length + "/" + scenes.length + " wired";
+    // Verify every chapter covered by any built scene's passage range resolves a valid painting on disk.
+    const coveredChapters = new Set();
+    const paintedChapters = new Set();
+    for (const s of scenes) {
+      if (s.status !== "built") continue;
+      const ref = parseRef(s.reference);
+      if (!ref) continue;
+      const okArt = Boolean(s.thumbnail && fileOk(s.thumbnail));
+      for (let ch = ref.sc; ch <= ref.ec; ch++) {
+        coveredChapters.add(ch);
+        if (okArt) paintedChapters.add(ch);
+      }
+    }
+    const unpaintedCovered = [...coveredChapters].filter((ch) => !paintedChapters.has(ch));
+    if (unpaintedCovered.length) {
+      a.gaps.push(unpaintedCovered.length + " covered chapter(s) resolve no valid painting: ch " + unpaintedCovered.slice(0, 8).join(", "));
+    }
+    for (const wg of chapterWiringGaps) a.gaps.push(wg);
+    a.summary = scenes.filter((s) => s.thumbnail && fileOk(s.thumbnail)).length + "/" + scenes.length + " wired (" + paintedChapters.size + " ch)";
     res.paintings = done(a);
   }
 
@@ -419,8 +506,42 @@ function checkBook(b) {
     if (exists(castFile)) {
       const cast = readJson(castFile).people || [];
       const cardChars = new Set(chars.map((c) => c.characterId));
-      const noCard = cast.filter((p) => !["narrator", "the_lord", "the-lord"].includes(p.id) && !cardChars.has(p.id) && !(p.cardId && cards.some((c) => c.id === p.cardId)));
-      if (noCard.length) a.notes.push(noCard.length + " cast member(s) without a character card (confirm whether each needs a portrait): " + noCard.map((p) => p.id).join(", "));
+      const awaitingPortrait = [];
+      for (const p of cast) {
+        if (["narrator", "the_lord", "the-lord"].includes(p.id) || p.minorRole) continue;
+        if (p.cardId) {
+          const linked = allCharCardsById.get(p.cardId);
+          if (!linked) {
+            a.gaps.push("cast member '" + p.id + "' references unknown cardId '" + p.cardId + "'");
+            continue;
+          }
+          const lp = linked.card.portrait || linked.card.art || frontStills[linked.card.id];
+          if (!lp || !fileOk(lp)) {
+            a.gaps.push("cast member '" + p.id + "' linked card '" + p.cardId + "' is missing portrait file on disk");
+            continue;
+          }
+          const lbase = publicFile(lp).replace(/\.[a-z0-9]+$/i, "");
+          if (![lbase + "-phone.webp", lbase + "-sm.webp"].some((f) => fs.existsSync(P(f)))) {
+            a.gaps.push("cast member '" + p.id + "' linked card '" + p.cardId + "' is missing phone portrait file on disk");
+          }
+          continue;
+        }
+        if (cardChars.has(p.id)) continue;
+        const allowKey = slug + ":" + p.id;
+        if (PENDING_PORTRAIT_ALLOWLIST.has(allowKey)) {
+          awaitingPortrait.push(p.id);
+        } else {
+          const crossMatches = allCharCardsByCharId.get(p.id) || [];
+          if (crossMatches.length) {
+            a.gaps.push("cast member '" + p.id + "' is unlinked but matches existing card(s): " + crossMatches.map((m) => m.card.id + " (" + m.slug + ")").join(", "));
+          } else {
+            a.gaps.push("cast member '" + p.id + "' has no character card/portrait (link cardId, mark minorRole: true if unnamed/group, or add portrait)");
+          }
+        }
+      }
+      if (awaitingPortrait.length) {
+        a.notes.push(awaitingPortrait.length + " named cast member(s) awaiting commissioned portrait: " + awaitingPortrait.join(", "));
+      }
     }
     if (legacy.length) a.gaps.push(legacy.length + " portrait(s) not WebP (legacy JPEG; media standard is WebP)");
     if (noPhone.length) a.gaps.push(noPhone.length + " portrait(s) without a phone-sized version");

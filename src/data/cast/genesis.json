@@ -133,7 +133,9 @@
       "firstAppearanceNote": "A different Enoch, Cain's son, is named in Genesis 4:17.",
       "sceneIds": [
         "adam-to-noah"
-      ]
+      ],
+      "cardId": "char-enoch-seventh-from-adam",
+      "reuseNote": "Same biblical person as Enoch, the seventh from Adam (Jude)."
     },
     {
       "id": "noah",
@@ -481,7 +483,8 @@
       "sceneIds": [
         "joseph-in-prison",
         "pharaohs-dreams"
-      ]
+      ],
+      "minorRole": true
     },
     {
       "id": "baker",
@@ -490,7 +493,8 @@
       "firstAppearance": "Genesis 40:1",
       "sceneIds": [
         "joseph-in-prison"
-      ]
+      ],
+      "minorRole": true
     },
     {
       "id": "asenath",

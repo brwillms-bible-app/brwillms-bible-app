@@ -8,7 +8,7 @@ import { RecordLastScene } from "@/components/RecordLastScene";
 import { VerseJumpHighlight } from "@/components/VerseJumpHighlight";
 import { officialBsbBookBySlug, officialBsbChapter } from "@/lib/scripture/officialBsb";
 import { displayBookName, passageLabel } from "@/lib/readingPlans/catalog";
-import { hasBookPage, ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
+import { chapterHasBuiltScene, hasBookPage, ILLUSTRATED_SCENES_COMING_NOTE } from "@/lib/plainReading";
 import { hasBundledChapterPage } from "@/lib/readingPlans/href";
 import { RecordChapterFinished } from "@/components/book/RecordChapterFinished";
 import { PlainReadingNote } from "@/components/plainReading/PlainReadingNote";
@@ -88,7 +88,7 @@ export default async function PlainChapterPage({
       <ChapterStudyWorkspace data={studyData} back={<BackButton href={back.href} label={back.label} />}>
           <header className="chapter-head">
             <SectionHeader as="div" title={heading} bookSwitcher={displayBookName(book.name)} />
-            <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} />
+            {!chapterHasBuiltScene(book.slug, n) ? <PlainReadingNote note={ILLUSTRATED_SCENES_COMING_NOTE} /> : null}
           </header>
           <ScripturePane reference={heading} verses={verses} />
           <PlanReadingEnd book={book.name} chapter={n} />

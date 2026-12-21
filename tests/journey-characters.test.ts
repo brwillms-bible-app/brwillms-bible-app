@@ -29,13 +29,15 @@ describe("Journey character cards are scoped to the open book", () => {
     const journey = characterCardsForJourney("genesis");
     expect(journey.length).toBeGreaterThan(0);
     expect(journey.every((item) => item.type === "character")).toBe(true);
-    expect(journey.every((item) => bookSlugForCard(item) === "genesis")).toBe(true);
+    // Genesis characters include Genesis-tagged cards plus any explicitly linked shared cast cards (e.g. Enoch from Jude).
+    const sharedGenesis = new Set(["char-enoch-seventh-from-adam"]);
+    expect(journey.every((item) => bookSlugForCard(item) === "genesis" || sharedGenesis.has(item.id))).toBe(true);
     expect(journey.map((item) => item.id)).toEqual(
-      expect.arrayContaining(["char-cain", "char-abel", "char-adam", "char-eve", "char-noah", "char-abram", "char-hagar", "char-isaac", "char-jacob", "char-laban", "char-rachel", "char-leah"]),
+      expect.arrayContaining(["char-cain", "char-abel", "char-adam", "char-eve", "char-noah", "char-abram", "char-hagar", "char-isaac", "char-jacob", "char-laban", "char-rachel", "char-leah", "char-enoch-seventh-from-adam"]),
     );
-    // Existing tagged Genesis characters come from the live catalog.
+    // Existing tagged Genesis characters plus linked shared cast cards come from the live catalog.
     const genesisCharacters = characterCards("genesis");
-    expect(journey.map((item) => item.id).sort()).toEqual(genesisCharacters.map((item) => item.id).sort());
+    expect(journey.map((item) => item.id).sort()).toEqual([...genesisCharacters.map((item) => item.id), ...sharedGenesis].sort());
   });
 
   it("hides a card tagged to another book in Journey but keeps it in My Collection", () => {

@@ -142,7 +142,9 @@ describe("People group markup", () => {
       expect(html).toContain(`data-testid="landing-person-${row.person.id}"`);
     }
     expect(html).not.toContain("card-silhouette");
-    expect(html).toContain('data-testid="person-monogram"');
+    // Minor unnamed/group roles (servant, nearer kinsman, town elders) are excluded from Ruth's People grid,
+    // so every Ruth row shows a real painted portrait with zero bare monograms.
+    expect(html).not.toContain('data-testid="person-monogram"');
     expect(html).toContain("/art/vignettes/char-naomi.webp");
   });
 

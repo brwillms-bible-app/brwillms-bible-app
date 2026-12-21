@@ -191,7 +191,8 @@
       "firstAppearance": "John 5:5",
       "sceneIds": [
         "the-pool-of-bethesda"
-      ]
+      ],
+      "minorRole": true
     },
     {
       "id": "martha",
@@ -260,7 +261,9 @@
         "jesus-washes-feet",
         "and-it-was-night",
         "the-arrest-in-the-garden"
-      ]
+      ],
+      "cardId": "char-judas",
+      "reuseNote": "Same biblical person as Judas Iscariot, one of the Twelve (Matthew)."
     },
     {
       "id": "caiaphas",
@@ -269,7 +272,9 @@
       "firstAppearance": "John 11:49",
       "sceneIds": [
         "the-plot-to-kill-jesus"
-      ]
+      ],
+      "cardId": "char-caiaphas",
+      "reuseNote": "Same biblical person as High Priest Caiaphas (Matthew)."
     },
     {
       "id": "pilate",
@@ -312,7 +317,9 @@
       "firstAppearance": "John 19:38",
       "sceneIds": [
         "the-burial"
-      ]
+      ],
+      "cardId": "char-joseph-of-arimathea-mark",
+      "reuseNote": "Same biblical person as Joseph of Arimathea (Mark)."
     }
   ]
 }

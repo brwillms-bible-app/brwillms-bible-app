@@ -61,7 +61,7 @@ function CastTradingInner({
         <ul className="cast-card-grid">
           {people.map((person) => {
             // The Narrator is only the audio narration voice, never a card in People/Cast (Barry, Dec 20 2026).
-            if (person.id === "narrator") return null;
+            if (person.id === "narrator" || person.minorRole) return null;
             const card = personCard(person, cards);
             if (!card) return null;
             const state = cardState(card, completedSceneIds, scenes);

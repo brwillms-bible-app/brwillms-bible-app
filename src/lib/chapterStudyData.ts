@@ -1,6 +1,6 @@
 import { getBookIndex } from "@/lib/books";
 import { bookSynopsisBySlug } from "@/lib/bookSynopsis";
-import { cardFrontVisual, cardsForBook, getCollectionCard } from "@/lib/cards";
+import { cardForCastPerson, cardFrontVisual, cardsForBook, characterCardsForJourney, getCollectionCard } from "@/lib/cards";
 import { getScene, maps, type MapInfo } from "@/lib/content";
 import { inHistoryForBook, type InHistoryEntry } from "@/lib/inHistory";
 import type { InlineSceneHeading } from "@/lib/inlineSceneHeadings";
@@ -134,18 +134,27 @@ function resolveBookPeople(slug: string, scenes: InlineSceneHeading[]): StudyPer
   const people: StudyPerson[] = [];
   const seen = new Set<string>();
 
+  const journeyCards = characterCardsForJourney(slug);
+
   // 1. Cast entries from the book index
   for (const person of index?.cast ?? []) {
-    if (isNarratorId(person.id, person.name)) continue;
+    if (isNarratorId(person.id, person.name) || person.minorRole) continue;
     const normKey = person.name.trim().toLowerCase();
     if (seen.has(normKey)) continue;
     seen.add(normKey);
 
     const card =
+      cardForCastPerson(person, journeyCards) ??
       getCollectionCard(`char-${person.id}`) ??
       getCollectionCard(`char-${person.id.replace(/_/g, "-")}`) ??
       getCollectionCard(person.id);
     const asLight = LIGHT_ONLY_IDS.has(person.id.toLowerCase());
+    const cardVisual = !asLight && card ? cardFrontVisual(card) : undefined;
+    const portrait = asLight
+      ? undefined
+      : cardVisual && cardVisual.kind === "photo"
+        ? { src: cardVisual.src, objectPosition: cardVisual.objectPosition }
+        : findPortrait(person.id);
 
     people.push({
       id: person.id,
@@ -154,7 +163,7 @@ function resolveBookPeople(slug: string, scenes: InlineSceneHeading[]): StudyPer
       blurb: card?.blurb,
       keyMoment: card?.keyMoment,
       passageRef: card?.passageRef,
-      portrait: asLight ? undefined : findPortrait(person.id),
+      portrait,
       asLight: asLight || undefined,
       inChapter: chapterWhoNames.has(normKey),
     });

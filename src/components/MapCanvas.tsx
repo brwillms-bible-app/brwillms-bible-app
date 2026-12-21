@@ -1392,8 +1392,8 @@ function MapPlaceDetail({
   if (!selectedName || !info) {
     return (
       <div className="map-place-detail is-empty" data-testid="map-place-detail" data-place="" aria-live="polite">
-        <p className="map-place-detail-prompt">Tap any place pill or pin on the map to see its details here.</p>
         {navRow}
+        <p className="map-place-detail-prompt">Tap any place pill or pin on the map to see its details here.</p>
       </div>
     );
   }
@@ -1407,6 +1407,9 @@ function MapPlaceDetail({
       aria-label={`${info.name} details`}
       aria-live="polite"
     >
+      {/* v6: Prev / Next sit at the top of the card, right under the fixed-height map, so they never move between stops. */}
+      {navRow}
+      <div className="map-place-detail-body">
       <span className="map-spotlight-dot" aria-hidden="true" />
       <div className="map-spotlight-text">
         <strong className="map-spotlight-name">{info.name}</strong>
@@ -1445,7 +1448,7 @@ function MapPlaceDetail({
       <button type="button" className="map-spotlight-close" onClick={onClose} aria-label={`Close ${info.name} details`} data-testid="map-place-detail-close">
         <span aria-hidden="true">×</span>
       </button>
-      {navRow}
+      </div>
     </div>
   );
 }

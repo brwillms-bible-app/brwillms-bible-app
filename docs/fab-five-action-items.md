@@ -18,3 +18,9 @@ Status values: **in progress**, **decided**, **open for review**.
 | M7 | Ethical Subscription Strategist | All map navigation, stepping, and legend details stay 100% Free. | decided | No map navigation or legend detail is gated. |
 | M8 | Barry (iPhone test of v4) | Some pills felt too close to others. | decided | Implemented in v5: edge-column pills spread evenly with at least an 8px gap, phone map height 300 → 336px, columns balanced by count. |
 | M9 | v4 preview check | The arrow on "Read The Covenant at Mizpah →" could wrap alone. | decided | Implemented in v5: last word and arrow kept together in a nowrap span. |
+
+## 2026-12-20 — Maps v5 iPhone check: Prev / Next controls moved (Maps standard v6)
+
+| # | Reviewer | Point | Status | Notes |
+|---|----------|-------|--------|-------|
+| M10 | Barry (iPhone test of v5) | "The controls move up and down the page and on some maps I have to scroll down to access them." Fix: put the `← Prev \| 1 / N \| Next →` bar at the TOP of the legend card directly below the map, with zero vertical jump between stops, reachable without scrolling. | decided | Implemented in v6: the bar is the first row of the detail card (selected and empty states), with a subtle divider below it. On 390px phones the bar's bottom sits at about 618px on maps with filter chips and about 562px on Egypt, with 0px drift across every stop. |

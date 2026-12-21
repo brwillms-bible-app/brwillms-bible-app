@@ -4821,6 +4821,15 @@ html[data-theme="night"] .glance-overlay-panel {
 .map-pin.is-quiet::after { width: 8px; height: 8px; border-width: 1.5px; opacity: 0.55; box-shadow: none; }
 .map-pin.is-layer::after { width: 14px; height: 14px; }
 .map-pin.is-spotlight::after { width: 18px; height: 18px; background: #d9a52a; border: 3px solid #fff8e6; box-shadow: 0 0 0 5px rgba(217, 165, 42, 0.38), 0 0 0 11px rgba(217, 165, 42, 0.18), 0 1px 4px #0006; }
+/* Maps v6 (Barry, Dec 20, 2026): Prev / 1 / N / Next bar at the TOP of the detail card, directly under the
+   fixed-height map, so the buttons stay at the same vertical position on every stop and stay reachable
+   without scrolling on iPhone Safari. A subtle divider separates the bar from the place details below. */
+.map-place-detail.map-spotlight-strip { flex-direction: column; align-items: stretch; gap: 6px; padding-right: 12px; }
+.map-place-detail-body { position: relative; display: flex; align-items: flex-start; gap: 10px; min-width: 0; padding-right: 44px; }
+.map-place-detail .map-place-detail-nav { flex: 0 0 auto; width: 100%; margin: 0; padding: 0 0 6px; border-top: none; border-bottom: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail.is-empty .map-place-detail-nav { padding-bottom: 6px; border-bottom: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail .map-spotlight-close { top: -4px; }
+
 .map-place-pill.is-spotlight-pill .map-label { border-color: #b8860b; box-shadow: 0 1px 6px #0005; }
 .map-spotlight-strip { display: flex; align-items: flex-start; gap: 10px; margin: 10px 0 4px; padding: 10px 12px; border: 2px solid #c9a24a; border-radius: 12px; background: #fbf4e1; color: #3b2f25; }
 .map-spotlight-dot { flex: 0 0 auto; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: #d9a52a; border: 3px solid #fff8e6; box-shadow: 0 0 0 4px rgba(217, 165, 42, 0.3); }

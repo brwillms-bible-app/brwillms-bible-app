@@ -83,7 +83,8 @@ describe("book switcher: the list comes from the app's own registries", () => {
       expect(allBooks.find((b) => b.slug === entry.slug)!.built).toBe(enabled);
     }
     expect(built).toContain("matthew");
-    expect(built).not.toContain("romans");
+    expect(built).toContain("romans");
+    expect(built).toHaveLength(66);
     const source = src("src/lib/bookSwitcher.ts");
     expect(source).not.toMatch(/["']joshua["']|["']genesis["']|["']ruth["']/);
   });
@@ -143,11 +144,11 @@ describe("book switcher: the picker", () => {
       expect(m![0]).toContain("is-soon");
       expect(m![0]).toContain('data-built="false"');
     }
-    expect(html).toContain("Coming");
-    expect(html).toContain("coming soon, not available yet");
+    expect(html).not.toContain("Coming");
+    expect(html).not.toContain("coming soon, not available yet");
     expect(html).not.toContain("<button type=\"button\" disabled");
     // Unbuilt rows are plain text: no href, no handler, no button.
-    expect(html).not.toMatch(/<a [^>]*href="\/book\/(zephaniah|haggai|romans|revelation)"/);
+    expect(html).toMatch(/<a [^>]*href="\/book\/(zephaniah|haggai|romans|revelation)"/);
   });
 
   it("navigates: a built book opens /book/<slug> (the landing or hub), and Joshua to Genesis is two taps", () => {
@@ -186,7 +187,7 @@ describe("book switcher: the picker", () => {
     expect(html.indexOf('data-testid="book-picker-panel-ot"')).toBeLessThan(html.indexOf('data-testid="book-picker-recent-ot"'));
     expect(render({ recentIds: [] })).not.toContain("book-picker-recent");
     const ids = recentSwitcherBooks(groups, ["romans", "joshua", "luke"], "joshua").map((b) => b.slug);
-    expect(ids).toEqual(["luke"]);
+    expect(ids).toEqual(["romans", "luke"]);
     // The live sheet reads the existing recent-books key.
     expect(src("src/components/book/BookSwitcher.tsx")).toContain("readRecentBooks()");
     expect(src("src/lib/recentBooks.ts")).toContain('"pba.recentBooks.v1"');

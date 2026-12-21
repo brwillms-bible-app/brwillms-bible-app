@@ -1,0 +1,399 @@
+{
+  "_note": "James non-audio Definition of Done (Dec 20, 2026). Hidden (enabled: false, textOnly: true) until audio is recorded.",
+  "id": "james",
+  "slug": "james",
+  "name": "James",
+  "subtitle": "Faith That Works: Trials, Wisdom & Living the Word",
+  "introKey": "James",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/james.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church",
+  "mapId": "james-jerusalem",
+  "overviewMapIds": [
+    "james-jerusalem",
+    "james-dispersion-of-the-twelve-tribes",
+    "james-judean-hills-and-fields",
+    "james-faith-examples-jericho-moriah",
+    "james-galilee-lake-and-hills"
+  ],
+  "overviewRouteIds": [
+    "james-letter-to-the-dispersion",
+    "james-dispersion-communities-east"
+  ],
+  "featuredSceneId": "james-faith-without-deeds-is-dead",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "James, 'a servant of God and of the Lord Jesus Christ' (James 1:1), traditionally James the brother of the Lord and a leader of the Jerusalem church (Acts 15:13; 21:18; Galatians 1:19)",
+    "written": "Probably in the AD 40s or 50s, before AD 62, when Josephus records that James the brother of Jesus was put to death in Jerusalem; many date it among the earliest New Testament letters",
+    "focus": "A practical letter to Jewish believers scattered abroad, calling them to count trials as joy, ask God for wisdom, be doers of the word and not hearers only, reject favoritism, show living faith through deeds, tame the tongue, seek the wisdom from above, humble themselves before God, wait patiently for the Lord's coming, and pray.",
+    "objectives": [
+      "Trials test faith and develop perseverance, and God generously gives wisdom to those who ask in faith (James 1:2–5).",
+      "Every good and perfect gift comes from the Father of lights, and believers are to be doers of the word, not hearers only (James 1:17, 22).",
+      "Faith that does not result in action is dead; living faith shows itself in deeds of mercy (James 2:17, 26).",
+      "Draw near to God and He will draw near to you; the prayer of a righteous person has great power (James 4:8; 5:16)."
+    ],
+    "color": "#b8744a",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "James, Faith That Works",
+    "tagline": "Practical wisdom for scattered believers: steadfast in trials, humble in speech, and alive in deeds.",
+    "why": "James shows what genuine faith looks like in everyday life—how we speak, how we treat the poor, how we wait on God, and how we pray.",
+    "who": [
+      "James, Brother of the Lord",
+      "Abraham",
+      "Rahab",
+      "Job",
+      "Elijah"
+    ],
+    "where": [
+      "Jerusalem",
+      "The Dispersion",
+      "Judea",
+      "Jericho"
+    ],
+    "what": "James writes to 'the twelve tribes of the Dispersion,' urging believers to persevere through trials, ask God for wisdom, care for orphans and widows, avoid favoritism, put faith into action, bridle the tongue, pursue peaceable wisdom, humble themselves before God, be patient until the Lord's coming, and pray for one another.",
+    "when": "Likely in the AD 40s or 50s, before the death of James in AD 62.",
+    "keyVerse": {
+      "ref": "James 1:22",
+      "text": "Be doers of the word, and not hearers only. Otherwise, you are deceiving yourselves."
+    },
+    "chapters": 5,
+    "readingMinutes": 15
+  },
+  "scenes": [
+    {
+      "id": "james-trials-wisdom-and-the-crown-of-life",
+      "title": "Trials, Wisdom & the Crown of Life",
+      "reference": "James 1:1-12",
+      "canonicalRef": "JAS.1.1-JAS.1.12",
+      "order": 1,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord"
+      ],
+      "thumbnail": "/art/james/james-trials-wisdom-and-the-crown-of-life.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "james-good-gifts-and-doers-of-the-word",
+      "title": "Every Good Gift & Doers of the Word",
+      "reference": "James 1:13-27",
+      "canonicalRef": "JAS.1.13-JAS.1.27",
+      "order": 2,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord"
+      ],
+      "thumbnail": "/art/james/james-good-gifts-and-doers-of-the-word.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "james-do-not-show-favoritism",
+      "title": "Do Not Show Favoritism",
+      "reference": "James 2:1-13",
+      "canonicalRef": "JAS.2.1-JAS.2.13",
+      "order": 3,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord"
+      ],
+      "thumbnail": "/art/james/james-do-not-show-favoritism.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "james-faith-without-deeds-is-dead",
+      "title": "Faith Without Deeds Is Dead",
+      "reference": "James 2:14-26",
+      "canonicalRef": "JAS.2.14-JAS.2.26",
+      "order": 4,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord",
+        "abraham-friend-of-god",
+        "rahab-welcomed-the-spies"
+      ],
+      "thumbnail": "/art/james/james-faith-without-deeds-is-dead.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-faith-examples-jericho-moriah",
+      "places": [
+        "Jerusalem",
+        "Jericho",
+        "Moriah"
+      ]
+    },
+    {
+      "id": "james-taming-the-tongue",
+      "title": "Taming the Tongue",
+      "reference": "James 3:1-12",
+      "canonicalRef": "JAS.3.1-JAS.3.12",
+      "order": 5,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord"
+      ],
+      "thumbnail": "/art/james/james-taming-the-tongue.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-galilee-lake-and-hills",
+      "places": [
+        "Galilee",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "james-wisdom-from-above",
+      "title": "The Wisdom from Above",
+      "reference": "James 3:13-18",
+      "canonicalRef": "JAS.3.13-JAS.3.18",
+      "order": 6,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord"
+      ],
+      "thumbnail": "/art/james/james-wisdom-from-above.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-judean-hills-and-fields",
+      "places": [
+        "Judea",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "james-submit-to-god-and-humble-yourselves",
+      "title": "Submit to God & Humble Yourselves",
+      "reference": "James 4:1-17",
+      "canonicalRef": "JAS.4.1-JAS.4.17",
+      "order": 7,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord"
+      ],
+      "thumbnail": "/art/james/james-submit-to-god-and-humble-yourselves.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-jerusalem",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "james-warning-to-the-rich",
+      "title": "A Warning to the Rich",
+      "reference": "James 5:1-6",
+      "canonicalRef": "JAS.5.1-JAS.5.6",
+      "order": 8,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord"
+      ],
+      "thumbnail": "/art/james/james-warning-to-the-rich.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-judean-hills-and-fields",
+      "places": [
+        "Judea"
+      ]
+    },
+    {
+      "id": "james-patience-prayer-and-bringing-back-the-wanderer",
+      "title": "Patience, Prayer & Bringing Back the Wanderer",
+      "reference": "James 5:7-20",
+      "canonicalRef": "JAS.5.7-JAS.5.20",
+      "order": 9,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "james-brother-of-the-lord",
+        "job-perseverance",
+        "elijah-prayed-earnestly"
+      ],
+      "thumbnail": "/art/james/james-patience-prayer-and-bringing-back-the-wanderer.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "james-judean-hills-and-fields",
+      "places": [
+        "Judea",
+        "Mount Carmel"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-james-joy-in-trials",
+      "draft": true,
+      "scope": "book",
+      "prompt": "James tells believers to 'consider it pure joy' when they encounter trials (1:2). How can trials grow perseverance and maturity in your life?"
+    },
+    {
+      "id": "book-james-doers-of-the-word",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Be doers of the word, and not hearers only' (1:22). What is one way you can put something you recently read in Scripture into practice this week?"
+    },
+    {
+      "id": "book-james-favoritism",
+      "draft": true,
+      "scope": "book",
+      "prompt": "James warns against honoring the rich visitor while slighting the poor one (2:1–4). Where might favoritism quietly show up in our communities, and how can we welcome everyone equally?"
+    },
+    {
+      "id": "book-james-faith-and-deeds",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Faith by itself, if it does not result in action, is dead' (2:17). How do deeds of mercy make faith visible?"
+    },
+    {
+      "id": "book-james-tongue-and-wisdom",
+      "draft": true,
+      "scope": "book",
+      "prompt": "James describes the wisdom from above as 'pure, then peace-loving, gentle, accommodating, full of mercy and good fruit' (3:17). How can your words carry that kind of wisdom?"
+    },
+    {
+      "id": "book-james-patience-and-prayer",
+      "draft": true,
+      "scope": "book",
+      "prompt": "James points to the farmer waiting for the rains and to Elijah's earnest prayer (5:7, 17). How do patience and prayer work together while we wait for the Lord?"
+    }
+  ],
+  "media": [
+    {
+      "id": "james-map-jerusalem",
+      "kind": "map",
+      "title": "Jerusalem: James and the Mother Church",
+      "blurb": "James, the brother of the Lord, was a leading elder of the Jerusalem church, where believers gathered in homes and in the temple courts (Acts 15:13; 21:18).",
+      "mapId": "james-jerusalem",
+      "routeIds": []
+    },
+    {
+      "id": "james-map-dispersion",
+      "kind": "map",
+      "title": "The Twelve Tribes of the Dispersion",
+      "blurb": "James addresses Jewish believers scattered beyond Judea, the 'Dispersion' (Greek diaspora) living in Syria, Egypt, Mesopotamia, Asia Minor, and beyond (James 1:1).",
+      "mapId": "james-dispersion-of-the-twelve-tribes",
+      "routeIds": [
+        "james-letter-to-the-dispersion",
+        "james-dispersion-communities-east"
+      ]
+    },
+    {
+      "id": "james-map-judean-fields",
+      "kind": "map",
+      "title": "Judean Fields: Harvest, Wages & the Rains",
+      "blurb": "James pictures harvesters crying out for withheld wages and a farmer waiting patiently for the autumn and spring rains (James 5:4, 7).",
+      "mapId": "james-judean-hills-and-fields",
+      "routeIds": []
+    },
+    {
+      "id": "james-map-faith-examples",
+      "kind": "map",
+      "title": "Abraham & Rahab: Faith Shown by Deeds",
+      "blurb": "James points to Abraham offering Isaac on the mountain and Rahab welcoming the spies at Jericho as examples of faith working through actions (James 2:21–25).",
+      "mapId": "james-faith-examples-jericho-moriah",
+      "routeIds": []
+    },
+    {
+      "id": "james-map-galilee",
+      "kind": "map",
+      "title": "Ships, Springs & Fig Trees",
+      "blurb": "James draws on everyday pictures—ships steered by a small rudder, springs of water, fig trees and grapevines—to show the power of the tongue (James 3:4, 11–12).",
+      "mapId": "james-galilee-lake-and-hills",
+      "routeIds": []
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "trials-wisdom-and-the-crown-of-life",
+      "title": "James greets the scattered believers and calls them to joyful perseverance and prayer for wisdom",
+      "label": "Trials & wisdom",
+      "reference": "James 1:1-12",
+      "sceneId": "james-trials-wisdom-and-the-crown-of-life"
+    },
+    {
+      "id": "good-gifts-and-doers-of-the-word",
+      "title": "Temptation comes from our own desires; every good gift is from above; be doers of the word",
+      "label": "Good gifts & doers",
+      "reference": "James 1:13-27",
+      "sceneId": "james-good-gifts-and-doers-of-the-word"
+    },
+    {
+      "id": "do-not-show-favoritism",
+      "title": "Believers must not show favoritism but fulfill the royal law of love",
+      "label": "No favoritism",
+      "reference": "James 2:1-13",
+      "sceneId": "james-do-not-show-favoritism"
+    },
+    {
+      "id": "faith-without-deeds-is-dead",
+      "title": "Faith without deeds is dead, as Abraham and Rahab show",
+      "label": "Faith & deeds",
+      "reference": "James 2:14-26",
+      "sceneId": "james-faith-without-deeds-is-dead"
+    },
+    {
+      "id": "taming-the-tongue",
+      "title": "Teachers face stricter judgment; the tongue is small but powerful, like a bit, a rudder, or a spark",
+      "label": "Taming the tongue",
+      "reference": "James 3:1-12",
+      "sceneId": "james-taming-the-tongue"
+    },
+    {
+      "id": "wisdom-from-above",
+      "title": "Earthly wisdom breeds disorder; the wisdom from above is pure and peaceable",
+      "label": "Wisdom from above",
+      "reference": "James 3:13-18",
+      "sceneId": "james-wisdom-from-above"
+    },
+    {
+      "id": "submit-to-god-and-humble-yourselves",
+      "title": "Quarrels come from selfish passions; submit to God, resist the devil, and humble yourselves",
+      "label": "Humble yourselves",
+      "reference": "James 4:1-17",
+      "sceneId": "james-submit-to-god-and-humble-yourselves"
+    },
+    {
+      "id": "warning-to-the-rich",
+      "title": "Rich oppressors who hoard wealth and withhold wages face coming misery",
+      "label": "Warning to the rich",
+      "reference": "James 5:1-6",
+      "sceneId": "james-warning-to-the-rich"
+    },
+    {
+      "id": "patience-prayer-and-bringing-back-the-wanderer",
+      "title": "Be patient like the farmer; pray in suffering and sickness; bring back the wanderer",
+      "label": "Patience & prayer",
+      "reference": "James 5:7-20",
+      "sceneId": "james-patience-prayer-and-bringing-back-the-wanderer"
+    }
+  ]
+}

@@ -24,13 +24,15 @@ export const LUKE_SCOPE_LABEL = `Luke ${LUKE_RANGE.chapters[0]}–${LUKE_RANGE.c
 export const SCOPE_LABEL = `Genesis ${GENESIS_RANGE.chapters[0]}–${GENESIS_RANGE.chapters[1]}`;
 
 /** Canonical collection and hub order: Genesis, then the OT registry (Exodus through 1 Kings), then John. */
+const POST_JOHN_SLUGS = new Set(["acts","romans","1-corinthians","2-corinthians","galatians","ephesians","philippians","colossians","1-thessalonians","2-thessalonians","1-timothy","2-timothy","titus","philemon","hebrews","james","1-peter","2-peter","1-john","2-john","3-john","jude","revelation"]);
+
 export const COLLECTION_BOOK_ORDER: readonly string[] = [
   "genesis",
-  ...OT_META_REGISTRY_ALL.map((book) => book.slug).filter((s) => s !== "acts"),
+  ...OT_META_REGISTRY_ALL.map((book) => book.slug).filter((s) => !POST_JOHN_SLUGS.has(s)),
   // Luke's promise cards (Dec 19, 2026) give Luke its own album shelf, ahead of John.
   "luke",
   "john",
-  ...OT_META_REGISTRY_ALL.map((book) => book.slug).filter((s) => s === "acts"),
+  ...OT_META_REGISTRY_ALL.map((book) => book.slug).filter((s) => POST_JOHN_SLUGS.has(s)),
 ];
 
 /** Section / hub label for a book, e.g. "Genesis 1–50", "Ruth 1–4", "John 1–21". */

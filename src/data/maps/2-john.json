@@ -1,0 +1,262 @@
+{
+  "_note": "2 John geographic maps and routes (Ephesus, the churches of Roman Asia, the chosen lady's house church, and sister churches).",
+  "maps": {
+    "2-john-ephesus": {
+      "title": "Ephesus: Home of the Elder",
+      "context": "The letter is written by 'the elder' (2 John 1:1), traditionally the apostle John, whom early church writers such as Irenaeus place in Ephesus in his later years.",
+      "center": [
+        27.25,
+        37.95
+      ],
+      "zoom": 8.6,
+      "focusPlaces": [
+        "Ephesus",
+        "Aegean Sea"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 30,
+          "y": 62,
+          "note": "Great port city of Roman Asia where early church tradition places the later ministry of the apostle John, the elder who wrote to the chosen lady (2 John 1:1)."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 26.6,
+          "lat": 37.9,
+          "x": 10,
+          "y": 50,
+          "note": "Sea west of Ephesus, crossed by travelers and messengers carrying letters between the churches."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.28,
+          "lat": 37.53,
+          "x": 42,
+          "y": 86,
+          "note": "Harbor city south of Ephesus where Paul once met the elders of the Ephesian church (Acts 20:17)."
+        }
+      ]
+    },
+    "2-john-asia-minor-churches": {
+      "title": "The Churches of Roman Asia",
+      "context": "Many deceivers had 'gone out into the world' (2 John 1:7); traveling teachers moved among the churches of Roman Asia, and the elder urged believers to remain in the teaching of Christ (1:9).",
+      "center": [
+        27.6,
+        38.5
+      ],
+      "zoom": 7.6,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Pergamum"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 34,
+          "y": 82,
+          "note": "Great port city of Roman Asia where early church tradition places the later ministry of the apostle John, the elder who wrote to the chosen lady (2 John 1:1)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.14,
+          "lat": 38.42,
+          "x": 28,
+          "y": 54,
+          "note": "Coastal city north of Ephesus, home to one of the churches addressed in Revelation 2:8."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.18,
+          "lat": 39.13,
+          "x": 36,
+          "y": 16,
+          "note": "City in the north of Roman Asia, seat of one of the seven churches (Revelation 2:12)."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.49,
+          "x": 62,
+          "y": 48,
+          "note": "Inland city of Lydia east of Smyrna, with a church named in Revelation 3:1."
+        }
+      ]
+    },
+    "2-john-chosen-lady-house-church": {
+      "title": "The Chosen Lady's House Church",
+      "context": "Early churches commonly met in homes (Philemon 1:2; Colossians 4:15). The elder warns the chosen lady not to receive into her home a teacher who does not bring the teaching of Christ (2 John 1:10).",
+      "center": [
+        27.34,
+        37.94
+      ],
+      "zoom": 12.5,
+      "focusPlaces": [
+        "Ephesus",
+        "Harbor of Ephesus"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 50,
+          "y": 52,
+          "note": "A city of houses and lanes where believers gathered in homes; the chosen lady's household is told whom to welcome (1:10)."
+        },
+        {
+          "name": "Harbor of Ephesus",
+          "lng": 27.3,
+          "lat": 37.93,
+          "x": 22,
+          "y": 60,
+          "note": "Harbor linking Ephesus with the sea routes of the Aegean, along which traveling teachers arrived."
+        },
+        {
+          "name": "Mount Pion",
+          "lng": 27.35,
+          "lat": 37.945,
+          "x": 70,
+          "y": 40,
+          "note": "Hill rising within the city of Ephesus."
+        }
+      ]
+    },
+    "2-john-sister-churches": {
+      "title": "Sister Churches: Greetings from the Elect Sister",
+      "context": "'The children of your elect sister send you greetings' (2 John 1:13): believers of a sister congregation, perhaps the church where the elder was staying, send greetings to the chosen lady.",
+      "center": [
+        27.3,
+        38.1
+      ],
+      "zoom": 8.2,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 40,
+          "y": 70,
+          "note": "Great port city of Roman Asia where early church tradition places the later ministry of the apostle John, the elder who wrote to the chosen lady (2 John 1:1)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.14,
+          "lat": 38.42,
+          "x": 30,
+          "y": 36,
+          "note": "Neighboring church city of Roman Asia, an example of the sister congregations linked by letters and greetings."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 26.5,
+          "lat": 38.1,
+          "x": 10,
+          "y": 50,
+          "note": "Sea along the coast of Roman Asia."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "2-john-elders-letter-to-the-chosen-lady": {
+      "title": "The Elder's Letter to the Chosen Lady",
+      "subtitle": "Carried Between the Churches of Asia",
+      "reference": "2 John 1:1, 12",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 22,
+          "y": 70,
+          "note": "Great port city of Roman Asia where early church tradition places the later ministry of the apostle John, the elder who wrote to the chosen lady (2 John 1:1)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.14,
+          "lat": 38.42,
+          "x": 48,
+          "y": 40,
+          "note": "A church city on the roads of Roman Asia along which letters and messengers traveled."
+        },
+        {
+          "name": "Chosen lady's church",
+          "lng": 27.6,
+          "lat": 38.3,
+          "x": 80,
+          "y": 52,
+          "note": "The congregation of the chosen lady and her children receives the elder's letter (1:1); its exact location is not named."
+        }
+      ],
+      "path": [
+        [
+          27.34,
+          37.94
+        ],
+        [
+          27.14,
+          38.42
+        ],
+        [
+          27.6,
+          38.3
+        ]
+      ]
+    },
+    "2-john-sister-church-greetings": {
+      "title": "Greetings from the Elect Sister's Children",
+      "subtitle": "Fellowship Between Sister Churches",
+      "reference": "2 John 1:13",
+      "stops": [
+        {
+          "name": "Elect sister's church",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 24,
+          "y": 68,
+          "note": "Where the children of the elect sister send their greetings (1:13), traditionally pictured near the elder in Ephesus."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.14,
+          "lat": 38.42,
+          "x": 50,
+          "y": 36,
+          "note": "Coastal church city on the way between congregations of Asia."
+        },
+        {
+          "name": "Chosen lady's church",
+          "lng": 27.6,
+          "lat": 38.3,
+          "x": 82,
+          "y": 52,
+          "note": "The chosen lady and her children receive the greetings."
+        }
+      ],
+      "path": [
+        [
+          27.34,
+          37.94
+        ],
+        [
+          27.14,
+          38.42
+        ],
+        [
+          27.6,
+          38.3
+        ]
+      ]
+    }
+  }
+}

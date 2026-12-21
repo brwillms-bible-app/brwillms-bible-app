@@ -1,0 +1,917 @@
+{
+  "_note": "Verbatim BSB quiz and chapter checkpoints for Philippians (15 main questions + 4 chapter checkpoints = 35 questions), tagged with canonical Nave's Topical Bible slugs.",
+  "book": "Philippians",
+  "slug": "philippians",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-philippians.json",
+  "questions": [
+    {
+      "id": "philippians-q01",
+      "chapter": 1,
+      "question": "Who joins Paul in the opening greeting to the saints at Philippi?",
+      "options": [
+        "Timothy",
+        "Barnabas",
+        "Silas"
+      ],
+      "answer": 0,
+      "reference": "Philippians 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Paul and Timothy, servants of Christ Jesus, To all the saints in Christ Jesus at Philippi, together with the overseers and deacons:"
+      },
+      "why": "Philippians 1:1 opens from Paul and Timothy, servants of Christ Jesus, to the saints, overseers, and deacons at Philippi.",
+      "topics": [
+        "timothy",
+        "philippi",
+        "church",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "philippians-q02",
+      "chapter": 1,
+      "question": "What is Paul confident God will do with the good work He began in the Philippians?",
+      "options": [
+        "Carry it on to completion until the day of Christ Jesus",
+        "Leave it for them to finish on their own",
+        "Transfer it to another city"
+      ],
+      "answer": 0,
+      "reference": "Philippians 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "being confident of this, that He who began a good work in you will carry it on to completion until the day of Christ Jesus."
+      },
+      "why": "Philippians 1:6 anchors Paul's joyful confidence in God's faithfulness to complete the work He starts.",
+      "topics": [
+        "grace-of-god",
+        "assurance",
+        "blessing",
+        "perseverance"
+      ]
+    },
+    {
+      "id": "philippians-q03",
+      "chapter": 1,
+      "question": "How have Paul's chains actually affected the gospel in Rome?",
+      "options": [
+        "They have served to advance the gospel throughout the whole palace guard",
+        "They have silenced all preaching in the city",
+        "They have forced the believers to flee Rome"
+      ],
+      "answer": 0,
+      "reference": "Philippians 1:12-13",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 12,
+        "verseEnd": 13,
+        "quote": "my circumstances have actually served to advance the gospel. As a result, it has become clear throughout the whole palace guard and to everyone else that I am in chains for Christ."
+      },
+      "why": "In 1:12–13, Paul reports that his imprisonment spread the witness of Christ across the entire palace guard.",
+      "topics": [
+        "persecution",
+        "rome",
+        "afflictions-and-adversities",
+        "tact"
+      ]
+    },
+    {
+      "id": "philippians-q04",
+      "chapter": 1,
+      "question": "How does Paul summarize his outlook on life and death in Philippians 1:21?",
+      "options": [
+        "For to me, to live is Christ, and to die is gain.",
+        "Life is brief and death is defeat.",
+        "To live is comfort, and to die is rest."
+      ],
+      "answer": 0,
+      "reference": "Philippians 1:21",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "For to me, to live is Christ, and to die is gain."
+      },
+      "why": "Philippians 1:21 captures Paul's single-minded devotion: living means serving Christ, and dying means being with Him.",
+      "topics": [
+        "death",
+        "faith",
+        "love",
+        "decision"
+      ]
+    },
+    {
+      "id": "philippians-q05",
+      "chapter": 2,
+      "question": "How does Paul tell the Philippians to treat others in Philippians 2:3?",
+      "options": [
+        "In humility consider others more important than yourselves",
+        "Compete openly for the highest honor",
+        "Keep quietly to their own households"
+      ],
+      "answer": 0,
+      "reference": "Philippians 2:3",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Do nothing out of selfish ambition or empty pride, but in humility consider others more important than yourselves."
+      },
+      "why": "Philippians 2:3 replaces selfish ambition and empty pride with Christlike humility.",
+      "topics": [
+        "humility",
+        "pride",
+        "commandments",
+        "strife"
+      ]
+    },
+    {
+      "id": "philippians-q06",
+      "chapter": 2,
+      "question": "How far did Christ Jesus humble Himself in obedience according to Philippians 2:8?",
+      "options": [
+        "To death—even death on a cross",
+        "To exile in the wilderness",
+        "To silence before the elders"
+      ],
+      "answer": 0,
+      "reference": "Philippians 2:8",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "He humbled Himself and became obedient to death—even death on a cross."
+      },
+      "why": "The Christ hymn reaches its lowest point in 2:8: obedient even to the shame and suffering of death on a cross.",
+      "topics": [
+        "jesus-the-christ",
+        "humility",
+        "cross",
+        "commandments"
+      ]
+    },
+    {
+      "id": "philippians-q07",
+      "chapter": 2,
+      "question": "What will every knee and every tongue do at the name of Jesus?",
+      "options": [
+        "Every knee will bow and every tongue confess that Jesus Christ is Lord",
+        "Every ruler will sign a peace treaty",
+        "Every prophet will write a new scroll"
+      ],
+      "answer": 0,
+      "reference": "Philippians 2:10-11",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 10,
+        "verseEnd": 11,
+        "quote": "that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father."
+      },
+      "why": "Philippians 2:10–11 proclaims the universal exaltation of Jesus Christ as Lord to the glory of God the Father.",
+      "topics": [
+        "jesus-the-christ",
+        "humility",
+        "angel-a-spirit",
+        "god"
+      ]
+    },
+    {
+      "id": "philippians-q08",
+      "chapter": 2,
+      "question": "Why does Paul urge the Philippians to welcome Epaphroditus with great joy and honor?",
+      "options": [
+        "Because he nearly died for the work of Christ, risking his life to serve Paul",
+        "Because he was appointed governor of Macedonia",
+        "Because he built the meeting hall in Philippi"
+      ],
+      "answer": 0,
+      "reference": "Philippians 2:29-30",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 29,
+        "verseEnd": 30,
+        "quote": "Welcome him in the Lord with great joy, and honor men like him, because he nearly died for the work of Christ, risking his life to make up for your deficit of service to me."
+      },
+      "why": "Epaphroditus risked his life through near-fatal illness while carrying Philippi's aid to Paul.",
+      "topics": [
+        "epaphroditus",
+        "minister-christian",
+        "suffering",
+        "church"
+      ]
+    },
+    {
+      "id": "philippians-q09",
+      "chapter": 3,
+      "question": "How does Paul view all his former gains and credentials compared to knowing Christ Jesus?",
+      "options": [
+        "He counts all things as loss and considers them rubbish",
+        "He keeps them as his chief boast before God",
+        "He divides them equally with his fellow workers"
+      ],
+      "answer": 0,
+      "reference": "Philippians 3:8",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "More than that, I count all things as loss compared to the surpassing excellence of knowing Christ Jesus my Lord, for whom I have lost all things. I consider them rubbish, that I may gain Christ"
+      },
+      "why": "In 3:8, knowing Christ Jesus surpasses every human credential so completely that Paul counts all else as loss.",
+      "topics": [
+        "self-denial",
+        "testimony",
+        "zeal-religious",
+        "love"
+      ]
+    },
+    {
+      "id": "philippians-q10",
+      "chapter": 3,
+      "question": "In Philippians 3:13–14, what is the 'one thing' Paul does as he presses on toward the goal?",
+      "options": [
+        "Forgetting what is behind and straining toward what is ahead",
+        "Retiring from travel to study in Jerusalem",
+        "Recording every past achievement on bronze tablets"
+      ],
+      "answer": 0,
+      "reference": "Philippians 3:13-14",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 13,
+        "verseEnd": 14,
+        "quote": "Forgetting what is behind and straining toward what is ahead, I press on toward the goal to win the prize of God’s heavenly calling in Christ Jesus."
+      },
+      "why": "Paul uses the image of a runner leaning forward toward the finish line to describe pressing on in Christ.",
+      "topics": [
+        "testimony",
+        "zeal-religious",
+        "grace-of-god",
+        "obedience"
+      ]
+    },
+    {
+      "id": "philippians-q11",
+      "chapter": 3,
+      "question": "Where does Paul remind the Philippians that believers' true citizenship belongs?",
+      "options": [
+        "In heaven",
+        "In Rome alone",
+        "In Athens"
+      ],
+      "answer": 0,
+      "reference": "Philippians 3:20",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "But our citizenship is in heaven, and we eagerly await a Savior from there, the Lord Jesus Christ,"
+      },
+      "why": "Writing to a proud Roman colony, Paul points believers to their higher, enduring citizenship in heaven (3:20).",
+      "topics": [
+        "citizens",
+        "zeal-religious",
+        "commonwealth",
+        "faith"
+      ]
+    },
+    {
+      "id": "philippians-q12",
+      "chapter": 4,
+      "question": "Which two women who contended at Paul's side for the gospel does he urge to agree in the Lord?",
+      "options": [
+        "Euodia and Syntyche",
+        "Priscilla and Phoebe",
+        "Mary and Martha"
+      ],
+      "answer": 0,
+      "reference": "Philippians 4:2",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "I urge Euodia and Syntyche to agree with each other in the Lord."
+      },
+      "why": "In 4:2–3, Paul affectionately urges Euodia and Syntyche to be reconciled and asks the church to help them.",
+      "topics": [
+        "syntyche",
+        "euodias"
+      ]
+    },
+    {
+      "id": "philippians-q13",
+      "chapter": 4,
+      "question": "What does Paul promise will guard believers' hearts and minds when they bring requests to God with thanksgiving?",
+      "options": [
+        "The peace of God, which surpasses all understanding",
+        "The walls of the Roman forum",
+        "A sudden end to all earthly trials"
+      ],
+      "answer": 0,
+      "reference": "Philippians 4:6-7",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 6,
+        "verseEnd": 7,
+        "quote": "Be anxious for nothing, but in everything, by prayer and petition, with thanksgiving, present your requests to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+      },
+      "why": "Philippians 4:6–7 promises that God's own peace stands watch over hearts and minds committed to thankful prayer.",
+      "topics": [
+        "peace",
+        "prayer",
+        "care",
+        "thankfulness"
+      ]
+    },
+    {
+      "id": "philippians-q14",
+      "chapter": 4,
+      "question": "How is Paul able to remain content in both plenty and need?",
+      "options": [
+        "Through Christ who gives him strength",
+        "Through a hidden reserve of silver",
+        "Through the favor of Roman magistrates"
+      ],
+      "answer": 0,
+      "reference": "Philippians 4:13",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "I can do all things through Christ who gives me strength."
+      },
+      "why": "In context (4:11–13), Christ's strength empowers Paul to stay steady and content in both abundance and scarcity.",
+      "topics": [
+        "power",
+        "faith",
+        "beneficence",
+        "church"
+      ]
+    },
+    {
+      "id": "philippians-q15",
+      "chapter": 4,
+      "question": "What assurance does Paul give the generous Philippians in Philippians 4:19?",
+      "options": [
+        "My God will supply all your needs according to His glorious riches in Christ Jesus.",
+        "No famine will ever touch Macedonia.",
+        "Your city will rule all of Greece."
+      ],
+      "answer": 0,
+      "reference": "Philippians 4:19",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "And my God will supply all your needs according to His glorious riches in Christ Jesus."
+      },
+      "why": "After praising their sacrificial giving, Paul assures them of God's abundant provision in Christ Jesus.",
+      "topics": [
+        "blessing",
+        "god",
+        "righteous"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "philippians-cp1",
+      "title": "Chapter 1 — Joy & Gospel Advance in Chains",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "philippians-chains-advance-the-gospel",
+      "questions": [
+        {
+          "id": "philippians-cp1-01",
+          "chapter": 1,
+          "question": "Why does Paul always pray with joy for the Philippians in 1:4–5?",
+          "options": [
+            "Because of their partnership in the gospel from the first day until now",
+            "Because they built a marble temple",
+            "Because they never faced opposition"
+          ],
+          "answer": 0,
+          "reference": "Philippians 1:4-5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 5,
+            "quote": "In every prayer for all of you, I always pray with joy, because of your partnership in the gospel from the first day until now,"
+          },
+          "why": "Philippians 1:4–5 highlights their steadfast gospel partnership from the very beginning.",
+          "topics": [
+            "joy",
+            "love",
+            "intercession",
+            "thankfulness"
+          ]
+        },
+        {
+          "id": "philippians-cp1-02",
+          "chapter": 1,
+          "question": "In Philippians 1:9, how does Paul pray that the Philippians' love will abound?",
+          "options": [
+            "More and more in knowledge and depth of insight",
+            "Only toward their own close relatives",
+            "Without ever testing what is best"
+          ],
+          "answer": 0,
+          "reference": "Philippians 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "And this is my prayer: that your love may abound more and more in knowledge and depth of insight,"
+          },
+          "why": "Paul prays for a love shaped by spiritual knowledge and discernment (1:9–10).",
+          "topics": [
+            "love",
+            "grace-of-god",
+            "wisdom",
+            "intercession"
+          ]
+        },
+        {
+          "id": "philippians-cp1-03",
+          "chapter": 1,
+          "question": "How have Paul's chains affected most of the brothers in 1:14?",
+          "options": [
+            "They now dare more greatly to speak the word without fear",
+            "They have hidden all their scrolls",
+            "They have stopped meeting together"
+          ],
+          "answer": 0,
+          "reference": "Philippians 1:14",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "And most of the brothers, confident in the Lord by my chains, now dare more greatly to speak the word without fear."
+          },
+          "why": "Seeing Paul's steadfastness in chains made other believers bolder to speak the word.",
+          "topics": [
+            "persecution",
+            "afflictions-and-adversities",
+            "rome",
+            "tact"
+          ]
+        },
+        {
+          "id": "philippians-cp1-04",
+          "chapter": 1,
+          "question": "Why does Paul still rejoice even when some preach Christ out of selfish ambition?",
+          "options": [
+            "Because in every way, whether by false motives or true, Christ is preached",
+            "Because those preachers sent him money",
+            "Because the magistrates silenced them"
+          ],
+          "answer": 0,
+          "reference": "Philippians 1:18",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "that in every way, whether by false motives or true, Christ is preached. And in this I rejoice."
+          },
+          "why": "Paul's joy rests on Christ being proclaimed, not on protecting his own reputation (1:18).",
+          "topics": [
+            "zeal-religious",
+            "rome",
+            "tact",
+            "unselfishness"
+          ]
+        },
+        {
+          "id": "philippians-cp1-05",
+          "chapter": 1,
+          "question": "According to Philippians 1:29, what two things have been granted to believers on behalf of Christ?",
+          "options": [
+            "Not only to believe in Him, but also to suffer for Him",
+            "To rule cities and collect tribute",
+            "To travel safely and live without conflict"
+          ],
+          "answer": 0,
+          "reference": "Philippians 1:29",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "For it has been granted to you on behalf of Christ not only to believe in Him, but also to suffer for Him,"
+          },
+          "why": "Philippians 1:29 frames both faith in Christ and endurance in suffering for Him as shared grace.",
+          "topics": [
+            "suffering",
+            "afflictions-and-adversities",
+            "gifts-from-god",
+            "persecution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-cp2",
+      "title": "Chapter 2 — The Mind of Christ & Faithful Servants",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "philippians-timothy-and-epaphroditus",
+      "questions": [
+        {
+          "id": "philippians-cp2-01",
+          "chapter": 2,
+          "question": "In Philippians 2:2, how can the Philippians make Paul's joy complete?",
+          "options": [
+            "By being like-minded, having the same love, being united in spirit and purpose",
+            "By sending a larger delegation to Rome",
+            "By debating Roman philosophers in the forum"
+          ],
+          "answer": 0,
+          "reference": "Philippians 2:2",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "then make my joy complete by being like-minded, having the same love, being united in spirit and purpose."
+          },
+          "why": "Unity of mind, love, spirit, and purpose completes Paul's joy (2:2).",
+          "topics": [
+            "love",
+            "unity",
+            "afflicted",
+            "commandments"
+          ]
+        },
+        {
+          "id": "philippians-cp2-02",
+          "chapter": 2,
+          "question": "What form did Christ take when He emptied Himself in Philippians 2:7?",
+          "options": [
+            "The form of a servant, being made in human likeness",
+            "The form of an earthly emperor",
+            "The form of a fiery angel"
+          ],
+          "answer": 0,
+          "reference": "Philippians 2:7",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "but emptied Himself, taking the form of a servant, being made in human likeness."
+          },
+          "why": "Philippians 2:7 describes Christ's incarnation as taking the humble form of a servant.",
+          "topics": [
+            "jesus-the-christ",
+            "humility",
+            "commandments",
+            "example"
+          ]
+        },
+        {
+          "id": "philippians-cp2-03",
+          "chapter": 2,
+          "question": "Why can believers work out their salvation with fear and trembling in 2:12–13?",
+          "options": [
+            "Because it is God who works in them to will and to act on behalf of His good purpose",
+            "Because they must earn God's favor before He helps",
+            "Because no temptations remain after baptism"
+          ],
+          "answer": 0,
+          "reference": "Philippians 2:13",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "For it is God who works in you to will and to act on behalf of His good purpose."
+          },
+          "why": "Human obedience in 2:12 is empowered by God's own active work within believers (2:13).",
+          "topics": [
+            "works",
+            "grace-of-god",
+            "blessing",
+            "commandments"
+          ]
+        },
+        {
+          "id": "philippians-cp2-04",
+          "chapter": 2,
+          "question": "What does Paul say believers shine like when they act without complaining or arguing?",
+          "options": [
+            "Lights in the world",
+            "Torches on a warship",
+            "Silver coins in a treasury"
+          ],
+          "answer": 0,
+          "reference": "Philippians 2:14-15",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 14,
+            "verseEnd": 15,
+            "quote": "Do everything without complaining or arguing, so that you may be blameless and pure, children of God without fault in a crooked and perverse generation, in which you shine as lights in the world"
+          },
+          "why": "A grumble-free, blameless life shines like lights in the world as believers hold forth the word of life (2:14–16).",
+          "topics": [
+            "light",
+            "commandments",
+            "meekness",
+            "righteous"
+          ]
+        },
+        {
+          "id": "philippians-cp2-05",
+          "chapter": 2,
+          "question": "How does Paul describe the way Timothy served with him to advance the gospel?",
+          "options": [
+            "As a child with his father",
+            "As a soldier under a harsh general",
+            "As a hired merchant for a season"
+          ],
+          "answer": 0,
+          "reference": "Philippians 2:22",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "But you know Timothy’s proven worth, that as a child with his father he has served with me to advance the gospel."
+          },
+          "why": "Philippians 2:22 praises Timothy's loyal, familial partnership with Paul in the gospel.",
+          "topics": [
+            "timothy",
+            "friendship",
+            "zeal-religious"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-cp3",
+      "title": "Chapter 3 — Knowing Christ & Heavenly Citizenship",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "philippians-counting-all-things-loss",
+      "questions": [
+        {
+          "id": "philippians-cp3-01",
+          "chapter": 3,
+          "question": "How does Paul describe true believers ('we who are the circumcision') in Philippians 3:3?",
+          "options": [
+            "We worship by the Spirit of God, glory in Christ Jesus, and put no confidence in the flesh",
+            "We boast in outward ancestry and titles",
+            "We rely on keeping human traditions"
+          ],
+          "answer": 0,
+          "reference": "Philippians 3:3",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "we who worship by the Spirit of God, who glory in Christ Jesus, and who put no confidence in the flesh—"
+          },
+          "why": "True belonging to God is marked by Spirit-led worship and glorying in Christ, not confidence in the flesh.",
+          "topics": [
+            "worship",
+            "circumcision",
+            "joy",
+            "righteous"
+          ]
+        },
+        {
+          "id": "philippians-cp3-02",
+          "chapter": 3,
+          "question": "From which tribe of Israel does Paul say he came in Philippians 3:5?",
+          "options": [
+            "The tribe of Benjamin",
+            "The tribe of Judah",
+            "The tribe of Levi"
+          ],
+          "answer": 0,
+          "reference": "Philippians 3:5",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin; a Hebrew of Hebrews; as to the law, a Pharisee;"
+          },
+          "why": "Paul lists his pedigree—including the tribe of Benjamin and being a Pharisee—only to count it all loss for Christ.",
+          "topics": [
+            "paul",
+            "benjamin",
+            "hebrew",
+            "israel"
+          ]
+        },
+        {
+          "id": "philippians-cp3-03",
+          "chapter": 3,
+          "question": "On what basis does the righteousness from God come in Philippians 3:9?",
+          "options": [
+            "Through faith in Christ",
+            "Through strict heritage alone",
+            "Through civic status in Philippi"
+          ],
+          "answer": 0,
+          "reference": "Philippians 3:9",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "not having my own righteousness from the law, but that which is through faith in Christ, the righteousness from God on the basis of faith."
+          },
+          "why": "Philippians 3:9 contrasts self-earned legal righteousness with God's gift of righteousness through faith in Christ.",
+          "topics": [
+            "faith",
+            "righteous",
+            "testimony",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "philippians-cp3-04",
+          "chapter": 3,
+          "question": "Along with knowing Christ and the power of His resurrection, what else does Paul say he wants to share in 3:10?",
+          "options": [
+            "The fellowship of His sufferings, being conformed to Him in His death",
+            "The wealth of Macedonia's mines",
+            "The applause of the Roman senate"
+          ],
+          "answer": 0,
+          "reference": "Philippians 3:10",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death,"
+          },
+          "why": "Knowing Christ deeply embraces both His resurrection power and fellowship in His sufferings (3:10).",
+          "topics": [
+            "resurrection",
+            "suffering",
+            "testimony",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "philippians-cp3-05",
+          "chapter": 3,
+          "question": "What will the Lord Jesus Christ do to believers' lowly bodies when He returns (3:21)?",
+          "options": [
+            "Transform them to be like His glorious body",
+            "Leave them behind forever as shadows",
+            "Place them in charge of earthly empires"
+          ],
+          "answer": 0,
+          "reference": "Philippians 3:21",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "will transform our lowly bodies to be like His glorious body."
+          },
+          "why": "Philippians 3:21 promises full bodily resurrection transformation modeled after Christ's glorious body.",
+          "topics": [
+            "resurrection",
+            "power",
+            "assurance",
+            "glory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-cp4",
+      "title": "Chapter 4 — Peace, Contentment & God's Provision",
+      "chapterStart": 4,
+      "chapterEnd": 4,
+      "lastSceneId": "philippians-contentment-and-gods-provision",
+      "questions": [
+        {
+          "id": "philippians-cp4-01",
+          "chapter": 4,
+          "question": "What repeated command does Paul give in Philippians 4:4?",
+          "options": [
+            "Rejoice in the Lord always. I will say it again: Rejoice!",
+            "Never speak of your trials",
+            "Travel immediately to Rome"
+          ],
+          "answer": 0,
+          "reference": "Philippians 4:4",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Rejoice in the Lord always. I will say it again: Rejoice!"
+          },
+          "why": "Philippians 4:4 doubles down on joy rooted in the Lord regardless of outward conditions.",
+          "topics": [
+            "joy",
+            "lord",
+            "paul"
+          ]
+        },
+        {
+          "id": "philippians-cp4-02",
+          "chapter": 4,
+          "question": "What kinds of things does Paul tell believers to think on in Philippians 4:8?",
+          "options": [
+            "Whatever is true, honorable, right, pure, lovely, admirable, excellent, or praiseworthy",
+            "Every rumor circulating in the marketplace",
+            "Only the failures of their opponents"
+          ],
+          "answer": 0,
+          "reference": "Philippians 4:8",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "whatever is true, whatever is honorable, whatever is right, whatever is pure, whatever is lovely, whatever is admirable—if anything is excellent or praiseworthy—think on these things."
+          },
+          "why": "Philippians 4:8 trains the Christian mind to dwell intentionally on truth, honor, purity, and goodness.",
+          "topics": [
+            "purity",
+            "truth",
+            "holiness",
+            "commandments"
+          ]
+        },
+        {
+          "id": "philippians-cp4-03",
+          "chapter": 4,
+          "question": "In which nearby city did the Philippians provide for Paul's needs 'again and again'?",
+          "options": [
+            "Thessalonica",
+            "Ephesus",
+            "Damascus"
+          ],
+          "answer": 0,
+          "reference": "Philippians 4:16",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "For even while I was in Thessalonica, you provided for my needs again and again."
+          },
+          "why": "Paul fondly recalls their repeated financial support even while he ministered down the road in Thessalonica (4:16).",
+          "topics": [
+            "thessalonica",
+            "philippi",
+            "beneficence",
+            "church"
+          ]
+        },
+        {
+          "id": "philippians-cp4-04",
+          "chapter": 4,
+          "question": "How does Paul describe the Philippians' gifts brought by Epaphroditus in 4:18?",
+          "options": [
+            "A fragrant offering, an acceptable sacrifice, well-pleasing to God",
+            "A small loan to be repaid with interest",
+            "An ordinary civic tax"
+          ],
+          "answer": 0,
+          "reference": "Philippians 4:18",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "They are a fragrant offering, an acceptable sacrifice, well-pleasing to God."
+          },
+          "why": "Paul elevates their generous gift into an act of worship pleasing to God Himself (4:18).",
+          "topics": [
+            "epaphroditus",
+            "philippi",
+            "beneficence",
+            "church"
+          ]
+        },
+        {
+          "id": "philippians-cp4-05",
+          "chapter": 4,
+          "question": "Which surprising group of believers sends special greetings at the end of Philippians?",
+          "options": [
+            "Those from the household of Caesar",
+            "The governors of Egypt",
+            "The philosophers of Athens"
+          ],
+          "answer": 0,
+          "reference": "Philippians 4:22",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "All the saints send you greetings, especially those from the household of Caesar."
+          },
+          "why": "Philippians 4:22 confirms that the gospel had taken root even among the staff and servants of Caesar's household in Rome.",
+          "topics": [
+            "rome",
+            "caesar",
+            "roman-empire",
+            "faith"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+{
+  "_note": "Verbatim BSB quiz and section checkpoints for Romans (15 main questions + 4 checkpoints = 35 questions), tagged with canonical Nave's Topical Bible slugs.",
+  "book": "Romans",
+  "slug": "romans",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-romans.json",
+  "questions": [
+    {
+      "id": "romans-q01",
+      "chapter": 1,
+      "question": "Why does Paul say he is not ashamed of the gospel?",
+      "options": [
+        "Because it is the power of God for salvation to everyone who believes",
+        "Because the Roman senate approved its teaching",
+        "Because it was written in eloquent Greek philosophy"
+      ],
+      "answer": 0,
+      "reference": "Romans 1:16",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 16,
+        "verseEnd": 16,
+        "quote": "I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek."
+      },
+      "topics": [
+        "faith",
+        "god",
+        "gospel",
+        "paul"
+      ],
+      "why": "Paul states the letter's thesis in 1:16: the gospel is God's own saving power for everyone who believes."
+    },
+    {
+      "id": "romans-q03",
+      "chapter": 2,
+      "question": "According to Romans 2:4, what is God's kindness meant to lead people to?",
+      "options": [
+        "Repentance",
+        "Wealth",
+        "Quarrels over the law"
+      ],
+      "answer": 0,
+      "reference": "Romans 2:4",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "not realizing that God’s kindness leads you to repentance?"
+      },
+      "topics": [
+        "god",
+        "kindness",
+        "lead",
+        "patience"
+      ],
+      "why": "Romans 2:4 explains that God's kindness, tolerance, and patience are meant to lead people to repentance."
+    },
+    {
+      "id": "romans-q05",
+      "chapter": 3,
+      "question": "In Romans 3:23–24, how are sinners who fall short of the glory of God justified?",
+      "options": [
+        "Freely by His grace through the redemption that is in Christ Jesus",
+        "By keeping every tradition of the elders",
+        "By offering gold and silver at the temple"
+      ],
+      "answer": 0,
+      "reference": "Romans 3:23–24",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 23,
+        "verseEnd": 24,
+        "quote": "for all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus."
+      },
+      "topics": [
+        "glory",
+        "god",
+        "redemption"
+      ],
+      "why": "Romans 3:23–24 teaches that every person has sinned and is justified freely by God's grace in Christ."
+    },
+    {
+      "id": "romans-q06",
+      "chapter": 4,
+      "question": "What does Paul quote from Scripture about Abraham in Romans 4:3?",
+      "options": [
+        "“Abraham believed God, and it was credited to him as righteousness.”",
+        "“Abraham built a tower, and it was credited to him as wisdom.”",
+        "“Abraham kept the law, and it was credited to him as wages.”"
+      ],
+      "answer": 0,
+      "reference": "Romans 4:3",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "“Abraham believed God, and it was credited to him as righteousness.”"
+      },
+      "topics": [
+        "faith",
+        "abraham",
+        "god",
+        "paul"
+      ],
+      "why": "Paul quotes Genesis 15:6 in Romans 4:3 to show Abraham's righteousness was credited through faith."
+    },
+    {
+      "id": "romans-q07",
+      "chapter": 5,
+      "question": "According to Romans 5:8, how does God prove His love for us?",
+      "options": [
+        "While we were still sinners, Christ died for us",
+        "After we became righteous, Christ rewarded us",
+        "He sent angels to build us a city"
+      ],
+      "answer": 0,
+      "reference": "Romans 5:8",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "But God proves His love for us in this: While we were still sinners, Christ died for us."
+      },
+      "topics": [
+        "love",
+        "cross",
+        "god"
+      ],
+      "why": "Romans 5:8 points to the cross as proof of God's love before humanity ever turned back to Him."
+    },
+    {
+      "id": "romans-q08",
+      "chapter": 6,
+      "question": "In Romans 6:23, what does Paul contrast with 'the wages of sin is death'?",
+      "options": [
+        "The gift of God is eternal life in Christ Jesus our Lord",
+        "The reward of wisdom is long life on earth",
+        "The crown of labor is peace in Rome"
+      ],
+      "answer": 0,
+      "reference": "Romans 6:23",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 23,
+        "verseEnd": 23,
+        "quote": "For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord."
+      },
+      "topics": [
+        "death",
+        "god",
+        "life",
+        "lord"
+      ],
+      "why": "Romans 6:23 contrasts death as sin's earned wage with eternal life as God's free gift in Christ."
+    },
+    {
+      "id": "romans-q09",
+      "chapter": 7,
+      "question": "After crying out, 'Who will rescue me from this body of death?' in Romans 7:24–25, whom does Paul thank?",
+      "options": [
+        "God, through Jesus Christ our Lord",
+        "The philosophers of Athens",
+        "The elders of Corinth"
+      ],
+      "answer": 0,
+      "reference": "Romans 7:24–25",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 24,
+        "verseEnd": 25,
+        "quote": "Who will rescue me from this body of death? Thanks be to God, through Jesus Christ our Lord!"
+      },
+      "topics": [
+        "miracles",
+        "body",
+        "death",
+        "god"
+      ],
+      "why": "At the climax of his lament in 7:24–25, Paul thanks God for deliverance through Jesus Christ our Lord."
+    },
+    {
+      "id": "romans-q10",
+      "chapter": 8,
+      "question": "What triumphant declaration opens Romans 8:1?",
+      "options": [
+        "There is now no condemnation for those who are in Christ Jesus",
+        "There is now no suffering for those who live in Rome",
+        "There is now no mystery left in the Scriptures"
+      ],
+      "answer": 0,
+      "reference": "Romans 8:1",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Therefore, there is now no condemnation for those who are in Christ Jesus."
+      },
+      "topics": [
+        "life"
+      ],
+      "why": "Romans 8:1 opens the chapter on life in the Spirit by declaring no condemnation for those in Christ."
+    },
+    {
+      "id": "romans-q11",
+      "chapter": 8,
+      "question": "What does Romans 8:28 say God does for those who love Him and are called according to His purpose?",
+      "options": [
+        "God works all things together for the good of those who love Him",
+        "God removes every hardship before it arrives",
+        "God gives them rule over the nations of the earth"
+      ],
+      "answer": 0,
+      "reference": "Romans 8:28",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 28,
+        "verseEnd": 28,
+        "quote": "And we know that God works all things together for the good of those who love Him, who are called according to His purpose."
+      },
+      "topics": [
+        "covenant",
+        "love"
+      ],
+      "why": "Romans 8:28 promises that God works all things together for good for those who love Him."
+    },
+    {
+      "id": "romans-q12",
+      "chapter": 8,
+      "question": "According to Romans 8:38–39, what in all creation can separate believers from the love of God in Christ Jesus?",
+      "options": [
+        "Nothing—neither death nor life, neither height nor depth, nor anything else in all creation",
+        "Only persecution or famine",
+        "Only distance from Jerusalem"
+      ],
+      "answer": 0,
+      "reference": "Romans 8:38–39",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 38,
+        "verseEnd": 39,
+        "quote": "neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord."
+      },
+      "topics": [
+        "creation",
+        "faith",
+        "love"
+      ],
+      "why": "Romans 8:38–39 declares that nothing in all creation can separate believers from God's love in Christ."
+    },
+    {
+      "id": "romans-q14",
+      "chapter": 10,
+      "question": "According to Romans 10:9, what confession and belief bring salvation?",
+      "options": [
+        "Confessing with your mouth 'Jesus is Lord' and believing in your heart that God raised Him from the dead",
+        "Reciting the entire scroll of Isaiah from memory",
+        "Making a pilgrimage from Rome to Jerusalem"
+      ],
+      "answer": 0,
+      "reference": "Romans 10:9",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved."
+      },
+      "topics": [
+        "faith",
+        "confession",
+        "god",
+        "heart"
+      ],
+      "why": "Romans 10:9 summarizes saving faith as confessing Jesus as Lord and believing God raised Him."
+    },
+    {
+      "id": "romans-q15",
+      "chapter": 11,
+      "question": "In Romans 11:17, what tree image does Paul use to describe Gentile believers joining God's covenant people?",
+      "options": [
+        "A wild olive shoot grafted in to share in the nourishment of the olive root",
+        "A palm branch planted beside the Tiber River",
+        "A cedar seed sown on Mount Hermon"
+      ],
+      "answer": 0,
+      "reference": "Romans 11:17",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "you, a wild olive shoot, have been grafted in among the others to share in the nourishment of the olive root,"
+      },
+      "topics": [
+        "covenant",
+        "faith"
+      ],
+      "why": "Romans 11:17 pictures Gentile believers as a wild olive shoot grafted into Israel's nourishing root."
+    },
+    {
+      "id": "romans-q16",
+      "chapter": 12,
+      "question": "How does Romans 12:1 urge believers to respond to God's mercy?",
+      "options": [
+        "Offer your bodies as living sacrifices, holy and pleasing to God",
+        "Withdraw completely from every Roman city",
+        "Build a marble altar in every house church"
+      ],
+      "answer": 0,
+      "reference": "Romans 12:1",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship."
+      },
+      "topics": [
+        "faith",
+        "holiness",
+        "mercy",
+        "worship"
+      ],
+      "why": "Romans 12:1 calls believers to respond to God's mercy by offering their whole lives as living sacrifices."
+    },
+    {
+      "id": "romans-q18",
+      "chapter": 13,
+      "question": "According to Romans 13:10, what is the fulfillment of the law?",
+      "options": [
+        "Love, because love does no wrong to its neighbor",
+        "Paying double taxes to Caesar",
+        "Debating genealogies every Sabbath"
+      ],
+      "answer": 0,
+      "reference": "Romans 13:10",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Love does no wrong to its neighbor. Therefore love is the fulfillment of the law."
+      },
+      "topics": [
+        "commandments",
+        "love"
+      ],
+      "why": "Romans 13:10 teaches that because love does no wrong to a neighbor, love fulfills the law."
+    },
+    {
+      "id": "romans-q20",
+      "chapter": 16,
+      "question": "Whom does Paul commend at the opening of Romans 16 as a servant of the church in Cenchrea?",
+      "options": [
+        "Phoebe",
+        "Lydia",
+        "Dorcas"
+      ],
+      "answer": 0,
+      "reference": "Romans 16:1",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "I commend to you our sister Phoebe, a servant of the church in Cenchrea."
+      },
+      "topics": [
+        "church",
+        "paul",
+        "servant"
+      ],
+      "why": "Paul opens his greetings in 16:1 by commending Phoebe, a servant of the church in Cenchrea."
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "romans-cp1",
+      "title": "Gospel, Sin & Righteousness by Faith (1–4)",
+      "chapterStart": 1,
+      "chapterEnd": 4,
+      "lastSceneId": "romans-abraham-believed-god",
+      "questions": [
+        {
+          "id": "romans-cp1-01",
+          "chapter": 1,
+          "question": "According to Romans 1:20, how have God's invisible qualities been clearly seen since the creation of the world?",
+          "options": [
+            "Being understood from His workmanship",
+            "Only through dreams in the night",
+            "Only through the decrees of Roman emperors"
+          ],
+          "answer": 0,
+          "reference": "Romans 1:20",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship,"
+          },
+          "topics": [
+            "creation",
+            "god",
+            "power"
+          ],
+          "why": "Romans 1:20 says God's eternal power and divine nature are clearly seen in His creation."
+        },
+        {
+          "id": "romans-cp1-02",
+          "chapter": 2,
+          "question": "What short statement does Romans 2:11 make about how God judges people?",
+          "options": [
+            "For God does not show favoritism",
+            "For God favors the wealthy over the poor",
+            "For God judges only once every century"
+          ],
+          "answer": 0,
+          "reference": "Romans 2:11",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "For God does not show favoritism."
+          },
+          "topics": [
+            "favoritism",
+            "god"
+          ],
+          "why": "Romans 2:11 states plainly that God judges impartially and does not show favoritism."
+        },
+        {
+          "id": "romans-cp1-03",
+          "chapter": 3,
+          "question": "What does Paul quote in Romans 3:10 to summarize humanity's condition?",
+          "options": [
+            "“There is no one righteous, not even one.”",
+            "“Half the nations are righteous from birth.”",
+            "“Only kings are without sin.”"
+          ],
+          "answer": 0,
+          "reference": "Romans 3:10",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "“There is no one righteous, not even one."
+          },
+          "topics": [
+            "paul",
+            "psalms",
+            "righteous"
+          ],
+          "why": "In Romans 3:10, Paul quotes the Psalms to show that no one is righteous on their own."
+        },
+        {
+          "id": "romans-cp1-04",
+          "chapter": 4,
+          "question": "In Romans 4:20–21, what was Abraham fully persuaded of regarding God's promise?",
+          "options": [
+            "That God was able to do what He had promised",
+            "That he had to earn the promise through military victory",
+            "That the promise applied only to one tribe"
+          ],
+          "answer": 0,
+          "reference": "Romans 4:20–21",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 20,
+            "verseEnd": 21,
+            "quote": "being fully persuaded that God was able to do what He had promised."
+          },
+          "topics": [
+            "covenant",
+            "abraham",
+            "conviction",
+            "god"
+          ],
+          "why": "Romans 4:20–21 highlights Abraham's conviction that God was able to keep His promise."
+        },
+        {
+          "id": "romans-cp1-05",
+          "chapter": 1,
+          "question": "How does Paul address the recipients of his letter in Romans 1:7?",
+          "options": [
+            "To all in Rome who are loved by God and called to be saints",
+            "To the governors and soldiers of the Roman forum",
+            "To the merchants of the port of Ostia alone"
+          ],
+          "answer": 0,
+          "reference": "Romans 1:7",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "To all in Rome who are loved by God and called to be saints:"
+          },
+          "topics": [
+            "love",
+            "god",
+            "paul",
+            "rome"
+          ],
+          "why": "Romans 1:7 greets all in Rome who are loved by God and called to be saints."
+        }
+      ]
+    },
+    {
+      "id": "romans-cp2",
+      "title": "Peace with God & Life in the Spirit (5–8)",
+      "chapterStart": 5,
+      "chapterEnd": 8,
+      "lastSceneId": "romans-nothing-can-separate-us",
+      "questions": [
+        {
+          "id": "romans-cp2-01",
+          "chapter": 5,
+          "question": "Because we have been justified through faith, what do we have according to Romans 5:1?",
+          "options": [
+            "Peace with God through our Lord Jesus Christ",
+            "Immunity from all earthly trials",
+            "Authority to judge our neighbors"
+          ],
+          "answer": 0,
+          "reference": "Romans 5:1",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ,"
+          },
+          "topics": [
+            "faith",
+            "peace"
+          ],
+          "why": "Romans 5:1 names peace with God through Jesus Christ as the first fruit of justification by faith."
+        },
+        {
+          "id": "romans-cp2-02",
+          "chapter": 6,
+          "question": "In Romans 6:4, why were believers buried with Christ through baptism into death?",
+          "options": [
+            "So that we too may walk in newness of life",
+            "So that we might forget the Old Testament",
+            "So that we could avoid paying Roman taxes"
+          ],
+          "answer": 0,
+          "reference": "Romans 6:4",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "we too may walk in newness of life."
+          },
+          "topics": [
+            "faith",
+            "baptism",
+            "death",
+            "life"
+          ],
+          "why": "Romans 6:4 connects baptism into Christ's death with rising to walk in newness of life."
+        },
+        {
+          "id": "romans-cp2-03",
+          "chapter": 7,
+          "question": "How does Paul describe the inner struggle in Romans 7:15?",
+          "options": [
+            "What I want to do, I do not do. But what I hate, I do",
+            "Whatever I resolve to do, I accomplish effortlessly",
+            "I never feel any conflict between mind and flesh"
+          ],
+          "answer": 0,
+          "reference": "Romans 7:15",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "For what I want to do, I do not do. But what I hate, I do."
+          },
+          "topics": [
+            "paul"
+          ],
+          "why": "Romans 7:15 candidly describes doing what one hates and failing to do what one wants."
+        },
+        {
+          "id": "romans-cp2-04",
+          "chapter": 8,
+          "question": "By the Spirit of adoption in Romans 8:15, what do believers cry out to God?",
+          "options": [
+            "“Abba! Father!”",
+            "“Master of the Senate!”",
+            "“Distant Judge!”"
+          ],
+          "answer": 0,
+          "reference": "Romans 8:15",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "by whom we cry, “Abba! Father!”"
+          },
+          "topics": [
+            "faith",
+            "abba",
+            "adoption",
+            "god"
+          ],
+          "why": "Romans 8:15 shows the Spirit of adoption teaches believers to cry 'Abba! Father!' to God."
+        },
+        {
+          "id": "romans-cp2-05",
+          "chapter": 8,
+          "question": "According to Romans 8:26, how does the Spirit help us when we do not know how we ought to pray?",
+          "options": [
+            "The Spirit Himself intercedes for us with groans too deep for words",
+            "The Spirit waits until we write a formal speech",
+            "The Spirit asks the apostles to pray instead"
+          ],
+          "answer": 0,
+          "reference": "Romans 8:26",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "the Spirit Himself intercedes for us with groans too deep for words."
+          },
+          "topics": [
+            "covenant",
+            "faith",
+            "prayer"
+          ],
+          "why": "Romans 8:26 comforts weak believers with the promise that the Spirit intercedes with deep groans."
+        }
+      ]
+    },
+    {
+      "id": "romans-cp3",
+      "title": "God's Mercy, Israel & the Nations (9–11)",
+      "chapterStart": 9,
+      "chapterEnd": 11,
+      "lastSceneId": "romans-the-grafted-olive-tree",
+      "questions": [
+        {
+          "id": "romans-cp3-01",
+          "chapter": 9,
+          "question": "What word of God to Moses does Paul quote in Romans 9:15?",
+          "options": [
+            "“I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.”",
+            "“I will give the land only to the strongest armies.”",
+            "“I will withhold mercy from all the nations.”"
+          ],
+          "answer": 0,
+          "reference": "Romans 9:15",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "“I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.”"
+          },
+          "topics": [
+            "covenant",
+            "mercy"
+          ],
+          "why": "Romans 9:15 quotes Exodus 33:19 to anchor God's covenant dealings in His free mercy."
+        },
+        {
+          "id": "romans-cp3-02",
+          "chapter": 10,
+          "question": "According to Romans 10:15, what does Scripture say about those who bring good news?",
+          "options": [
+            "“How beautiful are the feet of those who bring good news!”",
+            "“How silent are the roads of the messengers!”",
+            "“How wealthy are the heralds of the king!”"
+          ],
+          "answer": 0,
+          "reference": "Romans 10:15",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "“How beautiful are the feet of those who bring good news!”"
+          },
+          "topics": [
+            "feet",
+            "isaiah"
+          ],
+          "why": "Romans 10:15 quotes Isaiah 52:7 to celebrate the messengers sent to announce the good news."
+        },
+        {
+          "id": "romans-cp3-03",
+          "chapter": 10,
+          "question": "How does faith come, according to Romans 10:17?",
+          "options": [
+            "By hearing, and hearing by the word of Christ",
+            "By inheriting land in Judea",
+            "By guessing the signs of the stars"
+          ],
+          "answer": 0,
+          "reference": "Romans 10:17",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "Consequently, faith comes by hearing, and hearing by the word of Christ."
+          },
+          "topics": [
+            "faith",
+            "word"
+          ],
+          "why": "Romans 10:17 teaches that faith comes through hearing the proclaimed word of Christ."
+        },
+        {
+          "id": "romans-cp3-04",
+          "chapter": 11,
+          "question": "What does Romans 11:29 declare about God's gifts and His call?",
+          "options": [
+            "They are irrevocable",
+            "They expire after forty years",
+            "They depend on human boasting"
+          ],
+          "answer": 0,
+          "reference": "Romans 11:29",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "For God’s gifts and His call are irrevocable."
+          },
+          "topics": [
+            "covenant",
+            "god"
+          ],
+          "why": "Romans 11:29 affirms that God's covenant gifts and calling are irrevocable."
+        },
+        {
+          "id": "romans-cp3-05",
+          "chapter": 11,
+          "question": "How does Paul's great doxology conclude in Romans 11:36?",
+          "options": [
+            "For from Him and through Him and to Him are all things. To Him be the glory forever! Amen.",
+            "For by human wisdom all nations are made strong.",
+            "For in Rome alone is the kingdom established."
+          ],
+          "answer": 0,
+          "reference": "Romans 11:36",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 36,
+            "verseEnd": 36,
+            "quote": "For from Him and through Him and to Him are all things. To Him be the glory forever! Amen."
+          },
+          "topics": [
+            "amen",
+            "glory",
+            "god",
+            "paul"
+          ],
+          "why": "Romans 11:36 ends chapters 9–11 with a doxology praising God from whom and for whom all things exist."
+        }
+      ]
+    },
+    {
+      "id": "romans-cp4",
+      "title": "Living Sacrifice, Unity & Greetings in Rome (12–16)",
+      "chapterStart": 12,
+      "chapterEnd": 16,
+      "lastSceneId": "romans-phoebe-and-greetings-in-rome",
+      "questions": [
+        {
+          "id": "romans-cp4-01",
+          "chapter": 12,
+          "question": "According to Romans 12:2, how are believers transformed instead of being conformed to this world?",
+          "options": [
+            "By the renewing of your mind",
+            "By moving to a desert cave",
+            "By memorizing Roman legal codes"
+          ],
+          "answer": 0,
+          "reference": "Romans 12:2",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Do not be conformed to this world, but be transformed by the renewing of your mind."
+          },
+          "topics": [
+            "faith"
+          ],
+          "why": "Romans 12:2 urges believers to be transformed from the inside out by the renewing of their minds."
+        },
+        {
+          "id": "romans-cp4-02",
+          "chapter": 13,
+          "question": "What does Romans 13:12 urge believers to put on because 'the day has drawn near'?",
+          "options": [
+            "The armor of light",
+            "Robes of purple and gold",
+            "The sandals of the senate"
+          ],
+          "answer": 0,
+          "reference": "Romans 13:12",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "So let us lay aside the deeds of darkness and put on the armor of light."
+          },
+          "topics": [
+            "faith",
+            "armor",
+            "darkness",
+            "day"
+          ],
+          "why": "Romans 13:12 calls believers to lay aside deeds of darkness and put on the armor of light."
+        },
+        {
+          "id": "romans-cp4-03",
+          "chapter": 14,
+          "question": "According to Romans 14:17, what is the kingdom of God a matter of?",
+          "options": [
+            "Righteousness, peace, and joy in the Holy Spirit",
+            "Eating meat and observing festival calendars",
+            "Winning arguments over disputable opinions"
+          ],
+          "answer": 0,
+          "reference": "Romans 14:17",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "For the kingdom of God is not a matter of eating and drinking, but of righteousness, peace, and joy in the Holy Spirit."
+          },
+          "topics": [
+            "holiness",
+            "joy",
+            "peace"
+          ],
+          "why": "Romans 14:17 defines God's kingdom by righteousness, peace, and joy in the Holy Spirit rather than food."
+        },
+        {
+          "id": "romans-cp4-04",
+          "chapter": 15,
+          "question": "Before going to Rome and Spain, where is Paul headed first in Romans 15:25?",
+          "options": [
+            "To Jerusalem to serve the saints there",
+            "To Alexandria to buy papyrus scrolls",
+            "To Tarsus to retire from travel"
+          ],
+          "answer": 0,
+          "reference": "Romans 15:25",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "Now, however, I am on my way to Jerusalem to serve the saints there."
+          },
+          "topics": [
+            "jerusalem",
+            "paul",
+            "rome",
+            "way"
+          ],
+          "why": "Romans 15:25 explains that Paul is heading to Jerusalem first to deliver aid to the saints there."
+        },
+        {
+          "id": "romans-cp4-05",
+          "chapter": 16,
+          "question": "Who identifies himself in Romans 16:22 as the one who wrote down the letter?",
+          "options": [
+            "Tertius",
+            "Silvanus",
+            "Apollos"
+          ],
+          "answer": 0,
+          "reference": "Romans 16:22",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "I, Tertius, who wrote down this letter, greet you in the Lord."
+          },
+          "topics": [
+            "lord",
+            "paul"
+          ],
+          "why": "In Romans 16:22, Tertius identifies himself as the scribe who wrote down Paul's dictated letter."
+        }
+      ]
+    }
+  ]
+}

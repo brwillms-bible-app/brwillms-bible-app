@@ -1,0 +1,64 @@
+{
+  "_note": "Cast for the Book of 1 Peter (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "peter-apostle",
+      "name": "Peter",
+      "role": "Apostle of Jesus Christ and fellow elder, a witness of Christ's sufferings, who writes from Babylon (Rome) to scattered believers, encouraging them to stand firm in the true grace of God.",
+      "firstAppearance": "1 Peter 1:1",
+      "sceneIds": [
+        "1-peter-elect-exiles-of-the-dispersion",
+        "1-peter-new-birth-into-a-living-hope",
+        "1-peter-be-holy-redeemed-by-precious-blood",
+        "1-peter-living-stones-and-a-royal-priesthood",
+        "1-peter-honorable-conduct-and-christs-example",
+        "1-peter-the-reason-for-your-hope",
+        "1-peter-christ-suffered-once-for-all",
+        "1-peter-the-fiery-trial",
+        "1-peter-shepherds-of-gods-flock",
+        "1-peter-the-roaring-lion-and-greetings-from-babylon"
+      ],
+      "cardId": "char-peter-apostle"
+    },
+    {
+      "id": "silvanus",
+      "name": "Silvanus",
+      "role": "Faithful brother through whom Peter says he wrote this brief letter of encouragement, testifying that this is the true grace of God (likely the Silas who traveled with Paul).",
+      "firstAppearance": "1 Peter 5:12",
+      "sceneIds": [
+        "1-peter-the-roaring-lion-and-greetings-from-babylon"
+      ],
+      "cardId": "char-silvanus"
+    },
+    {
+      "id": "mark",
+      "name": "Mark",
+      "role": "Peter's 'son' in the faith, who joins the church in Babylon in sending greetings to the believers in Asia Minor (John Mark, companion of Paul and Barnabas).",
+      "firstAppearance": "1 Peter 5:13",
+      "sceneIds": [
+        "1-peter-the-roaring-lion-and-greetings-from-babylon"
+      ],
+      "cardId": "char-mark"
+    },
+    {
+      "id": "elect-exiles",
+      "name": "Elect Exiles of the Dispersion",
+      "role": "Believers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, chosen by God and living as foreigners among their neighbors, encouraged to live holy, honorable lives through slander and fiery trial.",
+      "firstAppearance": "1 Peter 1:1",
+      "sceneIds": [
+        "1-peter-elect-exiles-of-the-dispersion",
+        "1-peter-new-birth-into-a-living-hope",
+        "1-peter-be-holy-redeemed-by-precious-blood",
+        "1-peter-living-stones-and-a-royal-priesthood",
+        "1-peter-honorable-conduct-and-christs-example",
+        "1-peter-households-won-by-gentleness",
+        "1-peter-the-reason-for-your-hope",
+        "1-peter-love-deeply-and-serve-one-another",
+        "1-peter-the-fiery-trial",
+        "1-peter-shepherds-of-gods-flock",
+        "1-peter-the-roaring-lion-and-greetings-from-babylon"
+      ],
+      "cardId": "char-elect-exiles"
+    }
+  ]
+}

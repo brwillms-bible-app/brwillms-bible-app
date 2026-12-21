@@ -1,0 +1,279 @@
+{
+  "_note": "First-century maps and routes for 1 Timothy: Ephesus, Macedonia, Timothy’s home region, and Caesarea Maritima.",
+  "maps": {
+    "1-timothy-ephesus-and-macedonia": {
+      "title": "Ephesus & Macedonia",
+      "context": "Paul urged Timothy to stay on at Ephesus while he himself went on to Macedonia (1 Timothy 1:3). From Macedonia Paul wrote to guide Timothy in leading the Ephesian church.",
+      "center": [
+        25.1,
+        39.4
+      ],
+      "zoom": 6,
+      "focusPlaces": [
+        "Ephesus",
+        "Thessalonica",
+        "Philippi"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 78,
+          "y": 72,
+          "note": "Port city of Roman Asia where Paul left Timothy in charge of the church (1 Timothy 1:3)."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 30,
+          "y": 30,
+          "note": "Leading city of Macedonia, on the road Paul traveled (1 Timothy 1:3)."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 48,
+          "y": 22,
+          "note": "Roman colony in eastern Macedonia, home of a church Paul loved (Acts 16:12)."
+        },
+        {
+          "name": "Macedonia",
+          "lng": 22.9,
+          "lat": 40.8,
+          "x": 18,
+          "y": 40,
+          "note": "Region in northern Greece to which Paul departed (1 Timothy 1:3)."
+        }
+      ]
+    },
+    "1-timothy-ephesus-city": {
+      "title": "Ephesus & the Ionian Coast",
+      "context": "First-century Ephesus was the leading port and civic center of Roman Asia, with a marble harbor road, a great theater, and a church Paul had nurtured for years (Acts 19:8-10; 20:17-38).",
+      "center": [
+        27.35,
+        38.0
+      ],
+      "zoom": 8,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Miletus"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 52,
+          "y": 54,
+          "note": "Where Timothy stayed to instruct certain men not to teach false doctrines (1 Timothy 1:3)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.143,
+          "lat": 38.423,
+          "x": 44,
+          "y": 24,
+          "note": "Harbor city north of Ephesus on the Aegean coast of Roman Asia."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.278,
+          "lat": 37.531,
+          "x": 50,
+          "y": 80,
+          "note": "Port south of Ephesus where Paul earlier said farewell to the Ephesian elders (Acts 20:17)."
+        }
+      ]
+    },
+    "1-timothy-lystra-to-ephesus": {
+      "title": "From Lystra to Ephesus: Timothy’s Journey",
+      "context": "Timothy came from Lystra in the region of Galatia, the son of a Jewish mother and a Greek father, and joined Paul on his second journey (Acts 16:1-3). He later served alongside Paul in Ephesus and Macedonia (Acts 19:22).",
+      "center": [
+        30,
+        38.2
+      ],
+      "zoom": 6,
+      "focusPlaces": [
+        "Lystra",
+        "Iconium",
+        "Ephesus"
+      ],
+      "places": [
+        {
+          "name": "Lystra",
+          "lng": 32.35,
+          "lat": 37.6,
+          "x": 84,
+          "y": 62,
+          "note": "Timothy’s hometown, where the brothers spoke well of him (Acts 16:1-2)."
+        },
+        {
+          "name": "Iconium",
+          "lng": 32.49,
+          "lat": 37.87,
+          "x": 80,
+          "y": 50,
+          "note": "Neighboring city whose believers knew Timothy (Acts 16:2)."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 18,
+          "y": 50,
+          "note": "Where Paul left Timothy to shepherd the church (1 Timothy 1:3)."
+        }
+      ]
+    },
+    "1-timothy-caesarea-and-pilate": {
+      "title": "Ephesus, Judea & Pontius Pilate",
+      "context": "Paul charges Timothy in the presence of Christ Jesus, who made the good confession in His testimony before Pontius Pilate (1 Timothy 6:13). Pilate governed Judea from Caesarea Maritima on the coast.",
+      "center": [
+        31,
+        35.5
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Ephesus",
+        "Caesarea Maritima",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 18,
+          "y": 22,
+          "note": "Where Timothy received Paul’s charge (1 Timothy 6:13-14)."
+        },
+        {
+          "name": "Caesarea Maritima",
+          "lng": 34.89,
+          "lat": 32.5,
+          "x": 80,
+          "y": 62,
+          "note": "Roman administrative seat of Judea and residence of the prefect Pontius Pilate."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 86,
+          "y": 76,
+          "note": "Where Jesus was handed over to Pilate and made the good confession (John 18:33-37)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "1-timothy-paul-to-macedonia": {
+      "title": "Paul’s Departure to Macedonia",
+      "context": "Paul left Timothy at Ephesus and traveled on to Macedonia (1 Timothy 1:3), later hoping to return soon (1 Timothy 3:14).",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 82,
+          "y": 74,
+          "note": "Timothy stays on at Ephesus."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 32,
+          "y": 32,
+          "note": "Macedonia, Paul’s destination."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 52,
+          "y": 22,
+          "note": "Eastern Macedonia."
+        }
+      ],
+      "path": [
+        [
+          27.341,
+          37.941
+        ],
+        [
+          25.5,
+          38.6
+        ],
+        [
+          24.0,
+          39.6
+        ],
+        [
+          22.944,
+          40.64
+        ],
+        [
+          24.286,
+          41.013
+        ]
+      ]
+    },
+    "1-timothy-timothy-journey": {
+      "title": "Timothy from Lystra to Ephesus",
+      "context": "From Lystra, Timothy joined Paul and later served in Ephesus, where Paul left him in charge (Acts 16:1-3; 1 Timothy 1:3).",
+      "stops": [
+        {
+          "name": "Lystra",
+          "lng": 32.35,
+          "lat": 37.6,
+          "x": 84,
+          "y": 62,
+          "note": "Timothy’s hometown."
+        },
+        {
+          "name": "Iconium",
+          "lng": 32.49,
+          "lat": 37.87,
+          "x": 78,
+          "y": 46,
+          "note": "Neighboring believers."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 18,
+          "y": 56,
+          "note": "Timothy stays at Ephesus."
+        }
+      ],
+      "path": [
+        [
+          32.35,
+          37.6
+        ],
+        [
+          32.49,
+          37.87
+        ],
+        [
+          30.5,
+          38.2
+        ],
+        [
+          28.8,
+          38.0
+        ],
+        [
+          27.341,
+          37.941
+        ]
+      ]
+    }
+  }
+}

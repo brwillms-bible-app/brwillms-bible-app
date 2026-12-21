@@ -39,6 +39,32 @@ import psalmsTrivia from "@/data/trivia/psalms.json";
 import ruthTrivia from "@/data/trivia/ruth.json";
 import songOfSolomonTrivia from "@/data/trivia/song-of-solomon.json";
 
+import zephaniahTrivia from "@/data/trivia/zephaniah.json";
+import haggaiTrivia from "@/data/trivia/haggai.json";
+import zechariahTrivia from "@/data/trivia/zechariah.json";
+import malachiTrivia from "@/data/trivia/malachi.json";
+import romansTrivia from "@/data/trivia/romans.json";
+import corinthians1Trivia from "@/data/trivia/1-corinthians.json";
+import corinthians2Trivia from "@/data/trivia/2-corinthians.json";
+import galatiansTrivia from "@/data/trivia/galatians.json";
+import ephesiansTrivia from "@/data/trivia/ephesians.json";
+import philippiansTrivia from "@/data/trivia/philippians.json";
+import colossiansTrivia from "@/data/trivia/colossians.json";
+import thessalonians1Trivia from "@/data/trivia/1-thessalonians.json";
+import thessalonians2Trivia from "@/data/trivia/2-thessalonians.json";
+import timothy1Trivia from "@/data/trivia/1-timothy.json";
+import timothy2Trivia from "@/data/trivia/2-timothy.json";
+import titusTrivia from "@/data/trivia/titus.json";
+import philemonTrivia from "@/data/trivia/philemon.json";
+import hebrewsTrivia from "@/data/trivia/hebrews.json";
+import jamesTrivia from "@/data/trivia/james.json";
+import peter1Trivia from "@/data/trivia/1-peter.json";
+import peter2Trivia from "@/data/trivia/2-peter.json";
+import john1Trivia from "@/data/trivia/1-john.json";
+import john2Trivia from "@/data/trivia/2-john.json";
+import john3Trivia from "@/data/trivia/3-john.json";
+import judeTrivia from "@/data/trivia/jude.json";
+import revelationTrivia from "@/data/trivia/revelation.json";
 export interface TriviaProof {
   chapter: number;
   verseStart: number;
@@ -115,6 +141,32 @@ const SETS: Record<string, TriviaSet> = {
   psalms: psalmsTrivia as TriviaSet,
   ruth: ruthTrivia as TriviaSet,
   "song-of-solomon": songOfSolomonTrivia as TriviaSet,
+  "zephaniah": zephaniahTrivia as TriviaSet,
+  "haggai": haggaiTrivia as TriviaSet,
+  "zechariah": zechariahTrivia as TriviaSet,
+  "malachi": malachiTrivia as TriviaSet,
+  "romans": romansTrivia as TriviaSet,
+  "1-corinthians": corinthians1Trivia as TriviaSet,
+  "2-corinthians": corinthians2Trivia as TriviaSet,
+  "galatians": galatiansTrivia as TriviaSet,
+  "ephesians": ephesiansTrivia as TriviaSet,
+  "philippians": philippiansTrivia as TriviaSet,
+  "colossians": colossiansTrivia as TriviaSet,
+  "1-thessalonians": thessalonians1Trivia as TriviaSet,
+  "2-thessalonians": thessalonians2Trivia as TriviaSet,
+  "1-timothy": timothy1Trivia as TriviaSet,
+  "2-timothy": timothy2Trivia as TriviaSet,
+  "titus": titusTrivia as TriviaSet,
+  "philemon": philemonTrivia as TriviaSet,
+  "hebrews": hebrewsTrivia as TriviaSet,
+  "james": jamesTrivia as TriviaSet,
+  "1-peter": peter1Trivia as TriviaSet,
+  "2-peter": peter2Trivia as TriviaSet,
+  "1-john": john1Trivia as TriviaSet,
+  "2-john": john2Trivia as TriviaSet,
+  "3-john": john3Trivia as TriviaSet,
+  "jude": judeTrivia as TriviaSet,
+  "revelation": revelationTrivia as TriviaSet,
 };
 
 export const TRIVIA_OPTION_COUNT = 3;

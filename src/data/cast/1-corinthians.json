@@ -1,0 +1,66 @@
+{
+  "_note": "1 Corinthians character cast (non-audio Definition of Done; Narrator excluded per Emmaus standing rule).",
+  "book": "1-corinthians",
+  "people": [
+    {
+      "id": "paul-the-apostle",
+      "name": "Paul the Apostle",
+      "role": "Apostle to the Gentiles & Spiritual Father to Corinth",
+      "era": "Early church",
+      "voiceKey": "paul_apostle",
+      "portrait": "/art/vignettes/1-corinthians/char-paul-the-apostle.webp",
+      "bio": "Called to be an apostle of Christ Jesus by the will of God (1:1), Paul planted the Corinthian church during his eighteen-month stay and now writes from Ephesus (16:8) to heal divisions, answer their questions, and anchor them in the cross and resurrection.",
+      "sceneIds": [
+        "1-corinthians-divisions-and-message-of-the-cross"
+      ]
+    },
+    {
+      "id": "apollos-of-alexandria",
+      "name": "Apollos of Alexandria",
+      "role": "Eloquent Teacher Who Watered the Corinthian Church",
+      "era": "Early church",
+      "voiceKey": "apollos",
+      "portrait": "/art/vignettes/1-corinthians/char-apollos-of-alexandria.webp",
+      "bio": "A gifted teacher from Alexandria whose ministry in Corinth some believers pitted against Paul's. Paul honors Apollos as a fellow worker—'I planted the seed and Apollos watered it, but God made it grow' (3:6; 16:12).",
+      "sceneIds": [
+        "1-corinthians-divisions-and-message-of-the-cross"
+      ]
+    },
+    {
+      "id": "sosthenes",
+      "name": "Sosthenes",
+      "role": "Brother & Co-Sender of 1 Corinthians",
+      "era": "Early church",
+      "voiceKey": "sosthenes",
+      "portrait": "/art/vignettes/1-corinthians/char-sosthenes.webp",
+      "bio": "Named alongside Paul in the opening greeting as 'our brother Sosthenes' (1:1), widely linked with the former Corinthian synagogue ruler in Acts 18:17 who later stood beside Paul in Ephesus.",
+      "sceneIds": [
+        "1-corinthians-divisions-and-message-of-the-cross"
+      ]
+    },
+    {
+      "id": "chloes-household",
+      "name": "Chloe's Household & the Corinthian Believers",
+      "role": "Faithful Messengers & the Church in Corinth",
+      "era": "Early church",
+      "voiceKey": "corinthian_believers",
+      "portrait": "/art/vignettes/1-corinthians/char-chloes-household.webp",
+      "bio": "Members of Chloe's household traveled across the Aegean to alert Paul to quarrels in Corinth (1:11), representing a lively, gifted, yet divided first-century church learning to walk in holiness and love.",
+      "sceneIds": [
+        "1-corinthians-divisions-and-message-of-the-cross"
+      ]
+    },
+    {
+      "id": "stephanas-and-fortunatus",
+      "name": "Stephanas, Fortunatus & Achaicus",
+      "role": "Firstfruits of Achaia & Servants of the Saints",
+      "era": "Early church",
+      "voiceKey": "stephanas",
+      "portrait": "/art/vignettes/1-corinthians/char-stephanas-and-fortunatus.webp",
+      "bio": "Stephanas's household were the first converts in Achaia who devoted themselves to serving the saints (16:15). Together with Fortunatus and Achaicus, they journeyed to Ephesus and refreshed Paul's spirit (16:17–18).",
+      "sceneIds": [
+        "1-corinthians-divisions-and-message-of-the-cross"
+      ]
+    }
+  ]
+}

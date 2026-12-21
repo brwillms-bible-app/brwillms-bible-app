@@ -1,0 +1,102 @@
+{
+  "_note": "Cast for the Book of Revelation (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "john-on-patmos",
+      "name": "John on Patmos",
+      "role": "The servant of Jesus and companion in tribulation who was exiled on the island of Patmos for the word of God, received the visions of the risen Christ, and wrote them down for the seven churches of Roman Asia.",
+      "firstAppearance": "Revelation 1:1",
+      "sceneIds": [
+        "revelation-vision-of-the-son-of-man",
+        "revelation-letters-to-ephesus-smyrna-pergamum-thyatira",
+        "revelation-letters-to-sardis-philadelphia-laodicea",
+        "revelation-the-throne-in-heaven",
+        "revelation-the-scroll-and-the-lamb",
+        "revelation-the-six-seals-opened",
+        "revelation-the-great-multitude-in-white",
+        "revelation-the-seventh-seal-and-golden-censer",
+        "revelation-the-angel-and-the-little-scroll",
+        "revelation-the-two-witnesses-and-seventh-trumpet",
+        "revelation-the-woman-and-the-dragon",
+        "revelation-the-beasts-and-call-to-endurance",
+        "revelation-the-lamb-on-mount-zion",
+        "revelation-the-song-of-moses-and-seven-bowls",
+        "revelation-the-fall-of-babylon",
+        "revelation-the-marriage-supper-and-returning-king",
+        "revelation-the-millennium-and-great-white-throne",
+        "revelation-new-heaven-new-earth-and-tree-of-life"
+      ],
+      "cardId": "char-john-on-patmos"
+    },
+    {
+      "id": "jesus-lamb-and-king",
+      "name": "Jesus, the Lamb and Returning King",
+      "role": "The First and the Last, the Son of Man walking among the lampstands, the slain Lamb worthy to open the seven-sealed scroll, and the King of kings who returns to dwell with His people and make all things new.",
+      "firstAppearance": "Revelation 1:1",
+      "sceneIds": [
+        "revelation-vision-of-the-son-of-man",
+        "revelation-letters-to-ephesus-smyrna-pergamum-thyatira",
+        "revelation-letters-to-sardis-philadelphia-laodicea",
+        "revelation-the-scroll-and-the-lamb",
+        "revelation-the-six-seals-opened",
+        "revelation-the-great-multitude-in-white",
+        "revelation-the-woman-and-the-dragon",
+        "revelation-the-lamb-on-mount-zion",
+        "revelation-the-song-of-moses-and-seven-bowls",
+        "revelation-the-fall-of-babylon",
+        "revelation-the-marriage-supper-and-returning-king",
+        "revelation-the-millennium-and-great-white-throne",
+        "revelation-new-heaven-new-earth-and-tree-of-life"
+      ],
+      "cardId": "char-jesus-lamb-and-king"
+    },
+    {
+      "id": "seven-churches-of-asia",
+      "name": "The Seven Churches of Asia",
+      "role": "The first-century congregations of Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea—real communities facing cultural pressure, persecution, and complacency, called by Christ to overcome.",
+      "firstAppearance": "Revelation 1:4",
+      "sceneIds": [
+        "revelation-vision-of-the-son-of-man",
+        "revelation-letters-to-ephesus-smyrna-pergamum-thyatira",
+        "revelation-letters-to-sardis-philadelphia-laodicea",
+        "revelation-the-beasts-and-call-to-endurance",
+        "revelation-new-heaven-new-earth-and-tree-of-life"
+      ],
+      "cardId": "char-seven-churches-of-asia"
+    },
+    {
+      "id": "the-two-witnesses",
+      "name": "The Two Witnesses",
+      "role": "God's two prophetic witnesses clothed in sackcloth who testify boldly in the great city with power recalling Moses and Elijah, suffer martyrdom, and are raised by the breath of God.",
+      "firstAppearance": "Revelation 11:3",
+      "sceneIds": [
+        "revelation-the-two-witnesses-and-seventh-trumpet"
+      ],
+      "cardId": "char-the-two-witnesses"
+    },
+    {
+      "id": "archangel-michael",
+      "name": "Archangel Michael",
+      "role": "The commander of heaven's angels who leads the battle against the dragon in Revelation 12, casting the ancient serpent down from heaven.",
+      "firstAppearance": "Revelation 12:7",
+      "sceneIds": [
+        "revelation-the-woman-and-the-dragon"
+      ],
+      "cardId": "char-archangel-michael"
+    },
+    {
+      "id": "twenty-four-elders",
+      "name": "The Twenty-Four Elders",
+      "role": "The twenty-four elders seated in white robes around God's heavenly throne who cast down their golden crowns in worship of the Creator and the Lamb.",
+      "firstAppearance": "Revelation 4:4",
+      "sceneIds": [
+        "revelation-the-throne-in-heaven",
+        "revelation-the-scroll-and-the-lamb",
+        "revelation-the-great-multitude-in-white",
+        "revelation-the-two-witnesses-and-seventh-trumpet",
+        "revelation-the-marriage-supper-and-returning-king"
+      ],
+      "cardId": "char-twenty-four-elders"
+    }
+  ]
+}

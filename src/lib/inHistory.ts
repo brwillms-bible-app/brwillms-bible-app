@@ -40,7 +40,33 @@ export type InHistoryBook =
   | "mark"
   | "luke"
   | "john"
-  | "acts";
+  | "acts"
+  | "zephaniah"
+  | "haggai"
+  | "zechariah"
+  | "malachi"
+  | "romans"
+  | "1-corinthians"
+  | "2-corinthians"
+  | "galatians"
+  | "ephesians"
+  | "philippians"
+  | "colossians"
+  | "1-thessalonians"
+  | "2-thessalonians"
+  | "1-timothy"
+  | "2-timothy"
+  | "titus"
+  | "philemon"
+  | "hebrews"
+  | "james"
+  | "1-peter"
+  | "2-peter"
+  | "1-john"
+  | "2-john"
+  | "3-john"
+  | "jude"
+  | "revelation";
 
 export interface InHistoryEntry {
   id: string;
@@ -104,6 +130,32 @@ export const IN_HISTORY_BOOKS: readonly InHistoryBook[] = [
   "luke",
   "john",
   "acts",
+  "zephaniah",
+  "haggai",
+  "zechariah",
+  "malachi",
+  "romans",
+  "1-corinthians",
+  "2-corinthians",
+  "galatians",
+  "ephesians",
+  "philippians",
+  "colossians",
+  "1-thessalonians",
+  "2-thessalonians",
+  "1-timothy",
+  "2-timothy",
+  "titus",
+  "philemon",
+  "hebrews",
+  "james",
+  "1-peter",
+  "2-peter",
+  "1-john",
+  "2-john",
+  "3-john",
+  "jude",
+  "revelation",
 ] as const;
 
 export const IN_HISTORY_ENTRIES: readonly InHistoryEntry[] = rawEntries as InHistoryEntry[];

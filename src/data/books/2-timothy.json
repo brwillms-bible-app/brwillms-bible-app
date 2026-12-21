@@ -1,0 +1,372 @@
+{
+  "_note": "2 Timothy non-audio Definition of Done (Dec 20, 2026). Hidden (enabled: false, textOnly: true) until audio is recorded.",
+  "id": "2-timothy",
+  "slug": "2-timothy",
+  "name": "2 Timothy",
+  "subtitle": "Fan the Flame & Finish the Race",
+  "introKey": "2 Timothy",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/2-timothy.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church",
+  "mapId": "2-timothy-rome-prison",
+  "overviewMapIds": [
+    "2-timothy-rome-prison",
+    "2-timothy-ephesus-timothy",
+    "2-timothy-lystra-timothy-home",
+    "2-timothy-paul-final-journeys"
+  ],
+  "overviewRouteIds": [
+    "2-timothy-timothy-journey-to-paul",
+    "2-timothy-coworkers-dispersal"
+  ],
+  "featuredSceneId": "2-timothy-preach-the-word-poured-out",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Paul the Apostle, writing from a Roman prison as he awaits execution (2 Timothy 1:8, 16–17; 4:6)",
+    "written": "Around AD 64–67, during Paul's final imprisonment in Rome under Nero",
+    "focus": "Paul's last letter, written in chains to his beloved spiritual son Timothy, calls him to fan God's gift into flame, guard the gospel, endure hardship like a good soldier, hold fast to the God-breathed Scriptures, and preach the word—while Paul looks back on a finished race and ahead to the crown of righteousness.",
+    "objectives": [
+      "God has not given us a spirit of fear, but of power, love, and self-control, so we need not be ashamed of the gospel (2 Timothy 1:7–8).",
+      "The gospel is a treasure to guard and entrust to faithful people who will teach others (2 Timothy 1:14; 2:2).",
+      "All Scripture is God-breathed and equips the man of God for every good work (2 Timothy 3:16–17).",
+      "Even when faithful servants are abandoned or poured out, the Lord stands by His people and keeps them for His heavenly kingdom (2 Timothy 4:6–8, 17–18)."
+    ],
+    "color": "#b8744a",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "2 Timothy, Fan the Flame & Finish the Race",
+    "tagline": "Paul's final letter—courage for Timothy, confidence in Scripture, and hope at the end of the race.",
+    "why": "2 Timothy shows how to stay faithful, courageous, and grounded in God's Word when ministry is hard and friends fall away.",
+    "who": [
+      "Paul the Prisoner",
+      "Timothy",
+      "Lois & Eunice",
+      "Onesiphorus",
+      "Luke"
+    ],
+    "where": [
+      "Rome",
+      "Ephesus",
+      "Lystra",
+      "Troas",
+      "Corinth"
+    ],
+    "what": "From a cold Roman prison, knowing his death is near, Paul urges Timothy to rekindle his gift, not be ashamed of the gospel, endure suffering, confront false teaching, remain rooted in Scripture, and preach the word—then asks Timothy to come before winter and bring his cloak and parchments.",
+    "when": "Around AD 64–67, during Paul's second and final Roman imprisonment.",
+    "keyVerse": {
+      "ref": "2 Timothy 3:16-17",
+      "text": "All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work."
+    },
+    "chapters": 4,
+    "readingMinutes": 11
+  },
+  "scenes": [
+    {
+      "id": "2-timothy-sincere-faith-and-the-gift",
+      "title": "Sincere Faith & Fanning the Gift into Flame",
+      "reference": "2 Timothy 1:1-7",
+      "canonicalRef": "2TI.1.1-2TI.1.7",
+      "order": 1,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son",
+        "lois-and-eunice"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-sincere-faith-and-the-gift.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-lystra-timothy-home",
+      "places": [
+        "Lystra",
+        "Rome"
+      ]
+    },
+    {
+      "id": "2-timothy-not-ashamed-onesiphorus",
+      "title": "Not Ashamed: Paul the Prisoner & Faithful Onesiphorus",
+      "reference": "2 Timothy 1:8-18",
+      "canonicalRef": "2TI.1.8-2TI.1.18",
+      "order": 2,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son",
+        "onesiphorus"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-not-ashamed-onesiphorus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-rome-prison",
+      "places": [
+        "Rome",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "2-timothy-soldier-athlete-and-farmer",
+      "title": "Strong in Grace: Soldier, Athlete & Farmer",
+      "reference": "2 Timothy 2:1-13",
+      "canonicalRef": "2TI.2.1-2TI.2.13",
+      "order": 3,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-soldier-athlete-and-farmer.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-ephesus-timothy",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "2-timothy-approved-workman",
+      "title": "The Approved Workman & the Firm Foundation",
+      "reference": "2 Timothy 2:14-26",
+      "canonicalRef": "2TI.2.14-2TI.2.26",
+      "order": 4,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-approved-workman.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-ephesus-timothy",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "2-timothy-last-days",
+      "title": "Terrible Times in the Last Days",
+      "reference": "2 Timothy 3:1-9",
+      "canonicalRef": "2TI.3.1-2TI.3.9",
+      "order": 5,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-last-days.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-ephesus-timothy",
+      "places": [
+        "Ephesus",
+        "Antioch",
+        "Iconium"
+      ]
+    },
+    {
+      "id": "2-timothy-continue-in-the-scriptures",
+      "title": "Continue in the God-Breathed Scriptures",
+      "reference": "2 Timothy 3:10-17",
+      "canonicalRef": "2TI.3.10-2TI.3.17",
+      "order": 6,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son",
+        "lois-and-eunice"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-continue-in-the-scriptures.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-lystra-timothy-home",
+      "places": [
+        "Lystra",
+        "Iconium",
+        "Antioch"
+      ]
+    },
+    {
+      "id": "2-timothy-preach-the-word-poured-out",
+      "title": "Preach the Word: Poured Out, the Race Finished",
+      "reference": "2 Timothy 4:1-8",
+      "canonicalRef": "2TI.4.1-2TI.4.8",
+      "order": 7,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-preach-the-word-poured-out.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-rome-prison",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "2-timothy-come-before-winter",
+      "title": "Come Before Winter: Final Words from Rome",
+      "reference": "2 Timothy 4:9-22",
+      "canonicalRef": "2TI.4.9-2TI.4.22",
+      "order": 8,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-prisoner",
+        "timothy-beloved-son",
+        "luke-the-physician"
+      ],
+      "thumbnail": "/art/2-timothy/2-timothy-come-before-winter.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "2-timothy-paul-final-journeys",
+      "places": [
+        "Rome",
+        "Troas",
+        "Corinth",
+        "Miletus"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-2-timothy-fan-the-flame",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul reminds Timothy to 'fan into flame the gift of God' (1:6). What gifts or callings in your life might need stirring up again right now?"
+    },
+    {
+      "id": "book-2-timothy-not-ashamed",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul says he is not ashamed because 'I know whom I have believed' (1:12). How does knowing the One we trust steady us when faith feels costly?"
+    },
+    {
+      "id": "book-2-timothy-entrust-faithful",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul tells Timothy to entrust what he learned to 'faithful men who will be qualified to teach others as well' (2:2). Who invested in your faith, and whom might you invest in?"
+    },
+    {
+      "id": "book-2-timothy-god-breathed",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul says all Scripture is God-breathed and useful for instruction, correction, and training (3:16–17). How has God's Word corrected or equipped you in a specific season?"
+    },
+    {
+      "id": "book-2-timothy-finished-race",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Facing death, Paul writes, 'I have fought the good fight, I have finished the race, I have kept the faith' (4:7). What would it look like for you to finish your own race faithfully?"
+    }
+  ],
+  "media": [
+    {
+      "id": "2-timothy-map-rome-prison",
+      "kind": "map",
+      "title": "Paul's Final Imprisonment in Rome",
+      "blurb": "Unlike his earlier house arrest, Paul now writes chained 'like a criminal' (2:9), and tradition places his final imprisonment near the old state prison by the Roman Forum.",
+      "mapId": "2-timothy-rome-prison",
+      "routeIds": []
+    },
+    {
+      "id": "2-timothy-map-ephesus",
+      "kind": "map",
+      "title": "Timothy's Ministry in Ephesus",
+      "blurb": "Timothy most likely served the church in Ephesus, where Paul had taught for years and where Onesiphorus had ministered to him (1:18; 4:12).",
+      "mapId": "2-timothy-ephesus-timothy",
+      "routeIds": [
+        "2-timothy-timothy-journey-to-paul"
+      ]
+    },
+    {
+      "id": "2-timothy-map-lystra",
+      "kind": "map",
+      "title": "Lystra: Timothy's Home & Paul's Sufferings",
+      "blurb": "Timothy grew up in Lystra, taught the Scriptures by his grandmother Lois and mother Eunice, and saw Paul's persecutions in Antioch, Iconium, and Lystra (1:5; 3:11).",
+      "mapId": "2-timothy-lystra-timothy-home",
+      "routeIds": []
+    },
+    {
+      "id": "2-timothy-map-final-journeys",
+      "kind": "map",
+      "title": "Coworkers Scattered Across the Empire",
+      "blurb": "As winter approached, Paul's companions went to Thessalonica, Galatia, Dalmatia, Ephesus, Corinth, and Miletus, while his cloak and parchments waited at Troas (4:10–13, 20).",
+      "mapId": "2-timothy-paul-final-journeys",
+      "routeIds": [
+        "2-timothy-coworkers-dispersal"
+      ]
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "sincere-faith-and-the-gift",
+      "title": "Paul recalls Timothy's sincere faith and urges him to fan God's gift into flame",
+      "label": "Sincere faith",
+      "reference": "2 Timothy 1:1-7",
+      "sceneId": "2-timothy-sincere-faith-and-the-gift"
+    },
+    {
+      "id": "not-ashamed-onesiphorus",
+      "title": "Paul urges Timothy not to be ashamed; Onesiphorus faithfully seeks Paul in Rome",
+      "label": "Not ashamed",
+      "reference": "2 Timothy 1:8-18",
+      "sceneId": "2-timothy-not-ashamed-onesiphorus"
+    },
+    {
+      "id": "soldier-athlete-and-farmer",
+      "title": "Timothy is called to be strong in grace like a soldier, athlete, and farmer",
+      "label": "Strong in grace",
+      "reference": "2 Timothy 2:1-13",
+      "sceneId": "2-timothy-soldier-athlete-and-farmer"
+    },
+    {
+      "id": "approved-workman",
+      "title": "An approved workman and God's firm foundation amid false teaching",
+      "label": "Approved workman",
+      "reference": "2 Timothy 2:14-26",
+      "sceneId": "2-timothy-approved-workman"
+    },
+    {
+      "id": "last-days",
+      "title": "Warning about terrible times and people with a form of godliness",
+      "label": "Last days",
+      "reference": "2 Timothy 3:1-9",
+      "sceneId": "2-timothy-last-days"
+    },
+    {
+      "id": "continue-in-the-scriptures",
+      "title": "Continue in the Scriptures known from infancy, which are God-breathed",
+      "label": "God-breathed Scripture",
+      "reference": "2 Timothy 3:10-17",
+      "sceneId": "2-timothy-continue-in-the-scriptures"
+    },
+    {
+      "id": "preach-the-word-poured-out",
+      "title": "Paul's charge to preach the word; poured out, the race finished, the crown",
+      "label": "Preach the word",
+      "reference": "2 Timothy 4:1-8",
+      "sceneId": "2-timothy-preach-the-word-poured-out"
+    },
+    {
+      "id": "come-before-winter",
+      "title": "Coworkers scattered; bring the cloak and parchments; come before winter",
+      "label": "Come before winter",
+      "reference": "2 Timothy 4:9-22",
+      "sceneId": "2-timothy-come-before-winter"
+    }
+  ]
+}

@@ -15,7 +15,7 @@ type Area = { status: "PASS" | "GAP" | "MANUAL"; gaps: string[]; notes: string[]
 type BookReport = { slug: string; enabled: boolean; complete: boolean; gapCount: number; areas: Record<string, Area>; gaps: { area: string; text: string }[] };
 
 function run(args: string[]) {
-  const r = spawnSync(process.execPath, [cli, ...args], { encoding: "utf8", cwd: root });
+  const r = spawnSync(process.execPath, [cli, ...args], { encoding: "utf8", cwd: root, maxBuffer: 20 * 1024 * 1024 });
   return { status: r.status, stdout: r.stdout, stderr: r.stderr };
 }
 function json(args: string[]): { books: BookReport[] } {
@@ -34,7 +34,7 @@ describe("book completeness CLI", { timeout: 600_000 }, () => {
     const all = json(["--all"]).books.map((b) => b.slug);
     const dflt = json([]).books.map((b) => b.slug);
     expect(dflt).toEqual(all);
-    expect(all).toEqual(["genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth","1-samuel","2-samuel","1-kings","2-kings","1-chronicles","2-chronicles","ezra","nehemiah","esther","job","psalms","proverbs","ecclesiastes","song-of-solomon","isaiah","jeremiah","lamentations","ezekiel","daniel","hosea","joel","amos","obadiah","jonah","micah","nahum","habakkuk","matthew","mark","luke","john","acts"]);
+    expect(all).toEqual(["genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth","1-samuel","2-samuel","1-kings","2-kings","1-chronicles","2-chronicles","ezra","nehemiah","esther","job","psalms","proverbs","ecclesiastes","song-of-solomon","isaiah","jeremiah","lamentations","ezekiel","daniel","hosea","joel","amos","obadiah","jonah","micah","nahum","habakkuk","zephaniah","haggai","zechariah","malachi","matthew","mark","luke","john","acts","romans","1-corinthians","2-corinthians","galatians","ephesians","philippians","colossians","1-thessalonians","2-thessalonians","1-timothy","2-timothy","titus","philemon","hebrews","james","1-peter","2-peter","1-john","2-john","3-john","jude","revelation"]);
   });
 
   it("--book can repeat and can name a book that is not enabled yet", () => {

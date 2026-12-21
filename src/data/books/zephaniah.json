@@ -1,0 +1,234 @@
+{
+  "_note": "Zephaniah book index (non-audio Definition of Done, hidden until audio).",
+  "id": "zephaniah",
+  "slug": "zephaniah",
+  "name": "Zephaniah",
+  "subtitle": "The Day of the LORD, a Humble Remnant & the God Who Rejoices with Singing",
+  "introKey": "Zephaniah",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/zephaniah.json",
+  "timelineIds": [
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "In King Josiah’s days",
+  "overviewMapIds": [
+    "zephaniah-jerusalem-fish-gate-and-second-district",
+    "zephaniah-philistine-coast",
+    "zephaniah-moab-and-ammon",
+    "zephaniah-nineveh-assyria-and-cush"
+  ],
+  "overviewRouteIds": [
+    "zephaniah-day-of-the-lord-sweep-of-the-nations",
+    "zephaniah-scattered-worshipers-gathered-home"
+  ],
+  "mapId": "zephaniah-jerusalem-fish-gate-and-second-district",
+  "featuredSceneId": "zephaniah-sing-daughter-of-zion",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Zephaniah son of Cushi, traced back four generations to Hezekiah (Zephaniah 1:1). The book opens, 'This is the word of the LORD that came to Zephaniah,' and it is dated 'in the days of Josiah son of Amon king of Judah.'",
+    "written": "In the days of King Josiah of Judah (reigned c. 640–609 BC), most likely before or around the time of Josiah's reforms, since Zephaniah still condemns Baal worship, rooftop worship of the host of heaven, and officials in foreign apparel (Zephaniah 1:4–5, 8). Copied by scribes and preserved among the Twelve Minor Prophets.",
+    "summary": "Zephaniah announces that the Day of the LORD is near—a day of sweeping judgment that begins with Judah and Jerusalem, where people bowed to Baal and the stars, and where officials and merchants grew complacent, saying, 'The LORD will do nothing, either good or bad' (1:12). Judgment also falls on the surrounding nations, including proud Nineveh. Yet the prophet calls the humble to seek the LORD, seek righteousness, and seek humility (2:3), and the book ends in song: God will leave a meek and humble people, gather His scattered ones, and 'the LORD your God is among you; He is mighty to save... He will rejoice over you with singing' (3:17).",
+    "themes": [
+      "The Day of the LORD is near—a day of wrath against idolatry and complacency (1:7, 14–15)",
+      "God searches Jerusalem and exposes those who think He will do nothing (1:12)",
+      "Seek the LORD, seek righteousness, seek humility (2:3)",
+      "The LORD judges proud nations, yet the nations will one day worship Him with pure lips (2:11; 3:9)",
+      "God leaves a meek and humble remnant who trust in His name (3:12–13)",
+      "The LORD is among His people, mighty to save, rejoicing over them with singing (3:15–17)"
+    ],
+    "keyPeople": [
+      "Zephaniah son of Cushi",
+      "King Josiah of Judah",
+      "The Humble Remnant of Israel",
+      "The Complacent Officials & Merchants of Jerusalem"
+    ],
+    "keyPlaces": [
+      "Jerusalem",
+      "Fish Gate",
+      "Second District",
+      "The Hollow",
+      "Mount Zion",
+      "Gaza",
+      "Ashkelon",
+      "Ashdod",
+      "Ekron",
+      "Moab",
+      "Ammon",
+      "Cush",
+      "Nineveh"
+    ],
+    "when": "In the days of King Josiah of Judah, in the late 7th century BC, before Babylon's destruction of Jerusalem.",
+    "keyVerse": {
+      "ref": "Zephaniah 3:17",
+      "text": "The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.”"
+    },
+    "journey": "From the word of the LORD to Zephaniah in Josiah's days and the sweeping judgment on idolatry in Judah, through the wail at Jerusalem's Fish Gate on the great Day of the LORD, to the call to gather and seek humility, the oracles against Philistia, Moab, Ammon, Cush, and Assyria, the woe on the rebellious city and the promise of pure lips and a humble remnant, and finally the joyful song over Daughter Zion, where the LORD rejoices over His people with singing."
+  },
+  "scenes": [
+    {
+      "id": "zephaniah-sweeping-judgment-idolatry-in-judah",
+      "title": "Sweeping Judgment & Idolatry in Judah",
+      "reference": "Zephaniah 1:1-6",
+      "canonicalRef": "ZEP.1.1-ZEP.1.6",
+      "order": 1,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "zephaniah-son-of-cushi",
+        "josiah-king-of-judah",
+        "complacent-officials-merchants-of-jerusalem"
+      ],
+      "thumbnail": "/art/zephaniah/zephaniah-sweeping-judgment-idolatry-in-judah.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "zephaniah-jerusalem-fish-gate-and-second-district",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "zephaniah-day-of-the-lord-fish-gate-wail",
+      "title": "The Great Day of the LORD & the Fish Gate Wail",
+      "reference": "Zephaniah 1:7-18",
+      "canonicalRef": "ZEP.1.7-ZEP.1.18",
+      "order": 2,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "complacent-officials-merchants-of-jerusalem",
+        "zephaniah-son-of-cushi"
+      ],
+      "thumbnail": "/art/zephaniah/zephaniah-day-of-the-lord-fish-gate-wail.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "zephaniah-jerusalem-fish-gate-and-second-district",
+      "places": [
+        "Fish Gate",
+        "Second District",
+        "The Hollow",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "zephaniah-gather-seek-humility",
+      "title": "Gather Together: Seek Humility Before the Day",
+      "reference": "Zephaniah 2:1-3",
+      "canonicalRef": "ZEP.2.1-ZEP.2.3",
+      "order": 3,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "humble-remnant-of-israel",
+        "zephaniah-son-of-cushi"
+      ],
+      "thumbnail": "/art/zephaniah/zephaniah-gather-seek-humility.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "zephaniah-jerusalem-fish-gate-and-second-district",
+      "places": [
+        "Jerusalem",
+        "Judah"
+      ]
+    },
+    {
+      "id": "zephaniah-oracles-against-the-nations",
+      "title": "Oracles Against Philistia, Moab, Ammon, Cush & Assyria",
+      "reference": "Zephaniah 2:4-15",
+      "canonicalRef": "ZEP.2.4-ZEP.2.15",
+      "order": 4,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "zephaniah-son-of-cushi",
+        "humble-remnant-of-israel"
+      ],
+      "thumbnail": "/art/zephaniah/zephaniah-oracles-against-the-nations.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "zephaniah-nineveh-assyria-and-cush",
+      "places": [
+        "Gaza",
+        "Ashkelon",
+        "Ashdod",
+        "Ekron",
+        "Moab",
+        "Ammon",
+        "Cush",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "zephaniah-woe-rebellious-city-pure-lips",
+      "title": "Woe to the Rebellious City & Pure Lips for the Peoples",
+      "reference": "Zephaniah 3:1-13",
+      "canonicalRef": "ZEP.3.1-ZEP.3.13",
+      "order": 5,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "complacent-officials-merchants-of-jerusalem",
+        "humble-remnant-of-israel",
+        "zephaniah-son-of-cushi"
+      ],
+      "thumbnail": "/art/zephaniah/zephaniah-woe-rebellious-city-pure-lips.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "zephaniah-jerusalem-fish-gate-and-second-district",
+      "places": [
+        "Jerusalem",
+        "Mount Zion",
+        "Cush"
+      ]
+    },
+    {
+      "id": "zephaniah-sing-daughter-of-zion",
+      "title": "Sing, O Daughter of Zion: The LORD Rejoices Over You",
+      "reference": "Zephaniah 3:14-20",
+      "canonicalRef": "ZEP.3.14-ZEP.3.20",
+      "order": 6,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "humble-remnant-of-israel",
+        "zephaniah-son-of-cushi"
+      ],
+      "thumbnail": "/art/zephaniah/zephaniah-sing-daughter-of-zion.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "zephaniah-jerusalem-fish-gate-and-second-district",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-zephaniah-complacency",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The complacent in Jerusalem said to themselves, 'The LORD will do nothing, either good or bad' (Zephaniah 1:12). How can that quiet assumption creep into our own lives, and what helps us wake up to God's presence?"
+    },
+    {
+      "id": "book-zephaniah-seek-humility",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Seek the LORD, all you humble of the earth... Seek righteousness; seek humility' (Zephaniah 2:3). What does seeking humility look like in your daily choices?"
+    },
+    {
+      "id": "book-zephaniah-mighty-to-save",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Zephaniah says the LORD 'is mighty to save' and 'will quiet you with His love' (Zephaniah 3:17). When have you needed God to quiet your fears with His love?"
+    },
+    {
+      "id": "book-zephaniah-rejoices-with-singing",
+      "draft": true,
+      "scope": "book",
+      "prompt": "God promises, 'He will rejoice over you with singing' (Zephaniah 3:17). How does it change the way you see yourself and God to picture Him rejoicing over His people?"
+    }
+  ]
+}

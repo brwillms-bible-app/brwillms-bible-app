@@ -1,0 +1,436 @@
+{
+  "_note": "1 Corinthians book index (non-audio Definition of Done, hidden until audio).",
+  "id": "1-corinthians",
+  "slug": "1-corinthians",
+  "name": "1 Corinthians",
+  "subtitle": "The Cross, the Way of Love & Victory Over Death",
+  "introKey": "1 Corinthians",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/1-corinthians.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (AD 53–55)",
+  "overviewMapIds": [
+    "1-corinthians-corinth-and-isthmus",
+    "1-corinthians-ephesus-to-corinth-aegean",
+    "1-corinthians-macedonia-and-troas-corridor",
+    "1-corinthians-jerusalem-collection-mediterranean"
+  ],
+  "overviewRouteIds": [
+    "1-corinthians-ephesus-to-corinth-letter-route",
+    "1-corinthians-macedonia-to-jerusalem-route"
+  ],
+  "mapId": "1-corinthians-corinth-and-isthmus",
+  "featuredSceneId": "1-corinthians-the-way-of-love",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "1 Corinthians, Love, Unity & the Risen Christ",
+    "tagline": "Where the cross heals division and love never fails.",
+    "why": "Paul writes to a gifted, divided city church so the cross, Christlike love, and the resurrection reshape everyday life.",
+    "who": [
+      "Paul the Apostle",
+      "Apollos of Alexandria",
+      "Sosthenes",
+      "Chloe's Household & the Corinthian Believers",
+      "Stephanas, Fortunatus & Achaicus"
+    ],
+    "where": [
+      "Corinth",
+      "Ephesus",
+      "Isthmia",
+      "Jerusalem"
+    ],
+    "what": "A pastoral letter confronting party divisions, moral compromise, worship disorder, and doubts about the resurrection with the wisdom of the cross and the supremacy of love.",
+    "when": "Around AD 53–55, written by Paul from Ephesus during his third missionary journey.",
+    "journey": "From factions and pride in Corinth to one body in Christ, the way of love, and resurrection victory.",
+    "keyVerse": {
+      "ref": "1 Corinthians 13:13",
+      "text": "And now these three remain: faith, hope, and love; but the greatest of these is love."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "The apostle Paul, joined in the opening greeting by 'our brother Sosthenes' (1 Corinthians 1:1), writing to the church he had planted in Corinth.",
+    "written": "Around AD 53–55 from Ephesus during Paul's extended ministry there ('I will stay in Ephesus until Pentecost,' 16:8), shortly after his eighteen-month stay in Corinth under proconsul Gallio (AD 51–52).",
+    "summary": "Corinth was a wealthy, bustling Roman port city—and its young church was brimming with spiritual gifts yet torn by pride, factions, lawsuits, moral compromise, and confusion in worship. Writing from across the Aegean in Ephesus, Paul begins at the center: the message of Christ crucified overturns human boasting and unites believers as God's field and temple (chapters 1–4). He calls the church to holiness because Christ our Passover lamb has been sacrificed and their bodies are temples of the Holy Spirit (chapters 5–6), then answers their written questions on marriage and calling (chapter 7), food sacrificed to idols and caring for a weaker brother's conscience (chapters 8–10), and honoring one another at the Lord's Supper (chapter 11). Turning to public worship, Paul pictures the church as one body with many essential parts (chapter 12), crowns every gift with 'the more excellent way' of patient, unfailing love (chapter 13), and calls for clear, orderly worship that builds everyone up (chapter 14). He closes with the fullest resurrection chapter in Scripture—declaring that Christ has indeed been raised and death's sting is defeated (chapter 15)—followed by practical plans for generosity to Jerusalem and a final charge: 'Do everything in love' (chapter 16).",
+    "themes": [
+      "The message of the cross as the power and wisdom of God (1:18–25)",
+      "Holiness of body and community as the temple of the Holy Spirit (3:16; 6:19–20)",
+      "Christian freedom governed by love for a neighbor's conscience (8:1; 10:23–24)",
+      "One body with many gifts, crowned by love that never fails (12:12; 13:4–13)",
+      "The bodily resurrection of Christ and final victory over death (15:3–4, 20, 55–57)"
+    ],
+    "keyPeople": [
+      "Paul the Apostle",
+      "Apollos of Alexandria",
+      "Sosthenes",
+      "Chloe's Household & the Corinthian Believers",
+      "Stephanas, Fortunatus & Achaicus"
+    ],
+    "keyPlaces": [
+      "Corinth",
+      "Ephesus",
+      "Isthmia",
+      "Cenchreae",
+      "Macedonia",
+      "Jerusalem"
+    ],
+    "when": "Around AD 53–55, written from Ephesus to the young church in Roman Corinth.",
+    "keyVerse": {
+      "ref": "1 Corinthians 13:13",
+      "text": "And now these three remain: faith, hope, and love; but the greatest of these is love."
+    }
+  },
+  "scenes": [
+    {
+      "id": "1-corinthians-divisions-and-message-of-the-cross",
+      "title": "Divisions & the Message of the Cross",
+      "reference": "1 Corinthians 1:1-1:31",
+      "canonicalRef": "1CO.1.1-1CO.1.31",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "sosthenes",
+        "apollos-of-alexandria",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-divisions-and-message-of-the-cross.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-corinthians-ephesus-to-corinth-aegean",
+      "places": [
+        "Ephesus",
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-spirit-reveals-gods-wisdom",
+      "title": "The Spirit Reveals God's Wisdom",
+      "reference": "1 Corinthians 2:1-2:16",
+      "canonicalRef": "1CO.2.1-1CO.2.16",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-spirit-reveals-gods-wisdom.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "1-corinthians-ephesus-to-corinth-aegean",
+      "places": [
+        "Ephesus",
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-gods-field-and-foundation",
+      "title": "God's Field & Foundation in Christ",
+      "reference": "1 Corinthians 3:1-3:23",
+      "canonicalRef": "1CO.3.1-1CO.3.23",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "apollos-of-alexandria",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-gods-field-and-foundation.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-servants-and-stewards-of-christ",
+      "title": "Servants & Stewards of Christ",
+      "reference": "1 Corinthians 4:1-4:21",
+      "canonicalRef": "1CO.4.1-1CO.4.21",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "apollos-of-alexandria",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-servants-and-stewards-of-christ.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-corinthians-ephesus-to-corinth-aegean",
+      "places": [
+        "Ephesus",
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-purity-and-passover-lamb",
+      "title": "Purity & Christ Our Passover Lamb",
+      "reference": "1 Corinthians 5:1-6:20",
+      "canonicalRef": "1CO.5.1-1CO.6.20",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-purity-and-passover-lamb.webp",
+      "status": "built",
+      "palette": "ochre",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-calling-marriage-and-freedom",
+      "title": "Calling, Marriage & Undivided Devotion",
+      "reference": "1 Corinthians 7:1-7:40",
+      "canonicalRef": "1CO.7.1-1CO.7.40",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-calling-marriage-and-freedom.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-knowledge-puffs-up-love-builds-up",
+      "title": "Knowledge Puffs Up, Love Builds Up",
+      "reference": "1 Corinthians 8:1-8:13",
+      "canonicalRef": "1CO.8.1-1CO.8.13",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-knowledge-puffs-up-love-builds-up.webp",
+      "status": "built",
+      "palette": "ochre",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth",
+        "Acrocorinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-running-for-an-imperishable-crown",
+      "title": "Running for an Imperishable Crown",
+      "reference": "1 Corinthians 9:1-9:27",
+      "canonicalRef": "1CO.9.1-1CO.9.27",
+      "order": 8,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-running-for-an-imperishable-crown.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth",
+        "Isthmia"
+      ]
+    },
+    {
+      "id": "1-corinthians-wilderness-warning-and-lords-table",
+      "title": "Wilderness Warning & the Lord's Table",
+      "reference": "1 Corinthians 10:1-11:34",
+      "canonicalRef": "1CO.10.1-1CO.11.34",
+      "order": 9,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-wilderness-warning-and-lords-table.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-one-body-many-parts",
+      "title": "One Body, Many Parts",
+      "reference": "1 Corinthians 12:1-12:31",
+      "canonicalRef": "1CO.12.1-1CO.12.31",
+      "order": 10,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-one-body-many-parts.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-the-way-of-love",
+      "title": "The More Excellent Way of Love",
+      "reference": "1 Corinthians 13:1-13:13",
+      "canonicalRef": "1CO.13.1-1CO.13.13",
+      "order": 11,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-the-way-of-love.webp",
+      "status": "built",
+      "palette": "ochre",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-building-up-the-church-in-worship",
+      "title": "Building Up the Church in Worship",
+      "reference": "1 Corinthians 14:1-14:40",
+      "canonicalRef": "1CO.14.1-1CO.14.40",
+      "order": 12,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-building-up-the-church-in-worship.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "1-corinthians-corinth-and-isthmus",
+      "places": [
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-christ-raised-and-victory-over-death",
+      "title": "Christ Has Been Raised & Victory Over Death",
+      "reference": "1 Corinthians 15:1-15:58",
+      "canonicalRef": "1CO.15.1-1CO.15.58",
+      "order": 13,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-christ-raised-and-victory-over-death.webp",
+      "status": "built",
+      "palette": "ochre",
+      "mapId": "1-corinthians-ephesus-to-corinth-aegean",
+      "places": [
+        "Ephesus",
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-corinthians-generosity-ephesus-and-stand-firm",
+      "title": "Generosity, Ephesus & Stand Firm in Love",
+      "reference": "1 Corinthians 16:1-16:24",
+      "canonicalRef": "1CO.16.1-1CO.16.24",
+      "order": 14,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "apollos-of-alexandria",
+        "stephanas-and-fortunatus",
+        "chloes-household"
+      ],
+      "thumbnail": "/art/1-corinthians/1-corinthians-generosity-ephesus-and-stand-firm.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-corinthians-jerusalem-collection-mediterranean",
+      "places": [
+        "Ephesus",
+        "Macedonia",
+        "Corinth",
+        "Jerusalem"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-1-corinthians-unity-in-the-cross",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul confronts rival loyalty groups ('I follow Paul,' 'I follow Apollos') by pointing back to Christ crucified (1 Corinthians 1:12–18; 3:5–7). What loyalties or rivalries tempt churches today, and how does the cross humble and unite us?"
+    },
+    {
+      "id": "book-1-corinthians-freedom-and-love",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In 1 Corinthians 8–10, Paul says 'Knowledge puffs up, but love builds up' (8:1) and willingly limits his own freedom for the sake of a weaker brother. Where might love invite you to lay down a personal right for someone else's good?"
+    },
+    {
+      "id": "book-1-corinthians-way-of-love",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Read 1 Corinthians 13:4–7 slowly. Which single quality of love—patience, kindness, keeping no record of wrongs, or enduring hope—feels most stretched in your relationships right now?"
+    },
+    {
+      "id": "book-1-corinthians-resurrection-hope",
+      "draft": true,
+      "scope": "book",
+      "prompt": "After celebrating victory over death in 1 Corinthians 15, Paul concludes, 'your labor in the Lord is not in vain' (15:58). How does the reality of Christ's resurrection change the way you face ordinary, unseen faithfulness this week?"
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "cross-and-unity",
+      "label": "Cross & unity",
+      "fromSceneId": "1-corinthians-divisions-and-message-of-the-cross"
+    },
+    {
+      "id": "holiness-and-calling",
+      "label": "Holiness & calling",
+      "fromSceneId": "1-corinthians-purity-and-passover-lamb"
+    },
+    {
+      "id": "freedom-and-table",
+      "label": "Freedom & table",
+      "fromSceneId": "1-corinthians-knowledge-puffs-up-love-builds-up"
+    },
+    {
+      "id": "body-and-love",
+      "label": "One body & love",
+      "fromSceneId": "1-corinthians-one-body-many-parts"
+    },
+    {
+      "id": "resurrection-hope",
+      "label": "Resurrection hope",
+      "fromSceneId": "1-corinthians-christ-raised-and-victory-over-death"
+    }
+  ]
+}

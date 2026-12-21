@@ -37,6 +37,32 @@ import matthewScripts from "@/data/narration-scripts/matthew.json";
 import markScripts from "@/data/narration-scripts/mark.json";
 import actsScripts from "@/data/narration-scripts/acts.json";
 
+import zephaniahScripts from "@/data/narration-scripts/zephaniah.json";
+import haggaiScripts from "@/data/narration-scripts/haggai.json";
+import zechariahScripts from "@/data/narration-scripts/zechariah.json";
+import malachiScripts from "@/data/narration-scripts/malachi.json";
+import romansScripts from "@/data/narration-scripts/romans.json";
+import corinthians1Scripts from "@/data/narration-scripts/1-corinthians.json";
+import corinthians2Scripts from "@/data/narration-scripts/2-corinthians.json";
+import galatiansScripts from "@/data/narration-scripts/galatians.json";
+import ephesiansScripts from "@/data/narration-scripts/ephesians.json";
+import philippiansScripts from "@/data/narration-scripts/philippians.json";
+import colossiansScripts from "@/data/narration-scripts/colossians.json";
+import thessalonians1Scripts from "@/data/narration-scripts/1-thessalonians.json";
+import thessalonians2Scripts from "@/data/narration-scripts/2-thessalonians.json";
+import timothy1Scripts from "@/data/narration-scripts/1-timothy.json";
+import timothy2Scripts from "@/data/narration-scripts/2-timothy.json";
+import titusScripts from "@/data/narration-scripts/titus.json";
+import philemonScripts from "@/data/narration-scripts/philemon.json";
+import hebrewsScripts from "@/data/narration-scripts/hebrews.json";
+import jamesScripts from "@/data/narration-scripts/james.json";
+import peter1Scripts from "@/data/narration-scripts/1-peter.json";
+import peter2Scripts from "@/data/narration-scripts/2-peter.json";
+import john1Scripts from "@/data/narration-scripts/1-john.json";
+import john2Scripts from "@/data/narration-scripts/2-john.json";
+import john3Scripts from "@/data/narration-scripts/3-john.json";
+import judeScripts from "@/data/narration-scripts/jude.json";
+import revelationScripts from "@/data/narration-scripts/revelation.json";
 export interface OtScriptsEntry {
   slug: string;
   scripts: unknown;
@@ -80,6 +106,32 @@ const ALL: OtScriptsEntry[] = [
   { slug: "matthew", scripts: matthewScripts },
   { slug: "mark", scripts: markScripts },
   { slug: "acts", scripts: actsScripts },
+  { slug: "zephaniah", scripts: zephaniahScripts },
+  { slug: "haggai", scripts: haggaiScripts },
+  { slug: "zechariah", scripts: zechariahScripts },
+  { slug: "malachi", scripts: malachiScripts },
+  { slug: "romans", scripts: romansScripts },
+  { slug: "1-corinthians", scripts: corinthians1Scripts },
+  { slug: "2-corinthians", scripts: corinthians2Scripts },
+  { slug: "galatians", scripts: galatiansScripts },
+  { slug: "ephesians", scripts: ephesiansScripts },
+  { slug: "philippians", scripts: philippiansScripts },
+  { slug: "colossians", scripts: colossiansScripts },
+  { slug: "1-thessalonians", scripts: thessalonians1Scripts },
+  { slug: "2-thessalonians", scripts: thessalonians2Scripts },
+  { slug: "1-timothy", scripts: timothy1Scripts },
+  { slug: "2-timothy", scripts: timothy2Scripts },
+  { slug: "titus", scripts: titusScripts },
+  { slug: "philemon", scripts: philemonScripts },
+  { slug: "hebrews", scripts: hebrewsScripts },
+  { slug: "james", scripts: jamesScripts },
+  { slug: "1-peter", scripts: peter1Scripts },
+  { slug: "2-peter", scripts: peter2Scripts },
+  { slug: "1-john", scripts: john1Scripts },
+  { slug: "2-john", scripts: john2Scripts },
+  { slug: "3-john", scripts: john3Scripts },
+  { slug: "jude", scripts: judeScripts },
+  { slug: "revelation", scripts: revelationScripts },
 ];
 
 export const OT_SCRIPTS_REGISTRY: OtScriptsEntry[] = ALL.filter((b) => OT_ENABLED_SLUGS.has(b.slug));

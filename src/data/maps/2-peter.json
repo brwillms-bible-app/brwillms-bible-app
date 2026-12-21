@@ -1,0 +1,313 @@
+{
+  "_note": "2 Peter geographic maps and travel routes (Rome, churches of Asia Minor, the holy mountain, Balaam and Moab).",
+  "maps": {
+    "2-peter-rome": {
+      "title": "Rome: Where Peter Spent His Final Years",
+      "context": "Early Christian tradition places Peter's last ministry and martyrdom in Rome under Nero (c. AD 64–68), around the time he wrote this farewell letter knowing his death was near (2 Peter 1:14).",
+      "center": [
+        12.49,
+        41.9
+      ],
+      "zoom": 11.5,
+      "focusPlaces": [
+        "Rome",
+        "Vatican Hill",
+        "Ostia"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.903,
+          "x": 52,
+          "y": 46,
+          "note": "Capital of the empire; early tradition holds that Peter wrote and died here."
+        },
+        {
+          "name": "Vatican Hill",
+          "lng": 12.453,
+          "lat": 41.902,
+          "x": 30,
+          "y": 48,
+          "note": "Site of Nero's circus and of an early Christian burial area; tradition places Peter's martyrdom and burial here."
+        },
+        {
+          "name": "Ostia",
+          "lng": 12.291,
+          "lat": 41.756,
+          "x": 14,
+          "y": 86,
+          "note": "Rome's port at the mouth of the Tiber, gateway for travelers and letters across the Mediterranean."
+        }
+      ]
+    },
+    "2-peter-asia-minor-churches": {
+      "title": "The Churches of Asia Minor",
+      "context": "Peter's second letter (2 Peter 3:1) was likely sent to the same believers addressed in 1 Peter, scattered through Pontus, Galatia, Cappadocia, Asia, and Bithynia (1 Peter 1:1).",
+      "center": [
+        33.5,
+        39.3
+      ],
+      "zoom": 5.6,
+      "focusPlaces": [
+        "Pontus",
+        "Galatia",
+        "Asia"
+      ],
+      "places": [
+        {
+          "name": "Pontus",
+          "lng": 36.3,
+          "lat": 40.9,
+          "x": 66,
+          "y": 22,
+          "note": "Northern region along the Black Sea named among the readers of 1 Peter (1 Peter 1:1)."
+        },
+        {
+          "name": "Galatia",
+          "lng": 32.85,
+          "lat": 39.93,
+          "x": 46,
+          "y": 42,
+          "note": "Central Anatolian region named among the readers of 1 Peter (1 Peter 1:1)."
+        },
+        {
+          "name": "Cappadocia",
+          "lng": 35.0,
+          "lat": 38.7,
+          "x": 58,
+          "y": 66,
+          "note": "Eastern Anatolian region named among the readers of 1 Peter (1 Peter 1:1)."
+        },
+        {
+          "name": "Asia",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 14,
+          "y": 80,
+          "note": "Roman province in western Asia Minor, with Ephesus as its great city (1 Peter 1:1)."
+        },
+        {
+          "name": "Bithynia",
+          "lng": 30.5,
+          "lat": 40.7,
+          "x": 32,
+          "y": 26,
+          "note": "Northwestern region named among the readers of 1 Peter (1 Peter 1:1)."
+        }
+      ]
+    },
+    "2-peter-holy-mountain": {
+      "title": "The Holy Mountain of Christ's Majesty",
+      "context": "Peter recalls being with Jesus 'on the holy mountain' (2 Peter 1:18), the Transfiguration witnessed by Peter, James, and John (Matthew 17:1–8).",
+      "center": [
+        35.5,
+        32.95
+      ],
+      "zoom": 8.6,
+      "focusPlaces": [
+        "Mount Hermon",
+        "Mount Tabor",
+        "Galilee"
+      ],
+      "places": [
+        {
+          "name": "Mount Hermon",
+          "lng": 35.86,
+          "lat": 33.416,
+          "x": 70,
+          "y": 18,
+          "note": "High mountain north of Galilee, near Caesarea Philippi; one traditional location of the Transfiguration."
+        },
+        {
+          "name": "Mount Tabor",
+          "lng": 35.39,
+          "lat": 32.687,
+          "x": 40,
+          "y": 72,
+          "note": "Mountain in lower Galilee; another traditional location of the Transfiguration since early centuries."
+        },
+        {
+          "name": "Galilee",
+          "lng": 35.57,
+          "lat": 32.82,
+          "x": 50,
+          "y": 60,
+          "note": "Region where Peter lived and followed Jesus; Caesarea Philippi lay to the north (Matthew 16:13)."
+        },
+        {
+          "name": "Caesarea Philippi",
+          "lng": 35.694,
+          "lat": 33.248,
+          "x": 60,
+          "y": 30,
+          "note": "Town near Mount Hermon where Peter confessed Jesus as the Christ shortly before the Transfiguration (Matthew 16:13–16; 17:1)."
+        }
+      ]
+    },
+    "2-peter-balaam-and-moab": {
+      "title": "Balaam, Pethor & the Plains of Moab",
+      "context": "Peter says the false teachers followed 'the way of Balaam son of Beor, who loved the wages of wickedness' (2 Peter 2:15), recalling Balaam's journey to Moab (Numbers 22–24).",
+      "center": [
+        36.5,
+        33.5
+      ],
+      "zoom": 5.8,
+      "focusPlaces": [
+        "Pethor",
+        "Moab",
+        "Deir Alla"
+      ],
+      "places": [
+        {
+          "name": "Pethor",
+          "lng": 38.0,
+          "lat": 36.83,
+          "x": 72,
+          "y": 14,
+          "note": "Balaam's home near the Euphrates 'in the land of his people' (Numbers 22:5)."
+        },
+        {
+          "name": "Moab",
+          "lng": 35.75,
+          "lat": 31.5,
+          "x": 36,
+          "y": 80,
+          "note": "Land east of the Dead Sea where King Balak summoned Balaam (Numbers 22:4–6)."
+        },
+        {
+          "name": "Deir Alla",
+          "lng": 35.62,
+          "lat": 32.196,
+          "x": 34,
+          "y": 64,
+          "note": "Site in the Jordan Valley where an inscription names 'Balaam son of Beor, a seer of the gods.'"
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.5,
+          "lat": 31.5,
+          "x": 30,
+          "y": 82,
+          "note": "Salt sea beside the plains of Moab and near the region of Sodom (Genesis 19)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "2-peter-letter-to-asia-minor": {
+      "title": "Peter's Letter from Rome to Asia Minor",
+      "subtitle": "A Farewell Reminder to Scattered Believers",
+      "reference": "2 Peter 1:1; 3:1",
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.903,
+          "x": 14,
+          "y": 30,
+          "note": "Where tradition places Peter near the end of his life (2 Peter 1:14)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.91,
+          "x": 40,
+          "y": 62,
+          "note": "Port on the sea route east from Italy toward Asia Minor."
+        },
+        {
+          "name": "Asia",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 56,
+          "y": 60,
+          "note": "Western province among the regions of Peter's readers (1 Peter 1:1)."
+        },
+        {
+          "name": "Galatia",
+          "lng": 32.85,
+          "lat": 39.93,
+          "x": 74,
+          "y": 40,
+          "note": "Central region among the readers of Peter's letters (1 Peter 1:1)."
+        },
+        {
+          "name": "Pontus",
+          "lng": 36.3,
+          "lat": 40.9,
+          "x": 88,
+          "y": 26,
+          "note": "Northern region along the Black Sea (1 Peter 1:1)."
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.903
+        ],
+        [
+          22.88,
+          37.91
+        ],
+        [
+          27.34,
+          37.94
+        ],
+        [
+          32.85,
+          39.93
+        ],
+        [
+          36.3,
+          40.9
+        ]
+      ]
+    },
+    "2-peter-balaam-journey": {
+      "title": "Balaam's Journey to Moab",
+      "subtitle": "The Prophet Who Loved the Wages of Wickedness",
+      "reference": "2 Peter 2:15–16; Numbers 22",
+      "stops": [
+        {
+          "name": "Pethor",
+          "lng": 38.0,
+          "lat": 36.83,
+          "x": 80,
+          "y": 16,
+          "note": "Balaam's home by the Euphrates, where Balak's messengers found him (Numbers 22:5)."
+        },
+        {
+          "name": "Deir Alla",
+          "lng": 35.62,
+          "lat": 32.196,
+          "x": 40,
+          "y": 60,
+          "note": "Jordan Valley site of the inscription naming Balaam son of Beor."
+        },
+        {
+          "name": "Moab",
+          "lng": 35.75,
+          "lat": 31.5,
+          "x": 44,
+          "y": 80,
+          "note": "Where Balaam came to Balak and blessed Israel instead of cursing it (Numbers 23–24)."
+        }
+      ],
+      "path": [
+        [
+          38.0,
+          36.83
+        ],
+        [
+          35.62,
+          32.196
+        ],
+        [
+          35.75,
+          31.5
+        ]
+      ]
+    }
+  }
+}

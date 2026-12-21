@@ -1,0 +1,803 @@
+{
+  "slug": "haggai",
+  "book": "Haggai",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-haggai.json",
+  "questions": [
+    {
+      "id": "haggai-q01",
+      "chapter": 1,
+      "question": "In what year did the word of the LORD first come through Haggai?",
+      "options": [
+        "In the second year of the reign of Darius",
+        "In the first year of the reign of Cyrus",
+        "In the seventh year of the reign of Artaxerxes"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "In the second year of the reign of Darius"
+      },
+      "why": "Haggai dates his first message to the second year of Darius.",
+      "topics": [
+        "darius",
+        "haggai",
+        "jehozadak",
+        "joshua"
+      ]
+    },
+    {
+      "id": "haggai-q02",
+      "chapter": 1,
+      "question": "To whom did the word of the LORD come through Haggai?",
+      "options": [
+        "To Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest",
+        "To Ezra the scribe and Nehemiah the governor",
+        "To the king of Persia and his officials"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest"
+      },
+      "why": "The message was addressed to the governor and the high priest.",
+      "topics": [
+        "jehozadak",
+        "joshua",
+        "shealtiel",
+        "haggai"
+      ]
+    },
+    {
+      "id": "haggai-q03",
+      "chapter": 1,
+      "question": "What were the people saying about the house of the LORD?",
+      "options": [
+        "The time has not yet come to rebuild the house of the LORD.",
+        "The house of the LORD is already finished.",
+        "Let us build the house of the LORD at once."
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "The time has not yet come to rebuild the house of the LORD."
+      },
+      "why": "The people delayed rebuilding the temple.",
+      "topics": [
+        "temple",
+        "church",
+        "lukewarmness",
+        "parsimony-stinginess"
+      ]
+    },
+    {
+      "id": "haggai-q04",
+      "chapter": 1,
+      "question": "What question did the LORD ask about the people’s houses?",
+      "options": [
+        "Is it a time for you yourselves to live in your paneled houses, while this house lies in ruins?",
+        "Why have you built your houses of stone?",
+        "Who gave you permission to build houses in Jerusalem?"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Is it a time for you yourselves to live in your paneled houses, while this house lies in ruins?"
+      },
+      "why": "The people cared for their own paneled houses while God's house lay in ruins.",
+      "topics": [
+        "temple",
+        "covetousness",
+        "lukewarmness",
+        "parsimony-stinginess"
+      ]
+    },
+    {
+      "id": "haggai-q05",
+      "chapter": 1,
+      "question": "What did the LORD of Hosts tell the people to do in Haggai 1:5?",
+      "options": [
+        "Consider carefully your ways.",
+        "Flee to the mountains.",
+        "Count the days of the feast."
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "Consider carefully your ways."
+      },
+      "why": "God calls the people to honest self-examination.",
+      "topics": [
+        "haggai",
+        "temple",
+        "covetousness",
+        "fear"
+      ]
+    },
+    {
+      "id": "haggai-q06",
+      "chapter": 1,
+      "question": "Into what kind of bag did the people put the wages they earned?",
+      "options": [
+        "A bag pierced through",
+        "A bag of gold",
+        "A bag full of grain"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "You earn wages to put into a bag pierced through."
+      },
+      "why": "Their earnings seemed to disappear, like wages in a bag with holes.",
+      "topics": [
+        "wages",
+        "covetousness",
+        "temple",
+        "lukewarmness"
+      ]
+    },
+    {
+      "id": "haggai-q07",
+      "chapter": 1,
+      "question": "What did the LORD tell the people to bring down from the hills?",
+      "options": [
+        "Lumber",
+        "Stones from the Jordan",
+        "Gold and silver"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:8",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Go up into the hills, bring down lumber, and build the house"
+      },
+      "why": "They were to bring lumber to build the house.",
+      "topics": [
+        "worship",
+        "temple",
+        "covetousness",
+        "liberality"
+      ]
+    },
+    {
+      "id": "haggai-q08",
+      "chapter": 1,
+      "question": "Why did the LORD want the house built?",
+      "options": [
+        "So that I may take pleasure in it and be glorified",
+        "So that the nations would fear Judah",
+        "So that the governor would be honored"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:8",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "so that I may take pleasure in it and be glorified, says the LORD."
+      },
+      "why": "The house was to be built for God's pleasure and glory.",
+      "topics": [
+        "worship",
+        "temple",
+        "covetousness",
+        "liberality"
+      ]
+    },
+    {
+      "id": "haggai-q09",
+      "chapter": 1,
+      "question": "How did Zerubbabel, Joshua, and the remnant respond to the words of Haggai?",
+      "options": [
+        "They obeyed the voice of the LORD their God",
+        "They drove Haggai out of Jerusalem",
+        "They asked for more time"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:12",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "obeyed the voice of the LORD their God and the words of the prophet Haggai"
+      },
+      "why": "The leaders and people obeyed.",
+      "topics": [
+        "obedience",
+        "joshua",
+        "zerubbabel",
+        "haggai"
+      ]
+    },
+    {
+      "id": "haggai-q10",
+      "chapter": 1,
+      "question": "What did the LORD stir in Zerubbabel, Joshua, and the remnant?",
+      "options": [
+        "Their spirit",
+        "Their anger",
+        "Their memory"
+      ],
+      "answer": 0,
+      "reference": "Haggai 1:14",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "So the LORD stirred the spirit of Zerubbabel son of Shealtiel, governor of Judah"
+      },
+      "why": "God stirred their spirits so they began the work.",
+      "topics": [
+        "joshua",
+        "shealtiel",
+        "zerubbabel",
+        "jehozadak"
+      ]
+    },
+    {
+      "id": "haggai-q11",
+      "chapter": 2,
+      "question": "How did the house look to those who had seen it in its former glory?",
+      "options": [
+        "Like nothing in comparison",
+        "Greater than before",
+        "Exactly the same"
+      ],
+      "answer": 0,
+      "reference": "Haggai 2:3",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Does it not appear to you like nothing in comparison?"
+      },
+      "why": "The new work seemed small to those who remembered Solomon's temple.",
+      "topics": [
+        "temple",
+        "glory",
+        "house",
+        "solomon"
+      ]
+    },
+    {
+      "id": "haggai-q12",
+      "chapter": 2,
+      "question": "What did the LORD tell Zerubbabel, Joshua, and the people of the land to do?",
+      "options": [
+        "Be strong... Work! For I am with you",
+        "Wait until the nations bring tribute",
+        "Return to Babylon"
+      ],
+      "answer": 0,
+      "reference": "Haggai 2:4",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Work! For I am with you, declares the LORD of Hosts."
+      },
+      "why": "God encouraged them to be strong and work because He was with them.",
+      "topics": [
+        "jehozadak",
+        "righteous",
+        "zeal-religious",
+        "temple"
+      ]
+    },
+    {
+      "id": "haggai-q13",
+      "chapter": 2,
+      "question": "What does the LORD promise about the latter glory of this house?",
+      "options": [
+        "The latter glory of this house will be greater than the former",
+        "The latter glory will fade like the former",
+        "The house will never have glory"
+      ],
+      "answer": 0,
+      "reference": "Haggai 2:9",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "The latter glory of this house will be greater than the former, says the LORD of Hosts."
+      },
+      "why": "God promises a greater future glory for His house.",
+      "topics": [
+        "joy",
+        "peace",
+        "church",
+        "jesus-the-christ"
+      ]
+    },
+    {
+      "id": "haggai-q14",
+      "chapter": 2,
+      "question": "If one defiled by contact with a corpse touches food, what happens to it?",
+      "options": [
+        "Yes, it becomes defiled",
+        "No, it stays clean",
+        "It becomes holy"
+      ],
+      "answer": 0,
+      "reference": "Haggai 2:13",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "Yes, it becomes defiled,"
+      },
+      "why": "Defilement is transferred by contact.",
+      "topics": [
+        "defilement",
+        "food",
+        "temple"
+      ]
+    },
+    {
+      "id": "haggai-q15",
+      "chapter": 2,
+      "question": "Like what did the LORD promise to make Zerubbabel?",
+      "options": [
+        "Like My signet ring",
+        "Like a cedar of Lebanon",
+        "Like a strong tower"
+      ],
+      "answer": 0,
+      "reference": "Haggai 2:23",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 23,
+        "verseEnd": 23,
+        "quote": "and I will make you like My signet ring, for I have chosen you"
+      },
+      "why": "The signet ring signified being chosen and belonging to the LORD.",
+      "topics": [
+        "god",
+        "predestination",
+        "shealtiel",
+        "covenant"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "haggai-part-1-paneled-houses",
+      "title": "Is It Time for Paneled Houses? (1:1–11)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "haggai-paneled-houses-while-my-house-lies-in-ruins",
+      "questions": [
+        {
+          "id": "haggai-cp1-01",
+          "chapter": 1,
+          "question": "On what day of the sixth month did the word of the LORD first come?",
+          "options": [
+            "The first day",
+            "The tenth day",
+            "The twenty-fourth day"
+          ],
+          "answer": 0,
+          "reference": "Haggai 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "on the first day of the sixth month"
+          },
+          "why": "The first message came on the first day of the sixth month.",
+          "topics": [
+            "jehozadak",
+            "joshua",
+            "shealtiel",
+            "darius"
+          ]
+        },
+        {
+          "id": "haggai-cp1-02",
+          "chapter": 1,
+          "question": "What happened when the people planted much?",
+          "options": [
+            "Harvested little",
+            "Harvested abundantly",
+            "Harvested nothing at all, ever"
+          ],
+          "answer": 0,
+          "reference": "Haggai 1:6",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "You have planted much but harvested little."
+          },
+          "why": "Their labor did not produce the harvest they hoped for.",
+          "topics": [
+            "covetousness",
+            "temple",
+            "lukewarmness",
+            "parsimony-stinginess"
+          ]
+        },
+        {
+          "id": "haggai-cp1-03",
+          "chapter": 1,
+          "question": "Why did what the people brought home get blown away?",
+          "options": [
+            "Because My house still lies in ruins, while each of you is busy with his own house.",
+            "Because the wind is strong in Jerusalem.",
+            "Because the nations stole it."
+          ],
+          "answer": 0,
+          "reference": "Haggai 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Because My house still lies in ruins, while each of you is busy with his own house."
+          },
+          "why": "The LORD explained the shortage by their neglect of His house.",
+          "topics": [
+            "parsimony-stinginess",
+            "temple",
+            "covetousness",
+            "lukewarmness"
+          ]
+        },
+        {
+          "id": "haggai-cp1-04",
+          "chapter": 1,
+          "question": "On what did the LORD summon a drought?",
+          "options": [
+            "On the fields and on the mountains",
+            "On the sea and the rivers",
+            "On the city walls"
+          ],
+          "answer": 0,
+          "reference": "Haggai 1:11",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "I have summoned a drought on the fields and on the mountains"
+          },
+          "why": "The drought affected fields, mountains, and crops.",
+          "topics": [
+            "wine",
+            "famine",
+            "lukewarmness",
+            "parsimony-stinginess"
+          ]
+        },
+        {
+          "id": "haggai-cp1-05",
+          "chapter": 1,
+          "question": "What happened when the people put on clothes?",
+          "options": [
+            "They never got warm",
+            "They became too hot",
+            "They tore their clothes"
+          ],
+          "answer": 0,
+          "reference": "Haggai 1:6",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "You put on clothes but never get warm."
+          },
+          "why": "Even clothing did not meet their needs.",
+          "topics": [
+            "covetousness",
+            "temple",
+            "lukewarmness",
+            "parsimony-stinginess"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haggai-part-2-i-am-with-you",
+      "title": "The People Obey, Be Strong & the Latter Glory (1:12–2:9)",
+      "chapterStart": 1,
+      "chapterEnd": 2,
+      "lastSceneId": "haggai-be-strong-the-latter-glory",
+      "questions": [
+        {
+          "id": "haggai-cp2-01",
+          "chapter": 1,
+          "question": "Why did the people obey the words of the prophet Haggai?",
+          "options": [
+            "Because the LORD their God had sent him",
+            "Because the king of Persia commanded it",
+            "Because they feared Babylon"
+          ],
+          "answer": 0,
+          "reference": "Haggai 1:12",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "because the LORD their God had sent him. So the people feared the LORD."
+          },
+          "why": "They recognized Haggai as sent by the LORD.",
+          "topics": [
+            "obedience",
+            "fear",
+            "haggai",
+            "jehozadak"
+          ]
+        },
+        {
+          "id": "haggai-cp2-02",
+          "chapter": 1,
+          "question": "On what day did they begin the work on the house of the LORD?",
+          "options": [
+            "On the twenty-fourth day of the sixth month",
+            "On the first day of the first month",
+            "On the tenth day of the seventh month"
+          ],
+          "answer": 0,
+          "reference": "Haggai 1:15",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "on the twenty-fourth day of the sixth month, in the second year of King Darius."
+          },
+          "why": "The work began on the twenty-fourth day of the sixth month.",
+          "topics": [
+            "month",
+            "darius",
+            "elul",
+            "repentance"
+          ]
+        },
+        {
+          "id": "haggai-cp2-03",
+          "chapter": 2,
+          "question": "What did the LORD say remains among the people?",
+          "options": [
+            "My Spirit remains among you; do not be afraid.",
+            "My anger remains among you.",
+            "The armies of Persia remain among you."
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:5",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "And My Spirit remains among you; do not be afraid."
+          },
+          "why": "God's Spirit remaining among them was reason not to fear.",
+          "topics": [
+            "holy-spirit",
+            "god",
+            "righteous",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "haggai-cp2-04",
+          "chapter": 2,
+          "question": "What will the nations come with, and what will the LORD fill the house with?",
+          "options": [
+            "They will come with all their treasures, and I will fill this house with glory",
+            "They will come with armies, and I will fill this house with soldiers",
+            "They will come with songs, and I will fill this house with silence"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:7",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "and they will come with all their treasures, and I will fill this house with glory, says the LORD of Hosts."
+          },
+          "why": "The nations' treasures and God's glory are promised.",
+          "topics": [
+            "jesus-the-christ",
+            "church",
+            "gentiles",
+            "covenant"
+          ]
+        },
+        {
+          "id": "haggai-cp2-05",
+          "chapter": 2,
+          "question": "What will the LORD provide in this place?",
+          "options": [
+            "Peace",
+            "A new king of Persia",
+            "A wall of fire"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:9",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "And in this place I will provide peace, declares the LORD of Hosts."
+          },
+          "why": "God promises peace in this place.",
+          "topics": [
+            "peace",
+            "joy",
+            "church",
+            "jesus-the-christ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haggai-part-3-from-this-day-on",
+      "title": "From This Day On & the Signet Ring (2:10–23)",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "haggai-zerubbabel-like-a-signet-ring",
+      "questions": [
+        {
+          "id": "haggai-cp3-01",
+          "chapter": 2,
+          "question": "If consecrated meat touches bread, stew, wine, or oil, does that item become holy?",
+          "options": [
+            "No",
+            "Yes",
+            "Only the bread"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:12",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "does that item become holy?’” “No,” replied the priests."
+          },
+          "why": "Holiness is not transferred the way defilement is.",
+          "topics": [
+            "holiness",
+            "temple"
+          ]
+        },
+        {
+          "id": "haggai-cp3-02",
+          "chapter": 2,
+          "question": "When someone expected a heap of twenty ephahs of grain, how many were there?",
+          "options": [
+            "But ten",
+            "But twenty-five",
+            "But five"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:16",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "when one came expecting a heap of twenty ephahs of grain, there were but ten."
+          },
+          "why": "Harvests fell short before the foundation was laid.",
+          "topics": [
+            "lukewarmness",
+            "temple"
+          ]
+        },
+        {
+          "id": "haggai-cp3-03",
+          "chapter": 2,
+          "question": "What happened on the twenty-fourth day of the ninth month?",
+          "options": [
+            "The foundation of the LORD’s temple was laid",
+            "The temple was finished",
+            "The people returned to Babylon"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:18",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "the day the foundation of the LORD’s temple was laid"
+          },
+          "why": "That day marked the laying of the temple foundation.",
+          "topics": [
+            "liberality",
+            "temple"
+          ]
+        },
+        {
+          "id": "haggai-cp3-04",
+          "chapter": 2,
+          "question": "Which trees had not yet yielded fruit?",
+          "options": [
+            "The vine, the fig, the pomegranate, and the olive tree",
+            "The cedar, the oak, and the palm",
+            "The almond and the sycamore"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:19",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "The vine, the fig, the pomegranate, and the olive tree have not yet yielded fruit."
+          },
+          "why": "The fruit trees had not yet produced, yet blessing was promised.",
+          "topics": [
+            "liberality",
+            "god",
+            "barn",
+            "covenant"
+          ]
+        },
+        {
+          "id": "haggai-cp3-05",
+          "chapter": 2,
+          "question": "What did the LORD say He would overturn?",
+          "options": [
+            "Royal thrones",
+            "The temple foundation",
+            "The mountains of Judah"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:22",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "I will overturn royal thrones and destroy the power of the kingdoms of the nations."
+          },
+          "why": "God will overturn the thrones and power of the nations.",
+          "topics": [
+            "government",
+            "temple"
+          ]
+        },
+        {
+          "id": "haggai-cp3-06",
+          "chapter": 2,
+          "question": "How does the LORD describe Zerubbabel in Haggai 2:23?",
+          "options": [
+            "My servant",
+            "My enemy",
+            "The priest of Babylon"
+          ],
+          "answer": 0,
+          "reference": "Haggai 2:23",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "I will take you, My servant, Zerubbabel son of Shealtiel"
+          },
+          "why": "Zerubbabel is called the LORD's servant.",
+          "topics": [
+            "shealtiel",
+            "god",
+            "predestination",
+            "miracles"
+          ]
+        }
+      ]
+    }
+  ]
+}

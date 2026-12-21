@@ -37,7 +37,7 @@ for (let i = 0; i < args.length; i++) {
 }
 if (args.includes("--help") || args.includes("-h")) {
   console.log(fs.readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").slice(1, 14).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
-  process.exit(0);
+  process.exitCode = 0;
 }
 
 const P = (...p) => path.join(root, ...p);
@@ -553,4 +553,4 @@ if (asJson) {
   }
   console.log("\n" + (anyGaps ? "GAPS: " + report.filter((r) => r.gapCount).length + "/" + report.length + " book(s) have gaps" : "COMPLETE: every checked book passes the automated checks") + (strict ? " (strict)" : ""));
 }
-process.exit(strict && anyGaps ? 1 : 0);
+process.exitCode = strict && anyGaps ? 1 : 0;

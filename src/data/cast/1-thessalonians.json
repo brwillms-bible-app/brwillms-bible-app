@@ -1,0 +1,71 @@
+{
+  "_note": "Cast for 1 Thessalonians (non-audio Definition of Done; Narrator excluded per Emmaus standing rule).",
+  "book": "1-thessalonians",
+  "people": [
+    {
+      "id": "paul-the-apostle",
+      "name": "Paul the Apostle",
+      "role": "Apostle and spiritual father who endured mistreatment in Philippi, worked night and day in Thessalonica, and writes from Corinth with overflowing relief after Timothy's good report.",
+      "firstAppearance": "1 Thessalonians 1:1",
+      "sceneIds": [
+        "1-thessalonians-faith-that-rang-out",
+        "1-thessalonians-gentle-ministry-and-labor",
+        "1-thessalonians-timothy-sent-from-athens",
+        "1-thessalonians-walking-to-please-god",
+        "1-thessalonians-hope-at-the-lords-coming",
+        "1-thessalonians-children-of-light",
+        "1-thessalonians-rejoice-pray-and-give-thanks"
+      ],
+      "cardId": "char-paul-the-apostle",
+      "voiceKey": "paul_apostle",
+      "portrait": "/art/vignettes/1-thessalonians/char-paul-the-apostle.webp"
+    },
+    {
+      "id": "silvanus",
+      "name": "Silvanus (Silas)",
+      "role": "Co-sender and steadfast companion who suffered beside Paul in Philippi, helped plant the church in Thessalonica, and reunited with Paul in Corinth.",
+      "firstAppearance": "1 Thessalonians 1:1",
+      "sceneIds": [
+        "1-thessalonians-faith-that-rang-out",
+        "1-thessalonians-gentle-ministry-and-labor",
+        "1-thessalonians-timothy-sent-from-athens",
+        "1-thessalonians-rejoice-pray-and-give-thanks"
+      ],
+      "cardId": "char-silvanus",
+      "voiceKey": "silvanus",
+      "portrait": "/art/vignettes/1-thessalonians/char-silvanus.webp"
+    },
+    {
+      "id": "timothy",
+      "name": "Timothy",
+      "role": "Paul's trusted young brother and fellow worker sent from Athens back into Macedonia to strengthen the Thessalonians and returning with joyful news of their faith and love.",
+      "firstAppearance": "1 Thessalonians 1:1",
+      "sceneIds": [
+        "1-thessalonians-faith-that-rang-out",
+        "1-thessalonians-timothy-sent-from-athens",
+        "1-thessalonians-rejoice-pray-and-give-thanks"
+      ],
+      "cardId": "char-timothy",
+      "voiceKey": "timothy",
+      "portrait": "/art/vignettes/1-thessalonians/char-timothy.webp"
+    },
+    {
+      "id": "thessalonian-believers",
+      "name": "The Thessalonian Believers",
+      "role": "Courageous Macedonian congregation who turned from idols to serve the living God, welcomed the gospel with joy despite great suffering, and became an example across Macedonia and Achaia.",
+      "firstAppearance": "1 Thessalonians 1:1",
+      "sceneIds": [
+        "1-thessalonians-faith-that-rang-out",
+        "1-thessalonians-gentle-ministry-and-labor",
+        "1-thessalonians-timothy-sent-from-athens",
+        "1-thessalonians-walking-to-please-god",
+        "1-thessalonians-hope-at-the-lords-coming",
+        "1-thessalonians-children-of-light",
+        "1-thessalonians-rejoice-pray-and-give-thanks"
+      ],
+      "cardId": "char-thessalonian-believers",
+      "voiceKey": "thessalonian_believers",
+      "portrait": "/art/vignettes/1-thessalonians/char-thessalonian-believers.webp"
+    }
+  ]
+}

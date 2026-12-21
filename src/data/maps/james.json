@@ -1,0 +1,391 @@
+{
+  "_note": "Maps and routes for James: Jerusalem and the mother church, the Dispersion, the Judean fields and rains, Abraham and Rahab, and the Galilee pictures of the tongue.",
+  "maps": {
+    "james-jerusalem": {
+      "title": "Jerusalem: James and the Mother Church",
+      "context": "James, the brother of the Lord, led the Jerusalem church and spoke at the council of Acts 15; Paul met 'James, and all the elders' there (Acts 21:18). Believers gathered in homes and in the temple courts. Locations are approximate.",
+      "center": [
+        35.234,
+        31.778
+      ],
+      "zoom": 13,
+      "focusPlaces": [
+        "Jerusalem",
+        "Temple Mount",
+        "Upper City"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 50,
+          "y": 50,
+          "note": "Holy city where James led the church and from which the letter was likely written (Acts 15:13; 21:18)."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.2354,
+          "lat": 31.778,
+          "x": 62,
+          "y": 40,
+          "note": "The temple courts where Jerusalem believers continued to gather for prayer (Acts 2:46; 21:20–26)."
+        },
+        {
+          "name": "Upper City",
+          "lng": 35.2295,
+          "lat": 31.7755,
+          "x": 32,
+          "y": 62,
+          "note": "Wealthy residential quarter of first-century Jerusalem, known from excavated Herodian mansions."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.2455,
+          "lat": 31.778,
+          "x": 84,
+          "y": 44,
+          "note": "Ridge east of the city overlooking Jerusalem and the temple."
+        },
+        {
+          "name": "Pool of Siloam",
+          "lng": 35.2354,
+          "lat": 31.7705,
+          "x": 58,
+          "y": 80,
+          "note": "Stepped pool at the southern end of the City of David, uncovered by archaeologists in 2004."
+        }
+      ]
+    },
+    "james-dispersion-of-the-twelve-tribes": {
+      "title": "The Twelve Tribes of the Dispersion",
+      "context": "James writes 'To the twelve tribes of the Dispersion' (James 1:1), Jewish believers living beyond Judea among the large Jewish communities of the eastern Mediterranean and Mesopotamia. At Pentecost, Jews from many of these regions were in Jerusalem (Acts 2:9–11). Locations are approximate.",
+      "center": [
+        36.0,
+        33.5
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Jerusalem",
+        "Antioch",
+        "Alexandria"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 46,
+          "y": 60,
+          "note": "Center of Jewish faith, where James led the mother church."
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.2,
+          "x": 50,
+          "y": 30,
+          "note": "Syrian city with a large Jewish community and an early church of Jewish and Gentile believers (Acts 11:19–26)."
+        },
+        {
+          "name": "Alexandria",
+          "lng": 29.918,
+          "lat": 31.2,
+          "x": 14,
+          "y": 66,
+          "note": "Egyptian city with a very large Jewish population; home of Apollos (Acts 18:24)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 86,
+          "y": 52,
+          "note": "Mesopotamian center of the eastern Jewish Diaspora since the exile."
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 12,
+          "y": 18,
+          "note": "Imperial capital with Jewish communities and, later, a church (Acts 28:17)."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 22,
+          "y": 36,
+          "note": "Major city of Asia Minor with a synagogue and Jewish community (Acts 18:19)."
+        }
+      ]
+    },
+    "james-judean-hills-and-fields": {
+      "title": "Judean Fields: Harvest, Wages & the Rains",
+      "context": "James pictures harvesters whose wages were withheld (5:4) and a farmer waiting patiently for the autumn ('fall') and spring ('late') rains (5:7), the seasonal rains of the Judean agricultural year (Deuteronomy 11:14). Locations are approximate.",
+      "center": [
+        35.22,
+        31.72
+      ],
+      "zoom": 10,
+      "focusPlaces": [
+        "Jerusalem",
+        "Bethlehem",
+        "Judean Hills"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 56,
+          "y": 30,
+          "note": "City of James and the Jerusalem church."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 42,
+          "y": 56,
+          "note": "Farming town in the Judean hills south of Jerusalem, surrounded by grain fields and olive groves."
+        },
+        {
+          "name": "Judean Hills",
+          "lng": 35.16,
+          "lat": 31.66,
+          "x": 26,
+          "y": 72,
+          "note": "Terraced hillsides where farmers planted grain, vines, and figs and waited for the rains."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.857,
+          "x": 86,
+          "y": 20,
+          "note": "Oasis town in the Jordan Valley with irrigated fields and orchards."
+        },
+        {
+          "name": "Hebron",
+          "lng": 35.1,
+          "lat": 31.53,
+          "x": 20,
+          "y": 90,
+          "note": "Hill-country town amid vineyards and farmland."
+        }
+      ]
+    },
+    "james-faith-examples-jericho-moriah": {
+      "title": "Abraham & Rahab: Faith Shown by Deeds",
+      "context": "James names Abraham, who offered Isaac on the mountain (Genesis 22), and Rahab, who welcomed the spies at Jericho and sent them off by another route (Joshua 2), as examples of faith working through deeds (James 2:21–25). Locations are approximate.",
+      "center": [
+        35.34,
+        31.8
+      ],
+      "zoom": 10,
+      "focusPlaces": [
+        "Jerusalem",
+        "Moriah",
+        "Jericho"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 30,
+          "y": 62,
+          "note": "Later site of the temple on the mountain traditionally identified with Moriah."
+        },
+        {
+          "name": "Moriah",
+          "lng": 35.2354,
+          "lat": 31.778,
+          "x": 40,
+          "y": 48,
+          "note": "'The land of Moriah,' where Abraham offered Isaac (Genesis 22:2); later tradition identifies it with the Temple Mount (2 Chronicles 3:1)."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.857,
+          "x": 80,
+          "y": 34,
+          "note": "City where Rahab hid the two spies on her roof and let them down by a rope through the window (Joshua 2:6, 15)."
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.55,
+          "lat": 31.84,
+          "x": 92,
+          "y": 52,
+          "note": "River the spies crossed on their way back to Joshua (Joshua 2:23)."
+        }
+      ]
+    },
+    "james-galilee-lake-and-hills": {
+      "title": "Ships, Springs & Fig Trees",
+      "context": "James compares the tongue to a small rudder steering large ships driven by strong winds, and asks whether a spring can pour out fresh and salt water, or a fig tree bear olives (James 3:4, 11–12). The Sea of Galilee, its fishing boats, and the springs and orchards of the land supply these everyday pictures. Locations are approximate.",
+      "center": [
+        35.57,
+        32.8
+      ],
+      "zoom": 10,
+      "focusPlaces": [
+        "Sea of Galilee",
+        "Capernaum",
+        "Nazareth"
+      ],
+      "places": [
+        {
+          "name": "Sea of Galilee",
+          "lng": 35.59,
+          "lat": 32.82,
+          "x": 60,
+          "y": 50,
+          "note": "Freshwater lake where fishing boats worked; sudden storms sweep down from the surrounding hills (Mark 4:37)."
+        },
+        {
+          "name": "Capernaum",
+          "lng": 35.575,
+          "lat": 32.881,
+          "x": 48,
+          "y": 28,
+          "note": "Fishing village on the north shore, home base of Jesus's Galilean ministry."
+        },
+        {
+          "name": "Nazareth",
+          "lng": 35.3,
+          "lat": 32.7,
+          "x": 16,
+          "y": 70,
+          "note": "Hill town where Jesus grew up, amid springs, orchards, and terraced fields."
+        },
+        {
+          "name": "Magdala",
+          "lng": 35.517,
+          "lat": 32.826,
+          "x": 38,
+          "y": 52,
+          "note": "Harbor town on the western shore, where first-century boat remains were found."
+        },
+        {
+          "name": "Mount Carmel",
+          "lng": 35.05,
+          "lat": 32.74,
+          "x": 8,
+          "y": 60,
+          "note": "Ridge by the sea where Elijah prayed for rain (1 Kings 18:42–45; James 5:17–18)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "james-letter-to-the-dispersion": {
+      "title": "The Letter Goes Out to the Dispersion",
+      "subtitle": "James addresses Jewish believers scattered beyond Judea, 'the twelve tribes of the Dispersion' (James 1:1).",
+      "color": "#b8744a",
+      "overviewMapIds": [
+        "james-dispersion-of-the-twelve-tribes"
+      ],
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 46,
+          "y": 60,
+          "note": "James writes from the Jerusalem church."
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.2,
+          "x": 50,
+          "y": 30,
+          "note": "Believers in Syria, where the Jerusalem council's letter was read (Acts 15:22–31)."
+        },
+        {
+          "name": "Alexandria",
+          "lng": 29.918,
+          "lat": 31.2,
+          "x": 14,
+          "y": 66,
+          "note": "Jewish communities of Egypt."
+        }
+      ],
+      "path": [
+        [
+          35.234,
+          31.778
+        ],
+        [
+          35.6,
+          32.6
+        ],
+        [
+          36.16,
+          36.2
+        ],
+        [
+          34.0,
+          33.5
+        ],
+        [
+          29.918,
+          31.2
+        ]
+      ]
+    },
+    "james-dispersion-communities-east": {
+      "title": "Scattered Believers in the East and West",
+      "subtitle": "Jewish communities of Mesopotamia and Asia Minor were among those scattered abroad (Acts 2:9–11).",
+      "color": "#7a8b5a",
+      "overviewMapIds": [
+        "james-dispersion-of-the-twelve-tribes"
+      ],
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 46,
+          "y": 60,
+          "note": "The mother church in Jerusalem."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 86,
+          "y": 52,
+          "note": "Eastern Jewish Diaspora in Mesopotamia."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 22,
+          "y": 36,
+          "note": "Jewish community of Asia Minor."
+        }
+      ],
+      "path": [
+        [
+          35.234,
+          31.778
+        ],
+        [
+          39.0,
+          34.5
+        ],
+        [
+          44.42,
+          32.54
+        ]
+      ]
+    }
+  }
+}

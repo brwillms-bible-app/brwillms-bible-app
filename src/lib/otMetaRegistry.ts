@@ -73,6 +73,58 @@ import markCast from "@/data/cast/mark.json";
 import actsIndex from "@/data/books/acts.json";
 import actsCast from "@/data/cast/acts.json";
 
+import zephaniahIndex from "@/data/books/zephaniah.json";
+import zephaniahCast from "@/data/cast/zephaniah.json";
+import haggaiIndex from "@/data/books/haggai.json";
+import haggaiCast from "@/data/cast/haggai.json";
+import zechariahIndex from "@/data/books/zechariah.json";
+import zechariahCast from "@/data/cast/zechariah.json";
+import malachiIndex from "@/data/books/malachi.json";
+import malachiCast from "@/data/cast/malachi.json";
+import romansIndex from "@/data/books/romans.json";
+import romansCast from "@/data/cast/romans.json";
+import corinthians1Index from "@/data/books/1-corinthians.json";
+import corinthians1Cast from "@/data/cast/1-corinthians.json";
+import corinthians2Index from "@/data/books/2-corinthians.json";
+import corinthians2Cast from "@/data/cast/2-corinthians.json";
+import galatiansIndex from "@/data/books/galatians.json";
+import galatiansCast from "@/data/cast/galatians.json";
+import ephesiansIndex from "@/data/books/ephesians.json";
+import ephesiansCast from "@/data/cast/ephesians.json";
+import philippiansIndex from "@/data/books/philippians.json";
+import philippiansCast from "@/data/cast/philippians.json";
+import colossiansIndex from "@/data/books/colossians.json";
+import colossiansCast from "@/data/cast/colossians.json";
+import thessalonians1Index from "@/data/books/1-thessalonians.json";
+import thessalonians1Cast from "@/data/cast/1-thessalonians.json";
+import thessalonians2Index from "@/data/books/2-thessalonians.json";
+import thessalonians2Cast from "@/data/cast/2-thessalonians.json";
+import timothy1Index from "@/data/books/1-timothy.json";
+import timothy1Cast from "@/data/cast/1-timothy.json";
+import timothy2Index from "@/data/books/2-timothy.json";
+import timothy2Cast from "@/data/cast/2-timothy.json";
+import titusIndex from "@/data/books/titus.json";
+import titusCast from "@/data/cast/titus.json";
+import philemonIndex from "@/data/books/philemon.json";
+import philemonCast from "@/data/cast/philemon.json";
+import hebrewsIndex from "@/data/books/hebrews.json";
+import hebrewsCast from "@/data/cast/hebrews.json";
+import jamesIndex from "@/data/books/james.json";
+import jamesCast from "@/data/cast/james.json";
+import peter1Index from "@/data/books/1-peter.json";
+import peter1Cast from "@/data/cast/1-peter.json";
+import peter2Index from "@/data/books/2-peter.json";
+import peter2Cast from "@/data/cast/2-peter.json";
+import john1Index from "@/data/books/1-john.json";
+import john1Cast from "@/data/cast/1-john.json";
+import john2Index from "@/data/books/2-john.json";
+import john2Cast from "@/data/cast/2-john.json";
+import john3Index from "@/data/books/3-john.json";
+import john3Cast from "@/data/cast/3-john.json";
+import judeIndex from "@/data/books/jude.json";
+import judeCast from "@/data/cast/jude.json";
+import revelationIndex from "@/data/books/revelation.json";
+import revelationCast from "@/data/cast/revelation.json";
 export interface OtMetaEntry {
   slug: string;
   index: unknown;
@@ -117,6 +169,32 @@ const ALL: OtMetaEntry[] = [
   { slug: "matthew", index: matthewIndex, cast: matthewCast },
   { slug: "mark", index: markIndex, cast: markCast },
   { slug: "acts", index: actsIndex, cast: actsCast },
+  { slug: "zephaniah", index: zephaniahIndex, cast: zephaniahCast },
+  { slug: "haggai", index: haggaiIndex, cast: haggaiCast },
+  { slug: "zechariah", index: zechariahIndex, cast: zechariahCast },
+  { slug: "malachi", index: malachiIndex, cast: malachiCast },
+  { slug: "romans", index: romansIndex, cast: romansCast },
+  { slug: "1-corinthians", index: corinthians1Index, cast: corinthians1Cast },
+  { slug: "2-corinthians", index: corinthians2Index, cast: corinthians2Cast },
+  { slug: "galatians", index: galatiansIndex, cast: galatiansCast },
+  { slug: "ephesians", index: ephesiansIndex, cast: ephesiansCast },
+  { slug: "philippians", index: philippiansIndex, cast: philippiansCast },
+  { slug: "colossians", index: colossiansIndex, cast: colossiansCast },
+  { slug: "1-thessalonians", index: thessalonians1Index, cast: thessalonians1Cast },
+  { slug: "2-thessalonians", index: thessalonians2Index, cast: thessalonians2Cast },
+  { slug: "1-timothy", index: timothy1Index, cast: timothy1Cast },
+  { slug: "2-timothy", index: timothy2Index, cast: timothy2Cast },
+  { slug: "titus", index: titusIndex, cast: titusCast },
+  { slug: "philemon", index: philemonIndex, cast: philemonCast },
+  { slug: "hebrews", index: hebrewsIndex, cast: hebrewsCast },
+  { slug: "james", index: jamesIndex, cast: jamesCast },
+  { slug: "1-peter", index: peter1Index, cast: peter1Cast },
+  { slug: "2-peter", index: peter2Index, cast: peter2Cast },
+  { slug: "1-john", index: john1Index, cast: john1Cast },
+  { slug: "2-john", index: john2Index, cast: john2Cast },
+  { slug: "3-john", index: john3Index, cast: john3Cast },
+  { slug: "jude", index: judeIndex, cast: judeCast },
+  { slug: "revelation", index: revelationIndex, cast: revelationCast },
 ];
 
 export const OT_META_REGISTRY: OtMetaEntry[] = ALL.filter((b) => (b.index as { enabled?: boolean }).enabled === true);

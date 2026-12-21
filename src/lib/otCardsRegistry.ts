@@ -37,6 +37,32 @@ import matthewCards from "@/data/cards/matthew.json";
 import markCards from "@/data/cards/mark.json";
 import actsCards from "@/data/cards/acts.json";
 
+import zephaniahCards from "@/data/cards/zephaniah.json";
+import haggaiCards from "@/data/cards/haggai.json";
+import zechariahCards from "@/data/cards/zechariah.json";
+import malachiCards from "@/data/cards/malachi.json";
+import romansCards from "@/data/cards/romans.json";
+import corinthians1Cards from "@/data/cards/1-corinthians.json";
+import corinthians2Cards from "@/data/cards/2-corinthians.json";
+import galatiansCards from "@/data/cards/galatians.json";
+import ephesiansCards from "@/data/cards/ephesians.json";
+import philippiansCards from "@/data/cards/philippians.json";
+import colossiansCards from "@/data/cards/colossians.json";
+import thessalonians1Cards from "@/data/cards/1-thessalonians.json";
+import thessalonians2Cards from "@/data/cards/2-thessalonians.json";
+import timothy1Cards from "@/data/cards/1-timothy.json";
+import timothy2Cards from "@/data/cards/2-timothy.json";
+import titusCards from "@/data/cards/titus.json";
+import philemonCards from "@/data/cards/philemon.json";
+import hebrewsCards from "@/data/cards/hebrews.json";
+import jamesCards from "@/data/cards/james.json";
+import peter1Cards from "@/data/cards/1-peter.json";
+import peter2Cards from "@/data/cards/2-peter.json";
+import john1Cards from "@/data/cards/1-john.json";
+import john2Cards from "@/data/cards/2-john.json";
+import john3Cards from "@/data/cards/3-john.json";
+import judeCards from "@/data/cards/jude.json";
+import revelationCards from "@/data/cards/revelation.json";
 export interface OtCardsEntry {
   slug: string;
   cards: unknown;
@@ -80,6 +106,32 @@ const ALL: OtCardsEntry[] = [
   { slug: "matthew", cards: matthewCards },
   { slug: "mark", cards: markCards },
   { slug: "acts", cards: actsCards },
+  { slug: "zephaniah", cards: zephaniahCards },
+  { slug: "haggai", cards: haggaiCards },
+  { slug: "zechariah", cards: zechariahCards },
+  { slug: "malachi", cards: malachiCards },
+  { slug: "romans", cards: romansCards },
+  { slug: "1-corinthians", cards: corinthians1Cards },
+  { slug: "2-corinthians", cards: corinthians2Cards },
+  { slug: "galatians", cards: galatiansCards },
+  { slug: "ephesians", cards: ephesiansCards },
+  { slug: "philippians", cards: philippiansCards },
+  { slug: "colossians", cards: colossiansCards },
+  { slug: "1-thessalonians", cards: thessalonians1Cards },
+  { slug: "2-thessalonians", cards: thessalonians2Cards },
+  { slug: "1-timothy", cards: timothy1Cards },
+  { slug: "2-timothy", cards: timothy2Cards },
+  { slug: "titus", cards: titusCards },
+  { slug: "philemon", cards: philemonCards },
+  { slug: "hebrews", cards: hebrewsCards },
+  { slug: "james", cards: jamesCards },
+  { slug: "1-peter", cards: peter1Cards },
+  { slug: "2-peter", cards: peter2Cards },
+  { slug: "1-john", cards: john1Cards },
+  { slug: "2-john", cards: john2Cards },
+  { slug: "3-john", cards: john3Cards },
+  { slug: "jude", cards: judeCards },
+  { slug: "revelation", cards: revelationCards },
 ];
 
 export const OT_CARDS_REGISTRY: OtCardsEntry[] = ALL.filter((b) => OT_ENABLED_SLUGS.has(b.slug));

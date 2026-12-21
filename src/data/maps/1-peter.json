@@ -1,0 +1,340 @@
+{
+  "_note": "1 Peter geographic maps and travel routes (the five provinces of Asia Minor, Asia and Bithynia, Pontus and Cappadocia, Rome as Babylon).",
+  "maps": {
+    "1-peter-provinces-of-asia-minor": {
+      "title": "The Five Provinces of the Elect Exiles",
+      "context": "Peter addressed believers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, the Roman provinces of northern and central Asia Minor (1 Peter 1:1).",
+      "center": [
+        32.5,
+        39.8
+      ],
+      "zoom": 5.4,
+      "focusPlaces": [
+        "Pontus",
+        "Galatia",
+        "Asia"
+      ],
+      "places": [
+        {
+          "name": "Pontus",
+          "lng": 36.3,
+          "lat": 40.9,
+          "note": "Black Sea coastal region, joined with Bithynia as one Roman province; named first among the letter's readers (1:1).",
+          "x": 84,
+          "y": 16
+        },
+        {
+          "name": "Galatia",
+          "lng": 32.85,
+          "lat": 39.93,
+          "note": "Central Anatolian province around Ancyra, where churches received Peter's letter (1:1).",
+          "x": 59,
+          "y": 43
+        },
+        {
+          "name": "Cappadocia",
+          "lng": 35.5,
+          "lat": 38.7,
+          "note": "Eastern Anatolian highland province named among the readers (1:1).",
+          "x": 78,
+          "y": 78
+        },
+        {
+          "name": "Asia",
+          "lng": 27.0,
+          "lat": 38.5,
+          "note": "Western province centered on Ephesus, named among the readers (1:1).",
+          "x": 16,
+          "y": 84
+        },
+        {
+          "name": "Bithynia",
+          "lng": 29.92,
+          "lat": 40.77,
+          "note": "Northwestern province on the Black Sea and Propontis, joined with Pontus; where Pliny later reported Christians (1:1).",
+          "x": 37,
+          "y": 20
+        }
+      ]
+    },
+    "1-peter-asia-and-bithynia": {
+      "title": "Asia & Bithynia: Churches in the Western Provinces",
+      "context": "The provinces of Asia and Bithynia held busy cities such as Ephesus, Smyrna, Nicomedia, and Nicaea, where house churches lived among Greek and Roman neighbors.",
+      "center": [
+        28.6,
+        39.4
+      ],
+      "zoom": 6.2,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Nicomedia"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "note": "Capital and great port of the province of Asia, home to a large Christian community (Acts 19).",
+          "x": 20,
+          "y": 84
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.14,
+          "lat": 38.42,
+          "note": "Port city on the Aegean coast of Asia, later addressed in Revelation 2:8–11.",
+          "x": 16,
+          "y": 73
+        },
+        {
+          "name": "Nicomedia",
+          "lng": 29.92,
+          "lat": 40.77,
+          "note": "Capital of Bithynia, where Pliny the Younger later served as governor.",
+          "x": 65,
+          "y": 19
+        },
+        {
+          "name": "Nicaea",
+          "lng": 29.72,
+          "lat": 40.43,
+          "note": "City of Bithynia on Lake Ascania.",
+          "x": 61,
+          "y": 27
+        },
+        {
+          "name": "Bithynia",
+          "lng": 31.0,
+          "lat": 40.9,
+          "note": "Province named among the letter's readers (1:1).",
+          "x": 84,
+          "y": 16
+        }
+      ]
+    },
+    "1-peter-pontus-and-cappadocia": {
+      "title": "Pontus & Cappadocia: The Northern and Eastern Highlands",
+      "context": "Pontus along the Black Sea and Cappadocia in the eastern highlands were among the regions whose believers Peter calls elect exiles (1 Peter 1:1).",
+      "center": [
+        35.6,
+        39.8
+      ],
+      "zoom": 6.0,
+      "focusPlaces": [
+        "Pontus",
+        "Cappadocia",
+        "Caesarea Mazaca"
+      ],
+      "places": [
+        {
+          "name": "Pontus",
+          "lng": 37.6,
+          "lat": 40.6,
+          "note": "Black Sea coastal region named first in 1:1.",
+          "x": 84,
+          "y": 42
+        },
+        {
+          "name": "Sinope",
+          "lng": 35.15,
+          "lat": 42.02,
+          "note": "Greek port city on the Black Sea coast of Pontus.",
+          "x": 28,
+          "y": 16
+        },
+        {
+          "name": "Amisus",
+          "lng": 36.33,
+          "lat": 41.29,
+          "note": "Port city of Pontus on the Black Sea.",
+          "x": 55,
+          "y": 29
+        },
+        {
+          "name": "Cappadocia",
+          "lng": 34.6,
+          "lat": 38.3,
+          "note": "Highland province of eastern Asia Minor named in 1:1.",
+          "x": 16,
+          "y": 84
+        },
+        {
+          "name": "Caesarea Mazaca",
+          "lng": 35.49,
+          "lat": 38.72,
+          "note": "Chief city of Cappadocia at the foot of Mount Argaeus.",
+          "x": 36,
+          "y": 76
+        }
+      ]
+    },
+    "1-peter-rome-babylon": {
+      "title": "Rome, the 'Babylon' of Peter's Greetings",
+      "context": "Peter sends greetings from 'the church in Babylon' (1 Peter 5:13). Early Christian writers understood Babylon as a symbolic name for Rome, where tradition places Peter's later ministry.",
+      "center": [
+        12.6,
+        41.9
+      ],
+      "zoom": 9.5,
+      "focusPlaces": [
+        "Rome",
+        "Ostia"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.903,
+          "note": "Capital of the empire, widely understood as the 'Babylon' from which Peter sent greetings (5:13).",
+          "x": 84,
+          "y": 17
+        },
+        {
+          "name": "Ostia",
+          "lng": 12.29,
+          "lat": 41.755,
+          "note": "Rome's harbor town at the mouth of the Tiber, gateway for travelers and letters.",
+          "x": 16,
+          "y": 84
+        },
+        {
+          "name": "Vatican Hill",
+          "lng": 12.4,
+          "lat": 41.905,
+          "note": "Site across the Tiber near Nero's circus, linked by early tradition with Peter's martyrdom.",
+          "x": 52,
+          "y": 16
+        }
+      ]
+    }
+  },
+  "routes": {
+    "1-peter-letter-carried-by-silvanus": {
+      "title": "The Letter Carried to the Provinces",
+      "subtitle": "From Rome to the Elect Exiles of Asia Minor",
+      "reference": "1 Peter 1:1; 5:12",
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.903,
+          "note": "Capital of the empire, widely understood as the 'Babylon' from which Peter sent greetings (5:13).",
+          "x": 14,
+          "y": 16
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.91,
+          "note": "Port city on the sea route east from Italy toward Asia Minor.",
+          "x": 45,
+          "y": 84
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "note": "Gateway port of the province of Asia, where the letter could begin its circuit.",
+          "x": 59,
+          "y": 83
+        },
+        {
+          "name": "Bithynia",
+          "lng": 29.92,
+          "lat": 40.77,
+          "note": "Northwestern province of the letter's readers (1:1).",
+          "x": 67,
+          "y": 35
+        },
+        {
+          "name": "Pontus",
+          "lng": 36.3,
+          "lat": 40.9,
+          "note": "Black Sea region named first among the readers (1:1).",
+          "x": 86,
+          "y": 33
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.903
+        ],
+        [
+          22.88,
+          37.91
+        ],
+        [
+          27.34,
+          37.94
+        ],
+        [
+          29.92,
+          40.77
+        ],
+        [
+          36.3,
+          40.9
+        ]
+      ]
+    },
+    "1-peter-from-galilee-to-rome": {
+      "title": "From Galilee to Rome",
+      "subtitle": "Peter's Journey from Fisherman to Witness in Babylon",
+      "reference": "1 Peter 5:1, 13",
+      "stops": [
+        {
+          "name": "Sea of Galilee",
+          "lng": 35.58,
+          "lat": 32.82,
+          "note": "Where Jesus called Peter, a fisherman, to follow Him (Matthew 4:18–20).",
+          "x": 84,
+          "y": 77
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "note": "Where Peter witnessed Christ's sufferings and preached at Pentecost (Acts 2).",
+          "x": 83,
+          "y": 84
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.2,
+          "note": "Syrian city where Peter spent time among Jewish and Gentile believers (Galatians 2:11).",
+          "x": 86,
+          "y": 54
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.903,
+          "note": "Capital of the empire, widely understood as the 'Babylon' from which Peter sent greetings (5:13).",
+          "x": 14,
+          "y": 16
+        }
+      ],
+      "path": [
+        [
+          35.58,
+          32.82
+        ],
+        [
+          35.23,
+          31.78
+        ],
+        [
+          36.16,
+          36.2
+        ],
+        [
+          12.496,
+          41.903
+        ]
+      ]
+    }
+  }
+}

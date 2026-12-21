@@ -74,6 +74,58 @@ import markMaps from "@/data/maps/mark.json";
 import actsScenes from "@/data/ot-scenes/acts.json";
 import actsMaps from "@/data/maps/acts.json";
 
+import zephaniahScenes from "@/data/ot-scenes/zephaniah.json";
+import zephaniahMaps from "@/data/maps/zephaniah.json";
+import haggaiScenes from "@/data/ot-scenes/haggai.json";
+import haggaiMaps from "@/data/maps/haggai.json";
+import zechariahScenes from "@/data/ot-scenes/zechariah.json";
+import zechariahMaps from "@/data/maps/zechariah.json";
+import malachiScenes from "@/data/ot-scenes/malachi.json";
+import malachiMaps from "@/data/maps/malachi.json";
+import romansScenes from "@/data/ot-scenes/romans.json";
+import romansMaps from "@/data/maps/romans.json";
+import corinthians1Scenes from "@/data/ot-scenes/1-corinthians.json";
+import corinthians1Maps from "@/data/maps/1-corinthians.json";
+import corinthians2Scenes from "@/data/ot-scenes/2-corinthians.json";
+import corinthians2Maps from "@/data/maps/2-corinthians.json";
+import galatiansScenes from "@/data/ot-scenes/galatians.json";
+import galatiansMaps from "@/data/maps/galatians.json";
+import ephesiansScenes from "@/data/ot-scenes/ephesians.json";
+import ephesiansMaps from "@/data/maps/ephesians.json";
+import philippiansScenes from "@/data/ot-scenes/philippians.json";
+import philippiansMaps from "@/data/maps/philippians.json";
+import colossiansScenes from "@/data/ot-scenes/colossians.json";
+import colossiansMaps from "@/data/maps/colossians.json";
+import thessalonians1Scenes from "@/data/ot-scenes/1-thessalonians.json";
+import thessalonians1Maps from "@/data/maps/1-thessalonians.json";
+import thessalonians2Scenes from "@/data/ot-scenes/2-thessalonians.json";
+import thessalonians2Maps from "@/data/maps/2-thessalonians.json";
+import timothy1Scenes from "@/data/ot-scenes/1-timothy.json";
+import timothy1Maps from "@/data/maps/1-timothy.json";
+import timothy2Scenes from "@/data/ot-scenes/2-timothy.json";
+import timothy2Maps from "@/data/maps/2-timothy.json";
+import titusScenes from "@/data/ot-scenes/titus.json";
+import titusMaps from "@/data/maps/titus.json";
+import philemonScenes from "@/data/ot-scenes/philemon.json";
+import philemonMaps from "@/data/maps/philemon.json";
+import hebrewsScenes from "@/data/ot-scenes/hebrews.json";
+import hebrewsMaps from "@/data/maps/hebrews.json";
+import jamesScenes from "@/data/ot-scenes/james.json";
+import jamesMaps from "@/data/maps/james.json";
+import peter1Scenes from "@/data/ot-scenes/1-peter.json";
+import peter1Maps from "@/data/maps/1-peter.json";
+import peter2Scenes from "@/data/ot-scenes/2-peter.json";
+import peter2Maps from "@/data/maps/2-peter.json";
+import john1Scenes from "@/data/ot-scenes/1-john.json";
+import john1Maps from "@/data/maps/1-john.json";
+import john2Scenes from "@/data/ot-scenes/2-john.json";
+import john2Maps from "@/data/maps/2-john.json";
+import john3Scenes from "@/data/ot-scenes/3-john.json";
+import john3Maps from "@/data/maps/3-john.json";
+import judeScenes from "@/data/ot-scenes/jude.json";
+import judeMaps from "@/data/maps/jude.json";
+import revelationScenes from "@/data/ot-scenes/revelation.json";
+import revelationMaps from "@/data/maps/revelation.json";
 export interface OtContentEntry {
   slug: string;
   scenes: unknown;
@@ -118,6 +170,32 @@ const ALL: OtContentEntry[] = [
   { slug: "matthew", scenes: matthewScenes, maps: matthewMaps },
   { slug: "mark", scenes: markScenes, maps: markMaps },
   { slug: "acts", scenes: actsScenes, maps: actsMaps },
+  { slug: "zephaniah", scenes: zephaniahScenes, maps: zephaniahMaps },
+  { slug: "haggai", scenes: haggaiScenes, maps: haggaiMaps },
+  { slug: "zechariah", scenes: zechariahScenes, maps: zechariahMaps },
+  { slug: "malachi", scenes: malachiScenes, maps: malachiMaps },
+  { slug: "romans", scenes: romansScenes, maps: romansMaps },
+  { slug: "1-corinthians", scenes: corinthians1Scenes, maps: corinthians1Maps },
+  { slug: "2-corinthians", scenes: corinthians2Scenes, maps: corinthians2Maps },
+  { slug: "galatians", scenes: galatiansScenes, maps: galatiansMaps },
+  { slug: "ephesians", scenes: ephesiansScenes, maps: ephesiansMaps },
+  { slug: "philippians", scenes: philippiansScenes, maps: philippiansMaps },
+  { slug: "colossians", scenes: colossiansScenes, maps: colossiansMaps },
+  { slug: "1-thessalonians", scenes: thessalonians1Scenes, maps: thessalonians1Maps },
+  { slug: "2-thessalonians", scenes: thessalonians2Scenes, maps: thessalonians2Maps },
+  { slug: "1-timothy", scenes: timothy1Scenes, maps: timothy1Maps },
+  { slug: "2-timothy", scenes: timothy2Scenes, maps: timothy2Maps },
+  { slug: "titus", scenes: titusScenes, maps: titusMaps },
+  { slug: "philemon", scenes: philemonScenes, maps: philemonMaps },
+  { slug: "hebrews", scenes: hebrewsScenes, maps: hebrewsMaps },
+  { slug: "james", scenes: jamesScenes, maps: jamesMaps },
+  { slug: "1-peter", scenes: peter1Scenes, maps: peter1Maps },
+  { slug: "2-peter", scenes: peter2Scenes, maps: peter2Maps },
+  { slug: "1-john", scenes: john1Scenes, maps: john1Maps },
+  { slug: "2-john", scenes: john2Scenes, maps: john2Maps },
+  { slug: "3-john", scenes: john3Scenes, maps: john3Maps },
+  { slug: "jude", scenes: judeScenes, maps: judeMaps },
+  { slug: "revelation", scenes: revelationScenes, maps: revelationMaps },
 ];
 
 export const OT_CONTENT_REGISTRY: OtContentEntry[] = ALL.filter((b) => OT_ENABLED_SLUGS.has(b.slug));

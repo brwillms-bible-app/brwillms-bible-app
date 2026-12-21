@@ -1,0 +1,233 @@
+{
+  "_note": "2 Thessalonians book index (non-audio Definition of Done, Dec 20, 2026). Hidden (enabled: false, textOnly: true) until audio is recorded.",
+  "id": "2-thessalonians",
+  "slug": "2-thessalonians",
+  "name": "2 Thessalonians",
+  "subtitle": "Persevering Faith, the Day of the Lord & Quiet, Faithful Work",
+  "introKey": "2 Thessalonians",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/2-thessalonians.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (AD 51–52)",
+  "overviewMapIds": [
+    "2-thessalonians-thessalonica-and-thermaic-gulf",
+    "2-thessalonians-corinth-to-thessalonica-aegean",
+    "2-thessalonians-jerusalem-temple-of-god",
+    "2-thessalonians-corinth-and-the-isthmus",
+    "2-thessalonians-thessalonica-agora-and-harbor"
+  ],
+  "overviewRouteIds": [
+    "2-thessalonians-second-letter-corinth-to-thessalonica",
+    "2-thessalonians-via-egnatia-to-thessalonica"
+  ],
+  "mapId": "2-thessalonians-thessalonica-and-thermaic-gulf",
+  "featuredSceneId": "2-thessalonians-stand-firm-in-the-truth",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "2 Thessalonians, Persevering Faith & the Day of the Lord",
+    "tagline": "Steady hope for believers shaken by persecution and alarming claims.",
+    "why": "Paul encourages a persecuted church to keep growing in faith and love, calms fears that the Day of the Lord has already come, and calls believers to quiet, diligent work.",
+    "who": [
+      "Paul the Apostle",
+      "Silvanus (Silas)",
+      "Timothy",
+      "The Thessalonian Believers"
+    ],
+    "where": [
+      "Thessalonica",
+      "Corinth",
+      "Jerusalem"
+    ],
+    "what": "A follow-up letter thanking God for the Thessalonians’ growing faith, promising relief when the Lord Jesus is revealed, correcting confusion about the Day of the Lord, and urging idle believers to work quietly and earn their own living.",
+    "when": "Around AD 51–52, written by Paul, Silvanus, and Timothy from Corinth, probably only months after 1 Thessalonians.",
+    "journey": "From thanksgiving for persevering faith under persecution, through clarity about the Day of the Lord and standing firm in the truth, to prayer, faithful daily work, and the peace of the Lord.",
+    "keyVerse": {
+      "ref": "2 Thessalonians 3:3",
+      "text": "But the Lord is faithful, and He will strengthen you and guard you from the evil one."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "The apostle Paul, joined in the opening greeting by Silvanus (Silas) and Timothy (2 Thessalonians 1:1), writing to the church in Thessalonica.",
+    "written": "Around AD 51–52 from Corinth during Paul’s second missionary journey, probably only months after 1 Thessalonians (compare Acts 18:1–11).",
+    "summary": "Not long after his first letter, Paul writes again to the believers in Thessalonica, whose faith is “growing more and more” and whose love for one another is increasing even as they endure persecution and affliction (1:3–4). He assures them that their suffering is clear evidence of God’s righteous judgment: God will repay those who afflict them and grant relief to the oppressed when the Lord Jesus is revealed from heaven (1:5–10), and he prays that God will count them worthy of His calling (1:11–12). Some believers had become alarmed by a claim—perhaps by a spirit, a message, or a letter seeming to come from Paul—that the Day of the Lord had already come (2:1–2). Paul answers that the day will not come until the rebellion occurs and the man of lawlessness is revealed, and that the Lord Jesus will slay the lawless one “with the breath of His mouth” (2:3–12). So he gives thanks that God chose and called them, and urges them to “stand firm and cling to the traditions” they were taught (2:13–15), praying that Christ would encourage and strengthen them (2:16–17). In chapter 3 Paul asks for prayer that the word of the Lord may spread quickly, promises that “the Lord is faithful” to strengthen and guard them (3:1–5), and commands the church to keep away from brothers leading undisciplined lives. Recalling how he and his companions worked night and day so as not to be a burden, he repeats the rule, “If anyone is unwilling to work, he shall not eat” (3:6–12), urges the faithful not to grow weary in well-doing, and tells them to admonish the disobedient as a brother, not an enemy (3:13–15). He closes with a blessing of peace and a greeting written in his own hand, his mark in every letter (3:16–18).",
+    "themes": [
+      "Growing faith and increasing love amid persecution (1:3–4)",
+      "God’s righteous judgment and relief when the Lord Jesus is revealed (1:5–10)",
+      "The Day of the Lord has not already come; the man of lawlessness and the restrainer (2:1–12)",
+      "Chosen and called: stand firm and hold to the apostles’ teaching (2:13–17)",
+      "Quiet, diligent work and not growing weary in well-doing (3:6–15)",
+      "The Lord of peace and Paul’s authenticating signature (3:16–18)"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "2-thessalonians-persevering-faith-and-hope-of-relief",
+      "title": "Persevering Faith & Relief at the Lord’s Revealing",
+      "reference": "2 Thessalonians 1:1-1:12",
+      "canonicalRef": "2TH.1.1-2TH.1.12",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "silvanus",
+        "timothy",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/2-thessalonians/2-thessalonians-persevering-faith-and-hope-of-relief.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-thessalonians-thessalonica-and-thermaic-gulf",
+      "places": [
+        "Thessalonica",
+        "Macedonia"
+      ]
+    },
+    {
+      "id": "2-thessalonians-the-day-of-the-lord-and-the-man-of-lawlessness",
+      "title": "The Day of the Lord & the Man of Lawlessness",
+      "reference": "2 Thessalonians 2:1-2:12",
+      "canonicalRef": "2TH.2.1-2TH.2.12",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/2-thessalonians/2-thessalonians-the-day-of-the-lord-and-the-man-of-lawlessness.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "2-thessalonians-jerusalem-temple-of-god",
+      "places": [
+        "Jerusalem",
+        "Thessalonica"
+      ]
+    },
+    {
+      "id": "2-thessalonians-stand-firm-in-the-truth",
+      "title": "Chosen, Called & Standing Firm",
+      "reference": "2 Thessalonians 2:13-2:17",
+      "canonicalRef": "2TH.2.13-2TH.2.17",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "silvanus",
+        "timothy",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/2-thessalonians/2-thessalonians-stand-firm-in-the-truth.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-thessalonians-corinth-to-thessalonica-aegean",
+      "places": [
+        "Corinth",
+        "Thessalonica"
+      ]
+    },
+    {
+      "id": "2-thessalonians-pray-for-us-the-lord-is-faithful",
+      "title": "Pray for Us: The Lord Is Faithful",
+      "reference": "2 Thessalonians 3:1-3:5",
+      "canonicalRef": "2TH.3.1-2TH.3.5",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "silvanus",
+        "timothy"
+      ],
+      "thumbnail": "/art/2-thessalonians/2-thessalonians-pray-for-us-the-lord-is-faithful.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "2-thessalonians-corinth-and-the-isthmus",
+      "places": [
+        "Corinth",
+        "Isthmus",
+        "Lechaion"
+      ]
+    },
+    {
+      "id": "2-thessalonians-working-quietly-and-not-growing-weary",
+      "title": "Working Quietly & Not Growing Weary",
+      "reference": "2 Thessalonians 3:6-3:15",
+      "canonicalRef": "2TH.3.6-2TH.3.15",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/2-thessalonians/2-thessalonians-working-quietly-and-not-growing-weary.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-thessalonians-thessalonica-agora-and-harbor",
+      "places": [
+        "Thessalonica",
+        "Agora",
+        "Harbor"
+      ]
+    },
+    {
+      "id": "2-thessalonians-the-lord-of-peace-and-pauls-own-hand",
+      "title": "The Lord of Peace & Paul’s Own Hand",
+      "reference": "2 Thessalonians 3:16-3:18",
+      "canonicalRef": "2TH.3.16-2TH.3.18",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/2-thessalonians/2-thessalonians-the-lord-of-peace-and-pauls-own-hand.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "2-thessalonians-corinth-to-thessalonica-aegean",
+      "places": [
+        "Corinth",
+        "Thessalonica"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-2-thessalonians-persevering-faith",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul thanks God that the Thessalonians’ faith is “growing more and more” even “in the face of all the persecution and affliction” they are enduring (1:3–4). How can hardship become a place where faith and love grow?"
+    },
+    {
+      "id": "book-2-thessalonians-not-alarmed",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul asks the Thessalonians “not to be easily disconcerted or alarmed” by claims that the Day of the Lord had already come (2:1–2). What helps you stay steady and discerning when frightening or confusing spiritual claims spread?"
+    },
+    {
+      "id": "book-2-thessalonians-stand-firm",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul urges, “Therefore, brothers, stand firm and cling to the traditions we taught you” (2:15). Which truths about Christ do you most need to hold onto right now?"
+    },
+    {
+      "id": "book-2-thessalonians-quiet-work",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul commands idle believers “to begin working quietly to earn their own living” and tells the faithful, “do not grow weary in well-doing” (3:12–13). How does faithful, quiet daily work serve others and honor Christ?"
+    },
+    {
+      "id": "book-2-thessalonians-brother-not-enemy",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Even when correcting a disobedient brother, Paul says, “do not regard him as an enemy, but admonish him as a brother” (3:15). How can correction be firm and still loving?"
+    }
+  ]
+}

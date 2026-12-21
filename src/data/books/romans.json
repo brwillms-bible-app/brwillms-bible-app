@@ -1,0 +1,505 @@
+{
+  "_note": "Romans non-audio Definition of Done (Dec 20, 2026). Hidden (enabled: false, textOnly: true) until audio is recorded.",
+  "id": "romans",
+  "slug": "romans",
+  "name": "Romans",
+  "subtitle": "The Gospel of God's Righteousness",
+  "introKey": "Romans",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/romans.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church",
+  "mapId": "romans-corinth-to-rome",
+  "overviewMapIds": [
+    "romans-corinth-to-rome",
+    "romans-rome-house-churches",
+    "romans-jerusalem-to-illyricum",
+    "romans-mission-to-spain"
+  ],
+  "overviewRouteIds": [
+    "romans-phoebe-voyage-to-rome",
+    "romans-pauls-mission-horizon"
+  ],
+  "featuredSceneId": "romans-nothing-can-separate-us",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Paul the Apostle, dictated to his scribe Tertius in Corinth (Romans 1:1; 16:22)",
+    "written": "Around AD 57, during Paul's three-month winter stay in Corinth before carrying the collection to Jerusalem",
+    "focus": "Writing to house churches in Rome that he has never yet visited, Paul unfolds his fullest explanation of the gospel—how God makes both Jews and Gentiles right with Himself by faith in Christ, sets them free by the Spirit, remains faithful to Israel, and calls them to live together as a living sacrifice of love.",
+    "objectives": [
+      "The gospel is the power of God for salvation to everyone who believes—first to the Jew, then to the Greek (Romans 1:16).",
+      "All have sinned, yet God justifies freely by His grace through Christ, giving believers peace with God and life in the Spirit (Romans 3:23–24; 5:1; 8:1).",
+      "Nothing in all creation can separate believers from the love of God in Christ Jesus (Romans 8:38–39).",
+      "God's mercy transforms everyday life into a living sacrifice—humble service, overcoming evil with good, and welcoming one another in love (Romans 12:1, 21; 14:1)."
+    ],
+    "color": "#5b8fa8",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "Romans, The Gospel of God's Righteousness",
+    "tagline": "Paul's landmark letter to Rome unfolding grace, life in the Spirit, and love that unites every nation.",
+    "why": "Romans gives the clearest map of the Christian gospel—explaining why every person needs grace, how faith brings peace with God, and how love heals divisions.",
+    "who": [
+      "Paul the Apostle",
+      "Phoebe of Cenchreae",
+      "Tertius the Scribe",
+      "Priscilla & Aquila",
+      "The Believers in Rome"
+    ],
+    "where": [
+      "Corinth",
+      "Cenchreae",
+      "Rome",
+      "Jerusalem",
+      "Spain"
+    ],
+    "what": "Dictated by Paul to Tertius in Corinth and entrusted to Phoebe of Cenchreae, this letter lays out humanity's need for grace, justification by faith, freedom in the Spirit, God's faithful mercy toward Israel and the nations, and practical love across divided house churches in Rome.",
+    "when": "Around AD 57, as Paul prepared to carry a relief gift to Jerusalem and hoped to visit Rome on his way to Spain.",
+    "keyVerse": {
+      "ref": "Romans 1:16",
+      "text": "I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek."
+    },
+    "journey": "From humanity's need for grace and Abraham's faith, through peace with God and unbreakable love in Romans 8, to God's mercy for Israel and the nations, a living sacrifice in chapter 12, and Phoebe carrying the letter to Rome."
+  },
+  "timelineSections": [
+    {
+      "id": "gospel-and-faith",
+      "label": "Gospel & Faith",
+      "fromSceneId": "romans-not-ashamed-of-the-gospel"
+    },
+    {
+      "id": "peace-and-new-life",
+      "label": "Peace & New Life",
+      "fromSceneId": "romans-peace-with-god"
+    },
+    {
+      "id": "life-in-the-spirit",
+      "label": "Life in the Spirit",
+      "fromSceneId": "romans-nothing-can-separate-us"
+    },
+    {
+      "id": "israel-and-mercy",
+      "label": "Israel & Mercy",
+      "fromSceneId": "romans-gods-sovereign-mercy"
+    },
+    {
+      "id": "living-sacrifice",
+      "label": "Living Sacrifice",
+      "fromSceneId": "romans-a-living-sacrifice"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "romans-not-ashamed-of-the-gospel",
+      "title": "Not Ashamed of the Gospel",
+      "reference": "Romans 1:1-32",
+      "canonicalRef": "ROM.1.1-ROM.1.32",
+      "order": 1,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-not-ashamed-of-the-gospel.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-corinth-to-rome",
+      "places": [
+        "Corinth",
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-gods-impartial-judgment",
+      "title": "God's Impartial Judgment & the Circumcised Heart",
+      "reference": "Romans 2:1-29",
+      "canonicalRef": "ROM.2.1-ROM.2.29",
+      "order": 2,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-gods-impartial-judgment.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-justified-freely-by-grace",
+      "title": "All Have Sinned & Justified Freely by Grace",
+      "reference": "Romans 3:1-31",
+      "canonicalRef": "ROM.3.1-ROM.3.31",
+      "order": 3,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-justified-freely-by-grace.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "romans-abraham-believed-god",
+      "title": "Abraham Believed God: Righteousness by Faith",
+      "reference": "Romans 4:1-25",
+      "canonicalRef": "ROM.4.1-ROM.4.25",
+      "order": 4,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-abraham-believed-god.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-jerusalem-to-illyricum",
+      "places": [
+        "Jerusalem",
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-peace-with-god",
+      "title": "Peace with God & Adam vs. Christ",
+      "reference": "Romans 5:1-21",
+      "canonicalRef": "ROM.5.1-ROM.5.21",
+      "order": 5,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-peace-with-god.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "romans-dead-to-sin-alive-in-christ",
+      "title": "Dead to Sin, Alive in Christ",
+      "reference": "Romans 6:1-23",
+      "canonicalRef": "ROM.6.1-ROM.6.23",
+      "order": 6,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-dead-to-sin-alive-in-christ.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-the-struggle-within",
+      "title": "The Struggle Within & Deliverance in Christ",
+      "reference": "Romans 7:1-25",
+      "canonicalRef": "ROM.7.1-ROM.7.25",
+      "order": 7,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-the-struggle-within.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-nothing-can-separate-us",
+      "title": "Life in the Spirit & Nothing Can Separate Us",
+      "reference": "Romans 8:1-39",
+      "canonicalRef": "ROM.8.1-ROM.8.39",
+      "order": 8,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-nothing-can-separate-us.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-corinth-to-rome",
+      "places": [
+        "Corinth",
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-gods-sovereign-mercy",
+      "title": "God's Sovereign Mercy & the Potter's Clay",
+      "reference": "Romans 9:1-33",
+      "canonicalRef": "ROM.9.1-ROM.9.33",
+      "order": 9,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-gods-sovereign-mercy.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-jerusalem-to-illyricum",
+      "places": [
+        "Jerusalem",
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-confess-and-beautiful-feet",
+      "title": "Confess with Your Mouth & Beautiful Feet",
+      "reference": "Romans 10:1-21",
+      "canonicalRef": "ROM.10.1-ROM.10.21",
+      "order": 10,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-confess-and-beautiful-feet.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-jerusalem-to-illyricum",
+      "places": [
+        "Jerusalem",
+        "Corinth",
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-the-grafted-olive-tree",
+      "title": "The Grafted Olive Tree & Doxology",
+      "reference": "Romans 11:1-36",
+      "canonicalRef": "ROM.11.1-ROM.11.36",
+      "order": 11,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-the-grafted-olive-tree.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-jerusalem-to-illyricum",
+      "places": [
+        "Jerusalem",
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-a-living-sacrifice",
+      "title": "A Living Sacrifice & Overcoming Evil with Good",
+      "reference": "Romans 12:1-21",
+      "canonicalRef": "ROM.12.1-ROM.12.21",
+      "order": 12,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome",
+        "priscilla-and-aquila"
+      ],
+      "thumbnail": "/art/romans/romans-a-living-sacrifice.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-love-fulfills-the-law",
+      "title": "Love Fulfills the Law: Wake Up, Day Is Near",
+      "reference": "Romans 13:1-14",
+      "canonicalRef": "ROM.13.1-ROM.13.14",
+      "order": 13,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-love-fulfills-the-law.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-welcoming-the-weak-in-faith",
+      "title": "Welcoming the Weak in Faith",
+      "reference": "Romans 14:1-23",
+      "canonicalRef": "ROM.14.1-ROM.14.23",
+      "order": 14,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome",
+        "priscilla-and-aquila"
+      ],
+      "thumbnail": "/art/romans/romans-welcoming-the-weak-in-faith.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-rome-house-churches",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "romans-hope-for-the-nations",
+      "title": "Hope for the Nations & Plans for Spain",
+      "reference": "Romans 15:1-33",
+      "canonicalRef": "ROM.15.1-ROM.15.33",
+      "order": 15,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-hope-for-the-nations.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-mission-to-spain",
+      "places": [
+        "Jerusalem",
+        "Illyricum",
+        "Corinth",
+        "Rome",
+        "Spain"
+      ]
+    },
+    {
+      "id": "romans-phoebe-and-greetings-in-rome",
+      "title": "Phoebe Carries the Letter & Greetings in Rome",
+      "reference": "Romans 16:1-27",
+      "canonicalRef": "ROM.16.1-ROM.16.27",
+      "order": 16,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "phoebe-of-cenchreae",
+        "tertius-the-scribe",
+        "priscilla-and-aquila",
+        "believers-in-rome"
+      ],
+      "thumbnail": "/art/romans/romans-phoebe-and-greetings-in-rome.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "romans-corinth-to-rome",
+      "places": [
+        "Corinth",
+        "Cenchreae",
+        "Rome"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-romans-not-ashamed",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul opens by saying he is 'not ashamed of the gospel, because it is the power of God for salvation to everyone who believes' (1:16). What makes the good news feel easy—or difficult—to speak about openly today?"
+    },
+    {
+      "id": "book-romans-while-still-sinners",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Romans 5:8 says 'While we were still sinners, Christ died for us.' How does knowing God's love came before we cleaned up our lives change the way you approach Him?"
+    },
+    {
+      "id": "book-romans-nothing-can-separate",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Romans 8:38–39, Paul lists death, life, the present, and the future and declares nothing can separate us from God's love. Which of those fears feels loudest in your life right now?"
+    },
+    {
+      "id": "book-romans-living-sacrifice",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In chapter 12, Paul urges believers to offer their bodies as 'living sacrifices' and to 'overcome evil with good' (12:1, 21). What does overcoming evil with good look like in a concrete relationship this week?"
+    },
+    {
+      "id": "book-romans-welcoming-one-another",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Romans 14–15 calls strong and weak believers to welcome one another without quarreling over disputable matters. How can a community keep unity around Christ when members disagree on secondary convictions?"
+    }
+  ],
+  "media": [
+    {
+      "id": "romans-map-corinth-to-rome",
+      "kind": "map",
+      "title": "From Corinth & Cenchreae to Rome",
+      "blurb": "Paul dictated Romans in Corinth and entrusted it to Phoebe, a servant of the church at its eastern harbor Cenchreae, to carry across the Mediterranean to Rome.",
+      "mapId": "romans-corinth-to-rome",
+      "routeIds": [
+        "romans-phoebe-voyage-to-rome"
+      ]
+    },
+    {
+      "id": "romans-map-rome-house-churches",
+      "kind": "map",
+      "title": "House Churches Across First-Century Rome",
+      "blurb": "Believers in Rome met in modest home gatherings across districts like Trastevere and along the Appian Way, including the church meeting in Prisca and Aquila's house.",
+      "mapId": "romans-rome-house-churches"
+    },
+    {
+      "id": "romans-map-jerusalem-to-illyricum",
+      "kind": "map",
+      "title": "From Jerusalem Around to Illyricum",
+      "blurb": "Paul tells Rome he has fully proclaimed the gospel in a great arc from Jerusalem across Asia Minor and Greece all the way to Illyricum on the Adriatic coast.",
+      "mapId": "romans-jerusalem-to-illyricum"
+    },
+    {
+      "id": "romans-map-mission-to-spain",
+      "kind": "map",
+      "title": "Jerusalem Relief & the Horizon of Spain",
+      "blurb": "Paul's travel plan in Romans 15: first deliver the Gentile churches' gift to the poor saints in Jerusalem, then visit Rome, and be sent onward to Spain.",
+      "mapId": "romans-mission-to-spain",
+      "routeIds": [
+        "romans-pauls-mission-horizon"
+      ]
+    }
+  ]
+}

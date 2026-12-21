@@ -1,0 +1,1047 @@
+{
+  "_note": "Verbatim BSB quiz and chapter checkpoints for James (15 main questions + 5 chapter checkpoints = 40 questions), tagged with canonical Nave's Topical Bible slugs.",
+  "book": "James",
+  "slug": "james",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-james.json",
+  "questions": [
+    {
+      "id": "james-q01",
+      "chapter": 1,
+      "question": "To whom does James address his letter?",
+      "options": [
+        "The twelve tribes of the Dispersion",
+        "The church in Rome",
+        "The elders of Ephesus"
+      ],
+      "answer": 0,
+      "reference": "James 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "To the twelve tribes of the Dispersion: Greetings."
+      },
+      "why": "James 1:1 addresses the letter to the twelve tribes of the Dispersion.",
+      "topics": [
+        "james",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "james-q02",
+      "chapter": 1,
+      "question": "What does the testing of faith develop?",
+      "options": [
+        "Perseverance",
+        "Wealth",
+        "Fame"
+      ],
+      "answer": 0,
+      "reference": "James 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "the testing of your faith develops perseverance."
+      },
+      "why": "James 1:3 says the testing of faith develops perseverance.",
+      "topics": [
+        "faith",
+        "temptation",
+        "patience",
+        "afflictions-and-adversities"
+      ]
+    },
+    {
+      "id": "james-q03",
+      "chapter": 1,
+      "question": "What should someone who lacks wisdom do?",
+      "options": [
+        "Ask God, who gives generously to all",
+        "Ask the rich",
+        "Wait in silence"
+      ],
+      "answer": 0,
+      "reference": "James 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "he should ask God, who gives generously to all without finding fault"
+      },
+      "why": "James 1:5 invites those who lack wisdom to ask God, who gives generously.",
+      "topics": [
+        "wisdom",
+        "gifts-from-god",
+        "god",
+        "prayer"
+      ]
+    },
+    {
+      "id": "james-q04",
+      "chapter": 1,
+      "question": "What will the one who perseveres under trial receive?",
+      "options": [
+        "The crown of life",
+        "A gold ring",
+        "A seat of honor"
+      ],
+      "answer": 0,
+      "reference": "James 1:12",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "he will receive the crown of life that God has promised to those who love Him."
+      },
+      "why": "James 1:12 promises the crown of life to those who persevere and love God.",
+      "topics": [
+        "love",
+        "temptation",
+        "crown",
+        "afflictions-and-adversities"
+      ]
+    },
+    {
+      "id": "james-q05",
+      "chapter": 1,
+      "question": "Where does every good and perfect gift come from?",
+      "options": [
+        "From above, from the Father of the heavenly lights",
+        "From human effort",
+        "From the rich"
+      ],
+      "answer": 0,
+      "reference": "James 1:17",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "Every good and perfect gift is from above, coming down from the Father of the heavenly lights"
+      },
+      "why": "James 1:17 says every good and perfect gift comes from above.",
+      "topics": [
+        "god",
+        "light",
+        "blessing",
+        "gifts-from-god"
+      ]
+    },
+    {
+      "id": "james-q06",
+      "chapter": 1,
+      "question": "What does James urge believers to be?",
+      "options": [
+        "Doers of the word, and not hearers only",
+        "Teachers only",
+        "Judges of others"
+      ],
+      "answer": 0,
+      "reference": "James 1:22",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 22,
+        "verseEnd": 22,
+        "quote": "Be doers of the word, and not hearers only."
+      },
+      "why": "James 1:22 calls believers to be doers of the word, not hearers only.",
+      "topics": [
+        "word-of-god",
+        "hearers",
+        "doer",
+        "obedience"
+      ]
+    },
+    {
+      "id": "james-q07",
+      "chapter": 1,
+      "question": "Whom does pure religion care for in their distress?",
+      "options": [
+        "Orphans and widows",
+        "Kings and rulers",
+        "Merchants"
+      ],
+      "answer": 0,
+      "reference": "James 1:27",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 27,
+        "verseEnd": 27,
+        "quote": "to care for orphans and widows in their distress"
+      },
+      "why": "James 1:27 describes pure religion as caring for orphans and widows.",
+      "topics": [
+        "orphan",
+        "religion",
+        "holiness",
+        "love"
+      ]
+    },
+    {
+      "id": "james-q08",
+      "chapter": 2,
+      "question": "What does James tell believers not to show?",
+      "options": [
+        "Favoritism",
+        "Hospitality",
+        "Mercy"
+      ],
+      "answer": 0,
+      "reference": "James 2:1",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "do not show favoritism."
+      },
+      "why": "James 2:1 says believers must not show favoritism.",
+      "topics": [
+        "faith",
+        "commandments",
+        "jesus-the-christ",
+        "respect-of-persons"
+      ]
+    },
+    {
+      "id": "james-q09",
+      "chapter": 2,
+      "question": "What is the royal law stated in Scripture?",
+      "options": [
+        "Love your neighbor as yourself",
+        "Honor the rich",
+        "Keep silent"
+      ],
+      "answer": 0,
+      "reference": "James 2:8",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "“Love your neighbor as yourself,”"
+      },
+      "why": "James 2:8 quotes the royal law, love your neighbor as yourself.",
+      "topics": [
+        "love",
+        "neighbor",
+        "commandments",
+        "faith"
+      ]
+    },
+    {
+      "id": "james-q10",
+      "chapter": 2,
+      "question": "What is faith by itself if it does not result in action?",
+      "options": [
+        "Dead",
+        "Strong",
+        "Hidden"
+      ],
+      "answer": 0,
+      "reference": "James 2:17",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "faith by itself, if it does not result in action, is dead."
+      },
+      "why": "James 2:17 says faith without action is dead.",
+      "topics": [
+        "faith",
+        "hypocrisy",
+        "religion",
+        "righteousness"
+      ]
+    },
+    {
+      "id": "james-q11",
+      "chapter": 2,
+      "question": "What was Abraham called?",
+      "options": [
+        "A friend of God",
+        "A king of Salem",
+        "A prophet of Israel"
+      ],
+      "answer": 0,
+      "reference": "James 2:23",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 23,
+        "verseEnd": 23,
+        "quote": "and he was called a friend of God."
+      },
+      "why": "James 2:23 says Abraham was called a friend of God.",
+      "topics": [
+        "abraham",
+        "faith",
+        "hypocrisy",
+        "justification"
+      ]
+    },
+    {
+      "id": "james-q12",
+      "chapter": 3,
+      "question": "To what does James compare the tongue, saying a small one sets a great forest ablaze?",
+      "options": [
+        "A spark",
+        "A rudder",
+        "A spring"
+      ],
+      "answer": 0,
+      "reference": "James 3:5",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "Consider how small a spark sets a great forest ablaze."
+      },
+      "why": "James 3:5 compares the power of the tongue to a small spark.",
+      "topics": [
+        "boasting",
+        "speaking"
+      ]
+    },
+    {
+      "id": "james-q13",
+      "chapter": 3,
+      "question": "Which of these describes the wisdom from above?",
+      "options": [
+        "Pure, then peace-loving, gentle",
+        "Bitter and jealous",
+        "Selfishly ambitious"
+      ],
+      "answer": 0,
+      "reference": "James 3:17",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "But the wisdom from above is first of all pure, then peace-loving, gentle"
+      },
+      "why": "James 3:17 describes the wisdom from above as pure, peace-loving, and gentle.",
+      "topics": [
+        "peace",
+        "wisdom",
+        "holiness",
+        "gentleness"
+      ]
+    },
+    {
+      "id": "james-q14",
+      "chapter": 4,
+      "question": "What happens when believers resist the devil?",
+      "options": [
+        "He will flee from them",
+        "He grows stronger",
+        "Nothing changes"
+      ],
+      "answer": 0,
+      "reference": "James 4:7",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Resist the devil, and he will flee from you."
+      },
+      "why": "James 4:7 promises that the devil will flee when resisted.",
+      "topics": [
+        "temptation",
+        "afflictions-and-adversities",
+        "commandments",
+        "resignation"
+      ]
+    },
+    {
+      "id": "james-q15",
+      "chapter": 5,
+      "question": "What does James say about the prayer of a righteous person?",
+      "options": [
+        "It has great power to prevail",
+        "It is rarely heard",
+        "It must be repeated many times"
+      ],
+      "answer": 0,
+      "reference": "James 5:16",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 16,
+        "verseEnd": 16,
+        "quote": "The prayer of a righteous man has great power to prevail."
+      },
+      "why": "James 5:16 says the prayer of a righteous person has great power.",
+      "topics": [
+        "prayer",
+        "sin",
+        "afflictions-and-adversities",
+        "commandments"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "james-cp1",
+      "title": "Chapter 1 — Trials, Wisdom & Doers of the Word",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "james-good-gifts-and-doers-of-the-word",
+      "questions": [
+        {
+          "id": "james-cp1-01",
+          "chapter": 1,
+          "question": "How should believers consider it when they encounter trials of many kinds?",
+          "options": [
+            "Pure joy",
+            "A sign of failure",
+            "A reason to despair"
+          ],
+          "answer": 0,
+          "reference": "James 1:2",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Consider it pure joy, my brothers, when you encounter trials of many kinds,"
+          },
+          "why": "James 1:2 says to consider trials pure joy.",
+          "topics": [
+            "joy",
+            "temptation",
+            "afflictions-and-adversities",
+            "faith"
+          ]
+        },
+        {
+          "id": "james-cp1-02",
+          "chapter": 1,
+          "question": "What is the one who doubts compared to?",
+          "options": [
+            "A wave of the sea, blown and tossed by the wind",
+            "A fig tree",
+            "A strong tower"
+          ],
+          "answer": 0,
+          "reference": "James 1:6",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "he who doubts is like a wave of the sea, blown and tossed by the wind."
+          },
+          "why": "James 1:6 compares the doubter to a wave of the sea.",
+          "topics": [
+            "faith",
+            "prayer",
+            "character",
+            "heart"
+          ]
+        },
+        {
+          "id": "james-cp1-03",
+          "chapter": 1,
+          "question": "What does James say about God and temptation?",
+          "options": [
+            "God cannot be tempted by evil, nor does He tempt anyone",
+            "God tempts everyone",
+            "God rewards temptation"
+          ],
+          "answer": 0,
+          "reference": "James 1:13",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "For God cannot be tempted by evil, nor does He tempt anyone."
+          },
+          "why": "James 1:13 says God tempts no one.",
+          "topics": [
+            "temptation",
+            "god"
+          ]
+        },
+        {
+          "id": "james-cp1-04",
+          "chapter": 1,
+          "question": "How should everyone be toward listening, speaking, and anger?",
+          "options": [
+            "Quick to listen, slow to speak, and slow to anger",
+            "Quick to speak",
+            "Quick to anger"
+          ],
+          "answer": 0,
+          "reference": "James 1:19",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "Everyone should be quick to listen, slow to speak, and slow to anger,"
+          },
+          "why": "James 1:19 calls believers to be quick to listen, slow to speak, and slow to anger.",
+          "topics": [
+            "speaking",
+            "anger",
+            "humility",
+            "patience"
+          ]
+        },
+        {
+          "id": "james-cp1-05",
+          "chapter": 1,
+          "question": "Who will be blessed in what he does?",
+          "options": [
+            "The one who looks intently into the perfect law of freedom and is an effective doer",
+            "A forgetful hearer",
+            "The double-minded man"
+          ],
+          "answer": 0,
+          "reference": "James 1:25",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "not being a forgetful hearer, but an effective doer—he will be blessed in what he does."
+          },
+          "why": "James 1:25 says the effective doer will be blessed in what he does.",
+          "topics": [
+            "doer",
+            "works",
+            "law",
+            "obedience"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-cp2",
+      "title": "Chapter 2 — No Favoritism & Living Faith",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "james-faith-without-deeds-is-dead",
+      "questions": [
+        {
+          "id": "james-cp2-01",
+          "chapter": 2,
+          "question": "Whom has God chosen to be rich in faith?",
+          "options": [
+            "The poor of this world",
+            "The wealthy",
+            "The powerful"
+          ],
+          "answer": 0,
+          "reference": "James 2:5",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Has not God chosen the poor of this world to be rich in faith"
+          },
+          "why": "James 2:5 says God has chosen the poor to be rich in faith.",
+          "topics": [
+            "faith",
+            "poor",
+            "love",
+            "heir"
+          ]
+        },
+        {
+          "id": "james-cp2-02",
+          "chapter": 2,
+          "question": "What triumphs over judgment?",
+          "options": [
+            "Mercy",
+            "Wealth",
+            "Anger"
+          ],
+          "answer": 0,
+          "reference": "James 2:13",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "Mercy triumphs over judgment."
+          },
+          "why": "James 2:13 says mercy triumphs over judgment.",
+          "topics": [
+            "mercy",
+            "judgment",
+            "faith",
+            "charitableness"
+          ]
+        },
+        {
+          "id": "james-cp2-03",
+          "chapter": 2,
+          "question": "Who else believes that God is one, and shudders?",
+          "options": [
+            "The demons",
+            "The elders",
+            "The merchants"
+          ],
+          "answer": 0,
+          "reference": "James 2:19",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "Even the demons believe that—and shudder."
+          },
+          "why": "James 2:19 says even the demons believe and shudder.",
+          "topics": [
+            "fear",
+            "faith",
+            "demons",
+            "god"
+          ]
+        },
+        {
+          "id": "james-cp2-04",
+          "chapter": 2,
+          "question": "What did Rahab do for the spies?",
+          "options": [
+            "She welcomed them and sent them off on another route",
+            "She turned them away",
+            "She reported them to the king"
+          ],
+          "answer": 0,
+          "reference": "James 2:25",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "when she welcomed the spies and sent them off on another route?"
+          },
+          "why": "James 2:25 says Rahab welcomed the spies and sent them off on another route.",
+          "topics": [
+            "rahab",
+            "faith",
+            "hypocrisy",
+            "religion"
+          ]
+        },
+        {
+          "id": "james-cp2-05",
+          "chapter": 2,
+          "question": "What is faith without deeds compared to?",
+          "options": [
+            "The body without the spirit, which is dead",
+            "A wave of the sea",
+            "A small rudder"
+          ],
+          "answer": 0,
+          "reference": "James 2:26",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "As the body without the spirit is dead, so faith without deeds is dead."
+          },
+          "why": "James 2:26 compares faith without deeds to a body without the spirit.",
+          "topics": [
+            "faith",
+            "hypocrisy",
+            "justification",
+            "man"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-cp3",
+      "title": "Chapter 3 — The Tongue & Wisdom from Above",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "james-wisdom-from-above",
+      "questions": [
+        {
+          "id": "james-cp3-01",
+          "chapter": 3,
+          "question": "Why should not many become teachers?",
+          "options": [
+            "Teachers will be judged more strictly",
+            "Teaching is forbidden",
+            "Teachers receive no reward"
+          ],
+          "answer": 0,
+          "reference": "James 3:1",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "because you know that we who teach will be judged more strictly."
+          },
+          "why": "James 3:1 says teachers will be judged more strictly.",
+          "topics": [
+            "humility",
+            "commandments",
+            "minister-christian",
+            "pride"
+          ]
+        },
+        {
+          "id": "james-cp3-02",
+          "chapter": 3,
+          "question": "What steers large ships wherever the pilot is inclined?",
+          "options": [
+            "A very small rudder",
+            "A large sail",
+            "An anchor"
+          ],
+          "answer": 0,
+          "reference": "James 3:4",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "they are steered by a very small rudder wherever the pilot is inclined."
+          },
+          "why": "James 3:4 says ships are steered by a very small rudder.",
+          "topics": [
+            "ship",
+            "helm"
+          ]
+        },
+        {
+          "id": "james-cp3-03",
+          "chapter": 3,
+          "question": "What does James say no man can do?",
+          "options": [
+            "Tame the tongue",
+            "Build a ship",
+            "Plant a fig tree"
+          ],
+          "answer": 0,
+          "reference": "James 3:8",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "but no man can tame the tongue."
+          },
+          "why": "James 3:8 says no man can tame the tongue.",
+          "topics": [
+            "speaking",
+            "james",
+            "man",
+            "tongue"
+          ]
+        },
+        {
+          "id": "james-cp3-04",
+          "chapter": 3,
+          "question": "What do peacemakers who sow in peace reap?",
+          "options": [
+            "The fruit of righteousness",
+            "Disorder",
+            "Wealth"
+          ],
+          "answer": 0,
+          "reference": "James 3:18",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Peacemakers who sow in peace reap the fruit of righteousness."
+          },
+          "why": "James 3:18 says peacemakers reap the fruit of righteousness.",
+          "topics": [
+            "peace",
+            "righteousness",
+            "meekness",
+            "works"
+          ]
+        },
+        {
+          "id": "james-cp3-05",
+          "chapter": 3,
+          "question": "In whose likeness have men been made, whom we sometimes curse?",
+          "options": [
+            "God’s likeness",
+            "The likeness of animals",
+            "The likeness of angels"
+          ],
+          "answer": 0,
+          "reference": "James 3:9",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "with it we curse men, who have been made in God’s likeness."
+          },
+          "why": "James 3:9 says people are made in God’s likeness.",
+          "topics": [
+            "god",
+            "image",
+            "man",
+            "speaking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-cp4",
+      "title": "Chapter 4 — Submit to God & Humble Yourselves",
+      "chapterStart": 4,
+      "chapterEnd": 4,
+      "lastSceneId": "james-submit-to-god-and-humble-yourselves",
+      "questions": [
+        {
+          "id": "james-cp4-01",
+          "chapter": 4,
+          "question": "How does God respond to the proud and the humble?",
+          "options": [
+            "God opposes the proud, but gives grace to the humble",
+            "God favors the proud",
+            "God ignores both"
+          ],
+          "answer": 0,
+          "reference": "James 4:6",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "“God opposes the proud, but gives grace to the humble.”"
+          },
+          "why": "James 4:6 says God opposes the proud but gives grace to the humble.",
+          "topics": [
+            "humility",
+            "gifts-from-god",
+            "pride"
+          ]
+        },
+        {
+          "id": "james-cp4-02",
+          "chapter": 4,
+          "question": "What happens when we draw near to God?",
+          "options": [
+            "He will draw near to us",
+            "He turns away",
+            "Nothing is promised"
+          ],
+          "answer": 0,
+          "reference": "James 4:8",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Draw near to God, and He will draw near to you."
+          },
+          "why": "James 4:8 promises that God draws near to those who draw near to Him.",
+          "topics": [
+            "god",
+            "prayer",
+            "repentance",
+            "ablution"
+          ]
+        },
+        {
+          "id": "james-cp4-03",
+          "chapter": 4,
+          "question": "What does James compare life to?",
+          "options": [
+            "A mist that appears for a little while and then vanishes",
+            "A mighty river",
+            "A strong tower"
+          ],
+          "answer": 0,
+          "reference": "James 4:14",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "You are a mist that appears for a little while and then vanishes."
+          },
+          "why": "James 4:14 compares life to a mist that vanishes.",
+          "topics": [
+            "life",
+            "commandments",
+            "confidence",
+            "covetousness"
+          ]
+        },
+        {
+          "id": "james-cp4-04",
+          "chapter": 4,
+          "question": "What should believers say about their plans?",
+          "options": [
+            "If the Lord is willing, we will live and do this or that",
+            "We will surely succeed",
+            "We need no one"
+          ],
+          "answer": 0,
+          "reference": "James 4:15",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "“If the Lord is willing, we will live and do this or that.”"
+          },
+          "why": "James 4:15 says to say, if the Lord is willing.",
+          "topics": [
+            "god",
+            "commandments",
+            "confidence",
+            "covetousness"
+          ]
+        },
+        {
+          "id": "james-cp4-05",
+          "chapter": 4,
+          "question": "What will the Lord do for those who humble themselves before Him?",
+          "options": [
+            "He will exalt them",
+            "He will forget them",
+            "He will test them"
+          ],
+          "answer": 0,
+          "reference": "James 4:10",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "Humble yourselves before the Lord, and He will exalt you."
+          },
+          "why": "James 4:10 promises the Lord will exalt the humble.",
+          "topics": [
+            "humility",
+            "prayer",
+            "repentance",
+            "commandments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-cp5",
+      "title": "Chapter 5 — Patience, Prayer & Restoration",
+      "chapterStart": 5,
+      "chapterEnd": 5,
+      "lastSceneId": "james-patience-prayer-and-bringing-back-the-wanderer",
+      "questions": [
+        {
+          "id": "james-cp5-01",
+          "chapter": 5,
+          "question": "Whose cries have reached the ears of the Lord of Hosts?",
+          "options": [
+            "The harvesters whose wages were withheld",
+            "The rich landowners",
+            "The merchants"
+          ],
+          "answer": 0,
+          "reference": "James 5:4",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "The cries of the harvesters have reached the ears of the Lord of Hosts."
+          },
+          "why": "James 5:4 says the cries of the harvesters reached the Lord of Hosts.",
+          "topics": [
+            "dishonesty",
+            "employee",
+            "employer",
+            "labor"
+          ]
+        },
+        {
+          "id": "james-cp5-02",
+          "chapter": 5,
+          "question": "What does the farmer patiently await?",
+          "options": [
+            "The fall and spring rains",
+            "The king’s visit",
+            "A new field"
+          ],
+          "answer": 0,
+          "reference": "James 5:7",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "how patient he is for the fall and spring rains."
+          },
+          "why": "James 5:7 describes the farmer waiting for the fall and spring rains.",
+          "topics": [
+            "waiting",
+            "patience",
+            "agriculture",
+            "commandments"
+          ]
+        },
+        {
+          "id": "james-cp5-03",
+          "chapter": 5,
+          "question": "Whose perseverance does James mention as an example?",
+          "options": [
+            "Job’s",
+            "Abraham’s",
+            "Rahab’s"
+          ],
+          "answer": 0,
+          "reference": "James 5:11",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "You have heard of Job’s perseverance and have seen the outcome from the Lord."
+          },
+          "why": "James 5:11 points to Job’s perseverance.",
+          "topics": [
+            "example",
+            "perseverance",
+            "afflictions-and-adversities",
+            "job"
+          ]
+        },
+        {
+          "id": "james-cp5-04",
+          "chapter": 5,
+          "question": "How long did it not rain after Elijah prayed?",
+          "options": [
+            "Three and a half years",
+            "Forty days",
+            "Seven years"
+          ],
+          "answer": 0,
+          "reference": "James 5:17",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "it did not rain on the land for three and a half years."
+          },
+          "why": "James 5:17 says it did not rain for three and a half years.",
+          "topics": [
+            "prayer",
+            "elijah",
+            "rain",
+            "blessing"
+          ]
+        },
+        {
+          "id": "james-cp5-05",
+          "chapter": 5,
+          "question": "What does the one who turns a sinner from the error of his way do?",
+          "options": [
+            "Saves his soul from death and covers over a multitude of sins",
+            "Earns riches",
+            "Becomes a teacher"
+          ],
+          "answer": 0,
+          "reference": "James 5:20",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "Whoever turns a sinner from the error of his way will save his soul from death and cover over a multitude of sins."
+          },
+          "why": "James 5:20 says turning a sinner back saves a soul from death.",
+          "topics": [
+            "sin",
+            "agency",
+            "intercession",
+            "regeneration"
+          ]
+        }
+      ]
+    }
+  ]
+}

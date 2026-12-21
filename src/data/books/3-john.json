@@ -1,0 +1,213 @@
+{
+  "_note": "3 John book index (non-audio Definition of Done, hidden until audio).",
+  "id": "3-john",
+  "slug": "3-john",
+  "name": "3 John",
+  "subtitle": "Fellow Workers for the Truth: The Elder's Letter to Gaius",
+  "introKey": "3 John",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/3-john.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (c. AD 85–95)",
+  "overviewMapIds": [
+    "3-john-ephesus-and-the-churches-of-asia",
+    "3-john-traveling-brothers-on-the-roads-of-asia",
+    "3-john-house-churches-of-roman-asia",
+    "3-john-ephesus-to-gaius"
+  ],
+  "overviewRouteIds": [
+    "3-john-brothers-go-out-on-behalf-of-the-name",
+    "3-john-elder-hopes-to-come-to-gaius"
+  ],
+  "mapId": "3-john-ephesus-and-the-churches-of-asia",
+  "featuredSceneId": "3-john-fellow-workers-for-the-truth",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "3 John, Fellow Workers for the Truth",
+    "tagline": "The Elder rejoices that Gaius walks in the truth and welcomes traveling brothers, and warns against Diotrephes, who loves to be first.",
+    "why": "This short personal letter shows how ordinary hospitality to traveling missionaries makes believers 'fellow workers for the truth,' and how love of first place can harm a church.",
+    "who": [
+      "John the Elder",
+      "Gaius",
+      "Diotrephes",
+      "Demetrius"
+    ],
+    "where": [
+      "Ephesus",
+      "Smyrna",
+      "Roman Asia"
+    ],
+    "what": "A personal letter from the Elder to his beloved friend Gaius, praising his faithfulness and hospitality, warning about Diotrephes, commending Demetrius, and hoping for a face-to-face visit.",
+    "when": "Around AD 85–95, most likely written from Ephesus to a church in Roman Asia.",
+    "journey": "From the Elder's warm greeting and prayer for Gaius, through joy over Gaius walking in the truth and praise for his hospitality to traveling brothers, to the warning about Diotrephes, the commendation of Demetrius, and the hope of speaking face to face.",
+    "keyVerse": {
+      "ref": "3 John 1:8",
+      "text": "Therefore we ought to support such men, so that we may be fellow workers for the truth."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "The Elder (3 John 1:1), traditionally identified as John the apostle, the disciple whom Jesus loved, writing in his old age to the churches of Asia.",
+    "written": "Around AD 85–95, most likely from Ephesus, where early church tradition places John's later ministry. The letter is closely linked with 2 John: both begin 'The elder,' speak of walking in the truth, and end with the hope of speaking 'face to face.'",
+    "summary": "3 John is the shortest book of the New Testament in the Greek text and one of the most personal. The Elder writes to 'the beloved Gaius,' whom he loves in the truth (1:1). He prays that Gaius may prosper and enjoy good health, just as his soul prospers (1:2), and says he was overjoyed when the brothers came and testified that Gaius continues to walk in the truth (1:3), for he has 'no greater joy' than to hear that his children are walking in the truth (1:4). He praises Gaius for faithfully helping the brothers, even though they are strangers to him, and asks him to send them on their way in a manner worthy of God, because they went out on behalf of the Name, accepting nothing from the Gentiles (1:5–7). 'Therefore we ought to support such men, so that we may be fellow workers for the truth' (1:8). The Elder had written to the church, but Diotrephes, 'who loves to be first,' refused his instruction, spread malicious slander, refused to welcome the brothers, and put out of the church those who wanted to (1:9–10). Gaius is urged not to imitate what is evil but what is good (1:11). Demetrius receives a good testimony from everyone, from the truth itself, and from the Elder (1:12). The Elder has much more to say but prefers not to write with pen and ink, hoping to see Gaius soon and speak face to face (1:13–14). He closes with peace and greetings among friends (1:14).",
+    "themes": [
+      "Walking in the truth (1:3–4)",
+      "Hospitality to traveling brothers, even strangers (1:5–6)",
+      "Going out on behalf of the Name (1:7)",
+      "Supporting missionaries as fellow workers for the truth (1:8)",
+      "The danger of loving to be first (1:9–10)",
+      "Imitating what is good, not what is evil (1:11)",
+      "A good testimony from everyone and from the truth (1:12)",
+      "Hoping to speak face to face (1:13–14)"
+    ],
+    "keyPeople": [
+      "John the Elder",
+      "Gaius",
+      "Diotrephes",
+      "Demetrius"
+    ],
+    "keyPlaces": [
+      "Ephesus",
+      "Smyrna",
+      "Roman Asia"
+    ],
+    "when": "c. AD 85–95, written by the Elder, most likely from Ephesus",
+    "keyVerse": {
+      "ref": "3 John 1:8",
+      "text": "Therefore we ought to support such men, so that we may be fellow workers for the truth."
+    },
+    "journey": "From the Elder's greeting and prayer for the beloved Gaius, through his joy that Gaius walks in the truth and faithfully welcomes traveling brothers, to the rebuke of Diotrephes, who loves to be first, the commendation of Demetrius, and the hope of a face-to-face reunion."
+  },
+  "scenes": [
+    {
+      "id": "3-john-the-elder-to-beloved-gaius",
+      "title": "The Elder to the Beloved Gaius",
+      "reference": "3 John 1:1-2",
+      "canonicalRef": "3JN.1.1-3JN.1.2",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "gaius"
+      ],
+      "thumbnail": "/art/3-john/3-john-the-elder-to-beloved-gaius.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "3-john-ephesus-and-the-churches-of-asia",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "3-john-no-greater-joy",
+      "title": "No Greater Joy",
+      "reference": "3 John 1:3-4",
+      "canonicalRef": "3JN.1.3-3JN.1.4",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "gaius"
+      ],
+      "thumbnail": "/art/3-john/3-john-no-greater-joy.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "3-john-traveling-brothers-on-the-roads-of-asia",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "3-john-fellow-workers-for-the-truth",
+      "title": "Fellow Workers for the Truth",
+      "reference": "3 John 1:5-8",
+      "canonicalRef": "3JN.1.5-3JN.1.8",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "gaius"
+      ],
+      "thumbnail": "/art/3-john/3-john-fellow-workers-for-the-truth.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "3-john-traveling-brothers-on-the-roads-of-asia",
+      "places": [
+        "Ephesus",
+        "Smyrna"
+      ]
+    },
+    {
+      "id": "3-john-diotrephes-loves-to-be-first",
+      "title": "Diotrephes, Who Loves to Be First",
+      "reference": "3 John 1:9-10",
+      "canonicalRef": "3JN.1.9-3JN.1.10",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "diotrephes"
+      ],
+      "thumbnail": "/art/3-john/3-john-diotrephes-loves-to-be-first.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "3-john-house-churches-of-roman-asia",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "3-john-demetrius-and-face-to-face",
+      "title": "Demetrius & the Hope of Meeting Face to Face",
+      "reference": "3 John 1:11-14",
+      "canonicalRef": "3JN.1.11-3JN.1.14",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "demetrius",
+        "gaius"
+      ],
+      "thumbnail": "/art/3-john/3-john-demetrius-and-face-to-face.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "3-john-ephesus-to-gaius",
+      "places": [
+        "Ephesus"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-3-john-walking-in-the-truth",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The Elder says, 'I have no greater joy than to hear that my children are walking in the truth' (3 John 1:4). Who has rejoiced over your walk with the Lord, and whose walk brings you joy?"
+    },
+    {
+      "id": "book-3-john-fellow-workers",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Gaius welcomed traveling brothers who were strangers to him (1:5). How can supporting those who share the gospel make us 'fellow workers for the truth' (1:8) today?"
+    },
+    {
+      "id": "book-3-john-loves-to-be-first",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Diotrephes 'loves to be first' (1:9) and shut out the brothers. How can a desire for recognition quietly harm a church, and what does humble service look like instead?"
+    },
+    {
+      "id": "book-3-john-imitate-good",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Beloved, do not imitate what is evil, but what is good' (1:11). Whose example of goodness is worth imitating in your life right now?"
+    }
+  ]
+}

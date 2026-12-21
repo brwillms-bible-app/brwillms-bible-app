@@ -1,0 +1,327 @@
+{
+  "_note": "Maps and routes for Romans: Corinth & Cenchreae to Rome, Rome house churches, Jerusalem to Illyricum, and Paul's mission horizon to Spain.",
+  "maps": {
+    "romans-corinth-to-rome": {
+      "title": "From Corinth & Cenchreae to Rome",
+      "context": "Paul dictated Romans during his winter stay in Corinth (around AD 57), hosted by Gaius alongside city treasurer Erastus and scribe Tertius. He commended Phoebe, a servant of the church at Corinth's eastern port of Cenchreae, to carry the letter westward to Rome. Locations are approximate.",
+      "center": [
+        17.5,
+        39.8
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Corinth",
+        "Cenchreae",
+        "Rome"
+      ],
+      "places": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 78,
+          "y": 66,
+          "note": "Bustling Roman colony in Achaia where Paul stayed three months (Acts 20:2–3) and dictated Romans through Tertius while hosted by Gaius (Romans 16:22–23)."
+        },
+        {
+          "name": "Cenchreae",
+          "lng": 22.99,
+          "lat": 37.884,
+          "x": 84,
+          "y": 69,
+          "note": "Eastern harbor of Corinth on the Saronic Gulf, home to the church served by Phoebe, whom Paul commends to the Roman believers (Romans 16:1–2)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 33,
+          "y": 38,
+          "note": "Major Roman grain and passenger port on the Bay of Naples where travelers from Greece commonly landed before taking the Appian Way north to Rome."
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 21,
+          "y": 25,
+          "note": "Imperial capital of the Roman world, home to diverse Jewish and Gentile house churches whose faith was 'proclaimed all over the world' (Romans 1:7–8)."
+        }
+      ]
+    },
+    "romans-rome-house-churches": {
+      "title": "House Churches in First-Century Rome",
+      "context": "Romans 16 greets at least five distinct household gatherings across Rome, including the church in Prisca and Aquila's home and believers in the households of Aristobulus and Narcissus. Jewish and Gentile believers met in modest homes and tenement quarters across the city. Locations are approximate.",
+      "center": [
+        12.49,
+        41.89
+      ],
+      "zoom": 12.2,
+      "focusPlaces": [
+        "Rome",
+        "Trastevere",
+        "Appian Way"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.485,
+          "lat": 41.892,
+          "x": 48,
+          "y": 44,
+          "note": "Heart of the imperial capital—where Paul longed to preach the gospel and be mutually encouraged by the believers' faith (Romans 1:11–15)."
+        },
+        {
+          "name": "Trastevere",
+          "lng": 12.47,
+          "lat": 41.889,
+          "x": 34,
+          "y": 48,
+          "note": "Working-class quarter across the Tiber River with a large first-century Jewish population and dense insula tenements where early house churches likely gathered."
+        },
+        {
+          "name": "Appian Way",
+          "lng": 12.502,
+          "lat": 41.874,
+          "x": 64,
+          "y": 72,
+          "note": "The great southern highway entering Rome from Puteoli and southern Italy, the road along which travelers and letters from Greece reached the city."
+        }
+      ]
+    },
+    "romans-jerusalem-to-illyricum": {
+      "title": "From Jerusalem Around to Illyricum",
+      "context": "In Romans 15:19, Paul summarizes a decade of missionary labor: 'from Jerusalem all the way around to Illyricum, I have fully proclaimed the gospel of Christ.' Now he prepares to deliver the Gentile churches' relief gift back to Jerusalem. Locations are approximate.",
+      "center": [
+        26.5,
+        36.8
+      ],
+      "zoom": 4.3,
+      "focusPlaces": [
+        "Jerusalem",
+        "Corinth",
+        "Illyricum"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 84,
+          "y": 82,
+          "note": "Starting point of Paul's gospel arc and destination of his relief offering from Macedonia and Achaia for the poor saints (Romans 15:19, 25–26)."
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.2,
+          "x": 86,
+          "y": 52,
+          "note": "Syrian launching hub of Paul's missionary journeys across Asia Minor and Greece."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 41,
+          "y": 44,
+          "note": "Capital of Achaia, whose believers joined Macedonia in contributing to the collection for Jerusalem (Romans 15:26)."
+        },
+        {
+          "name": "Illyricum",
+          "lng": 19.45,
+          "lat": 41.32,
+          "x": 26,
+          "y": 20,
+          "note": "Roman province along the eastern Adriatic coast marking the northwestern edge of Paul's eastern Mediterranean mission (Romans 15:19)."
+        }
+      ]
+    },
+    "romans-mission-to-spain": {
+      "title": "Paul's Horizon: Jerusalem, Rome & Spain",
+      "context": "Romans 15:22–28 reveals why Paul wrote this letter: having finished his pioneering work in the eastern Mediterranean, he plans to deliver aid to Jerusalem, visit the Roman believers he has longed to meet, and rely on their partnership to carry the gospel west to Spain. Locations are approximate.",
+      "center": [
+        12,
+        39
+      ],
+      "zoom": 3.6,
+      "focusPlaces": [
+        "Jerusalem",
+        "Rome",
+        "Spain"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 88,
+          "y": 78,
+          "note": "First stop on Paul's itinerary: delivering the Gentile churches' contribution to the poor among the saints in Jerusalem (Romans 15:25–27)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 68,
+          "y": 55,
+          "note": "Where Paul wrote Romans before sailing east toward Jerusalem."
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 50,
+          "y": 38,
+          "note": "Paul's planned stopover for mutual encouragement and fellowship on his way westward (Romans 15:24, 28–29)."
+        },
+        {
+          "name": "Spain",
+          "lng": -3.703,
+          "lat": 40.416,
+          "x": 16,
+          "y": 44,
+          "note": "The western frontier of the Roman Empire where Christ was not yet named—Paul's next missionary goal (Romans 15:20, 24, 28)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "romans-phoebe-voyage-to-rome": {
+      "title": "Phoebe's Journey Carrying Romans to Rome",
+      "subtitle": "From Corinth & Cenchreae across the Ionian Sea to Puteoli and the Appian Way into Rome (Romans 16:1–2).",
+      "color": "#5b8fa8",
+      "overviewMapIds": [
+        "romans-corinth-to-rome"
+      ],
+      "stops": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 78,
+          "y": 66,
+          "note": "Paul dictates Romans to Tertius during his winter stay in Corinth."
+        },
+        {
+          "name": "Cenchreae",
+          "lng": 22.99,
+          "lat": 37.884,
+          "x": 84,
+          "y": 69,
+          "note": "Phoebe departs from Corinth's eastern port carrying the letter (Romans 16:1–2)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 33,
+          "y": 38,
+          "note": "Roman port on the Bay of Naples linking sea lanes from Greece to the Appian Way."
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 21,
+          "y": 25,
+          "note": "The letter is delivered and read aloud across Rome's house churches."
+        }
+      ],
+      "path": [
+        [
+          22.88,
+          37.906
+        ],
+        [
+          22.99,
+          37.884
+        ],
+        [
+          20.5,
+          37.2
+        ],
+        [
+          16.2,
+          38.4
+        ],
+        [
+          14.122,
+          40.822
+        ],
+        [
+          12.496,
+          41.902
+        ]
+      ]
+    },
+    "romans-pauls-mission-horizon": {
+      "title": "Paul's Travel Plan in Romans 15",
+      "subtitle": "From Corinth to Jerusalem with the relief offering, then westward through Rome toward Spain (Romans 15:24–28).",
+      "color": "#c0843c",
+      "overviewMapIds": [
+        "romans-mission-to-spain"
+      ],
+      "stops": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 68,
+          "y": 55,
+          "note": "Paul writes Romans as he prepares to sail east with the collection."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 88,
+          "y": 78,
+          "note": "Delivering the gift from Macedonia and Achaia to the poor saints (Romans 15:25–26)."
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 50,
+          "y": 38,
+          "note": "Paul hopes to visit Rome and be equipped for his westward journey (Romans 15:24)."
+        },
+        {
+          "name": "Spain",
+          "lng": -3.703,
+          "lat": 40.416,
+          "x": 16,
+          "y": 44,
+          "note": "Proclaiming Christ where He has not yet been named (Romans 15:20, 28)."
+        }
+      ],
+      "path": [
+        [
+          22.88,
+          37.906
+        ],
+        [
+          35.235,
+          31.776
+        ],
+        [
+          22,
+          35.5
+        ],
+        [
+          12.496,
+          41.902
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          -3.703,
+          40.416
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "_note": "Geographically grounded maps and routes for 2 Thessalonians.",
+  "maps": {
+    "2-thessalonians-thessalonica-and-thermaic-gulf": {
+      "title": "Thessalonica & the Thermaic Gulf",
+      "context": "Capital of Roman Macedonia and a free port city on the Thermaic Gulf and the Via Egnatia, Thessalonica was home to the young church whose faith was growing and whose love was increasing amid persecution (1:3–4). Locations are approximate.",
+      "center": [
+        22.75,
+        40.55
+      ],
+      "zoom": 8.5,
+      "focusPlaces": [
+        "Thessalonica",
+        "Thermaic Gulf",
+        "Berea"
+      ],
+      "places": [
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 62,
+          "y": 36,
+          "note": "Free Macedonian port city whose church Paul, Silvanus, and Timothy address (1:1)."
+        },
+        {
+          "name": "Thermaic Gulf",
+          "lng": 22.8,
+          "lat": 40.35,
+          "x": 54,
+          "y": 66,
+          "note": "Busy Aegean harbor opening sea trade south toward Athens and Corinth."
+        },
+        {
+          "name": "Berea",
+          "lng": 22.203,
+          "lat": 40.524,
+          "x": 24,
+          "y": 48,
+          "note": "Nearby Macedonian city to which Paul and Silas withdrew after unrest in Thessalonica (Acts 17:10)."
+        },
+        {
+          "name": "Mount Olympus",
+          "lng": 22.358,
+          "lat": 40.085,
+          "x": 34,
+          "y": 82,
+          "note": "Towering peak visible across the Thermaic Gulf from Thessalonica's hillside terraces."
+        }
+      ]
+    },
+    "2-thessalonians-corinth-to-thessalonica-aegean": {
+      "title": "Corinth to Thessalonica: Sending the Second Letter",
+      "context": "Probably only months after 1 Thessalonians, Paul, Silvanus, and Timothy wrote again from Corinth to the Thessalonians (1:1), and the letter traveled north across the Aegean world to Macedonia.",
+      "center": [
+        23.2,
+        39.2
+      ],
+      "zoom": 6.3,
+      "focusPlaces": [
+        "Corinth",
+        "Athens",
+        "Thessalonica"
+      ],
+      "places": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 40,
+          "y": 82,
+          "note": "Capital of Achaia where Paul stayed about eighteen months (Acts 18:11) and from which 2 Thessalonians was most likely written (~AD 51–52)."
+        },
+        {
+          "name": "Athens",
+          "lng": 23.727,
+          "lat": 37.975,
+          "x": 64,
+          "y": 78,
+          "note": "Neighboring city in Achaia from which Paul had earlier dispatched Timothy (3:1)."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 44,
+          "y": 20,
+          "note": "Macedonian church that received Paul’s second letter, with its greeting in his own hand (3:17)."
+        },
+        {
+          "name": "Macedonia",
+          "lng": 22.6,
+          "lat": 40.85,
+          "x": 32,
+          "y": 14,
+          "note": "Northern Roman province whose churches heard Paul boast about the Thessalonians’ perseverance (1:4)."
+        }
+      ]
+    },
+    "2-thessalonians-jerusalem-temple-of-god": {
+      "title": "Jerusalem & the Temple of God",
+      "context": "Paul warns that the man of lawlessness “will seat himself in the temple of God, proclaiming himself to be God” (2:4), language echoing prophetic visions of sacrilege in God’s temple (Daniel 11:31, 36). Locations are approximate.",
+      "center": [
+        35.235,
+        31.777
+      ],
+      "zoom": 14,
+      "focusPlaces": [
+        "Jerusalem",
+        "Temple Mount"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.225,
+          "lat": 31.778,
+          "x": 30,
+          "y": 52,
+          "note": "Holy city where the temple of God stood in Paul’s day."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.2354,
+          "lat": 31.778,
+          "x": 62,
+          "y": 42,
+          "note": "Site of Herod’s Temple, the setting evoked by “the temple of God” (2:4)."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.245,
+          "lat": 31.778,
+          "x": 84,
+          "y": 58,
+          "note": "Ridge east of the Temple Mount overlooking the sanctuary."
+        }
+      ]
+    },
+    "2-thessalonians-corinth-and-the-isthmus": {
+      "title": "Corinth & the Isthmus",
+      "context": "From Corinth, a busy Roman colony on the isthmus between two seas, Paul asks the Thessalonians to pray that the word of the Lord may spread quickly (3:1) and recalls working night and day so as not to be a burden (3:8). Locations are approximate.",
+      "center": [
+        22.9,
+        37.92
+      ],
+      "zoom": 10.5,
+      "focusPlaces": [
+        "Corinth",
+        "Lechaion",
+        "Cenchreae"
+      ],
+      "places": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 46,
+          "y": 52,
+          "note": "Capital of Achaia where Paul, Silvanus, and Timothy likely wrote 2 Thessalonians."
+        },
+        {
+          "name": "Lechaion",
+          "lng": 22.883,
+          "lat": 37.932,
+          "x": 40,
+          "y": 30,
+          "note": "Corinth’s western harbor on the Gulf of Corinth, facing Italy."
+        },
+        {
+          "name": "Cenchreae",
+          "lng": 22.993,
+          "lat": 37.884,
+          "x": 74,
+          "y": 66,
+          "note": "Corinth’s eastern port on the Saronic Gulf, facing the Aegean (Acts 18:18)."
+        },
+        {
+          "name": "Isthmus",
+          "lng": 22.95,
+          "lat": 37.93,
+          "x": 62,
+          "y": 40,
+          "note": "Narrow land bridge carrying goods and travelers between the two gulfs."
+        }
+      ]
+    },
+    "2-thessalonians-thessalonica-agora-and-harbor": {
+      "title": "Thessalonica: Agora, Workshops & Harbor",
+      "context": "Paul reminds the Thessalonians that he and his companions worked “in labor and toil… night and day” among them (3:8), and urges idle believers to work quietly to earn their own living (3:12). Locations are approximate.",
+      "center": [
+        22.945,
+        40.638
+      ],
+      "zoom": 13.5,
+      "focusPlaces": [
+        "Thessalonica",
+        "Agora",
+        "Harbor"
+      ],
+      "places": [
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 40,
+          "y": 30,
+          "note": "Macedonian city where the church met in homes and workshops."
+        },
+        {
+          "name": "Agora",
+          "lng": 22.9455,
+          "lat": 40.6385,
+          "x": 55,
+          "y": 50,
+          "note": "Civic and commercial center where artisans and traders earned their living."
+        },
+        {
+          "name": "Harbor",
+          "lng": 22.935,
+          "lat": 40.632,
+          "x": 30,
+          "y": 74,
+          "note": "Port on the Thermaic Gulf linking Thessalonica to Aegean trade."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "2-thessalonians-second-letter-corinth-to-thessalonica": {
+      "title": "Carrying the Second Letter: Corinth to Thessalonica",
+      "context": "Written from Corinth around AD 51–52, 2 Thessalonians was carried north by trusted messengers to be read to the church in Thessalonica.",
+      "stops": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 40,
+          "y": 82,
+          "note": "Paul, Silvanus, and Timothy write the letter (1:1)."
+        },
+        {
+          "name": "Athens",
+          "lng": 23.727,
+          "lat": 37.975,
+          "x": 64,
+          "y": 78,
+          "note": "Aegean port city on the route north."
+        },
+        {
+          "name": "Berea",
+          "lng": 22.203,
+          "lat": 40.524,
+          "x": 30,
+          "y": 30,
+          "note": "Macedonian town on the road toward Thessalonica."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 44,
+          "y": 20,
+          "note": "The letter arrives to steady a church shaken by persecution and false claims (2:2)."
+        }
+      ],
+      "path": [
+        [
+          22.88,
+          37.906
+        ],
+        [
+          23.727,
+          37.975
+        ],
+        [
+          23.6,
+          38.9
+        ],
+        [
+          22.9,
+          39.8
+        ],
+        [
+          22.203,
+          40.524
+        ],
+        [
+          22.944,
+          40.64
+        ]
+      ]
+    },
+    "2-thessalonians-via-egnatia-to-thessalonica": {
+      "title": "The Gospel Road: Philippi to Thessalonica on the Via Egnatia",
+      "context": "Thessalonica stood on the Via Egnatia, Rome’s great highway across Macedonia, along which Paul and Silvanus first brought the gospel to the city (Acts 17:1).",
+      "stops": [
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 82,
+          "y": 28,
+          "note": "Suffering and shameful treatment before departing west (2:2)."
+        },
+        {
+          "name": "Amphipolis",
+          "lng": 23.847,
+          "lat": 40.823,
+          "x": 62,
+          "y": 44,
+          "note": "First major Via Egnatia stage west of Philippi."
+        },
+        {
+          "name": "Apollonia",
+          "lng": 23.485,
+          "lat": 40.635,
+          "x": 44,
+          "y": 58,
+          "note": "Via Egnatia waystation en route to the Thermaic Gulf."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 20,
+          "y": 56,
+          "note": "Bold proclamation of the gospel and night-and-day labor (2:2, 9)."
+        }
+      ],
+      "path": [
+        [
+          24.286,
+          41.013
+        ],
+        [
+          23.847,
+          40.823
+        ],
+        [
+          23.485,
+          40.635
+        ],
+        [
+          22.944,
+          40.64
+        ]
+      ]
+    }
+  }
+}

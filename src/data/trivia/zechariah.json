@@ -1,0 +1,913 @@
+{
+  "slug": "zechariah",
+  "book": "Zechariah",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-zechariah.json",
+  "questions": [
+    {
+      "id": "zechariah-q01",
+      "chapter": 1,
+      "question": "During the reign of which king did the word of the LORD come to Zechariah in chapter 1?",
+      "options": [
+        "Darius",
+        "Cyrus",
+        "Artaxerxes"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "In the eighth month of the second year of Darius, the word of the LORD came to the prophet Zechariah son of Berechiah, the son of Iddo, saying:"
+      },
+      "why": "Zechariah 1:1 dates the word to 'the eighth month of the second year of Darius.'",
+      "topics": [
+        "berechiah",
+        "iddo",
+        "darius",
+        "prophets"
+      ]
+    },
+    {
+      "id": "zechariah-q02",
+      "chapter": 1,
+      "question": "What promise does the LORD of Hosts attach to the call, 'Return to Me'?",
+      "options": [
+        "'I will return to you'",
+        "'I will give you silver and gold'",
+        "'I will send fire from heaven'"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "So tell the people that this is what the LORD of Hosts says: ‘Return to Me, declares the LORD of Hosts, and I will return to you, says the LORD of Hosts.’"
+      },
+      "why": "The LORD says, 'Return to Me, declares the LORD of Hosts, and I will return to you.'",
+      "topics": [
+        "repentance",
+        "covenant"
+      ]
+    },
+    {
+      "id": "zechariah-q03",
+      "chapter": 1,
+      "question": "Among what kind of trees did Zechariah see a man riding on a red horse in his first night vision?",
+      "options": [
+        "Myrtle trees",
+        "Cedar trees",
+        "Palm trees"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 1:8",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "I looked out into the night and saw a man riding on a red horse. He was standing among the myrtle trees in the hollow, and behind him were red, sorrel, and white horses."
+      },
+      "why": "The rider stood 'among the myrtle trees in the hollow.'",
+      "topics": [
+        "horse",
+        "vision",
+        "myrtle",
+        "sorrel"
+      ]
+    },
+    {
+      "id": "zechariah-q04",
+      "chapter": 2,
+      "question": "What does the LORD promise to be around Jerusalem in Zechariah 2:5?",
+      "options": [
+        "A wall of fire around it, and the glory within it",
+        "A fortress of bronze",
+        "A moat of deep water"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 2:5",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "For I will be a wall of fire around it, declares the LORD, and I will be the glory within it.’”"
+      },
+      "why": "The LORD declares, 'I will be a wall of fire around it ... and I will be the glory within it.'",
+      "topics": [
+        "glory",
+        "jerusalem",
+        "god",
+        "covenant"
+      ]
+    },
+    {
+      "id": "zechariah-q05",
+      "chapter": 3,
+      "question": "Who stood at the right hand of Joshua the high priest to accuse him before the angel of the LORD?",
+      "options": [
+        "Satan",
+        "The king of Babylon",
+        "Sanballat"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 3:1–2",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 2,
+        "quote": "Then the angel showed me Joshua the high priest standing before the angel of the LORD, with Satan standing at his right hand to accuse him. And the LORD said to Satan: “The LORD rebukes you, Satan! Indeed, the LORD, who has chosen Jerusalem, rebukes you! Is not this man a firebrand snatched from the fire?”"
+      },
+      "why": "Zechariah saw 'Satan standing at his right hand to accuse him,' and the LORD rebuked Satan.",
+      "topics": [
+        "satan",
+        "angel-a-spirit",
+        "firebrand",
+        "vision"
+      ]
+    },
+    {
+      "id": "zechariah-q06",
+      "chapter": 3,
+      "question": "What did the angel command to be done for Joshua the high priest?",
+      "options": [
+        "Take off his filthy clothes and clothe him with splendid robes",
+        "Anoint him with cedar oil",
+        "Send him back to Babylon"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 3:4",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "So the angel said to those standing before him, “Take off his filthy clothes!” Then he said to Joshua, “See, I have removed your iniquity, and I will clothe you with splendid robes.”"
+      },
+      "why": "The angel said, 'Take off his filthy clothes!' and 'See, I have removed your iniquity, and I will clothe you with splendid robes.'",
+      "topics": [
+        "joshua",
+        "dress",
+        "justification",
+        "vision"
+      ]
+    },
+    {
+      "id": "zechariah-q07",
+      "chapter": 4,
+      "question": "What is the word of the LORD to Zerubbabel in Zechariah 4:6?",
+      "options": [
+        "'Not by might nor by power, but by My Spirit'",
+        "'Build the walls high with iron gates'",
+        "'Call upon the armies of Persia'"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 4:6",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "So he said to me, “This is the word of the LORD to Zerubbabel: Not by might nor by power, but by My Spirit, says the LORD of Hosts."
+      },
+      "why": "God told Zerubbabel, 'Not by might nor by power, but by My Spirit, says the LORD of Hosts.'",
+      "topics": [
+        "power",
+        "zerubbabel",
+        "holy-spirit",
+        "god"
+      ]
+    },
+    {
+      "id": "zechariah-q08",
+      "chapter": 5,
+      "question": "What huge object did Zechariah see gliding through the air in Zechariah 5:2?",
+      "options": [
+        "A flying scroll",
+        "A bronze pillar",
+        "A golden chariot"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 5:2",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“What do you see?” asked the angel. “I see a flying scroll,” I replied, “twenty cubits long and ten cubits wide.”"
+      },
+      "why": "Zechariah replied, 'I see a flying scroll, twenty cubits long and ten cubits wide.'",
+      "topics": [
+        "symbols-and-similitudes",
+        "vision",
+        "wicked-people"
+      ]
+    },
+    {
+      "id": "zechariah-q09",
+      "chapter": 6,
+      "question": "What title is given to the coming man who will build the temple of the LORD and be a priest on His throne?",
+      "options": [
+        "The Branch",
+        "The Morning Star",
+        "The Watchman"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 6:12–13",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 12,
+        "verseEnd": 13,
+        "quote": "And you are to tell him that this is what the LORD of Hosts says: ‘Here is a man whose name is the Branch, and He will branch out from His place and build the temple of the LORD. Yes, He will build the temple of the LORD; He will be clothed in splendor and will sit on His throne and rule. And He will be a priest on His throne, and there will be peaceful counsel between the two.’"
+      },
+      "why": "Zechariah 6:12–13 declares, 'Here is a man whose name is the Branch ... And He will be a priest on His throne.'",
+      "topics": [
+        "branch",
+        "temple",
+        "jeshua",
+        "joshua"
+      ]
+    },
+    {
+      "id": "zechariah-q10",
+      "chapter": 7,
+      "question": "Instead of empty fasting, what does the LORD command His people to administer in Zechariah 7:9–10?",
+      "options": [
+        "True justice, loving devotion, and compassion",
+        "Seven days of silence",
+        "New taxes for the city"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 7:9–10",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 9,
+        "verseEnd": 10,
+        "quote": "“This is what the LORD of Hosts says: ‘Administer true justice. Show loving devotion and compassion to one another. Do not oppress the widow or the fatherless, the foreigner or the poor. And do not plot evil in your hearts against one another.’"
+      },
+      "why": "The LORD commands: 'Administer true justice. Show loving devotion and compassion to one another. Do not oppress the widow or the fatherless, the foreigner or the poor.'",
+      "topics": [
+        "kindness",
+        "poor",
+        "widow",
+        "commandments"
+      ]
+    },
+    {
+      "id": "zechariah-q11",
+      "chapter": 8,
+      "question": "Who does the LORD promise will fill the streets of restored Jerusalem in Zechariah 8:4–5?",
+      "options": [
+        "Old men and old women with staffs, and boys and girls playing",
+        "Chariots and horsemen",
+        "Merchants from Tyre"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 8:4–5",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 4,
+        "verseEnd": 5,
+        "quote": "This is what the LORD of Hosts says: “Old men and old women will again sit along the streets of Jerusalem, each with a staff in hand because of great age. And the streets of the city will be filled with boys and girls playing there.”"
+      },
+      "why": "Old men and old women will sit along the streets, and the streets will be filled with boys and girls playing.",
+      "topics": [
+        "gentiles",
+        "nation",
+        "jerusalem",
+        "children"
+      ]
+    },
+    {
+      "id": "zechariah-q12",
+      "chapter": 9,
+      "question": "How does Zion's righteous and victorious King come to her in Zechariah 9:9?",
+      "options": [
+        "Humble and riding on a donkey, on a colt, the foal of a donkey",
+        "In a golden war chariot",
+        "Marching behind ten thousand horsemen"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 9:9",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Rejoice greatly, O Daughter of Zion! Shout in triumph, O Daughter of Jerusalem! See, your King comes to you, righteous and victorious, humble and riding on a donkey, on a colt, the foal of a donkey."
+      },
+      "why": "Zechariah 9:9 proclaims: 'See, your King comes to you, righteous and victorious, humble and riding on a donkey, on a colt, the foal of a donkey.'",
+      "topics": [
+        "jesus-the-christ",
+        "joy",
+        "ass-donkey",
+        "zion"
+      ]
+    },
+    {
+      "id": "zechariah-q13",
+      "chapter": 11,
+      "question": "How much did the flock weigh out as the shepherd's wages in Zechariah 11:12–13?",
+      "options": [
+        "Thirty pieces of silver",
+        "Fifty shekels of gold",
+        "Twelve talents of bronze"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 11:12–13",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 12,
+        "verseEnd": 13,
+        "quote": "Then I told them, “If it seems right to you, give me my wages; but if not, keep them.” So they weighed out my wages, thirty pieces of silver. And the LORD said to me, “Throw it to the potter”—this magnificent price at which they valued me. So I took the thirty pieces of silver and threw them to the potter in the house of the LORD."
+      },
+      "why": "They weighed out 'thirty pieces of silver,' which the prophet threw to the potter in the house of the LORD.",
+      "topics": [
+        "jesus-the-christ",
+        "judas-jude",
+        "staves-long-poles",
+        "art"
+      ]
+    },
+    {
+      "id": "zechariah-q14",
+      "chapter": 12,
+      "question": "When God pours out a spirit of grace and prayer on Jerusalem, on whom will they look?",
+      "options": [
+        "'On Me, the One they have pierced'",
+        "'On the walls of Babylon'",
+        "'On the high places of Bethel'"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 12:10",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Then I will pour out on the house of David and on the people of Jerusalem a spirit of grace and prayer, and they will look on Me, the One they have pierced. They will mourn for Him as one mourns for an only child, and grieve bitterly for Him as one grieves for a firstborn son."
+      },
+      "why": "The LORD says, 'they will look on Me, the One they have pierced. They will mourn for Him as one mourns for an only child.'",
+      "topics": [
+        "prayer",
+        "holy-spirit",
+        "baptism",
+        "repentance"
+      ]
+    },
+    {
+      "id": "zechariah-q15",
+      "chapter": 14,
+      "question": "Where will the LORD's feet stand on that day in Zechariah 14:4?",
+      "options": [
+        "On the Mount of Olives, east of Jerusalem",
+        "On Mount Carmel",
+        "On Mount Sinai"
+      ],
+      "answer": 0,
+      "reference": "Zechariah 14:4",
+      "proof": {
+        "chapter": 14,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "On that day His feet will stand on the Mount of Olives, east of Jerusalem, and the Mount of Olives will be split in two from east to west, forming a great valley, with half the mountain moving to the north and half to the south."
+      },
+      "why": "'On that day His feet will stand on the Mount of Olives, east of Jerusalem, and the Mount of Olives will be split in two.'",
+      "topics": [
+        "earthquakes",
+        "israel-prophecies-concerning"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "night-visions-part-1",
+      "title": "Return & First Night Visions (Chapters 1–3)",
+      "chapterStart": 1,
+      "chapterEnd": 3,
+      "lastSceneId": "zechariah-joshuas-clean-robes",
+      "questions": [
+        {
+          "id": "zechariah-cp1-01",
+          "chapter": 1,
+          "question": "With what does the LORD promise to return to Jerusalem in Zechariah 1:16?",
+          "options": [
+            "With mercy, so His house will be rebuilt",
+            "With a storm of hail",
+            "With silence"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 1:16",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "Therefore this is what the LORD says: ‘I will return to Jerusalem with mercy, and there My house will be rebuilt, declares the LORD of Hosts, and a measuring line will be stretched out over Jerusalem.’"
+          },
+          "why": "The LORD says, 'I will return to Jerusalem with mercy, and there My house will be rebuilt.'",
+          "topics": [
+            "god",
+            "israel-prophecies-concerning",
+            "temple",
+            "covenant"
+          ]
+        },
+        {
+          "id": "zechariah-cp1-02",
+          "chapter": 2,
+          "question": "Why is Daughter of Zion called to shout for joy and be glad in Zechariah 2:10?",
+          "options": [
+            "'For I am coming to dwell among you'",
+            "'For the harvest is ready'",
+            "'For the walls are finished'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 2:10",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "“Shout for joy and be glad, O Daughter of Zion, for I am coming to dwell among you,” declares the LORD."
+          },
+          "why": "The LORD declares, 'Shout for joy and be glad, O Daughter of Zion, for I am coming to dwell among you.'",
+          "topics": [
+            "joy",
+            "zion",
+            "church",
+            "fellowship"
+          ]
+        },
+        {
+          "id": "zechariah-cp1-03",
+          "chapter": 3,
+          "question": "How does the LORD describe Joshua the high priest when rebuking Satan?",
+          "options": [
+            "'A firebrand snatched from the fire'",
+            "'A cedar of Lebanon'",
+            "'A lion of Judah'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "And the LORD said to Satan: “The LORD rebukes you, Satan! Indeed, the LORD, who has chosen Jerusalem, rebukes you! Is not this man a firebrand snatched from the fire?”"
+          },
+          "why": "The LORD asks, 'Is not this man a firebrand snatched from the fire?'",
+          "topics": [
+            "satan",
+            "firebrand",
+            "joshua",
+            "angel-a-spirit"
+          ]
+        },
+        {
+          "id": "zechariah-cp1-04",
+          "chapter": 3,
+          "question": "Who does the LORD say He is going to bring in Zechariah 3:8?",
+          "options": [
+            "'My servant, the Branch'",
+            "'A king from Egypt'",
+            "'A scribe from Babylon'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 3:8",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Hear now, O high priest Joshua, you and your companions seated before you, who are indeed a sign. For behold, I am going to bring My servant, the Branch."
+          },
+          "why": "God says, 'For behold, I am going to bring My servant, the Branch.'",
+          "topics": [
+            "branch",
+            "joshua",
+            "jesus-the-christ",
+            "righteous"
+          ]
+        },
+        {
+          "id": "zechariah-cp1-05",
+          "chapter": 1,
+          "question": "What had the former prophets proclaimed to Judah's ancestors?",
+          "options": [
+            "'Turn now from your evil ways and deeds'",
+            "'Build towers to the sky'",
+            "'Flee into the desert'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Do not be like your fathers, to whom the former prophets proclaimed that this is what the LORD of Hosts says: ‘Turn now from your evil ways and deeds.’ But they did not listen or pay attention to Me, declares the LORD."
+          },
+          "why": "The former prophets proclaimed, 'Turn now from your evil ways and deeds.'",
+          "topics": [
+            "example",
+            "impenitence",
+            "prophets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lampstand-chariots-and-crown",
+      "title": "Lampstand, Chariots & Crown (Chapters 4–6)",
+      "chapterStart": 4,
+      "chapterEnd": 6,
+      "lastSceneId": "zechariah-four-chariots-and-crown",
+      "questions": [
+        {
+          "id": "zechariah-cp2-01",
+          "chapter": 4,
+          "question": "How many lamps were on the solid gold lampstand Zechariah saw?",
+          "options": [
+            "Seven lamps",
+            "Three lamps",
+            "Twelve lamps"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 4:2",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "“What do you see?” he asked. “I see a solid gold lampstand,” I replied, “with a bowl at the top and seven lamps on it, with seven spouts to the lamps."
+          },
+          "why": "Zechariah saw 'a solid gold lampstand ... with a bowl at the top and seven lamps on it.'",
+          "topics": [
+            "seven",
+            "holy-spirit",
+            "candlestick",
+            "olive"
+          ]
+        },
+        {
+          "id": "zechariah-cp2-02",
+          "chapter": 4,
+          "question": "What warning question does Zechariah 4:10 ask discouraged builders?",
+          "options": [
+            "'For who has despised the day of small things?'",
+            "'Who has forgotten the law of Moses?'",
+            "'Who has counted the stars?'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 4:10",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "For who has despised the day of small things? But these seven eyes of the LORD, which scan the whole earth, will rejoice when they see the plumb line in the hand of Zerubbabel.”"
+          },
+          "why": "Zechariah 4:10 asks, 'For who has despised the day of small things?'",
+          "topics": [
+            "seven",
+            "zerubbabel",
+            "god",
+            "jesus-the-christ"
+          ]
+        },
+        {
+          "id": "zechariah-cp2-03",
+          "chapter": 5,
+          "question": "What did the angel say the measuring basket represented in Zechariah 5:6?",
+          "options": [
+            "'This is their iniquity in all the land'",
+            "'This is the harvest of Judah'",
+            "'This is the tribute of Persia'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 5:6",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "“What is it?” I asked. And he replied, “A measuring basket is going forth.” Then he continued, “This is their iniquity in all the land.”"
+          },
+          "why": "The angel explained, 'A measuring basket is going forth ... This is their iniquity in all the land.'",
+          "topics": [
+            "measure",
+            "symbols-and-similitudes"
+          ]
+        },
+        {
+          "id": "zechariah-cp2-04",
+          "chapter": 6,
+          "question": "On whose head was the ornate crown of silver and gold placed in Zechariah 6:11?",
+          "options": [
+            "Joshua son of Jehozadak, the high priest",
+            "King Darius",
+            "Zechariah"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 6:11",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "Take silver and gold, make an ornate crown, and set it on the head of the high priest, Joshua son of Jehozadak."
+          },
+          "why": "God commanded: 'make an ornate crown, and set it on the head of the high priest, Joshua son of Jehozadak.'",
+          "topics": [
+            "crown",
+            "gold",
+            "jehozadak",
+            "joshua"
+          ]
+        },
+        {
+          "id": "zechariah-cp2-05",
+          "chapter": 6,
+          "question": "What two offices are united in the Branch according to Zechariah 6:13?",
+          "options": [
+            "He will sit on His throne and rule, and be a priest on His throne",
+            "Scribe and merchant",
+            "Builder and sailor"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 6:13",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "Yes, He will build the temple of the LORD; He will be clothed in splendor and will sit on His throne and rule. And He will be a priest on His throne, and there will be peaceful counsel between the two.’"
+          },
+          "why": "Zechariah 6:13 says He 'will sit on His throne and rule. And He will be a priest on His throne.'",
+          "topics": [
+            "temple",
+            "jeshua",
+            "jesus-the-christ",
+            "joshua"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fasting-justice-and-joy",
+      "title": "Justice, Joy & the Coming King (Chapters 7–10)",
+      "chapterStart": 7,
+      "chapterEnd": 10,
+      "lastSceneId": "zechariah-lord-gathers-his-flock",
+      "questions": [
+        {
+          "id": "zechariah-cp3-01",
+          "chapter": 8,
+          "question": "What new name will Jerusalem be called when the LORD returns to dwell there?",
+          "options": [
+            "The City of Truth",
+            "The City of Gold",
+            "The City of Palms"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 8:3",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "This is what the LORD says: “I will return to Zion and dwell in Jerusalem. Then Jerusalem will be called the City of Truth, and the mountain of the LORD of Hosts will be called the Holy Mountain.”"
+          },
+          "why": "Zechariah 8:3 promises, 'Then Jerusalem will be called the City of Truth.'",
+          "topics": [
+            "holiness",
+            "jerusalem",
+            "zion",
+            "church"
+          ]
+        },
+        {
+          "id": "zechariah-cp3-02",
+          "chapter": 8,
+          "question": "In Zechariah 8:23, what will ten men from the nations of every tongue say as they grasp the robe of a Jew?",
+          "options": [
+            "'Let us go with you, for we have heard that God is with you'",
+            "'Sell us your grain'",
+            "'Show us the road to Babylon'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 8:23",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "This is what the LORD of Hosts says: “In those days ten men from the nations of every tongue will tightly grasp the robe of a Jew, saying, ‘Let us go with you, for we have heard that God is with you.’”"
+          },
+          "why": "They will say, 'Let us go with you, for we have heard that God is with you.'",
+          "topics": [
+            "jesus-the-christ",
+            "ten",
+            "church",
+            "gentiles"
+          ]
+        },
+        {
+          "id": "zechariah-cp3-03",
+          "chapter": 9,
+          "question": "How far will the humble King's dominion extend in Zechariah 9:10?",
+          "options": [
+            "From sea to sea, and from the Euphrates to the ends of the earth",
+            "Only from Bethel to Hebron",
+            "Across the islands of Cyprus"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 9:10",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "And I will cut off the chariot from Ephraim and the horse from Jerusalem, and the bow of war will be broken. Then He will proclaim peace to the nations. His dominion will extend from sea to sea, and from the Euphrates to the ends of the earth."
+          },
+          "why": "'His dominion will extend from sea to sea, and from the Euphrates to the ends of the earth.'",
+          "topics": [
+            "ephraim",
+            "nation",
+            "jesus-the-christ",
+            "church"
+          ]
+        },
+        {
+          "id": "zechariah-cp3-04",
+          "chapter": 9,
+          "question": "What encouraging title does Zechariah 9:12 give to those called back to their stronghold?",
+          "options": [
+            "Prisoners of hope",
+            "Watchmen of the night",
+            "Builders of stone"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 9:12",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Return to your stronghold, O prisoners of hope; even today I declare that I will restore to you double."
+          },
+          "why": "Zechariah 9:12 says, 'Return to your stronghold, O prisoners of hope; even today I declare that I will restore to you double.'",
+          "topics": [
+            "hope",
+            "faith",
+            "church",
+            "gentiles"
+          ]
+        },
+        {
+          "id": "zechariah-cp3-05",
+          "chapter": 10,
+          "question": "What should the people ask the LORD for in springtime according to Zechariah 10:1?",
+          "options": [
+            "Rain",
+            "Chariots",
+            "Gold"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 10:1",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Ask the LORD for rain in springtime; the LORD makes the storm clouds, and He will give everyone showers of rain and crops in the field."
+          },
+          "why": "'Ask the LORD for rain in springtime; the LORD makes the storm clouds, and He will give everyone showers of rain.'",
+          "topics": [
+            "rain",
+            "prayer",
+            "blessing",
+            "gifts-from-god"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shepherd-fountain-and-living-water",
+      "title": "The Shepherd, Fountain & Day of the LORD (Chapters 11–14)",
+      "chapterStart": 11,
+      "chapterEnd": 14,
+      "lastSceneId": "zechariah-mount-of-olives-and-living-water",
+      "questions": [
+        {
+          "id": "zechariah-cp4-01",
+          "chapter": 11,
+          "question": "What names did Zechariah give to his two shepherd staffs?",
+          "options": [
+            "Favor and Union",
+            "Mercy and Truth",
+            "Justice and Peace"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 11:7",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "So I pastured the flock marked for slaughter, especially the afflicted of the flock. Then I took for myself two staffs, calling one Favor and the other Union, and I pastured the flock."
+          },
+          "why": "'Then I took for myself two staffs, calling one Favor and the other Union.'",
+          "topics": [
+            "poor",
+            "symbols-and-similitudes",
+            "beauty-and-bands",
+            "staves-long-poles"
+          ]
+        },
+        {
+          "id": "zechariah-cp4-02",
+          "chapter": 13,
+          "question": "What happens to the sheep when the Shepherd is struck in Zechariah 13:7?",
+          "options": [
+            "The sheep will be scattered",
+            "The sheep will flee to Egypt",
+            "The sheep will build a wall"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 13:7",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Awake, O sword, against My Shepherd, against the man who is My Companion, declares the LORD of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones."
+          },
+          "why": "'Strike the Shepherd, and the sheep will be scattered.'",
+          "topics": [
+            "shepherd",
+            "jesus-the-christ",
+            "sword",
+            "israel-prophecies-concerning"
+          ]
+        },
+        {
+          "id": "zechariah-cp4-03",
+          "chapter": 13,
+          "question": "How does the LORD say He will refine the faithful third in Zechariah 13:9?",
+          "options": [
+            "Like silver, and test them like gold",
+            "Like clay in a kiln",
+            "Like grain on a threshing floor"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 13:9",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, ‘They are My people,’ and they will say, ‘The LORD is our God.’”"
+          },
+          "why": "'I will refine them like silver and test them like gold.'",
+          "topics": [
+            "gold",
+            "silver",
+            "god",
+            "prayer"
+          ]
+        },
+        {
+          "id": "zechariah-cp4-04",
+          "chapter": 14,
+          "question": "What will flow out from Jerusalem toward the Eastern Sea and the Western Sea in Zechariah 14:8?",
+          "options": [
+            "Living water, in summer and winter alike",
+            "Olive oil",
+            "A river of fire"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 14:8",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "And on that day living water will flow out from Jerusalem, half of it toward the Eastern Sea and the other half toward the Western Sea, in summer and winter alike."
+          },
+          "why": "'On that day living water will flow out from Jerusalem, half of it toward the Eastern Sea and the other half toward the Western Sea, in summer and winter alike.'",
+          "topics": [
+            "jerusalem",
+            "mediterranean-sea",
+            "salvation",
+            "dead-sea"
+          ]
+        },
+        {
+          "id": "zechariah-cp4-05",
+          "chapter": 14,
+          "question": "What does Zechariah 14:9 declare about the LORD on that day?",
+          "options": [
+            "'The LORD will become King over all the earth—the LORD alone, and His name alone'",
+            "'The temple will be moved to Babylon'",
+            "'Every mountain will sink into the sea'"
+          ],
+          "answer": 0,
+          "reference": "Zechariah 14:9",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "On that day the LORD will become King over all the earth—the LORD alone, and His name alone."
+          },
+          "why": "'On that day the LORD will become King over all the earth—the LORD alone, and His name alone.'",
+          "topics": [
+            "church",
+            "gentiles",
+            "israel-prophecies-concerning",
+            "jerusalem"
+          ]
+        }
+      ]
+    }
+  ]
+}

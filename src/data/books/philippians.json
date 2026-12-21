@@ -1,0 +1,338 @@
+{
+  "_note": "Philippians non-audio Definition of Done (Dec 20, 2026). Hidden (enabled: false, textOnly: true) until audio is recorded.",
+  "id": "philippians",
+  "slug": "philippians",
+  "name": "Philippians",
+  "subtitle": "Joy in Christ, Even in Chains",
+  "introKey": "Philippians",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/philippians.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church",
+  "mapId": "philippians-rome-to-philippi",
+  "overviewMapIds": [
+    "philippians-rome-to-philippi",
+    "philippians-philippi-colony",
+    "philippians-epaphroditus-courier-route",
+    "philippians-rome-house-arrest"
+  ],
+  "overviewRouteIds": [
+    "philippians-epaphroditus-journey",
+    "philippians-via-egnatia-macedonia"
+  ],
+  "featuredSceneId": "philippians-humility-and-exaltation-of-christ",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Paul the Apostle, writing with Timothy from Roman imprisonment (Philippians 1:1, 13)",
+    "written": "Around AD 60–62, during Paul's Roman house arrest before his trial",
+    "focus": "Writing from chains to his dearest partner church in the Roman colony of Philippi, Paul overflows with gratitude and joy—showing how Christ's humble descent to the cross and exaltation as Lord reshape unity, courage under suffering, heavenly citizenship, peace beyond understanding, and contentment in every circumstance.",
+    "objectives": [
+      "God faithfully finishes the good work He begins in His people, even advancing the gospel through chains and hardship (Philippians 1:6, 12).",
+      "True unity flows from the mind of Christ, who emptied Himself to the cross and was exalted by God above every name (Philippians 2:5–11).",
+      "Knowing Christ surpasses every earthly credential, calling believers to press on toward God's heavenly prize (Philippians 3:8, 14, 20).",
+      "Rejoicing in the Lord, praying with thanksgiving, and trusting Christ's strength guard our hearts with God's peace and steady contentment (Philippians 4:4–7, 13, 19)."
+    ],
+    "color": "#6a7db8",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "Philippians, Joy in Christ, Even in Chains",
+    "tagline": "Paul's warmest prison letter—celebrating gospel partnership, Christ's humility, and unshakable joy.",
+    "why": "Philippians teaches how to hold onto deep joy, unity, and peace when life feels uncertain—by centering everything on Jesus Christ.",
+    "who": [
+      "Paul in Chains",
+      "Timothy",
+      "Epaphroditus",
+      "Euodia & Syntyche"
+    ],
+    "where": [
+      "Rome",
+      "Philippi",
+      "Neapolis",
+      "Via Egnatia",
+      "Thessalonica"
+    ],
+    "what": "Chained to Roman guards yet overflowing with affection for the church in Philippi, Paul thanks them for Epaphroditus's sacrificial gift, calls them to Christlike humility and unity, counts every earthly credential as loss beside knowing Jesus, and points them to prayerful peace and contentment.",
+    "when": "Around AD 60–62, during Paul's Roman imprisonment as he awaited Caesar's verdict.",
+    "keyVerse": {
+      "ref": "Philippians 4:6-7",
+      "text": "Be anxious for nothing, but in everything, by prayer and petition, with thanksgiving, present your requests to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+    },
+    "chapters": 4,
+    "readingMinutes": 14
+  },
+  "scenes": [
+    {
+      "id": "philippians-thanksgiving-and-partnership",
+      "title": "Thanksgiving & Partnership in the Gospel",
+      "reference": "Philippians 1:1-11",
+      "canonicalRef": "PHP.1.1-PHP.1.11",
+      "order": 1,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-in-chains",
+        "timothy-of-lystra"
+      ],
+      "thumbnail": "/art/philippians/philippians-thanksgiving-and-partnership.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "philippians-rome-to-philippi",
+      "places": [
+        "Rome",
+        "Philippi"
+      ]
+    },
+    {
+      "id": "philippians-chains-advance-the-gospel",
+      "title": "Chains Advance the Gospel",
+      "reference": "Philippians 1:12-30",
+      "canonicalRef": "PHP.1.12-PHP.1.30",
+      "order": 2,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-in-chains"
+      ],
+      "thumbnail": "/art/philippians/philippians-chains-advance-the-gospel.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "philippians-rome-house-arrest",
+      "places": [
+        "Rome",
+        "Praetorian Camp"
+      ]
+    },
+    {
+      "id": "philippians-humility-and-exaltation-of-christ",
+      "title": "The Humility & Exaltation of Christ",
+      "reference": "Philippians 2:1-18",
+      "canonicalRef": "PHP.2.1-PHP.2.18",
+      "order": 3,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-in-chains"
+      ],
+      "thumbnail": "/art/philippians/philippians-humility-and-exaltation-of-christ.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "philippians-philippi-colony",
+      "places": [
+        "Philippi"
+      ]
+    },
+    {
+      "id": "philippians-timothy-and-epaphroditus",
+      "title": "Timothy & Epaphroditus",
+      "reference": "Philippians 2:19-30",
+      "canonicalRef": "PHP.2.19-PHP.2.30",
+      "order": 4,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-in-chains",
+        "timothy-of-lystra",
+        "epaphroditus-of-philippi"
+      ],
+      "thumbnail": "/art/philippians/philippians-timothy-and-epaphroditus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "philippians-epaphroditus-courier-route",
+      "places": [
+        "Rome",
+        "Neapolis",
+        "Philippi"
+      ]
+    },
+    {
+      "id": "philippians-counting-all-things-loss",
+      "title": "Counting Everything Loss & Pressing On",
+      "reference": "Philippians 3:1-21",
+      "canonicalRef": "PHP.3.1-PHP.3.21",
+      "order": 5,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-in-chains"
+      ],
+      "thumbnail": "/art/philippians/philippians-counting-all-things-loss.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "philippians-philippi-colony",
+      "places": [
+        "Philippi",
+        "Via Egnatia"
+      ]
+    },
+    {
+      "id": "philippians-rejoice-and-gods-peace",
+      "title": "Rejoice in the Lord & God's Peace",
+      "reference": "Philippians 4:1-9",
+      "canonicalRef": "PHP.4.1-PHP.4.9",
+      "order": 6,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-in-chains",
+        "euodia-and-syntyche"
+      ],
+      "thumbnail": "/art/philippians/philippians-rejoice-and-gods-peace.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "philippians-philippi-colony",
+      "places": [
+        "Philippi"
+      ]
+    },
+    {
+      "id": "philippians-contentment-and-gods-provision",
+      "title": "Contentment & God's Provision",
+      "reference": "Philippians 4:10-23",
+      "canonicalRef": "PHP.4.10-PHP.4.23",
+      "order": 7,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-in-chains",
+        "epaphroditus-of-philippi"
+      ],
+      "thumbnail": "/art/philippians/philippians-contentment-and-gods-provision.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "philippians-rome-to-philippi",
+      "places": [
+        "Rome",
+        "Philippi",
+        "Thessalonica"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-philippians-chains-advance",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul writes from prison that his chains 'have actually served to advance the gospel' (1:12). Have you ever seen an unexpected setback open a door for encouragement or faith?"
+    },
+    {
+      "id": "book-philippians-mind-of-christ",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Philippians 2:3–8, Paul connects everyday humility—considering others more important than ourselves—directly to Jesus taking the form of a servant. What would that mindset look like in one relationship this week?"
+    },
+    {
+      "id": "book-philippians-heavenly-citizenship",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Philippi was proud of its Roman citizenship, yet Paul reminds believers that 'our citizenship is in heaven' (3:20). How does belonging to God's kingdom reshape what we chase or worry about?"
+    },
+    {
+      "id": "book-philippians-peace-guards-hearts",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul pairs 'be anxious for nothing' with prayer, thanksgiving, and dwelling on what is true, honorable, and lovely (4:6–8). Which of those habits helps you most when anxiety rises?"
+    },
+    {
+      "id": "book-philippians-secret-of-contentment",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul says he 'learned' the secret of contentment in both plenty and need through Christ's strength (4:11–13). Why is contentment something we learn over time rather than possess automatically?"
+    }
+  ],
+  "media": [
+    {
+      "id": "philippians-map-rome-to-philippi",
+      "kind": "map",
+      "title": "From Rome to Philippi Across the Adriatic",
+      "blurb": "Paul wrote from Roman custody to his faithful partner church in Macedonia—a roughly 800-mile journey by sea and along the Via Egnatia.",
+      "mapId": "philippians-rome-to-philippi",
+      "routeIds": [
+        "philippians-epaphroditus-journey"
+      ]
+    },
+    {
+      "id": "philippians-map-philippi-colony",
+      "kind": "map",
+      "title": "Philippi: Roman Colony on the Via Egnatia",
+      "blurb": "Founded as a Roman military colony with Latin governance and Roman citizenship, Philippi sat astride the Via Egnatia ten miles inland from its port at Neapolis.",
+      "mapId": "philippians-philippi-colony",
+      "routeIds": [
+        "philippians-via-egnatia-macedonia"
+      ]
+    },
+    {
+      "id": "philippians-map-epaphroditus-route",
+      "kind": "map",
+      "title": "Epaphroditus's Courier Journey",
+      "blurb": "Epaphroditus carried the Philippians' financial gift from Macedonia to Paul in Rome, nearly died of illness, and returned home bearing this letter.",
+      "mapId": "philippians-epaphroditus-courier-route",
+      "routeIds": [
+        "philippians-epaphroditus-journey"
+      ]
+    },
+    {
+      "id": "philippians-map-rome-house-arrest",
+      "kind": "map",
+      "title": "Paul in Chains & Caesar's Household in Rome",
+      "blurb": "Guarded in shifts by the imperial Praetorian Guard, Paul saw the gospel reach both the palace guard (1:13) and believers within Caesar's household (4:22).",
+      "mapId": "philippians-rome-house-arrest",
+      "routeIds": []
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "thanksgiving-and-partnership",
+      "title": "Paul's joyful thanksgiving and prayer for Philippi",
+      "label": "Gospel partnership",
+      "reference": "Philippians 1:1-11",
+      "sceneId": "philippians-thanksgiving-and-partnership"
+    },
+    {
+      "id": "chains-advance-gospel",
+      "title": "Paul's chains spread the gospel through the palace guard",
+      "label": "Chains advance gospel",
+      "reference": "Philippians 1:12-30",
+      "sceneId": "philippians-chains-advance-the-gospel"
+    },
+    {
+      "id": "humility-and-exaltation",
+      "title": "The humility of Christ to the cross and His exaltation as Lord",
+      "label": "The mind of Christ",
+      "reference": "Philippians 2:1-18",
+      "sceneId": "philippians-humility-and-exaltation-of-christ"
+    },
+    {
+      "id": "timothy-and-epaphroditus",
+      "title": "Paul commends Timothy and sends recovered Epaphroditus home",
+      "label": "Timothy & Epaphroditus",
+      "reference": "Philippians 2:19-30",
+      "sceneId": "philippians-timothy-and-epaphroditus"
+    },
+    {
+      "id": "counting-all-things-loss",
+      "title": "Counting every earthly gain loss to know Christ and press on",
+      "label": "Pressing toward the goal",
+      "reference": "Philippians 3:1-21",
+      "sceneId": "philippians-counting-all-things-loss"
+    },
+    {
+      "id": "rejoice-and-gods-peace",
+      "title": "Reconciling Euodia and Syntyche; joy and God's guarding peace",
+      "label": "Joy & God's peace",
+      "reference": "Philippians 4:1-9",
+      "sceneId": "philippians-rejoice-and-gods-peace"
+    },
+    {
+      "id": "contentment-and-provision",
+      "title": "Contentment in Christ's strength and God's rich provision",
+      "label": "Contentment & provision",
+      "reference": "Philippians 4:10-23",
+      "sceneId": "philippians-contentment-and-gods-provision"
+    }
+  ]
+}

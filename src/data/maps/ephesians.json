@@ -1,0 +1,319 @@
+{
+  "_note": "First-century Mediterranean and Asia Minor maps and routes for Ephesians.",
+  "maps": {
+    "ephesians-rome-to-ephesus": {
+      "title": "From Roman Custody to Ephesus",
+      "context": "Paul wrote Ephesians while an 'ambassador in chains' in Rome (c. AD 60–62) and sent Tychicus eastward across the sea lanes via Puteoli and Corinth to Ephesus in Roman Asia to deliver the letter and encourage the believers (Ephesians 6:20–22).",
+      "center": [
+        20,
+        39.2
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Rome",
+        "Corinth",
+        "Ephesus"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 26,
+          "note": "Imperial capital where Paul awaited trial under house arrest as 'an ambassador in chains' (Ephesians 3:1; 6:20; Acts 28:30)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 27,
+          "y": 36,
+          "note": "Major Italian port on the Bay of Naples linking Rome to Greece and the eastern Mediterranean shipping lanes."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 61,
+          "y": 66,
+          "note": "Crossroads port on the Greek isthmus connecting voyages from Italy to the Aegean Sea and Asia Minor."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 84,
+          "y": 62,
+          "note": "Leading port and civic center of Roman Asia, home to a flourishing church of Jewish and Gentile believers (Ephesians 1:1; Acts 19)."
+        }
+      ]
+    },
+    "ephesians-ephesus-and-temple": {
+      "title": "Ephesus & the Aegean Coast",
+      "context": "First-century Ephesus sat near the mouth of the Cayster River on the Aegean coast of Roman Asia—famed for its marble Harbor Road, Great Theater, and the immense Temple of Artemis, yet also the center of Paul's three-year ministry in Asia.",
+      "center": [
+        27.35,
+        38.05
+      ],
+      "zoom": 8,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Miletus"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 52,
+          "y": 54,
+          "note": "Vibrant port city of Roman Asia where Paul taught for over two years (Acts 19:8–10) and addressed 'the saints in Ephesus' (Ephesians 1:1)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.143,
+          "lat": 38.423,
+          "x": 44,
+          "y": 24,
+          "note": "Prosperous Aegean harbor city north of Ephesus along the coastal Roman road of Asia Minor."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.278,
+          "lat": 37.531,
+          "x": 50,
+          "y": 80,
+          "note": "Coastal port south of Ephesus where Paul earlier met the Ephesian elders for his tearful farewell (Acts 20:17–38)."
+        }
+      ]
+    },
+    "ephesians-asia-minor-churches": {
+      "title": "Churches of Roman Asia & the Lycus Valley",
+      "context": "Because the earliest surviving manuscripts (including P46) omit 'in Ephesus' in Ephesians 1:1, many scholars recognize Ephesians as a circular letter delivered first to Ephesus and shared across neighboring congregations in western Asia Minor, including Smyrna, Laodicea, and Colossae.",
+      "center": [
+        28.1,
+        38
+      ],
+      "zoom": 7,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Colossae"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 28,
+          "y": 54,
+          "note": "Gateway port of Roman Asia where Tychicus arrived from Rome and from which the letter circulated inland."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.143,
+          "lat": 38.423,
+          "x": 22,
+          "y": 26,
+          "note": "Major coastal city north of Ephesus on the western Asia Minor circuit."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.278,
+          "lat": 37.531,
+          "x": 26,
+          "y": 78,
+          "note": "Southern Ionian port near the Maeander River valley route leading inland."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.836,
+          "x": 74,
+          "y": 60,
+          "note": "Wealthy Lycus Valley city linked closely with Ephesus and Colossae (Colossians 4:16)."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.262,
+          "lat": 37.786,
+          "x": 82,
+          "y": 64,
+          "note": "Lycus Valley town to which Tychicus also carried Paul's companion prison letter, Colossians (Colossians 4:7–8)."
+        }
+      ]
+    },
+    "ephesians-jerusalem-to-ephesus": {
+      "title": "Jerusalem & Ephesus: One New Humanity",
+      "context": "Ephesians 2:14–22 speaks of Christ tearing down the 'dividing wall of hostility'—an image evoking the stone balustrade in the Jerusalem temple courts that barred Gentiles from entering—and building Jews and Gentiles across the empire into one living temple.",
+      "center": [
+        31.5,
+        34.8
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Jerusalem",
+        "Antioch",
+        "Ephesus"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 78,
+          "y": 80,
+          "note": "Site of the Second Temple, whose inner court balustrade warned Gentiles not to cross on pain of death—a vivid backdrop for Ephesians 2:14."
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.202,
+          "x": 82,
+          "y": 44,
+          "note": "Syrian hub of the early Gentile mission from which Paul launched his journeys into Asia Minor."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 24,
+          "y": 28,
+          "note": "Aegean center where Jewish and Gentile believers were united as fellow citizens in God's household (Ephesians 2:19)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "ephesians-tychicus-courier-route": {
+      "title": "Tychicus's Courier Route from Rome to Ephesus",
+      "context": "Carrying news of Paul's imprisonment and the letter to the Ephesians (Ephesians 6:21–22), Tychicus traveled from Rome down to the Italian port of Puteoli, sailed past Greece via Corinth, and crossed the Aegean to Ephesus.",
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 18,
+          "y": 26,
+          "note": "Paul's house arrest; Tychicus departs with the letter (Ephesians 6:20–22)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 27,
+          "y": 36,
+          "note": "Embarkation port on the Bay of Naples for eastern Mediterranean ships."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 61,
+          "y": 66,
+          "note": "Major Greek transit port between the Ionian and Aegean seas."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 84,
+          "y": 62,
+          "note": "Arrival in Roman Asia to read the letter and encourage the believers' hearts."
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.902
+        ],
+        [
+          14.122,
+          40.822
+        ],
+        [
+          18.5,
+          38.5
+        ],
+        [
+          22.88,
+          37.906
+        ],
+        [
+          25.2,
+          37.8
+        ],
+        [
+          27.341,
+          37.941
+        ]
+      ]
+    },
+    "ephesians-asia-minor-circuit": {
+      "title": "Asia Minor & Lycus Valley Circulation",
+      "context": "From Ephesus, Tychicus and local messengers could carry Paul's prison correspondence along the Roman roads to Smyrna, Miletus, and inland up the Maeander and Lycus valleys to Laodicea and Colossae.",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 28,
+          "y": 54,
+          "note": "Primary recipient and hub for the province of Asia."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.143,
+          "lat": 38.423,
+          "x": 22,
+          "y": 26,
+          "note": "Northern coastal church along the Aegean road."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.836,
+          "x": 74,
+          "y": 60,
+          "note": "Inland Lycus Valley congregation."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.262,
+          "lat": 37.786,
+          "x": 82,
+          "y": 64,
+          "note": "Destination of Paul's companion letter carried by Tychicus."
+        }
+      ],
+      "path": [
+        [
+          27.341,
+          37.941
+        ],
+        [
+          27.143,
+          38.423
+        ],
+        [
+          27.341,
+          37.941
+        ],
+        [
+          28.2,
+          37.85
+        ],
+        [
+          29.108,
+          37.836
+        ],
+        [
+          29.262,
+          37.786
+        ]
+      ]
+    }
+  }
+}

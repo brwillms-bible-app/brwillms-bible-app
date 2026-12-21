@@ -1,0 +1,89 @@
+{
+  "_note": "Collectible character and Promise cards for Ephesians (excludes Narrator per Emmaus standing rule).",
+  "cards": [
+    {
+      "id": "char-paul-prisoner-of-christ",
+      "title": "Paul, Prisoner of Christ Jesus",
+      "type": "character",
+      "bookId": "ephesians",
+      "sceneId": "ephesians-mystery-and-prayer-for-fullness",
+      "passageRef": "Ephesians 3:1; 6:20",
+      "blurb": "Confined under Roman guard yet bursting with praise, Paul calls himself a prisoner of Christ Jesus and an ambassador in chains—praying fearlessly that the gospel would shine across Asia Minor.",
+      "keyMoment": "“for which I am an ambassador in chains. Pray that I may proclaim it fearlessly, as I should.” (Ephesians 6:20).",
+      "characterId": "paul-prisoner-of-christ",
+      "era": "Early Church",
+      "age": "adult",
+      "portrait": "/art/vignettes/ephesians/char-paul-prisoner-of-christ.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-tychicus-faithful-servant",
+      "title": "Tychicus the Faithful Servant",
+      "type": "character",
+      "bookId": "ephesians",
+      "sceneId": "ephesians-the-full-armor-of-god",
+      "passageRef": "Ephesians 6:21-22",
+      "blurb": "A steady, beloved coworker from Asia whom Paul trusted with his prison letters—traveling from Rome to Ephesus to share news of Paul and encourage the believers' hearts.",
+      "keyMoment": "“Tychicus, the beloved brother and faithful servant in the Lord, will tell you everything, so that you also may know about me and what I am doing.” (Ephesians 6:21).",
+      "characterId": "tychicus-faithful-servant",
+      "era": "Early Church",
+      "age": "adult",
+      "portrait": "/art/vignettes/ephesians/char-tychicus-faithful-servant.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-saints-in-ephesus",
+      "title": "The Saints in Ephesus",
+      "type": "character",
+      "bookId": "ephesians",
+      "sceneId": "ephesians-saved-by-grace-through-faith",
+      "passageRef": "Ephesians 1:1; 2:19-22",
+      "blurb": "Believers from Jewish and Gentile backgrounds in the vibrant Roman port of Ephesus, reconciled by the cross into one household and living temple of God.",
+      "keyMoment": "“Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God’s household,” (Ephesians 2:19).",
+      "characterId": "saints-in-ephesus",
+      "era": "Early Church",
+      "age": "adult",
+      "portrait": "/art/vignettes/ephesians/char-saints-in-ephesus.webp",
+      "portraitPosition": "50% 20%"
+    },
+    {
+      "id": "promise-ephesians-saved-by-grace",
+      "title": "Saved by Grace Through Faith",
+      "type": "promise",
+      "bookId": "ephesians",
+      "sceneId": "ephesians-saved-by-grace-through-faith",
+      "passageRef": "Ephesians 2:8-10",
+      "blurb": "Salvation is never earned by human boasting—it is God's free gift through faith, reshaping us as His workmanship for good works prepared in advance.",
+      "keyMoment": "“For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.” (Ephesians 2:8–9).",
+      "era": "Early Church",
+      "portrait": "/art/vignettes/ephesians/promise-ephesians-saved-by-grace.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-ephesians-immeasurably-more",
+      "title": "Immeasurably More Than All We Ask",
+      "type": "promise",
+      "bookId": "ephesians",
+      "sceneId": "ephesians-mystery-and-prayer-for-fullness",
+      "passageRef": "Ephesians 3:20-21",
+      "blurb": "Even from a Roman prison cell, Paul lifts a doxology to the God whose power at work within His people outstrips every human prayer and imagination.",
+      "keyMoment": "“Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us,” (Ephesians 3:20).",
+      "era": "Early Church",
+      "portrait": "/art/vignettes/ephesians/promise-ephesians-immeasurably-more.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-ephesians-full-armor-of-god",
+      "title": "The Full Armor of God",
+      "type": "promise",
+      "bookId": "ephesians",
+      "sceneId": "ephesians-the-full-armor-of-god",
+      "passageRef": "Ephesians 6:10-13",
+      "blurb": "Believers do not face darkness in their own strength; God Himself supplies truth, righteousness, the gospel of peace, faith, salvation, and His word so we can stand firm.",
+      "keyMoment": "“Finally, be strong in the Lord and in His mighty power. Put on the full armor of God, so that you can make your stand against the devil’s schemes.” (Ephesians 6:10–11).",
+      "era": "Early Church",
+      "portrait": "/art/vignettes/ephesians/promise-ephesians-full-armor-of-god.webp",
+      "portraitPosition": "50% 50%"
+    }
+  ]
+}

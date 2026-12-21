@@ -38,7 +38,9 @@ describe("Table of Nations lineage chips", () => {
     const nations = src("src/components/scene/NationsMap.tsx");
     expect(nations).toContain("<MapLayerChips");
     expect(nations).toContain("density={{");
-    expect(nations).toContain("nations-spotlight-strip");
+    // Map standard (Dec 20, 2026): the shared detail card below the map replaces the old spotlight strip.
+    expect(nations).not.toContain("MapSpotlightStrip");
+    expect(src("src/components/MapCanvas.tsx")).toContain('data-testid="map-place-detail"');
     expect(nations).toContain("<MapLegend");
   });
 });
@@ -110,7 +112,7 @@ describe("quiet micro-dots and tap spotlight", () => {
   it("keeps density pins keyboard- and screen-reader-friendly and keeps leader lines", () => {
     const canvas = src("src/components/MapCanvas.tsx");
     expect(canvas).toContain('item.el.setAttribute("aria-pressed", isSpot ? "true" : "false")');
-    expect(canvas).toContain("densityRef.current?.onSpotlight?");
+    expect(canvas).toContain("densityRef.current.onSpotlight?.(name)");
     expect(canvas).toContain("map-leader-lines");
     const chips = src("src/components/MapDensityControls.tsx");
     expect(chips).toContain("aria-pressed={pressed}");

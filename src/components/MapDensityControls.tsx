@@ -42,8 +42,8 @@ export function MapLayerChips({
       <p className="map-layer-hint muted" data-testid="map-layer-hint" aria-live="polite">
         {hint ??
           (!active || active.id === ALL_LAYER_ID
-            ? "Every place is a quiet dot. Tap any dot to spotlight it."
-            : `${active.label}: ${active.places.length} places are shown; the others fade to tiny quiet dots. Tap any dot to spotlight it.`)}
+            ? "Tap any place pill or pin on the map to see its details below the map."
+            : `${active.label}: ${active.places.length} places are highlighted; the others fade to tiny dots. Tap any place pill or pin to see its details below the map.`)}
       </p>
     </div>
   );

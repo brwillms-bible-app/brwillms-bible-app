@@ -48,7 +48,7 @@ describe("Table of Nations is one interactive map", () => {
     for (const region of GENESIS_10_REGIONS) expect(region.outline.length).toBeGreaterThanOrEqual(3);
   });
 
-  it("keeps all thirteen pins but only the 2–3 focus-place pills, and no pill look on background names", () => {
+  it("keeps all thirteen pins and shows every place pill all the time", () => {
     const map = maps["table-of-nations"];
     const pills = selectMapPlaces(map.places, { focus: map.focusPlaces }).map((place) =>
       place.name.replace(/\s*\((Japheth|Ham|Shem)\)$/, ""),
@@ -62,7 +62,8 @@ describe("Table of Nations is one interactive map", () => {
     expect(canvas).toContain("pillPlaces");
     // Merged with the map place standard: focus places use the shared bordered pill, which opens the pin's card.
     expect(canvas).toContain('pill.className = "map-place-pill"');
-    expect(canvas).toContain("const showPill = !pillPlaces?.length || pillPlaces.includes(p.name)");
+    // Map standard (Dec 20, 2026): every place keeps its pill visible all the time on every map.
+    expect(canvas).toContain("const showPill = true;");
     expect(canvas).toContain("el.click()");
     expect(canvas).toContain('nameEl.className = "map-popup-place"');
     expect(canvas).toContain("keepPopupInFrame");

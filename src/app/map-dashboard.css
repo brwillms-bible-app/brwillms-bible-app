@@ -1,0 +1,281 @@
+/*
+ * Widescreen and ultra-wide Maps: side-anchored layout + full Map Dashboard (Barry, Dec 21, 2026).
+ * Everything that changes layout is inside min-width: 1200px, so phones (390px) and tablets keep the approved
+ * Maps v7 layout untouched (the rail wrappers are display: contents and the dashboard bar is hidden below 1200px).
+ *  - 1200px to 1679px (widescreen): 2 columns. Left/main = map in a normal aspect ratio; right rail = place detail
+ *    (Prev / N / Next pinned at top), map + journey selectors, Legend, In History.
+ *  - 1680px and up (ultra-wide): 3 columns. Left rail = selectors, timeline link, journey filters, Legend;
+ *    center = the map in a normal aspect ratio; right rail = place detail + In History.
+ *  - Map Dashboard: the same section becomes a full-viewport dialog with a tall map and the rails on its sides.
+ */
+.map-rail { display: contents; }
+.map-dashboard-bar { display: none; }
+.map-dashboard-backdrop { display: none; }
+
+@media (min-width: 1200px) {
+  .map-dashboard-bar { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin: 0 0 10px; }
+  .map-dashboard-launch,
+  .map-dashboard-close {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 46px; padding: 8px 18px; border-radius: 999px;
+    border: 2px solid #2f5d5a; background: #2f5d5a; color: #fbf4e1;
+    font: inherit; font-weight: 700; font-size: 16px; line-height: 1.2; cursor: pointer; white-space: nowrap;
+  }
+  .map-dashboard-close { display: none; background: #fbf4e1; color: #2f5d5a; }
+  .map-dashboard-launch:focus-visible,
+  .map-dashboard-close:focus-visible { outline: 3px solid #d4a017; outline-offset: 2px; }
+  html[data-theme="night"] .map-dashboard-launch { background: #3f7d78; border-color: #6fb3ad; color: #fff; }
+  html[data-theme="night"] .map-dashboard-close { background: #2a221b; border-color: #6fb3ad; color: #8fd0c9; }
+
+  .hub-map .map-rail { display: flex; flex-direction: column; gap: 10px; min-width: 0; align-self: start; }
+  .hub-map .map-rail > * { margin-top: 0; margin-bottom: 0; }
+  .hub-map .map-rail .map-switcher { margin: 0; }
+  .hub-map .map-place-detail { margin-top: 0; align-self: start; }
+  .hub-map .map-switcher .chip,
+  .hub-map .map-layer-chip { white-space: nowrap; }
+
+  /* ---------- Book hub Maps section: widescreen 2-column ---------- */
+  .hub-map:not(.is-map-dashboard) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 380px);
+    grid-template-rows: auto auto auto auto auto;
+    column-gap: 22px;
+    row-gap: 12px;
+    align-items: start;
+  }
+  .hub-map:not(.is-map-dashboard) > .map-dashboard-bar { grid-column: 1 / -1; grid-row: 1; }
+  .hub-map:not(.is-map-dashboard) > h2 { grid-column: 1 / -1; grid-row: 2; margin-bottom: 0; }
+  .hub-map:not(.is-map-dashboard) > .map-with-detail { display: contents; }
+  .hub-map:not(.is-map-dashboard) .map-frame {
+    grid-column: 1;
+    grid-row: 3 / 6;
+    width: 100%;
+    align-self: start;
+    height: auto !important;
+    aspect-ratio: 16 / 10;
+    max-height: calc(100dvh - 140px);
+    cursor: zoom-in;
+  }
+  .hub-map:not(.is-map-dashboard) .map-place-detail { grid-column: 2; grid-row: 3; }
+  .hub-map:not(.is-map-dashboard) > .map-rail-left { grid-column: 2; grid-row: 4; }
+  .hub-map:not(.is-map-dashboard) > .map-rail-legend { grid-column: 2; grid-row: 5; }
+  .hub-map:not(.is-map-dashboard) > .map-rail-right { grid-column: 2; grid-row: 6; }
+  .hub-map:not(.is-map-dashboard) { grid-template-rows: auto auto auto auto auto auto; }
+  .hub-map:not(.is-map-dashboard) .map-frame { grid-row: 3 / 7; }
+
+  /* ---------- Ultra-wide 3-column ---------- */
+  @media (min-width: 1680px) {
+    .hub-map:not(.is-map-dashboard) {
+      grid-template-columns: minmax(250px, 310px) minmax(0, 1fr) minmax(340px, 420px);
+      column-gap: 26px;
+    }
+    .hub-map:not(.is-map-dashboard) > .map-rail-left { grid-column: 1; grid-row: 3; }
+    .hub-map:not(.is-map-dashboard) > .map-rail-legend { grid-column: 1; grid-row: 4; }
+    .hub-map:not(.is-map-dashboard) .map-frame {
+      grid-column: 2;
+      aspect-ratio: 4 / 3;
+      width: min(100%, calc(min(84dvh, 960px) * 4 / 3));
+      height: auto !important;
+      max-height: min(84dvh, 960px);
+      justify-self: center;
+    }
+    .hub-map:not(.is-map-dashboard) .map-place-detail { grid-column: 3; grid-row: 3; }
+    .hub-map:not(.is-map-dashboard) > .map-rail-right { grid-column: 3; grid-row: 4 / 7; }
+    .hub-map .map-rail-left .map-layer-chips { flex-direction: column; align-items: stretch; }
+    .hub-map .map-rail-left .map-layer-chip { justify-content: flex-start; }
+  }
+
+  /* ---------- Map Dashboard (book hub) ---------- */
+  .map-dashboard-backdrop {
+    display: block; position: fixed; inset: 0; z-index: 900;
+    background: rgba(22, 17, 12, 0.78);
+  }
+  .hub-map.is-map-dashboard {
+    position: fixed;
+    inset: 14px;
+    z-index: 901;
+    margin: 0;
+    padding: 16px 20px 18px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    border: 2px solid var(--border, #c9b896);
+    background: var(--bg, #fbf4e1);
+    color: var(--text, var(--ink));
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.4);
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 22px;
+    row-gap: 12px;
+    align-items: stretch;
+    overflow: hidden;
+  }
+  .hub-map.is-map-dashboard .map-dashboard-launch { display: none; }
+  .hub-map.is-map-dashboard .map-dashboard-close { display: inline-flex; }
+  .hub-map.is-map-dashboard > .map-with-detail { display: contents; }
+  .hub-map.is-map-dashboard .map-frame {
+    grid-row: 2;
+    width: 100%;
+    height: 100% !important;
+    min-height: 0;
+    aspect-ratio: auto;
+    cursor: default;
+    aspect-ratio: 3 / 2;
+    width: auto !important;
+    max-width: 100%;
+    justify-self: center;
+  }
+  .hub-map.is-map-dashboard .map-rail { min-height: 0; overflow-y: auto; align-self: stretch; }
+  .hub-map.is-map-dashboard > h2 { margin: 0; align-self: center; }
+
+  /* Dashboard, ultra-wide: left rail | map | right rail */
+  @media (min-width: 1680px) {
+    .hub-map.is-map-dashboard { grid-template-columns: minmax(250px, 310px) minmax(0, 1fr) minmax(340px, 420px); }
+    .hub-map.is-map-dashboard > h2 { grid-column: 1 / 3; grid-row: 1; }
+    .hub-map.is-map-dashboard > .map-dashboard-bar { grid-column: 3; grid-row: 1; margin: 0; }
+    .hub-map.is-map-dashboard .map-frame { grid-column: 2; }
+    .hub-map.is-map-dashboard > .map-rail-left { grid-column: 1; grid-row: 2; }
+    .hub-map.is-map-dashboard > .map-rail-legend { grid-column: 1; grid-row: 3; align-self: start; }
+    .hub-map.is-map-dashboard .map-place-detail,
+    .hub-map.is-map-dashboard > .map-rail-right { grid-column: 3; }
+    .hub-map.is-map-dashboard { grid-template-rows: auto auto minmax(0, 1fr); }
+    .hub-map.is-map-dashboard .map-frame { grid-row: 2 / 4; }
+    .hub-map.is-map-dashboard > .map-rail-left { grid-row: 2; align-self: start; overflow: visible; }
+    .hub-map.is-map-dashboard .map-place-detail { grid-row: 2; max-height: 50dvh; overflow-y: auto; }
+    .hub-map.is-map-dashboard > .map-rail-right { grid-row: 3; }
+    /* Legend lives in the left rail on ultra-wide: show it there by moving the legend rail visually. */
+  }
+  /* Dashboard, widescreen: map | right rail (detail, selectors, legend, history) */
+  @media (max-width: 1679px) {
+    .hub-map.is-map-dashboard {
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 380px);
+      grid-template-rows: auto auto auto auto auto minmax(0, 1fr);
+    }
+    .hub-map.is-map-dashboard > h2 { grid-column: 1; grid-row: 1; }
+    .hub-map.is-map-dashboard > .map-dashboard-bar { grid-column: 2; grid-row: 1; margin: 0; }
+    .hub-map.is-map-dashboard .map-frame { grid-column: 1; grid-row: 2 / 7; }
+    .hub-map.is-map-dashboard .map-place-detail { grid-column: 2; grid-row: 2; }
+    .hub-map.is-map-dashboard > .map-rail-left { grid-column: 2; grid-row: 3; overflow: visible; }
+    .hub-map.is-map-dashboard > .map-rail-legend { grid-column: 2; grid-row: 4; overflow: visible; }
+    .hub-map.is-map-dashboard > .map-rail-right { grid-column: 2; grid-row: 5 / 7; }
+  }
+
+  /* ---------- Bigger button text in the Maps views ---------- */
+  .hub-map .chip,
+  .album-map-popup .chip { font-size: 16px; padding: 10px 18px; }
+  .hub-map .map-layer-chip,
+  .album-map-popup .map-layer-chip { font-size: 16px; padding: 8px 16px; min-height: 46px; }
+  .hub-map .map-timeline-link,
+  .hub-map .text-btn,
+  .album-map-popup .text-btn { font-size: 16.5px; }
+  .hub-map .map-place-detail-step,
+  .album-map-popup .map-place-detail-step { font-size: 16.5px; min-width: 104px; padding: 8px 18px; min-height: 46px; }
+  .hub-map .map-place-detail-count,
+  .album-map-popup .map-place-detail-count { font-size: 16.5px; }
+  .hub-map .map-legend-toggle,
+  .hub-map .map-legend-title,
+  .album-map-popup .map-legend-toggle,
+  .album-map-popup .map-legend-title { font-size: 17px; }
+  .hub-map .map-legend-toggle,
+  .album-map-popup .map-legend-toggle { min-height: 46px; }
+  .hub-map .map-popup-action,
+  .album-map-popup .map-popup-action,
+  .hub-map .map-spotlight-link,
+  .album-map-popup .map-spotlight-link { font-size: 16.5px; }
+  .hub-map .maplibregl-ctrl-group button,
+  .album-map-popup .maplibregl-ctrl-group button { width: 38px; height: 38px; }
+  .hub-map .maplibregl-ctrl-group button .maplibregl-ctrl-icon,
+  .album-map-popup .maplibregl-ctrl-group button .maplibregl-ctrl-icon { background-size: 26px 26px; }
+  .hub-map .journey-listen-btn,
+  .album-map-popup .journey-listen-btn { font-size: 16px; }
+  .album-map-popup-close { width: 50px; height: 50px; font-size: 2rem; }
+  .album-map-popup .album-map-popup-read .hub-link { font-size: 16.5px; }
+  .maps-page .album-map-item strong { font-size: 17.5px; }
+  .maps-page .album-map-item .muted { font-size: 15.5px; }
+  .maps-page .back-btn { font-size: 16.5px; }
+}
+
+/* ---------- Standalone /maps popup becomes the Map Dashboard (widescreen + ultra-wide) ---------- */
+@media (min-width: 1200px) {
+  .album-map-popup { padding: 14px; }
+  .album-map-popup-panel {
+    width: 100%;
+    max-width: none;
+    height: calc(100dvh - 28px);
+    max-height: calc(100dvh - 28px);
+    border-radius: 20px;
+  }
+  .album-map-popup-body {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 12px 18px 14px;
+  }
+  .album-map-popup-blurb { flex: 0 0 auto; margin: 0 0 8px; }
+  .album-map-popup-body > .card.map {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr);
+    column-gap: 20px;
+    row-gap: 12px;
+    margin: 0;
+    align-items: stretch;
+  }
+  .album-map-popup-body > .card.map > h3 { display: none; }
+  .album-map-popup .card.map > .map-with-detail { display: contents; }
+  .album-map-popup .card.map .map-rail { display: flex; flex-direction: column; gap: 10px; min-width: 0; min-height: 0; overflow-y: auto; }
+  .album-map-popup .card.map .map-rail > * { margin-top: 0; margin-bottom: 0; }
+  .album-map-popup .map-frame {
+    grid-row: 1;
+    width: 100%;
+    height: 100% !important;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+    width: auto !important;
+    max-width: 100%;
+    justify-self: center;
+  }
+  .album-map-popup .map-place-detail { align-self: start; max-height: 48dvh; overflow-y: auto; margin-top: 0; }
+  .album-map-popup-read { flex: 0 0 auto; margin: 8px 0 0; text-align: right; padding-right: 4px; }
+  .album-map-popup-body > .nations-map { flex: 1 1 auto; min-height: 0; }
+  .album-map-popup-body > .nations-map .map-frame { height: 100% !important; }
+
+  /* widescreen: map | right rail */
+  @media (max-width: 1679px) {
+    .album-map-popup-body > .card.map {
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 380px);
+      grid-template-rows: auto auto auto minmax(0, 1fr);
+    }
+    .album-map-popup .map-frame { grid-column: 1; grid-row: 1 / 5; }
+    .album-map-popup .map-place-detail { grid-column: 2; grid-row: 1; }
+    .album-map-popup .card.map > .map-rail-left { grid-column: 2; grid-row: 2; overflow: visible; }
+    .album-map-popup .card.map > .map-rail-legend { grid-column: 2; grid-row: 3; overflow: visible; }
+    .album-map-popup .card.map > .map-rail-right { grid-column: 2; grid-row: 4; }
+  }
+  /* ultra-wide: left rail | map | right rail */
+  @media (min-width: 1680px) {
+    .album-map-popup-body > .card.map {
+      grid-template-columns: minmax(240px, 300px) minmax(0, 1fr) minmax(340px, 420px);
+      grid-template-rows: auto minmax(0, 1fr);
+    }
+    .album-map-popup .map-frame { grid-column: 2; grid-row: 1 / 3; }
+    .album-map-popup .card.map > .map-rail-left { grid-column: 1; grid-row: 1; align-self: start; overflow: visible; }
+    .album-map-popup .card.map > .map-rail-legend { grid-column: 1; grid-row: 2; align-self: start; }
+    .album-map-popup .map-place-detail { grid-column: 3; grid-row: 1; }
+    .album-map-popup .card.map > .map-rail-right { grid-column: 3; grid-row: 2; }
+    .album-map-popup .card.map > .map-rail-left .map-layer-chips { flex-direction: column; align-items: stretch; }
+    .album-map-popup .card.map > .map-rail-left .map-layer-chip { justify-content: flex-start; }
+  }
+}
+
+
+/* Journey route maps and other book-page map cards lower on the hub: no more skinny ribbons on wide screens. */
+@media (min-width: 1200px) {
+  .book-landing .card.map:not(.nations-map) .map-frame,
+  .card.map.journey .map-frame {
+    width: min(100%, 1120px);
+    height: auto !important;
+    aspect-ratio: 16 / 10;
+    max-height: min(80dvh, 700px);
+  }
+}

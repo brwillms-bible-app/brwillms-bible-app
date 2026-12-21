@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { MapInfo, MapRegion, MapRoute } from "@/lib/content";
@@ -75,6 +76,69 @@ export function JourneyOverviewMap({
   const densityOn = Boolean(densityLayers) || activeMap.places.length > 12;
   const [layerId, setLayerId] = useState<string>(ALL_LAYER_ID);
   const [spotlight, setSpotlight] = useState<string | null>(null);
+  // Widescreen / ultra-wide (>= 1200px): side-anchored Maps section + full Map Dashboard (Barry, Dec 21, 2026).
+  const sectionRef = useRef<HTMLElement>(null);
+  const launchRef = useRef<HTMLButtonElement>(null);
+  const closeDashRef = useRef<HTMLButtonElement>(null);
+  const scrollBeforeDash = useRef(0);
+  const [dashboard, setDashboard] = useState(false);
+  const openDashboard = useCallback(() => {
+    if (typeof window === "undefined" || !window.matchMedia("(min-width: 1200px)").matches) return;
+    scrollBeforeDash.current = window.scrollY;
+    setDashboard(true);
+  }, []);
+  const closeDashboard = useCallback(() => setDashboard(false), []);
+  useEffect(() => {
+    if (!dashboard) return;
+    const body = document.body;
+    const y = scrollBeforeDash.current;
+    const saved = { overflow: body.style.overflow, position: body.style.position, top: body.style.top, width: body.style.width };
+    body.style.overflow = "hidden";
+    body.style.position = "fixed";
+    body.style.top = `-${y}px`;
+    body.style.width = "100%";
+    closeDashRef.current?.focus({ preventScroll: true });
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        setDashboard(false);
+        return;
+      }
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
+      const root = sectionRef.current;
+      const btn = root?.querySelector<HTMLButtonElement>(e.key === "ArrowLeft" ? '[data-testid="map-place-prev"]' : '[data-testid="map-place-next"]');
+      if (!btn) return;
+      e.preventDefault();
+      e.stopPropagation();
+      btn.click();
+    };
+    const mq = window.matchMedia("(min-width: 1200px)");
+    const onMq = () => {
+      if (!mq.matches) setDashboard(false);
+    };
+    window.addEventListener("keydown", onKey, true);
+    mq.addEventListener("change", onMq);
+    return () => {
+      window.removeEventListener("keydown", onKey, true);
+      mq.removeEventListener("change", onMq);
+      body.style.overflow = saved.overflow;
+      body.style.position = saved.position;
+      body.style.top = saved.top;
+      body.style.width = saved.width;
+      window.scrollTo(0, y);
+      launchRef.current?.focus({ preventScroll: true });
+    };
+  }, [dashboard]);
+  const onSectionClickCapture = (e: React.MouseEvent) => {
+    if (dashboard) return;
+    const t = e.target as HTMLElement;
+    if (!t.closest(".map-frame")) return;
+    // Never hijack taps on place pills, pins, zoom controls, or region buttons inside the map.
+    if (t.closest(".map-place-pill, .map-pin, .maplibregl-ctrl, button, a, .map-region-label")) return;
+    openDashboard();
+  };
   const onSpotlight = useCallback((name: string | null) => setSpotlight(name), []);
   const activeLayer = densityLayers?.find((layer) => layer.id === layerId);
   const visiblePlaces = useMemo(
@@ -116,8 +180,30 @@ export function JourneyOverviewMap({
   }, [activeId]);
 
   return (
-    <section id={embedded ? undefined : "hub-map"} className="hub-section hub-map" aria-labelledby="hub-map-heading">
+    <>
+    {dashboard ?
+      createPortal(<div className="map-dashboard-backdrop" data-testid="map-dashboard-backdrop" onClick={closeDashboard} />, document.body)
+    : null}
+    <section
+      ref={sectionRef}
+      id={embedded ? undefined : "hub-map"}
+      className={`hub-section hub-map${dashboard ? " is-map-dashboard" : ""}`}
+      aria-labelledby="hub-map-heading"
+      data-dashboard={dashboard ? "open" : "closed"}
+      role={dashboard ? "dialog" : undefined}
+      aria-modal={dashboard ? true : undefined}
+      onClickCapture={onSectionClickCapture}
+    >
+      <div className="map-dashboard-bar">
+        <button ref={launchRef} type="button" className="map-dashboard-launch" onClick={openDashboard} data-testid="map-dashboard-open">
+          <span aria-hidden="true">⛶</span> Open Map Dashboard
+        </button>
+        <button ref={closeDashRef} type="button" className="map-dashboard-close" onClick={closeDashboard} data-testid="map-dashboard-close">
+          <span aria-hidden="true">←</span> Close map dashboard
+        </button>
+      </div>
       <h2 id="hub-map-heading">{heading}</h2>
+      <div className="map-rail map-rail-left">
       {switcherMaps ? (
         <div className="map-switcher" role="tablist" aria-label={switcherLabel} data-testid="map-switcher">
           {switcherMaps.map((item) => {
@@ -167,6 +253,7 @@ export function JourneyOverviewMap({
           label="Filter by story era"
         />
       ) : null}
+      </div>
       <MapCanvas
         key={activeId ?? "overview"}
         density={
@@ -191,6 +278,7 @@ export function JourneyOverviewMap({
         signaturePlaces={activeMap.focusPlaces}
         fallback={fallback}
       />
+      <div className="map-rail map-rail-legend">
       <MapLegend
         speech={{
           title: activeMap.title,
@@ -246,7 +334,11 @@ export function JourneyOverviewMap({
           Locations are approximate. Map tiles © OpenFreeMap / OpenStreetMap contributors.
         </p>
       </MapLegend>
+      </div>
+      <div className="map-rail map-rail-right">
       <InHistorySection entries={mapHistoryEntries} variant="map" headingId={`in-history-hub-map-${activeId ?? "overview"}`} />
+      </div>
     </section>
+    </>
   );
 }

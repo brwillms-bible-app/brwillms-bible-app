@@ -118,6 +118,7 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, bro
   return (
     <section className="card map">
       <h3>🗺️ {activeMap.title}</h3>
+      <div className="map-rail map-rail-left">
       {closeUp ? (
         <p>
           <button type="button" className="text-btn" onClick={() => setCloseUpId(null)}>
@@ -136,6 +137,7 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, bro
           label="Filter by story era"
         />
       ) : null}
+      </div>
       <MapCanvas
         key={closeUpId ?? mapId ?? activeMap.title}
         markers={panelMarkers}
@@ -159,6 +161,7 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, bro
         signaturePlaces={activeMap.focusPlaces}
         fallback={fallback}
       />
+      <div className="map-rail map-rail-legend">
       <MapLegend
         speech={{
           title: activeMap.title,
@@ -196,6 +199,8 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, bro
           </ul>
         ) : null}
       </MapLegend>
+      </div>
+      <div className="map-rail map-rail-right">
       <InHistorySection
         entries={inHistoryForMapPlaces(bookSlug, displayPlaces.map((p) => p.name)).map((h) => h.entry)}
         variant="map"
@@ -203,6 +208,7 @@ export function MapPanel({ map, listenSrc, mapId, preferredPlaces, bookSlug, bro
       />
       <JourneyListenButton sourceId={mapId ?? map.title} audioSrc={listenSrc} label="Listen to map description" />
       <p className="fineprint">Locations are approximate. Map tiles © OpenFreeMap / OpenStreetMap contributors.</p>
+      </div>
     </section>
   );
 }

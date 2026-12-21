@@ -23,6 +23,7 @@ import "./tablet-layout.css";
 import { FloatingPlayControl } from "@/components/FloatingPlayControl";
 import { ReturnOriginKeeper } from "@/components/ReturnOriginKeeper";
 import "./back-navigation.css";
+import "./map-dashboard.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";

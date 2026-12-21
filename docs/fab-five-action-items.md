@@ -24,3 +24,17 @@ Status values: **in progress**, **decided**, **open for review**.
 | # | Reviewer | Point | Status | Notes |
 |---|----------|-------|--------|-------|
 | M10 | Barry (iPhone test of v5) | "The controls move up and down the page and on some maps I have to scroll down to access them." Fix: put the `← Prev \| 1 / N \| Next →` bar at the TOP of the legend card directly below the map, with zero vertical jump between stops, reachable without scrolling. | decided | Implemented in v6: the bar is the first row of the detail card (selected and empty states), with a subtle divider below it. On 390px phones the bar's bottom sits at about 618px on maps with filter chips and about 562px on Egypt, with 0px drift across every stop. |
+
+## 2026-12-21 — Ultra-wide & widescreen Maps side-anchored layout + active Map Dashboard (branch `fix-ultrawide-maps`)
+
+Barry: maps on his ultra-wide monitor were stretched into a skinny ribbon, and button text looked tiny inside large buttons. Follow-up: "These should be smaller in a more normal aspect ratio and pop into a map dashboard when active."
+
+| # | Reviewer | Point | Status | Notes |
+|---|----------|-------|--------|-------|
+| U1 | UX Designer | Inline map in a normal aspect ratio, with the information that sat below the map anchored on the sides; an unmistakable Map Dashboard trigger; Esc + Close/Back returning to the exact scroll position; no accidental pill-tap hijack; Prev/Next bar pinned at the top of the detail card; enlarged button text. | in progress | Implemented on preview: 2 columns at 1200–1679px, 3 columns at 1680px and up, "Open Map Dashboard" button plus click on empty map preview (pills, pins, zoom controls excluded), Esc / backdrop / Close, scroll restored. Awaiting Barry's preview check. |
+| U2 | Biblical / Pastoral SME | Tighter biblical geography framing; Scripture story links and In History notes visible in the side rail inside the Map Dashboard. | in progress | Normal aspect ratios (16:10 / 4:3 inline, 3:2 dashboard) replace the Spain-to-China ribbon; story links and In History sit in the right rail. Framing of the wide Genesis overview (Ur to Egypt) to review on preview. |
+| U3 | Product / Everyday Reader | Inline card stays useful at a glance with the pre-selected signature place; phone Maps v7 untouched. | in progress | Inline card keeps the selected place detail beside the map. All new layout rules are inside min-width: 1200px; phone 390x844 checked: nav bar bottom 618px, 0px drift, 0 pill overlaps. |
+| U4 | Pastor / Small-Group Leader | Left/Right arrow-key stepping inside the Map Dashboard. | in progress | Implemented: arrow keys press the dashboard's Prev / Next buttons. |
+| U5 | Pastor / Small-Group Leader | Optional Presentation / Hide-sidebars toggle. | open for review | Not built; future option for teaching on a big screen. |
+| U6 | Ethical Subscription Strategist | Keep the Map Dashboard and larger buttons 100% Free. | decided | No gating added. |
+| U7 | Ethical Subscription Strategist | Future Pro/Church teaching slide/handout export or saved leader pins. | open for review | Future idea only. |

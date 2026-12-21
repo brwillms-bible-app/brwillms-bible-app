@@ -120,8 +120,10 @@ describe("reading plans page: completion badges and ordering", () => {
     const src = read("src/components/plans/PlanList.tsx");
     expect(src).toContain("✓</span> Completed");
     expect(src).toContain("Listen again");
-    expect(src).toContain('data-testid="plan-completed-block"');
-    expect(src).toContain("orderPlansByCompletion");
+    // Unified Reading Plans layout (feature-bible-in-a-year-blend): completed plans stay in their
+    // category with the Completed badge instead of moving to a separate Completed section.
+    expect(src).toContain('data-testid="plans-category-tabs"');
+    expect(src).toContain("planListenProgress");
   });
 });
 

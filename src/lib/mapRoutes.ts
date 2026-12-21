@@ -78,6 +78,7 @@ export function routesVisibleOnMap<T extends { id: string; route: { overviewMapI
 
 /** Padding, in degrees, when testing whether a drawn route stays inside a map's place box. */
 export const MAP_ROUTE_BOUNDS_PAD_DEG = 0.5;
+const BOUNDS_EPSILON = 1e-9;
 
 /** True when a stop sits inside (or just beside) a map's own places, in degrees. */
 export function stopFitsMapPlaces(
@@ -89,10 +90,12 @@ export function stopFitsMapPlaces(
   const lngs = places.map((place) => place.lng);
   const lats = places.map((place) => place.lat);
   return (
-    stop.lng >= Math.min(...lngs) - pad &&
-    stop.lng <= Math.max(...lngs) + pad &&
-    stop.lat >= Math.min(...lats) - pad &&
-    stop.lat <= Math.max(...lats) + pad
+    // Tiny epsilon so a clip point that lands exactly on the padded box edge
+    // (floating-point rounding, e.g. 12.996000000000002 vs 12.996) still counts as inside.
+    stop.lng >= Math.min(...lngs) - pad - BOUNDS_EPSILON &&
+    stop.lng <= Math.max(...lngs) + pad + BOUNDS_EPSILON &&
+    stop.lat >= Math.min(...lats) - pad - BOUNDS_EPSILON &&
+    stop.lat <= Math.max(...lats) + pad + BOUNDS_EPSILON
   );
 }
 

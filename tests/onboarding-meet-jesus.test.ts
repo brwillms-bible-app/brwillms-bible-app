@@ -138,8 +138,8 @@ describe("/plans ordering", () => {
     const list = src("src/components/plans/PlanList.tsx");
     expect(list).toContain('data-testid="plans-meet-jesus"');
     expect(list).toContain("href={MEET_JESUS_INTRO_HREF}");
-    expect(list).toContain("plansForListing().map");
-    expect(list.indexOf('data-testid="plans-meet-jesus"')).toBeLessThan(list.indexOf("plansForListing().map"));
+    expect(list).toContain("plansForListing()");
+    expect(list.indexOf('data-testid="plans-meet-jesus"')).toBeLessThan(list.indexOf("plan-category-groups"));
   });
 });
 

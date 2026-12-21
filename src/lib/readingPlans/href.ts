@@ -57,6 +57,28 @@ export function hasBundledChapterPage(bookName: string, chapter: number): boolea
   return Boolean(bundled && index && chapter >= 1 && chapter <= bundled.lastChapter);
 }
 
+/** True when a book is currently enabled in Emmaus and has a live /book/<slug>/<chapter> page. */
+export function isBookEnabledForReading(bookName: string, chapter: number): boolean {
+  return hasBundledChapterPage(bookName, chapter);
+}
+
+/**
+ * Resolve a passage link for the Everyday Blend plan:
+ * - Enabled books link directly to /book/<slug>/<chapter>.
+ * - Books not yet enabled return live: false (quiet "Coming soon" state, zero 404s)
+ *   and automatically become live links the moment the book is enabled.
+ */
+export function resolveBlendedPassageLink(passage: Pick<ReadingPassage, "book" | "chapter">): {
+  live: boolean;
+  href: string | null;
+} {
+  if (!hasBundledChapterPage(passage.book, passage.chapter)) {
+    return { live: false, href: null };
+  }
+  const slug = bookSlug(passage.book);
+  return { live: true, href: `/book/${slug}/${passage.chapter}` };
+}
+
 /** Open the first illustrated scene when one exists, otherwise the chapter text. */
 export function resolveReadingHref(passage: ReadingPassage): ReadingHref {
   const scene = firstSceneForPassage(passage);

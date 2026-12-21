@@ -1,0 +1,213 @@
+/* ---------- Tablet layout pass (portrait + landscape tablets), Dec 20, 2026 ----------
+   Scoped so phones (<= 767px wide) and desktops (1440x900 and up, or any landscape wider than 1366px) are untouched.
+   Portrait tablets:  768-899px wide, taller than wide (768x1024, 800x1280, 820x1180).
+   Landscape tablets: 900-1366px wide, wider than tall, no taller than 900px (1024x768, 1180x820, 1280x800).
+   Both ranges also require a coarse pointer or no hover, so a mouse-driven desktop window never picks them up. */
+
+/* ======================= Portrait tablets ======================= */
+@media (min-width: 768px) and (max-width: 899px) and (orientation: portrait) and (any-pointer: coarse),
+       (min-width: 768px) and (max-width: 899px) and (orientation: portrait) and (hover: none) {
+  main { padding-left: 28px; padding-right: 28px; }
+
+  /* Scene reader: centered column, painting framed, comfortable reading measure. */
+  .scene-page .scene-head,
+  .scene-page .scene-pin-nav,
+  .scene-page .scene-layout,
+  .scene-page .rail-footer { max-width: 740px; margin-left: auto; margin-right: auto; }
+  .scene-page .scene-head .section-header-title { font-size: 2.5rem; }
+  .scene-layout .art-frame-wrap { width: 100%; }
+  .scene-page .scene-layout .art-frame {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 48vh;
+    margin: 0 auto;
+  }
+  .scene-page .scene-layout .art-frame img { width: 100%; height: 100%; object-fit: cover; }
+  .scene-layout .art-controls { justify-content: flex-start; flex-wrap: nowrap; }
+  .scene-layout .art-controls .hub-btn { flex: 0 1 auto; min-width: 11rem; min-height: 52px; font-size: 1.08rem; }
+  .scene-layout .scene-synopsis { max-width: 66ch; font-size: 1.15rem; }
+  .scene-layout .scripture { max-width: 70ch; margin-left: auto; margin-right: auto; }
+  .scene-layout .scripture .verses { font-size: 1.12rem; line-height: 1.65; }
+  .scene-layout .scene-why,
+  .scene-layout .scene-recap,
+  .scene-layout .in-history-scene { max-width: 70ch; margin-left: auto; margin-right: auto; }
+  .scene-page .back-btn,
+  .scene-page .rail-pill,
+  .scene-page .rail-playlist-toggle,
+  .scene-page .escape-link { min-height: 44px; white-space: nowrap; }
+
+  /* Meet Jesus intro: larger painting, centered measure, spacious CTA, two-column playlist. */
+  .meet-jesus-intro { max-width: 720px; gap: 12px; padding-top: 20px; }
+  .meet-jesus-intro-art { border-radius: 20px; }
+  .meet-jesus-intro-title { font-size: 2.6rem; }
+  .meet-jesus-intro-line { font-size: 1.4rem; max-width: 34ch; }
+  .meet-jesus-intro-sub { font-size: 1.08rem; max-width: 52ch; }
+  .meet-jesus-intro-go { width: auto; min-width: 340px; max-width: 420px; min-height: 60px; font-size: 1.3rem; margin-top: 4px; justify-self: center; }
+  .meet-jesus-intro-list.meet-jesus-playlist {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+    margin-top: 12px;
+  }
+  .meet-jesus-playlist-track { min-height: 60px; padding: 8px 14px; }
+
+  /* Maps: generous popup filling the tablet width, taller canvas, roomy detail cards. */
+  .album-map-popup { padding: 24px; }
+  .album-map-popup-panel { width: 100%; max-height: calc(100dvh - 48px); border-radius: 22px; }
+  .album-map-popup-head { padding: 16px 16px 12px 22px; }
+  .album-map-popup-title { font-size: 1.5rem; }
+  .album-map-popup-body { padding: 16px 20px 22px; }
+  .album-map-popup-blurb { font-size: 1.05rem; max-width: 70ch; }
+  .album-map-popup .map-frame { min-height: clamp(380px, 46vh, 560px); }
+  .album-map-popup .hub-map-legend .map-legend-toggle { min-height: 48px; }
+  .maps-page h1.album-explore-heading { font-size: 2.1rem; }
+  .album-map-item { min-height: 56px; padding-top: 14px; padding-bottom: 14px; }
+
+  /* Chapter reader: centered reading column. */
+  .chapter-page { max-width: 740px; margin-left: auto; margin-right: auto; }
+}
+
+/* ======================= Landscape tablets ======================= */
+@media (min-width: 900px) and (max-width: 1366px) and (max-height: 900px) and (orientation: landscape) and (any-pointer: coarse),
+       (min-width: 900px) and (max-width: 1366px) and (max-height: 900px) and (orientation: landscape) and (hover: none) {
+  main { padding-left: 24px; padding-right: 24px; }
+
+  /* Scene reader: desktop-style split, painting + controls + notes left, Scripture right. */
+  .scene-page .scene-head,
+  .scene-page .scene-pin-nav,
+  .scene-page .scene-layout { max-width: 1280px; margin-left: auto; margin-right: auto; }
+  .scene-page .scene-head { padding-top: 10px; padding-bottom: 10px; }
+  .scene-page .scene-head .section-header-title { font-size: 2.3rem; }
+  .scene-page .scene-pin-nav { margin-top: 10px; margin-bottom: 10px; }
+  .scene-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    column-gap: 22px;
+    row-gap: 14px;
+    align-items: start;
+  }
+  .scene-layout .player,
+  .scene-layout .stage { display: contents; }
+  .scene-layout .art-frame-wrap { grid-column: 1; grid-row: 1; position: static; width: 100%; }
+  .scene-page .scene-layout .art-frame {
+    position: relative;
+    top: auto;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 10;
+    max-height: calc(100vh - 250px);
+    max-height: calc(100dvh - 250px);
+    margin: 0;
+  }
+  .scene-page .scene-layout .art-frame img { width: 100%; height: 100%; object-fit: cover; }
+  .scene-layout .art-controls { flex-wrap: nowrap; }
+  .scene-layout .art-controls .hub-btn { flex: 0 1 auto; min-width: 9.5rem; min-height: 48px; }
+  .scene-layout .scene-synopsis,
+  .scene-layout .scene-why,
+  .scene-layout .scene-recap,
+  .scene-layout .in-history-scene,
+  .scene-layout .rail-more,
+  .scene-layout .scene-complete,
+  .scene-layout > .scene-complete,
+  .scene-layout > .side-by-side,
+  .scene-layout .card.intro { grid-column: 1; max-width: none; }
+  .scene-layout .scripture {
+    grid-column: 2;
+    grid-row: 1 / span 12;
+    width: 100%;
+    max-width: 72ch;
+    max-height: none;
+    overflow: visible;
+  }
+  .scene-layout .scripture .verses { font-size: 1.08rem; line-height: 1.62; }
+  .scene-layout .preview-soon { grid-column: 1 / -1; }
+  .scene-page .rail-footer { max-width: 1280px; }
+  .scene-page .back-btn,
+  .scene-page .rail-pill,
+  .scene-page .rail-playlist-toggle { min-height: 44px; white-space: nowrap; }
+
+  /* Meet Jesus intro: painting left; copy, CTA and the 7-scene playlist right. */
+  .meet-jesus-intro {
+    max-width: 1180px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    column-gap: 32px;
+    row-gap: 8px;
+    align-items: start;
+    text-align: left;
+    justify-items: start;
+    padding-top: 20px;
+  }
+  .meet-jesus-intro-art {
+    grid-column: 1;
+    grid-row: 1 / span 8;
+    align-self: center;
+    border-radius: 20px;
+  }
+  .meet-jesus-intro-art img {
+    max-height: calc(100dvh - 170px);
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+  }
+  .meet-jesus-intro > :not(.meet-jesus-intro-art) { grid-column: 2; }
+  .meet-jesus-intro-title { font-size: 2.5rem; }
+  .meet-jesus-intro-line { font-size: 1.3rem; }
+  .meet-jesus-intro-go { min-width: 280px; min-height: 58px; font-size: 1.25rem; justify-content: center; }
+  .meet-jesus-intro-list.meet-jesus-playlist {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 10px;
+    margin-top: 6px;
+  }
+  .meet-jesus-playlist-track { min-height: 54px; padding-left: 12px; padding-right: 12px; }
+  /* Keep scene titles on one line in the narrower 1024-wide landscape playlist columns. */
+  @media (max-width: 1179px) {
+    .meet-jesus-playlist-track { gap: 8px; padding-left: 10px; padding-right: 10px; }
+    .meet-jesus-playlist-text > :first-child { font-size: 0.9rem; }
+  }
+
+  /* Maps popup: map canvas left, legend / In History / details right.
+     Floats (not grid rows) so the right-hand panel stacks naturally whatever the legend/history heights,
+     with no overlap between the legend, the In History card and the map canvas. */
+  .album-map-popup { padding: 20px; }
+  .album-map-popup-panel { width: min(100%, 1320px); height: calc(100dvh - 40px); max-height: calc(100dvh - 40px); border-radius: 22px; }
+  .album-map-popup-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) calc(36% - 10px);
+    column-gap: 20px;
+    align-content: start;
+    padding: 14px 18px 16px;
+  }
+  .album-map-popup-body > * { min-width: 0; }
+  .album-map-popup-body > .card.map { display: flow-root; grid-column: 1 / -1; grid-row: 2; }
+  .album-map-popup-body > .card.map::after { content: ""; display: block; clear: both; }
+  .album-map-popup-body > .card.map > h3,
+  .album-map-popup-body > .card.map > .map-frame {
+    float: left;
+    width: calc(64% - 10px);
+    clear: left;
+    box-sizing: border-box;
+  }
+  .album-map-popup-body > .card.map > h3 { margin: 0 0 10px; }
+  .album-map-popup-body > .card.map > .map-frame {
+    height: calc(100dvh - 230px);
+    min-height: 400px;
+  }
+  .album-map-popup-body > .card.map > :not(h3):not(.map-frame) {
+    float: right;
+    width: calc(36% - 10px);
+    clear: right;
+    box-sizing: border-box;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .album-map-popup-body > .card.map > .hub-map-legend { margin-top: 0; }
+  .album-map-popup-body > .card.map > .in-history-box { margin-top: 12px; }
+  .album-map-popup-body > .card.map > .fineprint { margin-top: 10px; }
+  .album-map-popup-blurb { grid-column: 1 / -1; grid-row: 1; margin: 0 0 10px; max-width: 90ch; }
+  /* The blurb sits in the right column above the legend, so the legend and In History move out of the card's float flow
+     only visually: they stay floated right inside the card, which starts level with the blurb. */
+  .album-map-popup-body > .card.map > h3 { margin-top: 0; }
+  .album-map-popup-read { grid-column: 1 / -1; grid-row: 3; clear: both; padding-top: 8px; }
+
+  /* Chapter reader: center the reading column in the wide landscape canvas. */
+  .chapter-page { max-width: 820px; margin-left: auto; margin-right: auto; }
+}

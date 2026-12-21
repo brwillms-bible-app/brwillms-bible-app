@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PageBack } from "@/components/PageBack";
 import { SectionHeader } from "@/components/SectionHeader";
 import { SetPalette } from "@/components/SetPalette";
 import { paletteForBookSlug } from "@/lib/palette";
@@ -13,6 +14,7 @@ export const metadata = {
 export default function TenCommandmentsPage() {
   return (
     <div className="cmd-page" data-testid="ten-commandments-page">
+      <PageBack selfPath="/ten-commandments" fallback={{ href: "/book/exodus", label: "Exodus", origin: "book" }} />
       <SetPalette palette={paletteForBookSlug("exodus")} />
       <nav className="hub-crumb" aria-label="Breadcrumb">
         <Link href="/">Home</Link>

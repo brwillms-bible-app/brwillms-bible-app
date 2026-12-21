@@ -13,6 +13,8 @@ import { TriviaEntry } from "@/components/trivia/TriviaEntry";
 import { hasTrivia } from "@/lib/trivia";
 import { BookLanding } from "@/components/book/landing/BookLanding";
 import { hasLandingPage } from "@/lib/bookLanding";
+import { PageBack } from "@/components/PageBack";
+import { homeFallback } from "@/lib/returnOrigin";
 
 export const revalidate = 3600;
 
@@ -34,6 +36,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
   if (hasLandingPage(book.slug)) {
     return (
       <>
+        <PageBack fallback={homeFallback()} selfPath={`/book/${book.slug}`} />
         <SetWalkingThrough bookName={book.name} />
         <SetPalette palette={paletteForBookSlug(book.slug)} />
         <BookLanding book={book} map={map} overviewMaps={overviewMaps} routes={overviewRoutes} />
@@ -43,6 +46,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
 
   return (
     <div className="book-hub" data-testid="book-hub" data-book={book.slug}>
+      <PageBack fallback={homeFallback()} selfPath={`/book/${book.slug}`} />
       <SetWalkingThrough bookName={book.name} />
       <SetPalette palette={paletteForBookSlug(book.slug)} />
       <SectionHeader

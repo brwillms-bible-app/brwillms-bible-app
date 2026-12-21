@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BackButton } from "@/components/BackButton";
+import { pageBackTarget, bookFallback } from "@/lib/returnOrigin";
 import { notFound } from "next/navigation";
 import { SetPalette } from "@/components/SetPalette";
 import { TriviaCheckpointQuiz } from "@/components/trivia/TriviaCheckpointQuiz";
@@ -41,12 +43,14 @@ export default async function TriviaPage({
   const query = await searchParams;
   const challenge = parseChallenge(query[CHALLENGE_PARAM], set.questions.length);
   const bookHref = `/book/${set.slug}`;
+  const triviaBack = pageBackTarget(query, bookFallback(set.slug, set.book), `/trivia/${set.slug}`);
   // Genesis: ?section=primeval|patriarchs|joseph opens optional, unscored practice for that section.
   const section = checkpointsOf(set).length > 0 ? getCheckpoint(set, query[CHECKPOINT_PARAM]) : undefined;
 
   return (
     <div className="trivia-page" data-book={set.slug}>
       <SetPalette palette={paletteForBookSlug(set.slug)} />
+      <BackButton href={triviaBack.href} label={triviaBack.label} />
       <nav className="hub-crumb" aria-label="Breadcrumb">
         <Link href="/">Home</Link>
         <span aria-hidden="true"> / </span>

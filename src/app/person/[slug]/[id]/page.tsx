@@ -11,6 +11,7 @@ import { paletteForBookSlug } from "@/lib/palette";
 import { bsbTextNotesForPassage } from "@/lib/scripture/bsbGenesis";
 import { personProfile } from "@/lib/personProfile";
 import { personBackTarget } from "@/lib/personBack";
+import { joinTrail, resolveReturnOrigin, withFrom } from "@/lib/returnOrigin";
 import { personBackWithRail } from "@/lib/meetJesusRail";
 import { inHistoryForPerson } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
@@ -31,7 +32,7 @@ export default async function PersonPage({
   searchParams,
 }: {
   params: Promise<{ slug: string; id: string }>;
-  searchParams?: Promise<{ from?: string | string[]; railFrom?: string | string[] }>;
+  searchParams?: Promise<{ from?: string | string[]; via?: string | string[]; railFrom?: string | string[] }>;
 }) {
   const { slug, id } = await params;
   const query = await searchParams;
@@ -41,7 +42,13 @@ export default async function PersonPage({
   const { person, card, keyVerse, scenes } = profile;
   const historyEntries = inHistoryForPerson(slug, person.id);
   // Back goes where the reader came from (?from=), otherwise to the book's People section.
-  const back = personBackTarget(from, { slug, name: profile.bookName });
+  const legacyBack = personBackTarget(from, { slug, name: profile.bookName });
+  // New app-wide origins (book, chapter, plan, topic, person…) resolve through returnOrigin; legacy ones keep personBackTarget.
+  const resolved = resolveReturnOrigin(from, query?.via);
+  const back =
+    resolved && resolved.href.split(/[?#]/)[0] !== `/person/${slug}/${id}`
+      ? { ...legacyBack, href: resolved.href, label: legacyBack.origin === "people" ? resolved.label : legacyBack.label }
+      : legacyBack;
   // Opened from the guided Meet Jesus rail (?railFrom=): Back returns to the scene still in rail mode.
   back.href = personBackWithRail(back.href, query?.railFrom);
   const shownScenes = scenes.slice(0, VISIBLE_SCENES);
@@ -49,7 +56,7 @@ export default async function PersonPage({
 
   const sceneLink = (s: (typeof scenes)[number]) =>
     s.built ? (
-      <Link href={personBackWithRail(`/scene/${s.id}`, query?.railFrom)} className="person-scene-link" data-testid={`person-scene-${s.id}`}>
+      <Link href={personBackWithRail(query?.railFrom ? `/scene/${s.id}` : withFrom(`/scene/${s.id}`, `person:${slug}:${id}`, joinTrail(Array.isArray(from) ? from[0] : from, Array.isArray(query?.via) ? query?.via[0] : query?.via)), query?.railFrom)} className="person-scene-link" data-testid={`person-scene-${s.id}`}>
         <span className="person-scene-title">{s.title}</span>
         <span className="person-scene-ref">{s.reference}</span>
       </Link>

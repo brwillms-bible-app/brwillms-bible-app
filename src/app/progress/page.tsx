@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { BackButton } from "@/components/BackButton";
+import { PageBack } from "@/components/PageBack";
+import { homeFallback } from "@/lib/returnOrigin";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BibleProgressView } from "@/components/progress/BibleProgressView";
 import { ProgressBackup } from "@/components/progress/ProgressBackup";
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 export default function ProgressPage() {
   return (
     <div className="bible-progress-page" data-testid="bible-progress-page">
-      <BackButton href="/" label="Home" />
+      <PageBack fallback={homeFallback()} selfPath="/progress" />
       <SectionHeader title="Progress" subtitle="All 66 books, overall and by section" />
       <BibleProgressView structure={buildProgressStructure()} />
       <ProgressBackup />

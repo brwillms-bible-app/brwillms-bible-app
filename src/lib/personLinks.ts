@@ -95,5 +95,6 @@ export function personForWhoName(bookSlug: string, sceneId: string, name: string
 
 export function sceneProfileHref(bookSlug: string, sceneId: string, name: string): string | undefined {
   const ref = personForWhoName(bookSlug, sceneId, name);
-  return ref ? personHrefFrom(ref.slug, ref.personId, sceneFromValue(sceneId)) : undefined;
+  // ":who" makes the profile Back land on Explore this scene -> Who (label stays "Back to <scene>").
+  return ref ? personHrefFrom(ref.slug, ref.personId, `${sceneFromValue(sceneId)}:who`) : undefined;
 }

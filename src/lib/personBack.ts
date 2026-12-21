@@ -59,9 +59,9 @@ export function personBackTarget(
   const value = firstValue(from)?.trim();
   if (!value) return people;
   if (value.startsWith("scene:")) {
-    const sceneId = value.slice("scene:".length);
-    const title = sceneId && /^[a-z0-9-]+$/i.test(sceneId) ? sceneTitle(sceneId) : undefined;
-    return title ? { href: `/scene/${sceneId}`, label: title, origin: "scene" } : people;
+    const [sceneId, anchor] = value.slice("scene:".length).split(":");
+    const title = sceneId && /^[a-z0-9-]+$/i.test(sceneId) && (anchor === undefined || anchor === "who") ? sceneTitle(sceneId) : undefined;
+    return title ? { href: `/scene/${sceneId}${anchor === "who" ? "#recap-who" : ""}`, label: title, origin: "scene" } : people;
   }
   switch (value) {
     case "album":

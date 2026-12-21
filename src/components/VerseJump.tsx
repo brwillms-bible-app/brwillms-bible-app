@@ -7,6 +7,7 @@
  *  - or tap Book -> Chapter -> optional Verse;
  *  - or type words ("shepherd") to see matching books, painted scenes, people, maps, curated passages and BSB verses.
  */
+import { FROM_PARAM, VIA_PARAM, honoursFrom, joinTrail, originForLocation } from "@/lib/returnOriginPath";
 import {
   createContext,
   useCallback,
@@ -35,6 +36,23 @@ interface JumpContextValue {
 }
 
 const JumpContext = createContext<JumpContextValue | null>(null);
+
+
+/** Add ?from=<current page> (and ?via= its own origin) to a search result href when the destination honours it. */
+function withSearchOrigin(href: string): string {
+  if (typeof window === "undefined" || !honoursFrom(href)) return href;
+  const target = new URL(href, window.location.origin);
+  if (target.origin !== window.location.origin) return href;
+  if (target.searchParams.has(FROM_PARAM) || target.searchParams.has("rail") || target.searchParams.has("railFrom")) return href;
+  if (target.pathname === window.location.pathname) return href;
+  const origin = originForLocation(window.location.pathname, window.location.search);
+  if (!origin || originForLocation(target.pathname, target.search) === origin) return href;
+  target.searchParams.set(FROM_PARAM, origin);
+  const here = new URLSearchParams(window.location.search);
+  const trail = joinTrail(here.get(FROM_PARAM), here.get(VIA_PARAM));
+  if (trail && here.get(FROM_PARAM) !== origin) target.searchParams.set(VIA_PARAM, trail);
+  return target.pathname + target.search + target.hash;
+}
 
 export function VerseJumpProvider({ built, children }: { built: string[]; children: ReactNode }) {
   const [isOpen, setOpen] = useState(false);
@@ -164,7 +182,8 @@ export function VerseJumpSheet({ built, onClose }: { built: string[]; onClose: (
         return;
       }
       // Full navigation so the chapter loads fresh at #vN and scrolls to the verse.
-      window.location.assign(href);
+      // Back-navigation rule: remember the page the search was opened from, so Back returns there.
+      window.location.assign(withSearchOrigin(href));
     },
     [onClose],
   );

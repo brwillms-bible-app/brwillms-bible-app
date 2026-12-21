@@ -1,6 +1,7 @@
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
+import type { BackTarget } from "@/lib/returnOrigin";
 import { bibleTimeline } from "@/lib/bibleTimeline";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BookTimelineView } from "@/components/timeline/BookTimelineView";
@@ -19,14 +20,17 @@ export function BibleTimelineView({
   book,
   hereSlug,
   hereLabel,
+  originBack,
 }: {
   variant?: "standalone" | "embedded";
   book?: BookTimeline;
   hereSlug?: string;
   /** Back-button label for the zoom-out (the book timeline's heading). */
   hereLabel?: string;
+  /** Origin back (?from=) from the back-navigation audit; overrides the default Home / book-timeline back. */
+  originBack?: BackTarget;
 }) {
-  if (book) return <BookTimelineView timeline={book} />;
+  if (book) return <BookTimelineView timeline={book} originBack={originBack} />;
   const eras = bibleTimeline();
   const embedded = variant === "embedded";
   let anchored = false;
@@ -48,7 +52,9 @@ export function BibleTimelineView({
         </>
       ) : (
         <>
-          {hereSlug ? (
+          {originBack ? (
+            <BackButton href={originBack.href} label={originBack.label} />
+          ) : hereSlug ? (
             <BackButton href={bookTimelineHref(hereSlug)} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" />
           ) : (
             <BackButton href="/" label="Home" />

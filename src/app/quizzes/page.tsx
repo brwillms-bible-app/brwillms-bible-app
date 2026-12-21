@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
 import { QuizHubScore } from "@/components/quizzes/QuizHubScore";
 import { listQuizHubEntries } from "@/lib/quizHub";
+import { PageBack } from "@/components/PageBack";
 import "./quizzes.css";
 
 export const metadata: Metadata = {
@@ -17,6 +18,7 @@ export default function QuizzesPage() {
 
   return (
     <div className="card prose quiz-hub" data-testid="quiz-hub">
+      <PageBack selfPath="/quizzes" />
       <nav className="hub-crumb" aria-label="Breadcrumb">
         <Link href="/">Home</Link>
         <span aria-hidden="true"> / </span>

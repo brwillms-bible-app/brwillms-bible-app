@@ -16,6 +16,7 @@ import { ScenePinNav } from "@/components/book/ScenePinNav";
 import { sceneTeaching } from "@/lib/sceneTeaching";
 import { SceneRecap, SceneSynopsis, SceneWhyItMatters } from "@/components/scene/SceneTeaching";
 import { BackButton } from "@/components/BackButton";
+import { resolveReturnOrigin } from "@/lib/returnOrigin";
 import { ScenePlayOnArrival } from "@/components/ScenePlayOnArrival";
 import { RecordLastScene } from "@/components/RecordLastScene";
 import { SceneScrollReset } from "@/components/SceneScrollReset";
@@ -63,6 +64,8 @@ export default async function ScenePage({
   // Guided "Meet Jesus" rail (?rail=meet-jesus), only for the seven scenes in that sequence.
   const inRail = isRailParam(query.rail) && meetJesusPosition(id) !== null;
   const railFrom = inRail ? null : railFromValue(query.railFrom);
+  const resolvedOrigin = inRail || railFromValue(query.railFrom) ? undefined : resolveReturnOrigin(query.from as string | string[] | undefined, query.via as string | string[] | undefined);
+  const originBack = resolvedOrigin && resolvedOrigin.href.split(/[?#]/)[0] !== `/scene/${id}` ? resolvedOrigin : undefined;
   const railPos = inRail ? meetJesusPosition(id) : null;
   const railAutoplay = inRail && (Array.isArray(query.play) ? query.play[0] : query.play) === "1";
   const scene = getScene(id);
@@ -134,6 +137,9 @@ export default async function ScenePage({
         {inRail ? (
           // Guided Meet Jesus rail: back returns to the Meet Jesus intro, not the John book hub.
           <BackButton href="/meet-jesus" label="Meet Jesus" />
+        ) : originBack ? (
+          // Back-navigation rule: return to the exact page the reader came from (?from=).
+          <BackButton href={originBack.href} label={originBack.label} />
         ) : hubHref && nav.hub ? (
           <BackButton href={hubHref} label={nav.hub.name} />
         ) : hubHref ? (

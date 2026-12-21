@@ -45,7 +45,7 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
     <section className="card book-glance scene-recap" data-testid="scene-recap" data-scene={sceneId} aria-labelledby="scene-recap-heading">
       <h2 id="scene-recap-heading">Explore this scene</h2>
       <dl className="glance-grid scene-recap-grid">
-        <div className="glance-row" data-testid="recap-who">
+        <div className="glance-row" id="recap-who" data-testid="recap-who">
           <dt>Who</dt>
           <dd>
             <ul className="glance-chips">

@@ -3,6 +3,7 @@ import Link from "next/link";
 import "@/app/quizzes/quizzes.css";
 import { CollectionClient } from "@/components/collection/CollectionClient";
 import { CollectionHero } from "@/components/collection/CollectionHero";
+import { PageBack } from "@/components/PageBack";
 
 export const metadata = {
   title: "My Album",
@@ -12,6 +13,7 @@ export const metadata = {
 export default function CollectionPage() {
   return (
     <div className="collection-wrap">
+      <PageBack selfPath="/collection" />
       <CollectionHero />
       <p className="collection-quizzes-link">
         <Link href="/quizzes" data-testid="collection-link-quizzes">

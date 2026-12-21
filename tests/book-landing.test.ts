@@ -272,7 +272,7 @@ describe("navigation", () => {
     const html = renderToStaticMarkup(createElement(BackButton, { href: "/book/ruth", label: "Ruth" }));
     expect(html).toContain('href="/book/ruth"');
     expect(html).toContain('aria-label="Back to Ruth"');
-    expect(html).toContain("←</span> Ruth");
+    expect(html).toContain("←</span> Back to Ruth");
   });
 
   describe("four-hour resume is unchanged and the back arrow still reaches the landing page", () => {

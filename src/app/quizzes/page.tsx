@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
-import { QuizzesHubList } from "@/components/quizzes/QuizzesHubList";
+import { QuizzesWorkspace } from "@/components/quizzes/QuizzesWorkspace";
 import { listQuizHubEntries } from "@/lib/quizHub";
 import { PageBack } from "@/components/PageBack";
 import "./quizzes.css";
@@ -11,25 +11,25 @@ export const metadata: Metadata = {
   description: "Optional book quizzes, each with a before-reading quiz and after-reading retakes.",
 };
 
-/** /quizzes: a hub of every book quiz that exists, each linking to /trivia/<slug>. */
+/** /quizzes: live master-detail quiz workspace across all 66 books. */
 export default function QuizzesPage() {
   const quizzes = listQuizHubEntries();
   const count = quizzes.length;
 
   return (
-    <div className="card prose quiz-hub" data-testid="quiz-hub">
+    <div className="card prose quiz-hub ws-page-wrap" data-testid="quiz-hub">
       <PageBack selfPath="/quizzes" />
       <SectionHeader
         as="div"
         title="Quizzes"
         lede={
           count > 0
-            ? "Optional quizzes on each book. Try one before you read, then again after; retakes reshuffle and keep your best score."
+            ? "Pick any book on the left and play right here—with instant Scripture feedback and saved best scores."
             : undefined
         }
       />
       {count > 0 ? (
-        <QuizzesHubList quizzes={quizzes} />
+        <QuizzesWorkspace quizzes={quizzes} />
       ) : (
         <p data-testid="quiz-hub-empty">No book quizzes are ready yet.</p>
       )}

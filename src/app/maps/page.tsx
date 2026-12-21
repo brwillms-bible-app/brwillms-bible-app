@@ -1,3 +1,4 @@
+import { PageBack } from "@/components/PageBack";
 import { MapsStandalone } from "./MapsStandalone";
 
 export const metadata = {
@@ -9,6 +10,7 @@ export const metadata = {
 export default function MapsPage() {
   return (
     <div className="collection-wrap maps-page" data-testid="maps-page">
+      <PageBack selfPath="/maps" />
       <MapsStandalone />
     </div>
   );

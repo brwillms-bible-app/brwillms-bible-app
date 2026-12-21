@@ -1,6 +1,7 @@
 import { artSrcSet } from "@/lib/artSrcSet";
 import { ListenedPlaylist } from "@/components/PlaylistListened";
 import Link from "next/link";
+import { PageBack } from "@/components/PageBack";
 import { MEET_JESUS_INTRO_LINE, MEET_JESUS_STEPS, firstRailHref, railHref } from "@/lib/meetJesusRail";
 
 export const metadata = { title: "Meet Jesus" };
@@ -10,6 +11,7 @@ export default function MeetJesusIntroPage() {
   const first = MEET_JESUS_STEPS[0];
   return (
     <div className="meet-jesus-intro" data-testid="meet-jesus-intro">
+      <PageBack selfPath="/meet-jesus" />
       <div className="meet-jesus-intro-art">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img

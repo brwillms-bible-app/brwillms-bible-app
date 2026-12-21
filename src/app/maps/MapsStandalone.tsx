@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AlbumMapPopup } from "@/components/collection/AlbumMapPopup";
+import { resolveReturnOrigin } from "@/lib/returnOrigin";
 import { albumMapsByBook, type AlbumMapEntry } from "@/lib/albumMedia";
 
 /** Find a map by its list id or its map id (deep links may use either, or "<bookSlug>/<mapId>"). */
@@ -64,6 +65,16 @@ export function MapsStandalone() {
   };
 
   const closeMap = () => {
+    if (!pushedRef.current && typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      const from = params.get("from");
+      const target = from ? resolveReturnOrigin(from, params.get("via")) : undefined;
+      if (target && target.href.split(/[?#]/)[0] !== window.location.pathname) {
+        setOpenId(null);
+        window.location.assign(target.href);
+        return;
+      }
+    }
     setOpenId(null);
     if (pushedRef.current) {
       pushedRef.current = false;

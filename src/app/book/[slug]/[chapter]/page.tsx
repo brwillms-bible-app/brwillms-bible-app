@@ -54,7 +54,7 @@ export default async function ChapterPage({
   searchParams,
 }: {
   params: Promise<{ slug: string; chapter: string }>;
-  searchParams?: Promise<{ from?: string | string[]; rail?: string | string[]; style?: string | string[] }>;
+  searchParams?: Promise<{ from?: string | string[]; via?: string | string[]; rail?: string | string[]; style?: string | string[] }>;
 }) {
   const { slug, chapter } = await params;
   const query = await searchParams;
@@ -74,7 +74,7 @@ export default async function ChapterPage({
   const chapterAudioSrc = chapterAudio ? staticSpeechFile(chapterAudio) : undefined;
   const hub = `/book/${book.slug}`;
   // Back goes where the reader came from (?from=, same as /read), otherwise to the book's page.
-  const back = readBackTarget(from, { slug: book.slug, name: book.name });
+  const back = readBackTarget(from, { slug: book.slug, name: book.name }, true, query?.via);
   const fromSuffix = readFromSuffix(from);
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, book.name);
   const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;

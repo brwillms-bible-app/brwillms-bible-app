@@ -2,6 +2,7 @@
 
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
+import { resolveReturnOrigin } from "@/lib/returnOrigin";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ImageLightbox } from "@/components/ImageLightbox";
 import { AlbumMapPopup } from "@/components/collection/AlbumMapPopup";
@@ -156,6 +157,18 @@ export function AlbumMaps({ standalone = false }: { standalone?: boolean } = {})
   };
 
   const closeMap = () => {
+    // Deep-linked map (?map=) opened from another page (e.g. Jump search) with ?from=: closing returns
+    // straight to that page instead of leaving the reader on the Maps list (back-navigation rule).
+    if (!pushedRef.current && typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      const from = params.get("from");
+      const target = from ? resolveReturnOrigin(from, params.get("via")) : undefined;
+      if (target && target.href.split(/[?#]/)[0] !== window.location.pathname) {
+        setOpenId(null);
+        window.location.assign(target.href);
+        return;
+      }
+    }
     setOpenId(null);
     if (pushedRef.current) {
       pushedRef.current = false;

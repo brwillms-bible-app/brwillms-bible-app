@@ -1,10 +1,12 @@
 import { EsvNotice } from "@/components/EsvNotice";
 import { getActiveProvider } from "@/lib/scripture/registry";
+import { PageBack } from "@/components/PageBack";
 
 export default function CopyrightPage() {
   const esvOn = getActiveProvider().id === "esv";
   return (
     <div className="card prose">
+      <PageBack selfPath="/copyright" />
       <h1>Copyright &amp; Terms</h1>
       <p>© 2026 Barry Williams</p>
 

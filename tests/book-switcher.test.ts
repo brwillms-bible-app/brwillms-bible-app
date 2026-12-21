@@ -251,7 +251,9 @@ describe("book switcher: where it appears and how it behaves", () => {
 
   it("leaves the back arrow alone", () => {
     const back = src("src/components/BackButton.tsx");
-    expect(back).toContain("Back to ${label}");
+    // Label now built by backButtonText(): "Back to <label>" (visible text and aria-label).
+    expect(back).toContain("`Back to ${label.trim()}`");
+    expect(back).toContain("aria-label={text}");
     expect(back).not.toContain("BookSwitcher");
   });
 

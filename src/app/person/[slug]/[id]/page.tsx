@@ -12,6 +12,7 @@ import { bsbTextNotesForPassage } from "@/lib/scripture/bsbGenesis";
 import { personProfile } from "@/lib/personProfile";
 import { personBackTarget } from "@/lib/personBack";
 import { personBackWithRail, personSceneWithRail } from "@/lib/meetJesusRail";
+import { joinTrail, resolveReturnOrigin, withFrom } from "@/lib/returnOrigin";
 import { PersonScenesList } from "@/components/person/PersonScenesList";
 import { sceneWhoReturnHref, WHO_PANEL_VALUE } from "@/lib/personBack";
 import { inHistoryForPerson } from "@/lib/inHistory";
@@ -34,6 +35,7 @@ export default async function PersonPage({
   params: Promise<{ slug: string; id: string }>;
   searchParams?: Promise<{
     from?: string | string[];
+    via?: string | string[];
     railFrom?: string | string[];
     panel?: string | string[];
     rail?: string | string[];
@@ -47,11 +49,16 @@ export default async function PersonPage({
   const { person, card, keyVerse, scenes } = profile;
   const historyEntries = inHistoryForPerson(slug, person.id);
   // Back goes where the reader came from (?from=), otherwise to the book's People section.
-  const back = personBackTarget(from, { slug, name: profile.bookName }, {
+  const legacyBack = personBackTarget(from, { slug, name: profile.bookName }, {
     panel: query?.panel,
     rail: query?.rail,
     railFrom: query?.railFrom,
   });
+  const resolved = resolveReturnOrigin(from, query?.via);
+  const back =
+    resolved && resolved.href.split(/[?#]/)[0] !== `/person/${slug}/${id}`
+      ? { ...legacyBack, href: resolved.href, label: legacyBack.origin === "people" ? resolved.label : legacyBack.label }
+      : legacyBack;
   // Opened from the guided Meet Jesus rail (?railFrom=): Back returns to the scene still in rail mode.
   back.href = personBackWithRail(back.href, query?.railFrom);
   const first = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
@@ -66,7 +73,9 @@ export default async function PersonPage({
             rail: first(query?.rail) === "meet-jesus",
             railFrom: first(query?.railFrom) ?? null,
           })
-        : personSceneWithRail(`/scene/${sc.id}`, query?.rail, query?.railFrom);
+        : query?.rail || query?.railFrom
+          ? personSceneWithRail(`/scene/${sc.id}`, query?.rail, query?.railFrom)
+          : withFrom(`/scene/${sc.id}`, `person:${slug}:${id}`, joinTrail(first(from), first(query?.via)));
     return { id: sc.id, title: sc.title, reference: sc.reference, built: sc.built, href };
   });
 

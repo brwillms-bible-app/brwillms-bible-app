@@ -93,10 +93,13 @@ export function personBackTarget(
   const value = firstValue(from)?.trim();
   if (!value) return people;
   if (value.startsWith("scene:")) {
-    const sceneId = value.slice("scene:".length);
-    const title = sceneId && /^[a-z0-9-]+$/i.test(sceneId) ? sceneTitle(sceneId) : undefined;
+    const [sceneId, anchor] = value.slice("scene:".length).split(":");
+    const title =
+      sceneId && /^[a-z0-9-]+$/i.test(sceneId) && (anchor === undefined || anchor === "who")
+        ? sceneTitle(sceneId)
+        : undefined;
     if (!title) return people;
-    // Opened from the scene's Who list (?panel=who): go back to that Who list, not the top of the scene.
+    // Opened from the scene's Who list (?panel=who or :who): go back to that Who list, not the top of the scene.
     if (firstValue(ret.panel) === WHO_PANEL_VALUE) {
       const rail = firstValue(ret.rail) === "meet-jesus";
       return {
@@ -105,7 +108,7 @@ export function personBackTarget(
         origin: "scene",
       };
     }
-    return { href: `/scene/${sceneId}`, label: title, origin: "scene" };
+    return { href: `/scene/${sceneId}${anchor === "who" ? "#explore-who" : ""}`, label: title, origin: "scene" };
   }
   switch (value) {
     case "album":

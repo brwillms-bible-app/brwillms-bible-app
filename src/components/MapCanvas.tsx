@@ -345,7 +345,6 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
   const layerPlaces = density?.layerPlaces ?? null;
   const layerPlacesKey = layerPlaces ? layerPlaces.join("|") : "";
   const allPlaceNames = Object.keys(placeInfos);
-  void signaturePlaces;
   const orderedNames = visualOrder.length > 0 ? [...visualOrder, ...allPlaceNames.filter((n) => !visualOrder.includes(n))] : allPlaceNames;
   const navPlaces = layerPlaces ? orderedNames.filter((n) => layerPlaces.includes(n)) : orderedNames;
   const defaultKeyRef = useRef<string | null>(null);
@@ -360,19 +359,24 @@ export function MapCanvas({ markers, path, paths, regions, areas, pillPlaces, cr
       choosePlaceRef.current(openPlace);
       return;
     }
-    // Start 1 / N at the top-left stop of the active filter's visual stepping order.
+    // D5 (Dec 21, 2026): pre-select the map's signature place (first focus place in the active filter) so the
+    // default is the same on every screen size; the top-left visual stop shifted with the camera fit
+    // (Haran at 1440, Canaan at 3440). Falls back to the first place in the active filter.
     const pool = navPlaces.length > 0 ? navPlaces : allPlaceNames;
-    choosePlaceRef.current(pool[0] ?? null);
+    choosePlaceRef.current(signatureDefault(pool));
     autoDefaultRef.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [placeInfos, layerPlacesKey, visualKey]);
+  const signatureDefault = (pool: string[]) =>
+    (signaturePlaces ?? []).find((n) => pool.includes(n) && allPlaceNames.includes(n)) ?? pool[0] ?? null;
   const navKey = navPlaces.join("|");
   const navPlacesRef = useRef(navPlaces);
   navPlacesRef.current = navPlaces;
   useEffect(() => {
     if (!autoDefaultRef.current || visualOrder.length === 0) return;
     const pool = navPlacesRef.current;
-    if (pool.length > 0 && selectedRef.current !== pool[0]) choosePlaceRef.current(pool[0]);
+    const want = signatureDefault(pool);
+    if (pool.length > 0 && selectedRef.current !== want) choosePlaceRef.current(want);
     autoDefaultRef.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [visualKey, navKey]);

@@ -722,7 +722,7 @@ function buildTopLayer(args: {
   return {
     kind: "openbible",
     title: "Key verses",
-    intro: "Verses readers often turn to for this subject, chosen by relevance ranking.",
+    intro: "Verses readers often turn to when exploring this subject.",
     refs: refs.slice(0, KEY_VERSES_MAX),
   };
 }
@@ -785,7 +785,7 @@ function getOpenBibleOnlyDetail(slug: string): ResolvedTopicDetail | null {
       if (v) refs.push(withContextNote(v, s));
       if (refs.length >= KEY_VERSES_MAX) break;
     }
-    if (refs.length) topLayer = { kind: "openbible", title: "Key verses", intro: "Verses readers often turn to for this subject, chosen by relevance ranking.", refs };
+    if (refs.length) topLayer = { kind: "openbible", title: "Key verses", intro: "Verses readers often turn to when exploring this subject.", refs };
   }
   const crisis = isCrisisTopicSlug(s) || isCrisisTopicSlug(ob.slug) || /self-harm|self-injury|self-mutilation|killing-yourself/.test(s);
   return {

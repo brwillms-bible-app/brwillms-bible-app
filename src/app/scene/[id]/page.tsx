@@ -15,7 +15,7 @@ import { preferredPlacesForScene } from "@/lib/mapPoints";
 import { ScenePinNav } from "@/components/book/ScenePinNav";
 import { sceneTeaching } from "@/lib/sceneTeaching";
 import { SceneRecap, SceneSynopsis, SceneWhyItMatters } from "@/components/scene/SceneTeaching";
-import { BackButton } from "@/components/BackButton";
+import { BackButton, backButtonText } from "@/components/BackButton";
 import { resolveReturnOrigin } from "@/lib/returnOrigin";
 import { ScenePlayOnArrival } from "@/components/ScenePlayOnArrival";
 import { RecordLastScene } from "@/components/RecordLastScene";
@@ -129,6 +129,17 @@ export default async function ScenePage({
   const fullChapterHref = continueChapter?.kind === "read-the-rest" ? continueChapter.href : undefined;
   const sceneEndsChapter = continueChapter?.kind === "chapter-end";
 
+  const sceneBack = inRail
+    ? { href: "/meet-jesus", label: "Meet Jesus" }
+    : originBack
+      ? { href: originBack.href, label: originBack.label }
+      : hubHref && nav.hub
+        ? { href: hubHref, label: nav.hub.name }
+        : hubHref
+          ? { href: hubHref, label: bookName }
+          : { href: "/", label: "Home" };
+  const sceneBottomBack = { href: sceneBack.href, label: backButtonText(sceneBack.label) };
+
   return (
     <div className="scene-page">
       <SetWalkingThrough bookName={nav.hub?.name ?? bookName} />
@@ -166,11 +177,12 @@ export default async function ScenePage({
       {inRail ? (
         // In the rail the pinned arrows step through the 7 Meet Jesus scenes, carrying ?rail=meet-jesus.
         <ScenePinNav
+          back={sceneBottomBack}
           prev={railPos?.prev ? { id: railPos.prev.id, title: railPos.prev.title, href: railHref(railPos.prev.id) } : undefined}
           next={railPos?.next ? { id: railPos.next.id, title: railPos.next.title, href: railHref(railPos.next.id) } : undefined}
         />
       ) : (
-        <ScenePinNav prev={prev} next={next} />
+        <ScenePinNav prev={prev} next={next} back={sceneBottomBack} />
       )}
       <div className="scene-layout">
       {isPreview ? (

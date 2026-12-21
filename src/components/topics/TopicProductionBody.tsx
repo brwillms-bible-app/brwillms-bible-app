@@ -30,7 +30,7 @@ function VerseCard({ v, notes, startHere }: { v: ResolvedTopicVerse; notes: Topi
           <Markers numbers={v.noteNumbers} anchorId={v.anchorId} notes={notes} />
         </span>
         <Link href={v.href} className={"topic-book-badge " + (v.isOpenBook ? "is-open" : "is-soon")}>
-          {v.isOpenBook ? "Open in Emmaus" : "Coming soon · BSB text"}
+          {v.isOpenBook ? "Read in chapter" : "Coming soon · BSB text"}
         </Link>
       </div>
       {v.text ? <p className="topic-verse-text">{v.text}</p> : null}

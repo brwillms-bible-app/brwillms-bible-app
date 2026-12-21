@@ -242,7 +242,7 @@ export function QuizzesWorkspace({ quizzes }: { quizzes: QuizHubEntry[] }) {
               <div className="ws-stage-bar">
                 <div className="ws-stage-heading">
                   <span className="ws-badge">
-                    {kind === "before" ? "Before reading" : "After reading"}
+                    {kind === "before" ? "Before you read" : "After reading"}
                   </span>
                   <h2 className="ws-stage-title">{activeSet.book} Quiz</h2>
                 </div>

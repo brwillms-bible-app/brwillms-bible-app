@@ -2811,3 +2811,134 @@ html[data-theme="night"] .ws-inline-mini-btn {
   background: rgba(255, 255, 255, 0.05);
   border-color: rgba(255, 255, 255, 0.16);
 }
+
+/* ==========================================================================
+   D-Series 8-Member Dashboard Review polish (Dec 21, 2026)
+   ========================================================================== */
+
+/* D3: phone scene pages — the floating Back pill sat over Scripture just above the fixed bottom
+   Previous/Next bar. Hide that pill on phone scene pages and put the same way back inside the fixed bar. */
+.story-step-phone-back {
+  display: none;
+}
+@media (max-width: 860px) {
+  body:has(.scene-page .story-step-phone-back) .floating-back {
+    display: none !important;
+  }
+  .scene-page .story-step-nav .story-step-phone-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    align-self: flex-start;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 2px solid var(--soft-border, #2f6f6a);
+    background: var(--soft, #f2e2c1);
+    color: var(--ink);
+    font-weight: 800;
+    font-size: 0.92rem;
+    text-decoration: none;
+    box-sizing: border-box;
+  }
+  .scene-page .story-step-nav {
+    gap: 6px;
+  }
+  .scene-page {
+    padding-bottom: 250px;
+  }
+}
+
+/* D4: phone Revelation-style chapter header — stack the Timeline link and the read-only pill
+   (production parity) instead of placing them side by side. */
+@media (max-width: 1199px) {
+  .chapter-view-row {
+    align-items: flex-start;
+  }
+  .chapter-view-row > .pill,
+  .chapter-view-row > [data-testid="read-only-badge"] {
+    flex-basis: 100%;
+    width: fit-content;
+  }
+}
+
+/* D9: keep "Books ▾" in the main header row on wide screens (no orphan second row). */
+@media (min-width: 1200px) {
+  .topbar .brand {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+  .topbar .logo-books,
+  .topbar .logo-walking {
+    margin-top: 0;
+  }
+}
+
+/* D8: no empty vertical void between the daily actions and Verse of the Day. */
+@media (min-width: 1200px) {
+  .b3-home-daily {
+    justify-content: flex-start;
+  }
+  .b3-home-votd-wrap {
+    margin-top: 6px;
+  }
+}
+
+/* D10: ultra-wide chapter art must not grow so tall that Why it matters, People and Places drop below the fold. */
+@media (min-width: 2200px) {
+  .b3-art-frame {
+    max-height: min(52vh, 620px);
+  }
+}
+
+/* D11: ultra-wide quiz answers stay a comfortable reading width; use the spare width for a second column. */
+@media (min-width: 2200px) {
+  .ws-quiz-card {
+    max-width: 1480px;
+  }
+  .ws-quiz-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 16px;
+  }
+}
+
+/* D12: era scene cards share the full strip width (auto-fill left empty tracks that kept cards small). */
+.ws-era-art-strip {
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+}
+
+/* D13: full-chapter context lines stay comfortable to track on ultra-wide. */
+@media (min-width: 1680px) {
+  .ws-context-pane .ws-chapter-list,
+  .ws-context-pane .ws-context-focus-note {
+    max-width: 66ch;
+  }
+}
+
+/* D7: group Prev / counter / Next together at the top of the legend card on ultra-wide. */
+@media (min-width: 1680px) {
+  .ws-map-host .map-place-detail .map-place-detail-nav {
+    justify-content: flex-start !important;
+    gap: 14px !important;
+  }
+  .ws-map-host .map-place-detail .map-place-detail-nav > * {
+    flex: 0 0 auto;
+  }
+}
+
+/* D6: ultra-wide map frame gets enough height for a regional fit instead of a very wide, short panorama. */
+@media (min-width: 2200px) {
+  .ws-map-host .map-frame {
+    height: min(760px, calc(100dvh - 560px)) !important;
+    min-height: 620px;
+    /* Keep a regional aspect so fitBounds does not open a Mediterranean-to-Iran panorama. */
+    width: min(100%, 1500px) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}

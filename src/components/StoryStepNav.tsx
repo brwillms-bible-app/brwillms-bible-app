@@ -24,6 +24,7 @@ export function StoryStepNav({
   ariaLabel,
   testId,
   className,
+  phoneBack,
 }: {
   prev?: StoryStepLink;
   next?: StoryStepLink;
@@ -33,9 +34,16 @@ export function StoryStepNav({
   ariaLabel: string;
   testId?: string;
   className?: string;
+  /** Phone-only back pill shown inside the fixed scene bottom bar (D3). */
+  phoneBack?: { href: string; label: string };
 }) {
   return (
     <nav className={["story-step-nav", className].filter(Boolean).join(" ")} aria-label={ariaLabel} data-testid={testId}>
+      {phoneBack ? (
+        <Link href={phoneBack.href} className="story-step-phone-back" data-testid="scene-bottom-back">
+          <span aria-hidden="true">←</span> {phoneBack.label}
+        </Link>
+      ) : null}
       {prev || next ? (
       <div className={`story-step-row${prev && next ? "" : " is-single"}`}>
         {prev ? (

@@ -29,12 +29,12 @@ describe("Maps standard v5: left-then-right visual stepping order", () => {
     expect(visualStepOrder(pills, 882)).toEqual(["left-a", "left-b", "right-high", "center-right", "right-low"]);
   });
 
-  it("starts 1 / N at the top-left stop on load and on filter chip changes, and follows the visual order", () => {
+  it("keeps Prev / Next in the visual order; the initial selection is the signature place (D5, Dec 21, 2026)", () => {
     expect(canvas).toContain("visualStepOrder(pillSpots");
     expect(canvas).toContain("const navPlaces = layerPlaces ? orderedNames.filter((n) => layerPlaces.includes(n)) : orderedNames;");
-    expect(canvas).toContain("choosePlaceRef.current(pool[0] ?? null);");
+    expect(canvas).toContain("choosePlaceRef.current(signatureDefault(pool));");
     expect(canvas).toContain("index: selectedName ? navPlaces.indexOf(selectedName) : -1");
-    expect(canvas).not.toContain("const signature = (signaturePlaces ?? []).find");
+    expect(canvas).toContain("(signaturePlaces ?? []).find");
   });
 });
 

@@ -22,11 +22,6 @@ export default function QuizzesPage() {
       {/* Phone & narrow screens (< 1200px): the calm production Quizzes hub (Barry, Dec 21, 2026). */}
       <div className="card prose quiz-hub phone-prod-only quizzes-phone-prod" data-testid="quiz-hub">
         <PageBack selfPath="/quizzes" />
-        <nav className="hub-crumb" aria-label="Breadcrumb">
-          <Link href="/">Home</Link>
-          <span aria-hidden="true"> / </span>
-          <span aria-current="page">Quizzes</span>
-        </nav>
         <SectionHeader
           as="div"
           title="Quizzes"
@@ -48,9 +43,6 @@ export default function QuizzesPage() {
                 <div className="quiz-hub-actions">
                   <Link href={quiz.href} className="hub-btn secondary quiz-hub-open" data-testid={`quiz-hub-open-${quiz.slug}`}>
                     Open the {quiz.book} quiz
-                  </Link>
-                  <Link href={quiz.bookHref} className="hub-link quiz-hub-book-link">
-                    {quiz.book}
                   </Link>
                 </div>
               </li>

@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
-import { useRouter } from "next/navigation";
-import { MEET_JESUS_INTRO_HREF } from "@/lib/meetJesusRail";
+import { useEffect, useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import { MEET_JESUS_INTRO_HREF, MEET_JESUS_STEPS } from "@/lib/meetJesusRail";
 import {
   PLAN_CATEGORIES,
   READING_PLANS,
@@ -18,15 +18,78 @@ import {
   type PlanCategory,
   type ReadingPlan,
 } from "@/lib/readingPlans";
+import { LISTENING_EVENT, readListening, type ListeningProgress } from "@/lib/listeningProgress";
+import {
+  meetJesusListenProgress,
+  planListenProgress,
+  type PlanListenProgress,
+} from "@/lib/planListening";
 import { useReadingPlan } from "./useReadingPlan";
 import { SectionHeader } from "@/components/SectionHeader";
 import { planFromValue, withReadFrom } from "@/lib/readBack";
 
 type FilterValue = "all" | PlanCategory;
 
+const MEET_JESUS_SCENE_IDS = MEET_JESUS_STEPS.map((step) => step.id);
+
+/** null until mounted, so the server HTML and first client render match (default order, no badges). */
+function useDeviceListening(): ListeningProgress | null {
+  const [progress, setProgress] = useState<ListeningProgress | null>(null);
+  const pathname = usePathname();
+  useEffect(() => {
+    const update = () => setProgress(readListening());
+    const onVisible = () => {
+      if (document.visibilityState === "visible") update();
+    };
+    update();
+    window.addEventListener(LISTENING_EVENT, update);
+    window.addEventListener("storage", update);
+    window.addEventListener("pageshow", update);
+    window.addEventListener("focus", update);
+    window.addEventListener("popstate", update);
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      window.removeEventListener(LISTENING_EVENT, update);
+      window.removeEventListener("storage", update);
+      window.removeEventListener("pageshow", update);
+      window.removeEventListener("focus", update);
+      window.removeEventListener("popstate", update);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, [pathname]);
+  return progress;
+}
+
+function PlanStatusBadge({ status, unit, id }: { status: PlanListenProgress; unit: string; id: string }) {
+  if (status.completed) {
+    return (
+      <p className="plan-status is-completed" data-testid={`plan-status-${id}`}>
+        <span className="plan-status-pill">
+          <span aria-hidden="true">✓</span> Completed
+        </span>
+        <span className="plan-status-detail">
+          · {status.listened} of {status.total} {unit}
+        </span>
+      </p>
+    );
+  }
+  if (status.listened > 0) {
+    return (
+      <p className="plan-status is-partial" data-testid={`plan-status-${id}`}>
+        <span className="plan-status-pill is-partial">In progress</span>
+        <span className="plan-status-detail">
+          · {status.listened} of {status.total} {unit}
+        </span>
+      </p>
+    );
+  }
+  return null;
+}
+
 export function PlanList() {
   const router = useRouter();
   const { ready, state } = useReadingPlan();
+  const listening = useDeviceListening();
   const [selectedCategory, setSelectedCategory] = useState<FilterValue>("all");
 
   const activePlan = ready ? activePlanFromState(state) : undefined;
@@ -55,6 +118,7 @@ export function PlanList() {
     router.push("/");
   };
 
+  const meetJesus = meetJesusListenProgress(listening, MEET_JESUS_SCENE_IDS);
   const listed = plansForListing();
   const visibleCategories =
     selectedCategory === "all"
@@ -63,12 +127,18 @@ export function PlanList() {
 
   const renderPlanCard = (plan: ReadingPlan) => {
     const active = ready && state.path === "plan" && state.planId === plan.id;
-    const done = completedDayNumbers(state, plan).length;
+    const marked = ready ? completedDayNumbers(state, plan) : [];
+    const done = marked.length;
+    const status = planListenProgress(listening, plan.days, marked);
     const pct = plan.days.length > 0 ? Math.round((done / plan.days.length) * 100) : 0;
     return (
       <li
         key={plan.id}
-        className={active ? "plan-card plan-card-compact is-active" : "plan-card plan-card-compact"}
+        className={
+          "plan-card plan-card-compact" +
+          (active ? " is-active" : "") +
+          (status.completed ? " is-completed" : "")
+        }
         data-testid={`plan-card-${plan.id}`}
       >
         <div className="plan-card-top">
@@ -79,9 +149,10 @@ export function PlanList() {
             </div>
           ) : null}
         </div>
+        <PlanStatusBadge status={status} unit={plan.days.length === 1 ? "day" : "days"} id={plan.id} />
         <p className="plan-card-desc">{plan.description}</p>
         <p className="plan-card-length">{plan.lengthLabel}</p>
-        {done > 0 ? (
+        {done > 0 && !status.completed ? (
           <div className="plan-card-progress-wrap">
             <p className="plan-card-progress">
               {done} of {plan.days.length} days marked done
@@ -94,11 +165,17 @@ export function PlanList() {
         <div className="plan-card-actions">
           <button
             type="button"
-            className="hub-btn primary"
+            className={status.completed ? "hub-btn secondary" : "hub-btn primary"}
             data-testid={`plan-start-${plan.id}`}
             onClick={() => startPlan(plan.id)}
           >
-            {active ? "Continue" : done > 0 ? "Resume" : "Start this plan"}
+            {status.completed
+              ? "Open again"
+              : active
+                ? "Continue"
+                : done > 0 || status.listened > 0
+                  ? "Resume"
+                  : "Start this plan"}
           </button>
           <Link href={`/plans/${plan.id}`} className="hub-btn secondary" data-testid={`plan-details-${plan.id}`}>
             See the path
@@ -134,7 +211,10 @@ export function PlanList() {
       ) : null}
 
       <section
-        className="plan-card plan-card-compact plan-card-meet-jesus"
+        className={
+          "plan-card plan-card-compact plan-card-meet-jesus" +
+          (meetJesus.completed ? " is-completed" : "")
+        }
         data-testid="plans-meet-jesus"
         aria-labelledby="plans-meet-jesus-title"
       >
@@ -142,12 +222,17 @@ export function PlanList() {
           <h2 id="plans-meet-jesus-title">Meet Jesus</h2>
           <span className="plan-pill">15 min</span>
         </div>
+        <PlanStatusBadge status={meetJesus} unit="listened" id="meet-jesus" />
         <p className="plan-card-desc">
           A short guided visit: seven painted, narrated scenes from the Gospel of John, from Water into Wine to the Empty Tomb.
         </p>
         <div className="plan-card-actions">
-          <Link href={MEET_JESUS_INTRO_HREF} className="hub-btn primary" data-testid="plans-meet-jesus-start">
-            ▶ Meet Jesus
+          <Link
+            href={MEET_JESUS_INTRO_HREF}
+            className={meetJesus.completed ? "hub-btn secondary" : "hub-btn primary"}
+            data-testid="plans-meet-jesus-start"
+          >
+            {meetJesus.completed ? "↻ Listen again" : "▶ Meet Jesus"}
           </Link>
         </div>
       </section>

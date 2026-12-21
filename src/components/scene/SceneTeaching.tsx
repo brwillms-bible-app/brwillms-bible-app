@@ -9,6 +9,8 @@ import { GlanceOverlay, type GlanceOverlayState } from "@/components/book/Glance
 import { sceneProfileHref } from "@/lib/personLinks";
 import { inHistoryForScene } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
+import { EXPLORE_WHO_ID, type SceneReturnContext } from "@/lib/personBack";
+import { rememberWhoReturn } from "@/lib/sceneWhoReturn";
 import "@/app/person-links.css";
 
 /** One or two sentences under the art: what happens in this scene. Our words, not Scripture. */
@@ -32,7 +34,18 @@ export function SceneWhyItMatters({ text }: { text: string }) {
 }
 
 /** Who, What, When, Where, Why, How for THIS scene, as a recap after the teaching. */
-export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTeaching; bookSlug: string; sceneId: string }) {
+export function SceneRecap({
+  teaching,
+  bookSlug,
+  sceneId,
+  railContext,
+}: {
+  teaching: SceneTeaching;
+  bookSlug: string;
+  sceneId: string;
+  /** Meet Jesus rail context, written into the React href so client navigation keeps it. */
+  railContext?: SceneReturnContext;
+}) {
   const [overlay, setOverlay] = useState<GlanceOverlayState | null>(null);
   const [completed, setCompleted] = useState<string[]>([]);
   useEffect(() => {
@@ -42,16 +55,22 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
   const historyEntries = inHistoryForScene(sceneId);
 
   return (
-    <section className="card book-glance scene-recap" data-testid="scene-recap" data-scene={sceneId} aria-labelledby="scene-recap-heading">
+    <section
+      className="card book-glance scene-recap"
+      id="explore-this-scene"
+      data-testid="scene-recap"
+      data-scene={sceneId}
+      aria-labelledby="scene-recap-heading"
+    >
       <h2 id="scene-recap-heading">Explore this scene</h2>
       <dl className="glance-grid scene-recap-grid">
-        <div className="glance-row" data-testid="recap-who">
+        <div className="glance-row" id={EXPLORE_WHO_ID} data-testid="recap-who">
           <dt>Who</dt>
           <dd>
             <ul className="glance-chips">
               {teaching.who.map((name) => {
                 // Finding 19: people with a profile get a "View profile" link that remembers this scene.
-                const profileHref = sceneProfileHref(bookSlug, sceneId, name);
+                const profileHref = sceneProfileHref(bookSlug, sceneId, name, railContext);
                 return (
                 <li key={name} className={profileHref ? "person-who-item" : undefined}>
                   <button
@@ -69,8 +88,11 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
                       className="person-profile-link person-profile-link-scene"
                       aria-label={`View ${name} profile`}
                       data-testid={`recap-who-profile-${name}`}
+                      onClick={() => rememberWhoReturn()}
                     >
-                      View profile
+                      <span aria-hidden="true" className="person-profile-chevron">
+                        ›
+                      </span>
                     </Link>
                   ) : null}
                 </li>
@@ -118,7 +140,14 @@ export function SceneRecap({ teaching, bookSlug, sceneId }: { teaching: SceneTea
       </dl>
       <InHistorySection entries={historyEntries} variant="scene" headingId={`in-history-scene-${sceneId}`} />
       <p className="fineprint">Written by our team as a study aid, not Scripture text.</p>
-      {overlay ? <GlanceOverlay state={overlay} completedSceneIds={completed} onClose={close} /> : null}
+      {overlay ? (
+        <GlanceOverlay
+          state={overlay}
+          completedSceneIds={completed}
+          onClose={close}
+          whoReturn={{ sceneId, railContext }}
+        />
+      ) : null}
     </section>
   );
 }

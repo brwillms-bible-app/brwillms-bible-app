@@ -18,6 +18,39 @@ import { displayBookName } from "@/lib/readingPlans/catalog";
 import { peopleBackHref } from "@/lib/personHrefs";
 
 export const PERSON_FROM_PARAM = "from";
+/** Query flag on a profile link opened from a scene's "Explore this scene → Who" list. */
+export const WHO_PANEL_PARAM = "panel";
+export const WHO_PANEL_VALUE = "who";
+/** Anchor id on the scene's Who row in "Explore this scene". */
+export const EXPLORE_WHO_ID = "explore-who";
+
+export interface SceneReturnContext {
+  /** Scene is inside the guided Meet Jesus rail (?rail=meet-jesus). */
+  rail?: boolean;
+  /** Scene was reached from a rail scene (?railFrom=<id>). */
+  railFrom?: string | null;
+}
+
+/**
+ * Back to a scene's "Explore this scene → Who" list (Barry, Dec 20, 2026: returning from a character
+ * profile landed at the very top of the scene). Keeps the Meet Jesus rail when the reader was on it.
+ */
+export function sceneWhoReturnHref(sceneId: string, ctx: SceneReturnContext = {}): string {
+  const params = new URLSearchParams();
+  if (ctx.rail) params.set("rail", "meet-jesus");
+  else if (ctx.railFrom && /^[a-z0-9-]+$/i.test(ctx.railFrom)) params.set("railFrom", ctx.railFrom);
+  params.set(WHO_PANEL_PARAM, WHO_PANEL_VALUE);
+  return `/scene/${sceneId}?${params.toString()}#${EXPLORE_WHO_ID}`;
+}
+
+/** Profile link from a scene's Who list: remembers the scene, the Who panel, and the rail. */
+export function withWhoReturn(profileHref: string, ctx: SceneReturnContext = {}): string {
+  const params = new URLSearchParams();
+  params.set(WHO_PANEL_PARAM, WHO_PANEL_VALUE);
+  if (ctx.rail) params.set("rail", "meet-jesus");
+  else if (ctx.railFrom && /^[a-z0-9-]+$/i.test(ctx.railFrom)) params.set("railFrom", ctx.railFrom);
+  return profileHref + (profileHref.includes("?") ? "&" : "?") + params.toString();
+}
 
 export interface PersonBackTarget {
   href: string;
@@ -50,6 +83,7 @@ function sceneTitle(sceneId: string): string | undefined {
 export function personBackTarget(
   from: string | string[] | undefined,
   book: { slug: string; name: string },
+  ret: { panel?: string | string[]; rail?: string | string[]; railFrom?: string | string[] } = {},
 ): PersonBackTarget {
   const people: PersonBackTarget = {
     href: peopleBackHref(book.slug),
@@ -61,7 +95,17 @@ export function personBackTarget(
   if (value.startsWith("scene:")) {
     const sceneId = value.slice("scene:".length);
     const title = sceneId && /^[a-z0-9-]+$/i.test(sceneId) ? sceneTitle(sceneId) : undefined;
-    return title ? { href: `/scene/${sceneId}`, label: title, origin: "scene" } : people;
+    if (!title) return people;
+    // Opened from the scene's Who list (?panel=who): go back to that Who list, not the top of the scene.
+    if (firstValue(ret.panel) === WHO_PANEL_VALUE) {
+      const rail = firstValue(ret.rail) === "meet-jesus";
+      return {
+        href: sceneWhoReturnHref(sceneId, { rail, railFrom: firstValue(ret.railFrom) }),
+        label: `Back to ${title}`,
+        origin: "scene",
+      };
+    }
+    return { href: `/scene/${sceneId}`, label: title, origin: "scene" };
   }
   switch (value) {
     case "album":

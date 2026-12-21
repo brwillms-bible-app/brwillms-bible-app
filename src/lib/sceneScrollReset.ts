@@ -8,8 +8,10 @@ export const INSTANT_SCROLL = { top: 0, left: 0, behavior: "auto" as const };
  */
 export const SCENE_SCROLL_PORT_SELECTORS = [".scripture-passage-scroll", ".speech-verses"] as const;
 
-export function shouldHardResetSceneScroll(input: { hash?: string; isPopstate: boolean }): boolean {
+export function shouldHardResetSceneScroll(input: { hash?: string; isPopstate: boolean; search?: string }): boolean {
   if (input.isPopstate) return false;
+  // Returning to the scene's Who list (?panel=who): SceneWhoReturn places the scroll instead.
+  if (input.search && new URLSearchParams(input.search).get("panel") === "who") return false;
   if (input.hash && input.hash !== "#") return false;
   return true;
 }

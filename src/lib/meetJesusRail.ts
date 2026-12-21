@@ -169,7 +169,30 @@ export function personBackWithRail(backHref: string, railFrom: string | string[]
   const from = Array.isArray(railFrom) ? railFrom[0] : railFrom;
   if (!from || meetJesusIndex(from) < 0) return backHref;
   if (!backHref.startsWith("/scene/")) return backHref;
-  return keepOnRail(backHref, from);
+  const hashAt = backHref.indexOf("#");
+  const next = keepOnRail(hashAt >= 0 ? backHref.slice(0, hashAt) : backHref, from);
+  return hashAt >= 0 ? next + backHref.slice(hashAt) : next;
+}
+
+/**
+ * Scene links on a person profile opened from the Meet Jesus rail. A profile opened from a rail scene carries
+ * ?rail=meet-jesus (React href, so client navigation keeps it); older links carried ?railFrom=<scene>.
+ */
+export function personSceneWithRail(
+  href: string,
+  rail: string | string[] | undefined,
+  railFrom: string | string[] | undefined,
+): string {
+  const r = Array.isArray(rail) ? rail[0] : rail;
+  if (r === MEET_JESUS_RAIL && href.startsWith("/scene/")) {
+    const target = sceneIdFromHref(href.split(/[?#]/)[0]);
+    if (target && meetJesusIndex(target) >= 0 && !/[?&](rail|railFrom)=/.test(href)) {
+      const hashAt = href.indexOf("#");
+      const base = hashAt >= 0 ? href.slice(0, hashAt) : href;
+      return base + (base.includes("?") ? "&" : "?") + "rail=" + MEET_JESUS_RAIL + (hashAt >= 0 ? href.slice(hashAt) : "");
+    }
+  }
+  return personBackWithRail(href, railFrom);
 }
 
 export function railFromValue(value: string | string[] | undefined): string | null {

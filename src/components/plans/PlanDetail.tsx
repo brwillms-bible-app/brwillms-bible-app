@@ -28,6 +28,7 @@ import {
 } from "@/lib/readingPlans";
 import { useReadingPlan } from "./useReadingPlan";
 import { SectionHeader } from "@/components/SectionHeader";
+import { PlanDayListened, chapterListeningKey } from "@/components/PlaylistListened";
 import { planFromValue, withReadFrom } from "@/lib/readBack";
 
 const TRACK_LABELS: Record<ReadingTrack, string> = {
@@ -313,6 +314,13 @@ export function PlanDetail({ planId }: { planId: string }) {
                 <li key={day.day} id={`plan-day-${day.day}`} className={marked ? "is-done" : undefined} data-plan-day={day.day}>
                   <span className="plan-day-num">{bookProgressLabel(day)}</span>
                   <Link href={href}>{day.title}</Link>
+                  <PlanDayListened
+                    groups={day.passages.map((passage) =>
+                      passage.sceneId
+                        ? [passage.sceneId, chapterListeningKey(passage.book, passage.chapter)]
+                        : [chapterListeningKey(passage.book, passage.chapter)],
+                    )}
+                  />
                   {day.side ? <span className="plan-day-side">Side reading: {day.side.label}</span> : null}
                   {chronicles && chronicles.day === day.day ? (
                     <p className="plan-day-note" data-testid="chronicles-note">

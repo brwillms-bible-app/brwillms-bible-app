@@ -40,6 +40,7 @@ export function SceneScrollReset({ sceneId }: { sceneId: string }) {
     if (
       !shouldHardResetSceneScroll({
         hash: typeof window !== "undefined" ? window.location.hash : "",
+        search: typeof window !== "undefined" ? window.location.search : "",
         isPopstate: consumePopstateFlag(),
       })
     ) {

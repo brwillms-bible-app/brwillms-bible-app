@@ -56,10 +56,10 @@ describe("finding 19 follow-up: album character cards link to profiles with ?fro
 
 describe("finding 19 follow-up: scene Who chips link to profiles with ?from=scene:<id>", () => {
   it("builds scene profile links", () => {
-    expect(sceneProfileHref("luke", "luke-nativity", "Jesus")).toBe("/person/luke/jesus?from=scene%3Aluke-nativity");
-    expect(sceneProfileHref("luke", "luke-the-temptation", "The devil")).toBe("/person/luke/satan?from=scene%3Aluke-the-temptation");
-    expect(sceneProfileHref("john", "come-and-see", "Simon Peter")).toBe("/person/john/peter?from=scene%3Acome-and-see");
-    expect(sceneProfileHref("ruth", "ruth-gleans", "Servant in charge of the reapers")).toBe("/person/ruth/servant?from=scene%3Aruth-gleans");
+    expect(sceneProfileHref("luke", "luke-nativity", "Jesus")).toBe("/person/luke/jesus?from=scene%3Aluke-nativity&panel=who");
+    expect(sceneProfileHref("luke", "luke-the-temptation", "The devil")).toBe("/person/luke/satan?from=scene%3Aluke-the-temptation&panel=who");
+    expect(sceneProfileHref("john", "come-and-see", "Simon Peter")).toBe("/person/john/peter?from=scene%3Acome-and-see&panel=who");
+    expect(sceneProfileHref("ruth", "ruth-gleans", "Servant in charge of the reapers")).toBe("/person/ruth/servant?from=scene%3Aruth-gleans&panel=who");
   });
 
   it("does not link names that have no profile, or a different person with the same name", () => {
@@ -74,7 +74,7 @@ describe("finding 19 follow-up: scene Who chips link to profiles with ?from=scen
     const teaching = sceneTeaching("luke", "luke-nativity")!;
     const html = renderToStaticMarkup(createElement(SceneRecap, { teaching, bookSlug: "luke", sceneId: "luke-nativity" }));
     expect(html).toContain('data-testid="recap-who-Jesus"');
-    expect(html).toContain('href="/person/luke/jesus?from=scene%3Aluke-nativity"');
+    expect(html).toContain('href="/person/luke/jesus?from=scene%3Aluke-nativity&amp;panel=who"');
     expect(html).toContain('data-testid="recap-who-profile-Mary"');
     expect(html).not.toContain('data-testid="recap-who-profile-Joseph"');
   });

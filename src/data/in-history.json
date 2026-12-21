@@ -759,5 +759,139 @@
       "Mount Hor",
       "Ezion-geber"
     ]
+  },
+  {
+    "id": "revelation-p47-and-p98",
+    "book": "revelation",
+    "title": "Papyrus 47 & Papyrus 98 (Early Manuscripts of Revelation)",
+    "source": "Papyrus 98 (P.IFAO inv. 237b, fragment of Revelation 1:13–2:1) and Chester Beatty Papyrus III / Papyrus 47 (10 leaves preserving Revelation 9:10–17:2)",
+    "date": "2nd–3rd century AD",
+    "summary": "P98 (dated by paleographers to the second century) and P47 (third century) are among the earliest surviving Greek manuscript witnesses to the Book of Revelation, showing the book was copied and read in Egypt within generations of its writing.",
+    "limits": "Both manuscripts are fragmentary—P98 preserves only a few verses of chapters 1–2 and P47 covers chapters 9–17—so they confirm early circulation and wording rather than the full original autograph.",
+    "sceneIds": [
+      "revelation-vision-of-the-son-of-man",
+      "revelation-the-seventh-seal-and-golden-censer"
+    ],
+    "personIds": [
+      "john-on-patmos"
+    ],
+    "mapPins": [
+      "Patmos"
+    ]
+  },
+  {
+    "id": "revelation-irenaeus-domitian",
+    "book": "revelation",
+    "title": "Irenaeus on the Date of Revelation",
+    "source": "Irenaeus of Lyons, Against Heresies 5.30.3 (also quoted by Eusebius, Ecclesiastical History 3.18.3)",
+    "date": "c. AD 180",
+    "summary": "Writing about a century after the events, Irenaeus—who grew up in Roman Asia and knew Polycarp of Smyrna—reports that John's apocalyptic vision was seen 'not very long ago, almost in our own generation, toward the end of Domitian's reign' (AD 81–96).",
+    "limits": "Irenaeus is our earliest explicit testimony on Revelation's date, but he wrote decades after the fact; a minority of scholars still argue for an earlier date in the late AD 60s.",
+    "sceneIds": [
+      "revelation-vision-of-the-son-of-man",
+      "revelation-letters-to-ephesus-smyrna-pergamum-thyatira"
+    ],
+    "personIds": [
+      "john-on-patmos",
+      "seven-churches-of-asia"
+    ],
+    "mapPins": [
+      "Patmos",
+      "Smyrna"
+    ]
+  },
+  {
+    "id": "revelation-patmos-roman-exile",
+    "book": "revelation",
+    "title": "Patmos as a Roman Island of Exile",
+    "source": "Pliny the Elder, Natural History 4.12.69, and Roman legal records of relegatio in insulam (banishment to small Aegean islands, cf. Tacitus, Annals)",
+    "date": "1st–2nd century AD",
+    "summary": "Under the Roman Empire, small, rocky Aegean islands such as Patmos, Gyaros, and Amorgos were used for relegatio in insulam—banishment for political or religious dissidents—matching John's statement that he was on Patmos 'because of the word of God and the testimony of Jesus' (Revelation 1:9).",
+    "limits": "No surviving Roman court record names John's exile specifically; the historical evidence confirms the legal custom and setting rather than John's individual sentence.",
+    "sceneIds": [
+      "revelation-vision-of-the-son-of-man"
+    ],
+    "personIds": [
+      "john-on-patmos"
+    ],
+    "mapPins": [
+      "Patmos"
+    ]
+  },
+  {
+    "id": "revelation-ephesus-archaeology",
+    "book": "revelation",
+    "title": "Ephesus: Harbor Capital and Temple of Artemis",
+    "source": "Excavations of Roman Ephesus (Austrian Archaeological Institute, 1895–present), uncovering the harbor road, great theater, imperial temples, and foundations of the Temple of Artemis",
+    "date": "1st century AD (excavated 19th–21st centuries)",
+    "summary": "Ephesus was the bustling harbor gateway of Roman Asia and the logical first stop on the circular road to the seven churches (Revelation 1:11; 2:1). Its civic wealth, religious diversity, and imperial temples illuminate the pressures facing the first-century church there.",
+    "limits": "Archaeology illuminates the city's public architecture and civic religion, not the specific house-church rooms where the Ephesian believers met.",
+    "sceneIds": [
+      "revelation-letters-to-ephesus-smyrna-pergamum-thyatira"
+    ],
+    "personIds": [
+      "seven-churches-of-asia"
+    ],
+    "mapPins": [
+      "Ephesus"
+    ]
+  },
+  {
+    "id": "revelation-pergamum-imperial-cult",
+    "book": "revelation",
+    "title": "Pergamum's Acropolis and the Imperial Cult",
+    "source": "German archaeological excavations at Pergamum (1878–present), uncovering the monumental Great Altar of Zeus and inscriptions for the provincial Temple of Rome and Augustus (built 29 BC)",
+    "date": "2nd century BC – 2nd century AD",
+    "summary": "Pergamum was the first city in Roman Asia granted a temple to the living emperor (Augustus), alongside its massive hilltop altar of Zeus. This civic center of Roman state religion helps explain why Revelation 2:13 calls Pergamum 'where Satan's throne is.'",
+    "limits": "Scholars note that 'Satan's throne' could refer to the imperial cult, the Great Altar of Zeus, or Pergamum's broader role as provincial capital; archaeology supplies the vivid backdrop rather than a single narrow identification.",
+    "sceneIds": [
+      "revelation-letters-to-ephesus-smyrna-pergamum-thyatira",
+      "revelation-the-beasts-and-call-to-endurance"
+    ],
+    "personIds": [
+      "seven-churches-of-asia"
+    ],
+    "mapPins": [
+      "Pergamum"
+    ]
+  },
+  {
+    "id": "revelation-laodicea-aqueduct-water",
+    "book": "revelation",
+    "title": "Laodicea's Lukewarm Water Supply",
+    "source": "Excavations of Laodicea on the Lycus (including its stone-pipe aqueduct and mineral-encrusted water distribution towers) alongside nearby Hierapolis and Colossae",
+    "date": "1st–2nd century AD",
+    "summary": "Unlike neighboring Hierapolis (famous for hot medicinal springs) and Colossae (known for cold mountain streams), wealthy Laodicea piped its water from miles away through stone conduits, where it arrived tepid and mineral-laden—a striking local backdrop to Revelation 3:15–16 ('neither cold nor hot').",
+    "limits": "The archaeological waterworks confirm the local geographic contrast that first-century Laodiceans would recognize immediately; the spiritual application in Revelation 3 remains a metaphor for self-satisfied usefulness, not merely plumbing.",
+    "sceneIds": [
+      "revelation-letters-to-sardis-philadelphia-laodicea"
+    ],
+    "personIds": [
+      "seven-churches-of-asia"
+    ],
+    "mapPins": [
+      "Laodicea",
+      "Hierapolis",
+      "Colossae"
+    ]
+  },
+  {
+    "id": "revelation-philadelphia-earthquakes",
+    "book": "revelation",
+    "title": "Philadelphia and the Earthquake of AD 17",
+    "source": "Tacitus, Annals 2.47, and Strabo, Geography 12.8.18, describing the massive earthquake of AD 17 that devastated Sardis, Philadelphia, and neighboring cities of Asia",
+    "date": "AD 17 (recorded 1st–2nd century AD)",
+    "summary": "Strabo noted that Philadelphia was so shaken by recurring tremors that many residents lived outside the city walls in fear of collapsing buildings. In that setting, Christ's promise to make the faithful victor 'a pillar in the temple of My God, and he will never again leave it' (Revelation 3:12) carried unmistakable local resonance.",
+    "limits": "Tacitus and Strabo document the seismic history of Philadelphia and Sardis; they do not mention the Christian congregation itself.",
+    "sceneIds": [
+      "revelation-letters-to-sardis-philadelphia-laodicea"
+    ],
+    "personIds": [
+      "seven-churches-of-asia"
+    ],
+    "mapPins": [
+      "Philadelphia",
+      "Sardis"
+    ]
   }
 ]

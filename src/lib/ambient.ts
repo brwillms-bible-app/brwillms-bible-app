@@ -572,6 +572,25 @@ export const SCENE_AMBIENT_TYPE: Record<string, AmbientType> = {
   "see-now-that-i-am-he": "wilderness",
   "moses-blesses-israel": "wilderness",
   "the-death-of-moses": "wilderness",
+  // Revelation
+  "revelation-vision-of-the-son-of-man": "sea",
+  "revelation-letters-to-ephesus-smyrna-pergamum-thyatira": "city",
+  "revelation-letters-to-sardis-philadelphia-laodicea": "city",
+  "revelation-the-throne-in-heaven": "night",
+  "revelation-the-scroll-and-the-lamb": "night",
+  "revelation-the-six-seals-opened": "wilderness",
+  "revelation-the-great-multitude-in-white": "garden",
+  "revelation-the-seventh-seal-and-golden-censer": "night",
+  "revelation-the-angel-and-the-little-scroll": "sea",
+  "revelation-the-two-witnesses-and-seventh-trumpet": "city",
+  "revelation-the-woman-and-the-dragon": "night",
+  "revelation-the-beasts-and-call-to-endurance": "sea",
+  "revelation-the-lamb-on-mount-zion": "garden",
+  "revelation-the-song-of-moses-and-seven-bowls": "sea",
+  "revelation-the-fall-of-babylon": "city",
+  "revelation-the-marriage-supper-and-returning-king": "night",
+  "revelation-the-millennium-and-great-white-throne": "night",
+  "revelation-new-heaven-new-earth-and-tree-of-life": "garden",
 };
 
 export function ambientTypeForScene(sceneId: string | undefined | null): AmbientType | null {

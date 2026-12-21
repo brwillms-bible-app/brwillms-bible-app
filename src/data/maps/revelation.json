@@ -1,0 +1,269 @@
+{
+  "_note": "Historical maps and routes for the Book of Revelation (Patmos and the Seven Churches of Roman Asia).",
+  "maps": {
+    "revelation-patmos-and-the-aegean": {
+      "title": "Patmos & the Aegean Coast",
+      "context": "John received the visions of Revelation while exiled on the small Aegean island of Patmos (Revelation 1:9), roughly 40 miles southwest of Miletus and across the sea from Ephesus, the first stop of the seven-church circular route.",
+      "center": [
+        27,
+        37.55
+      ],
+      "zoom": 8.2,
+      "focusPlaces": [
+        "Patmos",
+        "Ephesus",
+        "Miletus"
+      ],
+      "places": [
+        {
+          "name": "Patmos",
+          "lng": 26.547,
+          "lat": 37.31,
+          "x": 30,
+          "y": 68,
+          "note": "Small rocky Aegean island used by Rome as a place of exile, where John received the visions of Revelation (1:9)."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 74,
+          "y": 24,
+          "note": "Major port capital of Roman Asia and the first of the seven churches addressed by Christ (2:1)."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.278,
+          "lat": 37.531,
+          "x": 68,
+          "y": 54,
+          "note": "Ancient coastal harbor facing Patmos across the Icarian Sea, linking the island to mainland Asia."
+        }
+      ]
+    },
+    "revelation-northern-churches-of-asia": {
+      "title": "Ephesus, Smyrna & Pergamum",
+      "context": "Moving north from Ephesus along the great Roman coastal road, the messenger carrying Revelation reached Smyrna and then Pergamum—the provincial seat of imperial cult worship (Revelation 2:1–17).",
+      "center": [
+        27.25,
+        38.55
+      ],
+      "zoom": 7.7,
+      "focusPlaces": [
+        "Ephesus",
+        "Smyrna",
+        "Pergamum"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 54,
+          "y": 78,
+          "note": "First church addressed; praised for endurance and discernment, called back to its first love (2:1–7)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.143,
+          "lat": 38.419,
+          "x": 46,
+          "y": 52,
+          "note": "Prosperous harbor city where believers faced poverty and prison yet were promised the crown of life (2:8–11)."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.184,
+          "lat": 39.132,
+          "x": 48,
+          "y": 20,
+          "note": "Hilltop capital famed for its Great Altar and imperial temples, called 'where Satan's throne is' (2:12–17)."
+        }
+      ]
+    },
+    "revelation-inland-churches-of-asia": {
+      "title": "Thyatira, Sardis & Philadelphia",
+      "context": "Turning southeast inland from Pergamum, the Roman postal highway connected the trade-guild town of Thyatira, the ancient citadel of Sardis, and earthquake-shaken Philadelphia (Revelation 2:18–3:13).",
+      "center": [
+        28.1,
+        38.6
+      ],
+      "zoom": 8.1,
+      "focusPlaces": [
+        "Thyatira",
+        "Sardis",
+        "Philadelphia"
+      ],
+      "places": [
+        {
+          "name": "Thyatira",
+          "lng": 27.84,
+          "lat": 38.92,
+          "x": 34,
+          "y": 26,
+          "note": "Commercial town of purple-dye and bronze guilds, urged to hold fast and reject false teaching (2:18–29)."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.488,
+          "x": 48,
+          "y": 56,
+          "note": "Once-mighty Lydian citadel that had twice fallen through overconfidence; warned by Christ to wake up (3:1–6)."
+        },
+        {
+          "name": "Philadelphia",
+          "lng": 28.517,
+          "lat": 38.35,
+          "x": 74,
+          "y": 68,
+          "note": "Inland city rebuilt after devastating earthquakes; promised an open door and to be made a pillar in God's temple (3:7–13)."
+        }
+      ]
+    },
+    "revelation-lycus-valley-and-laodicea": {
+      "title": "Laodicea & the Lycus Valley",
+      "context": "The final church on the circuit, Laodicea, was a wealthy banking and wool center in the Lycus Valley, sitting between the hot mineral springs of Hierapolis and the cold mountain streams of Colossae—illuminating Christ's image of lukewarm water (Revelation 3:14–22).",
+      "center": [
+        29.18,
+        37.84
+      ],
+      "zoom": 10.2,
+      "focusPlaces": [
+        "Laodicea",
+        "Hierapolis",
+        "Colossae"
+      ],
+      "places": [
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 42,
+          "y": 56,
+          "note": "Wealthy commercial city supplied by a stone-pipe aqueduct whose water arrived lukewarm; called to open the door to Christ (3:14–22)."
+        },
+        {
+          "name": "Hierapolis",
+          "lng": 29.126,
+          "lat": 37.926,
+          "x": 46,
+          "y": 24,
+          "note": "Neighboring spa city six miles north of Laodicea, famous for its hot healing mineral springs."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.262,
+          "lat": 37.786,
+          "x": 74,
+          "y": 72,
+          "note": "Neighboring Lycus Valley town ten miles southeast of Laodicea, known for its cold, refreshing mountain streams."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "revelation-seven-churches-postal-circuit": {
+      "title": "The Seven Churches Postal Circuit",
+      "subtitle": "From Patmos Around the Roman Highway of Asia",
+      "reference": "Revelation 1:11; 2:1–3:22",
+      "stops": [
+        {
+          "name": "Patmos",
+          "lng": 26.547,
+          "lat": 37.31,
+          "x": 18,
+          "y": 74,
+          "note": "Where John received and wrote the prophecy (1:9–11)."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 36,
+          "y": 60,
+          "note": "First church on the coastal road (2:1)."
+        },
+        {
+          "name": "Smyrna",
+          "lng": 27.143,
+          "lat": 38.419,
+          "x": 32,
+          "y": 44,
+          "note": "Second church, north along the Aegean coast (2:8)."
+        },
+        {
+          "name": "Pergamum",
+          "lng": 27.184,
+          "lat": 39.132,
+          "x": 34,
+          "y": 18,
+          "note": "Third church, northernmost stop on the circuit (2:12)."
+        },
+        {
+          "name": "Thyatira",
+          "lng": 27.84,
+          "lat": 38.92,
+          "x": 50,
+          "y": 26,
+          "note": "Fourth church, turning southeast inland (2:18)."
+        },
+        {
+          "name": "Sardis",
+          "lng": 28.04,
+          "lat": 38.488,
+          "x": 56,
+          "y": 44,
+          "note": "Fifth church, in the Hermus Valley (3:1)."
+        },
+        {
+          "name": "Philadelphia",
+          "lng": 28.517,
+          "lat": 38.35,
+          "x": 68,
+          "y": 52,
+          "note": "Sixth church, southeast toward the Lycus Valley (3:7)."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 82,
+          "y": 68,
+          "note": "Seventh church, completing the clockwise loop (3:14)."
+        }
+      ]
+    },
+    "revelation-exile-to-patmos": {
+      "title": "John's Exile Across the Aegean",
+      "subtitle": "From Roman Asia to the Island of Patmos",
+      "reference": "Revelation 1:9",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "x": 74,
+          "y": 24,
+          "note": "Traditional center of John's ministry in Roman Asia."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.278,
+          "lat": 37.531,
+          "x": 68,
+          "y": 54,
+          "note": "Mainland Aegean harbor opposite Patmos."
+        },
+        {
+          "name": "Patmos",
+          "lng": 26.547,
+          "lat": 37.31,
+          "x": 30,
+          "y": 68,
+          "note": "Island of banishment where John beheld the risen Christ (1:9)."
+        }
+      ]
+    }
+  }
+}

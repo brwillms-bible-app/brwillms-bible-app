@@ -75,6 +75,11 @@ export const BOOK_AUTHORSHIP: Record<string, BookAuthorship> = {
     transmitted:
       "Likely written around AD 60 (some date it later); copied in the early churches and preserved in the New Testament.",
   },
+  revelation: {
+    writtenBy: "John, a servant of Jesus exiled on the island of Patmos (Revelation 1:1, 9), traditionally identified with the apostle John.",
+    transmitted:
+      "Most early witnesses (such as Irenaeus, c. AD 180) date Revelation to c. AD 95 near the end of Domitian's reign; preserved in early papyri including P98 (2nd c.) and P47 (3rd c.) and received as the closing book of the New Testament.",
+  },
   john: {
     writtenBy: "Traditionally John, one of Jesus’ twelve disciples, writing so that readers may believe.",
     transmitted:

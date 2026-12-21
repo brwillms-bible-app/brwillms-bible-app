@@ -1,0 +1,521 @@
+{
+  "_note": "Revelation book index (non-audio Definition of Done, hidden until audio).",
+  "id": "revelation",
+  "slug": "revelation",
+  "name": "Revelation",
+  "subtitle": "The Lamb on the Throne & All Things Made New",
+  "introKey": "Revelation",
+  "enabled": false,
+  "textOnly": true,
+  "castFile": "src/data/cast/revelation.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (c. AD 95)",
+  "overviewMapIds": [
+    "revelation-patmos-and-the-aegean",
+    "revelation-northern-churches-of-asia",
+    "revelation-inland-churches-of-asia",
+    "revelation-lycus-valley-and-laodicea"
+  ],
+  "overviewRouteIds": [
+    "revelation-seven-churches-postal-circuit",
+    "revelation-exile-to-patmos"
+  ],
+  "mapId": "revelation-patmos-and-the-aegean",
+  "featuredSceneId": "revelation-new-heaven-new-earth-and-tree-of-life",
+  "defaultPalette": "gospels",
+  "glance": {
+    "title": "Revelation, the Lamb Who Makes All Things New",
+    "tagline": "Jesus is alive, God is on the throne, and every tear will one day be wiped away.",
+    "why": "Revelation was written to encourage seven real churches in Roman Asia facing pressure, temptation, and persecution—pulling back the curtain on heaven to show that the slain Lamb holds history in His hands and will make all things new.",
+    "who": [
+      "John on Patmos",
+      "Jesus, the Lamb and Returning King",
+      "The Seven Churches of Asia",
+      "The Two Witnesses",
+      "Archangel Michael",
+      "The Twenty-Four Elders"
+    ],
+    "where": [
+      "Patmos",
+      "Ephesus",
+      "Smyrna",
+      "Pergamum",
+      "Laodicea"
+    ],
+    "what": "A prophetic vision and circular letter unveiling the risen Christ, heaven's worship, God's justice over proud empires, and the coming New Jerusalem where God dwells with His people forever.",
+    "when": "Most early Christian witnesses (such as Irenaeus) place Revelation around AD 95, near the end of Emperor Domitian's reign.",
+    "journey": "From Patmos and the seven churches of Roman Asia, through the throne room, the seven seals, trumpets, and bowls, to the fall of Babylon, the return of the King, and the New Heaven and New Earth.",
+    "keyVerse": {
+      "ref": "Revelation 21:4",
+      "text": "‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”"
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "John, a servant of Jesus exiled on the island of Patmos (1:1, 9)—traditionally identified with the apostle John, though early writers like Dionysius of Alexandria also noted differences in style from the Gospel of John.",
+    "written": "Most commonly dated c. AD 95 toward the end of Emperor Domitian's reign, following Irenaeus (Against Heresies 5.30.3); some scholars propose an earlier date in the late AD 60s.",
+    "summary": "Revelation opens with John exiled on the Aegean island of Patmos, where he sees the risen Jesus walking among seven golden lampstands and receives seven personal letters for the churches of Roman Asia: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea (chapters 1–3). An open door in heaven then reveals God's throne, the worship of the twenty-four elders, and the seven-sealed scroll that only the slain Lamb is worthy to open (chapters 4–5). Through vivid symbolic cycles of seven seals, seven trumpets, and seven bowls—interwoven with glimpses of the great multitude in white, the two witnesses, the battle against the dragon and the beasts, and the Lamb standing on Mount Zion (chapters 6–16)—Revelation unmasks human empires of greed and idolatry symbolized as Babylon and announces their fall (chapters 17–18). The book crescendos with heaven's Hallelujahs for the marriage supper of the Lamb, the return of the King called Faithful and True, the defeat of evil and death, and the radiant New Jerusalem with the River and Tree of Life, closing with Jesus's promise: 'Yes, I am coming soon' (chapters 19–22).",
+    "themes": [
+      "The risen Christ walking among His churches and calling them to endure (1:12–3:22)",
+      "The Lamb who was slain is worthy to reign and open history's scroll (4:1–5:14)",
+      "Faithful witness and patient endurance under worldly pressure (12:11; 13:10; 14:12)",
+      "God's just judgment over arrogant empires and idolatry (16:1–18:24)",
+      "New creation, healed nations, and God dwelling with His people forever (21:1–22:21)"
+    ],
+    "keyPeople": [
+      "John on Patmos",
+      "Jesus, the Lamb and Returning King",
+      "The Seven Churches of Asia",
+      "The Two Witnesses",
+      "Archangel Michael",
+      "The Twenty-Four Elders"
+    ],
+    "keyPlaces": [
+      "Patmos",
+      "Ephesus",
+      "Smyrna",
+      "Pergamum",
+      "Thyatira",
+      "Sardis",
+      "Philadelphia",
+      "Laodicea"
+    ],
+    "when": "c. AD 95 (end of Domitian's reign, according to Irenaeus)",
+    "keyVerse": {
+      "ref": "Revelation 21:5",
+      "text": "And the One seated on the throne said, “Behold, I make all things new.” Then He said, “Write this down, for these words are faithful and true.”"
+    }
+  },
+  "scenes": [
+    {
+      "id": "revelation-vision-of-the-son-of-man",
+      "title": "The Vision of the Son of Man on Patmos",
+      "reference": "Revelation 1:1-20",
+      "canonicalRef": "REV.1.1-REV.1.20",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king",
+        "seven-churches-of-asia"
+      ],
+      "thumbnail": "/art/revelation/revelation-vision-of-the-son-of-man.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "revelation-letters-to-ephesus-smyrna-pergamum-thyatira",
+      "title": "Letters to Ephesus, Smyrna, Pergamum, and Thyatira",
+      "reference": "Revelation 2:1-29",
+      "canonicalRef": "REV.2.1-REV.2.29",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-lamb-and-king",
+        "seven-churches-of-asia",
+        "john-on-patmos"
+      ],
+      "thumbnail": "/art/revelation/revelation-letters-to-ephesus-smyrna-pergamum-thyatira.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-northern-churches-of-asia",
+      "places": [
+        "Ephesus",
+        "Smyrna",
+        "Pergamum",
+        "Thyatira"
+      ]
+    },
+    {
+      "id": "revelation-letters-to-sardis-philadelphia-laodicea",
+      "title": "Letters to Sardis, Philadelphia, and Laodicea",
+      "reference": "Revelation 3:1-22",
+      "canonicalRef": "REV.3.1-REV.3.22",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-lamb-and-king",
+        "seven-churches-of-asia",
+        "john-on-patmos"
+      ],
+      "thumbnail": "/art/revelation/revelation-letters-to-sardis-philadelphia-laodicea.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-inland-churches-of-asia",
+      "places": [
+        "Sardis",
+        "Philadelphia",
+        "Laodicea"
+      ]
+    },
+    {
+      "id": "revelation-the-throne-in-heaven",
+      "title": "The Throne in Heaven",
+      "reference": "Revelation 4:1-11",
+      "canonicalRef": "REV.4.1-REV.4.11",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "twenty-four-elders"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-throne-in-heaven.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-scroll-and-the-lamb",
+      "title": "The Scroll and the Lamb",
+      "reference": "Revelation 5:1-14",
+      "canonicalRef": "REV.5.1-REV.5.14",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king",
+        "twenty-four-elders"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-scroll-and-the-lamb.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-six-seals-opened",
+      "title": "The Six Seals Opened",
+      "reference": "Revelation 6:1-17",
+      "canonicalRef": "REV.6.1-REV.6.17",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-six-seals-opened.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-great-multitude-in-white",
+      "title": "The Great Multitude in White Robes",
+      "reference": "Revelation 7:1-17",
+      "canonicalRef": "REV.7.1-REV.7.17",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king",
+        "twenty-four-elders"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-great-multitude-in-white.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-seventh-seal-and-golden-censer",
+      "title": "Silence in Heaven and the Six Trumpets",
+      "reference": "Revelation 8:1-9:21",
+      "canonicalRef": "REV.8.1-REV.9.21",
+      "order": 8,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-seventh-seal-and-golden-censer.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-angel-and-the-little-scroll",
+      "title": "The Mighty Angel and the Little Scroll",
+      "reference": "Revelation 10:1-11",
+      "canonicalRef": "REV.10.1-REV.10.11",
+      "order": 9,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-angel-and-the-little-scroll.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-two-witnesses-and-seventh-trumpet",
+      "title": "The Two Witnesses and the Seventh Trumpet",
+      "reference": "Revelation 11:1-19",
+      "canonicalRef": "REV.11.1-REV.11.19",
+      "order": 10,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "the-two-witnesses",
+        "twenty-four-elders"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-two-witnesses-and-seventh-trumpet.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-woman-and-the-dragon",
+      "title": "The Woman, the Child, and the Dragon",
+      "reference": "Revelation 12:1-17",
+      "canonicalRef": "REV.12.1-REV.12.17",
+      "order": 11,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "archangel-michael",
+        "jesus-lamb-and-king"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-woman-and-the-dragon.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-beasts-and-call-to-endurance",
+      "title": "The Beasts and the Call to Endurance",
+      "reference": "Revelation 13:1-18",
+      "canonicalRef": "REV.13.1-REV.13.18",
+      "order": 12,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "seven-churches-of-asia"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-beasts-and-call-to-endurance.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-northern-churches-of-asia",
+      "places": [
+        "Pergamum",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "revelation-the-lamb-on-mount-zion",
+      "title": "The Lamb on Mount Zion",
+      "reference": "Revelation 14:1-20",
+      "canonicalRef": "REV.14.1-REV.14.20",
+      "order": 13,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-lamb-on-mount-zion.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-song-of-moses-and-seven-bowls",
+      "title": "The Song of the Lamb and the Seven Bowls",
+      "reference": "Revelation 15:1-16:21",
+      "canonicalRef": "REV.15.1-REV.16.21",
+      "order": 14,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-song-of-moses-and-seven-bowls.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-fall-of-babylon",
+      "title": "The Fall of Babylon",
+      "reference": "Revelation 17:1-18:24",
+      "canonicalRef": "REV.17.1-REV.18.24",
+      "order": 15,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-fall-of-babylon.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-lycus-valley-and-laodicea",
+      "places": [
+        "Laodicea",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "revelation-the-marriage-supper-and-returning-king",
+      "title": "The Marriage Supper and the Returning King",
+      "reference": "Revelation 19:1-21",
+      "canonicalRef": "REV.19.1-REV.19.21",
+      "order": 16,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king",
+        "twenty-four-elders"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-marriage-supper-and-returning-king.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-the-millennium-and-great-white-throne",
+      "title": "The Thousand Years and the Great White Throne",
+      "reference": "Revelation 20:1-15",
+      "canonicalRef": "REV.20.1-REV.20.15",
+      "order": 17,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king"
+      ],
+      "thumbnail": "/art/revelation/revelation-the-millennium-and-great-white-throne.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos"
+      ]
+    },
+    {
+      "id": "revelation-new-heaven-new-earth-and-tree-of-life",
+      "title": "The New Jerusalem and the River of Life",
+      "reference": "Revelation 21:1-22:21",
+      "canonicalRef": "REV.21.1-REV.22.21",
+      "order": 18,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-on-patmos",
+        "jesus-lamb-and-king",
+        "seven-churches-of-asia"
+      ],
+      "thumbnail": "/art/revelation/revelation-new-heaven-new-earth-and-tree-of-life.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "revelation-patmos-and-the-aegean",
+      "places": [
+        "Patmos",
+        "Ephesus"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-revelation-first-love",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Revelation 2:4, Jesus praises Ephesus for hard work and perseverance yet says they have forsaken their first love. What helps keep your love for Jesus warm and personal, not just routine?"
+    },
+    {
+      "id": "book-revelation-lion-and-lamb",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Revelation 5, John hears about the conquering Lion of Judah, turns to look, and sees a Lamb who was slain. How does Jesus winning through sacrificial love reshape the way you think about real strength?"
+    },
+    {
+      "id": "book-revelation-all-things-new",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Revelation 21:4–5 promises that God will wipe away every tear and make all things new. Which part of that promise brings you the deepest hope today?"
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "letters",
+      "label": "Patmos and the seven churches",
+      "fromSceneId": "revelation-vision-of-the-son-of-man"
+    },
+    {
+      "id": "throne-and-seals",
+      "label": "The throne, the Lamb, and the seals",
+      "fromSceneId": "revelation-the-throne-in-heaven"
+    },
+    {
+      "id": "trumpets",
+      "label": "The trumpets and two witnesses",
+      "fromSceneId": "revelation-the-seventh-seal-and-golden-censer"
+    },
+    {
+      "id": "conflict",
+      "label": "The dragon, the beasts, and Zion",
+      "fromSceneId": "revelation-the-woman-and-the-dragon"
+    },
+    {
+      "id": "bowls-and-babylon",
+      "label": "The bowls and the fall of Babylon",
+      "fromSceneId": "revelation-the-song-of-moses-and-seven-bowls"
+    },
+    {
+      "id": "new-creation",
+      "label": "The King returns and makes all new",
+      "fromSceneId": "revelation-the-marriage-supper-and-returning-king"
+    }
+  ]
+}

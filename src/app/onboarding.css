@@ -472,6 +472,12 @@ html[data-theme="night"] .playlist-listened-note { color: #7fd3a0; }
   .scene-page:has(.rail-pill-row) .art-frame img { object-fit: cover; object-position: center 35%; }
 }
 
+/* Fixed Previous/Next bar: at 390-413px "Five Loaves and Two Fish" was wider than its pill and ran
+   into the pill edges. Use the same slightly smaller label size already used below 390px. */
+@media (max-width: 413px) {
+  .scene-page .story-step-label { font-size: 0.8rem; }
+}
+
 /* Narrower phones (Barry's v5 nowrap keeps the two pills the same height): long Previous/Next titles
    ("Five Loaves and Two Fish", "Jesus Washes Their Feet") are scaled down just enough to stay fully
    inside their pill instead of spilling past its edges. 390px and wider are unchanged. */
@@ -485,4 +491,21 @@ html[data-theme="night"] .playlist-listened-note { color: #7fd3a0; }
   .scene-page .story-step-label { font-size: 0.66rem; }
   /* "View image" stays on one line so it matches the Listen button's height. */
   .scene-page .art-controls .hub-btn { white-space: nowrap; padding-left: 10px; padding-right: 10px; }
+}
+
+/* v6 (Barry, Dec 20, 2026): remaining two-line Meet Jesus titles on phones. */
+/* The intro playlist inherited justify-content: center from the old chip list, so its grid column
+   shrank to the widest card and the tracks sat narrow instead of filling the width. */
+.meet-jesus-intro-list.meet-jesus-playlist {
+  justify-content: stretch;
+  grid-template-columns: minmax(0, 1fr);
+}
+.meet-jesus-playlist-text strong { white-space: nowrap; }
+
+/* Bottom "← Previous: <scene>" button: long titles (The Woman at the Well, Five Loaves and Two Fish,
+   Jesus Washes Their Feet) wrapped onto a second line at 375-390px. Keep them on one line. */
+.rail-footer:not(.scene-bottom-links) .rail-prev-btn { white-space: nowrap; }
+@media (max-width: 339px) {
+  .rail-footer:not(.scene-bottom-links) .rail-prev-btn,
+  .rail-footer:not(.scene-bottom-links) .rail-next-btn { padding-left: 8px; padding-right: 8px; font-size: 0.86rem; }
 }

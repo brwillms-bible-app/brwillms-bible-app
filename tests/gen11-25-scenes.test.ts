@@ -151,7 +151,7 @@ describe("Genesis 11–25 scenes", () => {
       }
     }
     const counts = collectionCounts(visibleCardsForBook("genesis"), completed);
-    expect(counts).toMatchObject({ earned: 59, collectible: 91, comingSoon: 0, total: 91 });
+    expect(counts).toMatchObject({ earned: 59, collectible: 93, comingSoon: 0, total: 93 });
   });
 
   it("computes dashboard totals from data when Genesis 1–25 is complete", () => {

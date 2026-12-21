@@ -224,39 +224,11 @@ for (const b of catalog) {
   }
 }
 
-// Named biblical figures + heavenly figures explicitly awaiting new commissioned portrait cards (Dec 21, 2026 audit).
+// Named biblical figures + heavenly figures awaiting commissioned portrait cards (Dec 21, 2026 audit).
+// Emptied Dec 21, 2026: all 27 approved portraits (25 named people + 2 light-only heavenly figures) are wired,
+// so every cast member across all 66 books must now resolve to a portrait card (or be marked minorRole: true).
 // Any cast member without a card NOT in this list (and not marked minorRole: true) fails --strict.
-const PENDING_PORTRAIT_ALLOWLIST = new Set([
-  // 25 distinct named biblical people awaiting portraits
-  "genesis:manasseh",
-  "genesis:ephraim",
-  "judges:eglon",
-  "judges:manoah-and-his-wife",
-  "1-samuel:elkanah",
-  "1-samuel:jesse",
-  "1-samuel:ahimelech",
-  "1-samuel:nabal",
-  "2-samuel:rechab",
-  "2-samuel:baanah",
-  "2-samuel:jonadab",
-  "1-kings:abiathar",
-  "2-kings:ahaziah_israel",
-  "2-kings:jehoram_israel",
-  "2-kings:hazael",
-  "2-kings:jehoash_israel",
-  "2-kings:amaziah",
-  "2-kings:jotham",
-  "2-kings:hoshea",
-  "2-kings:jehoiachin",
-  "2-chronicles:shemaiah",
-  "2-chronicles:azariah-priest",
-  "2-chronicles:hilkiah",
-  "2-chronicles:shaphan",
-  "john:philip",
-  // 2 heavenly figures awaiting light-only styling confirmation
-  "joshua:the-commander-of-the-lords-army",
-  "judges:the-angel-of-the-lord",
-]);
+const PENDING_PORTRAIT_ALLOWLIST = new Set([]);
 
 // Verify chapter-reader painting & plain-reading wiring globally so multi-chapter / non-inline books never regress.
 const chapterWiringGaps = [];

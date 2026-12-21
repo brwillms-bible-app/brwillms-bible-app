@@ -81,7 +81,7 @@ describe("1 Samuel non-audio Definition of Done", () => {
     }
   });
 
-  it("has all 27 unique scene paintings and 9 character portraits on disk as WebP + phone WebP", () => {
+  it("has all 27 unique scene paintings and 13 character portraits on disk as WebP + phone WebP", () => {
     for (const s of book.scenes) {
       expect(s.thumbnail).toMatch(/^\/art\/1-samuel\/.+\.webp$/);
       const full = path.join(root, "public", s.thumbnail);
@@ -93,7 +93,7 @@ describe("1 Samuel non-audio Definition of Done", () => {
       expect(s.image).toMatch(/^\/art\/1-samuel\/.+\.webp$/);
     }
     const chars = cardsFile.cards.filter((c) => c.type === "character");
-    expect(chars).toHaveLength(9);
+    expect(chars).toHaveLength(13);
     for (const c of chars) {
       expect(c.portrait).toMatch(/^\/art\/vignettes\/1-samuel\/.+\.webp$/);
       const full = path.join(root, "public", c.portrait!);

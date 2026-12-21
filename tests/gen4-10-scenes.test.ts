@@ -124,10 +124,10 @@ describe("Genesis 4–10 scenes", () => {
       }
     }
     const counts = collectionCounts(visibleCardsForBook("genesis"), completed);
-    expect(counts).toMatchObject({ earned: 38, collectible: 91, comingSoon: 0, total: 91 });
+    expect(counts).toMatchObject({ earned: 38, collectible: 93, comingSoon: 0, total: 93 });
   });
 
-  it("computes dashboard totals from data: scenes N of 74, cards N of 91", () => {
+  it("computes dashboard totals from data: scenes N of 74, cards N of 93", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const v1 = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 7), listening });
     expect([v1.scenesDone, v1.scenesTotal, v1.cardsEarned, v1.cardsTotal]).toEqual([7, V1_SCENE_IDS.length, 26, albumCardCounts([]).total]);
@@ -136,7 +136,7 @@ describe("Genesis 4–10 scenes", () => {
     const throughTen = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 15), listening });
     expect([throughTen.scenesDone, throughTen.scenesTotal, throughTen.cardsEarned, throughTen.cardsTotal]).toEqual([15, V1_SCENE_IDS.length, 38, albumCardCounts([]).total]);
     const all = dashboardStats({ completedSceneIds: [...V1_SCENE_IDS], listening });
-    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 91, albumCardCounts([]).total]);
+    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 93, albumCardCounts([]).total]);
     expect(all.scenesTotal).toBe(V1_SCENE_IDS.length);
     expect(all.cardsTotal).toBe(albumCardCounts([]).total);
     // No UI hardcodes the old 7 / 21 totals.

@@ -920,6 +920,34 @@
       "era": "Egypt"
     },
     {
+      "id": "char-manasseh-genesis",
+      "title": "Manasseh",
+      "type": "character",
+      "bookId": "genesis",
+      "sceneId": "ephraim-and-manasseh",
+      "passageRef": "Genesis 41:51; 48:13-20",
+      "blurb": "Joseph’s firstborn son, born in Egypt and named because God made Joseph forget his hardship and his father’s house.",
+      "keyMoment": "When Jacob blesses Joseph’s sons, he crosses his hands and lays his right hand on the younger Ephraim, ahead of the firstborn Manasseh (Genesis 48:14-20).",
+      "characterId": "manasseh",
+      "era": "Egypt",
+      "portrait": "/art/vignettes/char-manasseh-genesis.webp",
+      "portraitPosition": "50% 15%"
+    },
+    {
+      "id": "char-ephraim",
+      "title": "Ephraim",
+      "type": "character",
+      "bookId": "genesis",
+      "sceneId": "ephraim-and-manasseh",
+      "passageRef": "Genesis 41:52; 48:13-20",
+      "blurb": "Joseph’s second son, named for the fruitfulness God gave Joseph in the land of his affliction. Jacob sets him before his older brother Manasseh.",
+      "keyMoment": "Jacob blesses the boys and says that Manasseh too will become a people and be great, but his younger brother will be greater than he (Genesis 48:19).",
+      "characterId": "ephraim",
+      "era": "Egypt",
+      "portrait": "/art/vignettes/char-ephraim.webp",
+      "portraitPosition": "50% 15%"
+    },
+    {
       "id": "moment-cupbearer-and-baker",
       "title": "Two Dreams in Prison",
       "type": "moment",

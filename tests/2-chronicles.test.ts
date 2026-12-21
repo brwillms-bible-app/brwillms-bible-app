@@ -88,7 +88,7 @@ describe("2 Chronicles non-audio Definition of Done", () => {
     }
   });
 
-  it("has all 21 unique scene paintings, 15 character portraits, and 2 promise cards on disk as WebP + phone WebP", () => {
+  it("has all 21 unique scene paintings, 19 character portraits, and 2 promise cards on disk as WebP + phone WebP", () => {
     for (const s of book.scenes) {
       expect(s.thumbnail).toMatch(/^\/art\/2-chronicles\/.+\.webp$/);
       const full = path.join(root, "public", s.thumbnail);
@@ -101,7 +101,7 @@ describe("2 Chronicles non-audio Definition of Done", () => {
     }
     const chars = cardsFile.cards.filter((c) => c.type === "character");
     const promises = cardsFile.cards.filter((c) => c.type === "promise");
-    expect(chars).toHaveLength(15);
+    expect(chars).toHaveLength(19);
     expect(promises).toHaveLength(2);
     for (const c of cardsFile.cards) {
       expect(c.portrait).toMatch(/^\/art\/vignettes\/2-chronicles\/.+\.webp$/);

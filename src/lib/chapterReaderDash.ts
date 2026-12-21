@@ -1,6 +1,6 @@
 import { getBookIndex, type CastPerson } from "@/lib/books";
 import { bundledBookBySlug } from "@/lib/scripture/bundledBooksMeta";
-import { cardFrontVisual, getCollectionCard } from "@/lib/cards";
+import { cardForCastPerson, cardFrontVisual, characterCardsForJourney, getCollectionCard } from "@/lib/cards";
 import { getScene, maps, routes, type MapInfo } from "@/lib/content";
 import { MAX_LABELED_MAP_POINTS, preferredPlacesForScene, selectMapPlaces } from "@/lib/mapPoints";
 import { placeKeyFromName } from "@/lib/placeScenes";
@@ -59,8 +59,20 @@ export type ChapterReaderDashData = {
   map?: DashMap;
 };
 
-function portraitForPerson(id: string): { src: string; objectPosition: string } | undefined {
+function portraitForPerson(
+  person: Pick<CastPerson, "id" | "cardId">,
+  bookSlug: string,
+): { src: string; objectPosition: string } | undefined {
+  const id = person.id;
   if (LIGHT_ONLY_CAST_IDS.has(id)) return undefined;
+  // Honor an explicit cast cardId first (cross-book reuse, or a card whose id differs from char-<castId>,
+  // e.g. Genesis Manasseh -> char-manasseh-genesis, since char-manasseh is King Manasseh of Judah).
+  const linked = cardForCastPerson(person, characterCardsForJourney(bookSlug));
+  if (linked) {
+    const visual = cardFrontVisual(linked);
+    // A linked card is authoritative: never fall through to a different person's card with a similar id.
+    return visual.kind === "photo" ? { src: visual.src, objectPosition: visual.objectPosition } : undefined;
+  }
   const candidates = [
     `char-${id}`,
     `char-${id.replace(/_/g, "-")}`,
@@ -77,13 +89,13 @@ function portraitForPerson(id: string): { src: string; objectPosition: string } 
   return undefined;
 }
 
-function personFromCast(person: CastPerson): DashPerson {
+function personFromCast(person: CastPerson, bookSlug: string): DashPerson {
   const asLight = LIGHT_ONLY_CAST_IDS.has(person.id);
   return {
     id: person.id,
     name: person.name,
     role: person.role,
-    portrait: asLight ? undefined : portraitForPerson(person.id),
+    portrait: asLight ? undefined : portraitForPerson(person, bookSlug),
     asLight: asLight || undefined,
   };
 }
@@ -181,7 +193,7 @@ export function chapterReaderDashData(slug: string, chapter: number): ChapterRea
     if (person.id === "narrator") continue;
     if (!wanted.has(person.id) || seen.has(person.id)) continue;
     seen.add(person.id);
-    people.push(personFromCast(person));
+    people.push(personFromCast(person, book.slug));
   }
 
   const map = mapForChapter(book, scenes);

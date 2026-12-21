@@ -139,6 +139,66 @@
       "age": "adult",
       "portrait": "/art/vignettes/1-samuel/char-abigail.webp",
       "portraitPosition": "50% 15%"
+    },
+    {
+      "id": "char-elkanah",
+      "title": "Elkanah",
+      "type": "character",
+      "bookId": "1-samuel",
+      "sceneId": "1-samuel-hannahs-prayer",
+      "passageRef": "1 Samuel 1:1-28",
+      "blurb": "Hannah’s husband from the hill country of Ephraim, who loves Hannah and goes up every year with his family to worship and sacrifice to the LORD at Shiloh.",
+      "keyMoment": "Elkanah comforts his grieving wife: Hannah, why are you weeping? Am I not better to you than ten sons? (1 Samuel 1:8).",
+      "characterId": "elkanah",
+      "era": "United kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/1-samuel/char-elkanah.webp",
+      "portraitPosition": "50% 15%"
+    },
+    {
+      "id": "char-jesse",
+      "title": "Jesse",
+      "type": "character",
+      "bookId": "1-samuel",
+      "sceneId": "1-samuel-david-is-anointed",
+      "passageRef": "1 Samuel 16:1-13; 17:12-18",
+      "blurb": "David’s father in Bethlehem, a grandson of Ruth and Boaz. Samuel comes to his house to anoint a new king, and the LORD chooses the youngest son, David.",
+      "keyMoment": "Jesse brings each of his sons before Samuel, until David is brought in from the sheep, and Samuel anoints him (1 Samuel 16:10-13).",
+      "characterId": "jesse",
+      "era": "United kingdom",
+      "age": "elder",
+      "portrait": "/art/vignettes/1-samuel/char-jesse.webp",
+      "portraitPosition": "50% 15%"
+    },
+    {
+      "id": "char-ahimelech",
+      "title": "Ahimelech",
+      "type": "character",
+      "bookId": "1-samuel",
+      "sceneId": "1-samuel-david-at-nob",
+      "passageRef": "1 Samuel 21:1-9; 22:9-19",
+      "blurb": "The priest at Nob who gives the fleeing David the consecrated bread and the sword of Goliath. Saul later orders Doeg to kill him and the priests of Nob.",
+      "keyMoment": "Ahimelech gives David the holy bread, since there is no ordinary bread on hand, and Goliath’s sword wrapped in a cloth (1 Samuel 21:6-9).",
+      "characterId": "ahimelech",
+      "era": "United kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/1-samuel/char-ahimelech.webp",
+      "portraitPosition": "50% 15%"
+    },
+    {
+      "id": "char-nabal",
+      "title": "Nabal",
+      "type": "character",
+      "bookId": "1-samuel",
+      "sceneId": "1-samuel-abigail",
+      "passageRef": "1 Samuel 25:2-38",
+      "blurb": "A wealthy but harsh and ill-tempered man of Carmel, and Abigail’s husband. He insults David’s men who guarded his shepherds, and after Abigail’s wise appeal, the LORD strikes him and he dies.",
+      "keyMoment": "Nabal answers David’s servants, Who is David? and refuses them food, and Abigail hurries to make peace (1 Samuel 25:10-18).",
+      "characterId": "nabal",
+      "era": "United kingdom",
+      "age": "adult",
+      "portrait": "/art/vignettes/1-samuel/char-nabal.webp",
+      "portraitPosition": "50% 15%"
     }
   ]
 }

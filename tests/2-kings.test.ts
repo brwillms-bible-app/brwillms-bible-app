@@ -60,7 +60,7 @@ describe("2 Kings non-audio Book Definition of Done", () => {
     }
   });
 
-  it("has all 25 unique scene paintings and 16 card artworks (14 portraits + 2 promises) on disk as WebP + phone WebP", () => {
+  it("has all 25 unique scene paintings and 24 card artworks (22 portraits + 2 promises) on disk as WebP + phone WebP", () => {
     const seenThumbs = new Set<string>();
     for (const s of book.scenes) {
       expect(s.thumbnail).toMatch(/^\/art\/2-kings\/.+\.webp$/);
@@ -73,7 +73,7 @@ describe("2 Kings non-audio Book Definition of Done", () => {
     }
     const chars = cardsFile.cards.filter((c) => c.type === "character");
     const promises = cardsFile.cards.filter((c) => c.type === "promise");
-    expect(chars).toHaveLength(14);
+    expect(chars).toHaveLength(22);
     expect(promises).toHaveLength(2);
     for (const c of cardsFile.cards) {
       expect(c.portrait).toMatch(/^\/art\/vignettes\/2-kings\/.+\.webp$/);

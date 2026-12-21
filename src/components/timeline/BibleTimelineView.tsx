@@ -180,27 +180,27 @@ export function BibleTimelineView({
             <BackButton href="/" label="Home" />
           )}
           <SectionHeader title="Timeline">
-            <p className="muted">
-              From creation to the early church. Pick any era to explore its art, books, maps, and historical witnesses.
-            </p>
-            <div className="ws-timeline-meta-links">
-              <span className="timeline-related-link" data-testid="timeline-album-row">
-                <span className="timeline-related-lead">See this Timeline in My Album:</span>{" "}
-                <Link href="/collection?tab=explore&view=timeline" className="hub-link" data-testid="timeline-album-link">
-                  My Album
-                </Link>
-              </span>
-              <span className="timeline-related-link" data-testid="timeline-progress-row">
-                <span className="timeline-related-lead">Track your reading:</span>{" "}
-                <Link href="/progress" className="hub-link" data-testid="timeline-progress-link">
-                  Progress
-                </Link>
-              </span>
-            </div>
+            <p className="muted">From creation to the early church, in story order.</p>
           </SectionHeader>
         </>
       )}
       <TimelineWorkspaceShell eras={eraMetas} panels={eraPanels} embedded={embedded} />
+      {!embedded ? (
+        <nav className="ws-timeline-foot" aria-label="Related views">
+          <span className="timeline-related-link" data-testid="timeline-album-row">
+            <span className="timeline-related-lead">See this Timeline in My Album:</span>{" "}
+            <Link href="/collection?tab=explore&view=timeline" className="hub-link" data-testid="timeline-album-link">
+              My Album
+            </Link>
+          </span>
+          <span className="timeline-related-link" data-testid="timeline-progress-row">
+            <span className="timeline-related-lead">Track your reading:</span>{" "}
+            <Link href="/progress" className="hub-link" data-testid="timeline-progress-link">
+              Progress
+            </Link>
+          </span>
+        </nav>
+      ) : null}
     </div>
   );
 }

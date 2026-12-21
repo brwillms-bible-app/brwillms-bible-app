@@ -2,6 +2,7 @@ import { getRawBookIndex } from "@/lib/books";
 import { isHiddenSceneId } from "@/lib/hiddenScenes";
 import { parseReference } from "@/lib/bible/reference";
 import { sceneTeaching } from "@/lib/sceneTeaching";
+import { getScene } from "@/lib/content";
 
 export const INLINE_SCENE_STYLES = ["editorial", "minimal", "expand"] as const;
 export type InlineSceneStyle = (typeof INLINE_SCENE_STYLES)[number];
@@ -50,8 +51,11 @@ function prettyRange(reference: string): string {
   return reference.replace(/(\d)-(\d)/g, "$1\u2013$2");
 }
 
-export function inlineSceneHeadings(slug: string, chapter: number, lastVerse?: number): InlineSceneHeading[] {
-  if (!inlineSceneHeadingsEnabled(slug)) return [];
+/**
+ * All built, non-hidden scenes covering this chapter for ANY book (including multi-chapter scenes
+ * and text-only books like Romans). Used by the Chapter Study Dashboard Art tab.
+ */
+export function chapterStudyScenes(slug: string, chapter: number, lastVerse?: number): InlineSceneHeading[] {
   const book = getRawBookIndex(slug);
   if (!book) return [];
   const out: InlineSceneHeading[] = [];
@@ -76,9 +80,14 @@ export function inlineSceneHeadings(slug: string, chapter: number, lastVerse?: n
       from: startsHere ? p.startVerse : 1,
       to: chapter === p.endChapter ? p.endVerse : (lastVerse ?? 999),
       rangeLabel: prettyRange(entry.reference),
-      thumbnail: entry.thumbnail ?? `/art/${slug}-${entry.id}.webp`,
+      thumbnail: entry.thumbnail ?? getScene(entry.id)?.image ?? `/art/${slug}-${entry.id}.webp`,
       ...(continued ? { continuedFrom: chapter - 1 } : {}),
     });
   }
   return out.sort((a, b) => a.beforeVerse - b.beforeVerse);
+}
+
+export function inlineSceneHeadings(slug: string, chapter: number, lastVerse?: number): InlineSceneHeading[] {
+  if (!inlineSceneHeadingsEnabled(slug)) return [];
+  return chapterStudyScenes(slug, chapter, lastVerse);
 }

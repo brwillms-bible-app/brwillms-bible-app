@@ -27,7 +27,7 @@ import { readBackTarget, readFromSuffix } from "@/lib/readBack";
 import { endOfBookForChapter } from "@/lib/endOfBook";
 import { ChapterTimelineLink } from "@/components/ReadingEscapeLinks";
 import { isRailParam } from "@/lib/meetJesusRail";
-import { inlineSceneHeadings, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
+import { chapterStudyScenes, inlineSceneHeadings, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
 import { ChapterStudyWorkspace } from "@/components/ChapterStudyWorkspace";
 import { buildChapterStudyData } from "@/lib/chapterStudyData";
 
@@ -81,6 +81,7 @@ export default async function ChapterPage({
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, book.name);
   const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;
   const inlineScenes = inlineSceneHeadings(book.slug, n, book.counts[n]);
+  const studyScenes = chapterStudyScenes(book.slug, n, book.counts[n]);
   const studyData = buildChapterStudyData({
     slug: book.slug,
     bookName: book.name,
@@ -91,7 +92,7 @@ export default async function ChapterPage({
     hasAudio: Boolean(chapterAudio && chapterAudioSrc),
     textOnly: Boolean(index.textOnly),
     hasBookHub: true,
-    scenes: inlineScenes,
+    scenes: studyScenes,
   });
 
   return (

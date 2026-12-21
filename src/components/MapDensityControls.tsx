@@ -39,12 +39,11 @@ export function MapLayerChips({
           );
         })}
       </div>
-      <p className="map-layer-hint muted" data-testid="map-layer-hint" aria-live="polite">
-        {hint ??
-          (!active || active.id === ALL_LAYER_ID
-            ? "Tap any place pill or pin on the map to see its details below the map."
-            : `${active.label}: ${active.places.length} places are highlighted; the others fade to tiny dots. Tap any place pill or pin to see its details below the map.`)}
-      </p>
+      {hint || (active && active.id !== ALL_LAYER_ID) ? (
+        <p className="map-layer-hint muted" data-testid="map-layer-hint" aria-live="polite">
+          {hint ?? `${active.label}: ${active.places.length} places highlighted.`}
+        </p>
+      ) : null}
     </div>
   );
 }

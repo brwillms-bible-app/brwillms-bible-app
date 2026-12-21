@@ -637,6 +637,15 @@ function PhoneCompanionBarAndSheet({ data }: { data: ChapterStudyData }) {
   );
 }
 
+function pickDefaultTab(data: ChapterStudyData): StudyTabId {
+  if (data.scenes.length > 0) return "art";
+  if (data.map && data.mapId) return "map";
+  if (data.people.length > 0) return "people";
+  if (data.history.length > 0) return "history";
+  if (data.quizQuestions.length > 0) return "quiz";
+  return "art";
+}
+
 export function ChapterStudyWorkspace({
   data,
   back,
@@ -646,8 +655,9 @@ export function ChapterStudyWorkspace({
   back: ReactNode;
   children: ReactNode;
 }) {
+  const defaultTab = pickDefaultTab(data);
   return (
-    <ChapterStudyProvider initialSceneId={data.scenes[0]?.id ?? null}>
+    <ChapterStudyProvider initialSceneId={data.scenes[0]?.id ?? null} initialTab={defaultTab}>
       <div className="b3-study-wrap">
         <StudyTopBar
           back={back}
@@ -655,12 +665,12 @@ export function ChapterStudyWorkspace({
           chapter={data.chapter}
           lastChapter={data.lastChapter}
         />
+        <PhoneCompanionBarAndSheet data={data} />
         <div className="b3-study-shell">
           <StudyLeftRail data={data} />
           <div className="b3-study-center">{children}</div>
           <StudyRightRail data={data} />
         </div>
-        <PhoneCompanionBarAndSheet data={data} />
       </div>
     </ChapterStudyProvider>
   );

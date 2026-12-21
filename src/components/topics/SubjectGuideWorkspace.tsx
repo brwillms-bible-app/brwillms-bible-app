@@ -308,11 +308,11 @@ export function SubjectGuideWorkspace({
               {topic.redirectedFrom ? (
                 <>Showing cross-referenced entry for <strong>{topic.redirectedFrom}</strong>. </>
               ) : null}
-              {topic.refCount} Scripture reference{topic.refCount === 1 ? "" : "s"}. Tap any verse to read its full chapter right beside it.
+              {topic.refCount} Scripture reference{topic.refCount === 1 ? "" : "s"}. Tap any verse to read its full chapter in place.
             </p>
           ) : (
             <p className="topic-summary" data-testid="topic-summary">
-              Key Scripture passages for {topic.title}. Tap any verse to read its full chapter right beside it.
+              Key Scripture passages for {topic.title}. Tap any verse to read its full chapter in place.
             </p>
           )}
 
@@ -441,7 +441,7 @@ export function SubjectGuideWorkspace({
               </ol>
             ) : (
               <p className="ws-empty">
-                Tap any verse on the left to read its full chapter right here.
+                Tap any verse to read its full chapter right here.
               </p>
             )}
           </div>

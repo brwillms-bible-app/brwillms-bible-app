@@ -334,6 +334,25 @@ export function QuizzesWorkspace({ quizzes }: { quizzes: QuizHubEntry[] }) {
                       Tap an answer to check it right away with its Scripture reference.
                     </p>
                   )}
+                  <div className="ws-quiz-session-strip" data-testid="quiz-session-strip">
+                    <span>
+                      Run score: <strong>{score} / {total}</strong>
+                    </span>
+                    <div className="ws-quiz-session-links">
+                      <Link href={"/book/" + activeSet.slug + "?from=quizzes"} className="ws-inline-mini-link">
+                        Read {activeSet.book} →
+                      </Link>
+                      {nextBook ? (
+                        <button
+                          type="button"
+                          className="ws-inline-mini-btn"
+                          onClick={() => selectBook(nextBook.slug)}
+                        >
+                          Skip to {nextBook.book} →
+                        </button>
+                      ) : null}
+                    </div>
+                  </div>
                 </div>
               ) : (
                 <div className="ws-quiz-done" data-testid="quiz-live-done">
@@ -365,7 +384,7 @@ export function QuizzesWorkspace({ quizzes }: { quizzes: QuizHubEntry[] }) {
               )}
             </>
           ) : (
-            <p className="ws-empty">Select a book on the left to start its quiz.</p>
+            <p className="ws-empty">Select any book to start its quiz.</p>
           )}
         </section>
       </div>

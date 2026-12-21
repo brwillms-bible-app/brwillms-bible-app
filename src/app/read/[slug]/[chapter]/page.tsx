@@ -21,6 +21,7 @@ import { paletteForBookSlug } from "@/lib/palette";
 import { readBackTarget, readFromSuffix } from "@/lib/readBack";
 import { ChapterStudyWorkspace } from "@/components/ChapterStudyWorkspace";
 import { buildChapterStudyData } from "@/lib/chapterStudyData";
+import { chapterStudyScenes } from "@/lib/inlineSceneHeadings";
 
 export const dynamic = "force-dynamic";
 
@@ -74,7 +75,7 @@ export default async function PlainChapterPage({
     hasAudio: false,
     textOnly: true,
     hasBookHub: hasBookPage(book.slug),
-    scenes: [],
+    scenes: chapterStudyScenes(book.slug, n, verses.length),
   });
 
   return (

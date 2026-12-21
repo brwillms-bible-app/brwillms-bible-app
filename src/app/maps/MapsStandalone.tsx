@@ -129,7 +129,7 @@ export function MapsStandalone() {
           <h1 className="ws-title" id="album-maps-heading">Maps</h1>
         </div>
         <p className="ws-lede">
-          Explore {totalMapCount} biblical maps and journey routes across {books.length} books. Tap any place pill or pin to read its story right below the map.
+          {totalMapCount} maps and journey routes across {books.length} books.
         </p>
       </header>
 

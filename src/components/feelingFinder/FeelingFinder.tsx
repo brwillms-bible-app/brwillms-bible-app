@@ -351,7 +351,7 @@ export function FeelingFinder({
       <div ref={resultRef} className="ff-results" aria-live="polite">
         {!showCrisis && !selected && !loadingTopic && !activeTopic && !showTypedResults && states[0] ? (
           <div className="ff-b2-default-preview" data-testid="ff-b2-default-preview">
-            <p className="ff-b2-preview-kicker">Select any feeling or subject on the left — or start here</p>
+            <p className="ff-b2-preview-kicker">Select any feeling or subject — or start here</p>
             <StateCard state={states[0]} />
           </div>
         ) : null}

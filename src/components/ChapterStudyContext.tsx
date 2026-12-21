@@ -24,20 +24,23 @@ const ChapterStudyContext = createContext<ChapterStudyContextValue | null>(null)
 
 export function ChapterStudyProvider({
   initialSceneId,
+  initialTab = "art",
   children,
 }: {
   initialSceneId: string | null;
+  initialTab?: StudyTabId;
   children: ReactNode;
 }) {
   const [activeSceneId, setActiveSceneId] = useState<string | null>(initialSceneId);
-  const [activeTab, setActiveTab] = useState<StudyTabId>("art");
+  const [activeTab, setActiveTab] = useState<StudyTabId>(initialTab);
   const [focusMode, setFocusMode] = useState(false);
   const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
   const [selectedPersonId, setSelectedPersonId] = useState<string | null>(null);
 
   useEffect(() => {
     setActiveSceneId(initialSceneId);
-  }, [initialSceneId]);
+    setActiveTab(initialTab);
+  }, [initialSceneId, initialTab]);
 
   useEffect(() => {
     const html = document.documentElement;

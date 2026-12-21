@@ -147,7 +147,7 @@ export function TimelineWorkspaceShell({
                   </span>
                   <h2 className="ws-stage-title">{activeEra.label}</h2>
                 </div>
-                <div className="ws-stage-actions">
+                <div className="ws-stage-actions ws-timeline-desktop-step">
                   <button
                     type="button"
                     className="ws-step-btn"
@@ -214,17 +214,20 @@ export function TimelineWorkspaceShell({
                     <div className="ws-context-card" data-testid="timeline-era-maps">
                       <h3 className="ws-subhead">Maps for This Era</h3>
                       <ul className="ws-context-links">
-                        {activeEra.maps.map((m) => (
-                          <li key={m.id}>
-                            <Link
-                              href={"/maps?map=" + encodeURIComponent(m.id) + "&from=timeline"}
-                              className="ws-context-link"
-                            >
-                              <strong>{m.bookName}</strong>
-                              <span>{m.title} →</span>
-                            </Link>
-                          </li>
-                        ))}
+                        {(() => {
+                          const multiBook = new Set(activeEra.maps.map((m) => m.bookName)).size > 1;
+                          return activeEra.maps.map((m) => (
+                            <li key={m.id}>
+                              <Link
+                                href={"/maps?map=" + encodeURIComponent(m.id) + "&from=timeline"}
+                                className="ws-context-link"
+                              >
+                                {multiBook ? <strong>{m.bookName}</strong> : null}
+                                <span>{m.title} →</span>
+                              </Link>
+                            </li>
+                          ));
+                        })()}
                       </ul>
                     </div>
                   ) : null}

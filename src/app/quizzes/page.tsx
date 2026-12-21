@@ -24,7 +24,7 @@ export default function QuizzesPage() {
         title="Quizzes"
         lede={
           count > 0
-            ? "Pick any book on the left and play right here—with instant Scripture feedback and saved best scores."
+            ? "Pick any book to play right here with instant Scripture feedback."
             : undefined
         }
       />

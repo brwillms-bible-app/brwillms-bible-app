@@ -1,0 +1,837 @@
+{
+  "_note": "2 Kings book index (non-audio Definition of Done, hidden until audio is recorded).",
+  "id": "2-kings",
+  "slug": "2-kings",
+  "name": "2 Kings",
+  "subtitle": "Prophets, Kings, and the Road to Exile",
+  "introKey": "2 Kings",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/2-kings.json",
+  "timelineIds": [
+    "divided-kingdom",
+    "exile"
+  ],
+  "timelinePhrase": "from Elijah to the exile",
+  "overviewRouteIds": [
+    "2-kings-elijah-to-babylon"
+  ],
+  "overviewMapIds": [
+    "2-kings-elijah-and-elisha",
+    "2-kings-aram-and-samaria",
+    "2-kings-jehu-and-judah",
+    "2-kings-fall-of-samaria",
+    "2-kings-hezekiah-and-josiah",
+    "2-kings-fall-of-jerusalem"
+  ],
+  "mapId": "2-kings-elijah-and-elisha",
+  "featuredSceneId": "2-kings-naaman-is-healed",
+  "defaultPalette": "clay",
+  "promisesRequired": true,
+  "intro": {
+    "testament": "Old Testament",
+    "author": "The author is not named; traditionally associated with later prophetic scribes.",
+    "written": "It traces the divided kingdoms through the fall of Samaria and Jerusalem; the date of writing is debated.",
+    "focus": "Many kings refuse to listen, and at last both Israel and Judah are carried away. Even in loss the LORD keeps a remnant, proving that His word is true and His mercy has not come to an end.",
+    "objectives": [
+      "The LORD's word through His prophets never fails.",
+      "God's mercy reaches outsiders and the humble who trust Him.",
+      "Faithful kings like Hezekiah and Josiah show what wholehearted devotion looks like.",
+      "Even in exile, God preserves a quiet ember of His promise to David."
+    ],
+    "color": "#a8743a",
+    "palette": "clay"
+  },
+  "glance": {
+    "title": "2 Kings, Prophets, Kings, and the Road to Exile",
+    "tagline": "When kingdoms fall—and God's promise still outlives the ruins.",
+    "why": "2 Kings follows Elijah’s successor Elisha and the kings of Israel and Judah through reform, rebellion, and exile, proving God’s word never fails.",
+    "who": [
+      "Elijah",
+      "Elisha",
+      "Naaman",
+      "Jehu",
+      "Hezekiah",
+      "Isaiah",
+      "Josiah",
+      "Nebuchadnezzar"
+    ],
+    "what": "Elisha carries forward Elijah's ministry with miracles of mercy across Israel and Aram. As northern Israel falls to Assyria, Judah survives under faithful kings like Hezekiah and Josiah before persistent idolatry brings Babylonian exile—ending with a quiet sign of hope for David's line.",
+    "where": [
+      "Jordan River",
+      "Samaria",
+      "Jerusalem",
+      "Shunem",
+      "Assyria",
+      "Babylon"
+    ],
+    "when": "From the end of Elijah's ministry through the fall of Samaria (722 BC), the fall of Jerusalem (586 BC), and Jehoiachin's release in Babylon (561 BC). Dates are approximate.",
+    "keyVerse": {
+      "ref": "2 Kings 19:15",
+      "text": "And Hezekiah prayed before the LORD: “O LORD, God of Israel, enthroned between the cherubim, You alone are God over all the kingdoms of the earth. You made the heavens and the earth."
+    },
+    "journey": "The failure of earthly kings and the quiet preservation of David's exiled heir point forward to the promised Son of David whose kingdom will never fall."
+  },
+  "timelineSections": [
+    {
+      "id": "elijah-and-elisha",
+      "label": "Elijah's departure & Elisha's miracles",
+      "fromSceneId": "2-kings-elijah-and-king-ahaziah"
+    },
+    {
+      "id": "naaman-and-aram",
+      "label": "Naaman & war with Aram",
+      "fromSceneId": "2-kings-naaman-is-healed"
+    },
+    {
+      "id": "jehu-and-joash",
+      "label": "Jehu's purge & young King Joash",
+      "fromSceneId": "2-kings-jehu-anointed-king"
+    },
+    {
+      "id": "samaria-falls",
+      "label": "Decline & fall of Israel",
+      "fromSceneId": "2-kings-amaziah-and-jeroboam-ii"
+    },
+    {
+      "id": "hezekiah-and-josiah",
+      "label": "Hezekiah's faith & Josiah's reform",
+      "fromSceneId": "2-kings-hezekiah-and-sennacherib"
+    },
+    {
+      "id": "jerusalem-falls",
+      "label": "Babylon & the exile of Judah",
+      "fromSceneId": "2-kings-babylon-besieges-jerusalem"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "2-kings-elijah-and-king-ahaziah",
+      "title": "Elijah and King Ahaziah",
+      "reference": "2 Kings 1:1-18",
+      "canonicalRef": "2KI.1.1-2KI.1.18",
+      "order": 1,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elijah",
+        "ahaziah_israel"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-elijah-and-king-ahaziah.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-elijah-and-elisha",
+      "places": [
+        "Samaria",
+        "Mount Carmel"
+      ]
+    },
+    {
+      "id": "2-kings-elijah-taken-to-heaven",
+      "title": "Elijah Taken Up to Heaven",
+      "reference": "2 Kings 2:1-25",
+      "canonicalRef": "2KI.2.1-2KI.2.25",
+      "order": 2,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elijah",
+        "elisha"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-elijah-taken-to-heaven.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-elijah-and-elisha",
+      "places": [
+        "Bethel",
+        "Jericho",
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "2-kings-water-in-the-wilderness",
+      "title": "Water in the Wilderness",
+      "reference": "2 Kings 3:1-27",
+      "canonicalRef": "2KI.3.1-2KI.3.27",
+      "order": 3,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elisha",
+        "jehoram_israel",
+        "jehoshaphat"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-water-in-the-wilderness.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-elijah-and-elisha",
+      "places": [
+        "Samaria",
+        "Moab"
+      ]
+    },
+    {
+      "id": "2-kings-the-widows-oil-and-shunammite",
+      "title": "The Widow's Oil and the Shunammite's Son",
+      "reference": "2 Kings 4:1-44",
+      "canonicalRef": "2KI.4.1-2KI.4.44",
+      "order": 4,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elisha",
+        "shunammite_woman",
+        "gehazi"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-the-widows-oil-and-shunammite.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-elijah-and-elisha",
+      "places": [
+        "Shunem",
+        "Mount Carmel",
+        "Gilgal"
+      ]
+    },
+    {
+      "id": "2-kings-naaman-is-healed",
+      "title": "Naaman Is Healed of Leprosy",
+      "reference": "2 Kings 5:1-27",
+      "canonicalRef": "2KI.5.1-2KI.5.27",
+      "order": 5,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "naaman",
+        "elisha",
+        "gehazi"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-naaman-is-healed.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-aram-and-samaria",
+      "places": [
+        "Damascus",
+        "Samaria",
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "2-kings-chariots-of-fire-at-dothan",
+      "title": "Chariots of Fire at Dothan",
+      "reference": "2 Kings 6:1-33",
+      "canonicalRef": "2KI.6.1-2KI.6.33",
+      "order": 6,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elisha",
+        "jehoram_israel"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-chariots-of-fire-at-dothan.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-aram-and-samaria",
+      "places": [
+        "Jordan River",
+        "Dothan",
+        "Samaria"
+      ]
+    },
+    {
+      "id": "2-kings-four-lepers-and-the-siege",
+      "title": "Four Lepers Discover the Empty Camp",
+      "reference": "2 Kings 7:1-20",
+      "canonicalRef": "2KI.7.1-2KI.7.20",
+      "order": 7,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elisha",
+        "jehoram_israel"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-four-lepers-and-the-siege.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-aram-and-samaria",
+      "places": [
+        "Samaria",
+        "Jordan River"
+      ]
+    },
+    {
+      "id": "2-kings-the-shunammites-land-and-hazael",
+      "title": "The Shunammite's Land and Hazael of Aram",
+      "reference": "2 Kings 8:1-29",
+      "canonicalRef": "2KI.8.1-2KI.8.29",
+      "order": 8,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elisha",
+        "shunammite_woman",
+        "gehazi",
+        "hazael",
+        "jehoram_israel"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-the-shunammites-land-and-hazael.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-aram-and-samaria",
+      "places": [
+        "Damascus",
+        "Samaria",
+        "Jezreel"
+      ]
+    },
+    {
+      "id": "2-kings-jehu-anointed-king",
+      "title": "Jehu Anointed King Over Israel",
+      "reference": "2 Kings 9:1-37",
+      "canonicalRef": "2KI.9.1-2KI.9.37",
+      "order": 9,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elisha",
+        "jehu",
+        "jehoram_israel",
+        "jezebel"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-jehu-anointed-king.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-jehu-and-judah",
+      "places": [
+        "Ramoth-gilead",
+        "Jezreel"
+      ]
+    },
+    {
+      "id": "2-kings-jehu-destroys-baal-worship",
+      "title": "Jehu Destroys Baal Worship in Israel",
+      "reference": "2 Kings 10:1-36",
+      "canonicalRef": "2KI.10.1-2KI.10.36",
+      "order": 10,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jehu"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-jehu-destroys-baal-worship.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-jehu-and-judah",
+      "places": [
+        "Jezreel",
+        "Samaria"
+      ]
+    },
+    {
+      "id": "2-kings-joash-hidden-and-crowned",
+      "title": "Boy King Joash Hidden and Crowned",
+      "reference": "2 Kings 11:1-21",
+      "canonicalRef": "2KI.11.1-2KI.11.21",
+      "order": 11,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "athaliah",
+        "jehoiada",
+        "joash"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-joash-hidden-and-crowned.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-jehu-and-judah",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-kings-joash-repairs-the-temple",
+      "title": "King Joash Repairs the Temple",
+      "reference": "2 Kings 12:1-21",
+      "canonicalRef": "2KI.12.1-2KI.12.21",
+      "order": 12,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "joash",
+        "jehoiada",
+        "hazael"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-joash-repairs-the-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-jehu-and-judah",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-kings-elishas-final-prophecy",
+      "title": "Elisha's Final Prophecy of Victory",
+      "reference": "2 Kings 13:1-25",
+      "canonicalRef": "2KI.13.1-2KI.13.25",
+      "order": 13,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "elisha",
+        "jehoash_israel"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-elishas-final-prophecy.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-jehu-and-judah",
+      "places": [
+        "Samaria",
+        "Aphek"
+      ]
+    },
+    {
+      "id": "2-kings-amaziah-and-jeroboam-ii",
+      "title": "Amaziah of Judah and Jeroboam II",
+      "reference": "2 Kings 14:1-29",
+      "canonicalRef": "2KI.14.1-2KI.14.29",
+      "order": 14,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "amaziah",
+        "jehoash_israel",
+        "jeroboam_ii"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-amaziah-and-jeroboam-ii.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-jehu-and-judah",
+      "places": [
+        "Jerusalem",
+        "Beth-shemesh",
+        "Samaria"
+      ]
+    },
+    {
+      "id": "2-kings-kings-of-judah-and-israel",
+      "title": "Turmoil Across Judah and Israel",
+      "reference": "2 Kings 15:1-38",
+      "canonicalRef": "2KI.15.1-2KI.15.38",
+      "order": 15,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "azariah",
+        "jotham"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-kings-of-judah-and-israel.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-fall-of-samaria",
+      "places": [
+        "Jerusalem",
+        "Samaria",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "2-kings-ahaz-turns-to-assyria",
+      "title": "King Ahaz Turns to Assyria",
+      "reference": "2 Kings 16:1-20",
+      "canonicalRef": "2KI.16.1-2KI.16.20",
+      "order": 16,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "ahaz"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-ahaz-turns-to-assyria.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-fall-of-samaria",
+      "places": [
+        "Jerusalem",
+        "Damascus"
+      ]
+    },
+    {
+      "id": "2-kings-the-fall-of-samaria",
+      "title": "The Fall of Samaria and Israel's Exile",
+      "reference": "2 Kings 17:1-41",
+      "canonicalRef": "2KI.17.1-2KI.17.41",
+      "order": 17,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "hoshea"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-the-fall-of-samaria.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-fall-of-samaria",
+      "places": [
+        "Samaria",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "2-kings-hezekiah-and-sennacherib",
+      "title": "Hezekiah's Faith and Sennacherib's Threat",
+      "reference": "2 Kings 18:1-37",
+      "canonicalRef": "2KI.18.1-2KI.18.37",
+      "order": 18,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-hezekiah-and-sennacherib.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-hezekiah-and-josiah",
+      "places": [
+        "Jerusalem",
+        "Lachish"
+      ]
+    },
+    {
+      "id": "2-kings-hezekiahs-prayer-and-deliverance",
+      "title": "Hezekiah's Prayer and Jerusalem Delivered",
+      "reference": "2 Kings 19:1-37",
+      "canonicalRef": "2KI.19.1-2KI.19.37",
+      "order": 19,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "isaiah"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-hezekiahs-prayer-and-deliverance.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-hezekiah-and-josiah",
+      "places": [
+        "Jerusalem",
+        "Lachish",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "2-kings-hezekiahs-illness-and-babylon",
+      "title": "Hezekiah's Healing and Envoys from Babylon",
+      "reference": "2 Kings 20:1-21",
+      "canonicalRef": "2KI.20.1-2KI.20.21",
+      "order": 20,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "isaiah"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-hezekiahs-illness-and-babylon.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-hezekiah-and-josiah",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "2-kings-manasseh-and-amon",
+      "title": "The Dark Reign of Manasseh and Amon",
+      "reference": "2 Kings 21:1-26",
+      "canonicalRef": "2KI.21.1-2KI.21.26",
+      "order": 21,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "manasseh"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-manasseh-and-amon.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-hezekiah-and-josiah",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-kings-the-book-of-the-law-found",
+      "title": "The Book of the Law Discovered",
+      "reference": "2 Kings 22:1-20",
+      "canonicalRef": "2KI.22.1-2KI.22.20",
+      "order": 22,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "josiah",
+        "huldah"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-the-book-of-the-law-found.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-hezekiah-and-josiah",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-kings-josiahs-reforms-and-passover",
+      "title": "Josiah's Reforms and the Great Passover",
+      "reference": "2 Kings 23:1-37",
+      "canonicalRef": "2KI.23.1-2KI.23.37",
+      "order": 23,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "josiah"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-josiahs-reforms-and-passover.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-hezekiah-and-josiah",
+      "places": [
+        "Jerusalem",
+        "Bethel",
+        "Megiddo"
+      ]
+    },
+    {
+      "id": "2-kings-babylon-besieges-jerusalem",
+      "title": "Babylon Besieges Jerusalem",
+      "reference": "2 Kings 24:1-20",
+      "canonicalRef": "2KI.24.1-2KI.24.20",
+      "order": 24,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "nebuchadnezzar",
+        "jehoiachin",
+        "zedekiah"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-babylon-besieges-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-fall-of-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "2-kings-the-fall-of-jerusalem",
+      "title": "The Fall of Jerusalem and a Glimmer of Hope",
+      "reference": "2 Kings 25:1-30",
+      "canonicalRef": "2KI.25.1-2KI.25.30",
+      "order": 25,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "nebuchadnezzar",
+        "zedekiah",
+        "jehoiachin"
+      ],
+      "thumbnail": "/art/2-kings/2-kings-the-fall-of-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-kings-fall-of-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Riblah",
+        "Babylon"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-2-kings-faithfulness",
+      "draft": true,
+      "scope": "book",
+      "prompt": "2 Kings traces centuries of kings who either cling to the LORD or drift toward idols. What helps a person stay faithful like Hezekiah or Josiah when everyone around them compromises?"
+    },
+    {
+      "id": "book-2-kings-hope-in-exile",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Even after Jerusalem falls and the Temple burns, 2 Kings ends with exiled King Jehoiachin freed and seated at the king's table. Where have you seen a quiet glimmer of God's faithfulness in a dark season?"
+    },
+    {
+      "id": "scene-2-kings-elijah-and-king-ahaziah",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-elijah-and-king-ahaziah",
+      "prompt": "In \"Elijah and King Ahaziah\" (2 Kings 1:1-18), turning to false gods when we are desperate shows where our real trust lives. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-elijah-taken-to-heaven",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-elijah-taken-to-heaven",
+      "prompt": "In \"Elijah Taken Up to Heaven\" (2 Kings 2:1-25), god's servants pass from the scene, yet His Spirit and faithful mission continue. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-water-in-the-wilderness",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-water-in-the-wilderness",
+      "prompt": "In \"Water in the Wilderness\" (2 Kings 3:1-27), the LORD can provide rescue out of a dry wasteland when His people seek Him. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-the-widows-oil-and-shunammite",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-the-widows-oil-and-shunammite",
+      "prompt": "In \"The Widow's Oil and the Shunammite's Son\" (2 Kings 4:1-44), god's compassion reaches ordinary families in debt, grief, and hunger—not only royal courts. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-naaman-is-healed",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-naaman-is-healed",
+      "prompt": "In \"Naaman Is Healed of Leprosy\" (2 Kings 5:1-27), god's mercy reaches outsiders who humble themselves, while greed corrupts those closest to grace. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-chariots-of-fire-at-dothan",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-chariots-of-fire-at-dothan",
+      "prompt": "In \"Chariots of Fire at Dothan\" (2 Kings 6:1-33), when we feel surrounded and outnumbered, God's unseen protection is greater than every threat. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-four-lepers-and-the-siege",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-four-lepers-and-the-siege",
+      "prompt": "In \"Four Lepers Discover the Empty Camp\" (2 Kings 7:1-20), good news of deliverance is meant to be shared, and God often chooses the overlooked to carry it. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-the-shunammites-land-and-hazael",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-the-shunammites-land-and-hazael",
+      "prompt": "In \"The Shunammite's Land and Hazael of Aram\" (2 Kings 8:1-29), god's timing protects His faithful people even while dark political storms gather on the horizon. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-jehu-anointed-king",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-jehu-anointed-king",
+      "prompt": "In \"Jehu Anointed King Over Israel\" (2 Kings 9:1-37), god's patience with violent injustice is long, yet His word of accountability arrives in full. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-jehu-destroys-baal-worship",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-jehu-destroys-baal-worship",
+      "prompt": "In \"Jehu Destroys Baal Worship in Israel\" (2 Kings 10:1-36), zeal against one obvious sin is not enough if we still cling to compromise in our own hearts. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-joash-hidden-and-crowned",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-joash-hidden-and-crowned",
+      "prompt": "In \"Boy King Joash Hidden and Crowned\" (2 Kings 11:1-21), even when God's promise seems reduced to a single hidden child, no tyrant can extinguish His plan. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-joash-repairs-the-temple",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-joash-repairs-the-temple",
+      "prompt": "In \"King Joash Repairs the Temple\" (2 Kings 12:1-21), wise mentors help us build faithfully, while losing that anchor leaves us vulnerable to fear. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-elishas-final-prophecy",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-elishas-final-prophecy",
+      "prompt": "In \"Elisha's Final Prophecy of Victory\" (2 Kings 13:1-25), half-hearted obedience limits the victory God is ready to give, yet His compassion toward His people endures. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-amaziah-and-jeroboam-ii",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-amaziah-and-jeroboam-ii",
+      "prompt": "In \"Amaziah of Judah and Jeroboam II\" (2 Kings 14:1-29), pride after one success can blind us to foolish fights, while God's mercy still watches over afflicted people. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-kings-of-judah-and-israel",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-kings-of-judah-and-israel",
+      "prompt": "In \"Turmoil Across Judah and Israel\" (2 Kings 15:1-38), leadership cut off from God breeds instability, fear, and vulnerability to outside powers. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-ahaz-turns-to-assyria",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-ahaz-turns-to-assyria",
+      "prompt": "In \"King Ahaz Turns to Assyria\" (2 Kings 16:1-20), trading trust in God for worldly alliances always costs far more than we expect—eventually reshaping our worship. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-the-fall-of-samaria",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-the-fall-of-samaria",
+      "prompt": "In \"The Fall of Samaria and Israel's Exile\" (2 Kings 17:1-41), god sends warning after warning out of love, yet stubbornly rejecting Him leads to real loss. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-hezekiah-and-sennacherib",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-hezekiah-and-sennacherib",
+      "prompt": "In \"Hezekiah's Faith and Sennacherib's Threat\" (2 Kings 18:1-37), wholehearted faithfulness does not exempt us from frightening tests, when loud voices dare us to stop trusting God. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-hezekiahs-prayer-and-deliverance",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-hezekiahs-prayer-and-deliverance",
+      "prompt": "In \"Hezekiah's Prayer and Jerusalem Delivered\" (2 Kings 19:1-37), when threats feel insurmountable, laying them honestly before the living God invites His sovereign rescue. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-hezekiahs-illness-and-babylon",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-hezekiahs-illness-and-babylon",
+      "prompt": "In \"Hezekiah's Healing and Envoys from Babylon\" (2 Kings 20:1-21), god hears tearful prayers with tender mercy, yet pride in seasons of blessing can sow seeds of future trouble. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-manasseh-and-amon",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-manasseh-and-amon",
+      "prompt": "In \"The Dark Reign of Manasseh and Amon\" (2 Kings 21:1-26), a single generation can tear down decades of faithfulness when leaders chase every dark trend around them. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-the-book-of-the-law-found",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-the-book-of-the-law-found",
+      "prompt": "In \"The Book of the Law Discovered\" (2 Kings 22:1-20), opening God's neglected Word with a humble heart awakens genuine repentance and renewal. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-josiahs-reforms-and-passover",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-josiahs-reforms-and-passover",
+      "prompt": "In \"Josiah's Reforms and the Great Passover\" (2 Kings 23:1-37), wholehearted devotion to God turns repentance into concrete obedience and joyful worship. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-babylon-besieges-jerusalem",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-babylon-besieges-jerusalem",
+      "prompt": "In \"Babylon Besieges Jerusalem\" (2 Kings 24:1-20), ignoring God's covenant brings the exact loss the prophets wept to prevent. How does that truth speak into your life today?"
+    },
+    {
+      "id": "scene-2-kings-the-fall-of-jerusalem",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-kings-the-fall-of-jerusalem",
+      "prompt": "In \"The Fall of Jerusalem and a Glimmer of Hope\" (2 Kings 25:1-30), even in the ashes of exile, God keeps a quiet ember of His promise to David alive. How does that truth speak into your life today?"
+    }
+  ],
+  "media": []
+}

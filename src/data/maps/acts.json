@@ -1,0 +1,322 @@
+{
+  "_note": "Maps and missionary journey routes for the Book of Acts. Every map obeys the 2-3 focus pin cap.",
+  "maps": {
+    "acts-jerusalem-judea": {
+      "title": "Jerusalem, Samaria, and Caesarea",
+      "context": "From Pentecost and the early church in Jerusalem through Philip's mission in Samaria to Peter's breakthrough at Cornelius's house in Caesarea (Acts 1–12).",
+      "center": [
+        35.15,
+        32.25
+      ],
+      "zoom": 7.6,
+      "focusPlaces": [
+        "Jerusalem",
+        "Samaria",
+        "Caesarea"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "note": "City of the Ascension, Pentecost, Stephen's martyrdom, and the Jerusalem Council (Acts 1–7, 15, 21).",
+          "x": 55,
+          "y": 76
+        },
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "note": "Region where Philip preached Christ with signs and Peter and John prayed for the Holy Spirit (Acts 8:4-25).",
+          "x": 52,
+          "y": 46
+        },
+        {
+          "name": "Caesarea",
+          "lng": 34.892,
+          "lat": 32.5,
+          "note": "Roman coastal capital where Cornelius received the Spirit and Paul later stood before Felix, Festus, and Agrippa II (Acts 10; 23–26).",
+          "x": 30,
+          "y": 32
+        }
+      ]
+    },
+    "acts-first-second-journeys": {
+      "title": "First & Second Missionary Journeys",
+      "context": "From Syrian Antioch across Cyprus and southern Galatia (Acts 13–14), then crossing the Aegean Sea to Philippi, Thessalonica, Athens, and Corinth (Acts 15–18).",
+      "center": [
+        29.5,
+        38.0
+      ],
+      "zoom": 4.9,
+      "focusPlaces": [
+        "Syrian Antioch",
+        "Philippi",
+        "Corinth"
+      ],
+      "places": [
+        {
+          "name": "Syrian Antioch",
+          "lng": 36.16,
+          "lat": 36.202,
+          "note": "Multiethnic sending church where disciples were first called Christians (Acts 11:26; 13:1-3).",
+          "x": 86,
+          "y": 62
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.287,
+          "lat": 41.013,
+          "note": "Roman colony in Macedonia where Lydia believed by the river and the jailer's household was baptized at midnight (Acts 16:12-40).",
+          "x": 28,
+          "y": 24
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "note": "Busy Greek crossroads where Paul made tents with Priscilla and Aquila for 18 months and stood before Proconsul Gallio (Acts 18:1-17).",
+          "x": 20,
+          "y": 54
+        }
+      ]
+    },
+    "acts-third-journey": {
+      "title": "Third Missionary Journey & Ephesus",
+      "context": "Paul's two-year centerpiece ministry in Ephesus reaching all of Asia, followed by farewells at Troas and Miletus on the way to Jerusalem (Acts 18:23–21:16).",
+      "center": [
+        30.2,
+        36.8
+      ],
+      "zoom": 5.2,
+      "focusPlaces": [
+        "Ephesus",
+        "Troas",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "note": "Capital of Roman Asia where Paul taught daily in Tyrannus's hall and silversmiths sparked a theater riot (Acts 19).",
+          "x": 36,
+          "y": 40
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.757,
+          "note": "Aegean port where Paul saw the Macedonian vision and later raised Eutychus during a late-night Sunday gathering (Acts 16:8; 20:6-12).",
+          "x": 28,
+          "y": 22
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "note": "Destination of Paul's third journey, where he was arrested in the Temple courts (Acts 21:17-36).",
+          "x": 82,
+          "y": 82
+        }
+      ]
+    },
+    "acts-voyage-to-rome": {
+      "title": "Paul's Voyage to Rome",
+      "context": "After appealing to Caesar, Paul sails from Caesarea through a fourteen-day hurricane and shipwreck at Malta to preach unhindered in Rome (Acts 27–28).",
+      "center": [
+        23.5,
+        36.8
+      ],
+      "zoom": 4.4,
+      "focusPlaces": [
+        "Caesarea",
+        "Malta",
+        "Rome"
+      ],
+      "places": [
+        {
+          "name": "Caesarea",
+          "lng": 34.892,
+          "lat": 32.5,
+          "note": "Harbor where Paul embarked as a Roman prisoner under Centurion Julius (Acts 27:1-2).",
+          "x": 86,
+          "y": 72
+        },
+        {
+          "name": "Malta",
+          "lng": 14.375,
+          "lat": 35.937,
+          "note": "Island where all 276 aboard swam safely ashore, Paul survived a viper bite, and Publius's father was healed (Acts 27:44–28:10).",
+          "x": 32,
+          "y": 58
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.903,
+          "note": "Imperial capital where Paul lived two full years in a rented house, proclaiming the kingdom of God boldly and unhindered (Acts 28:16-31).",
+          "x": 22,
+          "y": 22
+        }
+      ]
+    }
+  },
+  "routes": {
+    "acts-first-journey": {
+      "title": "Paul's First Missionary Journey",
+      "context": "Barnabas and Paul sail from Syrian Antioch to Cyprus, cross into southern Galatia, plant churches in Pisidian Antioch, Iconium, Lystra, and Derbe, and return home (Acts 13–14).",
+      "overviewMapIds": [
+        "acts-first-second-journeys"
+      ],
+      "stops": [
+        {
+          "name": "Syrian Antioch",
+          "lng": 36.16,
+          "lat": 36.202,
+          "kind": "start",
+          "note": "Commissioned by the church with fasting and prayer (Acts 13:1-3)."
+        },
+        {
+          "name": "Paphos (Cyprus)",
+          "lng": 32.421,
+          "lat": 34.775,
+          "kind": "stop",
+          "note": "Proconsul Sergius Paulus believes (Acts 13:6-12)."
+        },
+        {
+          "name": "Pisidian Antioch",
+          "lng": 31.189,
+          "lat": 38.305,
+          "kind": "stop",
+          "note": "Paul preaches in the synagogue and turns to the Gentiles (Acts 13:14-52)."
+        },
+        {
+          "name": "Lystra",
+          "lng": 32.453,
+          "lat": 37.578,
+          "kind": "end",
+          "note": "A crippled man is healed and Paul survives stoning before returning via Antioch (Acts 14:8-26)."
+        }
+      ]
+    },
+    "acts-second-journey": {
+      "title": "Paul's Second Missionary Journey",
+      "context": "Paul, Silas, and Timothy travel overland to Troas, cross into Europe at Philippi, and plant churches in Thessalonica, Berea, Athens, and Corinth (Acts 15:36–18:22).",
+      "overviewMapIds": [
+        "acts-first-second-journeys"
+      ],
+      "stops": [
+        {
+          "name": "Syrian Antioch",
+          "lng": 36.16,
+          "lat": 36.202,
+          "kind": "start",
+          "note": "Paul and Silas set out overland through Syria and Cilicia (Acts 15:40-41)."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.757,
+          "kind": "stop",
+          "note": "Paul receives the vision of a Macedonian man calling for help (Acts 16:8-10)."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.287,
+          "lat": 41.013,
+          "kind": "stop",
+          "note": "Lydia and the Philippian jailer believe (Acts 16:12-40)."
+        },
+        {
+          "name": "Athens",
+          "lng": 23.725,
+          "lat": 37.972,
+          "kind": "stop",
+          "note": "Paul addresses the Areopagus council on Mars Hill (Acts 17:16-34)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "kind": "end",
+          "note": "Eighteen months of ministry alongside Priscilla and Aquila (Acts 18:1-18)."
+        }
+      ]
+    },
+    "acts-third-journey": {
+      "title": "Paul's Third Missionary Journey",
+      "context": "Paul strengthens Galatia, spends over two years in Ephesus, visits Macedonia and Greece, raises Eutychus in Troas, bids farewell at Miletus, and sails to Jerusalem (Acts 18:23–21:17).",
+      "overviewMapIds": [
+        "acts-third-journey"
+      ],
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.341,
+          "lat": 37.941,
+          "kind": "start",
+          "note": "Two years teaching in Tyrannus's hall until all of Asia hears the word (Acts 19:1-20)."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.757,
+          "kind": "stop",
+          "note": "Sunday evening breaking of bread and raising Eutychus (Acts 20:6-12)."
+        },
+        {
+          "name": "Miletus",
+          "lng": 27.278,
+          "lat": 37.53,
+          "kind": "stop",
+          "note": "Tearful farewell to the Ephesian elders (Acts 20:17-38)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "kind": "end",
+          "note": "Paul reports to James and the elders and is arrested in the Temple (Acts 21:17-36)."
+        }
+      ]
+    },
+    "acts-voyage-to-rome": {
+      "title": "Paul's Voyage to Rome",
+      "context": "Sailing from Caesarea past Crete into a fourteen-day Northeaster storm, Paul's ship wrecks on Malta before continuing to Puteoli and Rome (Acts 27–28).",
+      "overviewMapIds": [
+        "acts-voyage-to-rome"
+      ],
+      "stops": [
+        {
+          "name": "Caesarea",
+          "lng": 34.892,
+          "lat": 32.5,
+          "kind": "start",
+          "note": "Paul sails as a prisoner under Centurion Julius (Acts 27:1-2)."
+        },
+        {
+          "name": "Fair Havens (Crete)",
+          "lng": 24.805,
+          "lat": 34.926,
+          "kind": "stop",
+          "note": "Paul warns against sailing late in the season before the Northeaster strikes (Acts 27:8-15)."
+        },
+        {
+          "name": "Malta",
+          "lng": 14.375,
+          "lat": 35.937,
+          "kind": "stop",
+          "note": "All 276 people survive the shipwreck and winter three months on Malta (Acts 27:44–28:11)."
+        },
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.903,
+          "kind": "end",
+          "note": "Paul preaches the kingdom of God boldly and unhindered for two years (Acts 28:16-31)."
+        }
+      ]
+    }
+  }
+}

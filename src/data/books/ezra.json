@@ -1,0 +1,329 @@
+{
+  "_note": "Ezra book index (non-audio Definition of Done, hidden until audio).",
+  "id": "ezra",
+  "slug": "ezra",
+  "name": "Ezra",
+  "subtitle": "Return, Temple & Renewal",
+  "introKey": "Ezra",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/ezra.json",
+  "timelineIds": [
+    "return"
+  ],
+  "timelinePhrase": "return and rebuilt temple",
+  "overviewMapIds": [
+    "ezra-persian-empire-return",
+    "ezra-yehud-and-samaria",
+    "ezra-jerusalem-second-temple"
+  ],
+  "overviewRouteIds": [
+    "ezra-first-return-route",
+    "ezra-second-return-route"
+  ],
+  "mapId": "ezra-persian-empire-return",
+  "featuredSceneId": "ezra-altar-and-temple-foundation",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Historically attributed to Ezra the scribe and priest, drawing on royal Persian decrees, temple inventories, and his own first-person memoirs (Ezra 7–9).",
+    "written": "Compiled in the mid-5th century BC after the exiles returned from Babylon, during the reigns of the Persian kings from Cyrus to Artaxerxes.",
+    "focus": "The LORD keeps His promise through Jeremiah by stirring the hearts of Persian kings and returning exiles alike. First He rebuilds His house in Jerusalem; then He sends Ezra to rebuild His people around His Law.",
+    "objectives": [
+      "God's sovereignty reaches even the thrones of foreign emperors to keep His covenant promises.",
+      "Rebuilding begins with worship—the altar and the Temple—even amid opposition and small beginnings.",
+      "True spiritual renewal requires studying, practicing, and teaching God's Word.",
+      "Even after deep unfaithfulness, honest confession opens the door to hope and restoration."
+    ],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "glance": {
+    "title": "Ezra, Return & Renewal",
+    "tagline": "A royal decree, a rebuilt Temple, and a people called back to God's Word.",
+    "why": "Ezra records God keeping his word after seventy years of exile—bringing Judah home to rebuild the temple and renew covenant faithfulness.",
+    "who": [
+      "Ezra",
+      "Zerubbabel",
+      "Jeshua",
+      "Cyrus",
+      "Darius",
+      "Artaxerxes",
+      "Haggai",
+      "Zechariah"
+    ],
+    "what": "Follows two waves of return from Babylon to Jerusalem: first to rebuild the altar and Second Temple despite local opposition and Persian inquiries, and decades later to teach the Law of Moses and renew the covenant.",
+    "where": [
+      "Babylon",
+      "Ecbatana",
+      "Ahava Canal",
+      "Jerusalem",
+      "Temple Mount"
+    ],
+    "when": "Spans roughly eighty years of the early Persian period (c. 538–457 BC), from the first year of Cyrus to the seventh year of Artaxerxes I.",
+    "keyVerse": {
+      "ref": "Ezra 7:10",
+      "text": "For Ezra had set his heart to study the Law of the LORD, to practice it, and to teach its statutes and ordinances in Israel."
+    },
+    "journey": "From Cyrus's proclamation in Babylon to the weeping and shouting at the Temple foundation, Darius's archive search, the fast by the Ahava Canal, and covenant renewal in the Jerusalem rain."
+  },
+  "scenes": [
+    {
+      "id": "ezra-cyrus-decree-and-return",
+      "title": "Cyrus's Decree and the Return",
+      "reference": "Ezra 1:1-11",
+      "canonicalRef": "EZR.1.1-EZR.1.11",
+      "order": 1,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "cyrus"
+      ],
+      "thumbnail": "/art/ezra/ezra-cyrus-decree-and-return.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-persian-empire-return",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezra-the-exiles-who-returned",
+      "title": "The Families Who Returned to Judah",
+      "reference": "Ezra 2:1-70",
+      "canonicalRef": "EZR.2.1-EZR.2.70",
+      "order": 2,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "zerubbabel",
+        "jeshua"
+      ],
+      "thumbnail": "/art/ezra/ezra-the-exiles-who-returned.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-yehud-and-samaria",
+      "places": [
+        "Jerusalem",
+        "Bethlehem",
+        "Jericho"
+      ]
+    },
+    {
+      "id": "ezra-altar-and-temple-foundation",
+      "title": "The Altar Rebuilt and the Foundation Laid",
+      "reference": "Ezra 3:1-13",
+      "canonicalRef": "EZR.3.1-EZR.3.13",
+      "order": 3,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "zerubbabel",
+        "jeshua"
+      ],
+      "thumbnail": "/art/ezra/ezra-altar-and-temple-foundation.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-jerusalem-second-temple",
+      "places": [
+        "Temple Mount",
+        "Altar of Burnt Offering",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezra-opposition-and-halted-work",
+      "title": "Opposition and the Letter to Artaxerxes",
+      "reference": "Ezra 4:1-24",
+      "canonicalRef": "EZR.4.1-EZR.4.24",
+      "order": 4,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "zerubbabel",
+        "jeshua",
+        "artaxerxes"
+      ],
+      "thumbnail": "/art/ezra/ezra-opposition-and-halted-work.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-yehud-and-samaria",
+      "places": [
+        "Jerusalem",
+        "Samaria"
+      ]
+    },
+    {
+      "id": "ezra-haggai-zechariah-and-tattenai",
+      "title": "Prophets Encourage the Builders",
+      "reference": "Ezra 5:1-17",
+      "canonicalRef": "EZR.5.1-EZR.5.17",
+      "order": 5,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "haggai",
+        "zechariah",
+        "zerubbabel",
+        "jeshua",
+        "tattenai"
+      ],
+      "thumbnail": "/art/ezra/ezra-haggai-zechariah-and-tattenai.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-jerusalem-second-temple",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezra-darius-decree-and-temple-dedication",
+      "title": "Darius's Decree and the Temple Completed",
+      "reference": "Ezra 6:1-22",
+      "canonicalRef": "EZR.6.1-EZR.6.22",
+      "order": 6,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "darius",
+        "tattenai",
+        "haggai",
+        "zechariah"
+      ],
+      "thumbnail": "/art/ezra/ezra-darius-decree-and-temple-dedication.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-persian-empire-return",
+      "places": [
+        "Ecbatana",
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezra-comes-to-jerusalem",
+      "title": "Ezra Sent to Teach the Law",
+      "reference": "Ezra 7:1-28",
+      "canonicalRef": "EZR.7.1-EZR.7.28",
+      "order": 7,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "ezra",
+        "artaxerxes"
+      ],
+      "thumbnail": "/art/ezra/ezra-comes-to-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-persian-empire-return",
+      "places": [
+        "Babylon",
+        "Susa",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezra-fasting-by-the-ahava-canal",
+      "title": "Fasting by the Ahava Canal",
+      "reference": "Ezra 8:1-36",
+      "canonicalRef": "EZR.8.1-EZR.8.36",
+      "order": 8,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "ezra"
+      ],
+      "thumbnail": "/art/ezra/ezra-fasting-by-the-ahava-canal.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-persian-empire-return",
+      "places": [
+        "Ahava Canal",
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezra-prayer-of-confession",
+      "title": "Ezra's Prayer of Confession",
+      "reference": "Ezra 9:1-15",
+      "canonicalRef": "EZR.9.1-EZR.9.15",
+      "order": 9,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "ezra"
+      ],
+      "thumbnail": "/art/ezra/ezra-prayer-of-confession.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-jerusalem-second-temple",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezra-covenant-renewal-in-the-rain",
+      "title": "Covenant Renewal in the Rain",
+      "reference": "Ezra 10:1-44",
+      "canonicalRef": "EZR.10.1-EZR.10.44",
+      "order": 10,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "ezra",
+        "shecaniah"
+      ],
+      "thumbnail": "/art/ezra/ezra-covenant-renewal-in-the-rain.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezra-jerusalem-second-temple",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-ezra-god-stirs-hearts",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Ezra opens with the LORD stirring the spirit of a Persian emperor—and the spirits of ordinary families—to rebuild a ruined Temple. When have you seen God move circumstances or people you never expected?"
+    },
+    {
+      "id": "scene-ezra-altar-and-temple-foundation",
+      "draft": true,
+      "sceneId": "ezra-altar-and-temple-foundation",
+      "prompt": "When the new Temple's foundation is laid, older people who remember Solomon's Temple weep aloud while younger people shout for joy. How do you honor grief for what was lost while still welcoming God's new beginning?"
+    },
+    {
+      "id": "scene-ezra-haggai-zechariah-and-tattenai",
+      "draft": true,
+      "sceneId": "ezra-haggai-zechariah-and-tattenai",
+      "prompt": "After years of stalled work, the voices of Haggai and Zechariah get the builders moving again. Whose steady encouragement has helped you restart something good you had set down?"
+    },
+    {
+      "id": "scene-ezra-comes-to-jerusalem",
+      "draft": true,
+      "sceneId": "ezra-comes-to-jerusalem",
+      "prompt": "Ezra 7:10 gives a three-step order: study the Law, practice it, and teach it. Why does practicing what we learn have to come before teaching anyone else?"
+    },
+    {
+      "id": "scene-ezra-fasting-by-the-ahava-canal",
+      "draft": true,
+      "sceneId": "ezra-fasting-by-the-ahava-canal",
+      "prompt": "Carrying tons of gold and silver through bandit country, Ezra chooses to fast and pray rather than ask the king for soldiers because of what he had already testified about God. How do you balance wise planning with trusting God's protection?"
+    },
+    {
+      "id": "scene-ezra-prayer-of-confession",
+      "draft": true,
+      "sceneId": "ezra-prayer-of-confession",
+      "prompt": "Though Ezra himself had not broken the covenant, he prays 'we' and 'our guilt' before God. What changes when leaders stand in humble solidarity with their community instead of pointing fingers from a distance?"
+    }
+  ],
+  "media": []
+}

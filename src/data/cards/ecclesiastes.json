@@ -1,0 +1,102 @@
+{
+  "_note": "Ecclesiastes collectible cards (4 living-scenery character portraits + 3 Promise cards). Narrator is never included.",
+  "bookId": "ecclesiastes",
+  "bookName": "Ecclesiastes",
+  "cards": [
+    {
+      "id": "char-the-teacher",
+      "title": "The Teacher (Qoheleth / Solomon)",
+      "type": "character",
+      "bookId": "ecclesiastes",
+      "sceneId": "ecclesiastes-everything-is-futile",
+      "passageRef": "Ecclesiastes 1:1, 12; 2:1–11; 12:9–10",
+      "blurb": "Known in Hebrew as Qoheleth ('one who gathers an assembly'), the son of David and king in Jerusalem reflects in his later years on everything he built, tested, and learned—clearing away empty illusions so readers can find joy and reverence in God.",
+      "keyMoment": "These are the words of the Teacher, the son of David, king in Jerusalem: (Ecclesiastes 1:1).",
+      "era": "United Kingdom",
+      "portrait": "/art/vignettes/ecclesiastes/char-the-teacher.webp",
+      "portraitPosition": "50% 25%",
+      "characterId": "the-teacher"
+    },
+    {
+      "id": "char-king-david-eccl",
+      "title": "King David",
+      "type": "character",
+      "bookId": "ecclesiastes",
+      "sceneId": "ecclesiastes-everything-is-futile",
+      "passageRef": "Ecclesiastes 1:1",
+      "blurb": "Shepherd-king of Israel whose throne in Jerusalem anchors the opening superscription of Ecclesiastes, linking the Teacher's royal quest to the house of David.",
+      "keyMoment": "These are the words of the Teacher, the son of David, king in Jerusalem: (Ecclesiastes 1:1).",
+      "era": "United Kingdom",
+      "portrait": "/art/vignettes/ecclesiastes/char-king-david-eccl.webp",
+      "portraitPosition": "50% 25%",
+      "characterId": "king-david"
+    },
+    {
+      "id": "char-poor-wise-man",
+      "title": "The Poor Wise Man",
+      "type": "character",
+      "bookId": "ecclesiastes",
+      "sceneId": "ecclesiastes-eat-your-bread-with-joy",
+      "passageRef": "Ecclesiastes 9:13–16",
+      "blurb": "An overlooked, impoverished sage who rescued a small besieged town from a powerful king through his wisdom—illustrating both that wisdom is better than weapons of war and that human recognition is fleeting.",
+      "keyMoment": "Now a poor wise man was found in the city, and he saved the city by his wisdom. Yet no one remembered that poor man. (Ecclesiastes 9:15).",
+      "era": "United Kingdom",
+      "portrait": "/art/vignettes/ecclesiastes/char-poor-wise-man.webp",
+      "portraitPosition": "50% 25%",
+      "characterId": "the-poor-wise-man"
+    },
+    {
+      "id": "char-shepherd-scribe",
+      "title": "The Wise Frame-Scribe",
+      "type": "character",
+      "bookId": "ecclesiastes",
+      "sceneId": "ecclesiastes-remember-your-creator",
+      "passageRef": "Ecclesiastes 12:9–14",
+      "blurb": "The inspired epilogue voice who summarizes the Teacher's life work, warns 'my son' against endless weariness of books, and points to the one Shepherd whose words are firmly embedded nails.",
+      "keyMoment": "The words of the wise are like goads, and the anthologies of the masters are like firmly embedded nails driven by a single Shepherd. (Ecclesiastes 12:11).",
+      "era": "United Kingdom",
+      "portrait": "/art/vignettes/ecclesiastes/char-shepherd-scribe.webp",
+      "portraitPosition": "50% 25%",
+      "characterId": "the-shepherd-scribe"
+    },
+    {
+      "id": "promise-time-for-everything",
+      "title": "A Time for Everything",
+      "type": "promise",
+      "bookId": "ecclesiastes",
+      "sceneId": "ecclesiastes-a-time-for-everything",
+      "passageRef": "Ecclesiastes 3:1, 11",
+      "blurb": "No season of grief or joy is accidental; God governs every appointed time under heaven and has placed eternity in the human heart.",
+      "keyMoment": "He has made everything beautiful in its time. He has also set eternity in the hearts of men, yet they cannot fathom the work that God has done from beginning to end. (Ecclesiastes 3:11).",
+      "era": "United Kingdom",
+      "portrait": "/art/vignettes/ecclesiastes/promise-time-for-everything.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-cord-of-three-strands",
+      "title": "A Cord of Three Strands",
+      "type": "promise",
+      "bookId": "ecclesiastes",
+      "sceneId": "ecclesiastes-two-are-better-than-one",
+      "passageRef": "Ecclesiastes 4:9–12",
+      "blurb": "We were never made to shoulder life's toil alone; faithful companionship lifts the fallen, shares warmth on cold nights, and stands firm against attack.",
+      "keyMoment": "And though one may be overpowered, two can resist. Moreover, a cord of three strands is not quickly broken. (Ecclesiastes 4:12).",
+      "era": "United Kingdom",
+      "portrait": "/art/vignettes/ecclesiastes/promise-cord-of-three-strands.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-fear-god",
+      "title": "Fear God and Keep His Commandments",
+      "type": "promise",
+      "bookId": "ecclesiastes",
+      "sceneId": "ecclesiastes-remember-your-creator",
+      "passageRef": "Ecclesiastes 12:13–14",
+      "blurb": "When every earthly pursuit has been weighed and found fleeting, the whole purpose of human life comes into sharp focus: reverent awe before God and faithful obedience to His word.",
+      "keyMoment": "When all has been heard, the conclusion of the matter is this: Fear God and keep His commandments, because this is the whole duty of man. (Ecclesiastes 12:13).",
+      "era": "United Kingdom",
+      "portrait": "/art/vignettes/ecclesiastes/promise-fear-god.webp",
+      "portraitPosition": "50% 50%"
+    }
+  ]
+}

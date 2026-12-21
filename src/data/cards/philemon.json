@@ -1,0 +1,65 @@
+{
+  "_note": "Philemon collectible character cards. Promise-card check: the BSB text of Philemon 1:1–25 was reviewed verse by verse; it contains Paul's personal appeal, pledge, and hope (1:18–19, 22) and the closing grace blessing (1:25), but no landmark spoken promise of God, so promisesRequired is false and no promise cards are added (zero padding). No Narrator card.",
+  "cards": [
+    {
+      "id": "char-paul-the-aged-prisoner",
+      "title": "Paul the Aged Prisoner",
+      "type": "character",
+      "bookId": "philemon",
+      "sceneId": "philemon-appeal-for-onesimus",
+      "passageRef": "Philemon 1:1, 9-10, 19",
+      "blurb": "Aged apostle in chains who appeals on the basis of love for Onesimus, his child in the faith, and offers to repay any debt himself.",
+      "keyMoment": "“For I, Paul, am now aged, and a prisoner of Christ Jesus as well.” (Philemon 1:9).",
+      "characterId": "paul-the-aged-prisoner",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/philemon/char-paul-the-aged-prisoner.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-philemon",
+      "title": "Philemon",
+      "type": "character",
+      "bookId": "philemon",
+      "sceneId": "philemon-thanksgiving-for-philemons-love",
+      "passageRef": "Philemon 1:1, 5, 7",
+      "blurb": "Paul's beloved fellow worker in Colossae whose home hosted the church and whose love refreshed the hearts of the saints.",
+      "keyMoment": "“because you, brother, have refreshed the hearts of the saints.” (Philemon 1:7).",
+      "characterId": "philemon",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/philemon/char-philemon.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-onesimus",
+      "title": "Onesimus",
+      "type": "character",
+      "bookId": "philemon",
+      "sceneId": "philemon-receive-him-as-you-would-receive-me",
+      "passageRef": "Philemon 1:10-16",
+      "blurb": "Paul's child in the faith, born while Paul was in chains, sent back to Philemon as Paul's very heart and a beloved brother.",
+      "keyMoment": "“Formerly he was useless to you, but now he has become useful both to you and to me.” (Philemon 1:11).",
+      "characterId": "onesimus",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/philemon/char-onesimus.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-apphia-and-archippus",
+      "title": "Apphia & Archippus",
+      "type": "character",
+      "bookId": "philemon",
+      "sceneId": "philemon-prepare-a-guest-room",
+      "passageRef": "Philemon 1:2",
+      "blurb": "Greeted with Philemon at the head of the letter—Apphia 'our sister' and Archippus 'our fellow soldier'—members of the church that met in the house.",
+      "keyMoment": "“to Apphia our sister, to Archippus our fellow soldier, and to the church that meets at your house:” (Philemon 1:2).",
+      "characterId": "apphia-and-archippus",
+      "era": "Early church",
+      "age": "adult",
+      "portrait": "/art/vignettes/philemon/char-apphia-and-archippus.webp",
+      "portraitPosition": "50% 18%"
+    }
+  ]
+}

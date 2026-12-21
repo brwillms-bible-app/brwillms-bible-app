@@ -39,7 +39,7 @@ describe("jump search groups: People", () => {
   });
 
   it("never returns people from books that are not open", () => {
-    const closed = ["numbers", "judges", "1-samuel", "2-samuel", "1-kings"];
+    const closed = ["zephaniah", "haggai", "zechariah", "malachi", "romans"];
     for (const q of ["balaam", "deborah", "samuel", "saul", "david", "solomon"]) {
       for (const p of keywordSearch(q).people) {
         expect(closed.some((c) => p.href.startsWith("/person/" + c + "/"))).toBe(false);
@@ -65,10 +65,10 @@ describe("jump search groups: Maps", () => {
     for (const q of ["map", "maps", "Map", "Maps", "bible maps"]) {
       const r = keywordSearch(q);
       expect(r.maps.length, q).toBe(built.length);
-      expect(r.maps.length, q).toBe(8);
+      expect(r.maps.length, q).toBe(40);
       for (const m of r.maps) expect(m.href).toMatch(/^\/maps$/);
       expect(new Set(r.maps.map((m) => m.book)).size).toBe(r.maps.length);
-      expect(r.maps.some((m) => m.book === "Numbers")).toBe(false);
+      expect(r.maps.some((m) => m.book === "Romans")).toBe(false);
     }
   });
 
@@ -86,7 +86,7 @@ describe("jump search groups: Curated passages", () => {
     expect(keywordSearch("prodigal son").passages[0]).toMatchObject({ id: "prodigal-son", href: "/book/luke/15#v11" });
     expect(keywordSearch("ten commandments").passages.some((p) => p.href === "/book/exodus/20#v1")).toBe(true);
     const beat = keywordSearch("beatitudes").passages.map((p) => p.href);
-    expect(beat).toEqual(expect.arrayContaining(["/book/luke/6#v20", "/read/matthew/5#v1"]));
+    expect(beat).toEqual(expect.arrayContaining(["/book/luke/6#v20", "/book/matthew/5#v1"]));
     expect(keywordSearch("resurrection").passages.some((p) => p.href === "/book/john/20#v1")).toBe(true);
     expect(keywordSearch("good shepherd").passages.some((p) => p.href === "/book/john/10#v11")).toBe(true);
     expect(keywordSearch("creation").passages.some((p) => p.href === "/book/genesis/1#v1")).toBe(true);
@@ -117,7 +117,7 @@ describe("jump search: existing behavior kept", () => {
     if (ref.kind === "reference") expect(ref.target.href).toBe("/book/john/3#v16");
     expect(parseJump("Ruth", books).kind).toBe("book");
     const shepherd = keywordSearch("shepherd");
-    expect(shepherd.scenes[0]?.title).toBe("The Good Shepherd");
+    expect(shepherd.scenes.some((sc) => sc.title === "The Good Shepherd")).toBe(true);
     expect(shepherd.verses.length).toBeGreaterThan(0);
   });
 

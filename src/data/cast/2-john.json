@@ -1,0 +1,55 @@
+{
+  "_note": "Cast for the Book of 2 John (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "john-the-elder",
+      "name": "John the Elder",
+      "role": "The elder who writes to the chosen lady and her children, loving them in the truth, rejoicing that some walk in the truth, warning against deceivers, and hoping to visit face to face; traditionally identified as the apostle John.",
+      "firstAppearance": "2 John 1:1",
+      "sceneIds": [
+        "2-john-the-elder-to-the-chosen-lady",
+        "2-john-walking-in-truth-and-love",
+        "2-john-many-deceivers-have-gone-out",
+        "2-john-face-to-face"
+      ],
+      "cardId": "char-john-the-elder"
+    },
+    {
+      "id": "the-chosen-lady",
+      "name": "The Chosen Lady & Her Children",
+      "role": "The recipient of the letter, 'the chosen lady and her children' (1:1), addressed again as 'dear lady' (1:5)—understood by many as a local church and its members, and by others as a Christian woman and her household.",
+      "firstAppearance": "2 John 1:1",
+      "sceneIds": [
+        "2-john-the-elder-to-the-chosen-lady",
+        "2-john-walking-in-truth-and-love",
+        "2-john-many-deceivers-have-gone-out",
+        "2-john-do-not-receive-him",
+        "2-john-face-to-face"
+      ],
+      "cardId": "char-the-chosen-lady"
+    },
+    {
+      "id": "children-of-the-chosen-lady",
+      "name": "The Children of the Chosen Lady",
+      "role": "Members of the chosen lady's household or congregation, some of whom the elder found 'walking in the truth, just as the Father has commanded us' (1:4).",
+      "firstAppearance": "2 John 1:1",
+      "sceneIds": [
+        "2-john-the-elder-to-the-chosen-lady",
+        "2-john-walking-in-truth-and-love",
+        "2-john-many-deceivers-have-gone-out",
+        "2-john-do-not-receive-him"
+      ],
+      "cardId": "char-children-of-the-chosen-lady"
+    },
+    {
+      "id": "children-of-the-elect-sister",
+      "name": "The Children of Your Elect Sister",
+      "role": "Members of a sister congregation (or household), who send their greetings to the chosen lady at the close of the letter (1:13).",
+      "firstAppearance": "2 John 1:13",
+      "sceneIds": [
+        "2-john-face-to-face"
+      ],
+      "cardId": "char-children-of-the-elect-sister"
+    }
+  ]
+}

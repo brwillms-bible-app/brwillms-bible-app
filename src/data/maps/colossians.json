@@ -1,0 +1,321 @@
+{
+  "_note": "Colossians geographic maps and courier routes (Lycus Valley, Asia Minor, Rome to Colossae).",
+  "maps": {
+    "colossians-lycus-valley": {
+      "title": "The Lycus Valley: Colossae, Laodicea & Hierapolis",
+      "context": "Three closely linked Phrygian cities sat within sight of one another along the Lycus River beneath Mount Cadmus—the exact tri-city community Epaphras prayed for (Colossians 4:13).",
+      "center": [
+        29.18,
+        37.84
+      ],
+      "zoom": 10.2,
+      "focusPlaces": [
+        "Colossae",
+        "Laodicea",
+        "Hierapolis"
+      ],
+      "places": [
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 68,
+          "y": 66,
+          "note": "Phrygian town on the south bank of the Lycus River, home to the church Epaphras planted and recipient of Paul's letter (1:2, 7)."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 34,
+          "y": 50,
+          "note": "Prosperous banking and wool-trade hub about 10 miles west-northwest of Colossae, where Nympha hosted a house church (4:15–16)."
+        },
+        {
+          "name": "Hierapolis",
+          "lng": 29.126,
+          "lat": 37.926,
+          "x": 42,
+          "y": 22,
+          "note": "Thermal-spring city overlooking the northern edge of the Lycus Valley, included in Epaphras's earnest prayers (4:13)."
+        },
+        {
+          "name": "Mount Cadmus",
+          "lng": 29.28,
+          "lat": 37.68,
+          "x": 74,
+          "y": 86,
+          "note": "Snow-dusted Phrygian ridge (modern Honaz Dağı) rising dramatically south of Colossae."
+        }
+      ]
+    },
+    "colossians-roman-asia-minor": {
+      "title": "Roman Asia Minor & the Road to Ephesus",
+      "context": "Colossae stood along the great east-west trade highway climbing inland from the Aegean port of Ephesus up the Maeander Valley into Phrygia.",
+      "center": [
+        28.3,
+        37.9
+      ],
+      "zoom": 7.4,
+      "focusPlaces": [
+        "Ephesus",
+        "Laodicea",
+        "Colossae"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 20,
+          "y": 44,
+          "note": "Major Aegean port of Roman Asia where Paul taught for over two years—likely where Epaphras first heard the gospel (Acts 19:10)."
+        },
+        {
+          "name": "Maeander Valley",
+          "lng": 28.25,
+          "lat": 37.88,
+          "x": 48,
+          "y": 50,
+          "note": "Fertile river highway connecting Ephesus on the coast to the inland Phrygian cities."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 74,
+          "y": 54,
+          "note": "Regional crossroads of the Lycus Valley, linked with Colossae in Paul's letter exchange (4:16)."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 82,
+          "y": 60,
+          "note": "Inland Phrygian city about 100 miles east of Ephesus."
+        },
+        {
+          "name": "Hierapolis",
+          "lng": 29.126,
+          "lat": 37.926,
+          "x": 76,
+          "y": 40,
+          "note": "Sister city across the Lycus plain from Laodicea (4:13)."
+        }
+      ]
+    },
+    "colossians-rome-to-colossae": {
+      "title": "From Paul's Imprisonment in Rome to Colossae",
+      "context": "Writing in chains from Rome around AD 60–62 (4:3, 18), Paul dispatched Tychicus and Onesimus over 1,000 miles by sea and Roman road to encourage the Colossian church (4:7–9).",
+      "center": [
+        21,
+        39.5
+      ],
+      "zoom": 4.5,
+      "focusPlaces": [
+        "Rome",
+        "Ephesus",
+        "Colossae"
+      ],
+      "places": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 16,
+          "y": 28,
+          "note": "Imperial capital where Paul wrote Colossians in chains with Timothy, Aristarchus, Mark, Epaphras, and Luke nearby (4:10–14)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 24,
+          "y": 40,
+          "note": "Busy Italian port on the Bay of Naples linking Rome to eastern Mediterranean shipping lanes."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 25,
+          "lat": 37.8,
+          "x": 64,
+          "y": 66,
+          "note": "Sea corridor crossed by couriers bound for Roman Asia."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 74,
+          "y": 64,
+          "note": "Port of entry into Roman Asia along the road inland to the Lycus Valley."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 84,
+          "y": 68,
+          "note": "Destination of Tychicus and Onesimus carrying Paul's letter to the saints in Colossae."
+        }
+      ]
+    },
+    "colossians-lycus-house-churches": {
+      "title": "Letter Exchange Between Colossae & Laodicea",
+      "context": "Paul instructed the Colossians to have his letter read aloud in the Laodicean church as well—and to read the letter coming from Laodicea in turn (Colossians 4:15–16).",
+      "center": [
+        29.18,
+        37.83
+      ],
+      "zoom": 10.6,
+      "focusPlaces": [
+        "Colossae",
+        "Laodicea",
+        "Hierapolis"
+      ],
+      "places": [
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 72,
+          "y": 64,
+          "note": "First congregation to receive and read Colossians aloud, where Archippus also served (4:16–17)."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 30,
+          "y": 48,
+          "note": "Home of Nympha and the church meeting in her house, sharing Paul's letters with Colossae (4:15–16)."
+        },
+        {
+          "name": "Hierapolis",
+          "lng": 29.126,
+          "lat": 37.926,
+          "x": 40,
+          "y": 20,
+          "note": "Third sister congregation in the Lycus Valley supported by Epaphras's prayers (4:13)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "colossians-rome-to-colossae-courier-route": {
+      "title": "Courier Route: Rome to Colossae",
+      "subtitle": "Tychicus & Onesimus Carrying Paul's Letter from Prison",
+      "reference": "Colossians 4:7–9, 18",
+      "stops": [
+        {
+          "name": "Rome",
+          "lng": 12.496,
+          "lat": 41.902,
+          "x": 16,
+          "y": 28,
+          "note": "Paul signs the letter in his own hand and entrusts it to Tychicus and Onesimus (4:7–9, 18)."
+        },
+        {
+          "name": "Puteoli",
+          "lng": 14.122,
+          "lat": 40.822,
+          "x": 24,
+          "y": 40,
+          "note": "Departure port for ships sailing east toward Greece and Roman Asia."
+        },
+        {
+          "name": "Aegean Sea",
+          "lng": 25,
+          "lat": 37.8,
+          "x": 64,
+          "y": 66,
+          "note": "Maritime crossing to the western coast of Asia Minor."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.34,
+          "lat": 37.94,
+          "x": 74,
+          "y": 64,
+          "note": "Landing port where the inland highway turns east up the Maeander Valley."
+        },
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 84,
+          "y": 68,
+          "note": "Tychicus and Onesimus arrive to read Paul's letter and encourage the believers' hearts."
+        }
+      ],
+      "path": [
+        [
+          12.496,
+          41.902
+        ],
+        [
+          14.122,
+          40.822
+        ],
+        [
+          25,
+          37.8
+        ],
+        [
+          27.34,
+          37.94
+        ],
+        [
+          29.261,
+          37.786
+        ]
+      ]
+    },
+    "colossians-lycus-valley-letter-exchange": {
+      "title": "Lycus Valley Letter Exchange",
+      "subtitle": "Shared Reading Across Colossae, Laodicea & Hierapolis",
+      "reference": "Colossians 4:13, 15–16",
+      "stops": [
+        {
+          "name": "Colossae",
+          "lng": 29.261,
+          "lat": 37.786,
+          "x": 72,
+          "y": 64,
+          "note": "The Colossian church reads Paul's letter aloud and sends it west to Laodicea."
+        },
+        {
+          "name": "Laodicea",
+          "lng": 29.108,
+          "lat": 37.835,
+          "x": 30,
+          "y": 48,
+          "note": "Nympha's house church and the Laodicean believers read Colossians and share their own letter."
+        },
+        {
+          "name": "Hierapolis",
+          "lng": 29.126,
+          "lat": 37.926,
+          "x": 40,
+          "y": 20,
+          "note": "Nearby sister church across the valley, bound together with Colossae and Laodicea in Epaphras's prayers."
+        }
+      ],
+      "path": [
+        [
+          29.261,
+          37.786
+        ],
+        [
+          29.108,
+          37.835
+        ],
+        [
+          29.126,
+          37.926
+        ]
+      ]
+    }
+  }
+}

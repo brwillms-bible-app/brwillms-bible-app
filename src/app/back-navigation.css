@@ -1,0 +1,84 @@
+/* ---------- Back-navigation standard (Barry, Dec 20, 2026) ----------
+   Prominent top Back button on every page a reader navigates into, plus a floating back pill that appears
+   once the top button has scrolled away on long pages. */
+.back-btn {
+  margin: 4px 0 12px;
+}
+.plans-page-wrap > .back-btn,
+.plan-detail-wrap > .back-btn,
+.maps-page > .back-btn,
+.collection-wrap > .back-btn {
+  margin-left: 0;
+}
+.meet-jesus-intro > .back-btn {
+  margin-bottom: 12px;
+}
+
+.floating-back {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left, 0px));
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  z-index: var(--z-popover, 50);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  max-width: min(70vw, 320px);
+  padding: 8px 14px 8px 12px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  border: 2px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(36, 28, 20, 0.22);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity 180ms ease-out, transform 180ms ease-out, visibility 0s linear 180ms;
+}
+.floating-back.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
+}
+.floating-back:focus-visible {
+  outline: 3px solid var(--accent2, #2f6f6a);
+  outline-offset: 2px;
+}
+.floating-back-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html[data-theme="night"] .floating-back {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+/* Lift above fixed bottom bars on phones: chapter Previous/Next, book hub tabs, plan "Done". */
+@media (max-width: 860px) {
+  body:has(.chapter-page .story-step-nav) .floating-back,
+  body:has(.read-page .story-step-nav) .floating-back,
+  body:has(.scene-page .story-step-nav) .floating-back,
+  body:has(.hub-bottom-tabs) .floating-back {
+    bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  }
+}
+body:has(.plan-reading-end.is-sticky) .floating-back {
+  bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+}
+/* Hide while a modal sheet, lightbox or map popup is open. */
+body:has([role="dialog"][aria-modal="true"]) .floating-back {
+  visibility: hidden;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-back {
+    transition: none;
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "_note": "Maps and routes for Nehemiah. All coordinates are approximate ancient Near Eastern locations.",
+  "maps": {
+    "nehemiah-susa-to-jerusalem": {
+      "title": "From Susa to Jerusalem",
+      "context": "Nehemiah serves as royal cupbearer in the Persian winter citadel of Susa before traveling nearly a thousand miles west across the Euphrates and through the province Beyond the River to rebuild Jerusalem's ruined walls (Nehemiah 1–2). Locations are approximate.",
+      "center": [
+        41.5,
+        32.5
+      ],
+      "zoom": 4.5,
+      "focusPlaces": [
+        "Susa",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "x": 88,
+          "y": 52,
+          "note": "Winter royal citadel of the Persian Empire where Nehemiah serves as cupbearer to King Artaxerxes I, hears Hanani's report, prays for four months, and receives royal letters and timber orders (Nehemiah 1:1–2:8)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 68,
+          "y": 48,
+          "note": "Ancient Mesopotamian capital along the royal road linking Susa to the Euphrates crossing and the western provinces of Persia."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.306,
+          "lat": 33.513,
+          "x": 24,
+          "y": 34,
+          "note": "Major crossroads of the satrapy Beyond the River (Trans-Euphrates), whose Persian governors received Artaxerxes' letters granting Nehemiah safe passage (Nehemiah 2:7–9)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 16,
+          "y": 66,
+          "note": "City of Judah whose broken walls and burned gates move Nehemiah to weep, pray, and lead a 52-day rebuilding effort (Nehemiah 1:3; 2:11–6:15)."
+        }
+      ]
+    },
+    "nehemiah-jerusalem-walls-and-gates": {
+      "title": "Jerusalem's Gates & Rebuilt Wall",
+      "context": "Nehemiah's midnight inspection begins at the Valley Gate and circles the southern slopes; in chapter 3, families and priests rebuild around the entire circuit starting and ending at the Sheep Gate, and in chapter 12 two choirs march atop the finished ramparts (Nehemiah 2–3, 8, 12). Locations are approximate.",
+      "center": [
+        35.235,
+        31.774
+      ],
+      "zoom": 14,
+      "focusPlaces": [
+        "Sheep Gate",
+        "Water Gate",
+        "Valley Gate"
+      ],
+      "places": [
+        {
+          "name": "Sheep Gate",
+          "lng": 35.236,
+          "lat": 31.781,
+          "x": 66,
+          "y": 16,
+          "note": "Northern gate near the Temple precincts where Eliashib the high priest and his fellow priests begin rebuilding and consecrate their section of the wall (Nehemiah 3:1, 32)."
+        },
+        {
+          "name": "Valley Gate",
+          "lng": 35.231,
+          "lat": 31.773,
+          "x": 22,
+          "y": 52,
+          "note": "Western gate from which Nehemiah slips out by night to inspect the broken walls and where the two dedication choirs later begin their procession (Nehemiah 2:13; 12:31)."
+        },
+        {
+          "name": "Dung Gate",
+          "lng": 35.234,
+          "lat": 31.768,
+          "x": 42,
+          "y": 84,
+          "note": "Southernmost gate overlooking the Hinnom Valley, inspected by Nehemiah during his midnight ride and repaired by Malchijah son of Rechab (Nehemiah 2:13; 3:14)."
+        },
+        {
+          "name": "Fountain Gate",
+          "lng": 35.236,
+          "lat": 31.77,
+          "x": 62,
+          "y": 76,
+          "note": "Southeastern gate near the Pool of Siloam where rubble blocked Nehemiah's mount during his night survey and where the first choir later ascends the stairs of the City of David (Nehemiah 2:14; 12:37)."
+        },
+        {
+          "name": "Water Gate",
+          "lng": 35.237,
+          "lat": 31.775,
+          "x": 78,
+          "y": 44,
+          "note": "Eastern gate above the Gihon Spring whose broad public square hosts Ezra's reading of the Law and the joyful celebration of the Feast of Booths (Nehemiah 8:1–18)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 54,
+          "y": 38,
+          "note": "The holy city on Mount Zion where the returned exiles rebuild the wall in 52 days, renew their covenant, and dedicate the ramparts with music and thanksgiving (Nehemiah 6:15; 11:1; 12:27)."
+        }
+      ]
+    },
+    "nehemiah-yehud-and-neighbors": {
+      "title": "Yehud & Surrounding Neighbors",
+      "context": "The small Persian province of Yehud (Judah) is ringed by rival officials—Sanballat in Samaria to the north, Tobiah in Ammon to the east, Geshem the Arab to the south, and Ashdod to the west—while neighboring Judean towns send builders to Jerusalem (Nehemiah 3–6, 11). Locations are approximate.",
+      "center": [
+        35.25,
+        31.85
+      ],
+      "zoom": 8,
+      "focusPlaces": [
+        "Jerusalem",
+        "Samaria",
+        "Plain of Ono"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 52,
+          "y": 58,
+          "note": "Capital of the Persian province of Yehud, rebuilt by families from across Judah while watchmen stand ready with sword and trumpet (Nehemiah 4:16–23)."
+        },
+        {
+          "name": "Samaria",
+          "lng": 35.195,
+          "lat": 32.276,
+          "x": 48,
+          "y": 16,
+          "note": "Northern provincial seat of Sanballat the Horonite, who mocks the Judean builders and rallies his army to intimidate Jerusalem (Nehemiah 4:1–2)."
+        },
+        {
+          "name": "Plain of Ono",
+          "lng": 34.863,
+          "lat": 32.028,
+          "x": 20,
+          "y": 36,
+          "note": "Coastal plain northwest of Jerusalem where Sanballat and Geshem four times invite Nehemiah to meet—a trap he refuses because he is doing a great work (Nehemiah 6:2–3)."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.871,
+          "x": 68,
+          "y": 50,
+          "note": "Jordan Valley oasis town whose men travel up to Jerusalem to repair the wall next to Eliashib and the priests (Nehemiah 3:2)."
+        },
+        {
+          "name": "Tekoa",
+          "lng": 35.214,
+          "lat": 31.637,
+          "x": 50,
+          "y": 74,
+          "note": "Judean hill town south of Bethlehem whose ordinary citizens zealously repair two sections of Jerusalem's wall even though their nobles refuse to help (Nehemiah 3:5, 27)."
+        },
+        {
+          "name": "Rabbah of Ammon",
+          "lng": 35.934,
+          "lat": 31.954,
+          "x": 90,
+          "y": 42,
+          "note": "Transjordan stronghold of Tobiah the Ammonite official, who mocks the rising wall and plots with Judah's nobles (Nehemiah 2:10; 4:3; 6:17–19)."
+        }
+      ]
+    },
+    "nehemiah-water-gate-renewal": {
+      "title": "Renewal Across Judah",
+      "context": "After the wall stands complete, returning exiles gather from Judean towns like Bethlehem, Mizpah, and Jericho to hear Ezra read the Law at Jerusalem's Water Gate, celebrate the Feast of Booths, and cast lots to repopulate the holy city (Nehemiah 7–13). Locations are approximate.",
+      "center": [
+        35.23,
+        31.78
+      ],
+      "zoom": 9,
+      "focusPlaces": [
+        "Water Gate",
+        "Mizpah",
+        "Bethlehem"
+      ],
+      "places": [
+        {
+          "name": "Water Gate",
+          "lng": 35.237,
+          "lat": 31.775,
+          "x": 54,
+          "y": 52,
+          "note": "Broad open square in Jerusalem where Ezra reads the Book of the Law from daybreak until noon and tells the weeping crowd that the joy of the LORD is their strength (Nehemiah 8:1–12)."
+        },
+        {
+          "name": "Mizpah",
+          "lng": 35.217,
+          "lat": 31.886,
+          "x": 50,
+          "y": 26,
+          "note": "District center north of Jerusalem whose rulers and townspeople help rebuild the Old Gate and the wall near the governor's seat (Nehemiah 3:7, 15, 19)."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 46,
+          "y": 72,
+          "note": "Hill town south of Jerusalem listed among the returning Judean communities who come up to Jerusalem for the seventh-month festival and covenant renewal (Nehemiah 7:26)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 52,
+          "y": 56,
+          "note": "City repopulated by one-tenth of Judah chosen by lot, where Nehemiah later restores Temple storerooms, Levite portions, and Sabbath rest (Nehemiah 11:1–2; 13:4–22)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "nehemiah-susa-to-jerusalem-route": {
+      "title": "Nehemiah's Journey from Susa to Jerusalem",
+      "subtitle": "Royal Cupbearer Sent as Governor of Judah",
+      "reference": "Nehemiah 2:1–11",
+      "stops": [
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "x": 88,
+          "y": 52,
+          "note": "King Artaxerxes grants Nehemiah leave, royal letters, timber orders, and a military escort (Nehemiah 2:5–9)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "x": 68,
+          "y": 48,
+          "note": "Traveling west along the Persian royal road across Mesopotamia toward the Euphrates."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.306,
+          "lat": 33.513,
+          "x": 24,
+          "y": 34,
+          "note": "Nehemiah presents the king's letters to the governors Beyond the River (Nehemiah 2:9)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.773,
+          "x": 16,
+          "y": 66,
+          "note": "Arriving in Jerusalem, Nehemiah rests three days before inspecting the ruined walls by night (Nehemiah 2:11–16)."
+        }
+      ],
+      "path": [
+        [
+          48.257,
+          32.189
+        ],
+        [
+          44.421,
+          32.536
+        ],
+        [
+          36.306,
+          33.513
+        ],
+        [
+          35.235,
+          31.773
+        ]
+      ]
+    },
+    "nehemiah-wall-dedication-procession": {
+      "title": "Dedication of the Rebuilt Wall",
+      "subtitle": "Night Inspection & Two Choirs Marching Around Zion",
+      "reference": "Nehemiah 2:13–15; 12:31–40",
+      "stops": [
+        {
+          "name": "Valley Gate",
+          "lng": 35.231,
+          "lat": 31.773,
+          "x": 22,
+          "y": 52,
+          "note": "Where Nehemiah begins his silent night ride and where the two great thanksgiving choirs later mount the finished wall (Nehemiah 2:13; 12:31)."
+        },
+        {
+          "name": "Dung Gate",
+          "lng": 35.234,
+          "lat": 31.768,
+          "x": 42,
+          "y": 84,
+          "note": "Ezra leads the first choir southward atop the wall toward the Dung Gate with trumpets and cymbals (Nehemiah 12:31, 36)."
+        },
+        {
+          "name": "Fountain Gate",
+          "lng": 35.236,
+          "lat": 31.77,
+          "x": 62,
+          "y": 76,
+          "note": "The procession climbs the stairs of the City of David past the House of David toward the Water Gate (Nehemiah 12:37)."
+        },
+        {
+          "name": "Water Gate",
+          "lng": 35.237,
+          "lat": 31.775,
+          "x": 78,
+          "y": 44,
+          "note": "The eastern gateway overlooking the square where Israel gathered to hear the Law (Nehemiah 8:1; 12:37)."
+        },
+        {
+          "name": "Sheep Gate",
+          "lng": 35.236,
+          "lat": 31.781,
+          "x": 66,
+          "y": 16,
+          "note": "The second choir circles the northern wall past the Sheep Gate until both choirs meet in the house of God (Nehemiah 12:38–40)."
+        }
+      ],
+      "path": [
+        [
+          35.231,
+          31.773
+        ],
+        [
+          35.234,
+          31.768
+        ],
+        [
+          35.236,
+          31.77
+        ],
+        [
+          35.237,
+          31.775
+        ],
+        [
+          35.236,
+          31.781
+        ]
+      ]
+    }
+  }
+}

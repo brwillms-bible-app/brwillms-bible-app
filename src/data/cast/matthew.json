@@ -1,0 +1,378 @@
+{
+  "_note": "Gospel of Matthew cast list in our own words. References only; no Scripture text. Reuses 9 same-era Gospel portraits (with same-person notes) and introduces 6 Matthew-specific portraits.",
+  "people": [
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "role": "A friendly guide who walks with you through Matthew's Gospel of the King and His kingdom.",
+      "firstAppearance": "Matthew 1:1",
+      "sceneIds": [
+        "matthew-the-genealogy",
+        "matthew-the-birth-of-jesus",
+        "matthew-the-magi",
+        "matthew-the-flight-to-egypt",
+        "matthew-john-the-baptist",
+        "matthew-the-baptism",
+        "matthew-the-temptation",
+        "matthew-ministry-in-galilee",
+        "matthew-the-beatitudes",
+        "matthew-the-antitheses",
+        "matthew-giving-prayer-and-treasure",
+        "matthew-the-two-ways",
+        "matthew-a-man-with-leprosy",
+        "matthew-the-centurions-servant",
+        "matthew-peters-mother-in-law",
+        "matthew-the-cost-of-following",
+        "matthew-calming-the-storm",
+        "matthew-the-gadarene-demoniacs",
+        "matthew-the-paralytic",
+        "matthew-the-calling-of-matthew",
+        "matthew-a-question-about-fasting",
+        "matthew-jairus-and-the-woman",
+        "matthew-two-blind-men",
+        "matthew-the-harvest-is-plentiful",
+        "matthew-sending-the-twelve",
+        "matthew-johns-question",
+        "matthew-come-to-me",
+        "matthew-lord-of-the-sabbath",
+        "matthew-the-chosen-servant",
+        "matthew-a-house-divided",
+        "matthew-the-sign-of-jonah",
+        "matthew-jesus-mother-and-brothers",
+        "matthew-the-sower",
+        "matthew-the-weeds-and-the-mustard-seed",
+        "matthew-parables-in-the-house",
+        "matthew-rejected-at-nazareth",
+        "matthew-the-death-of-john",
+        "matthew-feeding-the-five-thousand",
+        "matthew-walking-on-the-water",
+        "matthew-clean-and-unclean",
+        "matthew-the-canaanite-woman",
+        "matthew-feeding-the-four-thousand",
+        "matthew-the-leaven-of-the-pharisees",
+        "matthew-peters-confession",
+        "matthew-take-up-your-cross",
+        "matthew-the-transfiguration",
+        "matthew-the-boy-with-a-demon",
+        "matthew-the-temple-tax",
+        "matthew-the-greatest-in-the-kingdom",
+        "matthew-the-unforgiving-servant",
+        "matthew-divorce-and-the-children",
+        "matthew-the-rich-young-man",
+        "matthew-the-workers-in-the-vineyard",
+        "matthew-the-request-of-james-and-john",
+        "matthew-two-blind-men-at-jericho",
+        "matthew-the-triumphal-entry",
+        "matthew-cleansing-the-temple",
+        "matthew-the-fig-tree",
+        "matthew-by-what-authority",
+        "matthew-the-wedding-banquet",
+        "matthew-paying-taxes-to-caesar",
+        "matthew-the-resurrection-question",
+        "matthew-the-greatest-commandment",
+        "matthew-woe-to-the-pharisees",
+        "matthew-signs-of-the-end",
+        "matthew-the-coming-of-the-son-of-man",
+        "matthew-the-ten-virgins",
+        "matthew-the-talents",
+        "matthew-the-sheep-and-the-goats",
+        "matthew-the-plot-and-the-anointing",
+        "matthew-the-last-supper",
+        "matthew-gethsemane",
+        "matthew-the-arrest",
+        "matthew-before-the-council",
+        "matthew-peter-denies-jesus",
+        "matthew-the-death-of-judas",
+        "matthew-before-pilate",
+        "matthew-the-crucifixion",
+        "matthew-the-burial",
+        "matthew-the-empty-tomb",
+        "matthew-the-great-commission"
+      ],
+      "cardId": "char-narrator"
+    },
+    {
+      "id": "the_lord",
+      "name": "The LORD",
+      "role": "God the Father, who speaks from heaven at Jesus' baptism and transfiguration. Shown only as light, cloud, or a voice.",
+      "firstAppearance": "Matthew 3:17",
+      "alsoCalled": [
+        "God",
+        "God the Father"
+      ],
+      "sceneIds": [
+        "matthew-the-baptism",
+        "matthew-the-chosen-servant",
+        "matthew-the-transfiguration"
+      ],
+      "cardId": "char-the_lord"
+    },
+    {
+      "id": "jesus",
+      "name": "Jesus",
+      "role": "The promised Messiah, son of David and Abraham, Immanuel ('God with us'), who teaches, heals, dies, and rises again.",
+      "firstAppearance": "Matthew 1:1",
+      "sceneIds": [
+        "matthew-the-genealogy",
+        "matthew-the-birth-of-jesus",
+        "matthew-the-magi",
+        "matthew-the-flight-to-egypt",
+        "matthew-the-baptism",
+        "matthew-the-temptation",
+        "matthew-ministry-in-galilee",
+        "matthew-the-beatitudes",
+        "matthew-the-antitheses",
+        "matthew-giving-prayer-and-treasure",
+        "matthew-the-two-ways",
+        "matthew-a-man-with-leprosy",
+        "matthew-the-centurions-servant",
+        "matthew-peters-mother-in-law",
+        "matthew-the-cost-of-following",
+        "matthew-calming-the-storm",
+        "matthew-the-gadarene-demoniacs",
+        "matthew-the-paralytic",
+        "matthew-the-calling-of-matthew",
+        "matthew-a-question-about-fasting",
+        "matthew-jairus-and-the-woman",
+        "matthew-two-blind-men",
+        "matthew-the-harvest-is-plentiful",
+        "matthew-sending-the-twelve",
+        "matthew-johns-question",
+        "matthew-come-to-me",
+        "matthew-lord-of-the-sabbath",
+        "matthew-a-house-divided",
+        "matthew-the-sign-of-jonah",
+        "matthew-jesus-mother-and-brothers",
+        "matthew-the-sower",
+        "matthew-the-weeds-and-the-mustard-seed",
+        "matthew-parables-in-the-house",
+        "matthew-rejected-at-nazareth",
+        "matthew-feeding-the-five-thousand",
+        "matthew-walking-on-the-water",
+        "matthew-clean-and-unclean",
+        "matthew-the-canaanite-woman",
+        "matthew-feeding-the-four-thousand",
+        "matthew-the-leaven-of-the-pharisees",
+        "matthew-peters-confession",
+        "matthew-take-up-your-cross",
+        "matthew-the-transfiguration",
+        "matthew-the-boy-with-a-demon",
+        "matthew-the-temple-tax",
+        "matthew-the-greatest-in-the-kingdom",
+        "matthew-the-unforgiving-servant",
+        "matthew-divorce-and-the-children",
+        "matthew-the-rich-young-man",
+        "matthew-the-workers-in-the-vineyard",
+        "matthew-the-request-of-james-and-john",
+        "matthew-two-blind-men-at-jericho",
+        "matthew-the-triumphal-entry",
+        "matthew-cleansing-the-temple",
+        "matthew-the-fig-tree",
+        "matthew-by-what-authority",
+        "matthew-the-wedding-banquet",
+        "matthew-paying-taxes-to-caesar",
+        "matthew-the-resurrection-question",
+        "matthew-the-greatest-commandment",
+        "matthew-woe-to-the-pharisees",
+        "matthew-signs-of-the-end",
+        "matthew-the-coming-of-the-son-of-man",
+        "matthew-the-ten-virgins",
+        "matthew-the-talents",
+        "matthew-the-sheep-and-the-goats",
+        "matthew-the-plot-and-the-anointing",
+        "matthew-the-last-supper",
+        "matthew-gethsemane",
+        "matthew-the-arrest",
+        "matthew-before-the-council",
+        "matthew-peter-denies-jesus",
+        "matthew-before-pilate",
+        "matthew-the-crucifixion",
+        "matthew-the-burial",
+        "matthew-the-empty-tomb",
+        "matthew-the-great-commission"
+      ]
+    },
+    {
+      "id": "joseph_of_nazareth",
+      "name": "Joseph of Nazareth",
+      "role": "A righteous carpenter of David's line, husband of Mary, who obeys God's dreams to protect the child Jesus.",
+      "firstAppearance": "Matthew 1:16",
+      "sceneIds": [
+        "matthew-the-genealogy",
+        "matthew-the-birth-of-jesus",
+        "matthew-the-flight-to-egypt"
+      ]
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "role": "The mother of Jesus, who conceives by the Holy Spirit and flees with Joseph to protect her Son.",
+      "firstAppearance": "Matthew 1:16",
+      "sceneIds": [
+        "matthew-the-genealogy",
+        "matthew-the-birth-of-jesus",
+        "matthew-the-magi",
+        "matthew-the-flight-to-egypt",
+        "matthew-jesus-mother-and-brothers"
+      ]
+    },
+    {
+      "id": "the_magi",
+      "name": "The Magi",
+      "role": "Eastern wise men who follow the star to Bethlehem and worship the newborn King with gold, frankincense, and myrrh.",
+      "firstAppearance": "Matthew 2:1",
+      "sceneIds": [
+        "matthew-the-magi"
+      ]
+    },
+    {
+      "id": "herod_the_great",
+      "name": "Herod the Great",
+      "role": "The aging, ruthless king of Judea who plots against the newborn King of the Jews.",
+      "firstAppearance": "Matthew 2:1",
+      "sceneIds": [
+        "matthew-the-magi",
+        "matthew-the-flight-to-egypt"
+      ]
+    },
+    {
+      "id": "john_baptist",
+      "name": "John the Baptist",
+      "role": "The wilderness prophet in camel hair who prepares the way for the Lord and baptizes Jesus in the Jordan.",
+      "firstAppearance": "Matthew 3:1",
+      "sceneIds": [
+        "matthew-john-the-baptist",
+        "matthew-the-baptism",
+        "matthew-the-death-of-john"
+      ]
+    },
+    {
+      "id": "satan",
+      "name": "Satan (the Tempter)",
+      "role": "The adversary who tests Jesus in the wilderness after forty days of fasting. Shown only as the serpent.",
+      "firstAppearance": "Matthew 4:1",
+      "sceneIds": [
+        "matthew-the-temptation"
+      ]
+    },
+    {
+      "id": "peter",
+      "name": "Simon Peter",
+      "role": "Galilean fisherman called by Jesus, bold spokesman of the Twelve who confesses Jesus as the Christ.",
+      "firstAppearance": "Matthew 4:18",
+      "sceneIds": [
+        "matthew-ministry-in-galilee",
+        "matthew-peters-mother-in-law",
+        "matthew-sending-the-twelve",
+        "matthew-walking-on-the-water",
+        "matthew-clean-and-unclean",
+        "matthew-peters-confession",
+        "matthew-take-up-your-cross",
+        "matthew-the-transfiguration",
+        "matthew-the-temple-tax",
+        "matthew-the-unforgiving-servant",
+        "matthew-the-rich-young-man",
+        "matthew-gethsemane",
+        "matthew-peter-denies-jesus"
+      ]
+    },
+    {
+      "id": "andrew",
+      "name": "Andrew",
+      "role": "Simon Peter's brother, a fisherman of Galilee among the first called to become fishers of men.",
+      "firstAppearance": "Matthew 4:18",
+      "sceneIds": [
+        "matthew-ministry-in-galilee",
+        "matthew-sending-the-twelve"
+      ]
+    },
+    {
+      "id": "matthew",
+      "name": "Matthew",
+      "role": "Capernaum tax collector who leaves his booth at Jesus' call and becomes one of the Twelve.",
+      "firstAppearance": "Matthew 9:9",
+      "sceneIds": [
+        "matthew-the-calling-of-matthew",
+        "matthew-sending-the-twelve"
+      ]
+    },
+    {
+      "id": "the_disciples",
+      "name": "The Disciples",
+      "role": "The twelve apostles whom Jesus teaches, sends out in His name, and commissions to reach all nations.",
+      "firstAppearance": "Matthew 10:1",
+      "sceneIds": [
+        "matthew-ministry-in-galilee",
+        "matthew-calming-the-storm",
+        "matthew-sending-the-twelve",
+        "matthew-jesus-mother-and-brothers",
+        "matthew-the-sower",
+        "matthew-parables-in-the-house",
+        "matthew-feeding-the-five-thousand",
+        "matthew-walking-on-the-water",
+        "matthew-clean-and-unclean",
+        "matthew-the-canaanite-woman",
+        "matthew-feeding-the-four-thousand",
+        "matthew-the-leaven-of-the-pharisees",
+        "matthew-peters-confession",
+        "matthew-the-transfiguration",
+        "matthew-the-boy-with-a-demon",
+        "matthew-the-greatest-in-the-kingdom",
+        "matthew-divorce-and-the-children",
+        "matthew-the-rich-young-man",
+        "matthew-the-fig-tree",
+        "matthew-signs-of-the-end",
+        "matthew-the-plot-and-the-anointing",
+        "matthew-the-last-supper",
+        "matthew-gethsemane",
+        "matthew-the-arrest",
+        "matthew-the-great-commission"
+      ]
+    },
+    {
+      "id": "judas",
+      "name": "Judas Iscariot",
+      "role": "One of the Twelve who betrays Jesus for thirty pieces of silver and is later seized with remorse.",
+      "firstAppearance": "Matthew 10:4",
+      "sceneIds": [
+        "matthew-sending-the-twelve",
+        "matthew-the-plot-and-the-anointing",
+        "matthew-the-last-supper",
+        "matthew-the-arrest",
+        "matthew-the-death-of-judas"
+      ]
+    },
+    {
+      "id": "caiaphas",
+      "name": "Caiaphas",
+      "role": "The high priest of Jerusalem who presides over the night council that condemns Jesus.",
+      "firstAppearance": "Matthew 26:3",
+      "sceneIds": [
+        "matthew-the-plot-and-the-anointing",
+        "matthew-before-the-council"
+      ]
+    },
+    {
+      "id": "pilate",
+      "name": "Pontius Pilate",
+      "role": "The Roman governor of Judea who washes his hands yet hands Jesus over to be crucified.",
+      "firstAppearance": "Matthew 27:2",
+      "sceneIds": [
+        "matthew-before-pilate",
+        "matthew-the-crucifixion",
+        "matthew-the-burial"
+      ]
+    },
+    {
+      "id": "mary_magdalene",
+      "name": "Mary Magdalene",
+      "role": "Faithful follower of Jesus who watches at the cross, sees His tomb, and meets the risen Lord.",
+      "firstAppearance": "Matthew 27:56",
+      "sceneIds": [
+        "matthew-the-crucifixion",
+        "matthew-the-burial",
+        "matthew-the-empty-tomb"
+      ]
+    }
+  ]
+}

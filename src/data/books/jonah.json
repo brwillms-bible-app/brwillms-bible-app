@@ -1,0 +1,345 @@
+{
+  "_note": "Jonah book index (non-audio Definition of Done, hidden until audio).",
+  "id": "jonah",
+  "slug": "jonah",
+  "name": "Jonah",
+  "subtitle": "The Runaway Prophet & the God Who Cares for All",
+  "introKey": "Jonah",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/jonah.json",
+  "timelineIds": [
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "in the days of Jeroboam II",
+  "timelineEvents": [
+    {
+      "id": "jonah-called-to-nineveh",
+      "title": "Jonah is sent to Nineveh and flees to Tarshish",
+      "label": "Fleeing to Tarshish",
+      "reference": "Jonah 1:1-3",
+      "sceneId": "jonah-fleeing-to-tarshish"
+    },
+    {
+      "id": "jonah-storm",
+      "title": "The LORD hurls a great wind upon the sea",
+      "label": "The Storm",
+      "reference": "Jonah 1:4-6",
+      "sceneId": "jonah-storm-on-the-sea"
+    },
+    {
+      "id": "jonah-cast-overboard",
+      "title": "Jonah is cast into the sea and swallowed by the great fish",
+      "label": "Into the Sea",
+      "reference": "Jonah 1:15-17",
+      "sceneId": "jonah-cast-into-the-sea"
+    },
+    {
+      "id": "jonah-prays",
+      "title": "Jonah prays from inside the fish",
+      "label": "Prayer from the Deep",
+      "reference": "Jonah 2:1-9",
+      "sceneId": "jonah-prayer-from-the-deep"
+    },
+    {
+      "id": "jonah-dry-land",
+      "title": "The fish vomits Jonah onto dry land",
+      "label": "Onto Dry Land",
+      "reference": "Jonah 2:10",
+      "sceneId": "jonah-vomited-onto-dry-land"
+    },
+    {
+      "id": "jonah-second-call",
+      "title": "Jonah preaches in Nineveh and the city repents",
+      "label": "Nineveh Repents",
+      "reference": "Jonah 3:1-10",
+      "sceneId": "jonah-nineveh-repents"
+    },
+    {
+      "id": "jonah-angry",
+      "title": "Jonah is angry at God's mercy and sits east of the city",
+      "label": "Jonah's Anger",
+      "reference": "Jonah 4:1-6",
+      "sceneId": "jonah-anger-and-the-shade-plant"
+    },
+    {
+      "id": "jonah-plant-withers",
+      "title": "The plant withers, and the LORD asks about Nineveh",
+      "label": "Should I Not Care?",
+      "reference": "Jonah 4:7-11",
+      "sceneId": "jonah-withered-plant-and-scorching-wind"
+    }
+  ],
+  "overviewMapIds": [
+    "jonah-gath-hepher-and-galilee",
+    "jonah-joppa-and-the-great-sea",
+    "jonah-nineveh-on-the-tigris",
+    "jonah-tarshish-and-assyria"
+  ],
+  "overviewRouteIds": [
+    "jonah-flight-to-tarshish",
+    "jonah-road-to-nineveh"
+  ],
+  "mapId": "jonah-joppa-and-the-great-sea",
+  "featuredSceneId": "jonah-prayer-from-the-deep",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Anonymous narrative about Jonah son of Amittai (Jonah 1:1), the prophet from Gath-hepher who served in the days of Jeroboam II of Israel (2 Kings 14:25); traditionally preserved among the Book of the Twelve.",
+    "written": "Set in the 8th century BC, during or shortly after the reign of Jeroboam II of Israel (c. 793–753 BC); the date of writing is debated, ranging from the 8th century BC to the post-exilic period.",
+    "summary": "The word of the LORD sends Jonah to preach against the great city of Nineveh, but Jonah gets up to flee to Tarshish, 'away from the presence of the LORD' (1:3). The LORD hurls a storm on the sea; the pagan sailors cast lots, learn Jonah is fleeing, and finally throw him overboard, and the sea grows calm. The LORD appoints a great fish to swallow Jonah, and from inside it Jonah prays, confessing, 'Salvation is from the LORD!' (2:9). Sent a second time, Jonah walks into Nineveh crying, 'Forty more days and Nineveh will be overturned!' (3:4). The Ninevites believe God, fast in sackcloth, and turn from their evil ways, and God relents. Jonah is angry that God is 'gracious and compassionate' (4:2), and through a shade plant, a worm, and a scorching east wind the LORD teaches him about divine compassion: 'Should I not care about the great city of Nineveh?' (4:11).",
+    "themes": [
+      "No one can flee from the presence of the LORD (1:3)",
+      "God's mercy reaches even pagan sailors and Israel's enemies",
+      "Salvation is from the LORD (2:9)",
+      "Repentance—turning from evil ways—moves God to relent (3:8–10)",
+      "The LORD is gracious and compassionate, slow to anger, abounding in loving devotion (4:2)",
+      "God cares about all people, including those outside Israel (4:10–11)"
+    ],
+    "keyPeople": [
+      "Jonah son of Amittai",
+      "The Ship's Captain",
+      "The Sailors of Joppa",
+      "The King of Nineveh",
+      "The People of Nineveh"
+    ],
+    "keyPlaces": [
+      "Gath-hepher",
+      "Joppa",
+      "Mediterranean Sea (toward Tarshish)",
+      "Nineveh on the Tigris River"
+    ],
+    "when": "The 8th century BC, in the days of Jeroboam II king of Israel (2 Kings 14:25).",
+    "keyVerse": {
+      "ref": "Jonah 2:9",
+      "text": "But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!”"
+    },
+    "journey": "From the call to Nineveh and the flight to Joppa, through the storm, the lots, and the deep, to Jonah's prayer inside the fish, Nineveh's repentance, and the LORD's gentle lesson beside a withered plant east of the city."
+  },
+  "glance": {
+    "who": [
+      "Jonah",
+      "The sailors",
+      "The king of Nineveh",
+      "The people of Nineveh"
+    ],
+    "what": "Running from God’s call, Jonah is swallowed and delivered by a great fish, preaches to Nineveh, watches the city repent, and learns of God’s mercy beneath a shade plant.",
+    "where": [
+      "Joppa",
+      "The Mediterranean Sea",
+      "Nineveh",
+      "East of Nineveh"
+    ],
+    "when": "Eighth century BC, during the era of Jeroboam II (2 Kings 14:25).",
+    "keyVerse": {
+      "ref": "Jonah 2:9",
+      "text": "But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the LORD!”"
+    },
+    "journey": "Jesus points to 'the sign of Jonah'—three days and nights in the depths—as a picture of his own death, resurrection, and mercy to the nations.",
+    "title": "Jonah, the Reluctant Prophet of Mercy",
+    "tagline": "Salvation comes from the LORD.",
+    "why": "Jonah’s flight from Nineveh exposes narrow human prejudice and highlights God’s startling compassion for every city and nation that repents."
+  },
+  "scenes": [
+    {
+      "id": "jonah-fleeing-to-tarshish",
+      "title": "Fleeing to Tarshish from Joppa",
+      "reference": "Jonah 1:1-3",
+      "canonicalRef": "JON.1.1-JON.1.3",
+      "order": 1,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah"
+      ],
+      "thumbnail": "/art/jonah/jonah-fleeing-to-tarshish.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-joppa-and-the-great-sea",
+      "places": [
+        "Joppa",
+        "Tarshish",
+        "Gath-hepher"
+      ]
+    },
+    {
+      "id": "jonah-storm-on-the-sea",
+      "title": "The Great Storm & the Sleeping Prophet",
+      "reference": "Jonah 1:4-6",
+      "canonicalRef": "JON.1.4-JON.1.6",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah",
+        "ships-captain",
+        "sailors-of-joppa"
+      ],
+      "thumbnail": "/art/jonah/jonah-storm-on-the-sea.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-joppa-and-the-great-sea",
+      "places": [
+        "Mediterranean Sea",
+        "Ship bound for Tarshish"
+      ]
+    },
+    {
+      "id": "jonah-cast-into-the-sea",
+      "title": "Cast into the Sea: The Lots & the Great Fish",
+      "reference": "Jonah 1:7-17",
+      "canonicalRef": "JON.1.7-JON.1.17",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah",
+        "sailors-of-joppa",
+        "ships-captain"
+      ],
+      "thumbnail": "/art/jonah/jonah-cast-into-the-sea.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-joppa-and-the-great-sea",
+      "places": [
+        "Mediterranean Sea",
+        "Ship bound for Tarshish"
+      ]
+    },
+    {
+      "id": "jonah-prayer-from-the-deep",
+      "title": "Jonah's Prayer from the Belly of the Fish",
+      "reference": "Jonah 2:1-9",
+      "canonicalRef": "JON.2.1-JON.2.9",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah"
+      ],
+      "thumbnail": "/art/jonah/jonah-prayer-from-the-deep.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-joppa-and-the-great-sea",
+      "places": [
+        "The deep sea",
+        "Belly of Sheol"
+      ]
+    },
+    {
+      "id": "jonah-vomited-onto-dry-land",
+      "title": "Salvation Is from the LORD: Onto Dry Land",
+      "reference": "Jonah 2:10-10",
+      "canonicalRef": "JON.2.10-JON.2.10",
+      "order": 5,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah"
+      ],
+      "thumbnail": "/art/jonah/jonah-vomited-onto-dry-land.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-joppa-and-the-great-sea",
+      "places": [
+        "Shore of the sea"
+      ]
+    },
+    {
+      "id": "jonah-nineveh-repents",
+      "title": "Forty More Days: Nineveh Turns to God",
+      "reference": "Jonah 3:1-10",
+      "canonicalRef": "JON.3.1-JON.3.10",
+      "order": 6,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah",
+        "king-of-nineveh",
+        "people-of-nineveh"
+      ],
+      "thumbnail": "/art/jonah/jonah-nineveh-repents.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-nineveh-on-the-tigris",
+      "places": [
+        "Nineveh",
+        "Tigris River"
+      ]
+    },
+    {
+      "id": "jonah-anger-and-the-shade-plant",
+      "title": "Jonah's Anger & the Shelter East of the City",
+      "reference": "Jonah 4:1-6",
+      "canonicalRef": "JON.4.1-JON.4.6",
+      "order": 7,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah"
+      ],
+      "thumbnail": "/art/jonah/jonah-anger-and-the-shade-plant.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-nineveh-on-the-tigris",
+      "places": [
+        "East of Nineveh",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "jonah-withered-plant-and-scorching-wind",
+      "title": "The Withered Plant: Should I Not Care for Nineveh?",
+      "reference": "Jonah 4:7-11",
+      "canonicalRef": "JON.4.7-JON.4.11",
+      "order": 8,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jonah",
+        "people-of-nineveh"
+      ],
+      "thumbnail": "/art/jonah/jonah-withered-plant-and-scorching-wind.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "jonah-nineveh-on-the-tigris",
+      "places": [
+        "East of Nineveh",
+        "Nineveh"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-jonah-fleeing",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Jonah 'got up to flee to Tarshish, away from the presence of the LORD' (1:3). When have you been tempted to run from something God was asking of you?"
+    },
+    {
+      "id": "book-jonah-sailors",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The pagan sailors 'feared the LORD greatly' and offered a sacrifice (1:16). What does it tell you that God used a runaway prophet to bring these sailors to worship Him?"
+    },
+    {
+      "id": "book-jonah-salvation",
+      "draft": true,
+      "scope": "book",
+      "prompt": "From the belly of the fish Jonah prayed, 'Salvation is from the LORD!' (2:9). How does remembering that rescue comes from God change the way you pray in distress?"
+    },
+    {
+      "id": "book-jonah-nineveh-repentance",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The king of Nineveh said, 'Who knows? God may turn and relent' (3:9). What does Nineveh's humble repentance teach about turning from our own evil ways?"
+    },
+    {
+      "id": "book-jonah-compassion",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Jonah was angry that God was 'gracious and compassionate' (4:2). Are there people you find hard to imagine God forgiving? How does the LORD's question, 'Should I not care about the great city of Nineveh?' (4:11), speak to you?"
+    }
+  ],
+  "media": []
+}

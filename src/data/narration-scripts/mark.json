@@ -1,0 +1,5260 @@
+{
+  "_note": "Speaker-marked BSB narration scripts for the Gospel of Mark (1–16), built by scripts/build-narration-scripts-mark.py from the official BSB text at /tmp/bsb/bsb.txt (public domain, BereanBible.com; identical to /workspace/john-src/bsb.txt). Wording is word-for-word BSB: only outer quotation marks are removed and speakers tagged (unclosed: true marks a BSB paragraph that ends mid-speech without a closing mark; nested inner quotes are kept). Narrator scripture citations and in-narrative translations keep their outer quotes. Not wired to audio.json and never sent to ElevenLabs until Barry approves the character counts. Segment text is what the Genesis 3 pipeline would send (outer quotes removed). God the Father appears only as a voice (the_lord). Mark 16:9-20 is included as the BSB presents it (ordinary verses; no brackets or heading in the source). Empty omitted verses (Mark 7:16, 9:44, 9:46, 11:26, 15:28) are included and empty. Satan does not speak in Mark; the temptation (1:12-13) is narrated without dialogue.",
+  "translation": "bsb",
+  "scenes": [
+    {
+      "sceneId": "mark-john-the-baptist",
+      "passage": "Mark 1:1-8",
+      "speakers": [
+        "narrator",
+        "john_baptist"
+      ],
+      "characters": {
+        "total": 855,
+        "narrator": 670,
+        "john_baptist": 185
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "1-7",
+          "quoted": false,
+          "text": "This is the beginning of the gospel of Jesus Christ, the Son of God. As it is written in Isaiah the prophet: “Behold, I will send My messenger ahead of You, who will prepare Your way.” “A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him.’” John the Baptist appeared in the wilderness, preaching a baptism of repentance for the forgiveness of sins. People went out to him from all of Jerusalem and the countryside of Judea. Confessing their sins, they were baptized by him in the Jordan River. John was clothed in camel’s hair, with a leather belt around his waist. His food was locusts and wild honey. And he proclaimed:"
+        },
+        {
+          "speaker": "john_baptist",
+          "chapter": 1,
+          "verses": "7-8",
+          "quoted": true,
+          "text": "After me will come One more powerful than I, the straps of whose sandals I am not worthy to stoop down and untie. I baptize you with water, but He will baptize you with the Holy Spirit."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-baptism",
+      "passage": "Mark 1:9-13",
+      "speakers": [
+        "narrator",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 462,
+        "narrator": 413,
+        "the_lord": 49
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "9-11",
+          "quoted": false,
+          "text": "In those days Jesus came from Nazareth in Galilee and was baptized by John in the Jordan. As soon as Jesus came up out of the water, He saw the heavens breaking open and the Spirit descending on Him like a dove. And a voice came from heaven:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 1,
+          "verses": "11",
+          "quoted": true,
+          "text": "You are My beloved Son; in You I am well pleased."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "12-13",
+          "quoted": false,
+          "text": "At once the Spirit drove Jesus into the wilderness, and He was there for forty days, being tempted by Satan. He was with the wild animals, and the angels ministered to Him."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-calling-the-first-disciples",
+      "passage": "Mark 1:14-20",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 670,
+        "narrator": 532,
+        "jesus": 138
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "14",
+          "quoted": false,
+          "text": "After the arrest of John, Jesus went into Galilee and proclaimed the gospel of God."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "15",
+          "quoted": true,
+          "text": "The time is fulfilled,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "15",
+          "quoted": false,
+          "text": "He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "15",
+          "quoted": true,
+          "text": "and the kingdom of God is near. Repent and believe in the gospel!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "16",
+          "quoted": false,
+          "text": "As Jesus was walking beside the Sea of Galilee, He saw Simon and his brother Andrew. They were casting a net into the sea, for they were fishermen."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "17",
+          "quoted": true,
+          "text": "Come, follow Me,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "17",
+          "quoted": false,
+          "text": "Jesus said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "17",
+          "quoted": true,
+          "text": "and I will make you fishers of men."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "18-20",
+          "quoted": false,
+          "text": "And at once they left their nets and followed Him. Going on a little farther, He saw James son of Zebedee and his brother John. They were in a boat, mending their nets. Immediately Jesus called them, and they left their father Zebedee in the boat with the hired men and followed Him."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-ministry-in-capernaum",
+      "passage": "Mark 1:21-39",
+      "speakers": [
+        "narrator",
+        "demon",
+        "disciples",
+        "jesus",
+        "the_people"
+      ],
+      "characters": {
+        "total": 1824,
+        "narrator": 1459,
+        "demon": 113,
+        "disciples": 28,
+        "jesus": 123,
+        "the_people": 101
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "21-23",
+          "quoted": false,
+          "text": "Then Jesus and His companions went to Capernaum, and right away Jesus entered the synagogue on the Sabbath and began to teach. The people were astonished at His teaching, because He taught as one who had authority, and not as the scribes. Suddenly a man with an unclean spirit cried out in the synagogue:"
+        },
+        {
+          "speaker": "demon",
+          "chapter": 1,
+          "verses": "24",
+          "quoted": true,
+          "text": "What do You want with us, Jesus of Nazareth? Have You come to destroy us? I know who You are—the Holy One of God!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "25",
+          "quoted": false,
+          "text": "But Jesus rebuked the spirit."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "25",
+          "quoted": true,
+          "text": "Be silent!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "25",
+          "quoted": false,
+          "text": "He said."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "25",
+          "quoted": true,
+          "text": "Come out of him!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "26-27",
+          "quoted": false,
+          "text": "At this, the unclean spirit threw the man into convulsions and came out with a loud shriek. All the people were amazed and began to ask one another,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 1,
+          "verses": "27",
+          "quoted": true,
+          "text": "What is this? A new teaching with authority! He commands even the unclean spirits, and they obey Him!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "28-37",
+          "quoted": false,
+          "text": "And the news about Jesus spread quickly through the whole region of Galilee. As soon as Jesus and His companions had left the synagogue, they went with James and John to the home of Simon and Andrew. Simon’s mother-in-law was sick in bed with a fever, and they promptly told Jesus about her. So He went to her, took her by the hand, and helped her up. The fever left her, and she began to serve them. That evening, after sunset, people brought to Jesus all the sick and demon-possessed, and the whole town gathered at the door. And He healed many who were ill with various diseases and drove out many demons. But He would not allow the demons to speak, because they knew who He was. Early in the morning, while it was still dark, Jesus got up and went out to a solitary place to pray. Simon and his companions went to look for Him, and when they found Him, they said,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 1,
+          "verses": "37",
+          "quoted": true,
+          "text": "Everyone is looking for You!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "38",
+          "quoted": false,
+          "text": "But Jesus answered,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "38",
+          "quoted": true,
+          "text": "Let us go on to the neighboring towns so I can preach there as well, for that is why I have come."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "39",
+          "quoted": false,
+          "text": "So He went throughout Galilee, preaching in their synagogues and driving out demons."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-a-man-with-leprosy",
+      "passage": "Mark 1:40-45",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "leper"
+      ],
+      "characters": {
+        "total": 673,
+        "narrator": 456,
+        "jesus": 175,
+        "leper": 42
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "40",
+          "quoted": false,
+          "text": "Then a leper came to Jesus, begging on his knees:"
+        },
+        {
+          "speaker": "leper",
+          "chapter": 1,
+          "verses": "40",
+          "quoted": true,
+          "text": "If You are willing, You can make me clean."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "41",
+          "quoted": false,
+          "text": "Moved with compassion, Jesus reached out His hand and touched the man."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "41",
+          "quoted": true,
+          "text": "I am willing,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "41",
+          "quoted": false,
+          "text": "He said."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "41",
+          "quoted": true,
+          "text": "Be clean!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "42-43",
+          "quoted": false,
+          "text": "And immediately the leprosy left him, and the man was cleansed. Jesus promptly sent him away with a stern warning:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 1,
+          "verses": "44",
+          "quoted": true,
+          "text": "See that you don’t tell anyone. But go, show yourself to the priest and present the offering Moses prescribed for your cleansing, as a testimony to them."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 1,
+          "verses": "45",
+          "quoted": false,
+          "text": "But the man went out and openly began to proclaim and spread the news. Consequently, Jesus could no longer enter a town in plain view, but He stayed out in solitary places. Yet people came to Him from every quarter."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-paralytic",
+      "passage": "Mark 2:1-12",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "scribes",
+        "the_people"
+      ],
+      "characters": {
+        "total": 1271,
+        "narrator": 816,
+        "jesus": 328,
+        "scribes": 89,
+        "the_people": 38
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "1-5",
+          "quoted": false,
+          "text": "A few days later Jesus went back to Capernaum. And when the people heard that He was home, they gathered in such large numbers that there was no more room, not even outside the door, as Jesus spoke the word to them. Then a paralytic was brought to Him, carried by four men. Since they were unable to get to Jesus through the crowd, they uncovered the roof above Him, made an opening, and lowered the paralytic on his mat. When Jesus saw their faith, He said to the paralytic,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "5",
+          "quoted": true,
+          "text": "Son, your sins are forgiven."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "6",
+          "quoted": false,
+          "text": "But some of the scribes were sitting there and thinking in their hearts,"
+        },
+        {
+          "speaker": "scribes",
+          "chapter": 2,
+          "verses": "7",
+          "quoted": true,
+          "text": "Why does this man speak like this? He is blaspheming! Who can forgive sins but God alone?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "8",
+          "quoted": false,
+          "text": "At once Jesus knew in His spirit that they were thinking this way within themselves."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "8",
+          "quoted": true,
+          "text": "Why are you thinking these things in your hearts?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "8",
+          "quoted": false,
+          "text": "He asked."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "9-10",
+          "quoted": true,
+          "text": "Which is easier: to say to a paralytic, ‘Your sins are forgiven,’ or to say, ‘Get up, pick up your mat, and walk’? But so that you may know that the Son of Man has authority on earth to forgive sins..."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "10",
+          "quoted": false,
+          "text": "He said to the paralytic,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "11",
+          "quoted": true,
+          "text": "I tell you, get up, pick up your mat, and go home."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "12",
+          "quoted": false,
+          "text": "And immediately the man got up, picked up his mat, and walked out in front of them all. As a result, they were all astounded and glorified God, saying,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 2,
+          "verses": "12",
+          "quoted": true,
+          "text": "We have never seen anything like this!"
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-calling-of-levi",
+      "passage": "Mark 2:13-22",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "scribes_and_pharisees",
+        "the_people"
+      ],
+      "characters": {
+        "total": 1380,
+        "narrator": 607,
+        "jesus": 646,
+        "scribes_and_pharisees": 48,
+        "the_people": 79
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "13-14",
+          "quoted": false,
+          "text": "Once again Jesus went out beside the sea. All the people came to Him, and He taught them there. As He was walking along, He saw Levi son of Alphaeus sitting at the tax booth."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "14",
+          "quoted": true,
+          "text": "Follow Me,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "14-16",
+          "quoted": false,
+          "text": "He told him, and Levi got up and followed Him. While Jesus was dining at Levi’s house, many tax collectors and sinners were eating with Him and His disciples—for there were many who followed Him. When the scribes who were Pharisees saw Jesus eating with these people, they asked His disciples,"
+        },
+        {
+          "speaker": "scribes_and_pharisees",
+          "chapter": 2,
+          "verses": "16",
+          "quoted": true,
+          "text": "Why does He eat with tax collectors and sinners?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "17",
+          "quoted": false,
+          "text": "On hearing this, Jesus told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "17",
+          "quoted": true,
+          "text": "It is not the healthy who need a doctor, but the sick. I have not come to call the righteous, but sinners."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "18",
+          "quoted": false,
+          "text": "Now John’s disciples and the Pharisees were often fasting. So people came to Jesus and asked,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 2,
+          "verses": "18",
+          "quoted": true,
+          "text": "Why don’t Your disciples fast like John’s disciples and those of the Pharisees?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "19",
+          "quoted": false,
+          "text": "Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "19-22",
+          "quoted": true,
+          "text": "How can the guests of the bridegroom fast while He is with them? As long as He is with them, they cannot fast. But the time will come when the bridegroom will be taken from them; then they will fast. No one sews a patch of unshrunk cloth on an old garment. If he does, the new piece will pull away from the old, and a worse tear will result. And no one pours new wine into old wineskins. If he does, the wine will burst the skins, and both the wine and the wineskins will be ruined. Instead, new wine is poured into new wineskins."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-lord-of-the-sabbath",
+      "passage": "Mark 2:23-3:6",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "pharisees"
+      ],
+      "characters": {
+        "total": 1253,
+        "narrator": 691,
+        "jesus": 505,
+        "pharisees": 57
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "23-24",
+          "quoted": false,
+          "text": "One Sabbath Jesus was passing through the grainfields, and His disciples began to pick the heads of grain as they walked along. So the Pharisees said to Him,"
+        },
+        {
+          "speaker": "pharisees",
+          "chapter": 2,
+          "verses": "24",
+          "quoted": true,
+          "text": "Look, why are they doing what is unlawful on the Sabbath?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "25",
+          "quoted": false,
+          "text": "Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "25-26",
+          "quoted": true,
+          "text": "Have you never read what David did when he and his companions were hungry and in need? During the high priesthood of Abiathar, he entered the house of God and ate the consecrated bread, which was lawful only for the priests. And he gave some to his companions as well."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 2,
+          "verses": "27",
+          "quoted": false,
+          "text": "Then Jesus declared,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 2,
+          "verses": "27-28",
+          "quoted": true,
+          "text": "The Sabbath was made for man, not man for the Sabbath. Therefore, the Son of Man is Lord even of the Sabbath."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "Once again Jesus entered the synagogue, and a man with a withered hand was there. In order to accuse Jesus, they were watching to see if He would heal on the Sabbath. Then Jesus said to the man with the withered hand,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 3,
+          "verses": "3",
+          "quoted": true,
+          "text": "Stand up among us."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "4",
+          "quoted": false,
+          "text": "And He asked them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 3,
+          "verses": "4",
+          "quoted": true,
+          "text": "Which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "4-5",
+          "quoted": false,
+          "text": "But they were silent. Jesus looked around at them with anger and sorrow at their hardness of heart. Then He said to the man,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 3,
+          "verses": "5",
+          "quoted": true,
+          "text": "Stretch out your hand."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "5-6",
+          "quoted": false,
+          "text": "So he stretched it out, and it was restored. At this, the Pharisees went out and began plotting with the Herodians how they might kill Jesus."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-twelve",
+      "passage": "Mark 3:7-19",
+      "speakers": [
+        "narrator",
+        "demons"
+      ],
+      "characters": {
+        "total": 1127,
+        "narrator": 1104,
+        "demons": 23
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "7-11",
+          "quoted": false,
+          "text": "So Jesus withdrew with His disciples to the sea, accompanied by a large crowd from Galilee, Judea, Jerusalem, Idumea, the region beyond the Jordan, and the vicinity of Tyre and Sidon. The large crowd came to Him when they heard what great things He was doing. Jesus asked His disciples to have a boat ready for Him so that the crowd would not crush Him. For He had healed so many that all who had diseases were pressing forward to touch Him. And when the unclean spirits saw Him, they fell down before Him and cried out,"
+        },
+        {
+          "speaker": "demons",
+          "chapter": 3,
+          "verses": "11",
+          "quoted": true,
+          "text": "You are the Son of God!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "12-19",
+          "quoted": false,
+          "text": "But He warned them sternly not to make Him known. Then Jesus went up on the mountain and called for those He wanted, and they came to Him. He appointed twelve of them, whom He designated as apostles, to accompany Him, to be sent out to preach, and to have authority to drive out demons. These are the twelve He appointed: Simon (whom He named Peter), James son of Zebedee and his brother John (whom He named Boanerges, meaning “Sons of Thunder”), Andrew, Philip, Bartholomew, Matthew, Thomas, James son of Alphaeus, Thaddaeus, Simon the Zealot, and Judas Iscariot, who betrayed Jesus."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-a-house-divided",
+      "passage": "Mark 3:20-35",
+      "speakers": [
+        "narrator",
+        "his_family",
+        "jesus",
+        "scribes",
+        "someone"
+      ],
+      "characters": {
+        "total": 1473,
+        "narrator": 581,
+        "his_family": 22,
+        "jesus": 709,
+        "scribes": 103,
+        "someone": 58
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "20-21",
+          "quoted": false,
+          "text": "Then Jesus went home, and once again a crowd gathered, so that He and His disciples could not even eat. When His family heard about this, they went out to take custody of Him, saying,"
+        },
+        {
+          "speaker": "his_family",
+          "chapter": 3,
+          "verses": "21",
+          "quoted": true,
+          "text": "He is out of His mind."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": false,
+          "text": "And the scribes who had come down from Jerusalem were saying,"
+        },
+        {
+          "speaker": "scribes",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": true,
+          "text": "He is possessed by Beelzebul,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": false,
+          "text": "and,"
+        },
+        {
+          "speaker": "scribes",
+          "chapter": 3,
+          "verses": "22",
+          "quoted": true,
+          "text": "By the prince of the demons He drives out demons."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "23",
+          "quoted": false,
+          "text": "So Jesus called them together and began to speak to them in parables:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 3,
+          "verses": "23-29",
+          "quoted": true,
+          "text": "How can Satan drive out Satan? If a kingdom is divided against itself, it cannot stand. If a house is divided against itself, it cannot stand. And if Satan is divided and rises against himself, he cannot stand; his end has come. Indeed, no one can enter a strong man’s house to steal his possessions unless he first ties up the strong man. Then he can plunder his house. Truly I tell you, the sons of men will be forgiven all sins and blasphemies, as many as they utter. But whoever blasphemes against the Holy Spirit will never be forgiven; he is guilty of eternal sin."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "30",
+          "quoted": false,
+          "text": "Jesus made this statement because they were saying,"
+        },
+        {
+          "speaker": "scribes",
+          "chapter": 3,
+          "verses": "30",
+          "quoted": true,
+          "text": "He has an unclean spirit."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "31-32",
+          "quoted": false,
+          "text": "Then Jesus’ mother and brothers came and stood outside. They sent someone in to summon Him, and a crowd was sitting around Him."
+        },
+        {
+          "speaker": "someone",
+          "chapter": 3,
+          "verses": "32",
+          "quoted": true,
+          "text": "Look,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "32",
+          "quoted": false,
+          "text": "He was told,"
+        },
+        {
+          "speaker": "someone",
+          "chapter": 3,
+          "verses": "32",
+          "quoted": true,
+          "text": "Your mother and brothers are outside, asking for You."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "33",
+          "quoted": false,
+          "text": "But Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 3,
+          "verses": "33",
+          "quoted": true,
+          "text": "Who are My mother and My brothers?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 3,
+          "verses": "34",
+          "quoted": false,
+          "text": "Looking at those seated in a circle around Him, He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 3,
+          "verses": "34-35",
+          "quoted": true,
+          "text": "Here are My mother and My brothers! For whoever does the will of God is My brother and sister and mother."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-sower",
+      "passage": "Mark 4:1-20",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 2150,
+        "narrator": 398,
+        "jesus": 1752
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Once again Jesus began to teach beside the sea, and such a large crowd gathered around Him that He got into a boat and sat in it, while all the people crowded along the shore. And He taught them many things in parables, and in His teaching He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "3-8",
+          "quoted": true,
+          "text": "Listen! A farmer went out to sow his seed. And as he was sowing, some seed fell along the path, and the birds came and devoured it. Some fell on rocky ground, where it did not have much soil. It sprang up quickly because the soil was shallow. But when the sun rose, the seedlings were scorched, and they withered because they had no root. Other seed fell among thorns, which grew up and choked the seedlings, and they yielded no crop. Still other seed fell on good soil, where it sprouted, grew up, and produced a crop—one bearing thirtyfold, another sixtyfold, and another a hundredfold."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "9",
+          "quoted": false,
+          "text": "Then Jesus said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "9",
+          "quoted": true,
+          "text": "He who has ears to hear, let him hear."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "As soon as Jesus was alone with the Twelve and those around Him, they asked Him about the parable. He replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "11-12",
+          "quoted": true,
+          "text": "The mystery of the kingdom of God has been given to you, but to those on the outside everything is expressed in parables, so that, ‘they may be ever seeing but never perceiving, and ever hearing but never understanding; otherwise they might turn and be forgiven.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "13",
+          "quoted": false,
+          "text": "Then Jesus said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "13-20",
+          "quoted": true,
+          "text": "Do you not understand this parable? Then how will you understand any of the parables? The farmer sows the word. Some are like the seeds along the path, where the word is sown. As soon as they hear it, Satan comes and takes away the word that was sown in them. Some are like the seeds sown on rocky ground. They hear the word and at once receive it with joy. But they themselves have no root, and they remain for only a season. When trouble or persecution comes because of the word, they quickly fall away. Others are like the seeds sown among the thorns. They hear the word, but the worries of this life, the deceitfulness of wealth, and the desire for other things come in and choke the word, and it becomes unfruitful. Still others are like the seeds sown on good soil. They hear the word, receive it, and produce a crop—thirtyfold, sixtyfold, or a hundredfold."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-parables-of-the-kingdom",
+      "passage": "Mark 4:21-34",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1427,
+        "narrator": 282,
+        "jesus": 1145
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "21",
+          "quoted": false,
+          "text": "Jesus also said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "21-23",
+          "quoted": true,
+          "text": "Does anyone bring in a lamp to put it under a basket or under a bed? Doesn’t he set it on a stand? For there is nothing hidden that will not be disclosed, and nothing concealed that will not be brought to light. If anyone has ears to hear, let him hear."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "24",
+          "quoted": false,
+          "text": "He went on to say,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "24-25",
+          "quoted": true,
+          "text": "Pay attention to what you hear. With the measure you use, it will be measured to you, and even more will be added to you. For whoever has will be given more. But whoever does not have, even what he has will be taken away from him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "26",
+          "quoted": false,
+          "text": "Jesus also said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "26-29",
+          "quoted": true,
+          "text": "The kingdom of God is like a man who scatters seed on the ground. Night and day he sleeps and wakes, and the seed sprouts and grows, though he knows not how. All by itself the earth produces a crop—first the stalk, then the head, then grain that ripens within. And as soon as the grain is ripe, he swings the sickle, because the harvest has come."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "30",
+          "quoted": false,
+          "text": "Then He asked,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "30-32",
+          "quoted": true,
+          "text": "To what can we compare the kingdom of God? With what parable shall we present it? It is like a mustard seed, which is the smallest of all seeds sown upon the earth. But after it is planted, it grows to be the largest of all garden plants and puts forth great branches, so that the birds of the air nest in its shade."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "33-34",
+          "quoted": false,
+          "text": "With many such parables Jesus spoke the word to them, to the extent that they could understand. He did not tell them anything without using a parable. But privately He explained everything to His own disciples."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-calming-the-storm",
+      "passage": "Mark 4:35-41",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus"
+      ],
+      "characters": {
+        "total": 734,
+        "narrator": 538,
+        "disciples": 99,
+        "jesus": 97
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "35",
+          "quoted": false,
+          "text": "When that evening came, He said to His disciples,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "35",
+          "quoted": true,
+          "text": "Let us cross to the other side."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "36-38",
+          "quoted": false,
+          "text": "After they had dismissed the crowd, they took Jesus with them, since He was already in the boat. And there were other boats with Him. Soon a violent windstorm came up, and the waves were breaking over the boat, so that it was being swamped. But Jesus was in the stern, sleeping on the cushion. So they woke Him and said,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 4,
+          "verses": "38",
+          "quoted": true,
+          "text": "Teacher, don’t You care that we are perishing?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "39",
+          "quoted": false,
+          "text": "Then Jesus got up and rebuked the wind and the sea."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "39",
+          "quoted": true,
+          "text": "Silence!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "39",
+          "quoted": false,
+          "text": "He commanded."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "39",
+          "quoted": true,
+          "text": "Be still!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "39",
+          "quoted": false,
+          "text": "And the wind died down, and it was perfectly calm."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "40",
+          "quoted": true,
+          "text": "Why are you so afraid?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "40",
+          "quoted": false,
+          "text": "He asked."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 4,
+          "verses": "40",
+          "quoted": true,
+          "text": "Do you still have no faith?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 4,
+          "verses": "41",
+          "quoted": false,
+          "text": "Overwhelmed with fear, they asked one another,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 4,
+          "verses": "41",
+          "quoted": true,
+          "text": "Who is this, that even the wind and the sea obey Him?"
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-legion",
+      "passage": "Mark 5:1-20",
+      "speakers": [
+        "narrator",
+        "demon_possessed_man",
+        "demons",
+        "jesus"
+      ],
+      "characters": {
+        "total": 2097,
+        "narrator": 1750,
+        "demon_possessed_man": 132,
+        "demons": 47,
+        "jesus": 168
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "1-7",
+          "quoted": false,
+          "text": "On the other side of the sea, they arrived in the region of the Gerasenes. As soon as Jesus got out of the boat, He was met by a man with an unclean spirit, who was coming from the tombs. This man had been living in the tombs and could no longer be restrained, even with chains. Though he was often bound with chains and shackles, he had broken the chains and shattered the shackles. Now there was no one with the strength to subdue him. Night and day in the tombs and in the mountains he kept crying out and cutting himself with stones. When the man saw Jesus from a distance, he ran and fell on his knees before Him. And he shouted in a loud voice,"
+        },
+        {
+          "speaker": "demon_possessed_man",
+          "chapter": 5,
+          "verses": "7",
+          "quoted": true,
+          "text": "What do You want with me, Jesus, Son of the Most High God? I beg You before God not to torture me!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "8",
+          "quoted": false,
+          "text": "For Jesus had already declared,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "8",
+          "quoted": true,
+          "text": "Come out of this man, you unclean spirit!"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "9",
+          "quoted": true,
+          "text": "What is your name?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "9",
+          "quoted": false,
+          "text": "Jesus asked."
+        },
+        {
+          "speaker": "demon_possessed_man",
+          "chapter": 5,
+          "verses": "9",
+          "quoted": true,
+          "text": "My name is Legion,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "9",
+          "quoted": false,
+          "text": "he replied,"
+        },
+        {
+          "speaker": "demon_possessed_man",
+          "chapter": 5,
+          "verses": "9",
+          "quoted": true,
+          "text": "for we are many."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "10-12",
+          "quoted": false,
+          "text": "And he begged Jesus repeatedly not to send them out of that region. There on the nearby hillside a large herd of pigs was feeding. So the demons begged Jesus,"
+        },
+        {
+          "speaker": "demons",
+          "chapter": 5,
+          "verses": "12",
+          "quoted": true,
+          "text": "Send us to the pigs, so that we may enter them."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "13-19",
+          "quoted": false,
+          "text": "He gave them permission, and the unclean spirits came out and went into the pigs, and the herd of about two thousand rushed down the steep bank into the sea and drowned in the water. Those tending the pigs ran off and reported this in the town and countryside, and the people went out to see what had happened. When they came to Jesus, they saw the man who had been possessed by the legion of demons sitting there, clothed and in his right mind; and they were afraid. Those who had seen it described what had happened to the demon-possessed man and also to the pigs. And the people began to beg Jesus to leave their region. As He was getting into the boat, the man who had been possessed by the demons begged to go with Him. But Jesus would not allow him."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "19",
+          "quoted": true,
+          "text": "Go home to your own people,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "19",
+          "quoted": false,
+          "text": "He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "19",
+          "quoted": true,
+          "text": "and tell them how much the Lord has done for you, and what mercy He has shown you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "20",
+          "quoted": false,
+          "text": "So the man went away and began to proclaim throughout the Decapolis how much Jesus had done for him. And everyone was amazed."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-jairus-and-the-woman",
+      "passage": "Mark 5:21-43",
+      "speakers": [
+        "narrator",
+        "a_woman",
+        "disciples",
+        "jairus",
+        "jesus",
+        "messengers"
+      ],
+      "characters": {
+        "total": 2396,
+        "narrator": 1891,
+        "a_woman": 47,
+        "disciples": 76,
+        "jairus": 111,
+        "jesus": 217,
+        "messengers": 54
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "21-23",
+          "quoted": false,
+          "text": "When Jesus had again crossed by boat to the other side, a large crowd gathered around Him beside the sea. A synagogue leader named Jairus arrived, and seeing Jesus, he fell at His feet and pleaded with Him urgently,"
+        },
+        {
+          "speaker": "jairus",
+          "chapter": 5,
+          "verses": "23",
+          "quoted": true,
+          "text": "My little daughter is near death. Please come and place Your hands on her, so that she will be healed and live."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "24-28",
+          "quoted": false,
+          "text": "So Jesus went with him, and a large crowd followed and pressed around Him. And a woman was there who had suffered from bleeding for twelve years. She had borne much agony under the care of many physicians and had spent all she had, but to no avail. Instead, her condition had only grown worse. When the woman heard about Jesus, she came up through the crowd behind Him and touched His cloak. For she kept saying,"
+        },
+        {
+          "speaker": "a_woman",
+          "chapter": 5,
+          "verses": "28",
+          "quoted": true,
+          "text": "If only I touch His garments, I will be healed."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "29-30",
+          "quoted": false,
+          "text": "Immediately her bleeding stopped, and she sensed in her body that she was healed of her affliction. At once Jesus was aware that power had gone out from Him. Turning to the crowd, He asked,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "30",
+          "quoted": true,
+          "text": "Who touched My garments?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "31",
+          "quoted": false,
+          "text": "His disciples answered,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 5,
+          "verses": "31",
+          "quoted": true,
+          "text": "You can see the crowd pressing in on You, and yet You ask, ‘Who touched Me?’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "32-33",
+          "quoted": false,
+          "text": "But He kept looking around to see who had done this. Then the woman, knowing what had happened to her, came and fell down before Him trembling in fear, and she told Him the whole truth."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "34",
+          "quoted": true,
+          "text": "Daughter,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "34",
+          "quoted": false,
+          "text": "said Jesus,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "34",
+          "quoted": true,
+          "text": "your faith has healed you. Go in peace and be free of your affliction."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "35",
+          "quoted": false,
+          "text": "While He was still speaking, messengers from the house of Jairus arrived and said,"
+        },
+        {
+          "speaker": "messengers",
+          "chapter": 5,
+          "verses": "35",
+          "quoted": true,
+          "text": "Your daughter is dead; why bother the Teacher anymore?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "36",
+          "quoted": false,
+          "text": "But Jesus overheard their conversation and said to Jairus,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "36",
+          "quoted": true,
+          "text": "Do not be afraid; just believe."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "37-39",
+          "quoted": false,
+          "text": "And He did not allow anyone to accompany Him except Peter, James, and John the brother of James. When they arrived at the house of the synagogue leader, Jesus saw the commotion and the people weeping and wailing loudly. He went inside and asked,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "39",
+          "quoted": true,
+          "text": "Why all this commotion and weeping? The child is not dead, but asleep."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "40-41",
+          "quoted": false,
+          "text": "And they laughed at Him. After He had put them all outside, He took the child’s father and mother and His own companions, and went in to see the child. Taking her by the hand, Jesus said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 5,
+          "verses": "41",
+          "quoted": true,
+          "text": "Talitha koum!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 5,
+          "verses": "41-43",
+          "quoted": false,
+          "text": "which means, “Little girl, I say to you, get up!” Immediately the girl got up and began to walk around (she was twelve years old). And at once they were utterly astounded. Then Jesus gave strict orders that no one should know about this, and He told them to give her something to eat."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-rejected-at-nazareth",
+      "passage": "Mark 6:1-6",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "the_people"
+      ],
+      "characters": {
+        "total": 789,
+        "narrator": 449,
+        "jesus": 95,
+        "the_people": 245
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Jesus went on from there and came to His hometown, accompanied by His disciples. When the Sabbath came, He began to teach in the synagogue, and many who heard Him were astonished."
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 6,
+          "verses": "2",
+          "quoted": true,
+          "text": "Where did this man get these ideas?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "2",
+          "quoted": false,
+          "text": "they asked."
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 6,
+          "verses": "2-3",
+          "quoted": true,
+          "text": "What is this wisdom He has been given? And how can He perform such miracles? Isn’t this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "3-4",
+          "quoted": false,
+          "text": "And they took offense at Him. Then Jesus said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 6,
+          "verses": "4",
+          "quoted": true,
+          "text": "Only in his hometown, among his relatives, and in his own household is a prophet without honor."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "5-6",
+          "quoted": false,
+          "text": "So He could not perform any miracles there, except to lay His hands on a few of the sick and heal them. And He was amazed at their unbelief. And He went around from village to village, teaching the people."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-sending-the-twelve",
+      "passage": "Mark 6:7-13",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 627,
+        "narrator": 432,
+        "jesus": 195
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "7-10",
+          "quoted": false,
+          "text": "Then Jesus called the Twelve to Him and began to send them out two by two, giving them authority over unclean spirits. He instructed them to take nothing but a staff for the journey—no bread, no bag, no money in their belts— and to wear sandals, but not a second tunic. And He told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 6,
+          "verses": "10-11",
+          "quoted": true,
+          "text": "When you enter a house, stay there until you leave that area. If anyone will not welcome you or listen to you, shake the dust off your feet when you leave that place, as a testimony against them."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "12-13",
+          "quoted": false,
+          "text": "So they set out and preached that the people should repent. They also drove out many demons and healed many of the sick, anointing them with oil."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-death-of-john",
+      "passage": "Mark 6:14-29",
+      "speakers": [
+        "narrator",
+        "herod",
+        "herodias",
+        "herodias_daughter",
+        "john_baptist",
+        "others",
+        "still_others",
+        "the_people"
+      ],
+      "characters": {
+        "total": 1933,
+        "narrator": 1434,
+        "herod": 166,
+        "herodias": 29,
+        "herodias_daughter": 98,
+        "john_baptist": 53,
+        "others": 13,
+        "still_others": 49,
+        "the_people": 91
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "14",
+          "quoted": false,
+          "text": "Now King Herod heard about this, for Jesus’ name had become well known, and people were saying,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 6,
+          "verses": "14",
+          "quoted": true,
+          "text": "John the Baptist has risen from the dead! That is why miraculous powers are at work in him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "15",
+          "quoted": false,
+          "text": "Others were saying,"
+        },
+        {
+          "speaker": "others",
+          "chapter": 6,
+          "verses": "15",
+          "quoted": true,
+          "text": "He is Elijah,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "15",
+          "quoted": false,
+          "text": "and still others,"
+        },
+        {
+          "speaker": "still_others",
+          "chapter": 6,
+          "verses": "15",
+          "quoted": true,
+          "text": "He is a prophet, like one of the prophets of old."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "16",
+          "quoted": false,
+          "text": "But when Herod heard this, he said,"
+        },
+        {
+          "speaker": "herod",
+          "chapter": 6,
+          "verses": "16",
+          "quoted": true,
+          "text": "John, whom I beheaded, has risen from the dead!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "17-18",
+          "quoted": false,
+          "text": "For Herod himself had ordered that John be arrested and bound and imprisoned, on account of his brother Philip’s wife Herodias, whom Herod had married. For John had been telling Herod,"
+        },
+        {
+          "speaker": "john_baptist",
+          "chapter": 6,
+          "verses": "18",
+          "quoted": true,
+          "text": "It is not lawful for you to have your brother’s wife!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "19-22",
+          "quoted": false,
+          "text": "So Herodias held a grudge against John and wanted to kill him. But she had been unable, because Herod feared John and protected him, knowing that he was a righteous and holy man. When he heard John’s words, he was greatly perplexed; yet he listened to him gladly. On Herod’s birthday, her opportunity arose. Herod held a banquet for his nobles and military commanders and the leading men of Galilee. When the daughter of Herodias came and danced, she pleased Herod and his guests, and the king said to the girl,"
+        },
+        {
+          "speaker": "herod",
+          "chapter": 6,
+          "verses": "22",
+          "quoted": true,
+          "text": "Ask me for whatever you wish, and I will give it to you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "23",
+          "quoted": false,
+          "text": "And he swore to her,"
+        },
+        {
+          "speaker": "herod",
+          "chapter": 6,
+          "verses": "23",
+          "quoted": true,
+          "text": "Whatever you ask of me, I will give you, up to half my kingdom!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "24",
+          "quoted": false,
+          "text": "Then she went out and asked her mother,"
+        },
+        {
+          "speaker": "herodias_daughter",
+          "chapter": 6,
+          "verses": "24",
+          "quoted": true,
+          "text": "What should I request?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "24",
+          "quoted": false,
+          "text": "And her mother answered,"
+        },
+        {
+          "speaker": "herodias",
+          "chapter": 6,
+          "verses": "24",
+          "quoted": true,
+          "text": "The head of John the Baptist."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "25",
+          "quoted": false,
+          "text": "At once the girl hurried back to the king with her request:"
+        },
+        {
+          "speaker": "herodias_daughter",
+          "chapter": 6,
+          "verses": "25",
+          "quoted": true,
+          "text": "I want you to give me the head of John the Baptist on a platter immediately."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "26-29",
+          "quoted": false,
+          "text": "The king was consumed with sorrow, but because of his oaths and his guests, he did not want to refuse her. So without delay, the king commanded that John’s head be brought in. He sent an executioner, who went and beheaded him in the prison. The man brought John’s head on a platter and presented it to the girl, who gave it to her mother. When John’s disciples heard about this, they came and took his body and placed it in a tomb."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-feeding-the-five-thousand",
+      "passage": "Mark 6:30-44",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1629,
+        "narrator": 1223,
+        "disciples": 267,
+        "jesus": 139
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "30-31",
+          "quoted": false,
+          "text": "Meanwhile, the apostles gathered around Jesus and brought Him news of all they had done and taught. And He said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 6,
+          "verses": "31",
+          "quoted": true,
+          "text": "Come with Me privately to a solitary place, and let us rest for a while."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "31-35",
+          "quoted": false,
+          "text": "For many people were coming and going, and they did not even have time to eat. So they went away in a boat by themselves to a solitary place. But many people saw them leaving and recognized them. They ran together on foot from all the towns and arrived before them. When Jesus stepped ashore and saw a large crowd, He had compassion on them, because they were like sheep without a shepherd. And He began to teach them many things. By now the hour was already late. So the disciples came to Jesus and said,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 6,
+          "verses": "35-36",
+          "quoted": true,
+          "text": "This is a desolate place, and the hour is already late. Dismiss the crowd so they can go to the surrounding countryside and villages and buy themselves something to eat."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "37",
+          "quoted": false,
+          "text": "But Jesus told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 6,
+          "verses": "37",
+          "quoted": true,
+          "text": "You give them something to eat."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "37",
+          "quoted": false,
+          "text": "They asked Him,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 6,
+          "verses": "37",
+          "quoted": true,
+          "text": "Should we go out and spend two hundred denarii to give all of them bread to eat?"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 6,
+          "verses": "38",
+          "quoted": true,
+          "text": "Go and see how many loaves you have,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "38",
+          "quoted": false,
+          "text": "He told them. And after checking, they said,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 6,
+          "verses": "38",
+          "quoted": true,
+          "text": "Five—and two fish."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "39-44",
+          "quoted": false,
+          "text": "Then Jesus directed them to have the people sit in groups on the green grass. So they sat down in groups of hundreds and fifties. Taking the five loaves and the two fish and looking up to heaven, Jesus spoke a blessing and broke the loaves. Then He gave them to His disciples to set before the people. And He divided the two fish among them all. They all ate and were satisfied, and the disciples picked up twelve basketfuls of broken pieces of bread and fish. And there were five thousand men who had eaten the loaves."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-walking-on-the-water",
+      "passage": "Mark 6:45-56",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1281,
+        "narrator": 1241,
+        "jesus": 40
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "45-50",
+          "quoted": false,
+          "text": "Immediately Jesus made His disciples get into the boat and go on ahead of Him to Bethsaida, while He dismissed the crowd. After bidding them farewell, He went up on the mountain to pray. When evening came, the boat was in the middle of the sea, and Jesus was alone on land. He could see that the disciples were straining to row, because the wind was against them. About the fourth watch of the night, Jesus went out to them, walking on the sea. He intended to pass by them, but when they saw Him walking on the sea, they cried out, thinking He was a ghost— for they all saw Him and were terrified. But Jesus spoke up at once:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 6,
+          "verses": "50",
+          "quoted": true,
+          "text": "Take courage! It is I. Do not be afraid."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 6,
+          "verses": "51-56",
+          "quoted": false,
+          "text": "Then He climbed into the boat with them, and the wind died down. And the disciples were utterly astounded, for they had not understood about the loaves, but their hearts had been hardened. When they had crossed over, they landed at Gennesaret and moored the boat. As soon as they got out of the boat, the people recognized Jesus and ran through that whole region, carrying the sick on mats to wherever they heard He was. And wherever He went—villages and towns and countrysides—they laid the sick in the marketplaces and begged Him just to let them touch the fringe of His cloak. And all who touched Him were healed."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-what-defiles",
+      "passage": "Mark 7:1-23",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "scribes_and_pharisees"
+      ],
+      "characters": {
+        "total": 2353,
+        "narrator": 795,
+        "jesus": 1448,
+        "scribes_and_pharisees": 110
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "1-5",
+          "quoted": false,
+          "text": "Then the Pharisees and some of the scribes who had come from Jerusalem gathered around Jesus, and they saw some of His disciples eating with hands that were defiled—that is, unwashed. Now in holding to the tradition of the elders, the Pharisees and all the Jews do not eat until they wash their hands ceremonially. And on returning from the market, they do not eat unless they wash. And there are many other traditions for them to observe, including the washing of cups, pitchers, kettles, and couches for dining. So the Pharisees and scribes questioned Jesus:"
+        },
+        {
+          "speaker": "scribes_and_pharisees",
+          "chapter": 7,
+          "verses": "5",
+          "quoted": true,
+          "text": "Why do Your disciples not walk according to the tradition of the elders? Instead, they eat with defiled hands."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "6",
+          "quoted": false,
+          "text": "Jesus answered them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "6-8",
+          "quoted": true,
+          "text": "Isaiah prophesied correctly about you hypocrites, as it is written: ‘These people honor Me with their lips, but their hearts are far from Me. They worship Me in vain; they teach as doctrine the precepts of men.’ You have disregarded the commandment of God to keep the tradition of men."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "9",
+          "quoted": false,
+          "text": "He went on to say,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "9-13",
+          "quoted": true,
+          "text": "You neatly set aside the command of God to maintain your own tradition. For Moses said, ‘Honor your father and your mother’ and ‘Anyone who curses his father or mother must be put to death.’ But you say that if a man says to his father or mother, ‘Whatever you would have received from me is Corban’ (that is, a gift devoted to God), he is no longer permitted to do anything for his father or mother. Thus you nullify the word of God by the tradition you have handed down. And you do so in many such matters."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "14",
+          "quoted": false,
+          "text": "Once again Jesus called the crowd to Him and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "14-15",
+          "quoted": true,
+          "text": "All of you, listen to Me and understand: Nothing that enters a man from the outside can defile him; but the things that come out of a man, these are what defile him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "17",
+          "quoted": false,
+          "text": "After Jesus had left the crowd and gone into the house, His disciples inquired about the parable."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "18",
+          "quoted": true,
+          "text": "Are you still so dull?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "18",
+          "quoted": false,
+          "text": "He asked."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "18-19",
+          "quoted": true,
+          "text": "Do you not understand? Nothing that enters a man from the outside can defile him, because it does not enter his heart, but it goes into the stomach and then is eliminated."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "19-20",
+          "quoted": false,
+          "text": "(Thus all foods are clean.) He continued:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "20-23",
+          "quoted": true,
+          "text": "What comes out of a man, that is what defiles him. For from within the hearts of men come evil thoughts, sexual immorality, theft, murder, adultery, greed, wickedness, deceit, debauchery, envy, slander, arrogance, and foolishness. All these evils come from within, and these are what defile a man."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-syrophoenician-woman",
+      "passage": "Mark 7:24-30",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "syrophoenician_woman"
+      ],
+      "characters": {
+        "total": 757,
+        "narrator": 510,
+        "jesus": 181,
+        "syrophoenician_woman": 66
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "24-26",
+          "quoted": false,
+          "text": "Jesus left that place and went to the region of Tyre. Not wanting anyone to know He was there, He entered a house, but was unable to escape their notice. Instead, a woman whose little daughter had an unclean spirit soon heard about Jesus, and she came and fell at His feet. Now she was a Greek woman of Syrophoenician origin, and she kept asking Jesus to drive the demon out of her daughter."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "27",
+          "quoted": true,
+          "text": "First let the children have their fill,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "27",
+          "quoted": false,
+          "text": "He said."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "27",
+          "quoted": true,
+          "text": "For it is not right to take the children’s bread and toss it to the dogs."
+        },
+        {
+          "speaker": "syrophoenician_woman",
+          "chapter": 7,
+          "verses": "28",
+          "quoted": true,
+          "text": "Yes, Lord,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "28",
+          "quoted": false,
+          "text": "she replied,"
+        },
+        {
+          "speaker": "syrophoenician_woman",
+          "chapter": 7,
+          "verses": "28",
+          "quoted": true,
+          "text": "even the dogs under the table eat the children’s crumbs."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "29",
+          "quoted": false,
+          "text": "Then Jesus told her,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "29",
+          "quoted": true,
+          "text": "Because of this answer, you may go. The demon has left your daughter."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "30",
+          "quoted": false,
+          "text": "And she went home and found her child lying on the bed, and the demon was gone."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-deaf-and-mute-man",
+      "passage": "Mark 7:31-37",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "the_people"
+      ],
+      "characters": {
+        "total": 800,
+        "narrator": 714,
+        "jesus": 10,
+        "the_people": 76
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "31-34",
+          "quoted": false,
+          "text": "Then Jesus left the region of Tyre and went through Sidon to the Sea of Galilee and into the region of the Decapolis. Some people brought to Him a man who was deaf and hardly able to speak, and they begged Jesus to place His hand on him. So Jesus took him aside privately, away from the crowd, and put His fingers into the man’s ears. Then He spit and touched the man’s tongue. And looking up to heaven, He sighed deeply and said to him,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 7,
+          "verses": "34",
+          "quoted": true,
+          "text": "Ephphatha!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 7,
+          "verses": "34-37",
+          "quoted": false,
+          "text": "(which means, “Be opened!”). Immediately the man’s ears were opened and his tongue was released, and he began to speak plainly. Jesus ordered them not to tell anyone. But the more He ordered them, the more widely they proclaimed it. The people were utterly astonished and said,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 7,
+          "verses": "37",
+          "quoted": true,
+          "text": "He has done all things well! He makes even the deaf hear and the mute speak!"
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-feeding-the-four-thousand",
+      "passage": "Mark 8:1-10",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1113,
+        "narrator": 782,
+        "disciples": 91,
+        "jesus": 240
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "1",
+          "quoted": false,
+          "text": "In those days the crowd once again became very large, and they had nothing to eat. Jesus called the disciples to Him and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "2-3",
+          "quoted": true,
+          "text": "I have compassion for this crowd, because they have already been with Me three days and have nothing to eat. If I send them home hungry, they will faint along the way. For some of them have come a great distance."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "4",
+          "quoted": false,
+          "text": "His disciples replied,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 8,
+          "verses": "4",
+          "quoted": true,
+          "text": "Where in this desolate place could anyone find enough bread to feed all these people?"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "5",
+          "quoted": true,
+          "text": "How many loaves do you have?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "5",
+          "quoted": false,
+          "text": "Jesus asked."
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 8,
+          "verses": "5",
+          "quoted": true,
+          "text": "Seven,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "5-10",
+          "quoted": false,
+          "text": "they replied. And He instructed the crowd to sit down on the ground. Then He took the seven loaves, gave thanks and broke them, and gave them to His disciples to set before the people. And they distributed them to the crowd. They also had a few small fish, and Jesus blessed them and ordered that these be set before them as well. The people ate and were satisfied, and the disciples picked up seven basketfuls of broken pieces that were left over. And about four thousand men were present. And when Jesus had dismissed the crowd, He immediately got into the boat with His disciples and went to the district of Dalmanutha."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-leaven-of-the-pharisees",
+      "passage": "Mark 8:11-21",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1122,
+        "narrator": 506,
+        "disciples": 13,
+        "jesus": 603
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "11-12",
+          "quoted": false,
+          "text": "Then the Pharisees came and began to argue with Jesus, testing Him by demanding from Him a sign from heaven. Jesus sighed deeply in His spirit and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "12",
+          "quoted": true,
+          "text": "Why does this generation demand a sign? Truly I tell you, no sign will be given to this generation."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "13-14",
+          "quoted": false,
+          "text": "And He left them, got back into the boat, and crossed to the other side. Now the disciples had forgotten to take bread, except for one loaf they had with them in the boat."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "15",
+          "quoted": true,
+          "text": "Watch out!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "15",
+          "quoted": false,
+          "text": "He cautioned them."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "15",
+          "quoted": true,
+          "text": "Beware of the leaven of the Pharisees and of Herod."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "16-17",
+          "quoted": false,
+          "text": "So they began to discuss with one another the fact that they had no bread. Aware of their conversation, Jesus asked them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "17-19",
+          "quoted": true,
+          "text": "Why are you debating about having no bread? Do you still not see or understand? Do you have such hard hearts? ‘Having eyes, do you not see? And having ears, do you not hear?’ And do you not remember? When I broke the five loaves for the five thousand, how many basketfuls of broken pieces did you collect?"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 8,
+          "verses": "19",
+          "quoted": true,
+          "text": "Twelve,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "19",
+          "quoted": false,
+          "text": "they answered."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "20",
+          "quoted": true,
+          "text": "And when I broke the seven loaves for the four thousand, how many basketfuls of broken pieces did you collect?"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 8,
+          "verses": "20",
+          "quoted": true,
+          "text": "Seven,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "20-21",
+          "quoted": false,
+          "text": "they said. Then He asked them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "21",
+          "quoted": true,
+          "text": "Do you still not understand?"
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-blind-man-at-bethsaida",
+      "passage": "Mark 8:22-26",
+      "speakers": [
+        "narrator",
+        "blind_man",
+        "jesus"
+      ],
+      "characters": {
+        "total": 542,
+        "narrator": 427,
+        "blind_man": 62,
+        "jesus": 53
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "22-23",
+          "quoted": false,
+          "text": "When they arrived at Bethsaida, some people brought a blind man and begged Jesus to touch him. So He took the blind man by the hand and led him out of the village. Then He spit on the man’s eyes and placed His hands on him."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "23",
+          "quoted": true,
+          "text": "Can you see anything?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "23-24",
+          "quoted": false,
+          "text": "He asked. The man looked up and said,"
+        },
+        {
+          "speaker": "blind_man",
+          "chapter": 8,
+          "verses": "24",
+          "quoted": true,
+          "text": "I can see the people, but they look like trees walking around."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "25-26",
+          "quoted": false,
+          "text": "Once again Jesus placed His hands on the man’s eyes, and when he opened them his sight was restored, and he could see everything clearly. Jesus sent him home and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "26",
+          "quoted": true,
+          "text": "Do not go back into the village."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-peters-confession",
+      "passage": "Mark 8:27-33",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus",
+        "peter"
+      ],
+      "characters": {
+        "total": 817,
+        "narrator": 561,
+        "disciples": 84,
+        "jesus": 153,
+        "peter": 19
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "27",
+          "quoted": false,
+          "text": "Then Jesus and His disciples went on to the villages around Caesarea Philippi. On the way, He questioned His disciples:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "27",
+          "quoted": true,
+          "text": "Who do people say I am?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "28",
+          "quoted": false,
+          "text": "They replied,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 8,
+          "verses": "28",
+          "quoted": true,
+          "text": "Some say John the Baptist; others say Elijah; and still others, one of the prophets."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "29",
+          "quoted": true,
+          "text": "But what about you?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "29",
+          "quoted": false,
+          "text": "Jesus asked."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "29",
+          "quoted": true,
+          "text": "Who do you say I am?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "29",
+          "quoted": false,
+          "text": "Peter answered,"
+        },
+        {
+          "speaker": "peter",
+          "chapter": 8,
+          "verses": "29",
+          "quoted": true,
+          "text": "You are the Christ."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "30-33",
+          "quoted": false,
+          "text": "And Jesus warned them not to tell anyone about Him. Then He began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again. He spoke this message quite frankly, and Peter took Him aside and began to rebuke Him. But Jesus, turning and looking at His disciples, rebuked Peter and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "33",
+          "quoted": true,
+          "text": "Get behind Me, Satan! For you do not have in mind the things of God, but the things of men."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-take-up-your-cross",
+      "passage": "Mark 8:34-9:1",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 744,
+        "narrator": 102,
+        "jesus": 642
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 8,
+          "verses": "34",
+          "quoted": false,
+          "text": "Then Jesus called the crowd to Him along with His disciples, and He told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 8,
+          "verses": "34-38",
+          "quoted": true,
+          "text": "If anyone wants to come after Me, he must deny himself and take up his cross and follow Me. For whoever wants to save his life will lose it, but whoever loses his life for My sake and for the gospel will save it. What does it profit a man to gain the whole world, yet forfeit his soul? Or what can a man give in exchange for his soul? If anyone is ashamed of Me and My words in this adulterous and sinful generation, the Son of Man will also be ashamed of him when He comes in His Father’s glory with the holy angels."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then Jesus said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "1",
+          "quoted": true,
+          "text": "Truly I tell you, there are some standing here who will not taste death before they see the kingdom of God arrive with power."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-transfiguration",
+      "passage": "Mark 9:2-13",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus",
+        "peter",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 1276,
+        "narrator": 807,
+        "disciples": 51,
+        "jesus": 267,
+        "peter": 113,
+        "the_lord": 38
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "2-5",
+          "quoted": false,
+          "text": "After six days Jesus took with Him Peter, James, and John, and led them up a high mountain by themselves. There He was transfigured before them. His clothes became radiantly white, brighter than any launderer on earth could bleach them. And Elijah and Moses appeared before them, talking with Jesus. Peter said to Jesus,"
+        },
+        {
+          "speaker": "peter",
+          "chapter": 9,
+          "verses": "5",
+          "quoted": true,
+          "text": "Rabbi, it is good for us to be here. Let us put up three shelters—one for You, one for Moses, and one for Elijah."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "6-7",
+          "quoted": false,
+          "text": "For they were all so terrified that Peter did not know what else to say. Then a cloud appeared and enveloped them, and a voice came from the cloud:"
+        },
+        {
+          "speaker": "the_lord",
+          "chapter": 9,
+          "verses": "7",
+          "quoted": true,
+          "text": "This is My beloved Son. Listen to Him!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "8-11",
+          "quoted": false,
+          "text": "Suddenly, when they looked around, they saw no one with them except Jesus. As they were coming down the mountain, Jesus admonished them not to tell anyone what they had seen until the Son of Man had risen from the dead. So they kept this matter to themselves, discussing what it meant to rise from the dead. And they asked Jesus,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 9,
+          "verses": "11",
+          "quoted": true,
+          "text": "Why do the scribes say that Elijah must come first?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "12",
+          "quoted": false,
+          "text": "He replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "12-13",
+          "quoted": true,
+          "text": "Elijah does indeed come first, and he restores all things. Why then is it written that the Son of Man must suffer many things and be rejected? But I tell you that Elijah has indeed come, and they have done to him whatever they wished, just as it is written about him."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-boy-with-a-demon",
+      "passage": "Mark 9:14-29",
+      "speakers": [
+        "narrator",
+        "boys_father",
+        "disciples",
+        "jesus",
+        "man_in_the_crowd",
+        "the_people"
+      ],
+      "characters": {
+        "total": 1672,
+        "narrator": 855,
+        "boys_father": 181,
+        "disciples": 29,
+        "jesus": 352,
+        "man_in_the_crowd": 244,
+        "the_people": 11
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "14-15",
+          "quoted": false,
+          "text": "When they returned to the other disciples, they saw a large crowd around them, and scribes arguing with them. As soon as all the people saw Jesus, they were filled with awe and ran to greet Him."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "16",
+          "quoted": true,
+          "text": "What are you disputing with them?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "16-17",
+          "quoted": false,
+          "text": "He asked. Someone in the crowd replied,"
+        },
+        {
+          "speaker": "man_in_the_crowd",
+          "chapter": 9,
+          "verses": "17-18",
+          "quoted": true,
+          "text": "Teacher, I brought You my son, who has a spirit that makes him mute. Whenever it seizes him, it throws him to the ground. He foams at the mouth, gnashes his teeth, and becomes rigid. I asked Your disciples to drive it out, but they were unable."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "19",
+          "quoted": true,
+          "text": "O unbelieving generation!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "19",
+          "quoted": false,
+          "text": "Jesus replied."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "19",
+          "quoted": true,
+          "text": "How long must I remain with you? How long must I put up with you? Bring the boy to Me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "20-21",
+          "quoted": false,
+          "text": "So they brought him, and seeing Jesus, the spirit immediately threw the boy into a convulsion. He fell to the ground and rolled around, foaming at the mouth. Jesus asked the boy’s father,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "21",
+          "quoted": true,
+          "text": "How long has this been with him?"
+        },
+        {
+          "speaker": "boys_father",
+          "chapter": 9,
+          "verses": "21",
+          "quoted": true,
+          "text": "From childhood,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "21",
+          "quoted": false,
+          "text": "he said."
+        },
+        {
+          "speaker": "boys_father",
+          "chapter": 9,
+          "verses": "22",
+          "quoted": true,
+          "text": "It often throws him into the fire or into the water, trying to kill him. But if You can do anything, have compassion on us and help us."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "23",
+          "quoted": true,
+          "text": "If You can?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "23",
+          "quoted": false,
+          "text": "echoed Jesus."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "23",
+          "quoted": true,
+          "text": "All things are possible to him who believes!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "24",
+          "quoted": false,
+          "text": "Immediately the boy’s father cried out,"
+        },
+        {
+          "speaker": "boys_father",
+          "chapter": 9,
+          "verses": "24",
+          "quoted": true,
+          "text": "I do believe; help my unbelief!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "25",
+          "quoted": false,
+          "text": "When Jesus saw that a crowd had come running, He rebuked the unclean spirit."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "25",
+          "quoted": true,
+          "text": "You deaf and mute spirit,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "25",
+          "quoted": false,
+          "text": "He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "25",
+          "quoted": true,
+          "text": "I command you to come out and never enter him again."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "26",
+          "quoted": false,
+          "text": "After shrieking and convulsing him violently, the spirit came out. The boy became like a corpse, so that many said,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 9,
+          "verses": "26",
+          "quoted": true,
+          "text": "He is dead."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "27-28",
+          "quoted": false,
+          "text": "But Jesus took him by the hand and helped him to his feet, and he stood up. After Jesus had gone into the house, His disciples asked Him privately,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 9,
+          "verses": "28",
+          "quoted": true,
+          "text": "Why couldn’t we drive it out?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "29",
+          "quoted": false,
+          "text": "Jesus answered,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "29",
+          "quoted": true,
+          "text": "This kind cannot come out, except by prayer."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-who-is-the-greatest",
+      "passage": "Mark 9:30-37",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 900,
+        "narrator": 535,
+        "jesus": 365
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "30-31",
+          "quoted": false,
+          "text": "Going on from there, they passed through Galilee. But Jesus did not want anyone to know, because He was teaching His disciples. He told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "31",
+          "quoted": true,
+          "text": "The Son of Man will be delivered into the hands of men. They will kill Him, and after three days He will rise."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "32-33",
+          "quoted": false,
+          "text": "But they did not understand this statement, and they were afraid to ask Him about it. Then they came to Capernaum. While Jesus was in the house, He asked them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "33",
+          "quoted": true,
+          "text": "What were you discussing on the way?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "34-35",
+          "quoted": false,
+          "text": "But they were silent, for on the way they had been arguing about which of them was the greatest. Sitting down, Jesus called the Twelve and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "35",
+          "quoted": true,
+          "text": "If anyone wants to be first, he must be the last of all and the servant of all."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "36",
+          "quoted": false,
+          "text": "Then He had a little child stand among them. Taking the child in His arms, He said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "37",
+          "quoted": true,
+          "text": "Whoever welcomes one of these little children in My name welcomes Me, and whoever welcomes Me welcomes not only Me, but the One who sent Me."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-temptations-to-sin",
+      "passage": "Mark 9:38-50",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "john"
+      ],
+      "characters": {
+        "total": 1297,
+        "narrator": 31,
+        "jesus": 1145,
+        "john": 121
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "38",
+          "quoted": false,
+          "text": "John said to Him,"
+        },
+        {
+          "speaker": "john",
+          "chapter": 9,
+          "verses": "38",
+          "quoted": true,
+          "text": "Teacher, we saw someone else driving out demons in Your name, and we tried to stop him, because he does not accompany us."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "39",
+          "quoted": true,
+          "text": "Do not stop him,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 9,
+          "verses": "39",
+          "quoted": false,
+          "text": "Jesus replied."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 9,
+          "verses": "39-50",
+          "quoted": true,
+          "text": "For no one who performs a miracle in My name can turn around and speak evil of Me. For whoever is not against us is for us. Indeed, if anyone gives you even a cup of water because you bear the name of Christ, truly I tell you, he will never lose his reward. But if anyone causes one of these little ones who believe in Me to stumble, it would be better for him to have a large millstone hung around his neck and to be thrown into the sea. If your hand causes you to sin, cut it off. It is better for you to enter life crippled than to have two hands and go into hell, into the unquenchable fire. If your foot causes you to sin, cut it off. It is better for you to enter life lame than to have two feet and be thrown into hell. And if your eye causes you to sin, pluck it out. It is better for you to enter the kingdom of God with one eye than to have two eyes and be thrown into hell, where ‘their worm never dies, and the fire is never quenched.’ For everyone will be salted with fire. Salt is good, but if the salt loses its saltiness, with what will you season it? Have salt among yourselves, and be at peace with one another."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-teaching-on-divorce",
+      "passage": "Mark 10:1-12",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "pharisees"
+      ],
+      "characters": {
+        "total": 1025,
+        "narrator": 340,
+        "jesus": 559,
+        "pharisees": 126
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Then Jesus left that place and went into the region of Judea, beyond the Jordan. Again the crowds came to Him and He taught them, as was His custom. Some Pharisees came to test Him."
+        },
+        {
+          "speaker": "pharisees",
+          "chapter": 10,
+          "verses": "2",
+          "quoted": true,
+          "text": "Is it lawful for a man to divorce his wife?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "2",
+          "quoted": false,
+          "text": "they inquired."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "3",
+          "quoted": true,
+          "text": "What did Moses command you?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "3-4",
+          "quoted": false,
+          "text": "He replied. They answered,"
+        },
+        {
+          "speaker": "pharisees",
+          "chapter": 10,
+          "verses": "4",
+          "quoted": true,
+          "text": "Moses permitted a man to write his wife a certificate of divorce and send her away."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "5",
+          "quoted": false,
+          "text": "But Jesus told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "5-9",
+          "quoted": true,
+          "text": "Moses wrote this commandment for you because of your hardness of heart. However, from the beginning of creation, ‘God made them male and female.’ ‘For this reason a man will leave his father and mother and be united to his wife, and the two will become one flesh.’ So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "When they were back inside the house, the disciples asked Jesus about this matter. So He told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "11-12",
+          "quoted": true,
+          "text": "Whoever divorces his wife and marries another woman commits adultery against her. And if a woman divorces her husband and marries another man, she commits adultery."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-little-children",
+      "passage": "Mark 10:13-16",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 491,
+        "narrator": 277,
+        "jesus": 214
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "13-14",
+          "quoted": false,
+          "text": "Now people were bringing the little children to Jesus for Him to place His hands on them, and the disciples rebuked those who brought them. But when Jesus saw this, He was indignant and told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "14-15",
+          "quoted": true,
+          "text": "Let the little children come to Me, and do not hinder them! For the kingdom of God belongs to such as these. Truly I tell you, anyone who does not receive the kingdom of God like a little child will never enter it."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "16",
+          "quoted": false,
+          "text": "And He took the children in His arms, placed His hands on them, and blessed them."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-rich-young-man",
+      "passage": "Mark 10:17-31",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus",
+        "peter",
+        "rich_ruler"
+      ],
+      "characters": {
+        "total": 1697,
+        "narrator": 488,
+        "disciples": 22,
+        "jesus": 1044,
+        "peter": 47,
+        "rich_ruler": 96
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "17",
+          "quoted": false,
+          "text": "As Jesus started on His way, a man ran up and knelt before Him."
+        },
+        {
+          "speaker": "rich_ruler",
+          "chapter": 10,
+          "verses": "17",
+          "quoted": true,
+          "text": "Good Teacher,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "17",
+          "quoted": false,
+          "text": "he asked,"
+        },
+        {
+          "speaker": "rich_ruler",
+          "chapter": 10,
+          "verses": "17",
+          "quoted": true,
+          "text": "what must I do to inherit eternal life?"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "18",
+          "quoted": true,
+          "text": "Why do you call Me good?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "18",
+          "quoted": false,
+          "text": "Jesus replied."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "18-19",
+          "quoted": true,
+          "text": "No one is good except God alone. You know the commandments: ‘Do not murder, do not commit adultery, do not steal, do not bear false witness, do not cheat others, honor your father and mother.’"
+        },
+        {
+          "speaker": "rich_ruler",
+          "chapter": 10,
+          "verses": "20",
+          "quoted": true,
+          "text": "Teacher,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "20",
+          "quoted": false,
+          "text": "he replied,"
+        },
+        {
+          "speaker": "rich_ruler",
+          "chapter": 10,
+          "verses": "20",
+          "quoted": true,
+          "text": "all these I have kept from my youth."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "21",
+          "quoted": false,
+          "text": "Jesus looked at him, loved him, and said to him,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "21",
+          "quoted": true,
+          "text": "There is one thing you lack: Go, sell everything you own and give to the poor, and you will have treasure in heaven. Then come, follow Me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "22-23",
+          "quoted": false,
+          "text": "But the man was saddened by these words and went away in sorrow, because he had great wealth. Then Jesus looked around and said to His disciples,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "23",
+          "quoted": true,
+          "text": "How hard it is for the rich to enter the kingdom of God!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "24",
+          "quoted": false,
+          "text": "And the disciples were amazed at His words. But Jesus said to them again,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "24-25",
+          "quoted": true,
+          "text": "Children, how hard it is to enter the kingdom of God! It is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "26",
+          "quoted": false,
+          "text": "They were even more astonished and said to one another,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 10,
+          "verses": "26",
+          "quoted": true,
+          "text": "Who then can be saved?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "27",
+          "quoted": false,
+          "text": "Jesus looked at them and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "27",
+          "quoted": true,
+          "text": "With man this is impossible, but not with God. For all things are possible with God."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "28",
+          "quoted": false,
+          "text": "Peter began to say to Him,"
+        },
+        {
+          "speaker": "peter",
+          "chapter": 10,
+          "verses": "28",
+          "quoted": true,
+          "text": "Look, we have left everything and followed You."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "29",
+          "quoted": true,
+          "text": "Truly I tell you,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "29",
+          "quoted": false,
+          "text": "Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "29-31",
+          "quoted": true,
+          "text": "no one who has left home or brothers or sisters or mother or father or children or fields for My sake and for the gospel will fail to receive a hundredfold in the present age—houses and brothers and sisters and mothers and children and fields, along with persecutions—and in the age to come, eternal life. But many who are first will be last, and the last will be first."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-request-of-james-and-john",
+      "passage": "Mark 10:32-45",
+      "speakers": [
+        "narrator",
+        "james_and_john",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1678,
+        "narrator": 486,
+        "james_and_john": 146,
+        "jesus": 1046
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "32",
+          "quoted": false,
+          "text": "As they were going up the road to Jerusalem, Jesus was walking ahead of them. The disciples were amazed, but those who followed were afraid. Again Jesus took the Twelve aside and began to tell them what was going to happen to Him:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "33-34",
+          "quoted": true,
+          "text": "Look, we are going up to Jerusalem, and the Son of Man will be delivered over to the chief priests and scribes. They will condemn Him to death and will deliver Him over to the Gentiles, who will mock Him and spit on Him and flog Him and kill Him. And after three days He will rise again."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "35",
+          "quoted": false,
+          "text": "Then James and John, the sons of Zebedee, came to Jesus and declared,"
+        },
+        {
+          "speaker": "james_and_john",
+          "chapter": 10,
+          "verses": "35",
+          "quoted": true,
+          "text": "Teacher, we want You to do for us whatever we ask."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "36",
+          "quoted": true,
+          "text": "What do you want Me to do for you?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "36-37",
+          "quoted": false,
+          "text": "He inquired. They answered,"
+        },
+        {
+          "speaker": "james_and_john",
+          "chapter": 10,
+          "verses": "37",
+          "quoted": true,
+          "text": "Grant that one of us may sit at Your right hand and the other at Your left in Your glory."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "38",
+          "quoted": true,
+          "text": "You do not know what you are asking,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "38",
+          "quoted": false,
+          "text": "Jesus replied."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "38",
+          "quoted": true,
+          "text": "Can you drink the cup I will drink, or be baptized with the baptism I will undergo?"
+        },
+        {
+          "speaker": "james_and_john",
+          "chapter": 10,
+          "verses": "39",
+          "quoted": true,
+          "text": "We can,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "39",
+          "quoted": false,
+          "text": "the brothers answered."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "39",
+          "quoted": true,
+          "text": "You will drink the cup that I drink,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "39",
+          "quoted": false,
+          "text": "Jesus said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "39-40",
+          "quoted": true,
+          "text": "and you will be baptized with the baptism that I undergo. But to sit at My right or left is not Mine to grant. These seats belong to those for whom they have been prepared."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "41-42",
+          "quoted": false,
+          "text": "When the ten heard about this, they became indignant with James and John. So Jesus called them together and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "42-45",
+          "quoted": true,
+          "text": "You know that those regarded as rulers of the Gentiles lord it over them, and their superiors exercise authority over them. But it shall not be this way among you. Instead, whoever wants to become great among you must be your servant, and whoever wants to be first must be the slave of all. For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-blind-bartimaeus",
+      "passage": "Mark 10:46-52",
+      "speakers": [
+        "narrator",
+        "blind_man",
+        "jesus",
+        "the_people"
+      ],
+      "characters": {
+        "total": 768,
+        "narrator": 559,
+        "blind_man": 94,
+        "jesus": 72,
+        "the_people": 43
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "46-47",
+          "quoted": false,
+          "text": "Next, they came to Jericho. And as Jesus and His disciples were leaving Jericho with a large crowd, a blind beggar named Bartimaeus, the son of Timaeus, was sitting beside the road. When he heard that it was Jesus of Nazareth, he began to cry out,"
+        },
+        {
+          "speaker": "blind_man",
+          "chapter": 10,
+          "verses": "47",
+          "quoted": true,
+          "text": "Jesus, Son of David, have mercy on me!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "48",
+          "quoted": false,
+          "text": "Many people admonished him to be silent, but he cried out all the louder,"
+        },
+        {
+          "speaker": "blind_man",
+          "chapter": 10,
+          "verses": "48",
+          "quoted": true,
+          "text": "Son of David, have mercy on me!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "49",
+          "quoted": false,
+          "text": "Jesus stopped and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "49",
+          "quoted": true,
+          "text": "Call him."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "49",
+          "quoted": false,
+          "text": "So they called the blind man."
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 10,
+          "verses": "49",
+          "quoted": true,
+          "text": "Take courage!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "49",
+          "quoted": false,
+          "text": "they said."
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 10,
+          "verses": "49",
+          "quoted": true,
+          "text": "Get up! He is calling for you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "50",
+          "quoted": false,
+          "text": "Throwing off his cloak, Bartimaeus jumped up and came to Jesus."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "51",
+          "quoted": true,
+          "text": "What do you want Me to do for you?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "51",
+          "quoted": false,
+          "text": "Jesus asked."
+        },
+        {
+          "speaker": "blind_man",
+          "chapter": 10,
+          "verses": "51",
+          "quoted": true,
+          "text": "Rabboni,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "51",
+          "quoted": false,
+          "text": "said the blind man,"
+        },
+        {
+          "speaker": "blind_man",
+          "chapter": 10,
+          "verses": "51",
+          "quoted": true,
+          "text": "let me see again."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "52",
+          "quoted": true,
+          "text": "Go,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "52",
+          "quoted": false,
+          "text": "said Jesus,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 10,
+          "verses": "52",
+          "quoted": true,
+          "text": "your faith has healed you."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 10,
+          "verses": "52",
+          "quoted": false,
+          "text": "And immediately he received his sight and followed Jesus along the road."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-triumphal-entry",
+      "passage": "Mark 11:1-11",
+      "speakers": [
+        "narrator",
+        "bystanders",
+        "jesus",
+        "the_people"
+      ],
+      "characters": {
+        "total": 1187,
+        "narrator": 776,
+        "bystanders": 29,
+        "jesus": 253,
+        "the_people": 129
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "As they approached Jerusalem and came to Bethphage and Bethany at the Mount of Olives, Jesus sent out two of His disciples and said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "2-3",
+          "quoted": true,
+          "text": "Go into the village ahead of you, and as soon as you enter it, you will find a colt tied there, on which no one has ever sat. Untie it and bring it here. If anyone asks, ‘Why are you doing this?’ tell him, ‘The Lord needs it and will return it shortly.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "4-5",
+          "quoted": false,
+          "text": "So they went and found the colt outside in the street, tied at a doorway. They untied it, and some who were standing there asked,"
+        },
+        {
+          "speaker": "bystanders",
+          "chapter": 11,
+          "verses": "5",
+          "quoted": true,
+          "text": "Why are you untying the colt?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "6-9",
+          "quoted": false,
+          "text": "The disciples answered as Jesus had instructed them, and the people gave them permission. Then they led the colt to Jesus and threw their cloaks over it, and He sat on it. Many in the crowd spread their cloaks on the road, while others spread branches they had cut from the fields. The ones who went ahead and those who followed were shouting:"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 11,
+          "verses": "9",
+          "quoted": true,
+          "text": "Hosanna!"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 11,
+          "verses": "9",
+          "quoted": true,
+          "text": "Blessed is He who comes in the name of the Lord!"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 11,
+          "verses": "10",
+          "quoted": true,
+          "text": "Blessed is the coming kingdom of our father David!"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 11,
+          "verses": "10",
+          "quoted": true,
+          "text": "Hosanna in the highest!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "11",
+          "quoted": false,
+          "text": "Then Jesus entered Jerusalem and went into the temple courts. He looked around at everything, but since it was already late, He went out to Bethany with the Twelve."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-fig-tree-and-the-temple",
+      "passage": "Mark 11:12-26",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "peter"
+      ],
+      "characters": {
+        "total": 1697,
+        "narrator": 1025,
+        "jesus": 622,
+        "peter": 50
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "12-14",
+          "quoted": false,
+          "text": "The next day, when they had left Bethany, Jesus was hungry. Seeing in the distance a fig tree in leaf, He went to see if there was any fruit on it. But when He reached it, He found nothing on it except leaves, since it was not the season for figs. Then He said to the tree,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "14",
+          "quoted": true,
+          "text": "May no one ever eat of your fruit again."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "14-17",
+          "quoted": false,
+          "text": "And His disciples heard this statement. When they arrived in Jerusalem, Jesus entered the temple courts and began to drive out those who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves. And He would not allow anyone to carry merchandise through the temple courts. Then Jesus began to teach them, and He declared,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "17",
+          "quoted": true,
+          "text": "Is it not written: ‘My house will be called a house of prayer for all the nations’? But you have made it ‘a den of robbers.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "18-21",
+          "quoted": false,
+          "text": "When the chief priests and scribes heard this, they looked for a way to kill Him. For they were afraid of Him, because the whole crowd was astonished at His teaching. And when evening came, Jesus and His disciples went out of the city. As they were walking back in the morning, they saw the fig tree withered from its roots. Peter remembered it and said,"
+        },
+        {
+          "speaker": "peter",
+          "chapter": 11,
+          "verses": "21",
+          "quoted": true,
+          "text": "Look, Rabbi! The fig tree You cursed has withered."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "22",
+          "quoted": true,
+          "text": "Have faith in God,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "22",
+          "quoted": false,
+          "text": "Jesus said to them."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "23-25",
+          "quoted": true,
+          "text": "Truly I tell you that if anyone says to this mountain, ‘Be lifted up and thrown into the sea,’ and has no doubt in his heart but believes that it will happen, it will be done for him. Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours. And when you stand to pray, if you hold anything against another, forgive it, so that your Father in heaven will forgive your trespasses as well."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-by-what-authority",
+      "passage": "Mark 11:27-33",
+      "speakers": [
+        "narrator",
+        "chief_priests_and_scribes",
+        "jesus"
+      ],
+      "characters": {
+        "total": 767,
+        "narrator": 330,
+        "chief_priests_and_scribes": 205,
+        "jesus": 232
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "27",
+          "quoted": false,
+          "text": "After their return to Jerusalem, Jesus was walking in the temple courts, and the chief priests, scribes, and elders came up to Him."
+        },
+        {
+          "speaker": "chief_priests_and_scribes",
+          "chapter": 11,
+          "verses": "28",
+          "quoted": true,
+          "text": "By what authority are You doing these things?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "28",
+          "quoted": false,
+          "text": "they asked."
+        },
+        {
+          "speaker": "chief_priests_and_scribes",
+          "chapter": 11,
+          "verses": "28",
+          "quoted": true,
+          "text": "And who gave You the authority to do them?"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "29",
+          "quoted": true,
+          "text": "I will ask you one question,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "29",
+          "quoted": false,
+          "text": "Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "29-30",
+          "quoted": true,
+          "text": "and if you answer Me, I will tell you by what authority I am doing these things. John’s baptism—was it from heaven or from men? Answer Me!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "31",
+          "quoted": false,
+          "text": "They deliberated among themselves what they should answer:"
+        },
+        {
+          "speaker": "chief_priests_and_scribes",
+          "chapter": 11,
+          "verses": "31-32",
+          "quoted": true,
+          "text": "If we say, ‘From heaven,’ He will ask, ‘Why then did you not believe him?’ But if we say, ‘From men’..."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "32-33",
+          "quoted": false,
+          "text": "they were afraid of the people, for they all held that John truly was a prophet. So they answered,"
+        },
+        {
+          "speaker": "chief_priests_and_scribes",
+          "chapter": 11,
+          "verses": "33",
+          "quoted": true,
+          "text": "We do not know."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 11,
+          "verses": "33",
+          "quoted": false,
+          "text": "And Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 11,
+          "verses": "33",
+          "quoted": true,
+          "text": "Neither will I tell you by what authority I am doing these things."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-parable-of-the-tenants",
+      "passage": "Mark 12:1-12",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1280,
+        "narrator": 202,
+        "jesus": 1078
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "1",
+          "quoted": false,
+          "text": "Then Jesus began to speak to them in parables:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "1-11",
+          "quoted": true,
+          "text": "A man planted a vineyard. He put a wall around it, dug a wine vat, and built a watchtower. Then he rented it out to some tenants and went away on a journey. At harvest time, he sent a servant to the tenants to collect his share of the fruit of the vineyard. But they seized the servant, beat him, and sent him away empty-handed. Then he sent them another servant, and they struck him over the head and treated him shamefully. He sent still another, and this one they killed. He sent many others; some they beat and others they killed. Finally, having one beloved son, he sent him to them. ‘They will respect my son,’ he said. But the tenants said to one another, ‘This is the heir. Come, let us kill him, and the inheritance will be ours.’ So they seized the son, killed him, and threw him out of the vineyard. What then will the owner of the vineyard do? He will come and kill those tenants and give the vineyard to others. Have you never read this Scripture: ‘The stone the builders rejected has become the cornerstone. This is from the Lord, and it is marvelous in our eyes’?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "12",
+          "quoted": false,
+          "text": "At this, the leaders sought to arrest Jesus, for they knew that He had spoken this parable against them. But fearing the crowd, they left Him and went away."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-paying-taxes-to-caesar",
+      "passage": "Mark 12:13-17",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "pharisees_and_herodians"
+      ],
+      "characters": {
+        "total": 617,
+        "narrator": 237,
+        "jesus": 156,
+        "pharisees_and_herodians": 224
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "13",
+          "quoted": false,
+          "text": "Later, they sent some of the Pharisees and Herodians to catch Jesus in His words."
+        },
+        {
+          "speaker": "pharisees_and_herodians",
+          "chapter": 12,
+          "verses": "14",
+          "quoted": true,
+          "text": "Teacher,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "14",
+          "quoted": false,
+          "text": "they said,"
+        },
+        {
+          "speaker": "pharisees_and_herodians",
+          "chapter": 12,
+          "verses": "14",
+          "quoted": true,
+          "text": "we know that You are honest and seek favor from no one. Indeed, You are impartial and teach the way of God in accordance with the truth. Is it lawful to pay taxes to Caesar or not? Should we pay them or not?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "15",
+          "quoted": false,
+          "text": "But Jesus saw through their hypocrisy and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "15",
+          "quoted": true,
+          "text": "Why are you testing Me? Bring Me a denarius to inspect."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "16",
+          "quoted": false,
+          "text": "So they brought it, and He asked them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "16",
+          "quoted": true,
+          "text": "Whose image is this? And whose inscription?"
+        },
+        {
+          "speaker": "pharisees_and_herodians",
+          "chapter": 12,
+          "verses": "16",
+          "quoted": true,
+          "text": "Caesar’s,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "16-17",
+          "quoted": false,
+          "text": "they answered. Then Jesus told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "17",
+          "quoted": true,
+          "text": "Give to Caesar what is Caesar’s, and to God what is God’s."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "17",
+          "quoted": false,
+          "text": "And they marveled at Him."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-resurrection-question",
+      "passage": "Mark 12:18-27",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "sadducees"
+      ],
+      "characters": {
+        "total": 1081,
+        "narrator": 106,
+        "jesus": 453,
+        "sadducees": 522
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "18",
+          "quoted": false,
+          "text": "Then the Sadducees, who say there is no resurrection, came to Jesus and questioned Him:"
+        },
+        {
+          "speaker": "sadducees",
+          "chapter": 12,
+          "verses": "19-23",
+          "quoted": true,
+          "text": "Teacher, Moses wrote for us that if a man’s brother dies and leaves a wife but no children, the man is to marry his brother’s widow and raise up offspring for him. Now there were seven brothers. The first one married and died, leaving no children. Then the second one married the widow, but he also died and left no children. And the third did likewise. In this way, none of the seven left any children. And last of all, the woman died. In the resurrection, then, whose wife will she be? For all seven were married to her."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "24",
+          "quoted": false,
+          "text": "Jesus said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "24-27",
+          "quoted": true,
+          "text": "Aren’t you mistaken, because you do not know the Scriptures or the power of God? When the dead rise, they will neither marry nor be given in marriage. Instead, they will be like the angels in heaven. But concerning the dead rising, have you not read about the burning bush in the Book of Moses, how God told him, ‘I am the God of Abraham, the God of Isaac, and the God of Jacob’? He is not the God of the dead, but of the living. You are badly mistaken!"
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-greatest-commandment",
+      "passage": "Mark 12:28-34",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "scribe"
+      ],
+      "characters": {
+        "total": 918,
+        "narrator": 250,
+        "jesus": 335,
+        "scribe": 333
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "28",
+          "quoted": false,
+          "text": "Now one of the scribes had come up and heard their debate. Noticing how well Jesus had answered them, he asked Him,"
+        },
+        {
+          "speaker": "scribe",
+          "chapter": 12,
+          "verses": "28",
+          "quoted": true,
+          "text": "Which commandment is the most important of all?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "29",
+          "quoted": false,
+          "text": "Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "29-31",
+          "quoted": true,
+          "text": "This is the most important: ‘Hear, O Israel, the Lord our God, the Lord is One. Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.’ The second is this: ‘Love your neighbor as yourself.’ No other commandment is greater than these."
+        },
+        {
+          "speaker": "scribe",
+          "chapter": 12,
+          "verses": "32",
+          "quoted": true,
+          "text": "Right, Teacher,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "32",
+          "quoted": false,
+          "text": "the scribe replied."
+        },
+        {
+          "speaker": "scribe",
+          "chapter": 12,
+          "verses": "32-33",
+          "quoted": true,
+          "text": "You have stated correctly that God is One and there is no other but Him, and to love Him with all your heart and with all your understanding and with all your strength, and to love your neighbor as yourself. This is more important than all burnt offerings and sacrifices."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "34",
+          "quoted": false,
+          "text": "When Jesus saw that the man had answered wisely, He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "34",
+          "quoted": true,
+          "text": "You are not far from the kingdom of God."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "34",
+          "quoted": false,
+          "text": "And no one dared to question Him any further."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-davids-son",
+      "passage": "Mark 12:35-40",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 716,
+        "narrator": 138,
+        "jesus": 578
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "35",
+          "quoted": false,
+          "text": "While Jesus was teaching in the temple courts, He asked,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "35-37",
+          "quoted": true,
+          "text": "How can the scribes say that the Christ is the Son of David? Speaking by the Holy Spirit, David himself declared: ‘The Lord said to my Lord, “Sit at My right hand until I put Your enemies under Your feet.”’ David himself calls Him ‘Lord.’ So how can He be David’s son?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "37-38",
+          "quoted": false,
+          "text": "And the large crowd listened to Him with delight. In His teaching Jesus also said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "38-40",
+          "quoted": true,
+          "text": "Watch out for the scribes. They like to walk around in long robes, to receive greetings in the marketplaces, and to have the chief seats in the synagogues and the places of honor at banquets. They defraud widows of their houses, and for a show make lengthy prayers. These men will receive greater condemnation."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-widows-offering",
+      "passage": "Mark 12:41-44",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 478,
+        "narrator": 284,
+        "jesus": 194
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 12,
+          "verses": "41-43",
+          "quoted": false,
+          "text": "As Jesus was sitting opposite the treasury, He watched the crowd putting money into it. And many rich people put in large amounts. Then one poor widow came and put in two small copper coins, which amounted to a small fraction of a denarius. Jesus called His disciples to Him and said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 12,
+          "verses": "43-44",
+          "quoted": true,
+          "text": "Truly I tell you, this poor widow has put more than all the others into the treasury. For they all contributed out of their surplus, but she out of her poverty has put in all she had to live on."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-olivet-discourse",
+      "passage": "Mark 13:1-37",
+      "speakers": [
+        "narrator",
+        "a_disciple",
+        "disciples",
+        "jesus"
+      ],
+      "characters": {
+        "total": 3886,
+        "narrator": 227,
+        "a_disciple": 54,
+        "disciples": 102,
+        "jesus": 3503
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 13,
+          "verses": "1",
+          "quoted": false,
+          "text": "As Jesus was leaving the temple, one of His disciples said to Him,"
+        },
+        {
+          "speaker": "a_disciple",
+          "chapter": 13,
+          "verses": "1",
+          "quoted": true,
+          "text": "Teacher, look at the magnificent stones and buildings!"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 13,
+          "verses": "2",
+          "quoted": true,
+          "text": "Do you see all these great buildings?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 13,
+          "verses": "2",
+          "quoted": false,
+          "text": "Jesus replied."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 13,
+          "verses": "2",
+          "quoted": true,
+          "text": "Not one stone here will be left on another; every one will be thrown down."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 13,
+          "verses": "3",
+          "quoted": false,
+          "text": "While Jesus was sitting on the Mount of Olives opposite the temple, Peter, James, John, and Andrew asked Him privately,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 13,
+          "verses": "4",
+          "quoted": true,
+          "text": "Tell us, when will these things happen? And what will be the sign that they are about to be fulfilled?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 13,
+          "verses": "5",
+          "quoted": false,
+          "text": "Jesus began by telling them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 13,
+          "verses": "5-37",
+          "quoted": true,
+          "text": "See to it that no one deceives you. Many will come in My name, claiming, ‘I am He,’ and will deceive many. When you hear of wars and rumors of wars, do not be alarmed. These things must happen, but the end is still to come. Nation will rise against nation, and kingdom against kingdom. There will be earthquakes in various places, as well as famines. These are the beginning of birth pains. So be on your guard. You will be delivered over to the councils and beaten in the synagogues. On My account you will stand before governors and kings as witnesses to them. And the gospel must first be proclaimed to all the nations. But when they arrest you and hand you over, do not worry beforehand what to say. Instead, speak whatever you are given at that time, for it will not be you speaking, but the Holy Spirit. Brother will betray brother to death, and a father his child. Children will rise against their parents and have them put to death. You will be hated by everyone because of My name, but the one who perseveres to the end will be saved. So when you see the abomination of desolation standing where it should not be (let the reader understand), then let those who are in Judea flee to the mountains. Let no one on the housetop go back inside to retrieve anything from his house. And let no one in the field return for his cloak. How miserable those days will be for pregnant and nursing mothers! Pray that this will not occur in the winter. For those will be days of tribulation unseen from the beginning of God’s creation until now, and never to be seen again. If the Lord had not cut short those days, nobody would be saved. But for the sake of the elect, whom He has chosen, He has cut them short. At that time if anyone says to you, ‘Look, here is the Christ!’ or ‘There He is!’ do not believe it. For false Christs and false prophets will appear and perform signs and wonders to deceive even the elect, if that were possible. So be on your guard; I have told you everything in advance. But in those days, after that tribulation: ‘The sun will be darkened, and the moon will not give its light; the stars will fall from the sky, and the powers of the heavens will be shaken.’ At that time they will see the Son of Man coming in the clouds with great power and glory. And He will send out the angels to gather His elect from the four winds, from the ends of the earth to the ends of heaven. Now learn this lesson from the fig tree: As soon as its branches become tender and sprout leaves, you know that summer is near. So also, when you see these things happening, know that He is near, right at the door. Truly I tell you, this generation will not pass away until all these things have happened. Heaven and earth will pass away, but My words will never pass away. No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father. Be on your guard and stay alert! For you do not know when the appointed time will come. It is like a man going on a journey who left his house, put each servant in charge of his own task, and instructed the doorkeeper to keep watch. Therefore keep watch, because you do not know when the master of the house will return—whether in the evening, at midnight, when the rooster crows, or in the morning. Otherwise, he may arrive without notice and find you sleeping. And what I say to you, I say to everyone: Keep watch!"
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-anointing-at-bethany",
+      "passage": "Mark 14:1-11",
+      "speakers": [
+        "narrator",
+        "chief_priests_and_scribes",
+        "jesus",
+        "some"
+      ],
+      "characters": {
+        "total": 1287,
+        "narrator": 717,
+        "chief_priests_and_scribes": 65,
+        "jesus": 391,
+        "some": 114
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "1",
+          "quoted": false,
+          "text": "Now the Passover and the Feast of Unleavened Bread were two days away, and the chief priests and scribes were looking for a covert way to arrest Jesus and kill Him."
+        },
+        {
+          "speaker": "chief_priests_and_scribes",
+          "chapter": 14,
+          "verses": "2",
+          "quoted": true,
+          "text": "But not during the feast,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "2",
+          "quoted": false,
+          "text": "they said,"
+        },
+        {
+          "speaker": "chief_priests_and_scribes",
+          "chapter": 14,
+          "verses": "2",
+          "quoted": true,
+          "text": "or there may be a riot among the people."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "3-4",
+          "quoted": false,
+          "text": "While Jesus was in Bethany reclining at the table in the home of Simon the Leper, a woman came with an alabaster jar of expensive perfume, made of pure nard. She broke open the jar and poured it on Jesus’ head. Some of those present, however, expressed their indignation to one another:"
+        },
+        {
+          "speaker": "some",
+          "chapter": 14,
+          "verses": "4-5",
+          "quoted": true,
+          "text": "Why this waste of perfume? It could have been sold for over three hundred denarii and the money given to the poor."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "5-6",
+          "quoted": false,
+          "text": "And they scolded her. But Jesus said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "6-9",
+          "quoted": true,
+          "text": "Leave her alone; why are you bothering her? She has done a beautiful deed to Me. The poor you will always have with you, and you can help them whenever you want. But you will not always have Me. She has done what she could to anoint My body in advance of My burial. And truly I tell you, wherever the gospel is preached in all the world, what she has done will also be told in memory of her."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "10-11",
+          "quoted": false,
+          "text": "Then Judas Iscariot, one of the Twelve, went to the chief priests to betray Jesus to them. They were delighted to hear this, and they promised to give him money. So Judas began to look for an opportunity to betray Jesus."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-last-supper",
+      "passage": "Mark 14:12-26",
+      "speakers": [
+        "narrator",
+        "disciples",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1645,
+        "narrator": 750,
+        "disciples": 73,
+        "jesus": 822
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "12",
+          "quoted": false,
+          "text": "On the first day of the Feast of Unleavened Bread, when the Passover lamb was to be sacrificed, Jesus’ disciples asked Him,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 14,
+          "verses": "12",
+          "quoted": true,
+          "text": "Where do You want us to prepare for You to eat the Passover?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "13",
+          "quoted": false,
+          "text": "So He sent two of His disciples and told them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "13-15",
+          "quoted": true,
+          "text": "Go into the city, and a man carrying a jug of water will meet you. Follow him, and whichever house he enters, say to the owner, ‘The Teacher asks: Where is My guest room, where I may eat the Passover with My disciples?’ And he will show you a large upper room, furnished and ready. Make preparations for us there."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "16-18",
+          "quoted": false,
+          "text": "So the disciples left and went into the city, where they found everything as Jesus had described. And they prepared the Passover. When evening came, Jesus arrived with the Twelve. And while they were reclining and eating, Jesus said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "18",
+          "quoted": true,
+          "text": "Truly I tell you, one of you who is eating with Me will betray Me."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "19",
+          "quoted": false,
+          "text": "They began to be grieved and to ask Him one after another,"
+        },
+        {
+          "speaker": "disciples",
+          "chapter": 14,
+          "verses": "19",
+          "quoted": true,
+          "text": "Surely not I?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "20",
+          "quoted": false,
+          "text": "He answered,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "20-21",
+          "quoted": true,
+          "text": "It is one of the Twelve—the one who is dipping his hand into the bowl with Me. The Son of Man will go just as it is written about Him, but woe to that man by whom He is betrayed! It would be better for him if he had not been born."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "22",
+          "quoted": false,
+          "text": "While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples, saying,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "22",
+          "quoted": true,
+          "text": "Take it; this is My body."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "23-24",
+          "quoted": false,
+          "text": "Then He took the cup, gave thanks, and gave it to them, and they all drank from it. He said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "24-25",
+          "quoted": true,
+          "text": "This is My blood of the covenant, which is poured out for many. Truly I tell you, I will no longer drink of the fruit of the vine until that day when I drink it anew in the kingdom of God."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "26",
+          "quoted": false,
+          "text": "And when they had sung a hymn, they went out to the Mount of Olives."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-peters-denial-foretold",
+      "passage": "Mark 14:27-31",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "peter"
+      ],
+      "characters": {
+        "total": 468,
+        "narrator": 117,
+        "jesus": 261,
+        "peter": 90
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "27",
+          "quoted": false,
+          "text": "Then Jesus said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "27-28",
+          "quoted": true,
+          "text": "You will all fall away, for it is written: ‘I will strike the Shepherd, and the sheep will be scattered.’ But after I have risen, I will go ahead of you into Galilee."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "29",
+          "quoted": false,
+          "text": "Peter declared,"
+        },
+        {
+          "speaker": "peter",
+          "chapter": 14,
+          "verses": "29",
+          "quoted": true,
+          "text": "Even if all fall away, I never will."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "30",
+          "quoted": true,
+          "text": "Truly I tell you,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "30",
+          "quoted": false,
+          "text": "Jesus replied,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "30",
+          "quoted": true,
+          "text": "this very night, before the rooster crows twice, you will deny Me three times."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "31",
+          "quoted": false,
+          "text": "But Peter kept insisting,"
+        },
+        {
+          "speaker": "peter",
+          "chapter": 14,
+          "verses": "31",
+          "quoted": true,
+          "text": "Even if I have to die with You, I will never deny You."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "31",
+          "quoted": false,
+          "text": "And all the others said the same thing."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-gethsemane",
+      "passage": "Mark 14:32-42",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1140,
+        "narrator": 575,
+        "jesus": 565
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "32",
+          "quoted": false,
+          "text": "Then they came to a place called Gethsemane, and Jesus told His disciples,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "32",
+          "quoted": true,
+          "text": "Sit here while I pray."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "33-34",
+          "quoted": false,
+          "text": "He took with Him Peter, James, and John, and began to be deeply troubled and distressed. Then He said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "34",
+          "quoted": true,
+          "text": "My soul is consumed with sorrow to the point of death. Stay here and keep watch."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "35",
+          "quoted": false,
+          "text": "Going a little farther, He fell to the ground and prayed that, if it were possible, the hour would pass from Him."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "36",
+          "quoted": true,
+          "text": "Abba, Father,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "36",
+          "quoted": false,
+          "text": "He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "36",
+          "quoted": true,
+          "text": "all things are possible for You. Take this cup from Me. Yet not what I will, but what You will."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "37",
+          "quoted": false,
+          "text": "Then Jesus returned and found them sleeping."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "37",
+          "quoted": true,
+          "text": "Simon, are you asleep?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "37",
+          "quoted": false,
+          "text": "He asked."
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "37-38",
+          "quoted": true,
+          "text": "Were you not able to keep watch for one hour? Watch and pray so that you will not enter into temptation. For the spirit is willing, but the body is weak."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "39-41",
+          "quoted": false,
+          "text": "Again He went away and prayed, saying the same thing. And again Jesus returned and found them sleeping, for their eyes were heavy. And they did not know what to answer Him. When Jesus returned the third time, He said,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "41-42",
+          "quoted": true,
+          "text": "Are you still sleeping and resting? That is enough! The hour has come. Look, the Son of Man is betrayed into the hands of sinners. Rise, let us go. See, My betrayer is approaching!"
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-arrest",
+      "passage": "Mark 14:43-52",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "judas"
+      ],
+      "characters": {
+        "total": 936,
+        "narrator": 643,
+        "jesus": 222,
+        "judas": 71
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "43-44",
+          "quoted": false,
+          "text": "While Jesus was still speaking, Judas, one of the Twelve, arrived, accompanied by a crowd armed with swords and clubs, sent from the chief priests, scribes, and elders. Now the betrayer had arranged a signal with them:"
+        },
+        {
+          "speaker": "judas",
+          "chapter": 14,
+          "verses": "44",
+          "quoted": true,
+          "text": "The One I kiss is the man; arrest Him and lead Him away securely."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "45",
+          "quoted": false,
+          "text": "Going directly to Jesus, he said,"
+        },
+        {
+          "speaker": "judas",
+          "chapter": 14,
+          "verses": "45",
+          "quoted": true,
+          "text": "Rabbi!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "45-48",
+          "quoted": false,
+          "text": "and kissed Him. Then the men seized Jesus and arrested Him. And one of the bystanders drew his sword and struck the servant of the high priest, cutting off his ear. Jesus asked the crowd,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "48-49",
+          "quoted": true,
+          "text": "Have you come out with swords and clubs to arrest Me as you would an outlaw? Every day I was with you, teaching in the temple courts, and you did not arrest Me. But this has happened that the Scriptures would be fulfilled."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "50-52",
+          "quoted": false,
+          "text": "Then everyone deserted Him and fled. One young man who had been following Jesus was wearing a linen cloth around his body. They caught hold of him, but he pulled free of the linen cloth and ran away naked."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-before-the-sanhedrin",
+      "passage": "Mark 14:53-65",
+      "speakers": [
+        "narrator",
+        "false_witnesses",
+        "high_priest",
+        "jesus",
+        "the_council"
+      ],
+      "characters": {
+        "total": 1405,
+        "narrator": 969,
+        "false_witnesses": 123,
+        "high_priest": 195,
+        "jesus": 109,
+        "the_council": 9
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "53-57",
+          "quoted": false,
+          "text": "They led Jesus away to the high priest, and all the chief priests, elders, and scribes assembled. Peter followed Him at a distance, right into the courtyard of the high priest. And he sat with the officers and warmed himself by the fire. Now the chief priests and the whole Sanhedrin were seeking testimony against Jesus to put Him to death, but they did not find any. For many bore false witness against Jesus, but their testimony was inconsistent. Then some men stood up and testified falsely against Him:"
+        },
+        {
+          "speaker": "false_witnesses",
+          "chapter": 14,
+          "verses": "58",
+          "quoted": true,
+          "text": "We heard Him say, ‘I will destroy this man-made temple, and in three days I will build another that is made without hands.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "59-60",
+          "quoted": false,
+          "text": "But even their testimony was inconsistent. So the high priest stood up before them and questioned Jesus,"
+        },
+        {
+          "speaker": "high_priest",
+          "chapter": 14,
+          "verses": "60",
+          "quoted": true,
+          "text": "Have You no answer? What are these men testifying against You?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "61",
+          "quoted": false,
+          "text": "But Jesus remained silent and made no reply. Again the high priest questioned Him,"
+        },
+        {
+          "speaker": "high_priest",
+          "chapter": 14,
+          "verses": "61",
+          "quoted": true,
+          "text": "Are You the Christ, the Son of the Blessed One?"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "62",
+          "quoted": true,
+          "text": "I am,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "62",
+          "quoted": false,
+          "text": "said Jesus,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "62",
+          "quoted": true,
+          "text": "and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "63",
+          "quoted": false,
+          "text": "At this, the high priest tore his clothes and declared,"
+        },
+        {
+          "speaker": "high_priest",
+          "chapter": 14,
+          "verses": "63-64",
+          "quoted": true,
+          "text": "Why do we need any more witnesses? You have heard the blasphemy. What is your verdict?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "64-65",
+          "quoted": false,
+          "text": "And they all condemned Him as deserving of death. Then some of them began to spit on Him. They blindfolded Him, struck Him with their fists, and said to Him,"
+        },
+        {
+          "speaker": "the_council",
+          "chapter": 14,
+          "verses": "65",
+          "quoted": true,
+          "text": "Prophesy!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "65",
+          "quoted": false,
+          "text": "And the officers received Him with slaps in His face."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-peter-denies-jesus",
+      "passage": "Mark 14:66-72",
+      "speakers": [
+        "narrator",
+        "bystanders",
+        "jesus",
+        "peter",
+        "servant_girl"
+      ],
+      "characters": {
+        "total": 852,
+        "narrator": 573,
+        "bystanders": 55,
+        "jesus": 61,
+        "peter": 101,
+        "servant_girl": 62
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "66-67",
+          "quoted": false,
+          "text": "While Peter was in the courtyard below, one of the servant girls of the high priest came down and saw him warming himself there. She looked at Peter and said,"
+        },
+        {
+          "speaker": "servant_girl",
+          "chapter": 14,
+          "verses": "67",
+          "quoted": true,
+          "text": "You also were with Jesus the Nazarene."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "68",
+          "quoted": false,
+          "text": "But he denied it."
+        },
+        {
+          "speaker": "peter",
+          "chapter": 14,
+          "verses": "68",
+          "quoted": true,
+          "text": "I do not know or even understand what you are talking about,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "68-69",
+          "quoted": false,
+          "text": "he said. Then he went out to the gateway, and the rooster crowed. There the servant girl saw him and again said to those standing nearby,"
+        },
+        {
+          "speaker": "servant_girl",
+          "chapter": 14,
+          "verses": "69",
+          "quoted": true,
+          "text": "This man is one of them."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "70",
+          "quoted": false,
+          "text": "But he denied it again. After a little while, those standing nearby said once more to Peter,"
+        },
+        {
+          "speaker": "bystanders",
+          "chapter": 14,
+          "verses": "70",
+          "quoted": true,
+          "text": "Surely you are one of them, for you too are a Galilean."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "71",
+          "quoted": false,
+          "text": "But he began to curse and swear,"
+        },
+        {
+          "speaker": "peter",
+          "chapter": 14,
+          "verses": "71",
+          "quoted": true,
+          "text": "I do not know this man of whom you speak!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "72",
+          "quoted": false,
+          "text": "And immediately the rooster crowed a second time. Then Peter remembered the word that Jesus had spoken to him:"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 14,
+          "verses": "72",
+          "quoted": true,
+          "text": "Before the rooster crows twice, you will deny Me three times."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 14,
+          "verses": "72",
+          "quoted": false,
+          "text": "And he broke down and wept."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-before-pilate",
+      "passage": "Mark 15:1-15",
+      "speakers": [
+        "narrator",
+        "jesus",
+        "pilate",
+        "the_people"
+      ],
+      "characters": {
+        "total": 1313,
+        "narrator": 1017,
+        "jesus": 17,
+        "pilate": 255,
+        "the_people": 24
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "1-2",
+          "quoted": false,
+          "text": "Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate. So Pilate questioned Him,"
+        },
+        {
+          "speaker": "pilate",
+          "chapter": 15,
+          "verses": "2",
+          "quoted": true,
+          "text": "Are You the King of the Jews?"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 15,
+          "verses": "2",
+          "quoted": true,
+          "text": "You have said so,"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "2-4",
+          "quoted": false,
+          "text": "Jesus replied. And the chief priests began to accuse Him of many things. Then Pilate questioned Him again,"
+        },
+        {
+          "speaker": "pilate",
+          "chapter": 15,
+          "verses": "4",
+          "quoted": true,
+          "text": "Have You no answer? Look how many charges they are bringing against You!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "5-8",
+          "quoted": false,
+          "text": "But to Pilate’s amazement, Jesus made no further reply. Now it was Pilate’s custom at the feast to release to the people a prisoner of their choosing. And a man named Barabbas was imprisoned with the rebels who had committed murder during the insurrection. So the crowd went up and began asking Pilate to keep his custom."
+        },
+        {
+          "speaker": "pilate",
+          "chapter": 15,
+          "verses": "9",
+          "quoted": true,
+          "text": "Do you want me to release to you the King of the Jews?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "9-12",
+          "quoted": false,
+          "text": "Pilate asked. For he knew it was out of envy that the chief priests had handed Jesus over. But the chief priests stirred up the crowd to have him release Barabbas to them instead. So Pilate asked them again,"
+        },
+        {
+          "speaker": "pilate",
+          "chapter": 15,
+          "verses": "12",
+          "quoted": true,
+          "text": "What then do you want me to do with the One you call the King of the Jews?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "13",
+          "quoted": false,
+          "text": "And they shouted back,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 15,
+          "verses": "13",
+          "quoted": true,
+          "text": "Crucify Him!"
+        },
+        {
+          "speaker": "pilate",
+          "chapter": 15,
+          "verses": "14",
+          "quoted": true,
+          "text": "Why?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "14",
+          "quoted": false,
+          "text": "asked Pilate."
+        },
+        {
+          "speaker": "pilate",
+          "chapter": 15,
+          "verses": "14",
+          "quoted": true,
+          "text": "What evil has He done?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "14",
+          "quoted": false,
+          "text": "But they shouted all the louder,"
+        },
+        {
+          "speaker": "the_people",
+          "chapter": 15,
+          "verses": "14",
+          "quoted": true,
+          "text": "Crucify Him!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "15",
+          "quoted": false,
+          "text": "And wishing to satisfy the crowd, Pilate released Barabbas to them. But he had Jesus flogged, and handed Him over to be crucified."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-crucifixion",
+      "passage": "Mark 15:16-32",
+      "speakers": [
+        "narrator",
+        "chief_priests_and_scribes",
+        "passersby",
+        "soldiers"
+      ],
+      "characters": {
+        "total": 1590,
+        "narrator": 1307,
+        "chief_priests_and_scribes": 142,
+        "passersby": 118,
+        "soldiers": 23
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "16-18",
+          "quoted": false,
+          "text": "Then the soldiers led Jesus away into the palace (that is, the Praetorium) and called the whole company together. They dressed Him in a purple robe, twisted together a crown of thorns, and set it on His head. And they began to salute Him:"
+        },
+        {
+          "speaker": "soldiers",
+          "chapter": 15,
+          "verses": "18",
+          "quoted": true,
+          "text": "Hail, King of the Jews!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "19-29",
+          "quoted": false,
+          "text": "They kept striking His head with a staff and spitting on Him. And they knelt down and bowed before Him. After they had mocked Him, they removed the purple robe and put His own clothes back on Him. Then they led Him out to crucify Him. Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his way in from the country, and the soldiers forced him to carry the cross of Jesus. They brought Jesus to a place called Golgotha, which means The Place of the Skull. There they offered Him wine mixed with myrrh, but He did not take it. And they crucified Him. They also divided His garments by casting lots to decide what each of them would take. It was the third hour when they crucified Him. And the charge inscribed against Him read: THE KING OF THE JEWS. Along with Jesus, they crucified two robbers, one on His right and one on His left. And those who passed by heaped abuse on Him, shaking their heads and saying,"
+        },
+        {
+          "speaker": "passersby",
+          "chapter": 15,
+          "verses": "29-30",
+          "quoted": true,
+          "text": "Aha! You who are going to destroy the temple and rebuild it in three days, come down from the cross and save Yourself!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "31",
+          "quoted": false,
+          "text": "In the same way, the chief priests and scribes mocked Him among themselves, saying,"
+        },
+        {
+          "speaker": "chief_priests_and_scribes",
+          "chapter": 15,
+          "verses": "31-32",
+          "quoted": true,
+          "text": "He saved others, but He cannot save Himself! Let the Christ, the King of Israel, come down now from the cross, so that we may see and believe!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "32",
+          "quoted": false,
+          "text": "And even those who were crucified with Him berated Him."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-death-of-jesus",
+      "passage": "Mark 15:33-41",
+      "speakers": [
+        "narrator",
+        "bystanders",
+        "centurion",
+        "jesus",
+        "someone"
+      ],
+      "characters": {
+        "total": 1010,
+        "narrator": 857,
+        "bystanders": 29,
+        "centurion": 34,
+        "jesus": 29,
+        "someone": 61
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "33-34",
+          "quoted": false,
+          "text": "From the sixth hour until the ninth hour darkness came over all the land. At the ninth hour, Jesus cried out in a loud voice,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 15,
+          "verses": "34",
+          "quoted": true,
+          "text": "Eloi, Eloi, lema sabachthani?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "34-35",
+          "quoted": false,
+          "text": "which means, “My God, My God, why have You forsaken Me?” When some of those standing nearby heard this, they said,"
+        },
+        {
+          "speaker": "bystanders",
+          "chapter": 15,
+          "verses": "35",
+          "quoted": true,
+          "text": "Behold, He is calling Elijah."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "36",
+          "quoted": false,
+          "text": "And someone ran and filled a sponge with sour wine. He put it on a reed and held it up for Jesus to drink, saying,"
+        },
+        {
+          "speaker": "someone",
+          "chapter": 15,
+          "verses": "36",
+          "quoted": true,
+          "text": "Leave Him alone. Let us see if Elijah comes to take Him down."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "37-39",
+          "quoted": false,
+          "text": "But Jesus let out a loud cry and breathed His last. And the veil of the temple was torn in two from top to bottom. When the centurion standing there in front of Jesus saw how He had breathed His last, he said,"
+        },
+        {
+          "speaker": "centurion",
+          "chapter": 15,
+          "verses": "39",
+          "quoted": true,
+          "text": "Truly this man was the Son of God!"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "40-41",
+          "quoted": false,
+          "text": "And there were also women watching from a distance. Among them were Mary Magdalene, Mary the mother of James the younger and of Joses, and Salome. These women had followed Jesus and ministered to Him while He was in Galilee, and there were many other women who had come up to Jerusalem with Him."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-burial",
+      "passage": "Mark 15:42-47",
+      "speakers": [
+        "narrator"
+      ],
+      "characters": {
+        "total": 711,
+        "narrator": 711
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 15,
+          "verses": "42-47",
+          "quoted": false,
+          "text": "Now it was already evening. Since it was Preparation Day (that is, the day before the Sabbath), Joseph of Arimathea, a prominent Council member who himself was waiting for the kingdom of God, boldly went to Pilate to ask for the body of Jesus. Pilate was surprised to hear that Jesus was already dead, so he summoned the centurion to ask if this was so. When Pilate had confirmed it with the centurion, he granted the body to Joseph. So Joseph bought a linen cloth, took down the body of Jesus, wrapped it in the cloth, and placed it in a tomb that had been cut out of the rock. Then he rolled a stone against the entrance to the tomb. Mary Magdalene and Mary the mother of Joseph saw where His body was placed."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-empty-tomb",
+      "passage": "Mark 16:1-8",
+      "speakers": [
+        "narrator",
+        "the_women",
+        "young_man"
+      ],
+      "characters": {
+        "total": 947,
+        "narrator": 623,
+        "the_women": 59,
+        "young_man": 265
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 16,
+          "verses": "1-3",
+          "quoted": false,
+          "text": "When the Sabbath was over, Mary Magdalene, Mary the mother of James, and Salome bought spices so they could go and anoint the body of Jesus. Very early on the first day of the week, just after sunrise, they went to the tomb. They were asking one another,"
+        },
+        {
+          "speaker": "the_women",
+          "chapter": 16,
+          "verses": "3",
+          "quoted": true,
+          "text": "Who will roll away the stone from the entrance of the tomb?"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 16,
+          "verses": "4-6",
+          "quoted": false,
+          "text": "But when they looked up, they saw that the stone had been rolled away, even though it was extremely large. When they entered the tomb, they saw a young man dressed in a white robe sitting on the right side, and they were alarmed. But he said to them,"
+        },
+        {
+          "speaker": "young_man",
+          "chapter": 16,
+          "verses": "6-7",
+          "quoted": true,
+          "text": "Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him. But go, tell His disciples and Peter, ‘He is going ahead of you into Galilee. There you will see Him, just as He told you.’"
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 16,
+          "verses": "8",
+          "quoted": false,
+          "text": "So the women left the tomb and ran away, trembling and bewildered. And in their fear they did not say a word to anyone."
+        }
+      ]
+    },
+    {
+      "sceneId": "mark-the-longer-ending",
+      "passage": "Mark 16:9-20",
+      "speakers": [
+        "narrator",
+        "jesus"
+      ],
+      "characters": {
+        "total": 1384,
+        "narrator": 935,
+        "jesus": 449
+      },
+      "segments": [
+        {
+          "speaker": "narrator",
+          "chapter": 16,
+          "verses": "9-15",
+          "quoted": false,
+          "text": "Early on the first day of the week, after Jesus had risen, He appeared first to Mary Magdalene, from whom He had driven out seven demons. She went and told those who had been with Him, who were mourning and weeping. And when they heard that Jesus was alive and she had seen Him, they did not believe it. After this, Jesus appeared in a different form to two of them as they walked along in the country. And they went back and reported it to the rest, but they did not believe them either. Later, as they were eating, Jesus appeared to the Eleven and rebuked them for their unbelief and hardness of heart, because they did not believe those who had seen Him after He had risen. And He said to them,"
+        },
+        {
+          "speaker": "jesus",
+          "chapter": 16,
+          "verses": "15-18",
+          "quoted": true,
+          "text": "Go into all the world and preach the gospel to every creature. Whoever believes and is baptized will be saved, but whoever does not believe will be condemned. And these signs will accompany those who believe: In My name they will drive out demons; they will speak in new tongues; they will pick up snakes with their hands, and if they drink any deadly poison, it will not harm them; they will lay their hands on the sick, and they will be made well."
+        },
+        {
+          "speaker": "narrator",
+          "chapter": 16,
+          "verses": "19-20",
+          "quoted": false,
+          "text": "After the Lord Jesus had spoken to them, He was taken up into heaven and sat down at the right hand of God. And they went out and preached everywhere, and the Lord worked through them, confirming His word by the signs that accompanied it."
+        }
+      ]
+    }
+  ]
+}

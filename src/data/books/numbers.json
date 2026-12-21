@@ -4,7 +4,7 @@
   "name": "Numbers",
   "subtitle": "The Book of the Wilderness",
   "introKey": "Numbers",
-  "enabled": false,
+  "enabled": true,
   "castFile": "src/data/cast/numbers.json",
   "timelineIds": [
     "exodus"
@@ -1666,5 +1666,6 @@
       "label": "A new generation",
       "fromSceneId": "the-second-census"
     }
-  ]
+  ],
+  "textOnly": true
 }

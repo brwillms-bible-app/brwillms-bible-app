@@ -1,0 +1,645 @@
+{
+  "_note": "All 64 scenes of the Book of Acts covering Acts 1:1-28:31 with unique WebP paintings.",
+  "scenes": [
+    {
+      "id": "acts-the-ascension",
+      "book": "Acts",
+      "title": "The Ascension of Jesus",
+      "passage": "Acts 1:1-14",
+      "image": "/art/acts/acts-the-ascension.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-matthias-chosen",
+      "book": "Acts",
+      "title": "Matthias Chosen to Replace Judas",
+      "passage": "Acts 1:15-26",
+      "image": "/art/acts/acts-matthias-chosen.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-pentecost-fire",
+      "book": "Acts",
+      "title": "The Holy Spirit Comes at Pentecost",
+      "passage": "Acts 2:1-13",
+      "image": "/art/acts/acts-pentecost-fire.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-peters-pentecost-sermon",
+      "book": "Acts",
+      "title": "Peter's Sermon at Pentecost",
+      "passage": "Acts 2:14-41",
+      "image": "/art/acts/acts-peters-pentecost-sermon.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-fellowship-of-believers",
+      "book": "Acts",
+      "title": "The Fellowship of the Believers",
+      "passage": "Acts 2:42-47",
+      "image": "/art/acts/acts-fellowship-of-believers.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-lame-man-at-beautiful-gate",
+      "book": "Acts",
+      "title": "A Lame Man Healed at the Beautiful Gate",
+      "passage": "Acts 3:1-10",
+      "image": "/art/acts/acts-lame-man-at-beautiful-gate.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-peter-at-solomons-colonnade",
+      "book": "Acts",
+      "title": "Peter Speaks at Solomon's Colonnade",
+      "passage": "Acts 3:11-26",
+      "image": "/art/acts/acts-peter-at-solomons-colonnade.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-peter-and-john-before-council",
+      "book": "Acts",
+      "title": "Peter and John Before the Sanhedrin",
+      "passage": "Acts 4:1-22",
+      "image": "/art/acts/acts-peter-and-john-before-council.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-believers-pray-for-boldness",
+      "book": "Acts",
+      "title": "The Believers Pray for Boldness",
+      "passage": "Acts 4:23-31",
+      "image": "/art/acts/acts-believers-pray-for-boldness.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-sharing-all-things",
+      "book": "Acts",
+      "title": "One Heart and Mind: Barnabas's Gift",
+      "passage": "Acts 4:32-37",
+      "image": "/art/acts/acts-sharing-all-things.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-ananias-and-sapphira",
+      "book": "Acts",
+      "title": "Ananias and Sapphira",
+      "passage": "Acts 5:1-11",
+      "image": "/art/acts/acts-ananias-and-sapphira.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-signs-and-prison-rescue",
+      "book": "Acts",
+      "title": "Signs, Wonders, and an Angelic Rescue",
+      "passage": "Acts 5:12-26",
+      "image": "/art/acts/acts-signs-and-prison-rescue.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-gamaliels-counsel",
+      "book": "Acts",
+      "title": "Gamaliel's Counsel Before the Sanhedrin",
+      "passage": "Acts 5:27-42",
+      "image": "/art/acts/acts-gamaliels-counsel.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-seven-chosen-to-serve",
+      "book": "Acts",
+      "title": "The Seven Chosen to Serve",
+      "passage": "Acts 6:1-7",
+      "image": "/art/acts/acts-seven-chosen-to-serve.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-stephen-arrested",
+      "book": "Acts",
+      "title": "Stephen Seized Before the Council",
+      "passage": "Acts 6:8-15",
+      "image": "/art/acts/acts-stephen-arrested.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-stephens-speech",
+      "book": "Acts",
+      "title": "Stephen's Speech Before the Sanhedrin",
+      "passage": "Acts 7:1-53",
+      "image": "/art/acts/acts-stephens-speech.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-stoning-of-stephen",
+      "book": "Acts",
+      "title": "The Stoning of Stephen",
+      "passage": "Acts 7:54-60",
+      "image": "/art/acts/acts-stoning-of-stephen.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-philip-in-samaria",
+      "book": "Acts",
+      "title": "Persecution Scatters the Church; Philip in Samaria",
+      "passage": "Acts 8:1-13",
+      "image": "/art/acts/acts-philip-in-samaria.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-simon-the-sorcerer",
+      "book": "Acts",
+      "title": "Peter and John in Samaria; Simon Rebuked",
+      "passage": "Acts 8:14-25",
+      "image": "/art/acts/acts-simon-the-sorcerer.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-philip-and-the-ethiopian",
+      "book": "Acts",
+      "title": "Philip and the Ethiopian Official",
+      "passage": "Acts 8:26-40",
+      "image": "/art/acts/acts-philip-and-the-ethiopian.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-saul-on-the-damascus-road",
+      "book": "Acts",
+      "title": "Saul's Encounter on the Damascus Road",
+      "passage": "Acts 9:1-19",
+      "image": "/art/acts/acts-saul-on-the-damascus-road.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-saul-escapes-in-a-basket",
+      "book": "Acts",
+      "title": "Saul Preaches and Escapes in a Basket",
+      "passage": "Acts 9:20-31",
+      "image": "/art/acts/acts-saul-escapes-in-a-basket.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-aeneas-and-dorcas",
+      "book": "Acts",
+      "title": "Peter Heals Aeneas and Raises Dorcas",
+      "passage": "Acts 9:32-43",
+      "image": "/art/acts/acts-aeneas-and-dorcas.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-cornelius-and-peters-vision",
+      "book": "Acts",
+      "title": "Cornelius's Vision and Peter's Rooftop Dream",
+      "passage": "Acts 10:1-23",
+      "image": "/art/acts/acts-cornelius-and-peters-vision.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-peter-in-cornelius-house",
+      "book": "Acts",
+      "title": "Peter Enters Cornelius's House",
+      "passage": "Acts 10:24-33",
+      "image": "/art/acts/acts-peter-in-cornelius-house.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-spirit-falls-on-gentiles",
+      "book": "Acts",
+      "title": "The Holy Spirit Falls on the Gentiles",
+      "passage": "Acts 10:34-48",
+      "image": "/art/acts/acts-spirit-falls-on-gentiles.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-peter-reports-to-jerusalem",
+      "book": "Acts",
+      "title": "Peter Reports to the Jerusalem Church",
+      "passage": "Acts 11:1-18",
+      "image": "/art/acts/acts-peter-reports-to-jerusalem.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-church-in-antioch",
+      "book": "Acts",
+      "title": "The Church in Antioch: First Called Christians",
+      "passage": "Acts 11:19-30",
+      "image": "/art/acts/acts-church-in-antioch.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-peter-freed-from-prison",
+      "book": "Acts",
+      "title": "Peter's Miraculous Escape from Prison",
+      "passage": "Acts 12:1-19",
+      "image": "/art/acts/acts-peter-freed-from-prison.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-death-of-herod-agrippa",
+      "book": "Acts",
+      "title": "The Death of Herod Agrippa I",
+      "passage": "Acts 12:20-25",
+      "image": "/art/acts/acts-death-of-herod-agrippa.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-barnabas-and-saul-sent-out",
+      "book": "Acts",
+      "title": "Barnabas and Saul Sent to Cyprus",
+      "passage": "Acts 13:1-12",
+      "image": "/art/acts/acts-barnabas-and-saul-sent-out.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-in-pisidian-antioch",
+      "book": "Acts",
+      "title": "Paul Preaches in Pisidian Antioch",
+      "passage": "Acts 13:13-41",
+      "image": "/art/acts/acts-paul-in-pisidian-antioch.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-turning-to-the-gentiles",
+      "book": "Acts",
+      "title": "A Light for the Gentiles",
+      "passage": "Acts 13:42-52",
+      "image": "/art/acts/acts-turning-to-the-gentiles.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-iconium-and-lystra",
+      "book": "Acts",
+      "title": "Signs in Iconium and Stoning at Lystra",
+      "passage": "Acts 14:1-20",
+      "image": "/art/acts/acts-iconium-and-lystra.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-return-to-syrian-antioch",
+      "book": "Acts",
+      "title": "Strengthening the Churches and Returning Home",
+      "passage": "Acts 14:21-28",
+      "image": "/art/acts/acts-return-to-syrian-antioch.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-the-jerusalem-council",
+      "book": "Acts",
+      "title": "The Jerusalem Council",
+      "passage": "Acts 15:1-21",
+      "image": "/art/acts/acts-the-jerusalem-council.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-letter-to-gentile-believers",
+      "book": "Acts",
+      "title": "The Council's Letter to Gentile Believers",
+      "passage": "Acts 15:22-35",
+      "image": "/art/acts/acts-letter-to-gentile-believers.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-and-barnabas-part",
+      "book": "Acts",
+      "title": "Paul and Barnabas Part Ways",
+      "passage": "Acts 15:36-41",
+      "image": "/art/acts/acts-paul-and-barnabas-part.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-timothy-and-macedonian-call",
+      "book": "Acts",
+      "title": "Timothy Joins Paul; The Macedonian Call",
+      "passage": "Acts 16:1-10",
+      "image": "/art/acts/acts-timothy-and-macedonian-call.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-lydia-at-philippi",
+      "book": "Acts",
+      "title": "Lydia's Conversion at Philippi",
+      "passage": "Acts 16:11-15",
+      "image": "/art/acts/acts-lydia-at-philippi.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-philippian-jailer",
+      "book": "Acts",
+      "title": "Midnight Songs and the Philippian Jailer",
+      "passage": "Acts 16:16-40",
+      "image": "/art/acts/acts-philippian-jailer.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-thessalonica-and-berea",
+      "book": "Acts",
+      "title": "Thessalonica and the Noble Bereans",
+      "passage": "Acts 17:1-15",
+      "image": "/art/acts/acts-thessalonica-and-berea.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-on-mars-hill",
+      "book": "Acts",
+      "title": "Paul Speaks at the Areopagus in Athens",
+      "passage": "Acts 17:16-34",
+      "image": "/art/acts/acts-paul-on-mars-hill.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-in-corinth",
+      "book": "Acts",
+      "title": "Paul in Corinth and Before Gallio",
+      "passage": "Acts 18:1-17",
+      "image": "/art/acts/acts-paul-in-corinth.webp",
+      "duration": 120,
+      "mapId": "acts-first-second-journeys",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-priscilla-aquila-and-apollos",
+      "book": "Acts",
+      "title": "Priscilla, Aquila, and Apollos",
+      "passage": "Acts 18:18-28",
+      "image": "/art/acts/acts-priscilla-aquila-and-apollos.webp",
+      "duration": 120,
+      "mapId": "acts-third-journey",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-spirit-and-miracles-in-ephesus",
+      "book": "Acts",
+      "title": "The Spirit, Teaching, and Wonders in Ephesus",
+      "passage": "Acts 19:1-20",
+      "image": "/art/acts/acts-spirit-and-miracles-in-ephesus.webp",
+      "duration": 120,
+      "mapId": "acts-third-journey",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-riot-in-ephesus",
+      "book": "Acts",
+      "title": "The Silversmiths' Riot in Ephesus",
+      "passage": "Acts 19:21-41",
+      "image": "/art/acts/acts-riot-in-ephesus.webp",
+      "duration": 120,
+      "mapId": "acts-third-journey",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-eutychus-in-troas",
+      "book": "Acts",
+      "title": "Eutychus Raised at Troas",
+      "passage": "Acts 20:1-16",
+      "image": "/art/acts/acts-eutychus-in-troas.webp",
+      "duration": 120,
+      "mapId": "acts-third-journey",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-farewell-to-ephesian-elders",
+      "book": "Acts",
+      "title": "Paul's Farewell to the Ephesian Elders",
+      "passage": "Acts 20:17-38",
+      "image": "/art/acts/acts-farewell-to-ephesian-elders.webp",
+      "duration": 120,
+      "mapId": "acts-third-journey",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-journey-to-jerusalem",
+      "book": "Acts",
+      "title": "Warnings on the Road to Jerusalem",
+      "passage": "Acts 21:1-16",
+      "image": "/art/acts/acts-journey-to-jerusalem.webp",
+      "duration": 120,
+      "mapId": "acts-third-journey",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-arrested-in-the-temple",
+      "book": "Acts",
+      "title": "Paul Arrested in the Jerusalem Temple",
+      "passage": "Acts 21:17-40",
+      "image": "/art/acts/acts-paul-arrested-in-the-temple.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-speaks-from-the-steps",
+      "book": "Acts",
+      "title": "Paul's Defense from the Barracks Steps",
+      "passage": "Acts 22:1-21",
+      "image": "/art/acts/acts-paul-speaks-from-the-steps.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-the-roman-citizen",
+      "book": "Acts",
+      "title": "Paul Claims His Roman Citizenship",
+      "passage": "Acts 22:22-30",
+      "image": "/art/acts/acts-paul-the-roman-citizen.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-before-the-sanhedrin",
+      "book": "Acts",
+      "title": "Paul Before the Sanhedrin and Christ's Promise",
+      "passage": "Acts 23:1-11",
+      "image": "/art/acts/acts-paul-before-the-sanhedrin.webp",
+      "duration": 120,
+      "mapId": "acts-jerusalem-judea",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-plot-and-transfer-to-caesarea",
+      "book": "Acts",
+      "title": "The Ambush Plot and Night Escort to Caesarea",
+      "passage": "Acts 23:12-35",
+      "image": "/art/acts/acts-plot-and-transfer-to-caesarea.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-before-felix",
+      "book": "Acts",
+      "title": "Paul's Trial Before Governor Felix",
+      "passage": "Acts 24:1-21",
+      "image": "/art/acts/acts-paul-before-felix.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-felix-keeps-paul-in-custody",
+      "book": "Acts",
+      "title": "Two Years Under Felix in Caesarea",
+      "passage": "Acts 24:22-27",
+      "image": "/art/acts/acts-felix-keeps-paul-in-custody.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-appeals-to-caesar",
+      "book": "Acts",
+      "title": "Paul Appeals to Caesar Before Festus",
+      "passage": "Acts 25:1-12",
+      "image": "/art/acts/acts-paul-appeals-to-caesar.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-festus-consults-agrippa",
+      "book": "Acts",
+      "title": "Festus Consults King Agrippa and Bernice",
+      "passage": "Acts 25:13-27",
+      "image": "/art/acts/acts-festus-consults-agrippa.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-before-king-agrippa",
+      "book": "Acts",
+      "title": "Paul's Testimony Before King Agrippa",
+      "passage": "Acts 26:1-32",
+      "image": "/art/acts/acts-paul-before-king-agrippa.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-storm-at-sea",
+      "book": "Acts",
+      "title": "The Northeaster Storm at Sea",
+      "passage": "Acts 27:1-26",
+      "image": "/art/acts/acts-storm-at-sea.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-shipwreck-at-malta",
+      "book": "Acts",
+      "title": "Shipwreck and Deliverance at Malta",
+      "passage": "Acts 27:27-44",
+      "image": "/art/acts/acts-shipwreck-at-malta.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-viper-and-healing-on-malta",
+      "book": "Acts",
+      "title": "The Viper and Healings on Malta",
+      "passage": "Acts 28:1-10",
+      "image": "/art/acts/acts-viper-and-healing-on-malta.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    },
+    {
+      "id": "acts-paul-preaches-in-rome",
+      "book": "Acts",
+      "title": "Paul Preaches Unhindered in Rome",
+      "passage": "Acts 28:11-31",
+      "image": "/art/acts/acts-paul-preaches-in-rome.webp",
+      "duration": 120,
+      "mapId": "acts-voyage-to-rome",
+      "palette": "gospels"
+    }
+  ]
+}

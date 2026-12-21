@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import type { MapInfo, MapRegion, MapRoute } from "@/lib/content";
@@ -23,6 +23,8 @@ import { bookTimelineHref, hasBookTimeline } from "@/lib/bookTimeline";
 import { recordOpenedMaps } from "@/lib/collectionProgressStore";
 import { inHistoryForMapPin, inHistoryForMapPlaces } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
+import { MapLayerChips } from "@/components/MapDensityControls";
+import { ALL_LAYER_ID, eraLayersForMap } from "@/lib/mapDensity";
 
 const MapCanvas = dynamic(() => import("@/components/LazyMapCanvas").then((m) => m.LazyMapCanvas), {
   ssr: false,
@@ -67,9 +69,17 @@ export function JourneyOverviewMap({
     color: colorById.get(path.id) ?? path.color,
   }));
 
+  // Option 4: overview maps of the opening book and any book overview map with more than 12 places show every
+  // place as quiet micro-dots with story-era chips, instead of only the 2-3 focus places.
+  const densityLayers = useMemo(() => eraLayersForMap(book?.slug, activeId, activeMap.places), [book?.slug, activeId, activeMap]);
+  const densityOn = Boolean(densityLayers) || activeMap.places.length > 12;
+  const [layerId, setLayerId] = useState<string>(ALL_LAYER_ID);
+  const [spotlight, setSpotlight] = useState<string | null>(null);
+  const onSpotlight = useCallback((name: string | null) => setSpotlight(name), []);
+  const activeLayer = densityLayers?.find((layer) => layer.id === layerId);
   const visiblePlaces = useMemo(
-    () => selectMapPlaces(activeMap.places, { focus: activeMap.focusPlaces }),
-    [activeMap],
+    () => (densityOn ? activeMap.places : selectMapPlaces(activeMap.places, { focus: activeMap.focusPlaces })),
+    [activeMap, densityOn],
   );
   const markers = useMemo(
     () =>
@@ -146,8 +156,28 @@ export function JourneyOverviewMap({
           </button>
         </p>
       ) : null}
+      {densityLayers ? (
+        <MapLayerChips
+          layers={densityLayers}
+          activeId={layerId}
+          onChange={(id) => {
+            setLayerId(id);
+            setSpotlight(null);
+          }}
+          label="Filter by story era"
+        />
+      ) : null}
       <MapCanvas
         key={activeId ?? "overview"}
+        density={
+          densityOn
+            ? {
+                layerPlaces: activeLayer && activeLayer.id !== ALL_LAYER_ID ? activeLayer.places : null,
+                spotlight,
+                onSpotlight,
+              }
+            : undefined
+        }
         markers={markers}
         paths={paths}
         regions={activeMap.regions}
@@ -158,6 +188,7 @@ export function JourneyOverviewMap({
         fit={showingCloseUp ? "tight" : "default"}
         frame={activeMap.places.map((p) => [p.lng, p.lat] as [number, number])}
         label={showingCloseUp ? `Map: ${activeMap.title}` : `Map of every journey: ${activeMap.title}`}
+        signaturePlaces={activeMap.focusPlaces}
         fallback={fallback}
       />
       <MapLegend

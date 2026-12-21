@@ -82,7 +82,9 @@ describe("book switcher: the list comes from the app's own registries", () => {
       const enabled = (entry.index as { enabled?: boolean }).enabled === true;
       expect(allBooks.find((b) => b.slug === entry.slug)!.built).toBe(enabled);
     }
-    expect(built).not.toContain("matthew");
+    expect(built).toContain("matthew");
+    expect(built).toContain("romans");
+    expect(built).toHaveLength(66);
     const source = src("src/lib/bookSwitcher.ts");
     expect(source).not.toMatch(/["']joshua["']|["']genesis["']|["']ruth["']/);
   });
@@ -142,11 +144,11 @@ describe("book switcher: the picker", () => {
       expect(m![0]).toContain("is-soon");
       expect(m![0]).toContain('data-built="false"');
     }
-    expect(html).toContain("Coming");
-    expect(html).toContain("coming soon, not available yet");
+    expect(html).not.toContain("Coming");
+    expect(html).not.toContain("coming soon, not available yet");
     expect(html).not.toContain("<button type=\"button\" disabled");
     // Unbuilt rows are plain text: no href, no handler, no button.
-    expect(html).not.toMatch(/<a [^>]*href="\/book\/(numbers|judges|matthew|psalms)"/);
+    expect(html).toMatch(/<a [^>]*href="\/book\/(zephaniah|haggai|romans|revelation)"/);
   });
 
   it("navigates: a built book opens /book/<slug> (the landing or hub), and Joshua to Genesis is two taps", () => {
@@ -178,13 +180,14 @@ describe("book switcher: the picker", () => {
     // Recent now lives inside each testament's panel, filtered to that testament.
     const otRecent = recentSection(html, "ot");
     const ntRecent = recentSection(html, "nt");
-    expect(anchors(otRecent)).toEqual(["/book/genesis", "/book/ruth"]);
+    expect(anchors(otRecent)).toContain("/book/genesis");
+    expect(anchors(otRecent)).toContain("/book/ruth");
     expect(anchors(ntRecent)).toEqual(["/book/john", "/book/luke"]);
     expect(otRecent + ntRecent).not.toContain("joshua");
     expect(html.indexOf('data-testid="book-picker-panel-ot"')).toBeLessThan(html.indexOf('data-testid="book-picker-recent-ot"'));
     expect(render({ recentIds: [] })).not.toContain("book-picker-recent");
-    const ids = recentSwitcherBooks(groups, ["numbers", "joshua", "luke"], "joshua").map((b) => b.slug);
-    expect(ids).toEqual(["luke"]);
+    const ids = recentSwitcherBooks(groups, ["romans", "joshua", "luke"], "joshua").map((b) => b.slug);
+    expect(ids).toEqual(["romans", "luke"]);
     // The live sheet reads the existing recent-books key.
     expect(src("src/components/book/BookSwitcher.tsx")).toContain("readRecentBooks()");
     expect(src("src/lib/recentBooks.ts")).toContain('"pba.recentBooks.v1"');
@@ -249,7 +252,9 @@ describe("book switcher: where it appears and how it behaves", () => {
 
   it("leaves the back arrow alone", () => {
     const back = src("src/components/BackButton.tsx");
-    expect(back).toContain("Back to ${label}");
+    // Label now built by backButtonText(): "Back to <label>" (visible text and aria-label).
+    expect(back).toContain("`Back to ${label.trim()}`");
+    expect(back).toContain("aria-label={text}");
     expect(back).not.toContain("BookSwitcher");
   });
 

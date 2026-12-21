@@ -1,0 +1,917 @@
+{
+  "_note": "Verbatim BSB quiz and section checkpoints for 2 Corinthians.",
+  "slug": "2-corinthians",
+  "book": "2 Corinthians",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-2-corinthians.json",
+  "questions": [
+    {
+      "id": "2cor-q01",
+      "chapter": 1,
+      "question": "Who is named alongside Paul as co-sender in the opening verse of 2 Corinthians?",
+      "options": [
+        "Timothy our brother",
+        "Barnabas of Cyprus",
+        "Apollos of Alexandria"
+      ],
+      "answer": 0,
+      "reference": "2 Corinthians 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother,"
+      },
+      "why": "Paul includes Timothy our brother in greeting the church of God in Corinth and all the saints throughout Achaia.",
+      "topics": [
+        "corinth",
+        "achaia",
+        "call",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "2cor-q02",
+      "chapter": 1,
+      "question": "How does Paul describe God in his opening blessing at the start of 2 Corinthians?",
+      "options": [
+        "The Judge of the nations and King of Israel",
+        "The Father of compassion and the God of all comfort",
+        "The Shepherd of Galilee and Rock of Sinai"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "the Father of compassion and the God of all comfort,"
+      },
+      "why": "Paul opens his most personal letter by blessing God as the Father of compassion and the God of all comfort.",
+      "topics": [
+        "god",
+        "love",
+        "afflictions-and-adversities",
+        "mercy"
+      ]
+    },
+    {
+      "id": "2cor-q03",
+      "chapter": 1,
+      "question": "According to Paul, what are all the promises of God in Christ?",
+      "options": [
+        "Hidden in mystery",
+        "“Yes” in Christ",
+        "Reserved for the angels"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 1:20",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "For all the promises of God are “Yes” in Christ."
+      },
+      "why": "God’s faithfulness is guaranteed in Christ, through whom believers speak their “Amen” to God’s glory.",
+      "topics": [
+        "god",
+        "amen",
+        "righteous",
+        "truth"
+      ]
+    },
+    {
+      "id": "2cor-q04",
+      "chapter": 2,
+      "question": "Why did Paul have no peace of mind when he arrived in Troas even though the Lord opened a door for the gospel?",
+      "options": [
+        "Because his ship was wrecked in the harbor",
+        "Because he did not find his brother Titus there",
+        "Because the city magistrates barred him from speaking"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 2:13",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "I had no peace in my spirit, because I did not find my brother Titus there."
+      },
+      "why": "Paul was so anxious for news from Corinth that he left Troas and sailed on to Macedonia to look for Titus.",
+      "topics": [
+        "brother",
+        "macedonia",
+        "titus",
+        "love"
+      ]
+    },
+    {
+      "id": "2cor-q05",
+      "chapter": 3,
+      "question": "Paul says the Corinthians are a letter from Christ written not with ink, but with what?",
+      "options": [
+        "The Spirit of the living God",
+        "Gold leaf on tablets of stone",
+        "The seal of the elders in Jerusalem"
+      ],
+      "answer": 0,
+      "reference": "2 Corinthians 3:3",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "written not with ink but with the Spirit of the living God,"
+      },
+      "why": "Changed human hearts—written by the Spirit rather than ink on stone—are Paul’s true letter of recommendation.",
+      "topics": [
+        "holy-spirit",
+        "ink",
+        "minister-christian",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "2cor-q06",
+      "chapter": 3,
+      "question": "What does Paul say is present where the Spirit of the Lord is?",
+      "options": [
+        "Silence",
+        "Freedom",
+        "Thunder"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 3:17",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "and where the Spirit of the Lord is, there is freedom."
+      },
+      "why": "Under the New Covenant, the Spirit removes the veil and brings true spiritual freedom.",
+      "topics": [
+        "holy-spirit",
+        "mysteries",
+        "trinity",
+        "covenant"
+      ]
+    },
+    {
+      "id": "2cor-q07",
+      "chapter": 4,
+      "question": "In what kind of vessels does Paul say believers hold the treasure of the gospel?",
+      "options": [
+        "Chests of cedar",
+        "Jars of clay",
+        "Goblets of silver"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 4:7",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Now we have this treasure in jars of clay to show that this surpassingly great power is from God and not from us."
+      },
+      "why": "Ordinary, fragile clay vessels make it unmistakable that the gospel’s surpassing power comes from God.",
+      "topics": [
+        "treasure",
+        "afflictions-and-adversities",
+        "man",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "2cor-q08",
+      "chapter": 5,
+      "question": "What does Paul declare about anyone who is in Christ?",
+      "options": [
+        "He is a new creation",
+        "He will never face hardship",
+        "He no longer needs the church"
+      ],
+      "answer": 0,
+      "reference": "2 Corinthians 5:17",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come!"
+      },
+      "why": "Union with Christ brings a radical new beginning in which the old passes away and the new comes.",
+      "topics": [
+        "righteous",
+        "jesus-the-christ",
+        "salvation",
+        "character"
+      ]
+    },
+    {
+      "id": "2cor-q09",
+      "chapter": 5,
+      "question": "What title does Paul give believers as God makes His appeal of reconciliation through them?",
+      "options": [
+        "Judges of the empire",
+        "Ambassadors for Christ",
+        "Keepers of the temple"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 5:20",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "Therefore we are ambassadors for Christ, as though God were making His appeal through us."
+      },
+      "why": "Reconciled believers represent Christ to the world, imploring others to be reconciled to God.",
+      "topics": [
+        "minister-christian",
+        "ambassadors",
+        "reconciliation",
+        "god"
+      ]
+    },
+    {
+      "id": "2cor-q10",
+      "chapter": 7,
+      "question": "How does Paul contrast godly sorrow with worldly sorrow?",
+      "options": [
+        "Godly sorrow brings repentance that leads to salvation without regret, whereas worldly sorrow brings death",
+        "Godly sorrow lasts only one day, whereas worldly sorrow lasts a week",
+        "Godly sorrow is felt in public, whereas worldly sorrow is felt in secret"
+      ],
+      "answer": 0,
+      "reference": "2 Corinthians 7:10",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Godly sorrow brings repentance that leads to salvation without regret, but worldly sorrow brings death."
+      },
+      "why": "Healthy repentance turns us toward God and healing rather than trapping us in despair.",
+      "topics": [
+        "repentance",
+        "salvation",
+        "sorrow",
+        "righteousness"
+      ]
+    },
+    {
+      "id": "2cor-q11",
+      "chapter": 8,
+      "question": "Which regional churches does Paul hold up as an example of overflowing generosity despite severe trial and deep poverty?",
+      "options": [
+        "The churches of Galatia",
+        "The churches of Macedonia",
+        "The churches of Cyprus"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 8:1-2",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 1,
+        "verseEnd": 2,
+        "quote": "the grace that God has given the churches of Macedonia."
+      },
+      "why": "Out of severe ordeal and extreme poverty, the Macedonian believers overflowed in rich generosity for Jerusalem.",
+      "topics": [
+        "poor",
+        "macedonia",
+        "joy",
+        "church"
+      ]
+    },
+    {
+      "id": "2cor-q12",
+      "chapter": 9,
+      "question": "What kind of giver does Paul say God loves?",
+      "options": [
+        "A reluctant giver",
+        "A cheerful giver",
+        "A boastful giver"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 9:7",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "For God loves a cheerful giver."
+      },
+      "why": "Paul urges believers to give freely from the heart, never reluctantly or under compulsion.",
+      "topics": [
+        "liberality",
+        "god",
+        "alms",
+        "beneficence"
+      ]
+    },
+    {
+      "id": "2cor-q13",
+      "chapter": 11,
+      "question": "How did Paul escape Damascus when the governor under King Aretas guarded the city to arrest him?",
+      "options": [
+        "He disguised himself as a Roman courier at the main gate",
+        "He was lowered in a basket through a window in the wall",
+        "He sailed down the river at midnight"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 11:32-33",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 33,
+        "verseEnd": 33,
+        "quote": "But I was lowered in a basket through a window in the wall and escaped his grasp."
+      },
+      "why": "Rather than boasting in heroic triumphs, Paul closes his hardship list with a humbling night escape in a basket.",
+      "topics": [
+        "basket",
+        "damascus",
+        "paul",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "2cor-q14",
+      "chapter": 12,
+      "question": "What did the Lord answer when Paul pleaded three times for his thorn in the flesh to be taken away?",
+      "options": [
+        "“Wait seven years and it will leave you.”",
+        "“My grace is sufficient for you, for My power is perfected in weakness.”",
+        "“Travel to Jerusalem and you will be healed.”"
+      ],
+      "answer": 1,
+      "reference": "2 Corinthians 12:9",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "My grace is sufficient for you, for My power is perfected in weakness."
+      },
+      "why": "Christ’s sustaining grace—not the removal of every limitation—became the centerpiece of Paul’s strength.",
+      "topics": [
+        "power",
+        "prayer",
+        "paul",
+        "afflictions-and-adversities"
+      ]
+    },
+    {
+      "id": "2cor-q15",
+      "chapter": 13,
+      "question": "What three blessings close 2 Corinthians in Paul’s final benediction?",
+      "options": [
+        "The grace of the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit",
+        "Long life, abundant harvests, and victory over enemies",
+        "The law of Moses, the wisdom of Solomon, and the strength of David"
+      ],
+      "answer": 0,
+      "reference": "2 Corinthians 13:14",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you."
+      },
+      "why": "Paul seals the letter with the church’s beloved Trinitarian blessing of grace, love, and fellowship.",
+      "topics": [
+        "holy-spirit",
+        "fellowship",
+        "god",
+        "benedictions"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "comfort-and-covenant",
+      "title": "Comfort, Forgiveness & the New Covenant",
+      "chapterStart": 1,
+      "chapterEnd": 3,
+      "lastSceneId": "2-corinthians-ministers-of-a-new-covenant",
+      "questions": [
+        {
+          "id": "2cor-cp1-01",
+          "chapter": 1,
+          "question": "Why does God comfort us in all our troubles, according to 2 Corinthians 1:4?",
+          "options": [
+            "So that we can comfort those in any trouble with the comfort we ourselves have received from God",
+            "So that we never experience sorrow again",
+            "So that we can boast over those who struggle"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "so that we can comfort those in any trouble with the comfort we ourselves have received from God."
+          },
+          "why": "God’s comfort is meant to flow through us to others who are hurting.",
+          "topics": [
+            "afflictions-and-adversities",
+            "love"
+          ]
+        },
+        {
+          "id": "2cor-cp1-02",
+          "chapter": 1,
+          "question": "What did Paul’s deadly peril in Asia teach him and his companions to do?",
+          "options": [
+            "Not trust in ourselves, but in God, who raises the dead",
+            "To stop traveling by sea",
+            "To avoid large Roman cities"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "in order that we would not trust in ourselves, but in God, who raises the dead."
+          },
+          "why": "Reaching the end of his own strength deepened Paul’s trust in the resurrection power of God.",
+          "topics": [
+            "paul",
+            "prayer",
+            "afflictions-and-adversities",
+            "confidence"
+          ]
+        },
+        {
+          "id": "2cor-cp1-03",
+          "chapter": 2,
+          "question": "Why does Paul urge the Corinthians to forgive and comfort the repentant offender?",
+          "options": [
+            "So that he will not be overwhelmed by excessive sorrow",
+            "So that the Roman governor will drop the charges",
+            "So that he will pay a double fine"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 2:7",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "so that he will not be overwhelmed by excessive sorrow."
+          },
+          "why": "Restorative love protects a repentant believer from despair and keeps Satan from outwitting the church.",
+          "topics": [
+            "love",
+            "church",
+            "faith",
+            "forgiveness"
+          ]
+        },
+        {
+          "id": "2cor-cp1-04",
+          "chapter": 2,
+          "question": "What sensory image does Paul use for the knowledge of Christ spread through believers everywhere?",
+          "options": [
+            "The sound of silver trumpets",
+            "The fragrance of the knowledge of Him",
+            "The flash of lightning"
+          ],
+          "answer": 1,
+          "reference": "2 Corinthians 2:14",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "spreads everywhere the fragrance of the knowledge of Him."
+          },
+          "why": "Gospel ministry spreads the unmistakable aroma of Christ wherever God leads His people.",
+          "topics": [
+            "love",
+            "minister-christian",
+            "preaching",
+            "thankfulness"
+          ]
+        },
+        {
+          "id": "2cor-cp1-05",
+          "chapter": 3,
+          "question": "In 2 Corinthians 3:6, how does Paul contrast the letter and the Spirit?",
+          "options": [
+            "The letter kills, but the Spirit gives life",
+            "The letter is quick, but the Spirit is slow",
+            "The letter is for Greece, and the Spirit is for Judea"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 3:6",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "for the letter kills, but the Spirit gives life."
+          },
+          "why": "The New Covenant is empowered by the life-giving Spirit rather than mere external rules.",
+          "topics": [
+            "holy-spirit",
+            "minister-christian",
+            "gospel",
+            "quickening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jars-of-clay-and-reconciliation",
+      "title": "Jars of Clay, New Creation & Joyful Reunion",
+      "chapterStart": 4,
+      "chapterEnd": 7,
+      "lastSceneId": "2-corinthians-godly-sorrow-and-titus-brings-joy",
+      "questions": [
+        {
+          "id": "2cor-cp2-01",
+          "chapter": 4,
+          "question": "In 2 Corinthians 4:18, on what does Paul say believers fix their eyes?",
+          "options": [
+            "On what is unseen, since what is seen is temporary, but what is unseen is eternal",
+            "On the wealth and honor of the Roman Empire",
+            "Only on what can be measured by human eyes"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 4:18",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "For what is seen is temporary, but what is unseen is eternal."
+          },
+          "why": "Keeping our eyes on eternal glory gives endurance through present troubles.",
+          "topics": [
+            "faith",
+            "assurance",
+            "suffering",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "2cor-cp2-02",
+          "chapter": 5,
+          "question": "How does Paul summarize the way believers live in 2 Corinthians 5:7?",
+          "options": [
+            "We walk by faith, not by sight",
+            "We walk by law, not by grace",
+            "We walk by speed, not by patience"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 5:7",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "For we walk by faith, not by sight."
+          },
+          "why": "Trusting God’s unseen promises guides every step of the Christian life.",
+          "topics": [
+            "faith",
+            "man",
+            "walking",
+            "covenant"
+          ]
+        },
+        {
+          "id": "2cor-cp2-03",
+          "chapter": 5,
+          "question": "According to 2 Corinthians 5:21, why did God make Him who knew no sin to be sin on our behalf?",
+          "options": [
+            "So that in Him we might become the righteousness of God",
+            "So that the temple in Jerusalem would be rebuilt",
+            "So that believers would become kings of Rome"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 5:21",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "so that in Him we might become the righteousness of God."
+          },
+          "why": "At the heart of reconciliation is the great exchange: Christ bore our sin so we might share His righteousness.",
+          "topics": [
+            "righteous",
+            "jesus-the-christ",
+            "reconciliation",
+            "god"
+          ]
+        },
+        {
+          "id": "2cor-cp2-04",
+          "chapter": 6,
+          "question": "What does Paul call the believers in 2 Corinthians 6:16 when urging them to stay clear of idols?",
+          "options": [
+            "The fortress of Achaia",
+            "The temple of the living God",
+            "The scribes of the forum"
+          ],
+          "answer": 1,
+          "reference": "2 Corinthians 6:16",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "For we are the temple of the living God."
+          },
+          "why": "God dwells among His people, calling them to wholehearted, undivided devotion.",
+          "topics": [
+            "temple",
+            "communion",
+            "fellowship",
+            "god"
+          ]
+        },
+        {
+          "id": "2cor-cp2-05",
+          "chapter": 7,
+          "question": "How did God comfort Paul when he was downcast in Macedonia?",
+          "options": [
+            "By sending a sudden earthquake",
+            "By the arrival of Titus with news of the Corinthians’ longing and zeal",
+            "By a royal letter from Caesar"
+          ],
+          "answer": 1,
+          "reference": "2 Corinthians 7:6-7",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "But God, who comforts the downcast, comforted us by the arrival of Titus,"
+          },
+          "why": "God often delivers His comfort through faithful friends and reconciled relationships.",
+          "topics": [
+            "titus",
+            "minister-christian",
+            "afflictions-and-adversities",
+            "blessing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generosity-and-giving",
+      "title": "Macedonian Generosity & the Cheerful Giver",
+      "chapterStart": 8,
+      "chapterEnd": 9,
+      "lastSceneId": "2-corinthians-god-loves-a-cheerful-giver",
+      "questions": [
+        {
+          "id": "2cor-cp3-01",
+          "chapter": 8,
+          "question": "Before giving their financial gift, what did the Macedonian believers do first?",
+          "options": [
+            "They gave themselves first to the Lord and then to us, through the will of God",
+            "They waited until their harvest doubled",
+            "They borrowed money from the governor"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 8:5",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "they gave themselves first to the Lord and then to us, through the will of God."
+          },
+          "why": "Surrendering ourselves to the Lord is the fountainhead of joyful generosity.",
+          "topics": [
+            "macedonia",
+            "beneficence",
+            "consecration",
+            "poor"
+          ]
+        },
+        {
+          "id": "2cor-cp3-02",
+          "chapter": 8,
+          "question": "How does Paul describe the grace of our Lord Jesus Christ in 2 Corinthians 8:9?",
+          "options": [
+            "Though He was rich, yet for your sake He became poor, so that you through His poverty might become rich",
+            "Though He was a carpenter, He built a palace in Corinth",
+            "Though He was silent, He wrote twelve scrolls of gold"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 8:9",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich."
+          },
+          "why": "Christ’s self-giving incarnation and cross are the true motive for Christian generosity.",
+          "topics": [
+            "jesus-the-christ",
+            "poor",
+            "beneficence",
+            "example"
+          ]
+        },
+        {
+          "id": "2cor-cp3-03",
+          "chapter": 8,
+          "question": "Why did Paul send trusted brothers alongside Titus to administer the relief collection?",
+          "options": [
+            "To avoid any criticism regarding how they administered the generous gift",
+            "Because Titus did not know the way to Corinth",
+            "Because Roman law required ten messengers"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 8:20",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "We want to avoid any criticism of the way we administer this generous gift."
+          },
+          "why": "Paul modeled transparent financial accountability both before the Lord and before people.",
+          "topics": [
+            "titus",
+            "prudence"
+          ]
+        },
+        {
+          "id": "2cor-cp3-04",
+          "chapter": 9,
+          "question": "What farming principle does Paul apply to generosity in 2 Corinthians 9:6?",
+          "options": [
+            "Whoever sows sparingly will also reap sparingly, and whoever sows generously will also reap generously",
+            "Whoever sows in winter will reap in spring",
+            "Whoever owns the largest field needs no rain"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 9:6",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Whoever sows sparingly will also reap sparingly, and whoever sows generously will also reap generously."
+          },
+          "why": "Generous giving is never wasted; God multiplies it into a harvest of righteousness and thanksgiving.",
+          "topics": [
+            "giving",
+            "liberality",
+            "corinth",
+            "agriculture"
+          ]
+        },
+        {
+          "id": "2cor-cp3-05",
+          "chapter": 9,
+          "question": "How does Paul close his teaching on generosity in 2 Corinthians 9:15?",
+          "options": [
+            "Thanks be to God for His indescribable gift!",
+            "May your storehouses be sealed with iron!",
+            "Remember to record every coin in the ledger!"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 9:15",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Thanks be to God for His indescribable gift!"
+          },
+          "why": "Every human gift is simply an echo of God’s indescribable gift in Jesus Christ.",
+          "topics": [
+            "corinth",
+            "beneficence",
+            "gospel",
+            "thankfulness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grace-in-weakness",
+      "title": "Spiritual Weapons, Hardships & Sufficient Grace",
+      "chapterStart": 10,
+      "chapterEnd": 13,
+      "lastSceneId": "2-corinthians-examine-yourselves-and-final-blessing",
+      "questions": [
+        {
+          "id": "2cor-cp4-01",
+          "chapter": 10,
+          "question": "What do the weapons of our warfare have divine power to do, according to 2 Corinthians 10:4-5?",
+          "options": [
+            "Demolish strongholds and take captive every thought to make it obedient to Christ",
+            "Conquer Roman fortresses with swords",
+            "Silence every court in Achaia"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 10:4-5",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 4,
+            "verseEnd": 5,
+            "quote": "divine power to demolish strongholds."
+          },
+          "why": "Paul fights proud arguments with spiritual truth that brings every thought into obedience to Christ.",
+          "topics": [
+            "war",
+            "jesus-the-christ",
+            "church",
+            "gospel"
+          ]
+        },
+        {
+          "id": "2cor-cp4-02",
+          "chapter": 10,
+          "question": "What did some of Paul’s critics in Corinth say about his letters versus his physical presence?",
+          "options": [
+            "His letters are weighty and forceful, but his physical presence is unimpressive, and his speaking is of no account",
+            "His letters are too short, but his speeches last all night",
+            "He never wrote to Corinth at all"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 10:10",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "His letters are weighty and forceful, but his physical presence is unimpressive, and his speaking is of no account."
+          },
+          "why": "Corinth’s culture prized flashy rhetoric, but Paul relied on the power of the gospel rather than showmanship.",
+          "topics": [
+            "paul",
+            "corinth",
+            "church"
+          ]
+        },
+        {
+          "id": "2cor-cp4-03",
+          "chapter": 11,
+          "question": "How many times does Paul say he was shipwrecked in his list of hardships?",
+          "options": [
+            "Once",
+            "Three times",
+            "Seven times"
+          ],
+          "answer": 1,
+          "reference": "2 Corinthians 11:25",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "Three times I was beaten with rods, once I was stoned, three times I was shipwrecked."
+          },
+          "why": "Even before the shipwreck recorded later in Acts 27, Paul had already survived three shipwrecks for the gospel.",
+          "topics": [
+            "paul",
+            "minister-christian",
+            "afflictions-and-adversities",
+            "persecution"
+          ]
+        },
+        {
+          "id": "2cor-cp4-04",
+          "chapter": 12,
+          "question": "What paradox does Paul conclude from Christ’s promise of sufficient grace in 2 Corinthians 12:10?",
+          "options": [
+            "For when I am weak, then I am strong",
+            "For when I am silent, then I am loud",
+            "For when I am far away, then I am rich"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 12:10",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "For when I am weak, then I am strong."
+          },
+          "why": "Acknowledging our weakness makes room for the power of Christ to rest on us.",
+          "topics": [
+            "paradox",
+            "paul",
+            "faith",
+            "humility"
+          ]
+        },
+        {
+          "id": "2cor-cp4-05",
+          "chapter": 13,
+          "question": "What does Paul urge the Corinthians to do in 2 Corinthians 13:5?",
+          "options": [
+            "Examine yourselves to see whether you are in the faith; test yourselves",
+            "Build a marble hall for visiting teachers",
+            "Send a delegation to Rome"
+          ],
+          "answer": 0,
+          "reference": "2 Corinthians 13:5",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Examine yourselves to see whether you are in the faith; test yourselves."
+          },
+          "why": "Instead of only scrutinizing Paul, the Corinthians needed honest self-examination in Christ.",
+          "topics": [
+            "self-examination",
+            "assurance",
+            "character",
+            "fellowship"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BibleTimelineView } from "@/components/timeline/BibleTimelineView";
 import { bookTimeline } from "@/lib/bookTimeline";
+import { resolveReturnOrigin } from "@/lib/returnOrigin";
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
@@ -21,7 +22,9 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
 export default async function TimelinePage({ searchParams }: { searchParams: SearchParams }) {
   const params = await searchParams;
   const book = bookTimeline(first(params.book));
-  if (!book) return <BibleTimelineView />;
-  if (first(params.view) === "whole") return <BibleTimelineView hereSlug={book.slug} hereLabel={book.heading} />;
-  return <BibleTimelineView book={book} />;
+  const resolved = resolveReturnOrigin(params.from, params.via);
+  const originBack = resolved && !resolved.href.startsWith("/timeline") ? resolved : undefined;
+  if (!book) return <BibleTimelineView originBack={originBack} />;
+  if (first(params.view) === "whole") return <BibleTimelineView hereSlug={book.slug} hereLabel={book.heading} originBack={originBack} />;
+  return <BibleTimelineView book={book} originBack={originBack} />;
 }

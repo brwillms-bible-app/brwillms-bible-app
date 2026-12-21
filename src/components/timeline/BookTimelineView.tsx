@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
+import type { BackTarget } from "@/lib/returnOrigin";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BookTimelineEras } from "@/components/timeline/BookTimelineEras";
 import { BookTimelineCard } from "@/components/timeline/BookTimelineCard";
@@ -31,12 +32,12 @@ function Neighbor({ side, other }: { side: "before" | "after"; other: BookTimeli
  * One book's timeline: the generated heading, the compact event card, the zoom-out, and the books
  * on either side. Reached from the Map section's "See the timeline" link. No dates anywhere.
  */
-export function BookTimelineView({ timeline }: { timeline: BookTimeline }) {
+export function BookTimelineView({ timeline, originBack }: { timeline: BookTimeline; originBack?: BackTarget }) {
   const { slug, name, heading, blurb, before, after } = timeline;
   return (
     <div className={`bible-timeline-page book-timeline-page${timeline.grouping === "eras" ? " is-eras" : ""}`} data-testid="book-timeline" data-book={slug}>
       <RecordViewedTimeline slug={slug} />
-      <BackButton href={bookMapHref(slug)} label={name} testId="book-timeline-back" />
+      {originBack ? <BackButton href={originBack.href} label={originBack.label} testId="book-timeline-back" /> : <BackButton href={bookMapHref(slug)} label={name} testId="book-timeline-back" />}
       <SectionHeader title={heading} testId="book-timeline-header">
         {blurb ? <p className="muted book-timeline-blurb">{blurb}</p> : null}
       </SectionHeader>

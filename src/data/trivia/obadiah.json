@@ -1,0 +1,766 @@
+{
+  "slug": "obadiah",
+  "book": "Obadiah",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-obadiah.json",
+  "questions": [
+    {
+      "id": "obadiah-q01",
+      "chapter": 1,
+      "question": "How does the book of Obadiah begin?",
+      "options": [
+        "“This is the vision of Obadiah”",
+        "“The words of Obadiah the scribe”",
+        "“The song of Obadiah”"
+      ],
+      "answer": 0,
+      "reference": "Obadiah 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the vision of Obadiah"
+      },
+      "why": "The opening line identifies the book as a prophetic vision.",
+      "topics": [
+        "obadiah",
+        "vision",
+        "prophets",
+        "ambassadors"
+      ]
+    },
+    {
+      "id": "obadiah-q02",
+      "chapter": 1,
+      "question": "About whom does the Lord GOD speak in Obadiah's vision?",
+      "options": [
+        "Egypt",
+        "Edom",
+        "Assyria"
+      ],
+      "answer": 1,
+      "reference": "Obadiah 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the vision of Obadiah: This is what the Lord GOD says about Edom—We have heard a message from the LORD; an envoy has been sent among the nations to say, “Rise up, and let us go to battle against her!”—"
+      },
+      "why": "The whole prophecy is addressed to Edom, the descendants of Esau.",
+      "topics": [
+        "obadiah",
+        "vision",
+        "ambassadors",
+        "prophets"
+      ]
+    },
+    {
+      "id": "obadiah-q03",
+      "chapter": 1,
+      "question": "What has been sent among the nations in Obadiah 1:1?",
+      "options": [
+        "A famine",
+        "A fleet of ships",
+        "An envoy"
+      ],
+      "answer": 2,
+      "reference": "Obadiah 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the vision of Obadiah: This is what the Lord GOD says about Edom—We have heard a message from the LORD; an envoy has been sent among the nations to say, “Rise up, and let us go to battle against her!”—"
+      },
+      "why": "An envoy summons the nations to rise up for battle against Edom.",
+      "topics": [
+        "obadiah",
+        "vision",
+        "ambassadors",
+        "prophets"
+      ]
+    },
+    {
+      "id": "obadiah-q04",
+      "chapter": 1,
+      "question": "What does the LORD say He will make Edom among the nations?",
+      "options": [
+        "Small among the nations and deeply despised",
+        "The greatest of the nations",
+        "A nation feared by all"
+      ],
+      "answer": 0,
+      "reference": "Obadiah 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“Behold, I will make you small among the nations; you will be deeply despised."
+      },
+      "why": "Edom's pride will be reversed by being made small and despised.",
+      "topics": [
+        "edom",
+        "lord",
+        "pride"
+      ]
+    },
+    {
+      "id": "obadiah-q05",
+      "chapter": 1,
+      "question": "What has deceived Edom, according to Obadiah 1:3?",
+      "options": [
+        "The counsel of foreign kings",
+        "The pride of your heart",
+        "The riches of Egypt"
+      ],
+      "answer": 1,
+      "reference": "Obadiah 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "The pride of your heart has deceived you, O dwellers in the clefts of the rocks whose habitation is the heights, who say in your heart, ‘Who can bring me down to the ground?’"
+      },
+      "why": "Edom's own pride, not an outside voice, deceived it.",
+      "topics": [
+        "pride",
+        "rock",
+        "character",
+        "confidence"
+      ]
+    },
+    {
+      "id": "obadiah-q06",
+      "chapter": 1,
+      "question": "Where does Obadiah 1:3 say the people of Edom dwell?",
+      "options": [
+        "In tents by the sea",
+        "In the plains of Babylon",
+        "In the clefts of the rocks"
+      ],
+      "answer": 2,
+      "reference": "Obadiah 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "The pride of your heart has deceived you, O dwellers in the clefts of the rocks whose habitation is the heights, who say in your heart, ‘Who can bring me down to the ground?’"
+      },
+      "why": "Edom's rock-cut homes in the heights fed its sense of being unreachable.",
+      "topics": [
+        "pride",
+        "rock",
+        "character",
+        "confidence"
+      ]
+    },
+    {
+      "id": "obadiah-q07",
+      "chapter": 1,
+      "question": "What does Edom say in its heart in Obadiah 1:3?",
+      "options": [
+        "Who can bring me down to the ground?",
+        "Who can feed my people?",
+        "Who will build my walls?"
+      ],
+      "answer": 0,
+      "reference": "Obadiah 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "The pride of your heart has deceived you, O dwellers in the clefts of the rocks whose habitation is the heights, who say in your heart, ‘Who can bring me down to the ground?’"
+      },
+      "why": "The question reveals Edom's confidence that no one could reach its heights.",
+      "topics": [
+        "confidence",
+        "pride",
+        "rock",
+        "character"
+      ]
+    },
+    {
+      "id": "obadiah-q08",
+      "chapter": 1,
+      "question": "Like what bird does the LORD picture Edom soaring?",
+      "options": [
+        "The dove",
+        "The eagle",
+        "The raven"
+      ],
+      "answer": 1,
+      "reference": "Obadiah 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Though you soar like the eagle and make your nest among the stars, even from there I will bring you down,” declares the LORD."
+      },
+      "why": "Even an eagle's high nest among the stars would not keep Edom safe from God.",
+      "topics": [
+        "deceit",
+        "pride",
+        "self-exaltation"
+      ]
+    },
+    {
+      "id": "obadiah-q09",
+      "chapter": 1,
+      "question": "What would grape gatherers leave behind?",
+      "options": [
+        "Nothing at all",
+        "Only the vines",
+        "Some gleanings"
+      ],
+      "answer": 2,
+      "reference": "Obadiah 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "“If thieves came to you, if robbers by night—oh, how you will be ruined—would they not steal only what they wanted? If grape gatherers came to you, would they not leave some gleanings?"
+      },
+      "why": "Unlike grape gatherers who leave gleanings, Edom will be thoroughly pillaged.",
+      "topics": [
+        "theft-and-thieves",
+        "deceit"
+      ]
+    },
+    {
+      "id": "obadiah-q10",
+      "chapter": 1,
+      "question": "What will the men allied with Edom do?",
+      "options": [
+        "Drive you to the border",
+        "Defend you from invaders",
+        "Rebuild your cities"
+      ],
+      "answer": 0,
+      "reference": "Obadiah 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "All the men allied with you will drive you to the border; the men at peace with you will deceive and overpower you. Those who eat your bread will set a trap for you without your awareness of it."
+      },
+      "why": "Edom's trusted allies will turn against it.",
+      "topics": [
+        "deceit",
+        "falsehood",
+        "hypocrisy",
+        "peace"
+      ]
+    },
+    {
+      "id": "obadiah-q11",
+      "chapter": 1,
+      "question": "Whose mighty men will be terrified?",
+      "options": [
+        "Tyre",
+        "Teman",
+        "Tarshish"
+      ],
+      "answer": 1,
+      "reference": "Obadiah 1:9",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Then your mighty men, O Teman, will be terrified, so that everyone in the mountains of Esau will be cut down in the slaughter."
+      },
+      "why": "Teman was a region of Edom known for its warriors and wise men.",
+      "topics": [
+        "esau",
+        "teman",
+        "wisdom"
+      ]
+    },
+    {
+      "id": "obadiah-q12",
+      "chapter": 1,
+      "question": "Because of what will Edom be covered with shame and cut off forever?",
+      "options": [
+        "The worship of the stars",
+        "The building of high towers",
+        "The violence against your brother Jacob"
+      ],
+      "answer": 2,
+      "reference": "Obadiah 1:10",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Because of the violence against your brother Jacob, you will be covered with shame and cut off forever."
+      },
+      "why": "Edom's guilt is rooted in violence against its brother nation, descended from Jacob.",
+      "topics": [
+        "brother",
+        "edom",
+        "esau"
+      ]
+    },
+    {
+      "id": "obadiah-q13",
+      "chapter": 1,
+      "question": "What did foreigners do for Jerusalem after entering its gate?",
+      "options": [
+        "Cast lots for Jerusalem",
+        "Rebuilt its walls",
+        "Planted vineyards"
+      ],
+      "answer": 0,
+      "reference": "Obadiah 1:11",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "On the day you stood aloof while strangers carried off his wealth and foreigners entered his gate and cast lots for Jerusalem, you were just like one of them."
+      },
+      "why": "Casting lots divided the plundered city among the conquerors.",
+      "topics": [
+        "edom",
+        "edomites",
+        "esau"
+      ]
+    },
+    {
+      "id": "obadiah-q14",
+      "chapter": 1,
+      "question": "Where should Edom not have stood to cut off fugitives?",
+      "options": [
+        "At the harbor",
+        "At the crossroads",
+        "On the temple steps"
+      ],
+      "answer": 1,
+      "reference": "Obadiah 1:14",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "Nor should you stand at the crossroads to cut off their fugitives, nor deliver up their survivors in the day of their distress."
+      },
+      "why": "Edom intercepted Judean survivors instead of sheltering them.",
+      "topics": [
+        "edom",
+        "edomites",
+        "esau"
+      ]
+    },
+    {
+      "id": "obadiah-q15",
+      "chapter": 1,
+      "question": "How does the book of Obadiah end?",
+      "options": [
+        "And Edom will rule forever.",
+        "And the nations will forget Zion.",
+        "And the kingdom will belong to the LORD."
+      ],
+      "answer": 2,
+      "reference": "Obadiah 1:21",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "The deliverers will ascend Mount Zion to rule over the mountains of Esau. And the kingdom will belong to the LORD."
+      },
+      "why": "The prophecy closes by declaring the LORD's final kingship.",
+      "topics": [
+        "esau",
+        "zion",
+        "edomites",
+        "israel-prophecies-concerning"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "obadiah-part-1-pride-brought-down",
+      "title": "Pride Brought Down & Betrayed by Allies (1:1–9)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "obadiah-edom-stripped-by-betraying-allies",
+      "questions": [
+        {
+          "id": "obadiah-cp1-01",
+          "chapter": 1,
+          "question": "What does the envoy sent among the nations say?",
+          "options": [
+            "Rise up, and let us go to battle against her!",
+            "Stay home, and let us trade with her!",
+            "Come, and let us make peace with her!"
+          ],
+          "answer": 0,
+          "reference": "Obadiah 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Rise up, and let us go to battle against her!"
+          },
+          "why": "The nations are summoned to join battle against Edom.",
+          "topics": [
+            "ambassadors",
+            "obadiah",
+            "prophets",
+            "vision"
+          ]
+        },
+        {
+          "id": "obadiah-cp1-02",
+          "chapter": 1,
+          "question": "How does Obadiah 1:3 describe the habitation of Edom?",
+          "options": [
+            "Whose habitation is the valleys",
+            "Whose habitation is the heights",
+            "Whose habitation is the islands"
+          ],
+          "answer": 1,
+          "reference": "Obadiah 1:3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "The pride of your heart has deceived you, O dwellers in the clefts of the rocks whose habitation is the heights, who say in your heart, ‘Who can bring me down to the ground?’"
+          },
+          "why": "Edom lived high in the mountains, which fed its pride.",
+          "topics": [
+            "pride",
+            "rock",
+            "character",
+            "confidence"
+          ]
+        },
+        {
+          "id": "obadiah-cp1-03",
+          "chapter": 1,
+          "question": "Where might Edom make its nest, and what will the LORD still do?",
+          "options": [
+            "Beside the sea, where He will lift you up",
+            "In the valleys, where He will hide you",
+            "Among the stars, yet even from there He will bring you down"
+          ],
+          "answer": 2,
+          "reference": "Obadiah 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Though you soar like the eagle and make your nest among the stars, even from there I will bring you down,” declares the LORD."
+          },
+          "why": "No height can put Edom beyond the LORD's judgment.",
+          "topics": [
+            "deceit",
+            "pride",
+            "self-exaltation"
+          ]
+        },
+        {
+          "id": "obadiah-cp1-04",
+          "chapter": 1,
+          "question": "What will be sought out when Esau is pillaged?",
+          "options": [
+            "His hidden treasures",
+            "His lost sheep",
+            "His fishing boats"
+          ],
+          "answer": 0,
+          "reference": "Obadiah 1:6",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "But how Esau will be pillaged, his hidden treasures sought out!"
+          },
+          "why": "Edom's hidden stores would be searched out completely.",
+          "topics": [
+            "esau",
+            "deceit"
+          ]
+        },
+        {
+          "id": "obadiah-cp1-05",
+          "chapter": 1,
+          "question": "Whom does the LORD say He will destroy in Edom in that day?",
+          "options": [
+            "The shepherds of Bethlehem",
+            "The wise men of Edom and the men of understanding in the mountains of Esau",
+            "The fishermen of Galilee"
+          ],
+          "answer": 1,
+          "reference": "Obadiah 1:8",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "In that day, declares the LORD, will I not destroy the wise men of Edom and the men of understanding in the mountains of Esau?"
+          },
+          "why": "Edom's famed wisdom would not save it.",
+          "topics": [
+            "edom",
+            "esau",
+            "wisdom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obadiah-part-2-brother-jacob",
+      "title": "Violence Against Brother Jacob (1:10–14)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "obadiah-violence-against-brother-jacob",
+      "questions": [
+        {
+          "id": "obadiah-cp2-01",
+          "chapter": 1,
+          "question": "What did Edom do on the day strangers carried off Jacob's wealth?",
+          "options": [
+            "You rescued the captives",
+            "You rebuilt the walls",
+            "You stood aloof"
+          ],
+          "answer": 2,
+          "reference": "Obadiah 1:11",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "On the day you stood aloof while strangers carried off his wealth and foreigners entered his gate and cast lots for Jerusalem, you were just like one of them."
+          },
+          "why": "Standing aloof while a brother suffers is itself condemned.",
+          "topics": [
+            "edom",
+            "edomites",
+            "esau"
+          ]
+        },
+        {
+          "id": "obadiah-cp2-02",
+          "chapter": 1,
+          "question": "How does Obadiah 1:11 describe Edom's part on that day?",
+          "options": [
+            "You were just like one of them",
+            "You were Jerusalem's defender",
+            "You were a neutral witness"
+          ],
+          "answer": 0,
+          "reference": "Obadiah 1:11",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "On the day you stood aloof while strangers carried off his wealth and foreigners entered his gate and cast lots for Jerusalem, you were just like one of them."
+          },
+          "why": "By standing aloof, Edom sided with the invaders.",
+          "topics": [
+            "edom",
+            "edomites",
+            "esau"
+          ]
+        },
+        {
+          "id": "obadiah-cp2-03",
+          "chapter": 1,
+          "question": "What should Edom not do in Judah's day of destruction?",
+          "options": [
+            "Pray, fast, or mourn",
+            "Gloat, rejoice, or boast proudly",
+            "Plant, build, or harvest"
+          ],
+          "answer": 1,
+          "reference": "Obadiah 1:12",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "But you should not gloat in that day, your brother’s day of misfortune, nor rejoice over the people of Judah in the day of their destruction, nor boast proudly in the day of their distress."
+          },
+          "why": "Edom rejoiced over its brother's misfortune.",
+          "topics": [
+            "edom",
+            "edomites",
+            "esau",
+            "joy"
+          ]
+        },
+        {
+          "id": "obadiah-cp2-04",
+          "chapter": 1,
+          "question": "What should Edom not have looted in the day of their disaster?",
+          "options": [
+            "Their flocks only",
+            "Their scrolls only",
+            "Their wealth"
+          ],
+          "answer": 2,
+          "reference": "Obadiah 1:13",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "nor loot their wealth in the day of their disaster."
+          },
+          "why": "Edom joined in plundering Judah's goods.",
+          "topics": [
+            "edom",
+            "edomites",
+            "esau"
+          ]
+        },
+        {
+          "id": "obadiah-cp2-05",
+          "chapter": 1,
+          "question": "Whom should Edom not have delivered up in the day of their distress?",
+          "options": [
+            "Their survivors",
+            "Their merchants",
+            "Their priests only"
+          ],
+          "answer": 0,
+          "reference": "Obadiah 1:14",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "nor deliver up their survivors in the day of their distress."
+          },
+          "why": "Edom handed over Judean survivors to the enemy.",
+          "topics": [
+            "edom",
+            "edomites",
+            "esau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obadiah-part-3-deliverance-on-zion",
+      "title": "The Day of the LORD & Deliverance on Mount Zion (1:15–21)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "obadiah-deliverance-on-mount-zion",
+      "questions": [
+        {
+          "id": "obadiah-cp3-01",
+          "chapter": 1,
+          "question": "For whom is the Day of the LORD near?",
+          "options": [
+            "Only the sailors",
+            "All the nations",
+            "Only the shepherds"
+          ],
+          "answer": 1,
+          "reference": "Obadiah 1:15",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "For the Day of the LORD is near for all the nations."
+          },
+          "why": "The Day of the LORD extends beyond Edom to every nation.",
+          "topics": [
+            "day",
+            "edomites"
+          ]
+        },
+        {
+          "id": "obadiah-cp3-02",
+          "chapter": 1,
+          "question": "What principle of justice does Obadiah 1:15 state?",
+          "options": [
+            "As you have dreamed, it will be given to you",
+            "As you have asked, it will be delayed",
+            "As you have done, it will be done to you"
+          ],
+          "answer": 2,
+          "reference": "Obadiah 1:15",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "For the Day of the LORD is near for all the nations. As you have done, it will be done to you; your recompense will return upon your own head."
+          },
+          "why": "Edom's own deeds will return upon its own head.",
+          "topics": [
+            "day",
+            "edomites"
+          ]
+        },
+        {
+          "id": "obadiah-cp3-03",
+          "chapter": 1,
+          "question": "Where will there be deliverance?",
+          "options": [
+            "On Mount Zion",
+            "On Mount Seir",
+            "On Mount Carmel"
+          ],
+          "answer": 0,
+          "reference": "Obadiah 1:17",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "But on Mount Zion there will be deliverance, and it will be holy, and the house of Jacob will reclaim their possession."
+          },
+          "why": "Mount Zion, God's holy mountain, is the place of promised deliverance.",
+          "topics": [
+            "zion",
+            "israel-prophecies-concerning",
+            "covenant",
+            "holiness"
+          ]
+        },
+        {
+          "id": "obadiah-cp3-04",
+          "chapter": 1,
+          "question": "What will the house of Jacob be, and what will the house of Esau be?",
+          "options": [
+            "Jacob a quiet stream and Esau a cedar",
+            "Jacob a blazing fire and Esau stubble",
+            "Jacob a shepherd and Esau a flock"
+          ],
+          "answer": 1,
+          "reference": "Obadiah 1:18",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Then the house of Jacob will be a blazing fire, and the house of Joseph a burning flame; but the house of Esau will be stubble—Jacob will set it ablaze and consume it. Therefore no survivor will remain from the house of Esau.” For the LORD has spoken."
+          },
+          "why": "The image shows the house of Esau consumed and no survivor remaining.",
+          "topics": [
+            "esau",
+            "israel-prophecies-concerning",
+            "zion",
+            "miracles"
+          ]
+        },
+        {
+          "id": "obadiah-cp3-05",
+          "chapter": 1,
+          "question": "What will Benjamin possess?",
+          "options": [
+            "Zarephath",
+            "Sepharad",
+            "Gilead"
+          ],
+          "answer": 2,
+          "reference": "Obadiah 1:19",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "Those from the Negev will possess the mountains of Esau; those from the foothills will possess the land of the Philistines. They will occupy the fields of Ephraim and Samaria, and Benjamin will possess Gilead."
+          },
+          "why": "The closing verses describe the restored people spreading into their inheritance.",
+          "topics": [
+            "esau",
+            "israel-prophecies-concerning",
+            "zion"
+          ]
+        }
+      ]
+    }
+  ]
+}

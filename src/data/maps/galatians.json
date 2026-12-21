@@ -1,0 +1,295 @@
+{
+  "_note": "Maps and routes for Galatians (1st-century Roman Galatia, Syrian Antioch, Jerusalem, Arabia).",
+  "maps": {
+    "galatians-south-galatian-churches": {
+      "title": "The Churches of South Galatia",
+      "subtitle": "Roman-era Anatolian cities along the Via Sebaste",
+      "reference": "Galatians 1:2; 3:1",
+      "center": [
+        32.3,
+        37.9
+      ],
+      "zoom": 6,
+      "focusPlaces": [
+        "Pisidian Antioch",
+        "Iconium",
+        "Lystra"
+      ],
+      "places": [
+        {
+          "name": "Pisidian Antioch",
+          "lng": 31.189,
+          "lat": 38.305,
+          "x": 22,
+          "y": 30,
+          "note": "Roman colony in southern Galatia where Paul preached the gospel of grace."
+        },
+        {
+          "name": "Iconium",
+          "lng": 32.485,
+          "lat": 37.871,
+          "x": 52,
+          "y": 46,
+          "note": "Major city on the Anatolian plateau along the Via Sebaste."
+        },
+        {
+          "name": "Lystra",
+          "lng": 32.357,
+          "lat": 37.576,
+          "x": 48,
+          "y": 66,
+          "note": "Roman colony in Lycaonia where Paul endured suffering and planted a church."
+        },
+        {
+          "name": "Derbe",
+          "lng": 33.368,
+          "lat": 37.356,
+          "x": 80,
+          "y": 78,
+          "note": "Southeastern frontier town of Roman Galatia."
+        }
+      ]
+    },
+    "galatians-syrian-antioch-and-cilicia": {
+      "title": "Syrian Antioch, Tarsus & Cilicia",
+      "subtitle": "Paul’s mission base and the table-fellowship crisis",
+      "reference": "Galatians 1:21; 2:11–14",
+      "center": [
+        35.5,
+        36.6
+      ],
+      "zoom": 7,
+      "focusPlaces": [
+        "Syrian Antioch",
+        "Tarsus"
+      ],
+      "places": [
+        {
+          "name": "Syrian Antioch",
+          "lng": 36.16,
+          "lat": 36.202,
+          "x": 68,
+          "y": 68,
+          "note": "Third-largest city of the Roman Empire, where Paul opposed Cephas face-to-face over Gentile table fellowship (Galatians 2:11–14)."
+        },
+        {
+          "name": "Tarsus",
+          "lng": 34.896,
+          "lat": 36.917,
+          "x": 30,
+          "y": 34,
+          "note": "Capital of Cilicia, Paul’s hometown region where he ministered after Jerusalem (Galatians 1:21)."
+        }
+      ]
+    },
+    "galatians-jerusalem-and-judea": {
+      "title": "Jerusalem & the Churches of Judea",
+      "subtitle": "Where the pillars extended the right hand of fellowship",
+      "reference": "Galatians 1:18–22; 2:1–10",
+      "center": [
+        35.23,
+        31.78
+      ],
+      "zoom": 8,
+      "focusPlaces": [
+        "Jerusalem",
+        "Judea"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 52,
+          "y": 48,
+          "note": "Where Paul stayed fifteen days with Cephas and later met James, Cephas, and John with Barnabas and Titus (Galatians 1:18; 2:1–9)."
+        },
+        {
+          "name": "Judea",
+          "lng": 35.12,
+          "lat": 31.55,
+          "x": 42,
+          "y": 72,
+          "note": "Home to the churches that glorified God when they heard their former persecutor was preaching the faith (Galatians 1:22–24)."
+        }
+      ]
+    },
+    "galatians-arabia-damascus-and-sinai": {
+      "title": "Damascus, Arabia & Mount Sinai",
+      "subtitle": "Paul’s retreat into Arabia and the two covenants",
+      "reference": "Galatians 1:17; 4:24–26",
+      "center": [
+        35.8,
+        31.2
+      ],
+      "zoom": 5,
+      "focusPlaces": [
+        "Damascus",
+        "Arabia",
+        "Mount Sinai"
+      ],
+      "places": [
+        {
+          "name": "Damascus",
+          "lng": 36.306,
+          "lat": 33.513,
+          "x": 68,
+          "y": 20,
+          "note": "City to which Paul returned after spending time in Arabia following his calling (Galatians 1:17)."
+        },
+        {
+          "name": "Arabia",
+          "lng": 35.444,
+          "lat": 30.329,
+          "x": 58,
+          "y": 58,
+          "note": "The Nabataean kingdom south and east of Damascus where Paul went immediately after God revealed His Son in him (Galatians 1:17)."
+        },
+        {
+          "name": "Mount Sinai",
+          "lng": 33.975,
+          "lat": 28.539,
+          "x": 34,
+          "y": 84,
+          "note": "Mountain of the old covenant in Arabia, which Paul contrasts with the free Jerusalem above (Galatians 4:24–26)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "galatians-pauls-early-journeys": {
+      "title": "Paul’s Early Journeys After His Calling",
+      "subtitle": "Damascus, Arabia, Jerusalem, Syria & Cilicia",
+      "reference": "Galatians 1:17–21",
+      "stops": [
+        {
+          "name": "Damascus",
+          "lng": 36.306,
+          "lat": 33.513,
+          "x": 56,
+          "y": 44,
+          "note": "Where Paul returned after going into Arabia (Galatians 1:17)."
+        },
+        {
+          "name": "Arabia",
+          "lng": 35.444,
+          "lat": 30.329,
+          "x": 48,
+          "y": 82,
+          "note": "Nabataean Arabia, where Paul went without first consulting the Jerusalem apostles (Galatians 1:17)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 42,
+          "y": 62,
+          "note": "Three years later Paul visited Cephas for fifteen days and saw James, the Lord’s brother (Galatians 1:18–19)."
+        },
+        {
+          "name": "Syrian Antioch",
+          "lng": 36.16,
+          "lat": 36.202,
+          "x": 62,
+          "y": 18,
+          "note": "Paul then went to the regions of Syria and Cilicia (Galatians 1:21)."
+        }
+      ],
+      "path": [
+        [
+          36.306,
+          33.513
+        ],
+        [
+          35.444,
+          30.329
+        ],
+        [
+          36.306,
+          33.513
+        ],
+        [
+          35.235,
+          31.778
+        ],
+        [
+          36.16,
+          36.202
+        ]
+      ]
+    },
+    "galatians-antioch-to-galatia-letter-route": {
+      "title": "From Syrian Antioch to the Churches of Galatia",
+      "subtitle": "Across Cilicia and the Taurus Mountains into South Galatia",
+      "reference": "Galatians 1:2; 2:11",
+      "stops": [
+        {
+          "name": "Syrian Antioch",
+          "lng": 36.16,
+          "lat": 36.202,
+          "x": 84,
+          "y": 78,
+          "note": "Missionary hub of Gentile-Jewish fellowship where Paul defended gospel unity (Galatians 2:11–14)."
+        },
+        {
+          "name": "Derbe",
+          "lng": 33.368,
+          "lat": 37.356,
+          "x": 56,
+          "y": 54,
+          "note": "Eastern gateway to the South Galatian churches."
+        },
+        {
+          "name": "Lystra",
+          "lng": 32.357,
+          "lat": 37.576,
+          "x": 42,
+          "y": 48,
+          "note": "Roman colony in Lycaonia where Paul preached the gospel."
+        },
+        {
+          "name": "Iconium",
+          "lng": 32.485,
+          "lat": 37.871,
+          "x": 44,
+          "y": 36,
+          "note": "Anatolian crossroads city linked by the Via Sebaste."
+        },
+        {
+          "name": "Pisidian Antioch",
+          "lng": 31.189,
+          "lat": 38.305,
+          "x": 20,
+          "y": 22,
+          "note": "Prominent Roman colony in southern Galatia."
+        }
+      ],
+      "path": [
+        [
+          36.16,
+          36.202
+        ],
+        [
+          34.896,
+          36.917
+        ],
+        [
+          33.368,
+          37.356
+        ],
+        [
+          32.357,
+          37.576
+        ],
+        [
+          32.485,
+          37.871
+        ],
+        [
+          31.189,
+          38.305
+        ]
+      ]
+    }
+  }
+}

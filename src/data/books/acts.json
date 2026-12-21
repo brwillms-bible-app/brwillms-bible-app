@@ -1,0 +1,1324 @@
+{
+  "id": "acts",
+  "slug": "acts",
+  "name": "Acts",
+  "subtitle": "Witnesses to the Ends of the Earth",
+  "introKey": "Acts",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/acts.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church",
+  "mapId": "acts-jerusalem-judea",
+  "overviewMapIds": [
+    "acts-jerusalem-judea",
+    "acts-first-second-journeys",
+    "acts-third-journey",
+    "acts-voyage-to-rome"
+  ],
+  "overviewRouteIds": [
+    "acts-first-journey",
+    "acts-second-journey",
+    "acts-third-journey",
+    "acts-voyage-to-rome"
+  ],
+  "featuredSceneId": "acts-pentecost-fire",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Luke, the physician and traveling companion of Paul (volume two of Luke–Acts)",
+    "written": "Likely around AD 62–85",
+    "focus": "Acts continues Luke's story of Jesus, showing how the risen Lord pours out the Holy Spirit to turn a small group of praying disciples in Jerusalem into a worldwide community of witnesses reaching all the way to Rome.",
+    "objectives": [
+      "The risen Jesus sends the Holy Spirit to empower ordinary witnesses to the ends of the earth (Acts 1:8).",
+      "The gospel crosses every cultural barrier—from Jerusalem to Samaria, to Roman households, and to the nations.",
+      "Through persecution, prison, and shipwrecks, the word of God spreads boldly and unhindered.",
+      "Jews and Gentiles are united into one family saved by the grace of the Lord Jesus."
+    ],
+    "color": "#5b8fa8",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "Acts, Witnesses to the Ends of the Earth",
+    "tagline": "How the Holy Spirit carried the good news of the risen Jesus from Jerusalem to Rome.",
+    "why": "Acts tells how the risen Jesus pours out the Holy Spirit so his witnesses carry the good news from Jerusalem to Rome.",
+    "who": [
+      "Peter",
+      "John",
+      "Stephen",
+      "Philip",
+      "Paul",
+      "Barnabas",
+      "Cornelius",
+      "Silas"
+    ],
+    "what": "Beginning with Jesus' ascension and the outpouring of the Spirit at Pentecost, Acts traces the early church through bold preaching in Jerusalem, Stephen's martyrdom, Philip in Samaria, Saul's conversion on the Damascus road, Peter's visit to Cornelius, the Jerusalem Council, Paul's three missionary journeys across Asia Minor and Greece, and his storm-tossed voyage as a prisoner to preach unhindered in Rome.",
+    "timeline": "Roughly 30 years of early church history, from Jesus' ascension (~AD 30) to Paul's two years in Rome (~AD 62).",
+    "where": [
+      "Jerusalem",
+      "Samaria",
+      "Damascus",
+      "Antioch",
+      "Philippi",
+      "Rome"
+    ],
+    "when": "From Jesus’ ascension to Paul’s house arrest in Rome, roughly AD 30–62.",
+    "journey": "Acts bridges the Gospels and the New Testament letters, showing the gospel crossing every ethnic and geographic boundary to the ends of the earth.",
+    "keyVerse": {
+      "ref": "Acts 1:8",
+      "text": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”"
+    }
+  },
+  "media": [
+    {
+      "id": "acts-map-jerusalem-judea",
+      "kind": "map",
+      "title": "Jerusalem, Judea, and Samaria",
+      "blurb": "From Pentecost in Jerusalem through Philip's ministry in Samaria to Peter's breakthrough at Cornelius's home in Caesarea.",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-map-first-second-journeys",
+      "kind": "map",
+      "title": "Paul's First & Second Missionary Journeys",
+      "blurb": "Sent out from Syrian Antioch across Cyprus and Galatia, then crossing the Aegean Sea to Philippi, Thessalonica, Athens, and Corinth.",
+      "mapId": "acts-first-second-journeys",
+      "routeIds": [
+        "acts-first-journey",
+        "acts-second-journey"
+      ]
+    },
+    {
+      "id": "acts-map-third-journey",
+      "kind": "map",
+      "title": "Paul's Third Missionary Journey & Ephesus",
+      "blurb": "Two years of daily teaching in Ephesus reaching all of Asia, followed by farewells at Troas and Miletus on the way to Jerusalem.",
+      "mapId": "acts-third-journey",
+      "routeIds": [
+        "acts-third-journey"
+      ]
+    },
+    {
+      "id": "acts-map-voyage-to-rome",
+      "kind": "map",
+      "title": "Paul's Voyage to Rome",
+      "blurb": "From Caesarea through a fourteen-day hurricane and shipwreck at Malta to two years preaching unhindered in Rome.",
+      "mapId": "acts-voyage-to-rome",
+      "routeIds": [
+        "acts-voyage-to-rome"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "pentecost",
+      "label": "Ascension & Pentecost",
+      "fromSceneId": "acts-the-ascension"
+    },
+    {
+      "id": "jerusalem-church",
+      "label": "The Church in Jerusalem",
+      "fromSceneId": "acts-lame-man-at-beautiful-gate"
+    },
+    {
+      "id": "stephen-and-scattering",
+      "label": "Stephen & the Scattering",
+      "fromSceneId": "acts-seven-chosen-to-serve"
+    },
+    {
+      "id": "saul-and-gentiles",
+      "label": "Saul's Call & Cornelius",
+      "fromSceneId": "acts-saul-on-the-damascus-road"
+    },
+    {
+      "id": "first-journey",
+      "label": "First Missionary Journey",
+      "fromSceneId": "acts-barnabas-and-saul-sent-out"
+    },
+    {
+      "id": "council-and-greece",
+      "label": "Jerusalem Council & Greece",
+      "fromSceneId": "acts-the-jerusalem-council"
+    },
+    {
+      "id": "ephesus-and-arrest",
+      "label": "Ephesus & Arrest in Jerusalem",
+      "fromSceneId": "acts-spirit-and-miracles-in-ephesus"
+    },
+    {
+      "id": "trials-and-rome",
+      "label": "Trials & Voyage to Rome",
+      "fromSceneId": "acts-paul-before-the-sanhedrin"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "acts-the-ascension",
+      "title": "The Ascension of Jesus",
+      "reference": "Acts 1:1-14",
+      "canonicalRef": "ACT.1.1-ACT.1.14",
+      "order": 1,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "jesus",
+        "the_disciples",
+        "mary"
+      ],
+      "thumbnail": "/art/acts/acts-the-ascension.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-matthias-chosen",
+      "title": "Matthias Chosen to Replace Judas",
+      "reference": "Acts 1:15-26",
+      "canonicalRef": "ACT.1.15-ACT.1.26",
+      "order": 2,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/acts/acts-matthias-chosen.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-pentecost-fire",
+      "title": "The Holy Spirit Comes at Pentecost",
+      "reference": "Acts 2:1-13",
+      "canonicalRef": "ACT.2.1-ACT.2.13",
+      "order": 3,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/acts/acts-pentecost-fire.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-peters-pentecost-sermon",
+      "title": "Peter's Sermon at Pentecost",
+      "reference": "Acts 2:14-41",
+      "canonicalRef": "ACT.2.14-ACT.2.41",
+      "order": 4,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter"
+      ],
+      "thumbnail": "/art/acts/acts-peters-pentecost-sermon.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-fellowship-of-believers",
+      "title": "The Fellowship of the Believers",
+      "reference": "Acts 2:42-47",
+      "canonicalRef": "ACT.2.42-ACT.2.47",
+      "order": 5,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/acts/acts-fellowship-of-believers.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-lame-man-at-beautiful-gate",
+      "title": "A Lame Man Healed at the Beautiful Gate",
+      "reference": "Acts 3:1-10",
+      "canonicalRef": "ACT.3.1-ACT.3.10",
+      "order": 6,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "beloved_disciple"
+      ],
+      "thumbnail": "/art/acts/acts-lame-man-at-beautiful-gate.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-peter-at-solomons-colonnade",
+      "title": "Peter Speaks at Solomon's Colonnade",
+      "reference": "Acts 3:11-26",
+      "canonicalRef": "ACT.3.11-ACT.3.26",
+      "order": 7,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "beloved_disciple"
+      ],
+      "thumbnail": "/art/acts/acts-peter-at-solomons-colonnade.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-peter-and-john-before-council",
+      "title": "Peter and John Before the Sanhedrin",
+      "reference": "Acts 4:1-22",
+      "canonicalRef": "ACT.4.1-ACT.4.22",
+      "order": 8,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "beloved_disciple"
+      ],
+      "thumbnail": "/art/acts/acts-peter-and-john-before-council.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-believers-pray-for-boldness",
+      "title": "The Believers Pray for Boldness",
+      "reference": "Acts 4:23-31",
+      "canonicalRef": "ACT.4.23-ACT.4.31",
+      "order": 9,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "beloved_disciple",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/acts/acts-believers-pray-for-boldness.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-sharing-all-things",
+      "title": "One Heart and Mind: Barnabas's Gift",
+      "reference": "Acts 4:32-37",
+      "canonicalRef": "ACT.4.32-ACT.4.37",
+      "order": 10,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "barnabas",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/acts/acts-sharing-all-things.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-ananias-and-sapphira",
+      "title": "Ananias and Sapphira",
+      "reference": "Acts 5:1-11",
+      "canonicalRef": "ACT.5.1-ACT.5.11",
+      "order": 11,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter"
+      ],
+      "thumbnail": "/art/acts/acts-ananias-and-sapphira.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-signs-and-prison-rescue",
+      "title": "Signs, Wonders, and an Angelic Rescue",
+      "reference": "Acts 5:12-26",
+      "canonicalRef": "ACT.5.12-ACT.5.26",
+      "order": 12,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/acts/acts-signs-and-prison-rescue.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-gamaliels-counsel",
+      "title": "Gamaliel's Counsel Before the Sanhedrin",
+      "reference": "Acts 5:27-42",
+      "canonicalRef": "ACT.5.27-ACT.5.42",
+      "order": 13,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "the_disciples"
+      ],
+      "thumbnail": "/art/acts/acts-gamaliels-counsel.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-seven-chosen-to-serve",
+      "title": "The Seven Chosen to Serve",
+      "reference": "Acts 6:1-7",
+      "canonicalRef": "ACT.6.1-ACT.6.7",
+      "order": 14,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "the_disciples",
+        "stephen",
+        "philip_evangelist"
+      ],
+      "thumbnail": "/art/acts/acts-seven-chosen-to-serve.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-stephen-arrested",
+      "title": "Stephen Seized Before the Council",
+      "reference": "Acts 6:8-15",
+      "canonicalRef": "ACT.6.8-ACT.6.15",
+      "order": 15,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "stephen"
+      ],
+      "thumbnail": "/art/acts/acts-stephen-arrested.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-stephens-speech",
+      "title": "Stephen's Speech Before the Sanhedrin",
+      "reference": "Acts 7:1-53",
+      "canonicalRef": "ACT.7.1-ACT.7.53",
+      "order": 16,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "stephen"
+      ],
+      "thumbnail": "/art/acts/acts-stephens-speech.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-stoning-of-stephen",
+      "title": "The Stoning of Stephen",
+      "reference": "Acts 7:54-60",
+      "canonicalRef": "ACT.7.54-ACT.7.60",
+      "order": 17,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "stephen",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-stoning-of-stephen.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-philip-in-samaria",
+      "title": "Persecution Scatters the Church; Philip in Samaria",
+      "reference": "Acts 8:1-13",
+      "canonicalRef": "ACT.8.1-ACT.8.13",
+      "order": 18,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "philip_evangelist"
+      ],
+      "thumbnail": "/art/acts/acts-philip-in-samaria.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-simon-the-sorcerer",
+      "title": "Peter and John in Samaria; Simon Rebuked",
+      "reference": "Acts 8:14-25",
+      "canonicalRef": "ACT.8.14-ACT.8.25",
+      "order": 19,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "beloved_disciple"
+      ],
+      "thumbnail": "/art/acts/acts-simon-the-sorcerer.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-philip-and-the-ethiopian",
+      "title": "Philip and the Ethiopian Official",
+      "reference": "Acts 8:26-40",
+      "canonicalRef": "ACT.8.26-ACT.8.40",
+      "order": 20,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "philip_evangelist"
+      ],
+      "thumbnail": "/art/acts/acts-philip-and-the-ethiopian.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-saul-on-the-damascus-road",
+      "title": "Saul's Encounter on the Damascus Road",
+      "reference": "Acts 9:1-19",
+      "canonicalRef": "ACT.9.1-ACT.9.19",
+      "order": 21,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "jesus"
+      ],
+      "thumbnail": "/art/acts/acts-saul-on-the-damascus-road.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-saul-escapes-in-a-basket",
+      "title": "Saul Preaches and Escapes in a Basket",
+      "reference": "Acts 9:20-31",
+      "canonicalRef": "ACT.9.20-ACT.9.31",
+      "order": 22,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas"
+      ],
+      "thumbnail": "/art/acts/acts-saul-escapes-in-a-basket.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-aeneas-and-dorcas",
+      "title": "Peter Heals Aeneas and Raises Dorcas",
+      "reference": "Acts 9:32-43",
+      "canonicalRef": "ACT.9.32-ACT.9.43",
+      "order": 23,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter"
+      ],
+      "thumbnail": "/art/acts/acts-aeneas-and-dorcas.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-cornelius-and-peters-vision",
+      "title": "Cornelius's Vision and Peter's Rooftop Dream",
+      "reference": "Acts 10:1-23",
+      "canonicalRef": "ACT.10.1-ACT.10.23",
+      "order": 24,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "cornelius",
+        "peter"
+      ],
+      "thumbnail": "/art/acts/acts-cornelius-and-peters-vision.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-peter-in-cornelius-house",
+      "title": "Peter Enters Cornelius's House",
+      "reference": "Acts 10:24-33",
+      "canonicalRef": "ACT.10.24-ACT.10.33",
+      "order": 25,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "cornelius"
+      ],
+      "thumbnail": "/art/acts/acts-peter-in-cornelius-house.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-spirit-falls-on-gentiles",
+      "title": "The Holy Spirit Falls on the Gentiles",
+      "reference": "Acts 10:34-48",
+      "canonicalRef": "ACT.10.34-ACT.10.48",
+      "order": 26,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter",
+        "cornelius"
+      ],
+      "thumbnail": "/art/acts/acts-spirit-falls-on-gentiles.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-peter-reports-to-jerusalem",
+      "title": "Peter Reports to the Jerusalem Church",
+      "reference": "Acts 11:1-18",
+      "canonicalRef": "ACT.11.1-ACT.11.18",
+      "order": 27,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter"
+      ],
+      "thumbnail": "/art/acts/acts-peter-reports-to-jerusalem.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-church-in-antioch",
+      "title": "The Church in Antioch: First Called Christians",
+      "reference": "Acts 11:19-30",
+      "canonicalRef": "ACT.11.19-ACT.11.30",
+      "order": 28,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "barnabas",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-church-in-antioch.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-peter-freed-from-prison",
+      "title": "Peter's Miraculous Escape from Prison",
+      "reference": "Acts 12:1-19",
+      "canonicalRef": "ACT.12.1-ACT.12.19",
+      "order": 29,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "peter"
+      ],
+      "thumbnail": "/art/acts/acts-peter-freed-from-prison.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-death-of-herod-agrippa",
+      "title": "The Death of Herod Agrippa I",
+      "reference": "Acts 12:20-25",
+      "canonicalRef": "ACT.12.20-ACT.12.25",
+      "order": 30,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "barnabas",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-death-of-herod-agrippa.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-barnabas-and-saul-sent-out",
+      "title": "Barnabas and Saul Sent to Cyprus",
+      "reference": "Acts 13:1-12",
+      "canonicalRef": "ACT.13.1-ACT.13.12",
+      "order": 31,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "barnabas",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-barnabas-and-saul-sent-out.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-paul-in-pisidian-antioch",
+      "title": "Paul Preaches in Pisidian Antioch",
+      "reference": "Acts 13:13-41",
+      "canonicalRef": "ACT.13.13-ACT.13.41",
+      "order": 32,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas"
+      ],
+      "thumbnail": "/art/acts/acts-paul-in-pisidian-antioch.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-turning-to-the-gentiles",
+      "title": "A Light for the Gentiles",
+      "reference": "Acts 13:42-52",
+      "canonicalRef": "ACT.13.42-ACT.13.52",
+      "order": 33,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas"
+      ],
+      "thumbnail": "/art/acts/acts-turning-to-the-gentiles.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-iconium-and-lystra",
+      "title": "Signs in Iconium and Stoning at Lystra",
+      "reference": "Acts 14:1-20",
+      "canonicalRef": "ACT.14.1-ACT.14.20",
+      "order": 34,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas"
+      ],
+      "thumbnail": "/art/acts/acts-iconium-and-lystra.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-return-to-syrian-antioch",
+      "title": "Strengthening the Churches and Returning Home",
+      "reference": "Acts 14:21-28",
+      "canonicalRef": "ACT.14.21-ACT.14.28",
+      "order": 35,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas"
+      ],
+      "thumbnail": "/art/acts/acts-return-to-syrian-antioch.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-the-jerusalem-council",
+      "title": "The Jerusalem Council",
+      "reference": "Acts 15:1-21",
+      "canonicalRef": "ACT.15.1-ACT.15.21",
+      "order": 36,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas",
+        "peter",
+        "james_brother_of_jesus"
+      ],
+      "thumbnail": "/art/acts/acts-the-jerusalem-council.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-letter-to-gentile-believers",
+      "title": "The Council's Letter to Gentile Believers",
+      "reference": "Acts 15:22-35",
+      "canonicalRef": "ACT.15.22-ACT.15.35",
+      "order": 37,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas",
+        "silas"
+      ],
+      "thumbnail": "/art/acts/acts-letter-to-gentile-believers.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-paul-and-barnabas-part",
+      "title": "Paul and Barnabas Part Ways",
+      "reference": "Acts 15:36-41",
+      "canonicalRef": "ACT.15.36-ACT.15.41",
+      "order": 38,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "barnabas",
+        "silas"
+      ],
+      "thumbnail": "/art/acts/acts-paul-and-barnabas-part.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-timothy-and-macedonian-call",
+      "title": "Timothy Joins Paul; The Macedonian Call",
+      "reference": "Acts 16:1-10",
+      "canonicalRef": "ACT.16.1-ACT.16.10",
+      "order": 39,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "silas",
+        "timothy"
+      ],
+      "thumbnail": "/art/acts/acts-timothy-and-macedonian-call.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-lydia-at-philippi",
+      "title": "Lydia's Conversion at Philippi",
+      "reference": "Acts 16:11-15",
+      "canonicalRef": "ACT.16.11-ACT.16.15",
+      "order": 40,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "silas",
+        "timothy",
+        "lydia"
+      ],
+      "thumbnail": "/art/acts/acts-lydia-at-philippi.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-philippian-jailer",
+      "title": "Midnight Songs and the Philippian Jailer",
+      "reference": "Acts 16:16-40",
+      "canonicalRef": "ACT.16.16-ACT.16.40",
+      "order": 41,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "silas",
+        "lydia"
+      ],
+      "thumbnail": "/art/acts/acts-philippian-jailer.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-thessalonica-and-berea",
+      "title": "Thessalonica and the Noble Bereans",
+      "reference": "Acts 17:1-15",
+      "canonicalRef": "ACT.17.1-ACT.17.15",
+      "order": 42,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "silas",
+        "timothy"
+      ],
+      "thumbnail": "/art/acts/acts-thessalonica-and-berea.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-paul-on-mars-hill",
+      "title": "Paul Speaks at the Areopagus in Athens",
+      "reference": "Acts 17:16-34",
+      "canonicalRef": "ACT.17.16-ACT.17.34",
+      "order": 43,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-paul-on-mars-hill.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-paul-in-corinth",
+      "title": "Paul in Corinth and Before Gallio",
+      "reference": "Acts 18:1-17",
+      "canonicalRef": "ACT.18.1-ACT.18.17",
+      "order": 44,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "priscilla_and_aquila",
+        "jesus",
+        "silas",
+        "timothy"
+      ],
+      "thumbnail": "/art/acts/acts-paul-in-corinth.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-first-second-journeys"
+    },
+    {
+      "id": "acts-priscilla-aquila-and-apollos",
+      "title": "Priscilla, Aquila, and Apollos",
+      "reference": "Acts 18:18-28",
+      "canonicalRef": "ACT.18.18-ACT.18.28",
+      "order": 45,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "priscilla_and_aquila",
+        "apollos"
+      ],
+      "thumbnail": "/art/acts/acts-priscilla-aquila-and-apollos.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-third-journey"
+    },
+    {
+      "id": "acts-spirit-and-miracles-in-ephesus",
+      "title": "The Spirit, Teaching, and Wonders in Ephesus",
+      "reference": "Acts 19:1-20",
+      "canonicalRef": "ACT.19.1-ACT.19.20",
+      "order": 46,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-spirit-and-miracles-in-ephesus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-third-journey"
+    },
+    {
+      "id": "acts-riot-in-ephesus",
+      "title": "The Silversmiths' Riot in Ephesus",
+      "reference": "Acts 19:21-41",
+      "canonicalRef": "ACT.19.21-ACT.19.41",
+      "order": 47,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-riot-in-ephesus.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-third-journey"
+    },
+    {
+      "id": "acts-eutychus-in-troas",
+      "title": "Eutychus Raised at Troas",
+      "reference": "Acts 20:1-16",
+      "canonicalRef": "ACT.20.1-ACT.20.16",
+      "order": 48,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "timothy"
+      ],
+      "thumbnail": "/art/acts/acts-eutychus-in-troas.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-third-journey"
+    },
+    {
+      "id": "acts-farewell-to-ephesian-elders",
+      "title": "Paul's Farewell to the Ephesian Elders",
+      "reference": "Acts 20:17-38",
+      "canonicalRef": "ACT.20.17-ACT.20.38",
+      "order": 49,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-farewell-to-ephesian-elders.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-third-journey"
+    },
+    {
+      "id": "acts-journey-to-jerusalem",
+      "title": "Warnings on the Road to Jerusalem",
+      "reference": "Acts 21:1-16",
+      "canonicalRef": "ACT.21.1-ACT.21.16",
+      "order": 50,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "philip_evangelist"
+      ],
+      "thumbnail": "/art/acts/acts-journey-to-jerusalem.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-third-journey"
+    },
+    {
+      "id": "acts-paul-arrested-in-the-temple",
+      "title": "Paul Arrested in the Jerusalem Temple",
+      "reference": "Acts 21:17-40",
+      "canonicalRef": "ACT.21.17-ACT.21.40",
+      "order": 51,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "james_brother_of_jesus"
+      ],
+      "thumbnail": "/art/acts/acts-paul-arrested-in-the-temple.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-paul-speaks-from-the-steps",
+      "title": "Paul's Defense from the Barracks Steps",
+      "reference": "Acts 22:1-21",
+      "canonicalRef": "ACT.22.1-ACT.22.21",
+      "order": 52,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "jesus"
+      ],
+      "thumbnail": "/art/acts/acts-paul-speaks-from-the-steps.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-paul-the-roman-citizen",
+      "title": "Paul Claims His Roman Citizenship",
+      "reference": "Acts 22:22-30",
+      "canonicalRef": "ACT.22.22-ACT.22.30",
+      "order": 53,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-paul-the-roman-citizen.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-paul-before-the-sanhedrin",
+      "title": "Paul Before the Sanhedrin and Christ's Promise",
+      "reference": "Acts 23:1-11",
+      "canonicalRef": "ACT.23.1-ACT.23.11",
+      "order": 54,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "jesus"
+      ],
+      "thumbnail": "/art/acts/acts-paul-before-the-sanhedrin.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-jerusalem-judea"
+    },
+    {
+      "id": "acts-plot-and-transfer-to-caesarea",
+      "title": "The Ambush Plot and Night Escort to Caesarea",
+      "reference": "Acts 23:12-35",
+      "canonicalRef": "ACT.23.12-ACT.23.35",
+      "order": 55,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-plot-and-transfer-to-caesarea.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-paul-before-felix",
+      "title": "Paul's Trial Before Governor Felix",
+      "reference": "Acts 24:1-21",
+      "canonicalRef": "ACT.24.1-ACT.24.21",
+      "order": 56,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-paul-before-felix.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-felix-keeps-paul-in-custody",
+      "title": "Two Years Under Felix in Caesarea",
+      "reference": "Acts 24:22-27",
+      "canonicalRef": "ACT.24.22-ACT.24.27",
+      "order": 57,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-felix-keeps-paul-in-custody.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-paul-appeals-to-caesar",
+      "title": "Paul Appeals to Caesar Before Festus",
+      "reference": "Acts 25:1-12",
+      "canonicalRef": "ACT.25.1-ACT.25.12",
+      "order": 58,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-paul-appeals-to-caesar.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-festus-consults-agrippa",
+      "title": "Festus Consults King Agrippa and Bernice",
+      "reference": "Acts 25:13-27",
+      "canonicalRef": "ACT.25.13-ACT.25.27",
+      "order": 59,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "agrippa_ii"
+      ],
+      "thumbnail": "/art/acts/acts-festus-consults-agrippa.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-paul-before-king-agrippa",
+      "title": "Paul's Testimony Before King Agrippa",
+      "reference": "Acts 26:1-32",
+      "canonicalRef": "ACT.26.1-ACT.26.32",
+      "order": 60,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul",
+        "agrippa_ii",
+        "jesus"
+      ],
+      "thumbnail": "/art/acts/acts-paul-before-king-agrippa.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-storm-at-sea",
+      "title": "The Northeaster Storm at Sea",
+      "reference": "Acts 27:1-26",
+      "canonicalRef": "ACT.27.1-ACT.27.26",
+      "order": 61,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-storm-at-sea.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-shipwreck-at-malta",
+      "title": "Shipwreck and Deliverance at Malta",
+      "reference": "Acts 27:27-44",
+      "canonicalRef": "ACT.27.27-ACT.27.44",
+      "order": 62,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-shipwreck-at-malta.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-viper-and-healing-on-malta",
+      "title": "The Viper and Healings on Malta",
+      "reference": "Acts 28:1-10",
+      "canonicalRef": "ACT.28.1-ACT.28.10",
+      "order": 63,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-viper-and-healing-on-malta.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    },
+    {
+      "id": "acts-paul-preaches-in-rome",
+      "title": "Paul Preaches Unhindered in Rome",
+      "reference": "Acts 28:11-31",
+      "canonicalRef": "ACT.28.11-ACT.28.31",
+      "order": 64,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "narrator",
+        "paul"
+      ],
+      "thumbnail": "/art/acts/acts-paul-preaches-in-rome.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "acts-voyage-to-rome"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "acts-disc-1",
+      "draft": false,
+      "scope": "book",
+      "prompt": "Jesus outlines the whole book in Acts 1:8—'Jerusalem, all Judea and Samaria, and to the ends of the earth.' Where do you see the Holy Spirit pushing the church across a barrier it never expected to cross?"
+    },
+    {
+      "id": "acts-disc-2",
+      "draft": false,
+      "scope": "book",
+      "prompt": "Again and again in Acts—Stephen's stoning, the scattering of chapter 8, Paul's arrest and shipwreck—hardship becomes the very road the gospel travels. How does that reshape the way we view setbacks today?"
+    },
+    {
+      "id": "acts-disc-3",
+      "draft": false,
+      "scope": "book",
+      "prompt": "Acts ends suddenly with Paul in a rented house in Rome, preaching 'boldly and freely' with no final curtain. Why do you think Luke left the ending open?"
+    }
+  ]
+}

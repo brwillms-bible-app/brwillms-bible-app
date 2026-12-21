@@ -1,0 +1,248 @@
+{
+  "_note": "2 Peter book index (non-audio Definition of Done, hidden until audio).",
+  "id": "2-peter",
+  "slug": "2-peter",
+  "name": "2 Peter",
+  "subtitle": "Grow in Grace & Hold Fast to the Truth",
+  "introKey": "2 Peter",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/2-peter.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (AD 64–68)",
+  "overviewMapIds": [
+    "2-peter-rome",
+    "2-peter-asia-minor-churches",
+    "2-peter-holy-mountain",
+    "2-peter-balaam-and-moab"
+  ],
+  "overviewRouteIds": [
+    "2-peter-letter-to-asia-minor",
+    "2-peter-balaam-journey"
+  ],
+  "mapId": "2-peter-rome",
+  "featuredSceneId": "2-peter-eyewitnesses-of-his-majesty",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "2 Peter, Grow in Grace & Hold Fast",
+    "tagline": "God has given us everything we need for life and godliness—so grow, and hold fast.",
+    "why": "Near the end of his life, the apostle Peter writes to stir believers to remember the truth, grow in godliness, resist false teachers, and wait with hope for the Day of the Lord.",
+    "who": [
+      "Simon Peter",
+      "Noah",
+      "Lot",
+      "Balaam son of Beor"
+    ],
+    "where": [
+      "Rome",
+      "Asia Minor",
+      "The holy mountain"
+    ],
+    "what": "A farewell letter calling believers to grow in faith and virtue, trust the eyewitness testimony and prophetic word, beware of false teachers and scoffers, and look forward to a new heaven and a new earth.",
+    "when": "Around AD 64–68, shortly before Peter's death, likely from Rome.",
+    "journey": "From a greeting of grace and precious promises, to growing in godliness and the eyewitness glory of the holy mountain, through warnings about false teachers and scoffers, to hope for a new heaven and new earth and a call to grow in grace.",
+    "keyVerse": {
+      "ref": "2 Peter 3:18",
+      "text": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To Him be the glory both now and to the day of eternity. Amen."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "Simon Peter, 'a servant and apostle of Jesus Christ' (2 Peter 1:1), who was an eyewitness of Christ's majesty on the holy mountain (1:16–18) and knew his death was near (1:14).",
+    "written": "Around AD 64–68, near the end of Peter's life, traditionally from Rome; Peter's second letter to the same believers (3:1).",
+    "summary": "Second Peter is a farewell letter from the apostle Peter, written as he knew that 'this tent will soon be laid aside' (1:14). Peter greets believers who have received 'a faith as precious as ours' and reminds them that God's divine power has given them everything needed for life and godliness, along with precious promises through which they become partakers of the divine nature (1:1–4). Because of this, they are to make every effort to add to their faith virtue, knowledge, self-control, perseverance, godliness, brotherly kindness, and love, confirming their calling and election (1:5–11). Peter promises to keep reminding them, recalls that he and others were eyewitnesses of Jesus's majesty at the Transfiguration, and urges readers to pay attention to the prophetic word, which came as men spoke from God carried along by the Holy Spirit (1:12–21). He warns that false teachers will secretly introduce destructive heresies and exploit believers with greed, but God, who judged the rebellious angels, the ancient world of Noah's flood, and Sodom and Gomorrah while rescuing Lot, knows how to rescue the godly and hold the unrighteous for judgment (2:1–9). The false teachers follow 'the way of Balaam son of Beor' and promise freedom while being slaves to depravity (2:10–22). Peter then writes his second letter to stir wholesome thinking, warning that scoffers will ask, 'Where is the promise of His coming?' He answers that God's patience means salvation, and that the Day of the Lord will come like a thief (3:1–10). Believers should live holy and godly lives as they look forward to a new heaven and a new earth, consider the Lord's patience as salvation as Paul also wrote, stay on guard, and 'grow in the grace and knowledge of our Lord and Savior Jesus Christ' (3:11–18).",
+    "themes": [
+      "Everything needed for life and godliness through knowing Christ (1:3–4)",
+      "Growing in faith, virtue, knowledge, and love (1:5–8)",
+      "Eyewitness testimony and the reliable prophetic word (1:16–21)",
+      "God judges false teachers and rescues the godly (2:1–9)",
+      "The Lord's patience, the Day of the Lord, and the new heaven and new earth (3:8–13)",
+      "Grow in the grace and knowledge of our Lord and Savior Jesus Christ (3:18)"
+    ],
+    "keyPeople": [
+      "Simon Peter",
+      "Noah",
+      "Lot",
+      "Balaam son of Beor"
+    ],
+    "keyPlaces": [
+      "Rome",
+      "Asia Minor",
+      "The holy mountain"
+    ],
+    "when": "c. AD 64–68, near the end of Peter's life",
+    "keyVerse": {
+      "ref": "2 Peter 3:18",
+      "text": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To Him be the glory both now and to the day of eternity. Amen."
+    }
+  },
+  "scenes": [
+    {
+      "id": "2-peter-greeting-and-precious-promises",
+      "title": "Greeting & Precious Promises",
+      "reference": "2 Peter 1:1-1:4",
+      "canonicalRef": "2PE.1.1-2PE.1.4",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "simon-peter-apostle"
+      ],
+      "thumbnail": "/art/2-peter/2-peter-greeting-and-precious-promises.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-peter-rome",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "2-peter-make-every-effort-to-grow",
+      "title": "Make Every Effort to Grow",
+      "reference": "2 Peter 1:5-1:11",
+      "canonicalRef": "2PE.1.5-2PE.1.11",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "simon-peter-apostle"
+      ],
+      "thumbnail": "/art/2-peter/2-peter-make-every-effort-to-grow.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-peter-asia-minor-churches",
+      "places": [
+        "Pontus",
+        "Galatia",
+        "Cappadocia",
+        "Asia",
+        "Bithynia"
+      ]
+    },
+    {
+      "id": "2-peter-eyewitnesses-of-his-majesty",
+      "title": "Eyewitnesses of His Majesty",
+      "reference": "2 Peter 1:12-1:21",
+      "canonicalRef": "2PE.1.12-2PE.1.21",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "simon-peter-apostle"
+      ],
+      "thumbnail": "/art/2-peter/2-peter-eyewitnesses-of-his-majesty.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-peter-holy-mountain",
+      "places": [
+        "Mount Hermon",
+        "Mount Tabor",
+        "Galilee"
+      ]
+    },
+    {
+      "id": "2-peter-false-teachers-and-gods-judgment",
+      "title": "False Teachers & God's Judgment",
+      "reference": "2 Peter 2:1-2:9",
+      "canonicalRef": "2PE.2.1-2PE.2.9",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "simon-peter-apostle",
+        "noah-preacher-of-righteousness",
+        "lot-rescued-from-sodom"
+      ],
+      "thumbnail": "/art/2-peter/2-peter-false-teachers-and-gods-judgment.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-peter-asia-minor-churches",
+      "places": [
+        "Sodom",
+        "Gomorrah"
+      ]
+    },
+    {
+      "id": "2-peter-the-way-of-balaam",
+      "title": "The Way of Balaam",
+      "reference": "2 Peter 2:10-2:22",
+      "canonicalRef": "2PE.2.10-2PE.2.22",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "simon-peter-apostle",
+        "balaam-son-of-beor"
+      ],
+      "thumbnail": "/art/2-peter/2-peter-the-way-of-balaam.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-peter-balaam-and-moab",
+      "places": [
+        "Pethor",
+        "Moab",
+        "Deir Alla"
+      ]
+    },
+    {
+      "id": "2-peter-scoffers-and-the-day-of-the-lord",
+      "title": "Scoffers & the Day of the Lord",
+      "reference": "2 Peter 3:1-3:10",
+      "canonicalRef": "2PE.3.1-2PE.3.10",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "simon-peter-apostle"
+      ],
+      "thumbnail": "/art/2-peter/2-peter-scoffers-and-the-day-of-the-lord.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-peter-asia-minor-churches",
+      "places": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "2-peter-new-heaven-and-new-earth",
+      "title": "A New Heaven & a New Earth",
+      "reference": "2 Peter 3:11-3:18",
+      "canonicalRef": "2PE.3.11-2PE.3.18",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "simon-peter-apostle"
+      ],
+      "thumbnail": "/art/2-peter/2-peter-new-heaven-and-new-earth.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-peter-rome",
+      "places": [
+        "Rome"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-2-peter-grow-in-faith",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Peter urges believers to 'make every effort to add to your faith virtue; and to virtue, knowledge' and more (2 Peter 1:5–7). Which of these qualities do you most want God to grow in you right now, and what is one small step toward it?"
+    },
+    {
+      "id": "book-2-peter-lamp-in-dark-place",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Peter says we do well to pay attention to the prophetic word, 'as to a lamp shining in a dark place' (2 Peter 1:19). How does Scripture give light when life feels confusing or uncertain?"
+    },
+    {
+      "id": "book-2-peter-patience-and-hope",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Peter says the Lord is patient, 'not wanting anyone to perish but everyone to come to repentance' (2 Peter 3:9). How does God's patience change the way you see waiting, and the way you treat others?"
+    }
+  ]
+}

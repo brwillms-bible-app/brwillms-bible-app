@@ -1,0 +1,542 @@
+{
+  "_note": "Psalms book index (non-audio Definition of Done, hidden until audio).",
+  "id": "psalms",
+  "slug": "psalms",
+  "name": "Psalms",
+  "subtitle": "Songs of Lament, Trust & Praise",
+  "introKey": "Psalms",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/psalms.json",
+  "timelineIds": [
+    "united-kingdom",
+    "exile",
+    "return"
+  ],
+  "timelinePhrase": "Israel's songs across the ages",
+  "overviewMapIds": [
+    "psalms-mount-zion-jerusalem",
+    "psalms-judean-wilderness-shepherd-hills",
+    "psalms-hermon-jordan-headwaters",
+    "psalms-pilgrimage-roads-of-ascent",
+    "psalms-rivers-of-babylon"
+  ],
+  "overviewRouteIds": [
+    "psalms-ascent-to-zion",
+    "psalms-exile-to-babylon"
+  ],
+  "mapId": "psalms-mount-zion-jerusalem",
+  "featuredSceneId": "psalms-the-lord-is-my-shepherd",
+  "defaultPalette": "olive",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "A five-book anthology of inspired songs and prayers led by King David (73 psalms), alongside Asaph, the Sons of Korah, Solomon, Moses, Heman, and Ethan.",
+    "written": "Composed across roughly a thousand years—from Moses in the wilderness (Psalm 90) through David and Solomon's kingdom to the Babylonian exile (Psalm 137) and post-exilic worship.",
+    "focus": "The prayer book and hymnal of God's people, teaching us to bring every human emotion—grief, confession, wonder, fear, and overflowing joy—honestly before the LORD.",
+    "objectives": [
+      "Learn how the five books of the Psalter trace the whole arc of Israel's covenant life, from delight in God's Word to universal praise.",
+      "Pray honestly in seasons of sorrow, doubt, and repentance without hiding your heart from God.",
+      "Anchor your trust in the LORD as Shepherd, Refuge, Light, and faithful Keeper on every road.",
+      "Trace the royal and messianic threads—from Psalms 2 and 22 to 72 and 118—that point forward to Christ."
+    ],
+    "color": "#6f8a52",
+    "palette": "olive"
+  },
+  "glance": {
+    "title": "Psalms, Israel's Prayer Book & Hymnal",
+    "tagline": "Every human emotion brought honestly into the presence of a faithful God.",
+    "why": "Psalms is Israel’s inspired prayerbook and hymnal—teaching believers to bring praise, honest lament, repentance, and unshakable trust to the LORD.",
+    "who": [
+      "King David",
+      "Asaph",
+      "The Sons of Korah",
+      "King Solomon",
+      "Moses",
+      "Nathan the Prophet"
+    ],
+    "what": "One hundred fifty inspired songs of wisdom, royal trust, honest lament, repentance, pilgrimage, and doxology sung by Israel from the wilderness to Mount Zion and beyond.",
+    "where": [
+      "Jerusalem",
+      "Mount Zion",
+      "The temple",
+      "Judean wilderness",
+      "Babylon",
+      "The nations"
+    ],
+    "when": "Composed from the days of Moses (c. 1400 BC) through David and Solomon (c. 1000 BC) to the exile and return (6th–5th centuries BC).",
+    "keyVerse": {
+      "ref": "Psalm 23:1",
+      "text": "A Psalm of David. The LORD is my shepherd; I shall not want."
+    },
+    "journey": "Through all five books of the Psalter—from the tree by streams in Psalm 1 to the Good Shepherd, the sanctuary of Asaph, the pilgrimage Songs of Ascents, and the grand crescendo of Psalm 150."
+  },
+  "scenes": [
+    {
+      "id": "psalms-the-two-ways",
+      "title": "The Two Ways and the Tree by Streams",
+      "reference": "Psalms 1:1-6",
+      "canonicalRef": "PSA.1.1-PSA.1.6",
+      "order": 1,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-the-two-ways.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-majesty-under-the-stars",
+      "title": "Your Majestic Name Under the Night Sky",
+      "reference": "Psalms 8:1-9",
+      "canonicalRef": "PSA.8.1-PSA.8.9",
+      "order": 2,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-majesty-under-the-stars.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "psalms-judean-wilderness-shepherd-hills",
+      "places": [
+        "Bethlehem",
+        "Judean Wilderness"
+      ]
+    },
+    {
+      "id": "psalms-the-heavens-declare",
+      "title": "The Heavens Declare the Glory of God",
+      "reference": "Psalms 19:1-14",
+      "canonicalRef": "PSA.19.1-PSA.19.14",
+      "order": 3,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-the-heavens-declare.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "psalms-judean-wilderness-shepherd-hills",
+      "places": [
+        "Judean Wilderness",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-my-god-my-god",
+      "title": "My God, My God, Why Have You Forsaken Me?",
+      "reference": "Psalms 22:1-31",
+      "canonicalRef": "PSA.22.1-PSA.22.31",
+      "order": 4,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-my-god-my-god.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "psalms-the-lord-is-my-shepherd",
+      "title": "The LORD Is My Shepherd",
+      "reference": "Psalms 23:1-6",
+      "canonicalRef": "PSA.23.1-PSA.23.6",
+      "order": 5,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-the-lord-is-my-shepherd.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "psalms-judean-wilderness-shepherd-hills",
+      "places": [
+        "Bethlehem",
+        "Judean Wilderness",
+        "En Gedi"
+      ]
+    },
+    {
+      "id": "psalms-the-lord-is-my-light",
+      "title": "The LORD Is My Light and My Salvation",
+      "reference": "Psalms 27:1-14",
+      "canonicalRef": "PSA.27.1-PSA.27.14",
+      "order": 6,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-the-lord-is-my-light.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-as-the-deer-pants",
+      "title": "As the Deer Pants for Streams of Water",
+      "reference": "Psalms 42:1-11",
+      "canonicalRef": "PSA.42.1-PSA.42.11",
+      "order": 7,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "sons-of-korah"
+      ],
+      "thumbnail": "/art/psalms/psalms-as-the-deer-pants.webp",
+      "status": "built",
+      "palette": "sea",
+      "mapId": "psalms-hermon-jordan-headwaters",
+      "places": [
+        "Mount Hermon",
+        "Jordan Headwaters"
+      ]
+    },
+    {
+      "id": "psalms-god-is-our-refuge",
+      "title": "God Is Our Refuge and Strength",
+      "reference": "Psalms 46:1-11",
+      "canonicalRef": "PSA.46.1-PSA.46.11",
+      "order": 8,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "sons-of-korah"
+      ],
+      "thumbnail": "/art/psalms/psalms-god-is-our-refuge.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-create-in-me-a-clean-heart",
+      "title": "Create in Me a Clean Heart",
+      "reference": "Psalms 51:1-19",
+      "canonicalRef": "PSA.51.1-PSA.51.19",
+      "order": 9,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david",
+        "nathan"
+      ],
+      "thumbnail": "/art/psalms/psalms-create-in-me-a-clean-heart.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "psalms-the-righteous-king",
+      "title": "The Reign of the Righteous King",
+      "reference": "Psalms 72:1-20",
+      "canonicalRef": "PSA.72.1-PSA.72.20",
+      "order": 10,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-the-righteous-king.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "psalms-until-i-entered-the-sanctuary",
+      "title": "Until I Entered the Sanctuary of God",
+      "reference": "Psalms 73:1-28",
+      "canonicalRef": "PSA.73.1-PSA.73.28",
+      "order": 11,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "asaph"
+      ],
+      "thumbnail": "/art/psalms/psalms-until-i-entered-the-sanctuary.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "psalms-how-lovely-is-your-dwelling",
+      "title": "How Lovely Is Your Dwelling Place",
+      "reference": "Psalms 84:1-12",
+      "canonicalRef": "PSA.84.1-PSA.84.12",
+      "order": 12,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "sons-of-korah"
+      ],
+      "thumbnail": "/art/psalms/psalms-how-lovely-is-your-dwelling.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "psalms-pilgrimage-roads-of-ascent",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-from-everlasting-to-everlasting",
+      "title": "From Everlasting to Everlasting",
+      "reference": "Psalms 90:1-17",
+      "canonicalRef": "PSA.90.1-PSA.90.17",
+      "order": 13,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/psalms/psalms-from-everlasting-to-everlasting.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "psalms-judean-wilderness-shepherd-hills",
+      "places": [
+        "Judean Wilderness",
+        "En Gedi"
+      ]
+    },
+    {
+      "id": "psalms-shadow-of-the-almighty",
+      "title": "In the Shadow of the Almighty",
+      "reference": "Psalms 91:1-16",
+      "canonicalRef": "PSA.91.1-PSA.91.16",
+      "order": 14,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "moses"
+      ],
+      "thumbnail": "/art/psalms/psalms-shadow-of-the-almighty.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "psalms-judean-wilderness-shepherd-hills",
+      "places": [
+        "En Gedi",
+        "Judean Wilderness"
+      ]
+    },
+    {
+      "id": "psalms-bless-the-lord-o-my-soul",
+      "title": "Bless the LORD, O My Soul",
+      "reference": "Psalms 103:1-22",
+      "canonicalRef": "PSA.103.1-PSA.103.22",
+      "order": 15,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-bless-the-lord-o-my-soul.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-a-lamp-to-my-feet",
+      "title": "Your Word Is a Lamp to My Feet",
+      "reference": "Psalms 119:97-112",
+      "canonicalRef": "PSA.119.97-PSA.119.112",
+      "order": 16,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-a-lamp-to-my-feet.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "psalms-i-lift-up-my-eyes",
+      "title": "I Lift Up My Eyes to the Hills",
+      "reference": "Psalms 121:1-8",
+      "canonicalRef": "PSA.121.1-PSA.121.8",
+      "order": 17,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "sons-of-korah"
+      ],
+      "thumbnail": "/art/psalms/psalms-i-lift-up-my-eyes.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "psalms-pilgrimage-roads-of-ascent",
+      "places": [
+        "Jericho",
+        "Bethlehem",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-by-the-rivers-of-babylon",
+      "title": "By the Rivers of Babylon",
+      "reference": "Psalms 137:1-9",
+      "canonicalRef": "PSA.137.1-PSA.137.9",
+      "order": 18,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "asaph"
+      ],
+      "thumbnail": "/art/psalms/psalms-by-the-rivers-of-babylon.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "psalms-rivers-of-babylon",
+      "places": [
+        "Babylon",
+        "Euphrates Canals",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-fearfully-and-wonderfully-made",
+      "title": "Fearfully and Wonderfully Made",
+      "reference": "Psalms 139:1-24",
+      "canonicalRef": "PSA.139.1-PSA.139.24",
+      "order": 19,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-fearfully-and-wonderfully-made.webp",
+      "status": "built",
+      "palette": "sea",
+      "mapId": "psalms-judean-wilderness-shepherd-hills",
+      "places": [
+        "Bethlehem",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "psalms-everything-that-has-breath",
+      "title": "Let Everything That Has Breath Praise the LORD",
+      "reference": "Psalms 150:1-6",
+      "canonicalRef": "PSA.150.1-PSA.150.6",
+      "order": 20,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "asaph",
+        "sons-of-korah",
+        "david"
+      ],
+      "thumbnail": "/art/psalms/psalms-everything-that-has-breath.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "psalms-mount-zion-jerusalem",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "book-1",
+      "label": "Book I: Psalms 1–41 — The Two Ways & the Shepherd King",
+      "fromSceneId": "psalms-the-two-ways"
+    },
+    {
+      "id": "book-2",
+      "label": "Book II: Psalms 42–72 — Longing, Refuge & Repentance",
+      "fromSceneId": "psalms-as-the-deer-pants"
+    },
+    {
+      "id": "book-3",
+      "label": "Book III: Psalms 73–89 — The Sanctuary & Honest Doubt",
+      "fromSceneId": "psalms-until-i-entered-the-sanctuary"
+    },
+    {
+      "id": "book-4",
+      "label": "Book IV: Psalms 90–106 — Everlasting Shelter & Steadfast Love",
+      "fromSceneId": "psalms-from-everlasting-to-everlasting"
+    },
+    {
+      "id": "book-5",
+      "label": "Book V: Psalms 107–150 — The Word, Ascents & Universal Praise",
+      "fromSceneId": "psalms-a-lamp-to-my-feet"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-psalms-honest-prayer",
+      "draft": true,
+      "scope": "book",
+      "prompt": "More than a third of the Psalms are laments—prayers of grief, fear, or confusion brought straight to God. Why do you think Scripture preserves so many raw prayers alongside songs of joy?"
+    },
+    {
+      "id": "scene-psalms-the-lord-is-my-shepherd",
+      "draft": true,
+      "sceneId": "psalms-the-lord-is-my-shepherd",
+      "prompt": "In Psalm 23, the Shepherd doesn't always lead around the darkest valley—He walks through it with us. What changes when you picture God's presence inside a hard season rather than only after it?"
+    },
+    {
+      "id": "scene-psalms-create-in-me-a-clean-heart",
+      "draft": true,
+      "sceneId": "psalms-create-in-me-a-clean-heart",
+      "prompt": "In Psalm 51, David asks God to 'create in me a clean heart' rather than promising to try harder on his own. What is the difference between self-improvement and real repentance?"
+    },
+    {
+      "id": "scene-psalms-until-i-entered-the-sanctuary",
+      "draft": true,
+      "sceneId": "psalms-until-i-entered-the-sanctuary",
+      "prompt": "Asaph admits his feet almost slipped when he envied the prosperous wicked, until he entered God's sanctuary. What helps reset your perspective when life feels unfair?"
+    },
+    {
+      "id": "scene-psalms-i-lift-up-my-eyes",
+      "draft": true,
+      "sceneId": "psalms-i-lift-up-my-eyes",
+      "prompt": "Pilgrims sang Psalm 121 while walking steep, dangerous roads up to Jerusalem. Where do you tend to look for help first before lifting your eyes to the Maker of heaven and earth?"
+    }
+  ],
+  "media": []
+}

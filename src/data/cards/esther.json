@@ -1,0 +1,125 @@
+{
+  "_note": "Collectible character and promise cards for Esther. Every portrait uses living biblical scenery; Narrator is never included.",
+  "bookId": "esther",
+  "bookName": "Esther",
+  "cards": [
+    {
+      "id": "char-esther",
+      "title": "Esther (Hadassah)",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-for-such-a-time-as-this",
+      "passageRef": "Esther 2:7–9:32",
+      "blurb": "A Jewish orphan crowned Queen of Persia who fasts, steps uninvited into the king's inner court, and wisely exposes Haman's plot to save her people.",
+      "characterId": "esther",
+      "portrait": "/art/vignettes/esther/char-esther.webp",
+      "keyMoment": "Approaches the throne unannounced after a three-day fast, saying, 'And if I perish, I perish!'"
+    },
+    {
+      "id": "char-mordecai",
+      "title": "Mordecai",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-mordecais-greatness",
+      "passageRef": "Esther 2:5–10:3",
+      "blurb": "Esther's faithful cousin at the king's gate who saves Xerxes's life, refuses to bow to Haman, urges Esther to step forward, and rises to seek the good of his people.",
+      "characterId": "mordecai",
+      "portrait": "/art/vignettes/esther/char-mordecai.webp",
+      "keyMoment": "Sends word to Esther: 'Who knows if perhaps you have come to the kingdom for such a time as this?'"
+    },
+    {
+      "id": "char-xerxes",
+      "title": "King Xerxes",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-the-golden-scepter",
+      "passageRef": "Esther 1:1–10:3",
+      "blurb": "Monarch of 127 Persian provinces ruling from Susa whose sleepless night, extended golden scepter, and royal signet ring turn impending disaster into rescue.",
+      "characterId": "xerxes",
+      "portrait": "/art/vignettes/esther/char-xerxes.webp",
+      "keyMoment": "Extends his golden scepter to Queen Esther and grants Mordecai the royal signet ring to write a counter-decree."
+    },
+    {
+      "id": "char-vashti",
+      "title": "Queen Vashti",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-xerxes-feast-and-vashti",
+      "passageRef": "Esther 1:9–22",
+      "blurb": "Queen of Persia who refuses King Xerxes's drunken demand to parade her beauty before his feasting nobles, losing her crown and opening the way for Esther.",
+      "characterId": "vashti",
+      "portrait": "/art/vignettes/esther/char-vashti.webp",
+      "keyMoment": "Refuses to come at the king's command on the seventh day of the royal banquet."
+    },
+    {
+      "id": "char-haman",
+      "title": "Haman the Agagite",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-haman-exposed",
+      "passageRef": "Esther 3:1–7:10",
+      "blurb": "A proud royal official who plots the destruction of the Jews over Mordecai's refusal to bow—only to lead Mordecai in triumph and die on his own gallows.",
+      "characterId": "haman",
+      "portrait": "/art/vignettes/esther/char-haman.webp",
+      "keyMoment": "Exposed by Esther at the second banquet as 'the adversary and enemy—this wicked man, Haman!'"
+    },
+    {
+      "id": "char-hegai",
+      "title": "Hegai",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-chosen-as-queen",
+      "passageRef": "Esther 2:3–15",
+      "blurb": "The king's eunuch overseeing the women's quarters in Susa whose favor and wise advice help prepare Esther to win the king's heart.",
+      "characterId": "hegai",
+      "portrait": "/art/vignettes/esther/char-hegai.webp",
+      "keyMoment": "Immediately favors Esther and advises her on everything she should take before the king."
+    },
+    {
+      "id": "char-hathach",
+      "title": "Hathach",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-for-such-a-time-as-this",
+      "passageRef": "Esther 4:5–12",
+      "blurb": "The trusted royal eunuch assigned to Esther who bridges the palace and the king's gate, carrying the urgent messages that spark Esther's courageous decision.",
+      "characterId": "hathach",
+      "portrait": "/art/vignettes/esther/char-hathach.webp",
+      "keyMoment": "Delivers Mordecai's copy of the decree and his urgent plea directly to Queen Esther."
+    },
+    {
+      "id": "char-zeresh",
+      "title": "Zeresh",
+      "type": "character",
+      "bookId": "esther",
+      "sceneId": "esther-hamans-gallows",
+      "passageRef": "Esther 5:10–6:13",
+      "blurb": "Haman's sharp-eyed wife who first proposes the fifty-cubit gallows for Mordecai and the very next morning recognizes that Haman's downfall has begun.",
+      "characterId": "zeresh",
+      "portrait": "/art/vignettes/esther/char-zeresh.webp",
+      "keyMoment": "Warns Haman after his humiliation: 'Since Mordecai, before whom your downfall has begun, is Jewish, you will not prevail against him.'"
+    },
+    {
+      "id": "promise-esther-such-a-time",
+      "title": "For Such a Time as This",
+      "type": "promise",
+      "bookId": "esther",
+      "sceneId": "esther-for-such-a-time-as-this",
+      "passageRef": "Esther 4:14",
+      "blurb": "God places ordinary people in decisive moments—and even when human courage falters, His deliverance for His people will surely arise.",
+      "portrait": "/art/vignettes/esther/promise-esther-such-a-time.webp",
+      "keyMoment": "And who knows if perhaps you have come to the kingdom for such a time as this?"
+    },
+    {
+      "id": "promise-esther-sorrow-to-joy",
+      "title": "Sorrow Turned to Joy",
+      "type": "promise",
+      "bookId": "esther",
+      "sceneId": "esther-deliverance-and-purim",
+      "passageRef": "Esther 9:22",
+      "blurb": "The day marked by lots for destruction becomes a lasting festival of relief, gratitude, feasting, and generous gifts to the poor.",
+      "portrait": "/art/vignettes/esther/promise-esther-sorrow-to-joy.webp",
+      "keyMoment": "The month that was turned from sorrow into joy and from mourning into a holiday."
+    }
+  ]
+}

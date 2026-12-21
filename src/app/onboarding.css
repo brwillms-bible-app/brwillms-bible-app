@@ -284,3 +284,228 @@
   color: var(--accent);
   white-space: nowrap;
 }
+
+/* Bottom-of-passage navigation (Barry, Dec 20, 2026): Previous / Next plus Back to Jesus playlist and Home. */
+.rail-footer-steps { display: grid; gap: 8px; }
+@media (min-width: 640px) {
+  .rail-footer-steps { grid-template-columns: 1fr 1fr; }
+  .rail-footer-steps.is-single { grid-template-columns: 1fr; }
+}
+.rail-footer-steps .hub-btn { text-align: center; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; }
+.rail-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 4px; }
+.rail-footer-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--accent); }
+.rail-complete-kicker { margin: 0; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.rail-complete-prev { justify-self: center; }
+
+/* Playlist listened indicators (Barry, Dec 20, 2026): subtle check + "Listened" pill and "n of 7 listened". */
+.playlist-progress { margin: 4px 0 0; font-size: 0.85rem; font-weight: 700; color: var(--text-secondary, var(--ink)); opacity: 0.85; text-align: left; }
+.rail-playlist .playlist-progress { padding: 6px 10px 0; }
+.playlist-listened {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--accent2, var(--accent)) 55%, transparent);
+  background: color-mix(in srgb, var(--accent2, var(--accent)) 12%, transparent);
+  color: var(--ink);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.playlist-listened + .rail-playlist-now { margin-left: 6px; }
+.meet-jesus-playlist-num.is-listened,
+.rail-playlist-num.is-listened {
+  color: var(--accent2, var(--accent));
+}
+.plan-day-list .playlist-listened { margin-left: 8px; }
+
+/* Reading plans completion badges and Completed section (Barry, Dec 20, 2026). */
+.plan-card-list > .plan-card-meet-jesus { margin-bottom: 0; }
+.plan-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 10px; }
+.plan-status-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 11px; border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--accent2, var(--accent)) 60%, transparent);
+  background: color-mix(in srgb, var(--accent2, var(--accent)) 14%, transparent);
+  color: var(--ink); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.03em; white-space: nowrap;
+}
+.plan-status-pill.is-partial {
+  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.plan-status-detail { font-size: 0.88rem; font-weight: 700; color: var(--muted, var(--ink)); }
+.plan-card.is-completed { border-color: color-mix(in srgb, var(--accent2, var(--accent)) 55%, var(--line, transparent)); }
+.plan-completed-block { margin: 4px 0 8px; }
+.plan-completed-heading { margin: 0 0 4px; font-size: 1.2rem; }
+.plan-completed-note { margin: 0 0 14px; color: var(--muted, var(--ink)); }
+
+/* Compact listened marker (Barry, Dec 20, 2026): the step number becomes a green ✓ badge; "Listened" sits on the passage line. */
+.meet-jesus-playlist-num.is-listened,
+.rail-playlist-num.is-listened {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: #2f7d4f;
+  color: #fff;
+  font-size: 0.95rem;
+  line-height: 1;
+}
+html[data-theme="night"] .meet-jesus-playlist-num.is-listened,
+html[data-theme="night"] .rail-playlist-num.is-listened { background: #3f9a63; color: #0f1a12; }
+.playlist-listened-note { font-weight: 700; color: #2f7d4f; white-space: nowrap; }
+html[data-theme="night"] .playlist-listened-note { color: #7fd3a0; }
+.meet-jesus-playlist-text,
+.rail-playlist-text { flex: 1 1 auto; }
+.meet-jesus-playlist-text strong,
+.rail-playlist-text strong { overflow-wrap: anywhere; }
+
+/* Short phone viewports (iPhone Safari with its toolbars, ~390x664): keep the painting compact so the
+   Listen and View image buttons sit fully above the fixed Previous/Next bar with breathing room
+   (Barry, Dec 20, 2026: the buttons were covered by the Previous/Next pills). */
+@media (max-width: 860px) and (max-height: 760px) {
+  .scene-page .art-frame {
+    height: max(124px, calc(100vh - 540px));
+    height: max(124px, calc(100dvh - 540px));
+    max-height: none;
+    width: 100%;
+    aspect-ratio: auto;
+  }
+  .scene-page .art-frame img { object-fit: cover; object-position: center 35%; }
+}
+
+/* "More from this scene" disclosure chevron (Barry, Dec 20, 2026): points down when collapsed, flips up when open. */
+.rail-more > summary { justify-content: space-between; gap: 10px; list-style: none; }
+.rail-more > summary::-webkit-details-marker { display: none; }
+.rail-more > summary::marker { content: ""; }
+.rail-more-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--accent);
+  transition: transform 180ms ease;
+}
+.rail-more[open] > summary .rail-more-chevron { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .rail-more-chevron { transition: none; } }
+
+/* Meet Jesus rail header on phones (Barry, Dec 20, 2026): "← Meet Jesus", the "Scene n of 7" pill and the
+   Playlist toggle become three matching full-width rows, so nothing wraps unevenly. */
+@media (max-width: 520px) {
+  .scene-page:has(> .scene-head .rail-pill-row) > .scene-head > .back-btn {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+  .scene-page:has(> .scene-head .rail-pill-row) > .scene-head > .rail-pill-row { flex: 1 1 100%; width: 100%; }
+  .rail-pill-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    width: 100%;
+  }
+  .rail-pill-row > .rail-pill,
+  .rail-playlist-toggle {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 44px;
+  }
+  .rail-playlist { width: 100%; }
+  .rail-playlist-list { width: 100%; max-width: 100%; }
+}
+
+/* v5 (Barry, Dec 20, 2026): Meet Jesus pills stay on one line, and on short phones the Listen / View image
+   buttons sit fully above the fixed Previous/Next bar. */
+
+/* "This scene" now rides on the passage line, right-aligned, so the current track title keeps the full width. */
+.rail-playlist-passage:has(> .rail-playlist-now) {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rail-playlist-passage > .rail-playlist-now { margin-left: auto; }
+.rail-playlist-text > strong { white-space: nowrap; }
+
+/* Bottom "Next: <scene> →" button: keep the label and arrow on one line. */
+.rail-next-btn { white-space: nowrap; }
+@media (max-width: 400px) {
+  .rail-next-big { padding-left: 12px; padding-right: 12px; font-size: 1.08rem; }
+}
+
+/* Fixed Previous/Next bar on phones: slimmer side padding and gap, slightly tighter inner padding,
+   and titles kept on one line so the two pills stay the same compact height on every scene. */
+@media (max-width: 430px) {
+  .scene-page .story-step-nav { padding-left: 8px; padding-right: 8px; }
+  .scene-page .story-step-row { gap: 8px; }
+  .scene-page .story-step-btn { padding-left: 4px; padding-right: 4px; }
+  .scene-page .story-step-label { white-space: nowrap; }
+}
+
+/* Explore this scene → Who rows: long names ("The disciple whom Jesus loved") stay on one line at 360px. */
+@media (max-width: 380px) {
+  .scene-recap .glance-chips > li > .glance-chip { padding-left: 8px; padding-right: 6px; }
+}
+
+/* Short phone viewports: the Meet Jesus rail header (three stacked rows) pushes Listen / View image down
+   under the fixed Previous/Next bar. Tighten the header spacing and let the painting shrink with the
+   viewport so both buttons clear the bar, even when a long scene title wraps (Five Loaves and Two Fish at 360px). */
+@media (max-width: 860px) and (max-height: 780px) {
+  .scene-page:has(.rail-pill-row) > .scene-head { padding-top: 8px; padding-bottom: 10px; margin-bottom: 8px; }
+  .scene-page:has(.rail-pill-row) .art-frame-wrap { gap: 8px; }
+  .scene-page:has(.rail-pill-row) .art-frame {
+    height: clamp(84px, calc(100vh - 600px), 220px);
+    height: clamp(84px, calc(100dvh - 600px), 220px);
+    max-height: none;
+    width: 100%;
+    aspect-ratio: auto;
+  }
+  .scene-page:has(.rail-pill-row) .art-frame img { object-fit: cover; object-position: center 35%; }
+}
+
+/* Fixed Previous/Next bar: at 390-413px "Five Loaves and Two Fish" was wider than its pill and ran
+   into the pill edges. Use the same slightly smaller label size already used below 390px. */
+@media (max-width: 413px) {
+  .scene-page .story-step-label { font-size: 0.8rem; }
+}
+
+/* Narrower phones (Barry's v5 nowrap keeps the two pills the same height): long Previous/Next titles
+   ("Five Loaves and Two Fish", "Jesus Washes Their Feet") are scaled down just enough to stay fully
+   inside their pill instead of spilling past its edges. 390px and wider are unchanged. */
+@media (max-width: 389px) {
+  .scene-page .story-step-label { font-size: 0.8rem; }
+}
+@media (max-width: 374px) {
+  .scene-page .story-step-label { font-size: 0.75rem; }
+}
+@media (max-width: 339px) {
+  .scene-page .story-step-label { font-size: 0.66rem; }
+  /* "View image" stays on one line so it matches the Listen button's height. */
+  .scene-page .art-controls .hub-btn { white-space: nowrap; padding-left: 10px; padding-right: 10px; }
+}
+
+/* v6 (Barry, Dec 20, 2026): remaining two-line Meet Jesus titles on phones. */
+/* The intro playlist inherited justify-content: center from the old chip list, so its grid column
+   shrank to the widest card and the tracks sat narrow instead of filling the width. */
+.meet-jesus-intro-list.meet-jesus-playlist {
+  justify-content: stretch;
+  grid-template-columns: minmax(0, 1fr);
+}
+.meet-jesus-playlist-text strong { white-space: nowrap; }
+
+/* Bottom "← Previous: <scene>" button: long titles (The Woman at the Well, Five Loaves and Two Fish,
+   Jesus Washes Their Feet) wrapped onto a second line at 375-390px. Keep them on one line. */
+.rail-footer:not(.scene-bottom-links) .rail-prev-btn { white-space: nowrap; }
+@media (max-width: 339px) {
+  .rail-footer:not(.scene-bottom-links) .rail-prev-btn,
+  .rail-footer:not(.scene-bottom-links) .rail-next-btn { padding-left: 8px; padding-right: 8px; font-size: 0.86rem; }
+}

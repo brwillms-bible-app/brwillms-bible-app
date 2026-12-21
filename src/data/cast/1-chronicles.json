@@ -1,0 +1,171 @@
+{
+  "_note": "Named biblical people in 1 Chronicles (Narrator is never included in cast or cards).",
+  "people": [
+    {
+      "id": "david",
+      "name": "David",
+      "role": "King of Israel, worshiper, and architect of the Temple preparations.",
+      "firstAppearance": "1 Chronicles 2:15",
+      "sceneIds": [
+        "1-chronicles-from-adam-to-israel",
+        "1-chronicles-the-prayer-of-jabez",
+        "1-chronicles-the-death-of-saul",
+        "1-chronicles-david-crowned-at-hebron",
+        "1-chronicles-warriors-gather-to-david",
+        "1-chronicles-the-ark-from-kiriath-jearim",
+        "1-chronicles-david-established-in-jerusalem",
+        "1-chronicles-the-ark-enters-jerusalem",
+        "1-chronicles-davids-psalm-of-thanksgiving",
+        "1-chronicles-gods-covenant-with-david",
+        "1-chronicles-davids-victories",
+        "1-chronicles-the-census-and-ornans-threshing-floor",
+        "1-chronicles-preparations-for-the-temple",
+        "1-chronicles-organizing-the-levites-and-priests",
+        "1-chronicles-musicians-and-gatekeepers",
+        "1-chronicles-stewards-of-the-kingdom",
+        "1-chronicles-the-plans-for-the-temple",
+        "1-chronicles-davids-final-prayer"
+      ]
+    },
+    {
+      "id": "jabez",
+      "name": "Jabez",
+      "role": "Honorable man of Judah whose earnest prayer for blessing and protection God granted.",
+      "firstAppearance": "1 Chronicles 4:9-10",
+      "sceneIds": [
+        "1-chronicles-the-prayer-of-jabez"
+      ]
+    },
+    {
+      "id": "saul",
+      "name": "Saul",
+      "role": "Israel's first king, who fell on Mount Gilboa because of unfaithfulness to the LORD.",
+      "firstAppearance": "1 Chronicles 8:33",
+      "sceneIds": [
+        "1-chronicles-tribes-and-levites",
+        "1-chronicles-the-return-to-jerusalem",
+        "1-chronicles-the-death-of-saul"
+      ]
+    },
+    {
+      "id": "joab",
+      "name": "Joab",
+      "role": "Commander of David's army who led the capture of Zion and urged David against numbering Israel.",
+      "firstAppearance": "1 Chronicles 2:16",
+      "sceneIds": [
+        "1-chronicles-david-crowned-at-hebron",
+        "1-chronicles-davids-victories",
+        "1-chronicles-the-census-and-ornans-threshing-floor",
+        "1-chronicles-stewards-of-the-kingdom"
+      ]
+    },
+    {
+      "id": "benaiah",
+      "name": "Benaiah",
+      "role": "Valiant son of Jehoiada from Kabzeel, leader of David's bodyguard and one of the Mighty Men.",
+      "firstAppearance": "1 Chronicles 11:22-25",
+      "sceneIds": [
+        "1-chronicles-david-crowned-at-hebron",
+        "1-chronicles-davids-victories",
+        "1-chronicles-stewards-of-the-kingdom"
+      ]
+    },
+    {
+      "id": "obed-edom",
+      "name": "Obed-edom",
+      "role": "Faithful Levite whose household God blessed while hosting the Ark; later a temple musician and gatekeeper.",
+      "firstAppearance": "1 Chronicles 13:13-14",
+      "sceneIds": [
+        "1-chronicles-the-ark-from-kiriath-jearim",
+        "1-chronicles-the-ark-enters-jerusalem",
+        "1-chronicles-davids-psalm-of-thanksgiving",
+        "1-chronicles-musicians-and-gatekeepers"
+      ]
+    },
+    {
+      "id": "hiram",
+      "name": "Hiram",
+      "role": "King of Tyre who sent cedar logs, stonemasons, and carpenters to David in Jerusalem.",
+      "firstAppearance": "1 Chronicles 14:1",
+      "sceneIds": [
+        "1-chronicles-david-established-in-jerusalem",
+        "1-chronicles-preparations-for-the-temple"
+      ]
+    },
+    {
+      "id": "asaph",
+      "name": "Asaph",
+      "role": "Chief Levitical musician appointed by David to lead continual praise and thanksgiving before the Ark.",
+      "firstAppearance": "1 Chronicles 6:39",
+      "sceneIds": [
+        "1-chronicles-tribes-and-levites",
+        "1-chronicles-the-ark-enters-jerusalem",
+        "1-chronicles-davids-psalm-of-thanksgiving",
+        "1-chronicles-musicians-and-gatekeepers"
+      ]
+    },
+    {
+      "id": "heman",
+      "name": "Heman",
+      "role": "Grandson of Samuel, royal seer, and chief temple singer whose sons and daughters sang in God's house.",
+      "firstAppearance": "1 Chronicles 6:33",
+      "sceneIds": [
+        "1-chronicles-tribes-and-levites",
+        "1-chronicles-the-ark-enters-jerusalem",
+        "1-chronicles-davids-psalm-of-thanksgiving",
+        "1-chronicles-musicians-and-gatekeepers"
+      ]
+    },
+    {
+      "id": "nathan",
+      "name": "Nathan",
+      "role": "Prophet who brought God's everlasting covenant promise to David and recorded his reign.",
+      "firstAppearance": "1 Chronicles 17:1",
+      "sceneIds": [
+        "1-chronicles-gods-covenant-with-david",
+        "1-chronicles-davids-final-prayer"
+      ]
+    },
+    {
+      "id": "ornan",
+      "name": "Ornan",
+      "alsoCalled": [
+        "Araunah"
+      ],
+      "role": "Generous Jebusite landowner whose threshing floor on Mount Moriah David bought for the Temple site.",
+      "firstAppearance": "1 Chronicles 21:15",
+      "sceneIds": [
+        "1-chronicles-the-census-and-ornans-threshing-floor"
+      ]
+    },
+    {
+      "id": "zadok",
+      "name": "Zadok",
+      "role": "Faithful priest of Eleazar's line who ministered at Gibeon and helped organize the priestly divisions.",
+      "firstAppearance": "1 Chronicles 6:8",
+      "sceneIds": [
+        "1-chronicles-tribes-and-levites",
+        "1-chronicles-the-return-to-jerusalem",
+        "1-chronicles-warriors-gather-to-david",
+        "1-chronicles-the-ark-enters-jerusalem",
+        "1-chronicles-davids-psalm-of-thanksgiving",
+        "1-chronicles-davids-victories",
+        "1-chronicles-organizing-the-levites-and-priests",
+        "1-chronicles-davids-final-prayer"
+      ]
+    },
+    {
+      "id": "solomon",
+      "name": "Solomon",
+      "role": "David's son, chosen by God as a man of peace to build the Temple and sit on the throne of the LORD.",
+      "firstAppearance": "1 Chronicles 3:5",
+      "sceneIds": [
+        "1-chronicles-the-prayer-of-jabez",
+        "1-chronicles-preparations-for-the-temple",
+        "1-chronicles-organizing-the-levites-and-priests",
+        "1-chronicles-the-plans-for-the-temple",
+        "1-chronicles-davids-final-prayer"
+      ]
+    }
+  ]
+}

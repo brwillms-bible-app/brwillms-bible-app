@@ -190,7 +190,7 @@ describe("John trivia data", () => {
 
 describe("trivia button placement", () => {
   it("shows on every available book page: Genesis, Exodus, Leviticus, Deuteronomy, Joshua, Ruth, Luke and John", () => {
-    expect(triviaSlugs().sort()).toEqual(["1-samuel", "deuteronomy", "exodus", "genesis", "john", "joshua", "leviticus", "luke", "numbers", "ruth"]);
+    expect(triviaSlugs().sort()).toEqual(["1-chronicles","1-corinthians","1-john","1-kings","1-peter","1-samuel","1-thessalonians","1-timothy","2-chronicles","2-corinthians","2-john","2-kings","2-peter","2-samuel","2-thessalonians","2-timothy","3-john","acts","amos","colossians","daniel","deuteronomy","ecclesiastes","ephesians","esther","exodus","ezekiel","ezra","galatians","genesis","habakkuk","haggai","hebrews","hosea","isaiah","james","jeremiah","job","joel","john","jonah","joshua","jude","judges","lamentations","leviticus","luke","malachi","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","philemon","philippians","proverbs","psalms","revelation","romans","ruth","song-of-solomon","titus","zechariah","zephaniah"]);
     expect(hasTrivia("ruth")).toBe(true);
     expect(hasTrivia("john")).toBe(true);
     expect(hasTrivia("genesis")).toBe(true);
@@ -198,7 +198,9 @@ describe("trivia button placement", () => {
     // 1 Samuel has a quiz set (built to its non-audio Definition of Done) but stays disabled for readers.
     expect(hasTrivia("1-samuel")).toBe(true);
     expect(hasTrivia("numbers")).toBe(true);
-    for (const slug of ["judges", "2-samuel", "1-kings"]) expect(hasTrivia(slug)).toBe(false);
+    expect(hasTrivia("judges")).toBe(true);
+    for (const slug of ["2-samuel", "1-kings"]) expect(hasTrivia(slug)).toBe(true);
+    for (const slug of ["romans", "revelation"]) expect(hasTrivia(slug)).toBe(true);
     expect(getRawBookIndex("ruth")).toBeTruthy();
     expect(getRawBookIndex("john")).toBeTruthy();
     expect(getRawBookIndex("genesis")).toBeTruthy();
@@ -223,7 +225,8 @@ describe("trivia button placement", () => {
     expect(genesisHtml).toContain("never locked");
     expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "luke" }))).toContain('href="/trivia/luke"');
     expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "numbers" }))).toContain("href=\"/trivia/numbers\"");
-    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "judges" }))).toBe("");
+    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "judges" }))).toContain("Try the Judges quiz before you read");
+    expect(renderToStaticMarkup(createElement(TriviaEntry, { slug: "romans" }))).toContain('href="/trivia/romans"');
   });
 
   it("labels the attempt before vs after reading", () => {

@@ -1,0 +1,209 @@
+{
+  "_note": "Maps and routes for Daniel: the exile road from Jerusalem to Babylon, Babylon and the plain of Dura, Susa and the Ulai Canal, and the Tigris River.",
+  "maps": {
+    "daniel-jerusalem-to-babylon": {
+      "title": "From Jerusalem to Babylon",
+      "subtitle": "The road of exile that carried Daniel and the young nobles of Judah to Babylon",
+      "focusPlaces": [
+        "Jerusalem",
+        "Babylon",
+        "Carchemish"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Capital of Judah, besieged by Nebuchadnezzar (1:1); Daniel prayed with his windows open toward Jerusalem (6:10), and the seventy weeks concern 'your holy city' (9:24)."
+        },
+        {
+          "name": "Riblah",
+          "lng": 36.48,
+          "lat": 34.43,
+          "description": "Syrian headquarters on the Orontes used by Nebuchadnezzar's forces; a waypoint on the long northern road from Judah to Mesopotamia (compare 2 Kings 25:6)."
+        },
+        {
+          "name": "Carchemish",
+          "lng": 38.013,
+          "lat": 36.829,
+          "description": "Euphrates crossing city where Nebuchadnezzar defeated Egypt in 605 BC, the same year Daniel was taken to Babylon (Jeremiah 46:2)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Capital of the Neo-Babylonian Empire on the Euphrates, where Daniel and the exiles from Judah served in the royal court."
+        }
+      ]
+    },
+    "daniel-babylon-and-plain-of-dura": {
+      "title": "Babylon & the Plain of Dura",
+      "subtitle": "The royal city of Nebuchadnezzar and the plain where the golden statue stood",
+      "focusPlaces": [
+        "Babylon",
+        "Plain of Dura"
+      ],
+      "places": [
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Capital of the Neo-Babylonian Empire on the Euphrates, where Daniel and the exiles from Judah served in the royal court."
+        },
+        {
+          "name": "Plain of Dura",
+          "lng": 44.3,
+          "lat": 32.45,
+          "description": "The plain in the province of Babylon where Nebuchadnezzar set up his golden statue sixty cubits high (3:1); its exact location is uncertain."
+        }
+      ]
+    },
+    "daniel-susa-and-the-ulai-canal": {
+      "title": "Susa & the Ulai Canal",
+      "subtitle": "The citadel of Susa in Elam, where Daniel saw the ram and the goat",
+      "focusPlaces": [
+        "Susa",
+        "Ulai Canal",
+        "Babylon"
+      ],
+      "places": [
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "description": "Citadel in the province of Elam where Daniel saw himself beside the Ulai Canal in his vision of the ram and the goat (8:2)."
+        },
+        {
+          "name": "Ulai Canal",
+          "lng": 48.25,
+          "lat": 32.16,
+          "description": "Waterway beside Susa where Daniel stood in his vision and heard a man's voice call, 'Gabriel, explain the vision to this man' (8:2, 16)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Capital of the Neo-Babylonian Empire on the Euphrates, where Daniel and the exiles from Judah served in the royal court."
+        },
+        {
+          "name": "Ecbatana",
+          "lng": 48.516,
+          "lat": 34.807,
+          "description": "Capital of the Medes in the Zagros highlands, representing the rising power of Media that, with Persia, received Babylon's kingdom (5:28, 31)."
+        }
+      ]
+    },
+    "daniel-tigris-river": {
+      "title": "The Tigris River",
+      "subtitle": "The great river where Daniel received his final vision in the third year of Cyrus",
+      "focusPlaces": [
+        "Tigris River",
+        "Babylon",
+        "Susa"
+      ],
+      "places": [
+        {
+          "name": "Tigris River",
+          "lng": 44.6,
+          "lat": 33.3,
+          "description": "The 'great river' on whose bank Daniel saw the radiant man dressed in linen in the third year of Cyrus (10:4)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Capital of the Neo-Babylonian Empire on the Euphrates, where Daniel and the exiles from Judah served in the royal court."
+        },
+        {
+          "name": "Susa",
+          "lng": 48.257,
+          "lat": 32.189,
+          "description": "Citadel in the province of Elam where Daniel saw himself beside the Ulai Canal in his vision of the ram and the goat (8:2)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "daniel-exile-jerusalem-to-babylon": {
+      "title": "The Exile Road: Jerusalem to Babylon",
+      "subtitle": "From besieged Jerusalem north through Syria and down the Euphrates to Babylon",
+      "stops": [
+        {
+          "name": "Jerusalem"
+        },
+        {
+          "name": "Riblah"
+        },
+        {
+          "name": "Carchemish"
+        },
+        {
+          "name": "Babylon"
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.6,
+          32.8
+        ],
+        [
+          36.48,
+          34.43
+        ],
+        [
+          38.013,
+          36.829
+        ],
+        [
+          40.3,
+          34.9
+        ],
+        [
+          42.8,
+          33.6
+        ],
+        [
+          44.421,
+          32.536
+        ]
+      ]
+    },
+    "daniel-babylon-to-susa-and-tigris": {
+      "title": "From Babylon to Susa & the Tigris",
+      "subtitle": "Linking Babylon with the Tigris River and the citadel of Susa by the Ulai Canal",
+      "stops": [
+        {
+          "name": "Babylon"
+        },
+        {
+          "name": "Tigris River"
+        },
+        {
+          "name": "Susa"
+        }
+      ],
+      "path": [
+        [
+          44.421,
+          32.536
+        ],
+        [
+          44.6,
+          33.3
+        ],
+        [
+          46.3,
+          32.6
+        ],
+        [
+          48.257,
+          32.189
+        ]
+      ]
+    }
+  }
+}

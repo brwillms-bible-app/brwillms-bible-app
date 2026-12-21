@@ -1,0 +1,273 @@
+{
+  "_note": "Habakkuk book index (non-audio Definition of Done, hidden until audio).",
+  "id": "habakkuk",
+  "slug": "habakkuk",
+  "name": "Habakkuk",
+  "subtitle": "Honest Questions, Patient Faith & Joy in the LORD",
+  "introKey": "Habakkuk",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/habakkuk.json",
+  "timelineIds": [
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "Judah as Babylon rose to power",
+  "overviewMapIds": [
+    "habakkuk-jerusalem-and-judahs-watchtowers",
+    "habakkuk-babylon-and-the-chaldean-advance",
+    "habakkuk-teman-edom-and-mount-paran",
+    "habakkuk-lebanon-cushan-and-midian"
+  ],
+  "overviewRouteIds": [
+    "habakkuk-chaldean-advance-through-carchemish",
+    "habakkuk-theophany-from-teman-and-paran"
+  ],
+  "mapId": "habakkuk-jerusalem-and-judahs-watchtowers",
+  "featuredSceneId": "habakkuk-though-the-fig-tree-does-not-bud",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Habakkuk the prophet (Habakkuk 1:1; 3:1). Nothing else is recorded about him; the book is usually dated to the late seventh century BC, as Babylon rose to power and before Jerusalem fell in 586 BC.",
+    "written": "During Habakkuk's prophetic ministry in Judah, probably in the years when Babylon was rising and threatening Judah; preserved among the Twelve Minor Prophets and attested by the Qumran Pesher Habakkuk (1QpHab).",
+    "summary": "Habakkuk is a prophet who argues honestly with God. He cries, 'How long, O LORD, must I call for help but You do not hear?' as he watches violence, injustice, and a paralyzed law in Judah (1:2–4). God's answer startles him: the LORD is raising up the Chaldeans (Babylonians), 'that ruthless and impetuous nation' (1:5–6). Habakkuk asks a second, harder question: how can a holy God use a nation even more wicked to punish His people? (1:12–17). He climbs his watchtower to wait for God's reply (2:1). The LORD tells him to write the vision on tablets, for 'though it lingers, wait for it,' and gives the great promise, 'the righteous will live by faith' (2:2–4), quoted in Romans 1:17, Galatians 3:11, and Hebrews 10:38. Five 'woe' oracles announce that the proud oppressor will fall, while 'the earth will be filled with the knowledge of the glory of the LORD as the waters cover the sea' (2:6–20). In chapter 3 Habakkuk prays a song remembering God's mighty coming from Teman and Mount Paran to save His people. The book ends with one of Scripture's great confessions of trust: 'Though the fig tree does not bud... yet I will exult in the LORD; I will rejoice in the God of my salvation!' (3:17–18).",
+    "themes": [
+      "Honest lament: bringing hard questions about injustice directly to God (1:2–4, 12–17)",
+      "God's sovereignty over the nations, even as He raises up Babylon (1:5–11)",
+      "Waiting for God's appointed time: 'Though it lingers, wait for it' (2:3)",
+      "The righteous will live by faith (2:4)",
+      "The earth filled with the knowledge of the glory of the LORD (2:14)",
+      "Joy in God Himself when everything else fails (3:17–19)"
+    ],
+    "keyPeople": [
+      "Habakkuk the Prophet",
+      "Chaldean (Babylonian) Invaders",
+      "Faithful Remnant of Judah",
+      "Temple Choirmaster & Musicians"
+    ],
+    "keyPlaces": [
+      "Jerusalem",
+      "Judah",
+      "Watchtower",
+      "Babylon",
+      "Carchemish",
+      "Teman",
+      "Edom",
+      "Mount Paran",
+      "Lebanon",
+      "Cushan",
+      "Midian"
+    ],
+    "when": "Late in the divided kingdom era in Judah, as Babylon rose to power (late 7th century BC).",
+    "keyVerse": {
+      "ref": "Habakkuk 3:17–18",
+      "text": "Though the fig tree does not bud and no fruit is on the vines, though the olive crop fails and the fields produce no food, though the sheep are cut off from the fold and no cattle are in the stalls, yet I will exult in the LORD; I will rejoice in the God of my salvation!"
+    },
+    "journey": "From a prophet's anguished cry over injustice in Jerusalem, to God's startling answer that He is raising up the Chaldeans, to the watchtower where Habakkuk waits and hears 'the righteous will live by faith,' through five woes against the proud oppressor, and finally into a prayer-song that ends in rejoicing on the heights even when the fig tree does not bud."
+  },
+  "scenes": [
+    {
+      "id": "habakkuk-how-long-o-lord",
+      "title": "How Long, O LORD?",
+      "reference": "Habakkuk 1:1-1:4",
+      "canonicalRef": "HAB.1.1-HAB.1.4",
+      "order": 1,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "habakkuk-the-prophet",
+        "faithful-remnant-of-judah"
+      ],
+      "thumbnail": "/art/habakkuk/habakkuk-how-long-o-lord.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "habakkuk-jerusalem-and-judahs-watchtowers",
+      "places": [
+        "Jerusalem",
+        "Judah"
+      ]
+    },
+    {
+      "id": "habakkuk-raising-up-the-chaldeans",
+      "title": "Raising Up the Chaldeans",
+      "reference": "Habakkuk 1:5-1:11",
+      "canonicalRef": "HAB.1.5-HAB.1.11",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "chaldean-invaders",
+        "habakkuk-the-prophet"
+      ],
+      "thumbnail": "/art/habakkuk/habakkuk-raising-up-the-chaldeans.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "habakkuk-babylon-and-the-chaldean-advance",
+      "places": [
+        "Babylon",
+        "Carchemish",
+        "Judah"
+      ]
+    },
+    {
+      "id": "habakkuk-second-question-on-the-watchtower",
+      "title": "Habakkuk's Second Question on the Watchtower",
+      "reference": "Habakkuk 1:12-2:1",
+      "canonicalRef": "HAB.1.12-HAB.2.1",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "habakkuk-the-prophet",
+        "chaldean-invaders"
+      ],
+      "thumbnail": "/art/habakkuk/habakkuk-second-question-on-the-watchtower.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "habakkuk-jerusalem-and-judahs-watchtowers",
+      "places": [
+        "Jerusalem",
+        "Watchtower"
+      ]
+    },
+    {
+      "id": "habakkuk-write-the-vision",
+      "title": "Write the Vision: The Righteous Will Live by Faith",
+      "reference": "Habakkuk 2:2-2:5",
+      "canonicalRef": "HAB.2.2-HAB.2.5",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "habakkuk-the-prophet",
+        "faithful-remnant-of-judah"
+      ],
+      "thumbnail": "/art/habakkuk/habakkuk-write-the-vision.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "habakkuk-jerusalem-and-judahs-watchtowers",
+      "places": [
+        "Watchtower",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "habakkuk-five-woes-and-the-holy-temple",
+      "title": "Five Woes & the LORD in His Holy Temple",
+      "reference": "Habakkuk 2:6-2:20",
+      "canonicalRef": "HAB.2.6-HAB.2.20",
+      "order": 5,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "chaldean-invaders",
+        "faithful-remnant-of-judah"
+      ],
+      "thumbnail": "/art/habakkuk/habakkuk-five-woes-and-the-holy-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "habakkuk-lebanon-cushan-and-midian",
+      "places": [
+        "Babylon",
+        "Lebanon",
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "habakkuk-prayer-from-teman-and-paran",
+      "title": "Habakkuk's Prayer: God Comes from Teman and Paran",
+      "reference": "Habakkuk 3:1-3:15",
+      "canonicalRef": "HAB.3.1-HAB.3.15",
+      "order": 6,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "habakkuk-the-prophet",
+        "temple-choirmaster-and-musicians"
+      ],
+      "thumbnail": "/art/habakkuk/habakkuk-prayer-from-teman-and-paran.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "habakkuk-teman-edom-and-mount-paran",
+      "places": [
+        "Teman",
+        "Edom",
+        "Mount Paran",
+        "Cushan",
+        "Midian"
+      ]
+    },
+    {
+      "id": "habakkuk-though-the-fig-tree-does-not-bud",
+      "title": "Though the Fig Tree Does Not Bud: Yet I Will Exult",
+      "reference": "Habakkuk 3:16-3:19",
+      "canonicalRef": "HAB.3.16-HAB.3.19",
+      "order": 7,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "habakkuk-the-prophet",
+        "faithful-remnant-of-judah",
+        "temple-choirmaster-and-musicians"
+      ],
+      "thumbnail": "/art/habakkuk/habakkuk-though-the-fig-tree-does-not-bud.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "habakkuk-jerusalem-and-judahs-watchtowers",
+      "places": [
+        "Judah",
+        "Jerusalem"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-habakkuk-honest-questions",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Habakkuk asks God, 'How long, O LORD, must I call for help but You do not hear?' (1:2). What does it tell us about faith that a prophet could bring such honest questions to God?"
+    },
+    {
+      "id": "book-habakkuk-wait-for-it",
+      "draft": true,
+      "scope": "book",
+      "prompt": "God says the vision 'awaits an appointed time... Though it lingers, wait for it' (2:3). How do you wait well when God's answer seems slow?"
+    },
+    {
+      "id": "book-habakkuk-live-by-faith",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'The righteous will live by faith' (2:4) is quoted three times in the New Testament. What does living by faith look like in everyday life?"
+    },
+    {
+      "id": "book-habakkuk-yet-i-will-exult",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Though the fig tree does not bud... yet I will exult in the LORD' (3:17–18). How can we rejoice in God even when circumstances are hard?"
+    }
+  ],
+  "glance": {
+    "title": "Habakkuk, Faith on the Watchtower",
+    "tagline": "The righteous will live by faith.",
+    "why": "Habakkuk brings raw questions about injustice and Babylon’s rise straight to God, learning to wait in steadfast trust and rejoice even in scarcity.",
+    "who": [
+      "Habakkuk",
+      "The LORD",
+      "The Chaldeans (Babylonians)",
+      "The faithful remnant"
+    ],
+    "what": "In two candid dialogues with God, five woes against tyranny, and a closing hymn of trust, Habakkuk moves from anxious lament to unshakable joy in the LORD.",
+    "where": [
+      "Judah",
+      "Jerusalem",
+      "The watchtower",
+      "Teman and Mount Paran"
+    ],
+    "when": "Late seventh century BC, shortly before Babylon invaded Judah around 605 BC.",
+    "journey": "God’s answer to Habakkuk—'the righteous will live by his faith'—becomes a cornerstone of the New Testament gospel in Romans, Galatians, and Hebrews.",
+    "keyVerse": {
+      "ref": "Habakkuk 2:4",
+      "text": "Look at the proud one; his soul is not upright—but the righteous will live by faith—"
+    }
+  }
+}

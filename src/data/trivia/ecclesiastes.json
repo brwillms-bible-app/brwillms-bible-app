@@ -1,0 +1,780 @@
+{
+  "slug": "ecclesiastes",
+  "book": "Ecclesiastes",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-ecclesiastes.json",
+  "questions": [
+    {
+      "id": "eccl-q01",
+      "chapter": 1,
+      "question": "How does the opening verse of Ecclesiastes identify the Teacher?",
+      "options": [
+        "The son of David, king in Jerusalem",
+        "A prophet from Tekoa",
+        "A priest in Shiloh"
+      ],
+      "answer": 0,
+      "reference": "Ecclesiastes 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "These are the words of the Teacher, the son of David, king in Jerusalem:"
+      },
+      "why": "Ecclesiastes 1:1 introduces the book as the words of the Teacher, the son of David, king in Jerusalem.",
+      "topics": [
+        "preaching",
+        "life",
+        "philosophy",
+        "experiment"
+      ]
+    },
+    {
+      "id": "eccl-q02",
+      "chapter": 1,
+      "question": "What famous refrain opens the Teacher's message in Ecclesiastes 1:2?",
+      "options": [
+        "“Rejoice always in every palace!”",
+        "“Wisdom alone will never fade!”",
+        "“Futility of futilities! Everything is futile!”"
+      ],
+      "answer": 2,
+      "reference": "Ecclesiastes 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“Futility of futilities,” says the Teacher, “futility of futilities! Everything is futile!”"
+      },
+      "why": "The Teacher opens with 'Futility of futilities! Everything is futile!'—using the Hebrew word hevel (vapor or breath).",
+      "topics": [
+        "covetousness",
+        "vanity",
+        "experience",
+        "life"
+      ]
+    },
+    {
+      "id": "eccl-q03",
+      "chapter": 1,
+      "question": "According to Ecclesiastes 1:9, what does the Teacher say about what has been done before?",
+      "options": [
+        "History never repeats itself",
+        "There is nothing new under the sun",
+        "Every generation invents a brand-new world"
+      ],
+      "answer": 1,
+      "reference": "Ecclesiastes 1:9",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "What has been will be again, and what has been done will be done again; there is nothing new under the sun."
+      },
+      "why": "Watching the cycles of nature and human history, the Teacher concludes that there is nothing new under the sun.",
+      "topics": [
+        "life",
+        "philosophy",
+        "experiment"
+      ]
+    },
+    {
+      "id": "eccl-q04",
+      "chapter": 2,
+      "question": "After testing pleasure, vineyards, pools, and wealth in chapter 2, where does the Teacher say enjoyment in labor comes from?",
+      "options": [
+        "From the hand of God",
+        "From storing up silver in secret",
+        "From outworking every rival"
+      ],
+      "answer": 0,
+      "reference": "Ecclesiastes 2:24",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "Nothing is better for a man than to eat and drink and enjoy his work. I have also seen that this is from the hand of God."
+      },
+      "why": "The Teacher concludes that eating, drinking, and finding satisfaction in labor come from the hand of God.",
+      "topics": [
+        "god",
+        "wisdom",
+        "blessing",
+        "contentment"
+      ]
+    },
+    {
+      "id": "eccl-q05",
+      "chapter": 3,
+      "question": "What well-known truth opens Ecclesiastes 3?",
+      "options": [
+        "Only summer and harvest belong to the righteous",
+        "Human plans control every hour",
+        "To everything there is a season, and a time for every purpose under heaven"
+      ],
+      "answer": 2,
+      "reference": "Ecclesiastes 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "To everything there is a season, and a time for every purpose under heaven:"
+      },
+      "why": "Ecclesiastes 3:1 introduces the famous poem of fourteen paired seasons appointed under heaven.",
+      "topics": [
+        "god",
+        "instruction",
+        "life",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "eccl-q06",
+      "chapter": 3,
+      "question": "What has God set in the hearts of men according to Ecclesiastes 3:11?",
+      "options": [
+        "Complete mastery over time",
+        "Eternity",
+        "The exact map of tomorrow"
+      ],
+      "answer": 1,
+      "reference": "Ecclesiastes 3:11",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "He has made everything beautiful in its time. He has also set eternity in the hearts of men, yet they cannot fathom the work that God has done from beginning to end."
+      },
+      "why": "God has made everything beautiful in its time and has set eternity in the human heart.",
+      "topics": [
+        "god",
+        "ignorance",
+        "power",
+        "instruction"
+      ]
+    },
+    {
+      "id": "eccl-q07",
+      "chapter": 4,
+      "question": "In Ecclesiastes 4:12, what image illustrates the strength of loyal companionship?",
+      "options": [
+        "A cord of three strands is not quickly broken",
+        "A cedar beam cannot bend",
+        "A bronze shield never rusts"
+      ],
+      "answer": 0,
+      "reference": "Ecclesiastes 4:12",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "And though one may be overpowered, two can resist. Moreover, a cord of three strands is not quickly broken."
+      },
+      "why": "After explaining that two are better than one, the Teacher adds that a cord of three strands is not quickly broken.",
+      "topics": [
+        "cord",
+        "fellowship",
+        "friendship",
+        "rope"
+      ]
+    },
+    {
+      "id": "eccl-q08",
+      "chapter": 5,
+      "question": "What does Ecclesiastes 5:1 counsel when going to the house of God?",
+      "options": [
+        "Bring as many hasty vows as possible",
+        "Speak loudly so everyone hears your prayers",
+        "Guard your steps and draw near to listen"
+      ],
+      "answer": 2,
+      "reference": "Ecclesiastes 5:1",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Guard your steps when you go to the house of God. Draw near to listen rather than to offer the sacrifice of fools, who do not know that they do wrong."
+      },
+      "why": "Reverence before God begins with guarding our steps and drawing near to listen rather than offering thoughtless words.",
+      "topics": [
+        "house-of-god",
+        "word-of-god",
+        "worship",
+        "church"
+      ]
+    },
+    {
+      "id": "eccl-q09",
+      "chapter": 5,
+      "question": "What warning does Ecclesiastes 5:10 give about loving money?",
+      "options": [
+        "Silver always multiplies without worry",
+        "He who loves money is never satisfied by money",
+        "Wealth guarantees peaceful sleep every night"
+      ],
+      "answer": 1,
+      "reference": "Ecclesiastes 5:10",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "He who loves money is never satisfied by money, and he who loves wealth is never satisfied by income. This too is futile."
+      },
+      "why": "The Teacher observes that loving money or wealth never brings lasting satisfaction.",
+      "topics": [
+        "avarice",
+        "covetousness",
+        "riches",
+        "vanity"
+      ]
+    },
+    {
+      "id": "eccl-q10",
+      "chapter": 7,
+      "question": "In Ecclesiastes 7:1, what is said to be better than fine perfume?",
+      "options": [
+        "A good name",
+        "A royal crown",
+        "A banquet hall"
+      ],
+      "answer": 0,
+      "reference": "Ecclesiastes 7:1",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "A good name is better than fine perfume, and one’s day of death is better than his day of birth."
+      },
+      "why": "Ecclesiastes 7:1 opens its wisdom proverbs by stating that a good name is better than fine perfume.",
+      "topics": [
+        "death",
+        "name",
+        "holiness",
+        "character"
+      ]
+    },
+    {
+      "id": "eccl-q11",
+      "chapter": 7,
+      "question": "What single conclusion about humanity does the Teacher state in Ecclesiastes 7:29?",
+      "options": [
+        "Humanity was created without any sense of right or wrong",
+        "Only kings can avoid crooked schemes",
+        "God made mankind upright, but they have sought out many schemes"
+      ],
+      "answer": 2,
+      "reference": "Ecclesiastes 7:29",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 29,
+        "verseEnd": 29,
+        "quote": "Only this have I found: I have discovered that God made mankind upright, but they have sought out many schemes.”"
+      },
+      "why": "The Teacher affirms God's good creation—He made mankind upright—while lamenting the many schemes humanity has pursued.",
+      "topics": [
+        "man",
+        "god",
+        "depravity-of-man",
+        "fall-of-man"
+      ]
+    },
+    {
+      "id": "eccl-q12",
+      "chapter": 9,
+      "question": "How does Ecclesiastes 9:10 tell us to approach whatever work our hands find to do?",
+      "options": [
+        "Do only the bare minimum",
+        "Do it with all your might",
+        "Wait until every risk disappears"
+      ],
+      "answer": 1,
+      "reference": "Ecclesiastes 9:10",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Whatever you find to do with your hands, do it with all your might, for in Sheol, where you are going, there is no work or planning or knowledge or wisdom."
+      },
+      "why": "Because earthly life is brief, the Teacher urges wholehearted diligence in whatever task lies before us.",
+      "topics": [
+        "diligence",
+        "death",
+        "hell",
+        "industry"
+      ]
+    },
+    {
+      "id": "eccl-q13",
+      "chapter": 9,
+      "question": "Who saved the small besieged city in the Teacher's parable in Ecclesiastes 9:15?",
+      "options": [
+        "A poor wise man, though no one remembered him afterward",
+        "A wealthy foreign general with chariots",
+        "A loud herald from the palace"
+      ],
+      "answer": 0,
+      "reference": "Ecclesiastes 9:15",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "Now a poor wise man was found in the city, and he saved the city by his wisdom. Yet no one remembered that poor man."
+      },
+      "why": "A poor wise man rescued the city by his wisdom, yet afterward no one remembered him—showing both wisdom's power and human forgetfulness.",
+      "topics": [
+        "wisdom",
+        "poor",
+        "ingratitude",
+        "war"
+      ]
+    },
+    {
+      "id": "eccl-q14",
+      "chapter": 11,
+      "question": "What bold image of generosity and venture opens Ecclesiastes 11?",
+      "options": [
+        "Lock your grain away until the wind stops blowing",
+        "Never sow seed when clouds appear",
+        "Cast your bread upon the waters, for after many days you will find it again"
+      ],
+      "answer": 2,
+      "reference": "Ecclesiastes 11:1",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Cast your bread upon the waters, for after many days you will find it again."
+      },
+      "why": "Ecclesiastes 11:1 urges courageous generosity and enterprise, trusting God with the unseen return.",
+      "topics": [
+        "faith",
+        "liberality",
+        "seven",
+        "courage"
+      ]
+    },
+    {
+      "id": "eccl-q15",
+      "chapter": 12,
+      "question": "What does Ecclesiastes 12:13 declare to be the conclusion of the whole matter?",
+      "options": [
+        "Withdraw from all work and joy",
+        "Fear God and keep His commandments, because this is the whole duty of man",
+        "Write as many books as possible before old age"
+      ],
+      "answer": 1,
+      "reference": "Ecclesiastes 12:13",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "When all has been heard, the conclusion of the matter is this: Fear God and keep His commandments, because this is the whole duty of man."
+      },
+      "why": "After weighing every pursuit under the sun, the book's closing verdict is clear: fear God and keep His commandments.",
+      "topics": [
+        "fear",
+        "obedience",
+        "investigation",
+        "commandments"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "eccl-cp1",
+      "title": "Checkpoint 1: The Quest & Appointed Seasons (Ch. 1–4)",
+      "lastSceneId": "ecclesiastes-two-are-better-than-one",
+      "questions": [
+        {
+          "id": "eccl-cp1-01",
+          "chapter": 1,
+          "question": "In Ecclesiastes 1:7, what natural picture illustrates creation's endless cycle?",
+          "options": [
+            "The mountains crumble into dust each spring",
+            "The stars vanish every seven years",
+            "All the rivers flow into the sea, yet the sea is never full"
+          ],
+          "answer": 2,
+          "reference": "Ecclesiastes 1:7",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "All the rivers flow into the sea, yet the sea is never full; to the place from which the streams come, there again they flow."
+          },
+          "why": "Rivers continually flow to the sea and return again without ever filling it.",
+          "topics": [
+            "covetousness",
+            "meteorology-and-celestial-phenomena",
+            "creation",
+            "life"
+          ]
+        },
+        {
+          "id": "eccl-cp1-02",
+          "chapter": 2,
+          "question": "What did the Teacher build in Ecclesiastes 2:6 to irrigate his flourishing groves of trees?",
+          "options": [
+            "Underground iron pipes",
+            "Reservoirs of water",
+            "High brick towers"
+          ],
+          "answer": 1,
+          "reference": "Ecclesiastes 2:6",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "I built reservoirs to water my groves of flourishing trees."
+          },
+          "why": "As part of his grand garden and orchard projects, the Teacher built reservoirs of water to irrigate flourishing trees.",
+          "topics": [
+            "wisdom",
+            "agriculture",
+            "pleasure",
+            "solomon"
+          ]
+        },
+        {
+          "id": "eccl-cp1-03",
+          "chapter": 3,
+          "question": "Which pair of seasons begins the list in Ecclesiastes 3:2?",
+          "options": [
+            "A time to be born and a time to die",
+            "A time to build ships and a time to anchor",
+            "A time to crown kings and a time to retire"
+          ],
+          "answer": 0,
+          "reference": "Ecclesiastes 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "a time to be born and a time to die, a time to plant and a time to uproot,"
+          },
+          "why": "The poem opens with the bookends of human life: a time to be born and a time to die.",
+          "topics": [
+            "life",
+            "death",
+            "instruction",
+            "philosophy"
+          ]
+        },
+        {
+          "id": "eccl-cp1-04",
+          "chapter": 4,
+          "question": "According to Ecclesiastes 4:6, what is better than two handfuls with toil and chasing after the wind?",
+          "options": [
+            "Three storehouses of grain",
+            "A silver purse with rivalry",
+            "One handful with tranquility"
+          ],
+          "answer": 2,
+          "reference": "Ecclesiastes 4:6",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Better one handful with tranquility than two handfuls with toil and pursuit of the wind."
+          },
+          "why": "Quiet contentment with one handful is far better than frantic striving for two.",
+          "topics": [
+            "contentment",
+            "peace",
+            "poor",
+            "poverty"
+          ]
+        },
+        {
+          "id": "eccl-cp1-05",
+          "chapter": 4,
+          "question": "Why does Ecclesiastes 4:10 say two are better than one on the road?",
+          "options": [
+            "Two travelers walk twice as fast",
+            "If either falls, one can help the other up",
+            "Two travelers never face hills or rain"
+          ],
+          "answer": 1,
+          "reference": "Ecclesiastes 4:10",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "For if one falls down, his companion can lift him up; but pity the one who falls without another to help him up!"
+          },
+          "why": "Companionship provides rescue when one stumbles, whereas the solitary traveler has no one to lift him up.",
+          "topics": [
+            "fellowship",
+            "friendship",
+            "union",
+            "instruction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eccl-cp2",
+      "title": "Checkpoint 2: Reverence & Practical Wisdom (Ch. 5–8)",
+      "lastSceneId": "ecclesiastes-wisdom-and-the-king",
+      "questions": [
+        {
+          "id": "eccl-cp2-01",
+          "chapter": 5,
+          "question": "Why does Ecclesiastes 5:2 advise letting your words before God be few?",
+          "options": [
+            "Because prayers are forbidden at night",
+            "Because only priests may speak aloud",
+            "Because God is in heaven and you are on earth"
+          ],
+          "answer": 2,
+          "reference": "Ecclesiastes 5:2",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Do not be quick to speak, and do not be hasty in your heart to utter a word before God. For God is in heaven and you are on earth. So let your words be few."
+          },
+          "why": "Remembering God's majesty in heaven and our humility on earth guards us from rash, thoughtless speech.",
+          "topics": [
+            "humility",
+            "prayer",
+            "heaven",
+            "worship"
+          ]
+        },
+        {
+          "id": "eccl-cp2-02",
+          "chapter": 5,
+          "question": "Whose sleep is described as sweet in Ecclesiastes 5:12, whether he eats little or much?",
+          "options": [
+            "The king's tax collector",
+            "The laborer",
+            "The anxious hoarder"
+          ],
+          "answer": 1,
+          "reference": "Ecclesiastes 5:12",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "The sleep of the worker is sweet, whether he eats little or much, but the abundance of the rich man permits him no sleep."
+          },
+          "why": "Honest labor brings sweet sleep, while the abundance of the rich often leaves them sleepless.",
+          "topics": [
+            "labor",
+            "contentment",
+            "riches",
+            "instruction"
+          ]
+        },
+        {
+          "id": "eccl-cp2-03",
+          "chapter": 6,
+          "question": "In Ecclesiastes 6:9, what is better than the roving of desire?",
+          "options": [
+            "What the eye can see",
+            "Dreaming of distant palaces",
+            "Counting someone else's flocks"
+          ],
+          "answer": 0,
+          "reference": "Ecclesiastes 6:9",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Better what the eye can see than the wandering of desire. This too is futile and a pursuit of the wind."
+          },
+          "why": "Contentment with what is actually present before us beats endless restless craving.",
+          "topics": [
+            "contentment",
+            "instruction",
+            "life",
+            "philosophy"
+          ]
+        },
+        {
+          "id": "eccl-cp2-04",
+          "chapter": 7,
+          "question": "What two comparisons does Ecclesiastes 7:8 make?",
+          "options": [
+            "Speed is better than care, and anger is better than silence",
+            "Youth is better than wisdom, and gold is better than mercy",
+            "The end of a matter is better than the beginning, and a patient spirit is better than a proud one"
+          ],
+          "answer": 2,
+          "reference": "Ecclesiastes 7:8",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "The end of a matter is better than the beginning, and a patient spirit is better than a proud one."
+          },
+          "why": "Ecclesiastes 7:8 praises finishing well and cultivating a patient spirit over pride.",
+          "topics": [
+            "patience",
+            "meekness",
+            "instruction",
+            "life"
+          ]
+        },
+        {
+          "id": "eccl-cp2-05",
+          "chapter": 8,
+          "question": "Even when a sinner does evil a hundred times and lives long, what does Ecclesiastes 8:12 affirm?",
+          "options": [
+            "The righteous should abandon the temple",
+            "It will go well with those who fear God",
+            "No one can tell good from evil anymore"
+          ],
+          "answer": 1,
+          "reference": "Ecclesiastes 8:12",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Although a sinner does evil a hundred times and still lives long, yet I also know that it will go well with those who fear God, who are reverent in His presence."
+          },
+          "why": "Despite delayed justice in the present world, the Teacher remains confident that it will go well with those who fear God.",
+          "topics": [
+            "fear",
+            "wicked-people",
+            "god",
+            "punishment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eccl-cp3",
+      "title": "Checkpoint 3: Joyful Living & Remembering Your Creator (Ch. 9–12)",
+      "lastSceneId": "ecclesiastes-remember-your-creator",
+      "questions": [
+        {
+          "id": "eccl-cp3-01",
+          "chapter": 9,
+          "question": "What joyful invitation does Ecclesiastes 9:7 give to the faithful reader?",
+          "options": [
+            "Fast from every feast until old age",
+            "Sell your vineyard and live in silence",
+            "Go, eat your bread with joy, and drink your wine with a cheerful heart"
+          ],
+          "answer": 2,
+          "reference": "Ecclesiastes 9:7",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Go, eat your bread with joy, and drink your wine with a cheerful heart, for God has already approved your works:"
+          },
+          "why": "Ecclesiastes 9:7 warmly commends receiving daily food and drink with a cheerful heart when God approves your works.",
+          "topics": [
+            "contentment",
+            "faith",
+            "joy",
+            "instruction"
+          ]
+        },
+        {
+          "id": "eccl-cp3-02",
+          "chapter": 10,
+          "question": "What vivid image in Ecclesiastes 10:1 shows how a little folly can outweigh wisdom and honor?",
+          "options": [
+            "One cloud hides the sun forever",
+            "Dead flies bring a stench to the perfumer's oil",
+            "A single pebble stops a river"
+          ],
+          "answer": 1,
+          "reference": "Ecclesiastes 10:1",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "As dead flies bring a stench to the perfumer’s oil, so a little folly outweighs wisdom and honor."
+          },
+          "why": "Just as dead flies ruin fragrant perfumer's oil, a small lapse into folly can damage hard-won wisdom and honor.",
+          "topics": [
+            "flies",
+            "ointment",
+            "prudence",
+            "apothecary"
+          ]
+        },
+        {
+          "id": "eccl-cp3-03",
+          "chapter": 10,
+          "question": "In Ecclesiastes 10:10, what happens if an iron axe is dull and its edge is unsharpened?",
+          "options": [
+            "More strength is needed, whereas wisdom brings success",
+            "The tree falls faster on its own",
+            "The woodcutter must abandon the forest"
+          ],
+          "answer": 0,
+          "reference": "Ecclesiastes 10:10",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "If the axe is dull and the blade unsharpened, more strength must be exerted, but skill produces success."
+          },
+          "why": "Sharpening the tool—applying practical wisdom—saves wasted effort and brings success.",
+          "topics": [
+            "wisdom",
+            "iron",
+            "prudence",
+            "instruction"
+          ]
+        },
+        {
+          "id": "eccl-cp3-04",
+          "chapter": 12,
+          "question": "Who does Ecclesiastes 12:1 urge you to remember in the days of your youth?",
+          "options": [
+            "The richest merchant in Tyre",
+            "Every ruler of the past",
+            "Your Creator"
+          ],
+          "answer": 2,
+          "reference": "Ecclesiastes 12:1",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Remember your Creator in the days of your youth, before the days of adversity come and the years approach of which you will say, “I find no pleasure in them,”"
+          },
+          "why": "Before the hard years of old age arrive, Ecclesiastes 12:1 calls young people to remember their Creator.",
+          "topics": [
+            "old-age",
+            "children",
+            "god",
+            "readings-select"
+          ]
+        },
+        {
+          "id": "eccl-cp3-05",
+          "chapter": 12,
+          "question": "What final reality closes the entire book of Ecclesiastes in 12:14?",
+          "options": [
+            "Only kings will answer for their words",
+            "God will bring every deed into judgment, along with every hidden thing, whether good or evil",
+            "Everything vanishes without anyone noticing"
+          ],
+          "answer": 1,
+          "reference": "Ecclesiastes 12:14",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "For God will bring every deed into judgment, along with every hidden thing, whether good or evil."
+          },
+          "why": "The final verse anchors human meaning in God's righteous judgment of every deed, both visible and hidden.",
+          "topics": [
+            "judgment",
+            "god",
+            "sin",
+            "jesus-the-christ"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -21,6 +21,8 @@ import "./on-your-mind.css";
 import "./topics.css";
 import "./tablet-layout.css";
 import { FloatingPlayControl } from "@/components/FloatingPlayControl";
+import { ReturnOriginKeeper } from "@/components/ReturnOriginKeeper";
+import "./back-navigation.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";
@@ -84,6 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <AnalyticsRoot />
+        <ReturnOriginKeeper />
         <ResumeLaunch />
         <ReviewTour />
         <SetPalette palette={DEFAULT_PALETTE} />

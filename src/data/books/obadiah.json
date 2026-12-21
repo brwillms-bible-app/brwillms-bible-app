@@ -1,0 +1,224 @@
+{
+  "_note": "Obadiah book index (non-audio Definition of Done, hidden until audio).",
+  "id": "obadiah",
+  "slug": "obadiah",
+  "name": "Obadiah",
+  "subtitle": "Edom's Pride Brought Low & Deliverance on Mount Zion",
+  "introKey": "Obadiah",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/obadiah.json",
+  "timelineIds": [
+    "exile"
+  ],
+  "timelinePhrase": "Jerusalem's fall (586 BC)",
+  "overviewMapIds": [
+    "obadiah-edom-mount-seir",
+    "obadiah-jerusalem-and-mount-zion",
+    "obadiah-negev-and-philistia",
+    "obadiah-returning-exiles-and-the-land"
+  ],
+  "overviewRouteIds": [
+    "obadiah-judean-fugitives-toward-edom",
+    "obadiah-exiles-return-to-zion"
+  ],
+  "mapId": "obadiah-edom-mount-seir",
+  "featuredSceneId": "obadiah-deliverance-on-mount-zion",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Obadiah, whose name means 'servant of the LORD.' Nothing else is known about him from Scripture; several other men named Obadiah appear in the Old Testament, and none can be identified with the prophet with certainty.",
+    "written": "Most commonly dated shortly after Babylon's destruction of Jerusalem in 586 BC, when Edom gloated over and took advantage of Judah's fall (Obadiah 1:11–14); some scholars argue for an earlier setting. Copied by scribes and preserved among the Twelve Minor Prophets.",
+    "summary": "Obadiah is the shortest book in the Old Testament—one chapter of 21 verses—yet it carries a sweeping message. The LORD announces judgment on Edom, the descendants of Esau, whose rocky mountain strongholds made them feel untouchable: 'The pride of your heart has deceived you' (1:3). Edom stood aloof, gloated, looted, and cut off fugitives when Jerusalem fell. But the Day of the LORD is near for all nations, and 'as you have done, it will be done to you' (1:15). The book ends in hope: 'on Mount Zion there will be deliverance' (1:17), and finally, 'the kingdom will belong to the LORD' (1:21).",
+    "themes": [
+      "Pride that trusts in high places and strongholds deceives the heart (1:3–4)",
+      "God sees how people treat others in their day of distress (1:10–14)",
+      "The Day of the LORD brings just recompense: 'As you have done, it will be done to you' (1:15)",
+      "Deliverance and holiness on Mount Zion for the house of Jacob (1:17)",
+      "God's kingdom will finally and fully belong to the LORD (1:21)"
+    ],
+    "keyPeople": [
+      "Obadiah the Prophet",
+      "The Edomites, Sons of Esau",
+      "The House of Jacob & Judean Exiles"
+    ],
+    "keyPlaces": [
+      "Mount Seir",
+      "Sela",
+      "Bozrah",
+      "Teman",
+      "Jerusalem",
+      "Mount Zion",
+      "Negev",
+      "Gilead",
+      "Zarephath"
+    ],
+    "when": "Most likely in the years around and after Babylon's destruction of Jerusalem (c. 586 BC).",
+    "keyVerse": {
+      "ref": "Obadiah 1:15",
+      "text": "For the Day of the LORD is near for all the nations. As you have done, it will be done to you; your recompense will return upon your own head."
+    },
+    "journey": "From the prophet's vision of an envoy sent among the nations, up to the proud rock-cut heights of Edom that the LORD will bring down, through Edom's betrayal by allies and its violence against brother Jacob on Jerusalem's day of disaster, to the Day of the LORD for all nations and the final promise of deliverance on Mount Zion, where the kingdom belongs to the LORD."
+  },
+  "scenes": [
+    {
+      "id": "obadiah-pride-in-the-clefts-of-the-rock",
+      "title": "The Vision of Obadiah: Pride in the Clefts of the Rock",
+      "reference": "Obadiah 1:1-4",
+      "canonicalRef": "OBA.1.1-OBA.1.4",
+      "order": 1,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "obadiah-the-prophet",
+        "edomites-sons-of-esau"
+      ],
+      "thumbnail": "/art/obadiah/obadiah-pride-in-the-clefts-of-the-rock.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "obadiah-edom-mount-seir",
+      "places": [
+        "Mount Seir",
+        "Sela",
+        "Bozrah"
+      ]
+    },
+    {
+      "id": "obadiah-edom-stripped-by-betraying-allies",
+      "title": "Esau Pillaged & Betrayed by Allies",
+      "reference": "Obadiah 1:5-9",
+      "canonicalRef": "OBA.1.5-OBA.1.9",
+      "order": 2,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "edomites-sons-of-esau"
+      ],
+      "thumbnail": "/art/obadiah/obadiah-edom-stripped-by-betraying-allies.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "obadiah-edom-mount-seir",
+      "places": [
+        "Bozrah",
+        "Teman",
+        "Mount Seir"
+      ]
+    },
+    {
+      "id": "obadiah-violence-against-brother-jacob",
+      "title": "Violence Against Brother Jacob",
+      "reference": "Obadiah 1:10-14",
+      "canonicalRef": "OBA.1.10-OBA.1.14",
+      "order": 3,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "edomites-sons-of-esau",
+        "house-of-jacob-exiles",
+        "obadiah-the-prophet"
+      ],
+      "thumbnail": "/art/obadiah/obadiah-violence-against-brother-jacob.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "obadiah-jerusalem-and-mount-zion",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "obadiah-day-of-the-lord-for-all-nations",
+      "title": "The Day of the LORD Is Near for All Nations",
+      "reference": "Obadiah 1:15-16",
+      "canonicalRef": "OBA.1.15-OBA.1.16",
+      "order": 4,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "obadiah-the-prophet",
+        "edomites-sons-of-esau"
+      ],
+      "thumbnail": "/art/obadiah/obadiah-day-of-the-lord-for-all-nations.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "obadiah-jerusalem-and-mount-zion",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "obadiah-deliverance-on-mount-zion",
+      "title": "Deliverance on Mount Zion & the Kingdom of the LORD",
+      "reference": "Obadiah 1:17-21",
+      "canonicalRef": "OBA.1.17-OBA.1.21",
+      "order": 5,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "house-of-jacob-exiles",
+        "obadiah-the-prophet"
+      ],
+      "thumbnail": "/art/obadiah/obadiah-deliverance-on-mount-zion.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "obadiah-returning-exiles-and-the-land",
+      "places": [
+        "Mount Zion",
+        "Negev",
+        "Zarephath",
+        "Gilead"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-obadiah-pride",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Edom trusted the clefts of the rocks and asked, 'Who can bring me down to the ground?' (Obadiah 1:3). What kinds of 'high places' or securities can quietly make us feel untouchable today?"
+    },
+    {
+      "id": "book-obadiah-standing-aloof",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Obadiah rebukes Edom not only for violence but for standing aloof while strangers carried off Judah's wealth (1:11). When have you seen indifference to someone else's suffering become its own kind of harm?"
+    },
+    {
+      "id": "book-obadiah-as-you-have-done",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'As you have done, it will be done to you' (Obadiah 1:15). How does trusting God's justice help us resist the urge to take revenge ourselves?"
+    },
+    {
+      "id": "book-obadiah-kingdom-belongs",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Obadiah ends with the words, 'And the kingdom will belong to the LORD' (1:21). How does that final promise shape the way you face proud powers and painful seasons now?"
+    }
+  ],
+  "glance": {
+    "title": "Obadiah, Pride Brought Low and the Kingdom of the LORD",
+    "tagline": "The kingdom will belong to the LORD.",
+    "why": "The shortest Old Testament book rebukes Edom for gloating over brother Judah’s fall and promises that God’s justice and kingdom will prevail.",
+    "who": [
+      "Obadiah",
+      "The LORD",
+      "Edom (descendants of Esau)",
+      "Judah (house of Jacob)"
+    ],
+    "what": "Addressing Edom’s mountain fortresses, Obadiah warns that pride and betrayal bring judgment, and ends with hope that deliverers will rise on Mount Zion.",
+    "where": [
+      "Mount Seir (Edom)",
+      "Petra / Sela",
+      "Jerusalem",
+      "Mount Zion"
+    ],
+    "when": "Likely soon after Jerusalem’s fall to Babylon in 586 BC (some scholars date it earlier).",
+    "journey": "Obadiah’s closing proclamation—'the kingdom will belong to the LORD'—anticipates the reign of Christ announced across the Gospels and Revelation.",
+    "keyVerse": {
+      "ref": "Obadiah 1:21",
+      "text": "The deliverers will ascend Mount Zion to rule over the mountains of Esau. And the kingdom will belong to the LORD."
+    }
+  }
+}

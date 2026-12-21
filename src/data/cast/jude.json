@@ -1,0 +1,69 @@
+{
+  "_note": "Cast for the Book of Jude (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "jude-brother-of-james",
+      "name": "Jude, Brother of James",
+      "role": "The writer of the letter, 'a servant of Jesus Christ and a brother of James' (1:1), listed with James among the brothers of Jesus (Matthew 13:55). He urges believers to contend earnestly for the faith and closes with praise to God who is able to keep them from stumbling.",
+      "firstAppearance": "Jude 1:1",
+      "sceneIds": [
+        "jude-called-loved-and-kept",
+        "jude-contend-earnestly-for-the-faith",
+        "jude-examples-of-judgment",
+        "jude-keep-yourselves-and-show-mercy",
+        "jude-able-to-keep-you-from-stumbling"
+      ],
+      "cardId": "char-jude-brother-of-james"
+    },
+    {
+      "id": "archangel-michael",
+      "name": "The Archangel Michael",
+      "role": "The archangel who disputed with the devil over the body of Moses, yet did not presume to bring a slanderous charge against him, but said, 'The Lord rebuke you!' (1:9)—Jude's example of restraint that the arrogant intruders lacked.",
+      "firstAppearance": "Jude 1:9",
+      "sceneIds": [
+        "jude-michael-cain-balaam-and-korah"
+      ],
+      "cardId": "char-archangel-michael"
+    },
+    {
+      "id": "enoch-seventh-from-adam",
+      "name": "Enoch, the Seventh from Adam",
+      "role": "The patriarch who walked with God and was taken by Him (Genesis 5:21–24), whose prophecy Jude quotes: the Lord is coming with myriads of His holy ones to judge the ungodly (1:14–15).",
+      "firstAppearance": "Jude 1:14",
+      "sceneIds": [
+        "jude-hidden-reefs-and-enochs-prophecy"
+      ],
+      "cardId": "char-enoch-seventh-from-adam"
+    },
+    {
+      "id": "cain",
+      "name": "Cain",
+      "role": "Adam and Eve's firstborn son, who murdered his brother Abel (Genesis 4:1–16). Jude says the ungodly intruders 'have traveled the path of Cain' (1:11), a path of jealousy, violence, and turning away from God.",
+      "firstAppearance": "Jude 1:11",
+      "sceneIds": [
+        "jude-michael-cain-balaam-and-korah"
+      ],
+      "cardId": "char-cain"
+    },
+    {
+      "id": "balaam",
+      "name": "Balaam",
+      "role": "The prophet hired by Balak king of Moab, who later counseled leading Israel into sin (Numbers 22–24; 31:16). Jude says the intruders 'have rushed for profit into the error of Balaam' (1:11).",
+      "firstAppearance": "Jude 1:11",
+      "sceneIds": [
+        "jude-michael-cain-balaam-and-korah"
+      ],
+      "cardId": "char-balaam"
+    },
+    {
+      "id": "korah",
+      "name": "Korah",
+      "role": "The Levite who led a rebellion against Moses and Aaron in the wilderness (Numbers 16). Jude says the intruders 'have perished in Korah's rebellion' (1:11).",
+      "firstAppearance": "Jude 1:11",
+      "sceneIds": [
+        "jude-michael-cain-balaam-and-korah"
+      ],
+      "cardId": "char-korah"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "_note": "Geographically grounded maps and routes for Haggai.",
+  "maps": {
+    "haggai-jerusalem-temple-mount": {
+      "title": "Jerusalem & the Temple Mount in Haggai’s Day",
+      "context": "Haggai’s messages are delivered in Jerusalem, where the temple on Mount Moriah still lay in ruins about eighteen years after the first return from Babylon, while the people lived in their own paneled houses (Haggai 1:2–4). The remnant began the work there in 520 BC (1:14–15). Locations are approximate.",
+      "center": [
+        35.2354,
+        31.778
+      ],
+      "zoom": 14.0,
+      "focusPlaces": [
+        "Temple Mount",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Temple Mount",
+          "lng": 35.2354,
+          "lat": 31.778,
+          "x": 52,
+          "y": 40,
+          "note": "Mount Moriah, where the LORD’s house lay in ruins and where the foundation was laid on the twenty-fourth day of the ninth month (Haggai 1:4; 2:18)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.7765,
+          "x": 30,
+          "y": 62,
+          "note": "The city of the returned remnant, governed by Zerubbabel under the Persian Empire (Haggai 1:1)."
+        },
+        {
+          "name": "City of David",
+          "lng": 35.2354,
+          "lat": 31.7736,
+          "x": 60,
+          "y": 80,
+          "note": "The ancient ridge south of the Temple Mount, part of Persian-period Jerusalem."
+        }
+      ]
+    },
+    "haggai-judean-hills-timber-and-stone": {
+      "title": "The Judean Hills: Timber & Stone for the House",
+      "context": "The LORD told the people, ‘Go up into the hills, bring down lumber, and build the house’ (Haggai 1:8). The Judean hills around Jerusalem supplied timber, and the region’s limestone supplied building stone. Locations are approximate.",
+      "center": [
+        35.2,
+        31.78
+      ],
+      "zoom": 11.5,
+      "focusPlaces": [
+        "Judean Hills",
+        "Jerusalem",
+        "Bethlehem"
+      ],
+      "places": [
+        {
+          "name": "Judean Hills",
+          "lng": 35.16,
+          "lat": 31.83,
+          "x": 34,
+          "y": 30,
+          "note": "The hills where the people were to bring down lumber for the house (Haggai 1:8)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 62,
+          "y": 52,
+          "note": "Where the lumber and stone were brought to build the house of the LORD."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.2024,
+          "lat": 31.7054,
+          "x": 44,
+          "y": 82,
+          "note": "A town in the Judean hills south of Jerusalem, in the hill country of Judah."
+        }
+      ]
+    },
+    "haggai-persian-province-of-yehud": {
+      "title": "Yehud: The Persian Province of Judah",
+      "context": "After the exile, Judah was the small Persian province of Yehud, administered by a governor (pechah) such as Zerubbabel (Haggai 1:1). Persian-period sites such as Jerusalem, Mizpah, and Ramat Rahel have yielded ‘Yehud’ seal impressions. Locations are approximate.",
+      "center": [
+        35.2,
+        31.8
+      ],
+      "zoom": 10.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "Mizpah",
+        "Ramat Rahel"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 52,
+          "y": 56,
+          "note": "Capital of the province of Yehud and site of the temple (Haggai 1:1)."
+        },
+        {
+          "name": "Mizpah",
+          "lng": 35.208,
+          "lat": 31.885,
+          "x": 40,
+          "y": 22,
+          "note": "Tell en-Nasbeh, north of Jerusalem, an important Persian-period administrative town in Yehud."
+        },
+        {
+          "name": "Ramat Rahel",
+          "lng": 35.2175,
+          "lat": 31.751,
+          "x": 62,
+          "y": 80,
+          "note": "A Persian-period administrative center south of Jerusalem where many ‘Yehud’ stamp impressions were found."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.4444,
+          "lat": 31.8717,
+          "x": 86,
+          "y": 30,
+          "note": "Oasis town in the Jordan Valley on the eastern edge of the region."
+        }
+      ]
+    },
+    "haggai-babylon-to-jerusalem-return": {
+      "title": "From Babylon to Jerusalem: The Return from Exile",
+      "context": "Zerubbabel and Joshua led returned exiles from Babylon to Jerusalem (Ezra 2:2; 3:2), and Haggai prophesied to this community in 520 BC. Babylon lay far to the east on the Euphrates. Locations are approximate.",
+      "center": [
+        40.0,
+        32.5
+      ],
+      "zoom": 5.2,
+      "focusPlaces": [
+        "Babylon",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 84,
+          "y": 42,
+          "note": "The city of exile on the Euphrates, from which the remnant returned (Ezra 1–2)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 22,
+          "y": 62,
+          "note": "The goal of the return, where the temple was to be rebuilt."
+        },
+        {
+          "name": "Mari",
+          "lng": 40.89,
+          "lat": 34.55,
+          "x": 64,
+          "y": 22,
+          "note": "A stop along the Euphrates on the northern arc of the route between Mesopotamia and the west."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "haggai-judean-hills-timber-to-temple": {
+      "title": "Go Up into the Hills & Bring Down Lumber",
+      "subtitle": "Timber and Stone Brought from the Judean Hills to the Temple Mount",
+      "reference": "Haggai 1:8, 14",
+      "stops": [
+        {
+          "name": "Judean Hills",
+          "lng": 35.16,
+          "lat": 31.83,
+          "x": 30,
+          "y": 22,
+          "note": "‘Go up into the hills, bring down lumber’ (Haggai 1:8)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.7765,
+          "x": 52,
+          "y": 56,
+          "note": "The remnant came and began the work (Haggai 1:14)."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.2354,
+          "lat": 31.778,
+          "x": 70,
+          "y": 76,
+          "note": "The house of the LORD of Hosts, their God (Haggai 1:14)."
+        }
+      ],
+      "path": [
+        [
+          35.16,
+          31.83
+        ],
+        [
+          35.23,
+          31.7765
+        ],
+        [
+          35.2354,
+          31.778
+        ]
+      ]
+    },
+    "haggai-exiles-return-babylon-to-jerusalem": {
+      "title": "The Exiles Return from Babylon",
+      "subtitle": "From Babylon on the Euphrates to Jerusalem and the Temple Mount",
+      "reference": "Haggai 1:1; Ezra 2:1–2",
+      "stops": [
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 86,
+          "y": 30,
+          "note": "Where the people of Judah had been carried into exile."
+        },
+        {
+          "name": "Mari",
+          "lng": 40.89,
+          "lat": 34.55,
+          "x": 64,
+          "y": 16,
+          "note": "Along the Euphrates route westward."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 22,
+          "y": 72,
+          "note": "Where the returned remnant settled."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.2354,
+          "lat": 31.778,
+          "x": 34,
+          "y": 86,
+          "note": "Where the altar and temple foundation were restored (Ezra 3; Haggai 2:18)."
+        }
+      ],
+      "path": [
+        [
+          44.42,
+          32.54
+        ],
+        [
+          40.89,
+          34.55
+        ],
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.2354,
+          31.778
+        ]
+      ]
+    }
+  }
+}

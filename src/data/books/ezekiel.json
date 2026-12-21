@@ -1,0 +1,516 @@
+{
+  "_note": "Ezekiel book index (non-audio Definition of Done, hidden until audio).",
+  "id": "ezekiel",
+  "slug": "ezekiel",
+  "name": "Ezekiel",
+  "subtitle": "The Glory of the LORD, New Hearts & Living Water",
+  "introKey": "Ezekiel",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/ezekiel.json",
+  "timelineIds": [
+    "exile"
+  ],
+  "timelinePhrase": "by the Chebar Canal in exile",
+  "overviewMapIds": [
+    "ezekiel-chebar-and-babylonia",
+    "ezekiel-jerusalem-temple-and-valleys",
+    "ezekiel-nations-tyre-and-egypt",
+    "ezekiel-healing-river-to-dead-sea"
+  ],
+  "overviewRouteIds": [
+    "ezekiel-exile-road-jerusalem-to-chebar",
+    "ezekiel-healing-river-path"
+  ],
+  "mapId": "ezekiel-chebar-and-babylonia",
+  "featuredSceneId": "ezekiel-valley-of-dry-bones",
+  "defaultPalette": "lapis",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Ezekiel son of Buzi, a priest of Zadokite lineage deported to Babylonia with King Jehoiachin in 597 BC (Ezekiel 1:1–3).",
+    "written": "Dated visions spanning twenty-two years of Babylonian exile, from July 593 BC (Ezekiel 1:2) to April 571 BC (Ezekiel 29:17), compiled into a carefully ordered scroll of forty-eight chapters.",
+    "summary": "Standing by the Chebar Canal far from Jerusalem, the priest-prophet Ezekiel sees the mobile chariot-throne of God's glory—proof that the LORD has not been left behind in Judah. Through dramatic acted signs, temple visions, oracles against proud nations, and breathtaking promises of renewal, Ezekiel explains why Jerusalem fell and unveils God's unstoppable mercy: a True Shepherd, a new heart and Spirit, dry bones raised to life, glory returning to the sanctuary, and a healing river flowing from a city named 'THE LORD IS THERE.'",
+    "themes": [
+      "The mobile, sovereign glory of the LORD even in exile",
+      "The prophet as faithful watchman and individual moral responsibility",
+      "God's holiness and grief over idolatry and corrupt shepherds",
+      "Inner renewal: a heart of stone replaced with a heart of flesh and God's Spirit",
+      "Resurrection hope, restored worship, and healing water flowing from God's presence"
+    ],
+    "keyPeople": [
+      "Ezekiel",
+      "The Man Clothed in Linen",
+      "The Bronze-Appearance Messenger",
+      "The Elders of the Exiles",
+      "King Zedekiah",
+      "King Nebuchadnezzar"
+    ],
+    "keyPlaces": [
+      "Chebar Canal",
+      "Tel-abib",
+      "Jerusalem",
+      "Temple Mount",
+      "Tyre",
+      "Dead Sea"
+    ],
+    "when": "During the Babylonian exile (593–571 BC), spanning the final years before and after Jerusalem's fall in 586 BC.",
+    "keyVerse": {
+      "ref": "Ezekiel 36:26–27",
+      "text": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. And I will put My Spirit within you and cause you to walk in My statutes and to carefully observe My ordinances."
+    },
+    "journey": "From the storm-lit banks of the Chebar Canal in Babylonia, into the shadowed courts of Jerusalem's Temple, across the proud harbors of Tyre and the Nile, through the sun-bleached Valley of Dry Bones, and eastward along the healing river flowing from the restored sanctuary to the Dead Sea."
+  },
+  "timelineSections": [
+    {
+      "id": "ezek-sec-1",
+      "label": "Call by the Chebar Canal",
+      "fromSceneId": "ezekiel-chariot-throne-by-chebar",
+      "summary": "The mobile glory of the LORD meets Ezekiel in Babylonia, feeds him the scroll, and appoints him watchman."
+    },
+    {
+      "id": "ezek-sec-2",
+      "label": "Temple Idolatry & Departing Glory",
+      "fromSceneId": "ezekiel-visions-of-temple-idolatry",
+      "summary": "Ezekiel witnesses hidden abominations in Jerusalem and watches the LORD's glory rise from the Temple."
+    },
+    {
+      "id": "ezek-sec-3",
+      "label": "Responsibility & the Siege Begins",
+      "fromSceneId": "ezekiel-two-eagles-and-cedar",
+      "summary": "Parables of broken oaths, individual accountability in chapter 18, and the painful sign of Ezekiel's wife."
+    },
+    {
+      "id": "ezek-sec-4",
+      "label": "Oracles Against the Nations",
+      "fromSceneId": "ezekiel-lament-over-tyre",
+      "summary": "Proud Tyre and mighty Egypt learn that the LORD rules every harbor, river, and empire."
+    },
+    {
+      "id": "ezek-sec-5",
+      "label": "New Shepherd, New Heart & Dry Bones",
+      "fromSceneId": "ezekiel-watchman-and-fall-of-jerusalem",
+      "summary": "After Jerusalem falls, Ezekiel's tongue is loosed to proclaim the True Shepherd, a new Spirit, and living bones."
+    },
+    {
+      "id": "ezek-sec-6",
+      "label": "Returning Glory & the Healing River",
+      "fromSceneId": "ezekiel-gog-of-magog",
+      "summary": "God defeats Gog, brings His glory back through the east gate, and sends living water from His dwelling."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "ezekiel-chariot-throne-by-chebar",
+      "title": "The Chariot Throne by the Chebar",
+      "reference": "Ezekiel 1:1-28",
+      "canonicalRef": "EZK.1.1-EZK.1.28",
+      "order": 1,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-chariot-throne-by-chebar.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Chebar Canal",
+        "Babylon",
+        "Tel-abib"
+      ]
+    },
+    {
+      "id": "ezekiel-call-and-the-scroll",
+      "title": "Ezekiel's Call and the Sweet Scroll",
+      "reference": "Ezekiel 2:1-3:15",
+      "canonicalRef": "EZK.2.1-EZK.3.15",
+      "order": 2,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-call-and-the-scroll.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Chebar Canal"
+      ]
+    },
+    {
+      "id": "ezekiel-watchman-and-siege-signs",
+      "title": "The Watchman and the Clay Brick",
+      "reference": "Ezekiel 3:16-4:17",
+      "canonicalRef": "EZK.3.16-EZK.4.17",
+      "order": 3,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-watchman-and-siege-signs.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezekiel-visions-of-temple-idolatry",
+      "title": "Visions of Idolatry in the Temple",
+      "reference": "Ezekiel 8:1-18",
+      "canonicalRef": "EZK.8.1-EZK.8.18",
+      "order": 4,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-visions-of-temple-idolatry.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezekiel-glory-departs-the-temple",
+      "title": "The Glory Departs the Temple",
+      "reference": "Ezekiel 10:1-11:25",
+      "canonicalRef": "EZK.10.1-EZK.11.25",
+      "order": 5,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "man-in-linen",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-glory-departs-the-temple.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Temple Mount",
+        "Mount of Olives",
+        "Kidron Valley"
+      ]
+    },
+    {
+      "id": "ezekiel-exiles-baggage-and-false-prophets",
+      "title": "Baggage of Exile and Whitewashed Walls",
+      "reference": "Ezekiel 12:1-13:16",
+      "canonicalRef": "EZK.12.1-EZK.13.16",
+      "order": 6,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "king-zedekiah",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-exiles-baggage-and-false-prophets.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "ezekiel-two-eagles-and-cedar",
+      "title": "The Two Eagles and the Cedar Sprig",
+      "reference": "Ezekiel 17:1-24",
+      "canonicalRef": "EZK.17.1-EZK.17.24",
+      "order": 7,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "king-zedekiah",
+        "king-nebuchadnezzar"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-two-eagles-and-cedar.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Jerusalem",
+        "Babylon",
+        "Memphis"
+      ]
+    },
+    {
+      "id": "ezekiel-the-soul-who-sins",
+      "title": "Each Person's Own Responsibility",
+      "reference": "Ezekiel 18:1-32",
+      "canonicalRef": "EZK.18.1-EZK.18.32",
+      "order": 8,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-the-soul-who-sins.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezekiel-sign-of-ezekiels-wife",
+      "title": "The Siege Begins and a Silent Grief",
+      "reference": "Ezekiel 24:1-27",
+      "canonicalRef": "EZK.24.1-EZK.24.27",
+      "order": 9,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "ezekiels-wife",
+        "king-nebuchadnezzar"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-sign-of-ezekiels-wife.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezekiel-lament-over-tyre",
+      "title": "Lament Over the King of Tyre",
+      "reference": "Ezekiel 28:1-19",
+      "canonicalRef": "EZK.28.1-EZK.28.19",
+      "order": 10,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "king-nebuchadnezzar"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-lament-over-tyre.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Tyre",
+        "Sidon"
+      ]
+    },
+    {
+      "id": "ezekiel-oracle-against-egypt",
+      "title": "The Great Monster of the Nile",
+      "reference": "Ezekiel 29:1-21",
+      "canonicalRef": "EZK.29.1-EZK.29.21",
+      "order": 11,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "king-nebuchadnezzar"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-oracle-against-egypt.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Memphis",
+        "Syene",
+        "Tyre"
+      ]
+    },
+    {
+      "id": "ezekiel-watchman-and-fall-of-jerusalem",
+      "title": "The Watchman Renewed and Jerusalem Falls",
+      "reference": "Ezekiel 33:1-33",
+      "canonicalRef": "EZK.33.1-EZK.33.33",
+      "order": 12,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "fugitive-from-jerusalem",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-watchman-and-fall-of-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezekiel-shepherds-and-the-true-shepherd",
+      "title": "False Shepherds and the True Shepherd",
+      "reference": "Ezekiel 34:1-31",
+      "canonicalRef": "EZK.34.1-EZK.34.31",
+      "order": 13,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-shepherds-and-the-true-shepherd.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Mount of Olives"
+      ]
+    },
+    {
+      "id": "ezekiel-new-heart-and-new-spirit",
+      "title": "A New Heart and a New Spirit",
+      "reference": "Ezekiel 36:16-38",
+      "canonicalRef": "EZK.36.16-EZK.36.38",
+      "order": 14,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "elders-of-israel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-new-heart-and-new-spirit.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-healing-river-to-dead-sea",
+      "places": [
+        "Jerusalem",
+        "En-gedi"
+      ]
+    },
+    {
+      "id": "ezekiel-valley-of-dry-bones",
+      "title": "The Valley of Dry Bones",
+      "reference": "Ezekiel 37:1-28",
+      "canonicalRef": "EZK.37.1-EZK.37.28",
+      "order": 15,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-valley-of-dry-bones.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Chebar Canal",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezekiel-gog-of-magog",
+      "title": "The Battle Against Gog of Magog",
+      "reference": "Ezekiel 38:1-23",
+      "canonicalRef": "EZK.38.1-EZK.38.23",
+      "order": 16,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-gog-of-magog.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Mount of Olives"
+      ]
+    },
+    {
+      "id": "ezekiel-glory-returns-to-the-temple",
+      "title": "The Glory Returns to the Temple",
+      "reference": "Ezekiel 43:1-12",
+      "canonicalRef": "EZK.43.1-EZK.43.12",
+      "order": 17,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "bronze-guide"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-glory-returns-to-the-temple.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Temple Mount",
+        "Mount of Olives",
+        "Kidron Valley"
+      ]
+    },
+    {
+      "id": "ezekiel-river-of-life-and-lord-is-there",
+      "title": "The Healing River from the Temple",
+      "reference": "Ezekiel 47:1-12",
+      "canonicalRef": "EZK.47.1-EZK.47.12",
+      "order": 18,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel",
+        "bronze-guide"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-river-of-life-and-lord-is-there.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-healing-river-to-dead-sea",
+      "places": [
+        "Jerusalem",
+        "En-gedi",
+        "Dead Sea"
+      ]
+    }
+  ],
+  "discussions": [],
+  "glance": {
+    "title": "Ezekiel, Visions of Glory and Renewal",
+    "tagline": "I will give you a new heart and put a new spirit within you.",
+    "why": "Writing to exiles in Babylon, Ezekiel explains why God’s glory departed from Jerusalem’s temple and promises a new heart, living Spirit, and restored dwelling.",
+    "who": [
+      "Ezekiel",
+      "King Jehoiachin",
+      "King Zedekiah",
+      "Nebuchadnezzar",
+      "Elders of Israel"
+    ],
+    "what": "Through dramatic visions—the fiery chariot, the departing glory, the valley of dry bones, and a renewed temple—Ezekiel proclaims that the LORD alone is God.",
+    "where": [
+      "Kebar River in Babylon",
+      "Jerusalem",
+      "The temple",
+      "Valley of dry bones"
+    ],
+    "when": "During the Babylonian exile, dated by Ezekiel’s own visions from 593 to 571 BC.",
+    "journey": "Ezekiel’s promises of the Good Shepherd, the new heart, and living water flowing from the temple find their fulfillment in Jesus and the Spirit.",
+    "keyVerse": {
+      "ref": "Ezekiel 36:26",
+      "text": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh."
+    }
+  }
+}

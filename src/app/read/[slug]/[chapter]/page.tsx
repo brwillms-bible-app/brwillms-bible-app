@@ -39,10 +39,12 @@ export default async function PlainChapterPage({
   searchParams,
 }: {
   params: Promise<{ slug: string; chapter: string }>;
-  searchParams?: Promise<{ from?: string | string[] }>;
+  searchParams?: Promise<{ from?: string | string[]; via?: string | string[] }>;
 }) {
   const { slug, chapter } = await params;
-  const from = (await searchParams)?.from;
+  const readQuery = await searchParams;
+  const from = readQuery?.from;
+  const via = readQuery?.via;
   const book = officialBsbBookBySlug(slug);
   const n = Number(chapter);
   if (!book || !Number.isInteger(n) || n < 1 || n > book.lastChapter) notFound();
@@ -58,7 +60,7 @@ export default async function PlainChapterPage({
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, displayBookName(book.name));
   // Back goes where the reader came from (?from=), otherwise to the book's page, or to Home for a book
   // that has no book page (/book/<slug> would be a 404).
-  const back = readBackTarget(from, book, hasBookPage(book.slug));
+  const back = readBackTarget(from, book, hasBookPage(book.slug), via);
 
   return (
     <><SetPalette palette={paletteForBookSlug(book.slug)} />

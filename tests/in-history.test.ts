@@ -62,17 +62,7 @@ function mapPlaceNamesForBook(book: string): Set<string> {
 
 describe("In History historical witnesses & archaeology", () => {
   it("covers all 8 open books plus Numbers with verified entries", () => {
-    expect(IN_HISTORY_BOOKS).toEqual([
-      "genesis",
-      "exodus",
-      "leviticus",
-      "numbers",
-      "deuteronomy",
-      "joshua",
-      "ruth",
-      "luke",
-      "john",
-    ]);
+    expect([...IN_HISTORY_BOOKS].sort()).toEqual(["1-chronicles","1-corinthians","1-john","1-kings","1-peter","1-samuel","1-thessalonians","1-timothy","2-chronicles","2-corinthians","2-john","2-kings","2-peter","2-samuel","2-thessalonians","2-timothy","3-john","acts","amos","colossians","daniel","deuteronomy","ecclesiastes","ephesians","esther","exodus","ezekiel","ezra","galatians","genesis","habakkuk","haggai","hebrews","hosea","isaiah","james","jeremiah","job","joel","john","jonah","joshua","jude","judges","lamentations","leviticus","luke","malachi","mark","matthew","micah","nahum","nehemiah","numbers","obadiah","philemon","philippians","proverbs","psalms","revelation","romans","ruth","song-of-solomon","titus","zechariah","zephaniah"]);
     for (const book of IN_HISTORY_BOOKS) {
       const bookEntries = inHistoryForBook(book);
       expect(bookEntries.length, `expected In History entries for ${book}`).toBeGreaterThanOrEqual(3);

@@ -96,3 +96,22 @@ a.person-scene-link:focus-visible { outline: 3px solid var(--accent2); outline-o
   .person-portrait { width: 92px; height: 116px; }
   .person-name { font-size: 1.6rem; }
 }
+
+/* "Show N more scenes" / "Show fewer scenes" sits under the one continuous scene list (Barry, Dec 20, 2026). */
+.person-more-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 8px;
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--era-pill-border, var(--soft-border));
+  background: var(--soft);
+  color: var(--accent2, var(--accent));
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.person-more-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }

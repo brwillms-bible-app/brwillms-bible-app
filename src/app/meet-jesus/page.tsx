@@ -1,5 +1,7 @@
 import { artSrcSet } from "@/lib/artSrcSet";
+import { ListenedPlaylist } from "@/components/PlaylistListened";
 import Link from "next/link";
+import { PageBack } from "@/components/PageBack";
 import { MEET_JESUS_INTRO_LINE, MEET_JESUS_STEPS, firstRailHref, railHref } from "@/lib/meetJesusRail";
 
 export const metadata = { title: "Meet Jesus" };
@@ -9,6 +11,7 @@ export default function MeetJesusIntroPage() {
   const first = MEET_JESUS_STEPS[0];
   return (
     <div className="meet-jesus-intro" data-testid="meet-jesus-intro">
+      <PageBack selfPath="/meet-jesus" />
       <div className="meet-jesus-intro-art">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -34,25 +37,18 @@ export default function MeetJesusIntroPage() {
       <p className="fineprint">
         Scene 1 of 7 · {first.title} · {first.passage}
       </p>
-      <ol className="meet-jesus-intro-list meet-jesus-playlist" aria-label="The seven scenes" data-testid="meet-jesus-playlist">
-        {MEET_JESUS_STEPS.map((step, i) => (
-          <li key={step.id}>
-            <Link
-              href={railHref(step.id, { play: "1" })}
-              className="meet-jesus-playlist-track"
-              data-testid={"meet-jesus-track-" + step.id}
-            >
-              <span className="meet-jesus-playlist-num" aria-hidden="true">
-                {i + 1}
-              </span>
-              <span className="meet-jesus-playlist-text">
-                <strong>{step.title}</strong>
-                <span className="meet-jesus-playlist-passage">{step.passage}</span>
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ol>
+      <ListenedPlaylist
+        tracks={MEET_JESUS_STEPS.map((step) => ({
+          id: step.id,
+          title: step.title,
+          passage: step.passage,
+          href: railHref(step.id, { play: "1" }),
+        }))}
+        variant="intro"
+        ariaLabel="The seven scenes"
+        testId="meet-jesus-playlist"
+        listClassName="meet-jesus-intro-list meet-jesus-playlist"
+      />
       <p>
         <Link href="/" className="meet-jesus-intro-home">
           ← Back to Home

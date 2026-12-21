@@ -37,7 +37,7 @@ for (let i = 0; i < args.length; i++) {
 }
 if (args.includes("--help") || args.includes("-h")) {
   console.log(fs.readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").slice(1, 14).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
-  process.exit(0);
+  process.exitCode = 0;
 }
 
 const P = (...p) => path.join(root, ...p);
@@ -71,7 +71,8 @@ if (wanted.length) {
     if (!books.includes(b)) books.push(b);
   }
 } else {
-  const ORDER = ["genesis", "exodus", "leviticus", "numbers", "deuteronomy", "joshua", "judges", "ruth", "1-samuel", "2-samuel", "1-kings", "luke", "john"];
+  // Canonical Bible order for every report (books missing from this list sort last, by file name).
+  const ORDER = ["genesis", "exodus", "leviticus", "numbers", "deuteronomy", "joshua", "judges", "ruth", "1-samuel", "2-samuel", "1-kings", "2-kings", "1-chronicles", "2-chronicles", "ezra", "nehemiah", "esther", "job", "psalms", "proverbs", "ecclesiastes", "song-of-solomon", "isaiah", "jeremiah", "lamentations", "ezekiel", "daniel", "hosea", "joel", "amos", "obadiah", "jonah", "micah", "nahum", "habakkuk", "zephaniah", "haggai", "zechariah", "malachi", "matthew", "mark", "luke", "john", "acts", "romans", "1-corinthians", "2-corinthians", "galatians", "ephesians", "philippians", "colossians", "1-thessalonians", "2-thessalonians", "1-timothy", "2-timothy", "titus", "philemon", "hebrews", "james", "1-peter", "2-peter", "1-john", "2-john", "3-john", "jude", "revelation"];
   const rank = (s) => (ORDER.includes(s) ? ORDER.indexOf(s) : ORDER.length);
   books = catalog.filter((b) => b.enabled).sort((a, b) => rank(a.slug) - rank(b.slug));
 }
@@ -238,16 +239,17 @@ function checkBook(b) {
     if (!bsb.size) a.gaps.push("no bundled BSB text (src/data/bsb-" + slug + "*.json)");
     else if (!official.size) a.manual.push("data/bsb-official.txt missing; cannot compare");
     else {
+      const bsbName = ({ Psalms: "Psalm", "Song of Songs": "Song of Solomon" })[name] || name;
       let n = 0; const diff = [], unknown = [], seen = new Set();
       for (const [ch, verses] of bsb) for (const v of verses) {
         n++;
-        const k = name + " " + ch + ":" + v.verse;
+        const k = bsbName + " " + ch + ":" + v.verse;
         seen.add(k);
         const o = official.get(k);
         if (o === undefined) unknown.push(k);
         else if (o !== String(v.text).trim()) diff.push(k);
       }
-      const officialCount = [...official.keys()].filter((k) => k.startsWith(name + " ") && /^\d+:\d+$/.test(k.slice(name.length + 1))).length;
+      const officialCount = [...official.keys()].filter((k) => k.startsWith(bsbName + " ") && /^\d+:\d+$/.test(k.slice(bsbName.length + 1))).length;
       if (diff.length) a.gaps.push(diff.length + " verse(s) differ from the official BSB: " + diff.slice(0, 5).join(", "));
       if (unknown.length) a.gaps.push(unknown.length + " verse(s) not in the official BSB: " + unknown.slice(0, 5).join(", "));
       const missing = officialCount - [...seen].filter((k) => official.has(k)).length;
@@ -441,7 +443,10 @@ function checkBook(b) {
       if (!fileOk(e.file)) { a.gaps.push("chapter " + ch + " audio file missing on disk: " + e.file); continue; }
       used.add(e.file);
     }
-    if (missCh.length) a.gaps.push(missCh.length + "/" + bsbCh.length + " chapter recording(s) missing: chapter " + missCh.join(", "));
+    if (missCh.length) {
+      if (idx.textOnly) a.notes.push("read-only book (textOnly: true): " + missCh.length + "/" + bsbCh.length + " chapter recording(s) pending audio");
+      else a.gaps.push(missCh.length + "/" + bsbCh.length + " chapter recording(s) missing: chapter " + missCh.join(", "));
+    }
     const missSc = [], viaChapter = [];
     for (const s of scenes) {
       const r = parseRef(s.reference);
@@ -451,7 +456,10 @@ function checkBook(b) {
       if (cover) { viaChapter.push(s.id); used.add(cover.file); continue; }
       missSc.push(s.id);
     }
-    if (missSc.length) a.gaps.push(missSc.length + "/" + scenes.length + " scene(s) without narration audio: " + missSc.slice(0, 8).join(", ") + (missSc.length > 8 ? ", ..." : ""));
+    if (missSc.length) {
+      if (idx.textOnly) a.notes.push("read-only book (textOnly: true): " + missSc.length + "/" + scenes.length + " scene recording(s) pending audio");
+      else a.gaps.push(missSc.length + "/" + scenes.length + " scene(s) without narration audio: " + missSc.slice(0, 8).join(", ") + (missSc.length > 8 ? ", ..." : ""));
+    }
     if (viaChapter.length) a.notes.push(viaChapter.length + " scene(s) play a clip of the chapter recording");
     const mp3 = [...used].filter((f) => ext(f) === ".mp3" || ext(f) === "mp3");
     if (mp3.length) a.gaps.push(mp3.length + " legacy .mp3 file(s) in use (standard is mono AAC .m4a)");
@@ -545,4 +553,4 @@ if (asJson) {
   }
   console.log("\n" + (anyGaps ? "GAPS: " + report.filter((r) => r.gapCount).length + "/" + report.length + " book(s) have gaps" : "COMPLETE: every checked book passes the automated checks") + (strict ? " (strict)" : ""));
 }
-process.exit(strict && anyGaps ? 1 : 0);
+process.exitCode = strict && anyGaps ? 1 : 0;

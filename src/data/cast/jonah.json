@@ -1,0 +1,60 @@
+{
+  "_note": "Curated cast of biblical figures in Jonah (excludes Narrator per Emmaus standing rule).",
+  "people": [
+    {
+      "id": "jonah",
+      "name": "Jonah son of Amittai",
+      "role": "The prophet from Gath-hepher in Zebulun (2 Kings 14:25) whom the LORD sent to preach against Nineveh; he fled toward Tarshish, was swallowed by a great fish, and later grew angry when God spared the repentant city.",
+      "firstAppearance": "Jonah 1:1",
+      "sceneIds": [
+        "jonah-fleeing-to-tarshish",
+        "jonah-storm-on-the-sea",
+        "jonah-cast-into-the-sea",
+        "jonah-prayer-from-the-deep",
+        "jonah-vomited-onto-dry-land",
+        "jonah-nineveh-repents",
+        "jonah-anger-and-the-shade-plant",
+        "jonah-withered-plant-and-scorching-wind"
+      ]
+    },
+    {
+      "id": "ships-captain",
+      "name": "The Ship's Captain",
+      "role": "The captain of the ship bound for Tarshish, who found Jonah asleep in the storm and urged him, 'Get up and call upon your God' (Jonah 1:6).",
+      "firstAppearance": "Jonah 1:6",
+      "sceneIds": [
+        "jonah-storm-on-the-sea",
+        "jonah-cast-into-the-sea"
+      ]
+    },
+    {
+      "id": "sailors-of-joppa",
+      "name": "The Sailors of Joppa",
+      "role": "The pagan crew of the ship from Joppa who cried to their own gods in the storm, cast lots, reluctantly threw Jonah into the sea, and then feared the LORD greatly and offered Him a sacrifice.",
+      "firstAppearance": "Jonah 1:5",
+      "sceneIds": [
+        "jonah-storm-on-the-sea",
+        "jonah-cast-into-the-sea"
+      ]
+    },
+    {
+      "id": "king-of-nineveh",
+      "name": "The King of Nineveh",
+      "role": "The unnamed king of Nineveh who left his throne, put on sackcloth, sat in ashes, and decreed a citywide fast and turning from evil and violence.",
+      "firstAppearance": "Jonah 3:6",
+      "sceneIds": [
+        "jonah-nineveh-repents"
+      ]
+    },
+    {
+      "id": "people-of-nineveh",
+      "name": "The People of Nineveh",
+      "role": "The people of the great Assyrian city, more than 120,000 who could not tell their right hand from their left, who believed God and turned from their evil ways.",
+      "firstAppearance": "Jonah 3:5",
+      "sceneIds": [
+        "jonah-nineveh-repents",
+        "jonah-withered-plant-and-scorching-wind"
+      ]
+    }
+  ]
+}

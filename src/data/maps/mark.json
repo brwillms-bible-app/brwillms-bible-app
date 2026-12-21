@@ -1,0 +1,319 @@
+{
+  "_note": "Interactive maps and routes for the Gospel of Mark (max 3 pins/labels per map via focusPlaces). Kept in src/data/maps/mark.json while Mark is disabled pending audio.",
+  "maps": {
+    "mark-galilee": {
+      "title": "Galilee & the Sea",
+      "context": "Jesus launches His ministry from Capernaum beside the Sea of Galilee, teaching by the shore, calming the storm, crossing to the Gerasenes, and visiting Nazareth, Bethsaida, Tyre, and the Decapolis (Mark 1–8).",
+      "center": [
+        35.56,
+        32.83
+      ],
+      "zoom": 9.8,
+      "focusPlaces": [
+        "Capernaum",
+        "Nazareth",
+        "Bethsaida"
+      ],
+      "places": [
+        {
+          "name": "Capernaum",
+          "lng": 35.575,
+          "lat": 32.881,
+          "x": 62,
+          "y": 34,
+          "note": "Fishing town on the northern shore of the Sea of Galilee that served as Jesus' home base: the synagogue, Simon Peter's house, Levi's tax booth, and Jairus's daughter (Mark 1:21–2:17; 5:21–43; 9:33)."
+        },
+        {
+          "name": "Nazareth",
+          "lng": 35.303,
+          "lat": 32.702,
+          "x": 25,
+          "y": 66,
+          "note": "Jesus' hometown in the hills of Lower Galilee, where He taught in the synagogue and marveled at their unbelief (Mark 1:9; 6:1–6)."
+        },
+        {
+          "name": "Bethsaida",
+          "lng": 35.631,
+          "lat": 32.909,
+          "x": 74,
+          "y": 26,
+          "note": "Fishing village northeast of the Sea of Galilee where Jesus healed a blind man in two stages (Mark 6:45; 8:22–26)."
+        },
+        {
+          "name": "Sea of Galilee",
+          "lng": 35.588,
+          "lat": 32.815,
+          "x": 65,
+          "y": 48,
+          "note": "Freshwater lake where Jesus called fishermen, taught from a boat, stilled a furious squall, and walked on the water at night (Mark 1:16; 4:1, 35–41; 6:45–52)."
+        },
+        {
+          "name": "Gerasenes (Eastern Shore)",
+          "lng": 35.652,
+          "lat": 32.825,
+          "x": 78,
+          "y": 46,
+          "note": "Gentile shoreline east of the lake where Jesus freed the man tormented by Legion and sent him to tell what the Lord had done (Mark 5:1–20)."
+        },
+        {
+          "name": "Gennesaret",
+          "lng": 35.524,
+          "lat": 32.852,
+          "x": 54,
+          "y": 40,
+          "note": "Fertile plain on the northwestern shore where crowds brought the sick to touch the fringe of Jesus' cloak (Mark 6:53–56)."
+        },
+        {
+          "name": "Tyre",
+          "lng": 35.204,
+          "lat": 33.271,
+          "x": 15,
+          "y": 12,
+          "note": "Phoenician coastal region north of Galilee where a Syrophoenician woman's bold faith moved Jesus to heal her daughter (Mark 7:24–30)."
+        },
+        {
+          "name": "Decapolis",
+          "lng": 35.72,
+          "lat": 32.72,
+          "x": 88,
+          "y": 64,
+          "note": "Region of Ten Cities east and southeast of Galilee where Jesus healed a deaf and mute man and fed four thousand (Mark 5:20; 7:31–8:9)."
+        }
+      ]
+    },
+    "mark-north-to-jericho": {
+      "title": "Caesarea Philippi to Jericho",
+      "context": "From the northern springs of Caesarea Philippi and the mountain of the Transfiguration, Jesus turns southward through Galilee, Perea, and Jericho on the road to Jerusalem (Mark 8:27–10:52).",
+      "center": [
+        35.55,
+        32.55
+      ],
+      "zoom": 8.1,
+      "focusPlaces": [
+        "Caesarea Philippi",
+        "Jordan River",
+        "Jericho"
+      ],
+      "places": [
+        {
+          "name": "Caesarea Philippi",
+          "lng": 35.694,
+          "lat": 33.248,
+          "x": 68,
+          "y": 14,
+          "note": "Northern city at the foot of Mount Hermon where Peter confessed, 'You are the Christ,' and Jesus first foretold His death and resurrection (Mark 8:27–33)."
+        },
+        {
+          "name": "Mount Hermon",
+          "lng": 35.857,
+          "lat": 33.416,
+          "x": 80,
+          "y": 8,
+          "note": "High mountain range rising above Caesarea Philippi; a leading traditional setting for the Transfiguration alongside Mount Tabor (Mark 9:2–8)."
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.55,
+          "lat": 32.15,
+          "x": 56,
+          "y": 62,
+          "note": "River where John baptized Jesus at the start of the Gospel and along whose eastern valley (Perea) Jesus taught on His way south (Mark 1:5, 9; 10:1)."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.444,
+          "lat": 31.852,
+          "x": 46,
+          "y": 84,
+          "note": "Oasis city in the Jordan Valley where blind Bartimaeus cried out 'Son of David, have mercy on me!' and followed Jesus up the road (Mark 10:46–52)."
+        }
+      ]
+    },
+    "mark-jerusalem-passion": {
+      "title": "Jerusalem & the Mount of Olives",
+      "context": "The final week of Mark's Gospel unfolds between Bethany, the Mount of Olives, the Jerusalem Temple, Gethsemane, the Praetorium, Golgotha, and the empty tomb (Mark 11–16).",
+      "center": [
+        35.242,
+        31.778
+      ],
+      "zoom": 13.4,
+      "focusPlaces": [
+        "Jerusalem",
+        "Mount of Olives",
+        "Bethany"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.778,
+          "x": 34,
+          "y": 48,
+          "note": "The holy city where Jesus cleared the temple courts, ate the Passover, stood before the Sanhedrin and Pilate, died at Golgotha, and rose from the tomb (Mark 11–16)."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.245,
+          "lat": 31.778,
+          "x": 62,
+          "y": 46,
+          "note": "Ridge overlooking the temple from the east where Jesus gave the Olivet Discourse and prayed in Gethsemane on the night of His arrest (Mark 11:1; 13:3; 14:26–42)."
+        },
+        {
+          "name": "Bethany",
+          "lng": 35.261,
+          "lat": 31.771,
+          "x": 86,
+          "y": 58,
+          "note": "Village on the eastern slope of the Mount of Olives where Jesus lodged during Passion Week and a woman anointed Him with costly perfume (Mark 11:1, 11–12; 14:3–9)."
+        },
+        {
+          "name": "Gethsemane",
+          "lng": 35.24,
+          "lat": 31.779,
+          "x": 52,
+          "y": 44,
+          "note": "Olive-press garden at the foot of the Mount of Olives where Jesus prayed 'Abba, Father' and was betrayed by Judas (Mark 14:32–50)."
+        },
+        {
+          "name": "Golgotha",
+          "lng": 35.229,
+          "lat": 31.778,
+          "x": 22,
+          "y": 48,
+          "note": "The Place of the Skull outside Jerusalem's wall where Jesus was crucified and the Roman centurion declared Him the Son of God (Mark 15:22–39)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "mark-galilee-ministry": {
+      "title": "Around the Sea of Galilee",
+      "description": "From Nazareth and the Jordan to Capernaum, across the lake to the Gerasenes, and north to Tyre and the Decapolis (Mark 1–8).",
+      "mapId": "mark-galilee",
+      "color": "#2a7b76",
+      "points": [
+        [
+          35.303,
+          32.702
+        ],
+        [
+          35.575,
+          32.881
+        ],
+        [
+          35.652,
+          32.825
+        ],
+        [
+          35.524,
+          32.852
+        ],
+        [
+          35.204,
+          33.271
+        ],
+        [
+          35.72,
+          32.72
+        ],
+        [
+          35.631,
+          32.909
+        ]
+      ],
+      "stops": [
+        {
+          "name": "Stop 1",
+          "lon": 35.303,
+          "lat": 32.702
+        },
+        {
+          "name": "Stop 2",
+          "lon": 35.575,
+          "lat": 32.881
+        },
+        {
+          "name": "Stop 3",
+          "lon": 35.652,
+          "lat": 32.825
+        },
+        {
+          "name": "Stop 4",
+          "lon": 35.524,
+          "lat": 32.852
+        },
+        {
+          "name": "Stop 5",
+          "lon": 35.204,
+          "lat": 33.271
+        },
+        {
+          "name": "Stop 6",
+          "lon": 35.72,
+          "lat": 32.72
+        },
+        {
+          "name": "Stop 7",
+          "lon": 35.631,
+          "lat": 32.909
+        }
+      ]
+    },
+    "mark-way-to-jerusalem": {
+      "title": "The Way to Jerusalem",
+      "description": "From Caesarea Philippi southward through Galilee and the Jordan Valley to Jericho and up to Jerusalem (Mark 8:27–11:11).",
+      "mapId": "mark-north-to-jericho",
+      "color": "#b85d3b",
+      "points": [
+        [
+          35.694,
+          33.248
+        ],
+        [
+          35.575,
+          32.881
+        ],
+        [
+          35.55,
+          32.15
+        ],
+        [
+          35.444,
+          31.852
+        ],
+        [
+          35.234,
+          31.778
+        ]
+      ],
+      "stops": [
+        {
+          "name": "Stop 1",
+          "lon": 35.694,
+          "lat": 33.248
+        },
+        {
+          "name": "Stop 2",
+          "lon": 35.575,
+          "lat": 32.881
+        },
+        {
+          "name": "Stop 3",
+          "lon": 35.55,
+          "lat": 32.15
+        },
+        {
+          "name": "Stop 4",
+          "lon": 35.444,
+          "lat": 31.852
+        },
+        {
+          "name": "Stop 5",
+          "lon": 35.234,
+          "lat": 31.778
+        }
+      ]
+    }
+  }
+}

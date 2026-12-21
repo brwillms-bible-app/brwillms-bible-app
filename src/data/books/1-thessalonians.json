@@ -1,0 +1,248 @@
+{
+  "_note": "1 Thessalonians book index (non-audio Definition of Done, hidden until audio).",
+  "id": "1-thessalonians",
+  "slug": "1-thessalonians",
+  "name": "1 Thessalonians",
+  "subtitle": "Steadfast Faith, Quiet Love & Hope at the Lord's Coming",
+  "introKey": "1 Thessalonians",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/1-thessalonians.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (AD 50–51)",
+  "overviewMapIds": [
+    "1-thessalonians-thessalonica-and-thermaic-gulf",
+    "1-thessalonians-via-egnatia-macedonia",
+    "1-thessalonians-athens-to-thessalonica-courier",
+    "1-thessalonians-corinth-to-thessalonica-aegean"
+  ],
+  "overviewRouteIds": [
+    "1-thessalonians-philippi-to-thessalonica-via-egnatia",
+    "1-thessalonians-timothy-athens-thessalonica-corinth"
+  ],
+  "mapId": "1-thessalonians-thessalonica-and-thermaic-gulf",
+  "featuredSceneId": "1-thessalonians-hope-at-the-lords-coming",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "1 Thessalonians, Steadfast Faith & the Coming Lord",
+    "tagline": "Comfort for a young church learning to live in hope.",
+    "why": "Paul writes to encourage persecuted young believers with tenderness, holy daily living, and the sure hope of Christ's return.",
+    "who": [
+      "Paul the Apostle",
+      "Silvanus (Silas)",
+      "Timothy",
+      "The Thessalonian Believers"
+    ],
+    "where": [
+      "Thessalonica",
+      "Philippi",
+      "Athens",
+      "Corinth"
+    ],
+    "what": "One of Paul's earliest letters—overflowing with gratitude for a church whose faith rang out across Macedonia and Achaia, answering grief over loved ones who died with the promise that believers will always be with the Lord.",
+    "when": "Around AD 50–51, written by Paul, Silvanus, and Timothy from Corinth shortly after Timothy returned with good news from Thessalonica.",
+    "journey": "From fierce opposition in Philippi and Thessalonica to quiet holiness, resurrection comfort, and continual joy in Christ.",
+    "keyVerse": {
+      "ref": "1 Thessalonians 4:17–18",
+      "text": "After that, we who are alive and remain will be caught up together with them in the clouds to meet the Lord in the air. And so we will always be with the Lord. Therefore encourage one another with these words."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "The apostle Paul, joined in the opening greeting by Silvanus (Silas) and Timothy (1 Thessalonians 1:1), writing to the young church in Thessalonica.",
+    "written": "Around AD 50–51 from Corinth during Paul's second missionary journey, shortly after Timothy returned from strengthening the Macedonian church (3:6; Acts 18:5).",
+    "summary": "Forced out of Thessalonica after only a brief stay (Acts 17:1–10), Paul worried deeply that fierce persecution might shake the young Macedonian church. When he could bear the suspense no longer, he remained alone in Athens and sent Timothy north along the Aegean coast to strengthen them (3:1–2). Timothy's joyful report in Corinth sparks one of the warmest, earliest letters in the New Testament. Paul gives thanks for their work of faith, labor of love, and enduring hope—a gospel witness that has rung out across Macedonia and Achaia (chapter 1). He reminds them of his gentle, motherly and fatherly care while working night and day so as not to burden anyone (chapter 2), and prays that their love may overflow until Christ returns (chapter 3). Turning to everyday discipleship, Paul urges them to walk in sexual holiness, brotherly love, and quiet, honest work (4:1–12), then answers their deepest grief: believers who have fallen asleep in Jesus are not lost, for the Lord Himself will descend, raise the dead in Christ, and gather all His people so that 'we will always be with the Lord' (4:13–18). Because they are children of the light and not appointed to wrath, they can encourage one another, rejoice at all times, pray without ceasing, and trust the faithful God who will keep them blameless to the end (chapter 5).",
+    "themes": [
+      "Work of faith, labor of love, and enduring hope in Christ (1:3)",
+      "Gentle, self-giving ministry like a nursing mother and a caring father (2:7–12)",
+      "Holiness, brotherly love, and quiet, honest daily work (4:1–12)",
+      "Resurrection comfort: grieving with hope because we will always be with the Lord (4:13–18)",
+      "Children of light living awake, rejoicing, praying, and giving thanks (5:1–24)"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "1-thessalonians-faith-that-rang-out",
+      "title": "Faith That Rang Out Across Macedonia",
+      "reference": "1 Thessalonians 1:1-1:10",
+      "canonicalRef": "1TH.1.1-1TH.1.10",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "silvanus",
+        "timothy",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/1-thessalonians/1-thessalonians-faith-that-rang-out.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-thessalonians-thessalonica-and-thermaic-gulf",
+      "places": [
+        "Thessalonica",
+        "Macedonia",
+        "Achaia"
+      ]
+    },
+    {
+      "id": "1-thessalonians-gentle-ministry-and-labor",
+      "title": "Gentle Ministry & Night-and-Day Labor",
+      "reference": "1 Thessalonians 2:1-2:16",
+      "canonicalRef": "1TH.2.1-1TH.2.16",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "silvanus",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/1-thessalonians/1-thessalonians-gentle-ministry-and-labor.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "1-thessalonians-via-egnatia-macedonia",
+      "places": [
+        "Philippi",
+        "Thessalonica"
+      ]
+    },
+    {
+      "id": "1-thessalonians-timothy-sent-from-athens",
+      "title": "Timothy Sent from Athens & Good News",
+      "reference": "1 Thessalonians 2:17-3:13",
+      "canonicalRef": "1TH.2.17-1TH.3.13",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "silvanus",
+        "timothy",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/1-thessalonians/1-thessalonians-timothy-sent-from-athens.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-thessalonians-athens-to-thessalonica-courier",
+      "places": [
+        "Athens",
+        "Thessalonica",
+        "Corinth"
+      ]
+    },
+    {
+      "id": "1-thessalonians-walking-to-please-god",
+      "title": "Walking to Please God in Holiness & Love",
+      "reference": "1 Thessalonians 4:1-4:12",
+      "canonicalRef": "1TH.4.1-1TH.4.12",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/1-thessalonians/1-thessalonians-walking-to-please-god.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "1-thessalonians-thessalonica-and-thermaic-gulf",
+      "places": [
+        "Thessalonica",
+        "Macedonia"
+      ]
+    },
+    {
+      "id": "1-thessalonians-hope-at-the-lords-coming",
+      "title": "Hope at the Lord's Coming",
+      "reference": "1 Thessalonians 4:13-4:18",
+      "canonicalRef": "1TH.4.13-1TH.4.18",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/1-thessalonians/1-thessalonians-hope-at-the-lords-coming.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-thessalonians-corinth-to-thessalonica-aegean",
+      "places": [
+        "Corinth",
+        "Thessalonica"
+      ]
+    },
+    {
+      "id": "1-thessalonians-children-of-light",
+      "title": "Children of Light & the Day of the Lord",
+      "reference": "1 Thessalonians 5:1-5:11",
+      "canonicalRef": "1TH.5.1-1TH.5.11",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/1-thessalonians/1-thessalonians-children-of-light.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "1-thessalonians-thessalonica-and-thermaic-gulf",
+      "places": [
+        "Thessalonica"
+      ]
+    },
+    {
+      "id": "1-thessalonians-rejoice-pray-and-give-thanks",
+      "title": "Rejoice Always, Pray Without Ceasing",
+      "reference": "1 Thessalonians 5:12-5:28",
+      "canonicalRef": "1TH.5.12-1TH.5.28",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-the-apostle",
+        "silvanus",
+        "timothy",
+        "thessalonian-believers"
+      ],
+      "thumbnail": "/art/1-thessalonians/1-thessalonians-rejoice-pray-and-give-thanks.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-thessalonians-corinth-to-thessalonica-aegean",
+      "places": [
+        "Corinth",
+        "Thessalonica"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-1-thessalonians-gentle-ministry",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul describes his ministry among the Thessalonians as gentle like a nursing mother and encouraging like a father, sharing not only the gospel but 'our own lives as well' (2:7–12). Who has loved and mentored you with that kind of warmth and honesty?"
+    },
+    {
+      "id": "book-1-thessalonians-quiet-faithfulness",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In 1 Thessalonians 4:11–12, Paul urges believers to 'aspire to live quietly, to attend to your own matters, and to work with your own hands' so outsiders see a trustworthy life. What does quiet, faithful witness look like in your daily routine?"
+    },
+    {
+      "id": "book-1-thessalonians-grieving-with-hope",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul does not tell grieving believers to stop feeling sorrow, but 'that you will not grieve like the rest, who are without hope' (4:13–18). How does the promise that 'we will always be with the Lord' reshape the way you carry grief or comfort a friend?"
+    },
+    {
+      "id": "book-1-thessalonians-rejoice-pray-thanks",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul writes 'Rejoice at all times. Pray without ceasing. Give thanks in every circumstance' (5:16–18) right after promising that God has appointed us to salvation. What helps you practice gratitude and steady prayer in ordinary or difficult weeks?"
+    }
+  ]
+}

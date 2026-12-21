@@ -1,0 +1,916 @@
+{
+  "_note": "Verbatim BSB quiz and chapter checkpoints for 2 Timothy (15 main questions + 4 chapter checkpoints = 35 questions), tagged with canonical Nave's Topical Bible slugs.",
+  "book": "2 Timothy",
+  "slug": "2-timothy",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-2-timothy.json",
+  "questions": [
+    {
+      "id": "2-timothy-q01",
+      "chapter": 1,
+      "question": "How does Paul describe Timothy in the opening greeting?",
+      "options": [
+        "To Timothy, my beloved child",
+        "To Timothy, my fellow prisoner",
+        "To Timothy, my honored teacher"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "To Timothy, my beloved child:"
+      },
+      "why": "2 Timothy 1:2 addresses Timothy as Paul's 'beloved child' in the faith.",
+      "topics": [
+        "timothy",
+        "peace",
+        "benedictions",
+        "jesus-the-christ"
+      ]
+    },
+    {
+      "id": "2-timothy-q02",
+      "chapter": 1,
+      "question": "In whom does Paul say Timothy's sincere faith first dwelt?",
+      "options": [
+        "His grandmother Lois and his mother Eunice",
+        "Prisca and Aquila",
+        "Barnabas and Silas"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "which first dwelt in your grandmother Lois and your mother Eunice"
+      },
+      "why": "2 Timothy 1:5 traces Timothy's sincere faith to his grandmother Lois and mother Eunice.",
+      "topics": [
+        "faith",
+        "mother",
+        "timothy",
+        "eunice"
+      ]
+    },
+    {
+      "id": "2-timothy-q03",
+      "chapter": 1,
+      "question": "What does Paul remind Timothy to fan into flame?",
+      "options": [
+        "The gift of God, which is in you through the laying on of my hands",
+        "The fire on the altar in Jerusalem",
+        "His ambition to lead the church"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "fan into flame the gift of God, which is in you through the laying on of my hands"
+      },
+      "why": "2 Timothy 1:6 urges Timothy to stir up the gift of God given through Paul's laying on of hands.",
+      "topics": [
+        "minister-christian",
+        "miracles",
+        "hand",
+        "timothy"
+      ]
+    },
+    {
+      "id": "2-timothy-q04",
+      "chapter": 1,
+      "question": "What spirit has God given us, according to 2 Timothy 1:7?",
+      "options": [
+        "A spirit of power, love, and self-control",
+        "A spirit of fear",
+        "A spirit of pride and strength"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "For God has not given us a spirit of fear, but of power, love, and self-control."
+      },
+      "why": "2 Timothy 1:7 contrasts fear with the Spirit's power, love, and self-control.",
+      "topics": [
+        "love",
+        "power",
+        "minister-christian",
+        "holy-spirit"
+      ]
+    },
+    {
+      "id": "2-timothy-q05",
+      "chapter": 1,
+      "question": "Who searched diligently in Rome until he found Paul, unashamed of his chains?",
+      "options": [
+        "Onesiphorus",
+        "Demas",
+        "Alexander"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 1:17",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "Indeed, when he arrived in Rome, he searched diligently until he found me."
+      },
+      "why": "2 Timothy 1:16–17 praises Onesiphorus, who refreshed Paul and searched for him in Rome.",
+      "topics": [
+        "rome",
+        "onesiphorus",
+        "kindness",
+        "beneficence"
+      ]
+    },
+    {
+      "id": "2-timothy-q06",
+      "chapter": 2,
+      "question": "To whom should Timothy entrust what he heard Paul say?",
+      "options": [
+        "Faithful men who will be qualified to teach others as well",
+        "Only the elders in Jerusalem",
+        "Anyone who asks for payment"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 2:2",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "entrust these to faithful men who will be qualified to teach others as well"
+      },
+      "why": "2 Timothy 2:2 describes passing the gospel on through faithful teachers across generations.",
+      "topics": [
+        "minister-christian",
+        "faith"
+      ]
+    },
+    {
+      "id": "2-timothy-q07",
+      "chapter": 2,
+      "question": "How does Paul describe himself suffering for the gospel in 2 Timothy 2:9?",
+      "options": [
+        "Chained like a criminal",
+        "Exiled to an island",
+        "Confined to his hometown"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 2:9",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "for which I suffer to the extent of being chained like a criminal."
+      },
+      "why": "2 Timothy 2:9 says Paul suffers to the point of being chained like a criminal, yet God's word cannot be chained.",
+      "topics": [
+        "paul",
+        "word-of-god",
+        "minister-christian",
+        "persecution"
+      ]
+    },
+    {
+      "id": "2-timothy-q08",
+      "chapter": 2,
+      "question": "What does the trustworthy saying promise if we are faithless?",
+      "options": [
+        "He remains faithful, for He cannot deny Himself",
+        "He will abandon us forever",
+        "He will choose another apostle"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 2:13",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "if we are faithless, He remains faithful, for He cannot deny Himself."
+      },
+      "why": "2 Timothy 2:13 grounds hope in Christ's unchanging faithfulness.",
+      "topics": [
+        "faith",
+        "god",
+        "minister-christian",
+        "unbelief"
+      ]
+    },
+    {
+      "id": "2-timothy-q09",
+      "chapter": 2,
+      "question": "What kind of workman does Paul urge Timothy to be?",
+      "options": [
+        "An unashamed workman who accurately handles the word of truth",
+        "A wealthy workman admired by all",
+        "A silent workman who avoids teaching"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 2:15",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "an unashamed workman who accurately handles the word of truth."
+      },
+      "why": "2 Timothy 2:15 calls Timothy to present himself approved, accurately handling the word of truth.",
+      "topics": [
+        "minister-christian",
+        "word-of-god",
+        "truth",
+        "preaching"
+      ]
+    },
+    {
+      "id": "2-timothy-q10",
+      "chapter": 3,
+      "question": "Who does Paul say opposed Moses, comparing them to men who oppose the truth?",
+      "options": [
+        "Jannes and Jambres",
+        "Pharaoh and his charioteers",
+        "Korah and Dathan"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 3:8",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Just as Jannes and Jambres opposed Moses, so also these men oppose the truth."
+      },
+      "why": "2 Timothy 3:8 names Jannes and Jambres, known in Jewish tradition as magicians who opposed Moses.",
+      "topics": [
+        "truth",
+        "jambres",
+        "jannes",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "2-timothy-q11",
+      "chapter": 3,
+      "question": "In which cities did Paul suffer persecutions that he recalls to Timothy?",
+      "options": [
+        "Antioch, Iconium, and Lystra",
+        "Rome, Corinth, and Athens",
+        "Jerusalem, Damascus, and Tyre"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 3:11",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "the sufferings that came upon me in Antioch, Iconium, and Lystra."
+      },
+      "why": "2 Timothy 3:11 recalls Paul's persecutions in Antioch, Iconium, and Lystra, from which the Lord rescued him.",
+      "topics": [
+        "paul",
+        "antioch",
+        "iconium",
+        "lystra"
+      ]
+    },
+    {
+      "id": "2-timothy-q12",
+      "chapter": 3,
+      "question": "How does Paul describe all Scripture in 2 Timothy 3:16?",
+      "options": [
+        "God-breathed",
+        "Written by angels",
+        "Useful only for scholars"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 3:16",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 16,
+        "verseEnd": 16,
+        "quote": "All Scripture is God-breathed"
+      },
+      "why": "2 Timothy 3:16 declares that all Scripture is God-breathed and useful for instruction, conviction, correction, and training.",
+      "topics": [
+        "word-of-god",
+        "minister-christian",
+        "prophecy",
+        "works"
+      ]
+    },
+    {
+      "id": "2-timothy-q13",
+      "chapter": 4,
+      "question": "What does Paul charge Timothy to do in 2 Timothy 4:2?",
+      "options": [
+        "Preach the word; be prepared in season and out of season",
+        "Build a new synagogue in Ephesus",
+        "Travel to Rome immediately"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 4:2",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Preach the word; be prepared in season and out of season;"
+      },
+      "why": "2 Timothy 4:2 charges Timothy to preach the word and be ready at every opportunity.",
+      "topics": [
+        "minister-christian",
+        "church",
+        "diligence",
+        "fear"
+      ]
+    },
+    {
+      "id": "2-timothy-q14",
+      "chapter": 4,
+      "question": "What does Paul say he has done as he faces the end of his life?",
+      "options": [
+        "Fought the good fight, finished the race, and kept the faith",
+        "Won the favor of Caesar",
+        "Retired from ministry"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 4:7",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "I have fought the good fight, I have finished the race, I have kept the faith."
+      },
+      "why": "2 Timothy 4:7 is Paul's testimony of faithful perseverance to the end.",
+      "topics": [
+        "faith",
+        "testimony",
+        "death",
+        "fight-of-faith"
+      ]
+    },
+    {
+      "id": "2-timothy-q15",
+      "chapter": 4,
+      "question": "Who does Paul say is the only one still with him?",
+      "options": [
+        "Luke",
+        "Titus",
+        "Demas"
+      ],
+      "answer": 0,
+      "reference": "2 Timothy 4:11",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "Only Luke is with me."
+      },
+      "why": "2 Timothy 4:11 says only Luke remained with Paul in prison.",
+      "topics": [
+        "luke",
+        "mark"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "2-timothy-cp1",
+      "title": "Chapter 1 — Sincere Faith & Unashamed Courage",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "2-timothy-not-ashamed-onesiphorus",
+      "questions": [
+        {
+          "id": "2-timothy-cp1-01",
+          "chapter": 1,
+          "question": "Whom does Paul say he serves with a clear conscience?",
+          "options": [
+            "God, as did my forefathers",
+            "The emperor",
+            "The council in Jerusalem"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 1:3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "I thank God, whom I serve with a clear conscience as did my forefathers,"
+          },
+          "why": "2 Timothy 1:3 says Paul serves God with a clear conscience, as his forefathers did.",
+          "topics": [
+            "obedience",
+            "timothy",
+            "love",
+            "intercession"
+          ]
+        },
+        {
+          "id": "2-timothy-cp1-02",
+          "chapter": 1,
+          "question": "What does Paul recall that makes him long to see Timothy?",
+          "options": [
+            "Timothy's tears",
+            "Timothy's letters",
+            "Timothy's wealth"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "Recalling your tears, I long to see you so that I may be filled with joy."
+          },
+          "why": "2 Timothy 1:4 shows Paul's deep affection as he recalls Timothy's tears.",
+          "topics": [
+            "timothy",
+            "love",
+            "joy"
+          ]
+        },
+        {
+          "id": "2-timothy-cp1-03",
+          "chapter": 1,
+          "question": "Why does Paul say God saved and called us?",
+          "options": [
+            "Not because of our works, but by His own purpose and grace",
+            "Because of our good works",
+            "Because of our family heritage"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "not because of our works, but by His own purpose and by the grace He granted us in Christ Jesus before time began."
+          },
+          "why": "2 Timothy 1:9 grounds salvation in God's purpose and grace, not our works.",
+          "topics": [
+            "salvation",
+            "grace-of-god",
+            "call",
+            "works"
+          ]
+        },
+        {
+          "id": "2-timothy-cp1-04",
+          "chapter": 1,
+          "question": "Who, according to Paul, has abolished death?",
+          "options": [
+            "Our Savior, Christ Jesus",
+            "Moses",
+            "The Roman emperor"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 1:10",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "our Savior, Christ Jesus, who has abolished death"
+          },
+          "why": "2 Timothy 1:10 says Christ Jesus abolished death and brought life and immortality to light.",
+          "topics": [
+            "salvation",
+            "death",
+            "immortality",
+            "life"
+          ]
+        },
+        {
+          "id": "2-timothy-cp1-05",
+          "chapter": 1,
+          "question": "Who does Paul say deserted him, along with everyone in the province of Asia?",
+          "options": [
+            "Phygelus and Hermogenes",
+            "Prisca and Aquila",
+            "Eubulus and Pudens"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 1:15",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "You know that everyone in the province of Asia has deserted me, including Phygelus and Hermogenes."
+          },
+          "why": "2 Timothy 1:15 names Phygelus and Hermogenes among those who deserted Paul.",
+          "topics": [
+            "hermogenes",
+            "apostasy",
+            "backsliders",
+            "phygellus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-cp2",
+      "title": "Chapter 2 — Endurance, the Approved Workman & God's Foundation",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "2-timothy-approved-workman",
+      "questions": [
+        {
+          "id": "2-timothy-cp2-01",
+          "chapter": 2,
+          "question": "Like whom should Timothy join Paul in suffering?",
+          "options": [
+            "A good soldier of Christ Jesus",
+            "A Roman merchant",
+            "A hired servant"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 2:3",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Join me in suffering, like a good soldier of Christ Jesus."
+          },
+          "why": "2 Timothy 2:3 calls Timothy to endure hardship like a good soldier of Christ.",
+          "topics": [
+            "minister-christian",
+            "parables",
+            "afflictions-and-adversities",
+            "church"
+          ]
+        },
+        {
+          "id": "2-timothy-cp2-02",
+          "chapter": 2,
+          "question": "How does Paul describe Jesus Christ in 2 Timothy 2:8?",
+          "options": [
+            "Raised from the dead, descended from David",
+            "A teacher from Athens",
+            "A prophet from Egypt"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 2:8",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Remember Jesus Christ, raised from the dead, descended from David,"
+          },
+          "why": "2 Timothy 2:8 centers Timothy on Jesus Christ, risen and descended from David.",
+          "topics": [
+            "minister-christian",
+            "word-of-god",
+            "resurrection"
+          ]
+        },
+        {
+          "id": "2-timothy-cp2-03",
+          "chapter": 2,
+          "question": "What did Hymenaeus and Philetus say had already occurred?",
+          "options": [
+            "The resurrection",
+            "The end of the Roman Empire",
+            "The rebuilding of the temple"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 2:18",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "They say that the resurrection has already occurred, and they undermine the faith of some."
+          },
+          "why": "2 Timothy 2:18 says Hymenaeus and Philetus claimed the resurrection had already occurred.",
+          "topics": [
+            "resurrection",
+            "minister-christian",
+            "philetus",
+            "doctrines"
+          ]
+        },
+        {
+          "id": "2-timothy-cp2-04",
+          "chapter": 2,
+          "question": "What does the seal on God's firm foundation say about the Lord?",
+          "options": [
+            "The Lord knows those who are His",
+            "The Lord rewards the wealthy",
+            "The Lord forgets the weak"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 2:19",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "“The Lord knows those who are His,”"
+          },
+          "why": "2 Timothy 2:19 quotes the seal: 'The Lord knows those who are His.'",
+          "topics": [
+            "seal",
+            "righteous",
+            "god",
+            "holiness"
+          ]
+        },
+        {
+          "id": "2-timothy-cp2-05",
+          "chapter": 2,
+          "question": "How must a servant of the Lord treat those who oppose him?",
+          "options": [
+            "Gently reprove them",
+            "Publicly shame them",
+            "Ignore them completely"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 2:25",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "He must gently reprove those who oppose him,"
+          },
+          "why": "2 Timothy 2:24–25 calls the Lord's servant to be kind, able to teach, and gentle in correction.",
+          "topics": [
+            "minister-christian",
+            "patience",
+            "repentance",
+            "commandments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-cp3",
+      "title": "Chapter 3 — Last Days & God-Breathed Scripture",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "2-timothy-continue-in-the-scriptures",
+      "questions": [
+        {
+          "id": "2-timothy-cp3-01",
+          "chapter": 3,
+          "question": "What does Paul say will come in the last days?",
+          "options": [
+            "Terrible times",
+            "Lasting peace",
+            "Universal prosperity"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 3:1",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "But understand this: In the last days terrible times will come."
+          },
+          "why": "2 Timothy 3:1 warns that terrible times will come in the last days.",
+          "topics": [
+            "apostasy",
+            "citizens",
+            "formalism",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "2-timothy-cp3-02",
+          "chapter": 3,
+          "question": "What do the people described in 2 Timothy 3:5 have?",
+          "options": [
+            "A form of godliness but denying its power",
+            "True wisdom from God",
+            "Great love for their neighbors"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 3:5",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "having a form of godliness but denying its power."
+          },
+          "why": "2 Timothy 3:5 describes people with outward religion but no transforming power.",
+          "topics": [
+            "wicked-people",
+            "apostasy",
+            "character",
+            "commandments"
+          ]
+        },
+        {
+          "id": "2-timothy-cp3-03",
+          "chapter": 3,
+          "question": "What does Paul say about all who desire to live godly lives in Christ Jesus?",
+          "options": [
+            "They will be persecuted",
+            "They will become wealthy",
+            "They will never face hardship"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 3:12",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Indeed, all who desire to live godly lives in Christ Jesus will be persecuted,"
+          },
+          "why": "2 Timothy 3:12 states plainly that godly living in Christ will bring persecution.",
+          "topics": [
+            "paul",
+            "persecution",
+            "afflictions-and-adversities",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "2-timothy-cp3-04",
+          "chapter": 3,
+          "question": "From when has Timothy known the Holy Scriptures?",
+          "options": [
+            "From infancy",
+            "From his first missionary journey",
+            "From his imprisonment"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 3:15",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "From infancy you have known the Holy Scriptures,"
+          },
+          "why": "2 Timothy 3:15 says Timothy knew the Holy Scriptures from infancy.",
+          "topics": [
+            "timothy",
+            "children",
+            "word-of-god",
+            "faith"
+          ]
+        },
+        {
+          "id": "2-timothy-cp3-05",
+          "chapter": 3,
+          "question": "What is the goal of Scripture's training, according to 2 Timothy 3:17?",
+          "options": [
+            "That the man of God may be complete, fully equipped for every good work",
+            "That teachers may gain fame",
+            "That debates may be won"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 3:17",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "so that the man of God may be complete, fully equipped for every good work."
+          },
+          "why": "2 Timothy 3:17 says Scripture equips the man of God for every good work.",
+          "topics": [
+            "word-of-god",
+            "minister-christian",
+            "holiness",
+            "perfection"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-cp4",
+      "title": "Chapter 4 — Preach the Word & Final Greetings",
+      "chapterStart": 4,
+      "chapterEnd": 4,
+      "lastSceneId": "2-timothy-come-before-winter",
+      "questions": [
+        {
+          "id": "2-timothy-cp4-01",
+          "chapter": 4,
+          "question": "What does Paul say people will do when they will not tolerate sound doctrine?",
+          "options": [
+            "Gather around themselves teachers to suit their own desires",
+            "Stop gathering altogether",
+            "Ask for the prophets"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 4:3",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "they will gather around themselves teachers to suit their own desires."
+          },
+          "why": "2 Timothy 4:3 warns of people with itching ears who choose teachers to suit their desires.",
+          "topics": [
+            "minister-christian",
+            "apostasy",
+            "doctrines",
+            "lust"
+          ]
+        },
+        {
+          "id": "2-timothy-cp4-02",
+          "chapter": 4,
+          "question": "What crown does Paul say is laid up for him?",
+          "options": [
+            "The crown of righteousness",
+            "The crown of gold",
+            "The crown of a king"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 4:8",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "From now on there is laid up for me the crown of righteousness,"
+          },
+          "why": "2 Timothy 4:8 looks to the crown of righteousness from the Lord, the righteous Judge.",
+          "topics": [
+            "crown",
+            "righteous",
+            "righteousness",
+            "death"
+          ]
+        },
+        {
+          "id": "2-timothy-cp4-03",
+          "chapter": 4,
+          "question": "What did Demas do, in his love of this world?",
+          "options": [
+            "Deserted Paul and gone to Thessalonica",
+            "Visited Paul in prison",
+            "Gone to preach in Rome"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 4:10",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "because Demas, in his love of this world, has deserted me and gone to Thessalonica."
+          },
+          "why": "2 Timothy 4:10 says Demas deserted Paul and went to Thessalonica.",
+          "topics": [
+            "thessalonica",
+            "demas",
+            "backsliders",
+            "titus"
+          ]
+        },
+        {
+          "id": "2-timothy-cp4-04",
+          "chapter": 4,
+          "question": "What did Paul ask Timothy to bring from Carpus at Troas?",
+          "options": [
+            "The cloak, and my scrolls, especially the parchments",
+            "Gold and silver",
+            "A letter from Peter"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 4:13",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "bring the cloak that I left with Carpus at Troas, and my scrolls, especially the parchments."
+          },
+          "why": "2 Timothy 4:13 asks for the cloak, scrolls, and parchments left at Troas.",
+          "topics": [
+            "carpus",
+            "cloak",
+            "parchment",
+            "troas"
+          ]
+        },
+        {
+          "id": "2-timothy-cp4-05",
+          "chapter": 4,
+          "question": "Who stood by Paul and strengthened him at his first defense?",
+          "options": [
+            "The Lord",
+            "The Roman guards",
+            "All the brothers in Rome"
+          ],
+          "answer": 0,
+          "reference": "2 Timothy 4:17",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "But the Lord stood by me and strengthened me,"
+          },
+          "why": "2 Timothy 4:17 says the Lord stood by Paul when no one else did.",
+          "topics": [
+            "paul",
+            "afflictions-and-adversities",
+            "lion",
+            "minister-christian"
+          ]
+        }
+      ]
+    }
+  ]
+}

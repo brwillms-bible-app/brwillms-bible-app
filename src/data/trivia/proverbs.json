@@ -1,0 +1,1035 @@
+{
+  "slug": "proverbs",
+  "book": "Proverbs",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-proverbs.json",
+  "questions": [
+    {
+      "id": "proverbs-q01",
+      "chapter": 1,
+      "question": "According to Proverbs 1:7, what is the beginning of knowledge?",
+      "options": [
+        "The fear of the LORD",
+        "The study of astronomy",
+        "The wealth of kings"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "The fear of the LORD is the beginning of knowledge, but fools despise wisdom and discipline."
+      },
+      "why": "Proverbs anchors all genuine wisdom in reverent awe before God.",
+      "topics": [
+        "wisdom",
+        "fear",
+        "fool",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "proverbs-q02",
+      "chapter": 3,
+      "question": "In Proverbs 3:5–6, what are we told NOT to lean on when trusting in the LORD with all our heart?",
+      "options": [
+        "The advice of elders",
+        "Our own understanding",
+        "The written scrolls"
+      ],
+      "answer": 1,
+      "reference": "Proverbs 3:5–6",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 5,
+        "verseEnd": 6,
+        "quote": "Trust in the LORD with all your heart, and lean not on your own understanding; in all your ways acknowledge Him, and He will make your paths straight."
+      },
+      "why": "Wholehearted trust releases self-reliance and invites God to straighten our path.",
+      "topics": [
+        "faith",
+        "wisdom",
+        "heart",
+        "children"
+      ]
+    },
+    {
+      "id": "proverbs-q03",
+      "chapter": 4,
+      "question": "Why does Proverbs 4:23 urge us to guard our heart with all diligence?",
+      "options": [
+        "Because from it flow springs of life",
+        "Because it wins royal favor",
+        "Because it guarantees long travel"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 4:23",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 23,
+        "verseEnd": 23,
+        "quote": "Guard your heart with all diligence, for from it flow springs of life."
+      },
+      "why": "Everything we say and do rises from the unseen wellspring of the heart.",
+      "topics": [
+        "diligence",
+        "heart",
+        "sin",
+        "regeneration"
+      ]
+    },
+    {
+      "id": "proverbs-q04",
+      "chapter": 6,
+      "question": "Which creature does Proverbs 6:6 tell the sluggard to observe and grow wise?",
+      "options": [
+        "The eagle",
+        "The ant",
+        "The lion"
+      ],
+      "answer": 1,
+      "reference": "Proverbs 6:6–8",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 6,
+        "verseEnd": 8,
+        "quote": "Walk in the manner of the ant, O slacker; observe its ways and become wise. Without a commander, without an overseer or ruler, it prepares its provisions in summer; it gathers its food at harvest."
+      },
+      "why": "Without any ruler or overseer, the ant faithfully gathers food in summer and harvest.",
+      "topics": [
+        "summer",
+        "ant",
+        "animals",
+        "diligence"
+      ]
+    },
+    {
+      "id": "proverbs-q05",
+      "chapter": 8,
+      "question": "Where does Lady Wisdom take her stand to cry out in Proverbs 8:2–3?",
+      "options": [
+        "Only inside the royal palace",
+        "On the heights overlooking the road, at the crossroads, and beside the city gates",
+        "Alone in the wilderness caves"
+      ],
+      "answer": 1,
+      "reference": "Proverbs 8:2–3",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 2,
+        "verseEnd": 3,
+        "quote": "On the heights overlooking the road, at the crossroads she takes her stand. Beside the gates to the city, at the entrances she cries out:"
+      },
+      "why": "God's wisdom is public and accessible, calling out right where everyday life happens.",
+      "topics": [
+        "wisdom",
+        "salvation",
+        "gates",
+        "personification"
+      ]
+    },
+    {
+      "id": "proverbs-q06",
+      "chapter": 11,
+      "question": "According to Proverbs 11:1, what does the LORD detest in commerce?",
+      "options": [
+        "Dishonest scales",
+        "Selling grain at harvest",
+        "Traveling merchants"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 11:1",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Dishonest scales are an abomination to the LORD, but an accurate weight is His delight."
+      },
+      "why": "God cares deeply about everyday honesty and fair dealings in the marketplace.",
+      "topics": [
+        "abomination",
+        "honesty",
+        "balances",
+        "dishonesty"
+      ]
+    },
+    {
+      "id": "proverbs-q07",
+      "chapter": 15,
+      "question": "What turns away wrath according to Proverbs 15:1?",
+      "options": [
+        "A loud debate",
+        "A gentle answer",
+        "A royal decree"
+      ],
+      "answer": 1,
+      "reference": "Proverbs 15:1",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "A gentle answer turns away wrath, but a harsh word stirs up anger."
+      },
+      "why": "Calm, gracious speech cools anger, while harsh words fan conflict.",
+      "topics": [
+        "anger",
+        "speaking",
+        "meekness",
+        "tact"
+      ]
+    },
+    {
+      "id": "proverbs-q08",
+      "chapter": 16,
+      "question": "In Proverbs 16:9, a man's heart plans his course, but who determines his steps?",
+      "options": [
+        "His closest neighbors",
+        "The king of the land",
+        "The LORD"
+      ],
+      "answer": 2,
+      "reference": "Proverbs 16:9",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "A man’s heart plans his course, but the LORD determines his steps."
+      },
+      "why": "Human planning and God's sovereign guidance work together under the LORD's hand.",
+      "topics": [
+        "god",
+        "hand",
+        "heart",
+        "lord"
+      ]
+    },
+    {
+      "id": "proverbs-q09",
+      "chapter": 18,
+      "question": "What image does Proverbs 18:10 use for the name of the LORD?",
+      "options": [
+        "A strong tower that the righteous run to and are safe",
+        "A swift ship on the sea",
+        "A gilded chariot"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 18:10",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "The name of the LORD is a strong tower; the righteous run to it and are safe."
+      },
+      "why": "The LORD's faithful character is a real refuge in every storm.",
+      "topics": [
+        "tower",
+        "fort",
+        "faith"
+      ]
+    },
+    {
+      "id": "proverbs-q10",
+      "chapter": 22,
+      "question": "According to Proverbs 22:1, what is more desirable than great riches?",
+      "options": [
+        "A good name",
+        "A stone fortress",
+        "A herd of oxen"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 22:1",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "A good name is more desirable than great riches; favor is better than silver and gold."
+      },
+      "why": "Lasting character and esteem outlive wealth.",
+      "topics": [
+        "character",
+        "name",
+        "holiness",
+        "reputation"
+      ]
+    },
+    {
+      "id": "proverbs-q11",
+      "chapter": 25,
+      "question": "Whose royal scribes copied the additional proverbs of Solomon beginning in Proverbs 25:1?",
+      "options": [
+        "The men of Hezekiah king of Judah",
+        "The scribes of King Saul",
+        "The elders of Nineveh"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 25:1",
+      "proof": {
+        "chapter": 25,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "These are additional proverbs of Solomon, which were copied by the men of Hezekiah king of Judah:"
+      },
+      "why": "More than two centuries after Solomon, Hezekiah's scribes preserved five more chapters of his proverbs.",
+      "topics": [
+        "hezekiah",
+        "proverbs"
+      ]
+    },
+    {
+      "id": "proverbs-q12",
+      "chapter": 25,
+      "question": "In Proverbs 25:11, what is a word spoken in due season compared to?",
+      "options": [
+        "Apples of gold in settings of silver",
+        "Cedars of Lebanon in bloom",
+        "Lightning in a summer sky"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 25:11",
+      "proof": {
+        "chapter": 25,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "A word fitly spoken is like apples of gold in settings of silver."
+      },
+      "why": "Right timing turns truthful speech into a thing of rare beauty.",
+      "topics": [
+        "gold",
+        "silver",
+        "apple",
+        "speaking"
+      ]
+    },
+    {
+      "id": "proverbs-q13",
+      "chapter": 27,
+      "question": "How does Proverbs 27:17 describe the way one person sharpens another?",
+      "options": [
+        "As iron sharpens iron",
+        "As wind bends the reed",
+        "As fire melts wax"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 27:17",
+      "proof": {
+        "chapter": 27,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "As iron sharpens iron, so one man sharpens another."
+      },
+      "why": "Honest, loyal friendship hones our character through mutual challenge.",
+      "topics": [
+        "friendship",
+        "iron",
+        "countenance"
+      ]
+    },
+    {
+      "id": "proverbs-q14",
+      "chapter": 30,
+      "question": "In Proverbs 30:8, what two extremes does Agur ask God to keep from him?",
+      "options": [
+        "Neither poverty nor riches",
+        "Neither winter nor summer",
+        "Neither mountains nor valleys"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 30:8",
+      "proof": {
+        "chapter": 30,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Keep falsehood and deceitful words far from me. Give me neither poverty nor riches; feed me with the bread that is my portion."
+      },
+      "why": "Agur prays for daily bread—contentment that guards him from both proud forgetfulness and desperate theft.",
+      "topics": [
+        "contentment",
+        "poverty",
+        "riches",
+        "blasphemy"
+      ]
+    },
+    {
+      "id": "proverbs-q15",
+      "chapter": 31,
+      "question": "According to Proverbs 31:30, charm is deceptive and beauty is fleeting, but who is to be praised?",
+      "options": [
+        "A woman who fears the LORD",
+        "A queen with royal jewels",
+        "A merchant who travels far"
+      ],
+      "answer": 0,
+      "reference": "Proverbs 31:30",
+      "proof": {
+        "chapter": 31,
+        "verseStart": 30,
+        "verseEnd": 30,
+        "quote": "Charm is deceptive and beauty is fleeting, but a woman who fears the LORD is to be praised."
+      },
+      "why": "Proverbs closes right where it began: true worth flows from the fear of the LORD.",
+      "topics": [
+        "beauty",
+        "fear",
+        "women",
+        "poetry"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "fathers-counsel",
+      "title": "Prologue & Father's Counsel (1–9)",
+      "chapterStart": 1,
+      "chapterEnd": 9,
+      "lastSceneId": "proverbs-lady-wisdom-at-the-gate",
+      "questions": [
+        {
+          "id": "proverbs-cp1-01",
+          "chapter": 1,
+          "question": "Who is named at the opening of Proverbs 1:1 as the primary author of the proverbs?",
+          "options": [
+            "Solomon son of David, king of Israel",
+            "Samuel the prophet",
+            "Ezra the scribe"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "These are the proverbs of Solomon son of David, king of Israel,"
+          },
+          "why": "Solomon's God-given wisdom anchors the entire collection.",
+          "topics": [
+            "proverbs",
+            "children",
+            "instruction",
+            "young-men"
+          ]
+        },
+        {
+          "id": "proverbs-cp1-02",
+          "chapter": 3,
+          "question": "In Proverbs 3:18, what is wisdom compared to for those who embrace her?",
+          "options": [
+            "A tree of life",
+            "A hidden cavern",
+            "A bronze shield"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 3:18",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "She is a tree of life to those who embrace her, and those who lay hold of her are blessed."
+          },
+          "why": "Embracing wisdom restores flourishing reminiscent of Eden's tree of life.",
+          "topics": [
+            "wisdom",
+            "life",
+            "peace",
+            "happiness"
+          ]
+        },
+        {
+          "id": "proverbs-cp1-03",
+          "chapter": 4,
+          "question": "To what does Proverbs 4:18 compare the path of the righteous?",
+          "options": [
+            "The first gleam of dawn, shining brighter and brighter until midday",
+            "A quiet river at midnight",
+            "A candle in a cellar"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 4:18",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "The path of the righteous is like the first gleam of dawn, shining brighter and brighter until midday."
+          },
+          "why": "Walking in God's wisdom brings growing clarity step by step.",
+          "topics": [
+            "wisdom",
+            "righteous",
+            "grace-of-god",
+            "day"
+          ]
+        },
+        {
+          "id": "proverbs-cp1-04",
+          "chapter": 6,
+          "question": "How many things does Proverbs 6:16 say the LORD hates—even detests?",
+          "options": [
+            "Six things—yes, seven",
+            "Three things—yes, four",
+            "Ten things—yes, twelve"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 6:16",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "There are six things that the LORD hates, seven that are detestable to Him:"
+          },
+          "why": "This poetic 'six, even seven' pattern climaxes with sowing discord among brothers (6:19).",
+          "topics": [
+            "sin",
+            "abomination",
+            "false-teachers",
+            "homicide"
+          ]
+        },
+        {
+          "id": "proverbs-cp1-05",
+          "chapter": 8,
+          "question": "What does Lady Wisdom promise to whoever finds her in Proverbs 8:35?",
+          "options": [
+            "Life and the favor of the LORD",
+            "Victory in every battle",
+            "Palaces of ivory"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 8:35",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 35,
+            "verseEnd": 35,
+            "quote": "For whoever finds me finds life and obtains the favor of the LORD."
+          },
+          "why": "Finding God's wisdom means finding life itself.",
+          "topics": [
+            "wisdom",
+            "god",
+            "covenant",
+            "personification"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proverbs-of-solomon",
+      "title": "Proverbs of Solomon (10–22:16)",
+      "chapterStart": 10,
+      "chapterEnd": 22,
+      "lastSceneId": "proverbs-good-name-and-training",
+      "questions": [
+        {
+          "id": "proverbs-cp2-01",
+          "chapter": 15,
+          "question": "In Proverbs 15:4, what is a soothing tongue called?",
+          "options": [
+            "A tree of life",
+            "A silver trumpet",
+            "A cool breeze"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 15:4",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "A soothing tongue is a tree of life, but a perverse tongue crushes the spirit."
+          },
+          "why": "Healing words bring life, whereas a perverse tongue crushes the spirit.",
+          "topics": [
+            "speaking",
+            "miracles"
+          ]
+        },
+        {
+          "id": "proverbs-cp2-02",
+          "chapter": 15,
+          "question": "What is better than a fattened calf with hatred, according to Proverbs 15:17?",
+          "options": [
+            "A dish of vegetables where there is love",
+            "A quiet tent in the desert",
+            "A basket of figs alone"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 15:17",
+          "proof": {
+            "chapter": 15,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "Better a dish of vegetables where there is love than a fattened ox with hatred."
+          },
+          "why": "Warm love around a simple table beats luxury poisoned by hostility.",
+          "topics": [
+            "love",
+            "hatred",
+            "peace",
+            "family"
+          ]
+        },
+        {
+          "id": "proverbs-cp2-03",
+          "chapter": 16,
+          "question": "According to Proverbs 16:18, what goes before destruction?",
+          "options": [
+            "Pride",
+            "Poverty",
+            "Silence"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 16:18",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Pride goes before destruction, and a haughty spirit before a fall."
+          },
+          "why": "A haughty spirit blinds us to danger right before a fall.",
+          "topics": [
+            "pride",
+            "miracles"
+          ]
+        },
+        {
+          "id": "proverbs-cp2-04",
+          "chapter": 16,
+          "question": "To what does Proverbs 16:24 compare pleasant words?",
+          "options": [
+            "A honeycomb—sweet to the soul and healing to the bones",
+            "Fresh rain on the roof",
+            "Gold refined in fire"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 16:24",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 24,
+            "verseEnd": 24,
+            "quote": "Pleasant words are a honeycomb, sweet to the soul and healing to the bones."
+          },
+          "why": "Gracious speech nourishes both heart and body.",
+          "topics": [
+            "wisdom",
+            "speaking",
+            "miracles"
+          ]
+        },
+        {
+          "id": "proverbs-cp2-05",
+          "chapter": 22,
+          "question": "What excuse does the slacker give in Proverbs 22:13 for staying indoors?",
+          "options": [
+            "'There is a lion outside! I will be slain in the streets!'",
+            "'The harvest is already finished!'",
+            "'The city gates are locked!'"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 22:13",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "The slacker says, “There is a lion outside! I will be slain in the streets!”"
+          },
+          "why": "Proverbs uses wry humor to expose the absurd excuses laziness invents.",
+          "topics": [
+            "lion",
+            "idleness",
+            "slothfulness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sayings-of-the-wise",
+      "title": "Sayings of the Wise (22:17–24)",
+      "chapterStart": 22,
+      "chapterEnd": 24,
+      "lastSceneId": "proverbs-rescue-and-vineyard",
+      "questions": [
+        {
+          "id": "proverbs-cp3-01",
+          "chapter": 22,
+          "question": "What is the purpose of writing down the thirty sayings in Proverbs 22:19?",
+          "options": [
+            "So that your trust may be in the LORD",
+            "So that you may win arguments at court",
+            "So that you may build a high wall"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 22:19–20",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 19,
+            "verseEnd": 20,
+            "quote": "So that your trust may be in the LORD, I instruct you today—yes, you. Have I not written for you thirty sayings about counsel and knowledge,"
+          },
+          "why": "Even when engaging international wisdom forms, Proverbs centers everything on trusting the LORD.",
+          "topics": [
+            "wisdom",
+            "instruction",
+            "faith"
+          ]
+        },
+        {
+          "id": "proverbs-cp3-02",
+          "chapter": 22,
+          "question": "Why does Proverbs 22:22–23 warn against exploiting the poor or crushing the needy at the gate?",
+          "options": [
+            "Because the LORD will take up their case",
+            "Because the merchants will complain",
+            "Because taxes will rise"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 22:22–23",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 22,
+            "verseEnd": 23,
+            "quote": "Do not rob a poor man because he is poor, and do not crush the afflicted at the gate, for the LORD will take up their case and will plunder those who rob them."
+          },
+          "why": "God Himself stands as the defender of the vulnerable.",
+          "topics": [
+            "poor",
+            "gates",
+            "oppression",
+            "wicked-people"
+          ]
+        },
+        {
+          "id": "proverbs-cp3-03",
+          "chapter": 22,
+          "question": "What ancient landmark does Proverbs 22:28 forbid moving?",
+          "options": [
+            "An ancient boundary stone set up by your fathers",
+            "A milestone on the king's highway",
+            "A pillar beside the harbor"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 22:28",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 28,
+            "verseEnd": 28,
+            "quote": "Do not move an ancient boundary stone which your fathers have placed."
+          },
+          "why": "Moving boundary stones stole a neighbor's family inheritance.",
+          "topics": [
+            "landmarks",
+            "family",
+            "inheritance",
+            "neighbor"
+          ]
+        },
+        {
+          "id": "proverbs-cp3-04",
+          "chapter": 24,
+          "question": "By what is a house built and established, according to Proverbs 24:3?",
+          "options": [
+            "By wisdom a house is built, and by understanding it is established",
+            "By haste a house is built, and by force it stands",
+            "By silver alone it endures"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 24:3",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "By wisdom a house is built and by understanding it is established;"
+          },
+          "why": "Lasting households and communities rest on wisdom and understanding.",
+          "topics": [
+            "wisdom",
+            "young-men"
+          ]
+        },
+        {
+          "id": "proverbs-cp3-05",
+          "chapter": 24,
+          "question": "In Proverbs 24:11–12, what does the sage urge us to do when people are staggering toward slaughter?",
+          "options": [
+            "Rescue those being led away to death, knowing God weighs the heart",
+            "Keep quiet so no one blames you",
+            "Wait for the elders to decide"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 24:11–12",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 11,
+            "verseEnd": 12,
+            "quote": "Rescue those being led away to death, and restrain those stumbling toward the slaughter. If you say, “Behold, we did not know about this,” does not He who weighs hearts consider it? Does not the One who guards your life know? Will He not repay a man according to his deeds?"
+          },
+          "why": "God sees through the excuse 'we did not know' when our neighbor's life is at stake.",
+          "topics": [
+            "god",
+            "judgment",
+            "selfishness",
+            "unfaithfulness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hezekiahs-collection",
+      "title": "Hezekiah's Collection (25–29)",
+      "chapterStart": 25,
+      "chapterEnd": 29,
+      "lastSceneId": "proverbs-righteous-leadership",
+      "questions": [
+        {
+          "id": "proverbs-cp4-01",
+          "chapter": 25,
+          "question": "What does Proverbs 25:21 instruct you to do if your enemy is hungry or thirsty?",
+          "options": [
+            "Give him food to eat and water to drink",
+            "Close your gate until he leaves",
+            "Report him to the city elders"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 25:21",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "If your enemy is hungry, give him food to eat, and if he is thirsty, give him water to drink."
+          },
+          "why": "Active kindness toward enemies overcomes hostility and leaves justice with the LORD.",
+          "topics": [
+            "enemy",
+            "forgiveness",
+            "beneficence"
+          ]
+        },
+        {
+          "id": "proverbs-cp4-02",
+          "chapter": 27,
+          "question": "Why does Proverbs 27:1 warn us not to boast about tomorrow?",
+          "options": [
+            "For you do not know what a day may bring",
+            "Because tomorrow is always a feast day",
+            "Because only kings plan ahead"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 27:1",
+          "proof": {
+            "chapter": 27,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Do not boast about tomorrow, for you do not know what a day may bring."
+          },
+          "why": "Humility recognizes that every tomorrow belongs to God.",
+          "topics": [
+            "boasting",
+            "ignorance",
+            "life",
+            "procrastination"
+          ]
+        },
+        {
+          "id": "proverbs-cp4-03",
+          "chapter": 27,
+          "question": "How does Proverbs 27:6 contrast a friend with an enemy?",
+          "options": [
+            "The wounds of a friend are faithful, but the kisses of an enemy are deceitful",
+            "A friend stays silent, while an enemy shouts",
+            "A friend brings gold, while an enemy brings iron"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 27:6",
+          "proof": {
+            "chapter": 27,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "The wounds of a friend are faithful, but the kisses of an enemy are deceitful."
+          },
+          "why": "Real love tells hard truth when it is needed for our good.",
+          "topics": [
+            "deceit",
+            "kiss",
+            "friendship",
+            "reproof"
+          ]
+        },
+        {
+          "id": "proverbs-cp4-04",
+          "chapter": 29,
+          "question": "What happens when the righteous flourish, according to Proverbs 29:2?",
+          "options": [
+            "The people rejoice",
+            "The markets close",
+            "The walls fall silent"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 29:2",
+          "proof": {
+            "chapter": 29,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "When the righteous flourish, the people rejoice, but when the wicked rule, the people groan."
+          },
+          "why": "Righteous leadership lifts up an entire community, while wicked rule makes people groan.",
+          "topics": [
+            "rulers",
+            "joy"
+          ]
+        },
+        {
+          "id": "proverbs-cp4-05",
+          "chapter": 29,
+          "question": "In Proverbs 29:18, what happens where there is no vision (revelation), and who is blessed?",
+          "options": [
+            "The people cast off restraint, but blessed is he who keeps the law",
+            "The harvest fails, but blessed is the merchant",
+            "The soldiers retreat, but blessed is the watchman"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 29:18",
+          "proof": {
+            "chapter": 29,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Where there is no vision, the people cast off restraint; but blessed is he who keeps the Law."
+          },
+          "why": "God's guiding Word gives communities moral direction and blessing.",
+          "topics": [
+            "vision",
+            "happiness",
+            "commandments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agur-and-lemuel",
+      "title": "Agur, Lemuel & the Noble Wife (30–31)",
+      "chapterStart": 30,
+      "chapterEnd": 31,
+      "lastSceneId": "proverbs-king-lemuel-and-noble-wife",
+      "questions": [
+        {
+          "id": "proverbs-cp5-01",
+          "chapter": 30,
+          "question": "What does Agur declare about God's word in Proverbs 30:5?",
+          "options": [
+            "Every word of God is flawless; He is a shield to those who take refuge in Him",
+            "Only kings can understand God's word",
+            "God's word changes with the seasons"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 30:5",
+          "proof": {
+            "chapter": 30,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Every word of God is flawless; He is a shield to those who take refuge in Him."
+          },
+          "why": "Agur's humility rests on the tested reliability of God's Word.",
+          "topics": [
+            "shield",
+            "word-of-god",
+            "faith",
+            "humility"
+          ]
+        },
+        {
+          "id": "proverbs-cp5-02",
+          "chapter": 30,
+          "question": "Which four small creatures does Agur praise as exceedingly wise in Proverbs 30:24–28?",
+          "options": [
+            "Ants, rock badgers, locusts, and lizards",
+            "Eagles, lions, horses, and bears",
+            "Doves, foxes, wolves, and deer"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 30:24–28",
+          "proof": {
+            "chapter": 30,
+            "verseStart": 24,
+            "verseEnd": 28,
+            "quote": "Four things on earth are small, yet they are exceedingly wise: The ants are creatures of little strength, yet they store up their food in the summer; the rock badgers are creatures of little power, yet they make their homes in the rocks; the locusts have no king, yet they all advance in formation; and the lizard can be caught in one’s hands, yet it is found in the palaces of kings."
+          },
+          "why": "Even tiny creatures display God-given diligence, shelter-seeking, teamwork, and skill.",
+          "topics": [
+            "riddle",
+            "animals",
+            "industry",
+            "locust"
+          ]
+        },
+        {
+          "id": "proverbs-cp5-03",
+          "chapter": 31,
+          "question": "Who taught King Lemuel the oracle recorded in Proverbs 31:1?",
+          "options": [
+            "His mother",
+            "King Solomon",
+            "Agur son of Jakeh"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 31:1",
+          "proof": {
+            "chapter": 31,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "These are the words of King Lemuel—the burden that his mother taught him:"
+          },
+          "why": "A wise mother's bold instruction shapes the book's final chapter.",
+          "topics": [
+            "lemuel",
+            "young-men",
+            "wisdom"
+          ]
+        },
+        {
+          "id": "proverbs-cp5-04",
+          "chapter": 31,
+          "question": "What does King Lemuel's mother charge him to do in Proverbs 31:8–9?",
+          "options": [
+            "Open his mouth for those with no voice and defend the cause of the poor and needy",
+            "Build taller palaces and expand his stables",
+            "Collect tribute from distant islands"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 31:8–9",
+          "proof": {
+            "chapter": 31,
+            "verseStart": 8,
+            "verseEnd": 9,
+            "quote": "Open your mouth for those with no voice, for the cause of all the dispossessed. Open your mouth, judge righteously, and defend the cause of the poor and needy."
+          },
+          "why": "Godly authority exists to protect the voiceless and uphold justice.",
+          "topics": [
+            "poor",
+            "rulers"
+          ]
+        },
+        {
+          "id": "proverbs-cp5-05",
+          "chapter": 31,
+          "question": "According to Proverbs 31:20, how does the noble wife respond to the poor and needy?",
+          "options": [
+            "She opens her arms to the poor and reaches out her hands to the needy",
+            "She leaves charity solely to the city elders",
+            "She locks her storehouse until spring"
+          ],
+          "answer": 0,
+          "reference": "Proverbs 31:20",
+          "proof": {
+            "chapter": 31,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "She opens her arms to the poor and reaches out her hands to the needy."
+          },
+          "why": "Her wisdom and industry overflow into tangible generosity.",
+          "topics": [
+            "wife",
+            "women",
+            "industry",
+            "poor"
+          ]
+        }
+      ]
+    }
+  ]
+}

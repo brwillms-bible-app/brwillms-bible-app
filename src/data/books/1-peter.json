@@ -1,0 +1,358 @@
+{
+  "_note": "1 Peter book index (non-audio Definition of Done, hidden until audio).",
+  "id": "1-peter",
+  "slug": "1-peter",
+  "name": "1 Peter",
+  "subtitle": "Living Hope & Holy Lives for Exiles in Suffering",
+  "introKey": "1 Peter",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/1-peter.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (c. AD 62–64)",
+  "overviewMapIds": [
+    "1-peter-provinces-of-asia-minor",
+    "1-peter-asia-and-bithynia",
+    "1-peter-pontus-and-cappadocia",
+    "1-peter-rome-babylon"
+  ],
+  "overviewRouteIds": [
+    "1-peter-letter-carried-by-silvanus",
+    "1-peter-from-galilee-to-rome"
+  ],
+  "mapId": "1-peter-provinces-of-asia-minor",
+  "featuredSceneId": "1-peter-new-birth-into-a-living-hope",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "1 Peter, Living Hope for Exiles",
+    "tagline": "Born again to a living hope—stand firm in the true grace of God.",
+    "why": "Peter writes to scattered believers in northern Asia Minor who are facing slander and a 'fiery trial,' reminding them that Christ's resurrection gives them a living hope and calling them to holy, honorable lives that point others to God.",
+    "who": [
+      "Peter",
+      "Silvanus",
+      "Mark",
+      "Elect Exiles of the Dispersion"
+    ],
+    "where": [
+      "Pontus",
+      "Galatia",
+      "Cappadocia",
+      "Asia",
+      "Bithynia",
+      "Rome (Babylon)"
+    ],
+    "what": "A pastoral letter encouraging suffering Christians to rejoice in their living hope, live as God's holy people among their neighbors, follow Christ's example in unjust suffering, love and serve one another, and stand firm against the devil.",
+    "when": "Around AD 62–64, likely from Rome shortly before or during the persecution under Nero.",
+    "journey": "From a greeting to elect exiles across five provinces, to new birth and living hope, holy living and Christ's example, gentle witness in the household and under trial, and elders shepherding God's flock until the Chief Shepherd appears.",
+    "keyVerse": {
+      "ref": "1 Peter 1:3",
+      "text": "Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead,"
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "The apostle Peter, who calls himself 'an apostle of Jesus Christ' (1:1) and 'a fellow elder, a witness of Christ's sufferings' (5:1), writing with the help of Silvanus (5:12).",
+    "written": "Around AD 62–64, from 'Babylon' (5:13), which early Christian readers understood as Rome, where tradition places Peter's final years.",
+    "summary": "Peter writes to believers scattered across the Roman provinces of Pontus, Galatia, Cappadocia, Asia, and Bithynia, addressing them as 'elect' exiles and foreigners in the places where they live (1:1, 17; 2:11). He opens with praise: by God's great mercy they have been born again into a living hope through the resurrection of Jesus Christ, and into an inheritance kept in heaven (1:3–5). Though they suffer grief in various trials, their tested faith is more precious than gold (1:6–9). Because the God who called them is holy, they are to be holy, remembering that they were redeemed not with silver or gold but with the precious blood of Christ (1:13–21), and to love one another deeply as people born again through God's enduring word (1:22–25). Coming to Christ, the living stone, they are living stones built into a spiritual house, a chosen people and royal priesthood called to proclaim God's virtues (2:1–10). As foreigners they are to live honorably among their neighbors, submit to governing authorities, and follow Christ's example, who suffered without retaliating and bore our sins on the tree (2:11–25). Peter speaks to wives and husbands in the household (3:1–7), calls all believers to repay insult with blessing and always be ready to give the reason for their hope with gentleness and respect (3:8–17), and points to Christ, who suffered once for sins, was made alive, and now reigns at God's right hand (3:18–22). Since Christ suffered, believers are to live for God's will, love one another deeply, show hospitality, and serve with their gifts (4:1–11). They should not be surprised by the fiery trial but rejoice in sharing Christ's sufferings (4:12–19). Peter appeals to elders to shepherd God's flock willingly and as examples until the Chief Shepherd appears, urges humility, and promises that the God of all grace will restore and strengthen those who cast their anxiety on Him (5:1–7, 10). He warns that the devil prowls like a roaring lion, sends greetings from the church in Babylon and from Mark, and closes with 'Peace to all of you who are in Christ' (5:8–14).",
+    "themes": [
+      "A living hope through the resurrection of Jesus Christ (1:3–5)",
+      "Faith refined by trials, more precious than gold (1:6–7)",
+      "Holiness and love as God's redeemed people (1:13–25)",
+      "Living stones, a royal priesthood, God's own possession (2:4–10)",
+      "Following Christ's example in unjust suffering (2:18–25; 3:18)",
+      "Gentleness, respect, and readiness to give a reason for our hope (3:15)",
+      "Standing firm in the true grace of God (5:8–12)"
+    ],
+    "keyPeople": [
+      "Peter",
+      "Silvanus",
+      "Mark",
+      "Elect Exiles of the Dispersion"
+    ],
+    "keyPlaces": [
+      "Pontus",
+      "Galatia",
+      "Cappadocia",
+      "Asia",
+      "Bithynia",
+      "Rome (Babylon)"
+    ],
+    "when": "c. AD 62–64, from Rome to believers in northern Asia Minor",
+    "keyVerse": {
+      "ref": "1 Peter 1:3",
+      "text": "Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead,"
+    }
+  },
+  "scenes": [
+    {
+      "id": "1-peter-elect-exiles-of-the-dispersion",
+      "title": "Elect Exiles of the Dispersion",
+      "reference": "1 Peter 1:1-1:2",
+      "canonicalRef": "1PE.1.1-1PE.1.2",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "peter-apostle",
+        "elect-exiles"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-elect-exiles-of-the-dispersion.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-provinces-of-asia-minor",
+      "places": [
+        "Pontus",
+        "Galatia",
+        "Cappadocia",
+        "Asia",
+        "Bithynia"
+      ]
+    },
+    {
+      "id": "1-peter-new-birth-into-a-living-hope",
+      "title": "New Birth into a Living Hope",
+      "reference": "1 Peter 1:3-1:12",
+      "canonicalRef": "1PE.1.3-1PE.1.12",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "peter-apostle",
+        "elect-exiles"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-new-birth-into-a-living-hope.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-provinces-of-asia-minor",
+      "places": [
+        "Galatia",
+        "Cappadocia"
+      ]
+    },
+    {
+      "id": "1-peter-be-holy-redeemed-by-precious-blood",
+      "title": "Be Holy, Redeemed by Precious Blood",
+      "reference": "1 Peter 1:13-1:25",
+      "canonicalRef": "1PE.1.13-1PE.1.25",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "peter-apostle",
+        "elect-exiles"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-be-holy-redeemed-by-precious-blood.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-provinces-of-asia-minor",
+      "places": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "1-peter-living-stones-and-a-royal-priesthood",
+      "title": "Living Stones & a Royal Priesthood",
+      "reference": "1 Peter 2:1-2:10",
+      "canonicalRef": "1PE.2.1-1PE.2.10",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "elect-exiles",
+        "peter-apostle"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-living-stones-and-a-royal-priesthood.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-asia-and-bithynia",
+      "places": [
+        "Asia",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "1-peter-honorable-conduct-and-christs-example",
+      "title": "Honorable Conduct & Christ's Example",
+      "reference": "1 Peter 2:11-2:25",
+      "canonicalRef": "1PE.2.11-1PE.2.25",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "elect-exiles",
+        "peter-apostle"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-honorable-conduct-and-christs-example.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-asia-and-bithynia",
+      "places": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "1-peter-households-won-by-gentleness",
+      "title": "Households Won by Gentleness",
+      "reference": "1 Peter 3:1-3:7",
+      "canonicalRef": "1PE.3.1-1PE.3.7",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "elect-exiles"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-households-won-by-gentleness.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-asia-and-bithynia",
+      "places": [
+        "Bithynia"
+      ]
+    },
+    {
+      "id": "1-peter-the-reason-for-your-hope",
+      "title": "Blessing, and the Reason for Your Hope",
+      "reference": "1 Peter 3:8-3:17",
+      "canonicalRef": "1PE.3.8-1PE.3.17",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "elect-exiles",
+        "peter-apostle"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-the-reason-for-your-hope.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-asia-and-bithynia",
+      "places": [
+        "Bithynia",
+        "Pontus"
+      ]
+    },
+    {
+      "id": "1-peter-christ-suffered-once-for-all",
+      "title": "Christ Suffered Once for All",
+      "reference": "1 Peter 3:18-3:22",
+      "canonicalRef": "1PE.3.18-1PE.3.22",
+      "order": 8,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "peter-apostle"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-christ-suffered-once-for-all.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-rome-babylon",
+      "places": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "1-peter-love-deeply-and-serve-one-another",
+      "title": "Love Deeply & Serve One Another",
+      "reference": "1 Peter 4:1-4:11",
+      "canonicalRef": "1PE.4.1-1PE.4.11",
+      "order": 9,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "elect-exiles"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-love-deeply-and-serve-one-another.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-asia-and-bithynia",
+      "places": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "1-peter-the-fiery-trial",
+      "title": "The Fiery Trial",
+      "reference": "1 Peter 4:12-4:19",
+      "canonicalRef": "1PE.4.12-1PE.4.19",
+      "order": 10,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "elect-exiles",
+        "peter-apostle"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-the-fiery-trial.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-pontus-and-cappadocia",
+      "places": [
+        "Pontus",
+        "Cappadocia"
+      ]
+    },
+    {
+      "id": "1-peter-shepherds-of-gods-flock",
+      "title": "Shepherds of God's Flock",
+      "reference": "1 Peter 5:1-5:7",
+      "canonicalRef": "1PE.5.1-1PE.5.7",
+      "order": 11,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "peter-apostle",
+        "elect-exiles"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-shepherds-of-gods-flock.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-pontus-and-cappadocia",
+      "places": [
+        "Cappadocia"
+      ]
+    },
+    {
+      "id": "1-peter-the-roaring-lion-and-greetings-from-babylon",
+      "title": "The Roaring Lion & Greetings from Babylon",
+      "reference": "1 Peter 5:8-5:14",
+      "canonicalRef": "1PE.5.8-1PE.5.14",
+      "order": 12,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "peter-apostle",
+        "silvanus",
+        "mark",
+        "elect-exiles"
+      ],
+      "thumbnail": "/art/1-peter/1-peter-the-roaring-lion-and-greetings-from-babylon.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "1-peter-rome-babylon",
+      "places": [
+        "Rome",
+        "Asia Minor"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-1-peter-living-hope",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Peter says God 'has given us new birth into a living hope through the resurrection of Jesus Christ from the dead' (1 Peter 1:3). How does a living hope change the way you face grief and trials?"
+    },
+    {
+      "id": "book-1-peter-reason-for-hope",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Peter urges believers to 'always be prepared to give a defense to everyone who asks you the reason for the hope that is in you,' responding 'with gentleness and respect' (1 Peter 3:15). How can you share your hope in a way that is both clear and gentle?"
+    },
+    {
+      "id": "book-1-peter-cast-your-anxiety",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Cast all your anxiety on Him, because He cares for you' (1 Peter 5:7). What worries could you hand over to God this week, and what would trusting His care look like?"
+    }
+  ]
+}

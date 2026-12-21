@@ -40,7 +40,7 @@ describe("book timeline heading rule", () => {
     expect(timelineHeading("1 Kings")).toBe("The Book of 1 Kings timeline");
     expect(timelineHeading("Psalms")).toBe("The Book of Psalms timeline");
     expect(timelineHeading("Song of Songs")).toBe("The Book of Song of Songs timeline");
-    expect(timelineHeading("song-of-songs")).toBe("The Book of Song of Songs timeline");
+    expect(timelineHeading("song-of-solomon")).toBe("The Book of Song of Songs timeline");
     expect(timelineHeading("2 Thessalonians")).toBe("The Book of 2 Thessalonians timeline");
     expect(timelineHeading("Romans")).toBe("The Book of Romans timeline");
     expect(bookHeading({ name: "Psalms", media: [{ id: "x", kind: "timeline", title: "Anything hand-written", blurb: "b" }] }).heading).toBe("The Book of Psalms timeline");
@@ -86,8 +86,8 @@ describe("book timeline card data", () => {
     ]);
     expect(t.events.every((e) => e.sceneId && e.reference.startsWith("Ruth "))).toBe(true);
     expect(t.events[0]).toMatchObject({ reference: "Ruth 1:1", sceneId: "to-moab" });
-    expect(t.before).toMatchObject({ slug: "judges", open: false });
-    expect(t.after).toMatchObject({ slug: "1-samuel", open: false });
+    expect(t.before).toMatchObject({ slug: "judges", open: true });
+    expect(t.after).toMatchObject({ slug: "1-samuel", open: true });
   });
 
   it("Genesis: seven sections that cover all 74 scenes in order", () => {
@@ -107,7 +107,7 @@ describe("book timeline card data", () => {
     expect(d.mode).toBe("sections");
     expect(d.eventCount).toBe(36);
     expect(d.phrase).toBe("in the fortieth year");
-    expect(d.before).toMatchObject({ slug: "numbers", open: false });
+    expect(d.before).toMatchObject({ slug: "numbers", open: true });
     expect(d.after).toMatchObject({ slug: "joshua", open: true });
     expect(bookTimeline("joshua")!.sections!.length).toBeGreaterThanOrEqual(5);
     expect(bookTimeline("john")!.sections!.map((s) => s.label)).toContain("Resurrection");

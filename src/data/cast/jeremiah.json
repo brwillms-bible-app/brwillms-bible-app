@@ -1,0 +1,103 @@
+{
+  "_note": "Named biblical people in Jeremiah (Narrator is never included in cast or cards).",
+  "people": [
+    {
+      "id": "jeremiah",
+      "name": "Jeremiah",
+      "role": "Priest from Anathoth called as a youth to speak God's word to Judah for over forty years—known as the weeping prophet who proclaimed the New Covenant.",
+      "firstAppearance": "Jeremiah 1:1",
+      "sceneIds": [
+        "jeremiah-call-of-the-prophet",
+        "jeremiah-broken-cisterns",
+        "jeremiah-temple-sermon",
+        "jeremiah-balm-in-gilead",
+        "jeremiah-the-potters-house",
+        "jeremiah-fire-shut-up-in-my-bones",
+        "jeremiah-the-righteous-branch",
+        "jeremiah-yoke-and-hananiah",
+        "jeremiah-letter-to-the-exiles",
+        "jeremiah-the-new-covenant",
+        "jeremiah-buying-the-field-at-anathoth",
+        "jeremiah-baruchs-scroll-burned",
+        "jeremiah-rescued-from-the-cistern",
+        "jeremiah-fall-of-jerusalem",
+        "jeremiah-flight-to-egypt",
+        "jeremiah-babylon-falls-and-jehoiachin-lifted"
+      ]
+    },
+    {
+      "id": "baruch",
+      "name": "Baruch the Scribe",
+      "role": "Son of Neriah and Jeremiah's loyal secretary who wrote down God's words, read the scroll at the Temple, preserved the Anathoth field deed, and stood with Jeremiah through exile.",
+      "firstAppearance": "Jeremiah 32:12",
+      "sceneIds": [
+        "jeremiah-buying-the-field-at-anathoth",
+        "jeremiah-baruchs-scroll-burned",
+        "jeremiah-flight-to-egypt"
+      ]
+    },
+    {
+      "id": "ebed-melech",
+      "name": "Ebed-Melech the Cushite",
+      "role": "Courageous Ethiopian court official in Jerusalem's palace who pleaded with King Zedekiah, pulled Jeremiah out of the muddy cistern with padded ropes, and received God's personal promise of safety.",
+      "firstAppearance": "Jeremiah 38:7",
+      "sceneIds": [
+        "jeremiah-rescued-from-the-cistern",
+        "jeremiah-fall-of-jerusalem"
+      ]
+    },
+    {
+      "id": "josiah",
+      "name": "King Josiah",
+      "role": "Reforming king of Judah during whose thirteenth year Jeremiah's ministry began; honored by Jeremiah as a ruler who practiced justice and defended the poor.",
+      "firstAppearance": "Jeremiah 1:2",
+      "sceneIds": [
+        "jeremiah-call-of-the-prophet"
+      ]
+    },
+    {
+      "id": "jehoiakim",
+      "name": "King Jehoiakim",
+      "role": "Defiant king of Judah who oppressed laborers, rejected Jeremiah's warnings, and sliced Baruch's prophetic scroll column by column into the winter palace firepot.",
+      "firstAppearance": "Jeremiah 1:3",
+      "sceneIds": [
+        "jeremiah-temple-sermon",
+        "jeremiah-baruchs-scroll-burned"
+      ]
+    },
+    {
+      "id": "zedekiah",
+      "name": "King Zedekiah",
+      "role": "Judah's final king, torn between fear of his officials and secret consultations with Jeremiah, who rebelled against Babylon and watched Jerusalem fall in 586 BC.",
+      "firstAppearance": "Jeremiah 1:3",
+      "sceneIds": [
+        "jeremiah-the-righteous-branch",
+        "jeremiah-yoke-and-hananiah",
+        "jeremiah-buying-the-field-at-anathoth",
+        "jeremiah-rescued-from-the-cistern",
+        "jeremiah-fall-of-jerusalem"
+      ]
+    },
+    {
+      "id": "nebuchadnezzar",
+      "name": "King Nebuchadnezzar",
+      "role": "King of Babylon whose armies besieged and destroyed Jerusalem in 586 BC, yet whom God used as His instrument of judgment before Babylon itself would face reckoning.",
+      "firstAppearance": "Jeremiah 21:2",
+      "sceneIds": [
+        "jeremiah-letter-to-the-exiles",
+        "jeremiah-fall-of-jerusalem",
+        "jeremiah-babylon-falls-and-jehoiachin-lifted"
+      ]
+    },
+    {
+      "id": "gedaliah",
+      "name": "Gedaliah",
+      "role": "Son of Ahikam appointed by Babylon to govern the surviving remnant of Judah at Mizpah, whose tragic assassination led the frightened remnant to flee to Egypt.",
+      "firstAppearance": "Jeremiah 39:14",
+      "sceneIds": [
+        "jeremiah-fall-of-jerusalem",
+        "jeremiah-flight-to-egypt"
+      ]
+    }
+  ]
+}

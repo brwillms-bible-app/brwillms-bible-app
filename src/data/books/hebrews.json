@@ -1,0 +1,414 @@
+{
+  "_note": "Hebrews book index (non-audio Definition of Done, hidden until audio).",
+  "id": "hebrews",
+  "slug": "hebrews",
+  "name": "Hebrews",
+  "subtitle": "Jesus, the Great High Priest & Better Covenant",
+  "introKey": "Hebrews",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/hebrews.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (AD 60s)",
+  "overviewMapIds": [
+    "hebrews-jerusalem-and-the-temple",
+    "hebrews-wilderness-and-promised-rest",
+    "hebrews-salem-and-the-patriarchs",
+    "hebrews-rome-and-italy"
+  ],
+  "overviewRouteIds": [
+    "hebrews-patriarchs-journey-of-faith",
+    "hebrews-timothy-journey-to-the-readers"
+  ],
+  "mapId": "hebrews-jerusalem-and-the-temple",
+  "featuredSceneId": "hebrews-melchizedek-and-a-better-priesthood",
+  "defaultPalette": "gospels",
+  "glance": {
+    "title": "Hebrews, Jesus the Great High Priest",
+    "tagline": "God has spoken by His Son—so hold firmly to Him and draw near with confidence.",
+    "why": "Hebrews was written to believers worn down by pressure and tempted to drift back, showing that Jesus is greater than angels, Moses, and the old priesthood, and that His once-for-all sacrifice opens the way into God's presence.",
+    "who": [
+      "Jesus, the Great High Priest",
+      "Melchizedek, King of Salem",
+      "Abraham",
+      "Moses",
+      "Timothy"
+    ],
+    "where": [
+      "Jerusalem",
+      "Mount Sinai",
+      "Salem",
+      "Italy"
+    ],
+    "what": "A sermon-like letter exalting Jesus as the Son and eternal high priest of a better covenant, urging believers to hold fast, run with endurance, and not shrink back.",
+    "when": "Probably written in the AD 60s, before the Jerusalem temple was destroyed in AD 70.",
+    "journey": "From the Son superior to angels, through the wilderness warning and the throne of grace, to Melchizedek's priesthood, the new covenant and heavenly sanctuary, the roll call of faith, and life outside the camp.",
+    "keyVerse": {
+      "ref": "Hebrews 12:2",
+      "text": "Let us fix our eyes on Jesus, the author and perfecter of our faith, who for the joy set before Him endured the cross, scorning its shame, and sat down at the right hand of the throne of God."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "Unknown. The letter never names its writer; early Christians suggested Paul, Barnabas, Apollos, and others, and Origen (quoted by Eusebius) concluded, 'who wrote the epistle, in truth God knows.'",
+    "written": "Probably in the AD 60s, before AD 70, since the temple sacrifices are described as ongoing (Hebrews 8:4; 10:11); its closing greeting, 'Those from Italy send you greetings' (13:24), and its early use in Rome by Clement (c. AD 95–96) suggest a link with believers in Italy.",
+    "summary": "Hebrews is a 'word of exhortation' (13:22) written to believers under pressure who were tempted to drift away or shrink back. It opens by declaring that God, who spoke through the prophets, has now spoken by His Son, who is superior to the angels (1:1–2:18). Jesus is greater than Moses, and the readers are warned not to harden their hearts like the wilderness generation but to enter God's rest (3:1–4:13) and to approach the throne of grace with confidence (4:14–16). Jesus is a merciful high priest in the order of Melchizedek (5:1–10), and after a call to press on to maturity and hold to the hope that is an anchor for the soul (5:11–6:20), the letter explains Melchizedek's priesthood and Jesus's permanent priesthood that saves completely (7:1–28). Jesus mediates a new and better covenant (8:1–13), entered the heavenly sanctuary once for all by His own blood (9:1–28), and offered one sacrifice for sins forever (10:1–18), so believers may draw near, hold fast, and encourage one another (10:19–39). Chapter 11 recounts the faith of Abel, Enoch, Noah, Abraham, Sarah, Moses, Rahab, and many others, and chapters 12–13 call readers to run with endurance, fix their eyes on Jesus, come to Mount Zion, and go to Him outside the camp.",
+    "themes": [
+      "The supremacy of the Son, God's final word (1:1–4)",
+      "Jesus superior to angels, Moses, and the Levitical priesthood (1:5–4:13; 7:1–28)",
+      "Jesus the merciful and faithful great high priest (2:17–18; 4:14–16)",
+      "The new covenant and once-for-all sacrifice (8:6–13; 9:11–14; 10:10–14)",
+      "Persevering faith, endurance, and an unshakable kingdom (10:35–39; 11:1–12:29)"
+    ],
+    "keyPeople": [
+      "Jesus, the Great High Priest",
+      "Melchizedek, King of Salem",
+      "Abraham",
+      "Moses",
+      "Timothy"
+    ],
+    "keyPlaces": [
+      "Jerusalem",
+      "Mount Sinai",
+      "Salem",
+      "Italy"
+    ],
+    "when": "c. AD 60–69, before the destruction of the Jerusalem temple in AD 70",
+    "keyVerse": {
+      "ref": "Hebrews 4:14–16",
+      "text": "Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need."
+    }
+  },
+  "scenes": [
+    {
+      "id": "hebrews-god-has-spoken-by-his-son",
+      "title": "God Has Spoken by His Son",
+      "reference": "Hebrews 1:1-14",
+      "canonicalRef": "HEB.1.1-HEB.1.14",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-god-has-spoken-by-his-son.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-jerusalem-and-the-temple",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-so-great-a-salvation",
+      "title": "So Great a Salvation & the Merciful High Priest",
+      "reference": "Hebrews 2:1-18",
+      "canonicalRef": "HEB.2.1-HEB.2.18",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-so-great-a-salvation.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-jerusalem-and-the-temple",
+      "places": [
+        "Galilee",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-jesus-greater-than-moses",
+      "title": "Jesus Greater than Moses: Do Not Harden Your Hearts",
+      "reference": "Hebrews 3:1-19",
+      "canonicalRef": "HEB.3.1-HEB.3.19",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest",
+        "moses-hebrews"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-jesus-greater-than-moses.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-wilderness-and-promised-rest",
+      "places": [
+        "Sinai wilderness",
+        "Kadesh"
+      ]
+    },
+    {
+      "id": "hebrews-a-sabbath-rest-remains",
+      "title": "A Sabbath Rest Remains & the Throne of Grace",
+      "reference": "Hebrews 4:1-16",
+      "canonicalRef": "HEB.4.1-HEB.4.16",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest",
+        "moses-hebrews"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-a-sabbath-rest-remains.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-wilderness-and-promised-rest",
+      "places": [
+        "Jordan River",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-high-priest-called-by-god",
+      "title": "A High Priest Called by God & on to Maturity",
+      "reference": "Hebrews 5:1-14",
+      "canonicalRef": "HEB.5.1-HEB.5.14",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest",
+        "melchizedek-king-of-salem"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-high-priest-called-by-god.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-jerusalem-and-the-temple",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-an-anchor-for-the-soul",
+      "title": "An Anchor for the Soul",
+      "reference": "Hebrews 6:1-20",
+      "canonicalRef": "HEB.6.1-HEB.6.20",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest",
+        "abraham-hebrews",
+        "melchizedek-king-of-salem"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-an-anchor-for-the-soul.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-jerusalem-and-the-temple",
+      "places": [
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-melchizedek-and-a-better-priesthood",
+      "title": "Melchizedek & a Better Priesthood",
+      "reference": "Hebrews 7:1-28",
+      "canonicalRef": "HEB.7.1-HEB.7.28",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "melchizedek-king-of-salem",
+        "abraham-hebrews",
+        "jesus-great-high-priest"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-melchizedek-and-a-better-priesthood.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-salem-and-the-patriarchs",
+      "places": [
+        "Salem",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-mediator-of-a-new-covenant",
+      "title": "Mediator of a New Covenant",
+      "reference": "Hebrews 8:1-13",
+      "canonicalRef": "HEB.8.1-HEB.8.13",
+      "order": 8,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest",
+        "moses-hebrews"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-mediator-of-a-new-covenant.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-wilderness-and-promised-rest",
+      "places": [
+        "Mount Sinai",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-the-heavenly-sanctuary",
+      "title": "The Earthly Sanctuary & the Heavenly One",
+      "reference": "Hebrews 9:1-28",
+      "canonicalRef": "HEB.9.1-HEB.9.28",
+      "order": 9,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest",
+        "moses-hebrews"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-the-heavenly-sanctuary.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-wilderness-and-promised-rest",
+      "places": [
+        "Sinai wilderness",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-one-sacrifice-once-for-all",
+      "title": "One Sacrifice for Sins & Holding Fast Together",
+      "reference": "Hebrews 10:1-39",
+      "canonicalRef": "HEB.10.1-HEB.10.39",
+      "order": 10,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-one-sacrifice-once-for-all.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-rome-and-italy",
+      "places": [
+        "Rome",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "hebrews-by-faith",
+      "title": "By Faith: The Great Roll Call of Faith",
+      "reference": "Hebrews 11:1-40",
+      "canonicalRef": "HEB.11.1-HEB.11.40",
+      "order": 11,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "abraham-hebrews",
+        "moses-hebrews"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-by-faith.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-salem-and-the-patriarchs",
+      "places": [
+        "Ur",
+        "Canaan",
+        "Egypt",
+        "Jericho"
+      ]
+    },
+    {
+      "id": "hebrews-run-with-endurance",
+      "title": "Run with Endurance & the Unshakable Kingdom",
+      "reference": "Hebrews 12:1-29",
+      "canonicalRef": "HEB.12.1-HEB.12.29",
+      "order": 12,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-run-with-endurance.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-jerusalem-and-the-temple",
+      "places": [
+        "Mount Sinai",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "hebrews-outside-the-camp",
+      "title": "Outside the Camp: Final Exhortations & Blessing",
+      "reference": "Hebrews 13:1-25",
+      "canonicalRef": "HEB.13.1-HEB.13.25",
+      "order": 13,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "jesus-great-high-priest",
+        "timothy-hebrews"
+      ],
+      "thumbnail": "/art/hebrews/hebrews-outside-the-camp.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "hebrews-rome-and-italy",
+      "places": [
+        "Jerusalem",
+        "Italy",
+        "Rome"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-hebrews-draw-near",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Hebrews 4:16 invites us to 'approach the throne of grace with confidence' to receive mercy and find grace to help in our time of need. What makes it hard for you to draw near to God when you are struggling?"
+    },
+    {
+      "id": "book-hebrews-faith-of-the-ancients",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Hebrews 11 describes people who obeyed, waited, and suffered by faith, longing for 'a better country, a heavenly one' (11:16). Whose faith in this chapter most encourages you, and why?"
+    },
+    {
+      "id": "book-hebrews-encourage-one-another",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Hebrews 10:24–25 urges us to 'consider how to spur one another on to love and good deeds' and not neglect meeting together. How can you encourage someone in your church or family this week?"
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "son",
+      "label": "The Son and a great salvation",
+      "fromSceneId": "hebrews-god-has-spoken-by-his-son"
+    },
+    {
+      "id": "rest",
+      "label": "Do not harden your hearts",
+      "fromSceneId": "hebrews-jesus-greater-than-moses"
+    },
+    {
+      "id": "priest",
+      "label": "A high priest forever",
+      "fromSceneId": "hebrews-high-priest-called-by-god"
+    },
+    {
+      "id": "covenant",
+      "label": "A new covenant",
+      "fromSceneId": "hebrews-mediator-of-a-new-covenant"
+    },
+    {
+      "id": "sacrifice",
+      "label": "One sacrifice for sins",
+      "fromSceneId": "hebrews-one-sacrifice-once-for-all"
+    },
+    {
+      "id": "faith",
+      "label": "By faith",
+      "fromSceneId": "hebrews-by-faith"
+    },
+    {
+      "id": "endurance",
+      "label": "Run with endurance",
+      "fromSceneId": "hebrews-run-with-endurance"
+    }
+  ]
+}

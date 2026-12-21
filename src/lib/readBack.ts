@@ -1,4 +1,5 @@
 import { displayBookName, getReadingPlan } from "@/lib/readingPlans/catalog";
+import { resolveReturnOrigin } from "@/lib/returnOrigin";
 
 /**
  * Where the second chapter reader (/read/<slug>/<chapter>) was opened from.
@@ -18,7 +19,7 @@ export type ReadOrigin = "album" | "home" | "timeline";
 export interface ReadBackTarget {
   href: string;
   label: string;
-  origin: "plan" | ReadOrigin | "book";
+  origin: "plan" | ReadOrigin | "book" | string;
 }
 
 export const READ_FROM_PARAM = "from";
@@ -65,6 +66,7 @@ export function readBackTarget(
   from: string | string[] | undefined,
   book: { slug: string; name: string },
   hasBookPage = true,
+  via?: string | string[] | undefined,
 ): ReadBackTarget {
   const value = firstValue(from)?.trim();
   // A book without a book page has no /book/<slug> to go back to (it would 404): default to Home.
@@ -74,17 +76,30 @@ export function readBackTarget(
   if (!value) return bookTarget;
   if (value.startsWith("plan:")) {
     const plan = getReadingPlan(value.slice("plan:".length));
-    return plan ? { href: `/plans/${plan.id}`, label: plan.title, origin: "plan" } : bookTarget;
+    if (!plan) return bookTarget;
+    // ?via= keeps the plan page's own origin so Back again retraces the reader's path.
+    const resolved = resolveReturnOrigin(value, via);
+    return { href: resolved?.href ?? `/plans/${plan.id}`, label: plan.title, origin: "plan" };
   }
+  const legacy = (href: string, label: string, origin: ReadOrigin): ReadBackTarget => {
+    const resolved = resolveReturnOrigin(value, via);
+    return { href: resolved?.href ?? href, label, origin };
+  };
   switch (value) {
     case "album":
-      return { href: "/collection", label: "My Album", origin: "album" };
+      return legacy("/collection", "My Album", "album");
     case "home":
-      return { href: "/", label: "Home", origin: "home" };
+      return legacy("/", "Home", "home");
     case "timeline":
-      return { href: "/timeline", label: "Timeline", origin: "timeline" };
-    default:
+      return legacy("/timeline", "Timeline", "timeline");
+    default: {
+      // App-wide origins (book, chapter, scene, person, topic, maps…) from the back-navigation audit.
+      const resolved = resolveReturnOrigin(value, via);
+      if (resolved && resolved.href.split(/[?#]/)[0] !== `/book/${book.slug}` + "") {
+        return { href: resolved.href, label: resolved.label, origin: resolved.origin as ReadBackTarget["origin"] };
+      }
       return bookTarget;
+    }
   }
 }
 

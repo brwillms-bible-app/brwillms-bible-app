@@ -1,0 +1,785 @@
+{
+  "_note": "Verbatim BSB quiz and section checkpoints for 1 Timothy (15 main questions + 3 checkpoints = 30 questions), tagged with canonical Nave's Topical Bible slugs.",
+  "book": "1 Timothy",
+  "slug": "1-timothy",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-1-timothy.json",
+  "questions": [
+    {
+      "id": "1-timothy-q01",
+      "chapter": 1,
+      "question": "To whom does Paul address 1 Timothy?",
+      "options": [
+        "Titus, his true child in our common faith",
+        "Timothy, my true child in the faith",
+        "The church in Corinth"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "To Timothy, my true child in the faith"
+      },
+      "why": "Paul opens the letter: \"To Timothy, my true child in the faith\" (1 Timothy 1:2).",
+      "topics": [
+        "timothy",
+        "peace",
+        "benedictions",
+        "faith"
+      ]
+    },
+    {
+      "id": "1-timothy-q02",
+      "chapter": 1,
+      "question": "Where did Paul urge Timothy to stay on when Paul departed for Macedonia?",
+      "options": [
+        "Ephesus",
+        "Rome",
+        "Philippi"
+      ],
+      "answer": 0,
+      "reference": "1 Timothy 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "As I urged you on my departure to Macedonia, you should stay on at Ephesus"
+      },
+      "why": "Paul urged Timothy to stay on at Ephesus to instruct certain men not to teach false doctrines (1 Timothy 1:3).",
+      "topics": [
+        "doctrines",
+        "ephesus",
+        "timothy",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "1-timothy-q03",
+      "chapter": 1,
+      "question": "According to 1 Timothy 1:5, what is the goal of our instruction?",
+      "options": [
+        "Winning debates about the law",
+        "The love that comes from a pure heart, a clear conscience, and a sincere faith",
+        "Gathering endless genealogies"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "The goal of our instruction is the love that comes from a pure heart, a clear conscience, and a sincere faith."
+      },
+      "why": "Paul says the goal of instruction is love that comes from a pure heart, a clear conscience, and a sincere faith (1 Timothy 1:5).",
+      "topics": [
+        "love",
+        "faith",
+        "conscience",
+        "heart"
+      ]
+    },
+    {
+      "id": "1-timothy-q04",
+      "chapter": 1,
+      "question": "What does the trustworthy saying in 1 Timothy 1:15 declare?",
+      "options": [
+        "Christ Jesus came into the world to save sinners",
+        "Christ Jesus came to judge the nations at once",
+        "Christ Jesus came to reward the righteous only"
+      ],
+      "answer": 0,
+      "reference": "1 Timothy 1:15",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst."
+      },
+      "why": "The trustworthy saying declares that Christ Jesus came into the world to save sinners (1 Timothy 1:15).",
+      "topics": [
+        "jesus-the-christ",
+        "humility",
+        "salvation"
+      ]
+    },
+    {
+      "id": "1-timothy-q05",
+      "chapter": 1,
+      "question": "Which two men does Paul say he handed over to Satan to be taught not to blaspheme?",
+      "options": [
+        "Alexander and Rufus",
+        "Demas and Diotrephes",
+        "Hymenaeus and Alexander"
+      ],
+      "answer": 2,
+      "reference": "1 Timothy 1:20",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "Among them are Hymenaeus and Alexander, whom I have handed over to Satan to be taught not to blaspheme."
+      },
+      "why": "Paul names Hymenaeus and Alexander among those who shipwrecked their faith (1 Timothy 1:19-20).",
+      "topics": [
+        "satan",
+        "alexander",
+        "hymenaeus",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "1-timothy-q06",
+      "chapter": 2,
+      "question": "For whom does Paul urge that prayers and thanksgiving be offered?",
+      "options": [
+        "Only for the apostles",
+        "Everyone, including kings and all those in authority",
+        "Only for believers in Ephesus"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 2:1–2",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 1,
+        "verseEnd": 2,
+        "quote": "First of all, then, I urge that petitions, prayers, intercessions, and thanksgiving be offered for everyone— for kings and all those in authority"
+      },
+      "why": "Paul urges prayers for everyone, for kings and all those in authority (1 Timothy 2:1-2).",
+      "topics": [
+        "intercession",
+        "king",
+        "rulers",
+        "thankfulness"
+      ]
+    },
+    {
+      "id": "1-timothy-q07",
+      "chapter": 2,
+      "question": "According to 1 Timothy 2:5, how many mediators are there between God and men?",
+      "options": [
+        "One, the man Christ Jesus",
+        "Twelve, the apostles",
+        "Many, the priests of the temple"
+      ],
+      "answer": 0,
+      "reference": "1 Timothy 2:5",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "For there is one God, and there is one mediator between God and men, the man Christ Jesus,"
+      },
+      "why": "There is one God and one mediator between God and men, the man Christ Jesus (1 Timothy 2:5).",
+      "topics": [
+        "god",
+        "jesus-the-christ",
+        "atonement",
+        "salvation"
+      ]
+    },
+    {
+      "id": "1-timothy-q08",
+      "chapter": 3,
+      "question": "What does 1 Timothy 3:1 call the task of anyone who aspires to be an overseer?",
+      "options": [
+        "A burden to avoid",
+        "A noble task",
+        "A temporary duty"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is a trustworthy saying: If anyone aspires to be an overseer, he desires a noble task."
+      },
+      "why": "Aspiring to be an overseer means desiring a noble task (1 Timothy 3:1).",
+      "topics": [
+        "minister-christian",
+        "ambition",
+        "church"
+      ]
+    },
+    {
+      "id": "1-timothy-q09",
+      "chapter": 3,
+      "question": "What does Paul call God’s household, the church of the living God?",
+      "options": [
+        "The pillar and foundation of the truth",
+        "The gate of the nations",
+        "The school of the philosophers"
+      ],
+      "answer": 0,
+      "reference": "1 Timothy 3:15",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "in case I am delayed, so that you will know how each one must conduct himself in God’s household, which is the church of the living God, the pillar and foundation of the truth."
+      },
+      "why": "God’s household is the church of the living God, the pillar and foundation of the truth (1 Timothy 3:15).",
+      "topics": [
+        "church",
+        "house",
+        "truth",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "1-timothy-q10",
+      "chapter": 4,
+      "question": "According to 1 Timothy 4:8, what is valuable in every way, holding promise for the present life and the one to come?",
+      "options": [
+        "Physical exercise",
+        "Godliness",
+        "Wealth"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 4:8",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "For physical exercise is of limited value, but godliness is valuable in every way, holding promise for the present life and for the one to come."
+      },
+      "why": "Physical exercise is of limited value, but godliness is valuable in every way (1 Timothy 4:8).",
+      "topics": [
+        "life",
+        "holiness",
+        "immortality",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "1-timothy-q11",
+      "chapter": 4,
+      "question": "What does Paul tell Timothy to do about his youth?",
+      "options": [
+        "Hide it from the church",
+        "Let no one despise it, but set an example for the believers",
+        "Wait until he is older to teach"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 4:12",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Let no one despise your youth, but set an example for the believers in speech, in conduct, in love, in faith, in purity."
+      },
+      "why": "Timothy is told to let no one despise his youth but to set an example for the believers (1 Timothy 4:12).",
+      "topics": [
+        "love",
+        "minister-christian",
+        "example",
+        "holiness"
+      ]
+    },
+    {
+      "id": "1-timothy-q12",
+      "chapter": 4,
+      "question": "Until Paul comes, to what should Timothy devote himself?",
+      "options": [
+        "The public reading of Scripture, to exhortation, and to teaching",
+        "Collecting taxes for the church",
+        "Building a new synagogue"
+      ],
+      "answer": 0,
+      "reference": "1 Timothy 4:13",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "Until I come, devote yourself to the public reading of Scripture, to exhortation, and to teaching."
+      },
+      "why": "Timothy is to devote himself to the public reading of Scripture, exhortation, and teaching (1 Timothy 4:13).",
+      "topics": [
+        "minister-christian",
+        "worship",
+        "commandments",
+        "meditation"
+      ]
+    },
+    {
+      "id": "1-timothy-q13",
+      "chapter": 5,
+      "question": "Who does Paul say are worthy of double honor?",
+      "options": [
+        "Wealthy patrons",
+        "Elders who lead effectively",
+        "Traveling merchants"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 5:17",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "Elders who lead effectively are worthy of double honor, especially those who work hard at preaching and teaching."
+      },
+      "why": "Elders who lead effectively are worthy of double honor (1 Timothy 5:17).",
+      "topics": [
+        "minister-christian",
+        "elder",
+        "church",
+        "commandments"
+      ]
+    },
+    {
+      "id": "1-timothy-q14",
+      "chapter": 6,
+      "question": "According to 1 Timothy 6:6, what is great gain?",
+      "options": [
+        "Godliness with contentment",
+        "Godliness as a means of gain",
+        "Storing up gold"
+      ],
+      "answer": 0,
+      "reference": "1 Timothy 6:6",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "Of course, godliness with contentment is great gain."
+      },
+      "why": "Godliness with contentment is great gain (1 Timothy 6:6).",
+      "topics": [
+        "contentment",
+        "holiness",
+        "covetousness",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "1-timothy-q15",
+      "chapter": 6,
+      "question": "What does Paul call the root of all kinds of evil?",
+      "options": [
+        "Poverty",
+        "The love of money",
+        "Hard work"
+      ],
+      "answer": 1,
+      "reference": "1 Timothy 6:10",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "For the love of money is the root of all kinds of evil."
+      },
+      "why": "The love of money is the root of all kinds of evil (1 Timothy 6:10).",
+      "topics": [
+        "love",
+        "money",
+        "minister-christian",
+        "temptation"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "1-timothy-cp1",
+      "title": "Guarding the Gospel & Prayer (1-2)",
+      "chapterStart": 1,
+      "chapterEnd": 2,
+      "lastSceneId": "1-timothy-prayer-for-all-and-one-mediator",
+      "questions": [
+        {
+          "id": "1-timothy-cp1-01",
+          "chapter": 1,
+          "question": "By what authority does Paul call himself an apostle of Christ Jesus?",
+          "options": [
+            "By the command of God our Savior and of Christ Jesus our hope",
+            "By a vote of the Ephesian elders",
+            "By appointment of the Roman governor"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Paul, an apostle of Christ Jesus by the command of God our Savior and of Christ Jesus our hope,"
+          },
+          "why": "Paul is an apostle by the command of God our Savior and of Christ Jesus our hope (1 Timothy 1:1).",
+          "topics": [
+            "hope",
+            "call",
+            "paul",
+            "timothy"
+          ]
+        },
+        {
+          "id": "1-timothy-cp1-02",
+          "chapter": 1,
+          "question": "What did Paul formerly describe himself as?",
+          "options": [
+            "A priest of the temple",
+            "A blasphemer, a persecutor, and a violent man",
+            "A teacher in Athens"
+          ],
+          "answer": 1,
+          "reference": "1 Timothy 1:13",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "I was formerly a blasphemer, a persecutor, and a violent man; yet because I had acted in ignorance and unbelief, I was shown mercy."
+          },
+          "why": "Paul was formerly a blasphemer, a persecutor, and a violent man, yet he was shown mercy (1 Timothy 1:13).",
+          "topics": [
+            "unbelief",
+            "ignorance",
+            "paul",
+            "salvation"
+          ]
+        },
+        {
+          "id": "1-timothy-cp1-03",
+          "chapter": 1,
+          "question": "What does Paul charge Timothy to fight?",
+          "options": [
+            "The good fight",
+            "A battle against Rome",
+            "A contest of genealogies"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 1:18",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Timothy, my child, I entrust you with this command in keeping with the previous prophecies about you, so that by them you may fight the good fight,"
+          },
+          "why": "Paul charges Timothy to fight the good fight (1 Timothy 1:18).",
+          "topics": [
+            "war",
+            "timothy",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "1-timothy-cp1-04",
+          "chapter": 2,
+          "question": "What does God our Savior want for everyone?",
+          "options": [
+            "To be saved and to come to the knowledge of the truth",
+            "To become citizens of Rome",
+            "To master endless genealogies"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 2:4",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "who wants everyone to be saved and to come to the knowledge of the truth."
+          },
+          "why": "God wants everyone to be saved and to come to the knowledge of the truth (1 Timothy 2:4).",
+          "topics": [
+            "god",
+            "salvation",
+            "wisdom",
+            "gospel"
+          ]
+        },
+        {
+          "id": "1-timothy-cp1-05",
+          "chapter": 2,
+          "question": "What did Christ Jesus give as a ransom for all?",
+          "options": [
+            "A great sum of silver",
+            "Himself",
+            "The temple treasury"
+          ],
+          "answer": 1,
+          "reference": "1 Timothy 2:6",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "who gave Himself as a ransom for all—the testimony that was given at just the right time."
+          },
+          "why": "Christ Jesus gave Himself as a ransom for all (1 Timothy 2:6).",
+          "topics": [
+            "atonement",
+            "ransom",
+            "jesus-the-christ",
+            "redemption"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-cp2",
+      "title": "Leaders & Training for Godliness (3-4)",
+      "chapterStart": 3,
+      "chapterEnd": 4,
+      "lastSceneId": "1-timothy-train-yourself-for-godliness",
+      "questions": [
+        {
+          "id": "1-timothy-cp2-01",
+          "chapter": 3,
+          "question": "What must an overseer not be, so that he does not become conceited?",
+          "options": [
+            "A recent convert",
+            "A married man",
+            "A teacher"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 3:6",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "He must not be a recent convert, or he may become conceited and fall under the same condemnation as the devil."
+          },
+          "why": "An overseer must not be a recent convert (1 Timothy 3:6).",
+          "topics": [
+            "minister-christian",
+            "church",
+            "commandments",
+            "pride"
+          ]
+        },
+        {
+          "id": "1-timothy-cp2-02",
+          "chapter": 3,
+          "question": "What must deacons do before they serve?",
+          "options": [
+            "Pay a fee",
+            "First be tested",
+            "Travel to Jerusalem"
+          ],
+          "answer": 1,
+          "reference": "1 Timothy 3:10",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "Additionally, they must first be tested. Then, if they are above reproach, let them serve as deacons."
+          },
+          "why": "Deacons must first be tested (1 Timothy 3:10).",
+          "topics": [
+            "deacon",
+            "minister-christian",
+            "church",
+            "commandments"
+          ]
+        },
+        {
+          "id": "1-timothy-cp2-03",
+          "chapter": 3,
+          "question": "In the hymn of 1 Timothy 3:16, how did He appear?",
+          "options": [
+            "In the flesh",
+            "In a dream only",
+            "As an angel"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 3:16",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "By common confession, the mystery of godliness is great: He appeared in the flesh,"
+          },
+          "why": "He appeared in the flesh (1 Timothy 3:16).",
+          "topics": [
+            "jesus-the-christ",
+            "salvation",
+            "angel-a-spirit",
+            "gentiles"
+          ]
+        },
+        {
+          "id": "1-timothy-cp2-04",
+          "chapter": 4,
+          "question": "How are foods God created to be received?",
+          "options": [
+            "With thanksgiving",
+            "Never at all",
+            "Only on feast days"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 4:4",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "For every creation of God is good, and nothing that is received with thanksgiving should be rejected,"
+          },
+          "why": "Every creation of God is good and received with thanksgiving (1 Timothy 4:4).",
+          "topics": [
+            "food",
+            "thankfulness",
+            "gifts-from-god",
+            "prayer"
+          ]
+        },
+        {
+          "id": "1-timothy-cp2-05",
+          "chapter": 4,
+          "question": "What does Paul tell Timothy not to neglect?",
+          "options": [
+            "The gift that is in you",
+            "His trade as a tentmaker",
+            "The temple tax"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 4:14",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Do not neglect the gift that is in you, which was given you through the prophecy spoken over you at the laying on of the hands of the elders."
+          },
+          "why": "Timothy must not neglect the gift given through prophecy at the laying on of the elders’ hands (1 Timothy 4:14).",
+          "topics": [
+            "minister-christian",
+            "elder",
+            "hand",
+            "timothy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-cp3",
+      "title": "Widows, Elders & Contentment (5-6)",
+      "chapterStart": 5,
+      "chapterEnd": 6,
+      "lastSceneId": "1-timothy-godliness-with-contentment",
+      "questions": [
+        {
+          "id": "1-timothy-cp3-01",
+          "chapter": 5,
+          "question": "How should Timothy appeal to an older man?",
+          "options": [
+            "As to a father",
+            "As to a servant",
+            "As to a stranger"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 5:1",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Do not rebuke an older man, but appeal to him as to a father. Treat younger men as brothers,"
+          },
+          "why": "Timothy should appeal to an older man as to a father (1 Timothy 5:1).",
+          "topics": [
+            "church",
+            "minister-christian",
+            "commandments",
+            "continence"
+          ]
+        },
+        {
+          "id": "1-timothy-cp3-02",
+          "chapter": 5,
+          "question": "On what testimony may an accusation against an elder be entertained?",
+          "options": [
+            "A single rumor",
+            "Two or three witnesses",
+            "A letter from Rome"
+          ],
+          "answer": 1,
+          "reference": "1 Timothy 5:19",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "Do not entertain an accusation against an elder, except on the testimony of two or three witnesses."
+          },
+          "why": "An accusation against an elder requires two or three witnesses (1 Timothy 5:19).",
+          "topics": [
+            "elder",
+            "witness",
+            "minister-christian",
+            "church"
+          ]
+        },
+        {
+          "id": "1-timothy-cp3-03",
+          "chapter": 6,
+          "question": "What does Paul say we brought into the world, and can carry out?",
+          "options": [
+            "Nothing",
+            "Great riches",
+            "Our reputation"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 6:7",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "For we brought nothing into the world, so we cannot carry anything out of it."
+          },
+          "why": "We brought nothing into the world, so we cannot carry anything out (1 Timothy 6:7).",
+          "topics": [
+            "contentment",
+            "covetousness",
+            "death",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "1-timothy-cp3-04",
+          "chapter": 6,
+          "question": "Before whom did Christ Jesus make the good confession in His testimony?",
+          "options": [
+            "Pontius Pilate",
+            "King Herod",
+            "Caesar Augustus"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 6:13",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "I charge you in the presence of God, who gives life to all things, and of Christ Jesus, who made the good confession in His testimony before Pontius Pilate:"
+          },
+          "why": "Christ Jesus made the good confession before Pontius Pilate (1 Timothy 6:13).",
+          "topics": [
+            "minister-christian",
+            "life",
+            "testimony",
+            "pilate-pontius"
+          ]
+        },
+        {
+          "id": "1-timothy-cp3-05",
+          "chapter": 6,
+          "question": "What does Paul tell Timothy to guard?",
+          "options": [
+            "What has been entrusted to you",
+            "The city treasury",
+            "The genealogies"
+          ],
+          "answer": 0,
+          "reference": "1 Timothy 6:20",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "O Timothy, guard what has been entrusted to you."
+          },
+          "why": "Paul tells Timothy to guard what has been entrusted to him (1 Timothy 6:20).",
+          "topics": [
+            "minister-christian",
+            "wisdom",
+            "agency",
+            "backsliders"
+          ]
+        }
+      ]
+    }
+  ]
+}

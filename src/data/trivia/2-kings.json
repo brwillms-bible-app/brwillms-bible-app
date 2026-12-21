@@ -1,0 +1,1026 @@
+{
+  "_note": "2 Kings BSB quiz (15 questions, balanced 5/5/5 answers) + 4 section checkpoints (6 questions each). Every proof quote verified verbatim against src/data/bsb-2-kings.json.",
+  "slug": "2-kings",
+  "book": "2 Kings",
+  "translation": "BSB",
+  "bsbSource": "https://bereanbible.com/bsb.txt",
+  "questions": [
+    {
+      "id": "2-kings-01",
+      "chapter": 2,
+      "question": "What did Elisha ask Elijah for right before Elijah was taken up to heaven?",
+      "options": [
+        "A double portion of his spirit",
+        "Elijah's bronze staff",
+        "A new house in Bethel"
+      ],
+      "answer": 0,
+      "reference": "2 Kings 2:9",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Please, let me inherit a double portion of your spirit"
+      },
+      "why": "Elisha asked for the firstborn's double share of Elijah's prophetic spirit to carry on his ministry.",
+      "topics": [
+        "prophets",
+        "elisha",
+        "prophecy",
+        "ascension"
+      ]
+    },
+    {
+      "id": "2-kings-02",
+      "chapter": 2,
+      "question": "How was Elijah taken up into heaven after crossing the Jordan?",
+      "options": [
+        "In a boat of cedar",
+        "In a whirlwind",
+        "On the wings of eagles"
+      ],
+      "answer": 1,
+      "reference": "2 Kings 2:11",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "Elijah went up into heaven in a whirlwind."
+      },
+      "why": "A chariot of fire with horses of fire separated Elijah and Elisha, and Elijah went up in a whirlwind.",
+      "topics": [
+        "elijah",
+        "elisha",
+        "fire",
+        "heaven"
+      ]
+    },
+    {
+      "id": "2-kings-03",
+      "chapter": 4,
+      "question": "When did the miraculous olive oil stop flowing for the prophet's widow?",
+      "options": [
+        "At sunset that evening",
+        "When Elisha left the house",
+        "When there were no more jars"
+      ],
+      "answer": 2,
+      "reference": "2 Kings 4:6",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "There are no more jars.” Then the oil stopped flowing."
+      },
+      "why": "God kept multiplying the oil until every single borrowed jar in the house was filled.",
+      "topics": [
+        "widow",
+        "poor",
+        "oil",
+        "miracles"
+      ]
+    },
+    {
+      "id": "2-kings-04",
+      "chapter": 5,
+      "question": "What did Elisha's messenger tell Naaman to do to be healed of leprosy?",
+      "options": [
+        "Wash himself seven times in the Jordan",
+        "Offer seven bulls in Samaria",
+        "Bathe in the rivers of Damascus"
+      ],
+      "answer": 0,
+      "reference": "2 Kings 5:10",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Go and wash yourself seven times in the Jordan, and your flesh will be restored, and you will be clean."
+      },
+      "why": "Elisha sent simple instructions that tested Naaman's humility and trust in God's word.",
+      "topics": [
+        "miracles",
+        "elisha",
+        "jordan",
+        "leprosy"
+      ]
+    },
+    {
+      "id": "2-kings-05",
+      "chapter": 6,
+      "question": "When the LORD opened Elisha's servant's eyes at Dothan, what filled the hills around Elisha?",
+      "options": [
+        "Israelite archers from Samaria",
+        "Horses and chariots of fire",
+        "A wall of thick desert mist"
+      ],
+      "answer": 1,
+      "reference": "2 Kings 6:17",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "he saw that the hills were full of horses and chariots of fire all around Elisha."
+      },
+      "why": "God revealed His unseen heavenly army protecting Elisha from Aram's surrounding troops.",
+      "topics": [
+        "angel-a-spirit",
+        "chariot",
+        "elisha",
+        "dothan"
+      ]
+    },
+    {
+      "id": "2-kings-06",
+      "chapter": 7,
+      "question": "Who first discovered the abandoned Aramean camp outside starving Samaria and realized it was a day of good news?",
+      "options": [
+        "The royal chariot officers",
+        "Two spies from Jericho",
+        "Four leprous men at the city gate"
+      ],
+      "answer": 2,
+      "reference": "2 Kings 7:9",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "Today is a day of good news. If we are silent and wait until morning light, our sin will overtake us."
+      },
+      "why": "Four outcast lepers found the empty camp and refused to keep the good news of deliverance to themselves.",
+      "topics": [
+        "samaria",
+        "prophecy",
+        "armies",
+        "conscience"
+      ]
+    },
+    {
+      "id": "2-kings-07",
+      "chapter": 9,
+      "question": "Who was secretly anointed king over Israel by a young prophet sent by Elisha?",
+      "options": [
+        "Jehu",
+        "Hazael",
+        "Naaman"
+      ],
+      "answer": 0,
+      "reference": "2 Kings 9:6",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "So Jehu got up and went into the house, where the young prophet poured the oil on his head"
+      },
+      "why": "God commissioned Jehu to bring judgment on the house of Ahab and end official Baal worship.",
+      "topics": [
+        "jehu",
+        "agency",
+        "anointing",
+        "call"
+      ]
+    },
+    {
+      "id": "2-kings-08",
+      "chapter": 11,
+      "question": "Who hid young Prince Joash in the Temple for six years and then brought him out to crown him king?",
+      "options": [
+        "Hilkiah the priest",
+        "Jehoiada the priest",
+        "Shaphan the scribe"
+      ],
+      "answer": 1,
+      "reference": "2 Kings 11:12",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Then Jehoiada brought out the king’s son, put the crown on him, presented him with the Testimony, and proclaimed him king."
+      },
+      "why": "High Priest Jehoiada risked his life to preserve David's royal line from Queen Athaliah.",
+      "topics": [
+        "king",
+        "athaliah",
+        "crown",
+        "joash"
+      ]
+    },
+    {
+      "id": "2-kings-09",
+      "chapter": 13,
+      "question": "What did the dying prophet Elisha tell King Jehoash of Israel to shoot out the east window?",
+      "options": [
+        "A burning torch",
+        "A stone from a sling",
+        "The LORD's arrow of victory over Aram"
+      ],
+      "answer": 2,
+      "reference": "2 Kings 13:17",
+      "proof": {
+        "chapter": 13,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "This is the LORD’s arrow of victory, the arrow of victory over Aram"
+      },
+      "why": "Elisha used the arrow shot eastward toward Aram as a living promise of deliverance.",
+      "topics": [
+        "elisha",
+        "arrow",
+        "jehoash",
+        "prophecy"
+      ]
+    },
+    {
+      "id": "2-kings-10",
+      "chapter": 17,
+      "question": "Which empire captured Samaria in the ninth year of Hoshea and carried northern Israel into exile?",
+      "options": [
+        "Assyria",
+        "Egypt",
+        "Moab"
+      ],
+      "answer": 0,
+      "reference": "2 Kings 17:6",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "In the ninth year of Hoshea, the king of Assyria captured Samaria and carried away the Israelites to Assyria"
+      },
+      "why": "After centuries of ignored prophetic warnings, Assyria ended the northern kingdom of Israel.",
+      "topics": [
+        "assyria",
+        "hoshea",
+        "samaria",
+        "israel"
+      ]
+    },
+    {
+      "id": "2-kings-11",
+      "chapter": 18,
+      "question": "Which king of Judah is praised with the words, 'No king of Judah was like him, either before him or after him,' for trusting the LORD?",
+      "options": [
+        "Ahaz",
+        "Hezekiah",
+        "Manasseh"
+      ],
+      "answer": 1,
+      "reference": "2 Kings 18:5",
+      "proof": {
+        "chapter": 18,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "Hezekiah trusted in the LORD, the God of Israel. No king of Judah was like him, either before him or after him."
+      },
+      "why": "Hezekiah tore down idols and clung to the LORD even when Assyria threatened Jerusalem.",
+      "topics": [
+        "faith",
+        "hezekiah",
+        "israel-prophecies-concerning",
+        "iconoclasm"
+      ]
+    },
+    {
+      "id": "2-kings-12",
+      "chapter": 19,
+      "question": "How many soldiers in the Assyrian camp did the angel of the LORD strike down the night after Hezekiah prayed?",
+      "options": [
+        "10,000",
+        "50,000",
+        "185,000"
+      ],
+      "answer": 2,
+      "reference": "2 Kings 19:35",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 35,
+        "verseEnd": 35,
+        "quote": "And that very night the angel of the LORD went out and struck down 185,000 men in the camp of the Assyrians."
+      },
+      "why": "God miraculously delivered Jerusalem overnight without a single Judean arrow fired.",
+      "topics": [
+        "jerusalem",
+        "assyria",
+        "angel-a-spirit",
+        "angel-holy-trinity"
+      ]
+    },
+    {
+      "id": "2-kings-13",
+      "chapter": 20,
+      "question": "What miraculous sign did God give Hezekiah on the stairway of Ahaz to confirm his healing?",
+      "options": [
+        "The shadow moved back ten steps",
+        "Rain fell on dry fleece",
+        "Fire consumed the altar"
+      ],
+      "answer": 0,
+      "reference": "2 Kings 20:11",
+      "proof": {
+        "chapter": 20,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "He brought the shadow back the ten steps it had descended on the stairway of Ahaz."
+      },
+      "why": "When Isaiah called out to the LORD, the shadow retreated ten steps as a sign of God's promise.",
+      "topics": [
+        "isaiah",
+        "miracles",
+        "prayer",
+        "ahaz"
+      ]
+    },
+    {
+      "id": "2-kings-14",
+      "chapter": 22,
+      "question": "What did Hilkiah the high priest discover in the house of the LORD during King Josiah's Temple repairs?",
+      "options": [
+        "Solomon's lost crown",
+        "The Book of the Law",
+        "Elijah's cloak"
+      ],
+      "answer": 1,
+      "reference": "2 Kings 22:8",
+      "proof": {
+        "chapter": 22,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "I have found the Book of the Law in the house of the LORD!"
+      },
+      "why": "Rediscovering God's forgotten Word sparked Josiah's tearful repentance and nationwide reform.",
+      "topics": [
+        "law",
+        "hilkiah",
+        "josiah",
+        "scribe-s"
+      ]
+    },
+    {
+      "id": "2-kings-15",
+      "chapter": 25,
+      "question": "With what quiet sign of hope does the book of 2 Kings end thirty-seven years into the Babylonian exile?",
+      "options": [
+        "Solomon's Temple is rebuilt",
+        "Nebuchadnezzar returns the ark",
+        "Exiled King Jehoiachin is released from prison in Babylon"
+      ],
+      "answer": 2,
+      "reference": "2 Kings 25:27",
+      "proof": {
+        "chapter": 25,
+        "verseStart": 27,
+        "verseEnd": 27,
+        "quote": "in the year Evil-merodach became king of Babylon, he released King Jehoiachin of Judah from prison."
+      },
+      "why": "Freeing David's exiled heir and seating him at the king's table kept God's promise to David alive.",
+      "topics": [
+        "jehoiachin",
+        "evil-merodach",
+        "babylon",
+        "captive"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "2-kings-cp-1",
+      "title": "Elijah & Elisha",
+      "subtitle": "Chapters 1–6",
+      "lastSceneId": "2-kings-chariots-of-fire-at-dothan",
+      "questions": [
+        {
+          "id": "2-kings-cp1-1",
+          "chapter": 1,
+          "question": "Which foreign god of Ekron did injured King Ahaziah send messengers to inquire of?",
+          "options": [
+            "Baal-zebub",
+            "Chemosh",
+            "Dagon"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 1:2",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Go inquire of Baal-zebub, the god of Ekron, whether I will recover from this injury."
+          },
+          "why": "Ahaziah bypassed the God of Israel to consult a Philistine deity.",
+          "topics": [
+            "ekron",
+            "baal-zebub",
+            "ahaziah",
+            "afflictions-and-adversities"
+          ]
+        },
+        {
+          "id": "2-kings-cp1-2",
+          "chapter": 2,
+          "question": "What did Elisha strike the Jordan River with to part the waters after Elijah ascended?",
+          "options": [
+            "A bronze rod",
+            "The cloak of Elijah that had fallen from him",
+            "A cedar branch"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 2:14",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Then he took the cloak of Elijah that had fallen from him and struck the waters."
+          },
+          "why": "Parting the Jordan proved to the watching prophets that Elijah's spirit rested on Elisha.",
+          "topics": [
+            "prophets",
+            "elisha",
+            "jordan",
+            "water"
+          ]
+        },
+        {
+          "id": "2-kings-cp1-3",
+          "chapter": 2,
+          "question": "What did Elisha throw into Jericho's bad spring to heal its water?",
+          "options": [
+            "Olive oil",
+            "Unleavened flour",
+            "Salt"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 2:21",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "Elisha went out to the spring, cast the salt into it, and said"
+          },
+          "why": "God healed Jericho's barren water supply through Elisha's simple symbolic act.",
+          "topics": [
+            "miracles",
+            "elisha",
+            "jericho",
+            "salt"
+          ]
+        },
+        {
+          "id": "2-kings-cp1-4",
+          "chapter": 4,
+          "question": "What did the wealthy woman of Shunem ask her husband to build for Elisha?",
+          "options": [
+            "A small room upstairs",
+            "A stone altar by the gate",
+            "A courtyard well"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 4:10",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "Please let us make a small room upstairs and put in it a bed, a table, a chair, and a lamp for him."
+          },
+          "why": "Her generous hospitality prepared a quiet refuge whenever Elisha passed through Shunem.",
+          "topics": [
+            "table",
+            "shunem",
+            "house",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "2-kings-cp1-5",
+          "chapter": 5,
+          "question": "After Naaman dipped seven times in the Jordan, what did his restored skin become like?",
+          "options": [
+            "Bronze polished in fire",
+            "That of a little child",
+            "White as mountain snow"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 5:14",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "his flesh was restored and became like that of a little child, and he was clean."
+          },
+          "why": "God healed Naaman completely once he humbled himself to obey Elisha's word.",
+          "topics": [
+            "miracles",
+            "elisha",
+            "jordan",
+            "naaman"
+          ]
+        },
+        {
+          "id": "2-kings-cp1-6",
+          "chapter": 6,
+          "question": "How did Elisha recover the borrowed iron axhead that fell into the Jordan?",
+          "options": [
+            "He dove to the riverbed",
+            "He prayed for the river to dry up",
+            "He cut a stick, threw it there, and made the iron float"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 6:6",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "the man of God cut a stick, threw it there, and made the iron float."
+          },
+          "why": "God cared even about a poor prophetic student's borrowed tool.",
+          "topics": [
+            "elisha",
+            "iron",
+            "miracles",
+            "ax"
+          ]
+        }
+      ],
+      "chapterStart": 1,
+      "chapterEnd": 6
+    },
+    {
+      "id": "2-kings-cp-2",
+      "title": "Jehu, Joash & Elisha's Final Years",
+      "subtitle": "Chapters 7–13",
+      "lastSceneId": "2-kings-elishas-final-prophecy",
+      "questions": [
+        {
+          "id": "2-kings-cp2-1",
+          "chapter": 7,
+          "question": "Why did the Aramean army panic and flee their camp outside Samaria overnight?",
+          "options": [
+            "The Lord caused them to hear the sound of chariots, horses, and a great army",
+            "A hailstorm destroyed their tents",
+            "Israelite spies burned their supplies"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 7:6",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "For the Lord had caused the Arameans to hear the sound of chariots, horses, and a great army"
+          },
+          "why": "God scattered the besieging army without Israel lifting a single sword.",
+          "topics": [
+            "panic",
+            "israel",
+            "samaria",
+            "miracles"
+          ]
+        },
+        {
+          "id": "2-kings-cp2-2",
+          "chapter": 8,
+          "question": "Why did Elisha weep while staring at Hazael in Damascus?",
+          "options": [
+            "Because he missed Elijah",
+            "Because he knew the evil Hazael would do to the Israelites",
+            "Because Ben-hadad refused his gifts"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 8:12",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Because I know the evil you will do to the Israelites"
+          },
+          "why": "Elisha grieved deeply over the coming suffering Hazael's cruelty would inflict on Israel.",
+          "topics": [
+            "elisha",
+            "hazael",
+            "captive",
+            "ben-hadad"
+          ]
+        },
+        {
+          "id": "2-kings-cp2-3",
+          "chapter": 9,
+          "question": "How did the watchman in Jezreel recognize Jehu from a distance?",
+          "options": [
+            "By his white warhorse",
+            "By his golden banner",
+            "Because he was driving like a madman"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 9:20",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "the charioteer is driving like Jehu son of Nimshi—he is driving like a madman!"
+          },
+          "why": "Jehu's furious chariot driving gave away his identity before he even reached the gate.",
+          "topics": [
+            "jehu",
+            "jezreel",
+            "driving",
+            "nimshi"
+          ]
+        },
+        {
+          "id": "2-kings-cp2-4",
+          "chapter": 11,
+          "question": "Who secretly rescued infant Joash from Queen Athaliah's massacre and hid him in the Temple?",
+          "options": [
+            "Jehosheba daughter of King Joram",
+            "The Shunammite woman",
+            "Huldah the prophetess"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 11:2",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "But Jehosheba daughter of King Joram, the sister of Ahaziah, took Joash son of Ahaziah and stole him away"
+          },
+          "why": "Jehosheba's courageous act saved the sole surviving heir of David's royal line.",
+          "topics": [
+            "athaliah",
+            "joash",
+            "temple",
+            "jehosheba"
+          ]
+        },
+        {
+          "id": "2-kings-cp2-5",
+          "chapter": 12,
+          "question": "What did Jehoiada the priest set beside the altar to collect money for Temple repairs?",
+          "options": [
+            "A bronze cauldron",
+            "A chest with a hole bored in its lid",
+            "Seven stone jars"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 12:9",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Then Jehoiada the priest took a chest, bored a hole in its lid, and set it beside the altar"
+          },
+          "why": "The sealed chest ensured transparent, trustworthy funding for rebuilding the Temple.",
+          "topics": [
+            "jehoiada",
+            "money",
+            "temple",
+            "chest"
+          ]
+        },
+        {
+          "id": "2-kings-cp2-6",
+          "chapter": 13,
+          "question": "How many times did King Jehoash strike the ground with arrows when Elisha tested him?",
+          "options": [
+            "Seven times",
+            "Five times",
+            "Three times"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 13:18",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "So he struck the ground three times and stopped."
+          },
+          "why": "Because Jehoash stopped after three half-hearted strikes, Israel won only three victories instead of total deliverance.",
+          "topics": [
+            "elisha",
+            "arrow",
+            "jehoash",
+            "prophecy"
+          ]
+        }
+      ],
+      "chapterStart": 7,
+      "chapterEnd": 13
+    },
+    {
+      "id": "2-kings-cp-3",
+      "title": "Israel's Fall & Hezekiah's Stand",
+      "subtitle": "Chapters 14–20",
+      "lastSceneId": "2-kings-hezekiahs-illness-and-babylon",
+      "questions": [
+        {
+          "id": "2-kings-cp3-1",
+          "chapter": 14,
+          "question": "Which prophet's word was fulfilled when Jeroboam II restored Israel's northern border?",
+          "options": [
+            "Jonah son of Amittai",
+            "Amos of Tekoa",
+            "Nathan the prophet"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 14:25",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "according to the word that the LORD, the God of Israel, had spoken through His servant Jonah son of Amittai"
+          },
+          "why": "God showed compassion on Israel's bitter affliction just as He had promised through Jonah.",
+          "topics": [
+            "jeroboam",
+            "jonah",
+            "amittai",
+            "prophecy"
+          ]
+        },
+        {
+          "id": "2-kings-cp3-2",
+          "chapter": 16,
+          "question": "Where did King Ahaz see the pagan altar whose design he copied for the Jerusalem Temple?",
+          "options": [
+            "Nineveh",
+            "Damascus",
+            "Tyre"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 16:10",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "On seeing the altar in Damascus, King Ahaz sent Uriah the priest a model of the altar and complete plans for its construction."
+          },
+          "why": "Ahaz's political submission to Assyria led him to reshape Judah's worship after foreign patterns.",
+          "topics": [
+            "ahaz",
+            "altar",
+            "temple",
+            "uriah"
+          ]
+        },
+        {
+          "id": "2-kings-cp3-3",
+          "chapter": 17,
+          "question": "How had the LORD repeatedly warned Israel and Judah before Samaria fell?",
+          "options": [
+            "By sending plagues every spring",
+            "By darkening the sun over Samaria",
+            "Through all His prophets and seers"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 17:13",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "Yet through all His prophets and seers, the LORD warned Israel and Judah"
+          },
+          "why": "Exile came only after generations of patient warnings went unheeded.",
+          "topics": [
+            "prophets",
+            "israel",
+            "assyria",
+            "babylon"
+          ]
+        },
+        {
+          "id": "2-kings-cp3-4",
+          "chapter": 18,
+          "question": "What bronze object from Moses' day did Hezekiah demolish because the people were burning incense to it?",
+          "options": [
+            "The bronze snake called Nehushtan that Moses had made",
+            "The bronze laver in the courtyard",
+            "Aaron's bronze censer"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 18:4",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "He also demolished the bronze snake called Nehushtan that Moses had made, for up to that time the Israelites had burned incense to it."
+          },
+          "why": "Even a good relic from Israel's past had to go once it became an idol.",
+          "topics": [
+            "idolatry",
+            "hezekiah",
+            "nehushtan",
+            "israel-prophecies-concerning"
+          ]
+        },
+        {
+          "id": "2-kings-cp3-5",
+          "chapter": 19,
+          "question": "What did King Hezekiah do with Sennacherib's threatening letter after reading it?",
+          "options": [
+            "He burned it on the city wall",
+            "He went up to the house of the LORD and spread it out before the LORD",
+            "He sent it to Egypt for military help"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 19:14",
+          "proof": {
+            "chapter": 19,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "So Hezekiah received the letter from the messengers, read it, and went up to the house of the LORD and spread it out before the LORD."
+          },
+          "why": "Instead of panicking, Hezekiah laid Assyria's threats directly before the living God.",
+          "topics": [
+            "assyria",
+            "prayer",
+            "letters",
+            "religion"
+          ]
+        },
+        {
+          "id": "2-kings-cp3-6",
+          "chapter": 20,
+          "question": "How many additional years of life did the LORD add to Hezekiah after his tearful prayer?",
+          "options": [
+            "Five years",
+            "Ten years",
+            "Fifteen years"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 20:6",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "I will add fifteen years to your life."
+          },
+          "why": "God answered Hezekiah's prayer tenderly and promised fifteen more years plus protection for Jerusalem.",
+          "topics": [
+            "prayer",
+            "hezekiah",
+            "god",
+            "faith"
+          ]
+        }
+      ],
+      "chapterStart": 14,
+      "chapterEnd": 20
+    },
+    {
+      "id": "2-kings-cp-4",
+      "title": "Josiah's Reform & the Exile",
+      "subtitle": "Chapters 21–25",
+      "lastSceneId": "2-kings-the-fall-of-jerusalem",
+      "questions": [
+        {
+          "id": "2-kings-cp4-1",
+          "chapter": 21,
+          "question": "How long did King Manasseh reign in Jerusalem—the longest reign of any king of Judah?",
+          "options": [
+            "Fifty-five years",
+            "Forty years",
+            "Twenty-two years"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 21:1",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Manasseh was twelve years old when he became king, and he reigned in Jerusalem fifty-five years."
+          },
+          "why": "Manasseh's 55-year reign filled Judah with idolatry and bloodshed.",
+          "topics": [
+            "manasseh",
+            "israel-prophecies-concerning",
+            "rulers",
+            "hephzi-bah"
+          ]
+        },
+        {
+          "id": "2-kings-cp4-2",
+          "chapter": 22,
+          "question": "How did young King Josiah react the moment he heard the words of the Book of the Law read aloud?",
+          "options": [
+            "He ordered a royal feast",
+            "He tore his clothes",
+            "He hid the scroll back in the treasury"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 22:11",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "When the king heard the words of the Book of the Law, he tore his clothes"
+          },
+          "why": "Josiah's tender conscience moved him immediately to sorrow and humility before God.",
+          "topics": [
+            "josiah",
+            "word-of-god",
+            "repentance",
+            "mourning"
+          ]
+        },
+        {
+          "id": "2-kings-cp4-3",
+          "chapter": 22,
+          "question": "Which prophetess in Jerusalem did Josiah's officials consult about the newly found scroll?",
+          "options": [
+            "Deborah",
+            "Miriam",
+            "Huldah"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 22:14",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "went and spoke to Huldah the prophetess, the wife of Shallum"
+          },
+          "why": "Huldah faithfully confirmed God's word and promised mercy because Josiah humbled himself.",
+          "topics": [
+            "josiah",
+            "shallum",
+            "huldah",
+            "repentance"
+          ]
+        },
+        {
+          "id": "2-kings-cp4-4",
+          "chapter": 23,
+          "question": "Since what earlier era had no such Passover as King Josiah's been observed?",
+          "options": [
+            "The days of the judges",
+            "The reign of King Solomon",
+            "The time of Abraham"
+          ],
+          "answer": 0,
+          "reference": "2 Kings 23:22",
+          "proof": {
+            "chapter": 23,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "No such Passover had been observed from the days of the judges who had governed Israel"
+          },
+          "why": "Josiah's reform culminated in the most wholehearted national Passover in centuries.",
+          "topics": [
+            "passover",
+            "josiah",
+            "israel-prophecies-concerning",
+            "influence"
+          ]
+        },
+        {
+          "id": "2-kings-cp4-5",
+          "chapter": 24,
+          "question": "About how many captives did Nebuchadnezzar carry into exile from Jerusalem during Jehoiachin's reign?",
+          "options": [
+            "Two thousand",
+            "Ten thousand",
+            "Fifty thousand"
+          ],
+          "answer": 1,
+          "reference": "2 Kings 24:14",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "ten thousand captives in all. Only the poorest people of the land remained."
+          },
+          "why": "Babylon deported Judah's leadership, craftsmen, and royal family in 597 BC.",
+          "topics": [
+            "babylon",
+            "jehoiachin",
+            "jerusalem",
+            "nebuchadnezzar"
+          ]
+        },
+        {
+          "id": "2-kings-cp4-6",
+          "chapter": 25,
+          "question": "What did Nebuzaradan, commander of the Babylonian guard, do to the house of the LORD in Jerusalem?",
+          "options": [
+            "He turned it into a grain storehouse",
+            "He sealed its doors with bronze chains",
+            "He burned down the house of the LORD and the royal palace"
+          ],
+          "answer": 2,
+          "reference": "2 Kings 25:9",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "He burned down the house of the LORD, the royal palace, and all the houses of Jerusalem—every significant building."
+          },
+          "why": "In 586 BC Solomon's Temple was reduced to ashes, fulfilling generations of prophetic warnings.",
+          "topics": [
+            "jerusalem",
+            "temple",
+            "babylon",
+            "nebuzaradan-nebuzar-adan"
+          ]
+        }
+      ],
+      "chapterStart": 21,
+      "chapterEnd": 25
+    }
+  ]
+}

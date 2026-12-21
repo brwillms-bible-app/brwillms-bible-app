@@ -1,0 +1,356 @@
+{
+  "_note": "Ecclesiastes book index (non-audio Definition of Done, hidden until audio).",
+  "id": "ecclesiastes",
+  "slug": "ecclesiastes",
+  "name": "Ecclesiastes",
+  "subtitle": "Meaning Under the Sun & the Fear of God",
+  "introKey": "Ecclesiastes",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/ecclesiastes.json",
+  "timelineIds": [
+    "united-kingdom"
+  ],
+  "timelinePhrase": "from vanity to the fear of God",
+  "overviewMapIds": [
+    "ecclesiastes-jerusalem-and-judah",
+    "ecclesiastes-royal-gardens-and-pools",
+    "ecclesiastes-seasons-and-agriculture",
+    "ecclesiastes-maritime-and-trade"
+  ],
+  "overviewRouteIds": [
+    "ecclesiastes-royal-estate-circuit",
+    "ecclesiastes-mediterranean-trade-venture"
+  ],
+  "mapId": "ecclesiastes-jerusalem-and-judah",
+  "featuredSceneId": "ecclesiastes-a-time-for-everything",
+  "defaultPalette": "amber",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "The Teacher (Hebrew Qoheleth, 'the son of David, king in Jerusalem', Ecclesiastes 1:1), traditionally identified with King Solomon in his reflective later years, framed by an inspired wisdom scribe (12:9–14).",
+    "written": "Set in royal Jerusalem during the united monarchy (c. 970–931 BC); the final literary framing and transmission date are debated among scholars.",
+    "focus": "When a king who has tested every pleasure, monument, fortune, and philosophy looks honestly at life 'under the sun,' what actually endures? Ecclesiastes clears away hollow illusions so readers can receive daily bread, friendship, and work as gifts from God and anchor their lives in fearing Him.",
+    "objectives": [
+      "Life measured purely 'under the sun'—without God—is hevel (a passing breath or vapor) that slips through our fingers.",
+      "God has appointed a season for every human experience and set eternity in the human heart.",
+      "Simple daily gifts—bread, work, companionship, and joy in youth—are to be received with gratitude from God's hand rather than hoarded in anxiety.",
+      "The lasting conclusion of wisdom is clear and steady: fear God and keep His commandments, knowing He will bring every deed into judgment."
+    ],
+    "color": "#c9963b",
+    "bg": "#261d12",
+    "icon": "⏳",
+    "tagline": "Honest inquiry into life's fleeting breath, daily joy as God's gift, and the lasting anchor of fearing Him.",
+    "storyArc": "From the royal palace in Jerusalem, the Teacher examines generations, wind, rivers, pleasure, gardens, wealth, injustice, and mortality. Along the way he celebrates God's appointed seasons, the strength of a three-stranded cord, quiet reverence at the House of God, and humble wisdom that saves a city—culminating in a tender call to remember your Creator in youth and fear God above all."
+  },
+  "glance": {
+    "who": [
+      "The Teacher (Qoheleth)",
+      "King Solomon",
+      "The wise",
+      "The poor wise man"
+    ],
+    "what": "Through honest reflection on time, labor, injustice, and mortality, the Teacher strips away empty illusions and concludes that meaning rests in fearing God.",
+    "where": [
+      "Jerusalem",
+      "Royal gardens",
+      "The house of God"
+    ],
+    "when": "Associated with Solomon’s court in Jerusalem; scholars debate its final date of composition.",
+    "keyVerse": {
+      "ref": "Ecclesiastes 12:13",
+      "text": "When all has been heard, the conclusion of the matter is this: Fear God and keep His commandments, because this is the whole duty of man."
+    },
+    "journey": "Ecclesiastes prepares the heart for the gospel by showing that nothing 'under the sun' can satisfy the eternity God has placed in human hearts.",
+    "title": "Ecclesiastes, Wisdom Under the Sun",
+    "tagline": "Fear God and keep his commandments.",
+    "why": "The Teacher tests pleasure, wealth, and toil under the sun, exposing life’s fleeting vapor and calling readers to enjoy God’s gifts with reverence."
+  },
+  "scenes": [
+    {
+      "id": "ecclesiastes-everything-is-futile",
+      "title": "Futility of Futilities: Generations Come and Go",
+      "reference": "Ecclesiastes 1:1-18",
+      "canonicalRef": "ECC.1.1-ECC.1.18",
+      "order": 1,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher",
+        "king-david"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-everything-is-futile.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-jerusalem-and-judah",
+      "places": [
+        "Jerusalem",
+        "City of David",
+        "Judean Hills"
+      ]
+    },
+    {
+      "id": "ecclesiastes-pleasure-wisdom-and-toil",
+      "title": "The Royal Test of Pleasure, Gardens, and Toil",
+      "reference": "Ecclesiastes 2:1-26",
+      "canonicalRef": "ECC.2.1-ECC.2.26",
+      "order": 2,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-pleasure-wisdom-and-toil.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-royal-gardens-and-pools",
+      "places": [
+        "Solomon's Pools (Etham)",
+        "Ramat Rahel Royal Gardens",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ecclesiastes-a-time-for-everything",
+      "title": "A Time for Everything Under Heaven",
+      "reference": "Ecclesiastes 3:1-22",
+      "canonicalRef": "ECC.3.1-ECC.3.22",
+      "order": 3,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-a-time-for-everything.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-seasons-and-agriculture",
+      "places": [
+        "Judean Hills",
+        "Bethlehem Terraces",
+        "Shephelah Valleys"
+      ]
+    },
+    {
+      "id": "ecclesiastes-two-are-better-than-one",
+      "title": "Oppression, Toil, and the Cord of Three Strands",
+      "reference": "Ecclesiastes 4:1-16",
+      "canonicalRef": "ECC.4.1-ECC.4.16",
+      "order": 4,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-two-are-better-than-one.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-jerusalem-and-judah",
+      "places": [
+        "Judean Ridge Road",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ecclesiastes-guard-your-steps",
+      "title": "Guard Your Steps at the House of God",
+      "reference": "Ecclesiastes 5:1-20",
+      "canonicalRef": "ECC.5.1-ECC.5.20",
+      "order": 5,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-guard-your-steps.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-jerusalem-and-judah",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ecclesiastes-wealth-without-enjoyment",
+      "title": "Wealth Without Enjoyment",
+      "reference": "Ecclesiastes 6:1-12",
+      "canonicalRef": "ECC.6.1-ECC.6.12",
+      "order": 6,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-wealth-without-enjoyment.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-royal-gardens-and-pools",
+      "places": [
+        "Jerusalem",
+        "Kidron Valley"
+      ]
+    },
+    {
+      "id": "ecclesiastes-better-the-end-than-the-beginning",
+      "title": "Better the End Than the Beginning",
+      "reference": "Ecclesiastes 7:1-29",
+      "canonicalRef": "ECC.7.1-ECC.7.29",
+      "order": 7,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-better-the-end-than-the-beginning.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-jerusalem-and-judah",
+      "places": [
+        "Jerusalem",
+        "Judean Hills"
+      ]
+    },
+    {
+      "id": "ecclesiastes-wisdom-and-the-king",
+      "title": "Wisdom, Authority, and the Mystery of God's Ways",
+      "reference": "Ecclesiastes 8:1-17",
+      "canonicalRef": "ECC.8.1-ECC.8.17",
+      "order": 8,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-wisdom-and-the-king.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-jerusalem-and-judah",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "ecclesiastes-eat-your-bread-with-joy",
+      "title": "Eat Your Bread with Joy — and the Poor Wise Man",
+      "reference": "Ecclesiastes 9:1-18",
+      "canonicalRef": "ECC.9.1-ECC.9.18",
+      "order": 9,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher",
+        "the-poor-wise-man"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-eat-your-bread-with-joy.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-seasons-and-agriculture",
+      "places": [
+        "Shephelah Hill Town",
+        "Judean Hills"
+      ]
+    },
+    {
+      "id": "ecclesiastes-a-little-folly-outweighs-wisdom",
+      "title": "Dead Flies, Quiet Words, and Wise Conduct",
+      "reference": "Ecclesiastes 10:1-20",
+      "canonicalRef": "ECC.10.1-ECC.10.20",
+      "order": 10,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-a-little-folly-outweighs-wisdom.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-seasons-and-agriculture",
+      "places": [
+        "Bethlehem Terraces",
+        "Judean Hills"
+      ]
+    },
+    {
+      "id": "ecclesiastes-cast-your-bread-on-the-waters",
+      "title": "Cast Your Bread on the Waters",
+      "reference": "Ecclesiastes 11:1-10",
+      "canonicalRef": "ECC.11.1-ECC.11.10",
+      "order": 11,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-cast-your-bread-on-the-waters.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-maritime-and-trade",
+      "places": [
+        "Joppa",
+        "Mediterranean Sea",
+        "Ezion-Geber"
+      ]
+    },
+    {
+      "id": "ecclesiastes-remember-your-creator",
+      "title": "Remember Your Creator & Fear God",
+      "reference": "Ecclesiastes 12:1-14",
+      "canonicalRef": "ECC.12.1-ECC.12.14",
+      "order": 12,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "the-teacher",
+        "the-shepherd-scribe"
+      ],
+      "thumbnail": "/art/ecclesiastes/ecclesiastes-remember-your-creator.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "ecclesiastes-jerusalem-and-judah",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-ecclesiastes-hevel-and-gift",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The Teacher calls life 'under the sun' futile (Hebrew hevel — a passing vapor), yet repeatedly tells us to eat our bread with joy as a gift from God. How does releasing the illusion of total control free you to enjoy ordinary blessings today?"
+    },
+    {
+      "id": "scene-ecclesiastes-a-time-for-everything",
+      "draft": true,
+      "sceneId": "ecclesiastes-a-time-for-everything",
+      "prompt": "Ecclesiastes 3:11 says God 'has made everything beautiful in its time' and 'set eternity in the hearts of men.' What season of life are you in right now, and what helps you trust God's timing when you cannot see the whole picture?"
+    },
+    {
+      "id": "scene-ecclesiastes-two-are-better-than-one",
+      "draft": true,
+      "sceneId": "ecclesiastes-two-are-better-than-one",
+      "prompt": "In Ecclesiastes 4:9–12, the Teacher contrasts the lonely hoarder with companions who lift each other up like a cord of three strands. Who has lifted you up on a hard stretch of road, and who might need your steady presence this week?"
+    },
+    {
+      "id": "scene-ecclesiastes-guard-your-steps",
+      "draft": true,
+      "sceneId": "ecclesiastes-guard-your-steps",
+      "prompt": "Ecclesiastes 5:1–2 urges us to draw near to listen rather than rush into thoughtless vows because 'God is in heaven and you are on earth.' How can slowing down to listen reshape the way you pray and worship?"
+    },
+    {
+      "id": "scene-ecclesiastes-eat-your-bread-with-joy",
+      "draft": true,
+      "sceneId": "ecclesiastes-eat-your-bread-with-joy",
+      "prompt": "Ecclesiastes 9 pairs joyful daily living ('whatever you find to do with your hands, do it with all your might') with the forgotten poor wise man who saved a city. How do we stay faithful and wholehearted even when our quiet good goes uncredited?"
+    },
+    {
+      "id": "scene-ecclesiastes-remember-your-creator",
+      "draft": true,
+      "sceneId": "ecclesiastes-remember-your-creator",
+      "prompt": "After twelve chapters of honest questions, the book lands on one steady compass: 'Fear God and keep His commandments' (Ecclesiastes 12:13). What does reverent, joyful fear of God look like in everyday decisions?"
+    }
+  ],
+  "media": []
+}

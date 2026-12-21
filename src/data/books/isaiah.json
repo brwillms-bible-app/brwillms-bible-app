@@ -1,0 +1,487 @@
+{
+  "_note": "Isaiah book index (non-audio Definition of Done, hidden until audio).",
+  "id": "isaiah",
+  "slug": "isaiah",
+  "name": "Isaiah",
+  "subtitle": "The Holy One of Israel & the Coming Servant King",
+  "introKey": "Isaiah",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/isaiah.json",
+  "timelineIds": [
+    "divided-kingdom",
+    "exile",
+    "return"
+  ],
+  "timelinePhrase": "Prophets of Judah & Exile",
+  "overviewMapIds": [
+    "isaiah-jerusalem-and-hezekiahs-tunnel",
+    "isaiah-lachish-and-assyrian-invasion",
+    "isaiah-judah-israel-and-empires",
+    "isaiah-wilderness-highway-to-zion"
+  ],
+  "overviewRouteIds": [
+    "isaiah-assyrian-invasion-route",
+    "isaiah-return-highway-to-zion"
+  ],
+  "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+  "featuredSceneId": "isaiah-here-am-i-send-me",
+  "defaultPalette": "amber",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Isaiah son of Amoz, court prophet in Jerusalem whose ministry spanned the reigns of Kings Uzziah, Jotham, Ahaz, and Hezekiah of Judah (Isaiah 1:1).",
+    "written": "Late 8th to early 7th century BC (c. 740–681 BC), speaking into Judah's Assyrian crisis while looking prophetically across the Babylonian exile, Persian restoration under Cyrus, and the coming Servant of the LORD.",
+    "focus": "The holiness of the LORD ('the Holy One of Israel'), the call to trust God rather than political alliances, the deliverance of Jerusalem, and the promise of a Suffering Servant who brings healing and a new creation.",
+    "objectives": [
+      "See how Isaiah's throne-room call ('Holy, holy, holy') shapes the entire book's vision of sin, cleansing, and mission.",
+      "Trace the historical crisis of Judah under Ahaz and Hezekiah as Assyria threatens Jerusalem and Lachish.",
+      "Follow the great promises of hope—Immanuel, the Shoot of Jesse, Wings Like Eagles, and the Suffering Servant of Isaiah 53.",
+      "Hear God's free invitation to the thirsty and His promise of new heavens and a new earth."
+    ],
+    "color": "#b47b34",
+    "palette": "amber"
+  },
+  "glance": {
+    "title": "Isaiah, the Gospel in the Old Testament",
+    "tagline": "From smoking temple judgment to the Suffering Servant and a renewed creation.",
+    "who": [
+      "Prophet Isaiah",
+      "King Hezekiah",
+      "King Ahaz",
+      "King Uzziah",
+      "King Sennacherib",
+      "The Rabshakeh",
+      "Eliakim Son of Hilkiah",
+      "Cyrus the Great"
+    ],
+    "what": "Sixty-six chapters of prophetic poetry, courtroom indictments, royal crisis narrative, and soaring messianic promises announcing judgment on pride and salvation through the Servant of the LORD.",
+    "where": [
+      "Jerusalem",
+      "Judah",
+      "Mount Zion",
+      "Assyria",
+      "Babylon",
+      "The nations"
+    ],
+    "when": "Ministered c. 740–681 BC in Jerusalem during Assyria's rise, looking ahead to Babylon's fall and the return from exile.",
+    "keyVerse": {
+      "ref": "Isaiah 40:31",
+      "text": "But those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint."
+    },
+    "journey": "Across 66 chapters—from the vision of the Holy One in chapter 6 and Hezekiah's prayer during Sennacherib's siege, to 'Comfort, comfort My people,' the Suffering Servant of Isaiah 53, and new heavens and a new earth.",
+    "why": "Isaiah confronts Judah’s sin with the holiness of God while unveiling breathtaking promises of Immanuel, the Suffering Servant, and a new creation."
+  },
+  "scenes": [
+    {
+      "id": "isaiah-come-let-us-reason",
+      "title": "Come, Let Us Reason Together",
+      "reference": "Isaiah 1:1-20",
+      "canonicalRef": "ISA.1.1-ISA.1.20",
+      "order": 1,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah",
+        "uzziah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-come-let-us-reason.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-here-am-i-send-me",
+      "title": "Holy, Holy, Holy: Here Am I, Send Me",
+      "reference": "Isaiah 6:1-13",
+      "canonicalRef": "ISA.6.1-ISA.6.13",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah",
+        "uzziah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-here-am-i-send-me.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-sign-of-immanuel",
+      "title": "The Sign of Immanuel at the Upper Pool",
+      "reference": "Isaiah 7:1-17",
+      "canonicalRef": "ISA.7.1-ISA.7.17",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah",
+        "ahaz"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-sign-of-immanuel.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Upper Pool Conduit"
+      ]
+    },
+    {
+      "id": "isaiah-unto-us-a-child-is-born",
+      "title": "Unto Us a Child Is Born",
+      "reference": "Isaiah 9:1-7",
+      "canonicalRef": "ISA.9.1-ISA.9.7",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-unto-us-a-child-is-born.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Galilee",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-shoot-from-the-stump-of-jesse",
+      "title": "A Shoot from the Stump of Jesse",
+      "reference": "Isaiah 11:1-10",
+      "canonicalRef": "ISA.11.1-ISA.11.10",
+      "order": 5,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-shoot-from-the-stump-of-jesse.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Bethlehem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-fall-of-babylon-and-morning-star",
+      "title": "The Fall of Babylon's Pride",
+      "reference": "Isaiah 14:3-23",
+      "canonicalRef": "ISA.14.3-ISA.14.23",
+      "order": 6,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-fall-of-babylon-and-morning-star.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-feast-and-death-swallowed-up",
+      "title": "Death Swallowed Up Forever",
+      "reference": "Isaiah 25:1-9",
+      "canonicalRef": "ISA.25.1-ISA.25.9",
+      "order": 7,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-feast-and-death-swallowed-up.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-perfect-peace-in-the-rock",
+      "title": "Kept in Perfect Peace",
+      "reference": "Isaiah 26:1-12",
+      "canonicalRef": "ISA.26.1-ISA.26.12",
+      "order": 8,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-perfect-peace-in-the-rock.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-precious-cornerstone-in-zion",
+      "title": "A Precious Cornerstone in Zion",
+      "reference": "Isaiah 28:14-22",
+      "canonicalRef": "ISA.28.14-ISA.28.22",
+      "order": 9,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah",
+        "hezekiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-precious-cornerstone-in-zion.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-highway-of-holiness",
+      "title": "The Desert Blooms and the Highway of Holiness",
+      "reference": "Isaiah 35:1-10",
+      "canonicalRef": "ISA.35.1-ISA.35.10",
+      "order": 10,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-highway-of-holiness.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-wilderness-highway-to-zion",
+      "places": [
+        "Judean Wilderness",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+      "title": "Sennacherib's Threat and Hezekiah's Prayer",
+      "reference": "Isaiah 37:14-38",
+      "canonicalRef": "ISA.37.14-ISA.37.38",
+      "order": 11,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "isaiah",
+        "sennacherib",
+        "rabshakeh",
+        "eliakim"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-sennacheribs-siege-and-hezekiahs-prayer.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-lachish-and-assyrian-invasion",
+      "places": [
+        "Jerusalem",
+        "Lachish",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "isaiah-comfort-and-wings-like-eagles",
+      "title": "Comfort My People and Wings Like Eagles",
+      "reference": "Isaiah 40:1-31",
+      "canonicalRef": "ISA.40.1-ISA.40.31",
+      "order": 12,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-comfort-and-wings-like-eagles.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-wilderness-highway-to-zion",
+      "places": [
+        "Judean Wilderness",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-cyrus-and-no-other-god",
+      "title": "Cyrus Named and the Only Savior",
+      "reference": "Isaiah 45:1-13",
+      "canonicalRef": "ISA.45.1-ISA.45.13",
+      "order": 13,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah",
+        "cyrus"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-cyrus-and-no-other-god.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Pasargadae",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-the-suffering-servant",
+      "title": "The Suffering Servant",
+      "reference": "Isaiah 52:13-53:12",
+      "canonicalRef": "ISA.52.13-ISA.53.12",
+      "order": 14,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-the-suffering-servant.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-come-all-who-are-thirsty",
+      "title": "Come, All Who Are Thirsty",
+      "reference": "Isaiah 55:1-13",
+      "canonicalRef": "ISA.55.1-ISA.55.13",
+      "order": 15,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-come-all-who-are-thirsty.webp",
+      "status": "built",
+      "palette": "sea",
+      "mapId": "isaiah-wilderness-highway-to-zion",
+      "places": [
+        "Jerusalem",
+        "Judean Wilderness"
+      ]
+    },
+    {
+      "id": "isaiah-spirit-of-the-sovereign-lord",
+      "title": "Good News to the Poor",
+      "reference": "Isaiah 61:1-11",
+      "canonicalRef": "ISA.61.1-ISA.61.11",
+      "order": 16,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-spirit-of-the-sovereign-lord.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-new-heavens-and-new-earth",
+      "title": "New Heavens and a New Earth",
+      "reference": "Isaiah 65:17-25",
+      "canonicalRef": "ISA.65.17-ISA.65.25",
+      "order": 17,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-new-heavens-and-new-earth.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    }
+  ],
+  "timelineSections": [
+    {
+      "id": "judgment-and-promise",
+      "label": "Chapters 1–12: Judgment, Calling & the Messianic Promise",
+      "fromSceneId": "isaiah-come-let-us-reason"
+    },
+    {
+      "id": "oracles-and-little-apocalypse",
+      "label": "Chapters 13–27: Oracles to the Nations & the Little Apocalypse",
+      "fromSceneId": "isaiah-fall-of-babylon-and-morning-star"
+    },
+    {
+      "id": "woes-and-hezekiahs-crisis",
+      "label": "Chapters 28–39: Woes & Hezekiah's Crisis with Sennacherib",
+      "fromSceneId": "isaiah-precious-cornerstone-in-zion"
+    },
+    {
+      "id": "comfort-and-servant-songs",
+      "label": "Chapters 40–55: Comfort My People & the Servant Songs",
+      "fromSceneId": "isaiah-comfort-and-wings-like-eagles"
+    },
+    {
+      "id": "new-heavens-and-new-earth",
+      "label": "Chapters 56–66: Good News & New Heavens and a New Earth",
+      "fromSceneId": "isaiah-spirit-of-the-sovereign-lord"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-isaiah-holy-one",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Isaiah calls God 'the Holy One of Israel' more than twenty-five times—both when warning of judgment and when promising rescue. Why do holiness and mercy belong together rather than fighting each other?"
+    },
+    {
+      "id": "scene-isaiah-here-am-i-send-me",
+      "draft": true,
+      "sceneId": "isaiah-here-am-i-send-me",
+      "prompt": "Before Isaiah says 'Here am I. Send me!', he first cries 'Woe is me!' and receives a cleansing coal from the altar. Why does honest humility come before joyful willingness?"
+    },
+    {
+      "id": "scene-isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+      "draft": true,
+      "sceneId": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
+      "prompt": "When Sennacherib's threatening letter arrives, Hezekiah literally spreads it out before the LORD in the temple. What anxious news or burden in your life could you lay open before God today?"
+    },
+    {
+      "id": "scene-isaiah-the-suffering-servant",
+      "draft": true,
+      "sceneId": "isaiah-the-suffering-servant",
+      "prompt": "Isaiah 53 describes a Servant who wins peace not by crushing enemies, but by bearing our griefs and being pierced for our transgressions. How does this turn ordinary ideas of power upside down?"
+    },
+    {
+      "id": "scene-isaiah-come-all-who-are-thirsty",
+      "draft": true,
+      "sceneId": "isaiah-come-all-who-are-thirsty",
+      "prompt": "In Isaiah 55, the only qualification for the feast is being thirsty and coming without money. Why is it often so hard for us to accept grace we didn't earn?"
+    }
+  ],
+  "media": []
+}

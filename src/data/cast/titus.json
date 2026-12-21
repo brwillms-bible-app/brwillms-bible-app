@@ -1,0 +1,55 @@
+{
+  "_note": "Cast for the Book of Titus (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "paul-apostle-to-titus",
+      "name": "Paul",
+      "role": "Servant of God and apostle of Jesus Christ who writes to Titus, his true child in the faith, about setting the churches of Crete in order and adorning the gospel with good deeds.",
+      "firstAppearance": "Titus 1:1",
+      "sceneIds": [
+        "titus-greeting-to-titus",
+        "titus-elders-in-every-town",
+        "titus-rebuking-false-teachers",
+        "titus-sound-doctrine-for-the-household",
+        "titus-the-grace-of-god-has-appeared",
+        "titus-saved-by-mercy-for-good-deeds",
+        "titus-nicopolis-and-final-greetings"
+      ],
+      "cardId": "char-paul-apostle-to-titus"
+    },
+    {
+      "id": "titus-on-crete",
+      "name": "Titus",
+      "role": "Paul's trusted Greek co-worker and 'true child in our common faith,' left in Crete to finish what was unfinished, appoint elders in every town, and teach what is consistent with sound doctrine.",
+      "firstAppearance": "Titus 1:4",
+      "sceneIds": [
+        "titus-greeting-to-titus",
+        "titus-elders-in-every-town",
+        "titus-sound-doctrine-for-the-household",
+        "titus-the-grace-of-god-has-appeared",
+        "titus-nicopolis-and-final-greetings"
+      ],
+      "cardId": "char-titus-on-crete"
+    },
+    {
+      "id": "artemas-and-tychicus",
+      "name": "Artemas & Tychicus",
+      "role": "Two of Paul's fellow workers, one of whom Paul planned to send to Crete so that Titus could be freed to join Paul for the winter at Nicopolis.",
+      "firstAppearance": "Titus 3:12",
+      "sceneIds": [
+        "titus-nicopolis-and-final-greetings"
+      ],
+      "cardId": "char-artemas-and-tychicus"
+    },
+    {
+      "id": "zenas-and-apollos",
+      "name": "Zenas & Apollos",
+      "role": "Zenas the lawyer and Apollos, traveling co-workers whom Titus and the Cretan believers were urged to equip well for their journey so they would lack nothing.",
+      "firstAppearance": "Titus 3:13",
+      "sceneIds": [
+        "titus-nicopolis-and-final-greetings"
+      ],
+      "cardId": "char-zenas-and-apollos"
+    }
+  ]
+}

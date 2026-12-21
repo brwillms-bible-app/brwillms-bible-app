@@ -540,7 +540,10 @@ describe("Home and hub support for John", () => {
   });
 
   it("adds a collapsed New Testament row under the Old Testament overview", () => {
-    expect(NT_BOOKS.map((b) => b.slug)).toEqual(["john", "luke"]);
+    // Barry, Dec 20, 2026: the Home New Testament list now shows all 27 NT books, John and Luke included.
+    expect(NT_BOOKS.map((b) => b.slug)).toContain("john");
+    expect(NT_BOOKS.map((b) => b.slug)).toContain("luke");
+    expect(NT_BOOKS).toHaveLength(27);
     const home = read("src/app/page.tsx");
     expect(home.indexOf("<OtBookSynopses")).toBeLessThan(home.indexOf("<NtBookSynopses"));
     expect(read("src/components/NtBookSynopses.tsx")).toContain("useState(false)");

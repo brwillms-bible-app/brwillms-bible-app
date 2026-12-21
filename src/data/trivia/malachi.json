@@ -1,0 +1,914 @@
+{
+  "slug": "malachi",
+  "book": "Malachi",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-malachi.json",
+  "questions": [
+    {
+      "id": "malachi-q01",
+      "chapter": 1,
+      "question": "Through whom did the burden of the word of the LORD come to Israel?",
+      "options": [
+        "Malachi",
+        "Haggai",
+        "Zechariah"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "the burden of the word of the LORD to Israel through Malachi:"
+      },
+      "why": "Malachi 1:1 says the burden came 'through Malachi.'",
+      "topics": [
+        "malachi",
+        "burden",
+        "israel",
+        "lord"
+      ]
+    },
+    {
+      "id": "malachi-q02",
+      "chapter": 1,
+      "question": "What does the LORD say to His people at the start of Malachi?",
+      "options": [
+        "I have loved you",
+        "I have forgotten you",
+        "I have left you"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“I have loved you,” says the LORD."
+      },
+      "why": "The LORD says, 'I have loved you.'",
+      "topics": [
+        "god",
+        "malachi",
+        "edomites",
+        "esau"
+      ]
+    },
+    {
+      "id": "malachi-q03",
+      "chapter": 1,
+      "question": "Which two brothers does the LORD name when answering, 'How have You loved us?'",
+      "options": [
+        "Esau and Jacob",
+        "Cain and Abel",
+        "Moses and Aaron"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Was not Esau Jacob’s brother?"
+      },
+      "why": "The LORD asks, 'Was not Esau Jacob’s brother?'",
+      "topics": [
+        "esau",
+        "god",
+        "edomites",
+        "predestination"
+      ]
+    },
+    {
+      "id": "malachi-q04",
+      "chapter": 1,
+      "question": "What will Edom be called?",
+      "options": [
+        "The Land of Wickedness",
+        "The Land of Promise",
+        "The Land of Rest"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "They will be called the Land of Wickedness"
+      },
+      "why": "Edom will be called 'the Land of Wickedness.'",
+      "topics": [
+        "edomites",
+        "malachi"
+      ]
+    },
+    {
+      "id": "malachi-q05",
+      "chapter": 1,
+      "question": "To whom does the LORD speak about despising His name?",
+      "options": [
+        "The priests",
+        "The king",
+        "The merchants"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "to you priests who despise My name."
+      },
+      "why": "The LORD of Hosts speaks 'to you priests who despise My name.'",
+      "topics": [
+        "backsliders",
+        "children",
+        "fear",
+        "formalism"
+      ]
+    },
+    {
+      "id": "malachi-q06",
+      "chapter": 1,
+      "question": "Which animals did the priests offer for sacrifice?",
+      "options": [
+        "Blind, lame, and sick animals",
+        "The firstborn of the flock",
+        "Animals without blemish"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:8",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "When you offer blind animals for sacrifice, is it not wrong?"
+      },
+      "why": "The priests offered blind, lame, and sick animals.",
+      "topics": [
+        "blindness",
+        "formalism",
+        "hypocrisy",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "malachi-q07",
+      "chapter": 1,
+      "question": "To whom does the LORD tell the priests to try offering their blemished animals?",
+      "options": [
+        "Their governor",
+        "Their king",
+        "Their neighbor"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:8",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "Try offering them to your governor!"
+      },
+      "why": "The LORD asks, 'Try offering them to your governor!'",
+      "topics": [
+        "blindness",
+        "formalism",
+        "hypocrisy",
+        "minister-christian"
+      ]
+    },
+    {
+      "id": "malachi-q08",
+      "chapter": 1,
+      "question": "Where will the LORD's name be great?",
+      "options": [
+        "Among the nations",
+        "Only in Jerusalem",
+        "Only in the temple"
+      ],
+      "answer": 0,
+      "reference": "Malachi 1:11",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "For My name will be great among the nations"
+      },
+      "why": "'My name will be great among the nations, from where the sun rises to where it sets.'",
+      "topics": [
+        "church",
+        "gentiles",
+        "hypocrisy",
+        "incense"
+      ]
+    },
+    {
+      "id": "malachi-q09",
+      "chapter": 2,
+      "question": "Which covenant does the LORD want to continue?",
+      "options": [
+        "My covenant with Levi",
+        "My covenant with Noah",
+        "My covenant with Abraham"
+      ],
+      "answer": 0,
+      "reference": "Malachi 2:4",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "so that My covenant with Levi may continue"
+      },
+      "why": "The LORD sent the commandment 'so that My covenant with Levi may continue.'",
+      "topics": [
+        "covenant",
+        "levites",
+        "commandments",
+        "malachi"
+      ]
+    },
+    {
+      "id": "malachi-q10",
+      "chapter": 2,
+      "question": "Whose messenger is a priest, according to Malachi 2:7?",
+      "options": [
+        "The messenger of the LORD of Hosts",
+        "The messenger of the governor",
+        "The messenger of the king"
+      ],
+      "answer": 0,
+      "reference": "Malachi 2:7",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "because he is the messenger of the LORD of Hosts."
+      },
+      "why": "A priest is 'the messenger of the LORD of Hosts.'",
+      "topics": [
+        "minister-christian",
+        "priest",
+        "messenger",
+        "malachi"
+      ]
+    },
+    {
+      "id": "malachi-q11",
+      "chapter": 2,
+      "question": "Who has been a witness between a man and the wife of his youth?",
+      "options": [
+        "The LORD",
+        "The governor",
+        "The priest"
+      ],
+      "answer": 0,
+      "reference": "Malachi 2:14",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "It is because the LORD has been a witness between you and the wife of your youth"
+      },
+      "why": "'The LORD has been a witness between you and the wife of your youth.'",
+      "topics": [
+        "sin",
+        "divorce",
+        "husband",
+        "marriage"
+      ]
+    },
+    {
+      "id": "malachi-q12",
+      "chapter": 3,
+      "question": "What will the LORD's messenger do?",
+      "options": [
+        "Prepare the way before Me",
+        "Rebuild the walls",
+        "Gather the tithes"
+      ],
+      "answer": 0,
+      "reference": "Malachi 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "I will send My messenger, who will prepare the way before Me."
+      },
+      "why": "The messenger 'will prepare the way before Me.'",
+      "topics": [
+        "jesus-the-christ",
+        "messenger",
+        "church",
+        "temple"
+      ]
+    },
+    {
+      "id": "malachi-q13",
+      "chapter": 3,
+      "question": "Like what will the Lord refine the sons of Levi?",
+      "options": [
+        "Gold and silver",
+        "Iron and bronze",
+        "Clay and stone"
+      ],
+      "answer": 0,
+      "reference": "Malachi 3:3",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "He will purify the sons of Levi and refine them like gold and silver."
+      },
+      "why": "He will 'refine them like gold and silver.'",
+      "topics": [
+        "gold",
+        "silver",
+        "worship",
+        "afflictions-and-adversities"
+      ]
+    },
+    {
+      "id": "malachi-q14",
+      "chapter": 3,
+      "question": "What does the LORD say He will open?",
+      "options": [
+        "The windows of heaven",
+        "The gates of the city",
+        "The doors of the storehouse"
+      ],
+      "answer": 0,
+      "reference": "Malachi 3:10",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "See if I will not open the windows of heaven"
+      },
+      "why": "The LORD says, 'See if I will not open the windows of heaven.'",
+      "topics": [
+        "blessing",
+        "condescension-of-god",
+        "god",
+        "levites"
+      ]
+    },
+    {
+      "id": "malachi-q15",
+      "chapter": 4,
+      "question": "Which prophet will the LORD send before the great and awesome Day of the LORD?",
+      "options": [
+        "Elijah",
+        "Elisha",
+        "Isaiah"
+      ],
+      "answer": 0,
+      "reference": "Malachi 4:5",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "Behold, I will send you Elijah the prophet"
+      },
+      "why": "'I will send you Elijah the prophet before the coming of the great and awesome Day of the LORD.'",
+      "topics": [
+        "day",
+        "john",
+        "malachi",
+        "messenger"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "i-have-loved-you-and-the-altar",
+      "title": "“I Have Loved You” & the Altar (1:1–14)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "malachi-unworthy-offerings-at-the-altar",
+      "questions": [
+        {
+          "id": "malachi-cp1-01",
+          "chapter": 1,
+          "question": "What is Malachi's message called?",
+          "options": [
+            "The burden of the word of the LORD",
+            "The song of the LORD",
+            "The law of the LORD"
+          ],
+          "answer": 0,
+          "reference": "Malachi 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "This is the burden of the word of the LORD to Israel through Malachi:"
+          },
+          "why": "Malachi 1:1 calls it 'the burden of the word of the LORD to Israel through Malachi.'",
+          "topics": [
+            "malachi",
+            "burden",
+            "israel",
+            "lord"
+          ]
+        },
+        {
+          "id": "malachi-cp1-02",
+          "chapter": 1,
+          "question": "To what did the LORD leave Esau's inheritance?",
+          "options": [
+            "The desert jackals",
+            "The birds of the air",
+            "The flocks of Israel"
+          ],
+          "answer": 0,
+          "reference": "Malachi 1:3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "left his inheritance to the desert jackals."
+          },
+          "why": "The LORD 'left his inheritance to the desert jackals.'",
+          "topics": [
+            "jackal",
+            "dragon",
+            "edomites",
+            "god"
+          ]
+        },
+        {
+          "id": "malachi-cp1-03",
+          "chapter": 1,
+          "question": "What will Israel say when they see this?",
+          "options": [
+            "The LORD is great—even beyond the borders of Israel.",
+            "The LORD has forgotten Israel.",
+            "The LORD is far away."
+          ],
+          "answer": 0,
+          "reference": "Malachi 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "The LORD is great—even beyond the borders of Israel."
+          },
+          "why": "They will say, 'The LORD is great—even beyond the borders of Israel.'",
+          "topics": [
+            "edomites",
+            "malachi"
+          ]
+        },
+        {
+          "id": "malachi-cp1-04",
+          "chapter": 1,
+          "question": "What does the LORD wish one of the priests would shut?",
+          "options": [
+            "The temple doors",
+            "The city gates",
+            "The storehouse"
+          ],
+          "answer": 0,
+          "reference": "Malachi 1:10",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "Oh, that one of you would shut the temple doors"
+          },
+          "why": "'Oh, that one of you would shut the temple doors.'",
+          "topics": [
+            "covetousness",
+            "formalism",
+            "hypocrisy",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "malachi-cp1-05",
+          "chapter": 1,
+          "question": "How does the LORD describe Himself in Malachi 1:14?",
+          "options": [
+            "A great King",
+            "A hired servant",
+            "A distant judge"
+          ],
+          "answer": 0,
+          "reference": "Malachi 1:14",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "For I am a great King"
+          },
+          "why": "'For I am a great King,' says the LORD of Hosts.",
+          "topics": [
+            "malachi",
+            "dedication",
+            "formalism",
+            "god"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "covenant-of-levi-and-faithfulness",
+      "title": "The Covenant of Levi & Faithfulness (2:1–17)",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "malachi-covenant-of-levi-and-faithful-marriage",
+      "questions": [
+        {
+          "id": "malachi-cp2-01",
+          "chapter": 2,
+          "question": "What was the LORD's covenant with Levi?",
+          "options": [
+            "One of life and peace",
+            "One of war and tribute",
+            "One of land and houses"
+          ],
+          "answer": 0,
+          "reference": "Malachi 2:5",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "My covenant with him was one of life and peace"
+          },
+          "why": "'My covenant with him was one of life and peace.'",
+          "topics": [
+            "covenant",
+            "peace",
+            "adultery",
+            "levites"
+          ]
+        },
+        {
+          "id": "malachi-cp2-02",
+          "chapter": 2,
+          "question": "What was in Levi's mouth?",
+          "options": [
+            "True instruction",
+            "Falsehood",
+            "Complaint"
+          ],
+          "answer": 0,
+          "reference": "Malachi 2:6",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "True instruction was in his mouth"
+          },
+          "why": "'True instruction was in his mouth, and nothing false was found on his lips.'",
+          "topics": [
+            "integrity",
+            "levites",
+            "minister-christian",
+            "malachi"
+          ]
+        },
+        {
+          "id": "malachi-cp2-03",
+          "chapter": 2,
+          "question": "What had the priests shown in matters of the law?",
+          "options": [
+            "Partiality",
+            "Patience",
+            "Mercy"
+          ],
+          "answer": 0,
+          "reference": "Malachi 2:9",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "but have shown partiality in matters of the law."
+          },
+          "why": "The priests had 'shown partiality in matters of the law.'",
+          "topics": [
+            "minister-christian",
+            "commandments",
+            "malachi"
+          ]
+        },
+        {
+          "id": "malachi-cp2-04",
+          "chapter": 2,
+          "question": "What question does the prophet ask in Malachi 2:10?",
+          "options": [
+            "Do we not all have one Father?",
+            "Do we not all have one king?",
+            "Do we not all have one land?"
+          ],
+          "answer": 0,
+          "reference": "Malachi 2:10",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "Do we not all have one Father?"
+          },
+          "why": "The prophet asks, 'Do we not all have one Father?'",
+          "topics": [
+            "god",
+            "malachi",
+            "adam",
+            "fraternity"
+          ]
+        },
+        {
+          "id": "malachi-cp2-05",
+          "chapter": 2,
+          "question": "What does the LORD seek, according to Malachi 2:15?",
+          "options": [
+            "Godly offspring",
+            "Great riches",
+            "Many sacrifices"
+          ],
+          "answer": 0,
+          "reference": "Malachi 2:15",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Because He seeks godly offspring."
+          },
+          "why": "'And why one? Because He seeks godly offspring.'",
+          "topics": [
+            "malachi",
+            "divorce",
+            "husband",
+            "marriage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "messenger-refiner-and-return",
+      "title": "The Messenger, the Refiner & “Return to Me” (3:1–12)",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "malachi-return-to-me-and-windows-of-heaven",
+      "questions": [
+        {
+          "id": "malachi-cp3-01",
+          "chapter": 3,
+          "question": "Where will the Lord whom you seek suddenly come?",
+          "options": [
+            "To His temple",
+            "To the wilderness",
+            "To Mount Horeb"
+          ],
+          "answer": 0,
+          "reference": "Malachi 3:1",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "will suddenly come to His temple"
+          },
+          "why": "'The Lord whom you seek will suddenly come to His temple.'",
+          "topics": [
+            "jesus-the-christ",
+            "temple",
+            "church",
+            "malachi"
+          ]
+        },
+        {
+          "id": "malachi-cp3-02",
+          "chapter": 3,
+          "question": "Like what will the Lord be when He appears?",
+          "options": [
+            "A refiner's fire",
+            "A gentle breeze",
+            "A still pool"
+          ],
+          "answer": 0,
+          "reference": "Malachi 3:2",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "For He will be like a refiner’s fire, like a launderer’s soap."
+          },
+          "why": "'He will be like a refiner’s fire, like a launderer’s soap.'",
+          "topics": [
+            "fire",
+            "soap",
+            "art",
+            "blessing"
+          ]
+        },
+        {
+          "id": "malachi-cp3-03",
+          "chapter": 3,
+          "question": "Why have the descendants of Jacob not been destroyed?",
+          "options": [
+            "Because I, the LORD, do not change",
+            "Because they kept every statute",
+            "Because the nations protected them"
+          ],
+          "answer": 0,
+          "reference": "Malachi 3:6",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Because I, the LORD, do not change, you descendants of Jacob have not been destroyed."
+          },
+          "why": "'Because I, the LORD, do not change, you descendants of Jacob have not been destroyed.'",
+          "topics": [
+            "god",
+            "malachi"
+          ]
+        },
+        {
+          "id": "malachi-cp3-04",
+          "chapter": 3,
+          "question": "What does the LORD invite His people to do?",
+          "options": [
+            "Return to Me, and I will return to you",
+            "Leave the land",
+            "Build a new altar"
+          ],
+          "answer": 0,
+          "reference": "Malachi 3:7",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "Return to Me, and I will return to you"
+          },
+          "why": "The LORD says, 'Return to Me, and I will return to you.'",
+          "topics": [
+            "backsliders",
+            "repentance",
+            "condescension-of-god",
+            "presumption"
+          ]
+        },
+        {
+          "id": "malachi-cp3-05",
+          "chapter": 3,
+          "question": "In what were the people robbing God?",
+          "options": [
+            "In tithes and offerings",
+            "In songs and prayers",
+            "In sabbath rest"
+          ],
+          "answer": 0,
+          "reference": "Malachi 3:8",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "In tithes and offerings."
+          },
+          "why": "The LORD answers, 'In tithes and offerings.'",
+          "topics": [
+            "tithes",
+            "condescension-of-god",
+            "godlessness",
+            "parsimony-stinginess"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scroll-of-remembrance-and-sun-of-righteousness",
+      "title": "The Scroll of Remembrance & the Sun of Righteousness (3:13–4:6)",
+      "chapterStart": 3,
+      "chapterEnd": 4,
+      "lastSceneId": "malachi-sun-of-righteousness-and-elijah",
+      "questions": [
+        {
+          "id": "malachi-cp4-01",
+          "chapter": 3,
+          "question": "What did some people say about serving God?",
+          "options": [
+            "It is futile to serve God.",
+            "It is a joy to serve God.",
+            "It is an honor to serve God."
+          ],
+          "answer": 0,
+          "reference": "Malachi 3:14",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "It is futile to serve God."
+          },
+          "why": "They said, 'It is futile to serve God.'",
+          "topics": [
+            "condescension-of-god",
+            "god",
+            "blasphemy",
+            "hypocrisy"
+          ]
+        },
+        {
+          "id": "malachi-cp4-02",
+          "chapter": 3,
+          "question": "What was written before the LORD regarding those who feared Him?",
+          "options": [
+            "A scroll of remembrance",
+            "A scroll of judgment",
+            "A book of the law"
+          ],
+          "answer": 0,
+          "reference": "Malachi 3:16",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "So a scroll of remembrance was written before Him"
+          },
+          "why": "'A scroll of remembrance was written before Him regarding those who feared the LORD.'",
+          "topics": [
+            "fear",
+            "book",
+            "character",
+            "communion"
+          ]
+        },
+        {
+          "id": "malachi-cp4-03",
+          "chapter": 4,
+          "question": "Like what is the coming day burning?",
+          "options": [
+            "A furnace",
+            "A lamp",
+            "A candle"
+          ],
+          "answer": 0,
+          "reference": "Malachi 4:1",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "the day is coming, burning like a furnace"
+          },
+          "why": "'The day is coming, burning like a furnace.'",
+          "topics": [
+            "furnace",
+            "wicked-people",
+            "israel-prophecies-concerning",
+            "oven"
+          ]
+        },
+        {
+          "id": "malachi-cp4-04",
+          "chapter": 4,
+          "question": "What will rise for those who fear the LORD's name?",
+          "options": [
+            "The sun of righteousness",
+            "The morning star",
+            "The pillar of cloud"
+          ],
+          "answer": 0,
+          "reference": "Malachi 4:2",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "the sun of righteousness will rise with healing in its wings"
+          },
+          "why": "'The sun of righteousness will rise with healing in its wings.'",
+          "topics": [
+            "righteous",
+            "fear",
+            "righteousness",
+            "sun"
+          ]
+        },
+        {
+          "id": "malachi-cp4-05",
+          "chapter": 4,
+          "question": "Where did the LORD command Moses His statutes and ordinances for all Israel?",
+          "options": [
+            "At Horeb",
+            "At Carmel",
+            "At Gerizim"
+          ],
+          "answer": 0,
+          "reference": "Malachi 4:4",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "I commanded him for all Israel at Horeb."
+          },
+          "why": "The LORD commanded Moses 'for all Israel at Horeb.'",
+          "topics": [
+            "horeb",
+            "ordinance",
+            "law",
+            "obedience"
+          ]
+        }
+      ]
+    }
+  ]
+}

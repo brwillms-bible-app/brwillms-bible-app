@@ -16,7 +16,7 @@
       "keyMoment": "John the Baptist points to Jesus: “Look, the Lamb of God, who takes away the sin of the world!” (John 1:29).",
       "portrait": "/art/portraits/jesus.webp",
       "portraitPosition": "50% 12%",
-      "reuseNote": "Same person as in the Gospel of Luke; this portrait is shared across both Gospels."
+      "reuseNote": "Same person across the Gospels and Acts; this portrait is shared across these books."
     },
     {
       "id": "char-john-baptist",
@@ -40,7 +40,8 @@
       "passageRef": "John 1:35-42",
       "blurb": "One of the first to follow Jesus, who runs to tell his brother Simon, “We have found the Messiah”.",
       "era": "Life of Jesus",
-      "characterId": "andrew"
+      "characterId": "andrew",
+      "reuseNote": "Same man as in the Gospel of Matthew; this portrait is shared across the Gospels."
     },
     {
       "id": "char-peter",
@@ -51,7 +52,8 @@
       "passageRef": "John 1:40-42",
       "blurb": "Andrew's brother. Jesus gives him a new name, Cephas, which means rock.",
       "era": "Life of Jesus",
-      "characterId": "peter"
+      "characterId": "peter",
+      "reuseNote": "Same person across the Gospels and Acts; this portrait is shared across these books."
     },
     {
       "id": "char-nathanael",
@@ -74,7 +76,7 @@
       "blurb": "At the wedding in Cana she trusts her son and tells the servants, “Do whatever He tells you.”",
       "era": "Life of Jesus",
       "characterId": "mary",
-      "reuseNote": "Same person as in the Gospel of Luke; this portrait is shared across both Gospels."
+      "reuseNote": "Same person across the Gospels and Acts; this portrait is shared across these books."
     },
     {
       "id": "char-nicodemus",
@@ -399,7 +401,8 @@
       "passageRef": "John 18:28-19:16",
       "blurb": "The Roman governor who asked, “What is truth?” and handed Jesus over to be crucified.",
       "era": "Life of Jesus",
-      "characterId": "pilate"
+      "characterId": "pilate",
+      "reuseNote": "Same man as in the Gospel of Matthew; this portrait is shared across the Gospels."
     },
     {
       "id": "char-mary-magdalene",
@@ -410,7 +413,8 @@
       "passageRef": "John 20:1-18",
       "blurb": "She stood near the cross, found the tomb empty, and was the first to tell the disciples, “I have seen the Lord!”",
       "era": "Life of Jesus",
-      "characterId": "mary_magdalene"
+      "characterId": "mary_magdalene",
+      "reuseNote": "Same woman as in the Gospel of Matthew; this portrait is shared across the Gospels."
     },
     {
       "id": "char-beloved-disciple",
@@ -421,7 +425,8 @@
       "passageRef": "John 19:26-27",
       "blurb": "At the cross Jesus entrusts His mother to him, and he takes her into his home.",
       "era": "Life of Jesus",
-      "characterId": "beloved_disciple"
+      "characterId": "beloved_disciple",
+      "reuseNote": "Same person across the Gospels and Acts; this portrait is shared across these books."
     },
     {
       "id": "moment-come-and-drink",

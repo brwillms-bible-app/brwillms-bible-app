@@ -24,7 +24,8 @@ describe("audit finding 11: one name per place (Books, Timeline, Progress)", () 
     expect(view).toMatch(/id="album-timeline-heading">\s*Timeline\s*<\/h2>/);
     expect(view).not.toContain("The whole Bible, in order");
     expect(src("src/app/timeline/page.tsx")).toContain(': "Timeline" };');
-    expect(src("src/lib/readBack.ts")).toContain('href: "/timeline", label: "Timeline"');
+    // Legacy timeline origin now goes through legacy(), which keeps the "Timeline" label and carries ?via=.
+    expect(src("src/lib/readBack.ts")).toContain('legacy("/timeline", "Timeline", "timeline")');
     expect(src("src/lib/personBack.ts")).toContain('href: "/timeline", label: "Timeline"');
   });
 

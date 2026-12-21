@@ -1,0 +1,294 @@
+{
+  "_note": "2 Kings cast roster (zero Narrator; named biblical figures only).",
+  "people": [
+    {
+      "id": "elijah",
+      "name": "Elijah",
+      "role": "Prophet of Israel who confronts King Ahaziah and is taken up to heaven in a whirlwind.",
+      "firstAppearance": "2 Kings 1:1-18",
+      "sceneIds": [
+        "2-kings-elijah-and-king-ahaziah",
+        "2-kings-elijah-taken-to-heaven"
+      ]
+    },
+    {
+      "id": "elisha",
+      "name": "Elisha",
+      "role": "Elijah's successor who receives a double portion of his spirit and works miracles of mercy and judgment.",
+      "firstAppearance": "2 Kings 2:1-25",
+      "sceneIds": [
+        "2-kings-elijah-taken-to-heaven",
+        "2-kings-water-in-the-wilderness",
+        "2-kings-the-widows-oil-and-shunammite",
+        "2-kings-naaman-is-healed",
+        "2-kings-chariots-of-fire-at-dothan",
+        "2-kings-four-lepers-and-the-siege",
+        "2-kings-the-shunammites-land-and-hazael",
+        "2-kings-jehu-anointed-king",
+        "2-kings-elishas-final-prophecy"
+      ]
+    },
+    {
+      "id": "ahaziah_israel",
+      "name": "King Ahaziah of Israel",
+      "role": "Ahab's son who injures himself and seeks Baal-zebub instead of the LORD.",
+      "firstAppearance": "2 Kings 1:1-18",
+      "sceneIds": [
+        "2-kings-elijah-and-king-ahaziah"
+      ]
+    },
+    {
+      "id": "jehoram_israel",
+      "name": "King Jehoram (Joram) of Israel",
+      "role": "Son of Ahab who reigns in Samaria during Elisha's ministry until Jehu's coup.",
+      "firstAppearance": "2 Kings 3:1-27",
+      "sceneIds": [
+        "2-kings-water-in-the-wilderness",
+        "2-kings-chariots-of-fire-at-dothan",
+        "2-kings-four-lepers-and-the-siege",
+        "2-kings-the-shunammites-land-and-hazael",
+        "2-kings-jehu-anointed-king"
+      ]
+    },
+    {
+      "id": "jehoshaphat",
+      "name": "King Jehoshaphat of Judah",
+      "role": "King of Judah who allies with Israel against Moab and seeks a prophet of the LORD.",
+      "firstAppearance": "2 Kings 3:1-27",
+      "sceneIds": [
+        "2-kings-water-in-the-wilderness"
+      ]
+    },
+    {
+      "id": "shunammite_woman",
+      "name": "The Shunammite Woman",
+      "role": "Hospitable woman of Shunem who hosts Elisha and receives her son back from death.",
+      "firstAppearance": "2 Kings 4:1-44",
+      "sceneIds": [
+        "2-kings-the-widows-oil-and-shunammite",
+        "2-kings-the-shunammites-land-and-hazael"
+      ]
+    },
+    {
+      "id": "gehazi",
+      "name": "Gehazi",
+      "role": "Elisha's servant whose deceit and greed for Naaman's gifts bring leprosy upon him.",
+      "firstAppearance": "2 Kings 4:1-44",
+      "sceneIds": [
+        "2-kings-the-widows-oil-and-shunammite",
+        "2-kings-naaman-is-healed",
+        "2-kings-the-shunammites-land-and-hazael"
+      ]
+    },
+    {
+      "id": "naaman",
+      "name": "Naaman",
+      "role": "Commander of Aram's army who humbles himself to wash in the Jordan and confesses the LORD.",
+      "firstAppearance": "2 Kings 5:1-27",
+      "sceneIds": [
+        "2-kings-naaman-is-healed"
+      ]
+    },
+    {
+      "id": "hazael",
+      "name": "Hazael",
+      "role": "Official who seizes the throne of Aram in Damascus and oppresses Israel.",
+      "firstAppearance": "2 Kings 8:1-29",
+      "sceneIds": [
+        "2-kings-the-shunammites-land-and-hazael",
+        "2-kings-joash-repairs-the-temple"
+      ]
+    },
+    {
+      "id": "jehu",
+      "name": "Jehu",
+      "role": "Chariot commander anointed to overthrow Ahab's house and wipe out Baal worship in Israel.",
+      "firstAppearance": "2 Kings 9:1-37",
+      "sceneIds": [
+        "2-kings-jehu-anointed-king",
+        "2-kings-jehu-destroys-baal-worship"
+      ]
+    },
+    {
+      "id": "jezebel",
+      "name": "Jezebel",
+      "role": "Wicked queen mother of Israel who meets her foretold end at Jezreel.",
+      "firstAppearance": "2 Kings 9:1-37",
+      "sceneIds": [
+        "2-kings-jehu-anointed-king"
+      ]
+    },
+    {
+      "id": "athaliah",
+      "name": "Athaliah",
+      "role": "Usurping queen of Judah who tries to destroy David's royal line.",
+      "firstAppearance": "2 Kings 11:1-21",
+      "sceneIds": [
+        "2-kings-joash-hidden-and-crowned"
+      ]
+    },
+    {
+      "id": "jehoiada",
+      "name": "Jehoiada the Priest",
+      "role": "Courageous high priest who shelters young Joash and restores the covenant in Jerusalem.",
+      "firstAppearance": "2 Kings 11:1-21",
+      "sceneIds": [
+        "2-kings-joash-hidden-and-crowned",
+        "2-kings-joash-repairs-the-temple"
+      ]
+    },
+    {
+      "id": "joash",
+      "name": "King Joash of Judah",
+      "role": "Boy king hidden in the Temple who repairs the house of the LORD.",
+      "firstAppearance": "2 Kings 11:1-21",
+      "sceneIds": [
+        "2-kings-joash-hidden-and-crowned",
+        "2-kings-joash-repairs-the-temple"
+      ]
+    },
+    {
+      "id": "jehoash_israel",
+      "name": "King Jehoash of Israel",
+      "role": "Northern king who visits dying Elisha and shoots the arrow of victory over Aram.",
+      "firstAppearance": "2 Kings 13:1-25",
+      "sceneIds": [
+        "2-kings-elishas-final-prophecy",
+        "2-kings-amaziah-and-jeroboam-ii"
+      ]
+    },
+    {
+      "id": "amaziah",
+      "name": "King Amaziah of Judah",
+      "role": "King of Judah who defeats Edom but recklessly provokes war with Israel.",
+      "firstAppearance": "2 Kings 14:1-29",
+      "sceneIds": [
+        "2-kings-amaziah-and-jeroboam-ii"
+      ]
+    },
+    {
+      "id": "jeroboam_ii",
+      "name": "King Jeroboam II of Israel",
+      "role": "Northern king under whom God graciously restores Israel's borders.",
+      "firstAppearance": "2 Kings 14:1-29",
+      "sceneIds": [
+        "2-kings-amaziah-and-jeroboam-ii"
+      ]
+    },
+    {
+      "id": "azariah",
+      "name": "King Azariah (Uzziah) of Judah",
+      "role": "Long-reigning king of Judah who does what is right yet is afflicted with leprosy.",
+      "firstAppearance": "2 Kings 15:1-38",
+      "sceneIds": [
+        "2-kings-kings-of-judah-and-israel"
+      ]
+    },
+    {
+      "id": "jotham",
+      "name": "King Jotham of Judah",
+      "role": "King of Judah who builds the Upper Gate of the Temple.",
+      "firstAppearance": "2 Kings 15:1-38",
+      "sceneIds": [
+        "2-kings-kings-of-judah-and-israel"
+      ]
+    },
+    {
+      "id": "ahaz",
+      "name": "King Ahaz of Judah",
+      "role": "Fearful king of Judah who pays tribute to Assyria and builds a pagan altar in the Temple.",
+      "firstAppearance": "2 Kings 16:1-20",
+      "sceneIds": [
+        "2-kings-ahaz-turns-to-assyria"
+      ]
+    },
+    {
+      "id": "hoshea",
+      "name": "King Hoshea of Israel",
+      "role": "Final king of northern Israel before Assyria captures Samaria.",
+      "firstAppearance": "2 Kings 17:1-41",
+      "sceneIds": [
+        "2-kings-the-fall-of-samaria"
+      ]
+    },
+    {
+      "id": "hezekiah",
+      "name": "King Hezekiah of Judah",
+      "role": "Faithful king of Judah who trusts the LORD during Assyria's siege and prays for deliverance.",
+      "firstAppearance": "2 Kings 18:1-37",
+      "sceneIds": [
+        "2-kings-hezekiah-and-sennacherib",
+        "2-kings-hezekiahs-prayer-and-deliverance",
+        "2-kings-hezekiahs-illness-and-babylon"
+      ]
+    },
+    {
+      "id": "isaiah",
+      "name": "Isaiah",
+      "role": "Prophet in Jerusalem who speaks God's word of deliverance and healing to King Hezekiah.",
+      "firstAppearance": "2 Kings 19:1-37",
+      "sceneIds": [
+        "2-kings-hezekiahs-prayer-and-deliverance",
+        "2-kings-hezekiahs-illness-and-babylon"
+      ]
+    },
+    {
+      "id": "manasseh",
+      "name": "King Manasseh of Judah",
+      "role": "Hezekiah's son whose 55-year reign of idolatry and bloodshed brings judgment on Judah.",
+      "firstAppearance": "2 Kings 21:1-26",
+      "sceneIds": [
+        "2-kings-manasseh-and-amon"
+      ]
+    },
+    {
+      "id": "josiah",
+      "name": "King Josiah of Judah",
+      "role": "Boy king who tears his robes at the Book of the Law and leads sweeping covenant reform.",
+      "firstAppearance": "2 Kings 22:1-20",
+      "sceneIds": [
+        "2-kings-the-book-of-the-law-found",
+        "2-kings-josiahs-reforms-and-passover"
+      ]
+    },
+    {
+      "id": "huldah",
+      "name": "Huldah the Prophetess",
+      "role": "Prophetess in Jerusalem who confirms the words of the Book of the Law to Josiah's envoys.",
+      "firstAppearance": "2 Kings 22:1-20",
+      "sceneIds": [
+        "2-kings-the-book-of-the-law-found"
+      ]
+    },
+    {
+      "id": "nebuchadnezzar",
+      "name": "King Nebuchadnezzar of Babylon",
+      "role": "Babylonian emperor who besieges Jerusalem, burns the Temple, and carries Judah into exile.",
+      "firstAppearance": "2 Kings 24:1-20",
+      "sceneIds": [
+        "2-kings-babylon-besieges-jerusalem",
+        "2-kings-the-fall-of-jerusalem"
+      ]
+    },
+    {
+      "id": "jehoiachin",
+      "name": "King Jehoiachin of Judah",
+      "role": "Young king exiled to Babylon who is released from prison thirty-seven years later.",
+      "firstAppearance": "2 Kings 24:1-20",
+      "sceneIds": [
+        "2-kings-babylon-besieges-jerusalem",
+        "2-kings-the-fall-of-jerusalem"
+      ]
+    },
+    {
+      "id": "zedekiah",
+      "name": "King Zedekiah of Judah",
+      "role": "Final king of Judah before the fall of Jerusalem.",
+      "firstAppearance": "2 Kings 24:1-20",
+      "sceneIds": [
+        "2-kings-babylon-besieges-jerusalem",
+        "2-kings-the-fall-of-jerusalem"
+      ]
+    }
+  ]
+}

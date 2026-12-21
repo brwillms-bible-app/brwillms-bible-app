@@ -1,0 +1,358 @@
+{
+  "_note": "Geographically grounded maps and routes for Habakkuk.",
+  "maps": {
+    "habakkuk-jerusalem-and-judahs-watchtowers": {
+      "title": "Jerusalem & Judah's Watchtowers",
+      "context": "Habakkuk cries out over the violence and injustice in Judah, stands on his guard post on the ramparts to wait for the LORD's answer, and writes the vision on tablets (Habakkuk 1:2–4; 2:1–2). Locations are approximate.",
+      "center": [
+        35.2,
+        31.72
+      ],
+      "zoom": 9.6,
+      "focusPlaces": [
+        "Jerusalem",
+        "Watchtower"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.234,
+          "lat": 31.776,
+          "x": 52,
+          "y": 42,
+          "note": "The capital of Judah, where Habakkuk saw 'destruction and violence' and justice perverted (Habakkuk 1:3–4)."
+        },
+        {
+          "name": "Watchtower",
+          "lng": 35.236,
+          "lat": 31.772,
+          "x": 64,
+          "y": 54,
+          "note": "The guard post and ramparts where Habakkuk stationed himself: 'I will stand at my guard post and station myself on the ramparts' (Habakkuk 2:1)."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.2355,
+          "lat": 31.778,
+          "x": 44,
+          "y": 32,
+          "note": "'But the LORD is in His holy temple; let all the earth be silent before Him' (Habakkuk 2:20)."
+        },
+        {
+          "name": "Mizpah",
+          "lng": 35.208,
+          "lat": 31.885,
+          "x": 40,
+          "y": 16,
+          "note": "A watch height in Benjamin north of Jerusalem, representing the watchtowers and hill country of Judah."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "x": 38,
+          "y": 74,
+          "note": "A town in the Judean hills south of Jerusalem, representing the fig trees, vines, olive groves, and flocks of Judah (Habakkuk 3:17)."
+        },
+        {
+          "name": "Lachish",
+          "lng": 34.849,
+          "lat": 31.565,
+          "x": 14,
+          "y": 88,
+          "note": "A fortified city of Judah in the Shephelah with towers and walls, later besieged by Babylon (see the Lachish reliefs)."
+        }
+      ]
+    },
+    "habakkuk-babylon-and-the-chaldean-advance": {
+      "title": "Babylon & the Chaldean Advance",
+      "context": "The LORD announces, 'I am raising up the Chaldeans—that ruthless and impetuous nation which marches through the breadth of the earth' (Habakkuk 1:6). Babylon rose to power after defeating Assyria and Egypt, and advanced toward Judah. Locations are approximate.",
+      "center": [
+        40.0,
+        33.5
+      ],
+      "zoom": 5.2,
+      "focusPlaces": [
+        "Babylon",
+        "Carchemish",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 84,
+          "y": 56,
+          "note": "The capital of the Chaldeans (Babylonians) on the Euphrates, the proud city whose fall the five woes anticipate (Habakkuk 1:6; 2:6–19)."
+        },
+        {
+          "name": "Nineveh",
+          "lng": 43.15,
+          "lat": 36.36,
+          "x": 78,
+          "y": 18,
+          "note": "The Assyrian capital that fell to Babylon and its allies in 612 BC, clearing the way for Babylon's rise."
+        },
+        {
+          "name": "Carchemish",
+          "lng": 38.0,
+          "lat": 36.83,
+          "x": 52,
+          "y": 14,
+          "note": "The city on the Euphrates where Nebuchadnezzar defeated Egypt in 605 BC (Jeremiah 46:2), opening Syria-Palestine to Babylon."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.3,
+          "lat": 33.51,
+          "x": 40,
+          "y": 44,
+          "note": "A major city on the route south through Syria toward the land of Israel."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 30,
+          "y": 72,
+          "note": "Judah's capital, threatened by the advancing Chaldeans (Habakkuk 1:6–10)."
+        },
+        {
+          "name": "Egypt",
+          "lng": 31.8,
+          "lat": 30.6,
+          "x": 10,
+          "y": 84,
+          "note": "Egypt, defeated at Carchemish, whose influence in the region gave way to Babylon."
+        }
+      ]
+    },
+    "habakkuk-teman-edom-and-mount-paran": {
+      "title": "Teman, Edom & Mount Paran",
+      "context": "Habakkuk's prayer remembers God's majestic coming: 'God came from Teman, and the Holy One from Mount Paran' (Habakkuk 3:3), recalling the LORD's appearance at Sinai and His march through the southern wilderness to save His people. Locations are approximate.",
+      "center": [
+        35.0,
+        29.9
+      ],
+      "zoom": 7.4,
+      "focusPlaces": [
+        "Teman",
+        "Mount Paran"
+      ],
+      "places": [
+        {
+          "name": "Teman",
+          "lng": 35.55,
+          "lat": 30.65,
+          "x": 72,
+          "y": 30,
+          "note": "A region or town of Edom in the south, named as the place from which God came (Habakkuk 3:3)."
+        },
+        {
+          "name": "Edom",
+          "lng": 35.6,
+          "lat": 30.4,
+          "x": 80,
+          "y": 42,
+          "note": "The land of Esau's descendants south of the Dead Sea, associated with Teman (Habakkuk 3:3)."
+        },
+        {
+          "name": "Mount Paran",
+          "lng": 34.9,
+          "lat": 30.0,
+          "x": 46,
+          "y": 56,
+          "note": "A mountain in the wilderness of Paran, south of Judah, named with Teman in Habakkuk 3:3 (compare Deuteronomy 33:2)."
+        },
+        {
+          "name": "Mount Sinai",
+          "lng": 33.97,
+          "lat": 28.54,
+          "x": 16,
+          "y": 86,
+          "note": "The mountain where the LORD appeared in glory when He gave the law, the pattern for the theophany of Habakkuk 3."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 60,
+          "y": 10,
+          "note": "The home of Habakkuk, who prayed this song in Judah."
+        }
+      ]
+    },
+    "habakkuk-lebanon-cushan-and-midian": {
+      "title": "Lebanon, Cushan & Midian",
+      "context": "The fourth woe warns, 'your violence against Lebanon will overwhelm you' (Habakkuk 2:17), recalling empires that stripped Lebanon's cedars; Habakkuk's prayer sees 'the tents of Cushan in distress' and 'the curtains of Midian' trembling (Habakkuk 3:7). Locations are approximate.",
+      "center": [
+        35.3,
+        31.5
+      ],
+      "zoom": 6.2,
+      "focusPlaces": [
+        "Lebanon",
+        "Midian"
+      ],
+      "places": [
+        {
+          "name": "Lebanon",
+          "lng": 35.85,
+          "lat": 34.1,
+          "x": 52,
+          "y": 12,
+          "note": "The cedar-covered mountains north of Israel, plundered by conquering empires (Habakkuk 2:17)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 42,
+          "y": 46,
+          "note": "The city whose temple was built with cedars of Lebanon (1 Kings 5)."
+        },
+        {
+          "name": "Cushan",
+          "lng": 35.3,
+          "lat": 28.8,
+          "x": 44,
+          "y": 82,
+          "note": "A desert people named alongside Midian, whose tents were in distress at God's appearing (Habakkuk 3:7)."
+        },
+        {
+          "name": "Midian",
+          "lng": 35.6,
+          "lat": 28.4,
+          "x": 60,
+          "y": 88,
+          "note": "A desert region east of the Gulf of Aqaba, whose tent curtains trembled before the LORD (Habakkuk 3:7)."
+        },
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 90,
+          "y": 34,
+          "note": "The empire addressed by the woes, whose violence against Lebanon would overwhelm it (Habakkuk 2:17)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "habakkuk-chaldean-advance-through-carchemish": {
+      "title": "The Chaldean Advance through Carchemish",
+      "subtitle": "From Babylon past Carchemish and Damascus toward Judah",
+      "reference": "Habakkuk 1:6–9",
+      "stops": [
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 86,
+          "y": 58,
+          "note": "The Chaldeans are raised up, 'marching through the breadth of the earth' (Habakkuk 1:6)."
+        },
+        {
+          "name": "Carchemish",
+          "lng": 38.0,
+          "lat": 36.83,
+          "x": 56,
+          "y": 16,
+          "note": "Babylon's victory over Egypt at Carchemish in 605 BC opened the way south."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.3,
+          "lat": 33.51,
+          "x": 42,
+          "y": 46,
+          "note": "The route south through Syria."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 32,
+          "y": 74,
+          "note": "'Their hordes advance like the east wind; they gather prisoners like sand' (Habakkuk 1:9)."
+        }
+      ],
+      "path": [
+        [
+          44.42,
+          32.54
+        ],
+        [
+          38.0,
+          36.83
+        ],
+        [
+          36.3,
+          33.51
+        ],
+        [
+          35.235,
+          31.776
+        ]
+      ]
+    },
+    "habakkuk-theophany-from-teman-and-paran": {
+      "title": "God Comes from Teman and Mount Paran",
+      "subtitle": "From Teman in Edom through Mount Paran toward Judah",
+      "reference": "Habakkuk 3:3–7",
+      "stops": [
+        {
+          "name": "Teman",
+          "lng": 35.55,
+          "lat": 30.65,
+          "x": 74,
+          "y": 44,
+          "note": "'God came from Teman' (Habakkuk 3:3)."
+        },
+        {
+          "name": "Mount Paran",
+          "lng": 34.9,
+          "lat": 30.0,
+          "x": 50,
+          "y": 62,
+          "note": "'and the Holy One from Mount Paran' (Habakkuk 3:3)."
+        },
+        {
+          "name": "Midian",
+          "lng": 35.6,
+          "lat": 28.4,
+          "x": 70,
+          "y": 86,
+          "note": "'the curtains of Midian were trembling' (Habakkuk 3:7)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 46,
+          "y": 14,
+          "note": "The LORD went forth 'for the salvation of Your people, to save Your anointed' (Habakkuk 3:13)."
+        }
+      ],
+      "path": [
+        [
+          35.55,
+          30.65
+        ],
+        [
+          34.9,
+          30.0
+        ],
+        [
+          35.6,
+          28.4
+        ],
+        [
+          35.235,
+          31.776
+        ]
+      ]
+    }
+  }
+}

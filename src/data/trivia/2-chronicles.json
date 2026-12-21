@@ -1,0 +1,860 @@
+{
+  "_note": "2 Chronicles BSB quiz (15 main questions + 3 section checkpoints of 6 questions each). All proof quotes are exact unquoted BSB substrings.",
+  "book": "2 Chronicles",
+  "slug": "2-chronicles",
+  "translation": "BSB",
+  "questions": [
+    {
+      "id": "2ch-q01",
+      "chapter": 1,
+      "question": "When God invited Solomon at Gibeon to ask for anything, what did Solomon request?",
+      "options": [
+        "Wisdom and knowledge to lead the people",
+        "Long life and victory over Egypt",
+        "Gold and silver to build his palace"
+      ],
+      "answer": 0,
+      "reference": "2 Chronicles 1:10",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "Now grant me wisdom and knowledge, so that I may lead this people."
+      },
+      "why": "Solomon asked for wisdom to serve Israel well rather than personal wealth or power.",
+      "topics": [
+        "wisdom",
+        "solomon",
+        "god",
+        "humility"
+      ]
+    },
+    {
+      "id": "2ch-q02",
+      "chapter": 3,
+      "question": "On which mountain in Jerusalem did Solomon begin to build the house of the LORD?",
+      "options": [
+        "Mount Carmel",
+        "Mount Moriah",
+        "Mount Hermon"
+      ],
+      "answer": 1,
+      "reference": "2 Chronicles 3:1",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah"
+      },
+      "why": "Mount Moriah was the threshing floor of Ornan the Jebusite that David had prepared.",
+      "topics": [
+        "jerusalem",
+        "temple",
+        "moriah",
+        "ornan"
+      ]
+    },
+    {
+      "id": "2ch-q03",
+      "chapter": 5,
+      "question": "Why could the priests not stand to minister after the Ark was brought into the Temple?",
+      "options": [
+        "A sudden earthquake shook the pillars",
+        "The lamps went out in the wind",
+        "The glory of the LORD filled the house of God in a cloud"
+      ],
+      "answer": 2,
+      "reference": "2 Chronicles 5:14",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "so that the priests could not stand there to minister because of the cloud. For the glory of the LORD filled the house of God."
+      },
+      "why": "God's visible glory cloud filled the completed sanctuary as the singers praised Him.",
+      "topics": [
+        "temple",
+        "worship",
+        "church"
+      ]
+    },
+    {
+      "id": "2ch-q04",
+      "chapter": 7,
+      "question": "What happened immediately when Solomon finished praying at the Temple dedication?",
+      "options": [
+        "Fire came down from heaven and consumed the burnt offering",
+        "Rain poured down for forty days",
+        "The bronze altar split in two"
+      ],
+      "answer": 0,
+      "reference": "2 Chronicles 7:1",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "When Solomon had finished praying, fire came down from heaven and consumed the burnt offering and the sacrifices"
+      },
+      "why": "Heavenly fire visibly confirmed that the LORD accepted the Temple and Solomon's prayer.",
+      "topics": [
+        "temple",
+        "miracles",
+        "fire",
+        "worship"
+      ]
+    },
+    {
+      "id": "2ch-q05",
+      "chapter": 7,
+      "question": "In 2 Chronicles 7:14, what did God promise if His people humble themselves, pray, seek His face, and turn from wicked ways?",
+      "options": [
+        "To make them rulers over Babylon",
+        "To hear from heaven, forgive their sin, and heal their land",
+        "To rebuild the bronze altar at Gibeon"
+      ],
+      "answer": 1,
+      "reference": "2 Chronicles 7:14",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "then I will hear from heaven, forgive their sin, and heal their land."
+      },
+      "why": "2 Chronicles 7:14 summarizes the book's central call to humble repentance and renewal.",
+      "topics": [
+        "repentance",
+        "prayer",
+        "god",
+        "afflictions-and-adversities"
+      ]
+    },
+    {
+      "id": "2ch-q06",
+      "chapter": 9,
+      "question": "Why did the Queen of Sheba travel to Jerusalem with a large caravan of spices, gold, and precious stones?",
+      "options": [
+        "To demand tribute from Judah",
+        "To purchase cedar timber from Tyre",
+        "To test Solomon with difficult questions"
+      ],
+      "answer": 2,
+      "reference": "2 Chronicles 9:1",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Now when the queen of Sheba heard about the fame of Solomon, she came to test him with difficult questions."
+      },
+      "why": "She tested Solomon's God-given wisdom firsthand and ended up blessing the LORD.",
+      "topics": [
+        "solomon",
+        "sheba",
+        "wisdom"
+      ]
+    },
+    {
+      "id": "2ch-q07",
+      "chapter": 10,
+      "question": "Whose advice did King Rehoboam reject at Shechem before giving his harsh answer to Israel?",
+      "options": [
+        "The advice of the elders",
+        "The advice of Pharaoh Shishak",
+        "The advice of the young men who grew up with him"
+      ],
+      "answer": 0,
+      "reference": "2 Chronicles 10:8",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "But Rehoboam rejected the advice of the elders; instead, he consulted the young men who had grown up with him and served him."
+      },
+      "why": "Ignoring seasoned counsel fractured the united kingdom into Israel and Judah.",
+      "topics": [
+        "rehoboam",
+        "young-men",
+        "rulers",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "2ch-q08",
+      "chapter": 12,
+      "question": "Which foreign king attacked Jerusalem in the fifth year of Rehoboam's reign?",
+      "options": [
+        "Nebuchadnezzar of Babylon",
+        "Shishak king of Egypt",
+        "Sennacherib of Assyria"
+      ],
+      "answer": 1,
+      "reference": "2 Chronicles 12:2",
+      "proof": {
+        "chapter": 12,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Shishak king of Egypt attacked Jerusalem"
+      },
+      "why": "Shishak's campaign is also commemorated on his triumphal relief at Karnak in Egypt.",
+      "topics": [
+        "rehoboam",
+        "shishak",
+        "repentance",
+        "backsliders"
+      ]
+    },
+    {
+      "id": "2ch-q09",
+      "chapter": 16,
+      "question": "According to the seer Hanani in 2 Chronicles 16:9, why do the eyes of the LORD roam over all the earth?",
+      "options": [
+        "To count the armies of the empires",
+        "To search for hidden gold",
+        "To show Himself strong on behalf of hearts fully devoted to Him"
+      ],
+      "answer": 2,
+      "reference": "2 Chronicles 16:9",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "For the eyes of the LORD roam to and fro over all the earth, to show Himself strong on behalf of those whose hearts are fully devoted to Him."
+      },
+      "why": "God actively looks for loyal hearts ready to trust Him rather than human alliances.",
+      "topics": [
+        "god",
+        "faith",
+        "armies",
+        "backsliders"
+      ]
+    },
+    {
+      "id": "2ch-q10",
+      "chapter": 20,
+      "question": "Whom did King Jehoshaphat appoint to march out ahead of Judah's army against the invading coalition?",
+      "options": [
+        "Singers praising the splendor of the LORD's holiness",
+        "Charioteers from Egypt",
+        "Archers from Benjamin"
+      ],
+      "answer": 0,
+      "reference": "2 Chronicles 20:21",
+      "proof": {
+        "chapter": 20,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "Then Jehoshaphat consulted with the people and appointed those who would sing to the LORD and praise the splendor of His holiness."
+      },
+      "why": "Judah stepped into battle singing thanks to God, and the LORD routed the enemy.",
+      "topics": [
+        "jehoshaphat",
+        "king",
+        "god",
+        "prayer"
+      ]
+    },
+    {
+      "id": "2ch-q11",
+      "chapter": 24,
+      "question": "How old was Joash when the high priest Jehoiada crowned him king in Jerusalem?",
+      "options": [
+        "Twelve years old",
+        "Seven years old",
+        "Sixteen years old"
+      ],
+      "answer": 1,
+      "reference": "2 Chronicles 24:1",
+      "proof": {
+        "chapter": 24,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Joash was seven years old when he became king, and he reigned in Jerusalem forty years."
+      },
+      "why": "Hidden in the Temple for six years, young Joash preserved the promised line of David.",
+      "topics": [
+        "zibiah",
+        "covenant",
+        "israel-prophecies-concerning",
+        "revivals"
+      ]
+    },
+    {
+      "id": "2ch-q12",
+      "chapter": 26,
+      "question": "What broke out on King Uzziah's forehead while he raged against the priests in the Temple?",
+      "options": [
+        "A crown of ashes",
+        "Blinding dust",
+        "Leprosy"
+      ],
+      "answer": 2,
+      "reference": "2 Chronicles 26:19",
+      "proof": {
+        "chapter": 26,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "leprosy broke out on his forehead."
+      },
+      "why": "Uzziah's pride in usurping the priestly incense altar brought immediate judgment.",
+      "topics": [
+        "incense",
+        "pride",
+        "uzziah",
+        "afflictions-and-adversities"
+      ]
+    },
+    {
+      "id": "2ch-q13",
+      "chapter": 32,
+      "question": "How did the LORD deliver Jerusalem from King Sennacherib of Assyria?",
+      "options": [
+        "The LORD sent an angel who annihilated the Assyrian leaders and mighty men",
+        "Hezekiah surrendered the Temple treasures",
+        "An earthquake swallowed Lachish"
+      ],
+      "answer": 0,
+      "reference": "2 Chronicles 32:21",
+      "proof": {
+        "chapter": 32,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "and the LORD sent an angel who annihilated every mighty man of valor and every leader and commander in the camp of the king of Assyria."
+      },
+      "why": "In answer to Hezekiah and Isaiah's prayer, Sennacherib withdrew to his own land in disgrace.",
+      "topics": [
+        "prayer",
+        "sennacherib",
+        "assyria",
+        "hezekiah"
+      ]
+    },
+    {
+      "id": "2ch-q14",
+      "chapter": 34,
+      "question": "What did Hilkiah the priest discover in the house of the LORD during King Josiah's repairs?",
+      "options": [
+        "Solomon's lost bronze shields",
+        "The Book of the Law of the LORD given by Moses",
+        "A letter from Cyrus of Persia"
+      ],
+      "answer": 1,
+      "reference": "2 Chronicles 34:14",
+      "proof": {
+        "chapter": 34,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "Hilkiah the priest found the Book of the Law of the LORD given by Moses."
+      },
+      "why": "Hearing the discovered scroll moved Josiah to tear his robes and renew Judah's covenant.",
+      "topics": [
+        "hilkiah",
+        "josiah",
+        "law",
+        "money"
+      ]
+    },
+    {
+      "id": "2ch-q15",
+      "chapter": 36,
+      "question": "Which Persian king did the LORD stir to issue the final proclamation inviting God's people to go up and rebuild the Temple?",
+      "options": [
+        "Darius",
+        "Artaxerxes",
+        "Cyrus king of Persia"
+      ],
+      "answer": 2,
+      "reference": "2 Chronicles 36:22",
+      "proof": {
+        "chapter": 36,
+        "verseStart": 22,
+        "verseEnd": 22,
+        "quote": "the LORD stirred the spirit of Cyrus king of Persia to send a proclamation throughout his kingdom"
+      },
+      "why": "2 Chronicles closes with Cyrus's decree, ending the Hebrew Bible on a note of hope.",
+      "topics": [
+        "god",
+        "obedience",
+        "cyrus",
+        "persia"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "2ch-cp1",
+      "title": "Solomon and the Temple (Ch. 1–12)",
+      "lastSceneId": "2-chronicles-shishak-invades-judah",
+      "questions": [
+        {
+          "id": "2ch-cp1-01",
+          "chapter": 1,
+          "question": "Besides wisdom and knowledge, what else did God promise to give Solomon?",
+          "options": [
+            "Riches, wealth, and honor unlike any king before or after him",
+            "A thousand ships from Tarshish",
+            "Victory over Babylon"
+          ],
+          "answer": 0,
+          "reference": "2 Chronicles 1:12",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "And I will also give you riches and wealth and honor unlike anything given to the kings before you or after you."
+          },
+          "why": "God generously added what Solomon had not selfishly asked for.",
+          "topics": [
+            "god",
+            "solomon",
+            "gifts-from-god",
+            "prayer"
+          ]
+        },
+        {
+          "id": "2ch-cp1-02",
+          "chapter": 5,
+          "question": "What refrain did the trumpeters and singers proclaim with one voice when the cloud filled the Temple?",
+          "options": [
+            "The LORD is my shepherd",
+            "For He is good; His loving devotion endures forever",
+            "Holy, holy, holy is the LORD of Hosts"
+          ],
+          "answer": 1,
+          "reference": "2 Chronicles 5:13",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "For He is good; His loving devotion endures forever."
+          },
+          "why": "That refrain echoes throughout Chronicles whenever God's people gather to worship.",
+          "topics": [
+            "worship",
+            "temple",
+            "god",
+            "trumpet"
+          ]
+        },
+        {
+          "id": "2ch-cp1-03",
+          "chapter": 9,
+          "question": "What did the Queen of Sheba admit after seeing Solomon's wisdom with her own eyes?",
+          "options": [
+            "The reports had exaggerated his wealth",
+            "Her own sages were wiser",
+            "Not half of the greatness of his wisdom had been told to her"
+          ],
+          "answer": 2,
+          "reference": "2 Chronicles 9:6",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "Indeed, not half of the greatness of your wisdom was told to me. You have far exceeded the report I heard."
+          },
+          "why": "Seeing Solomon's wisdom firsthand far surpassed every rumor she had heard.",
+          "topics": [
+            "solomon",
+            "sheba",
+            "wisdom"
+          ]
+        },
+        {
+          "id": "2ch-cp1-04",
+          "chapter": 10,
+          "question": "Following the young men's advice, what did Rehoboam threaten to scourge the people with instead of whips?",
+          "options": [
+            "Scorpions",
+            "Iron rods",
+            "Thorns of the wilderness"
+          ],
+          "answer": 0,
+          "reference": "2 Chronicles 10:14",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Whereas my father scourged you with whips, I will scourge you with scorpions."
+          },
+          "why": "His harsh boast triggered the immediate secession of the northern tribes.",
+          "topics": [
+            "rehoboam",
+            "jeroboam",
+            "rulers",
+            "candidate"
+          ]
+        },
+        {
+          "id": "2ch-cp1-05",
+          "chapter": 12,
+          "question": "What did Rehoboam and the leaders of Israel say when they humbled themselves before Shemaiah's message?",
+          "options": [
+            "We will march against Egypt",
+            "The LORD is righteous",
+            "Build higher walls around Jerusalem"
+          ],
+          "answer": 1,
+          "reference": "2 Chronicles 12:6",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "So the leaders of Israel and the king humbled themselves and said,"
+          },
+          "why": "Confessing God's righteousness spared Jerusalem from total destruction.",
+          "topics": [
+            "rehoboam",
+            "war",
+            "god",
+            "repentance"
+          ]
+        },
+        {
+          "id": "2ch-cp1-06",
+          "chapter": 7,
+          "question": "Who are the people called to humble themselves and pray in 2 Chronicles 7:14?",
+          "options": [
+            "The kings of Tyre",
+            "The armies of Egypt",
+            "My people who are called by My name"
+          ],
+          "answer": 2,
+          "reference": "2 Chronicles 7:14",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "and if My people who are called by My name humble themselves and pray and seek My face"
+          },
+          "why": "God begins national renewal with the humility of His own covenant people.",
+          "topics": [
+            "prayer",
+            "god",
+            "repentance",
+            "nation"
+          ]
+        }
+      ],
+      "chapterStart": 1,
+      "chapterEnd": 12
+    },
+    {
+      "id": "2ch-cp2",
+      "title": "Reformers and Crisis (Ch. 14–26)",
+      "lastSceneId": "2-chronicles-uzziahs-pride",
+      "questions": [
+        {
+          "id": "2ch-cp2-01",
+          "chapter": 14,
+          "question": "In whose name did King Asa say Judah had come against the vast Cushite multitude?",
+          "options": [
+            "In the LORD's name",
+            "In the name of David's warriors",
+            "In the name of Egypt"
+          ],
+          "answer": 0,
+          "reference": "2 Chronicles 14:11",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "Help us, O LORD our God, for we rely on You, and in Your name we have come against this multitude."
+          },
+          "why": "Asa leaned completely on God's strength when hopelessly outnumbered.",
+          "topics": [
+            "god",
+            "prayer",
+            "faith",
+            "afflictions-and-adversities"
+          ]
+        },
+        {
+          "id": "2ch-cp2-02",
+          "chapter": 18,
+          "question": "What vow did the prophet Micaiah make before standing in front of Ahab and Jehoshaphat?",
+          "options": [
+            "To agree with the four hundred prophets",
+            "To speak whatever his God told him",
+            "To remain silent in Samaria"
+          ],
+          "answer": 1,
+          "reference": "2 Chronicles 18:13",
+          "proof": {
+            "chapter": 18,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "As surely as the LORD lives, I will speak whatever my God tells me."
+          },
+          "why": "Micaiah refused to bend God's word to flatter royal ears.",
+          "topics": [
+            "micaiah",
+            "ahab",
+            "jehoshaphat",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "2ch-cp2-03",
+          "chapter": 20,
+          "question": "How did Jehoshaphat end his desperate prayer in the Temple courtyard?",
+          "options": [
+            "We have fortified every gate",
+            "Send us chariots from Samaria",
+            "We do not know what to do, but our eyes are upon You"
+          ],
+          "answer": 2,
+          "reference": "2 Chronicles 20:12",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "We do not know what to do, but our eyes are upon You."
+          },
+          "why": "Honest dependence on God is the turning point of Jehoshaphat's crisis.",
+          "topics": [
+            "prayer",
+            "jehoshaphat",
+            "god",
+            "faith"
+          ]
+        },
+        {
+          "id": "2ch-cp2-04",
+          "chapter": 20,
+          "question": "What was the valley named where Jehoshaphat's people gathered on the fourth day to bless the LORD?",
+          "options": [
+            "The Valley of Beracah",
+            "The Valley of Elah",
+            "The Valley of Achor"
+          ],
+          "answer": 0,
+          "reference": "2 Chronicles 20:26",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "On the fourth day they assembled in the Valley of Beracah, where they blessed the LORD."
+          },
+          "why": "Beracah means blessing, commemorating God's bloodless deliverance.",
+          "topics": [
+            "jehoshaphat",
+            "god",
+            "prayer",
+            "faithfulness"
+          ]
+        },
+        {
+          "id": "2ch-cp2-05",
+          "chapter": 24,
+          "question": "What did King Joash order placed outside the gate of the house of the LORD to fund Temple repairs?",
+          "options": [
+            "A bronze pillar",
+            "A chest for offerings",
+            "A stone inscription"
+          ],
+          "answer": 1,
+          "reference": "2 Chronicles 24:8",
+          "proof": {
+            "chapter": 24,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "At the king’s command a chest was made and placed outside, at the gate of the house of the LORD."
+          },
+          "why": "The people joyfully filled the chest until the sanctuary was fully restored.",
+          "topics": [
+            "temple",
+            "joash",
+            "chest",
+            "jehoiada"
+          ]
+        },
+        {
+          "id": "2ch-cp2-06",
+          "chapter": 26,
+          "question": "What unlawful act did proud King Uzziah enter the Temple to perform?",
+          "options": [
+            "To remove the Ark of the Covenant",
+            "To tear down the bronze sea",
+            "To burn incense on the altar of incense"
+          ],
+          "answer": 2,
+          "reference": "2 Chronicles 26:16",
+          "proof": {
+            "chapter": 26,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "for he entered the temple of the LORD to burn incense on the altar of incense."
+          },
+          "why": "Burning incense belonged solely to the consecrated priests, not the king.",
+          "topics": [
+            "incense",
+            "uzziah",
+            "church-and-state",
+            "heart"
+          ]
+        }
+      ],
+      "chapterStart": 13,
+      "chapterEnd": 28
+    },
+    {
+      "id": "2ch-cp3",
+      "title": "Hezekiah, Josiah, and Hope (Ch. 29–36)",
+      "lastSceneId": "2-chronicles-cyrus-decree",
+      "questions": [
+        {
+          "id": "2ch-cp3-01",
+          "chapter": 29,
+          "question": "What did King Hezekiah do in the very first month of the first year of his reign?",
+          "options": [
+            "He opened and repaired the doors of the house of the LORD",
+            "He marched against Babylon",
+            "He built a new palace at Lachish"
+          ],
+          "answer": 0,
+          "reference": "2 Chronicles 29:3",
+          "proof": {
+            "chapter": 29,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "In the first month of the first year of his reign, Hezekiah opened and repaired the doors of the house of the LORD."
+          },
+          "why": "Hezekiah made restoring worship his immediate top priority.",
+          "topics": [
+            "hezekiah",
+            "worship",
+            "influence",
+            "liberality"
+          ]
+        },
+        {
+          "id": "2ch-cp3-02",
+          "chapter": 32,
+          "question": "How did Hezekiah contrast Assyria's power with Judah's help?",
+          "options": [
+            "Assyria has bronze, Judah has iron",
+            "With Sennacherib is only the arm of flesh, but with Judah is the LORD",
+            "Assyria fights by day, Judah by night"
+          ],
+          "answer": 1,
+          "reference": "2 Chronicles 32:8",
+          "proof": {
+            "chapter": 32,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "With him is only the arm of flesh, but with us is the LORD our God to help us and to fight our battles."
+          },
+          "why": "Hezekiah's words strengthened the people's courage under siege.",
+          "topics": [
+            "courage",
+            "faith",
+            "siege",
+            "assyria"
+          ]
+        },
+        {
+          "id": "2ch-cp3-03",
+          "chapter": 33,
+          "question": "What happened when captive King Manasseh earnestly humbled himself and prayed in Babylon?",
+          "options": [
+            "He remained in chains for life",
+            "He escaped to Egypt",
+            "The LORD heard his petition and brought him back to Jerusalem"
+          ],
+          "answer": 2,
+          "reference": "2 Chronicles 33:12–13",
+          "proof": {
+            "chapter": 33,
+            "verseStart": 12,
+            "verseEnd": 13,
+            "quote": "And when he prayed to Him, the LORD received his plea and heard his petition. So He brought him back to Jerusalem and to his kingdom."
+          },
+          "why": "Manasseh's restoration shows the staggering reach of God's mercy.",
+          "topics": [
+            "afflictions-and-adversities",
+            "manasseh",
+            "prayer",
+            "god"
+          ]
+        },
+        {
+          "id": "2ch-cp3-04",
+          "chapter": 34,
+          "question": "Whom did Hilkiah and King Josiah's messengers consult in Jerusalem's Second District about the discovered Law?",
+          "options": [
+            "Huldah the prophetess",
+            "Micaiah son of Imlah",
+            "Jahaziel the Levite"
+          ],
+          "answer": 0,
+          "reference": "2 Chronicles 34:22",
+          "proof": {
+            "chapter": 34,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "So Hilkiah and those the king had designated went and spoke to Huldah the prophetess"
+          },
+          "why": "Huldah authenticated the Book of the Law and spoke God's word to the king.",
+          "topics": [
+            "hilkiah",
+            "josiah",
+            "king",
+            "huldah"
+          ]
+        },
+        {
+          "id": "2ch-cp3-05",
+          "chapter": 35,
+          "question": "Since whose days had no Passover been observed like the one King Josiah kept?",
+          "options": [
+            "Since the days of Moses",
+            "Since the days of Samuel the prophet",
+            "Since the days of Joshua"
+          ],
+          "answer": 1,
+          "reference": "2 Chronicles 35:18",
+          "proof": {
+            "chapter": 35,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "No such Passover had been observed in Israel since the days of Samuel the prophet."
+          },
+          "why": "Josiah's Passover was the most thorough and joyful observance in centuries.",
+          "topics": [
+            "passover",
+            "israel",
+            "josiah",
+            "samuel"
+          ]
+        },
+        {
+          "id": "2ch-cp3-06",
+          "chapter": 36,
+          "question": "How many years of Sabbath rest did the land enjoy during exile, fulfilling Jeremiah's word?",
+          "options": [
+            "Forty years",
+            "Fifty years",
+            "Seventy years"
+          ],
+          "answer": 2,
+          "reference": "2 Chronicles 36:21",
+          "proof": {
+            "chapter": 36,
+            "verseStart": 21,
+            "verseEnd": 21,
+            "quote": "until seventy years were completed, in fulfillment of the word of the LORD spoken through Jeremiah."
+          },
+          "why": "Even the duration of exile stood under God's promised word.",
+          "topics": [
+            "sabbath",
+            "prophecy",
+            "sin",
+            "assyria"
+          ]
+        }
+      ],
+      "chapterStart": 29,
+      "chapterEnd": 36
+    }
+  ],
+  "bsbSource": "src/data/bsb-2-chronicles.json"
+}

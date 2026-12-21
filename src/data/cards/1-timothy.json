@@ -1,0 +1,91 @@
+{
+  "_note": "Collectible character and Promise cards for 1 Timothy (excludes Narrator per Emmaus standing rule). Promise cards verified against the BSB text: promisesRequired true; 3 landmark promises.",
+  "bookId": "1-timothy",
+  "bookName": "1 Timothy",
+  "cards": [
+    {
+      "id": "char-paul-apostle-to-timothy",
+      "title": "Paul, Apostle of Christ Jesus",
+      "type": "character",
+      "bookId": "1-timothy",
+      "sceneId": "1-timothy-charge-to-guard-the-gospel",
+      "passageRef": "1 Timothy 1:1, 12-16",
+      "blurb": "Once a blasphemer, persecutor, and violent man, Paul was shown mercy by Christ Jesus and appointed to service as an apostle, preacher, and teacher of the Gentiles.",
+      "keyMoment": "“This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst.” (1 Timothy 1:15).",
+      "characterId": "paul-apostle-to-timothy",
+      "era": "Early Church",
+      "age": "adult",
+      "portrait": "/art/vignettes/1-timothy/char-paul-apostle-to-timothy.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-timothy-true-child-in-the-faith",
+      "title": "Timothy, True Child in the Faith",
+      "type": "character",
+      "bookId": "1-timothy",
+      "sceneId": "1-timothy-train-yourself-for-godliness",
+      "passageRef": "1 Timothy 1:2; 4:12-14",
+      "blurb": "Paul’s trusted young coworker, left in charge of the church at Ephesus, called to set an example for the believers and to devote himself to Scripture, exhortation, and teaching.",
+      "keyMoment": "“Let no one despise your youth, but set an example for the believers in speech, in conduct, in love, in faith, in purity.” (1 Timothy 4:12).",
+      "characterId": "timothy-true-child-in-the-faith",
+      "era": "Early Church",
+      "age": "young adult",
+      "portrait": "/art/vignettes/1-timothy/char-timothy-true-child-in-the-faith.webp",
+      "portraitPosition": "50% 18%"
+    },
+    {
+      "id": "char-church-in-ephesus",
+      "title": "The Church in Ephesus",
+      "type": "character",
+      "bookId": "1-timothy",
+      "sceneId": "1-timothy-overseers-deacons-and-godly-conduct",
+      "passageRef": "1 Timothy 1:3; 3:15",
+      "blurb": "The believers in the great port city of Ephesus, God’s household, learning through Timothy how to pray, lead, care for one another, and hold to the truth.",
+      "keyMoment": "“in case I am delayed, so that you will know how each one must conduct himself in God’s household, which is the church of the living God, the pillar and foundation of the truth.” (1 Timothy 3:15).",
+      "characterId": "church-in-ephesus",
+      "era": "Early Church",
+      "age": "adult",
+      "portrait": "/art/vignettes/1-timothy/char-church-in-ephesus.webp",
+      "portraitPosition": "50% 20%"
+    },
+    {
+      "id": "promise-1-timothy-came-to-save-sinners",
+      "title": "Christ Jesus Came to Save Sinners",
+      "type": "promise",
+      "bookId": "1-timothy",
+      "sceneId": "1-timothy-charge-to-guard-the-gospel",
+      "passageRef": "1 Timothy 1:15-16",
+      "blurb": "Paul, who calls himself the worst of sinners, points to the trustworthy promise at the heart of the gospel: Christ Jesus came into the world to save sinners, showing His perfect patience.",
+      "keyMoment": "“This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst.” (1 Timothy 1:15).",
+      "era": "Early Church",
+      "portrait": "/art/vignettes/1-timothy/promise-1-timothy-came-to-save-sinners.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-1-timothy-godliness-holds-promise",
+      "title": "Godliness Holds Promise",
+      "type": "promise",
+      "bookId": "1-timothy",
+      "sceneId": "1-timothy-train-yourself-for-godliness",
+      "passageRef": "1 Timothy 4:8-10",
+      "blurb": "Training for godliness is valuable in every way, holding promise for the present life and the one to come, because our hope is set on the living God, the Savior of all who believe.",
+      "keyMoment": "“For physical exercise is of limited value, but godliness is valuable in every way, holding promise for the present life and for the one to come.” (1 Timothy 4:8).",
+      "era": "Early Church",
+      "portrait": "/art/vignettes/1-timothy/promise-1-timothy-godliness-holds-promise.webp",
+      "portraitPosition": "50% 50%"
+    },
+    {
+      "id": "promise-1-timothy-god-richly-provides",
+      "title": "God, Who Richly Provides",
+      "type": "promise",
+      "bookId": "1-timothy",
+      "sceneId": "1-timothy-godliness-with-contentment",
+      "passageRef": "1 Timothy 6:17-19",
+      "blurb": "Believers are called to put their hope not in uncertain wealth but in God, who richly provides all things for us to enjoy, and to be generous so they take hold of that which is truly life.",
+      "keyMoment": "“Instruct those who are rich in the present age not to be conceited and not to put their hope in the uncertainty of wealth, but in God, who richly provides all things for us to enjoy.” (1 Timothy 6:17).",
+      "era": "Early Church",
+      "portrait": "/art/vignettes/1-timothy/promise-1-timothy-god-richly-provides.webp",
+      "portraitPosition": "50% 50%"
+    }
+  ]
+}

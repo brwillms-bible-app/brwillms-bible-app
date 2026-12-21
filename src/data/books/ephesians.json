@@ -1,0 +1,235 @@
+{
+  "_note": "Ephesians non-audio Definition of Done (Dec 20, 2026). Hidden (enabled: false, textOnly: true) until audio is recorded.",
+  "id": "ephesians",
+  "slug": "ephesians",
+  "name": "Ephesians",
+  "subtitle": "Grace, Unity, and the Full Armor of God",
+  "introKey": "Ephesians",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/ephesians.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church",
+  "mapId": "ephesians-rome-to-ephesus",
+  "overviewMapIds": [
+    "ephesians-rome-to-ephesus",
+    "ephesians-ephesus-and-temple",
+    "ephesians-asia-minor-churches",
+    "ephesians-jerusalem-to-ephesus"
+  ],
+  "overviewRouteIds": [
+    "ephesians-tychicus-courier-route",
+    "ephesians-asia-minor-circuit"
+  ],
+  "featuredSceneId": "ephesians-the-full-armor-of-god",
+  "defaultPalette": "gospels",
+  "intro": {
+    "testament": "New Testament",
+    "author": "Paul the Apostle, writing as a prisoner of Christ Jesus in Rome (Ephesians 1:1; 3:1; 6:20)",
+    "written": "Around AD 60–62, during Paul's first Roman house arrest, carried to Asia Minor by Tychicus",
+    "focus": "Writing from Roman custody to believers in Ephesus and the surrounding churches of Asia Minor, Paul lifts their eyes to the sweeping riches of God's grace in Christ—who reconciles Jews and Gentiles into one new humanity—and then calls them to walk in unity, light, humble love, and the full armor of God.",
+    "objectives": [
+      "God has blessed believers in Christ with every spiritual blessing, adopting and sealing them by the Holy Spirit (Ephesians 1:3, 13–14).",
+      "Salvation is by grace through faith—not by works—and Christ has torn down the dividing wall to unite Jews and Gentiles as one household (Ephesians 2:8–10, 14, 19).",
+      "God is able to do immeasurably more than all we ask or imagine, building His church together in love and humility (Ephesians 3:20; 4:1–6).",
+      "Believers stand firm in spiritual battle by putting on the full armor of God and praying in the Spirit at all times (Ephesians 6:10–18)."
+    ],
+    "color": "#5b8fa8",
+    "palette": "gospels"
+  },
+  "glance": {
+    "title": "Ephesians, Grace, Unity, and the Full Armor of God",
+    "tagline": "Paul's soaring prison letter on salvation by grace, one united church, and standing firm in the armor of God.",
+    "why": "Ephesians holds together who we are in Christ (chapters 1–3) and how we live every day—in church unity, family love, and spiritual courage (chapters 4–6).",
+    "who": [
+      "Paul, Prisoner of Christ Jesus",
+      "Tychicus the Faithful Servant",
+      "The Saints in Ephesus"
+    ],
+    "where": [
+      "Rome",
+      "Ephesus",
+      "Smyrna",
+      "Miletus",
+      "Jerusalem"
+    ],
+    "what": "Sent from Roman custody by the hand of Tychicus, Ephesians opens with praise for every spiritual blessing in Christ, celebrates salvation by grace through faith and the reconciliation of Jew and Gentile, prays for believers to know Christ's boundless love, and gives practical wisdom for unity, walking in light, Christian households, and putting on the full armor of God.",
+    "when": "Around AD 60–62, while Paul was an ambassador in chains during his Roman house arrest.",
+    "keyVerse": {
+      "ref": "Ephesians 2:8–9",
+      "text": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast."
+    },
+    "journey": "From every spiritual blessing and salvation by grace through faith, through the mystery of one united church and Paul's prayer for fullness, to walking in love and light, Christ-shaped households, and standing firm in the full armor of God."
+  },
+  "scenes": [
+    {
+      "id": "ephesians-spiritual-blessings-in-christ",
+      "title": "Every Spiritual Blessing in Christ",
+      "reference": "Ephesians 1:1-23",
+      "canonicalRef": "EPH.1.1-EPH.1.23",
+      "order": 1,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-spiritual-blessings-in-christ.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-rome-to-ephesus",
+      "places": [
+        "Rome",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "ephesians-saved-by-grace-through-faith",
+      "title": "Saved by Grace & the Dividing Wall Torn Down",
+      "reference": "Ephesians 2:1-22",
+      "canonicalRef": "EPH.2.1-EPH.2.22",
+      "order": 2,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-saved-by-grace-through-faith.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-jerusalem-to-ephesus",
+      "places": [
+        "Ephesus",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ephesians-mystery-and-prayer-for-fullness",
+      "title": "The Mystery of Christ & Prayer for Fullness",
+      "reference": "Ephesians 3:1-21",
+      "canonicalRef": "EPH.3.1-EPH.3.21",
+      "order": 3,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-mystery-and-prayer-for-fullness.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-rome-to-ephesus",
+      "places": [
+        "Rome",
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "ephesians-unity-of-the-body",
+      "title": "Walk Worthy: One Body, One Spirit, One Lord",
+      "reference": "Ephesians 4:1-16",
+      "canonicalRef": "EPH.4.1-EPH.4.16",
+      "order": 4,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-unity-of-the-body.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-asia-minor-churches",
+      "places": [
+        "Ephesus",
+        "Smyrna",
+        "Miletus"
+      ]
+    },
+    {
+      "id": "ephesians-put-on-the-new-self",
+      "title": "Put Off the Old Self, Put On the New",
+      "reference": "Ephesians 4:17-32",
+      "canonicalRef": "EPH.4.17-EPH.4.32",
+      "order": 5,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-put-on-the-new-self.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-ephesus-and-temple",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "ephesians-walk-in-love-and-light",
+      "title": "Walk in Love, Light, and the Spirit",
+      "reference": "Ephesians 5:1-21",
+      "canonicalRef": "EPH.5.1-EPH.5.21",
+      "order": 6,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-walk-in-love-and-light.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-ephesus-and-temple",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "ephesians-christ-and-the-christian-household",
+      "title": "Christ and the Church & the Christian Household",
+      "reference": "Ephesians 5:22-6:9",
+      "canonicalRef": "EPH.5.22-EPH.6.9",
+      "order": 7,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-christ-and-the-christian-household.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-ephesus-and-temple",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "ephesians-the-full-armor-of-god",
+      "title": "The Full Armor of God & Tychicus Sent",
+      "reference": "Ephesians 6:10-24",
+      "canonicalRef": "EPH.6.10-EPH.6.24",
+      "order": 8,
+      "era": "Early Church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-prisoner-of-christ",
+        "tychicus-faithful-servant",
+        "saints-in-ephesus"
+      ],
+      "thumbnail": "/art/ephesians/ephesians-the-full-armor-of-god.webp",
+      "status": "built",
+      "palette": "gospels",
+      "mapId": "ephesians-rome-to-ephesus",
+      "places": [
+        "Rome",
+        "Ephesus"
+      ]
+    }
+  ]
+}

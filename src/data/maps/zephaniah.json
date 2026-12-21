@@ -1,0 +1,337 @@
+{
+  "_note": "Geographically grounded maps and routes for Zephaniah.",
+  "maps": {
+    "zephaniah-jerusalem-fish-gate-and-second-district": {
+      "title": "Jerusalem: Fish Gate, Second District & the Hollow",
+      "context": "Zephaniah pictures judgment sweeping through Jerusalem's neighborhoods: 'a cry will go up from the Fish Gate, a wail from the Second District, and a loud crashing from the hills,' and the dwellers of the Hollow (Hebrew Maktesh, a mortar-shaped valley) are told to wail (Zephaniah 1:10–11). The Fish Gate likely stood in the north wall, where fish from the coast were brought in; the Second District (Hebrew Mishneh) is often linked with the newer quarter on Jerusalem's western hill. Pin positions inside the city are approximate.",
+      "center": [
+        35.232,
+        31.776
+      ],
+      "zoom": 13.5,
+      "focusPlaces": [
+        "Fish Gate",
+        "Second District",
+        "The Hollow"
+      ],
+      "places": [
+        {
+          "name": "Fish Gate",
+          "lng": 35.2315,
+          "lat": 31.7805,
+          "x": 48,
+          "y": 18,
+          "note": "Northern gate of Jerusalem, probably near the fish market; 'a cry will go up from the Fish Gate' (Zephaniah 1:10; cf. Nehemiah 3:3)."
+        },
+        {
+          "name": "Second District",
+          "lng": 35.229,
+          "lat": 31.776,
+          "x": 30,
+          "y": 48,
+          "note": "The Second District (Mishneh), often identified with the expanded quarter on Jerusalem's western hill; 'a wail from the Second District' (Zephaniah 1:10; cf. 2 Kings 22:14)."
+        },
+        {
+          "name": "The Hollow",
+          "lng": 35.2335,
+          "lat": 31.7745,
+          "x": 60,
+          "y": 62,
+          "note": "Hebrew Maktesh, 'mortar,' a hollow or valley market area whose merchants and silver-weighers would be cut off (Zephaniah 1:11)."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.234,
+          "lat": 31.7725,
+          "x": 70,
+          "y": 82,
+          "note": "God's holy mountain, where the proud will never again be haughty and over which Daughter Zion is called to sing (Zephaniah 3:11, 14–16)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.2355,
+          "lat": 31.7775,
+          "x": 80,
+          "y": 36,
+          "note": "The city the LORD will search with lamps, and the rebellious city He will cleanse and restore (Zephaniah 1:4, 12; 3:1)."
+        },
+        {
+          "name": "Judah",
+          "lng": 35.2,
+          "lat": 31.65,
+          "x": 14,
+          "y": 90,
+          "note": "The southern kingdom against which the LORD stretches out His hand (Zephaniah 1:4)."
+        }
+      ]
+    },
+    "zephaniah-philistine-coast": {
+      "title": "The Philistine Coast: Gaza, Ashkelon, Ashdod & Ekron",
+      "context": "Zephaniah announces judgment on the four great Philistine cities along the Mediterranean coastal plain west of Judah: Gaza, Ashkelon, Ashdod, and Ekron (Zephaniah 2:4). The seacoast would become pastures, and it would belong to the remnant of the house of Judah (2:6–7). Gath, the fifth Philistine city, is not named.",
+      "center": [
+        34.65,
+        31.7
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Gaza",
+        "Ashkelon",
+        "Ashdod"
+      ],
+      "places": [
+        {
+          "name": "Gaza",
+          "lng": 34.467,
+          "lat": 31.503,
+          "x": 22,
+          "y": 82,
+          "note": "Southernmost Philistine city; 'Gaza will be abandoned' (Zephaniah 2:4)."
+        },
+        {
+          "name": "Ashkelon",
+          "lng": 34.55,
+          "lat": 31.665,
+          "x": 28,
+          "y": 58,
+          "note": "Philistine port city; 'Ashkelon left in ruins' (Zephaniah 2:4), where the remnant of Judah will lie down (2:7)."
+        },
+        {
+          "name": "Ashdod",
+          "lng": 34.65,
+          "lat": 31.8,
+          "x": 46,
+          "y": 38,
+          "note": "Philistine city north of Ashkelon; 'Ashdod will be driven out at noon' (Zephaniah 2:4)."
+        },
+        {
+          "name": "Ekron",
+          "lng": 34.85,
+          "lat": 31.778,
+          "x": 68,
+          "y": 40,
+          "note": "Inland Philistine city; 'Ekron will be uprooted' (Zephaniah 2:4)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 88,
+          "y": 52,
+          "note": "Capital of Judah, from which Zephaniah's oracles look west to the seacoast."
+        }
+      ]
+    },
+    "zephaniah-moab-and-ammon": {
+      "title": "Moab & Ammon East of the Jordan",
+      "context": "East of the Dead Sea and the Jordan, Moab and Ammon were neighbors of Judah. The LORD says He has heard their reproach and insults, 'who have taunted My people and threatened their borders,' and that they will become like Sodom and Gomorrah for their pride (Zephaniah 2:8–10).",
+      "center": [
+        35.75,
+        31.6
+      ],
+      "zoom": 8.6,
+      "focusPlaces": [
+        "Moab",
+        "Ammon",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Moab",
+          "lng": 35.73,
+          "lat": 31.35,
+          "x": 52,
+          "y": 72,
+          "note": "Kingdom east of the Dead Sea; 'surely Moab will be like Sodom' (Zephaniah 2:8–9)."
+        },
+        {
+          "name": "Ammon",
+          "lng": 35.93,
+          "lat": 31.95,
+          "x": 74,
+          "y": 28,
+          "note": "Kingdom centered on Rabbah (modern Amman); 'the Ammonites like Gomorrah' (Zephaniah 2:8–9)."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.5,
+          "lat": 31.5,
+          "x": 34,
+          "y": 60,
+          "note": "The sea east of Judah, near which Sodom and Gomorrah are traditionally placed."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 18,
+          "y": 42,
+          "note": "Capital of Judah, whose people Moab and Ammon taunted (Zephaniah 2:8)."
+        }
+      ]
+    },
+    "zephaniah-nineveh-assyria-and-cush": {
+      "title": "Nineveh, Assyria & Cush",
+      "context": "Zephaniah's oracles reach south to Cush, the land along the Nile south of Egypt, and north to Assyria and its capital Nineveh on the Tigris: 'He will stretch out His hand against the north and destroy Assyria; He will make Nineveh a desolation, as dry as a desert' (Zephaniah 2:12–13). Later, worshipers will come 'from beyond the rivers of Cush' (3:10).",
+      "center": [
+        38.0,
+        28.0
+      ],
+      "zoom": 4.6,
+      "focusPlaces": [
+        "Nineveh",
+        "Cush",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Nineveh",
+          "lng": 43.152,
+          "lat": 36.359,
+          "x": 82,
+          "y": 14,
+          "note": "Assyria's capital on the Tigris, the 'carefree city' that would become a desolation (Zephaniah 2:13–15)."
+        },
+        {
+          "name": "Assyria",
+          "lng": 43.0,
+          "lat": 35.8,
+          "x": 70,
+          "y": 22,
+          "note": "The northern empire the LORD will destroy (Zephaniah 2:13)."
+        },
+        {
+          "name": "Cush",
+          "lng": 32.0,
+          "lat": 18.5,
+          "x": 18,
+          "y": 86,
+          "note": "The land south of Egypt along the Nile (Nubia); 'You too, O Cushites, will be slain by My sword' (Zephaniah 2:12)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 30,
+          "y": 44,
+          "note": "Capital of Judah, where Zephaniah prophesied in Josiah's days."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "zephaniah-day-of-the-lord-sweep-of-the-nations": {
+      "title": "The Day of the LORD Across the Nations",
+      "subtitle": "Judgment Sweeping West, East, South & North from Jerusalem",
+      "reference": "Zephaniah 2:4–15",
+      "stops": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 62,
+          "y": 46,
+          "note": "Where the word of the LORD came to Zephaniah (Zephaniah 1:1)."
+        },
+        {
+          "name": "Ashkelon",
+          "lng": 34.55,
+          "lat": 31.665,
+          "x": 40,
+          "y": 52,
+          "note": "West: the Philistine seacoast left in ruins (Zephaniah 2:4–7)."
+        },
+        {
+          "name": "Moab",
+          "lng": 35.73,
+          "lat": 31.35,
+          "x": 74,
+          "y": 64,
+          "note": "East: Moab and Ammon judged for taunting God's people (Zephaniah 2:8–10)."
+        },
+        {
+          "name": "Cush",
+          "lng": 32.0,
+          "lat": 18.5,
+          "x": 30,
+          "y": 92,
+          "note": "South: the Cushites slain by the LORD's sword (Zephaniah 2:12)."
+        },
+        {
+          "name": "Nineveh",
+          "lng": 43.152,
+          "lat": 36.359,
+          "x": 88,
+          "y": 10,
+          "note": "North: Assyria destroyed and Nineveh made a desolation (Zephaniah 2:13–15)."
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.776
+        ],
+        [
+          34.55,
+          31.665
+        ],
+        [
+          35.73,
+          31.35
+        ],
+        [
+          32.0,
+          18.5
+        ],
+        [
+          43.152,
+          36.359
+        ]
+      ]
+    },
+    "zephaniah-scattered-worshipers-gathered-home": {
+      "title": "Scattered Worshipers Gathered Home",
+      "subtitle": "From Beyond the Rivers of Cush to Mount Zion",
+      "reference": "Zephaniah 3:10, 19–20",
+      "stops": [
+        {
+          "name": "Cush",
+          "lng": 32.0,
+          "lat": 18.5,
+          "x": 24,
+          "y": 90,
+          "note": "'From beyond the rivers of Cush My worshipers, My scattered people, will bring Me an offering' (Zephaniah 3:10)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.776,
+          "x": 58,
+          "y": 48,
+          "note": "Where God gathers the scattered and restores their captives (Zephaniah 3:19–20)."
+        },
+        {
+          "name": "Mount Zion",
+          "lng": 35.234,
+          "lat": 31.7725,
+          "x": 72,
+          "y": 40,
+          "note": "God's holy mountain, where the humble remnant trusts in His name (Zephaniah 3:11–13)."
+        }
+      ],
+      "path": [
+        [
+          32.0,
+          18.5
+        ],
+        [
+          35.235,
+          31.776
+        ],
+        [
+          35.234,
+          31.7725
+        ]
+      ]
+    }
+  }
+}

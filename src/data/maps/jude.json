@@ -1,0 +1,272 @@
+{
+  "_note": "Jude geographic maps and routes (Jerusalem and Judea, the communities of early believers, the Dead Sea region of Sodom and Gomorrah, and the Sinai wilderness).",
+  "maps": {
+    "jude-jerusalem-and-judea": {
+      "title": "Jerusalem & Judea",
+      "context": "Jude, brother of James, writes as a servant of Jesus Christ (Jude 1:1). James led the church in Jerusalem (Acts 15:13), and the brothers of the Lord traveled in ministry among the churches (1 Corinthians 9:5).",
+      "center": [
+        35.23,
+        31.78
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "Judea"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 52,
+          "y": 45,
+          "note": "Jerusalem, center of the early Jewish-Christian church led by James, Jude's brother (Acts 15:13; Galatians 1:19)."
+        },
+        {
+          "name": "Judea",
+          "lng": 35.1,
+          "lat": 31.6,
+          "x": 30,
+          "y": 70,
+          "note": "The hill country south of Jerusalem, homeland of many of the first Jewish believers."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.44,
+          "lat": 31.87,
+          "x": 78,
+          "y": 30,
+          "note": "Oasis city in the Jordan Valley northeast of Jerusalem, on the roads linking Judea with the east."
+        }
+      ]
+    },
+    "jude-early-believers": {
+      "title": "Early Communities of Believers",
+      "context": "Jude writes 'To those who are called, loved by God the Father, and kept in Jesus Christ' (Jude 1:1). The readers are not named; they knew the apostles' teaching (1:17) and shared love feasts (1:12), and the letter's Jewish examples suggest Jewish-Christian communities.",
+      "center": [
+        35.4,
+        32.0
+      ],
+      "zoom": 7.6,
+      "focusPlaces": [
+        "Jerusalem",
+        "Galilee",
+        "Antioch"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 40,
+          "y": 72,
+          "note": "Jerusalem, center of the early Jewish-Christian church led by James, Jude's brother (Acts 15:13; Galatians 1:19)."
+        },
+        {
+          "name": "Galilee",
+          "lng": 35.35,
+          "lat": 32.8,
+          "x": 44,
+          "y": 28,
+          "note": "Northern region where Jesus grew up in Nazareth and where His brothers, including Jude, were known (Matthew 13:55)."
+        },
+        {
+          "name": "Antioch",
+          "lng": 36.16,
+          "lat": 36.2,
+          "x": 62,
+          "y": 10,
+          "note": "Syrian city where believers were first called Christians (Acts 11:26), linked to Jerusalem by letters and messengers (Acts 15)."
+        },
+        {
+          "name": "Jordan River",
+          "lng": 35.55,
+          "lat": 32.3,
+          "x": 62,
+          "y": 50,
+          "note": "River running south from Galilee to the Dead Sea, along the eastern edge of Judea."
+        }
+      ]
+    },
+    "jude-sodom-and-gomorrah": {
+      "title": "Sodom & Gomorrah: The Dead Sea Region",
+      "context": "'Sodom and Gomorrah and the cities around them, who indulged in sexual immorality and pursued strange flesh, are on display as an example of those who sustain the punishment of eternal fire' (Jude 1:7; compare Genesis 19:24–25).",
+      "center": [
+        35.45,
+        31.25
+      ],
+      "zoom": 9.0,
+      "focusPlaces": [
+        "Dead Sea",
+        "Sodom",
+        "Gomorrah"
+      ],
+      "places": [
+        {
+          "name": "Dead Sea",
+          "lng": 35.5,
+          "lat": 31.5,
+          "x": 50,
+          "y": 30,
+          "note": "Salt sea in the deep Jordan rift valley, beside the plain where the cities of the valley stood (Genesis 13:10–12)."
+        },
+        {
+          "name": "Sodom",
+          "lng": 35.45,
+          "lat": 31.1,
+          "x": 36,
+          "y": 72,
+          "note": "City of the plain destroyed with fire and sulfur in the days of Lot (Genesis 19:24); its exact site is uncertain, traditionally placed near the southern Dead Sea."
+        },
+        {
+          "name": "Gomorrah",
+          "lng": 35.55,
+          "lat": 31.05,
+          "x": 66,
+          "y": 80,
+          "note": "Sister city of Sodom, destroyed with it (Genesis 19:24–25); its location is uncertain."
+        }
+      ]
+    },
+    "jude-sinai-and-wilderness": {
+      "title": "The Wilderness: Egypt, Sinai & Moab",
+      "context": "Jude recalls how the Lord delivered His people out of Egypt and then destroyed those who did not believe (Jude 1:5), and points to Korah's rebellion (1:11; Numbers 16) and Balaam (Numbers 22–24), who came from the east to Moab.",
+      "center": [
+        34.2,
+        29.8
+      ],
+      "zoom": 6.6,
+      "focusPlaces": [
+        "Egypt",
+        "Wilderness of Sinai",
+        "Moab"
+      ],
+      "places": [
+        {
+          "name": "Egypt",
+          "lng": 31.5,
+          "lat": 30.3,
+          "x": 14,
+          "y": 30,
+          "note": "Land where Israel was enslaved and from which the Lord delivered His people (Exodus 12–14)."
+        },
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.9,
+          "lat": 28.8,
+          "x": 44,
+          "y": 70,
+          "note": "Desert where Israel camped before Mount Sinai and where Korah's rebellion took place (Numbers 16)."
+        },
+        {
+          "name": "Moab",
+          "lng": 35.75,
+          "lat": 31.4,
+          "x": 82,
+          "y": 22,
+          "note": "Land east of the Dead Sea where Balak hired Balaam to curse Israel (Numbers 22–24)."
+        },
+        {
+          "name": "Mount Nebo",
+          "lng": 35.73,
+          "lat": 31.77,
+          "x": 86,
+          "y": 14,
+          "note": "Mountain in Moab where Moses died; the Lord buried him in a valley in Moab, and no one knows his grave (Deuteronomy 34:1–6)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "jude-letter-to-the-called": {
+      "title": "Jude's Letter to Those Who Are Called",
+      "subtitle": "From the Family of the Lord to the Believers",
+      "reference": "Jude 1:1, 3",
+      "stops": [
+        {
+          "name": "Galilee",
+          "lng": 35.35,
+          "lat": 32.8,
+          "x": 40,
+          "y": 18,
+          "note": "Northern region where Jesus grew up in Nazareth and where His brothers, including Jude, were known (Matthew 13:55)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 44,
+          "y": 62,
+          "note": "Jerusalem, center of the early Jewish-Christian church led by James, Jude's brother (Acts 15:13; Galatians 1:19)."
+        },
+        {
+          "name": "Judea",
+          "lng": 35.1,
+          "lat": 31.6,
+          "x": 26,
+          "y": 80,
+          "note": "The hill country south of Jerusalem, homeland of many of the first Jewish believers."
+        }
+      ],
+      "path": [
+        [
+          35.35,
+          32.8
+        ],
+        [
+          35.23,
+          31.78
+        ],
+        [
+          35.1,
+          31.6
+        ]
+      ]
+    },
+    "jude-examples-from-israels-wilderness": {
+      "title": "Examples from Israel's Wilderness",
+      "subtitle": "Deliverance, Unbelief, and Korah's Rebellion",
+      "reference": "Jude 1:5, 11",
+      "stops": [
+        {
+          "name": "Egypt",
+          "lng": 31.5,
+          "lat": 30.3,
+          "x": 12,
+          "y": 30,
+          "note": "Land where Israel was enslaved and from which the Lord delivered His people (Exodus 12–14)."
+        },
+        {
+          "name": "Wilderness of Sinai",
+          "lng": 33.9,
+          "lat": 28.8,
+          "x": 46,
+          "y": 76,
+          "note": "Desert where Israel camped before Mount Sinai and where Korah's rebellion took place (Numbers 16)."
+        },
+        {
+          "name": "Moab",
+          "lng": 35.75,
+          "lat": 31.4,
+          "x": 84,
+          "y": 26,
+          "note": "Land east of the Dead Sea where Balak hired Balaam to curse Israel (Numbers 22–24)."
+        }
+      ],
+      "path": [
+        [
+          31.5,
+          30.3
+        ],
+        [
+          33.9,
+          28.8
+        ],
+        [
+          35.75,
+          31.4
+        ]
+      ]
+    }
+  }
+}

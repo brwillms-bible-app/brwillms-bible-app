@@ -60,7 +60,8 @@ describe("map pin info stays closed until tapped", () => {
   });
   it("opens the pill's card directly instead of forwarding a synthetic click to the pin", () => {
     expect(canvas).not.toContain("el.click();\n          });");
-    expect(canvas).toContain("own.addTo(m);");
+    // Map standard (Dec 20, 2026): a pill tap selects the place and shows its details below the map.
+    expect(canvas).toContain("choosePlaceRef.current(p.name);");
   });
   it("closes every other pin's card when one opens", () => {
     expect(canvas).toMatch(/if \(!selected\) \{\s*const other = item\.marker\.getPopup\(\);\s*if \(other\?\.isOpen\(\)\) other\.remove\(\);/);

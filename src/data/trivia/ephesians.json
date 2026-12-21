@@ -1,0 +1,921 @@
+{
+  "_note": "Verbatim BSB quiz and section checkpoints for Ephesians (15 main questions + 4 checkpoints = 35 questions), tagged with canonical Nave's Topical Bible slugs.",
+  "book": "Ephesians",
+  "slug": "ephesians",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-ephesians.json",
+  "questions": [
+    {
+      "id": "ephesians-q01",
+      "chapter": 1,
+      "question": "In Ephesians 1:3, with what has God the Father blessed believers in Christ?",
+      "options": [
+        "Every spiritual blessing in the heavenly realms",
+        "Exemption from every earthly hardship",
+        "The political offices of Roman Asia"
+      ],
+      "answer": 0,
+      "reference": "Ephesians 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly realms."
+      },
+      "why": "Ephesians 1:3 opens Paul's hymn of praise by declaring that God has blessed believers in Christ with every spiritual blessing in the heavenly realms.",
+      "topics": [
+        "god",
+        "praise",
+        "atonement",
+        "ephesians"
+      ]
+    },
+    {
+      "id": "ephesians-q02",
+      "chapter": 1,
+      "question": "According to Ephesians 1:13–14, with whom were believers sealed when they believed the gospel, guaranteeing their inheritance?",
+      "options": [
+        "The apostles of Jerusalem",
+        "The promised Holy Spirit",
+        "The angels of the seven churches"
+      ],
+      "answer": 1,
+      "reference": "Ephesians 1:13–14",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 13,
+        "verseEnd": 14,
+        "quote": "you were sealed with the promised Holy Spirit, who is the pledge of our inheritance"
+      },
+      "why": "Ephesians 1:13–14 teaches that believers were sealed with the promised Holy Spirit as the pledge of their inheritance.",
+      "topics": [
+        "gospel",
+        "faith",
+        "holy-spirit",
+        "holiness"
+      ]
+    },
+    {
+      "id": "ephesians-q03",
+      "chapter": 2,
+      "question": "According to Ephesians 2:8–9, how are believers saved so that no one can boast?",
+      "options": [
+        "By strict observance of ancestral traditions",
+        "By noble birth and citizenship",
+        "By grace through faith, as the gift of God, not by works"
+      ],
+      "answer": 2,
+      "reference": "Ephesians 2:8–9",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 8,
+        "verseEnd": 9,
+        "quote": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast."
+      },
+      "why": "Ephesians 2:8–9 states clearly that salvation is by grace through faith, God's free gift and not by works.",
+      "topics": [
+        "salvation",
+        "faith",
+        "grace-of-god",
+        "works"
+      ]
+    },
+    {
+      "id": "ephesians-q04",
+      "chapter": 2,
+      "question": "What does Ephesians 2:10 say believers are in Christ Jesus, created to do good works?",
+      "options": [
+        "God’s workmanship",
+        "Self-made philosophers",
+        "Earthly conquerors"
+      ],
+      "answer": 0,
+      "reference": "Ephesians 2:10",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "For we are God’s workmanship, created in Christ Jesus to do good works, which God prepared in advance as our way of life."
+      },
+      "why": "Ephesians 2:10 calls believers God's workmanship, created in Christ Jesus for the good works He prepared in advance.",
+      "topics": [
+        "works",
+        "atonement",
+        "obedience",
+        "salvation"
+      ]
+    },
+    {
+      "id": "ephesians-q05",
+      "chapter": 2,
+      "question": "In Ephesians 2:14, what did Christ tear down in His flesh to make Jews and Gentiles one?",
+      "options": [
+        "The city gates of Ephesus",
+        "The dividing wall of hostility",
+        "The marble pillars of the forum"
+      ],
+      "answer": 1,
+      "reference": "Ephesians 2:14",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility"
+      },
+      "why": "Ephesians 2:14 proclaims that Christ Himself is our peace, tearing down the dividing wall of hostility between Jew and Gentile.",
+      "topics": [
+        "peace",
+        "jesus-the-christ",
+        "atonement",
+        "salvation"
+      ]
+    },
+    {
+      "id": "ephesians-q06",
+      "chapter": 2,
+      "question": "Who is the cornerstone of God's household built on the foundation of the apostles and prophets (Ephesians 2:20)?",
+      "options": [
+        "Moses the lawgiver",
+        "King David",
+        "Christ Jesus Himself"
+      ],
+      "answer": 2,
+      "reference": "Ephesians 2:20",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "built on the foundation of the apostles and prophets, with Christ Jesus Himself as the cornerstone."
+      },
+      "why": "Ephesians 2:20 names Christ Jesus Himself as the cornerstone of the spiritual temple being built together.",
+      "topics": [
+        "house",
+        "church",
+        "cornerstone",
+        "jesus-the-christ"
+      ]
+    },
+    {
+      "id": "ephesians-q07",
+      "chapter": 3,
+      "question": "What is the 'mystery' of Christ that Paul says was revealed by the Spirit in Ephesians 3:6?",
+      "options": [
+        "That through the gospel the Gentiles are fellow heirs, fellow members of the body, and fellow partakers of the promise",
+        "That the Roman empire would fall within seven years",
+        "That believers should withdraw from every city into the desert"
+      ],
+      "answer": 0,
+      "reference": "Ephesians 3:6",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "This mystery is that through the gospel the Gentiles are fellow heirs, fellow members of the body, and fellow partakers of the promise in Christ Jesus."
+      },
+      "why": "Ephesians 3:6 defines the mystery: Gentiles are full fellow heirs, members of the same body, and sharers in the promise in Christ.",
+      "topics": [
+        "salvation",
+        "gentiles",
+        "adoption",
+        "church"
+      ]
+    },
+    {
+      "id": "ephesians-q08",
+      "chapter": 3,
+      "question": "In Paul's closing doxology of chapter 3 (Ephesians 3:20), what is God able to do?",
+      "options": [
+        "Only what human wisdom first calculates",
+        "Immeasurably more than all we ask or imagine, according to His power at work within us",
+        "Nothing until believers achieve perfection on their own"
+      ],
+      "answer": 1,
+      "reference": "Ephesians 3:20",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 20,
+        "verseEnd": 20,
+        "quote": "Now to Him who is able to do immeasurably more than all we ask or imagine, according to His power that is at work within us,"
+      },
+      "why": "Ephesians 3:20 praises God as able to do immeasurably more than all we ask or imagine through His power at work in us.",
+      "topics": [
+        "praise",
+        "power",
+        "god",
+        "prayer"
+      ]
+    },
+    {
+      "id": "ephesians-q09",
+      "chapter": 4,
+      "question": "How does Ephesians 4:2–3 urge believers to maintain the unity of the Spirit?",
+      "options": [
+        "Through rivalry and loud debate",
+        "By separating into competing factions",
+        "With all humility and gentleness, with patience, bearing with one another in love"
+      ],
+      "answer": 2,
+      "reference": "Ephesians 4:2–3",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 2,
+        "verseEnd": 3,
+        "quote": "with all humility and gentleness, with patience, bearing with one another in love, and with diligence to preserve the unity of the Spirit through the bond of peace."
+      },
+      "why": "Ephesians 4:2–3 calls for humility, gentleness, patience, and loving forbearance to preserve the unity of the Spirit.",
+      "topics": [
+        "humility",
+        "love",
+        "peace",
+        "patience"
+      ]
+    },
+    {
+      "id": "ephesians-q10",
+      "chapter": 4,
+      "question": "According to Ephesians 4:15, how are believers to grow up in all aspects into Christ, who is the head?",
+      "options": [
+        "By speaking the truth in love",
+        "By keeping silent about the gospel",
+        "By relying on clever human schemes"
+      ],
+      "answer": 0,
+      "reference": "Ephesians 4:15",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head."
+      },
+      "why": "Ephesians 4:15 teaches that speaking the truth in love helps the church grow up in all things into Christ.",
+      "topics": [
+        "love",
+        "church",
+        "jesus-the-christ",
+        "reproof"
+      ]
+    },
+    {
+      "id": "ephesians-q11",
+      "chapter": 4,
+      "question": "What standard of forgiveness does Ephesians 4:32 set for believers?",
+      "options": [
+        "Forgiving only when repaid in full",
+        "Forgiving each other, just as in Christ God forgave you",
+        "Forgiving strangers but not family members"
+      ],
+      "answer": 1,
+      "reference": "Ephesians 4:32",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 32,
+        "verseEnd": 32,
+        "quote": "Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave you."
+      },
+      "why": "Ephesians 4:32 grounds kindness and mutual forgiveness in how God forgave us in Christ.",
+      "topics": [
+        "forgiveness",
+        "kindness",
+        "heart",
+        "jesus-the-christ"
+      ]
+    },
+    {
+      "id": "ephesians-q12",
+      "chapter": 5,
+      "question": "Instead of getting drunk on wine, what does Ephesians 5:18 command believers to do?",
+      "options": [
+        "Fast forty days every spring",
+        "Avoid all fellowship meals",
+        "Be filled with the Spirit"
+      ],
+      "answer": 2,
+      "reference": "Ephesians 5:18",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 18,
+        "verseEnd": 18,
+        "quote": "Do not get drunk on wine, which leads to reckless indiscretion. Instead, be filled with the Spirit."
+      },
+      "why": "Ephesians 5:18 contrasts drunkenness with being filled with the Spirit, overflowing in worship and gratitude.",
+      "topics": [
+        "drunkenness",
+        "wine",
+        "holy-spirit",
+        "joy"
+      ]
+    },
+    {
+      "id": "ephesians-q13",
+      "chapter": 5,
+      "question": "In Ephesians 5:25, how are husbands commanded to love their wives?",
+      "options": [
+        "Just as Christ loved the church and gave Himself up for her",
+        "Only as long as household fortunes increase",
+        "With stern authority modeled on Roman governors"
+      ],
+      "answer": 0,
+      "reference": "Ephesians 5:25",
+      "proof": {
+        "chapter": 5,
+        "verseStart": 25,
+        "verseEnd": 25,
+        "quote": "Husbands, love your wives, just as Christ loved the church and gave Himself up for her"
+      },
+      "why": "Ephesians 5:25 calls husbands to sacrificial, self-giving love patterned directly on Christ's love for the church.",
+      "topics": [
+        "church",
+        "jesus-the-christ",
+        "husband",
+        "atonement"
+      ]
+    },
+    {
+      "id": "ephesians-q14",
+      "chapter": 6,
+      "question": "According to Ephesians 6:12, who is our real struggle NOT against?",
+      "options": [
+        "Spiritual forces of evil",
+        "Flesh and blood",
+        "The powers of this world’s darkness"
+      ],
+      "answer": 1,
+      "reference": "Ephesians 6:12",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "For our struggle is not against flesh and blood, but against the rulers, against the authorities, against the powers of this world’s darkness, and against the spiritual forces of evil in the heavenly realms."
+      },
+      "why": "Ephesians 6:12 reminds believers that our battle is spiritual—not against flesh and blood—which is why we need God's armor.",
+      "topics": [
+        "darkness",
+        "armor",
+        "satan",
+        "soldiers"
+      ]
+    },
+    {
+      "id": "ephesians-q15",
+      "chapter": 6,
+      "question": "In Ephesians 6:17, what is 'the sword of the Spirit'?",
+      "options": [
+        "Roman military discipline",
+        "Human eloquence",
+        "The word of God"
+      ],
+      "answer": 2,
+      "reference": "Ephesians 6:17",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "And take the helmet of salvation and the sword of the Spirit, which is the word of God."
+      },
+      "why": "Ephesians 6:17 identifies the sword of the Spirit as the word of God.",
+      "topics": [
+        "word-of-god",
+        "salvation",
+        "helmet",
+        "holy-spirit"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "ephesians-cp1",
+      "title": "Spiritual Blessings & Grace (1–2)",
+      "chapterStart": 1,
+      "chapterEnd": 2,
+      "lastSceneId": "ephesians-saved-by-grace-through-faith",
+      "questions": [
+        {
+          "id": "ephesians-cp1-01",
+          "chapter": 1,
+          "question": "According to Ephesians 1:7, what do believers have in Christ through His blood?",
+          "options": [
+            "Redemption, the forgiveness of our trespasses",
+            "Immunity from Roman taxation",
+            "A promise never to face persecution"
+          ],
+          "answer": 0,
+          "reference": "Ephesians 1:7",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "In Him we have redemption through His blood, the forgiveness of our trespasses, according to the riches of His grace"
+          },
+          "why": "Ephesians 1:7 says we have redemption through Christ's blood—the forgiveness of our trespasses.",
+          "topics": [
+            "redemption",
+            "atonement",
+            "blood",
+            "grace-of-god"
+          ]
+        },
+        {
+          "id": "ephesians-cp1-02",
+          "chapter": 1,
+          "question": "In Ephesians 1:18, what does Paul pray will be enlightened in the believers?",
+          "options": [
+            "The libraries of Ephesus",
+            "The eyes of your heart",
+            "The courts of Caesar"
+          ],
+          "answer": 1,
+          "reference": "Ephesians 1:18",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "I ask that the eyes of your heart may be enlightened, so that you may know the hope of His calling, the riches of His glorious inheritance in the saints,"
+          },
+          "why": "Paul prays in 1:18 that the eyes of their heart would be enlightened to know the hope of God's calling.",
+          "topics": [
+            "hope",
+            "atonement",
+            "ephesians",
+            "salvation"
+          ]
+        },
+        {
+          "id": "ephesians-cp1-03",
+          "chapter": 1,
+          "question": "In Ephesians 1:22–23, what is called Christ's body, 'the fullness of Him who fills all in all'?",
+          "options": [
+            "The Roman Senate",
+            "The Temple of Artemis",
+            "The church"
+          ],
+          "answer": 2,
+          "reference": "Ephesians 1:22–23",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 22,
+            "verseEnd": 23,
+            "quote": "And God put everything under His feet and made Him head over everything for the church, which is His body, the fullness of Him who fills all in all."
+          },
+          "why": "Ephesians 1:22–23 names the church as Christ's body, over which He is head.",
+          "topics": [
+            "church",
+            "jesus-the-christ",
+            "salvation",
+            "temple"
+          ]
+        },
+        {
+          "id": "ephesians-cp1-04",
+          "chapter": 2,
+          "question": "According to Ephesians 2:4–5, what did God do even when we were dead in our trespasses?",
+          "options": [
+            "Made us alive with Christ",
+            "Left us to climb up on our own",
+            "Replaced us with angels"
+          ],
+          "answer": 0,
+          "reference": "Ephesians 2:4–5",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 4,
+            "verseEnd": 5,
+            "quote": "But because of His great love for us, God, who is rich in mercy, made us alive with Christ even when we were dead in our trespasses. It is by grace you have been saved!"
+          },
+          "why": "Ephesians 2:4–5 declares that God, rich in mercy, made us alive with Christ even while we were dead in trespasses.",
+          "topics": [
+            "god",
+            "salvation",
+            "atonement",
+            "righteous"
+          ]
+        },
+        {
+          "id": "ephesians-cp1-05",
+          "chapter": 2,
+          "question": "According to Ephesians 2:19, what have Gentile believers become instead of strangers and foreigners?",
+          "options": [
+            "Servants standing outside the gate",
+            "Fellow citizens with the saints and members of God’s household",
+            "Temporary guests for a single season"
+          ],
+          "answer": 1,
+          "reference": "Ephesians 2:19",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God’s household,"
+          },
+          "why": "Ephesians 2:19 assures Gentile believers that they are fellow citizens with the saints and members of God's household.",
+          "topics": [
+            "citizens",
+            "foreigner",
+            "church",
+            "god"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-cp2",
+      "title": "Mystery, Prayer & Unity (3–4:16)",
+      "chapterStart": 3,
+      "chapterEnd": 4,
+      "lastSceneId": "ephesians-unity-of-the-body",
+      "questions": [
+        {
+          "id": "ephesians-cp2-01",
+          "chapter": 3,
+          "question": "How does Paul describe himself in Ephesians 3:1 as he writes to the Gentiles?",
+          "options": [
+            "The governor of Asia Minor",
+            "A philosopher of Athens",
+            "The prisoner of Christ Jesus for the sake of you Gentiles"
+          ],
+          "answer": 2,
+          "reference": "Ephesians 3:1",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "For this reason I, Paul, the prisoner of Christ Jesus for the sake of you Gentiles..."
+          },
+          "why": "In Ephesians 3:1, Paul calls himself the prisoner of Christ Jesus for the sake of the Gentiles.",
+          "topics": [
+            "gentiles",
+            "salvation",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "ephesians-cp2-02",
+          "chapter": 3,
+          "question": "In Ephesians 3:18–19, what four dimensions of Christ's love does Paul pray all the saints will comprehend together?",
+          "options": [
+            "Length and width and height and depth",
+            "Speed and volume and wealth and rank",
+            "Age and rarity and secrecy and strictness"
+          ],
+          "answer": 0,
+          "reference": "Ephesians 3:18–19",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 18,
+            "verseEnd": 19,
+            "quote": "will have power, together with all the saints, to comprehend the length and width and height and depth of the love of Christ, and to know this love that surpasses knowledge, that you may be filled with all the fullness of God."
+          },
+          "why": "Ephesians 3:18–19 prays that believers will comprehend the length, width, height, and depth of Christ's love.",
+          "topics": [
+            "love",
+            "jesus-the-christ",
+            "wisdom",
+            "intercession"
+          ]
+        },
+        {
+          "id": "ephesians-cp2-03",
+          "chapter": 4,
+          "question": "Which 'seven ones' of Christian unity does Paul list in Ephesians 4:4–6?",
+          "options": [
+            "Seven churches, seven lamps, seven seals",
+            "One body, one Spirit, one hope, one Lord, one faith, one baptism, one God and Father of all",
+            "One temple, one language, one empire, one king"
+          ],
+          "answer": 1,
+          "reference": "Ephesians 4:4–6",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 4,
+            "verseEnd": 6,
+            "quote": "There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all, who is over all and through all and in all."
+          },
+          "why": "Ephesians 4:4–6 grounds the church's unity in one body, one Spirit, one hope, one Lord, one faith, one baptism, and one God and Father.",
+          "topics": [
+            "church",
+            "hope",
+            "god",
+            "baptism"
+          ]
+        },
+        {
+          "id": "ephesians-cp2-04",
+          "chapter": 4,
+          "question": "Why did Christ give apostles, prophets, evangelists, pastors, and teachers to the church (Ephesians 4:11–12)?",
+          "options": [
+            "To do all the ministry while the congregation watches",
+            "To collect fees for speaking",
+            "To equip the saints for works of ministry and to build up the body of Christ"
+          ],
+          "answer": 2,
+          "reference": "Ephesians 4:11–12",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 11,
+            "verseEnd": 12,
+            "quote": "And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ,"
+          },
+          "why": "Ephesians 4:11–12 explains that these gifted leaders equip the saints for ministry so the whole body of Christ is built up.",
+          "topics": [
+            "minister-christian",
+            "church",
+            "wisdom",
+            "instruction"
+          ]
+        },
+        {
+          "id": "ephesians-cp2-05",
+          "chapter": 4,
+          "question": "In Ephesians 4:14, what does growing to maturity protect believers from being tossed by?",
+          "options": [
+            "Every wind of teaching and the clever cunning of men",
+            "Winter storms on the Aegean Sea",
+            "Shifting grain prices in the marketplace"
+          ],
+          "answer": 0,
+          "reference": "Ephesians 4:14",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Then we will no longer be infants, tossed about by the waves and carried around by every wind of teaching and by the clever cunning of men in their deceitful scheming."
+          },
+          "why": "Ephesians 4:14 warns against being tossed about by every wind of teaching and deceitful human scheming.",
+          "topics": [
+            "deceit",
+            "wind",
+            "character",
+            "decision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-cp3",
+      "title": "New Self, Light & Household (4:17–6:9)",
+      "chapterStart": 4,
+      "chapterEnd": 6,
+      "lastSceneId": "ephesians-christ-and-the-christian-household",
+      "questions": [
+        {
+          "id": "ephesians-cp3-01",
+          "chapter": 4,
+          "question": "What practical warning does Ephesians 4:26 give about anger?",
+          "options": [
+            "Never admit when you are frustrated",
+            "Be angry, yet do not sin, and do not let the sun set upon your anger",
+            "Hold onto resentment until your opponent apologizes"
+          ],
+          "answer": 1,
+          "reference": "Ephesians 4:26",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "“Be angry, yet do not sin.” Do not let the sun set upon your anger,"
+          },
+          "why": "Ephesians 4:26 warns believers not to sin in anger and not to let the sun go down on unresolved anger.",
+          "topics": [
+            "anger",
+            "commandments",
+            "righteous",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "ephesians-cp3-02",
+          "chapter": 4,
+          "question": "In Ephesians 4:28, why should the one who has been stealing work with his own hands doing something useful?",
+          "options": [
+            "To build a marble villa in Ephesus",
+            "To win a prize in the guild",
+            "So that he may have something to share with the one in need"
+          ],
+          "answer": 2,
+          "reference": "Ephesians 4:28",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 28,
+            "verseEnd": 28,
+            "quote": "He who has been stealing must steal no longer, but must work, doing good with his own hands, that he may have something to share with the one in need."
+          },
+          "why": "Ephesians 4:28 turns stealing around into honest labor with a generous purpose: sharing with the one in need.",
+          "topics": [
+            "labor",
+            "commandments",
+            "frugality",
+            "industry"
+          ]
+        },
+        {
+          "id": "ephesians-cp3-03",
+          "chapter": 5,
+          "question": "According to Ephesians 5:8, what were believers once, and what are they now in the Lord?",
+          "options": [
+            "Once darkness, but now light in the Lord",
+            "Once soldiers, but now merchants",
+            "Once sailors, but now farmers"
+          ],
+          "answer": 0,
+          "reference": "Ephesians 5:8",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "For you were once darkness, but now you are light in the Lord. Walk as children of light,"
+          },
+          "why": "Ephesians 5:8 says believers were once darkness, but are now light in the Lord, called to walk as children of light.",
+          "topics": [
+            "darkness",
+            "light",
+            "holiness",
+            "blindness"
+          ]
+        },
+        {
+          "id": "ephesians-cp3-04",
+          "chapter": 6,
+          "question": "Which commandment does Ephesians 6:2 call 'the first commandment with a promise'?",
+          "options": [
+            "Do not covet your neighbor's house",
+            "Honor your father and mother",
+            "Do not bear false witness"
+          ],
+          "answer": 1,
+          "reference": "Ephesians 6:2",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "“Honor your father and mother” (which is the first commandment with a promise),"
+          },
+          "why": "Ephesians 6:2 quotes the fifth commandment—'Honor your father and mother'—as the first commandment with a promise.",
+          "topics": [
+            "mother",
+            "children",
+            "reward",
+            "commandments"
+          ]
+        },
+        {
+          "id": "ephesians-cp3-05",
+          "chapter": 6,
+          "question": "In Ephesians 6:9, why does Paul tell masters to give up threatening their slaves?",
+          "options": [
+            "Because the local magistrate forbade shouting",
+            "Because they would lose trade in the harbor",
+            "Because He who is both their Master and yours is in heaven, and there is no favoritism with Him"
+          ],
+          "answer": 2,
+          "reference": "Ephesians 6:9",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "And masters, do the same for your slaves. Give up your use of threats, because you know that He who is both their Master and yours is in heaven, and there is no favoritism with Him."
+          },
+          "why": "Ephesians 6:9 reminds masters that they answer to the impartial Master in heaven.",
+          "topics": [
+            "master",
+            "servant",
+            "employer",
+            "example"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-cp4",
+      "title": "The Full Armor of God & Final Greetings (6:10–24)",
+      "chapterStart": 6,
+      "chapterEnd": 6,
+      "lastSceneId": "ephesians-the-full-armor-of-god",
+      "questions": [
+        {
+          "id": "ephesians-cp4-01",
+          "chapter": 6,
+          "question": "In Ephesians 6:14, what two pieces of armor are buckled around the waist and arrayed across the chest?",
+          "options": [
+            "The belt of truth and the breastplate of righteousness",
+            "The sash of silver and the cloak of authority",
+            "The cord of custom and the tunic of pride"
+          ],
+          "answer": 0,
+          "reference": "Ephesians 6:14",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Stand firm then, with the belt of truth buckled around your waist, with the breastplate of righteousness arrayed,"
+          },
+          "why": "Ephesians 6:14 names the belt of truth and the breastplate of righteousness.",
+          "topics": [
+            "armor",
+            "war",
+            "breastplate",
+            "truth"
+          ]
+        },
+        {
+          "id": "ephesians-cp4-02",
+          "chapter": 6,
+          "question": "According to Ephesians 6:15, what are believers' feet fitted with?",
+          "options": [
+            "Iron greaves of battle",
+            "The readiness of the gospel of peace",
+            "Sandals of haste"
+          ],
+          "answer": 1,
+          "reference": "Ephesians 6:15",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "and with your feet fitted with the readiness of the gospel of peace."
+          },
+          "why": "Ephesians 6:15 fits believers' feet with the readiness of the gospel of peace.",
+          "topics": [
+            "gospel",
+            "armor",
+            "temptation",
+            "commandments"
+          ]
+        },
+        {
+          "id": "ephesians-cp4-03",
+          "chapter": 6,
+          "question": "What does Ephesians 6:16 say the shield of faith can extinguish?",
+          "options": [
+            "The torches of the city watch",
+            "Every rumor in the marketplace",
+            "All the flaming arrows of the evil one"
+          ],
+          "answer": 2,
+          "reference": "Ephesians 6:16",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "In addition to all this, take up the shield of faith, with which you can extinguish all the flaming arrows of the evil one."
+          },
+          "why": "Ephesians 6:16 teaches that the shield of faith extinguishes all the flaming arrows of the evil one.",
+          "topics": [
+            "faith",
+            "armor",
+            "temptation",
+            "commandments"
+          ]
+        },
+        {
+          "id": "ephesians-cp4-04",
+          "chapter": 6,
+          "question": "What vivid phrase does Paul use for himself in Ephesians 6:20 as he asks for prayer to speak fearlessly?",
+          "options": [
+            "An ambassador in chains",
+            "A captain of the fleet",
+            "A herald of the stadium"
+          ],
+          "answer": 0,
+          "reference": "Ephesians 6:20",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "for which I am an ambassador in chains. Pray that I may proclaim it fearlessly, as I should."
+          },
+          "why": "In Ephesians 6:20, Paul calls himself 'an ambassador in chains' and asks for prayer to proclaim the gospel fearlessly.",
+          "topics": [
+            "gospel",
+            "minister-christian",
+            "zeal-religious",
+            "wisdom"
+          ]
+        },
+        {
+          "id": "ephesians-cp4-05",
+          "chapter": 6,
+          "question": "Whom does Paul send to tell the believers everything about him and encourage their hearts (Ephesians 6:21–22)?",
+          "options": [
+            "Barnabas",
+            "Tychicus, the beloved brother and faithful servant in the Lord",
+            "Apollos"
+          ],
+          "answer": 1,
+          "reference": "Ephesians 6:21–22",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 21,
+            "verseEnd": 22,
+            "quote": "Tychicus, the beloved brother and faithful servant in the Lord, will tell you everything, so that you also may know about me and what I am doing. I have sent him to you for this very purpose, that you may know about us, and that he may encourage your hearts."
+          },
+          "why": "Ephesians 6:21–22 names Tychicus as the beloved brother and faithful servant sent to carry news and encourage their hearts.",
+          "topics": [
+            "tychicus",
+            "love",
+            "zeal-religious",
+            "faith"
+          ]
+        }
+      ]
+    }
+  ]
+}

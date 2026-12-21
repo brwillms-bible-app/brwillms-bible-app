@@ -1,0 +1,54 @@
+{
+  "_note": "Cast for the Book of Colossians (no Narrator in People/Cast lists). Roles are our own words and contain no ESV text.",
+  "people": [
+    {
+      "id": "paul-the-prisoner",
+      "name": "Paul the Prisoner",
+      "role": "Apostle in chains writing from Roman imprisonment alongside Timothy to anchor the Lycus Valley believers in the cosmic supremacy and complete sufficiency of Christ.",
+      "firstAppearance": "Colossians 1:1",
+      "sceneIds": [
+        "colossians-thanksgiving-and-prayer-for-wisdom",
+        "colossians-the-supremacy-of-christ",
+        "colossians-pauls-labor-and-christ-in-you",
+        "colossians-alive-in-christ-and-freedom",
+        "colossians-things-above-and-the-new-self",
+        "colossians-christian-households-and-prayer",
+        "colossians-tychicus-onesimus-and-greetings"
+      ],
+      "cardId": "char-paul-the-prisoner"
+    },
+    {
+      "id": "epaphras-of-colossae",
+      "name": "Epaphras of Colossae",
+      "role": "A native of Colossae who first carried the gospel to his home valley, brought Paul news of the church's love, and continually wrestles in prayer for Colossae, Laodicea, and Hierapolis.",
+      "firstAppearance": "Colossians 1:7",
+      "sceneIds": [
+        "colossians-thanksgiving-and-prayer-for-wisdom",
+        "colossians-pauls-labor-and-christ-in-you",
+        "colossians-tychicus-onesimus-and-greetings"
+      ],
+      "cardId": "char-epaphras-of-colossae"
+    },
+    {
+      "id": "tychicus-and-onesimus",
+      "name": "Tychicus & Onesimus",
+      "role": "Paul's faithful fellow servant Tychicus and beloved Colossian brother Onesimus, dispatched from Rome to deliver Paul's letter, share news of his chains, and encourage the church.",
+      "firstAppearance": "Colossians 4:7",
+      "sceneIds": [
+        "colossians-tychicus-onesimus-and-greetings"
+      ],
+      "cardId": "char-tychicus-and-onesimus"
+    },
+    {
+      "id": "nympha-and-archippus",
+      "name": "Nympha & Archippus",
+      "role": "Pillars of the Lycus Valley churches—Nympha hosting the congregation that meets in her Laodicean home and Archippus charged to complete the ministry he received in the Lord.",
+      "firstAppearance": "Colossians 4:15",
+      "sceneIds": [
+        "colossians-christian-households-and-prayer",
+        "colossians-tychicus-onesimus-and-greetings"
+      ],
+      "cardId": "char-nympha-and-archippus"
+    }
+  ]
+}

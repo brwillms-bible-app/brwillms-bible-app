@@ -1,0 +1,315 @@
+{
+  "_note": "Song of Solomon book index (non-audio Definition of Done, hidden until audio).",
+  "id": "song-of-solomon",
+  "slug": "song-of-solomon",
+  "name": "Song of Solomon",
+  "subtitle": "Covenant Love, Delight & Steadfast Devotion",
+  "introKey": "Song of Solomon",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/song-of-solomon.json",
+  "timelineIds": [
+    "united-kingdom"
+  ],
+  "timelinePhrase": "in Solomon's united kingdom",
+  "overviewMapIds": [
+    "song-of-solomon-en-gedi-and-jerusalem",
+    "song-of-solomon-northern-hills-and-lebanon",
+    "song-of-solomon-gilead-and-tirzah",
+    "song-of-solomon-jerusalem-royal-gardens"
+  ],
+  "overviewRouteIds": [
+    "song-of-solomon-en-gedi-to-jerusalem",
+    "song-of-solomon-lebanon-to-zion"
+  ],
+  "mapId": "song-of-solomon-en-gedi-and-jerusalem",
+  "featuredSceneId": "song-of-solomon-winter-is-past",
+  "defaultPalette": "olive",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Associated with King Solomon in its opening title ('Solomon's Song of Songs,' 1:1), celebrating the rich wisdom and poetic tradition of Israel's united kingdom.",
+    "written": "Rooted in the golden age of Solomon (10th century BC) and treasured across Israel's history as the crowning song of covenant love.",
+    "focus": "A lyrical celebration of God's good gift of faithful, exclusive love between bride and groom—and across centuries of biblical reading, a luminous echo of God's steadfast love for His people.",
+    "objectives": [
+      "Covenant love is a good, joyful, and honorable gift created by God.",
+      "Patience and timing matter: 'Do not arouse or awaken love until the time is right.'",
+      "True devotion weather separation, guards against 'little foxes,' and speaks with tenderness and honor.",
+      "Faithful love is 'as strong as death'—a seal upon the heart that mighty waters cannot quench and wealth cannot buy."
+    ],
+    "color": "#6b8b5b",
+    "palette": "olive"
+  },
+  "scenes": [
+    {
+      "id": "song-of-solomon-vineyards-of-en-gedi",
+      "title": "The Vineyards of En-gedi",
+      "reference": "Song of Solomon 1:1-17",
+      "canonicalRef": "SNG.1.1-SNG.1.17",
+      "order": 1,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "shulammite",
+        "solomon",
+        "daughters-of-jerusalem",
+        "brothers-of-the-bride"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-vineyards-of-en-gedi.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-en-gedi-and-jerusalem",
+      "places": [
+        "En-gedi",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "song-of-solomon-a-lily-among-thorns",
+      "title": "A Lily of the Valley & Banner of Love",
+      "reference": "Song of Solomon 2:1-7",
+      "canonicalRef": "SNG.2.1-SNG.2.7",
+      "order": 2,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "shulammite",
+        "solomon",
+        "daughters-of-jerusalem"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-a-lily-among-thorns.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-en-gedi-and-jerusalem",
+      "places": [
+        "Plain of Sharon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "song-of-solomon-winter-is-past",
+      "title": "Arise, My Darling: Winter Is Past",
+      "reference": "Song of Solomon 2:8-17",
+      "canonicalRef": "SNG.2.8-SNG.2.17",
+      "order": 3,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "shulammite",
+        "solomon"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-winter-is-past.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-en-gedi-and-jerusalem",
+      "places": [
+        "En-gedi",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "song-of-solomon-searching-through-the-night",
+      "title": "Seeking in the Streets of Jerusalem",
+      "reference": "Song of Solomon 3:1-5",
+      "canonicalRef": "SNG.3.1-SNG.3.5",
+      "order": 4,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "shulammite",
+        "solomon",
+        "watchmen-of-jerusalem",
+        "daughters-of-jerusalem"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-searching-through-the-night.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-jerusalem-royal-gardens",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "song-of-solomon-the-royal-wedding-procession",
+      "title": "Solomon's Cedar Wedding Procession",
+      "reference": "Song of Solomon 3:6-11",
+      "canonicalRef": "SNG.3.6-SNG.3.11",
+      "order": 5,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "daughters-of-jerusalem"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-the-royal-wedding-procession.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-jerusalem-royal-gardens",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "song-of-solomon-the-walled-garden",
+      "title": "The Walled Garden of Pomegranates",
+      "reference": "Song of Solomon 4:1-16",
+      "canonicalRef": "SNG.4.1-SNG.4.16",
+      "order": 6,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "shulammite"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-the-walled-garden.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-northern-hills-and-lebanon",
+      "places": [
+        "Mount Lebanon",
+        "Mount Hermon"
+      ]
+    },
+    {
+      "id": "song-of-solomon-the-knock-at-night",
+      "title": "The Knock at Night & Ten Thousand Strong",
+      "reference": "Song of Solomon 5:1-16",
+      "canonicalRef": "SNG.5.1-SNG.5.16",
+      "order": 7,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "shulammite",
+        "solomon",
+        "watchmen-of-jerusalem",
+        "daughters-of-jerusalem"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-the-knock-at-night.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-jerusalem-royal-gardens",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "song-of-solomon-beloved-among-the-lilies",
+      "title": "I Belong to My Beloved",
+      "reference": "Song of Solomon 6:1-13",
+      "canonicalRef": "SNG.6.1-SNG.6.13",
+      "order": 8,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "shulammite",
+        "solomon",
+        "daughters-of-jerusalem"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-beloved-among-the-lilies.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-gilead-and-tirzah",
+      "places": [
+        "Tirzah",
+        "Mount Gilead"
+      ]
+    },
+    {
+      "id": "song-of-solomon-morning-in-the-vineyards",
+      "title": "Early Morning in the Blossoming Vineyards",
+      "reference": "Song of Solomon 7:1-13",
+      "canonicalRef": "SNG.7.1-SNG.7.13",
+      "order": 9,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "shulammite"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-morning-in-the-vineyards.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-northern-hills-and-lebanon",
+      "places": [
+        "Mount Carmel",
+        "Mount Lebanon"
+      ]
+    },
+    {
+      "id": "song-of-solomon-love-strong-as-death",
+      "title": "A Seal Upon the Heart: Love Strong as Death",
+      "reference": "Song of Solomon 8:1-14",
+      "canonicalRef": "SNG.8.1-SNG.8.14",
+      "order": 10,
+      "era": "United Kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "shulammite",
+        "solomon",
+        "daughters-of-jerusalem",
+        "brothers-of-the-bride"
+      ],
+      "thumbnail": "/art/song-of-solomon/song-of-solomon-love-strong-as-death.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "song-of-solomon-en-gedi-and-jerusalem",
+      "places": [
+        "Jerusalem",
+        "En-gedi"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-song-of-solomon-gift-of-covenant-love",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Song of Solomon celebrates faithful human love with warmth, honor, and delight—while also echoing God's steadfast love for His people. What stands out to you most about how Scripture speaks of love here?"
+    },
+    {
+      "id": "scene-song-of-solomon-winter-is-past",
+      "draft": true,
+      "sceneId": "song-of-solomon-winter-is-past",
+      "prompt": "Right after celebrating springtime, the lovers warn about 'the little foxes that ruin the vineyards' (2:15). What small habits or compromises tend to quietly wear down our closest relationships?"
+    },
+    {
+      "id": "scene-song-of-solomon-the-knock-at-night",
+      "draft": true,
+      "sceneId": "song-of-solomon-the-knock-at-night",
+      "prompt": "In chapter 5, hesitation costs the bride an immediate moment of reunion, yet her love is only deepened as she describes her beloved to the daughters of Jerusalem. How can misunderstandings become turning points for deeper gratitude?"
+    },
+    {
+      "id": "scene-song-of-solomon-love-strong-as-death",
+      "draft": true,
+      "sceneId": "song-of-solomon-love-strong-as-death",
+      "prompt": "Chapter 8 compares covenant love to a signet seal on the heart and a flame that mighty waters cannot quench and wealth cannot buy. How does that vision challenge modern ideas of love?"
+    }
+  ],
+  "media": [],
+  "glance": {
+    "title": "Song of Solomon, the Beauty of Covenant Love",
+    "tagline": "Love is as strong as death.",
+    "why": "Song of Solomon celebrates the joy, longing, and faithfulness of married love as a good gift from the Creator in a garden world.",
+    "who": [
+      "The Shulammite",
+      "The Beloved (Solomon)",
+      "Daughters of Jerusalem",
+      "The watchmen"
+    ],
+    "what": "Through vivid poetic dialogues set among vineyards, gardens, and Jerusalem’s streets, a bride and groom delight in one another’s devotion and guard love until its proper time.",
+    "where": [
+      "Jerusalem",
+      "Engedi",
+      "Sharon",
+      "Lebanon"
+    ],
+    "when": "Associated with Solomon’s era (tenth century BC); exact date of composition is debated.",
+    "journey": "Celebrating God’s design for covenant love, the Song also echoes the wider biblical image of Christ’s faithful love for his bride, the church.",
+    "keyVerse": {
+      "ref": "Song of Solomon 8:6",
+      "text": "Set me as a seal over your heart, as a seal upon your arm. For love is as strong as death, its jealousy as unrelenting as Sheol. Its sparks are fiery flames, the fiercest blaze of all."
+    }
+  }
+}

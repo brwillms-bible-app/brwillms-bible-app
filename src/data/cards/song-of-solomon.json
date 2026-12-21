@@ -1,0 +1,89 @@
+{
+  "_note": "Collectible character and promise cards for Song of Solomon. Every portrait uses living biblical scenery; Narrator is never included.",
+  "bookId": "song-of-solomon",
+  "bookName": "Song of Solomon",
+  "cards": [
+    {
+      "id": "char-shulammite",
+      "title": "The Shulammite Bride",
+      "type": "character",
+      "bookId": "song-of-solomon",
+      "sceneId": "song-of-solomon-winter-is-past",
+      "passageRef": "Song of Solomon 1:5–8:14",
+      "blurb": "The steadfast, joyful bride of the Song who tends vineyards in the sun, counsels patience until love's right season, and declares covenant love as strong as death.",
+      "characterId": "shulammite",
+      "portrait": "/art/vignettes/song-of-solomon/char-shulammite.webp",
+      "keyMoment": "Declares with quiet confidence: 'My beloved is mine and I am his; he pastures his flock among the lilies.'"
+    },
+    {
+      "id": "char-solomon",
+      "title": "The Beloved (King Solomon)",
+      "type": "character",
+      "bookId": "song-of-solomon",
+      "sceneId": "song-of-solomon-the-royal-wedding-procession",
+      "passageRef": "Song of Solomon 1:1–8:13",
+      "blurb": "King of Israel and royal groom whose cedar wedding carriage ascends to Jerusalem and whose words celebrate his bride with tenderness, wonder, and exclusive devotion.",
+      "characterId": "solomon",
+      "portrait": "/art/vignettes/song-of-solomon/char-solomon.webp",
+      "keyMoment": "Calls to his bride at spring's arrival: 'Arise, my darling. Come away with me, my beautiful one. For now the winter is past.'"
+    },
+    {
+      "id": "char-daughters-of-jerusalem",
+      "title": "Daughters of Jerusalem",
+      "type": "character",
+      "bookId": "song-of-solomon",
+      "sceneId": "song-of-solomon-the-royal-wedding-procession",
+      "passageRef": "Song of Solomon 1:5–8:4",
+      "blurb": "The chorus of young women in Jerusalem who witness the wedding procession, ask what makes the Beloved unmatched, and receive the Song's wisdom refrain on patient love.",
+      "characterId": "daughters-of-jerusalem",
+      "portrait": "/art/vignettes/song-of-solomon/char-daughters-of-jerusalem.webp",
+      "keyMoment": "Ask the bride: 'Where has your beloved gone, O most beautiful among women? We will seek him with you.'"
+    },
+    {
+      "id": "char-watchmen-of-jerusalem",
+      "title": "Watchmen of Jerusalem",
+      "type": "character",
+      "bookId": "song-of-solomon",
+      "sceneId": "song-of-solomon-searching-through-the-night",
+      "passageRef": "Song of Solomon 3:3; 5:7",
+      "blurb": "The night sentries patrolling Jerusalem's limestone walls and city lanes whom the bride encounters during her anxious nocturnal searches.",
+      "characterId": "watchmen-of-jerusalem",
+      "portrait": "/art/vignettes/song-of-solomon/char-watchmen-of-jerusalem.webp",
+      "keyMoment": "Encountered on their nightly rounds as the bride asks, 'Have you seen the one I love?'"
+    },
+    {
+      "id": "char-brothers-of-the-bride",
+      "title": "The Bride's Brothers",
+      "type": "character",
+      "bookId": "song-of-solomon",
+      "sceneId": "song-of-solomon-love-strong-as-death",
+      "passageRef": "Song of Solomon 1:6; 8:8–9",
+      "blurb": "The Shulammite's protective older brothers who put her to work in the family vineyards and speak together about guarding their sister's honor.",
+      "characterId": "brothers-of-the-bride",
+      "portrait": "/art/vignettes/song-of-solomon/char-brothers-of-the-bride.webp",
+      "keyMoment": "Speak of protecting their sister: 'If she is a wall, we will build a tower of silver upon her.'"
+    },
+    {
+      "id": "promise-song-of-solomon-winter-is-past",
+      "title": "Winter Is Past",
+      "type": "promise",
+      "bookId": "song-of-solomon",
+      "sceneId": "song-of-solomon-winter-is-past",
+      "passageRef": "Song of Solomon 2:11–12",
+      "blurb": "Seasons of cold rain do not last forever—spring arrives with wildflowers, blossoming vines, and the voice of singing across the land.",
+      "portrait": "/art/vignettes/song-of-solomon/promise-song-of-solomon-winter-is-past.webp",
+      "keyMoment": "For now the winter is past; the rain is over and gone. The flowers have appeared in the countryside; the season of singing has come."
+    },
+    {
+      "id": "promise-song-of-solomon-love-strong-as-death",
+      "title": "Love as Strong as Death",
+      "type": "promise",
+      "bookId": "song-of-solomon",
+      "sceneId": "song-of-solomon-love-strong-as-death",
+      "passageRef": "Song of Solomon 8:6–7",
+      "blurb": "Faithful covenant love is a permanent seal on the heart—an unquenchable flame that mighty waters cannot drown and no fortune can buy.",
+      "portrait": "/art/vignettes/song-of-solomon/promise-song-of-solomon-love-strong-as-death.webp",
+      "keyMoment": "Set me as a seal over your heart, as a seal upon your arm. For love is as strong as death... Mighty waters cannot quench love."
+    }
+  ]
+}

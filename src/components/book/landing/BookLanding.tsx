@@ -109,6 +109,11 @@ export function BookLanding({
         bookSwitcher={book.name}
         subtitle={book.subtitle}
       />
+      {book.textOnly ? (
+        <p className="pill" data-testid="read-only-badge" style={{ marginTop: "0.35rem", display: "inline-block" }}>
+          Read only · Audio coming soon
+        </p>
+      ) : null}
       {book.glance?.tagline ? <p className="landing-tagline">{book.glance.tagline}</p> : null}
 
       <section className="landing-top" aria-label={`${book.name} at a glance`}>

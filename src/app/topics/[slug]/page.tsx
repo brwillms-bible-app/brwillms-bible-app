@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PageBack } from "@/components/PageBack";
 import { notFound } from "next/navigation";
 import { SetPalette } from "@/components/SetPalette";
 import { DEFAULT_PALETTE } from "@/lib/palette";
@@ -70,6 +71,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
 
   return (
     <div className="topic-page" data-testid="topic-page" data-topic-slug={topic.slug}>
+      <PageBack fallback={{ href: "/on-your-mind", label: "What's on your mind today?", origin: "on-your-mind" }} selfPath={`/topics/${topic.slug}`} />
       <SetPalette palette={DEFAULT_PALETTE} />
 
       {crisis ? (

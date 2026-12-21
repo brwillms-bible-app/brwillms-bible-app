@@ -134,8 +134,8 @@ describe("clean Home bottom (trio recommendation, Dec 19 2026)", () => {
     }
     expect(homeBookLinkHref("john")).toBe("/book/john");
     expect(homeBookLinkHref("ruth")).toBe("/book/ruth");
-    expect(homeBookLinkHref("psalms")).toBe("/read/psalm/1");
-    expect(homeBookLinkHref("job")).toBe("/read/job/1");
+    expect(homeBookLinkHref("psalms")).toBe("/book/psalms");
+    expect(homeBookLinkHref("job")).toBe("/book/job");
     for (const slug of ["john", "luke"]) expect(NT_BOOKS.some((b) => b.slug === slug)).toBe(true);
     const ot = src("src/components/OtBookSynopses.tsx");
     const nt = src("src/components/NtBookSynopses.tsx");
@@ -149,7 +149,7 @@ describe("clean Home bottom (trio recommendation, Dec 19 2026)", () => {
     const john = renderToStaticMarkup(createElement(HomeBookNameLink, { slug: "john", name: "John", testId: "nt-book-focus-john" }));
     expect(john).toMatch(/<a[^>]*href="\/book\/john"[^>]*>John<\/a>/);
     const psalms = renderToStaticMarkup(createElement(HomeBookNameLink, { slug: "psalms", name: "Psalms", testId: "ot-book-focus-psalms" }));
-    expect(psalms).toMatch(/<a[^>]*href="\/read\/psalm\/1"[^>]*>Psalms<\/a>/);
+    expect(psalms).toMatch(/<a[^>]*href="\/book\/psalms"[^>]*>Psalms<\/a>/);
     expect(OtBookSynopses).toBeTypeOf("function");
     expect(NtBookSynopses).toBeTypeOf("function");
   });

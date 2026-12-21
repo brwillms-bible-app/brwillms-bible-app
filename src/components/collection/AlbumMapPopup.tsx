@@ -110,7 +110,7 @@ export function AlbumMapPopup({ entry, onClose }: { entry: AlbumMapEntry; onClos
           {entry.mapId === "table-of-nations" ? (
             <NationsMap bookSlug={entry.bookSlug} />
           ) : maps[entry.mapId] ? (
-            <MapPanel map={maps[entry.mapId]} mapId={entry.mapId} bookSlug={entry.bookSlug} />
+            <MapPanel map={maps[entry.mapId]} mapId={entry.mapId} bookSlug={entry.bookSlug} browseAllPlaces />
           ) : null}
           {!hasMap ? <p className="muted">This map is not available yet.</p> : null}
           <p className="album-map-popup-read">

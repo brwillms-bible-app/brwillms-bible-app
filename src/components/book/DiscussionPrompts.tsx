@@ -10,7 +10,7 @@ export function discussionPromptsEmptyMessage(bookName: string): string {
 }
 
 function DiscussionPromptsEmpty({
-  objectives,
+  objectives = [],
   bookName,
   embedded = false,
 }: {
@@ -43,9 +43,9 @@ function DiscussionPromptsEmpty({
 }
 
 export function DiscussionPrompts({
-  prompts,
-  scenes,
-  objectives,
+  prompts = [],
+  scenes = [],
+  objectives = [],
   bookName = "Genesis",
   embedded = false,
   collapseAbove,
@@ -75,9 +75,9 @@ export function DiscussionPrompts({
 }
 
 function DiscussionPromptsList({
-  prompts,
-  scenes,
-  objectives,
+  prompts = [],
+  scenes = [],
+  objectives = [],
   bookName,
   embedded,
   startClosed,

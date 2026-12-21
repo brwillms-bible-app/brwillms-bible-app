@@ -138,8 +138,8 @@ describe("/plans ordering", () => {
     const list = src("src/components/plans/PlanList.tsx");
     expect(list).toContain('data-testid="plans-meet-jesus"');
     expect(list).toContain("href={MEET_JESUS_INTRO_HREF}");
-    expect(list).toContain("plansForListing().map");
-    expect(list.indexOf('data-testid="plans-meet-jesus"')).toBeLessThan(list.indexOf("plansForListing().map"));
+    expect(list).toContain("plansForListing()");
+    expect(list.indexOf('data-testid="plans-meet-jesus"')).toBeLessThan(list.indexOf("plan-category-groups"));
   });
 });
 
@@ -237,7 +237,7 @@ describe("rail-mode navigation leaks on the scene page", () => {
   it("in ?rail=meet-jesus on water-into-wine: back is Meet Jesus, no chapter CTA, pin nav follows the rail, playlist lists 7", async () => {
     const html = await renderScene("water-into-wine", { rail: "meet-jesus" });
     expect(anchor(html, "back-button")).toContain('href="/meet-jesus"');
-    expect(html).toContain("←</span> Meet Jesus");
+    expect(html).toContain("←</span> Back to Meet Jesus");
     expect(html).not.toContain('data-testid="continue-chapter"');
     expect(html).not.toContain("Read the rest of John 2");
     expect(anchor(html, "scene-next")).toContain('href="/scene/the-woman-at-the-well?rail=meet-jesus"');
@@ -255,7 +255,7 @@ describe("rail-mode navigation leaks on the scene page", () => {
 
   it("outside rail mode water-into-wine keeps ← John, the chapter CTA and John's book order", async () => {
     const html = await renderScene("water-into-wine");
-    expect(html).toContain("←</span> John");
+    expect(html).toContain("←</span> Back to John");
     expect(anchor(html, "back-button")).not.toContain('href="/meet-jesus"');
     expect(html).toContain('data-testid="continue-chapter"');
     expect(html).toContain("Read the rest of John 2");

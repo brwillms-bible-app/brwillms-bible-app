@@ -1,0 +1,389 @@
+{
+  "_note": "Geographically grounded maps and routes for Zechariah.",
+  "maps": {
+    "zechariah-jerusalem-and-mount-of-olives": {
+      "title": "Jerusalem, Temple Mount & the Mount of Olives",
+      "context": "Zechariah's visions center on Persian-period Jerusalem—its rebuilt Temple Mount, its open streets filled with elders and playing children (8:4–5), and the Mount of Olives just east of the city, where the LORD's feet stand as living water flows to the Eastern and Western Seas (14:4, 8). Locations are approximate.",
+      "center": [
+        35.24,
+        31.77
+      ],
+      "zoom": 11.2,
+      "focusPlaces": [
+        "Jerusalem",
+        "Temple Mount",
+        "Mount of Olives"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 42,
+          "y": 48,
+          "note": "The 'City of Truth' (8:3), guarded by the LORD as a wall of fire around it and glory within it (2:5)."
+        },
+        {
+          "name": "Temple Mount",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 50,
+          "y": 52,
+          "note": "Site of the Second Temple rebuilt by Zerubbabel and Joshua the high priest (4:6–10; 6:12)."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.245,
+          "lat": 31.778,
+          "x": 68,
+          "y": 46,
+          "note": "Ridge east of Jerusalem where the LORD's feet stand and the mountain splits in two (14:4)."
+        },
+        {
+          "name": "Zion",
+          "lng": 35.229,
+          "lat": 31.771,
+          "x": 38,
+          "y": 62,
+          "note": "Poetic name for Jerusalem and the hill of God's dwelling (2:10; 8:3; 9:9)."
+        },
+        {
+          "name": "Dead Sea",
+          "lng": 35.48,
+          "lat": 31.72,
+          "x": 88,
+          "y": 68,
+          "note": "The 'Eastern Sea,' toward which half of Jerusalem's living water flows (14:8)."
+        },
+        {
+          "name": "Mediterranean Sea",
+          "lng": 34.75,
+          "lat": 31.8,
+          "x": 12,
+          "y": 42,
+          "note": "The 'Western Sea,' toward which the other half of Jerusalem's living water flows (14:8)."
+        }
+      ]
+    },
+    "zechariah-bethel-and-judah": {
+      "title": "Bethel, Judah & the Valley of Megiddo",
+      "context": "In the fourth year of Darius, Bethel sent delegates south to Jerusalem to ask about the fifth-month fast (7:1–3). Later oracles sweep across Judah, the Jordan, Bashan, Lebanon, and the plain of Megiddo (11:1–3; 12:11). Locations are approximate.",
+      "center": [
+        35.25,
+        32.15
+      ],
+      "zoom": 7.8,
+      "focusPlaces": [
+        "Bethel",
+        "Jerusalem",
+        "Megiddo"
+      ],
+      "places": [
+        {
+          "name": "Bethel",
+          "lng": 35.22,
+          "lat": 31.93,
+          "x": 46,
+          "y": 56,
+          "note": "Town north of Jerusalem that sent Sharezer and Regem-melech to ask about fasting (7:2)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 46,
+          "y": 68,
+          "note": "Where the priests and prophets answered Bethel's question with God's call to true justice and joy (7:3–8:23)."
+        },
+        {
+          "name": "Judah",
+          "lng": 35.15,
+          "lat": 31.58,
+          "x": 40,
+          "y": 82,
+          "note": "The restored Persian province of Yehud around Jerusalem (1:12; 12:2)."
+        },
+        {
+          "name": "Megiddo",
+          "lng": 35.18,
+          "lat": 32.58,
+          "x": 44,
+          "y": 26,
+          "note": "Site of the great mourning for Hadad-rimmon in the plain of Megiddo, recalled in 12:11."
+        },
+        {
+          "name": "Jordan",
+          "lng": 35.55,
+          "lat": 32.1,
+          "x": 68,
+          "y": 48,
+          "note": "The Jordan River valley, whose thickets are lamented in 11:3."
+        },
+        {
+          "name": "Bashan",
+          "lng": 35.85,
+          "lat": 32.75,
+          "x": 84,
+          "y": 20,
+          "note": "Highland region east of the Sea of Galilee famed for its oaks (11:2)."
+        },
+        {
+          "name": "Lebanon",
+          "lng": 35.8,
+          "lat": 33.4,
+          "x": 76,
+          "y": 10,
+          "note": "Cedar-covered northern mountains named in 10:10 and 11:1."
+        }
+      ]
+    },
+    "zechariah-syria-phoenicia-and-philistia": {
+      "title": "Damascus, Tyre, Sidon & Philistia (Zechariah 9)",
+      "context": "Zechariah 9 traces the LORD's word southward from Syria (Damascus and Hamath) through Phoenicia (Tyre and Sidon) and the Philistine coast (Ashkelon, Gaza, Ekron, Ashdod) before turning to Zion's humble King riding on a donkey (9:1–9). Locations are approximate.",
+      "center": [
+        35.3,
+        32.7
+      ],
+      "zoom": 6.7,
+      "focusPlaces": [
+        "Damascus",
+        "Tyre",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Damascus",
+          "lng": 36.3,
+          "lat": 33.51,
+          "x": 76,
+          "y": 22,
+          "note": "Syrian capital where the burden of Zechariah 9:1 comes to rest."
+        },
+        {
+          "name": "Sidon",
+          "lng": 35.37,
+          "lat": 33.56,
+          "x": 50,
+          "y": 20,
+          "note": "Ancient Phoenician port city named alongside Tyre (9:2)."
+        },
+        {
+          "name": "Tyre",
+          "lng": 35.2,
+          "lat": 33.27,
+          "x": 45,
+          "y": 30,
+          "note": "Fortified Phoenician island-port that heaped up silver like dust (9:3–4)."
+        },
+        {
+          "name": "Ashkelon",
+          "lng": 34.55,
+          "lat": 31.66,
+          "x": 26,
+          "y": 76,
+          "note": "Philistine coastal city trembling at Tyre's fall (9:5)."
+        },
+        {
+          "name": "Gaza",
+          "lng": 34.46,
+          "lat": 31.5,
+          "x": 22,
+          "y": 84,
+          "note": "Southern Philistine city that will writhe in agony and lose its king (9:5)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 48,
+          "y": 72,
+          "note": "Daughter of Zion, called to rejoice as her humble King rides in on a donkey's colt (9:9)."
+        }
+      ]
+    },
+    "zechariah-babylon-to-jerusalem-return": {
+      "title": "Babylon, Shinar, Egypt & the Return to Jerusalem",
+      "context": "Zechariah calls exiles still living in Babylon to flee back to Zion (2:6–7), receives silver and gold from returning exiles for Joshua's crown (6:10), sees wickedness banished to Shinar (5:11), and promises the LORD will gather His flock from Egypt and Assyria (10:10). Locations are approximate.",
+      "center": [
+        39.5,
+        32
+      ],
+      "zoom": 4.9,
+      "focusPlaces": [
+        "Babylon",
+        "Jerusalem",
+        "Egypt"
+      ],
+      "places": [
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 84,
+          "y": 52,
+          "note": "Imperial heartland in the land of Shinar from which exiles returned to rebuild Jerusalem (2:7; 6:10)."
+        },
+        {
+          "name": "Shinar",
+          "lng": 44.7,
+          "lat": 32.2,
+          "x": 88,
+          "y": 58,
+          "note": "Ancient name for Babylonia, where the measuring basket of Wickedness is carried away (5:11)."
+        },
+        {
+          "name": "Assyria",
+          "lng": 43.15,
+          "lat": 36.36,
+          "x": 78,
+          "y": 22,
+          "note": "Northern Mesopotamian heartland from which the LORD promises to gather scattered Israel (10:10)."
+        },
+        {
+          "name": "Gilead",
+          "lng": 35.8,
+          "lat": 32.25,
+          "x": 42,
+          "y": 48,
+          "note": "Transjordanian hills promised as home for returning exiles (10:10)."
+        },
+        {
+          "name": "Lebanon",
+          "lng": 35.8,
+          "lat": 33.8,
+          "x": 42,
+          "y": 34,
+          "note": "Northern borderland promised alongside Gilead for the gathered flock (10:10)."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 36,
+          "y": 54,
+          "note": "Zion, where the LORD dwells in mercy and gathers His redeemed people (2:10; 8:7–8)."
+        },
+        {
+          "name": "Judah",
+          "lng": 35.15,
+          "lat": 31.55,
+          "x": 34,
+          "y": 60,
+          "note": "The restored homeland strengthened by the LORD (10:6)."
+        },
+        {
+          "name": "Egypt",
+          "lng": 31.23,
+          "lat": 30.04,
+          "x": 14,
+          "y": 74,
+          "note": "Southern land from which exiles will be gathered (10:10) and whose people are called to worship the King in Jerusalem (14:18)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "zechariah-babylon-to-jerusalem-return-route": {
+      "title": "Return from Babylon to Jerusalem",
+      "subtitle": "Exiles Fleeing Babylon with Gifts for the Temple",
+      "reference": "Zechariah 2:6–7; 6:9–11",
+      "stops": [
+        {
+          "name": "Babylon",
+          "lng": 44.42,
+          "lat": 32.54,
+          "x": 84,
+          "y": 52,
+          "note": "'Come, O Zion! Escape, you who dwell with the Daughter of Babylon!' (2:7)."
+        },
+        {
+          "name": "Carchemish",
+          "lng": 38.01,
+          "lat": 36.83,
+          "x": 54,
+          "y": 18,
+          "note": "Upper Euphrates crossing along the Fertile Crescent trade highway."
+        },
+        {
+          "name": "Damascus",
+          "lng": 36.3,
+          "lat": 33.51,
+          "x": 44,
+          "y": 40,
+          "note": "Major oasis city along the southbound road toward Judah."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 36,
+          "y": 56,
+          "note": "Heldai, Tobijah, and Jedaiah arrive from Babylon bringing silver and gold for the symbolic crown (6:10–11)."
+        }
+      ],
+      "path": [
+        [
+          44.42,
+          32.54
+        ],
+        [
+          38.01,
+          36.83
+        ],
+        [
+          36.3,
+          33.51
+        ],
+        [
+          35.23,
+          31.78
+        ]
+      ]
+    },
+    "zechariah-bethel-to-jerusalem-delegation-route": {
+      "title": "Bethel Delegation to Jerusalem",
+      "subtitle": "Inquiring About the Fifth-Month Fast",
+      "reference": "Zechariah 7:1–3",
+      "stops": [
+        {
+          "name": "Bethel",
+          "lng": 35.22,
+          "lat": 31.93,
+          "x": 48,
+          "y": 26,
+          "note": "The people of Bethel send Sharezer and Regem-melech to entreat the LORD (7:2)."
+        },
+        {
+          "name": "Ramah",
+          "lng": 35.23,
+          "lat": 31.85,
+          "x": 49,
+          "y": 52,
+          "note": "Ridge-road town midway between Bethel and Jerusalem."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.23,
+          "lat": 31.78,
+          "x": 50,
+          "y": 78,
+          "note": "The priests of the house of the LORD and the prophets receive the question, leading to Zechariah's message on justice and joy (7:3–8:23)."
+        }
+      ],
+      "path": [
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.23,
+          31.85
+        ],
+        [
+          35.23,
+          31.78
+        ]
+      ]
+    }
+  }
+}

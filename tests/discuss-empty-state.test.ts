@@ -53,7 +53,7 @@ describe("Go Deeper empty state when a book has no discussion prompts", () => {
   });
 
   it("treats books with an empty discussions list as empty, and leaves Ruth unchanged", () => {
-    const emptySlugs = ["judges", "2-samuel", "1-kings"];
+    const emptySlugs = ["ezekiel"];
     for (const slug of emptySlugs) {
       const data = JSON.parse(src(`src/data/books/${slug}.json`)) as { name: string; discussions: unknown[] };
       expect(data.discussions, slug).toEqual([]);

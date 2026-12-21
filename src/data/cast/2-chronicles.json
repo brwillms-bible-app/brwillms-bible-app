@@ -1,0 +1,251 @@
+{
+  "_note": "2 Chronicles cast roster (biblical people only; never includes the Narrator).",
+  "people": [
+    {
+      "id": "solomon",
+      "name": "Solomon",
+      "role": "David's son who asks God for wisdom, builds the Temple on Mount Moriah, and welcomes the Queen of Sheba.",
+      "firstAppearance": "2 Chronicles 1:1-13",
+      "sceneIds": [
+        "2-chronicles-solomon-asks-for-wisdom",
+        "2-chronicles-building-the-temple",
+        "2-chronicles-glory-fills-the-temple",
+        "2-chronicles-solomons-prayer-and-fire",
+        "2-chronicles-queen-of-sheba"
+      ]
+    },
+    {
+      "id": "queen-of-sheba",
+      "name": "Queen of Sheba",
+      "role": "Royal visitor from Arabia who tests Solomon with hard questions and blesses the LORD.",
+      "firstAppearance": "2 Chronicles 9:1-12",
+      "sceneIds": [
+        "2-chronicles-queen-of-sheba"
+      ]
+    },
+    {
+      "id": "rehoboam",
+      "name": "Rehoboam",
+      "role": "Solomon's son whose harsh reply at Shechem divides the kingdom and who later humbles himself before Shishak.",
+      "firstAppearance": "2 Chronicles 10:1-19",
+      "sceneIds": [
+        "2-chronicles-kingdom-divides",
+        "2-chronicles-shishak-invades-judah"
+      ]
+    },
+    {
+      "id": "jeroboam",
+      "name": "Jeroboam",
+      "role": "Leader who speaks for the northern tribes at Shechem and becomes king over Israel.",
+      "firstAppearance": "2 Chronicles 10:1-19",
+      "sceneIds": [
+        "2-chronicles-kingdom-divides"
+      ]
+    },
+    {
+      "id": "shemaiah",
+      "name": "Shemaiah",
+      "role": "Prophet who brings God's word to Rehoboam when Shishak of Egypt invades Judah.",
+      "firstAppearance": "2 Chronicles 12:1-12",
+      "sceneIds": [
+        "2-chronicles-shishak-invades-judah"
+      ]
+    },
+    {
+      "id": "asa",
+      "name": "Asa",
+      "role": "Reforming king of Judah who cries out to the LORD against a vast Cushite army.",
+      "firstAppearance": "2 Chronicles 14:9-15",
+      "sceneIds": [
+        "2-chronicles-asas-prayer-and-reform"
+      ]
+    },
+    {
+      "id": "jehoshaphat",
+      "name": "Jehoshaphat",
+      "role": "King of Judah who seeks God's word, calls a national fast, and sends singers ahead of his army.",
+      "firstAppearance": "2 Chronicles 18:1-27",
+      "sceneIds": [
+        "2-chronicles-jehoshaphat-and-micaiah",
+        "2-chronicles-choir-before-battle"
+      ]
+    },
+    {
+      "id": "micaiah",
+      "name": "Micaiah",
+      "role": "Faithful prophet who refuses to flatter Ahab and speaks only what God tells him.",
+      "firstAppearance": "2 Chronicles 18:1-27",
+      "sceneIds": [
+        "2-chronicles-jehoshaphat-and-micaiah"
+      ]
+    },
+    {
+      "id": "ahab",
+      "name": "Ahab",
+      "role": "King of Israel who draws Jehoshaphat into battle at Ramoth-gilead despite Micaiah's warning.",
+      "firstAppearance": "2 Chronicles 18:1-27",
+      "sceneIds": [
+        "2-chronicles-jehoshaphat-and-micaiah"
+      ]
+    },
+    {
+      "id": "jahaziel",
+      "name": "Jahaziel",
+      "role": "Levite moved by God's Spirit in the Temple court to announce that the battle belongs to God.",
+      "firstAppearance": "2 Chronicles 20:1-30",
+      "sceneIds": [
+        "2-chronicles-choir-before-battle"
+      ]
+    },
+    {
+      "id": "jehoiada",
+      "name": "Jehoiada",
+      "role": "Courageous high priest who hides young Joash, crowns him in the Temple, and restores worship.",
+      "firstAppearance": "2 Chronicles 23:1-21",
+      "sceneIds": [
+        "2-chronicles-joash-crowned-king",
+        "2-chronicles-joash-repairs-the-temple"
+      ]
+    },
+    {
+      "id": "joash",
+      "name": "Joash",
+      "role": "Boy-king crowned at seven who repairs the Temple under Jehoiada's counsel before drifting later in life.",
+      "firstAppearance": "2 Chronicles 23:1-21",
+      "sceneIds": [
+        "2-chronicles-joash-crowned-king",
+        "2-chronicles-joash-repairs-the-temple"
+      ]
+    },
+    {
+      "id": "athaliah",
+      "name": "Athaliah",
+      "role": "Usurping queen who seizes Judah's throne until Jehoiada crowns Joash.",
+      "firstAppearance": "2 Chronicles 23:1-21",
+      "sceneIds": [
+        "2-chronicles-joash-crowned-king"
+      ]
+    },
+    {
+      "id": "uzziah",
+      "name": "Uzziah",
+      "role": "Gifted builder-king whose success turns to pride when he enters the Temple to burn incense.",
+      "firstAppearance": "2 Chronicles 26:1-23",
+      "sceneIds": [
+        "2-chronicles-uzziahs-pride"
+      ]
+    },
+    {
+      "id": "azariah-priest",
+      "name": "Azariah the Priest",
+      "role": "Chief priest who courageously confronts King Uzziah at the altar of incense.",
+      "firstAppearance": "2 Chronicles 26:1-23",
+      "sceneIds": [
+        "2-chronicles-uzziahs-pride"
+      ]
+    },
+    {
+      "id": "hezekiah",
+      "name": "Hezekiah",
+      "role": "Faithful king who reopens the Temple, hosts a great Passover, and trusts God against Assyria.",
+      "firstAppearance": "2 Chronicles 29:1-36",
+      "sceneIds": [
+        "2-chronicles-hezekiah-cleanses-the-temple",
+        "2-chronicles-hezekiahs-passover",
+        "2-chronicles-deliverance-from-sennacherib"
+      ]
+    },
+    {
+      "id": "sennacherib",
+      "name": "Sennacherib",
+      "role": "King of Assyria who invades Judah and mocks the LORD before his army is struck down.",
+      "firstAppearance": "2 Chronicles 32:1-23",
+      "sceneIds": [
+        "2-chronicles-deliverance-from-sennacherib"
+      ]
+    },
+    {
+      "id": "manasseh",
+      "name": "Manasseh",
+      "role": "Idolatrous king of Judah who humbles himself in chains in Babylon and receives God's mercy.",
+      "firstAppearance": "2 Chronicles 33:1-20",
+      "sceneIds": [
+        "2-chronicles-manassehs-repentance"
+      ]
+    },
+    {
+      "id": "josiah",
+      "name": "Josiah",
+      "role": "Young king who tears his robes at the discovered Book of the Law and leads a historic Passover.",
+      "firstAppearance": "2 Chronicles 34:1-33",
+      "sceneIds": [
+        "2-chronicles-book-of-the-law-found",
+        "2-chronicles-josiahs-passover"
+      ]
+    },
+    {
+      "id": "huldah",
+      "name": "Huldah",
+      "role": "Prophetess in Jerusalem's Second District who confirms the words of the Book of the Law for Josiah.",
+      "firstAppearance": "2 Chronicles 34:1-33",
+      "sceneIds": [
+        "2-chronicles-book-of-the-law-found"
+      ]
+    },
+    {
+      "id": "hilkiah",
+      "name": "Hilkiah",
+      "role": "High priest who discovers the Book of the Law during Josiah's Temple repairs.",
+      "firstAppearance": "2 Chronicles 34:1-33",
+      "sceneIds": [
+        "2-chronicles-book-of-the-law-found"
+      ]
+    },
+    {
+      "id": "shaphan",
+      "name": "Shaphan",
+      "role": "Royal scribe who carries and reads the discovered Book of the Law aloud to King Josiah.",
+      "firstAppearance": "2 Chronicles 34:1-33",
+      "sceneIds": [
+        "2-chronicles-book-of-the-law-found"
+      ]
+    },
+    {
+      "id": "jeremiah",
+      "name": "Jeremiah",
+      "role": "Prophet who laments Josiah's death and warns Judah before the seventy-year exile.",
+      "firstAppearance": "2 Chronicles 35:1-27",
+      "sceneIds": [
+        "2-chronicles-josiahs-passover",
+        "2-chronicles-fall-of-jerusalem"
+      ]
+    },
+    {
+      "id": "zedekiah",
+      "name": "Zedekiah",
+      "role": "Final king of Judah who hardens his heart against Jeremiah before Jerusalem falls.",
+      "firstAppearance": "2 Chronicles 36:11-21",
+      "sceneIds": [
+        "2-chronicles-fall-of-jerusalem"
+      ]
+    },
+    {
+      "id": "nebuchadnezzar",
+      "name": "Nebuchadnezzar",
+      "role": "King of Babylon who destroys Jerusalem's Temple and carries Judah into exile.",
+      "firstAppearance": "2 Chronicles 36:11-21",
+      "sceneIds": [
+        "2-chronicles-fall-of-jerusalem"
+      ]
+    },
+    {
+      "id": "cyrus",
+      "name": "Cyrus",
+      "role": "King of Persia whose spirit the LORD stirs to decree the rebuilding of Jerusalem's Temple.",
+      "firstAppearance": "2 Chronicles 36:22-23",
+      "sceneIds": [
+        "2-chronicles-cyrus-decree"
+      ]
+    }
+  ]
+}

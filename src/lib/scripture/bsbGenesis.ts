@@ -166,7 +166,8 @@ export function bsbBookChapter(book: string, chapter: number): BsbVerse[] | unde
   if (book === "Genesis") return bsbGenesisChapter(chapter);
   if (book === "John") return bsbJohnChapter(chapter);
   if (book === "Luke") return bsbLukeChapter(chapter);
-  return otChapters[book]?.find((c) => c.chapter === chapter)?.verses;
+  const key = otChapters[book] ? book : book === "Psalm" ? "Psalms" : book;
+  return otChapters[key]?.find((c) => c.chapter === chapter)?.verses;
 }
 
 export function bsbBookRange(book: string, chapter: number, startVerse: number, endVerse: number): BsbVerse[] | undefined {
@@ -204,9 +205,10 @@ export function chapterNumberFromPassage(passage: string): number | undefined {
 /** Resolve a passage label such as "Genesis 1:1-5" or "Genesis 3" to official BSB verses. */
 export function versesForPassageLabel(passage: string): BsbVerse[] | undefined {
   const parsed = parseReference(passage);
-  if (!parsed.ok || !BUNDLED_BSB_BOOKS[parsed.passage.book.name]) return undefined;
+  if (!parsed.ok) return undefined;
+  const book = BUNDLED_BSB_BOOKS[parsed.passage.book.name] ? parsed.passage.book.name : parsed.passage.book.name === "Psalm" ? "Psalms" : parsed.passage.book.name;
+  if (!BUNDLED_BSB_BOOKS[book]) return undefined;
   const range = parsed.passage;
-  const book = range.book.name;
   const collected: BsbVerse[] = [];
   for (let chapter = range.startChapter; chapter <= range.endChapter; chapter += 1) {
     const first = chapter === range.startChapter ? range.startVerse : 1;

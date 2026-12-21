@@ -1,0 +1,249 @@
+{
+  "_note": "Titus book index (non-audio Definition of Done, hidden until audio).",
+  "id": "titus",
+  "slug": "titus",
+  "name": "Titus",
+  "subtitle": "Sound Doctrine & Good Deeds in the Grace of God",
+  "introKey": "Titus",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/titus.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (AD 62–66)",
+  "overviewMapIds": [
+    "titus-crete",
+    "titus-crete-harbor-towns",
+    "titus-eastern-mediterranean",
+    "titus-crete-to-nicopolis"
+  ],
+  "overviewRouteIds": [
+    "titus-zenas-apollos-journey",
+    "titus-titus-to-nicopolis"
+  ],
+  "mapId": "titus-crete",
+  "featuredSceneId": "titus-the-grace-of-god-has-appeared",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "Titus, Sound Doctrine & Good Deeds",
+    "tagline": "God's grace has appeared—so live it out in good deeds.",
+    "why": "Paul writes to his co-worker Titus, left in Crete to set the young churches in order, showing how sound teaching and godly leadership lead to lives that adorn the gospel.",
+    "who": [
+      "Paul",
+      "Titus",
+      "Artemas & Tychicus",
+      "Zenas & Apollos"
+    ],
+    "where": [
+      "Crete",
+      "Gortyn",
+      "Nicopolis"
+    ],
+    "what": "A pastoral letter urging Titus to appoint qualified elders, silence false teachers, teach every group in the church to live godly lives, and devote themselves to good deeds because God saved us by His mercy.",
+    "when": "Around AD 62–66, after Paul's first Roman imprisonment and before his final imprisonment.",
+    "journey": "From a greeting rooted in the hope of eternal life, to appointing elders and rebuking deceivers, to grace that trains us for godliness, mercy that saves, and plans to meet at Nicopolis.",
+    "keyVerse": {
+      "ref": "Titus 2:11",
+      "text": "For the grace of God has appeared, bringing salvation to everyone."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "The apostle Paul, who calls himself 'a servant of God and an apostle of Jesus Christ' (Titus 1:1), writing to Titus, his 'true child in our common faith' (1:4).",
+    "written": "Around AD 62–66, likely during Paul's travels between his Roman imprisonments, while he planned to winter at Nicopolis (3:12).",
+    "summary": "Crete was a large Mediterranean island with many towns and a mixed reputation in the ancient world. Paul had left his trusted Greek co-worker Titus there to finish organizing the young churches and appoint elders in every town (1:5). Paul opens by grounding his apostleship in the faith of God's elect, the truth that leads to godliness, and the hope of eternal life that God, who cannot lie, promised before time began (1:1–4). He describes the character required of elders and overseers—blameless, hospitable, self-controlled, holding firmly to the faithful word (1:5–9)—and tells Titus to silence rebellious teachers who upset whole households for dishonest gain, even quoting a Cretan poet (1:10–16). Titus is to teach what fits sound doctrine: older men and older women, younger women and younger men, and slaves, each living so that 'the word of God will not be discredited' and so that they 'adorn the teaching about God our Savior' (2:1–10). At the heart of the letter, Paul announces that the grace of God has appeared, bringing salvation to everyone and training believers to live godly lives as they await Christ's glorious appearing (2:11–15). He reminds believers to be peaceable toward rulers and everyone, recalling that God saved us not by righteous deeds but by His mercy, so that those who believe should devote themselves to good deeds (3:1–8). Paul closes by warning against foolish controversies, asking Titus to meet him at Nicopolis, urging the church to equip Zenas and Apollos, and sending greetings (3:9–15).",
+    "themes": [
+      "Qualified, faithful leaders for the church (1:5–9)",
+      "Sound doctrine that shapes everyday life (1:9; 2:1)",
+      "The grace of God that brings salvation and trains us for godliness (2:11–14)",
+      "Saved by mercy, not by righteous deeds (3:4–7)",
+      "Devotion to good deeds that meet real needs (2:14; 3:8, 14)"
+    ],
+    "keyPeople": [
+      "Paul",
+      "Titus",
+      "Artemas & Tychicus",
+      "Zenas & Apollos"
+    ],
+    "keyPlaces": [
+      "Crete",
+      "Nicopolis"
+    ],
+    "when": "c. AD 62–66, between Paul's Roman imprisonments",
+    "keyVerse": {
+      "ref": "Titus 2:11",
+      "text": "For the grace of God has appeared, bringing salvation to everyone."
+    }
+  },
+  "scenes": [
+    {
+      "id": "titus-greeting-to-titus",
+      "title": "Paul's Greeting to Titus",
+      "reference": "Titus 1:1-1:4",
+      "canonicalRef": "TIT.1.1-TIT.1.4",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-titus",
+        "titus-on-crete"
+      ],
+      "thumbnail": "/art/titus/titus-greeting-to-titus.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "titus-eastern-mediterranean",
+      "places": [
+        "Crete",
+        "Nicopolis"
+      ]
+    },
+    {
+      "id": "titus-elders-in-every-town",
+      "title": "Appoint Elders in Every Town",
+      "reference": "Titus 1:5-1:9",
+      "canonicalRef": "TIT.1.5-TIT.1.9",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-titus",
+        "titus-on-crete"
+      ],
+      "thumbnail": "/art/titus/titus-elders-in-every-town.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "titus-crete",
+      "places": [
+        "Crete",
+        "Gortyn"
+      ]
+    },
+    {
+      "id": "titus-rebuking-false-teachers",
+      "title": "Rebuke the False Teachers",
+      "reference": "Titus 1:10-1:16",
+      "canonicalRef": "TIT.1.10-TIT.1.16",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-titus",
+        "titus-on-crete"
+      ],
+      "thumbnail": "/art/titus/titus-rebuking-false-teachers.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "titus-crete-harbor-towns",
+      "places": [
+        "Crete",
+        "Fair Havens",
+        "Phoenix"
+      ]
+    },
+    {
+      "id": "titus-sound-doctrine-for-the-household",
+      "title": "Sound Doctrine for Every Household",
+      "reference": "Titus 2:1-2:10",
+      "canonicalRef": "TIT.2.1-TIT.2.10",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-titus",
+        "titus-on-crete"
+      ],
+      "thumbnail": "/art/titus/titus-sound-doctrine-for-the-household.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "titus-crete",
+      "places": [
+        "Crete",
+        "Gortyn"
+      ]
+    },
+    {
+      "id": "titus-the-grace-of-god-has-appeared",
+      "title": "The Grace of God Has Appeared",
+      "reference": "Titus 2:11-2:15",
+      "canonicalRef": "TIT.2.11-TIT.2.15",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-titus",
+        "titus-on-crete"
+      ],
+      "thumbnail": "/art/titus/titus-the-grace-of-god-has-appeared.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "titus-crete",
+      "places": [
+        "Crete"
+      ]
+    },
+    {
+      "id": "titus-saved-by-mercy-for-good-deeds",
+      "title": "Saved by Mercy, Devoted to Good Deeds",
+      "reference": "Titus 3:1-3:8",
+      "canonicalRef": "TIT.3.1-TIT.3.8",
+      "order": 6,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-titus"
+      ],
+      "thumbnail": "/art/titus/titus-saved-by-mercy-for-good-deeds.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "titus-crete",
+      "places": [
+        "Crete",
+        "Gortyn"
+      ]
+    },
+    {
+      "id": "titus-nicopolis-and-final-greetings",
+      "title": "Nicopolis & Final Greetings",
+      "reference": "Titus 3:9-3:15",
+      "canonicalRef": "TIT.3.9-TIT.3.15",
+      "order": 7,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "paul-apostle-to-titus",
+        "titus-on-crete",
+        "artemas-and-tychicus",
+        "zenas-and-apollos"
+      ],
+      "thumbnail": "/art/titus/titus-nicopolis-and-final-greetings.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "titus-crete-to-nicopolis",
+      "places": [
+        "Crete",
+        "Nicopolis"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-titus-grace-trains-us",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul says the grace of God 'instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age' (Titus 2:11–12). How does grace, rather than guilt, motivate real change?"
+    },
+    {
+      "id": "book-titus-adorning-the-gospel",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Paul wants believers to live so that they 'adorn the teaching about God our Savior' (Titus 2:10). What everyday habits make the gospel attractive to the people around you?"
+    },
+    {
+      "id": "book-titus-saved-by-mercy",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Titus 3:5 says God saved us 'not by the righteous deeds we had done, but according to His mercy.' How does remembering this shape the way we serve others?"
+    }
+  ]
+}

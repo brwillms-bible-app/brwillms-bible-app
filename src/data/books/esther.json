@@ -1,0 +1,374 @@
+{
+  "_note": "Esther book index (non-audio Definition of Done, hidden until audio).",
+  "id": "esther",
+  "slug": "esther",
+  "name": "Esther",
+  "subtitle": "Courage, Providence & Deliverance",
+  "introKey": "Esther",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/esther.json",
+  "timelineIds": [
+    "return"
+  ],
+  "timelinePhrase": "in the Persian royal court",
+  "overviewMapIds": [
+    "esther-persian-empire-provinces",
+    "esther-susa-royal-citadel",
+    "esther-royal-road-couriers",
+    "esther-purim-across-the-provinces"
+  ],
+  "overviewRouteIds": [
+    "esther-exile-to-susa",
+    "esther-royal-courier-dispatch"
+  ],
+  "mapId": "esther-persian-empire-provinces",
+  "featuredSceneId": "esther-for-such-a-time-as-this",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "The author is not named; the vivid court details point to a Jewish writer familiar with the Persian palace at Susa in the 5th century BC.",
+    "written": "Set during the reign of King Xerxes (486–465 BC) and written afterward to preserve the memory of God's hidden deliverance and the Feast of Purim.",
+    "focus": "Even where God's name is never spoken aloud, His steady hand governs every sleepless night, timing, and reversal—protecting His people through ordinary courage.",
+    "objectives": [
+      "God's providence works quietly behind the scenes even when His name seems hidden.",
+      "Courageous faithfulness often looks like stepping into a risky moment 'for such a time as this.'",
+      "Human pride and malice collapse under their own weight, while humble faithfulness endures.",
+      "Remembering deliverance together turns sorrow into lasting joy and generosity toward those in need."
+    ],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "glance": {
+    "title": "Esther, Courage & Hidden Providence",
+    "tagline": "When God's name is never spoken, His rescuing hand is everywhere.",
+    "why": "Esther reveals God’s unseen providence protecting his people from annihilation in Persia through an orphaned Jewish queen raised up for such a time as this.",
+    "who": [
+      "Esther",
+      "Mordecai",
+      "King Xerxes",
+      "Queen Vashti",
+      "Haman",
+      "Hegai",
+      "Hathach",
+      "Zeresh"
+    ],
+    "what": "A young Jewish orphan becomes queen of Persia, risks her life to expose a genocidal plot against her people, and sees sorrow turned to joy in the deliverance remembered at Purim.",
+    "where": [
+      "Susa",
+      "King's Gate",
+      "Persepolis",
+      "Babylon",
+      "Jerusalem"
+    ],
+    "when": "During the reign of King Xerxes I of Persia (c. 483–473 BC), between the first and second returns to Jerusalem.",
+    "keyVerse": {
+      "ref": "Esther 4:14",
+      "text": "For if you remain silent at this time, relief and deliverance for the Jews will arise from another place, but you and your father’s house will perish. And who knows if perhaps you have come to the kingdom for such a time as this?”"
+    },
+    "journey": "From Xerxes's lavish banquet in Susa to Esther's three-day fast, the golden scepter, a sleepless royal night, and joy across 127 provinces."
+  },
+  "scenes": [
+    {
+      "id": "esther-xerxes-feast-and-vashti",
+      "title": "Xerxes's Feast and Queen Vashti's Refusal",
+      "reference": "Esther 1:1-22",
+      "canonicalRef": "EST.1.1-EST.1.22",
+      "order": 1,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "xerxes",
+        "vashti"
+      ],
+      "thumbnail": "/art/esther/esther-xerxes-feast-and-vashti.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "Apadana Palace"
+      ]
+    },
+    {
+      "id": "esther-chosen-as-queen",
+      "title": "Esther Chosen as Queen",
+      "reference": "Esther 2:1-18",
+      "canonicalRef": "EST.2.1-EST.2.18",
+      "order": 2,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "esther",
+        "mordecai",
+        "xerxes",
+        "hegai"
+      ],
+      "thumbnail": "/art/esther/esther-chosen-as-queen.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "Apadana Palace"
+      ]
+    },
+    {
+      "id": "esther-mordecai-uncovers-a-plot",
+      "title": "Mordecai Uncovers an Assassination Plot",
+      "reference": "Esther 2:19-23",
+      "canonicalRef": "EST.2.19-EST.2.23",
+      "order": 3,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "mordecai",
+        "esther",
+        "xerxes"
+      ],
+      "thumbnail": "/art/esther/esther-mordecai-uncovers-a-plot.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "King's Gate"
+      ]
+    },
+    {
+      "id": "esther-hamans-decree",
+      "title": "Haman's Pride and the Royal Decree",
+      "reference": "Esther 3:1-15",
+      "canonicalRef": "EST.3.1-EST.3.15",
+      "order": 4,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "haman",
+        "mordecai",
+        "xerxes"
+      ],
+      "thumbnail": "/art/esther/esther-hamans-decree.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-persian-empire-provinces",
+      "places": [
+        "Susa",
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "esther-for-such-a-time-as-this",
+      "title": "For Such a Time as This",
+      "reference": "Esther 4:1-17",
+      "canonicalRef": "EST.4.1-EST.4.17",
+      "order": 5,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "esther",
+        "mordecai",
+        "hathach"
+      ],
+      "thumbnail": "/art/esther/esther-for-such-a-time-as-this.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "King's Gate"
+      ]
+    },
+    {
+      "id": "esther-the-golden-scepter",
+      "title": "The Inner Court and the Golden Scepter",
+      "reference": "Esther 5:1-8",
+      "canonicalRef": "EST.5.1-EST.5.8",
+      "order": 6,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "esther",
+        "xerxes",
+        "haman"
+      ],
+      "thumbnail": "/art/esther/esther-the-golden-scepter.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "Inner Court"
+      ]
+    },
+    {
+      "id": "esther-hamans-gallows",
+      "title": "Haman's Boast and the Fifty-Cubit Gallows",
+      "reference": "Esther 5:9-14",
+      "canonicalRef": "EST.5.9-EST.5.14",
+      "order": 7,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "haman",
+        "zeresh",
+        "mordecai"
+      ],
+      "thumbnail": "/art/esther/esther-hamans-gallows.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "King's Gate"
+      ]
+    },
+    {
+      "id": "esther-the-kings-sleepless-night",
+      "title": "The King's Sleepless Night",
+      "reference": "Esther 6:1-14",
+      "canonicalRef": "EST.6.1-EST.6.14",
+      "order": 8,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "xerxes",
+        "haman",
+        "mordecai",
+        "zeresh"
+      ],
+      "thumbnail": "/art/esther/esther-the-kings-sleepless-night.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "Outer Court",
+        "King's Gate"
+      ]
+    },
+    {
+      "id": "esther-haman-exposed",
+      "title": "Esther's Second Banquet and Haman Exposed",
+      "reference": "Esther 7:1-10",
+      "canonicalRef": "EST.7.1-EST.7.10",
+      "order": 9,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "esther",
+        "xerxes",
+        "haman"
+      ],
+      "thumbnail": "/art/esther/esther-haman-exposed.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-susa-royal-citadel",
+      "places": [
+        "Susa",
+        "Apadana Palace"
+      ]
+    },
+    {
+      "id": "esther-the-royal-counter-decree",
+      "title": "The Royal Counter-Decree",
+      "reference": "Esther 8:1-17",
+      "canonicalRef": "EST.8.1-EST.8.17",
+      "order": 10,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "esther",
+        "mordecai",
+        "xerxes"
+      ],
+      "thumbnail": "/art/esther/esther-the-royal-counter-decree.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-royal-road-couriers",
+      "places": [
+        "Susa",
+        "Babylon",
+        "Sardis"
+      ]
+    },
+    {
+      "id": "esther-deliverance-and-purim",
+      "title": "Deliverance and the Feast of Purim",
+      "reference": "Esther 9:1-32",
+      "canonicalRef": "EST.9.1-EST.9.32",
+      "order": 11,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "esther",
+        "mordecai",
+        "xerxes"
+      ],
+      "thumbnail": "/art/esther/esther-deliverance-and-purim.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-purim-across-the-provinces",
+      "places": [
+        "Susa",
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "esther-mordecais-greatness",
+      "title": "Mordecai's Greatness and Peace for His People",
+      "reference": "Esther 10:1-3",
+      "canonicalRef": "EST.10.1-EST.10.3",
+      "order": 12,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "mordecai",
+        "xerxes"
+      ],
+      "thumbnail": "/art/esther/esther-mordecais-greatness.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "esther-persian-empire-provinces",
+      "places": [
+        "Susa",
+        "Persepolis"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-esther-hidden-providence",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Esther never mentions God's name once, yet every turning point—from a queen's rise to a king's sleepless night—lines up to save His people. Where have you only noticed God's guiding hand when looking back?"
+    },
+    {
+      "id": "scene-esther-for-such-a-time-as-this",
+      "draft": true,
+      "sceneId": "esther-for-such-a-time-as-this",
+      "prompt": "Esther asks her whole community to fast with her before stepping into real danger. How does praying and leaning on others change the way you face a hard conversation or risky decision?"
+    },
+    {
+      "id": "scene-esther-the-kings-sleepless-night",
+      "draft": true,
+      "sceneId": "esther-the-kings-sleepless-night",
+      "prompt": "Mordecai's quiet loyalty went unrewarded for years until the exact night Haman built a gallows for him. How does that encourage you when doing the right thing seems to go unnoticed?"
+    },
+    {
+      "id": "scene-esther-haman-exposed",
+      "draft": true,
+      "sceneId": "esther-haman-exposed",
+      "prompt": "Esther doesn't blurt out her plea in panic; she waits, prepares two banquets, and speaks with clarity when the moment is right. What does wise courage look like compared to impulsive reaction?"
+    },
+    {
+      "id": "scene-esther-deliverance-and-purim",
+      "draft": true,
+      "sceneId": "esther-deliverance-and-purim",
+      "prompt": "When the Jews establish Purim, they pair feasting and joy with sending gifts to the poor (Esther 9:22). Why is generosity toward others in need such a fitting way to remember God's rescue?"
+    }
+  ],
+  "media": []
+}

@@ -220,6 +220,8 @@ export function cardFrontVisual(card: CollectionCard): CardFrontVisual {
   }
   const mapped = FRONT_STILLS[card.id] ?? FRONT_STILLS[resolveCardId(card.id)];
   if (mapped) return { kind: "photo", src: mapped.src, objectPosition: mapped.objectPosition };
+  const artSrc = (card as CollectionCard & { art?: string }).art;
+  if (artSrc) return { kind: "photo", src: artSrc, objectPosition: card.portraitPosition ?? "50% 40%" };
   return { kind: "coming" };
 }
 
@@ -482,7 +484,8 @@ export function characterCards(bookId: string): CollectionCard[] {
 
 /** Canonical book slug, e.g. "genesis" or "1-samuel". */
 export function bookSlugFromName(name: string): string {
-  return name.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  const slug = name.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  return slug === "psalm" ? "psalms" : slug;
 }
 
 /**

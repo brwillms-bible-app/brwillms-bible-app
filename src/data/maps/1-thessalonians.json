@@ -1,0 +1,290 @@
+{
+  "_note": "Geographically grounded maps and routes for 1 Thessalonians.",
+  "maps": {
+    "1-thessalonians-thessalonica-and-thermaic-gulf": {
+      "title": "Thessalonica & the Thermaic Gulf",
+      "context": "Capital of Roman Macedonia and a bustling free city on the Thermaic Gulf and Via Egnatia, Thessalonica's port carried the believers' gospel witness outward across Macedonia and Achaia (1:7–8). Locations are approximate.",
+      "center": [
+        22.75,
+        40.55
+      ],
+      "zoom": 8.5,
+      "focusPlaces": [
+        "Thessalonica",
+        "Thermaic Gulf",
+        "Berea"
+      ],
+      "places": [
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 62,
+          "y": 36,
+          "note": "Free Macedonian port city where Paul, Silvanus, and Timothy planted the church (1:1, 8)."
+        },
+        {
+          "name": "Thermaic Gulf",
+          "lng": 22.8,
+          "lat": 40.35,
+          "x": 54,
+          "y": 66,
+          "note": "Busy Aegean harbor opening sea trade south toward Athens and Corinth."
+        },
+        {
+          "name": "Berea",
+          "lng": 22.203,
+          "lat": 40.524,
+          "x": 24,
+          "y": 48,
+          "note": "Nearby Macedonian city to which Paul and Silas withdrew after unrest in Thessalonica (Acts 17:10)."
+        },
+        {
+          "name": "Mount Olympus",
+          "lng": 22.358,
+          "lat": 40.085,
+          "x": 34,
+          "y": 82,
+          "note": "Towering peak visible across the Thermaic Gulf from Thessalonica's hillside terraces."
+        }
+      ]
+    },
+    "1-thessalonians-via-egnatia-macedonia": {
+      "title": "The Via Egnatia: Philippi to Thessalonica",
+      "context": "After enduring suffering and shameful treatment in Philippi (2:2), Paul and Silvanus traveled roughly 100 miles west along Rome's paved military highway, the Via Egnatia, through Amphipolis and Apollonia to Thessalonica.",
+      "center": [
+        23.6,
+        40.82
+      ],
+      "zoom": 8,
+      "focusPlaces": [
+        "Philippi",
+        "Amphipolis",
+        "Thessalonica"
+      ],
+      "places": [
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 82,
+          "y": 28,
+          "note": "Roman colony where Paul and Silas suffered shameful treatment before coming to Thessalonica (2:2)."
+        },
+        {
+          "name": "Amphipolis",
+          "lng": 23.847,
+          "lat": 40.823,
+          "x": 62,
+          "y": 44,
+          "note": "Major Via Egnatia river crossing between Philippi and Thessalonica (Acts 17:1)."
+        },
+        {
+          "name": "Apollonia",
+          "lng": 23.485,
+          "lat": 40.635,
+          "x": 44,
+          "y": 58,
+          "note": "Via Egnatia waystation one day's journey east of Thessalonica."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 20,
+          "y": 56,
+          "note": "Macedonian provincial capital where Paul worked night and day while preaching the gospel (2:9)."
+        }
+      ]
+    },
+    "1-thessalonians-athens-to-thessalonica-courier": {
+      "title": "Athens to Thessalonica: Timothy's Mission",
+      "context": "When Paul could bear his concern no longer, he remained alone in Athens and sent Timothy north to strengthen and encourage the persecuted Thessalonians (3:1–5).",
+      "center": [
+        23.3,
+        39.3
+      ],
+      "zoom": 6.4,
+      "focusPlaces": [
+        "Athens",
+        "Thessalonica"
+      ],
+      "places": [
+        {
+          "name": "Athens",
+          "lng": 23.727,
+          "lat": 37.975,
+          "x": 64,
+          "y": 80,
+          "note": "City of Achaia where Paul chose to be left alone so Timothy could return to Thessalonica (3:1–2)."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 42,
+          "y": 22,
+          "note": "Destination of Timothy's strengthening visit amid the young church's afflictions (3:2–6)."
+        },
+        {
+          "name": "Berea",
+          "lng": 22.203,
+          "lat": 40.524,
+          "x": 24,
+          "y": 28,
+          "note": "Macedonian waypoint along the land route between northern Greece and Achaia."
+        }
+      ]
+    },
+    "1-thessalonians-corinth-to-thessalonica-aegean": {
+      "title": "Corinth to Thessalonica Across Macedonia & Achaia",
+      "context": "Reunited with Silvanus and Timothy in Corinth around AD 50–51, Paul heard Timothy's joyful report and sent 1 Thessalonians north to encourage the Macedonian church (3:6; Acts 18:5).",
+      "center": [
+        23.2,
+        39.2
+      ],
+      "zoom": 6.3,
+      "focusPlaces": [
+        "Corinth",
+        "Athens",
+        "Thessalonica"
+      ],
+      "places": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 40,
+          "y": 82,
+          "note": "Capital of Achaia where Timothy rejoined Paul and Silvanus and where 1 Thessalonians was written (~AD 50–51)."
+        },
+        {
+          "name": "Athens",
+          "lng": 23.727,
+          "lat": 37.975,
+          "x": 64,
+          "y": 78,
+          "note": "Neighboring city in Achaia from which Paul had earlier dispatched Timothy (3:1)."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 44,
+          "y": 20,
+          "note": "Free Macedonian port city receiving Paul's letter to be read aloud to all the brothers (5:27)."
+        },
+        {
+          "name": "Macedonia",
+          "lng": 22.6,
+          "lat": 40.85,
+          "x": 32,
+          "y": 14,
+          "note": "Northern Roman province throughout which the Thessalonians' faith and brotherly love echoed (1:7–8; 4:10)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "1-thessalonians-philippi-to-thessalonica-via-egnatia": {
+      "title": "Paul & Silvanus Along the Via Egnatia",
+      "context": "After mistreatment in Philippi (2:2), Paul and Silvanus traveled west along the Via Egnatia to bring the gospel to Thessalonica.",
+      "stops": [
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 82,
+          "y": 28,
+          "note": "Suffering and shameful treatment before departing west (2:2)."
+        },
+        {
+          "name": "Amphipolis",
+          "lng": 23.847,
+          "lat": 40.823,
+          "x": 62,
+          "y": 44,
+          "note": "First major Via Egnatia stage west of Philippi."
+        },
+        {
+          "name": "Apollonia",
+          "lng": 23.485,
+          "lat": 40.635,
+          "x": 44,
+          "y": 58,
+          "note": "Via Egnatia waystation en route to the Thermaic Gulf."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 20,
+          "y": 56,
+          "note": "Bold proclamation of the gospel and night-and-day labor (2:2, 9)."
+        }
+      ],
+      "path": [
+        [
+          24.286,
+          41.013
+        ],
+        [
+          23.847,
+          40.823
+        ],
+        [
+          23.485,
+          40.635
+        ],
+        [
+          22.944,
+          40.64
+        ]
+      ]
+    },
+    "1-thessalonians-timothy-athens-thessalonica-corinth": {
+      "title": "Timothy's Courier Journey: Athens, Thessalonica & Corinth",
+      "context": "Sent from Athens to strengthen the Thessalonians, Timothy returned south to Corinth with good news of their steadfast faith and love (3:1–6).",
+      "stops": [
+        {
+          "name": "Athens",
+          "lng": 23.727,
+          "lat": 37.975,
+          "x": 64,
+          "y": 78,
+          "note": "Paul remains alone in Athens and dispatches Timothy north (3:1–2)."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 44,
+          "y": 20,
+          "note": "Timothy strengthens the young church amid persecution (3:2–5)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 40,
+          "y": 82,
+          "note": "Timothy returns with joyful news, prompting Paul to write 1 Thessalonians (3:6)."
+        }
+      ],
+      "path": [
+        [
+          23.727,
+          37.975
+        ],
+        [
+          22.944,
+          40.64
+        ],
+        [
+          22.88,
+          37.906
+        ]
+      ]
+    }
+  }
+}

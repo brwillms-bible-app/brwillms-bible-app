@@ -1,0 +1,340 @@
+{
+  "_note": "Micah book index (non-audio Definition of Done, hidden until audio).",
+  "id": "micah",
+  "slug": "micah",
+  "name": "Micah",
+  "subtitle": "Judgment, Justice & the Shepherd-Ruler from Bethlehem",
+  "introKey": "Micah",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/micah.json",
+  "timelineIds": [
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "in the days of Hezekiah",
+  "overviewMapIds": [
+    "micah-shephelah-moresheth-lachish",
+    "micah-jerusalem-and-mount-zion",
+    "micah-bethlehem-ephrathah",
+    "micah-samaria-jerusalem-and-assyria"
+  ],
+  "overviewRouteIds": [
+    "micah-assyrian-invasion-route-through-the-shephelah",
+    "micah-peoples-streaming-to-mount-zion"
+  ],
+  "mapId": "micah-shephelah-moresheth-lachish",
+  "featuredSceneId": "micah-ruler-from-bethlehem",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Micah the Moreshite (Micah 1:1), a prophet from the village of Moresheth in the Judean Shephelah, a contemporary of Isaiah.",
+    "written": "During the reigns of Jotham, Ahaz, and Hezekiah, kings of Judah (c. 735–700 BC), as Assyria threatened Samaria and then invaded Judah; Jeremiah 26:18 recalls Micah's prophecy in the days of Hezekiah.",
+    "summary": "Micah, a country prophet from the foothills of Judah, speaks the word of the LORD 'regarding Samaria and Jerusalem' (1:1). He announces that the LORD is coming down to judge both capitals for idolatry and injustice, and he laments over the towns of the Shephelah that lay in the path of invasion. He confronts landowners who seize fields, leaders who 'judge for a bribe,' priests who teach for a price, and prophets who preach for money (3:11), warning that 'Zion will be plowed like a field' (3:12). Yet Micah is also a book of hope: the mountain of the LORD will be lifted up, nations will beat 'their swords into plowshares' (4:3), and from little Bethlehem Ephrathah will come a ruler 'whose origins are of old, from the days of eternity' (5:2). When the LORD brings His covenant case, the answer is not endless offerings but this: 'to act justly, to love mercy, and to walk humbly with your God' (6:8). The book ends with a remnant waiting in darkness for the LORD's light and praising the God who pardons: 'You will cast out all our sins into the depths of the sea' (7:19).",
+    "themes": [
+      "God's justice against idolatry, greed, and corrupt leadership",
+      "Compassion for the poor whose fields, homes, and inheritance are seized",
+      "Hope for peace when nations stream to the mountain of the LORD (4:1–4)",
+      "The promised ruler from Bethlehem who will shepherd His flock (5:2–5)",
+      "What the LORD requires: to act justly, to love mercy, and to walk humbly with God (6:8)",
+      "God's pardoning love that casts sins into the depths of the sea (7:18–19)"
+    ],
+    "keyPeople": [
+      "Micah of Moresheth",
+      "King Hezekiah of Judah",
+      "Elders & Rulers of Judah",
+      "False Prophets & Bribed Priests",
+      "The Faithful Remnant of Zion"
+    ],
+    "keyPlaces": [
+      "Moresheth-gath",
+      "Lachish",
+      "Mareshah",
+      "Jerusalem",
+      "Mount Zion",
+      "Bethlehem Ephrathah",
+      "Samaria"
+    ],
+    "when": "The late 8th century BC, in the days of Jotham, Ahaz, and Hezekiah of Judah, as Assyria conquered Samaria (722 BC) and invaded Judah (701 BC).",
+    "keyVerse": {
+      "ref": "Micah 6:8",
+      "text": "He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?"
+    },
+    "journey": "From the LORD coming down to judge Samaria and Jerusalem and a lament over the Shephelah towns, through woes against land-grabbers and bribed leaders, to Zion's future peace, the ruler born in Bethlehem, the LORD's covenant lawsuit, and a remnant praising the God who pardons iniquity."
+  },
+  "glance": {
+    "who": [
+      "Micah",
+      "King Jotham",
+      "King Ahaz",
+      "King Hezekiah"
+    ],
+    "what": "Alternating between warnings of exile and radiant visions of peace, Micah summarizes faithful living and names Bethlehem as the birthplace of Israel’s promised ruler.",
+    "where": [
+      "Moresheth",
+      "Jerusalem",
+      "Samaria",
+      "Bethlehem"
+    ],
+    "when": "Late eighth century BC, during the reigns of Jotham, Ahaz, and Hezekiah (around 740–700 BC).",
+    "keyVerse": {
+      "ref": "Micah 6:8",
+      "text": "He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?"
+    },
+    "journey": "In Matthew 2, chief priests quote Micah 5:2 to tell the Magi where the Messiah will be born—Bethlehem in Judea.",
+    "title": "Micah, Justice, Mercy, and the Ruler from Bethlehem",
+    "tagline": "Act justly, love mercy, and walk humbly with your God.",
+    "why": "Micah confronts corrupt leaders in Samaria and Jerusalem while promising a coming shepherd-king born in tiny Bethlehem and a God who delights in mercy."
+  },
+  "scenes": [
+    {
+      "id": "micah-the-lord-comes-down",
+      "title": "The LORD Comes Down: Judgment on Samaria & Jerusalem",
+      "reference": "Micah 1:1-9",
+      "canonicalRef": "MIC.1.1-MIC.1.9",
+      "order": 1,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "hezekiah-king-of-judah"
+      ],
+      "thumbnail": "/art/micah/micah-the-lord-comes-down.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-samaria-jerusalem-and-assyria",
+      "places": [
+        "Moresheth",
+        "Samaria",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "micah-lament-over-the-shephelah",
+      "title": "Lament Over the Towns of the Shephelah",
+      "reference": "Micah 1:10-16",
+      "canonicalRef": "MIC.1.10-MIC.1.16",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth"
+      ],
+      "thumbnail": "/art/micah/micah-lament-over-the-shephelah.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-shephelah-moresheth-lachish",
+      "places": [
+        "Gath",
+        "Lachish",
+        "Moresheth-gath",
+        "Mareshah",
+        "Adullam"
+      ]
+    },
+    {
+      "id": "micah-woe-to-the-land-grabbers",
+      "title": "Woe to Those Who Seize Fields & Houses",
+      "reference": "Micah 2:1-11",
+      "canonicalRef": "MIC.2.1-MIC.2.11",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "elders-and-rulers-of-judah"
+      ],
+      "thumbnail": "/art/micah/micah-woe-to-the-land-grabbers.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-shephelah-moresheth-lachish",
+      "places": [
+        "Judah",
+        "Shephelah villages",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "micah-the-breaker-goes-before",
+      "title": "The Breaker Goes Up Before Them",
+      "reference": "Micah 2:12-13",
+      "canonicalRef": "MIC.2.12-MIC.2.13",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "faithful-remnant-of-zion"
+      ],
+      "thumbnail": "/art/micah/micah-the-breaker-goes-before.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-jerusalem-and-mount-zion",
+      "places": [
+        "Jerusalem",
+        "Judah"
+      ]
+    },
+    {
+      "id": "micah-corrupt-leaders-and-zion",
+      "title": "Corrupt Leaders & Zion Plowed Like a Field",
+      "reference": "Micah 3:1-12",
+      "canonicalRef": "MIC.3.1-MIC.3.12",
+      "order": 5,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "elders-and-rulers-of-judah",
+        "false-prophets-and-bribed-priests"
+      ],
+      "thumbnail": "/art/micah/micah-corrupt-leaders-and-zion.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-jerusalem-and-mount-zion",
+      "places": [
+        "Jerusalem",
+        "Mount Zion",
+        "Temple mount"
+      ]
+    },
+    {
+      "id": "micah-swords-into-plowshares",
+      "title": "Swords into Plowshares on the Mountain of the LORD",
+      "reference": "Micah 4:1-13",
+      "canonicalRef": "MIC.4.1-MIC.4.13",
+      "order": 6,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "faithful-remnant-of-zion"
+      ],
+      "thumbnail": "/art/micah/micah-swords-into-plowshares.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-jerusalem-and-mount-zion",
+      "places": [
+        "Mount Zion",
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "micah-ruler-from-bethlehem",
+      "title": "Out of Bethlehem Ephrathah: The Shepherd-Ruler",
+      "reference": "Micah 5:1-15",
+      "canonicalRef": "MIC.5.1-MIC.5.15",
+      "order": 7,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "faithful-remnant-of-zion"
+      ],
+      "thumbnail": "/art/micah/micah-ruler-from-bethlehem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-bethlehem-ephrathah",
+      "places": [
+        "Bethlehem Ephrathah",
+        "Judah",
+        "Assyria"
+      ]
+    },
+    {
+      "id": "micah-the-lords-lawsuit",
+      "title": "The LORD's Lawsuit: Act Justly, Love Mercy, Walk Humbly",
+      "reference": "Micah 6:1-8",
+      "canonicalRef": "MIC.6.1-MIC.6.8",
+      "order": 8,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth"
+      ],
+      "thumbnail": "/art/micah/micah-the-lords-lawsuit.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-jerusalem-and-mount-zion",
+      "places": [
+        "Mountains of Judah",
+        "Jerusalem",
+        "Egypt",
+        "Shittim",
+        "Gilgal"
+      ]
+    },
+    {
+      "id": "micah-what-does-the-lord-require",
+      "title": "Dishonest Scales & the Statutes of Omri",
+      "reference": "Micah 6:9-16",
+      "canonicalRef": "MIC.6.9-MIC.6.16",
+      "order": 9,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "elders-and-rulers-of-judah"
+      ],
+      "thumbnail": "/art/micah/micah-what-does-the-lord-require.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-samaria-jerusalem-and-assyria",
+      "places": [
+        "Jerusalem",
+        "Samaria"
+      ]
+    },
+    {
+      "id": "micah-waiting-in-darkness",
+      "title": "Waiting in Darkness: Who Is a God Like You?",
+      "reference": "Micah 7:1-20",
+      "canonicalRef": "MIC.7.1-MIC.7.20",
+      "order": 10,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "micah-of-moresheth",
+        "faithful-remnant-of-zion"
+      ],
+      "thumbnail": "/art/micah/micah-waiting-in-darkness.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "micah-jerusalem-and-mount-zion",
+      "places": [
+        "Jerusalem",
+        "Bashan",
+        "Gilead",
+        "Egypt",
+        "Assyria"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-micah-power-in-their-hands",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Micah says the land-grabbers do evil 'because the power is in their hands' (2:1). How can people use power to protect the vulnerable rather than to take from them?"
+    },
+    {
+      "id": "book-micah-filled-with-power",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Micah says he is 'filled with power by the Spirit of the LORD, with justice and courage' (3:8). How is the Spirit's power different from the power of the corrupt leaders around him?"
+    },
+    {
+      "id": "book-micah-what-god-requires",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Micah 6:8 says the LORD requires us 'to act justly, to love mercy, and to walk humbly with your God.' Which of these three is hardest for you right now, and why?"
+    },
+    {
+      "id": "book-micah-who-is-a-god-like-you",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Micah ends by asking, 'Who is a God like You, who pardons iniquity...?' (7:18). How does God's delight in loving devotion shape the way you bring your failures to Him?"
+    }
+  ],
+  "media": []
+}

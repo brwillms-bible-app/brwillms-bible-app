@@ -1,0 +1,775 @@
+{
+  "slug": "zephaniah",
+  "book": "Zephaniah",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-zephaniah.json",
+  "questions": [
+    {
+      "id": "zephaniah-q01",
+      "chapter": 1,
+      "question": "To whom did the word of the LORD come, according to Zephaniah 1:1?",
+      "options": [
+        "Zephaniah son of Cushi",
+        "Isaiah son of Amoz",
+        "Jeremiah son of Hilkiah"
+      ],
+      "answer": 0,
+      "reference": "Zephaniah 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the word of the LORD that came to Zephaniah son of Cushi"
+      },
+      "why": "The book's opening names the prophet and his family line.",
+      "topics": [
+        "cushi",
+        "zephaniah",
+        "amariah",
+        "gedaliah"
+      ]
+    },
+    {
+      "id": "zephaniah-q02",
+      "chapter": 1,
+      "question": "In the days of which king of Judah did the word of the LORD come to Zephaniah?",
+      "options": [
+        "Hezekiah son of Ahaz",
+        "Josiah son of Amon",
+        "Zedekiah son of Josiah"
+      ],
+      "answer": 1,
+      "reference": "Zephaniah 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "This is the word of the LORD that came to Zephaniah son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah son of Amon king of Judah:"
+      },
+      "why": "The heading dates Zephaniah's prophecy to Josiah's reign.",
+      "topics": [
+        "amariah",
+        "gedaliah",
+        "amon",
+        "cushi"
+      ]
+    },
+    {
+      "id": "zephaniah-q03",
+      "chapter": 1,
+      "question": "What does the LORD declare He will do to everything from the face of the earth?",
+      "options": [
+        "Bless everything",
+        "Number everything",
+        "Completely sweep away everything"
+      ],
+      "answer": 2,
+      "reference": "Zephaniah 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "“I will completely sweep away everything from the face of the earth,” declares the LORD."
+      },
+      "why": "The opening oracle announces sweeping judgment.",
+      "topics": [
+        "idolatry",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "zephaniah-q04",
+      "chapter": 1,
+      "question": "Every remnant of which god will the LORD cut off from Jerusalem?",
+      "options": [
+        "Baal",
+        "Dagon",
+        "Chemosh"
+      ],
+      "answer": 0,
+      "reference": "Zephaniah 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "“I will stretch out My hand against Judah and against all who dwell in Jerusalem. I will cut off from this place every remnant of Baal, the names of the idolatrous and pagan priests—"
+      },
+      "why": "Judah's Baal worship is the first target of the judgment.",
+      "topics": [
+        "idolatry",
+        "apostasy",
+        "chemarim",
+        "worship"
+      ]
+    },
+    {
+      "id": "zephaniah-q05",
+      "chapter": 1,
+      "question": "Where do some people bow down to worship the host of heaven?",
+      "options": [
+        "In the harbor",
+        "On the rooftops",
+        "In the vineyards"
+      ],
+      "answer": 1,
+      "reference": "Zephaniah 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "those who bow on the rooftops to worship the host of heaven, those who bow down and swear by the LORD but also swear by Milcom,"
+      },
+      "why": "Rooftop worship of the sun, moon, and stars was practiced in Judah.",
+      "topics": [
+        "stars",
+        "idolatry",
+        "apostasy",
+        "house"
+      ]
+    },
+    {
+      "id": "zephaniah-q06",
+      "chapter": 1,
+      "question": "What are people told to do in the presence of the Lord GOD, for the Day of the LORD is near?",
+      "options": [
+        "Shout aloud",
+        "Flee to the hills",
+        "Be silent"
+      ],
+      "answer": 2,
+      "reference": "Zephaniah 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "Be silent in the presence of the Lord GOD, for the Day of the LORD is near. Indeed, the LORD has prepared a sacrifice; He has consecrated His guests."
+      },
+      "why": "The call to silence prepares for the coming Day of the LORD.",
+      "topics": [
+        "fear",
+        "sacrifices",
+        "war",
+        "idolatry"
+      ]
+    },
+    {
+      "id": "zephaniah-q07",
+      "chapter": 1,
+      "question": "From where will a cry go up on that day?",
+      "options": [
+        "The Fish Gate",
+        "The Sheep Gate",
+        "The Valley Gate"
+      ],
+      "answer": 0,
+      "reference": "Zephaniah 1:10",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 10,
+        "verseEnd": 10,
+        "quote": "On that day,” declares the LORD, “a cry will go up from the Fish Gate, a wail from the Second District, and a loud crashing from the hills."
+      },
+      "why": "The Fish Gate was a gate of Jerusalem, likely near the fish market.",
+      "topics": [
+        "fish-gate",
+        "war",
+        "idolatry",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "zephaniah-q08",
+      "chapter": 1,
+      "question": "Who are told to wail because their merchants will be silenced?",
+      "options": [
+        "Dwellers of the seacoast",
+        "Dwellers of the Hollow",
+        "Dwellers of Nineveh"
+      ],
+      "answer": 1,
+      "reference": "Zephaniah 1:11",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "Wail, O dwellers of the Hollow, for all your merchants will be silenced; all who weigh out silver will be cut off."
+      },
+      "why": "The Hollow (Maktesh) was a market district of Jerusalem.",
+      "topics": [
+        "maktesh",
+        "war",
+        "idolatry",
+        "israel-prophecies-concerning"
+      ]
+    },
+    {
+      "id": "zephaniah-q09",
+      "chapter": 1,
+      "question": "With what will the LORD search Jerusalem?",
+      "options": [
+        "Horses",
+        "Nets",
+        "Lamps"
+      ],
+      "answer": 2,
+      "reference": "Zephaniah 1:12",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "And at that time I will search Jerusalem with lamps and punish the men settled in complacency, who say to themselves, ‘The LORD will do nothing, either good or bad.’"
+      },
+      "why": "God's searching lamp finds even those hidden in complacency.",
+      "topics": [
+        "lamp",
+        "blasphemy",
+        "confidence",
+        "infidelity"
+      ]
+    },
+    {
+      "id": "zephaniah-q10",
+      "chapter": 1,
+      "question": "What do the men settled in complacency say to themselves?",
+      "options": [
+        "The LORD will do nothing, either good or bad.",
+        "The LORD will surely save us.",
+        "The LORD has forgotten our sins."
+      ],
+      "answer": 0,
+      "reference": "Zephaniah 1:12",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "And at that time I will search Jerusalem with lamps and punish the men settled in complacency, who say to themselves, ‘The LORD will do nothing, either good or bad.’"
+      },
+      "why": "Their complacency rests on thinking God will not act.",
+      "topics": [
+        "lamp",
+        "blasphemy",
+        "confidence",
+        "infidelity"
+      ]
+    },
+    {
+      "id": "zephaniah-q11",
+      "chapter": 1,
+      "question": "Which of these describes the Day of the LORD in Zephaniah 1:15?",
+      "options": [
+        "A day of harvest and song",
+        "A day of darkness and gloom",
+        "A day of rest and feasting"
+      ],
+      "answer": 1,
+      "reference": "Zephaniah 1:15",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 15,
+        "verseEnd": 15,
+        "quote": "That day will be a day of wrath, a day of trouble and distress, a day of destruction and desolation, a day of darkness and gloom, a day of clouds and blackness,"
+      },
+      "why": "The Day is described with a series of heavy phrases of distress.",
+      "topics": [
+        "colors",
+        "war",
+        "wicked-people",
+        "idolatry"
+      ]
+    },
+    {
+      "id": "zephaniah-q12",
+      "chapter": 2,
+      "question": "What are the humble of the earth told to seek, besides the LORD?",
+      "options": [
+        "Silver and gold",
+        "Fame and honor",
+        "Righteousness and humility"
+      ],
+      "answer": 2,
+      "reference": "Zephaniah 2:3",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Seek righteousness; seek humility."
+      },
+      "why": "The invitation calls for seeking the LORD, righteousness, and humility.",
+      "topics": [
+        "holiness",
+        "prayer",
+        "day",
+        "meekness"
+      ]
+    },
+    {
+      "id": "zephaniah-q13",
+      "chapter": 2,
+      "question": "Which city will be abandoned?",
+      "options": [
+        "Gaza",
+        "Tyre",
+        "Damascus"
+      ],
+      "answer": 0,
+      "reference": "Zephaniah 2:4",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "For Gaza will be abandoned, and Ashkelon left in ruins. Ashdod will be driven out at noon, and Ekron will be uprooted."
+      },
+      "why": "Gaza opens the oracle against the Philistine cities.",
+      "topics": [
+        "ashdod",
+        "ashkelon",
+        "ekron",
+        "gaza"
+      ]
+    },
+    {
+      "id": "zephaniah-q14",
+      "chapter": 2,
+      "question": "Which city will the LORD make a desolation, as dry as a desert?",
+      "options": [
+        "Babylon",
+        "Nineveh",
+        "Memphis"
+      ],
+      "answer": 1,
+      "reference": "Zephaniah 2:13",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 13,
+        "verseEnd": 13,
+        "quote": "And He will stretch out His hand against the north and destroy Assyria; He will make Nineveh a desolation, as dry as a desert."
+      },
+      "why": "Nineveh, Assyria's capital, is the target of the northern oracle.",
+      "topics": [
+        "assyria",
+        "nineveh"
+      ]
+    },
+    {
+      "id": "zephaniah-q15",
+      "chapter": 3,
+      "question": "How will the LORD rejoice over His people?",
+      "options": [
+        "With thunder",
+        "With silence",
+        "With singing"
+      ],
+      "answer": 2,
+      "reference": "Zephaniah 3:17",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 17,
+        "verseEnd": 17,
+        "quote": "He will rejoice over you with singing."
+      },
+      "why": "The book ends with God's joyful singing over His people.",
+      "topics": [
+        "god",
+        "faith",
+        "church",
+        "joy"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "zephaniah-part-1-day-of-the-lord",
+      "title": "Sweeping Judgment & the Great Day of the LORD (1:1–18)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "zephaniah-day-of-the-lord-fish-gate-wail",
+      "questions": [
+        {
+          "id": "zephaniah-cp1-01",
+          "chapter": 1,
+          "question": "By whom do some swear besides the LORD?",
+          "options": [
+            "Milcom",
+            "Molech of Tyre",
+            "Chemosh"
+          ],
+          "answer": 0,
+          "reference": "Zephaniah 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "those who bow down and swear by the LORD but also swear by Milcom"
+          },
+          "why": "Divided loyalty is shown by swearing by the LORD and by Milcom.",
+          "topics": [
+            "idolatry",
+            "apostasy",
+            "house",
+            "stars"
+          ]
+        },
+        {
+          "id": "zephaniah-cp1-02",
+          "chapter": 1,
+          "question": "Whom will the LORD punish on the Day of the LORD's sacrifice, along with the princes?",
+          "options": [
+            "The priests of Egypt",
+            "The sons of the king, and all who are dressed in foreign apparel",
+            "The shepherds of Tekoa"
+          ],
+          "answer": 1,
+          "reference": "Zephaniah 1:8",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "“On the Day of the LORD’s sacrifice I will punish the princes, the sons of the king, and all who are dressed in foreign apparel."
+          },
+          "why": "Judah's leaders and those adopting foreign ways are named.",
+          "topics": [
+            "dress",
+            "day",
+            "rulers",
+            "sacrifices"
+          ]
+        },
+        {
+          "id": "zephaniah-cp1-03",
+          "chapter": 1,
+          "question": "With what do some fill the house of their master?",
+          "options": [
+            "Grain and oil",
+            "Songs and praise",
+            "Violence and deceit"
+          ],
+          "answer": 2,
+          "reference": "Zephaniah 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "On that day I will punish all who leap over the threshold, who fill the house of their master with violence and deceit."
+          },
+          "why": "The LORD exposes servants who profit their masters by violence and deceit.",
+          "topics": [
+            "servant",
+            "dishonesty",
+            "war",
+            "idolatry"
+          ]
+        },
+        {
+          "id": "zephaniah-cp1-04",
+          "chapter": 1,
+          "question": "How does Zephaniah describe the great Day of the LORD?",
+          "options": [
+            "Near—near and coming quickly",
+            "Far off and delayed",
+            "Past and forgotten"
+          ],
+          "answer": 0,
+          "reference": "Zephaniah 1:14",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "The great Day of the LORD is near—near and coming quickly. Listen, the Day of the LORD! Then the cry of the mighty will be bitter."
+          },
+          "why": "The prophet stresses how near the Day is.",
+          "topics": [
+            "colors",
+            "war",
+            "wicked-people",
+            "idolatry"
+          ]
+        },
+        {
+          "id": "zephaniah-cp1-05",
+          "chapter": 1,
+          "question": "What will not be able to deliver people on the Day of the LORD's wrath?",
+          "options": [
+            "Neither their chariots nor horses",
+            "Neither their silver nor their gold",
+            "Neither their walls nor towers"
+          ],
+          "answer": 1,
+          "reference": "Zephaniah 1:18",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "Neither their silver nor their gold will be able to deliver them on the Day of the LORD’s wrath. The whole earth will be consumed by the fire of His jealousy.” For indeed, He will make a sudden end of all who dwell on the earth."
+          },
+          "why": "Wealth offers no rescue on the Day of the LORD.",
+          "topics": [
+            "jealousy",
+            "day",
+            "wicked-people",
+            "punishment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-part-2-seek-humility-nations",
+      "title": "Seek Humility & Oracles Against the Nations (2:1–15)",
+      "chapterStart": 2,
+      "chapterEnd": 2,
+      "lastSceneId": "zephaniah-oracles-against-the-nations",
+      "questions": [
+        {
+          "id": "zephaniah-cp2-01",
+          "chapter": 2,
+          "question": "What is the shameful nation told to do?",
+          "options": [
+            "Scatter yourselves",
+            "Build yourselves towers",
+            "Gather yourselves, gather together"
+          ],
+          "answer": 2,
+          "reference": "Zephaniah 2:1",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Gather yourselves, gather together, O shameful nation,"
+          },
+          "why": "The call to gather comes before the decree takes effect.",
+          "topics": [
+            "wicked-people",
+            "nation"
+          ]
+        },
+        {
+          "id": "zephaniah-cp2-02",
+          "chapter": 2,
+          "question": "What might happen to the humble who seek the LORD?",
+          "options": [
+            "Perhaps you will be sheltered on the day of the LORD’s anger.",
+            "Perhaps you will rule the nations.",
+            "Perhaps you will find hidden treasure."
+          ],
+          "answer": 0,
+          "reference": "Zephaniah 2:3",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Seek the LORD, all you humble of the earth who carry out His justice. Seek righteousness; seek humility. Perhaps you will be sheltered on the day of the LORD’s anger."
+          },
+          "why": "Shelter is held out as hope to those who seek the LORD.",
+          "topics": [
+            "day",
+            "holiness",
+            "prayer",
+            "meekness"
+          ]
+        },
+        {
+          "id": "zephaniah-cp2-03",
+          "chapter": 2,
+          "question": "What will the seacoast become?",
+          "options": [
+            "A land of palaces",
+            "A land of pastures, with wells for shepherds and folds for sheep",
+            "A busy harbor for ships"
+          ],
+          "answer": 1,
+          "reference": "Zephaniah 2:6",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "So the seacoast will become a land of pastures, with wells for shepherds and folds for sheep."
+          },
+          "why": "The ruined Philistine coast becomes pastureland.",
+          "topics": [
+            "philistines",
+            "shepherd"
+          ]
+        },
+        {
+          "id": "zephaniah-cp2-04",
+          "chapter": 2,
+          "question": "Like which cities will Moab and the Ammonites become?",
+          "options": [
+            "Moab like Tyre and the Ammonites like Sidon",
+            "Moab like Bethel and the Ammonites like Gilgal",
+            "Moab like Sodom and the Ammonites like Gomorrah"
+          ],
+          "answer": 2,
+          "reference": "Zephaniah 2:9",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Therefore, as surely as I live,” declares the LORD of Hosts, the God of Israel, “surely Moab will be like Sodom and the Ammonites like Gomorrah—a place of weeds and salt pits, a perpetual wasteland. The remnant of My people will plunder them; the remainder of My nation will dispossess them.”"
+          },
+          "why": "The comparison recalls God's judgment on the cities of the plain.",
+          "topics": [
+            "ammonites",
+            "gomorrah",
+            "salt",
+            "sodom"
+          ]
+        },
+        {
+          "id": "zephaniah-cp2-05",
+          "chapter": 2,
+          "question": "What does the carefree city of Nineveh think to herself?",
+          "options": [
+            "I am it, and there is none besides me",
+            "I am small and weak",
+            "I will serve the LORD"
+          ],
+          "answer": 0,
+          "reference": "Zephaniah 2:15",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "This carefree city that dwells securely, that thinks to herself: “I am it, and there is none besides me,” what a ruin she has become, a resting place for beasts. Everyone who passes by her hisses and shakes his fist."
+          },
+          "why": "Nineveh's proud self-confidence is quoted before her ruin.",
+          "topics": [
+            "confidence",
+            "nineveh",
+            "assyria",
+            "pride"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-part-3-rejoicing-over-zion",
+      "title": "The Rebellious City, a Humble Remnant & Joy Over Zion (3:1–20)",
+      "chapterStart": 3,
+      "chapterEnd": 3,
+      "lastSceneId": "zephaniah-sing-daughter-of-zion",
+      "questions": [
+        {
+          "id": "zephaniah-cp3-01",
+          "chapter": 3,
+          "question": "What are Jerusalem's princes and judges compared to?",
+          "options": [
+            "Princes are gentle lambs; judges are doves",
+            "Princes are roaring lions; judges are evening wolves",
+            "Princes are cedars; judges are oaks"
+          ],
+          "answer": 1,
+          "reference": "Zephaniah 3:3",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Her princes are roaring lions; her judges are evening wolves, leaving nothing for the morning."
+          },
+          "why": "The images picture leaders who prey on the people.",
+          "topics": [
+            "judge",
+            "court",
+            "rulers",
+            "wolf"
+          ]
+        },
+        {
+          "id": "zephaniah-cp3-02",
+          "chapter": 3,
+          "question": "What will the LORD restore to the peoples?",
+          "options": [
+            "Great armies",
+            "Golden crowns",
+            "Pure lips"
+          ],
+          "answer": 2,
+          "reference": "Zephaniah 3:9",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "For then I will restore pure lips to the peoples, that all may call upon the name of the LORD and serve Him shoulder to shoulder."
+          },
+          "why": "Purified lips let all peoples call on the LORD's name.",
+          "topics": [
+            "church",
+            "jesus-the-christ"
+          ]
+        },
+        {
+          "id": "zephaniah-cp3-03",
+          "chapter": 3,
+          "question": "Whom will the LORD leave within Jerusalem?",
+          "options": [
+            "A meek and humble people",
+            "A proud and mighty army",
+            "A crowd of merchants"
+          ],
+          "answer": 0,
+          "reference": "Zephaniah 3:12",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "But I will leave within you a meek and humble people, and they will trust in the name of the LORD."
+          },
+          "why": "God's remnant is marked by meekness and humility.",
+          "topics": [
+            "humility",
+            "faith",
+            "church",
+            "millennium"
+          ]
+        },
+        {
+          "id": "zephaniah-cp3-04",
+          "chapter": 3,
+          "question": "Who is called to sing for joy?",
+          "options": [
+            "O Daughter of Babylon",
+            "O Daughter of Zion",
+            "O Daughter of Edom"
+          ],
+          "answer": 1,
+          "reference": "Zephaniah 3:14",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "Sing for joy, O Daughter of Zion; shout aloud, O Israel! Be glad and rejoice with all your heart, O Daughter of Jerusalem!"
+          },
+          "why": "The closing song is addressed to Jerusalem, Daughter of Zion.",
+          "topics": [
+            "joy",
+            "zion",
+            "church"
+          ]
+        },
+        {
+          "id": "zephaniah-cp3-05",
+          "chapter": 3,
+          "question": "What is the LORD your God, who is among you?",
+          "options": [
+            "Slow to hear",
+            "Far away",
+            "Mighty to save"
+          ],
+          "answer": 2,
+          "reference": "Zephaniah 3:17",
+          "proof": {
+            "chapter": 3,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "The LORD your God is among you; He is mighty to save."
+          },
+          "why": "God's presence among His people is joined to His saving power.",
+          "topics": [
+            "god",
+            "faith",
+            "church"
+          ]
+        }
+      ]
+    }
+  ]
+}

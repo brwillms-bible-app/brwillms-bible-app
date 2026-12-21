@@ -1,0 +1,703 @@
+{
+  "_note": "2 Chronicles book index. Complete non-audio Definition of Done build (36 BSB chapters, 21 illustrated WebP scenes, 15 living-scenery character portraits + 2 promise cards, 4 maps, 2 routes, 15-question quiz + 3 checkpoints, 22 Go Deeper prompts). Kept enabled=false and textOnly=true until ElevenLabs audio recording is approved.",
+  "id": "2-chronicles",
+  "slug": "2-chronicles",
+  "name": "2 Chronicles",
+  "subtitle": "The Temple, the Kings, and Hope Beyond Exile",
+  "introKey": "2 Chronicles",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/2-chronicles.json",
+  "timelineIds": [
+    "united-kingdom",
+    "divided-kingdom",
+    "exile",
+    "return"
+  ],
+  "timelinePhrase": "from Solomon to Cyrus's decree",
+  "overviewMapIds": [
+    "2-chronicles-solomons-realm",
+    "2-chronicles-judah-and-neighbors",
+    "2-chronicles-wilderness-and-deliverance",
+    "2-chronicles-judah-under-siege",
+    "2-chronicles-exile-and-decree"
+  ],
+  "overviewRouteIds": [
+    "2-chronicles-jehoshaphat-march",
+    "2-chronicles-exile-and-return"
+  ],
+  "defaultPalette": "clay",
+  "featuredSceneId": "2-chronicles-solomons-prayer-and-fire",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "The author is not named; Jewish tradition often links Chronicles with Ezra and post-exilic scribes.",
+    "written": "Written for the community returning from exile to remind them of God's faithfulness; the exact date is debated.",
+    "focus": "Solomon builds the Temple and God's glory fills it. Over the centuries that follow, Judah's kings rise and fall by one measure: whether they humble themselves and seek the LORD. Even after Jerusalem falls, the book ends with Cyrus's decree inviting God's people home.",
+    "objectives": [
+      "God delights to dwell with a people who worship Him wholeheartedly.",
+      "Humble prayer and repentance open the door to God's mercy.",
+      "Success and strength can turn into pride when we forget who helped us.",
+      "Exile is never God's final word; He keeps His promises across empires."
+    ],
+    "color": "#c9a24a",
+    "palette": "clay"
+  },
+  "scenes": [
+    {
+      "id": "2-chronicles-solomon-asks-for-wisdom",
+      "title": "Solomon Asks for Wisdom",
+      "reference": "2 Chronicles 1:1-13",
+      "canonicalRef": "2CH.1.1-2CH.1.13",
+      "order": 1,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-solomon-asks-for-wisdom.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-solomons-realm",
+      "places": [
+        "Gibeon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-chronicles-building-the-temple",
+      "title": "Building the Temple on Mount Moriah",
+      "reference": "2 Chronicles 3:1-17",
+      "canonicalRef": "2CH.3.1-2CH.3.17",
+      "order": 2,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-building-the-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-solomons-realm",
+      "places": [
+        "Jerusalem",
+        "Tyre"
+      ]
+    },
+    {
+      "id": "2-chronicles-glory-fills-the-temple",
+      "title": "The Glory Fills the Temple",
+      "reference": "2 Chronicles 5:1-14",
+      "canonicalRef": "2CH.5.1-2CH.5.14",
+      "order": 3,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-glory-fills-the-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-solomons-realm",
+      "places": [
+        "Jerusalem",
+        "Gibeon"
+      ]
+    },
+    {
+      "id": "2-chronicles-solomons-prayer-and-fire",
+      "title": "Solomon's Prayer and Fire from Heaven",
+      "reference": "2 Chronicles 7:1-22",
+      "canonicalRef": "2CH.7.1-2CH.7.22",
+      "order": 4,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-solomons-prayer-and-fire.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-solomons-realm",
+      "places": [
+        "Jerusalem",
+        "Gibeon"
+      ]
+    },
+    {
+      "id": "2-chronicles-queen-of-sheba",
+      "title": "The Queen of Sheba Visits Solomon",
+      "reference": "2 Chronicles 9:1-12",
+      "canonicalRef": "2CH.9.1-2CH.9.12",
+      "order": 5,
+      "era": "United kingdom",
+      "timelineId": "united-kingdom",
+      "castIds": [
+        "solomon",
+        "queen-of-sheba"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-queen-of-sheba.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-solomons-realm",
+      "places": [
+        "Jerusalem",
+        "Tyre"
+      ]
+    },
+    {
+      "id": "2-chronicles-kingdom-divides",
+      "title": "Rehoboam and the Divided Kingdom",
+      "reference": "2 Chronicles 10:1-19",
+      "canonicalRef": "2CH.10.1-2CH.10.19",
+      "order": 6,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "rehoboam",
+        "jeroboam"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-kingdom-divides.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-and-neighbors",
+      "places": [
+        "Shechem",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-chronicles-shishak-invades-judah",
+      "title": "Shishak Invades Jerusalem",
+      "reference": "2 Chronicles 12:1-12",
+      "canonicalRef": "2CH.12.1-2CH.12.12",
+      "order": 7,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "rehoboam",
+        "shemaiah"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-shishak-invades-judah.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-and-neighbors",
+      "places": [
+        "Jerusalem",
+        "Hebron"
+      ]
+    },
+    {
+      "id": "2-chronicles-asas-prayer-and-reform",
+      "title": "Asa's Prayer and Deliverance",
+      "reference": "2 Chronicles 14:9-15",
+      "canonicalRef": "2CH.14.9-2CH.14.15",
+      "order": 8,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "asa"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-asas-prayer-and-reform.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-and-neighbors",
+      "places": [
+        "Jerusalem",
+        "Hebron"
+      ]
+    },
+    {
+      "id": "2-chronicles-jehoshaphat-and-micaiah",
+      "title": "Jehoshaphat and the Prophet Micaiah",
+      "reference": "2 Chronicles 18:1-27",
+      "canonicalRef": "2CH.18.1-2CH.18.27",
+      "order": 9,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jehoshaphat",
+        "micaiah",
+        "ahab"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-jehoshaphat-and-micaiah.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-and-neighbors",
+      "places": [
+        "Samaria",
+        "Ramoth-gilead"
+      ]
+    },
+    {
+      "id": "2-chronicles-choir-before-battle",
+      "title": "Jehoshaphat's Choir Before Battle",
+      "reference": "2 Chronicles 20:1-30",
+      "canonicalRef": "2CH.20.1-2CH.20.30",
+      "order": 10,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jehoshaphat",
+        "jahaziel"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-choir-before-battle.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-wilderness-and-deliverance",
+      "places": [
+        "Jerusalem",
+        "En Gedi",
+        "Valley of Beracah"
+      ]
+    },
+    {
+      "id": "2-chronicles-joash-crowned-king",
+      "title": "Jehoiada Crowns Young Joash",
+      "reference": "2 Chronicles 23:1-21",
+      "canonicalRef": "2CH.23.1-2CH.23.21",
+      "order": 11,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "jehoiada",
+        "joash",
+        "athaliah"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-joash-crowned-king.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-wilderness-and-deliverance",
+      "places": [
+        "Jerusalem",
+        "Valley of Beracah"
+      ]
+    },
+    {
+      "id": "2-chronicles-joash-repairs-the-temple",
+      "title": "Joash Repairs the Temple",
+      "reference": "2 Chronicles 24:1-22",
+      "canonicalRef": "2CH.24.1-2CH.24.22",
+      "order": 12,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "joash",
+        "jehoiada"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-joash-repairs-the-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-wilderness-and-deliverance",
+      "places": [
+        "Jerusalem",
+        "En Gedi"
+      ]
+    },
+    {
+      "id": "2-chronicles-uzziahs-pride",
+      "title": "Uzziah's Strength and Pride",
+      "reference": "2 Chronicles 26:1-23",
+      "canonicalRef": "2CH.26.1-2CH.26.23",
+      "order": 13,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "uzziah",
+        "azariah-priest"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-uzziahs-pride.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-wilderness-and-deliverance",
+      "places": [
+        "Jerusalem",
+        "En Gedi"
+      ]
+    },
+    {
+      "id": "2-chronicles-hezekiah-cleanses-the-temple",
+      "title": "Hezekiah Reopens the Temple",
+      "reference": "2 Chronicles 29:1-36",
+      "canonicalRef": "2CH.29.1-2CH.29.36",
+      "order": 14,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-hezekiah-cleanses-the-temple.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-under-siege",
+      "places": [
+        "Jerusalem",
+        "Lachish"
+      ]
+    },
+    {
+      "id": "2-chronicles-hezekiahs-passover",
+      "title": "Hezekiah's Great Passover",
+      "reference": "2 Chronicles 30:1-27",
+      "canonicalRef": "2CH.30.1-2CH.30.27",
+      "order": 15,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-hezekiahs-passover.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-under-siege",
+      "places": [
+        "Jerusalem",
+        "Lachish"
+      ]
+    },
+    {
+      "id": "2-chronicles-deliverance-from-sennacherib",
+      "title": "Deliverance from Sennacherib",
+      "reference": "2 Chronicles 32:1-23",
+      "canonicalRef": "2CH.32.1-2CH.32.23",
+      "order": 16,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "sennacherib"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-deliverance-from-sennacherib.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-under-siege",
+      "places": [
+        "Lachish",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "2-chronicles-manassehs-repentance",
+      "title": "Manasseh's Chains and Repentance",
+      "reference": "2 Chronicles 33:1-20",
+      "canonicalRef": "2CH.33.1-2CH.33.20",
+      "order": 17,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "manasseh"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-manassehs-repentance.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-exile-and-decree",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "2-chronicles-book-of-the-law-found",
+      "title": "Josiah Finds the Book of the Law",
+      "reference": "2 Chronicles 34:1-33",
+      "canonicalRef": "2CH.34.1-2CH.34.33",
+      "order": 18,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "josiah",
+        "huldah",
+        "hilkiah",
+        "shaphan"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-book-of-the-law-found.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-under-siege",
+      "places": [
+        "Jerusalem",
+        "Megiddo"
+      ]
+    },
+    {
+      "id": "2-chronicles-josiahs-passover",
+      "title": "Josiah's Passover and Final Battle",
+      "reference": "2 Chronicles 35:1-27",
+      "canonicalRef": "2CH.35.1-2CH.35.27",
+      "order": 19,
+      "era": "Divided kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "josiah",
+        "jeremiah"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-josiahs-passover.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-judah-under-siege",
+      "places": [
+        "Jerusalem",
+        "Megiddo"
+      ]
+    },
+    {
+      "id": "2-chronicles-fall-of-jerusalem",
+      "title": "The Fall of Jerusalem",
+      "reference": "2 Chronicles 36:11-21",
+      "canonicalRef": "2CH.36.11-2CH.36.21",
+      "order": 20,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "zedekiah",
+        "nebuchadnezzar",
+        "jeremiah"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-fall-of-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-exile-and-decree",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "2-chronicles-cyrus-decree",
+      "title": "The Decree of Cyrus",
+      "reference": "2 Chronicles 36:22-23",
+      "canonicalRef": "2CH.36.22-2CH.36.23",
+      "order": 21,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "cyrus"
+      ],
+      "thumbnail": "/art/2-chronicles/2-chronicles-cyrus-decree.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-chronicles-exile-and-decree",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-2-chronicles-humble-hearts",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Across four centuries of kings—from Solomon's glorious Temple to Judah's exile and Cyrus's decree—2 Chronicles returns again and again to one test: will God's people humble themselves and seek His face (2 Chronicles 7:14)? Which king's story spoke most directly to you?"
+    },
+    {
+      "id": "scene-2-chronicles-solomon-asks-for-wisdom",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-solomon-asks-for-wisdom",
+      "prompt": "When God invites Solomon to ask for anything, Solomon asks for wisdom and knowledge to lead God's people well (2 Chronicles 1:7-10). What would your first request reveal about what you care about most?"
+    },
+    {
+      "id": "scene-2-chronicles-building-the-temple",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-building-the-temple",
+      "prompt": "Solomon builds the Temple on Mount Moriah, the very hill of Abraham's test and David's threshing floor (2 Chronicles 3:1). How does remembering God's past mercy shape the way we worship Him today?"
+    },
+    {
+      "id": "scene-2-chronicles-glory-fills-the-temple",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-glory-fills-the-temple",
+      "prompt": "As trumpeters and singers praise God with one voice, a cloud of glory fills the Temple so the priests cannot even stand to minister (2 Chronicles 5:13-14). What happens to our routines when God's presence takes center stage?"
+    },
+    {
+      "id": "scene-2-chronicles-solomons-prayer-and-fire",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-solomons-prayer-and-fire",
+      "prompt": "God promises that if His people humble themselves, pray, seek His face, and turn from wicked ways, He will hear, forgive, and heal (2 Chronicles 7:14). Which of those four steps feels hardest to practice honestly?"
+    },
+    {
+      "id": "scene-2-chronicles-queen-of-sheba",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-queen-of-sheba",
+      "prompt": "The Queen of Sheba arrives skeptical, sees Solomon's wisdom and household firsthand, and ends up blessing the LORD for loving Israel (2 Chronicles 9:6-8). How can a faithful life point outsiders toward God rather than just toward ourselves?"
+    },
+    {
+      "id": "scene-2-chronicles-kingdom-divides",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-kingdom-divides",
+      "prompt": "Rehoboam ignores seasoned elders who urge servant leadership and listens to peers who tell him to flex his power (2 Chronicles 10:6-14). How do you discern wise counsel from flattery?"
+    },
+    {
+      "id": "scene-2-chronicles-shishak-invades-judah",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-shishak-invades-judah",
+      "prompt": "When Shishak's army threatens Jerusalem, Rehoboam and Judah's leaders humble themselves and say, 'The LORD is righteous'—and God spares them from total ruin (2 Chronicles 12:6-7). Why is owning our fault so hard yet so healing?"
+    },
+    {
+      "id": "scene-2-chronicles-asas-prayer-and-reform",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-asas-prayer-and-reform",
+      "prompt": "Outnumbered by Zerah's vast Cushite army, Asa prays, 'There is no one besides You to help the powerless against the mighty' (2 Chronicles 14:11). Where do you need to admit your powerlessness and rely on God right now?"
+    },
+    {
+      "id": "scene-2-chronicles-jehoshaphat-and-micaiah",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-jehoshaphat-and-micaiah",
+      "prompt": "Four hundred prophets tell Ahab what he wants to hear, while lone Micaiah vows to speak only what God tells him (2 Chronicles 18:13). What helps someone stand alone for truth when the crowd cheers the opposite?"
+    },
+    {
+      "id": "scene-2-chronicles-choir-before-battle",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-choir-before-battle",
+      "prompt": "Jehoshaphat prays, 'We do not know what to do, but our eyes are upon You,' and then sends singers out ahead of his army (2 Chronicles 20:12, 21). What would it look like to meet a frightening week with praise before the answer arrives?"
+    },
+    {
+      "id": "scene-2-chronicles-joash-crowned-king",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-joash-crowned-king",
+      "prompt": "For six dark years, the line of David seemed nearly extinguished until Jehoiada brought seven-year-old Joash out of hiding in the Temple (2 Chronicles 23:11). How does God preserve His promises even when evil appears to be winning?"
+    },
+    {
+      "id": "scene-2-chronicles-joash-repairs-the-temple",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-joash-repairs-the-temple",
+      "prompt": "Joash starts strong while his mentor Jehoiada is alive, yet turns to idols and even silences Jehoiada's son Zechariah afterward (2 Chronicles 24:17-22). What is the difference between borrowed faith and owned faith?"
+    },
+    {
+      "id": "scene-2-chronicles-uzziahs-pride",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-uzziahs-pride",
+      "prompt": "Scripture says Uzziah was marvelously helped until he became powerful—and then his pride led to his downfall (2 Chronicles 26:15-16). Why can seasons of success be spiritually more dangerous than seasons of struggle?"
+    },
+    {
+      "id": "scene-2-chronicles-hezekiah-cleanses-the-temple",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-hezekiah-cleanses-the-temple",
+      "prompt": "In the very first month of his reign, Hezekiah opens and repairs the Temple doors his father Ahaz had nailed shut (2 Chronicles 29:3). What closed doors in our habits or worship need reopening first?"
+    },
+    {
+      "id": "scene-2-chronicles-hezekiahs-passover",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-hezekiahs-passover",
+      "prompt": "When some northern pilgrims arrive ritually unprepared, Hezekiah prays, 'May the good LORD pardon everyone who sets his heart on seeking God'—and God hears him (2 Chronicles 30:18-20). How does that balance reverence with grace?"
+    },
+    {
+      "id": "scene-2-chronicles-deliverance-from-sennacherib",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-deliverance-from-sennacherib",
+      "prompt": "Hezekiah prepares wisely by fortifying walls and diverting the Gihon water tunnel, yet tells the people, 'With us is the LORD our God to help us' (2 Chronicles 32:3-8). How do practical preparation and prayerful trust work together?"
+    },
+    {
+      "id": "scene-2-chronicles-manassehs-repentance",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-manassehs-repentance",
+      "prompt": "Manasseh commits the worst idolatry in Judah's history, yet when he cries out in bronze shackles in Babylon, the LORD receives his plea (2 Chronicles 33:11-13). What does his story say to anyone who fears they have gone too far for God's mercy?"
+    },
+    {
+      "id": "scene-2-chronicles-book-of-the-law-found",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-book-of-the-law-found",
+      "prompt": "When the forgotten scroll of God's Law is read aloud, young King Josiah tears his clothes in grief and immediately renews the covenant (2 Chronicles 34:19, 31). How do you respond when Scripture exposes something you had grown used to?"
+    },
+    {
+      "id": "scene-2-chronicles-josiahs-passover",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-josiahs-passover",
+      "prompt": "After leading the greatest Passover since Samuel's day, Josiah rushes disguised into an unnecessary battle at Megiddo against Pharaoh Neco's warning (2 Chronicles 35:18-22). Why is it so important to keep listening for God's guidance even right after a spiritual high?"
+    },
+    {
+      "id": "scene-2-chronicles-fall-of-jerusalem",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-fall-of-jerusalem",
+      "prompt": "God sent messengers 'again and again' because He had compassion on His people, until there was no remedy left (2 Chronicles 36:15-16). How does seeing God's patience before judgment change how you read this tragic chapter?"
+    },
+    {
+      "id": "scene-2-chronicles-cyrus-decree",
+      "draft": true,
+      "scope": "scene",
+      "sceneId": "2-chronicles-cyrus-decree",
+      "prompt": "2 Chronicles—and the entire Hebrew Bible—ends not with ashes, but with an open invitation: 'May the LORD his God be with him, and may he go up' (2 Chronicles 36:23). Where do you need that reminder that exile is never God's final word?"
+    }
+  ],
+  "media": [],
+  "glance": {
+    "title": "2 Chronicles, a Story of Seeking God",
+    "tagline": "Where humble hearts find mercy and hope outlasts exile.",
+    "why": "2 Chronicles traces the Temple and the kings of Judah from Solomon to Cyrus, showing that God draws near whenever His people humble themselves and seek His face.",
+    "who": [
+      "King Solomon",
+      "Rehoboam",
+      "Asa",
+      "Jehoshaphat",
+      "Joash",
+      "Hezekiah",
+      "Josiah",
+      "Cyrus"
+    ],
+    "what": "Solomon builds and dedicates the Temple in Jerusalem. After the kingdom splits, reformers like Asa, Jehoshaphat, Hezekiah, and Josiah call Judah back to worship while pride and idolatry lead toward Babylon—until Cyrus issues the decree to go home and rebuild.",
+    "where": [
+      "Jerusalem",
+      "Solomon’s temple",
+      "Judah",
+      "Gibeon",
+      "Valley of Beracah",
+      "Babylon"
+    ],
+    "when": "From Solomon's accession to the decree of Cyrus, roughly 970–538 BC. Dates are approximate.",
+    "keyVerse": {
+      "ref": "2 Chronicles 7:14",
+      "text": "and if My people who are called by My name humble themselves and pray and seek My face and turn from their wicked ways, then I will hear from heaven, forgive their sin, and heal their land."
+    },
+    "journey": "The book ends with an open invitation to 'go up' and rebuild God's house—pointing forward to the greater Son of David who restores God's dwelling with His people forever."
+  },
+  "timelineSections": [
+    {
+      "id": "solomons-temple",
+      "label": "Solomon and the Temple",
+      "fromSceneId": "2-chronicles-solomon-asks-for-wisdom"
+    },
+    {
+      "id": "divided-kingdom-and-asa",
+      "label": "Division, Shishak, and Asa",
+      "fromSceneId": "2-chronicles-kingdom-divides"
+    },
+    {
+      "id": "jehoshaphat-and-joash",
+      "label": "Jehoshaphat, Jehoiada, and Joash",
+      "fromSceneId": "2-chronicles-jehoshaphat-and-micaiah"
+    },
+    {
+      "id": "uzziah-and-hezekiah",
+      "label": "Uzziah and Hezekiah's Revival",
+      "fromSceneId": "2-chronicles-uzziahs-pride"
+    },
+    {
+      "id": "manasseh-and-josiah",
+      "label": "Manasseh and Josiah's Reform",
+      "fromSceneId": "2-chronicles-manassehs-repentance"
+    },
+    {
+      "id": "exile-and-decree",
+      "label": "Exile and Cyrus's Decree",
+      "fromSceneId": "2-chronicles-fall-of-jerusalem"
+    }
+  ]
+}

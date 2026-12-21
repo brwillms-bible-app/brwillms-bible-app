@@ -10,6 +10,33 @@ import { selectLabeledPoints } from "@/lib/mapPoints";
 import { focusableElements } from "@/lib/unlockReveal";
 import type { GlanceWhoTarget, GlanceWhereTarget, GlanceSceneLink } from "@/lib/glanceTargets";
 import { MapLegend } from "@/components/MapLegend";
+import { personForWhoName } from "@/lib/personLinks";
+import {
+  personHrefFrom,
+  sceneFromValue,
+  sceneWhoReturnHref,
+  withWhoReturn,
+  type SceneReturnContext,
+} from "@/lib/personBack";
+import { bookSlugForSceneId as bookSlugForScene } from "@/lib/sceneBookLookup";
+import { rememberWhoReturn, scrollToWho } from "@/lib/sceneWhoReturn";
+
+export interface WhoReturnContext {
+  sceneId: string;
+  railContext?: SceneReturnContext;
+}
+
+function sceneIdOf(href: string): string | null {
+  const m = /^\/scene\/([^/?#]+)/.exec(href);
+  return m ? decodeURIComponent(m[1]) : null;
+}
+
+function backToWhoLater(onClose: () => void): void {
+  onClose();
+  // Body scroll lock is released when the overlay unmounts; scroll right after, then again once layout settles.
+  window.requestAnimationFrame(() => window.requestAnimationFrame(() => scrollToWho()));
+  window.setTimeout(() => scrollToWho(), 150);
+}
 
 const MapCanvas = dynamic(() => import("@/components/LazyMapCanvas").then((m) => m.LazyMapCanvas), {
   ssr: false,
@@ -181,10 +208,13 @@ export function GlanceOverlay({
   state,
   completedSceneIds,
   onClose,
+  whoReturn,
 }: {
   state: GlanceOverlayState;
   completedSceneIds: readonly string[];
   onClose: () => void;
+  /** Set on a scene page: the card gets a clear way back to this scene's Who list. */
+  whoReturn?: WhoReturnContext;
 }) {
   const panelRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -266,11 +296,69 @@ export function GlanceOverlay({
           </button>
         </div>
         {state.kind === "who" ? (
-          <WhoBody target={state.target} completedSceneIds={completedSceneIds} />
+          <div
+            onClickCapture={(event) => {
+              if (!whoReturn) return;
+              const a = (event.target as HTMLElement).closest?.("a");
+              const href = a?.getAttribute("href");
+              if (!href || sceneIdOf(href) !== whoReturn.sceneId) return;
+              // "Open <this scene>" on the card: stay here and return to the Who list, not the top of the page.
+              event.preventDefault();
+              event.stopPropagation();
+              backToWhoLater(onClose);
+            }}
+          >
+            <WhoBody target={state.target} completedSceneIds={completedSceneIds} />
+          </div>
         ) : (
           <WhereBody target={state.target} />
         )}
+        {state.kind === "who" && whoReturn ? (
+          <WhoReturnBar target={state.target} whoReturn={whoReturn} onClose={onClose} />
+        ) : null}
       </div>
+    </div>
+  );
+}
+
+/**
+ * Under a character card opened from a scene's Who list: "View full profile" (carrying the return context)
+ * and a clear "← Back to Who in this scene" (Barry, Dec 20, 2026).
+ */
+function WhoReturnBar({
+  target,
+  whoReturn,
+  onClose,
+}: {
+  target: GlanceWhoTarget;
+  whoReturn: WhoReturnContext;
+  onClose: () => void;
+}) {
+  const bookSlug = bookSlugForScene(whoReturn.sceneId);
+  const ref = bookSlug ? personForWhoName(bookSlug, whoReturn.sceneId, target.name) : undefined;
+  const profileHref = ref
+    ? withWhoReturn(personHrefFrom(ref.slug, ref.personId, sceneFromValue(whoReturn.sceneId)), whoReturn.railContext)
+    : undefined;
+  return (
+    <div className="glance-overlay-who-return" data-testid="glance-overlay-who-return">
+      <button
+        type="button"
+        className="glance-overlay-back-who"
+        onClick={() => backToWhoLater(onClose)}
+        data-testid="glance-overlay-back-who"
+      >
+        ← Back to Who in this scene
+      </button>
+      {profileHref ? (
+        <Link
+          href={profileHref}
+          className="glance-overlay-profile-link"
+          onClick={() => rememberWhoReturn()}
+          data-testid="glance-overlay-profile-link"
+        >
+          View full profile ›
+        </Link>
+      ) : null}
     </div>
   );
 }

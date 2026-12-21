@@ -1,0 +1,237 @@
+{
+  "_note": "Geographically grounded maps and routes for Psalms.",
+  "maps": {
+    "psalms-mount-zion-jerusalem": {
+      "title": "Mount Zion and the City of Jerusalem",
+      "subtitle": "The sanctuary heart of Israel's worship in Psalms 1, 22, 27, 46, 51, 72, 73, 103, 119, and 150",
+      "focusPlaces": [
+        "Mount Zion",
+        "Jerusalem",
+        "Mount of Olives"
+      ],
+      "places": [
+        {
+          "name": "Mount Zion",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "The fortress hill of David and temple ridge where Israel gathered to sing psalms of refuge, lament, and praise."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.231,
+          "lat": 31.776,
+          "description": "The royal city of David and Solomon, called 'the city of God' in Psalm 46 and the destination of pilgrim songs."
+        },
+        {
+          "name": "Mount of Olives",
+          "lng": 35.245,
+          "lat": 31.778,
+          "description": "Limestone ridge east of the Kidron Valley overlooking Jerusalem's sanctuary courts and sunrise horizon."
+        },
+        {
+          "name": "Kidron Valley",
+          "lng": 35.24,
+          "lat": 31.773,
+          "description": "Deep valley separating Mount Zion from the Mount of Olives, crossed by David during seasons of crisis."
+        }
+      ]
+    },
+    "psalms-judean-wilderness-shepherd-hills": {
+      "title": "Bethlehem, the Judean Wilderness & En Gedi",
+      "subtitle": "Shepherd pastures, starry ridges, and rocky cliff shelters behind Psalms 8, 19, 23, 90, 91, and 139",
+      "focusPlaces": [
+        "Bethlehem",
+        "Judean Wilderness",
+        "En Gedi"
+      ],
+      "places": [
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "description": "Hilltop town south of Jerusalem where young David tended sheep beneath the night sky and grassy ridges."
+        },
+        {
+          "name": "Judean Wilderness",
+          "lng": 35.31,
+          "lat": 31.65,
+          "description": "Rugged limestone canyons and wadis descending toward the Dead Sea, inspiring imagery of dark valleys and rock fortresses."
+        },
+        {
+          "name": "En Gedi",
+          "lng": 35.388,
+          "lat": 31.462,
+          "description": "Desert spring oasis and cliff stronghold where David took refuge from Saul and sang of God as his rock and shelter."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Highland capital just north of Bethlehem's shepherd hills."
+        }
+      ]
+    },
+    "psalms-hermon-jordan-headwaters": {
+      "title": "Mount Hermon and the Jordan Headwaters",
+      "subtitle": "The northern mountain springs and cascading waters remembered in Psalm 42",
+      "focusPlaces": [
+        "Mount Hermon",
+        "Jordan Headwaters",
+        "Dan"
+      ],
+      "places": [
+        {
+          "name": "Mount Hermon",
+          "lng": 35.857,
+          "lat": 33.416,
+          "description": "Snow-capped northern peak explicitly named in Psalm 42:6 as the psalmist remembers God far from Jerusalem."
+        },
+        {
+          "name": "Jordan Headwaters",
+          "lng": 35.694,
+          "lat": 33.248,
+          "description": "Roaring mountain springs and waterfalls at the foot of Hermon echoing Psalm 42's 'deep calls to deep.'"
+        },
+        {
+          "name": "Dan",
+          "lng": 35.652,
+          "lat": 33.249,
+          "description": "Northernmost Israelite town beside the rushing springs that feed the upper Jordan River."
+        }
+      ]
+    },
+    "psalms-pilgrimage-roads-of-ascent": {
+      "title": "Pilgrimage Roads of the Songs of Ascents",
+      "subtitle": "Mountain approaches ascending toward Jerusalem in Psalms 84 and 120–134",
+      "focusPlaces": [
+        "Jerusalem",
+        "Jericho",
+        "Bethlehem"
+      ],
+      "places": [
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "Highland sanctuary city at 2,500 feet elevation, toward which festival pilgrims 'went up' singing Psalms 120–134."
+        },
+        {
+          "name": "Jericho",
+          "lng": 35.45,
+          "lat": 31.866,
+          "description": "Jordan Valley oasis from which pilgrims climbed the steep, rocky Ascent of Adummim up to Jerusalem."
+        },
+        {
+          "name": "Bethlehem",
+          "lng": 35.202,
+          "lat": 31.705,
+          "description": "Southern ridge town along the central hill-country highway leading north to Mount Zion."
+        },
+        {
+          "name": "Bethel",
+          "lng": 35.221,
+          "lat": 31.93,
+          "description": "Northern highland crossroads along the ridge road bringing travelers south toward the Temple."
+        }
+      ]
+    },
+    "psalms-rivers-of-babylon": {
+      "title": "From Zion to the Rivers of Babylon",
+      "subtitle": "The Mesopotamian canal network where Judah's exiles wept and remembered Zion in Psalm 137",
+      "focusPlaces": [
+        "Babylon",
+        "Euphrates Canals",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Babylon",
+          "lng": 44.421,
+          "lat": 32.536,
+          "description": "Imperial capital on the Euphrates where Judean captives were resettled after 586 BC."
+        },
+        {
+          "name": "Euphrates Canals",
+          "lng": 44.65,
+          "lat": 32.25,
+          "description": "Willow-lined irrigation canals (including the Kebar canal near Nippur) where exiles gathered to mourn Zion."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "description": "The ruined homeland city remembered with unbreakable devotion in Psalm 137:5–6."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "psalms-ascent-to-zion": {
+      "title": "Pilgrim Ascent to Mount Zion",
+      "subtitle": "Climbing from the Jordan Valley at Jericho up the Judean hills to Jerusalem's Temple courts",
+      "stops": [
+        {
+          "name": "Jericho"
+        },
+        {
+          "name": "Mount of Olives"
+        },
+        {
+          "name": "Jerusalem"
+        }
+      ],
+      "path": [
+        [
+          35.45,
+          31.866
+        ],
+        [
+          35.35,
+          31.82
+        ],
+        [
+          35.245,
+          31.778
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ]
+    },
+    "psalms-exile-to-babylon": {
+      "title": "From Jerusalem to the Rivers of Babylon",
+      "subtitle": "The long Fertile Crescent deportation road remembered in Psalm 137",
+      "stops": [
+        {
+          "name": "Jerusalem"
+        },
+        {
+          "name": "Babylon"
+        }
+      ],
+      "path": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          36.3,
+          33.5
+        ],
+        [
+          39,
+          35.9
+        ],
+        [
+          42.5,
+          34
+        ],
+        [
+          44.421,
+          32.536
+        ]
+      ]
+    }
+  }
+}

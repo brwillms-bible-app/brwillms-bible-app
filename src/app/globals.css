@@ -1265,6 +1265,19 @@ details[data-testid="map-legend"]:not([open])::details-content { content-visibil
 /* Place pills (map place standard; Table of Nations shows only its 2–3 focus pills): the bordered
    .map-label inside keeps the look, and the 44px wrapper stays tappable. */
 .map-place-pill { pointer-events: auto; }
+
+/* Map leader lines: tie a name pill that was moved away from its pin back to its exact pin dot. */
+.map-leader-lines { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; z-index: 0; }
+.map-leader-lines line { pointer-events: none; stroke-linecap: round; fill: none; }
+.map-leader-halo { stroke: #fbf4e1; stroke-width: 4; opacity: 0.85; }
+.map-leader-core { stroke: #2f6f6a; stroke-width: 1.5; opacity: 0.8; }
+html[data-theme="night"] .map-leader-halo { stroke: #16110c; opacity: 0.8; }
+html[data-theme="night"] .map-leader-core { stroke: #e0b080; stroke-width: 1.5; opacity: 0.85; }
+/* Maps v5: the selected place's leader line is gold, thicker, and drawn above the other lines. */
+.map-leader-halo.is-selected-leader { stroke: #fff6d8; stroke-width: 6.5; opacity: 1; }
+.map-leader-core.is-selected-leader, .map-canvas.has-compact-pills .map-leader-core.is-selected-leader { stroke: #d4a017; stroke-width: 3; opacity: 1; }
+html[data-theme="night"] .map-leader-halo.is-selected-leader { stroke: #3a2c10; stroke-width: 6.5; opacity: 1; }
+html[data-theme="night"] .map-leader-core.is-selected-leader { stroke: #f2c14e; stroke-width: 3; opacity: 1; }
 .map-area-label { font-family: Georgia, "Palatino Linotype", Palatino, serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.85; white-space: nowrap; text-shadow: 0 0 3px #fbf4e1, 0 0 3px #fbf4e1, 0 0 6px #fbf4e1; pointer-events: none; }
 .nations-map-legend { margin-top: 12px; }
 .nations-map-legend .map-legend-heading,
@@ -4797,6 +4810,220 @@ html[data-theme="night"] .glance-overlay-panel {
 
 
 /* Emmaus widescreen layout: unused at phone/tablet widths. */
+/* Option 4 crowded maps (Barry, Dec 20, 2026): story-layer chips + quiet micro-dots + tap spotlight. */
+.map-layer-chips-wrap { margin: 6px 0 8px; }
+.map-layer-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.map-layer-chip { min-height: 44px; padding: 6px 12px; border-radius: 999px; border: 2px solid #b08d3c; background: #fbf4e1; color: #3b2f25; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+.map-layer-chip-count { font-weight: 600; opacity: 0.75; }
+.map-layer-chip.is-active { background: #2f5d5a; border-color: #2f5d5a; color: #fbf4e1; }
+.map-layer-chip:focus-visible { outline: 3px solid #d4a017; outline-offset: 2px; }
+.map-layer-hint { margin: 6px 2px 0; font-size: 13px; }
+.map-pin.is-quiet::after { width: 8px; height: 8px; border-width: 1.5px; opacity: 0.55; box-shadow: none; }
+.map-pin.is-layer::after { width: 14px; height: 14px; }
+.map-pin.is-spotlight::after { width: 18px; height: 18px; background: #d9a52a; border: 3px solid #fff8e6; box-shadow: 0 0 0 5px rgba(217, 165, 42, 0.38), 0 0 0 11px rgba(217, 165, 42, 0.18), 0 1px 4px #0006; }
+/* Maps v6 (Barry, Dec 20, 2026): Prev / 1 / N / Next bar at the TOP of the detail card, directly under the
+   fixed-height map, so the buttons stay at the same vertical position on every stop and stay reachable
+   without scrolling on iPhone Safari. A subtle divider separates the bar from the place details below. */
+.map-place-detail.map-spotlight-strip { flex-direction: column; align-items: stretch; gap: 6px; padding-right: 12px; }
+.map-place-detail-body { position: relative; display: flex; align-items: flex-start; gap: 10px; min-width: 0; padding-right: 44px; }
+.map-place-detail .map-place-detail-nav { flex: 0 0 auto; width: 100%; margin: 0; padding: 0 0 6px; border-top: none; border-bottom: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail.is-empty .map-place-detail-nav { padding-bottom: 6px; border-bottom: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail .map-spotlight-close { top: -4px; }
+
+.map-place-pill.is-spotlight-pill .map-label { border-color: #b8860b; box-shadow: 0 1px 6px #0005; }
+.map-spotlight-strip { display: flex; align-items: flex-start; gap: 10px; margin: 10px 0 4px; padding: 10px 12px; border: 2px solid #c9a24a; border-radius: 12px; background: #fbf4e1; color: #3b2f25; }
+.map-spotlight-dot { flex: 0 0 auto; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: #d9a52a; border: 3px solid #fff8e6; box-shadow: 0 0 0 4px rgba(217, 165, 42, 0.3); }
+.map-spotlight-text { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.map-spotlight-name { font-size: 16px; }
+.map-spotlight-meta { font-size: 13px; opacity: 0.85; }
+.map-spotlight-note { font-size: 13px; }
+.map-spotlight-link { display: inline; min-height: 44px; font-weight: 700; color: #2f5d5a; }
+.map-spotlight-close { flex: 0 0 auto; width: 44px; height: 44px; border: none; background: transparent; font-size: 22px; color: inherit; cursor: pointer; border-radius: 50%; }
+html[data-theme="night"] .map-layer-chip { background: #2a221b; border-color: #b08d3c; color: #f3e6cc; }
+html[data-theme="night"] .map-layer-chip.is-active { background: #3f7d78; border-color: #6fb3ad; color: #fff; }
+html[data-theme="night"] .map-pin.is-quiet::after { opacity: 0.6; }
+html[data-theme="night"] .map-spotlight-strip { background: #2a221b; border-color: #b08d3c; color: #f3e6cc; }
+html[data-theme="night"] .map-spotlight-link { color: #8fd0c9; }
+
+/* Standalone /maps page and its map popup (ported from main). */
+.maps-page { padding-top: 8px; }
+.maps-page h1.album-explore-heading { font-size: 1.8rem; }
+
+.album-map-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(12px, env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px))
+    max(12px, env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+  background: rgba(22, 17, 12, 0.72);
+  overscroll-behavior: contain;
+}
+.album-map-popup-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 960px);
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  border-radius: 18px;
+  border: 2px solid var(--border, #c9b896);
+  background: var(--bg, var(--panel, #fbf4e1));
+  color: var(--text, var(--ink));
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+.album-map-popup-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 14px 10px 18px;
+  border-bottom: 1px solid var(--border, #c9b896);
+  background: var(--panel, #fff8ea);
+}
+.album-map-popup-titles { flex: 1 1 auto; min-width: 0; }
+.album-map-popup-book {
+  margin: 0 0 2px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--soft-border, #2f6f6a);
+}
+.album-map-popup-title {
+  margin: 0;
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.album-map-popup-close {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--border, #c9b896);
+  background: var(--soft, #f2e2c1);
+  color: var(--text, var(--ink));
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.album-map-popup-close:focus-visible {
+  outline: 3px solid var(--soft-border, #2f6f6a);
+  outline-offset: 2px;
+}
+.album-map-popup-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding: 12px 16px 18px;
+}
+.album-map-popup-body > * { max-width: 100%; min-width: 0; }
+.album-map-popup-blurb { margin: 0 0 10px; }
+.album-map-popup-read { margin: 14px 0 0; }
+.album-map-popup .map-frame,
+.album-map-popup .maplibregl-map { width: 100%; }
+@media (max-width: 600px) {
+  .album-map-popup {
+    padding: max(8px, env(safe-area-inset-top, 0px)) max(8px, env(safe-area-inset-right, 0px))
+      max(8px, env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px));
+    align-items: stretch;
+  }
+  .album-map-popup-panel {
+    width: 100%;
+    border-radius: 16px;
+  }
+  .album-map-popup-head { padding: 10px 10px 8px 14px; }
+  .album-map-popup-title { font-size: 1.2rem; }
+  .album-map-popup-body { padding: 10px 10px 16px; }
+}
+html[data-theme="night"] .album-map-popup-panel {
+  background: var(--bg, #141a14);
+  border-color: var(--border, #3d4a3d);
+}
+html[data-theme="night"] .album-map-popup-head {
+  background: var(--panel, #1c241c);
+  border-color: var(--border, #3d4a3d);
+}
+html[data-theme="night"] .album-map-popup-close {
+  background: var(--soft, #243024);
+  border-color: var(--border, #3d4a3d);
+  color: var(--text, #f3ead6);
+}
+html[data-theme="night"] .album-map-popup-book { color: var(--soft-border, #c9a24a); }
+@media (hover: hover) {
+  html[data-theme="night"] .album-map-item:hover {
+    background: var(--soft, #243024);
+    border-color: var(--soft-border, #c9a24a);
+  }
+}
+
+/* Pin cards never grow taller than their map, so opening one never needs to move the map camera. */
+.map-popup-layer .maplibregl-popup-content,
+
+/* Map standard (Barry, Dec 20, 2026): pills always visible; tapped place's details in a card below the map. */
+.map-with-detail { display: flex; flex-direction: column; min-width: 0; }
+.map-place-detail { margin: 8px 0 2px; }
+.map-place-detail.is-empty { padding: 10px 12px; border: 2px dashed #c9a24a; border-radius: 12px; background: rgba(251, 244, 225, 0.6); color: #3b2f25; }
+.map-place-detail-prompt { margin: 0; font-size: 14px; font-weight: 600; }
+.map-place-detail-scenes { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.map-place-detail-history { font-size: 13px; margin-top: 4px; }
+.map-place-detail .map-popup-action { align-self: flex-start; min-height: 44px; margin-top: 4px; }
+html[data-theme="night"] .map-place-detail.is-empty { background: #2a221b; border-color: #b08d3c; color: #f3e6cc; }
+/* Dense phone maps: compact pills in tidy edge columns. */
+.map-place-pill.is-compact { min-width: 0; min-height: 0; padding: 1px; }
+.map-place-pill.is-compact .map-label { font-size: 10px; padding: 2px 5px; border-width: 1.5px; }
+.map-canvas.has-compact-pills .map-leader-core { stroke-width: 1.2px; }
+.map-place-detail { flex-wrap: wrap; }
+.map-place-detail.is-empty { display: flex; flex-direction: column; gap: 6px; }
+.map-place-detail-nav { flex: 1 0 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(176, 141, 60, 0.45); }
+.map-place-detail.is-empty .map-place-detail-nav { margin-top: 0; }
+.map-place-detail-step { min-height: 44px; min-width: 88px; padding: 6px 14px; border-radius: 999px; border: 2px solid #2f5d5a; background: #fbf4e1; color: #2f5d5a; font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
+.map-place-detail-step:focus-visible { outline: 3px solid #d4a017; outline-offset: 2px; }
+.map-place-detail-count { font-weight: 700; font-size: 14px; white-space: nowrap; }
+html[data-theme="night"] .map-place-detail-step { background: #2a221b; border-color: #6fb3ad; color: #8fd0c9; }
+/* Phone: keep the map and the detail card below it together on screen. */
+@media (max-width: 600px) {
+  .album-map-popup .card.map > h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .album-map-popup .card.map { position: relative; }
+  .album-map-popup-blurb { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .album-map-popup .map-layer-hint { font-size: 12px; margin-top: 4px; }
+  .album-map-popup .map-layer-chips-wrap { margin: 2px 0 6px; }
+  .album-map-popup .nations-map .map-frame { height: 336px !important; }
+}
+/* v7: no right padding reserved for the close button here; it now sits in .map-place-detail-body, so the top Prev / Next bar is centered. */
+.map-place-detail.map-spotlight-strip { position: relative; padding-right: 12px; }
+.map-place-detail .map-spotlight-close { position: absolute; top: 2px; right: 2px; }
+.map-place-detail .map-spotlight-dot { display: none; }
+@media (max-width: 600px) {
+  .map-place-detail .map-spotlight-note { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .map-place-detail-history { display: none; }
+  .map-place-detail-step { min-height: 40px; }
+}
+.map-place-detail .map-spotlight-link { white-space: normal; }
+.map-place-detail .map-spotlight-link span { white-space: nowrap; }
+.map-place-detail .map-spotlight-link .map-place-detail-link-tail { white-space: nowrap; }
+@media (max-width: 600px) {
+  .album-map-popup .map-layer-chips { flex-wrap: nowrap; overflow-x: auto; padding: 3px 2px 5px; scrollbar-width: none; }
+  .album-map-popup .map-layer-chip { flex: 0 0 auto; min-height: 40px; }
+  .album-map-popup .map-layer-hint { display: none; }
+  .album-map-popup .map-frame { height: 336px !important; }
+  .album-map-popup .nations-map .map-frame { height: 336px !important; }
+}
+.map-place-pill.is-spotlight-pill .map-label { border-color: #b8860b; border-width: 2.5px; background: #f6d77a; color: #2b2118; box-shadow: 0 0 0 3px rgba(217, 165, 42, 0.35), 0 1px 6px #0005; }
+
 @media (min-width: 1280px) {
   main { max-width: 1480px; }
   .footer { max-width: min(1480px, 100%); }
@@ -5866,4 +6093,367 @@ html[data-theme="night"] .album-map-popup-book { color: var(--soft-border, #c9a2
   max-height: 296px;
   overflow-y: auto;
   overscroll-behavior: contain;
+}
+
+
+/* Compacted /plans categories + 365-day Bible in a Year (Everyday Blend) */
+.plan-active-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid var(--accent2);
+  background: color-mix(in srgb, var(--accent2) 9%, var(--card));
+}
+.plan-active-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.plan-active-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent2);
+}
+.plan-active-meta {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.plan-category-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 18px;
+}
+.plan-category-chip {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.plan-category-chip.is-selected {
+  background: var(--accent2);
+  border-color: var(--accent2);
+  color: #fff;
+}
+html[data-theme="night"] .plan-category-chip.is-selected {
+  color: #141210;
+}
+
+.plan-category-groups {
+  display: grid;
+  gap: 22px;
+  margin: 0 0 24px;
+}
+.plan-category-section {
+  display: grid;
+  gap: 10px;
+}
+.plan-category-head h2 {
+  margin: 0 0 2px;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+.plan-category-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.plan-card-list-compact {
+  margin: 0;
+  gap: 12px;
+}
+.plan-card-compact {
+  padding: 15px 16px;
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--shadow);
+}
+.plan-card-compact h2,
+.plan-card-compact h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.28;
+}
+.plan-card-compact .plan-card-desc {
+  margin: 6px 0 6px;
+  font-size: 0.93rem;
+  line-height: 1.4;
+}
+.plan-card-compact .plan-card-length {
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.plan-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.plan-card-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.plan-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--ink) 5%, var(--card));
+  color: var(--muted);
+  white-space: nowrap;
+}
+.plan-pill.is-active {
+  border-color: var(--accent2);
+  background: color-mix(in srgb, var(--accent2) 15%, var(--card));
+  color: var(--accent2);
+}
+
+.plan-card-progress-wrap {
+  margin: 0 0 10px;
+}
+.plan-progress-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink) 10%, transparent);
+  overflow: hidden;
+}
+.plan-progress-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent2);
+}
+
+.plan-explore-compact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 16px;
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--shadow);
+}
+.plan-explore-compact h2 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+.plan-explore-compact p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.plan-detail-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+}
+.plan-detail-meta-row .plan-card-length {
+  margin: 0;
+}
+.plan-grace-note {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--accent2) 7%, var(--card));
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.plan-day-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.plan-day-jump-form {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+.plan-day-jump-label {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.plan-day-jump-label input {
+  width: 4.8rem;
+  min-height: 44px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+.plan-day-jump-btn {
+  min-height: 44px;
+  padding: 8px 14px;
+}
+
+.plan-blend-day-list {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.plan-blend-day {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+  padding: 12px 14px;
+}
+.plan-blend-day.is-done {
+  border-color: color-mix(in srgb, var(--accent2) 55%, var(--line));
+  background: color-mix(in srgb, var(--accent2) 7%, var(--card));
+}
+.plan-blend-day-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.plan-blend-day-title {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.plan-blend-day-title .plan-day-num {
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 0.98rem;
+}
+.plan-blend-day-count {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.plan-mark-day-btn {
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--accent2);
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.plan-blend-passages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.plan-blend-passage {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+}
+.plan-blend-passage.is-checked .plan-blend-link,
+.plan-blend-passage.is-checked .plan-blend-upcoming-label {
+  text-decoration: line-through;
+  opacity: 0.72;
+}
+.plan-blend-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  min-height: 32px;
+  cursor: pointer;
+}
+.plan-blend-check input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--accent2);
+  cursor: pointer;
+}
+.plan-track-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.4rem;
+  padding: 2px 7px;
+  border-radius: 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  background: color-mix(in srgb, var(--ink) 4%, var(--card));
+  flex-shrink: 0;
+}
+.plan-track-pill.is-ot {
+  color: var(--accent2);
+  border-color: color-mix(in srgb, var(--accent2) 35%, var(--line));
+}
+.plan-track-pill.is-nt {
+  color: var(--ink);
+  border-color: color-mix(in srgb, var(--ink) 25%, var(--line));
+}
+.plan-blend-link {
+  color: var(--accent2);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.plan-blend-upcoming {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+}
+.plan-blend-upcoming-label {
+  color: var(--ink);
+  opacity: 0.85;
+}
+.plan-coming-soon-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
 }

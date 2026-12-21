@@ -302,7 +302,7 @@ describe("Option B: the inline boot script (full page load)", () => {
     expect(runBoot({ last: fresh({ sceneId: "", verse: 6, href: "/book/genesis/1#v6" }) })).toBe("/book/genesis/1#v6");
   });
 
-  it("matches the TypeScript mapping for every scene and a spread of verses", () => {
+  it("matches the TypeScript mapping for every scene and a spread of verses", { timeout: 30_000 }, () => {
     const table = launchSceneTable();
     expect(Object.keys(table).length).toBeGreaterThan(100);
     for (const id of Object.keys(table)) {

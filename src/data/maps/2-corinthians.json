@@ -1,0 +1,376 @@
+{
+  "_note": "Geographically grounded maps and routes for 2 Corinthians.",
+  "maps": {
+    "2-corinthians-macedonia-to-corinth": {
+      "title": "Macedonia to Corinth: Writing & Reconciliation",
+      "context": "Paul wrote 2 Corinthians from Macedonia around AD 55–56 after Titus arrived from Corinth with joyful news of the church’s repentance (2 Corinthians 7:5–7). From Macedonia’s churches along the Via Egnatia—Philippi, Thessalonica, and Berea—Paul prepared for his third visit south to Corinth in Achaia. Locations are approximate.",
+      "center": [
+        23.2,
+        39.6
+      ],
+      "zoom": 6.2,
+      "focusPlaces": [
+        "Philippi",
+        "Thessalonica",
+        "Corinth"
+      ],
+      "places": [
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 68,
+          "y": 18,
+          "note": "Major Roman colony in Macedonia on the Via Egnatia; a likely setting where Paul met Titus and wrote 2 Corinthians (2 Cor 7:5–6; 8:1)."
+        },
+        {
+          "name": "Thessalonica",
+          "lng": 22.944,
+          "lat": 40.64,
+          "x": 48,
+          "y": 26,
+          "note": "Capital of Macedonia on the Via Egnatia, home to one of the generous Macedonian churches (2 Cor 8:1–5)."
+        },
+        {
+          "name": "Berea",
+          "lng": 22.202,
+          "lat": 40.524,
+          "x": 34,
+          "y": 34,
+          "note": "Macedonian city southwest of Thessalonica belonging to the northern Greek churches."
+        },
+        {
+          "name": "Macedonia",
+          "lng": 23,
+          "lat": 40.85,
+          "x": 56,
+          "y": 16,
+          "note": "Roman province in northern Greece whose churches overflowed in rich generosity despite severe trial and poverty (2 Cor 8:1–2)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 46,
+          "y": 80,
+          "note": "Capital of Achaia on the Isthmus of Corinth; recipient of 2 Corinthians ahead of Paul’s third visit (2 Cor 1:1; 13:1)."
+        }
+      ]
+    },
+    "2-corinthians-troas-and-aegean-crossing": {
+      "title": "Troas & the Aegean Crossing",
+      "context": "After deadly affliction in Asia around Ephesus (2 Cor 1:8), Paul traveled north to Troas to preach the gospel. Though the Lord opened a door there, Paul had no peace of mind because he did not find his brother Titus, so he sailed across the northern Aegean to Neapolis and Macedonia (2 Cor 2:12–13). Locations are approximate.",
+      "center": [
+        25.8,
+        39.6
+      ],
+      "zoom": 6.4,
+      "focusPlaces": [
+        "Troas",
+        "Ephesus",
+        "Neapolis"
+      ],
+      "places": [
+        {
+          "name": "Ephesus",
+          "lng": 27.342,
+          "lat": 37.941,
+          "x": 78,
+          "y": 78,
+          "note": "Chief city of Roman Asia, where Paul endured affliction so severe he despaired of life itself (2 Cor 1:8)."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.754,
+          "x": 62,
+          "y": 44,
+          "note": "Aegean port in northwest Asia where the Lord opened a door for the gospel, yet Paul left for Macedonia when Titus was not there (2 Cor 2:12–13)."
+        },
+        {
+          "name": "Neapolis",
+          "lng": 24.412,
+          "lat": 40.937,
+          "x": 36,
+          "y": 20,
+          "note": "Macedonian seaport serving Philippi and the Via Egnatia, Paul’s landing point across the Aegean from Troas."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 28,
+          "y": 14,
+          "note": "Inland Roman colony just ten miles from Neapolis along the Via Egnatia."
+        }
+      ]
+    },
+    "2-corinthians-corinth-and-achaia": {
+      "title": "Corinth & the Province of Achaia",
+      "context": "Paul addresses 2 Corinthians ‘to the church of God in Corinth, together with all the saints throughout Achaia’ (2 Cor 1:1). Commanding the narrow isthmus between its twin ports of Lechaeum and Cenchreae, Roman Corinth was a bustling commercial crossroads where Paul ministered as a fragile ‘jar of clay.’ Locations are approximate.",
+      "center": [
+        23.15,
+        37.95
+      ],
+      "zoom": 9.2,
+      "focusPlaces": [
+        "Corinth",
+        "Lechaeum",
+        "Cenchreae"
+      ],
+      "places": [
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 34,
+          "y": 56,
+          "note": "Bustling Roman colony beneath Acrocorinth; home of the church Paul called ‘a letter from Christ’ (2 Cor 3:3)."
+        },
+        {
+          "name": "Lechaeum",
+          "lng": 22.885,
+          "lat": 37.934,
+          "x": 36,
+          "y": 36,
+          "note": "Corinth’s western harbor on the Gulf of Corinth, connecting the city toward Italy and the Adriatic."
+        },
+        {
+          "name": "Cenchreae",
+          "lng": 22.989,
+          "lat": 37.883,
+          "x": 52,
+          "y": 66,
+          "note": "Corinth’s eastern harbor on the Saronic Gulf, linking Corinth to Ephesus, Syria, and Jerusalem."
+        },
+        {
+          "name": "Athens",
+          "lng": 23.727,
+          "lat": 37.984,
+          "x": 80,
+          "y": 34,
+          "note": "Historic city of Achaia east of Corinth, part of the wider province addressed in 2 Cor 1:1."
+        },
+        {
+          "name": "Achaia",
+          "lng": 22.65,
+          "lat": 37.82,
+          "x": 18,
+          "y": 74,
+          "note": "Roman province of southern Greece whose believers stood ready to join the Jerusalem relief gift (2 Cor 1:1; 9:2)."
+        }
+      ]
+    },
+    "2-corinthians-damascus-wall-escape": {
+      "title": "Damascus & the Escape Over the Wall",
+      "context": "Closing his catalog of hardships, Paul recounts a humbling moment from his earliest days as a believer: ‘In Damascus, the governor under King Aretas secured the city of the Damascenes in order to arrest me. But I was lowered in a basket through a window in the wall and escaped his grasp’ (2 Cor 11:32–33). Locations are approximate.",
+      "center": [
+        36.31,
+        33.51
+      ],
+      "zoom": 13,
+      "focusPlaces": [
+        "Damascus",
+        "Straight Street"
+      ],
+      "places": [
+        {
+          "name": "Damascus",
+          "lng": 36.306,
+          "lat": 33.51,
+          "x": 48,
+          "y": 46,
+          "note": "Ancient Syrian city whose gates were guarded by the ethnarch under Nabataean King Aretas IV (2 Cor 11:32–33)."
+        },
+        {
+          "name": "Straight Street",
+          "lng": 36.31,
+          "lat": 33.509,
+          "x": 62,
+          "y": 52,
+          "note": "The main east-west Roman colonnaded street (Via Recta) running through ancient Damascus toward the eastern wall."
+        },
+        {
+          "name": "Nabataean Border",
+          "lng": 36.32,
+          "lat": 33.495,
+          "x": 72,
+          "y": 76,
+          "note": "Southern approaches toward Nabataean territory under King Aretas IV (9 BC–AD 40)."
+        }
+      ]
+    },
+    "2-corinthians-jerusalem-relief-collection": {
+      "title": "The Collection for the Saints in Jerusalem",
+      "context": "Chapters 8 and 9 of 2 Corinthians center on Paul’s relief collection from the Gentile churches of Macedonia and Achaia for the impoverished believers in Jerusalem—an expression of koinonia (fellowship) and cheerful generosity echoing Christ’s own grace (2 Cor 8:1–9; 9:1–15). Locations are approximate.",
+      "center": [
+        29,
+        36.5
+      ],
+      "zoom": 4.6,
+      "focusPlaces": [
+        "Philippi",
+        "Corinth",
+        "Jerusalem"
+      ],
+      "places": [
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 22,
+          "y": 18,
+          "note": "Macedonian church that begged for the privilege of sharing in the relief gift for Jerusalem (2 Cor 8:1–4)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 16,
+          "y": 46,
+          "note": "Church in Achaia encouraged by Titus and two appointed brothers to complete its promised gift (2 Cor 8:6, 16–24)."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.342,
+          "lat": 37.941,
+          "x": 42,
+          "y": 46,
+          "note": "Major eastern Mediterranean port along the sea corridor connecting Greece to Judea."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 84,
+          "y": 82,
+          "note": "Destination of the relief collection for the impoverished saints in Judea (2 Cor 8:4; 9:12–13)."
+        }
+      ]
+    }
+  },
+  "routes": {
+    "2-corinthians-paul-ephesus-troas-macedonia-corinth": {
+      "title": "Paul’s Journey: Ephesus to Macedonia & Corinth",
+      "subtitle": "From affliction in Asia through Troas and Macedonia toward Paul’s third visit to Corinth",
+      "reference": "2 Corinthians 1:8; 2:12–13; 7:5–7; 13:1",
+      "stops": [
+        {
+          "name": "Ephesus",
+          "lng": 27.342,
+          "lat": 37.941,
+          "x": 82,
+          "y": 74,
+          "note": "Paul endures deadly peril in Roman Asia (2 Cor 1:8)."
+        },
+        {
+          "name": "Troas",
+          "lng": 26.158,
+          "lat": 39.754,
+          "x": 68,
+          "y": 44,
+          "note": "Paul finds an open door for the gospel but sails on in search of Titus (2 Cor 2:12–13)."
+        },
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 46,
+          "y": 18,
+          "note": "Titus arrives in Macedonia with comforting news from Corinth (2 Cor 7:5–7)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 24,
+          "y": 76,
+          "note": "Destination of 2 Corinthians and Paul’s upcoming third visit (2 Cor 13:1)."
+        }
+      ],
+      "path": [
+        [
+          27.342,
+          37.941
+        ],
+        [
+          26.158,
+          39.754
+        ],
+        [
+          24.412,
+          40.937
+        ],
+        [
+          24.286,
+          41.013
+        ],
+        [
+          22.944,
+          40.64
+        ],
+        [
+          22.88,
+          37.906
+        ]
+      ]
+    },
+    "2-corinthians-relief-collection-to-jerusalem": {
+      "title": "The Relief Collection for Jerusalem",
+      "subtitle": "Generous gifts gathered in Macedonia and Achaia for the saints in Judea",
+      "reference": "2 Corinthians 8:1–24; 9:1–15",
+      "stops": [
+        {
+          "name": "Philippi",
+          "lng": 24.286,
+          "lat": 41.013,
+          "x": 22,
+          "y": 18,
+          "note": "Macedonian believers give generously beyond their ability (2 Cor 8:1–5)."
+        },
+        {
+          "name": "Corinth",
+          "lng": 22.88,
+          "lat": 37.906,
+          "x": 16,
+          "y": 48,
+          "note": "Achaia completes its willing gift administered by Titus and appointed brothers (2 Cor 8:18–23)."
+        },
+        {
+          "name": "Ephesus",
+          "lng": 27.342,
+          "lat": 37.941,
+          "x": 44,
+          "y": 48,
+          "note": "Eastern Aegean transit hub on the voyage toward Judea."
+        },
+        {
+          "name": "Jerusalem",
+          "lng": 35.235,
+          "lat": 31.778,
+          "x": 84,
+          "y": 82,
+          "note": "The saints in Jerusalem receive the relief gift and glorify God (2 Cor 9:12–13)."
+        }
+      ],
+      "path": [
+        [
+          24.286,
+          41.013
+        ],
+        [
+          22.88,
+          37.906
+        ],
+        [
+          27.342,
+          37.941
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ]
+    }
+  }
+}

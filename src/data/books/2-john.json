@@ -1,0 +1,219 @@
+{
+  "_note": "2 John book index (non-audio Definition of Done, hidden until audio).",
+  "id": "2-john",
+  "slug": "2-john",
+  "name": "2 John",
+  "subtitle": "Walking in Truth and Love: The Elder's Letter to the Chosen Lady",
+  "introKey": "2 John",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/2-john.json",
+  "timelineIds": [
+    "early-church"
+  ],
+  "timelinePhrase": "in the early church (late 1st century AD)",
+  "overviewMapIds": [
+    "2-john-ephesus",
+    "2-john-asia-minor-churches",
+    "2-john-chosen-lady-house-church",
+    "2-john-sister-churches"
+  ],
+  "overviewRouteIds": [
+    "2-john-elders-letter-to-the-chosen-lady",
+    "2-john-sister-church-greetings"
+  ],
+  "mapId": "2-john-chosen-lady-house-church",
+  "featuredSceneId": "2-john-walking-in-truth-and-love",
+  "defaultPalette": "clay",
+  "glance": {
+    "title": "2 John: Walking in Truth and Love",
+    "tagline": "The elder writes to the chosen lady and her children: love one another, walk in the truth, and remain in the teaching of Christ.",
+    "why": "This short letter shows how a church holds truth and love together—loving one another as God commanded, while refusing to give a platform to teachers who deny that Jesus Christ came in the flesh.",
+    "who": [
+      "John the Elder",
+      "The Chosen Lady & Her Children",
+      "The Children of the Chosen Lady",
+      "The Children of Your Elect Sister"
+    ],
+    "where": [
+      "Ephesus",
+      "Asia Minor",
+      "The chosen lady's house church"
+    ],
+    "what": "A brief personal letter from 'the elder' to 'the chosen lady and her children,' rejoicing that some walk in the truth, urging love for one another, warning against deceivers, and hoping for a face-to-face visit.",
+    "when": "Late 1st century AD (c. AD 85–95), traditionally written by the apostle John from Ephesus.",
+    "journey": "From the elder's greeting in truth and love, to joy over children walking in the truth and the command to love one another, to the warning about deceivers who deny Jesus Christ come in the flesh, the instruction not to welcome such teachers, and the hope of speaking face to face.",
+    "keyVerse": {
+      "ref": "2 John 1:6",
+      "text": "And this is love, that we walk according to His commandments. This is the very commandment you have heard from the beginning, that you must walk in love."
+    }
+  },
+  "intro": {
+    "testament": "New Testament",
+    "author": "The elder (2 John 1:1), traditionally identified as the apostle John, who also wrote the Gospel of John and 1 John; the letter never names him.",
+    "written": "Late 1st century AD (c. AD 85–95), most likely from Ephesus, where early church tradition places John's later ministry, to a congregation in Roman Asia.",
+    "summary": "2 John is one of the shortest books of the Bible—one chapter of 13 verses. The elder writes 'To the chosen lady and her children, whom I love in the truth' (1:1). Many readers understand the chosen lady as a local church and her children as its members, while others read it as a letter to a particular Christian woman and her household. The letter joins truth and love: the elder rejoices to find some of her children 'walking in the truth' (1:4) and urges, 'that we love one another' (1:5), for 'this is love, that we walk according to His commandments' (1:6). He warns that 'many deceivers have gone out into the world, refusing to confess the coming of Jesus Christ in the flesh' (1:7), and calls them to watch themselves and remain in the teaching of Christ (1:8–9). Those who do not bring this teaching are not to be received into the home or greeted (1:10–11). The elder hopes to visit and speak face to face, 'so that our joy may be complete' (1:12), and closes with greetings from 'the children of your elect sister' (1:13).",
+    "themes": [
+      "Truth that abides in us and will be with us forever (1:2)",
+      "Grace, mercy, and peace in truth and love (1:3)",
+      "Walking in the truth as the Father commanded (1:4)",
+      "Loving one another: the commandment from the beginning (1:5–6)",
+      "Confessing the coming of Jesus Christ in the flesh (1:7)",
+      "Remaining in the teaching of Christ to have both the Father and the Son (1:9)",
+      "Wise hospitality that does not support false teaching (1:10–11)",
+      "Joy made complete by meeting face to face (1:12)"
+    ],
+    "keyPeople": [
+      "John the Elder",
+      "The Chosen Lady & Her Children",
+      "The Children of the Chosen Lady",
+      "The Children of Your Elect Sister"
+    ],
+    "keyPlaces": [
+      "Ephesus",
+      "Asia Minor"
+    ],
+    "when": "Late 1st century AD (c. AD 85–95)",
+    "keyVerse": {
+      "ref": "2 John 1:6",
+      "text": "And this is love, that we walk according to His commandments. This is the very commandment you have heard from the beginning, that you must walk in love."
+    },
+    "journey": "From the elder's greeting to the chosen lady and her children in truth and love, through his joy at children walking in the truth and the call to love one another, to the warning about deceivers and the counsel not to receive them, and finally the hope of a face-to-face visit and greetings from the elect sister's children."
+  },
+  "scenes": [
+    {
+      "id": "2-john-the-elder-to-the-chosen-lady",
+      "title": "The Elder to the Chosen Lady",
+      "reference": "2 John 1:1-3",
+      "canonicalRef": "2JN.1.1-2JN.1.3",
+      "order": 1,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "the-chosen-lady",
+        "children-of-the-chosen-lady"
+      ],
+      "thumbnail": "/art/2-john/2-john-the-elder-to-the-chosen-lady.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-john-ephesus",
+      "places": [
+        "Ephesus"
+      ]
+    },
+    {
+      "id": "2-john-walking-in-truth-and-love",
+      "title": "Walking in Truth and Love",
+      "reference": "2 John 1:4-6",
+      "canonicalRef": "2JN.1.4-2JN.1.6",
+      "order": 2,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "children-of-the-chosen-lady",
+        "the-chosen-lady"
+      ],
+      "thumbnail": "/art/2-john/2-john-walking-in-truth-and-love.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-john-chosen-lady-house-church",
+      "places": [
+        "Ephesus",
+        "Asia"
+      ]
+    },
+    {
+      "id": "2-john-many-deceivers-have-gone-out",
+      "title": "Many Deceivers Have Gone Out",
+      "reference": "2 John 1:7-9",
+      "canonicalRef": "2JN.1.7-2JN.1.9",
+      "order": 3,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "the-chosen-lady",
+        "children-of-the-chosen-lady"
+      ],
+      "thumbnail": "/art/2-john/2-john-many-deceivers-have-gone-out.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-john-asia-minor-churches",
+      "places": [
+        "Ephesus",
+        "Smyrna",
+        "Pergamum"
+      ]
+    },
+    {
+      "id": "2-john-do-not-receive-him",
+      "title": "Do Not Receive Him into Your Home",
+      "reference": "2 John 1:10-11",
+      "canonicalRef": "2JN.1.10-2JN.1.11",
+      "order": 4,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "the-chosen-lady",
+        "children-of-the-chosen-lady"
+      ],
+      "thumbnail": "/art/2-john/2-john-do-not-receive-him.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-john-chosen-lady-house-church",
+      "places": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "2-john-face-to-face",
+      "title": "Face to Face, So That Our Joy May Be Complete",
+      "reference": "2 John 1:12-13",
+      "canonicalRef": "2JN.1.12-2JN.1.13",
+      "order": 5,
+      "era": "Early church",
+      "timelineId": "early-church",
+      "castIds": [
+        "john-the-elder",
+        "the-chosen-lady",
+        "children-of-the-elect-sister"
+      ],
+      "thumbnail": "/art/2-john/2-john-face-to-face.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "2-john-sister-churches",
+      "places": [
+        "Ephesus",
+        "Asia"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-2-john-truth-and-love",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The elder loves the chosen lady and her children 'in the truth' (2 John 1:1), and says love means walking according to God's commandments (1:6). How do truth and love belong together in the way we treat one another?"
+    },
+    {
+      "id": "book-2-john-walking-in-truth",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The elder was 'overjoyed to find some of your children walking in the truth' (1:4). What does it look like in everyday life to walk in the truth?"
+    },
+    {
+      "id": "book-2-john-jesus-in-the-flesh",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The deceivers refused 'to confess the coming of Jesus Christ in the flesh' (1:7). Why does it matter that Jesus truly came as a real human being?"
+    },
+    {
+      "id": "book-2-john-hospitality",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The elder tells the church not to receive or greet teachers who do not bring the teaching of Christ (1:10–11). How can believers practice generous hospitality while still guarding the truth about Jesus?"
+    }
+  ]
+}

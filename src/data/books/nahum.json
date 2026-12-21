@@ -1,0 +1,246 @@
+{
+  "_note": "Nahum book index (non-audio Definition of Done, hidden until audio).",
+  "id": "nahum",
+  "slug": "nahum",
+  "name": "Nahum",
+  "subtitle": "The LORD Is Good, a Stronghold in Distress & the Fall of Nineveh",
+  "introKey": "Nahum",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/nahum.json",
+  "timelineIds": [
+    "divided-kingdom"
+  ],
+  "timelinePhrase": "before Nineveh's fall (612 BC)",
+  "overviewMapIds": [
+    "nahum-nineveh-on-the-tigris",
+    "nahum-jerusalem-and-judahs-mountains",
+    "nahum-thebes-no-amon-on-the-nile",
+    "nahum-bashan-carmel-and-lebanon"
+  ],
+  "overviewRouteIds": [
+    "nahum-assyrian-advance-into-judah",
+    "nahum-messengers-of-good-news-on-the-mountains"
+  ],
+  "mapId": "nahum-nineveh-on-the-tigris",
+  "featuredSceneId": "nahum-slow-to-anger-and-stronghold",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Nahum the Elkoshite (Nahum 1:1). Nothing else is recorded about him, and the location of Elkosh is uncertain.",
+    "written": "After the fall of Thebes (No-amon) in 663 BC, which Nahum recalls as past (Nahum 3:8–10), and before the fall of Nineveh in 612 BC, which the book announces as coming; preserved among the Book of the Twelve (Minor Prophets).",
+    "summary": "Nahum is a 'burden against Nineveh,' the capital of the Assyrian empire that had crushed the northern kingdom and threatened Judah. It opens with a majestic poem: the LORD is jealous and avenging, yet 'slow to anger and great in power,' and 'good, a stronghold in the day of distress' (1:2–7). God promises to break Assyria's yoke from Judah's neck, and a messenger brings good news of peace on the mountains (1:12–15). Chapters 2–3 picture the siege and fall of Nineveh—its river gates thrown open, its plunder carried away, its lions' den emptied—and pronounce woe on the 'city of blood.' Just as mighty Thebes fell, Nineveh's fortresses will crumble, and all who hear of its downfall will applaud, 'for who has not experienced your constant cruelty?' (3:19).",
+    "themes": [
+      "The LORD is slow to anger and great in power, and will not leave the guilty unpunished (1:3)",
+      "The LORD is good, a stronghold in the day of distress (1:7)",
+      "God breaks the yoke of oppression from His people (1:13)",
+      "Good news and peace proclaimed on the mountains (1:15)",
+      "Cruel empires do not last: the end of Nineveh's constant cruelty (3:19)"
+    ],
+    "keyPeople": [
+      "Nahum of Elkosh",
+      "The King of Assyria",
+      "Defenders & Watchmen of Nineveh",
+      "Messengers of Peace on Judah's Mountains"
+    ],
+    "keyPlaces": [
+      "Nineveh",
+      "Jerusalem",
+      "Judah",
+      "Thebes (No-amon)",
+      "Bashan",
+      "Carmel",
+      "Lebanon"
+    ],
+    "when": "In the seventh century BC, between Assyria's sack of Thebes (663 BC) and the fall of Nineveh (612 BC), while Judah lived under Assyria's shadow.",
+    "keyVerse": {
+      "ref": "Nahum 1:7",
+      "text": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+    },
+    "journey": "From a hymn to the LORD who comes in whirlwind and storm yet shelters those who trust Him, to the mountains of Judah where messengers bring good news of peace, then to the walls, river gates, and plundered palaces of falling Nineveh, past the memory of Thebes on the Nile, to the quiet end of an empire whose cruelty had touched everyone."
+  },
+  "scenes": [
+    {
+      "id": "nahum-slow-to-anger-and-stronghold",
+      "title": "Slow to Anger, a Stronghold in Distress",
+      "reference": "Nahum 1:1-1:8",
+      "canonicalRef": "NAM.1.1-NAM.1.8",
+      "order": 1,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "nahum-of-elkosh"
+      ],
+      "thumbnail": "/art/nahum/nahum-slow-to-anger-and-stronghold.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nahum-bashan-carmel-and-lebanon",
+      "places": [
+        "Bashan",
+        "Carmel",
+        "Lebanon",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "nahum-good-news-on-the-mountains",
+      "title": "Good News on the Mountains",
+      "reference": "Nahum 1:9-1:15",
+      "canonicalRef": "NAM.1.9-NAM.1.15",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "nahum-of-elkosh",
+        "messengers-of-peace",
+        "king-of-assyria"
+      ],
+      "thumbnail": "/art/nahum/nahum-good-news-on-the-mountains.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nahum-jerusalem-and-judahs-mountains",
+      "places": [
+        "Judah",
+        "Jerusalem",
+        "Mountains of Judah",
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "nahum-siege-and-river-gates",
+      "title": "The Siege & River Gates of Nineveh",
+      "reference": "Nahum 2:1-2:10",
+      "canonicalRef": "NAM.2.1-NAM.2.10",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "defenders-of-nineveh",
+        "king-of-assyria"
+      ],
+      "thumbnail": "/art/nahum/nahum-siege-and-river-gates.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nahum-nineveh-on-the-tigris",
+      "places": [
+        "Nineveh",
+        "Tigris River"
+      ]
+    },
+    {
+      "id": "nahum-where-is-the-lions-den",
+      "title": "Where Is the Lions' Den Now?",
+      "reference": "Nahum 2:11-2:13",
+      "canonicalRef": "NAM.2.11-NAM.2.13",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "king-of-assyria",
+        "defenders-of-nineveh"
+      ],
+      "thumbnail": "/art/nahum/nahum-where-is-the-lions-den.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nahum-nineveh-on-the-tigris",
+      "places": [
+        "Nineveh"
+      ]
+    },
+    {
+      "id": "nahum-woe-to-the-city-of-blood",
+      "title": "Woe to the City of Blood & the Fall of Thebes",
+      "reference": "Nahum 3:1-3:11",
+      "canonicalRef": "NAM.3.1-NAM.3.11",
+      "order": 5,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "king-of-assyria",
+        "nahum-of-elkosh"
+      ],
+      "thumbnail": "/art/nahum/nahum-woe-to-the-city-of-blood.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nahum-thebes-no-amon-on-the-nile",
+      "places": [
+        "Nineveh",
+        "Thebes",
+        "Nile River",
+        "Cush"
+      ]
+    },
+    {
+      "id": "nahum-end-of-ninevehs-tyranny",
+      "title": "The End of Nineveh's Tyranny",
+      "reference": "Nahum 3:12-3:19",
+      "canonicalRef": "NAM.3.12-NAM.3.19",
+      "order": 6,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "king-of-assyria",
+        "defenders-of-nineveh",
+        "messengers-of-peace"
+      ],
+      "thumbnail": "/art/nahum/nahum-end-of-ninevehs-tyranny.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "nahum-nineveh-on-the-tigris",
+      "places": [
+        "Nineveh",
+        "Tigris River"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-nahum-slow-to-anger-and-justice",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Nahum says the LORD is 'slow to anger and great in power' and yet 'will by no means leave the guilty unpunished' (Nahum 1:3). How do God's patience and His justice fit together?"
+    },
+    {
+      "id": "book-nahum-stronghold-in-distress",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him' (Nahum 1:7). When has God been a refuge for you in a hard season, and how can you encourage someone who is in distress now?"
+    },
+    {
+      "id": "book-nahum-good-news-of-peace",
+      "draft": true,
+      "scope": "book",
+      "prompt": "'Look to the mountains—the feet of one who brings good news, who proclaims peace!' (Nahum 1:15). Paul later echoes these words about those who share the gospel (Romans 10:15). What good news of peace do people around you need to hear?"
+    },
+    {
+      "id": "book-nahum-cruelty-and-hope",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Nahum ends by asking, 'who has not experienced your constant cruelty?' (Nahum 3:19). How does God's promise to end cruelty and oppression give hope to people who suffer under violence or injustice today?"
+    }
+  ],
+  "glance": {
+    "title": "Nahum, Comfort for the Oppressed",
+    "tagline": "The LORD is good, a stronghold in the day of distress.",
+    "why": "A century after Jonah, Nahum announces that Nineveh’s brutal empire will fall, comforting Judah that God is slow to anger yet will not ignore cruelty forever.",
+    "who": [
+      "Nahum",
+      "The LORD",
+      "The people of Judah",
+      "The king of Assyria"
+    ],
+    "what": "Opening with a hymn to God’s justice and refuge, Nahum vividly foretells the siege and collapse of mighty Nineveh, freeing the nations from Assyrian terror.",
+    "where": [
+      "Elkosh",
+      "Judah",
+      "Nineveh",
+      "Thebes"
+    ],
+    "when": "Between the fall of Thebes (663 BC) and the fall of Nineveh (612 BC).",
+    "journey": "Nahum’s vision of the messenger on the mountains bringing peace (Nahum 1:15) echoes Isaiah and foreshadows the gospel of peace in Christ.",
+    "keyVerse": {
+      "ref": "Nahum 1:7",
+      "text": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+    }
+  }
+}

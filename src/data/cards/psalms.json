@@ -1,0 +1,127 @@
+{
+  "_note": "Collectible character and promise cards for Psalms. Every portrait uses living biblical scenery; Narrator is never included.",
+  "bookId": "psalms",
+  "bookName": "Psalms",
+  "cards": [
+    {
+      "id": "char-david",
+      "title": "King David",
+      "type": "character",
+      "bookId": "psalms",
+      "sceneId": "psalms-the-lord-is-my-shepherd",
+      "passageRef": "Psalms 8–145",
+      "blurb": "Shepherd of Bethlehem, king of Israel, and 'sweet psalmist' attributed 73 psalms—from green pastures and starry skies to brokenhearted repentance.",
+      "characterId": "david",
+      "portrait": "/art/vignettes/psalms/char-david.webp",
+      "keyMoment": "Sings with unshakable confidence: 'The LORD is my shepherd; I shall not want.'",
+      "reuseNote": "Same person as David in 1 & 2 Samuel, portrayed here in his mature years as king and worship leader of Israel."
+    },
+    {
+      "id": "char-asaph",
+      "title": "Asaph",
+      "type": "character",
+      "bookId": "psalms",
+      "sceneId": "psalms-until-i-entered-the-sanctuary",
+      "passageRef": "Psalms 50, 73–83",
+      "blurb": "Chief Levitical musician and seer appointed by David to lead temple praise, whose psalms bring honest doubt into the light of God's sanctuary.",
+      "characterId": "asaph",
+      "portrait": "/art/vignettes/psalms/char-asaph.webp",
+      "keyMoment": "Confesses in Psalm 73: 'My flesh and my heart may fail, but God is the strength of my heart and my portion forever.'"
+    },
+    {
+      "id": "char-sons-of-korah",
+      "title": "The Sons of Korah",
+      "type": "character",
+      "bookId": "psalms",
+      "sceneId": "psalms-how-lovely-is-your-dwelling",
+      "passageRef": "Psalms 42–49, 84–88",
+      "blurb": "Levitical temple singers and gatekeepers whose lineage was spared by grace and who authored Israel's most aching songs of longing for God's presence.",
+      "characterId": "sons-of-korah",
+      "portrait": "/art/vignettes/psalms/char-sons-of-korah.webp",
+      "keyMoment": "Declares in Psalm 84: 'For better is one day in Your courts than a thousand elsewhere.'"
+    },
+    {
+      "id": "char-solomon",
+      "title": "King Solomon",
+      "type": "character",
+      "bookId": "psalms",
+      "sceneId": "psalms-the-righteous-king",
+      "passageRef": "Psalms 72, 127",
+      "blurb": "David's son and builder of the Jerusalem Temple who prays in Psalm 72 for a righteous reign that defends the poor and fills the whole earth with God's glory.",
+      "characterId": "solomon",
+      "portrait": "/art/vignettes/psalms/char-solomon.webp",
+      "keyMoment": "Prays at the close of Book II: 'May the whole earth be filled with His glory. Amen and amen.'",
+      "reuseNote": "Same person as King Solomon in 1 Kings, portrayed here praying for righteous rule in Psalm 72."
+    },
+    {
+      "id": "char-moses",
+      "title": "Moses",
+      "type": "character",
+      "bookId": "psalms",
+      "sceneId": "psalms-from-everlasting-to-everlasting",
+      "passageRef": "Psalms 90:1-17",
+      "blurb": "The man of God and author of Psalm 90, teaching Israel to number their days wisely and rest in the everlasting LORD who endures from generation to generation.",
+      "characterId": "moses",
+      "portrait": "/art/vignettes/psalms/char-moses.webp",
+      "keyMoment": "Prays: 'From everlasting to everlasting You are God... Teach us to number our days, that we may present a heart of wisdom.'",
+      "reuseNote": "Same person as Moses in Exodus, Leviticus, Numbers, and Deuteronomy; this portrait is shared across those books."
+    },
+    {
+      "id": "char-nathan",
+      "title": "Nathan the Prophet",
+      "type": "character",
+      "bookId": "psalms",
+      "sceneId": "psalms-create-in-me-a-clean-heart",
+      "passageRef": "Psalms 51:1",
+      "blurb": "Faithful prophet in David's court whose fearless confrontation of the king's hidden sin opened the way to Psalm 51's brokenhearted confession.",
+      "characterId": "nathan",
+      "portrait": "/art/vignettes/psalms/char-nathan.webp",
+      "keyMoment": "Brings God's word to David after his sin with Bathsheba, prompting the prayer: 'Create in me a clean heart, O God.'",
+      "reuseNote": "Same person as the prophet Nathan in 2 Samuel, whose rebuke anchors the superscription of Psalm 51."
+    },
+    {
+      "id": "promise-psalms-good-shepherd",
+      "title": "Goodness and Mercy Will Follow Me",
+      "type": "promise",
+      "bookId": "psalms",
+      "sceneId": "psalms-the-lord-is-my-shepherd",
+      "passageRef": "Psalms 23:1-6",
+      "blurb": "The LORD personally tends His flock—restoring weary souls, walking beside them through the valley of the shadow of death, and welcoming them home forever.",
+      "portrait": "/art/vignettes/psalms/promise-psalms-good-shepherd.webp",
+      "keyMoment": "Surely goodness and mercy will follow me all the days of my life, and I will dwell in the house of the LORD forever."
+    },
+    {
+      "id": "promise-psalms-refuge-and-strength",
+      "title": "God Is Our Refuge and Strength",
+      "type": "promise",
+      "bookId": "psalms",
+      "sceneId": "psalms-god-is-our-refuge",
+      "passageRef": "Psalms 46:1-11",
+      "blurb": "Even if the earth gives way and the mountains fall into the heart of the sea, God remains an ever-present help and an unshakable fortress for His people.",
+      "portrait": "/art/vignettes/psalms/promise-psalms-refuge-and-strength.webp",
+      "keyMoment": "For the choirmaster. Of the sons of Korah. According to Alamoth. A song. God is our refuge and strength, an ever-present help in times of trouble."
+    },
+    {
+      "id": "promise-psalms-shadow-of-the-almighty",
+      "title": "In the Shadow of the Almighty",
+      "type": "promise",
+      "bookId": "psalms",
+      "sceneId": "psalms-shadow-of-the-almighty",
+      "passageRef": "Psalms 91:1-16",
+      "blurb": "To all who make the Most High their dwelling, the LORD pledges covering wings, rescuing presence in trouble, and the assurance that He answers when they call.",
+      "portrait": "/art/vignettes/psalms/promise-psalms-shadow-of-the-almighty.webp",
+      "keyMoment": "When he calls out to Me, I will answer him; I will be with him in trouble. I will deliver him and honor him."
+    },
+    {
+      "id": "promise-psalms-my-help-comes-from-the-lord",
+      "title": "He Will Watch Over Your Coming and Going",
+      "type": "promise",
+      "bookId": "psalms",
+      "sceneId": "psalms-i-lift-up-my-eyes",
+      "passageRef": "Psalms 121:1-8",
+      "blurb": "The Maker of heaven and earth neither slumbers nor sleeps; He shades His travelers by day and guards every step of their journey both now and forevermore.",
+      "portrait": "/art/vignettes/psalms/promise-psalms-my-help-comes-from-the-lord.webp",
+      "keyMoment": "The LORD will watch over your coming and going, both now and forevermore."
+    }
+  ]
+}

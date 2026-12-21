@@ -1,0 +1,962 @@
+{
+  "slug": "jude",
+  "book": "Jude",
+  "translation": "BSB",
+  "bsbSource": "https://bereanbible.com/bsb.txt",
+  "questions": [
+    {
+      "id": "jude-q01",
+      "chapter": 1,
+      "question": "How does the writer describe himself at the start of Jude?",
+      "options": [
+        "A servant of Jesus Christ and a brother of James",
+        "An apostle and a prisoner of Rome",
+        "An elder writing to the chosen lady"
+      ],
+      "answer": 0,
+      "reference": "Jude 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Jude, a servant of Jesus Christ and a brother of James, To those who are called, loved by God the Father, and kept in Jesus Christ:"
+      },
+      "why": "Jude 1:1 begins, 'Jude, a servant of Jesus Christ and a brother of James.'",
+      "topics": [
+        "call",
+        "james",
+        "god",
+        "judas-jude"
+      ]
+    },
+    {
+      "id": "jude-q02",
+      "chapter": 1,
+      "question": "How are the readers described in Jude's greeting?",
+      "options": [
+        "Scattered among the nations",
+        "Called, loved by God the Father, and kept in Jesus Christ",
+        "Strangers in Pontus and Galatia"
+      ],
+      "answer": 1,
+      "reference": "Jude 1:1",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 1,
+        "verseEnd": 1,
+        "quote": "Jude, a servant of Jesus Christ and a brother of James, To those who are called, loved by God the Father, and kept in Jesus Christ:"
+      },
+      "why": "Jude 1:1 addresses 'those who are called, loved by God the Father, and kept in Jesus Christ.'",
+      "topics": [
+        "call",
+        "james",
+        "god",
+        "judas-jude"
+      ]
+    },
+    {
+      "id": "jude-q03",
+      "chapter": 1,
+      "question": "Which three blessings does Jude pray will be multiplied to his readers?",
+      "options": [
+        "Faith, hope, and love",
+        "Grace, truth, and joy",
+        "Mercy, peace, and love"
+      ],
+      "answer": 2,
+      "reference": "Jude 1:2",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "Mercy, peace, and love be multiplied to you."
+      },
+      "why": "Jude 1:2 says, 'Mercy, peace, and love be multiplied to you.'",
+      "topics": [
+        "benedictions",
+        "love",
+        "mercy",
+        "peace"
+      ]
+    },
+    {
+      "id": "jude-q04",
+      "chapter": 1,
+      "question": "What did Jude urge his readers to do?",
+      "options": [
+        "Contend earnestly for the faith entrusted once for all to the saints",
+        "Appoint elders in every town",
+        "Leave their homes and travel"
+      ],
+      "answer": 0,
+      "reference": "Jude 1:3",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 3,
+        "verseEnd": 3,
+        "quote": "Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints."
+      },
+      "why": "Jude 1:3 says he wrote 'to contend earnestly for the faith entrusted once for all to the saints.'",
+      "topics": [
+        "faith",
+        "salvation",
+        "war",
+        "zeal-religious"
+      ]
+    },
+    {
+      "id": "jude-q05",
+      "chapter": 1,
+      "question": "How had certain ungodly men come among the believers?",
+      "options": [
+        "They had been sent by the apostles",
+        "They had crept in unnoticed",
+        "They had arrived with letters from Jerusalem"
+      ],
+      "answer": 1,
+      "reference": "Jude 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "For certain men have crept in among you unnoticed—ungodly ones who were designated long ago for condemnation. They turn the grace of our God into a license for immorality, and they deny our only Master and Lord, Jesus Christ."
+      },
+      "why": "Jude 1:4 says, 'certain men have crept in among you unnoticed.'",
+      "topics": [
+        "word-of-god",
+        "apostasy",
+        "commandments",
+        "doctrines"
+      ]
+    },
+    {
+      "id": "jude-q06",
+      "chapter": 1,
+      "question": "Whom do the ungodly intruders deny?",
+      "options": [
+        "Moses and the prophets",
+        "The angels of heaven",
+        "Our only Master and Lord, Jesus Christ"
+      ],
+      "answer": 2,
+      "reference": "Jude 1:4",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "For certain men have crept in among you unnoticed—ungodly ones who were designated long ago for condemnation. They turn the grace of our God into a license for immorality, and they deny our only Master and Lord, Jesus Christ."
+      },
+      "why": "Jude 1:4 says they 'deny our only Master and Lord, Jesus Christ.'",
+      "topics": [
+        "word-of-god",
+        "apostasy",
+        "commandments",
+        "doctrines"
+      ]
+    },
+    {
+      "id": "jude-q07",
+      "chapter": 1,
+      "question": "After delivering His people out of Egypt, what did the Lord do to those who did not believe?",
+      "options": [
+        "He destroyed them",
+        "He made them kings",
+        "He sent them back to Egypt"
+      ],
+      "answer": 0,
+      "reference": "Jude 1:5",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 5,
+        "verseEnd": 5,
+        "quote": "Although you are fully aware of this, I want to remind you that after Jesus had delivered His people out of the land of Egypt, He destroyed those who did not believe."
+      },
+      "why": "Jude 1:5 says that after the deliverance from Egypt, 'He destroyed those who did not believe.'",
+      "topics": [
+        "wicked-people",
+        "jesus-the-christ",
+        "apostasy",
+        "doctrines"
+      ]
+    },
+    {
+      "id": "jude-q08",
+      "chapter": 1,
+      "question": "What happened to the angels who abandoned their proper dwelling?",
+      "options": [
+        "They were welcomed back at once",
+        "They are kept in eternal chains under darkness, bound for judgment",
+        "They became rulers of the nations"
+      ],
+      "answer": 1,
+      "reference": "Jude 1:6",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "And the angels who did not stay within their own domain but abandoned their proper dwelling—these He has kept in eternal chains under darkness, bound for judgment on that great day."
+      },
+      "why": "Jude 1:6 says these angels 'He has kept in eternal chains under darkness, bound for judgment on that great day.'",
+      "topics": [
+        "chains",
+        "judgment",
+        "demons",
+        "wicked-people"
+      ]
+    },
+    {
+      "id": "jude-q09",
+      "chapter": 1,
+      "question": "What are Sodom and Gomorrah and the cities around them on display as?",
+      "options": [
+        "A model of generous hospitality",
+        "A sign of God's approval",
+        "An example of those who sustain the punishment of eternal fire"
+      ],
+      "answer": 2,
+      "reference": "Jude 1:7",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 7,
+        "verseEnd": 7,
+        "quote": "In like manner, Sodom and Gomorrah and the cities around them, who indulged in sexual immorality and pursued strange flesh, are on display as an example of those who sustain the punishment of eternal fire."
+      },
+      "why": "Jude 1:7 says they 'are on display as an example of those who sustain the punishment of eternal fire.'",
+      "topics": [
+        "gomorrah",
+        "sodom",
+        "wicked-people",
+        "adultery"
+      ]
+    },
+    {
+      "id": "jude-q10",
+      "chapter": 1,
+      "question": "What did the archangel Michael say when he disputed with the devil over the body of Moses?",
+      "options": [
+        "“The Lord rebuke you!”",
+        "“Depart from me!”",
+        "“I accuse you before God!”"
+      ],
+      "answer": 0,
+      "reference": "Jude 1:9",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 9,
+        "verseEnd": 9,
+        "quote": "But even the archangel Michael, when he disputed with the devil over the body of Moses, did not presume to bring a slanderous charge against him, but said, “The Lord rebuke you!”"
+      },
+      "why": "Jude 1:9 says Michael 'said, “The Lord rebuke you!”'",
+      "topics": [
+        "michael",
+        "moses",
+        "archangel",
+        "angel-a-spirit"
+      ]
+    },
+    {
+      "id": "jude-q11",
+      "chapter": 1,
+      "question": "Which three Old Testament examples does Jude name in his 'Woe to them!'?",
+      "options": [
+        "Noah, Abraham, and Lot",
+        "Cain, Balaam, and Korah",
+        "Saul, Absalom, and Ahab"
+      ],
+      "answer": 1,
+      "reference": "Jude 1:11",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "Woe to them! They have traveled the path of Cain; they have rushed for profit into the error of Balaam; they have perished in Korah’s rebellion."
+      },
+      "why": "Jude 1:11 names the path of Cain, the error of Balaam, and Korah's rebellion.",
+      "topics": [
+        "balaam",
+        "korah",
+        "cain",
+        "worldliness"
+      ]
+    },
+    {
+      "id": "jude-q12",
+      "chapter": 1,
+      "question": "What does Jude call the ungodly men at the believers' love feasts?",
+      "options": [
+        "Faithful shepherds",
+        "Bright stars",
+        "Hidden reefs"
+      ],
+      "answer": 2,
+      "reference": "Jude 1:12",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "These men are hidden reefs in your love feasts, shamelessly feasting with you but shepherding only themselves. They are clouds without water, carried along by the wind; fruitless trees in autumn, twice dead after being uprooted."
+      },
+      "why": "Jude 1:12 says, 'These men are hidden reefs in your love feasts.'",
+      "topics": [
+        "wicked-people",
+        "gluttony",
+        "hell",
+        "heresy"
+      ]
+    },
+    {
+      "id": "jude-q13",
+      "chapter": 1,
+      "question": "Who is 'the seventh from Adam' who prophesied about these men?",
+      "options": [
+        "Enoch",
+        "Noah",
+        "Methuselah"
+      ],
+      "answer": 0,
+      "reference": "Jude 1:14",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 14,
+        "verseEnd": 14,
+        "quote": "Enoch, the seventh from Adam, also prophesied about them: “Behold, the Lord is coming with myriads of His holy ones"
+      },
+      "why": "Jude 1:14 says, 'Enoch, the seventh from Adam, also prophesied about them.'",
+      "topics": [
+        "angel-a-spirit",
+        "enoch",
+        "prophets",
+        "antediluvians"
+      ]
+    },
+    {
+      "id": "jude-q14",
+      "chapter": 1,
+      "question": "What are believers to do as they await the mercy of the Lord Jesus Christ to bring them eternal life?",
+      "options": [
+        "Store up treasure on earth",
+        "Keep yourselves in the love of God",
+        "Withdraw from every gathering"
+      ],
+      "answer": 1,
+      "reference": "Jude 1:21",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 21,
+        "verseEnd": 21,
+        "quote": "keep yourselves in the love of God as you await the mercy of our Lord Jesus Christ to bring you eternal life."
+      },
+      "why": "Jude 1:21 says, 'keep yourselves in the love of God as you await the mercy of our Lord Jesus Christ to bring you eternal life.'",
+      "topics": [
+        "love",
+        "faith",
+        "life",
+        "grace-of-god"
+      ]
+    },
+    {
+      "id": "jude-q15",
+      "chapter": 1,
+      "question": "What is God able to do, according to Jude's closing doxology?",
+      "options": [
+        "Make every nation rich",
+        "Remove every trial at once",
+        "Keep you from stumbling and present you unblemished in His glorious presence, with great joy"
+      ],
+      "answer": 2,
+      "reference": "Jude 1:24",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 24,
+        "verseEnd": 24,
+        "quote": "Now to Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy—"
+      },
+      "why": "Jude 1:24 praises 'Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy.'",
+      "topics": [
+        "joy",
+        "grace-of-god",
+        "blessing",
+        "judgment"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "jude-part-1-greeting-contend-and-examples-of-judgment",
+      "title": "Greeting, Contend for the Faith & Examples of Judgment (1:1–7)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "jude-examples-of-judgment",
+      "questions": [
+        {
+          "id": "jude-cp1-01",
+          "chapter": 1,
+          "question": "Whose brother does Jude call himself?",
+          "options": [
+            "James",
+            "Peter",
+            "Andrew"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:1",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 1,
+            "quote": "Jude, a servant of Jesus Christ and a brother of James, To those who are called, loved by God the Father, and kept in Jesus Christ:"
+          },
+          "why": "Jude 1:1 calls him 'a brother of James.'",
+          "topics": [
+            "call",
+            "james",
+            "god",
+            "judas-jude"
+          ]
+        },
+        {
+          "id": "jude-cp1-02",
+          "chapter": 1,
+          "question": "What does Jude pray will be multiplied to his readers?",
+          "options": [
+            "Gold, silver, and land",
+            "Mercy, peace, and love",
+            "Power, fame, and wealth"
+          ],
+          "answer": 1,
+          "reference": "Jude 1:2",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 2,
+            "verseEnd": 2,
+            "quote": "Mercy, peace, and love be multiplied to you."
+          },
+          "why": "Jude 1:2 prays, 'Mercy, peace, and love be multiplied to you.'",
+          "topics": [
+            "benedictions",
+            "love",
+            "mercy",
+            "peace"
+          ]
+        },
+        {
+          "id": "jude-cp1-03",
+          "chapter": 1,
+          "question": "What had Jude made every effort to write about?",
+          "options": [
+            "The history of the kings",
+            "The building of the temple",
+            "The salvation we share"
+          ],
+          "answer": 2,
+          "reference": "Jude 1:3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints."
+          },
+          "why": "Jude 1:3 says, 'I made every effort to write to you about the salvation we share.'",
+          "topics": [
+            "faith",
+            "salvation",
+            "war",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "jude-cp1-04",
+          "chapter": 1,
+          "question": "How does Jude describe the faith he urges believers to contend for?",
+          "options": [
+            "Entrusted once for all to the saints",
+            "Changed by every new teacher",
+            "Kept secret from the saints"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:3",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 3,
+            "verseEnd": 3,
+            "quote": "Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints."
+          },
+          "why": "Jude 1:3 speaks of 'the faith entrusted once for all to the saints.'",
+          "topics": [
+            "faith",
+            "salvation",
+            "war",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "jude-cp1-05",
+          "chapter": 1,
+          "question": "Into what do the ungodly men turn the grace of our God?",
+          "options": [
+            "A call to serve the poor",
+            "A license for immorality",
+            "A reason to forgive enemies"
+          ],
+          "answer": 1,
+          "reference": "Jude 1:4",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 4,
+            "verseEnd": 4,
+            "quote": "For certain men have crept in among you unnoticed—ungodly ones who were designated long ago for condemnation. They turn the grace of our God into a license for immorality, and they deny our only Master and Lord, Jesus Christ."
+          },
+          "why": "Jude 1:4 says, 'They turn the grace of our God into a license for immorality.'",
+          "topics": [
+            "word-of-god",
+            "apostasy",
+            "commandments",
+            "doctrines"
+          ]
+        },
+        {
+          "id": "jude-cp1-06",
+          "chapter": 1,
+          "question": "Out of what land had the Lord delivered His people?",
+          "options": [
+            "Babylon",
+            "Assyria",
+            "Egypt"
+          ],
+          "answer": 2,
+          "reference": "Jude 1:5",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Although you are fully aware of this, I want to remind you that after Jesus had delivered His people out of the land of Egypt, He destroyed those who did not believe."
+          },
+          "why": "Jude 1:5 recalls that the Lord 'delivered His people out of the land of Egypt.'",
+          "topics": [
+            "wicked-people",
+            "jesus-the-christ",
+            "apostasy",
+            "doctrines"
+          ]
+        },
+        {
+          "id": "jude-cp1-07",
+          "chapter": 1,
+          "question": "For what are the angels who abandoned their proper dwelling bound?",
+          "options": [
+            "Judgment on that great day",
+            "A new dwelling in heaven",
+            "Service in the temple"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:6",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 6,
+            "quote": "And the angels who did not stay within their own domain but abandoned their proper dwelling—these He has kept in eternal chains under darkness, bound for judgment on that great day."
+          },
+          "why": "Jude 1:6 says they are 'bound for judgment on that great day.'",
+          "topics": [
+            "chains",
+            "judgment",
+            "demons",
+            "wicked-people"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jude-part-2-rebels-hidden-reefs-and-enoch",
+      "title": "Rebels, Hidden Reefs & Enoch's Prophecy (1:8–16)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "jude-hidden-reefs-and-enochs-prophecy",
+      "questions": [
+        {
+          "id": "jude-cp2-01",
+          "chapter": 1,
+          "question": "What do these dreamers do, according to Jude?",
+          "options": [
+            "Defile their bodies, reject authority, and slander glorious beings",
+            "Fast, pray, and give to the poor",
+            "Teach the law in the synagogues"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:8",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 8,
+            "verseEnd": 8,
+            "quote": "Yet in the same way these dreamers defile their bodies, reject authority, and slander glorious beings."
+          },
+          "why": "Jude 1:8 says 'these dreamers defile their bodies, reject authority, and slander glorious beings.'",
+          "topics": [
+            "slander",
+            "minister-christian",
+            "citizens",
+            "doctrines"
+          ]
+        },
+        {
+          "id": "jude-cp2-02",
+          "chapter": 1,
+          "question": "Over whose body did the archangel Michael dispute with the devil?",
+          "options": [
+            "Aaron",
+            "Moses",
+            "David"
+          ],
+          "answer": 1,
+          "reference": "Jude 1:9",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "But even the archangel Michael, when he disputed with the devil over the body of Moses, did not presume to bring a slanderous charge against him, but said, “The Lord rebuke you!”"
+          },
+          "why": "Jude 1:9 says Michael 'disputed with the devil over the body of Moses.'",
+          "topics": [
+            "michael",
+            "moses",
+            "archangel",
+            "angel-a-spirit"
+          ]
+        },
+        {
+          "id": "jude-cp2-03",
+          "chapter": 1,
+          "question": "Like what will these men be destroyed by the things they do instinctively?",
+          "options": [
+            "Mighty trees",
+            "Flowing rivers",
+            "Irrational animals"
+          ],
+          "answer": 2,
+          "reference": "Jude 1:10",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 10,
+            "verseEnd": 10,
+            "quote": "These men, however, slander what they do not understand, and like irrational animals, they will be destroyed by the things they do instinctively."
+          },
+          "why": "Jude 1:10 says, 'like irrational animals, they will be destroyed by the things they do instinctively.'",
+          "topics": [
+            "minister-christian",
+            "blindness",
+            "doctrines",
+            "hell"
+          ]
+        },
+        {
+          "id": "jude-cp2-04",
+          "chapter": 1,
+          "question": "Into what have these men rushed for profit?",
+          "options": [
+            "The error of Balaam",
+            "The wisdom of Solomon",
+            "The patience of Job"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:11",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "Woe to them! They have traveled the path of Cain; they have rushed for profit into the error of Balaam; they have perished in Korah’s rebellion."
+          },
+          "why": "Jude 1:11 says, 'they have rushed for profit into the error of Balaam.'",
+          "topics": [
+            "balaam",
+            "korah",
+            "cain",
+            "worldliness"
+          ]
+        },
+        {
+          "id": "jude-cp2-05",
+          "chapter": 1,
+          "question": "Whom do these men shepherd at the love feasts?",
+          "options": [
+            "The poor and the widows",
+            "Only themselves",
+            "The whole church"
+          ],
+          "answer": 1,
+          "reference": "Jude 1:12",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "These men are hidden reefs in your love feasts, shamelessly feasting with you but shepherding only themselves. They are clouds without water, carried along by the wind; fruitless trees in autumn, twice dead after being uprooted."
+          },
+          "why": "Jude 1:12 says they are 'shamelessly feasting with you but shepherding only themselves.'",
+          "topics": [
+            "wicked-people",
+            "gluttony",
+            "hell",
+            "heresy"
+          ]
+        },
+        {
+          "id": "jude-cp2-06",
+          "chapter": 1,
+          "question": "What has been reserved forever for these wandering stars?",
+          "options": [
+            "A crown of glory",
+            "A place at the feast",
+            "Blackest darkness"
+          ],
+          "answer": 2,
+          "reference": "Jude 1:13",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 13,
+            "verseEnd": 13,
+            "quote": "They are wild waves of the sea, foaming up their own shame; wandering stars, for whom blackest darkness has been reserved forever."
+          },
+          "why": "Jude 1:13 speaks of 'wandering stars, for whom blackest darkness has been reserved forever.'",
+          "topics": [
+            "wicked-people",
+            "stars",
+            "astronomy",
+            "colors"
+          ]
+        },
+        {
+          "id": "jude-cp2-07",
+          "chapter": 1,
+          "question": "What will the Lord do when He comes with myriads of His holy ones?",
+          "options": [
+            "Execute judgment on everyone and convict all the ungodly",
+            "Reward the scoffers",
+            "Forget the harsh words spoken against Him"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:15",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "to execute judgment on everyone, and to convict all the ungodly of every ungodly act of wickedness and every harsh word spoken against Him by ungodly sinners.”"
+          },
+          "why": "Jude 1:15 says the Lord comes 'to execute judgment on everyone, and to convict all the ungodly.'",
+          "topics": [
+            "judgment",
+            "angel-a-spirit",
+            "word-of-god",
+            "antediluvians"
+          ]
+        },
+        {
+          "id": "jude-cp2-08",
+          "chapter": 1,
+          "question": "Why do these discontented grumblers flatter others?",
+          "options": [
+            "To encourage the weak",
+            "For their own advantage",
+            "To honor the apostles"
+          ],
+          "answer": 1,
+          "reference": "Jude 1:16",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 16,
+            "verseEnd": 16,
+            "quote": "These men are discontented grumblers, following after their own lusts; their mouths spew arrogance; they flatter others for their own advantage."
+          },
+          "why": "Jude 1:16 says 'they flatter others for their own advantage.'",
+          "topics": [
+            "lust",
+            "flattery",
+            "hell",
+            "heresy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jude-part-3-keep-yourselves-mercy-and-doxology",
+      "title": "Keep Yourselves, Show Mercy & the Doxology (1:17–25)",
+      "chapterStart": 1,
+      "chapterEnd": 1,
+      "lastSceneId": "jude-able-to-keep-you-from-stumbling",
+      "questions": [
+        {
+          "id": "jude-cp3-01",
+          "chapter": 1,
+          "question": "What does Jude tell the beloved to remember?",
+          "options": [
+            "What was foretold by the apostles of our Lord Jesus Christ",
+            "The laws of the Roman governors",
+            "The dreams of the ungodly men"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:17",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 17,
+            "verseEnd": 17,
+            "quote": "But you, beloved, remember what was foretold by the apostles of our Lord Jesus Christ"
+          },
+          "why": "Jude 1:17 says, 'remember what was foretold by the apostles of our Lord Jesus Christ.'",
+          "topics": [
+            "prophecy",
+            "hell",
+            "word-of-god",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "jude-cp3-02",
+          "chapter": 1,
+          "question": "Who did the apostles say would come in the last times?",
+          "options": [
+            "Kings who will rebuild the temple",
+            "Scoffers who will follow after their own ungodly desires",
+            "Prophets who will bring peace"
+          ],
+          "answer": 1,
+          "reference": "Jude 1:18",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 18,
+            "verseEnd": 18,
+            "quote": "when they said to you, “In the last times there will be scoffers who will follow after their own ungodly desires.”"
+          },
+          "why": "Jude 1:18 quotes the apostles: 'In the last times there will be scoffers who will follow after their own ungodly desires.'",
+          "topics": [
+            "prophecy",
+            "hell",
+            "infidelity",
+            "lust"
+          ]
+        },
+        {
+          "id": "jude-cp3-03",
+          "chapter": 1,
+          "question": "What do the ones who cause divisions lack?",
+          "options": [
+            "Wealth",
+            "Teachers",
+            "The Spirit"
+          ],
+          "answer": 2,
+          "reference": "Jude 1:19",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 19,
+            "verseEnd": 19,
+            "quote": "These are the ones who cause divisions, who are worldly and devoid of the Spirit."
+          },
+          "why": "Jude 1:19 says, 'These are the ones who cause divisions, who are worldly and devoid of the Spirit.'",
+          "topics": [
+            "holy-spirit",
+            "character",
+            "hell",
+            "infidelity"
+          ]
+        },
+        {
+          "id": "jude-cp3-04",
+          "chapter": 1,
+          "question": "How are believers to pray as they build themselves up in their most holy faith?",
+          "options": [
+            "In the Holy Spirit",
+            "Only in the temple courts",
+            "Only on feast days"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:20",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "But you, beloved, by building yourselves up in your most holy faith and praying in the Holy Spirit,"
+          },
+          "why": "Jude 1:20 says, 'by building yourselves up in your most holy faith and praying in the Holy Spirit.'",
+          "topics": [
+            "holy-spirit",
+            "prayer",
+            "commandments",
+            "decision"
+          ]
+        },
+        {
+          "id": "jude-cp3-05",
+          "chapter": 1,
+          "question": "On whom does Jude say to have mercy?",
+          "options": [
+            "Those who flatter",
+            "Those who doubt",
+            "The scoffers who never change"
+          ],
+          "answer": 1,
+          "reference": "Jude 1:22",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 22,
+            "verseEnd": 22,
+            "quote": "And indeed, have mercy on those who doubt;"
+          },
+          "why": "Jude 1:22 says, 'have mercy on those who doubt.'",
+          "topics": [
+            "church",
+            "commandments",
+            "hell",
+            "zeal-religious"
+          ]
+        },
+        {
+          "id": "jude-cp3-06",
+          "chapter": 1,
+          "question": "How are believers to save others?",
+          "options": [
+            "By sending them away",
+            "By ignoring them",
+            "By snatching them from the fire"
+          ],
+          "answer": 2,
+          "reference": "Jude 1:23",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "save others by snatching them from the fire; and to still others show mercy tempered with fear, hating even the clothing stained by the flesh."
+          },
+          "why": "Jude 1:23 says, 'save others by snatching them from the fire.'",
+          "topics": [
+            "church",
+            "sin",
+            "commandments",
+            "hell"
+          ]
+        },
+        {
+          "id": "jude-cp3-07",
+          "chapter": 1,
+          "question": "To whom does Jude ascribe glory, majesty, dominion, and authority?",
+          "options": [
+            "The only God our Savior, through Jesus Christ our Lord",
+            "The angels",
+            "The apostles"
+          ],
+          "answer": 0,
+          "reference": "Jude 1:25",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "to the only God our Savior be glory, majesty, dominion, and authority through Jesus Christ our Lord before all time, and now, and for all eternity. Amen."
+          },
+          "why": "Jude 1:25 says, 'to the only God our Savior be glory, majesty, dominion, and authority through Jesus Christ our Lord.'",
+          "topics": [
+            "god",
+            "grace-of-god",
+            "praise",
+            "power"
+          ]
+        }
+      ]
+    }
+  ]
+}

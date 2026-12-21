@@ -1,0 +1,312 @@
+{
+  "_note": "Lamentations book index (non-audio Definition of Done, hidden until audio).",
+  "id": "lamentations",
+  "slug": "lamentations",
+  "name": "Lamentations",
+  "subtitle": "Grief Over Fallen Jerusalem & Mercies New Every Morning",
+  "introKey": "Lamentations",
+  "enabled": true,
+  "textOnly": true,
+  "castFile": "src/data/cast/lamentations.json",
+  "timelineIds": [
+    "exile"
+  ],
+  "timelinePhrase": "Fall of Jerusalem (586 BC)",
+  "overviewMapIds": [
+    "lamentations-jerusalem-586-bc",
+    "lamentations-judah-and-exile-road",
+    "lamentations-edom-and-southern-borders"
+  ],
+  "overviewRouteIds": [
+    "lamentations-captives-road-to-babylon",
+    "lamentations-zedekiah-flight-to-jericho"
+  ],
+  "mapId": "lamentations-jerusalem-586-bc",
+  "featuredSceneId": "lamentations-great-is-your-faithfulness",
+  "defaultPalette": "clay",
+  "intro": {
+    "testament": "Old Testament",
+    "author": "Traditionally attributed to the prophet Jeremiah (2 Chronicles 35:25; Septuagint prologue), though the Hebrew text itself is anonymous—composed by an eyewitness poet mourning the 586 BC destruction of Jerusalem.",
+    "written": "Shortly after the Babylonian destruction of Jerusalem and Solomon's Temple in 586 BC, preserved in Israel's Writings (Megilloth) and read aloud each year on Tisha B'Av.",
+    "summary": "Lamentations is five carefully crafted funeral poems—the first four shaped as Hebrew alphabetic acrostics—pouring out raw, honest grief over the fall of Jerusalem in 586 BC. Refusing both denial and despair, the book brings heartbreak straight to God, rising at its exact center to one of Scripture's brightest confessions of hope: 'Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!' (3:22–23), before closing in a humble communal prayer for restoration.",
+    "themes": [
+      "Honest grief brought directly into the presence of God",
+      "The holiness of God and the real consequences of covenant unfaithfulness",
+      "Unfailing mercies new every morning even amid ashes and ruin (3:22–23)",
+      "Waiting quietly for the LORD and turning back in communal repentance",
+      "Confidence in God's eternal throne and longing for restoration (5:19, 21)"
+    ],
+    "keyPeople": [
+      "Jeremiah, the Weeping Prophet",
+      "Daughter Zion",
+      "Elders of Zion",
+      "Remnant of Jerusalem",
+      "The Captured King",
+      "Daughter of Edom"
+    ],
+    "keyPlaces": [
+      "Jerusalem",
+      "Temple Mount",
+      "Kidron Valley",
+      "Mizpah",
+      "Babylon",
+      "Edom"
+    ],
+    "when": "In the immediate aftermath of Babylon's destruction of Jerusalem and the First Temple (c. 586 BC).",
+    "keyVerse": {
+      "ref": "Lamentations 3:22–23",
+      "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!"
+    },
+    "journey": "From the silent broken walls and weeping streets of fallen Jerusalem, through the dark ravine of personal affliction into the dawn light of God's unfailing faithfulness in chapter 3, across the ruined sanctuary and southern border with Edom, to the remnant's closing prayer on Mount Zion: 'Restore us to Yourself, O LORD.'"
+  },
+  "scenes": [
+    {
+      "id": "lamentations-lonely-city",
+      "title": "How Lonely Lies the City",
+      "reference": "Lamentations 1:1-11",
+      "canonicalRef": "LAM.1.1-LAM.1.11",
+      "order": 1,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah-weeping-prophet",
+        "daughter-zion",
+        "remnant-of-jerusalem"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-lonely-city.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-jerusalem-586-bc",
+      "places": [
+        "Jerusalem",
+        "Temple Mount",
+        "City Gate"
+      ]
+    },
+    {
+      "id": "lamentations-daughter-zion-weeps",
+      "title": "Daughter Zion's Cry",
+      "reference": "Lamentations 1:12-22",
+      "canonicalRef": "LAM.1.12-LAM.1.22",
+      "order": 2,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "daughter-zion",
+        "remnant-of-jerusalem"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-daughter-zion-weeps.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-jerusalem-586-bc",
+      "places": [
+        "Jerusalem",
+        "Kidron Valley"
+      ]
+    },
+    {
+      "id": "lamentations-day-of-wrath",
+      "title": "The Cloud of the LORD's Anger",
+      "reference": "Lamentations 2:1-12",
+      "canonicalRef": "LAM.2.1-LAM.2.12",
+      "order": 3,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah-weeping-prophet",
+        "elders-of-zion",
+        "daughter-zion"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-day-of-wrath.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-jerusalem-586-bc",
+      "places": [
+        "Jerusalem",
+        "Temple Mount",
+        "City Gate"
+      ]
+    },
+    {
+      "id": "lamentations-tears-like-a-river",
+      "title": "Pour Out Your Heart Like Water",
+      "reference": "Lamentations 2:13-22",
+      "canonicalRef": "LAM.2.13-LAM.2.22",
+      "order": 4,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah-weeping-prophet",
+        "daughter-zion",
+        "remnant-of-jerusalem"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-tears-like-a-river.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-jerusalem-586-bc",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "lamentations-man-of-affliction",
+      "title": "The Man Who Has Seen Affliction",
+      "reference": "Lamentations 3:1-18",
+      "canonicalRef": "LAM.3.1-LAM.3.18",
+      "order": 5,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah-weeping-prophet"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-man-of-affliction.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-jerusalem-586-bc",
+      "places": [
+        "Jerusalem",
+        "Kidron Valley"
+      ]
+    },
+    {
+      "id": "lamentations-great-is-your-faithfulness",
+      "title": "Great Is Your Faithfulness",
+      "reference": "Lamentations 3:19-41",
+      "canonicalRef": "LAM.3.19-LAM.3.41",
+      "order": 6,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah-weeping-prophet",
+        "remnant-of-jerusalem"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-great-is-your-faithfulness.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-jerusalem-586-bc",
+      "places": [
+        "Jerusalem",
+        "Kidron Valley",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "lamentations-from-the-lowest-pit",
+      "title": "You Drew Near When I Called",
+      "reference": "Lamentations 3:42-66",
+      "canonicalRef": "LAM.3.42-LAM.3.66",
+      "order": 7,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah-weeping-prophet",
+        "remnant-of-jerusalem"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-from-the-lowest-pit.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-judah-and-exile-road",
+      "places": [
+        "Jerusalem",
+        "Mizpah"
+      ]
+    },
+    {
+      "id": "lamentations-tarnished-gold",
+      "title": "How the Gold Has Grown Dim",
+      "reference": "Lamentations 4:1-22",
+      "canonicalRef": "LAM.4.1-LAM.4.22",
+      "order": 8,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "jeremiah-weeping-prophet",
+        "king-zedekiah",
+        "daughter-of-edom",
+        "daughter-zion"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-tarnished-gold.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-edom-and-southern-borders",
+      "places": [
+        "Jerusalem",
+        "Edom",
+        "Land of Uz"
+      ]
+    },
+    {
+      "id": "lamentations-restore-us-o-lord",
+      "title": "Restore Us to Yourself, O LORD",
+      "reference": "Lamentations 5:1-22",
+      "canonicalRef": "LAM.5.1-LAM.5.22",
+      "order": 9,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "remnant-of-jerusalem",
+        "elders-of-zion",
+        "jeremiah-weeping-prophet"
+      ],
+      "thumbnail": "/art/lamentations/lamentations-restore-us-o-lord.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "lamentations-judah-and-exile-road",
+      "places": [
+        "Jerusalem",
+        "Mizpah",
+        "Babylon"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "id": "book-lamentations-honest-grief",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Lamentations spends five whole poems naming sorrow without rushing past the pain. Why do you think God preserved a book of tears right in the middle of Scripture?"
+    },
+    {
+      "id": "book-lamentations-calling-to-mind",
+      "draft": true,
+      "scope": "book",
+      "prompt": "In Lamentations 3:21–23, the poet says, 'Yet I call this to mind, and therefore I have hope.' What truths about God's character help anchor your heart when circumstances haven't changed yet?"
+    },
+    {
+      "id": "book-lamentations-waiting-quietly",
+      "draft": true,
+      "scope": "book",
+      "prompt": "Lamentations 3:25–26 says it is good to wait quietly for the salvation of the LORD. How is biblical waiting different from passive resignation?"
+    },
+    {
+      "id": "book-lamentations-restore-us",
+      "draft": true,
+      "scope": "book",
+      "prompt": "The book closes with a prayer—'Restore us to Yourself, O LORD, so we may return' (5:21)—even while the city still lies in ruins. What does it look like to pray for renewal before you can see it?"
+    }
+  ],
+  "glance": {
+    "title": "Lamentations, Grief and Mercy in the Ruins",
+    "tagline": "Great is your faithfulness.",
+    "why": "Five poetic laments grieve Jerusalem’s destruction in 586 BC without hiding the pain, yet anchor hope in the LORD’s unfailing, every-morning mercies.",
+    "who": [
+      "The poet (traditionally Jeremiah)",
+      "Daughter Zion",
+      "The survivors of Jerusalem",
+      "The LORD"
+    ],
+    "what": "Arranged as carefully crafted Hebrew acrostics, these five poems pour out sorrow over the fallen city, confess Judah’s sin, and cling to God’s compassion at the book’s center.",
+    "where": [
+      "Jerusalem",
+      "Mount Zion",
+      "The ruined temple"
+    ],
+    "when": "Composed shortly after Babylon destroyed Jerusalem in 586 BC.",
+    "journey": "Lamentations teaches believers how to bring honest grief to God—pointing ahead to Jesus, who wept over Jerusalem and bore our sorrow on the cross.",
+    "keyVerse": {
+      "ref": "Lamentations 3:22-23",
+      "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!"
+    }
+  }
+}

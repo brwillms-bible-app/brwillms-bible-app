@@ -75,7 +75,7 @@ describe("/read back label follows where the reader came from", () => {
   });
 
   it("unknown origins and unknown plans fall back to the book", () => {
-    for (const bad of ["", "plans", "plan:no-such-plan", "plan:", "collection", "HOME", "javascript:alert(1)"]) {
+    for (const bad of ["", "plan:no-such-plan", "plan:", "collection", "HOME", "javascript:alert(1)"]) {
       expect(readBackTarget(bad, psalm).origin).toBe("book");
     }
     expect(readBackTarget(["home", "album"], psalm).origin).toBe("home");
@@ -84,7 +84,7 @@ describe("/read back label follows where the reader came from", () => {
   it("the /read page uses the ?from= back target and no longer hard-codes Reading plans", () => {
     const read = src("src/app/read/[slug]/[chapter]/page.tsx");
     expect(read).toContain("searchParams");
-    expect(read).toContain("readBackTarget(from, book, hasBookPage(book.slug))");
+    expect(read).toContain("readBackTarget(from, book, hasBookPage(book.slug), via)");
     expect(read).toContain("<BackButton href={back.href} label={back.label} />");
     expect(read).not.toContain('label="Reading plans"');
   });
@@ -92,7 +92,7 @@ describe("/read back label follows where the reader came from", () => {
   it("the /book/<slug>/<chapter> reader takes the same ?from= back label, defaulting to the book page", () => {
     const book = src("src/app/book/[slug]/[chapter]/page.tsx");
     expect(book).toContain("searchParams");
-    expect(book).toContain("readBackTarget(from, { slug: book.slug, name: book.name })");
+    expect(book).toContain("readBackTarget(from, { slug: book.slug, name: book.name }, true, query?.via)");
     expect(book).toContain("<BackButton href={back.href} label={back.label} />");
     expect(book).toContain("`${hub}/${prev}` + fromSuffix");
     expect(book).toContain("`${hub}/${next}` + fromSuffix");
@@ -104,7 +104,8 @@ describe("/read back label follows where the reader came from", () => {
     expect(readBackTarget(undefined, { slug: "matthew", name: "Matthew" }, false)).toEqual({ href: "/", label: "Home", origin: "book" });
     expect(readBackTarget("bad", psalm, false).href).toBe("/");
     expect(readBackTarget("album", psalm, false).href).toBe("/collection");
-    expect(hasBookPage("matthew")).toBe(false);
+    expect(hasBookPage("matthew")).toBe(true);
+    expect(hasBookPage("romans")).toBe(false);
     expect(hasBookPage("psalm")).toBe(false);
     expect(hasBookPage("genesis")).toBe(true);
     expect(hasBookPage("luke")).toBe(true);
@@ -117,7 +118,7 @@ describe("/read back label follows where the reader came from", () => {
     expect(read).toContain("redirect(`/book/${book.slug}/${n}` + readFromSuffix(from))");
     expect(hasBundledChapterPage("Genesis", 2)).toBe(true);
     for (const name of ["Ruth", "Luke", "John", "Joshua", "Exodus"]) expect(hasBundledChapterPage(name, 1)).toBe(true);
-    for (const name of ["Matthew", "Psalms", "Romans"]) expect(hasBundledChapterPage(name, 1)).toBe(false);
+    for (const name of ["Romans", "Hebrews", "Revelation"]) expect(hasBundledChapterPage(name, 1)).toBe(false);
     // Books without scenes keep the same shell, with progress tracking, and no scene or panel areas.
     expect(read).toContain("<RecordChapterFinished");
     expect(read).toContain("<EndOfBookCard");

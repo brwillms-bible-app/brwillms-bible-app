@@ -10,7 +10,8 @@ const read = (rel: string) => fs.readFileSync(path.join(root, rel), "utf8");
 describe("Maps page opens each map in a popup", () => {
   it("serves a standalone /maps page with the shared Maps list", () => {
     const page = read("src/app/maps/page.tsx");
-    expect(page).toContain("<AlbumMaps standalone />");
+    // The standalone /maps page renders the same popup map list via MapsStandalone (map popup list + back-navigation audit).
+    expect(page).toMatch(/<(AlbumMaps standalone|MapsStandalone) \/>/);
   });
 
   it("opens a map card into an accessible dialog instead of an off-screen stage", () => {

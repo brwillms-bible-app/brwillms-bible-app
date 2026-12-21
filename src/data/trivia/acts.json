@@ -1,0 +1,1022 @@
+{
+  "_note": "Book-wide 15-question quiz and 4 chapter-group checkpoints (24 questions) for the Book of Acts, with exact verbatim BSB proof quotes.",
+  "slug": "acts",
+  "book": "Acts",
+  "translation": "BSB",
+  "bsbSource": "src/data/bsb-acts.json",
+  "questions": [
+    {
+      "id": "acts-01",
+      "chapter": 1,
+      "question": "Where does Jesus tell His apostles they will be His witnesses once the Holy Spirit comes upon them?",
+      "options": [
+        "In Jerusalem, Judea, Samaria, and to the ends of the earth",
+        "Only inside the Temple courts of Jerusalem",
+        "In Egypt and Babylon first"
+      ],
+      "answer": 0,
+      "reference": "Acts 1:8",
+      "proof": {
+        "chapter": 1,
+        "verseStart": 8,
+        "verseEnd": 8,
+        "quote": "you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth"
+      },
+      "why": "Acts 1:8 sets out the geographic roadmap for the entire book of Acts.",
+      "topics": [
+        "minister-christian",
+        "power",
+        "holy-spirit",
+        "apostles"
+      ]
+    },
+    {
+      "id": "acts-02",
+      "chapter": 2,
+      "question": "About how many people accepted Peter's Pentecost message and were baptized that day?",
+      "options": [
+        "About five hundred",
+        "About three thousand",
+        "About seventy"
+      ],
+      "answer": 1,
+      "reference": "Acts 2:41",
+      "proof": {
+        "chapter": 2,
+        "verseStart": 41,
+        "verseEnd": 41,
+        "quote": "about three thousand were added to the believers that day"
+      },
+      "why": "The outpouring of the Holy Spirit turned a gathering of 120 praying believers into a thriving movement in a single day.",
+      "topics": [
+        "faith",
+        "baptism",
+        "pentecost",
+        "church"
+      ]
+    },
+    {
+      "id": "acts-03",
+      "chapter": 3,
+      "question": "What did Peter tell the lame man at the Beautiful Gate instead of giving him silver or gold?",
+      "options": [
+        "In the name of Jesus Christ of Nazareth, get up and walk!",
+        "Go wash seven times in the Jordan River",
+        "Wait here until the Sabbath"
+      ],
+      "answer": 0,
+      "reference": "Acts 3:6",
+      "proof": {
+        "chapter": 3,
+        "verseStart": 6,
+        "verseEnd": 6,
+        "quote": "In the name of Jesus Christ of Nazareth, get up and walk!"
+      },
+      "why": "Peter points straight to the living authority of Jesus, offering complete healing rather than pocket change.",
+      "topics": [
+        "miracles",
+        "gold",
+        "peter",
+        "john"
+      ]
+    },
+    {
+      "id": "acts-04",
+      "chapter": 4,
+      "question": "What bold claim did Peter make about Jesus before the Sanhedrin in Acts 4?",
+      "options": [
+        "Salvation exists in no one else under heaven",
+        "Every prophet can grant salvation equally",
+        "Only Jerusalem residents can be saved"
+      ],
+      "answer": 0,
+      "reference": "Acts 4:12",
+      "proof": {
+        "chapter": 4,
+        "verseStart": 12,
+        "verseEnd": 12,
+        "quote": "Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved"
+      },
+      "why": "Peter testifies that Jesus alone is the cornerstone through whom God rescues people.",
+      "topics": [
+        "salvation",
+        "peter",
+        "courage",
+        "caiaphas"
+      ]
+    },
+    {
+      "id": "acts-05",
+      "chapter": 6,
+      "question": "Why did the apostles ask the Jerusalem church to choose seven Spirit-filled men to serve?",
+      "options": [
+        "To oversee the daily food distribution for widows so the apostles could focus on prayer and the word",
+        "To collect Temple taxes from Galilee",
+        "To build a larger meeting hall"
+      ],
+      "answer": 0,
+      "reference": "Acts 6:2",
+      "proof": {
+        "chapter": 6,
+        "verseStart": 2,
+        "verseEnd": 2,
+        "quote": "It is unacceptable for us to neglect the word of God in order to wait on tables."
+      },
+      "why": "Sharing leadership let the church care well for overlooked Greek-speaking widows without neglecting Scripture and prayer.",
+      "topics": [
+        "church",
+        "table",
+        "alms",
+        "beneficence"
+      ]
+    },
+    {
+      "id": "acts-06",
+      "chapter": 7,
+      "question": "What did Stephen pray with a loud voice just before he died by stoning?",
+      "options": [
+        "Lord, do not hold this sin against them",
+        "Send fire down from heaven upon this council",
+        "Remember me when You return to Galilee"
+      ],
+      "answer": 0,
+      "reference": "Acts 7:60",
+      "proof": {
+        "chapter": 7,
+        "verseStart": 60,
+        "verseEnd": 60,
+        "quote": "Lord, do not hold this sin against them."
+      },
+      "why": "Even under a hail of stones, Stephen echoes Jesus' own forgiving love from the cross.",
+      "topics": [
+        "stephen",
+        "death",
+        "afflictions-and-adversities",
+        "enemy"
+      ]
+    },
+    {
+      "id": "acts-07",
+      "chapter": 8,
+      "question": "Which Old Testament prophet was the Ethiopian official reading aloud when Philip met him on the desert road?",
+      "options": [
+        "Isaiah",
+        "Jeremiah",
+        "Daniel"
+      ],
+      "answer": 0,
+      "reference": "Acts 8:28-30",
+      "proof": {
+        "chapter": 8,
+        "verseStart": 28,
+        "verseEnd": 30,
+        "quote": "reading Isaiah the prophet"
+      },
+      "why": "Starting from Isaiah 53, Philip unlocked the good news about Jesus and baptized the official right away.",
+      "topics": [
+        "ethiopia",
+        "philip",
+        "gaza",
+        "preaching"
+      ]
+    },
+    {
+      "id": "acts-08",
+      "chapter": 9,
+      "question": "What question did the risen Jesus ask Saul when the light from heaven flashed around him near Damascus?",
+      "options": [
+        "Saul, Saul, why do you persecute Me?",
+        "Why have you left Jerusalem?",
+        "Where are your arrest letters?"
+      ],
+      "answer": 0,
+      "reference": "Acts 9:4",
+      "proof": {
+        "chapter": 9,
+        "verseStart": 4,
+        "verseEnd": 4,
+        "quote": "Saul, Saul, why do you persecute Me?"
+      },
+      "why": "Jesus identifies so closely with His church that attacking believers is attacking Him personally.",
+      "topics": [
+        "jesus-the-christ",
+        "damascus",
+        "miracles",
+        "call"
+      ]
+    },
+    {
+      "id": "acts-09",
+      "chapter": 10,
+      "question": "What surprised the Jewish believers who came with Peter to Cornelius's house in Caesarea?",
+      "options": [
+        "The gift of the Holy Spirit had been poured out even on the Gentiles",
+        "Cornelius already knew all the Psalms by heart",
+        "An earthquake shook the Roman barracks"
+      ],
+      "answer": 0,
+      "reference": "Acts 10:45",
+      "proof": {
+        "chapter": 10,
+        "verseStart": 45,
+        "verseEnd": 45,
+        "quote": "the gift of the Holy Spirit had been poured out even on the Gentiles"
+      },
+      "why": "God's unmistakable outpouring of the Spirit proved that Gentiles belong in the church by faith without becoming Jewish first.",
+      "topics": [
+        "holy-spirit",
+        "gentiles",
+        "bigotry",
+        "peter"
+      ]
+    },
+    {
+      "id": "acts-10",
+      "chapter": 11,
+      "question": "In which city were the disciples first called Christians?",
+      "options": [
+        "Antioch",
+        "Corinth",
+        "Ephesus"
+      ],
+      "answer": 0,
+      "reference": "Acts 11:26",
+      "proof": {
+        "chapter": 11,
+        "verseStart": 26,
+        "verseEnd": 26,
+        "quote": "The disciples were first called Christians at Antioch."
+      },
+      "why": "Syrian Antioch's vibrant multiethnic church became both the birthplace of the name 'Christian' and the launchpad for Paul's journeys.",
+      "topics": [
+        "paul",
+        "antioch",
+        "christian",
+        "disciple"
+      ]
+    },
+    {
+      "id": "acts-11",
+      "chapter": 15,
+      "question": "What core conclusion did Peter voice at the Jerusalem Council about how both Jews and Gentiles are saved?",
+      "options": [
+        "Through the grace of the Lord Jesus",
+        "By keeping every dietary custom of Moses",
+        "By traveling to Jerusalem each Passover"
+      ],
+      "answer": 0,
+      "reference": "Acts 15:11",
+      "proof": {
+        "chapter": 15,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "we believe it is through the grace of the Lord Jesus that we are saved, just as they are"
+      },
+      "why": "The Jerusalem Council settled the gospel's foundation: grace through faith in Jesus unites all nations.",
+      "topics": [
+        "faith",
+        "peter",
+        "council",
+        "law"
+      ]
+    },
+    {
+      "id": "acts-12",
+      "chapter": 16,
+      "question": "What were Paul and Silas doing at midnight in the Philippian jail just before the earthquake struck?",
+      "options": [
+        "Praying and singing hymns to God",
+        "Digging under the stone floor",
+        "Arguing with the other prisoners"
+      ],
+      "answer": 0,
+      "reference": "Acts 16:25",
+      "proof": {
+        "chapter": 16,
+        "verseStart": 25,
+        "verseEnd": 25,
+        "quote": "Paul and Silas were praying and singing hymns to God"
+      },
+      "why": "Their unshakable joy in chains prepared the jailer to ask how he could be saved.",
+      "topics": [
+        "joy",
+        "paul",
+        "prayer",
+        "silas"
+      ]
+    },
+    {
+      "id": "acts-13",
+      "chapter": 17,
+      "question": "Why does Luke call the Jews in Berea more noble-minded than those in Thessalonica?",
+      "options": [
+        "They received the message eagerly and examined the Scriptures every day to see if it was true",
+        "They built a golden synagogue for Paul",
+        "They refused to listen to any travelers"
+      ],
+      "answer": 0,
+      "reference": "Acts 17:11",
+      "proof": {
+        "chapter": 17,
+        "verseStart": 11,
+        "verseEnd": 11,
+        "quote": "examined the Scriptures every day to see if these teachings were true"
+      },
+      "why": "The Bereans model thoughtful, honest faith that checks every message directly against Scripture.",
+      "topics": [
+        "thessalonica",
+        "word-of-god",
+        "minister-christian",
+        "paul"
+      ]
+    },
+    {
+      "id": "acts-14",
+      "chapter": 19,
+      "question": "What did many repentant Ephesian believers do publicly with their costly books of magic?",
+      "options": [
+        "They brought their books and burned them in front of everyone",
+        "They sold them to travelers from Athens",
+        "They locked them inside the theater"
+      ],
+      "answer": 0,
+      "reference": "Acts 19:19",
+      "proof": {
+        "chapter": 19,
+        "verseStart": 19,
+        "verseEnd": 19,
+        "quote": "brought their books and burned them in front of everyone"
+      },
+      "why": "Turning wholeheartedly to Jesus meant letting go of old superstitions completely, no matter the cost.",
+      "topics": [
+        "superstition",
+        "paul",
+        "righteousness",
+        "silver"
+      ]
+    },
+    {
+      "id": "acts-15",
+      "chapter": 28,
+      "question": "How did Paul spend his two full years in a rented house at the end of Acts in Rome?",
+      "options": [
+        "Proclaiming the kingdom of God and teaching about the Lord Jesus Christ boldly and freely",
+        "Waiting silently until his trial date",
+        "Sailing back and forth to Crete"
+      ],
+      "answer": 0,
+      "reference": "Acts 28:31",
+      "proof": {
+        "chapter": 28,
+        "verseStart": 31,
+        "verseEnd": 31,
+        "quote": "Boldly and freely he proclaimed the kingdom of God and taught about the Lord Jesus Christ."
+      },
+      "why": "Acts closes on an open, triumphant note: even with Paul under house arrest, the gospel cannot be chained.",
+      "topics": [
+        "paul",
+        "prisoners",
+        "zeal-religious",
+        "toleration"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "pentecost-to-stephen",
+      "title": "Pentecost & the Early Church",
+      "chapterStart": 1,
+      "chapterEnd": 7,
+      "lastSceneId": "acts-stoning-of-stephen",
+      "questions": [
+        {
+          "id": "acts-cp1-1",
+          "chapter": 1,
+          "question": "Who was chosen by prayer and lots to take Judas's place among the Twelve apostles?",
+          "options": [
+            "Matthias",
+            "Barnabas",
+            "Silas"
+          ],
+          "answer": 0,
+          "reference": "Acts 1:26",
+          "proof": {
+            "chapter": 1,
+            "verseStart": 26,
+            "verseEnd": 26,
+            "quote": "the lot fell to Matthias. So he was added to the eleven apostles."
+          },
+          "why": "The apostles restored the Twelve with an eyewitness who had been with Jesus from John's baptism to the resurrection.",
+          "topics": [
+            "apostles",
+            "matthias",
+            "lot-the",
+            "church"
+          ]
+        },
+        {
+          "id": "acts-cp1-2",
+          "chapter": 2,
+          "question": "What did the believers devote themselves to right after Pentecost?",
+          "options": [
+            "The apostles' teaching, fellowship, breaking of bread, and prayer",
+            "Building a wall around the upper room",
+            "Debating Greek philosophers"
+          ],
+          "answer": 0,
+          "reference": "Acts 2:42",
+          "proof": {
+            "chapter": 2,
+            "verseStart": 42,
+            "verseEnd": 42,
+            "quote": "They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer."
+          },
+          "why": "Luke's four-part summary remains a classic portrait of healthy Christian community.",
+          "topics": [
+            "fellowship",
+            "apostles",
+            "pentecost",
+            "character"
+          ]
+        },
+        {
+          "id": "acts-cp1-3",
+          "chapter": 4,
+          "question": "What nickname did the apostles give Joseph, the generous Levite from Cyprus?",
+          "options": [
+            "Barnabas (Son of Encouragement)",
+            "Boanerges (Son of Thunder)",
+            "Cephas (The Rock)"
+          ],
+          "answer": 0,
+          "reference": "Acts 4:36",
+          "proof": {
+            "chapter": 4,
+            "verseStart": 36,
+            "verseEnd": 36,
+            "quote": "Joseph, a Levite from Cyprus, whom the apostles called Barnabas (meaning Son of Encouragement)"
+          },
+          "why": "Barnabas's generosity and encouraging spirit will later bring Saul into the fellowship of the church.",
+          "topics": [
+            "barnabas",
+            "cyprus",
+            "alms",
+            "beneficence"
+          ]
+        },
+        {
+          "id": "acts-cp1-4",
+          "chapter": 5,
+          "question": "How did Peter and the apostles answer the Sanhedrin when ordered to stop teaching in Jesus' name?",
+          "options": [
+            "We must obey God rather than men",
+            "We will wait until next Passover",
+            "We will only teach outside Judea"
+          ],
+          "answer": 0,
+          "reference": "Acts 5:29",
+          "proof": {
+            "chapter": 5,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "We must obey God rather than men."
+          },
+          "why": "When human authorities forbid what God commands, the apostles choose joyful fidelity to God.",
+          "topics": [
+            "obedience",
+            "courage",
+            "peter",
+            "minister-christian"
+          ]
+        },
+        {
+          "id": "acts-cp1-5",
+          "chapter": 6,
+          "question": "What did everyone sitting in the Sanhedrin notice about Stephen's face?",
+          "options": [
+            "It was like the face of an angel",
+            "It was covered in ashes",
+            "It was hidden behind a veil"
+          ],
+          "answer": 0,
+          "reference": "Acts 6:15",
+          "proof": {
+            "chapter": 6,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "saw that his face was like the face of an angel"
+          },
+          "why": "Even under false accusations, Stephen's Spirit-filled serenity shone unmistakably.",
+          "topics": [
+            "stephen",
+            "government",
+            "intolerance-religious",
+            "jerusalem"
+          ]
+        },
+        {
+          "id": "acts-cp1-6",
+          "chapter": 7,
+          "question": "At whose feet did the witnesses lay their garments while stoning Stephen?",
+          "options": [
+            "A young man named Saul",
+            "A Roman centurion named Julius",
+            "A silversmith named Demetrius"
+          ],
+          "answer": 0,
+          "reference": "Acts 7:58",
+          "proof": {
+            "chapter": 7,
+            "verseStart": 58,
+            "verseEnd": 58,
+            "quote": "laid their garments at the feet of a young man named Saul"
+          },
+          "why": "Luke quietly introduces Saul at Stephen's martyrdom—setting up the dramatic reversal of chapter 9.",
+          "topics": [
+            "stephen",
+            "martyrdom",
+            "witness",
+            "anger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "samaria-to-antioch",
+      "title": "Samaria, Saul & Cornelius",
+      "chapterStart": 8,
+      "chapterEnd": 12,
+      "lastSceneId": "acts-death-of-herod-agrippa",
+      "questions": [
+        {
+          "id": "acts-cp2-1",
+          "chapter": 8,
+          "question": "What happened when Simon the sorcerer offered Peter and John money to buy the power to give the Holy Spirit?",
+          "options": [
+            "Peter rebuked him because God's gift cannot be bought with money",
+            "Peter accepted the silver for the poor",
+            "John invited him to lead Samaria"
+          ],
+          "answer": 0,
+          "reference": "Acts 8:20",
+          "proof": {
+            "chapter": 8,
+            "verseStart": 20,
+            "verseEnd": 20,
+            "quote": "May your silver perish with you, because you thought you could buy the gift of God with money!"
+          },
+          "why": "God's Spirit is a gift of grace, never a commodity for sale.",
+          "topics": [
+            "holy-spirit",
+            "money",
+            "peter",
+            "simon"
+          ]
+        },
+        {
+          "id": "acts-cp2-2",
+          "chapter": 9,
+          "question": "How did the disciples in Damascus help Saul escape those watching the city gates to kill him?",
+          "options": [
+            "They lowered him in a basket through a window in the wall at night",
+            "They disguised him as a Roman soldier",
+            "They hid him on a merchant ship"
+          ],
+          "answer": 0,
+          "reference": "Acts 9:25",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 25,
+            "verseEnd": 25,
+            "quote": "took him and lowered him in a basket through a window in the wall"
+          },
+          "why": "The former persecutor quickly learned what it meant to suffer for Jesus' name.",
+          "topics": [
+            "basket",
+            "paul",
+            "damascus",
+            "barnabas"
+          ]
+        },
+        {
+          "id": "acts-cp2-3",
+          "chapter": 9,
+          "question": "Which charitable disciple in Joppa did Peter raise from the dead?",
+          "options": [
+            "Tabitha (also called Dorcas)",
+            "Lydia of Thyatira",
+            "Priscilla of Rome"
+          ],
+          "answer": 0,
+          "reference": "Acts 9:40",
+          "proof": {
+            "chapter": 9,
+            "verseStart": 40,
+            "verseEnd": 40,
+            "quote": "Tabitha, get up!"
+          },
+          "why": "Dorcas's generous care for widows made her deeply loved, and her restoration brought many in Joppa to faith.",
+          "topics": [
+            "miracles",
+            "prayer",
+            "peter",
+            "dorcas"
+          ]
+        },
+        {
+          "id": "acts-cp2-4",
+          "chapter": 10,
+          "question": "What did the voice tell Peter during his rooftop vision of the sheet filled with animals?",
+          "options": [
+            "Do not call anything impure that God has made clean",
+            "Never travel north of Joppa",
+            "Keep the sheet sealed until Pentecost"
+          ],
+          "answer": 0,
+          "reference": "Acts 10:15",
+          "proof": {
+            "chapter": 10,
+            "verseStart": 15,
+            "verseEnd": 15,
+            "quote": "Do not call anything impure that God has made clean."
+          },
+          "why": "God used the vision to prepare Peter to welcome Cornelius and his Gentile household without hesitation.",
+          "topics": [
+            "peter",
+            "animals",
+            "vision",
+            "word-of-god"
+          ]
+        },
+        {
+          "id": "acts-cp2-5",
+          "chapter": 11,
+          "question": "How did the young church in Antioch respond when Agabus foretold a severe famine?",
+          "options": [
+            "Each believer decided to send relief to the brothers in Judea according to their ability",
+            "They closed their doors to travelers",
+            "They sailed immediately for Rome"
+          ],
+          "answer": 0,
+          "reference": "Acts 11:29",
+          "proof": {
+            "chapter": 11,
+            "verseStart": 29,
+            "verseEnd": 29,
+            "quote": "decided to send relief to the brothers living in Judea"
+          },
+          "why": "Practical generosity bound the new Gentile-inclusive church in Antioch to the mother church in Jerusalem.",
+          "topics": [
+            "antioch",
+            "church",
+            "poor",
+            "alms"
+          ]
+        },
+        {
+          "id": "acts-cp2-6",
+          "chapter": 12,
+          "question": "What did the servant girl Rhoda do when she recognized Peter's voice at the outer gate after his prison escape?",
+          "options": [
+            "She was so overjoyed she forgot to open the gate and ran inside to announce him",
+            "She called the Roman guards",
+            "She locked the door in fear"
+          ],
+          "answer": 0,
+          "reference": "Acts 12:14",
+          "proof": {
+            "chapter": 12,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "she was so overjoyed that she forgot to open the gate, but ran inside and announced"
+          },
+          "why": "Luke's vivid detail shows how stunned the praying church was when God answered them right at the door.",
+          "topics": [
+            "prayer",
+            "peter",
+            "god",
+            "joy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missionary-journeys",
+      "title": "Missionary Journeys & Ephesus",
+      "chapterStart": 13,
+      "chapterEnd": 20,
+      "lastSceneId": "acts-farewell-to-ephesian-elders",
+      "questions": [
+        {
+          "id": "acts-cp3-1",
+          "chapter": 13,
+          "question": "Who was the Roman proconsul on Cyprus who summoned Barnabas and Saul because he wanted to hear the word of God?",
+          "options": [
+            "Sergius Paulus",
+            "Pontius Pilate",
+            "Claudius Lysias"
+          ],
+          "answer": 0,
+          "reference": "Acts 13:7",
+          "proof": {
+            "chapter": 13,
+            "verseStart": 7,
+            "verseEnd": 7,
+            "quote": "an attendant of the proconsul, Sergius Paulus. The proconsul, a man of intelligence, summoned Barnabas and Saul because he wanted to hear the word of God."
+          },
+          "why": "Luke's exact title 'proconsul' matches Roman inscriptions confirming Cyprus was a senatorial province.",
+          "topics": [
+            "paul",
+            "cyprus",
+            "sergius-paulus",
+            "barnabas"
+          ]
+        },
+        {
+          "id": "acts-cp3-2",
+          "chapter": 14,
+          "question": "Which two Greek gods did the crowd in Lystra think Barnabas and Paul were after the lame man was healed?",
+          "options": [
+            "Zeus and Hermes",
+            "Apollo and Poseidon",
+            "Ares and Athena"
+          ],
+          "answer": 0,
+          "reference": "Acts 14:12",
+          "proof": {
+            "chapter": 14,
+            "verseStart": 12,
+            "verseEnd": 12,
+            "quote": "Barnabas they called Zeus, and Paul they called Hermes"
+          },
+          "why": "Paul and Barnabas tore their clothes in horror and pointed the crowd to the living Creator.",
+          "topics": [
+            "barnabas",
+            "paul",
+            "lystra",
+            "homage"
+          ]
+        },
+        {
+          "id": "acts-cp3-3",
+          "chapter": 16,
+          "question": "What vision at Troas led Paul's team to cross the Aegean Sea into Europe?",
+          "options": [
+            "A man of Macedonia pleading, 'Come over to Macedonia and help us.'",
+            "A burning bush on the shore",
+            "A white dove flying toward Cyprus"
+          ],
+          "answer": 0,
+          "reference": "Acts 16:9",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 9,
+            "verseEnd": 9,
+            "quote": "Come over to Macedonia and help us."
+          },
+          "why": "That night vision carried the gospel onto European soil for the first time.",
+          "topics": [
+            "macedonia",
+            "paul",
+            "vision",
+            "dream"
+          ]
+        },
+        {
+          "id": "acts-cp3-4",
+          "chapter": 16,
+          "question": "What was Lydia's occupation in Philippi?",
+          "options": [
+            "A dealer in purple cloth from Thyatira",
+            "A tentmaker from Pontus",
+            "A silversmith from Ephesus"
+          ],
+          "answer": 0,
+          "reference": "Acts 16:14",
+          "proof": {
+            "chapter": 16,
+            "verseStart": 14,
+            "verseEnd": 14,
+            "quote": "a dealer in purple cloth from the city of Thyatira"
+          },
+          "why": "Lydia's open heart and open home anchored the brand-new church in Philippi.",
+          "topics": [
+            "heart",
+            "lydia",
+            "philippi",
+            "thyatira"
+          ]
+        },
+        {
+          "id": "acts-cp3-5",
+          "chapter": 17,
+          "question": "What inscription on an Athenian altar gave Paul his opening before the Areopagus?",
+          "options": [
+            "TO AN UNKNOWN GOD",
+            "TO THE KING OF THE SEA",
+            "TO THE WISDOM OF ATHENS"
+          ],
+          "answer": 0,
+          "reference": "Acts 17:23",
+          "proof": {
+            "chapter": 17,
+            "verseStart": 23,
+            "verseEnd": 23,
+            "quote": "TO AN UNKNOWN GOD"
+          },
+          "why": "Paul began with a bridge from their own city before proclaiming the Creator and the risen Jesus.",
+          "topics": [
+            "altar",
+            "paul",
+            "idolatry",
+            "blindness"
+          ]
+        },
+        {
+          "id": "acts-cp3-6",
+          "chapter": 20,
+          "question": "What saying of the Lord Jesus did Paul remind the Ephesian elders of at Miletus?",
+          "options": [
+            "It is more blessed to give than to receive",
+            "Blessed are the peacemakers",
+            "Ask and it will be given to you"
+          ],
+          "answer": 0,
+          "reference": "Acts 20:35",
+          "proof": {
+            "chapter": 20,
+            "verseStart": 35,
+            "verseEnd": 35,
+            "quote": "It is more blessed to give than to receive."
+          },
+          "why": "Acts 20:35 preserves a treasured saying of Jesus not recorded in the four Gospels.",
+          "topics": [
+            "paul",
+            "miletus",
+            "kindness",
+            "ephesus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arrest-to-rome",
+      "title": "Trials, Shipwreck & Rome",
+      "chapterStart": 21,
+      "chapterEnd": 28,
+      "lastSceneId": "acts-paul-preaches-in-rome",
+      "questions": [
+        {
+          "id": "acts-cp4-1",
+          "chapter": 21,
+          "question": "What symbolic action did the prophet Agabus perform in Caesarea to warn Paul about Jerusalem?",
+          "options": [
+            "He bound his own feet and hands with Paul's belt",
+            "He broke a clay jar on the road",
+            "He tore a scroll in two"
+          ],
+          "answer": 0,
+          "reference": "Acts 21:11",
+          "proof": {
+            "chapter": 21,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "took Paul’s belt, bound his own feet and hands"
+          },
+          "why": "Even knowing chains awaited him, Paul was ready to follow his Lord to Jerusalem.",
+          "topics": [
+            "paul",
+            "prophets",
+            "prophecy",
+            "disobedience-to-god"
+          ]
+        },
+        {
+          "id": "acts-cp4-2",
+          "chapter": 22,
+          "question": "What legal status stopped the Roman soldiers from flogging Paul in the Jerusalem barracks?",
+          "options": [
+            "He was a Roman citizen by birth",
+            "He was a member of the Sanhedrin",
+            "He carried a letter from Herod"
+          ],
+          "answer": 0,
+          "reference": "Acts 22:28",
+          "proof": {
+            "chapter": 22,
+            "verseStart": 28,
+            "verseEnd": 28,
+            "quote": "I was born a citizen"
+          },
+          "why": "Paul used his lawful civic rights wisely to preserve his life and continue his witness.",
+          "topics": [
+            "roman-empire",
+            "paul",
+            "soldiers",
+            "armies"
+          ]
+        },
+        {
+          "id": "acts-cp4-3",
+          "chapter": 23,
+          "question": "What promise did the Lord Jesus speak to Paul the night after his hearing before the Sanhedrin?",
+          "options": [
+            "Take courage! You must testify about Me in Rome as well",
+            "Return immediately to Syrian Antioch",
+            "An angel will open the gate tonight"
+          ],
+          "answer": 0,
+          "reference": "Acts 23:11",
+          "proof": {
+            "chapter": 23,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome."
+          },
+          "why": "Jesus' personal promise carried Paul through two years in prison and a deadly storm at sea.",
+          "topics": [
+            "paul",
+            "jesus-the-christ",
+            "afflictions-and-adversities",
+            "dream"
+          ]
+        },
+        {
+          "id": "acts-cp4-4",
+          "chapter": 25,
+          "question": "What four-word legal appeal did Paul make before Governor Festus to avoid an ambush in Jerusalem?",
+          "options": [
+            "I appeal to Caesar!",
+            "I demand a new council!",
+            "I claim sanctuary here!"
+          ],
+          "answer": 0,
+          "reference": "Acts 25:11",
+          "proof": {
+            "chapter": 25,
+            "verseStart": 11,
+            "verseEnd": 11,
+            "quote": "I appeal to Caesar!"
+          },
+          "why": "Paul's appeal sent him straight to Rome—the very destination Jesus had promised.",
+          "topics": [
+            "paul",
+            "appeal",
+            "judge",
+            "king"
+          ]
+        },
+        {
+          "id": "acts-cp4-5",
+          "chapter": 27,
+          "question": "How many people aboard Paul's storm-tossed ship survived the shipwreck at Malta?",
+          "options": [
+            "Every single one of the 276 people aboard",
+            "Only Paul and the Roman soldiers",
+            "Half of the crew"
+          ],
+          "answer": 0,
+          "reference": "Acts 27:44",
+          "proof": {
+            "chapter": 27,
+            "verseStart": 44,
+            "verseEnd": 44,
+            "quote": "everyone was brought safely to land"
+          },
+          "why": "Just as God's angel had promised Paul, the ship broke apart but not a single life was lost.",
+          "topics": [
+            "paul",
+            "ship",
+            "prophecy",
+            "mariners-sailors"
+          ]
+        },
+        {
+          "id": "acts-cp4-6",
+          "chapter": 28,
+          "question": "What happened when a viper fastened onto Paul's hand beside the fire on Malta?",
+          "options": [
+            "Paul shook the creature off into the fire and suffered no ill effects",
+            "He needed three weeks to recover",
+            "The centurion killed it with his sword"
+          ],
+          "answer": 0,
+          "reference": "Acts 28:5",
+          "proof": {
+            "chapter": 28,
+            "verseStart": 5,
+            "verseEnd": 5,
+            "quote": "Paul shook the creature off into the fire and suffered no ill effects."
+          },
+          "why": "God's protection opened doors for Paul to heal Publius's father and many sick islanders.",
+          "topics": [
+            "miracles",
+            "paul",
+            "serpent",
+            "god"
+          ]
+        }
+      ]
+    }
+  ]
+}

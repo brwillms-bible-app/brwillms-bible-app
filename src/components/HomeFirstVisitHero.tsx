@@ -2,57 +2,52 @@
 
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
-import { MEET_JESUS_STEPS } from "@/lib/meetJesusRail";
-import { announceAudioStart } from "@/lib/speech/audioExclusive";
-import { startHomeHandoff } from "@/lib/speech/homeAudioHandoff";
-import { homeStoryTarget } from "@/lib/homeStoryReader";
 import { useRef } from "react";
+import { MEET_JESUS_STEPS } from "@/lib/meetJesusRail";
+import { homeStoryTarget } from "@/lib/homeStoryReader";
+import { startHomeHandoff } from "@/lib/speech/homeAudioHandoff";
+import { announceAudioStart } from "@/lib/speech/audioExclusive";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 
 /**
- * Home's one story card for readers with nothing to continue (Barry, Dec 21, 2026).
+ * Play-first, art-forward Home hero: the Water into Wine painting, a 1-tap Play that starts the real
+ * narrated scene right here, and the warm "Meet Jesus" entry into the 7-scene guided rail.
  *
- * There is no "Meet Jesus" button on Home any more. The card is the next story itself (Water into Wine for a
- * first-time visitor, the next unfinished story for someone partway through). Tapping the art or the title opens
- * the full chapter reader at the story's first verse, with the words ready to highlight and Back to Home.
- * "Listen" starts the chapter recording inside the tap and opens that same reader, where the audio keeps
- * playing and the verse highlight follows along. "Meet Jesus" is only a small plain label.
- * Once all seven stories are finished the card goes away.
+ * Progress (Barry, Dec 21, 2026): once some Meet Jesus scenes are finished, the hero leads with the next
+ * unfinished one and its Meet Jesus link opens that scene on the rail. Once all seven are finished the
+ * whole hero goes away, with nothing in its place. A first-time visitor sees exactly the original hero.
  */
 export function HomeFirstVisitHero() {
   const listenLinkRef = useRef<HTMLAnchorElement>(null);
   const mj = useMeetJesusHome();
   const step = MEET_JESUS_STEPS.find((s) => s.id === mj.nextId) ?? MEET_JESUS_STEPS[0];
+  const continuing = !mj.untouched && !mj.allDone;
 
   if (mj.allDone) return null;
 
+  // Barry, Dec 21, 2026 (10:13 PM): every tap here opens the story's words in the full chapter reader.
   const target = homeStoryTarget(step.id);
   const readHref = target?.href ?? "/scene/" + step.id + "?from=home";
 
   const listen = () => {
-    if (target?.audioSrc) {
-      startHomeHandoff(target.audioSrc);
-      announceAudioStart("verses");
-      // Follow the hidden link so this is a client navigation and the started audio element survives.
-      listenLinkRef.current?.click();
+    if (!target?.audioSrc) {
+      window.location.assign(readHref);
       return;
     }
-    window.location.assign(readHref);
+    // Start the chapter recording inside the tap, then open the reader, which adopts the playing audio.
+    startHomeHandoff(target.audioSrc);
+    announceAudioStart("verses");
+    listenLinkRef.current?.click();
   };
 
   return (
     <section
-      className="home-hero home-story-card"
+      className="home-hero"
       data-testid="home-hero"
       data-meet-jesus-next={step.id}
       aria-labelledby="home-hero-title"
     >
-      <Link
-        href={readHref}
-        className="home-hero-art"
-        aria-label={"Open " + step.title + ", " + step.passage}
-        data-testid="home-hero-art"
-      >
+      <Link href={readHref} className="home-hero-art" aria-label={"Open " + step.title + ", " + step.passage} data-testid="home-hero-art">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={step.image}
@@ -64,26 +59,39 @@ export function HomeFirstVisitHero() {
         />
       </Link>
       <div className="home-hero-body">
-        <p className="home-hero-eyebrow home-story-label" data-testid="home-meet-jesus-label">
-          Meet Jesus
-        </p>
+        <p className="home-hero-eyebrow">Hear the story</p>
         <h2 id="home-hero-title" className="home-hero-title">
-          <Link href={readHref} className="home-story-title-link" data-testid="home-story-open">
-            {step.title}
-          </Link>
+          {step.title}
         </h2>
-        <p className="home-hero-passage">{step.passage}</p>
-        <div className="home-story-actions">
-          <Link href={readHref} className="hub-btn primary home-story-read" data-testid="home-story-read">
-            Read {step.title}
-          </Link>
-          <button type="button" className="hub-btn home-hero-play" onClick={listen} data-testid="home-hero-play">
-            {"▶ Listen to " + step.title}
-          </button>
-        </div>
+        <p className="home-hero-passage">
+          {step.passage} · about a minute of narration with the full cast
+        </p>
+        <button
+          type="button"
+          className="hub-btn primary home-hero-play"
+          onClick={listen}
+          data-testid="home-hero-play"
+        >
+          {"▶ Listen to " + step.title}
+        </button>
         {target?.audioSrc ? (
-          <Link ref={listenLinkRef} href={target.listenHref} className="home-story-listen-link" aria-hidden="true" tabIndex={-1} data-testid="home-story-listen-link" />
+          <Link
+            ref={listenLinkRef}
+            href={target.listenHref}
+            className="home-story-listen-link"
+            aria-hidden="true"
+            tabIndex={-1}
+            data-testid="home-story-listen-link"
+          />
         ) : null}
+        <Link href={readHref} className="home-hero-meet" data-testid="home-meet-jesus">
+          <span className="home-hero-meet-title">Meet Jesus</span>
+          <span className="home-hero-meet-sub">
+            {continuing
+              ? "Scene " + (MEET_JESUS_STEPS.indexOf(step) + 1) + " of " + MEET_JESUS_STEPS.length + ": " + step.title + " →"
+              : "Seven short painted scenes, about 15 minutes →"}
+          </span>
+        </Link>
       </div>
     </section>
   );

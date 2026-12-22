@@ -6,6 +6,7 @@ import { artSrcSet } from "@/lib/artSrcSet";
 import { homePaintingStrip } from "@/lib/meetJesusRail";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 import { homeStoryTarget } from "@/lib/homeStoryReader";
+import { useMeetJesusPlaylist } from "@/components/useMeetJesusPlaylist";
 import { OT_BOOKS } from "@/lib/otBooks";
 import { NT_BOOKS } from "@/lib/ntBooks";
 import { BOOKS } from "@/lib/bible/books";
@@ -68,6 +69,8 @@ const FEATURED_FEELING_IDS = [
 export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; dailySlot?: ReactNode }) {
   const allScenes = useMemo(() => homePaintingStrip(), []);
   const mj = useMeetJesusHome();
+  const playlist = useMeetJesusPlaylist();
+  const inPlaylist = playlist.started && !playlist.allDone;
   // Meet Jesus progress (Barry, Dec 21, 2026): unfinished stories lead; once all seven are finished the
   // "Meet Jesus · 7 Painted Stories" card goes away and the daily workspace takes the row.
   const scenes = useMemo(() => {
@@ -178,11 +181,11 @@ export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; daily
         </div>
 
         {/* Right: Live Interactive Painted Story Switcher */}
-        {activeScene && !mj.allDone && continueChoice.kind === "start" && !planActive ? (
+        {activeScene && !mj.allDone && !inPlaylist ? (
           <div className="b3-home-card b3-home-story" data-testid="home-painting-strip">
             <div className="b3-home-card-head b3-home-story-head">
               <div>
-                <span className="b3-home-eyebrow home-story-label">Meet Jesus</span>
+                <span className="b3-home-eyebrow">Meet Jesus · 7 Painted Stories</span>
                 <h2 className="b3-home-heading">{activeScene.title}</h2>
               </div>
               <span className="b3-home-story-ref">{activeScene.passage}</span>
@@ -206,6 +209,9 @@ export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; daily
                 data-testid={"home-strip-" + activeScene.id}
               >
                 Read &amp; Listen
+              </Link>
+              <Link href={homeStoryTarget(activeScene.id)?.href ?? "/scene/" + activeScene.id + "?from=home"} className="b3-btn-secondary">
+                All 7 scenes →
               </Link>
             </div>
 

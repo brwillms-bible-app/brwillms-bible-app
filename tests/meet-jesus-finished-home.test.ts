@@ -44,10 +44,10 @@ describe("Meet Jesus progress on Home (Barry, Dec 21, 2026)", () => {
     expect(s.nextId).toBe("water-into-wine");
     const html = renderToStaticMarkup(createElement(HomeFirstVisitHero));
     expect(html).toContain("Water into Wine");
-    // Barry, Dec 21, 2026: no Meet Jesus button on Home; the card is the story itself and opens the chapter reader.
+    expect(html).toContain("Seven short painted scenes, about 15 minutes");
+    // Barry, Dec 21, 2026 (10:13 PM): Home story taps open the words in the chapter reader, with Back to Home.
     expect(html).not.toContain('href="/meet-jesus');
     expect(html).toContain('href="/book/john/2?from=home#v1"');
-    expect(html).toContain('data-testid="home-meet-jesus-label"');
     const strip = renderToStaticMarkup(createElement(HomePaintingStrip));
     expect(strip.indexOf("home-strip-water-into-wine")).toBeLessThan(strip.indexOf("home-strip-the-woman-at-the-well"));
   });
@@ -116,7 +116,7 @@ describe("Meet Jesus progress on Home (Barry, Dec 21, 2026)", () => {
 
   it("Home hides the finished block with nothing in its place, and keeps a way back via Reading plans", () => {
     const phone = src("src/components/HomeStoryFocus.tsx");
-    expect(phone).not.toContain('href="/meet-jesus"');
+    expect(phone).toContain("meetJesusDone || inPlaylist ? null : (");
     const cc = src("src/components/HomeCommandCenter.tsx");
     expect(cc).toContain("activeScene && !mj.allDone");
     expect(src("src/components/HomeFirstVisitHero.tsx")).toContain("if (mj.allDone) return null;");

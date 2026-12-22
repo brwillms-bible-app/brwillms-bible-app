@@ -148,9 +148,8 @@ describe("Home first-visit rendering", () => {
     const html = renderToStaticMarkup(createElement(HomeFirstVisitHero));
     expect(html).toContain('data-testid="home-hero-play"');
     expect(html).toContain("▶ Listen to Water into Wine");
-    // Barry, Dec 21, 2026: Listen opens the chapter reader with the full chapter recording; no Meet Jesus button.
     expect(html).toContain('href="/book/john/2?from=home&amp;listen=1#v1"');
-    expect(html).not.toContain('href="/meet-jesus');
+    expect(html).toContain('data-testid="home-meet-jesus"');
     expect(html).toContain('href="/book/john/2?from=home#v1"');
     expect(html).toContain("/art/john-water-into-wine");
   });

@@ -16,9 +16,13 @@ import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
 import { HomeCommandCenter } from "@/components/HomeCommandCenter";
 import { HomeQuickLinks } from "@/components/HomeQuickLinks";
 import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
-
+import { HomePaintingStrip } from "@/components/HomePaintingStrip";
 import { useFirstVisit } from "@/components/HomeQuickLinks";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
+import { homeStoryTarget } from "@/lib/homeStoryReader";
+import { useMeetJesusPlaylist } from "@/components/useMeetJesusPlaylist";
+import { MeetJesusContinueCard } from "@/components/MeetJesusContinueCard";
+import { WhatsNextCard, useWhatsNext } from "@/components/WhatsNextCard";
 import {
   type ActiveBook,
   FALLBACK_FIRST_SCENE,
@@ -72,6 +76,11 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
   const topState = homeTopState({ planActive, choiceKind: continueChoice.kind });
   const firstVisit = useFirstVisit();
   const meetJesusDone = useMeetJesusHome().allDone;
+  // Barry, Dec 21, 2026 (10:28 PM): once the reader is in the Meet Jesus playlist, Home shows no Meet Jesus
+  // button or section, only the single Continue card, which goes to their current or next story.
+  const playlist = useMeetJesusPlaylist();
+  const inPlaylist = playlist.started && !playlist.allDone;
+  const whatsNext = useWhatsNext(planActive);
   const showFirstVisitChoice = choosing && continueChoice.kind === "start" && !firstVisit;
 
   const dailySlot = (
@@ -81,6 +90,12 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
         <div className="home-continue" data-testid="home-today">
           <TodayReadingCard />
         </div>
+      ) : whatsNext.show ? (
+        <WhatsNextCard view={whatsNext} />
+      ) : inPlaylist && playlist.currentId && continueChoice.kind === "start" ? (
+        <div className="home-continue" data-testid="home-continue">
+          <MeetJesusContinueCard sceneId={playlist.currentId} verse={playlist.verse} />
+        </div>
       ) : continueChoice.kind === "start" ? (
         <div className="b3-home-start-box" data-testid="home-hero">
           <p className="b3-home-lead">
@@ -88,6 +103,11 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
             people, historical witnesses, and quick quizzes.
           </p>
           <div className="b3-home-cta-row">
+            {meetJesusDone || inPlaylist ? null : (
+              <Link href={homeStoryTarget("water-into-wine")?.href ?? "/book/john/2?from=home#v1"} className="b3-btn-primary">
+                Meet Jesus
+              </Link>
+            )}
             <Link href="/plans" className="b3-btn-secondary">
               Start a Reading Plan
             </Link>
@@ -95,7 +115,11 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
         </div>
       ) : book.firstScene ? (
         <div className="home-continue" data-testid="home-continue">
-          <HomeContinueCard fallback={book.firstScene} />
+          {inPlaylist && playlist.currentId ? (
+            <MeetJesusContinueCard sceneId={playlist.currentId} verse={playlist.verse} />
+          ) : (
+            <HomeContinueCard fallback={book.firstScene} />
+          )}
         </div>
       ) : book.hasScenes || book.hasChapterReader || readHref ? (
         <div className="home-active-head">
@@ -130,21 +154,32 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
       <div className="home-top">
         {/* Phone & narrow screens (< 1200px): the calm production Home (Barry, Dec 21, 2026). */}
         <div className="home-phone-prod" data-testid="home-phone-prod">
-          {/* Barry, Dec 21, 2026: readers with something to continue see only the Continue card here.
-              First-time or nothing-to-continue readers see one card for the next story. */}
-          {topState === "start" ? <HomeFirstVisitHero /> : null}
-                    <ContinueListeningBar />
+          {inPlaylist ? null : <HomeFirstVisitHero />}
+          {inPlaylist ? null : <HomePaintingStrip />}
+          <ContinueListeningBar />
           {planActive ? (
             <div className="home-continue" data-testid="home-today">
               <TodayReadingCard />
             </div>
+          ) : whatsNext.show ? (
+            <WhatsNextCard view={whatsNext} />
           ) : continueChoice.kind === "start" ? (
-            // Brand-new visitor (Barry, Dec 19, 2026): no Genesis "Start here" card, so Meet Jesus and the
-            // Painted scenes own the first screen.
-            null
+            inPlaylist && playlist.currentId ? (
+              <div className="home-continue" data-testid="home-continue">
+                <MeetJesusContinueCard sceneId={playlist.currentId} verse={playlist.verse} />
+              </div>
+            ) : (
+              // Brand-new visitor (Barry, Dec 19, 2026): no Genesis "Start here" card, so Meet Jesus and the
+              // Painted scenes own the first screen.
+              null
+            )
           ) : book.firstScene ? (
             <div className="home-continue" data-testid="home-continue">
-              <HomeContinueCard fallback={book.firstScene} />
+              {inPlaylist && playlist.currentId ? (
+                <MeetJesusContinueCard sceneId={playlist.currentId} verse={playlist.verse} />
+              ) : (
+                <HomeContinueCard fallback={book.firstScene} />
+              )}
             </div>
           ) : book.hasScenes || book.hasChapterReader || readHref ? (
             <div className="home-active-head">

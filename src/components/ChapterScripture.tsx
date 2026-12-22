@@ -53,7 +53,10 @@ export function ChapterScripture({
     // do not lock them. Keep this query in sync with that stylesheet.
     const reset = () => {
       const fixed = document.querySelector('.chapter-page[data-reader="fixed"]');
-      const locksPage = window.matchMedia("(min-height: 800px), (min-height: 560px) and (min-width: 701px)").matches;
+      // Wide study dashboard (>= 1200px, dashboard-redesign.css) lets the whole page scroll, so never snap it back.
+      const locksPage =
+        window.matchMedia("(min-height: 800px), (min-height: 560px) and (min-width: 701px)").matches &&
+        !window.matchMedia("(min-width: 1200px)").matches;
       if (fixed && window.scrollY !== 0 && locksPage) window.scrollTo(0, 0);
     };
     window.addEventListener("scroll", reset, { passive: true });

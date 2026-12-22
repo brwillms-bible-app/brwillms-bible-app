@@ -3032,3 +3032,96 @@ html[data-mj-home="done"] .b3-home-row-top {
     gap: 12px !important;
   }
 }
+
+/* ==========================================================================
+   Wide chapter reader fixes (Barry, Dec 22, 2026): compact "Done with …" button
+   under the Scripture column, and calm, uncropped People portraits.
+   Wide screens only (>= 1200px); phone below 1200px is unchanged.
+   ========================================================================== */
+@media (min-width: 1200px) {
+  .chapter-page .plan-reading-end.is-sticky {
+    left: var(--plan-end-left, 0px);
+    right: auto;
+    width: var(--plan-end-width, 100%);
+    padding: 10px 0 14px;
+    background: transparent;
+    border-top: 0;
+    box-shadow: none;
+    pointer-events: none;
+  }
+  .chapter-page .plan-reading-end.is-sticky .hub-btn {
+    width: auto;
+    min-width: 220px;
+    max-width: 100%;
+    padding-left: 28px;
+    padding-right: 28px;
+    border-radius: 999px;
+    pointer-events: auto;
+    box-shadow: 0 6px 18px rgba(40, 28, 18, 0.22);
+  }
+  .chapter-page .plan-reading-end.is-sticky .plan-chapter-forward {
+    pointer-events: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 16px;
+    background: color-mix(in srgb, var(--card) 94%, #fbf4e1);
+    box-shadow: 0 6px 18px rgba(40, 28, 18, 0.16);
+  }
+
+  /* People: portrait keeps its natural tall shape, sized to fit the panel, framed from the top so heads are never cut. */
+  .b3-study-right .b3-person-portrait-wrap {
+    width: auto;
+    height: clamp(280px, calc(100vh - 520px), 520px);
+    aspect-ratio: 5 / 7;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+  .b3-study-right .b3-person-portrait {
+    object-fit: cover;
+    object-position: 50% 0% !important;
+  }
+  .b3-study-right .b3-person-light-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background:
+      radial-gradient(circle at 50% 42%, #fff8dc 0%, #f3dfa0 28%, #d9b75e 55%, #8a6a2a 100%);
+    border-color: #c9a24a;
+  }
+  .b3-study-right .b3-person-light {
+    display: block;
+    width: 46%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffffff 0%, #fff4c2 35%, rgba(255, 236, 170, 0.55) 60%, rgba(255, 236, 170, 0) 75%);
+    box-shadow: 0 0 40px 18px rgba(255, 244, 200, 0.75);
+  }
+  .b3-study-right .b3-person-light-caption {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #4a3510;
+    text-align: center;
+    padding: 0 10px;
+  }
+}
+/* Ultra-wide: room beside the portrait, so the person's details sit to its right. */
+@media (min-width: 2200px) {
+  .b3-study-right .b3-person-detail {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+  .b3-study-right .b3-person-portrait-wrap {
+    height: clamp(320px, calc(100vh - 420px), 600px);
+    margin: 0;
+  }
+}
+@media (max-width: 1199px) {
+  .b3-person-light-wrap { display: none !important; }
+}

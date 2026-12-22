@@ -4,6 +4,7 @@ import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { homePaintingStrip } from "@/lib/meetJesusRail";
+import { homeStoryTarget } from "@/lib/homeStoryReader";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 
 /**
@@ -32,7 +33,7 @@ export function HomePaintingStrip() {
       <ul className="home-paint-strip-row" ref={rowRef}>
         {scenes.map((scene) => (
           <li key={scene.id}>
-            <Link href={"/scene/" + scene.id + "?from=home"} className="home-paint-strip-card" data-testid={"home-strip-" + scene.id}>
+            <Link href={homeStoryTarget(scene.id)?.href ?? "/scene/" + scene.id + "?from=home"} className="home-paint-strip-card" data-testid={"home-strip-" + scene.id}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={scene.image}

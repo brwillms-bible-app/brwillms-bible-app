@@ -34,7 +34,8 @@ describe("Phone production scope (Barry, Dec 21, 2026: only wide and ultra-wide 
     const home = read("src/components/HomeStoryFocus.tsx");
     expect(home).toContain("home-phone-prod");
     expect(home).toContain("<HomeFirstVisitHero />");
-    expect(home).toContain("<HomePaintingStrip />");
+    // Barry, Dec 21, 2026: Home shows one story card, no painted-scenes row.
+    expect(home).not.toContain("<HomePaintingStrip />");
     expect(home).toContain("home-wide-dash");
     expect(home).toContain("<HomeCommandCenter");
 

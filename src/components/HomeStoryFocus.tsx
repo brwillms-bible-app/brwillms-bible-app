@@ -16,7 +16,7 @@ import { HomeDashboard } from "@/components/dashboard/HomeDashboard";
 import { HomeCommandCenter } from "@/components/HomeCommandCenter";
 import { HomeQuickLinks } from "@/components/HomeQuickLinks";
 import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
-import { HomePaintingStrip } from "@/components/HomePaintingStrip";
+
 import { useFirstVisit } from "@/components/HomeQuickLinks";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 import {
@@ -88,11 +88,6 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
             people, historical witnesses, and quick quizzes.
           </p>
           <div className="b3-home-cta-row">
-            {meetJesusDone ? null : (
-              <Link href="/meet-jesus" className="b3-btn-primary">
-                Meet Jesus
-              </Link>
-            )}
             <Link href="/plans" className="b3-btn-secondary">
               Start a Reading Plan
             </Link>
@@ -135,9 +130,10 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
       <div className="home-top">
         {/* Phone & narrow screens (< 1200px): the calm production Home (Barry, Dec 21, 2026). */}
         <div className="home-phone-prod" data-testid="home-phone-prod">
-          <HomeFirstVisitHero />
-          <HomePaintingStrip />
-          <ContinueListeningBar />
+          {/* Barry, Dec 21, 2026: readers with something to continue see only the Continue card here.
+              First-time or nothing-to-continue readers see one card for the next story. */}
+          {topState === "start" ? <HomeFirstVisitHero /> : null}
+                    <ContinueListeningBar />
           {planActive ? (
             <div className="home-continue" data-testid="home-today">
               <TodayReadingCard />

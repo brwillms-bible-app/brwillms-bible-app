@@ -514,3 +514,10 @@ html[data-theme="night"] .playlist-listened-note { color: #7fd3a0; }
   overflow-anchor: none;
 }
 
+
+/* Home story card (Barry, Dec 21, 2026): the next story itself, no Meet Jesus button. */
+.home-story-card .home-story-label { pointer-events: none; }
+.home-story-title-link { color: inherit; text-decoration: none; }
+.home-story-actions { display: grid; gap: 8px; }
+.home-story-actions .hub-btn { width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.home-story-listen-link { display: none; }

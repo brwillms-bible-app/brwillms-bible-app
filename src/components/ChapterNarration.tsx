@@ -26,6 +26,7 @@ import {
   shouldSavePlace,
   type ListenStatus,
 } from "@/lib/speech/listenRecovery";
+import { claimHomeHandoff } from "@/lib/speech/homeAudioHandoff";
 import { resumeVerseFromHash, scaledSeekSeconds, verseStartSeconds } from "@/lib/speech/resumeVerse";
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
@@ -462,6 +463,76 @@ export function ChapterNarration({
 
   useEffect(() => onOtherAudioStart("verses", () => audioRef.current?.pause()), []);
 
+  // Home Listen tap (Barry, Dec 21, 2026): adopt the chapter recording that was started on Home inside the tap,
+  // so the audio keeps playing here and the verse highlight follows it. The hand-off element is not React's, so
+  // its events are mirrored onto the same handlers React would have called on the rendered audio element.
+  const handlersRef = useRef<{
+    play: (el: HTMLAudioElement) => void;
+    pause: (el: HTMLAudioElement) => void;
+    ended: () => void;
+    time: (el: HTMLAudioElement) => void;
+    meta: (el: HTMLAudioElement) => void;
+    error: () => void;
+  } | null>(null);
+  useLayoutEffect(() => {
+    const own = audioRef.current;
+    if (!own) return;
+    const params = new URLSearchParams(own.ownerDocument.location.search);
+    if (params.get("listen") !== "1") return;
+    const el = claimHomeHandoff(audioSrc);
+    if (!el) return;
+    (audioRef as { current: HTMLAudioElement | null }).current = el;
+    own.removeAttribute("src");
+    const onPlay = () => handlersRef.current?.play(el);
+    const onPause = () => handlersRef.current?.pause(el);
+    const onEnded = () => handlersRef.current?.ended();
+    const onTime = () => handlersRef.current?.time(el);
+    const onMeta = () => handlersRef.current?.meta(el);
+    const onError = () => handlersRef.current?.error();
+    const seekIfNeeded = () => {
+      const verse = resumeVerseFromHash(el.ownerDocument.location.hash, verseNumbers);
+      if (verse === undefined || el.currentTime > 1) return;
+      const baseStart = verseStartSeconds(baseVerseTimings, verse);
+      if (baseStart !== undefined && baseStart > 0) el.currentTime = scaledSeekSeconds(baseStart, baseTotal, el.duration);
+    };
+    el.addEventListener("play", onPlay);
+    el.addEventListener("pause", onPause);
+    el.addEventListener("ended", onEnded);
+    el.addEventListener("timeupdate", onTime);
+    el.addEventListener("loadedmetadata", onMeta);
+    el.addEventListener("error", onError);
+    el.playbackRate = speed;
+    wantsPlayRef.current = !el.paused;
+    if (!el.paused) {
+      setPlaying(true);
+      setNarrationPlaying("verses", true);
+      startWatchdog();
+      lastProgressRef.current = { time: -1, at: Date.now() };
+    }
+    if (el.readyState >= 1) {
+      seekIfNeeded();
+      handlersRef.current?.meta(el);
+    } else {
+      el.addEventListener("loadedmetadata", seekIfNeeded, { once: true });
+    }
+    handlersRef.current?.time(el);
+    // Drop the one-time flag so a reload or Back does not look for a hand-off that is gone.
+    params.delete("listen");
+    const q = params.toString();
+    window.history.replaceState(window.history.state, "", own.ownerDocument.location.pathname + (q ? "?" + q : "") + own.ownerDocument.location.hash);
+    return () => {
+      el.removeEventListener("play", onPlay);
+      el.removeEventListener("pause", onPause);
+      el.removeEventListener("ended", onEnded);
+      el.removeEventListener("timeupdate", onTime);
+      el.removeEventListener("loadedmetadata", onMeta);
+      el.removeEventListener("error", onError);
+      el.removeEventListener("loadedmetadata", seekIfNeeded);
+    };
+    // Adopt once, on mount.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const syncFromAudio = () => {
     const el = audioRef.current;
     if (!el || !verseTimings.length) return;
@@ -659,6 +730,62 @@ export function ChapterNarration({
           {listenButtonText}
         </button>
         <PlaybackSpeedChip speed={speed} onCycle={cycleSpeed} />
+        {(() => {
+          handlersRef.current = {
+            play: (el) => {
+              el.playbackRate = speed;
+              setPlaying(true);
+              setNarrationPlaying("verses", true);
+              listen.onPlay({ currentTarget: el } as unknown as Parameters<typeof listen.onPlay>[0]);
+              wakeLock.acquire();
+            },
+            pause: (el) => {
+              if (internalPauseRef.current) return;
+              wantsPlayRef.current = false;
+              cancelRecovery();
+              setPauseTime(el.currentTime);
+              setPlaying(false);
+              setNarrationPlaying("verses", false);
+              listen.onPause();
+              wakeLock.release();
+              saveResume();
+            },
+            ended: () => {
+              wantsPlayRef.current = false;
+              cancelRecovery();
+              placeRef.current.time = 0;
+              placeRef.current.verse = undefined;
+              lastHashVerseRef.current = undefined;
+              if (here) clearListenResume(here);
+              listen.onEnded();
+              setBarStarted(false);
+              setPlaying(false);
+              setNarrationPlaying("verses", false);
+              setActiveVerse(-1);
+              wakeLock.release();
+              if (typeof window !== "undefined") {
+                window.dispatchEvent(new Event(PLAN_PASSAGE_ENDED_EVENT));
+              }
+            },
+            time: () => {
+              const el = audioRef.current;
+              syncFromAudio();
+              if (!el) return;
+              noteProgress(el);
+              if (!el.paused && shouldSavePlace(lastSavedAtRef.current, Date.now())) savePlace();
+              listen.onTimeUpdate({ currentTarget: el } as unknown as Parameters<typeof listen.onTimeUpdate>[0]);
+            },
+            meta: (el) => {
+              const d = el.duration;
+              if (Number.isFinite(d) && d > 0) setDuration(d);
+            },
+            error: () => {
+              if (!wantsPlayRef.current || internalPauseRef.current || !audioRef.current?.getAttribute("src")) return;
+              recoverRef.current();
+            },
+          };
+          return null;
+        })()}
         <audio
           ref={audioRef}
           preload="metadata"

@@ -37,7 +37,9 @@ export const HOME_CONTINUE_CTA = "Continue reading";
 /** Words for the one Continue card, from the existing continue choice (see resolveContinueChoice). */
 export function homeContinueView(choice: ContinueChoice, fallback: SceneSummary, hrefFor: (choice: ContinueChoice) => string): HomeContinueView {
   const title = choice.title ?? fallback.title;
-  const passage = choice.passage ?? fallback.passage;
+  // Only the Start card may borrow the fallback scene's passage. A Continue card never shows another
+  // scene's reference under its chapter (H3: "John 20" over "John 1:1-18").
+  const passage = choice.passage ?? (choice.kind === "start" ? fallback.passage : null);
   const image = choice.image ?? (choice.kind === "start" ? fallback.image : null);
   const base = {
     title,

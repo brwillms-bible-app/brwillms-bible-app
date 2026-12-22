@@ -147,6 +147,8 @@ function resolveOriginBase(
   const viaValue = firstValue(via);
 
   switch (value) {
+    // Older Home links carry the raw path ?from=%2F ("/") instead of "home" (H2).
+    case "/":
     case "home":
       return { href: "/", label: "Home", origin: "home" };
     case "album":

@@ -90,8 +90,9 @@ describe("4. Home progress counts plan days and chapters read", () => {
     expect(stats.chaptersRead).toBe(1);
     expect(stats.planDaysDone).toBe(1);
     expect(hasDashboardProgress(stats)).toBe(true);
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain("Chapters read");
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain("Plan days");
+    // H1: chapters now come from the Progress page's whole-Bible count on the one Home Progress card.
+    expect(src("src/components/progress/BibleProgressCard.tsx")).toContain("chapters ·");
+    expect(src("src/components/progress/BibleProgressCard.tsx")).toContain("Plan days");
   });
 });
 

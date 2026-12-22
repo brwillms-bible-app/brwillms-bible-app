@@ -82,3 +82,37 @@ body:has([role="dialog"][aria-modal="true"]) .floating-back {
     transition: none;
   }
 }
+
+/* Play-bar Back (Barry, Dec 21, 2026): on chapter readers with the top play bar, Back lives in that bar.
+   The separate top Back button steps aside and the floating Back pill never appears, so nothing covers the text. */
+.reader-bar-back {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 10px 0 8px;
+  margin-right: 2px;
+  border-radius: 10px;
+  border: 1.5px solid var(--soft-border, #2f6f6a);
+  background: var(--soft, #f2e2c1);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.reader-bar-back:focus-visible { outline: 3px solid var(--focus, #2f6f6a); outline-offset: 2px; }
+html[data-playbar-back="on"] .floating-back { display: none !important; }
+html[data-playbar-back="on"] a.back-btn[data-back-anchor] { display: none !important; }
+@media (max-width: 430px) {
+  .reader-bar-back { padding: 0 8px 0 6px; font-size: 0.86rem; }
+  /* The play icon steps aside on phones so the chapter name ("Listen to Deuteronomy 6") keeps its whole-word room
+     beside Back and the four speed buttons; the play button itself stays the large labelled tap target. */
+  .reader-bar:has(.reader-bar-back) .reader-bar-icon { display: none; }
+  .reader-bar:has(.reader-bar-back) { padding-left: 6px; padding-right: 4px; gap: 4px; }
+  .reader-bar:has(.reader-bar-back) .reader-bar-play { padding-left: 4px; }
+}

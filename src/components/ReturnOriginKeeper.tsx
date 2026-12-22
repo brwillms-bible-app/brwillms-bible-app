@@ -23,7 +23,7 @@ export function ReturnOriginKeeper() {
       const a = target?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!a || a.target === "_blank" || a.hasAttribute("download")) return null;
       // Back controls already point at the previous page; never stamp them (that would ping-pong).
-      if (a.classList.contains("back-btn") || a.classList.contains("floating-back") || a.closest(".story-step-back, .rail-back-pill, .meet-jesus-intro-home")) return null;
+      if (a.classList.contains("back-btn") || a.classList.contains("floating-back") || a.classList.contains("reader-bar-back") || a.closest(".story-step-back, .rail-back-pill, .meet-jesus-intro-home")) return null;
       const raw = a.getAttribute("href") ?? "";
       if (!honoursFrom(raw)) return null;
       const url = new URL(raw, window.location.origin);

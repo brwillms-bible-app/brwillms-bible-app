@@ -45,7 +45,8 @@ describe("Meet Jesus progress on Home (Barry, Dec 21, 2026)", () => {
     const html = renderToStaticMarkup(createElement(HomeFirstVisitHero));
     expect(html).toContain("Water into Wine");
     expect(html).toContain("Seven short painted scenes, about 15 minutes");
-    expect(html).toContain('href="/meet-jesus"');
+    // H2: Home entries carry ?from=home so the scene's Back returns to Home.
+    expect(html).toContain('href="/meet-jesus?from=home"');
     const strip = renderToStaticMarkup(createElement(HomePaintingStrip));
     expect(strip.indexOf("home-strip-water-into-wine")).toBeLessThan(strip.indexOf("home-strip-the-woman-at-the-well"));
   });

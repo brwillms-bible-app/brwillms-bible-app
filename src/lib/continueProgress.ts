@@ -309,6 +309,13 @@ export function chapterArt(slug: string, chapter: number): string | null {
   return null;
 }
 
+/** Verse saved in a chapter href's #vN hash, if any. */
+function verseFromHrefHash(href: string): number | undefined {
+  const m = href.match(/#v(\d+)$/);
+  const n = m ? Number(m[1]) : NaN;
+  return Number.isInteger(n) && n > 0 ? n : undefined;
+}
+
 function chapterLabelFromHref(href: string, verse?: number): { title: string; passage: string | null; image: string | null } | null {
   const match = href.split("#")[0].match(/^\/(?:book|read)\/([A-Za-z0-9_-]+)\/(\d+)$/);
   if (!match) return null;
@@ -316,8 +323,11 @@ function chapterLabelFromHref(href: string, verse?: number): { title: string; pa
   const name = book?.name ?? match[1].replace(/_/g, " ");
   const chapter = Number(match[2]);
   const title = `${name} ${chapter}`;
-  // Never repeat the title as the subtitle; show the verse when we know it.
-  const passage = verse ? `Verse ${verse}` : null;
+  // Never repeat the title as the subtitle; show the verse when we know it (the saved verse, or the #vN in the href).
+  // H3 (council review, Dec 21, 2026): phone sometimes saves the chapter with #vN but no verse field; use the hash,
+  // and otherwise say nothing rather than borrowing another scene's passage (e.g. "John 1:1-18" under "John 20").
+  const v = verse ?? verseFromHrefHash(href);
+  const passage = v ? `Verse ${v}` : null;
   return { title, passage, image: chapterArt(match[1], chapter) };
 }
 
@@ -352,7 +362,13 @@ export function resolveContinueChoice(input: {
       sceneId: scene?.id ?? id,
       title: extra?.title ?? chapterLabel?.title ?? scene?.title ?? null,
       image: extra && "image" in extra ? (extra.image ?? null) : (scene?.image ?? start?.image ?? null),
-      passage: extra?.passage ?? (chapterLabel ? chapterLabel.passage : (scene?.passage ?? null)),
+      // A chapter resume keeps its own line ("Verse N" or none); never fall back to a scene passage from elsewhere.
+      passage:
+        extra && "passage" in extra
+          ? (extra.passage ?? null)
+          : chapterLabel
+            ? chapterLabel.passage
+            : (scene?.passage ?? null),
       earnedCount,
       total,
       earnedSceneIds,

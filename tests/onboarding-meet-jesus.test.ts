@@ -150,7 +150,7 @@ describe("Home first-visit rendering", () => {
     expect(html).toContain("▶ Listen to Water into Wine");
     expect(html).toContain('src="/audio/john-scene-water-into-wine.m4a"');
     expect(html).toContain('data-testid="home-meet-jesus"');
-    expect(html).toContain('href="/meet-jesus"');
+    expect(html).toContain('href="/meet-jesus?from=home"');
     expect(html).toContain("/art/john-water-into-wine");
   });
 

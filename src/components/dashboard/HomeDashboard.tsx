@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
-import { dashboardStats, hasDashboardProgress, minutesLabel } from "@/lib/dashboard";
+import { dashboardStats, hasDashboardProgress } from "@/lib/dashboard";
 import { readingProgressCounts } from "@/lib/readingPlans";
 import { useReadingPlan } from "@/components/plans/useReadingPlan";
 import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
@@ -9,49 +9,11 @@ import { useListeningSummary } from "./useListeningSummary";
 import { AddToHomeScreen } from "@/components/pwa/AddToHomeScreen";
 import { BibleProgressCard } from "@/components/progress/BibleProgressCard";
 
-function StatTile({
-  label,
-  value,
-  of,
-  detail,
-  testId,
-}: {
-  label: string;
-  value: number | string;
-  of?: number;
-  detail?: string;
-  testId: string;
-}) {
-  const numeric = typeof value === "number" && typeof of === "number" && of > 0;
-  const pct = numeric ? Math.round(((value as number) / (of as number)) * 100) : 0;
-  return (
-    <li className="dash-stat" data-testid={testId}>
-      <span className="dash-stat-label">{label}</span>
-      <span className="dash-stat-value">
-        {value}
-        {typeof of === "number" ? <span className="dash-stat-of"> of {of}</span> : null}
-      </span>
-      {numeric ? (
-        <span
-          className="dash-meter"
-          role="progressbar"
-          aria-label={`${label}: ${value} of ${of}`}
-          aria-valuemin={0}
-          aria-valuemax={of}
-          aria-valuenow={value as number}
-        >
-          <span className="dash-meter-fill" style={{ width: `${pct}%` }} />
-        </span>
-      ) : null}
-      {detail ? <span className="dash-stat-detail">{detail}</span> : null}
-    </li>
-  );
-}
-
 /**
- * Home progress, lower on the page: what the reader has done so far (only once there is something
- * to show), and the add-to-home-screen hint. The next step is the Continue card above, the places
- * to go are the quiet link row, and text size, narration and Night mode live in Settings.
+ * Home progress, lower on the page: ONE Progress card (H1, council review Dec 21, 2026) that uses the
+ * Progress page's chapter count and the album's card count, plus the add-to-home-screen hint.
+ * The older stats panel (reading-plan chapters, Genesis-only scenes) is gone so Home never shows two
+ * Progress cards or misleading zeros.
  */
 export function HomeDashboard({
   children,
@@ -81,35 +43,12 @@ export function HomeDashboard({
     <section className="dash" data-testid="home-dashboard" data-has-progress={showProgress ? "true" : "false"}>
       {children ? <div className="dash-next">{children}</div> : null}
 
-      {showProgress ? (
-        <div className="dash-panels">
-          <section className="dash-panel dash-panel-progress" aria-labelledby="dash-progress-title" data-testid="dash-progress">
-            <h2 id="dash-progress-title" className="dash-panel-title">
-              Progress
-            </h2>
-            <ul className="dash-stats" data-testid="dash-stats">
-              {stats.planActive ? (
-                <StatTile testId="dash-stat-plan-days" label="Plan days" value={stats.planDaysDone} of={stats.planDaysTotal} />
-              ) : null}
-              <StatTile testId="dash-stat-chapters" label="Chapters read" value={stats.chaptersRead} />
-              <StatTile testId="dash-stat-scenes" label="Scenes finished" value={stats.scenesDone} of={stats.scenesTotal} />
-              <StatTile
-                testId="dash-stat-audio"
-                label="Audio listened"
-                value={minutesLabel(stats)}
-                detail={
-                  stats.scenesHeard === 0
-                    ? "Tap Listen in a scene"
-                    : `${stats.scenesHeard} of ${stats.scenesTotal} scenes heard`
-                }
-              />
-              <StatTile testId="dash-stat-cards" label="Cards earned" value={stats.cardsEarned} of={stats.cardsTotal} />
-            </ul>
-          </section>
-        </div>
-      ) : null}
-
-      <BibleProgressCard />
+      <BibleProgressCard
+        cards={{ earned: stats.cardsEarned, total: stats.cardsTotal }}
+        audio={listening.totalSeconds > 0 ? { minutesLabel: stats.listenedUnderAMinute ? "<1 min" : `${stats.minutesListened} min` } : null}
+        planDays={stats.planActive && stats.planDaysTotal > 0 ? { done: stats.planDaysDone, total: stats.planDaysTotal } : null}
+        fallbackVisible={showProgress}
+      />
 
       <AddToHomeScreen placement="home" />
     </section>

@@ -52,7 +52,8 @@ export function HomeFirstVisitHero() {
 
   if (mj.allDone) return null;
 
-  const meetHref = continuing ? railHref(step.id) : MEET_JESUS_INTRO_HREF;
+  // Opened from Home: carry ?from=home so the scene's Back returns to Home (H2), not the Meet Jesus intro.
+  const meetHref = continuing ? railHref(step.id) + "&from=home" : MEET_JESUS_INTRO_HREF + "?from=home";
 
   return (
     <section

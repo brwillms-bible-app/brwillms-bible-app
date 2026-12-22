@@ -2,6 +2,7 @@
 
 import { READER_BAR_SPEEDS, formatPlaybackSpeed, type PlaybackSpeed } from "@/lib/playbackSpeed";
 import { maxAutoRetries, type ListenStatus } from "@/lib/speech/listenRecovery";
+import { ReaderBarBack } from "@/components/ReaderBarBack";
 
 /**
  * Stationary play bar for the chapter reader: play/pause plus a playback-speed selector (1x, 1.25x,
@@ -90,6 +91,7 @@ export function ReaderPlayBar({
                 : `Listen to ${title}`;
   return (
     <div className="reader-bar" data-float-anchor="chapter" data-testid="reader-bar" data-resume-verse={verse} data-status={status}>
+      <ReaderBarBack />
       <button type="button" className="reader-bar-play" onClick={onToggle} aria-label={aria} data-testid="reader-bar-play">
         <span className="reader-bar-icon" aria-hidden="true">
           {status === "failed" ? (

@@ -174,7 +174,7 @@ describe("whole-Bible progress: labels", () => {
 describe("whole-Bible progress: where it appears", () => {
   it("has a /progress page, a Home card, and a link from the whole-Bible timeline", () => {
     expect(src("src/app/progress/page.tsx")).toContain("BibleProgressView");
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain("<BibleProgressCard />");
+    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain("<BibleProgressCard");
     expect(src("src/components/timeline/BibleTimelineView.tsx")).toContain('href="/progress"');
   });
 

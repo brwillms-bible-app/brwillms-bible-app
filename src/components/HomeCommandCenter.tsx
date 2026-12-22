@@ -200,7 +200,7 @@ export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; daily
 
             <div className="b3-home-cta-row b3-home-story-actions">
               <Link
-                href={"/scene/" + activeScene.id + "?from=%2F"}
+                href={"/scene/" + activeScene.id + "?from=home"}
                 className="b3-btn-primary"
                 data-testid={"home-strip-" + activeScene.id}
               >

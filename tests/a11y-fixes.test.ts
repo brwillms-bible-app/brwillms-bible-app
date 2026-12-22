@@ -83,9 +83,12 @@ describe("heading, skip link, dashboard label, and map tabs", () => {
     const dash = src("src/components/dashboard/HomeDashboard.tsx");
     // The greeting heading is gone, so nothing may point at it.
     expect(dash).not.toContain("dash-greeting");
-    expect(dash).toContain('aria-labelledby="dash-progress-title"');
-    expect(dash).toContain('id="dash-progress-title"');
-    expect(dash).toMatch(/\{showProgress \? \(\s*<div className="dash-panels">/);
+    // H1 (council review, Dec 21, 2026): Home has ONE Progress card, labelled by its own "Progress" heading.
+    expect(dash).toContain("<BibleProgressCard");
+    expect(dash).not.toContain('data-testid="dash-progress"');
+    const card = src("src/components/progress/BibleProgressCard.tsx");
+    expect(card).toContain('aria-labelledby="bp-card-title"');
+    expect(card).toContain('id="bp-card-title"');
   });
 
   it("keeps map marker wrappers out of the tab order", () => {

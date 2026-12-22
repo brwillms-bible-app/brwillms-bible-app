@@ -252,3 +252,10 @@ html[data-theme="night"] .bp-book.is-coming-soon .bp-book-row { background: tran
 html[data-theme="night"] .bp-expand { background: #221c16; }
 html[data-theme="night"] .bp-expand:hover { background: #2a2118; }
 html[data-theme="night"] .bp-swatch { border-color: #c9a24a44; }
+
+/* H1 (council review, Dec 21, 2026): one Home Progress card with chapters, album cards and audio. */
+.bp-card-stats { list-style: none; margin: 2px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+.bp-card-stat { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, var(--soft, #f2e2c1) 55%, transparent); }
+.bp-card-stat-label { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
+.bp-card-stat-value { font-size: 1.05rem; font-weight: 800; color: var(--ink); }
+.bp-card-stat-value .bp-card-stat-of { font-weight: 600; color: var(--muted); font-size: 0.92rem; }

@@ -67,9 +67,14 @@ export default async function ScenePage({
   // Guided "Meet Jesus" rail (?rail=meet-jesus), only for the seven scenes in that sequence.
   const inRail = isRailParam(query.rail) && meetJesusPosition(id) !== null;
   const railFrom = inRail ? null : railFromValue(query.railFrom);
+  // A rail scene opened from Home (?from=home) goes Back to Home, not to the Meet Jesus intro (H2).
+  const railFromHome =
+    inRail && ["home", "/"].includes((Array.isArray(query.from) ? query.from[0] : query.from) ?? "");
   const resolvedOrigin = inRail || railFromValue(query.railFrom) ? undefined : resolveReturnOrigin(query.from as string | string[] | undefined, query.via as string | string[] | undefined);
   const originBack = resolvedOrigin && resolvedOrigin.href.split(/[?#]/)[0] !== `/scene/${id}` ? resolvedOrigin : undefined;
   const railPos = inRail ? meetJesusPosition(id) : null;
+  // Stepping Previous/Next inside the rail keeps "came from Home", so Back still returns to Home.
+  const railHomeSuffix = railFromHome ? "&from=home" : "";
   const railAutoplay = inRail && (Array.isArray(query.play) ? query.play[0] : query.play) === "1";
   const scene = getScene(id);
   const bookScene = findBookScene(id);
@@ -130,7 +135,9 @@ export default async function ScenePage({
   const fullChapterHref = continueChapter?.kind === "read-the-rest" ? continueChapter.href : undefined;
   const sceneEndsChapter = continueChapter?.kind === "chapter-end";
 
-  const sceneBack = inRail
+  const sceneBack = railFromHome
+    ? { href: "/", label: "Home" }
+    : inRail
     ? { href: "/meet-jesus", label: "Meet Jesus" }
     : originBack
       ? { href: originBack.href, label: originBack.label }
@@ -148,7 +155,10 @@ export default async function ScenePage({
       <SceneScrollReset sceneId={id} />
       <SetPalette palette={palette} />
       <div className="scene-head">
-        {inRail ? (
+        {railFromHome ? (
+          // Guided Meet Jesus rail opened from Home: Back returns to Home (H2).
+          <BackButton href="/" label="Home" />
+        ) : inRail ? (
           // Guided Meet Jesus rail: back returns to the Meet Jesus intro, not the John book hub.
           <BackButton href="/meet-jesus" label="Meet Jesus" />
         ) : originBack ? (
@@ -180,8 +190,8 @@ export default async function ScenePage({
         // In the rail the pinned arrows step through the 7 Meet Jesus scenes, carrying ?rail=meet-jesus.
         <ScenePinNav
           back={sceneBottomBack}
-          prev={railPos?.prev ? { id: railPos.prev.id, title: railPos.prev.title, href: railHref(railPos.prev.id) } : undefined}
-          next={railPos?.next ? { id: railPos.next.id, title: railPos.next.title, href: railHref(railPos.next.id) } : undefined}
+          prev={railPos?.prev ? { id: railPos.prev.id, title: railPos.prev.title, href: railHref(railPos.prev.id) + railHomeSuffix } : undefined}
+          next={railPos?.next ? { id: railPos.next.id, title: railPos.next.title, href: railHref(railPos.next.id) + railHomeSuffix } : undefined}
         />
       ) : (
         <ScenePinNav prev={prev} next={next} back={sceneBottomBack} />

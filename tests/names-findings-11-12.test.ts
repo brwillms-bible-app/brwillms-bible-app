@@ -43,7 +43,8 @@ describe("audit finding 11: one name per place (Books, Timeline, Progress)", () 
     const card = src("src/components/progress/BibleProgressCard.tsx");
     expect(card).toMatch(/bp-card-title">\s*Progress\s*<\/h2>/);
     expect(card).toMatch(/data-testid="bible-progress-link">\s*Progress\s*<\/Link>/);
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toMatch(/dash-progress-title" className="dash-panel-title">\s*Progress\s*<\/h2>/);
+    // H1: the older second Progress panel is merged into the one card above.
+    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain("<BibleProgressCard");
   });
 });
 

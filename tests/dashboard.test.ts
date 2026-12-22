@@ -143,10 +143,14 @@ describe("home dashboard wiring", () => {
 
   it("keeps progress on Home (lower on the page) and moves quick settings and the Go to panel out", () => {
     const dash = src("src/components/dashboard/HomeDashboard.tsx");
-    for (const id of ["dash-stat-scenes", "dash-stat-audio", "dash-stat-cards", "dash-stat-chapters", "dash-progress"]) {
-      expect(dash).toContain(id);
+    // H1 (council review, Dec 21, 2026): one Progress card with the Progress page's chapters and the album's cards.
+    expect(dash).toContain("<BibleProgressCard");
+    expect(dash).not.toContain('data-testid="dash-progress"');
+    const card = src("src/components/progress/BibleProgressCard.tsx");
+    for (const id of ["bp-card-cards", "bp-card-audio", "bible-progress-card-meter"]) {
+      expect(card).toContain(id);
     }
-    expect(dash).toContain('role="progressbar"');
+    expect(card).toContain("<BibleProgressMeter");
     // Text size, Narration and Night mode are Settings switches; Home no longer repeats them.
     for (const gone of ["dash-quick-settings", "dash-all-settings", "ToggleSwitch", "Text size", "dash-goto", "dash-greeting"]) {
       expect(dash, gone).not.toContain(gone);
@@ -157,10 +161,11 @@ describe("home dashboard wiring", () => {
     expect(settings).toContain('label="Night mode"');
     // The quiet link row replaces the Go to panel.
     const links = src("src/components/HomeQuickLinks.tsx");
-    for (const label of ["Timeline", "Browse books", "Reading plans", "My Album"]) expect(links).toContain(label);
+    for (const label of ["Timeline", "Browse books", "Reading plans"]) expect(links).toContain(label);
+    // H4: My Album is no longer a phone Home pill; it stays in the header.
+    expect(src("src/lib/navSections.ts")).toContain("/collection");
     expect(links).toContain('href="/timeline"');
     expect(links).toContain('href="/plans"');
-    expect(links).toContain('href="/collection"');
     expect(links).toContain('href="#books-at-a-glance"');
     expect(dash).not.toContain('href="/quizzes"');
   });

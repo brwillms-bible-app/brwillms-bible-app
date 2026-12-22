@@ -68,7 +68,8 @@ describe("links to /quizzes", () => {
   it("Home quick chips include Quizzes once the visitor has finished a scene (hidden on visit #1)", () => {
     // Server render is the fresh-visit state: visit #1 hides the empty-room chips (onboarding, Dec 18 2026).
     expect(home).not.toMatch(/href="\/quizzes"/);
-    expect(src("src/components/HomeQuickLinks.tsx")).toMatch(/href="\/quizzes"[^>]*>\s*Quizzes\s*<\/Link>/);
+    // H4 (council review, Dec 21, 2026): the phone Home Quizzes pill is removed; Quizzes stays linked from My Album.
+    expect(src("src/components/HomeQuickLinks.tsx")).not.toMatch(/href="\/quizzes"/);
   });
 
   it("My Album (/collection) links to Quizzes", () => {
@@ -81,6 +82,6 @@ describe("links to /quizzes", () => {
     const labels = [...home.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
     expect(labels).toEqual(["Timeline", "Maps", "Browse books", "Reading plans", "What&#x27;s on your mind?"]);
     const links = src("src/components/HomeQuickLinks.tsx");
-    for (const chip of ['href="/collection"', 'href="/quizzes"', 'href="/progress"']) expect(links).toContain(chip);
+    for (const chip of ['href="/collection"', 'href="/quizzes"', 'href="/progress"']) expect(links).not.toContain(chip);
   });
 });

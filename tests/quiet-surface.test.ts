@@ -147,7 +147,8 @@ describe("GB-71 Add to Home Screen", () => {
     expect(ui).toContain("A2HS_DISMISS_LABEL");
     expect(src("src/lib/addToHomeScreen.ts")).toContain("Tap Share (the square with an arrow, or under the ••• menu)");
     expect(src("src/components/SettingsMenu.tsx")).toContain("AddToHomeScreen");
-    expect(src("src/components/dashboard/HomeDashboard.tsx")).toContain('placement="home"');
+    // Barry, Dec 22, 2026: Add to Home Screen lives only in the settings gear, not on Home.
+    expect(src("src/components/dashboard/HomeDashboard.tsx")).not.toContain("AddToHomeScreen");
   });
 
   it("ships a standalone manifest with 192 and 512 icons", () => {

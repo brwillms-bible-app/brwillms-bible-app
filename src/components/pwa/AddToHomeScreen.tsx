@@ -6,28 +6,26 @@ import {
   areA2hsStepsHidden,
   a2hsStepsFor,
   detectA2hsBrowser,
-  dismissA2hs,
   hideA2hsSteps,
-  isA2hsDismissed,
   isAppInstalled,
-  recordHomeVisit,
   shouldShowA2hsSteps,
-  shouldShowHomeA2hs,
   type A2hsBrowserKind,
 } from "@/lib/addToHomeScreen";
-import { track, trackDaily, trackInstalled } from "@/lib/analytics";
-import { localDateStamp } from "@/lib/localDateStamp";
+import { track, trackInstalled } from "@/lib/analytics";
 
 type BeforeInstallPromptEvent = Event & {
   prompt: () => Promise<void>;
   userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
 };
 
-export function AddToHomeScreen({ placement }: { placement: "home" | "settings" }) {
+/**
+ * Add to Home Screen, shown only inside the settings gear menu (Barry, Dec 22, 2026:
+ * "Add to Home Screen can just be under the settings gear and not on the main screen.").
+ */
+export function AddToHomeScreen() {
   const [installed, setInstalled] = useState(false);
   const [browser, setBrowser] = useState<A2hsBrowserKind>("desktop");
   const [deferred, setDeferred] = useState<BeforeInstallPromptEvent | null>(null);
-  const [showHome, setShowHome] = useState(false);
   const [showSteps, setShowSteps] = useState(false);
   const [stepsHidden, setStepsHidden] = useState(false);
 
@@ -39,13 +37,6 @@ export function AddToHomeScreen({ placement }: { placement: "home" | "settings" 
     setBrowser(detectA2hsBrowser(ua, touch));
     setStepsHidden(areA2hsStepsHidden());
 
-    if (placement === "home" && !already) {
-      const visits = recordHomeVisit();
-      const show = shouldShowHomeA2hs(visits, isA2hsDismissed(), already);
-      setShowHome(show);
-      if (show) trackDaily("a2hs_card_home", "a2hs_card", { placement: "home", action: "shown" }, localDateStamp());
-    }
-
     const onPrompt = (e: Event) => {
       e.preventDefault();
       setDeferred(e as BeforeInstallPromptEvent);
@@ -54,7 +45,6 @@ export function AddToHomeScreen({ placement }: { placement: "home" | "settings" 
     const onInstalled = () => {
       setInstalled(true);
       setDeferred(null);
-      setShowHome(false);
       setShowSteps(false);
     };
     window.addEventListener("appinstalled", onInstalled);
@@ -62,21 +52,13 @@ export function AddToHomeScreen({ placement }: { placement: "home" | "settings" 
       window.removeEventListener("beforeinstallprompt", onPrompt);
       window.removeEventListener("appinstalled", onInstalled);
     };
-  }, [placement]);
+  }, []);
 
   if (installed) return null;
-  if (placement === "home" && !showHome) return null;
 
   const platform = browser.startsWith("ios") ? "ios" : "other";
 
   const onDismiss = () => {
-    if (placement === "home") {
-      track("a2hs_card", { placement: "home", action: "dismissed" });
-      dismissA2hs();
-      setShowHome(false);
-      setShowSteps(false);
-      return;
-    }
     track("a2hs_steps", { platform, action: "hidden" });
     hideA2hsSteps();
     setStepsHidden(true);
@@ -93,7 +75,6 @@ export function AddToHomeScreen({ placement }: { placement: "home" | "settings" 
         if (choice.outcome === "accepted") {
           trackInstalled("prompt");
           setInstalled(true);
-          setShowHome(false);
         }
       } catch {
         /* ignore */
@@ -106,13 +87,13 @@ export function AddToHomeScreen({ placement }: { placement: "home" | "settings" 
   };
 
   const steps = a2hsStepsFor(browser, Boolean(deferred));
-  const reveal = showSteps || (placement === "settings" && !deferred);
+  const reveal = showSteps || !deferred;
   const visibleSteps = shouldShowA2hsSteps(stepsHidden, steps.useNativePrompt, reveal);
 
   return (
     <div
-      className={`a2hs a2hs-${placement}`}
-      data-testid={placement === "home" ? "a2hs-home" : "a2hs-settings"}
+      className="a2hs a2hs-settings"
+      data-testid="a2hs-settings"
       data-a2hs-browser={browser}
     >
       <p className="a2hs-copy">
@@ -122,7 +103,7 @@ export function AddToHomeScreen({ placement }: { placement: "home" | "settings" 
         <button type="button" className="hub-btn secondary a2hs-add" data-testid="a2hs-add" onClick={() => void onAdd()}>
           Add to Home Screen
         </button>
-        {placement === "home" || !stepsHidden ? (
+        {!stepsHidden ? (
           <button type="button" className="a2hs-dismiss" data-testid="a2hs-dismiss" onClick={onDismiss}>
             {A2HS_DISMISS_LABEL}
           </button>

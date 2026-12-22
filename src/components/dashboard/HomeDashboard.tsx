@@ -6,7 +6,6 @@ import { readingProgressCounts } from "@/lib/readingPlans";
 import { useReadingPlan } from "@/components/plans/useReadingPlan";
 import { COLLECTION_PROGRESS_EVENT, readCollectionProgress } from "@/lib/collectionProgressStore";
 import { useListeningSummary } from "./useListeningSummary";
-import { AddToHomeScreen } from "@/components/pwa/AddToHomeScreen";
 import { BibleProgressCard } from "@/components/progress/BibleProgressCard";
 
 /**
@@ -50,7 +49,6 @@ export function HomeDashboard({
         fallbackVisible={showProgress}
       />
 
-      <AddToHomeScreen placement="home" />
     </section>
   );
 }

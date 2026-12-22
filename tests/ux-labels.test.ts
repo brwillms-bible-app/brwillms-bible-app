@@ -135,7 +135,7 @@ describe("UX label fixes", () => {
     expect(links).not.toContain("All pictures");
   });
 
-  it("9. uses Not now on Home and Settings, and hides install steps once dismissed", () => {
+  it("9. uses Not now in Settings (Add to Home Screen is no longer on Home), and hides install steps once dismissed", () => {
     expect(A2HS_DISMISS_LABEL).toBe("Not now");
     expect(shouldShowA2hsSteps(false, false, true)).toBe(true);
     expect(shouldShowA2hsSteps(true, false, true)).toBe(false);
@@ -147,7 +147,6 @@ describe("UX label fixes", () => {
     const ui = src("src/components/pwa/AddToHomeScreen.tsx");
     expect(ui.match(/A2HS_DISMISS_LABEL/g)?.length).toBeGreaterThanOrEqual(1);
     expect(ui).toContain("hideA2hsSteps");
-    expect(ui).toContain("dismissA2hs");
     expect(ui).not.toContain("Hide these steps");
     expect(ui).toContain("shouldShowA2hsSteps");
   });

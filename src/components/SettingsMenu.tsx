@@ -300,7 +300,7 @@ export function SettingsMenu() {
           <div className="settings-reset-group" data-testid="settings-a2hs">
             <p className="settings-reset-label">On this device</p>
             <p className="settings-reset-copy">Keep Emmaus one tap away from your Home Screen.</p>
-            <AddToHomeScreen placement="settings" />
+            <AddToHomeScreen />
           </div>
 
           <AppStoreInterest />

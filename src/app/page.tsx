@@ -14,10 +14,10 @@ export default function Home() {
       {/* Old and New Testament "at a glance" book lists; #books-at-a-glance is the Browse books / 404 Books target. */}
       <div id="books-at-a-glance" className="home-books-at-a-glance" data-testid="books-at-a-glance">
         {/* Older links used #browse-scenes for the removed all-scenes list; keep them landing here. */}
-        <span id="browse-scenes" aria-hidden="true" />
         <OtBookSynopses />
         <NtBookSynopses />
       </div>
+      <span id="browse-scenes" aria-hidden="true" />
       <p className="fineprint home-source-note">
         The base text is the Berean Standard Bible, which is in the public domain.
       </p>

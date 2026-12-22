@@ -201,9 +201,11 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
         </div>
         {/* Wide & ultra-wide (>= 1200px): the live Home Command Center. */}
         <div className="home-wide-dash" data-testid="home-wide-dash">
-          <HomeCommandCenter book={book} dailySlot={dailySlot} />
+          <HomeCommandCenter book={book} dailySlot={dailySlot} progressSlot={<HomeDashboard />} />
         </div>
-        <HomeDashboard />
+        <div className="home-progress-phone">
+          <HomeDashboard />
+        </div>
       </div>
       {children}
     </div>

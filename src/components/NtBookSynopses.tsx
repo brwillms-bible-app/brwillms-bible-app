@@ -9,13 +9,15 @@ import { HomeBookNameLink } from "@/components/HomeBookNameLink";
 export function NtBookSynopses() {
   const [open, setOpen] = useState(false);
 
-  // Big-screen dashboard (A4): open all 66 books automatically at >= 1200px so readers see them at a glance.
+  // Wide screens (Barry, Dec 22, 2026): the list is not on screen all the time; the button opens it as a pop-up.
   useEffect(() => {
-    if (typeof window === "undefined" || !window.matchMedia) return;
-    if (window.matchMedia("(min-width: 1200px)").matches) {
-      setOpen(true);
-    }
-  }, []);
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
 
   useEffect(() => {
     if (!open || typeof window === "undefined" || !window.matchMedia) return;
@@ -43,7 +45,13 @@ export function NtBookSynopses() {
         </span>
       </button>
       {open ? (
-        <div id="nt-books-panel" className="ot-books-panel" data-testid="nt-books-panel">
+        <button type="button" className="books-popup-backdrop" aria-label="Close the New Testament list" tabIndex={-1} onClick={() => setOpen(false)} />
+      ) : null}
+      {open ? (
+        <div id="nt-books-panel" className="ot-books-panel" role="dialog" aria-label="New Testament books" data-testid="nt-books-panel">
+          <button type="button" className="books-popup-close" data-testid="nt-books-popup-close" onClick={() => setOpen(false)}>
+            Close
+          </button>
           <div className="ot-books-head">
             <p className="ot-books-lead">
               A short synopsis of each book, from Matthew to Revelation, in our own words (not Scripture

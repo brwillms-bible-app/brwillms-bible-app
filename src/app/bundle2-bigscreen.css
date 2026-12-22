@@ -1000,3 +1000,142 @@
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
+
+/* Wide Home book lists (Barry, Dec 22, 2026): the empty #browse-scenes span used to take the first grid cell,
+   which pushed Old Testament to the right column and New Testament onto the next row. The span now sits outside
+   the grid, and the two collapsed buttons sit side by side, equal width, lined up. Each opens its list as a pop-up
+   instead of staying expanded on screen. Phone (< 1200px) is unchanged. */
+.books-popup-backdrop,
+.books-popup-close {
+  display: none;
+}
+@media (min-width: 1200px) {
+  .home-books-at-a-glance {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  .home-books-at-a-glance > .ot-books {
+    display: flex;
+    flex-direction: column;
+  }
+  .home-books-at-a-glance .ot-books-toggle {
+    flex: 1 1 auto;
+    min-height: 56px;
+  }
+  .home-books-at-a-glance .ot-books.is-open > .books-popup-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    border: 0;
+    padding: 0;
+    background: rgba(20, 24, 22, 0.45);
+    cursor: default;
+  }
+  .home-books-at-a-glance .ot-books.is-open > .ot-books-panel {
+    position: fixed;
+    z-index: 81;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(1100px, 92vw);
+    max-height: 86vh;
+    overflow: auto;
+    margin: 0;
+    padding: 20px 24px 24px;
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  }
+  .home-books-at-a-glance .ot-books.is-open .books-popup-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    float: right;
+    min-width: 72px;
+    min-height: 44px;
+    margin: 0 0 8px 12px;
+    padding: 6px 16px;
+    border-radius: 12px;
+    border: 2px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .home-books-at-a-glance .ot-books.is-open > .ot-books-panel .ot-books-scroller {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1800px) {
+  .home-books-at-a-glance .ot-books.is-open > .ot-books-panel .ot-books-scroller {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1200px) {
+  .home-books-at-a-glance .ot-books.is-open > .ot-books-panel .ot-books-scroller {
+    display: grid;
+    overflow: visible;
+    gap: 10px;
+  }
+}
+
+/* Wide Home, reader in the Meet Jesus playlist (Barry, Dec 22, 2026): the story card is hidden, which left the
+   right half of the top row empty. The daily workspace now fills the row, with the Continue card and the
+   Verse of the Day side by side. Wide only (>= 1200px). */
+@media (min-width: 1200px) {
+  .b3-home-row-top.is-story-away {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .b3-home-row-top.is-story-away > .b3-home-daily {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+    align-items: start;
+  }
+  .b3-home-row-top.is-story-away > .b3-home-daily > .b3-home-card-head {
+    grid-column: 1 / -1;
+  }
+  .b3-home-row-top.is-story-away > .b3-home-daily > .b3-home-votd-wrap {
+    margin-top: 0;
+  }
+}
+
+/* Wide and ultra-wide art (Barry, Dec 22, 2026: "the art on the new ultra wide view is too small and cuts off images").
+   Home story painting: the fixed max-heights (235 / 340 / 440px) kept the stage short while it grew wider, so
+   object-fit: cover sliced off the top and bottom. Let the stage keep the painting's own 16:9 shape.
+   Chapter reader art panel: a 16:10 frame cropped the sides of 16:9 paintings; use 16:9.
+   Ultra-wide book hub: chapter thumbnails were 120x68; make them larger. Wide only (>= 1200px). */
+@media (min-width: 1200px) {
+  .b3-home-story .b3-home-stage,
+  .b3-home-story .b3-home-stage-img,
+  .b3-home-stage,
+  .b3-home-stage-img {
+    max-height: none !important;
+  }
+  .b3-home-stage {
+    aspect-ratio: 16 / 9;
+  }
+  .b3-home-stage-img {
+    height: 100%;
+    object-fit: cover;
+  }
+  .b3-art-frame {
+    aspect-ratio: 16 / 9;
+    max-height: none;
+  }
+}
+@media (min-width: 2200px) {
+  :root .landing-chapter-cards {
+    grid-template-columns: repeat(auto-fill, 176px);
+  }
+  :root .lcc {
+    width: 176px;
+    height: 99px;
+  }
+  :root .landing-shelf-art {
+    aspect-ratio: 16 / 9;
+  }
+}

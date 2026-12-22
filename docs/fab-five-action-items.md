@@ -210,3 +210,13 @@ Reviewed on live production `d607f9cd` (Meet Jesus steps aside once finished) at
 | AMJ22 | Ethical Subscription Strategist | Free / Pro / Church | — | All three choices lead to free Scripture and free audio. | open for review | Keep all three free. No gating or upgrade prompt on this card. Preview build (Barry approved 10:33 PM): built on preview/home-fixes-playbar-back; still open for Barry to review. |
 | AMJ23 | Product / Everyday Reader | Home · phone | P3 | Once the choice is made and Continue takes over, Home should look as calm as it does for any returning reader. | open for review | No leftover "What's next" link or reminder after the choice. Meet Jesus stays on the Reading plans page if the reader wants to revisit it. Preview build (Barry approved 10:33 PM): built on preview/home-fixes-playbar-back; still open for Barry to review. |
 
+
+### Wide-screen Home and Maps fixes (Barry, Dec 22, 2026)
+
+| ID | Raised by | Area | Priority | Point | Status |
+|---|---|---|---|---|---|
+| W1 | Barry (8:40 AM CT) | Home bottom · wide | P1 | Old and New Testament at-a-glance lists were not lined up. Cause: empty #browse-scenes anchor took the first grid cell. Moved it out; the two controls now sit side by side at 1280–3440. | in progress (preview) |
+| W2 | Barry (8:41 / 8:58 AM CT) | Home bottom at a glance · wide | P1 | At-a-glance lists should pop up, not stay open. Wide: collapsed by default, open as a centered popup, Escape/Close/backdrop close. Phone still expands inline. | in progress (preview) |
+| W3 | Barry (8:59 AM CT) | Art · wide/ultra-wide | P1 | Art too small and cut off. Home painting max-height caps removed so it keeps 16:9; chapter art frame set to 16:9; ultra-wide hub chapter thumbnails enlarged. | in progress (preview) |
+| W4 | Barry (9:05 AM CT + photo) | Home Progress · wide | P1 | Two full-width Progress cards. One consolidated Progress card now sits in the left half under the daily workspace; painting stays on the right half, 16:9, uncropped. Wide started Home keeps the painting on the right (phone keeps one Continue card). | in progress (preview) |
+| W5 | Barry (9:10 AM CT + Maps photo) | /maps · wide | P1 | Had to scroll to see the legend. Wide: map on the left, place details (Prev / counter / Next on top), Legend and In History on the right. Phone keeps details below the map. | in progress (preview) |

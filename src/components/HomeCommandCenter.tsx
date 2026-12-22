@@ -66,7 +66,7 @@ const FEATURED_FEELING_IDS = [
   "afraid",
 ];
 
-export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; dailySlot?: ReactNode }) {
+export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: ActiveBook; dailySlot?: ReactNode; progressSlot?: ReactNode }) {
   const allScenes = useMemo(() => homePaintingStrip(), []);
   const mj = useMeetJesusHome();
   const playlist = useMeetJesusPlaylist();
@@ -138,7 +138,7 @@ export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; daily
   return (
     <div className="b3-home-cc" data-testid="home-command-center">
       {/* Row 1: Daily Workspace + Interactive Painted Story Switcher */}
-      <section className={"b3-home-row-top" + (mj.allDone ? " is-meet-jesus-done" : "")} aria-label="Daily workspace">
+      <section className={"b3-home-row-top" + (mj.allDone ? " is-meet-jesus-done" : "") + (mj.allDone ? " is-story-away" : "") + (inPlaylist ? " is-playlist-started" : "")} aria-label="Daily workspace">
         {/* Left: Continue Reading / Today's Plan + Verse of the Day */}
         <div className="b3-home-card b3-home-daily">
           <div className="b3-home-card-head">
@@ -178,10 +178,11 @@ export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; daily
               </div>
             </>
           )}
+          {progressSlot ? <div className="b3-home-progress-slot">{progressSlot}</div> : null}
         </div>
 
         {/* Right: Live Interactive Painted Story Switcher */}
-        {activeScene && !mj.allDone && !inPlaylist ? (
+        {activeScene && !mj.allDone ? (
           <div className="b3-home-card b3-home-story" data-testid="home-painting-strip">
             <div className="b3-home-card-head b3-home-story-head">
               <div>

@@ -2951,3 +2951,84 @@ html[data-mj-home="done"] .b3-home-story {
 html[data-mj-home="done"] .b3-home-row-top {
   grid-template-columns: minmax(0, 1fr) !important;
 }
+
+/* Wide and ultra-wide Home story painting (Barry, Dec 22, 2026): drop the fixed max-heights that made the stage
+   short and wide so the painting keeps its 16:9 shape and is not cut off. Loaded after the earlier caps so it wins. */
+@media (min-width: 1200px) {
+  .b3-home-story .b3-home-stage,
+  .b3-home-story .b3-home-stage-img {
+    max-height: none !important;
+  }
+}
+@media (min-width: 1200px) {
+  .b3-art-frame {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Wide Home progress (Barry, Dec 22, 2026): the one Progress card sits in the left half, under the daily
+   workspace, so the right half is free for the larger painting. Phone keeps Progress where it was. */
+.home-progress-wide { display: contents; }
+@media (min-width: 1200px) {
+  .home-progress-phone { display: none !important; }
+  .b3-home-progress-slot { margin-top: 14px; }
+  .b3-home-progress-slot .dash { margin: 0; }
+  .b3-home-row-top {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 1199px) {
+  .b3-home-progress-slot { display: none !important; }
+}
+/* Phone keeps one Continue card once the playlist is started (Barry, Dec 21, 2026); wide screens keep the
+   painting on the right half, as on Barry's ultra-wide monitor (Dec 22, 2026). */
+@media (max-width: 1199px) {
+  .b3-home-row-top.is-playlist-started .b3-home-story { display: none !important; }
+}
+
+/* Maps page on wide / ultra-wide (Barry, Dec 22, 2026): map on the left, and the place details
+   (Prev / counter / Next at the top), Legend and In History beside it on the right, so the legend
+   is visible without scrolling. Phone keeps the details below the map. */
+@media (min-width: 1200px) {
+  .maps-page .ws-map-host > .card.map {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 34%) !important;
+    column-gap: 16px;
+    row-gap: 8px;
+    align-items: start;
+  }
+  .maps-page .ws-map-host > .card.map > h3 { grid-column: 1 / -1; grid-row: 1; }
+  .maps-page .ws-map-host > .card.map > .map-rail-left { grid-column: 1 / -1; grid-row: 2; }
+  .maps-page .ws-map-host > .card.map > .map-with-detail { display: contents !important; }
+  .maps-page .ws-map-host > .card.map .map-with-detail > .map-frame {
+    grid-column: 1;
+    grid-row: 3 / 7;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    height: clamp(420px, calc(100dvh - 330px), 900px) !important;
+    min-height: 0 !important;
+  }
+  .maps-page .ws-map-host > .card.map .map-with-detail > .map-place-detail {
+    grid-column: 2;
+    grid-row: 3;
+    margin: 0 !important;
+  }
+  .maps-page .ws-map-host > .card.map > .map-rail-legend {
+    display: flex !important;
+    flex-direction: column;
+    grid-column: 2;
+    grid-row: 4;
+  }
+  .maps-page .ws-map-host > .card.map > .map-rail-right {
+    display: flex !important;
+    flex-direction: column;
+    gap: 8px;
+    grid-column: 2;
+    grid-row: 5;
+  }
+  .maps-page .ws-map-host .map-place-detail .map-place-detail-nav {
+    justify-content: flex-start !important;
+    gap: 12px !important;
+  }
+}

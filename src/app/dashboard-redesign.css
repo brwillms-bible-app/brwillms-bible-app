@@ -3032,3 +3032,112 @@ html[data-mj-home="done"] .b3-home-row-top {
     gap: 12px !important;
   }
 }
+
+/* ==========================================================================
+   Ultra-wide 3-column Home (Barry, Dec 22, 2026): "Today's Reading, verse of the day and Progress
+   could all be much narrower and jump to Any chapter could move up between those and the meet Jesus
+   area." At >= 1800px the two Home rows share one grid: narrow daily column | Jump into any chapter |
+   Meet Jesus painting. Once all seven Meet Jesus stories are finished, "What's on your mind today?"
+   moves up into the right column. Standard wide (1200-1799px) keeps its two-column rows, and phone
+   (< 1200px) is untouched.
+   ========================================================================== */
+
+/* Wide and ultra-wide (>= 1200px): the terracotta Read / Continue button is a natural button width,
+   not stretched across the whole card. */
+@media (min-width: 1200px) {
+  .b3-home-daily .plan-today-actions .hub-btn,
+  .b3-home-daily .home-resume-btn,
+  .b3-home-daily .b3-home-cta-row .b3-btn-primary {
+    width: auto !important;
+    min-width: 240px;
+    max-width: 100%;
+    padding-left: 36px !important;
+    padding-right: 36px !important;
+    align-self: flex-start;
+    justify-self: start;
+  }
+  .b3-home-daily .plan-today-actions {
+    justify-content: flex-start;
+  }
+  .b3-home-daily .whats-next .whats-next-row {
+    width: auto !important;
+    min-width: 280px;
+    max-width: 100%;
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+    justify-self: start;
+  }
+
+  /* Old and New Testament at a glance: compact paired buttons, still side by side and lined up. */
+  .home-books-at-a-glance {
+    grid-template-columns: repeat(2, minmax(0, 400px)) !important;
+    justify-content: center;
+    gap: 16px !important;
+  }
+  .home-books-at-a-glance .ot-books-toggle {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--card);
+  }
+}
+
+@media (min-width: 1800px) {
+  .b3-home-cc {
+    display: grid !important;
+    grid-template-columns: minmax(320px, 440px) minmax(0, 1.12fr) minmax(0, 1fr) !important;
+    gap: 20px 24px !important;
+    align-items: stretch;
+  }
+  .b3-home-cc > .b3-home-row-top,
+  .b3-home-cc > .b3-home-row-mid {
+    display: contents !important;
+  }
+  .b3-home-daily {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .b3-home-picker {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .b3-home-story {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .b3-home-feelings {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  /* Meet Jesus finished: the right column would be empty, so the feelings guide moves up into it. */
+  .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done) .b3-home-feelings,
+  html[data-mj-home="done"] .b3-home-cc .b3-home-feelings {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  /* The finished / playlist-away state laid the daily card out as two inner columns; keep it stacked in the narrow column. */
+  .b3-home-row-top.is-story-away > .b3-home-daily {
+    display: flex !important;
+    flex-direction: column;
+  }
+  .b3-home-daily {
+    justify-content: flex-start;
+  }
+  /* Picker in the middle column: book pills above, selected book and chapters below, so nothing is cramped. */
+  .b3-home-picker .b3-picker-split {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .b3-home-picker .b3-picker-book-list {
+    max-height: none;
+    overflow: visible;
+  }
+  /* Story painting: full column width, 16:9, never cropped. */
+  .b3-home-story .b3-home-stage {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+  }
+  .b3-home-story .b3-home-stage-img {
+    object-fit: cover;
+  }
+}

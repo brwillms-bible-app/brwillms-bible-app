@@ -509,3 +509,8 @@ html[data-theme="night"] .playlist-listened-note { color: #7fd3a0; }
   .rail-footer:not(.scene-bottom-links) .rail-prev-btn,
   .rail-footer:not(.scene-bottom-links) .rail-next-btn { padding-left: 8px; padding-right: 8px; font-size: 0.86rem; }
 }
+
+.home-paint-strip-row {
+  overflow-anchor: none;
+}
+

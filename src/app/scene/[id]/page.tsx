@@ -48,6 +48,7 @@ import {
   MeetJesusRailFooter,
   MeetJesusBackPill,
   MeetJesusRailKeeper,
+  MeetJesusRailProgress,
   MeetJesusRailPill,
 } from "@/components/MeetJesusRail";
 
@@ -168,6 +169,7 @@ export default async function ScenePage({
         ) : null}
         {inRail ? <MeetJesusRailPill sceneId={id} /> : null}
         <MeetJesusRailKeeper sceneId={id} inRail={inRail} />
+        {inRail ? <MeetJesusRailProgress sceneId={id} /> : null}
         {railFrom ? <MeetJesusBackPill railFrom={railFrom} /> : null}
         <SectionHeader as="div" title={title} />
         <p className="scene-ref" data-testid="scene-ref">{passage}</p>

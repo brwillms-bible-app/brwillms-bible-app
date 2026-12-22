@@ -18,6 +18,7 @@ import { HomeQuickLinks } from "@/components/HomeQuickLinks";
 import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
 import { HomePaintingStrip } from "@/components/HomePaintingStrip";
 import { useFirstVisit } from "@/components/HomeQuickLinks";
+import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 import {
   type ActiveBook,
   FALLBACK_FIRST_SCENE,
@@ -70,6 +71,7 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
   const continueChoice = useContinueChoice(book.firstScene ?? FALLBACK_FIRST_SCENE);
   const topState = homeTopState({ planActive, choiceKind: continueChoice.kind });
   const firstVisit = useFirstVisit();
+  const meetJesusDone = useMeetJesusHome().allDone;
   const showFirstVisitChoice = choosing && continueChoice.kind === "start" && !firstVisit;
 
   const dailySlot = (
@@ -86,9 +88,11 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
             people, historical witnesses, and quick quizzes.
           </p>
           <div className="b3-home-cta-row">
-            <Link href="/meet-jesus" className="b3-btn-primary">
-              Meet Jesus
-            </Link>
+            {meetJesusDone ? null : (
+              <Link href="/meet-jesus" className="b3-btn-primary">
+                Meet Jesus
+              </Link>
+            )}
             <Link href="/plans" className="b3-btn-secondary">
               Start a Reading Plan
             </Link>

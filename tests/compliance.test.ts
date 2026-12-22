@@ -47,6 +47,8 @@ describe("compliance guards", () => {
       path.join(root, "src/lib/reflectionStorage.ts"),
       // Narration minutes for the home dashboard (pba.listening.v1), device-only like collection progress.
       path.join(root, "src/lib/listeningProgress.ts"),
+      // Meet Jesus scenes tapped past in the guided rail (pba.meetJesus.v1), device-only like other progress.
+      path.join(root, "src/lib/meetJesusProgress.ts"),
       path.join(root, "src/lib/resetProgress.ts"),
       path.join(root, "src/lib/favorites.ts"),
       path.join(root, "src/lib/verseOfTheDay.ts"),

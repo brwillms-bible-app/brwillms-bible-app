@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState, type ReactNode } from "react";
 import { artSrcSet } from "@/lib/artSrcSet";
 import { homePaintingStrip } from "@/lib/meetJesusRail";
+import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 import { OT_BOOKS } from "@/lib/otBooks";
 import { NT_BOOKS } from "@/lib/ntBooks";
 import { BOOKS } from "@/lib/bible/books";
@@ -64,8 +65,18 @@ const FEATURED_FEELING_IDS = [
 ];
 
 export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; dailySlot?: ReactNode }) {
-  const scenes = useMemo(() => homePaintingStrip(), []);
-  const [activeSceneIdx, setActiveSceneIdx] = useState(0);
+  const allScenes = useMemo(() => homePaintingStrip(), []);
+  const mj = useMeetJesusHome();
+  // Meet Jesus progress (Barry, Dec 21, 2026): unfinished stories lead; once all seven are finished the
+  // "Meet Jesus · 7 Painted Stories" card goes away and the daily workspace takes the row.
+  const scenes = useMemo(() => {
+    if (mj.untouched) return allScenes;
+    const done = new Set(mj.doneIds);
+    return [...allScenes.filter((s) => !done.has(s.id)), ...allScenes.filter((s) => done.has(s.id))];
+  }, [allScenes, mj.untouched, mj.doneIds]);
+  const [pickedSceneId, setPickedSceneId] = useState<string | null>(null);
+  const activeSceneIdx = Math.max(0, scenes.findIndex((s) => s.id === pickedSceneId));
+  const setActiveSceneIdx = (idx: number) => setPickedSceneId(scenes[idx]?.id ?? null);
   const activeScene = scenes[activeSceneIdx] ?? scenes[0];
 
   const [testament, setTestament] = useState<"ot" | "nt">("ot");
@@ -123,7 +134,7 @@ export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; daily
   return (
     <div className="b3-home-cc" data-testid="home-command-center">
       {/* Row 1: Daily Workspace + Interactive Painted Story Switcher */}
-      <section className="b3-home-row-top" aria-label="Daily workspace">
+      <section className={"b3-home-row-top" + (mj.allDone ? " is-meet-jesus-done" : "")} aria-label="Daily workspace">
         {/* Left: Continue Reading / Today's Plan + Verse of the Day */}
         <div className="b3-home-card b3-home-daily">
           <div className="b3-home-card-head">
@@ -166,7 +177,7 @@ export function HomeCommandCenter({ book, dailySlot }: { book: ActiveBook; daily
         </div>
 
         {/* Right: Live Interactive Painted Story Switcher */}
-        {activeScene ? (
+        {activeScene && !mj.allDone ? (
           <div className="b3-home-card b3-home-story" data-testid="home-painting-strip">
             <div className="b3-home-card-head b3-home-story-head">
               <div>

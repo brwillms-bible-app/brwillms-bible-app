@@ -14,10 +14,51 @@ import {
   scenePillLabel,
   upNextLabel,
 } from "@/lib/meetJesusRail";
+import { recordMeetJesusPassed } from "@/lib/meetJesusProgress";
 
 export const SCENE_AUDIO_ENDED_EVENT = "pba:scene-audio-ended";
 
+const NEXT_LINK_SELECTOR =
+  '[data-testid="rail-next"], [data-testid="rail-audio-next"] a, a[aria-label^="Next"]';
+
+/**
+ * Remembers on this device which Meet Jesus scenes the reader tapped past (Next / Up next), and that the
+ * last scene's "You met Jesus" card was reached, so Home can stop leading with finished scenes and drop the
+ * Meet Jesus block once all seven are done (Barry, Dec 21, 2026). Writes pba.meetJesus.v1 only.
+ */
+export function MeetJesusRailProgress({ sceneId }: { sceneId: string }) {
+  useEffect(() => {
+    const pos = meetJesusPosition(sceneId);
+    if (!pos) return;
+    const onClick = (event: MouseEvent) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      if (target.closest(NEXT_LINK_SELECTOR)) recordMeetJesusPassed(sceneId);
+    };
+    document.addEventListener("click", onClick, true);
+    let io: IntersectionObserver | undefined;
+    if (pos.isLast) {
+      const card = document.querySelector('[data-testid="rail-complete"]');
+      if (card && typeof IntersectionObserver !== "undefined") {
+        io = new IntersectionObserver((entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            recordMeetJesusPassed(sceneId);
+            io?.disconnect();
+          }
+        });
+        io.observe(card);
+      }
+    }
+    return () => {
+      document.removeEventListener("click", onClick, true);
+      io?.disconnect();
+    };
+  }, [sceneId]);
+  return null;
+}
+
 /** "Scene n of 7" pill in the scene header. */
+
 export function MeetJesusRailPill({ sceneId }: { sceneId: string }) {
   const pos = meetJesusPosition(sceneId);
   if (!pos) return null;

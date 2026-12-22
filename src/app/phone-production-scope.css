@@ -424,3 +424,10 @@
   .reader-bar-speeds { gap: 0 !important; }
   .reader-bar-speed { min-width: 32px !important; padding: 0 2px !important; }
 }
+
+/* Meet Jesus finished (Barry, Dec 21, 2026): the block leaves Home, nothing replaces it. The attribute is
+   set before first paint by meetJesusBootScript and kept in sync by useMeetJesusHome. */
+html[data-mj-home="done"] .home-hero,
+html[data-mj-home="done"] .home-phone-prod .home-paint-strip {
+  display: none !important;
+}

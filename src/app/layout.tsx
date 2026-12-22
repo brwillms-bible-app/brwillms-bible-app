@@ -36,6 +36,7 @@ import { DEFAULT_PALETTE } from "@/lib/palette";
 import { EsvNotice } from "@/components/EsvNotice";
 import { AnalyticsRoot } from "@/components/analytics/AnalyticsRoot";
 import { ResumeLaunch } from "@/components/ResumeLaunch";
+import { meetJesusBootScript } from "@/lib/meetJesusProgress";
 import { ReviewTour } from "@/components/ReviewTour";
 import { BookSwitcherHost, HeaderWalkingThrough, WalkingThroughProvider } from "@/components/book/WalkingThrough";
 import { builtBookSlugs, switcherGroups } from "@/lib/bookSwitcher";
@@ -85,7 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const provider = getActiveProvider();
   const bookGroups = switcherGroups();
   return (
-    <html lang="en" data-palette="clay" className={displaySerif.variable}>
+    <html lang="en" data-palette="clay" className={displaySerif.variable} suppressHydrationWarning>
       <body>
         <a href="#main-content" className="skip-link" data-testid="skip-to-content">
           Skip to content
@@ -93,6 +94,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AnalyticsRoot />
         <ReturnOriginKeeper />
         <ResumeLaunch />
+        {/* Home: hide a finished Meet Jesus block before first paint (Barry, Dec 21, 2026). */}
+        <script dangerouslySetInnerHTML={{ __html: meetJesusBootScript() }} />
         <ReviewTour />
         <SetPalette palette={DEFAULT_PALETTE} />
         <ApplySettings />

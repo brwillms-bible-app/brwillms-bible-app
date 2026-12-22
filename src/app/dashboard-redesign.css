@@ -2942,3 +2942,12 @@ html[data-theme="night"] .ws-inline-mini-btn {
     margin-right: auto !important;
   }
 }
+
+/* Meet Jesus finished (Barry, Dec 21, 2026): the story card leaves the wide Home; the daily workspace fills the row. */
+html[data-mj-home="done"] .b3-home-story {
+  display: none !important;
+}
+.b3-home-row-top.is-meet-jesus-done,
+html[data-mj-home="done"] .b3-home-row-top {
+  grid-template-columns: minmax(0, 1fr) !important;
+}

@@ -58,8 +58,9 @@
       "characterId": "elders-of-israel",
       "era": "Exile",
       "age": "adult",
-      "portrait": "/art/vignettes/ezekiel/char-elders-of-israel.webp",
-      "portraitPosition": "50% 20%"
+      "portrait": "/art/vignettes/deuteronomy/char-elders-of-israel.webp",
+      "portraitPosition": "50% 20%",
+      "reuseNote": "Same person as in deuteronomy. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-king-zedekiah",
@@ -74,7 +75,8 @@
       "era": "Exile",
       "age": "adult",
       "portrait": "/art/vignettes/ezekiel/char-king-zedekiah.webp",
-      "portraitPosition": "50% 18%"
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in jeremiah, lamentations. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-king-nebuchadnezzar",
@@ -88,8 +90,9 @@
       "characterId": "king-nebuchadnezzar",
       "era": "Exile",
       "age": "adult",
-      "portrait": "/art/vignettes/ezekiel/char-king-nebuchadnezzar.webp",
-      "portraitPosition": "50% 18%"
+      "portrait": "/art/vignettes/daniel/char-nebuchadnezzar.webp",
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in 2-kings, daniel, jeremiah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-ezekiels-wife",

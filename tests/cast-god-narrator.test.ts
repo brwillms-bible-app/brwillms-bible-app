@@ -45,9 +45,9 @@ describe("The Narrator is never a People/Cast entry or collectible card; one sha
     }
   });
 
-  it("keeps the narrator roster entry in cast data so audio narration and speaker checks are unaffected", () => {
+  it("keeps the narrator out of cast data; audio narration and speaker checks do not use the cast roster", () => {
     for (const book of BOOKS) {
-      expect(cast(book).some((p) => p.id === "narrator"), book).toBe(true);
+      expect(cast(book).some((p) => p.id === "narrator"), book).toBe(false);
     }
   });
 

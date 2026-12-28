@@ -16,7 +16,8 @@
       "era": "Divided Kingdom",
       "age": "adult",
       "portrait": "/art/vignettes/jeremiah/char-jeremiah.webp",
-      "portraitPosition": "50% 15%"
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in lamentations. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-baruch",
@@ -60,8 +61,9 @@
       "characterId": "josiah",
       "era": "Divided Kingdom",
       "age": "young-adult",
-      "portrait": "/art/vignettes/jeremiah/char-josiah.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/zephaniah/char-josiah-king-of-judah.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 2-chronicles, 2-kings, zephaniah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-jehoiakim",
@@ -90,8 +92,9 @@
       "characterId": "zedekiah",
       "era": "Exile",
       "age": "adult",
-      "portrait": "/art/vignettes/jeremiah/char-zedekiah.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/ezekiel/char-king-zedekiah.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in ezekiel, lamentations. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-nebuchadnezzar",
@@ -105,8 +108,9 @@
       "characterId": "nebuchadnezzar",
       "era": "Exile",
       "age": "adult",
-      "portrait": "/art/vignettes/jeremiah/char-nebuchadnezzar.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/daniel/char-nebuchadnezzar.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 2-kings, daniel, ezekiel. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-gedaliah",

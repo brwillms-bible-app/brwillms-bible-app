@@ -13,7 +13,7 @@
       "blurb": "The servant of the LORD, who speaks these words on the plains of Moab and then views the land he will not enter. The same Moses you met in Exodus, Leviticus and Numbers.",
       "keyMoment": "So Moses the servant of the LORD died there in the land of Moab, as the LORD had said (Deuteronomy 34:5).",
       "era": "Plains of Moab",
-      "portrait": "/art/vignettes/deuteronomy/char-moses.webp",
+      "portrait": "/art/vignettes/exodus/char-moses.webp",
       "characterId": "moses",
       "portraitPosition": "50% 1%",
       "reuseNote": "Same person as Moses in Exodus, Leviticus and Numbers; this portrait is shared across those books."
@@ -28,7 +28,7 @@
       "blurb": "Son of Nun, called to be strong and courageous and to bring Israel into the land after Moses. The same Joshua you met in Exodus and Numbers.",
       "keyMoment": "Moses summons Joshua and tells him, in the sight of all Israel, to be strong and courageous (Deuteronomy 31:7).",
       "era": "Plains of Moab",
-      "portrait": "/art/vignettes/deuteronomy/char-joshua.webp",
+      "portrait": "/art/vignettes/exodus/char-joshua.webp",
       "characterId": "joshua",
       "portraitPosition": "50% 3%",
       "reuseNote": "Same person as Joshua in Exodus, Numbers and Joshua; this portrait is shared across those books."
@@ -58,7 +58,7 @@
       "blurb": "Moses' brother, the first high priest, remembered in the recap of the second tablets.",
       "keyMoment": "The Israelites traveled from Beeroth Bene-jaakan to Moserah, where Aaron died and was buried, and Eleazar his son succeeded him as priest (Deuteronomy 10:6).",
       "era": "Plains of Moab",
-      "portrait": "/art/vignettes/deuteronomy/char-aaron.webp",
+      "portrait": "/art/vignettes/exodus/char-aaron.webp",
       "characterId": "aaron",
       "portraitPosition": "50% 22%",
       "reuseNote": "Same person as Aaron in Exodus, Leviticus and Numbers; this portrait is shared across those books."
@@ -89,7 +89,8 @@
       "era": "Plains of Moab",
       "portrait": "/art/vignettes/deuteronomy/char-elders-of-israel.webp",
       "portraitPosition": "50% 30%",
-      "characterId": "elders_of_israel"
+      "characterId": "elders_of_israel",
+      "reuseNote": "Same person as in ezekiel. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-new-generation",

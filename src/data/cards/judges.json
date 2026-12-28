@@ -15,7 +15,7 @@
       "characterId": "othniel",
       "era": "Conquest and judges",
       "age": "adult",
-      "portrait": "/art/vignettes/judges/char-othniel.webp",
+      "portrait": "/art/vignettes/joshua/char-othniel.webp",
       "portraitPosition": "50% 15%",
       "reuseNote": "Same person as Othniel in Joshua; this portrait is shared across both books."
     },
@@ -110,7 +110,7 @@
       "portraitPosition": "50% 15%"
     },
     {
-      "id": "char-abimelech",
+      "id": "char-abimelech-son-of-gideon",
       "title": "Abimelech",
       "type": "character",
       "bookId": "judges",
@@ -212,7 +212,8 @@
       "era": "Conquest and judges",
       "age": "elder",
       "portrait": "/art/vignettes/judges/char-phinehas.webp",
-      "portraitPosition": "50% 15%"
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in numbers. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-eglon",

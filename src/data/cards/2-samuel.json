@@ -47,7 +47,8 @@
       "era": "United kingdom",
       "age": "adult",
       "portrait": "/art/vignettes/2-samuel/char-joab.webp",
-      "portraitPosition": "50% 15%"
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 1-chronicles, 1-kings. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-michal-2-samuel",
@@ -107,8 +108,9 @@
       "characterId": "nathan",
       "era": "United kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-samuel/char-nathan.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/1-kings/char-nathan.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 1-chronicles, 1-kings, psalms. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-bathsheba",
@@ -123,7 +125,8 @@
       "era": "United kingdom",
       "age": "adult",
       "portrait": "/art/vignettes/2-samuel/char-bathsheba.webp",
-      "portraitPosition": "50% 15%"
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 1-kings. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-uriah",
@@ -156,7 +159,7 @@
       "portraitPosition": "50% 15%"
     },
     {
-      "id": "char-tamar",
+      "id": "char-tamar-daughter-of-david",
       "title": "Tamar",
       "type": "character",
       "bookId": "2-samuel",

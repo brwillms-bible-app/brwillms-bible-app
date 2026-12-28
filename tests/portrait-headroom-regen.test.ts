@@ -21,8 +21,8 @@ const CASES: Record<string, { hairTop: number; file: string; bookId?: string }> 
   "char-judah": { hairTop: 0.1117, file: "public/art/vignettes/char-judah.webp" },
   "char-benjamin": { hairTop: 0.0933, file: "public/art/vignettes/char-benjamin.webp" },
   // Leviticus cards share some ids with Exodus; look them up by book.
-  "char-moses": { hairTop: 0.0933, file: "public/art/vignettes/leviticus/char-moses.webp", bookId: "leviticus" },
-  "char-aaron": { hairTop: 0.0933, file: "public/art/vignettes/leviticus/char-aaron.webp", bookId: "leviticus" },
+  "char-moses": { hairTop: 0.0933, file: "public/art/vignettes/exodus/char-moses.webp", bookId: "leviticus" },
+  "char-aaron": { hairTop: 0.0933, file: "public/art/vignettes/exodus/char-aaron.webp", bookId: "leviticus" },
   "char-nadab": { hairTop: 0.0925, file: "public/art/vignettes/leviticus/char-nadab.webp", bookId: "leviticus" },
   "char-abihu": { hairTop: 0.1, file: "public/art/vignettes/leviticus/char-abihu.webp", bookId: "leviticus" },
   "char-eleazar": { hairTop: 0.0925, file: "public/art/vignettes/leviticus/char-eleazar.webp", bookId: "leviticus" },

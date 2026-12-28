@@ -93,10 +93,11 @@
       "blurb": "Pharisee, tentmaker, and Roman citizen—called a young man (late 20s–early 30s) at Stephen's stoning and maturing into his 40s–50s across three missionary journeys (early Christian tradition describes him as small in stature and balding)—transformed by the risen Jesus into the apostle to the Gentiles.",
       "era": "Early Church",
       "characterId": "paul",
-      "portrait": "/art/vignettes/acts/char-paul.webp",
+      "portrait": "/art/vignettes/1-timothy/char-paul-apostle-to-timothy.webp",
       "portraitPosition": "50% 20%",
       "revealed": true,
-      "keyMoment": "Blinded by heaven's light on the Damascus road, he hears Jesus' voice and carries the gospel from Syria and Greece all the way to Rome (Acts 9:3-15; 28:30-31)."
+      "keyMoment": "Blinded by heaven's light on the Damascus road, he hears Jesus' voice and carries the gospel from Syria and Greece all the way to Rome (Acts 9:3-15; 28:30-31).",
+      "reuseNote": "Same person as in 1-corinthians, 1-thessalonians, 1-timothy, 2-corinthians, 2-thessalonians, galatians, romans, titus. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-stephen",
@@ -138,10 +139,11 @@
       "blurb": "Joseph, a mature Cypriot Levite (likely 40s–50s, whose dignified bearing led Lystra's crowd to mistake him for Zeus) nicknamed 'Son of Encouragement' for his generosity and bridge-building.",
       "era": "Early Church",
       "characterId": "barnabas",
-      "portrait": "/art/vignettes/acts/char-barnabas.webp",
+      "portrait": "/art/cards/galatians/char-barnabas-galatians.webp",
       "portraitPosition": "50% 20%",
       "revealed": true,
-      "keyMoment": "When Jerusalem believers fear Saul, Barnabas vouches for him and later brings him to teach the growing church in Antioch (Acts 9:27; 11:25-26)."
+      "keyMoment": "When Jerusalem believers fear Saul, Barnabas vouches for him and later brings him to teach the growing church in Antioch (Acts 9:27; 11:25-26).",
+      "reuseNote": "Same person as in galatians. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-cornelius",
@@ -168,10 +170,11 @@
       "blurb": "Respected leader of the Jerusalem church (likely late 30s–40s at the AD 49 council; early Christian tradition calls him 'James the Just' for his life of prayer) who guides the council to welcome Gentile believers.",
       "era": "Early Church",
       "characterId": "james_brother_of_jesus",
-      "portrait": "/art/vignettes/acts/char-james-brother-of-jesus.webp",
+      "portrait": "/art/cards/galatians/char-james-brother-of-jesus-galatians.webp",
       "portraitPosition": "50% 20%",
       "revealed": true,
-      "keyMoment": "Citing Amos 9 at the Jerusalem Council, he proposes welcoming Gentiles without imposing the yoke of circumcision (Acts 15:13-20)."
+      "keyMoment": "Citing Amos 9 at the Jerusalem Council, he proposes welcoming Gentiles without imposing the yoke of circumcision (Acts 15:13-20).",
+      "reuseNote": "Same person as in galatians, james. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-silas",
@@ -183,10 +186,11 @@
       "blurb": "Respected prophet from Jerusalem and Roman citizen (likely 30s–40s) who carries the council's letter to Antioch and partners with Paul across Macedonia and Greece.",
       "era": "Early Church",
       "characterId": "silas",
-      "portrait": "/art/vignettes/acts/char-silas.webp",
+      "portrait": "/art/vignettes/1-peter/char-silvanus.webp",
       "portraitPosition": "50% 20%",
       "revealed": true,
-      "keyMoment": "Beaten and locked in stocks in Philippi, he joins Paul in praying and singing hymns to God at midnight until an earthquake shakes the prison (Acts 16:25-26)."
+      "keyMoment": "Beaten and locked in stocks in Philippi, he joins Paul in praying and singing hymns to God at midnight until an earthquake shakes the prison (Acts 16:25-26).",
+      "reuseNote": "Same person as in 1-peter, 1-thessalonians, 2-thessalonians. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-timothy",
@@ -198,10 +202,11 @@
       "blurb": "Young disciple from Lystra (late teens to early 20s in Acts 16) with a Jewish mother and Greek father, well spoken of by the churches and Paul's loyal co-worker across Greece and Asia.",
       "era": "Early Church",
       "characterId": "timothy",
-      "portrait": "/art/vignettes/acts/char-timothy.webp",
+      "portrait": "/art/vignettes/1-thessalonians/char-timothy.webp",
       "portraitPosition": "50% 20%",
       "revealed": true,
-      "keyMoment": "Joining Paul and Silas in Lystra, he bridges Jewish and Greek worlds as the gospel crosses into Europe (Acts 16:1-12)."
+      "keyMoment": "Joining Paul and Silas in Lystra, he bridges Jewish and Greek worlds as the gospel crosses into Europe (Acts 16:1-12).",
+      "reuseNote": "Same person as in 1-thessalonians, 1-timothy, 2-corinthians, 2-thessalonians, 2-timothy, hebrews, philippians. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-lydia",
@@ -231,7 +236,8 @@
       "portrait": "/art/vignettes/acts/char-priscilla-and-aquila.webp",
       "portraitPosition": "50% 20%",
       "revealed": true,
-      "keyMoment": "Hearing Apollos speak boldly in Ephesus, they invite him aside privately and explain the way of God more accurately (Acts 18:26)."
+      "keyMoment": "Hearing Apollos speak boldly in Ephesus, they invite him aside privately and explain the way of God more accurately (Acts 18:26).",
+      "reuseNote": "Same person as in romans. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-apollos",
@@ -243,10 +249,11 @@
       "blurb": "Eloquent Jewish scholar from Alexandria (likely 30s), mighty in the Scriptures and fervent in spirit, who humbly learns from Priscilla and Aquila before strengthening Corinth.",
       "era": "Early Church",
       "characterId": "apollos",
-      "portrait": "/art/vignettes/acts/char-apollos.webp",
+      "portrait": "/art/vignettes/1-corinthians/char-apollos-of-alexandria.webp",
       "portraitPosition": "50% 20%",
       "revealed": true,
-      "keyMoment": "Crossing to Achaia, he powerfully proves from the Scriptures that Jesus is the Christ (Acts 18:27-28)."
+      "keyMoment": "Crossing to Achaia, he powerfully proves from the Scriptures that Jesus is the Christ (Acts 18:27-28).",
+      "reuseNote": "Same person as in 1-corinthians. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-agrippa-ii",

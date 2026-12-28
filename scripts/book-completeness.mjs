@@ -646,4 +646,17 @@ if (asJson) {
   }
   console.log("\n" + (anyGaps ? "GAPS: " + report.filter((r) => r.gapCount).length + "/" + report.length + " book(s) have gaps" : "COMPLETE: every checked book passes the automated checks") + (strict ? " (strict)" : ""));
 }
-process.exitCode = strict && anyGaps ? 1 : 0;
+let registryFailed = false;
+if (strict) {
+  const checker = path.join(here, "character-registry-check.mjs");
+  const reg = spawnSync(process.execPath, [checker, "--strict", "--root", root], { encoding: "utf8" });
+  if (!asJson) {
+    if (reg.stdout) process.stdout.write(reg.stdout);
+    if (reg.stderr) process.stderr.write(reg.stderr);
+  }
+  if (reg.status !== 0) {
+    registryFailed = true;
+    if (!asJson) console.log("GAP    Canonical character registry: scripts/character-registry-check.mjs --strict failed");
+  }
+}
+process.exitCode = strict && (anyGaps || registryFailed) ? 1 : 0;

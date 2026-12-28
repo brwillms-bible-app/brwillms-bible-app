@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { findChapterAudio } from "@/lib/speech/audioMap";
 import fs from "node:fs";
 import path from "node:path";
 import bsb from "@/data/bsb-1-peter.json";
@@ -17,9 +18,14 @@ import { inHistoryForBook } from "@/lib/inHistory";
 const root = path.resolve(__dirname, "..");
 
 describe("1 Peter (non-audio Definition of Done)", () => {
-  it("is live (enabled: true) and stays textOnly (Read only / Audio coming soon) until audio is recorded", () => {
+  it("is live (enabled: true) with narration audio wired (Barry approved, Dec 28, 2026)", () => {
     expect(bookIndex.enabled).toBe(true);
-    expect(bookIndex.textOnly).toBe(true);
+    expect(bookIndex.textOnly).toBe(false);
+    for (let ch = 1; ch <= 5; ch++) {
+      const entry = findChapterAudio("1 Peter", ch);
+      expect(entry?.file, `1 Peter ${ch} audio`).toBeTruthy();
+      expect(fs.existsSync(path.join(root, "public", entry!.file!)), `1 Peter ${ch} file`).toBe(true);
+    }
   });
 
   it("bundles all 5 chapters and 105 verbatim BSB verses", () => {

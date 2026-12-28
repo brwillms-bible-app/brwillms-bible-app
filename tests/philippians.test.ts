@@ -17,10 +17,15 @@ import { getTriviaSet } from "@/lib/trivia";
 const ROOT = path.resolve(__dirname, "..");
 
 describe("Philippians non-audio Definition of Done", () => {
-  it("is live (enabled: true) and stays textOnly (Read only / Audio coming soon) until audio is recorded", () => {
+  it("is live (enabled: true) with narration audio wired (Barry approved, Dec 28, 2026)", () => {
     expect(book.slug).toBe("philippians");
     expect(book.enabled).toBe(true);
-    expect(book.textOnly).toBe(true);
+    expect(book.textOnly).toBe(false);
+    for (let ch = 1; ch <= 4; ch++) {
+      const entry = findChapterAudio("Philippians", ch);
+      expect(entry?.file, `Philippians ${ch} audio`).toBeTruthy();
+      expect(fs.existsSync(path.join(ROOT, "public", entry!.file!)), `Philippians ${ch} file`).toBe(true);
+    }
   });
 
   it("includes all 4 chapters and 104 verbatim BSB verses", () => {

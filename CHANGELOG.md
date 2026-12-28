@@ -6,16 +6,24 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 ## [Unreleased]
 
-Private preview work that is not live yet. Nothing here goes to production without Barry's explicit go.
+Nothing is waiting on a private preview from this release. The skipped-verses scene coverage work (`preview/skipped-verses-full-coverage`) is still a private preview and is not part of this release.
 
-- **Canonical character registry** (branch `preview/canonical-character-registry`, private preview). One registry, `src/data/canonical-characters.json`, now names all 368 biblical people and groups. Recurring people share one chosen portrait, except 18 registered age-stage or ministry-stage portraits (young and elder David, earthly and glorified Jesus, and the like). Three shared card ids were split so different people no longer collide: Judges Abimelech is `char-abimelech-son-of-gideon`, 2 Samuel Tamar is `char-tamar-daughter-of-david`, and Luke's Zechariah is `char-zechariah-father-of-john`. The Narrator was removed from the 11 cast lists that still had it. `node scripts/character-registry-check.mjs --strict` is now part of the production release checklist.
-- **Book timeline moved into the book hub** (branch `preview/retire-book-timeline-changelog`, approved 8-reviewer council plan BT1–BT16). The standalone per-book timeline page (`/timeline?book=<book>`) is retired on phone, wide and ultra-wide.
-  - Each book hub's **Timeline** group now shows that book's timeline in place: one "Where this book fits in the Bible story" line, then the book's events, sections, or Genesis's era rows as compact chips that spread across the width on wide screens. The repeated "Timeline" labels and blurbs are gone.
-  - The **Timeline** pill in the chapter reader and on scene pages opens the whole-Bible Timeline with the book marked **You are here** and scrolled into view. Its Back button returns to the exact chapter or scene.
-  - Old `/timeline?book=<book>` links redirect to the book's hub Timeline group (`/book/<book>#timeline`).
-  - The Maps group's "See the timeline" link opens the hub Timeline group in place.
-  - Phone fix: on the Timeline page, the floating Back pill now appears once the top Back button scrolls away (it watched the hidden wide-layout Back button before).
-- **Numbers and Judges narration** (branch `preview/numbers-judges-audio`): chapter audio for all 36 chapters of Numbers and 21 chapters of Judges, on a private preview.
+## [2026-12-28] All approved previews, plus Philippians and 1 Peter audio — release tag `release-2026-12-28-all-previews`
+
+Backup tag: `backup-2026-12-28-pre-all-previews` (on `f7f83388`, the previous live release). Barry said "I mean release everything" (Dec 28, 2026, 3:22 PM CT) and then approved the 1 Peter 2:24–25 retake.
+
+- **New Testament at a glance can be listened to.** Each of the 27 New Testament books on Home's at-a-glance list has its own Listen button that plays that book's short introduction and then stops. Intros never move on to the next book by themselves, and there is no "Listen to all" button.
+- **Luke's introduction ending.** Luke's at-a-glance introduction now ends with "...the poor, the outsider, and the forgotten." The old closing line about listening to chapters 1–12 is gone, in both the recording and the text on the page.
+- **Philippians and 1 Peter chapter audio.** All 4 chapters of Philippians and all 5 chapters of 1 Peter now have narration with the moving read-along highlight, and are no longer marked "Read only · Audio coming soon". 1 Peter chapter 2 uses the approved retake of verses 24–25.
+- **Numbers and Judges narration.** Chapter audio for all 36 chapters of Numbers and all 21 chapters of Judges. The Narrator is no longer listed in the Numbers cast.
+- **Seven new Numbers character portraits.** Caleb, Phinehas, Korah, Balaam, Balak, the daughters of Zelophehad, and Hobab have the approved repainted portraits, each standing in a living biblical setting.
+- **One portrait per person.** A canonical character registry names all 368 biblical people and groups, so a person who appears in several books shows the same portrait everywhere (apart from registered age or ministry stages). The seven new Numbers portraits are the ones shown for those people. Three shared card ids were split so different people no longer collide, and the Narrator was removed from the cast lists that still had it.
+- **Left control panel on wide screens.** On wide and ultra-wide screens, book hubs and the chapter reader have a left control panel for moving around the book, and the outer page stays within the screen.
+- **Wide chapter reader.** Narrated chapters scroll properly on wide screens, the "Done" button under the Scripture column is compact, and People portraits are shown uncropped. The LORD is shown only as light.
+- **Ultra-wide Home.** At 1800px and wider, Home uses three columns: the daily reading, Jump into any chapter, and Meet Jesus. The Read button and the at-a-glance buttons are sized to their content.
+- **At-a-glance sections look clickable.** The Old and New Testament at-a-glance headers are tinted, bordered rows with a Show/Hide chevron.
+- **Book timeline moved into the book hub.** The separate one-book timeline page is retired. Each book hub's Timeline group shows that book's timeline, and the Timeline pill in a chapter or scene opens the whole-Bible timeline with "You are here" and a Back button to the exact chapter or scene. Old one-book timeline links redirect to the hub. The whole-Bible era timeline stays.
+- **Scripture accuracy fixes.** 59 scripture-accuracy problems were corrected, including speaker attributions, card quotations restored to the exact Bible wording, and scene ranges, and the accuracy checker itself was improved.
 
 ## [2026-12-28] James, Jonah, and Galatians chapter audio — release tag `release-2026-12-28-james-jonah-galatians-audio`
 

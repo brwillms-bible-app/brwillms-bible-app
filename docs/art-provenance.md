@@ -550,3 +550,21 @@ A new standalone 5:7 card front (857×1200 JPEG) was painted with `GenerateImage
 | File | Person | References passed to `GenerateImage` | Notes |
 | --- | --- | --- | --- |
 | `vignettes/char-orpah.jpg` | Orpah | None (style described in the prompt only). | Young Moabite widow, about the same age as Ruth, with an angular face, darker heavier brows, narrower eyes, near-black hair, and a tearful farewell expression. She looks back over her shoulder as she walks away at a fork in the road on the Moabite plateau, late-day dusty rose and muted gold light, a stone cairn at the fork. Sage mantle and terracotta robe. Not the old dusk-hillside standing pose, not a barley field, not a town gate. |
+
+## Numbers character portrait repaint (2026-12-28, preview branch `preview/numbers-portraits-repaint`)
+
+Barry approved seven replacement Numbers character portraits, repainted so each person stands in a living biblical setting. Each file was replaced in place under its existing name: the 857×1200 WebP card front and its 480×672 `-phone.webp` companion. Card IDs, `portrait` paths, and `portraitPosition` values are unchanged, so My Album and unlock tracking are unaffected. Private preview only; not live.
+
+| File (plus `-phone.webp`) | Card ID | Person | `portraitPosition` (unchanged) | Notes |
+| --- | --- | --- | --- | --- |
+| `vignettes/numbers/char-caleb.webp` | `char-caleb` | Caleb | `50% 22%` | Caleb with a spear in the terraced hill country, two spies carrying the grape cluster behind him. |
+| `vignettes/numbers/char-phinehas.webp` | `char-phinehas` | Phinehas | `50% 22%` | Phinehas with a spear in the wilderness camp, tents and the tabernacle courtyard behind. |
+| `vignettes/numbers/char-korah.webp` | `char-korah` | Korah | `50% 22%` | Korah holding a smoking bronze censer amid the camp crowd and tents. |
+| `vignettes/numbers/char-balaam.webp` | `char-balaam` | Balaam | `50% 22%` | Balaam with a staff before seven stone altars, plains and distant tents beyond. |
+| `vignettes/numbers/char-balak.webp` | `char-balak` | Balak | `50% 20%` | Balak, king of Moab, on a rocky height above a Moabite city and valley. |
+| `vignettes/numbers/char-daughters-of-zelophehad.webp` | `char-daughters-of-zelophehad` | The daughters of Zelophehad | `50% 42%` | Mahlah, Noah, Hoglah, Milcah, and Tirzah at a tent entrance in the camp. |
+| `vignettes/numbers/char-hobab.webp` | `char-hobab` | Hobab | `50% 20%` | Hobab as Israel marches, with the tabernacle courtyard, tribal banners, and the pillar of cloud. |
+
+The Deuteronomy and Joshua Caleb files and the Joshua daughters of Zelophehad file are separate files on disk and were not changed in this pass.
+
+Release merge note (2026-12-28, `release/2026-12-28-all-previews`): the canonical character registry (`preview/canonical-character-registry`) removed the Numbers copies of the Caleb, Phinehas, Korah, Balaam, and daughters of Zelophehad portraits and pointed those cards at each person's one canonical painting. To keep both the approved repaints and the one-portrait rule, the approved repainted images above were written to those canonical files instead: Caleb to `vignettes/deuteronomy/char-caleb.webp` (the faithful-spy portrait shared by Numbers and Deuteronomy; Joshua's elder-at-Hebron portrait is unchanged), Phinehas to `vignettes/judges/char-phinehas.webp`, Korah to `vignettes/jude/char-korah.webp`, Balaam to `vignettes/jude/char-balaam.webp`, and the daughters of Zelophehad to `vignettes/joshua/char-daughters-of-zelophehad.webp`, each with its `-phone.webp` companion. Balak and Hobab stay in `vignettes/numbers/`. Card IDs and paths are unchanged.

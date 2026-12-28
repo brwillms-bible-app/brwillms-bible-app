@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { artSrcSet } from "@/lib/artSrcSet";
+import { ReaderViewSwitch } from "@/components/ReaderViewSwitch";
 import type { InlineSceneHeading } from "@/lib/inlineSceneHeadings";
 import { chipVerseFromHash } from "@/lib/resumeChapter";
 
@@ -36,17 +37,7 @@ export function ChapterFocusToggle() {
     });
   };
 
-  return (
-    <button
-      type="button"
-      className={"b2-focus-toggle" + (focused ? " is-focused" : "")}
-      data-testid="chapter-focus-toggle"
-      aria-pressed={focused}
-      onClick={toggle}
-    >
-      {focused ? "Show sidebars" : "Focus view"}
-    </button>
-  );
+  return <ReaderViewSwitch focused={focused} onToggle={toggle} className="b2-focus-toggle" />;
 }
 
 export function ChapterLeftRail({ data }: { data: ChapterSideRailsData }) {

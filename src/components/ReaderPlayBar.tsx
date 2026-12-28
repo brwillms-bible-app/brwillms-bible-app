@@ -5,8 +5,8 @@ import { maxAutoRetries, type ListenStatus } from "@/lib/speech/listenRecovery";
 import { ReaderBarBack } from "@/components/ReaderBarBack";
 
 /**
- * Stationary play bar for the chapter reader: play/pause plus a playback-speed selector (1x, 1.25x,
- * 1.5x, 2x) in one opaque bar. In the fixed-viewport reader it sits above the scrolling text and never
+ * Stationary play bar for the chapter reader: play/pause plus a playback-speed selector (0.75x, 1x, 1.25x,
+ * 1.5x) in one opaque bar. In the fixed-viewport reader it sits above the scrolling text and never
  * moves; on short screens (phone landscape) it docks to the top of the screen while the page scrolls.
  * The audio element and playing state belong to ChapterNarration, so this bar and the top Listen button
  * always agree. The wrapper stays mounted, so the fade-in and the single gold pulse play once.

@@ -810,7 +810,7 @@ html[data-theme="night"] .scene-art-coming {
 html[data-theme="night"] .scene-art-coming .card-art-coming-label { color: #e8d9b8; }
 
 /* ---------- Chapter reader: stationary play bar + fixed-viewport reading window ----------
-   The bar (play/pause + 1x/1.25x/1.5x/2x) sits above the text and never moves. On screens at least 560px tall the
+   The bar (play/pause + 0.75x/1x/1.25x/1.5x) sits above the text and never moves. On screens at least 560px tall the
    reader is a fixed viewport: the page does not scroll, only .reader-scroll does, so the bar and the reading window keep
    the same screen position during read-along. Shorter screens (phone landscape) keep normal page scroll and the bar docks
    to the top edge instead (sticky). Chapters with no audio are untouched (no data-reader attribute). */

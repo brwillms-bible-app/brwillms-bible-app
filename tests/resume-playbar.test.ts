@@ -98,8 +98,8 @@ describe("reader scroll math (the text scrolls inside .reader-scroll, not the wi
 describe("playback speed on the bar", () => {
   const bar = src("src/components/ReaderPlayBar.tsx");
   const narration = src("src/components/ChapterNarration.tsx");
-  it("offers exactly 1x, 1.25x, 1.5x and 2x", () => {
-    expect([...READER_BAR_SPEEDS]).toEqual([1, 1.25, 1.5, 2]);
+  it("offers exactly 0.75x, 1x, 1.25x and 1.5x", () => {
+    expect([...READER_BAR_SPEEDS]).toEqual([0.75, 1, 1.25, 1.5]);
     expect(bar).toContain("READER_BAR_SPEEDS");
     expect(bar).toContain("aria-pressed");
   });

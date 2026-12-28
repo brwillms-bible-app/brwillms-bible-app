@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { Children, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
+import { ReaderViewSwitch } from "@/components/ReaderViewSwitch";
 import { MapPanel } from "@/components/MapPanel";
 import { ChapterStudyProvider, useChapterStudy, type StudyTabId } from "@/components/ChapterStudyContext";
 import type { ChapterStudyData, StudyPerson } from "@/lib/chapterStudyData";
@@ -35,29 +37,24 @@ function StudyTopBar({
   bookName,
   chapter,
   lastChapter,
+  headingSlot,
 }: {
   back: ReactNode;
   bookName: string;
   chapter: number;
   lastChapter: number;
+  headingSlot: (el: HTMLDivElement | null) => void;
 }) {
   const { focusMode, toggleFocusMode } = useChapterStudy();
   return (
     <div className="b3-study-topbar" data-testid="study-topbar">
       {back}
       <div className="b3-study-topbar-meta">
+        <div className="b3-study-heading-slot" ref={headingSlot} data-testid="study-heading-slot" />
         <span className="b3-study-crumb">
           {bookName} · Ch. {chapter} of {lastChapter}
         </span>
-        <button
-          type="button"
-          className={"b3-focus-toggle" + (focusMode ? " is-focused" : "")}
-          onClick={toggleFocusMode}
-          aria-pressed={focusMode}
-          data-testid="chapter-focus-toggle"
-        >
-          {focusMode ? "Show study panels" : "Focus view"}
-        </button>
+        <ReaderViewSwitch focused={focusMode} onToggle={toggleFocusMode} className="b3-focus-toggle" />
       </div>
     </div>
   );
@@ -740,21 +737,71 @@ export function ChapterStudyWorkspace({
   children: ReactNode;
 }) {
   const defaultTab = pickDefaultTab(data);
+  const [slot, setSlot] = useState<HTMLDivElement | null>(null);
+  const [wide, setWide] = useState(false);
+  const wrapRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    const mq = window.matchMedia("(min-width: 1200px)");
+    const update = () => setWide(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
+  // Wide screens lock the outer page. If the wheel is over an area that cannot scroll itself
+  // (the empty sides in Focus view, or the top bar), send it to the reading column.
+  useEffect(() => {
+    const wrap = wrapRef.current;
+    if (!wrap) return;
+    const onWheel = (e: WheelEvent) => {
+      if (e.defaultPrevented || e.ctrlKey || !window.matchMedia("(min-width: 1200px)").matches) return;
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      const center = wrap.querySelector<HTMLElement>(".b3-study-center");
+      if (!center || center.scrollHeight <= center.clientHeight) return;
+      let el = e.target instanceof Element ? e.target : null;
+      while (el && el !== wrap.parentElement) {
+        const oy = getComputedStyle(el).overflowY;
+        if ((oy === "auto" || oy === "scroll") && el.scrollHeight > el.clientHeight + 1) return;
+        el = el.parentElement;
+      }
+      const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? center.clientHeight : 1;
+      center.scrollTop += e.deltaY * unit;
+      e.preventDefault();
+    };
+    wrap.addEventListener("wheel", onWheel, { passive: false });
+    return () => wrap.removeEventListener("wheel", onWheel);
+  }, []);
+
+  const items = Children.toArray(children);
+  const headIndex = items.findIndex(
+    (child) =>
+      typeof child === "object" &&
+      child !== null &&
+      "props" in child &&
+      (child as { props?: { className?: unknown } }).props?.className === "chapter-head",
+  );
+  const moved = wide && slot && headIndex >= 0;
+
   return (
     <ChapterStudyProvider initialSceneId={data.scenes[0]?.id ?? null} initialTab={defaultTab}>
-      <div className="b3-study-wrap">
+      <div className="b3-study-wrap" ref={wrapRef}>
         <StudyTopBar
           back={back}
           bookName={data.bookName}
           chapter={data.chapter}
           lastChapter={data.lastChapter}
+          headingSlot={setSlot}
         />
         <PhoneCompanionBarAndSheet data={data} />
         <div className="b3-study-shell">
           <StudyLeftRail data={data} back={back} />
-          <div className="b3-study-center">{children}</div>
+          <div className="b3-study-center">
+            {moved ? items.filter((_, i) => i !== headIndex) : children}
+          </div>
           <StudyRightRail data={data} />
         </div>
+        {moved ? createPortal(items[headIndex], slot) : null}
       </div>
     </ChapterStudyProvider>
   );

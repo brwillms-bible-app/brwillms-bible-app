@@ -35,7 +35,7 @@ for (const engine of ["chromium", "webkit"] as const) {
     it("the bar stays on screen and in the same place through a long read-along scroll", async () => {
       const { browser, page } = await open();
       try {
-        await page.locator('[data-testid="reader-speed-2"]').click();
+        await page.locator('[data-testid="reader-speed-1.5"]').click();
         await page.locator('[data-testid="reader-bar-play"]').click();
         await page.waitForTimeout(2000);
         const start = await barRect(page);
@@ -64,7 +64,7 @@ for (const engine of ["chromium", "webkit"] as const) {
       try {
         const rate = () => page.evaluate(() => (document.querySelector(".scripture-text audio") as HTMLAudioElement).playbackRate);
         await page.locator('[data-testid="reader-bar-play"]').click();
-        for (const v of [1.25, 1.5, 2, 1]) {
+        for (const v of [0.75, 1.25, 1.5, 1]) {
           await page.locator(`[data-testid="reader-speed-${v}"]`).click();
           expect(await rate()).toBe(v);
           await page.waitForSelector(`[data-testid="reader-speed-${v}"][aria-pressed="true"]`, { timeout: 5_000 });

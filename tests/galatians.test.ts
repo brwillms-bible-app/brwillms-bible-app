@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { findChapterAudio } from "@/lib/speech/audioMap";
 import fs from "node:fs";
 import path from "node:path";
 import bsb from "@/data/bsb-galatians.json";
@@ -13,9 +14,14 @@ import inHistory from "@/data/in-history.json";
 const root = path.resolve(__dirname, "..");
 
 describe("Galatians non-audio Definition of Done", () => {
-  it("is live (enabled: true) and stays textOnly (Read only / Audio coming soon) until audio is recorded", () => {
+  it("is live (enabled: true) with narration audio wired (Barry approved, Dec 28, 2026)", () => {
     expect(book.enabled).toBe(true);
-    expect(book.textOnly).toBe(true);
+    expect(book.textOnly).toBe(false);
+    for (let ch = 1; ch <= 6; ch++) {
+      const entry = findChapterAudio("Galatians", ch);
+      expect(entry?.file, `Galatians ${ch} audio`).toBeTruthy();
+      expect(fs.existsSync(path.join(root, "public", entry!.file!)), `Galatians ${ch} file`).toBe(true);
+    }
     expect(book.timelinePhrase.length).toBeLessThanOrEqual(35);
   });
 

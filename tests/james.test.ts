@@ -10,6 +10,7 @@ import teaching from "@/data/scene-teaching/james.json";
 import maps from "@/data/maps/james.json";
 import trivia from "@/data/trivia/james.json";
 import { ambientTypeForScene } from "@/lib/ambient";
+import { findChapterAudio } from "@/lib/speech/audioMap";
 import { BOOK_AUTHORSHIP } from "@/lib/bookAuthorship";
 import { inHistoryForBook } from "@/lib/inHistory";
 import { getTriviaSet } from "@/lib/trivia";
@@ -17,10 +18,15 @@ import { getTriviaSet } from "@/lib/trivia";
 const ROOT = path.resolve(__dirname, "..");
 
 describe("James non-audio Definition of Done", () => {
-  it("is live (enabled: true) and stays textOnly (Read only / Audio coming soon) until audio is recorded", () => {
+  it("is live (enabled: true) with narration audio wired (Barry approved, Dec 28, 2026)", () => {
     expect(book.slug).toBe("james");
     expect(book.enabled).toBe(true);
-    expect(book.textOnly).toBe(true);
+    expect(book.textOnly).toBe(false);
+    for (let ch = 1; ch <= 5; ch++) {
+      const entry = findChapterAudio("James", ch);
+      expect(entry?.file, `James ${ch} audio`).toBeTruthy();
+      expect(fs.existsSync(path.join(ROOT, "public", entry!.file!)), `James ${ch} file`).toBe(true);
+    }
   });
 
   it("includes all 5 chapters and 108 verbatim BSB verses", () => {

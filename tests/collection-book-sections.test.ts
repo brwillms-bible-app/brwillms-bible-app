@@ -18,7 +18,9 @@ const root = path.resolve(__dirname, "..");
 const ENABLED_OT = OT_REGISTRY.filter((b) => !(b.index as { textOnly?: boolean }).textOnly).map((b) => b.slug);
 const ruthOn = ENABLED_OT.includes("ruth");
 const exodusOn = ENABLED_OT.includes("exodus");
-const enabledOt = ENABLED_OT;
+// The registry also holds New Testament books; only books shelved before John must sit ahead of John.
+const johnAt = COLLECTION_BOOK_ORDER.indexOf("john");
+const enabledOt = ENABLED_OT.filter((slug) => COLLECTION_BOOK_ORDER.indexOf(slug) < johnAt);
 
 describe("collection book sections", () => {
   it("gives every visible card a section that matches its book, and keeps OT books out of Genesis", () => {
@@ -56,7 +58,7 @@ describe("collection book sections", () => {
     }
     for (const slug of ENABLED_OT) {
       expect(slugs.indexOf("genesis")).toBeLessThan(slugs.indexOf(slug));
-      expect(slugs.indexOf(slug)).toBeLessThan(slugs.indexOf("john"));
+      if (enabledOt.includes(slug)) expect(slugs.indexOf(slug)).toBeLessThan(slugs.indexOf("john"));
       const group = groups.find((g) => g.slug === slug)!;
       expect(group.label).toBe(scopeLabelForBook(slug));
       expect(group.label).not.toMatch(/Genesis/);

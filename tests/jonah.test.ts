@@ -14,15 +14,21 @@ import { BOOK_AUTHORSHIP } from "@/lib/bookAuthorship";
 import { getTriviaSet, hasTrivia } from "@/lib/trivia";
 import { inHistoryForBook } from "@/lib/inHistory";
 import { ambientTypeForScene } from "@/lib/ambient";
+import { findChapterAudio } from "@/lib/speech/audioMap";
 
 const ROOT = path.resolve(__dirname, "..");
 
 describe("Jonah book data (non-audio Definition of Done)", () => {
-  it("keeps book disabled & textOnly until audio is recorded", () => {
+  it("is live (enabled: true) with narration audio wired (Barry approved, Dec 28, 2026)", () => {
     expect(book.id).toBe("jonah");
     expect(book.slug).toBe("jonah");
     expect(book.enabled).toBe(true);
-    expect(book.textOnly).toBe(true);
+    expect(book.textOnly).toBe(false);
+    for (let ch = 1; ch <= 4; ch++) {
+      const entry = findChapterAudio("Jonah", ch);
+      expect(entry?.file, `Jonah ${ch} audio`).toBeTruthy();
+      expect(fs.existsSync(path.join(ROOT, "public", entry!.file!)), `Jonah ${ch} file`).toBe(true);
+    }
   });
 
   it("includes all 4 chapters and 48 verbatim BSB verses", () => {

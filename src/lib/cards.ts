@@ -39,7 +39,7 @@ export interface CollectionCard {
 
 /** 5:7 painted scene vignettes for card fronts. Cards without a file stay on the Art coming placeholder. */
 const FRONT_STILLS: Record<string, { src: string; objectPosition: string }> = {
-  "char-abram": { src: "/art/vignettes/char-abram.webp", objectPosition: "50% 18%" },
+  "char-abram": { src: "/art/vignettes/hebrews/char-abraham-hebrews.webp", objectPosition: "50% 18%" },
   "char-adam": { src: "/art/vignettes/char-adam.webp", objectPosition: "50% 26%" },
   "char-esau": { src: "/art/vignettes/char-esau.webp", objectPosition: "50% 20%" },
   "char-eve": { src: "/art/vignettes/char-eve.webp", objectPosition: "50% 43%" },
@@ -47,8 +47,7 @@ const FRONT_STILLS: Record<string, { src: string; objectPosition: string }> = {
   "char-jacob": { src: "/art/vignettes/char-jacob.webp", objectPosition: "50% 16%" },
   "char-joseph": { src: "/art/vignettes/char-joseph.webp", objectPosition: "50% 27%" },
   "char-lot": { src: "/art/vignettes/char-lot.webp", objectPosition: "50% 29%" },
-  "char-narrator": { src: "/art/vignettes/char-narrator.webp", objectPosition: "50% 16%" },
-  "char-noah": { src: "/art/vignettes/char-noah.webp", objectPosition: "50% 50%" },
+  "char-noah": { src: "/art/vignettes/2-peter/char-noah-preacher-of-righteousness.webp", objectPosition: "50% 50%" },
   "char-pharaoh": { src: "/art/vignettes/char-pharaoh.webp", objectPosition: "50% 15%" },
   "char-rebekah": { src: "/art/vignettes/char-rebekah.webp", objectPosition: "50% 39%" },
   "char-sarai": { src: "/art/vignettes/char-sarai.webp", objectPosition: "50% 37%" },
@@ -82,7 +81,7 @@ const FRONT_STILLS: Record<string, { src: string; objectPosition: string }> = {
   "promise-in-gods-image": { src: "/art/vignettes/promise-in-gods-image.webp", objectPosition: "50% 50%" },
   "promise-rainbow": { src: "/art/vignettes/promise-rainbow.webp", objectPosition: "50% 50%" },
   // Genesis 4–10
-  "char-cain": { src: "/art/vignettes/char-cain.webp", objectPosition: "50% 30%" },
+  "char-cain": { src: "/art/vignettes/jude/char-cain.webp", objectPosition: "50% 30%" },
   "char-abel": { src: "/art/vignettes/char-abel.webp", objectPosition: "50% 29%" },
   "moment-the-two-offerings": { src: "/art/vignettes/moment-the-two-offerings.webp", objectPosition: "50% 50%" },
   "moment-the-mark-of-cain": { src: "/art/vignettes/moment-the-mark-of-cain.webp", objectPosition: "50% 50%" },
@@ -168,7 +167,6 @@ const FRONT_STILLS: Record<string, { src: string; objectPosition: string }> = {
   "promise-life-from-the-son": { src: "/art/vignettes/promise-life-from-the-son.webp", objectPosition: "50% 40%" },
   "promise-bread-of-life": { src: "/art/vignettes/promise-bread-of-life.webp", objectPosition: "50% 40%" },
   "promise-words-of-eternal-life": { src: "/art/vignettes/promise-words-of-eternal-life.webp", objectPosition: "50% 40%" },
-  "char-jesus": { src: "/art/vignettes/char-jesus.webp", objectPosition: "50% 12%" },
   // John 7–21
   "char-man-born-blind": { src: "/art/vignettes/char-man-born-blind.webp", objectPosition: "50% 29%" },
   "char-martha-and-mary": { src: "/art/vignettes/char-martha-and-mary.webp", objectPosition: "50% 40%" },

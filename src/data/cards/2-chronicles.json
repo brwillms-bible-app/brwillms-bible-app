@@ -14,7 +14,7 @@
       "characterId": "solomon",
       "era": "United kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-solomon-2-chronicles.webp",
+      "portrait": "/art/vignettes/1-kings/char-solomon.webp",
       "portraitPosition": "50% 15%",
       "reuseNote": "Same person as Solomon in 1 Kings, depicted here as the Temple-builder in Jerusalem."
     },
@@ -30,7 +30,7 @@
       "characterId": "queen-of-sheba",
       "era": "United kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-queen-of-sheba-2-chronicles.webp",
+      "portrait": "/art/vignettes/1-kings/char-queen-of-sheba.webp",
       "portraitPosition": "50% 15%",
       "reuseNote": "Same person as the Queen of Sheba in 1 Kings 10."
     },
@@ -46,8 +46,9 @@
       "characterId": "rehoboam",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-rehoboam.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/1-kings/char-rehoboam.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 1-kings. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-asa",
@@ -76,7 +77,7 @@
       "characterId": "jehoshaphat",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-jehoshaphat-2-chronicles.webp",
+      "portrait": "/art/vignettes/1-kings/char-jehoshaphat.webp",
       "portraitPosition": "50% 15%",
       "reuseNote": "Same person as Jehoshaphat in 1 Kings 22, depicted here leading Judah in worship and prayer."
     },
@@ -94,7 +95,7 @@
       "age": "adult",
       "portrait": "/art/vignettes/2-chronicles/char-micaiah-2-chronicles.webp",
       "portraitPosition": "50% 15%",
-      "reuseNote": "Same prophet as Micaiah in 1 Kings 22."
+      "reuseNote": "Same person as in 1-kings. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-jahaziel",
@@ -123,8 +124,9 @@
       "characterId": "jehoiada",
       "era": "Divided kingdom",
       "age": "elder",
-      "portrait": "/art/vignettes/2-chronicles/char-jehoiada.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/2-kings/char-jehoiada.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 2-kings. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-joash",
@@ -139,7 +141,8 @@
       "era": "Divided kingdom",
       "age": "youth",
       "portrait": "/art/vignettes/2-chronicles/char-joash.webp",
-      "portraitPosition": "50% 15%"
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 2-kings. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-uzziah",
@@ -153,8 +156,9 @@
       "characterId": "uzziah",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-uzziah.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/isaiah/char-uzziah.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in isaiah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-hezekiah",
@@ -168,8 +172,9 @@
       "characterId": "hezekiah",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-hezekiah.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/micah/char-hezekiah-king-of-judah.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 2-kings, isaiah, micah, proverbs. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-manasseh",
@@ -198,8 +203,9 @@
       "characterId": "josiah",
       "era": "Divided kingdom",
       "age": "youth",
-      "portrait": "/art/vignettes/2-chronicles/char-josiah.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/zephaniah/char-josiah-king-of-judah.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 2-kings, jeremiah, zephaniah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-huldah",
@@ -213,8 +219,9 @@
       "characterId": "huldah",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-huldah.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/2-kings/char-huldah.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in 2-kings. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-cyrus",
@@ -228,8 +235,9 @@
       "characterId": "cyrus",
       "era": "Return",
       "age": "adult",
-      "portrait": "/art/vignettes/2-chronicles/char-cyrus.webp",
-      "portraitPosition": "50% 15%"
+      "portrait": "/art/vignettes/isaiah/char-cyrus.webp",
+      "portraitPosition": "50% 15%",
+      "reuseNote": "Same person as in ezra, isaiah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-shemaiah",

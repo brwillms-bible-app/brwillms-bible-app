@@ -172,7 +172,7 @@ describe("Who and Where targets", () => {
     const zechariah = whoTarget("luke", "Zechariah and Elizabeth");
     expect(zechariah.kind).toBe("card");
     if (zechariah.kind === "card") {
-      expect(zechariah.cards.map((card) => card.id)).toEqual(["char-zechariah", "char-elizabeth"]);
+      expect(zechariah.cards.map((card) => card.id)).toEqual(["char-zechariah-father-of-john", "char-elizabeth"]);
     }
     expect(whoTarget("luke", "Jesus").kind).toBe("card");
     expect(whoTarget("luke", "Mary").kind).toBe("card");
@@ -289,7 +289,7 @@ describe("Glance intro portraits", () => {
       ["genesis", "Isaac and Rebekah", ["char-isaac", "char-rebekah"]],
       ["exodus", "Jethro and Zipporah", ["char-jethro", "char-zipporah"]],
       ["john", "Martha, Mary, and Lazarus", ["char-martha", "char-mary-of-bethany", "char-lazarus"]],
-      ["luke", "Zechariah and Elizabeth", ["char-zechariah", "char-elizabeth"]],
+      ["luke", "Zechariah and Elizabeth", ["char-zechariah-father-of-john", "char-elizabeth"]],
     ];
     for (const [slug, name, ids] of cases) {
       const target = whoTarget(slug, name);

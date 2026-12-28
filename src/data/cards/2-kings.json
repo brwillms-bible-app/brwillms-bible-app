@@ -29,7 +29,7 @@
       "characterId": "elisha",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-kings/char-elisha-2-kings.webp",
+      "portrait": "/art/vignettes/1-kings/char-elisha.webp",
       "portraitPosition": "50% 18%",
       "reuseNote": "Same person as Elisha in 1 Kings, depicted here during his decades of prophetic ministry in Israel."
     },
@@ -121,7 +121,8 @@
       "era": "Divided kingdom",
       "age": "elder",
       "portrait": "/art/vignettes/2-kings/char-jehoiada.webp",
-      "portraitPosition": "50% 18%"
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in 2-chronicles. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-joash",
@@ -135,8 +136,9 @@
       "characterId": "joash",
       "era": "Divided kingdom",
       "age": "youth",
-      "portrait": "/art/vignettes/2-kings/char-joash.webp",
-      "portraitPosition": "50% 18%"
+      "portrait": "/art/vignettes/2-chronicles/char-joash.webp",
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in 2-chronicles. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-hezekiah",
@@ -150,8 +152,9 @@
       "characterId": "hezekiah",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-kings/char-hezekiah.webp",
-      "portraitPosition": "50% 18%"
+      "portrait": "/art/vignettes/micah/char-hezekiah-king-of-judah.webp",
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in 2-chronicles, isaiah, micah, proverbs. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-isaiah",
@@ -165,8 +168,9 @@
       "characterId": "isaiah",
       "era": "Divided kingdom",
       "age": "adult",
-      "portrait": "/art/vignettes/2-kings/char-isaiah.webp",
-      "portraitPosition": "50% 18%"
+      "portrait": "/art/vignettes/isaiah/char-isaiah.webp",
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in isaiah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-huldah",
@@ -181,7 +185,8 @@
       "era": "Divided kingdom",
       "age": "adult",
       "portrait": "/art/vignettes/2-kings/char-huldah.webp",
-      "portraitPosition": "50% 18%"
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in 2-chronicles. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-josiah",
@@ -195,8 +200,9 @@
       "characterId": "josiah",
       "era": "Divided kingdom",
       "age": "young-adult",
-      "portrait": "/art/vignettes/2-kings/char-josiah.webp",
-      "portraitPosition": "50% 18%"
+      "portrait": "/art/vignettes/zephaniah/char-josiah-king-of-judah.webp",
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in 2-chronicles, jeremiah, zephaniah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-nebuchadnezzar",
@@ -210,8 +216,9 @@
       "characterId": "nebuchadnezzar",
       "era": "Exile",
       "age": "adult",
-      "portrait": "/art/vignettes/2-kings/char-nebuchadnezzar.webp",
-      "portraitPosition": "50% 18%"
+      "portrait": "/art/vignettes/daniel/char-nebuchadnezzar.webp",
+      "portraitPosition": "50% 18%",
+      "reuseNote": "Same person as in daniel, ezekiel, jeremiah. This portrait is the canonical painting shared across those books."
     },
     {
       "id": "char-ahaziah_israel",

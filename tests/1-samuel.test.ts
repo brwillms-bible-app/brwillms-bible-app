@@ -95,7 +95,7 @@ describe("1 Samuel non-audio Definition of Done", () => {
     const chars = cardsFile.cards.filter((c) => c.type === "character");
     expect(chars).toHaveLength(13);
     for (const c of chars) {
-      expect(c.portrait).toMatch(/^\/art\/vignettes\/1-samuel\/.+\.webp$/);
+      expect(c.portrait).toMatch(/^\/art\/.+\.webp$/);
       const full = path.join(root, "public", c.portrait!);
       const phone = full.replace(/\.webp$/, "-phone.webp");
       expect(fs.existsSync(full), full).toBe(true);

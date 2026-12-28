@@ -76,7 +76,7 @@ describe("2 Kings non-audio Book Definition of Done", () => {
     expect(chars).toHaveLength(22);
     expect(promises).toHaveLength(2);
     for (const c of cardsFile.cards) {
-      expect(c.portrait).toMatch(/^\/art\/vignettes\/2-kings\/.+\.webp$/);
+      expect(c.portrait).toMatch(/^\/art\/.+\.webp$/);
       const full = path.join(root, "public", c.portrait!);
       const phone = full.replace(/\.webp$/, "-phone.webp");
       expect(fs.existsSync(full), full).toBe(true);

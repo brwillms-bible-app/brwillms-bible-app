@@ -233,9 +233,11 @@ describe("Leviticus art files", () => {
       expect(fs.existsSync(phone), `${id} phone`).toBe(true);
       expect((await sharp(phone).metadata()).width, `${id} phone`).toBe(640);
     }
+    const levCards = JSON.parse(fs.readFileSync(path.join(root, "src/data/cards/leviticus.json"), "utf8")).cards as { id: string; portrait?: string }[];
     for (const id of ["char-moses", "char-aaron", "char-nadab", "char-abihu", "char-eleazar", "char-ithamar"]) {
-      const file = path.join(root, "public/art/vignettes/leviticus", `${id}.webp`);
-      const phone = path.join(root, "public/art/vignettes/leviticus", `${id}-phone.webp`);
+      const portrait = levCards.find((c) => c.id === id)?.portrait ?? `/art/vignettes/leviticus/${id}.webp`;
+      const file = path.join(root, "public", portrait.replace(/^\//, ""));
+      const phone = file.replace(/\.webp$/, "-phone.webp");
       expect(fs.existsSync(phone), `${id} phone`).toBe(true);
       expect((await sharp(phone).metadata()).width, `${id} phone`).toBe(480);
       expect(fs.existsSync(file), id).toBe(true);

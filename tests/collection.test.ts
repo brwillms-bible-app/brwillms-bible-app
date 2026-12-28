@@ -167,7 +167,7 @@ describe("Genesis collection cards", () => {
       const visual = cardFrontVisual(card);
       expect(visual.kind, card.id).toBe("photo");
       if (visual.kind === "photo") {
-        expect(visual.src).toBe(`/art/vignettes/${card.id}.webp`);
+        expect(visual.src).toMatch(/^\/art\/.+\.webp$/);
         const abs = path.join(root, "public", visual.src.replace(/^\//, ""));
         expect(fs.existsSync(abs), abs).toBe(true);
       }

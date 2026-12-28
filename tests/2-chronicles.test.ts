@@ -104,7 +104,7 @@ describe("2 Chronicles non-audio Definition of Done", () => {
     expect(chars).toHaveLength(19);
     expect(promises).toHaveLength(2);
     for (const c of cardsFile.cards) {
-      expect(c.portrait).toMatch(/^\/art\/vignettes\/2-chronicles\/.+\.webp$/);
+      expect(c.portrait).toMatch(/^\/art\/.+\.webp$/);
       const full = path.join(root, "public", c.portrait!);
       const phone = full.replace(/\.webp$/, "-phone.webp");
       expect(fs.existsSync(full), full).toBe(true);

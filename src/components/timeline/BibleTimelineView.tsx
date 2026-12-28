@@ -6,16 +6,17 @@ import { bibleTimeline } from "@/lib/bibleTimeline";
 import { albumMapsByBook } from "@/lib/albumMedia";
 import { inHistoryForBook } from "@/lib/inHistory";
 import { SectionHeader } from "@/components/SectionHeader";
-import { BookTimelineView } from "@/components/timeline/BookTimelineView";
+import { TimelineHereScroll } from "@/components/timeline/TimelineHereScroll";
 import { RecordViewedTimeline } from "@/components/book/RecordViewedTimeline";
-import { bookTimelineHref, type BookTimeline } from "@/lib/bookTimeline";
+import type { BookTimeline } from "@/lib/bookTimeline";
 import { TimelineExpandState } from "@/components/timeline/TimelineExpandState";
 import { TimelineWorkspaceShell, type TimelineEraMeta } from "@/components/timeline/TimelineWorkspaceShell";
 import "@/app/timeline-finding15.css";
 
 /**
  * The whole-Bible timeline (every era from periods.json). Two optional book hooks:
- *  - `book` filters it down to one book's events in story order (the book-scoped timeline);
+ *  - `book` is legacy: the standalone per-book timeline was retired (Dec 28, 2026) and /timeline?book=<slug>
+ *    now redirects to the book hub's Timeline group, so this view never renders it;
  *  - `hereSlug` keeps the full view but expands that book and marks it "You are here" (the zoom-out).
  */
 export function BibleTimelineView({
@@ -28,12 +29,12 @@ export function BibleTimelineView({
   variant?: "standalone" | "embedded";
   book?: BookTimeline;
   hereSlug?: string;
-  /** Back-button label for the zoom-out (the book timeline's heading). */
+  /** Back-button label when there is no ?from= origin: the book's name (Back goes to its hub Timeline group). */
   hereLabel?: string;
   /** Explicit return target resolved from ?from=&via= when reached from another page. */
   originBack?: BackTarget;
 }) {
-  if (book) return <BookTimelineView timeline={book} originBack={originBack} />;
+  void book; // legacy prop, never rendered (see above)
   const eras = bibleTimeline();
   const embedded = variant === "embedded";
   const allMaps = albumMapsByBook();
@@ -221,6 +222,7 @@ export function BibleTimelineView({
       data-testid={embedded ? "album-explore-timeline" : "timeline-page"}
     >
       {hereSlug ? <RecordViewedTimeline slug={hereSlug} /> : null}
+      {hereSlug && !embedded ? <TimelineHereScroll /> : null}
       <TimelineExpandState />
       {/* Phone & narrow screens (< 1200px): the calm production Timeline (Barry, Dec 21, 2026). */}
       <div
@@ -241,7 +243,7 @@ export function BibleTimelineView({
             {originBack ? (
               <BackButton href={originBack.href} label={originBack.label} />
             ) : hereSlug ? (
-              <BackButton href={bookTimelineHref(hereSlug)} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" />
+              <BackButton href={`/book/${hereSlug}#timeline`} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" />
             ) : (
               <BackButton href="/" label="Home" />
             )}
@@ -280,7 +282,7 @@ export function BibleTimelineView({
           {originBack ? (
             <BackButton href={originBack.href} label={originBack.label} />
           ) : hereSlug ? (
-            <BackButton href={bookTimelineHref(hereSlug)} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" />
+            <BackButton href={`/book/${hereSlug}#timeline`} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" />
           ) : (
             <BackButton href="/" label="Home" />
           )}

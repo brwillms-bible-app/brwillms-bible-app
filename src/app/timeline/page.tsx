@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { BibleTimelineView } from "@/components/timeline/BibleTimelineView";
 import { bookTimeline } from "@/lib/bookTimeline";
 import { resolveReturnOrigin } from "@/lib/returnOrigin";
@@ -15,7 +16,8 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
 /**
  * One whole-Bible timeline, reached from Home and also shown in My Album.
  *   /timeline                          the whole Bible
- *   /timeline?book=<slug>              that book's events in story order (era from periods.json)
+ *   /timeline?book=<slug>              retired standalone per-book page: redirects to /book/<slug>#timeline
+ *                                      (the book hub's Timeline group), keeping any ?from= / ?via= trail
  *   /timeline?book=<slug>&view=whole   the whole Bible, that book expanded and marked "You are here"
  * An unknown book just shows the whole Bible.
  */
@@ -25,6 +27,12 @@ export default async function TimelinePage({ searchParams }: { searchParams: Sea
   const resolved = resolveReturnOrigin(params.from, params.via);
   const originBack = resolved && !resolved.href.startsWith("/timeline") ? resolved : undefined;
   if (!book) return <BibleTimelineView originBack={originBack} />;
-  if (first(params.view) === "whole") return <BibleTimelineView hereSlug={book.slug} hereLabel={book.heading} originBack={originBack} />;
-  return <BibleTimelineView book={book} originBack={originBack} />;
+  if (first(params.view) === "whole") return <BibleTimelineView hereSlug={book.slug} hereLabel={book.name} originBack={originBack} />;
+  const keep = new URLSearchParams();
+  for (const key of ["from", "via"] as const) {
+    const v = first(params[key]);
+    if (v) keep.set(key, v);
+  }
+  const qs = keep.toString();
+  redirect(`/book/${book.slug}${qs ? `?${qs}` : ""}#timeline`);
 }

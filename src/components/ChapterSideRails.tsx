@@ -233,7 +233,7 @@ export function ChapterRightRail({ data }: { data: ChapterSideRailsData }) {
               {data.bookName} quiz →
             </Link>
           ) : null}
-          <Link href={`/timeline?book=${data.slug}`} className="b2-rail-link">
+          <Link href={`/timeline?book=${data.slug}&view=whole#you-are-here`} className="b2-rail-link">
             See on Timeline →
           </Link>
           <Link href="/maps" className="b2-rail-link">

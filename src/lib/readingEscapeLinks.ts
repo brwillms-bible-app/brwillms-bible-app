@@ -1,5 +1,5 @@
 import { getRawBookIndex } from "@/lib/books";
-import { bookTimeline, bookTimelineHref } from "@/lib/bookTimeline";
+import { bookTimeline, bookTimelineWholeHref } from "@/lib/bookTimeline";
 import { chapterHrefForScene, sceneSpanForId } from "@/lib/resumeChapter";
 
 /**
@@ -7,7 +7,8 @@ import { chapterHrefForScene, sceneSpanForId } from "@/lib/resumeChapter";
  * Chapter pages keep their verse-aware "View the scene: <title>" chip. Scene pages get the missing
  * reverse link, "Read <Book> <chapter>", which opens the chapter reader at the scene's first verse
  * (#vN, the same anchor resume links and person profiles use). Both pages get one small, separate
- * "Timeline" link to the book's timeline. Pure (no browser APIs) so pages and tests share it.
+ * "Timeline" link to the whole-Bible Timeline with this book marked "You are here"
+ * (the standalone per-book timeline page was retired, Dec 28, 2026). Pure (no browser APIs) so pages and tests share it.
  */
 
 export interface EscapeLink {
@@ -25,8 +26,8 @@ export function readChapterLinkForScene(sceneId: string): EscapeLink | null {
   return { href, label: `Read ${name} ${span.startChapter}` };
 }
 
-/** "Timeline" -> /timeline?book=<slug>, or null when that book has no timeline page. */
+/** "Timeline" -> /timeline?book=<slug>&view=whole#you-are-here, or null when that book has no timeline. */
 export function timelineLinkForBook(slug: string | undefined | null): EscapeLink | null {
   if (!slug || !bookTimeline(slug)) return null;
-  return { href: bookTimelineHref(slug), label: "Timeline" };
+  return { href: bookTimelineWholeHref(slug), label: "Timeline" };
 }

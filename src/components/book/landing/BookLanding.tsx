@@ -9,7 +9,8 @@ import { MediaSection } from "@/components/book/MediaSection";
 import { DiscussionPrompts } from "@/components/book/DiscussionPrompts";
 import { JourneyOverviewMap } from "@/components/book/JourneyOverviewMap";
 import { landingOrientation, landingSections, lookDetailText } from "@/lib/bookLanding";
-import { bookTimelineHref, hasBookTimeline, timelineHeading } from "@/lib/bookTimeline";
+import { timelineHeading } from "@/lib/bookTimeline";
+import { HubBookTimeline } from "./HubBookTimeline";
 import type { BookMediaItem } from "@/lib/books";
 import { authorshipFor } from "@/lib/bookAuthorship";
 import { bundledBookBySlug } from "@/lib/scripture/bundledBooksMeta";
@@ -194,23 +195,7 @@ export function BookLanding({
           </>
         }
         timelineMeta={timelineMeta}
-        timelineContent={
-          <>
-            <MediaSection items={timelineItems} bookSlug={book.slug} bookName={book.name} periods={periods} bare />
-            {hasBookTimeline(scenes) ? (
-              <p className="landing-timeline-link">
-                <Link href={bookTimelineHref(book.slug)} className="hub-link" data-testid="landing-book-timeline-link">
-                  {timelineHeading(book.slug)}
-                </Link>
-              </p>
-            ) : null}
-            <p className="landing-timeline-link">
-              <Link href="/timeline" className="hub-link" data-testid="whole-bible-timeline-link">
-                Timeline
-              </Link>
-            </p>
-          </>
-        }
+        timelineContent={<HubBookTimeline slug={book.slug} />}
         quiz={quiz}
         commandments={hasTenCommandments(book.slug)}
       />

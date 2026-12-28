@@ -12,13 +12,20 @@ describe("audit finding 11: one name per place (Books, Timeline, Progress)", () 
       "src/app/quizzes/page.tsx",
       "src/components/book/BookHubClient.tsx",
       "src/components/book/TimelineStrip.tsx",
-      "src/components/book/landing/BookLanding.tsx",
     ];
     for (const f of timelineLinks) {
       const s = src(f);
       expect(s, f).toMatch(/href="\/timeline"[^>]*>\s*Timeline\s*<\/Link>/);
       expect(s, f).not.toMatch(/Bible timeline\s*<\/Link>/);
     }
+    // The hub Timeline group is titled "Timeline"; its one whole-Bible link uses the council's plain label (BT14).
+    const landing = src("src/components/book/landing/BookLanding.tsx");
+    expect(landing).toContain('<HubBookTimeline slug={book.slug} />');
+    expect(src("src/components/book/landing/LandingChecklist.tsx")).toContain('id="timeline" title="Timeline"');
+    const hub = src("src/components/book/landing/HubBookTimeline.tsx");
+    expect(hub).toContain("href={bookTimelineWholeHref(slug)}");
+    expect(hub).toContain("See where this book fits in the whole Bible story");
+    expect(hub).not.toMatch(/Bible timeline\s*<\/Link>/);
     const view = src("src/components/timeline/BibleTimelineView.tsx");
     expect(view).toContain('<SectionHeader title="Timeline">');
     expect(view).toMatch(/id="album-timeline-heading">\s*Timeline\s*<\/h2>/);

@@ -20,7 +20,7 @@ import { scenesForPlaceFromList } from "@/lib/placeScenes";
 import { applyRouteStopKinds, selectMapPlaces } from "@/lib/mapPoints";
 import { SCOPE_LABEL } from "@/lib/v1Scope";
 import { MapLegend } from "@/components/MapLegend";
-import { bookTimelineHref, hasBookTimeline } from "@/lib/bookTimeline";
+import { hasBookTimeline } from "@/lib/bookTimeline";
 import { recordOpenedMaps } from "@/lib/collectionProgressStore";
 import { inHistoryForMapPin, inHistoryForMapPlaces } from "@/lib/inHistory";
 import { InHistorySection } from "@/components/InHistorySection";
@@ -229,7 +229,7 @@ export function JourneyOverviewMap({
       {/* Standard for every book: shown whenever the book has built scenes, hidden when it has none (Luke). */}
       {book?.slug && hasBookTimeline(scenes) ? (
         <p className="map-timeline-link-row">
-          <Link href={bookTimelineHref(book.slug)} className="map-timeline-link" data-testid="book-timeline-link">
+          <Link href="#timeline" className="map-timeline-link" data-testid="book-timeline-link">
             <span>See the timeline</span>
             <span className="map-timeline-link-arrow" aria-hidden="true">›</span>
           </Link>

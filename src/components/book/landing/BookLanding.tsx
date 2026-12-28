@@ -21,7 +21,10 @@ import { LandingDoors } from "./LandingDoors";
 import { LandingChecklist } from "./LandingChecklist";
 import { personRowsForBook } from "@/lib/personProfile";
 import { chapterArtMap } from "@/lib/chapterArt";
+import { WideHubPanel, WidePromisesView, type HubPanelItem } from "./WideHubPanel";
+import { visibleCardsForBook } from "@/lib/cards";
 import "@/app/book-landing.css";
+import "@/app/wide-left-panel.css";
 
 function plural(n: number, one: string, many: string): string {
   return `${n} ${n === 1 ? one : many}`;
@@ -100,8 +103,24 @@ export function BookLanding({
 
   const authorship = authorshipFor(book.slug, intro);
 
+  // Wide left control panel (>= 1200px): fixed-order switch list; items a book does not have are left out.
+  const promiseCards = visibleCardsForBook(book.slug).filter((card) => card.type === "promise");
+  const panelItems: HubPanelItem[] = [
+    { id: "chapters", label: "Chapters", count: chapters.length ? String(chapters.length) : undefined },
+    ...(sections.scenes ? [{ id: "scenes" as const, label: "Painted Scenes", count: String(scenes.length) }] : []),
+    ...(sections.people ? [{ id: "people" as const, label: "People", count: String(book.cast.filter((p) => !p.minorRole && p.id !== "narrator").length) }] : []),
+    ...(sections.maps ? [{ id: "maps" as const, label: "Maps" }] : []),
+    ...(sections.timeline ? [{ id: "timeline" as const, label: "Timeline" }] : []),
+    ...(promiseCards.length > 0 ? [{ id: "promises" as const, label: "Promises", count: String(promiseCards.length) }] : []),
+    ...(hasTenCommandments(book.slug) ? [{ id: "commandments" as const, label: "The Ten Commandments" }] : []),
+    ...(sections.quiz ? [{ id: "quiz" as const, label: "Quiz" }] : []),
+    { id: "about", label: "About this book" },
+    ...(book.discussions && book.discussions.length > 0 ? [{ id: "deeper" as const, label: "Go Deeper" }] : []),
+  ];
+  const shortBook = chapters.length > 0 && chapters.length <= 4;
+
   return (
-    <div className="book-hub book-landing" data-testid="book-hub" data-book={book.slug} data-landing="listen-learn-look">
+    <div className="book-hub book-landing" data-testid="book-hub" data-book={book.slug} data-landing="listen-learn-look" data-wide-view="chapters" data-wide-short={shortBook ? "true" : "false"}>
       <SectionHeader
         className="hub-hero-band"
         eyebrow={<span className="pill">{intro.testament}</span>}
@@ -151,6 +170,8 @@ export function BookLanding({
         <ReadContinueButton slug={book.slug} bookName={book.name} />
       </section>
 
+      <WideHubPanel slug={book.slug} bookName={book.name} items={panelItems} shortBook={shortBook} art={featured?.thumbnail ? { src: featured.thumbnail, title: featured.title } : undefined} />
+
       <LandingDoors slug={book.slug} bookName={book.name} listenHref={listenHref} quiz={quiz} lookDetail={lookDetail} />
 
       <LandingChecklist
@@ -193,6 +214,20 @@ export function BookLanding({
         quiz={quiz}
         commandments={hasTenCommandments(book.slug)}
       />
+
+      {promiseCards.length > 0 ? (
+        <WidePromisesView bookName={book.name}>
+          <ul className="wide-promise-cards">
+            {promiseCards.map((card) => (
+              <li key={card.id} className="wide-promise-card" data-testid={`wide-promise-${card.id}`}>
+                <span className="wide-promise-title">{card.title}</span>
+                {card.passageRef ? <span className="wide-promise-ref">{card.passageRef}</span> : null}
+                {card.blurb ? <span className="wide-promise-blurb">{card.blurb}</span> : null}
+              </li>
+            ))}
+          </ul>
+        </WidePromisesView>
+      ) : null}
 
       <details className="landing-about" data-testid="landing-about">
         <summary>

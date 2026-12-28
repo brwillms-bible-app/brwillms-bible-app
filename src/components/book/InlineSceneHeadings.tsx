@@ -440,7 +440,18 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
             type="button"
             ref={expRowRef}
             className="jis-exp"
-            onClick={() => (expanded ? collapseExpanded() : setExpanded(true))}
+            onClick={() => {
+              // Wide / ultra-wide (>= 1200px, Barry approved Dec 28, 2026): keep Scripture and audio as they are and
+              // show this scene in the right study panel (Art) instead of opening a second painting in the text.
+              // Phone (< 1200px) keeps the boxed inline expand.
+              if (window.matchMedia("(min-width: 1200px)").matches && document.querySelector(".b3-study-right")) {
+                window.dispatchEvent(new CustomEvent(STUDY_SCENE_SELECT_EVENT, { detail: { sceneId: heading.id } }));
+                if (expanded) setExpanded(false);
+                return;
+              }
+              if (expanded) collapseExpanded();
+              else setExpanded(true);
+            }}
             aria-expanded={expanded}
             aria-controls={panelId}
             aria-label={(expanded ? "Hide the painting and notes: " : "Show the painting and notes: ") + label}

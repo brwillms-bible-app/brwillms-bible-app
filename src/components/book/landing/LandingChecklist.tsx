@@ -16,6 +16,12 @@ import { useUltraWide } from "@/lib/useUltraWide";
 import { ChaptersHeadExtra, LandingChapterCards } from "./LandingChapterCards";
 import type { ChapterArt } from "@/lib/chapterArt";
 import { PeopleStrip, ScenesShelf } from "./LandingShelves";
+import { HUB_VIEW_EVENT } from "./WideHubPanel";
+
+const WIDE_PANEL_QUERY = "(min-width: 1200px)";
+function isWidePanel(): boolean {
+  return typeof window !== "undefined" && typeof window.matchMedia === "function" && window.matchMedia(WIDE_PANEL_QUERY).matches;
+}
 
 export const LANDING_OPEN_EVENT = "pba:landing-open";
 
@@ -175,7 +181,18 @@ export function LandingChecklist({
   commandments?: boolean;
 }) {
   const progress = useLandingProgress(slug);
-  const wide = useUltraWide();
+  const ultra = useUltraWide();
+  // Wide / ultra-wide left control panel (>= 1200px, Barry Dec 28, 2026): the right canvas shows one view at a time,
+  // so the wide hub uses the same card layouts the ultra-wide hub already uses. Phone (< 1200px) is unchanged.
+  const [widePanel, setWidePanel] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia(WIDE_PANEL_QUERY);
+    const sync = () => setWidePanel(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
+  const wide = ultra || widePanel;
   const [open, setOpen] = useState<Record<GroupId, boolean>>({
     chapters: false,
     scenes: false,
@@ -207,6 +224,18 @@ export function LandingChecklist({
       window.removeEventListener(LANDING_OPEN_EVENT, fromHash);
     };
   }, [sections]);
+
+  // Wide panel: a view picked in the left panel (pushState fires no hashchange) opens its group.
+  useEffect(() => {
+    const onView = (event: Event) => {
+      if (!isWidePanel()) return;
+      const view = (event as CustomEvent<{ view?: string }>).detail?.view as GroupId | undefined;
+      if (!view || !["chapters", "scenes", "people", "maps", "timeline", "quiz", "commandments"].includes(view)) return;
+      setOpen((prev) => (prev[view] ? prev : { ...prev, [view]: true }));
+    };
+    window.addEventListener(HUB_VIEW_EVENT, onView);
+    return () => window.removeEventListener(HUB_VIEW_EVENT, onView);
+  }, []);
 
   useEffect(() => {
     if (open.timeline) recordViewedTimeline(slug);
@@ -358,7 +387,7 @@ export function LandingChecklist({
               </Link>
             </p>
           ) : null}
-          {wide ? <ScenesShelf slug={slug} scenes={scenes} chapterSceneIds={chapters.flatMap((c) => (c.art ? [c.art.sceneId] : []))} all={(
+          {wide && !widePanel ? <ScenesShelf slug={slug} scenes={scenes} chapterSceneIds={chapters.flatMap((c) => (c.art ? [c.art.sceneId] : []))} all={(
           <ul className="landing-scenes">
             {scenes.map((s) => {
               return (
@@ -416,7 +445,7 @@ export function LandingChecklist({
           <p className="landing-fine">
             {sections.scenes ? "Tap anyone to meet them. Only their trading card is earned, by reading their scene." : "Tap anyone to meet them."}
           </p>
-          {wide ? (
+          {wide && !widePanel ? (
             <PeopleStrip
               slug={slug}
               rows={personRows}

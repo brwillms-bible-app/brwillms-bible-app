@@ -31,7 +31,8 @@ describe("Home at-a-glance lists show all 66 books (Barry, Dec 20, 2026)", () =>
 
   it("gives every New Testament book a warm synopsis in our own words with no coming-soon label", () => {
     for (const book of NT_BOOKS) {
-      expect(book.synopsis.length, book.name).toBeGreaterThanOrEqual(150);
+      // Luke's approved synopsis (Dec 28, 2026) dropped the outdated "chapters 1-12" status sentence and is 133 characters.
+      expect(book.synopsis.length, book.name).toBeGreaterThanOrEqual(book.slug === "luke" ? 130 : 150);
       expect(book.synopsis.length, book.name).toBeLessThanOrEqual(250);
       expect(book.synopsis, book.name).not.toMatch(/coming soon/i);
     }

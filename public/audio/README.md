@@ -66,6 +66,10 @@ Genesis 12 TTS is synthesized one segment at a time (under the Free-plan concurr
 
 `public/audio/ot-books/<book>.m4a` are one-clip-per-book narrations of the home-page Old Testament beats (Genesis–Malachi). They were generated once with Roger (`CwhRBWXzGAHq8TQ4Fs17`) and `eleven_multilingual_v2`, using the same settings as the Genesis 2/3 pipeline (`{text, model_id}` only), then encoded as 64 kb/s mono AAC with +faststart and measured 1152-sample frame timings. Texts live in `src/lib/otBooks.ts` (own words, no ESV quotes). Timings and paths are in `src/data/ot-book-audio.json`. The generator is `scripts/generate-ot-book-audio.py`; existing files are skipped so each clip is made only once. Usage totals (no secrets) are in `public/audio/ot-books-usage.json`.
 
+## New Testament book beats
+
+`public/audio/nt-books/<book>.m4a` are one-clip-per-book narrations of the home-page New Testament at-a-glance synopses (Matthew–Revelation, 27 clips), recorded Dec 28, 2026 with the same voice, model, and encode chain as the Old Testament book beats. Luke was re-recorded the same day without the outdated closing sentence about chapters 1–12. Texts live in `src/lib/ntBooks.ts` (own words, no ESV quotes). Timings and paths are in `src/data/nt-book-audio.json`.
+
 ## John: full multi-voice narration (wired)
 
 - **Jesus clips:** `public/audio/john/<sceneId>/<NN>-jesus.mp3` (186 clips, Bradley `RexqLjNzkCjWogguKyff`). Approved 2026-11-21 at 7:59 PM CT, made by `scripts/generate-john-jesus-audio.py`, manifest `src/data/john-jesus-audio.json`.

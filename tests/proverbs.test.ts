@@ -28,10 +28,10 @@ describe("Proverbs non-audio Definition of Done", () => {
     expect(totalVerses).toBe(915);
   });
 
-  it("wires all 15 curated scenes with 5W teaching, ambient tags, narration scripts, and WebP art", () => {
-    expect(book.scenes).toHaveLength(15);
-    expect(otScenes.scenes).toHaveLength(15);
-    expect(script.scenes).toHaveLength(15);
+  it("wires all 30 curated scenes with 5W teaching, ambient tags, narration scripts, and WebP art", () => {
+    expect(book.scenes).toHaveLength(30);
+    expect(otScenes.scenes).toHaveLength(30);
+    expect(script.scenes).toHaveLength(30);
 
     const teachingScenes = teaching.scenes as Record<string, unknown>;
     for (const s of book.scenes) {

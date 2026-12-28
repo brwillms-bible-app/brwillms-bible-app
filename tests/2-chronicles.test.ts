@@ -39,12 +39,12 @@ describe("2 Chronicles non-audio Definition of Done", () => {
   const cardsFile = readJson<CardsFile>("src/data/cards/2-chronicles.json");
   const castFile = readJson<CastFile>("src/data/cast/2-chronicles.json");
 
-  it("keeps textOnly=true and enabled=false while audio is held, with 36 BSB chapters and 21 scenes", () => {
+  it("keeps textOnly=true and enabled=false while audio is held, with 36 BSB chapters and 39 scenes", () => {
     expect(bsb.chapters).toHaveLength(36);
     expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
-    expect(book.scenes).toHaveLength(21);
-    expect(otScenes.scenes).toHaveLength(21);
+    expect(book.scenes).toHaveLength(39);
+    expect(otScenes.scenes).toHaveLength(39);
     expect(book.timelineSections).toHaveLength(6);
     expect(book.timelineSections[0].fromSceneId).toBe(book.scenes[0].id);
     expect(book.discussions.length).toBeGreaterThanOrEqual(22);
@@ -62,7 +62,7 @@ describe("2 Chronicles non-audio Definition of Done", () => {
     expect(book.glance.keyVerse.text).toBe(v14);
   });
 
-  it("wires 5 maps (strictly 2-3 focus labels each) and 2 routes across all 21 scenes", () => {
+  it("wires 5 maps (strictly 2-3 focus labels each) and 2 routes across all 39 scenes", () => {
     expect(book.overviewMapIds).toHaveLength(5);
     expect(book.overviewRouteIds).toHaveLength(2);
     for (const id of book.overviewMapIds) {

@@ -8,10 +8,15 @@
       "firstAppearance": "2 Chronicles 1:1-13",
       "sceneIds": [
         "2-chronicles-solomon-asks-for-wisdom",
+        "2-chronicles-preparations-for-the-temple",
         "2-chronicles-building-the-temple",
+        "2-chronicles-temple-furnishings",
         "2-chronicles-glory-fills-the-temple",
+        "2-chronicles-solomons-temple-prayer",
         "2-chronicles-solomons-prayer-and-fire",
-        "2-chronicles-queen-of-sheba"
+        "2-chronicles-solomons-cities-and-worship",
+        "2-chronicles-queen-of-sheba",
+        "2-chronicles-solomons-splendor-and-death"
       ]
     },
     {
@@ -30,6 +35,7 @@
       "firstAppearance": "2 Chronicles 10:1-19",
       "sceneIds": [
         "2-chronicles-kingdom-divides",
+        "2-chronicles-rehoboam-fortifies-judah",
         "2-chronicles-shishak-invades-judah"
       ]
     },
@@ -39,7 +45,8 @@
       "role": "Leader who speaks for the northern tribes at Shechem and becomes king over Israel.",
       "firstAppearance": "2 Chronicles 10:1-19",
       "sceneIds": [
-        "2-chronicles-kingdom-divides"
+        "2-chronicles-kingdom-divides",
+        "2-chronicles-abijah-trusts-the-lord"
       ],
       "cardId": "char-jeroboam",
       "reuseNote": "Same biblical person as King Jeroboam I of Israel (1 Kings)."
@@ -60,7 +67,9 @@
       "role": "Reforming king of Judah who cries out to the LORD against a vast Cushite army.",
       "firstAppearance": "2 Chronicles 14:9-15",
       "sceneIds": [
-        "2-chronicles-asas-prayer-and-reform"
+        "2-chronicles-asas-prayer-and-reform",
+        "2-chronicles-asa-relies-on-aram",
+        "2-chronicles-azariah-and-asas-covenant"
       ]
     },
     {
@@ -69,7 +78,9 @@
       "role": "King of Judah who seeks God's word, calls a national fast, and sends singers ahead of his army.",
       "firstAppearance": "2 Chronicles 18:1-27",
       "sceneIds": [
+        "2-chronicles-jehoshaphat-seeks-the-lord",
         "2-chronicles-jehoshaphat-and-micaiah",
+        "2-chronicles-jehu-rebukes-jehoshaphat",
         "2-chronicles-choir-before-battle"
       ]
     },
@@ -118,8 +129,10 @@
       "role": "Boy-king crowned at seven who repairs the Temple under Jehoiada's counsel before drifting later in life.",
       "firstAppearance": "2 Chronicles 23:1-21",
       "sceneIds": [
+        "2-chronicles-ahaziah-and-athaliah",
         "2-chronicles-joash-crowned-king",
-        "2-chronicles-joash-repairs-the-temple"
+        "2-chronicles-joash-repairs-the-temple",
+        "2-chronicles-death-of-joash-and-amaziah"
       ]
     },
     {
@@ -128,6 +141,7 @@
       "role": "Usurping queen who seizes Judah's throne until Jehoiada crowns Joash.",
       "firstAppearance": "2 Chronicles 23:1-21",
       "sceneIds": [
+        "2-chronicles-ahaziah-and-athaliah",
         "2-chronicles-joash-crowned-king"
       ],
       "cardId": "char-athaliah",
@@ -160,7 +174,8 @@
       "sceneIds": [
         "2-chronicles-hezekiah-cleanses-the-temple",
         "2-chronicles-hezekiahs-passover",
-        "2-chronicles-deliverance-from-sennacherib"
+        "2-chronicles-deliverance-from-sennacherib",
+        "2-chronicles-hezekiahs-illness-and-death"
       ]
     },
     {
@@ -251,6 +266,7 @@
       "role": "King of Babylon who destroys Jerusalem's Temple and carries Judah into exile.",
       "firstAppearance": "2 Chronicles 36:11-21",
       "sceneIds": [
+        "2-chronicles-the-last-kings-of-judah",
         "2-chronicles-fall-of-jerusalem"
       ],
       "cardId": "char-nebuchadnezzar",

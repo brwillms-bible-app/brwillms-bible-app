@@ -28,10 +28,10 @@ describe("Ezekiel non-audio Definition of Done", () => {
     expect(totalVerses).toBe(1273);
   });
 
-  it("wires all 18 curated scenes with 5W teaching, ambient tags, narration scripts, and WebP art", () => {
-    expect(book.scenes).toHaveLength(18);
-    expect(otScenes.scenes).toHaveLength(18);
-    expect(script.scenes).toHaveLength(18);
+  it("wires all 44 curated scenes with 5W teaching, ambient tags, narration scripts, and WebP art", () => {
+    expect(book.scenes).toHaveLength(44);
+    expect(otScenes.scenes).toHaveLength(44);
+    expect(script.scenes).toHaveLength(44);
 
     const teachingScenes = teaching.scenes as Record<string, unknown>;
     for (const s of book.scenes) {

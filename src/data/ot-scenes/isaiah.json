@@ -11,6 +11,33 @@
       "image": "/art/isaiah/isaiah-come-let-us-reason.webp"
     },
     {
+      "id": "isaiah-song-of-the-vineyard",
+      "book": "Isaiah",
+      "title": "The Song of the Vineyard and the Six Woes",
+      "passage": "Isaiah 5:1-30",
+      "duration": 450,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-song-of-the-vineyard.webp"
+    },
+    {
+      "id": "isaiah-judgment-on-jerusalem-and-the-branch",
+      "book": "Isaiah",
+      "title": "Judgment on Jerusalem's Leaders and the Branch of the LORD",
+      "passage": "Isaiah 3:1-4:6",
+      "duration": 480,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-judgment-on-jerusalem-and-the-branch.webp"
+    },
+    {
+      "id": "isaiah-faithful-city-and-mountain-of-the-lord",
+      "book": "Isaiah",
+      "title": "The Faithful City and the Mountain of the LORD",
+      "passage": "Isaiah 1:21-2:22",
+      "duration": 495,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-faithful-city-and-mountain-of-the-lord.webp"
+    },
+    {
       "id": "isaiah-here-am-i-send-me",
       "book": "Isaiah",
       "title": "Holy, Holy, Holy: Here Am I, Send Me",
@@ -23,10 +50,19 @@
       "id": "isaiah-sign-of-immanuel",
       "book": "Isaiah",
       "title": "The Sign of Immanuel at the Upper Pool",
-      "passage": "Isaiah 7:1-17",
-      "duration": 210,
+      "passage": "Isaiah 7:1-25",
+      "duration": 310,
       "palette": "dusk",
       "image": "/art/isaiah/isaiah-sign-of-immanuel.webp"
+    },
+    {
+      "id": "isaiah-maher-shalal-hash-baz",
+      "book": "Isaiah",
+      "title": "Maher-shalal-hash-baz and the Waters of Shiloah",
+      "passage": "Isaiah 8:1-22",
+      "duration": 330,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-maher-shalal-hash-baz.webp"
     },
     {
       "id": "isaiah-unto-us-a-child-is-born",
@@ -38,6 +74,24 @@
       "image": "/art/isaiah/isaiah-unto-us-a-child-is-born.webp"
     },
     {
+      "id": "isaiah-assyria-the-rod",
+      "book": "Isaiah",
+      "title": "Assyria, the Rod of My Anger, and the Remnant",
+      "passage": "Isaiah 10:5-34",
+      "duration": 450,
+      "palette": "indigo",
+      "image": "/art/isaiah/isaiah-assyria-the-rod.webp"
+    },
+    {
+      "id": "isaiah-outstretched-hand-against-israel",
+      "book": "Isaiah",
+      "title": "The LORD's Outstretched Hand against Israel",
+      "passage": "Isaiah 9:8-10:4",
+      "duration": 270,
+      "palette": "indigo",
+      "image": "/art/isaiah/isaiah-outstretched-hand-against-israel.webp"
+    },
+    {
       "id": "isaiah-shoot-from-the-stump-of-jesse",
       "book": "Isaiah",
       "title": "A Shoot from the Stump of Jesse",
@@ -47,20 +101,110 @@
       "image": "/art/isaiah/isaiah-shoot-from-the-stump-of-jesse.webp"
     },
     {
+      "id": "isaiah-burden-against-babylon",
+      "book": "Isaiah",
+      "title": "The Burden against Babylon",
+      "passage": "Isaiah 13:1-22",
+      "duration": 330,
+      "palette": "olive",
+      "image": "/art/isaiah/isaiah-burden-against-babylon.webp"
+    },
+    {
+      "id": "isaiah-remnant-gathered-and-song-of-salvation",
+      "book": "Isaiah",
+      "title": "The Remnant Gathered and the Song of Salvation",
+      "passage": "Isaiah 11:11-12:6",
+      "duration": 180,
+      "palette": "olive",
+      "image": "/art/isaiah/isaiah-remnant-gathered-and-song-of-salvation.webp"
+    },
+    {
       "id": "isaiah-fall-of-babylon-and-morning-star",
       "book": "Isaiah",
       "title": "The Fall of Babylon's Pride",
-      "passage": "Isaiah 14:3-23",
-      "duration": 225,
+      "passage": "Isaiah 14:1-23",
+      "duration": 245,
       "palette": "dusk",
       "image": "/art/isaiah/isaiah-fall-of-babylon-and-morning-star.webp"
+    },
+    {
+      "id": "isaiah-the-lord-lays-waste-the-earth",
+      "book": "Isaiah",
+      "title": "The LORD Lays Waste the Earth",
+      "passage": "Isaiah 24:1-23",
+      "duration": 345,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-the-lord-lays-waste-the-earth.webp"
+    },
+    {
+      "id": "isaiah-burden-against-tyre",
+      "book": "Isaiah",
+      "title": "The Burden against Tyre",
+      "passage": "Isaiah 23:1-18",
+      "duration": 270,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-burden-against-tyre.webp"
+    },
+    {
+      "id": "isaiah-valley-of-vision",
+      "book": "Isaiah",
+      "title": "The Burden against the Valley of Vision",
+      "passage": "Isaiah 22:1-25",
+      "duration": 375,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-valley-of-vision.webp"
+    },
+    {
+      "id": "isaiah-fallen-is-babylon-dumah-arabia",
+      "book": "Isaiah",
+      "title": "The Fall of Babylon, Dumah, and Arabia",
+      "passage": "Isaiah 21:1-17",
+      "duration": 255,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-fallen-is-babylon-dumah-arabia.webp"
+    },
+    {
+      "id": "isaiah-egypt-and-isaiahs-sign",
+      "book": "Isaiah",
+      "title": "The Burden against Egypt and Isaiah's Sign",
+      "passage": "Isaiah 19:1-20:6",
+      "duration": 465,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-egypt-and-isaiahs-sign.webp"
+    },
+    {
+      "id": "isaiah-damascus-and-cush",
+      "book": "Isaiah",
+      "title": "The Burden against Damascus and a Message to Cush",
+      "passage": "Isaiah 17:1-18:7",
+      "duration": 315,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-damascus-and-cush.webp"
+    },
+    {
+      "id": "isaiah-burden-against-moab",
+      "book": "Isaiah",
+      "title": "The Burden against Moab",
+      "passage": "Isaiah 15:1-16:14",
+      "duration": 345,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-burden-against-moab.webp"
+    },
+    {
+      "id": "isaiah-assyria-broken-and-philistia",
+      "book": "Isaiah",
+      "title": "Assyria Broken and the Burden against Philistia",
+      "passage": "Isaiah 14:24-32",
+      "duration": 135,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-assyria-broken-and-philistia.webp"
     },
     {
       "id": "isaiah-feast-and-death-swallowed-up",
       "book": "Isaiah",
       "title": "Death Swallowed Up Forever",
-      "passage": "Isaiah 25:1-9",
-      "duration": 170,
+      "passage": "Isaiah 25:1-12",
+      "duration": 225,
       "palette": "amber",
       "image": "/art/isaiah/isaiah-feast-and-death-swallowed-up.webp"
     },
@@ -68,19 +212,73 @@
       "id": "isaiah-perfect-peace-in-the-rock",
       "book": "Isaiah",
       "title": "Kept in Perfect Peace",
-      "passage": "Isaiah 26:1-12",
-      "duration": 180,
+      "passage": "Isaiah 26:1-21",
+      "duration": 315,
       "palette": "indigo",
       "image": "/art/isaiah/isaiah-perfect-peace-in-the-rock.webp"
+    },
+    {
+      "id": "isaiah-woe-to-ephraims-drunkards",
+      "book": "Isaiah",
+      "title": "Woe to Ephraim's Drunkards",
+      "passage": "Isaiah 28:1-13",
+      "duration": 195,
+      "palette": "indigo",
+      "image": "/art/isaiah/isaiah-woe-to-ephraims-drunkards.webp"
+    },
+    {
+      "id": "isaiah-leviathan-and-the-fruitful-vineyard",
+      "book": "Isaiah",
+      "title": "Leviathan Punished and the LORD's Fruitful Vineyard",
+      "passage": "Isaiah 27:1-13",
+      "duration": 195,
+      "palette": "indigo",
+      "image": "/art/isaiah/isaiah-leviathan-and-the-fruitful-vineyard.webp"
     },
     {
       "id": "isaiah-precious-cornerstone-in-zion",
       "book": "Isaiah",
       "title": "A Precious Cornerstone in Zion",
-      "passage": "Isaiah 28:14-22",
-      "duration": 175,
+      "passage": "Isaiah 28:14-29",
+      "duration": 310,
       "palette": "amber",
       "image": "/art/isaiah/isaiah-precious-cornerstone-in-zion.webp"
+    },
+    {
+      "id": "isaiah-woe-to-the-destroyer-and-judgment-on-nations",
+      "book": "Isaiah",
+      "title": "Woe to the Destroyer, and Judgment on the Nations",
+      "passage": "Isaiah 33:1-34:17",
+      "duration": 615,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-woe-to-the-destroyer-and-judgment-on-nations.webp"
+    },
+    {
+      "id": "isaiah-egypt-for-help-and-the-righteous-king",
+      "book": "Isaiah",
+      "title": "Woe to Those Who Rely on Horses",
+      "passage": "Isaiah 31:1-32:20",
+      "duration": 435,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-egypt-for-help-and-the-righteous-king.webp"
+    },
+    {
+      "id": "isaiah-woe-to-the-rebellious-children",
+      "book": "Isaiah",
+      "title": "Woe to the Rebellious Children Who Go Down to Egypt",
+      "passage": "Isaiah 30:1-33",
+      "duration": 495,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-woe-to-the-rebellious-children.webp"
+    },
+    {
+      "id": "isaiah-woe-to-ariel",
+      "book": "Isaiah",
+      "title": "Woe to Ariel, the City Where David Camped",
+      "passage": "Isaiah 29:1-24",
+      "duration": 360,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-woe-to-ariel.webp"
     },
     {
       "id": "isaiah-highway-of-holiness",
@@ -95,10 +293,28 @@
       "id": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
       "book": "Isaiah",
       "title": "Sennacherib's Threat and Hezekiah's Prayer",
-      "passage": "Isaiah 37:14-38",
-      "duration": 240,
+      "passage": "Isaiah 36:1-37:38",
+      "duration": 575,
       "palette": "dusk",
       "image": "/art/isaiah/isaiah-sennacheribs-siege-and-hezekiahs-prayer.webp"
+    },
+    {
+      "id": "isaiah-envoys-from-babylon",
+      "book": "Isaiah",
+      "title": "Envoys from Babylon and the Treasures Shown",
+      "passage": "Isaiah 39:1-8",
+      "duration": 120,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-envoys-from-babylon.webp"
+    },
+    {
+      "id": "isaiah-hezekiahs-illness-and-song",
+      "book": "Isaiah",
+      "title": "Hezekiah's Illness and Song of Thanksgiving",
+      "passage": "Isaiah 38:1-22",
+      "duration": 330,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-hezekiahs-illness-and-song.webp"
     },
     {
       "id": "isaiah-comfort-and-wings-like-eagles",
@@ -110,13 +326,103 @@
       "image": "/art/isaiah/isaiah-comfort-and-wings-like-eagles.webp"
     },
     {
+      "id": "isaiah-first-and-the-last",
+      "book": "Isaiah",
+      "title": "I Am the First and the Last",
+      "passage": "Isaiah 44:1-28",
+      "duration": 420,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-first-and-the-last.webp"
+    },
+    {
+      "id": "isaiah-fear-not-i-have-redeemed-you",
+      "book": "Isaiah",
+      "title": "Fear Not, for I Have Redeemed You",
+      "passage": "Isaiah 43:1-28",
+      "duration": 420,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-fear-not-i-have-redeemed-you.webp"
+    },
+    {
+      "id": "isaiah-here-is-my-servant",
+      "book": "Isaiah",
+      "title": "Here Is My Servant",
+      "passage": "Isaiah 42:1-25",
+      "duration": 375,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-here-is-my-servant.webp"
+    },
+    {
+      "id": "isaiah-do-not-fear-i-am-with-you",
+      "book": "Isaiah",
+      "title": "Do Not Fear, for I Am with You",
+      "passage": "Isaiah 41:1-29",
+      "duration": 435,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-do-not-fear-i-am-with-you.webp"
+    },
+    {
       "id": "isaiah-cyrus-and-no-other-god",
       "book": "Isaiah",
       "title": "Cyrus Named and the Only Savior",
-      "passage": "Isaiah 45:1-13",
-      "duration": 205,
+      "passage": "Isaiah 45:1-25",
+      "duration": 395,
       "palette": "amber",
       "image": "/art/isaiah/isaiah-cyrus-and-no-other-god.webp"
+    },
+    {
+      "id": "isaiah-awake-awake-o-zion",
+      "book": "Isaiah",
+      "title": "Listen, You Who Pursue Righteousness: Awake, O Zion",
+      "passage": "Isaiah 51:1-52:12",
+      "duration": 525,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-awake-awake-o-zion.webp"
+    },
+    {
+      "id": "isaiah-the-obedient-servant",
+      "book": "Isaiah",
+      "title": "The Obedient Servant",
+      "passage": "Isaiah 50:1-11",
+      "duration": 165,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-the-obedient-servant.webp"
+    },
+    {
+      "id": "isaiah-servant-and-zion-remembered",
+      "book": "Isaiah",
+      "title": "The Servant's Call and Zion Remembered",
+      "passage": "Isaiah 49:1-26",
+      "duration": 390,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-servant-and-zion-remembered.webp"
+    },
+    {
+      "id": "isaiah-come-out-of-babylon",
+      "book": "Isaiah",
+      "title": "Listen, Stubborn Israel: Leave Babylon",
+      "passage": "Isaiah 48:1-22",
+      "duration": 330,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-come-out-of-babylon.webp"
+    },
+    {
+      "id": "isaiah-daughter-of-babylon",
+      "book": "Isaiah",
+      "title": "Go Down, Sit in the Dust, Daughter of Babylon",
+      "passage": "Isaiah 47:1-15",
+      "duration": 225,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-daughter-of-babylon.webp"
+    },
+    {
+      "id": "isaiah-bel-bows-down",
+      "book": "Isaiah",
+      "title": "Bel Bows Down and Nebo Cowers",
+      "passage": "Isaiah 46:1-13",
+      "duration": 195,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-bel-bows-down.webp"
     },
     {
       "id": "isaiah-the-suffering-servant",
@@ -128,6 +434,15 @@
       "image": "/art/isaiah/isaiah-the-suffering-servant.webp"
     },
     {
+      "id": "isaiah-sing-o-barren-woman",
+      "book": "Isaiah",
+      "title": "Sing, O Barren Woman",
+      "passage": "Isaiah 54:1-17",
+      "duration": 255,
+      "palette": "dusk",
+      "image": "/art/isaiah/isaiah-sing-o-barren-woman.webp"
+    },
+    {
       "id": "isaiah-come-all-who-are-thirsty",
       "book": "Isaiah",
       "title": "Come, All Who Are Thirsty",
@@ -135,6 +450,42 @@
       "duration": 195,
       "palette": "sea",
       "image": "/art/isaiah/isaiah-come-all-who-are-thirsty.webp"
+    },
+    {
+      "id": "isaiah-arise-shine",
+      "book": "Isaiah",
+      "title": "Arise, Shine, for Your Light Has Come",
+      "passage": "Isaiah 60:1-22",
+      "duration": 330,
+      "palette": "sea",
+      "image": "/art/isaiah/isaiah-arise-shine.webp"
+    },
+    {
+      "id": "isaiah-sin-separates-and-the-redeemer-comes",
+      "book": "Isaiah",
+      "title": "Sin Separates, and the Redeemer Comes to Zion",
+      "passage": "Isaiah 59:1-21",
+      "duration": 315,
+      "palette": "sea",
+      "image": "/art/isaiah/isaiah-sin-separates-and-the-redeemer-comes.webp"
+    },
+    {
+      "id": "isaiah-true-fasting",
+      "book": "Isaiah",
+      "title": "The Fast the LORD Chooses",
+      "passage": "Isaiah 58:1-14",
+      "duration": 210,
+      "palette": "sea",
+      "image": "/art/isaiah/isaiah-true-fasting.webp"
+    },
+    {
+      "id": "isaiah-salvation-for-the-foreigner",
+      "book": "Isaiah",
+      "title": "Salvation for the Foreigner and the Humble",
+      "passage": "Isaiah 56:1-57:21",
+      "duration": 495,
+      "palette": "sea",
+      "image": "/art/isaiah/isaiah-salvation-for-the-foreigner.webp"
     },
     {
       "id": "isaiah-spirit-of-the-sovereign-lord",
@@ -146,6 +497,33 @@
       "image": "/art/isaiah/isaiah-spirit-of-the-sovereign-lord.webp"
     },
     {
+      "id": "isaiah-i-revealed-myself",
+      "book": "Isaiah",
+      "title": "I Revealed Myself to Those Who Did Not Ask",
+      "passage": "Isaiah 65:1-16",
+      "duration": 240,
+      "palette": "olive",
+      "image": "/art/isaiah/isaiah-i-revealed-myself.webp"
+    },
+    {
+      "id": "isaiah-who-is-this-from-edom",
+      "book": "Isaiah",
+      "title": "Who Is This Coming from Edom? A Prayer to Rend the Heavens",
+      "passage": "Isaiah 63:1-64:12",
+      "duration": 465,
+      "palette": "olive",
+      "image": "/art/isaiah/isaiah-who-is-this-from-edom.webp"
+    },
+    {
+      "id": "isaiah-zions-new-name",
+      "book": "Isaiah",
+      "title": "Zion's New Name and the Watchmen on the Walls",
+      "passage": "Isaiah 62:1-12",
+      "duration": 180,
+      "palette": "olive",
+      "image": "/art/isaiah/isaiah-zions-new-name.webp"
+    },
+    {
       "id": "isaiah-new-heavens-and-new-earth",
       "book": "Isaiah",
       "title": "New Heavens and a New Earth",
@@ -153,6 +531,15 @@
       "duration": 175,
       "palette": "amber",
       "image": "/art/isaiah/isaiah-new-heavens-and-new-earth.webp"
+    },
+    {
+      "id": "isaiah-heaven-is-my-throne",
+      "book": "Isaiah",
+      "title": "Heaven Is My Throne, and the Final Gathering",
+      "passage": "Isaiah 66:1-24",
+      "duration": 360,
+      "palette": "amber",
+      "image": "/art/isaiah/isaiah-heaven-is-my-throne.webp"
     }
   ]
 }

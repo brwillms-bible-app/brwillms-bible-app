@@ -28,9 +28,9 @@ describe("Psalms non-audio Definition of Done", () => {
     expect(bsb.chapters[149].verses[5].text).toContain("Let everything that has breath praise the LORD");
   });
 
-  it("organizes 20 curated landmark scenes across the 5 Books of the Psalter", () => {
+  it("organizes 66 curated landmark scenes across the 5 Books of the Psalter", () => {
     expect(book.timelineSections).toHaveLength(5);
-    expect(book.scenes).toHaveLength(20);
+    expect(book.scenes).toHaveLength(66);
     expect(book.timelineSections[0].fromSceneId).toBe(book.scenes[0].id);
   });
 
@@ -84,7 +84,7 @@ describe("Psalms non-audio Definition of Done", () => {
     }
     expect(checkpointsOf(trivia!)).toHaveLength(5);
 
-    expect(scriptsFile.scenes).toHaveLength(20);
+    expect(scriptsFile.scenes).toHaveLength(66);
     for (const sc of scriptsFile.scenes) {
       expect(sc.segments.length).toBeGreaterThan(0);
     }

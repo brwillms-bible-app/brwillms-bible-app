@@ -20,7 +20,7 @@ describe("Jeremiah (non-audio Definition of Done)", () => {
     expect(bsb.chapters).toHaveLength(52);
     const totalVerses = bsb.chapters.reduce((n, c) => n + c.verses.length, 0);
     expect(totalVerses).toBe(1364);
-    expect(book.scenes).toHaveLength(16);
+    expect(book.scenes).toHaveLength(47);
     expect(book.timelineSections).toHaveLength(5);
     expect(book.timelineSections[0].fromSceneId).toBe(book.scenes[0].id);
   });
@@ -75,8 +75,8 @@ describe("Jeremiah (non-audio Definition of Done)", () => {
       expect((q as unknown as { topics?: string[] }).topics?.length).toBeGreaterThan(0);
     }
 
-    expect(scriptsFile.scenes).toHaveLength(16);
+    expect(scriptsFile.scenes).toHaveLength(47);
     const totalSegs = scriptsFile.scenes.reduce((n, s) => n + s.segments.length, 0);
-    expect(totalSegs).toBe(165);
+    expect(totalSegs).toBe(692);
   });
 });

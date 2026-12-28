@@ -8,6 +8,12 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 Private preview work that is not live yet. Nothing here goes to production without Barry's explicit go.
 
+- **Skipped verses closed in 9 books** (branch `preview/skipped-verses-full-coverage`, private preview only). 1 Samuel, 2 Samuel, 1 Kings, 2 Chronicles, Ezekiel, Isaiah, Jeremiah, Proverbs, and Psalms now give every chapter and verse its own illustrated scene.
+  - **194 new scene paintings** (desktop 1280×720 and phone 640×360 WebP) fill the verses that had no scene: 1 Samuel 2, 2 Samuel 4, 1 Kings 9, 2 Chronicles 18, Ezekiel 26, Jeremiah 31, Isaiah 43, Proverbs 15, Psalms 46. In Psalms the new scenes group neighboring psalms, and in Proverbs they follow the book's thematic scenes.
+  - **30 natural extensions** widen an existing scene to the rest of the same episode, such as 1 Samuel 14:1-52 and Psalms 42-43, without new art.
+  - Each new scene has its study notes, a speaker-tagged narration script for dialogue styling, an ambient sound tag, and its place on the book's map.
+  - The completeness check now fails `--strict` when any verse of a book is not in a built scene, and this is listed in the Production Release Checklist.
+
 - **Book timeline moved into the book hub** (branch `preview/retire-book-timeline-changelog`, approved 8-reviewer council plan BT1–BT16). The standalone per-book timeline page (`/timeline?book=<book>`) is retired on phone, wide and ultra-wide.
   - Each book hub's **Timeline** group now shows that book's timeline in place: one "Where this book fits in the Bible story" line, then the book's events, sections, or Genesis's era rows as compact chips that spread across the width on wide screens. The repeated "Timeline" labels and blurbs are gone.
   - The **Timeline** pill in the chapter reader and on scene pages opens the whole-Bible Timeline with the book marked **You are here** and scrolled into view. Its Back button returns to the exact chapter or scene.

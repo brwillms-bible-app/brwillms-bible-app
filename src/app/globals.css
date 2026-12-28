@@ -3973,22 +3973,108 @@ html[data-theme="night"] .ot-books-chevron { color: #9dc0be; }
   color: var(--muted);
 }
 .ot-books-group {
-  border-top: 1px solid var(--line);
-  padding: 4px 0;
+  border-top: 0;
+  padding: 0;
+  margin: 0 0 8px;
 }
+/* Inner section headers (Barry, Dec 28, 2026): each section (Law, History, Gospels...) must unmistakably look
+   clickable, so it reads as a tinted, bordered row with a "Show ▾" / "Hide ▴" cue beside the book count. */
 .ot-books-summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  min-height: 44px;
+  gap: 10px 12px;
+  min-height: 48px;
+  padding: 6px 10px 6px 14px;
   cursor: pointer;
   font-weight: 800;
   color: var(--ink);
   list-style: none;
+  border: 1.5px solid color-mix(in srgb, var(--accent2, #2f6f6a) 38%, var(--line));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent2, #2f6f6a) 7%, var(--card));
+  box-shadow: 0 1px 2px rgba(59, 47, 37, 0.08);
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  -webkit-tap-highlight-color: rgba(47, 111, 106, 0.18);
 }
 .ot-books-summary::-webkit-details-marker { display: none; }
-.ot-books-count { font-weight: 600; color: var(--muted); font-size: 0.85rem; }
+.ot-books-summary::marker { content: ""; }
+.ot-books-section-name { min-width: 0; }
+.ot-books-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+.ot-books-count { font-weight: 600; color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+.ot-books-cue-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--accent2, #2f6f6a) 55%, var(--line));
+  background: var(--card);
+  color: var(--accent2, #2f6f6a);
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+.ot-books-cue-hide { display: none; }
+.ot-books-group[open] > .ot-books-summary .ot-books-cue-show { display: none; }
+.ot-books-group[open] > .ot-books-summary .ot-books-cue-hide { display: inline; }
+.ot-books-cue-chevron {
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 2.5px solid currentColor;
+  border-bottom: 2.5px solid currentColor;
+  transform: rotate(45deg) translate(-1px, -1px);
+  transition: transform 0.18s ease;
+}
+.ot-books-group[open] > .ot-books-summary .ot-books-cue-chevron {
+  transform: rotate(225deg) translate(-1px, -1px);
+}
+.ot-books-group[open] > .ot-books-summary {
+  border-color: color-mix(in srgb, var(--accent2, #2f6f6a) 60%, var(--line));
+  background: color-mix(in srgb, var(--accent2, #2f6f6a) 12%, var(--card));
+}
+.ot-books-group[open] > .ot-books-scroller { margin-top: 8px; }
+@media (hover: hover) {
+  .ot-books-summary:hover {
+    border-color: var(--accent2, #2f6f6a);
+    background: color-mix(in srgb, var(--accent2, #2f6f6a) 14%, var(--card));
+    box-shadow: 0 3px 10px rgba(59, 47, 37, 0.14);
+  }
+  .ot-books-summary:hover .ot-books-cue-action {
+    background: var(--accent2, #2f6f6a);
+    border-color: var(--accent2, #2f6f6a);
+    color: var(--card);
+  }
+}
+.ot-books-summary:active {
+  background: color-mix(in srgb, var(--accent2, #2f6f6a) 18%, var(--card));
+}
+.ot-books-summary:focus { outline: none; }
+.ot-books-summary:focus-visible {
+  outline: 3px solid #c9a24a;
+  outline-offset: 2px;
+}
+html[data-theme="night"] .ot-books-summary {
+  background: color-mix(in srgb, var(--accent2, #9dc0be) 10%, var(--card));
+  box-shadow: none;
+}
+html[data-theme="night"] .ot-books-cue-action { background: var(--bg); }
+@media (max-width: 380px) {
+  .ot-books-summary { padding: 6px 8px 6px 10px; gap: 8px; }
+  .ot-books-cue { gap: 6px; }
+  .ot-books-cue-action { padding: 2px 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ot-books-summary, .ot-books-cue-chevron { transition: none; }
+}
 .ot-books-scroller {
   list-style: none;
   margin: 0 0 8px;

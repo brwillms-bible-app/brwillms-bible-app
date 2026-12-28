@@ -24,8 +24,8 @@ describe("audit finding 15: timeline link context and expand indicator", () => {
   it("shows a plus that becomes a minus when an era book row is open, with aria-expanded", () => {
     const page = view();
     expect(page).toContain('aria-expanded={isHere ? "true" : "false"}');
-    expect(page).toContain('bible-era-book-expand-closed">+</span>');
-    expect(page).toContain('bible-era-book-expand-open">−</span>');
+    expect(page).toContain("<ExpandMark />");
+    expect(src("src/components/ExpandMark.tsx")).toContain("expand-mark-minus");
     expect(page).toContain("<TimelineExpandState />");
     const sync = src("src/components/timeline/TimelineExpandState.tsx");
     expect(sync).toContain('"toggle"');

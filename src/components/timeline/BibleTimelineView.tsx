@@ -1,3 +1,4 @@
+import { ExpandMark } from "@/components/ExpandMark";
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
@@ -125,10 +126,7 @@ export function BibleTimelineView({
                       </span>
                     ) : null}
                   </span>
-                  <span className="bible-era-book-chevron bible-era-book-expand" aria-hidden="true">
-                    <span className="bible-era-book-expand-closed">+</span>
-                    <span className="bible-era-book-expand-open">−</span>
-                  </span>
+                  <ExpandMark />
                 </summary>
                 <ul className="bible-era-scenes">
                   {book.scenes.map((s) => (
@@ -184,10 +182,7 @@ export function BibleTimelineView({
                       </span>
                     ) : null}
                   </span>
-                  <span className="bible-era-book-chevron bible-era-book-expand" aria-hidden="true">
-                    <span className="bible-era-book-expand-closed">+</span>
-                    <span className="bible-era-book-expand-open">−</span>
-                  </span>
+                  <ExpandMark />
                 </summary>
                 <ul className="bible-era-scenes">
                   {book.scenes.map((s) => (

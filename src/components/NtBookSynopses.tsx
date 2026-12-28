@@ -1,5 +1,6 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
 import { useEffect, useRef, useState } from "react";
 import { announceAudioStart, onOtherAudioStart } from "@/lib/speech/audioExclusive";
 import { NT_BOOK_COUNT, NT_BOOKS, ntBookAudioPath, ntBooksBySection, type NtBookSynopsis } from "@/lib/ntBooks";
@@ -162,9 +163,7 @@ export function NtBookSynopses() {
         data-testid="nt-books-toggle"
       >
         <span className="ot-books-toggle-label">New Testament at a glance: {NT_BOOK_COUNT} books</span>
-        <span className="ot-books-chevron" aria-hidden="true">
-          {open ? "▴" : "▾"}
-        </span>
+        <ExpandMark expanded={open} />
       </button>
       {open ? (
         <button type="button" className="books-popup-backdrop" aria-label="Close the New Testament list" tabIndex={-1} onClick={closePanel} />
@@ -210,7 +209,7 @@ export function NtBookSynopses() {
                     <span className="ot-books-cue-action" aria-hidden="true">
                       <span className="ot-books-cue-show">Show</span>
                       <span className="ot-books-cue-hide">Hide</span>
-                      <span className="ot-books-cue-chevron" />
+                      <ExpandMark />
                     </span>
                   </span>
                 </summary>

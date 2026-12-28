@@ -1,3 +1,4 @@
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
@@ -68,7 +69,7 @@ describe("people profiles: every book's cast follows the pattern", () => {
     const others = otherCardsForBook(slug, rows);
     for (const card of others) expect(rowCardIds).not.toContain(card.id);
     // Visible cards of this book are either in a person row or in Other cards; nothing is listed twice.
-    const visible = visibleCardsForBook(slug).map((c) => c.id);
+    const visible = visibleCardsForBook(slug).filter((c) => !isGodOrLordPerson(c.characterId ?? c.id, c.title)).map((c) => c.id);
     expect(others.map((c) => c.id).sort()).toEqual(visible.filter((id) => !rowCardIds.includes(id)).sort());
   });
 });

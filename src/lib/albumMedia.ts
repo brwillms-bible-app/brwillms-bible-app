@@ -1,3 +1,4 @@
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 import { findBookScene, getBookIndex, listBookSlugs } from "@/lib/books";
 import { bookNumberForSlug } from "@/lib/bookSections";
 import { maps, routes, getScene } from "@/lib/content";
@@ -90,6 +91,7 @@ export function albumMapCount(): number {
 export function albumPortraitCards(): CollectionCard[] {
   const cards = visibleCardsForBook("all").filter((card) => {
     if (card.type !== "character") return false;
+    if (isGodOrLordPerson(card.characterId ?? card.id, card.title)) return false;
     return cardFrontVisual(card).kind === "photo";
   });
 

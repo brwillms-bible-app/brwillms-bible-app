@@ -45,7 +45,7 @@ describe("/on-your-mind collapsible mood groups", () => {
   it("shows a short muted preview on each collapsed group and a chevron", () => {
     const html = render();
     expect((html.match(/class="ff-acc-preview"/g) ?? []).length).toBe(3);
-    expect((html.match(/class="ff-acc-chevron"/g) ?? []).length).toBe(3);
+    expect((html.match(/class="expand-mark"/g) ?? []).length).toBe(3);
     expect(html).toContain("Grieving a loss, Pouring out a lament, Feeling abandoned by God…");
   });
 

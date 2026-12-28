@@ -79,7 +79,7 @@ describe("My Album as the media home (version A)", () => {
     expect(portraits.every((card) => cardFrontVisual(card).kind === "photo")).toBe(true);
     const byPerson = (id: string) => portraits.filter((card) => card.characterId === id);
     expect(byPerson("narrator")).toHaveLength(0);
-    expect(byPerson("the_lord")).toHaveLength(1);
+    expect(byPerson("the_lord")).toHaveLength(0);
     expect(byPerson("jesus")).toHaveLength(1);
     expect(portraits.some((card) => card.characterId === "adam" || card.id === "char-adam")).toBe(true);
   });

@@ -205,7 +205,7 @@ describe("John inline scene subheadings: three trio directions", () => {
     const html = await renderChapter("john", 2, { style: "expand" });
     expect(count(html, 'data-style="expand"')).toBe(2);
     expect(count(html, 'data-expanded="false"')).toBe(2);
-    expect(html).toContain("jis-exp-chevron");
+    expect(html).toContain("expand-mark");
     expect(html).toMatch(/class="jis-exp-thumb"[^>]*width="56" height="40"/);
     expect(html).toMatch(/aria-expanded="false"/);
     expect(html).not.toContain('data-testid="inline-scene-expanded"');

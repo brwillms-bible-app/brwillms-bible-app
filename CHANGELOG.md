@@ -6,7 +6,15 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 ## [Unreleased]
 
-Nothing is waiting on a private preview from this release. The skipped-verses scene coverage work (`preview/skipped-verses-full-coverage`) is still a private preview and is not part of this release.
+Private preview only. Nothing below is on live production, and production stays on hold.
+
+- **Focus view pops the text forward.** On wide screens (1200px and up), Focus view no longer removes the side panels. The reading pane widens, lifts slightly, and uses larger type, while the left and right panels stay in place and fade back. Tapping a faded panel, or the Study view | Focus view switch, returns to Study view. The hint reads "Focus view: Bring the text forward". Phone and tablet are unchanged.
+- **One plus/minus circle for expandable sections.** Scene headings, Old and New Testament at-a-glance sections, book hub sections, Go Deeper, My Album shelves, map legend, cross references, progress sections, "More from this scene", On your mind, About this book, overview accordions, and "In plain words" now use the same plus/minus circle: plus when closed, minus when open. Dropdown menus that open a list keep their caret.
+- **The LORD is not listed among the people.** "The LORD", "God", and "God the Father" no longer appear in People or Cast lists, collectible-card people lists, My Album portraits, chapter People, or scene and book Who chips. James, Brother of the Lord, Abraham, the angel of the LORD, and similar people stay. The shared LORD card record stays in the registry so card ids and unlocks are unchanged. His presence stays in the paintings and the text.
+- **Speed pills stay on one line.** At 1200-1440px the four speeds (0.75x, 1x, 1.25x, 1.5x) sit on the same line as Back and Listen, without overlapping the play button, and keep a 44px tap height.
+- **Ultra-wide Quiz tab.** At 2200px and wider, the chapter Quiz becomes a card about 520px wide with a "Verse behind this question" card beside it. Before an answer it shows progress through questions 1-5. After an answer it shows the Berean Standard Bible verse, the explanation, and a link to that verse. At 1920px the quiz is unchanged.
+
+The skipped-verses scene coverage work (`preview/skipped-verses-full-coverage`) is still a private preview and is not part of this release.
 
 ## [2026-12-28] All approved previews, plus Philippians and 1 Peter audio — release tag `release-2026-12-28-all-previews`
 

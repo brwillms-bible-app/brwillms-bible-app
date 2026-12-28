@@ -1,0 +1,56 @@
+/* Shared expand/collapse control: a plus/minus circle. Never a chevron. */
+.expand-mark {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 2px solid var(--accent2, #2f6f6a);
+  background: color-mix(in srgb, var(--gold, #c9a24a) 18%, transparent);
+  color: var(--accent2, #2f6f6a);
+  font-family: Georgia, "Palatino Linotype", Palatino, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.expand-mark-minus { display: none; }
+.expand-mark.is-open .expand-mark-plus,
+[aria-expanded="true"] .expand-mark .expand-mark-plus,
+details[open] > summary .expand-mark .expand-mark-plus,
+.is-open > .expand-mark .expand-mark-plus,
+.is-expanded .expand-mark .expand-mark-plus {
+  display: none;
+}
+.expand-mark.is-open .expand-mark-minus,
+[aria-expanded="true"] .expand-mark .expand-mark-minus,
+details[open] > summary .expand-mark .expand-mark-minus,
+.is-open > .expand-mark .expand-mark-minus,
+.is-expanded .expand-mark .expand-mark-minus {
+  display: inline;
+}
+html[data-theme="night"] .expand-mark {
+  border-color: #8fd0c9;
+  color: #8fd0c9;
+}
+
+.overview-accordion > summary,
+.landing-about > summary,
+.cmd-plain summary,
+.rail-more > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.overview-accordion > summary .expand-mark,
+.landing-about > summary .expand-mark,
+.cmd-plain summary .expand-mark,
+.rail-more > summary .expand-mark {
+  margin-left: auto;
+}
+.cmd-plain summary::after { content: none !important; display: none !important; }
+.landing-about > summary::marker,
+.overview-accordion > summary::marker,
+.cmd-plain summary::marker,
+.rail-more > summary::marker { content: ""; }

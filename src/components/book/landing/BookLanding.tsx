@@ -1,3 +1,4 @@
+import { ExpandMark } from "@/components/ExpandMark";
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import type { BookIndex } from "@/lib/books";
@@ -218,6 +219,7 @@ export function BookLanding({
         <summary>
           <span className="landing-about-title">About {book.name}</span>
           <span className="landing-about-meta">The big idea, who, what, where, and when</span>
+          <ExpandMark />
         </summary>
         <div className="landing-about-body">
           <p className="hub-focus">{intro.focus}</p>

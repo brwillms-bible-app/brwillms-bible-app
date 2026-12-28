@@ -192,7 +192,7 @@ describe("My Album wiring", () => {
     const bar = css.match(/\.collection-filters \{[^}]*\}/)?.[0] ?? "";
     expect(bar).toMatch(/position:\s*static/);
     expect(css).toMatch(/\.collection-shelf-panel\[hidden\] \{ display: none; \}/);
-    expect(css).toMatch(/prefers-reduced-motion: no-preference\) \{\s*\.collection-shelf-chevron/);
+    expect(read("src/components/collection/CollectionClient.tsx")).toContain("ExpandMark");
   });
 
   it("does not hard-code card art, locked hints or coordinates into the shelf styles", () => {

@@ -1,3 +1,4 @@
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 /**
  * People in a book: one shared model for the "People" list on the book page and the /person/<book>/<person> profile.
  * Everything comes from data we already have: the book's cast file (our own words), the person's card back
@@ -55,7 +56,7 @@ export interface PersonRow {
 export function personRowsForBook(slug: string, people?: RowPerson[]): PersonRow[] {
   const cast = people ?? getRawBookIndex(slug)?.cast ?? [];
   const cards = characterCardsForJourney(slug);
-  return cast.filter((person) => person.id !== "narrator" && !person.minorRole).map((person) => {
+  return cast.filter((person) => person.id !== "narrator" && !person.minorRole && !isGodOrLordPerson(person.id, person.name)).map((person) => {
     const card = cardForCastPerson(person, cards);
     return { person, card, portrait: portraitFor(card), initial: monogram(person.name), href: profileHref(slug, person.id) };
   });
@@ -64,7 +65,7 @@ export function personRowsForBook(slug: string, people?: RowPerson[]): PersonRow
 /** Cards that are not a cast person's card (places, moments, promises, journeys): they keep a compact list. */
 export function otherCardsForBook(slug: string, rows: PersonRow[]): CollectionCard[] {
   const used = new Set(rows.map((r) => r.card?.id).filter((id): id is string => Boolean(id)));
-  return visibleCardsForBook(slug).filter((card) => !used.has(card.id));
+  return visibleCardsForBook(slug).filter((card) => !used.has(card.id) && !isGodOrLordPerson(card.characterId ?? card.id, card.title));
 }
 
 export interface ProfileVerse {

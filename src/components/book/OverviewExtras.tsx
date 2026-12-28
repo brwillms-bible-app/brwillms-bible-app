@@ -1,5 +1,6 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
 import { Suspense, useMemo } from "react";
 import { CastList } from "./CastList";
 import { JourneyOverviewMap } from "./JourneyOverviewMap";
@@ -109,6 +110,7 @@ export function OverviewExtras({
           <Suspense fallback={<span className="overview-tile-head"><strong>Cards</strong></span>}>
             <CardsSummary bookId={book.slug} />
           </Suspense>
+          <ExpandMark />
         </summary>
         <CastList bookId={book.slug} people={book.cast} scenes={scenes} onHighlightScenes={onHighlightScenes} embedded />
       </details>
@@ -137,6 +139,7 @@ export function OverviewExtras({
                 <span className="muted"> {routeSummary}</span>
               </span>
             </span>
+            <ExpandMark />
           </summary>
           <JourneyOverviewMap book={book} map={map} mapId={mapId} overviewMaps={overviewMaps} routes={routes} scenes={scenes} embedded />
         </details>
@@ -149,6 +152,7 @@ export function OverviewExtras({
               <strong>Go Deeper</strong>
               <span className="muted"> Tap to open</span>
             </span>
+            <ExpandMark />
           </summary>
           <DiscussionPrompts
             prompts={book.discussions}

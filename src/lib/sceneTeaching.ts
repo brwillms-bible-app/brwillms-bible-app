@@ -1,3 +1,4 @@
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 import chronicles1Teaching from "@/data/scene-teaching/1-chronicles.json";
 import kings1Teaching from "@/data/scene-teaching/1-kings.json";
 import samuel1Teaching from "@/data/scene-teaching/1-samuel.json";
@@ -151,5 +152,9 @@ const BY_BOOK: Record<string, Record<string, SceneTeaching>> = {
 export const TEACHING_BOOKS = Object.keys(BY_BOOK);
 
 export function sceneTeaching(bookSlug: string, sceneId: string): SceneTeaching | undefined {
-  return BY_BOOK[bookSlug]?.[sceneId];
+  const teaching = BY_BOOK[bookSlug]?.[sceneId];
+  if (!teaching?.who) return teaching;
+  const who = teaching.who.filter((name) => !isGodOrLordPerson(undefined, name));
+  if (who.length === teaching.who.length) return teaching;
+  return { ...teaching, who };
 }

@@ -1,3 +1,4 @@
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 import { getBookIndex } from "@/lib/books";
 import { bookSynopsisBySlug } from "@/lib/bookSynopsis";
 import { cardForCastPerson, cardFrontVisual, cardsForBook, characterCardsForJourney, getCollectionCard } from "@/lib/cards";
@@ -5,6 +6,7 @@ import { getScene, maps, type MapInfo } from "@/lib/content";
 import { inHistoryForBook, type InHistoryEntry } from "@/lib/inHistory";
 import type { InlineSceneHeading } from "@/lib/inlineSceneHeadings";
 import { getTriviaSet, type TriviaQuestion } from "@/lib/trivia";
+import { bsbBookRange } from "@/lib/scripture/bsbGenesis";
 
 /** Character ids that must never be shown with a human portrait. God appears only as light, cloud, or voice. */
 const LIGHT_ONLY_IDS = new Set(["the_lord", "god", "yhwh", "the-lord"]);
@@ -41,6 +43,12 @@ export interface StudyQuizQuestion {
   correctIndex: number;
   explanation: string;
   verseRef: string;
+  /** Chapter of the proof verse(s) behind the question. */
+  proofChapter?: number;
+  proofVerseStart?: number;
+  proofVerseEnd?: number;
+  /** The proof verse(s) in the same Berean Standard Bible text the reader shows. */
+  proofVerses?: { verse: number; text: string }[];
 }
 
 export interface ChapterStudyData {
@@ -138,7 +146,7 @@ function resolveBookPeople(slug: string, scenes: InlineSceneHeading[]): StudyPer
 
   // 1. Cast entries from the book index
   for (const person of index?.cast ?? []) {
-    if (isNarratorId(person.id, person.name) || person.minorRole) continue;
+    if (isNarratorId(person.id, person.name) || person.minorRole || isGodOrLordPerson(person.id, person.name)) continue;
     const normKey = person.name.trim().toLowerCase();
     if (seen.has(normKey)) continue;
     seen.add(normKey);
@@ -173,6 +181,7 @@ function resolveBookPeople(slug: string, scenes: InlineSceneHeading[]): StudyPer
   for (const card of cardsForBook(slug)) {
     if (card.type !== "character") continue;
     if (isNarratorId(card.id, card.title) || (card.characterId && isNarratorId(card.characterId, card.title))) continue;
+    if (isGodOrLordPerson(card.characterId ?? card.id, card.title)) continue;
     const normKey = card.title.trim().toLowerCase();
     if (seen.has(normKey)) continue;
     seen.add(normKey);
@@ -208,7 +217,7 @@ function resolveBookHistory(slug: string, scenes: InlineSceneHeading[]): InHisto
   return [...matched, ...rest];
 }
 
-function resolveQuiz(slug: string, chapter: number): { title?: string; questions: StudyQuizQuestion[]; total: number } {
+function resolveQuiz(slug: string, chapter: number, bookName: string): { title?: string; questions: StudyQuizQuestion[]; total: number } {
   const set = getTriviaSet(slug);
   if (!set || !set.questions?.length) return { questions: [], total: 0 };
   const ordered = [
@@ -222,6 +231,15 @@ function resolveQuiz(slug: string, chapter: number): { title?: string; questions
     correctIndex: q.answer,
     explanation: q.why,
     verseRef: q.reference,
+    proofChapter: q.proof?.chapter,
+    proofVerseStart: q.proof?.verseStart,
+    proofVerseEnd: q.proof?.verseEnd,
+    proofVerses: q.proof
+      ? bsbBookRange(bookName, q.proof.chapter, q.proof.verseStart, q.proof.verseEnd)?.map((v) => ({
+          verse: v.verse,
+          text: v.text,
+        }))
+      : undefined,
   }));
   return { title: set.book, questions: mapped, total: set.questions.length };
 }
@@ -241,7 +259,7 @@ export function buildChapterStudyData(input: {
   const { map, mapId, preferredPlaces } = resolveBookMap(input.slug, input.scenes);
   const people = resolveBookPeople(input.slug, input.scenes);
   const history = resolveBookHistory(input.slug, input.scenes);
-  const quiz = resolveQuiz(input.slug, input.chapter);
+  const quiz = resolveQuiz(input.slug, input.chapter, input.bookName);
 
   return {
     ...input,

@@ -1,5 +1,7 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
@@ -104,7 +106,7 @@ function Group({
         <span className="landing-group-title">{title}</span>
         <span className="landing-group-meta">{meta}</span>
       </span>
-      <span className="landing-group-chevron" aria-hidden="true" />
+      {tile ? null : <ExpandMark expanded={open} />}
     </>
   );
   return (
@@ -242,7 +244,7 @@ export function LandingChecklist({
   }, [open.timeline, slug]);
 
   const bookScenes = useMemo(() => scenesForBook(slug), [slug]);
-  const cards = useMemo(() => visibleCardsForBook(slug), [slug]);
+  const cards = useMemo(() => visibleCardsForBook(slug).filter((card) => !isGodOrLordPerson(card.characterId ?? card.id, card.title)), [slug]);
   const completed = progress.completedSceneIds;
 
   const cardRows = cards.map((card) => {

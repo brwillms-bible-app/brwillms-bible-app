@@ -18,11 +18,11 @@ describe("whole-Bible timeline book-row affordance", () => {
     expect(summary).toContain("{book.name}");
     expect(summary).toContain("book.scenes.length");
     expect(summary).toContain("scene");
-    expect(summary).toContain('bible-era-book-chevron');
-    expect(summary).toContain('aria-hidden="true"');
+    expect(summary).toContain("ExpandMark");
+    expect(summary).toContain('<ExpandMark />');
     // Finding 15: the trailing cue is an expand indicator (plus/minus), not a navigate chevron.
-    expect(summary).toContain("bible-era-book-expand");
-    expect(summary).toContain('>+<');
+    expect(summary).toContain("ExpandMark");
+    expect(summary).toContain("<ExpandMark />");
     expect(summary).not.toContain("›");
     // The indicator is not a separate button or link.
     expect(summary).not.toMatch(/<button|<Link|href=/);

@@ -1,5 +1,6 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
 import Link, { useLinkStatus } from "next/link";
 import { createContext, useCallback, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
@@ -465,9 +466,7 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
                 <span className="jis-exp-range">{heading.rangeLabel}</span>
               </span>
             </span>
-            <span className="jis-exp-chevron" aria-hidden="true">
-              &#9662;
-            </span>
+            <ExpandMark expanded={expanded} />
           </button>
           {expanded ? (
             <div className="jis-exp-panel" id={panelId} data-testid="inline-scene-expanded" onClick={onPanelClick}>

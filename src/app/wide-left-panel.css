@@ -1046,37 +1046,6 @@
     overscroll-behavior-y: contain;
   }
 
-  /* Focus view: one centered reading column. */
-  html[data-reader-focus="on"] body .chapter-page .b3-study-shell {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    justify-content: center !important;
-    justify-items: center !important;
-    gap: 0 !important;
-  }
-  html[data-reader-focus="on"] body .chapter-page .b3-study-shell > .b3-study-center {
-    grid-column: 1 !important;
-    grid-row: 1 !important;
-    justify-self: center !important;
-    font-family: Georgia, "Palatino Linotype", Palatino, serif;
-    font-size: 1.25rem;
-    width: min(100%, 84ch) !important;
-    max-width: min(100%, 84ch) !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-  }
-  html[data-reader-focus="on"] body .chapter-page .b3-study-topbar {
-    font-family: Georgia, "Palatino Linotype", Palatino, serif;
-    font-size: 1.25rem;
-    width: min(100%, 84ch);
-    max-width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    box-sizing: border-box;
-  }
-  html[data-reader-focus="on"] body .chapter-page .b3-study-topbar .b3-study-crumb {
-    font-family: inherit;
-  }
   html[data-reader-focus="on"] body .chapter-page [data-testid="chapter-timeline-link"],
   html[data-reader-focus="on"] body .chapter-page .chapter-timeline-link,
   html[data-reader-focus="on"] body .chapter-page .chapter-view-row {
@@ -1474,4 +1443,358 @@
     padding: 0 1px !important;
     font-size: 0.72rem !important;
   }
+}
+
+/* ===== Focus view pop-out (Barry, Dec 28, 2026): the reading pane comes forward; side panels stay and fade back. ===== */
+.b3-rail-body {
+  display: contents;
+}
+.b3-popout-return {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  html body .chapter-page .b3-study-left,
+  html body .chapter-page .b3-study-right {
+    position: relative;
+  }
+  html body .chapter-page .b3-study-left,
+  html body .chapter-page .b3-study-right,
+  html body .chapter-page .b3-study-shell > .b3-study-center {
+    transition: opacity 250ms ease, filter 250ms ease, box-shadow 250ms ease, transform 250ms ease;
+  }
+
+  /* Keep the three columns. The reading card grows out of its column and overlaps the panels' inner edges. */
+  html[data-reader-focus="on"] body .chapter-page .b3-study-shell {
+    display: grid !important;
+    grid-template-columns: 270px minmax(0, 1fr) minmax(340px, 1fr) !important;
+    justify-content: stretch !important;
+    justify-items: stretch !important;
+    overflow: visible !important;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-study-shell > .b3-study-center {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: center !important;
+    position: relative;
+    z-index: 4;
+    font-family: Georgia, "Palatino Linotype", Palatino, serif;
+    width: min(860px, calc(100vw - 96px)) !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 6px 10px 16px;
+    border-radius: 18px;
+    background: var(--panel-input, #fffaf0);
+    box-shadow: 0 18px 48px rgba(43, 33, 24, 0.28), 0 2px 0 rgba(201, 162, 74, 0.35);
+    transform: translateY(-6px);
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-study-topbar {
+    width: auto;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    font-family: inherit;
+    font-size: inherit;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-study-topbar .b3-study-crumb {
+    font-family: inherit;
+  }
+
+  html[data-reader-focus="on"] body .chapter-page .b3-study-left,
+  html[data-reader-focus="on"] body .chapter-page .b3-study-right {
+    opacity: 0.38;
+    filter: blur(1.2px) saturate(0.65);
+    z-index: 1;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-popout-return {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 16px;
+    background: transparent;
+    color: var(--ink, #3b2f25);
+    cursor: pointer;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-popout-return span {
+    position: absolute;
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: #274f4c;
+    color: #fffaf0;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-popout-return:hover span,
+  html[data-reader-focus="on"] body .chapter-page .b3-popout-return:focus-visible span {
+    opacity: 1;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-popout-return:focus-visible {
+    outline: 3px solid var(--focus, #2f6f6a);
+    outline-offset: -3px;
+  }
+}
+
+@media (min-width: 1680px) {
+  html[data-reader-focus="on"] body .chapter-page .b3-study-shell {
+    grid-template-columns: 320px minmax(0, 80ch) minmax(420px, 1fr) !important;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-study-shell > .b3-study-center {
+    width: min(960px, calc(100vw - 120px)) !important;
+  }
+}
+
+@media (min-width: 2200px) {
+  html[data-reader-focus="on"] body .chapter-page .b3-study-shell {
+    grid-template-columns: 360px minmax(68ch, 84ch) minmax(600px, 1fr) !important;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-study-shell > .b3-study-center {
+    width: min(1180px, calc(100vw - 160px)) !important;
+  }
+}
+
+@media (min-width: 1200px) and (prefers-reduced-motion: reduce) {
+  html body .chapter-page .b3-study-left,
+  html body .chapter-page .b3-study-right,
+  html body .chapter-page .b3-study-shell > .b3-study-center {
+    transition: none;
+  }
+  html[data-reader-focus="on"] body .chapter-page .b3-study-shell > .b3-study-center {
+    transform: none;
+  }
+}
+
+/* Wide play bar, 1200-1679: keep Back, Listen, and the four speed pills on one line (H22: no overlap). */
+@media (min-width: 1200px) and (max-width: 1679px) {
+  html body .chapter-page .reader-bar {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 6px !important;
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+    width: calc(100% + 28px) !important;
+    max-width: none !important;
+    margin-left: -14px !important;
+    margin-right: -14px !important;
+  }
+  html body .chapter-page .reader-bar .reader-bar-back {
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+  }
+  html body .chapter-page .reader-bar .reader-bar-play {
+    min-width: 0 !important;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    padding: 4px 2px;
+  }
+  html body .chapter-page .reader-bar .reader-bar-text {
+    align-items: center;
+    max-width: 100%;
+  }
+  html body .chapter-page .reader-bar .reader-bar-label,
+  html body .chapter-page .reader-bar .reader-bar-sub {
+    white-space: normal !important;
+    overflow-wrap: normal;
+    word-break: normal;
+    text-align: center;
+  }
+  html body .chapter-page .reader-bar .reader-bar-speeds {
+    flex-wrap: nowrap !important;
+    gap: 2px !important;
+  }
+  html body .chapter-page .reader-bar .reader-bar-speed {
+    min-width: 36px !important;
+    min-height: 44px !important;
+    padding: 0 5px !important;
+    white-space: nowrap;
+    box-sizing: border-box;
+  }
+}
+
+/* ==========================================================================
+   Ultra-wide chapter Quiz tab (council UW70-UW77, Dec 28, 2026).
+   Below 2200px the verse card is hidden and the quiz is exactly as before.
+   ========================================================================== */
+.b3-quiz-verse-card {
+  display: none;
+}
+
+@media (min-width: 2200px) {
+  html body .b3-study-right .b3-quiz-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+  html body .b3-study-right .b3-quiz-main {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+    padding: 18px 20px 20px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--card);
+    box-sizing: border-box;
+  }
+  html body .b3-study-right .b3-quiz-main .b3-quiz-done {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  html body .b3-study-right .b3-quiz-verse-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+    padding: 18px 22px 20px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--card);
+    box-sizing: border-box;
+  }
+  html body .b3-study-right .b3-quiz-verse-title {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  html body .b3-study-right .b3-quiz-verse-note {
+    margin: 0;
+    max-width: 62ch;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  html body .b3-study-right .b3-quiz-verse-quote {
+    margin: 0;
+    padding: 4px 0 4px 16px;
+    border-left: 3px solid var(--accent2, #8a6a2f);
+    max-width: 68ch;
+    font-family: var(--serif, Georgia, "Times New Roman", serif);
+    font-size: 1.18rem;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+  html body .b3-study-right .b3-quiz-verse-num {
+    margin-right: 4px;
+    font-family: inherit;
+    font-size: 0.72em;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  html body .b3-study-right .b3-quiz-verse-why {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 68ch;
+    margin-top: 4px;
+  }
+  html body .b3-study-right .b3-quiz-verse-why-text {
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  html body .b3-study-right .b3-quiz-verse-jump {
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--accent2, #274f4c);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  html body .b3-study-right .b3-quiz-progress {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 12px 0 0;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  html body .b3-study-right .b3-quiz-progress-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 6px 12px 6px 6px;
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
+  html body .b3-study-right .b3-quiz-progress-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--soft);
+    font-weight: 800;
+    font-size: 0.86rem;
+  }
+  html body .b3-study-right .b3-quiz-progress-state {
+    color: var(--muted);
+    font-weight: 600;
+  }
+  html body .b3-study-right .b3-quiz-progress-item.is-current {
+    border-color: var(--accent2, #274f4c);
+    border-width: 2px;
+    font-weight: 800;
+  }
+  html body .b3-study-right .b3-quiz-progress-item.is-current .b3-quiz-progress-state {
+    color: var(--ink);
+    font-weight: 800;
+  }
+  html body .b3-study-right .b3-quiz-progress-item.is-right .b3-quiz-progress-mark {
+    background: #e6f4ea;
+    color: #1b5e20;
+  }
+  html body .b3-study-right .b3-quiz-progress-item.is-missed .b3-quiz-progress-mark {
+    background: #fdecea;
+    color: #7f1d1d;
+  }
+  html[data-theme="night"] body .b3-study-right .b3-quiz-progress-item.is-right .b3-quiz-progress-mark {
+    background: #1d3525;
+    color: #e8f5e9;
+  }
+  html[data-theme="night"] body .b3-study-right .b3-quiz-progress-item.is-missed .b3-quiz-progress-mark {
+    background: #3b1d1d;
+    color: #ffebee;
+  }
+  /* The explanation now sits in the verse card, under the quoted verse. */
+  html body .b3-study-right .b3-quiz-feedback .b3-quiz-feedback-why {
+    display: none;
+  }
+}
+
+.b3-quiz-verse-flash {
+  border-radius: 6px;
+  background: rgba(214, 170, 70, 0.28);
+  transition: background 0.4s ease;
 }

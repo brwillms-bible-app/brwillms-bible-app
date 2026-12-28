@@ -1,5 +1,6 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import {
@@ -43,7 +44,7 @@ function CommandmentCard({ c, text }: { c: Commandment; text: string }) {
           </Link>
         </p>
         <details className="cmd-plain">
-          <summary data-testid={`commandment-plain-toggle-${c.number}`}>In plain words</summary>
+          <summary data-testid={`commandment-plain-toggle-${c.number}`}>In plain words<ExpandMark /></summary>
           <p>{c.plain}</p>
           <p className="cmd-fine">Background note in the app’s own words, not Scripture.</p>
         </details>

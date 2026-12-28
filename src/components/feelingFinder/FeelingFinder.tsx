@@ -1,5 +1,6 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { artSrcSet } from "@/lib/artSrcSet";
@@ -54,9 +55,7 @@ function AccordionGroup({
             <span className="ff-acc-title">{heading}</span>
             {!open && preview ? <span className="ff-acc-preview">{preview}</span> : null}
           </span>
-          <span className="ff-acc-chevron" aria-hidden="true">
-            ▾
-          </span>
+          <ExpandMark expanded={open} />
         </button>
       </h2>
       <div id={panelId} className="ff-acc-panel" hidden={!open} role="region" aria-labelledby={"ff-group-" + id}>

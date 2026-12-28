@@ -229,7 +229,7 @@ describe("cross-reference affordance", () => {
     expect(src).not.toMatch(/<details className="cast-item">/);
     expect(src).not.toMatch(/<select/);
     expect(xref).toContain("aria-expanded");
-    expect(xref).toContain("xref-chevron");
+    expect(xref).toContain("ExpandMark");
     expect(css).toContain(".trade-card");
     expect(css).toContain("prefers-reduced-motion");
   });

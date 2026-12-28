@@ -1,5 +1,7 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
+
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { BookSceneEntry, DiscussionPrompt } from "@/lib/books";
@@ -152,7 +154,7 @@ function DiscussionPromptsList({
             <span className="discuss-toggle" aria-hidden="true">
               {open ? "Hide prompts" : "Show prompts"}
             </span>
-            <span className="discuss-chevron" aria-hidden="true" />
+            <ExpandMark expanded={open} />
           </button>
         ) : (
           <h2 id="hub-discuss-heading">Go Deeper</h2>

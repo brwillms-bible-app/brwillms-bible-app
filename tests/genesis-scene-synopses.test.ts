@@ -83,7 +83,7 @@ describe("Genesis scene teaching (audit finding 20b)", () => {
         if (!value.trim()) problems.push(`${scene.id}: empty ${field}`);
         else if (value.length < lo || value.length > hi) problems.push(`${scene.id}: ${field} ${value.length} chars, outside ${lo}-${hi}`);
       }
-      if (t.who.length < 1 || t.who.length > 7 || t.who.some((n) => !n.trim())) problems.push(`${scene.id}: who needs 1-7 names`);
+      if (t.who.length > 7 || t.who.some((n) => !n.trim())) problems.push(`${scene.id}: who needs 0-7 names`);
       if (t.where.length < 1 || t.where.length > 3 || t.where.some((n) => !n.trim())) problems.push(`${scene.id}: where needs 1-3 places`);
       if (!Array.isArray(t.places)) problems.push(`${scene.id}: places missing`);
     }

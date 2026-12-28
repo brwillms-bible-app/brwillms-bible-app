@@ -1,5 +1,7 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
+
 import Link from "next/link";
 import { COMMANDMENTS, TEN_COMMANDMENTS_PATH } from "@/lib/tenCommandmentsUnlock";
 import { TenCommandmentsSet } from "./TenCommandmentsSet";
@@ -37,7 +39,7 @@ export function CommandmentsShelf({ open, onToggle }: { open: boolean; onToggle:
               {countText ? " · " + countText : ""}
             </span>
           </span>
-          <span className="collection-shelf-chevron" aria-hidden="true" />
+          <ExpandMark expanded={open} />
         </button>
       </h2>
       <div id={panelId} className="collection-shelf-panel" role="region" aria-labelledby={headingId} hidden={!open}>

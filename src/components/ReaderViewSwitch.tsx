@@ -22,7 +22,7 @@ export function ReaderViewSwitch({ focused, onToggle, className = "" }: { focuse
       <button
         type="button"
         aria-pressed={focused}
-        title="Focus view: Hide panels, just the text"
+        title="Focus view: Bring the text forward"
         className={"reader-view-switch-label" + (focused ? " is-current" : "")}
         data-testid="reader-view-focus"
         onClick={() => { if (!focused) onToggle(); }}

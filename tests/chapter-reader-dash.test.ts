@@ -18,10 +18,7 @@ describe("tall-viewport reader dashboard data", () => {
     expect(data).toBeTruthy();
     expect(data!.scenes.map((s) => s.id)).toContain("creation-light");
     expect(data!.scenes[0].image).toMatch(/\/art\//);
-    const lord = data!.people.find((p) => p.id === "the_lord");
-    expect(lord).toBeTruthy();
-    expect(lord!.asLight).toBe(true);
-    expect(lord!.portrait).toBeUndefined();
+    expect(data!.people.some((p) => p.id === "the_lord")).toBe(false);
     expect(data!.map?.places.length).toBeGreaterThan(0);
     expect(data!.map!.places.length).toBeLessThanOrEqual(3);
     expect(data!.lastChapter).toBe(50);

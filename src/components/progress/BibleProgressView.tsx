@@ -1,5 +1,7 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
+
 import "@/app/bible-progress.css";
 import Link from "next/link";
 import { useState } from "react";
@@ -79,9 +81,7 @@ function SectionCard({
           {section.books} {section.books === 1 ? "book" : "books"}
           {allSoon ? " · all coming soon" : section.openBooks === section.books ? " · all open" : " · " + section.openBooks + " open"}
         </span>
-        <span className="bp-chevron" aria-hidden="true">
-          {open ? "▴" : "▾"}
-        </span>
+        <ExpandMark expanded={open} />
       </button>
       <ul id={panelId} className="bp-books" hidden={!open}>
         {section.items.map((item) => (

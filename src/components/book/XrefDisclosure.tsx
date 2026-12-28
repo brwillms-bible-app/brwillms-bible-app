@@ -1,5 +1,7 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
+
 import { useState, type ReactNode } from "react";
 
 /**
@@ -34,18 +36,7 @@ export function XrefDisclosure({
       }}
     >
       <summary className="xref-summary" aria-expanded={open}>
-        <span className="xref-chevron" aria-hidden="true">
-          <svg viewBox="0 0 16 16" width="14" height="14" focusable="false">
-            <path
-              d="M5 3.5 L11 8 L5 12.5"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.75"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </span>
+        <ExpandMark expanded={open} />
         <span className="xref-summary-body">{summary}</span>
       </summary>
       <div className="xref-panel">{children}</div>

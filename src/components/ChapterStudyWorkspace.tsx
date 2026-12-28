@@ -61,13 +61,11 @@ function StudyTopBar({
 }
 
 function StudyLeftRail({ data, back }: { data: ChapterStudyData; back?: ReactNode }) {
-  const { activeSceneId, selectScene, focusMode } = useChapterStudy();
+  const { activeSceneId, selectScene, focusMode, toggleFocusMode } = useChapterStudy();
   const chapters = useMemo(
     () => chapterWindow(data.chapter, data.lastChapter, 30),
     [data.chapter, data.lastChapter],
   );
-
-  if (focusMode) return null;
 
   const handleSceneClick = (sceneId: string, beforeVerse: number) => {
     selectScene(sceneId, { openTab: "art" });
@@ -79,6 +77,7 @@ function StudyLeftRail({ data, back }: { data: ChapterStudyData; back?: ReactNod
 
   return (
     <aside className="b3-study-left" aria-label="Chapter and scene navigation" data-testid="chapter-left-rail">
+      <div className="b3-rail-body" inert={focusMode || undefined}>
       {back ? <div className="wide-reader-back">{back}</div> : null}
       <div className="b3-rail-card">
         <div className="b3-rail-head">
@@ -163,6 +162,18 @@ function StudyLeftRail({ data, back }: { data: ChapterStudyData; back?: ReactNod
           </Link>
         ) : null}
       </nav>
+      </div>
+      {focusMode ? (
+        <button
+          type="button"
+          className="b3-popout-return"
+          data-testid="focus-return-left"
+          aria-label="Return to Study view"
+          onClick={toggleFocusMode}
+        >
+          <span>Return to Study view</span>
+        </button>
+      ) : null}
     </aside>
   );
 }
@@ -497,12 +508,14 @@ function QuizTabContent({ data }: { data: ChapterStudyData }) {
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
   const [answeredCount, setAnsweredCount] = useState(0);
+  const [results, setResults] = useState<(boolean | null)[]>([]);
 
   useEffect(() => {
     setIndex(0);
     setPicked(null);
     setScore(0);
     setAnsweredCount(0);
+    setResults([]);
   }, [data.slug]);
 
   if (data.quizQuestions.length === 0) {
@@ -520,9 +533,15 @@ function QuizTabContent({ data }: { data: ChapterStudyData }) {
     if (picked !== null) return;
     setPicked(optIdx);
     setAnsweredCount((c) => c + 1);
-    if (optIdx === current.correctIndex) {
+    const right = optIdx === current.correctIndex;
+    if (right) {
       setScore((s) => s + 1);
     }
+    setResults((prev) => {
+      const nextResults = [...prev];
+      nextResults[index] = right;
+      return nextResults;
+    });
   };
 
   const next = () => {
@@ -535,85 +554,207 @@ function QuizTabContent({ data }: { data: ChapterStudyData }) {
     setPicked(null);
     setScore(0);
     setAnsweredCount(0);
+    setResults([]);
   };
 
+  const showVerseInChapter = (verse: number) => {
+    const el = document.getElementById("v" + verse);
+    if (!el) return;
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    el.classList.add("b3-quiz-verse-flash");
+    window.setTimeout(() => el.classList.remove("b3-quiz-verse-flash"), 2400);
+  };
+
+  const progressList = (
+    <ol className="b3-quiz-progress" aria-label="Quick check progress">
+      {data.quizQuestions.map((q, i) => {
+        const result = results[i];
+        const isCurrent = !isFinished && i === index;
+        let state = "To come";
+        let mark = String(i + 1);
+        let cls = "b3-quiz-progress-item";
+        if (result === true) {
+          state = "Right";
+          mark = "✓";
+          cls += " is-right";
+        } else if (result === false) {
+          state = "Missed";
+          mark = "✗";
+          cls += " is-missed";
+        }
+        if (isCurrent) cls += " is-current";
+        return (
+          <li key={q.id} className={cls} aria-current={isCurrent ? "step" : undefined}>
+            <span className="b3-quiz-progress-mark" aria-hidden="true">
+              {mark}
+            </span>
+            <span className="b3-quiz-progress-label">Question {i + 1}</span>
+            <span className="b3-quiz-progress-state">{isCurrent && result == null ? "Now" : state}</span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+
+  let companion: ReactNode;
   if (isFinished) {
-    return (
-      <div className="b3-tab-pane" data-testid="study-pane-quiz">
-        <div className="b3-quiz-done">
-          <p className="b3-pane-eyebrow">Quick Check Complete</p>
-          <h3 className="b3-pane-title">
-            You got {score} of {data.quizQuestions.length}
-          </h3>
-          <p className="b3-pane-body">
-            Well done exploring {data.bookName}. Ready for the full {data.totalQuizQuestions}-question quiz?
-          </p>
-          <div className="b3-pane-actions">
-            <button type="button" className="b3-action-pill" onClick={restart}>
-              Try again
+    companion = (
+      <>
+        <p className="b3-pane-eyebrow">Quick check complete</p>
+        <h3 className="b3-quiz-verse-title">
+          You got {score} of {data.quizQuestions.length}
+        </h3>
+        <p className="b3-quiz-verse-note">Here is how each question went.</p>
+        {progressList}
+      </>
+    );
+  } else if (picked !== null) {
+    const verses = current.proofVerses ?? [];
+    const proofChapter = current.proofChapter;
+    const startVerse = current.proofVerseStart ?? verses[0]?.verse;
+    const inThisChapter = proofChapter === data.chapter;
+    companion = (
+      <>
+        <p className="b3-pane-eyebrow">Verse behind this question</p>
+        <h3 className="b3-quiz-verse-title">{current.verseRef}</h3>
+        {verses.length > 0 ? (
+          <blockquote className="b3-quiz-verse-quote" data-testid="study-quiz-verse-quote">
+            {verses.map((v) => (
+              <span key={v.verse} className="b3-quiz-verse-line">
+                <sup className="b3-quiz-verse-num">{v.verse}</sup>
+                {v.text}{" "}
+              </span>
+            ))}
+          </blockquote>
+        ) : null}
+        {startVerse ? (
+          inThisChapter ? (
+            <button
+              type="button"
+              className="b3-inline-action b3-quiz-verse-jump"
+              onClick={() => showVerseInChapter(startVerse)}
+              data-testid="study-quiz-show-verse"
+            >
+              Show this verse in the chapter ↓
             </button>
-            <Link href={"/trivia/" + data.slug} className="b3-inline-action">
-              Full {data.bookName} quiz →
+          ) : proofChapter ? (
+            <Link
+              href={data.baseHref + "/" + proofChapter + "#v" + startVerse}
+              className="b3-inline-action b3-quiz-verse-jump"
+              data-testid="study-quiz-verse-link"
+            >
+              Read {data.bookName} {proofChapter} →
             </Link>
-          </div>
+          ) : null
+        ) : null}
+        <div className="b3-quiz-verse-why">
+          <p className="b3-pane-eyebrow">Why</p>
+          <p className="b3-quiz-verse-why-text">{current.explanation}</p>
+        </div>
+        {progressList}
+      </>
+    );
+  } else {
+    companion = (
+      <>
+        <p className="b3-pane-eyebrow">Verse behind this question</p>
+        <h3 className="b3-quiz-verse-title">Shown after you answer</h3>
+        <p className="b3-quiz-verse-note">
+          Choose an answer to Question {index + 1}. The verse this question is about, and why the answer is right, will
+          appear here.
+        </p>
+        {progressList}
+      </>
+    );
+  }
+
+  let body: ReactNode;
+  if (isFinished) {
+    body = (
+      <div className="b3-quiz-done">
+        <p className="b3-pane-eyebrow">Quick Check Complete</p>
+        <h3 className="b3-pane-title">
+          You got {score} of {data.quizQuestions.length}
+        </h3>
+        <p className="b3-pane-body">
+          Well done exploring {data.bookName}. Ready for the full {data.totalQuizQuestions}-question quiz?
+        </p>
+        <div className="b3-pane-actions">
+          <button type="button" className="b3-action-pill" onClick={restart}>
+            Try again
+          </button>
+          <Link href={"/trivia/" + data.slug} className="b3-inline-action">
+            Full {data.bookName} quiz →
+          </Link>
         </div>
       </div>
+    );
+  } else {
+    body = (
+      <>
+        <div className="b3-quiz-head">
+          <span className="b3-pane-eyebrow">
+            Question {index + 1} of {data.quizQuestions.length}
+          </span>
+          {answeredCount > 0 ? (
+            <span className="b3-rail-meta">
+              Score: {score}/{answeredCount}
+            </span>
+          ) : null}
+        </div>
+        <h3 className="b3-quiz-question">{current.question}</h3>
+        <div className="b3-quiz-options">
+          {current.options.map((opt, optIdx) => {
+            const isPicked = picked === optIdx;
+            const isCorrect = optIdx === current.correctIndex;
+            let cls = "b3-quiz-opt";
+            if (picked !== null) {
+              if (isCorrect) cls += " is-correct";
+              else if (isPicked) cls += " is-wrong";
+            }
+            return (
+              <button
+                key={opt}
+                type="button"
+                className={cls}
+                disabled={picked !== null}
+                onClick={() => choose(optIdx)}
+                data-testid={"study-quiz-opt-" + optIdx}
+              >
+                {opt}
+              </button>
+            );
+          })}
+        </div>
+
+        {picked !== null ? (
+          <div className="b3-note-box b3-quiz-feedback" data-testid="study-quiz-feedback">
+            <strong className="b3-note-label">
+              {picked === current.correctIndex ? "Correct!" : "Good try"} · {current.verseRef}
+            </strong>
+            <p className="b3-quiz-feedback-why">{current.explanation}</p>
+            <button type="button" className="b3-action-pill" onClick={next}>
+              {index + 1 < data.quizQuestions.length ? "Next question →" : "See score"}
+            </button>
+          </div>
+        ) : null}
+
+        <div className="b3-quiz-footer">
+          <Link href={"/trivia/" + data.slug} className="b3-inline-action">
+            Open full {data.totalQuizQuestions}-question quiz →
+          </Link>
+        </div>
+      </>
     );
   }
 
   return (
-    <div className="b3-tab-pane" data-testid="study-pane-quiz">
-      <div className="b3-quiz-head">
-        <span className="b3-pane-eyebrow">
-          Question {index + 1} of {data.quizQuestions.length}
-        </span>
-        {answeredCount > 0 ? (
-          <span className="b3-rail-meta">
-            Score: {score}/{answeredCount}
-          </span>
-        ) : null}
-      </div>
-      <h3 className="b3-quiz-question">{current.question}</h3>
-      <div className="b3-quiz-options">
-        {current.options.map((opt, optIdx) => {
-          const isPicked = picked === optIdx;
-          const isCorrect = optIdx === current.correctIndex;
-          let cls = "b3-quiz-opt";
-          if (picked !== null) {
-            if (isCorrect) cls += " is-correct";
-            else if (isPicked) cls += " is-wrong";
-          }
-          return (
-            <button
-              key={opt}
-              type="button"
-              className={cls}
-              disabled={picked !== null}
-              onClick={() => choose(optIdx)}
-              data-testid={"study-quiz-opt-" + optIdx}
-            >
-              {opt}
-            </button>
-          );
-        })}
-      </div>
-
-      {picked !== null ? (
-        <div className="b3-note-box b3-quiz-feedback" data-testid="study-quiz-feedback">
-          <strong className="b3-note-label">
-            {picked === current.correctIndex ? "Correct!" : "Good try"} · {current.verseRef}
-          </strong>
-          <p>{current.explanation}</p>
-          <button type="button" className="b3-action-pill" onClick={next}>
-            {index + 1 < data.quizQuestions.length ? "Next question →" : "See score"}
-          </button>
-        </div>
-      ) : null}
-
-      <div className="b3-quiz-footer">
-        <Link href={"/trivia/" + data.slug} className="b3-inline-action">
-          Open full {data.totalQuizQuestions}-question quiz →
-        </Link>
+    <div className="b3-tab-pane b3-quiz-pane" data-testid="study-pane-quiz">
+      <div className="b3-quiz-layout">
+        <div className="b3-quiz-main">{body}</div>
+        <aside className="b3-quiz-verse-card" aria-label="Verse behind this question" data-testid="study-quiz-verse-card">
+          {companion}
+        </aside>
       </div>
     </div>
   );
@@ -654,12 +795,24 @@ function CompanionPanelBody({ data }: { data: ChapterStudyData }) {
 }
 
 function StudyRightRail({ data }: { data: ChapterStudyData }) {
-  const { focusMode } = useChapterStudy();
-  if (focusMode) return null;
+  const { focusMode, toggleFocusMode } = useChapterStudy();
 
   return (
     <aside className="b3-study-right" aria-label="Interactive study companion" data-testid="chapter-right-rail">
-      <CompanionPanelBody data={data} />
+      <div className="b3-rail-body" inert={focusMode || undefined}>
+        <CompanionPanelBody data={data} />
+      </div>
+      {focusMode ? (
+        <button
+          type="button"
+          className="b3-popout-return"
+          data-testid="focus-return-right"
+          aria-label="Return to Study view"
+          onClick={toggleFocusMode}
+        >
+          <span>Return to Study view</span>
+        </button>
+      ) : null}
     </aside>
   );
 }

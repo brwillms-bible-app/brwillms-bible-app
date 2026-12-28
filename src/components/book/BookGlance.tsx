@@ -1,5 +1,7 @@
 "use client";
 
+import { isGodOrLordPerson } from "@/lib/divinePeople";
+
 import { useCallback, useEffect, useId, useState } from "react";
 import type { BookGlance as BookGlanceData } from "@/lib/books";
 import { FavoriteCrossIcon } from "@/components/FavoriteCrossIcon";
@@ -103,7 +105,7 @@ export function BookGlance({
           <dt>Who</dt>
           <dd>
             <ul className="glance-chips">
-              {glance.who.map((name) => (
+              {glance.who.filter((name) => !isGodOrLordPerson(undefined, name)).map((name) => (
                 <li key={name}>
                   <button
                     type="button"

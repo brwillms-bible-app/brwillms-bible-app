@@ -178,7 +178,7 @@ describe("v2 scene polish", () => {
     expect(read("src/app/person-links.css")).toContain("flex-wrap: nowrap");
   });
   it("More from this scene shows a chevron that flips when open", () => {
-    expect(read("src/components/MeetJesusRail.tsx")).toContain("rail-more-chevron");
+    expect(read("src/components/MeetJesusRail.tsx")).toContain("ExpandMark");
     expect(read("src/app/onboarding.css")).toContain(".rail-more[open] > summary .rail-more-chevron");
   });
   it("The Empty Tomb does not add a second 'You finished Meet Jesus' pill after the audio", () => {

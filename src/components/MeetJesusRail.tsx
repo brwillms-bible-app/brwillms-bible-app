@@ -1,5 +1,7 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
+
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ListenedPlaylist } from "@/components/PlaylistListened";
@@ -230,9 +232,7 @@ export function MeetJesusMore({ children }: { children: ReactNode }) {
     <details className="rail-more" data-testid="rail-more">
       <summary>
         <span>More from this scene</span>
-        <span className="rail-more-chevron" aria-hidden="true">
-          ▾
-        </span>
+        <ExpandMark />
       </summary>
       <div className="rail-more-body">{children}</div>
     </details>

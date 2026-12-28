@@ -1,4 +1,5 @@
 "use client";
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 
 import { Suspense, useMemo } from "react";
 import type { BookSceneEntry, CastPerson } from "@/lib/books";
@@ -61,7 +62,7 @@ function CastTradingInner({
         <ul className="cast-card-grid">
           {people.map((person) => {
             // The Narrator is only the audio narration voice, never a card in People/Cast (Barry, Dec 20 2026).
-            if (person.id === "narrator" || person.minorRole) return null;
+            if (person.id === "narrator" || person.minorRole || isGodOrLordPerson(person.id, person.name)) return null;
             const card = personCard(person, cards);
             if (!card) return null;
             const state = cardState(card, completedSceneIds, scenes);

@@ -1,5 +1,8 @@
 "use client";
 
+import { ExpandMark } from "@/components/ExpandMark";
+import { isGodOrLordPerson } from "@/lib/divinePeople";
+
 import Link from "next/link";
 import { Fragment, useEffect, useMemo, useState } from "react";
 import {
@@ -118,7 +121,7 @@ function Shelf({
               {shelfCountText(counts)}
             </span>
           </span>
-          <span className="collection-shelf-chevron" aria-hidden="true" />
+          <ExpandMark expanded={open} />
         </button>
       </h2>
       <div id={panelId} className="collection-shelf-panel" role="region" aria-labelledby={headingId} hidden={!open}>
@@ -157,7 +160,7 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
   const section = sectionFromSearch(searchParams.get("tab"));
   const exploreView = exploreViewFromSearch(searchParams.get("view"));
   const { completedSceneIds, ready, reset, recordCompletedScenes, showDevTools, revealDemo } = useCollectionProgress(bookId);
-  const cards = useMemo(() => visibleCardsForBook(bookId), [bookId]);
+  const cards = useMemo(() => visibleCardsForBook(bookId).filter((card) => !isGodOrLordPerson(card.characterId ?? card.id, card.title)), [bookId]);
   const scenes = useMemo(() => scenesForBook(bookId), [bookId]);
   const [preferredBook, setPreferredBook] = useState<string | undefined>(undefined);
   const bookGroups = useMemo(() => preferCollectionBook(groupCardsByBook(cards), preferredBook), [cards, preferredBook]);

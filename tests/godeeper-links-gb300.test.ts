@@ -33,7 +33,7 @@ describe("Go Deeper opens from its title on ultra-wide (Barry, Dec 18, 2026)", (
   it("styles the header toggle as a full-width clickable row with a chevron, and loads that stylesheet last", () => {
     expect(css).toMatch(/\.discuss-head-toggle \{[^}]*width: 100%/);
     expect(css).toMatch(/\.discuss-head-toggle \{[^}]*cursor: pointer/);
-    expect(css).toContain(".discuss-chevron");
+    expect(read("src/components/book/DiscussionPrompts.tsx")).toContain("ExpandMark");
     const layout = read("src/app/layout.tsx");
     expect(layout.indexOf('import "./link-affordance.css"')).toBeGreaterThan(layout.indexOf('import "./bundle-qa-fixes.css"'));
   });

@@ -1,3 +1,4 @@
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { CardSilhouette } from "@/components/collection/CardFrontArt";
@@ -122,7 +123,7 @@ export function LandingOtherCards({
   ready: boolean;
 }) {
   const usedCardIds = new Set(rows.map((r) => r.card?.id).filter((id): id is string => Boolean(id)));
-  const others = visibleCardsForBook(slug).filter((card) => !usedCardIds.has(card.id));
+  const others = visibleCardsForBook(slug).filter((card) => !usedCardIds.has(card.id) && !isGodOrLordPerson(card.characterId ?? card.id, card.title));
   if (others.length === 0) return null;
   const bookScenes = scenesForBook(slug);
   return (

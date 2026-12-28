@@ -164,7 +164,8 @@ export function findAudioEntry(ref: string): { request: ParsedPassage; entry: Au
 export function isSafeAudioFilePath(file: string): boolean {
   return (
     /^\/audio\/[A-Za-z0-9][A-Za-z0-9._-]*\.(mp3|m4a|wav|ogg)$/.test(file) ||
-    /^\/audio\/ot-books\/[A-Za-z0-9][A-Za-z0-9._-]*\.(mp3|m4a|wav|ogg)$/.test(file)
+    /^\/audio\/ot-books\/[A-Za-z0-9][A-Za-z0-9._-]*\.(mp3|m4a|wav|ogg)$/.test(file) ||
+    /^\/audio\/nt-books\/[A-Za-z0-9][A-Za-z0-9._-]*\.(mp3|m4a|wav|ogg)$/.test(file)
   );
 }
 

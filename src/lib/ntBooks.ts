@@ -30,7 +30,7 @@ export const NT_BOOKS: NtBookSynopsis[] = [
     name: "Luke",
     section: "Gospels",
     synopsis:
-      "Luke writes a careful, orderly account of Jesus' life, showing that He came for everyone — the poor, the outsider, and the forgotten. You can read all 24 chapters and listen to chapters 1–12.",
+      "Luke writes a careful, orderly account of Jesus' life, showing that He came for everyone — the poor, the outsider, and the forgotten.",
   },
   {
     slug: "john",
@@ -206,4 +206,8 @@ export const NT_BOOK_COUNT = NT_BOOKS.length;
 
 export function ntBooksBySection(): { section: NtSection; books: NtBookSynopsis[] }[] {
   return NT_SECTIONS.map((section) => ({ section, books: NT_BOOKS.filter((book) => book.section === section) }));
+}
+
+export function ntBookAudioPath(slug: string): string {
+  return `/audio/nt-books/${slug}.m4a`;
 }

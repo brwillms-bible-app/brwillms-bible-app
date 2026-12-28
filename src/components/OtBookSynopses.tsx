@@ -208,8 +208,15 @@ export function OtBookSynopses() {
             {groups.map((group) => (
               <details key={group.section} className="ot-books-group">
                 <summary className="ot-books-summary">
-                  <span>{group.section}</span>
-                  <span className="ot-books-count">{group.books.length} books</span>
+                  <span className="ot-books-section-name">{group.section}</span>
+                  <span className="ot-books-cue">
+                    <span className="ot-books-count">{group.books.length} books</span>
+                    <span className="ot-books-cue-action" aria-hidden="true">
+                      <span className="ot-books-cue-show">Show</span>
+                      <span className="ot-books-cue-hide">Hide</span>
+                      <span className="ot-books-cue-chevron" />
+                    </span>
+                  </span>
                 </summary>
                 <ul className="ot-books-scroller">
                   {group.books.map((book) => {

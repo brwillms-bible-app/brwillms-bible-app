@@ -1,4 +1,5 @@
 import { describe, it, expect } from "vitest";
+import { findChapterAudio } from "@/lib/speech/audioMap";
 import fs from "node:fs";
 import path from "node:path";
 import book from "@/data/books/philippians.json";

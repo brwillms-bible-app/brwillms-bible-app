@@ -551,13 +551,13 @@
       "speakers": [
         "narrator",
         "ish_bosheth",
-        "rechab_and_baanah"
+        "david"
       ],
       "characters": {
         "total": 2138,
         "narrator": 1565,
         "ish_bosheth": 166,
-        "rechab_and_baanah": 407
+        "david": 407
       },
       "segments": [
         {
@@ -582,7 +582,7 @@
           "text": "But David answered Rechab and his brother Baanah, the sons of Rimmon the Beerothite,"
         },
         {
-          "speaker": "rechab_and_baanah",
+          "speaker": "david",
           "chapter": 4,
           "verses": "9-11",
           "quoted": true,
@@ -769,8 +769,8 @@
         "total": 3354,
         "narrator": 2748,
         "the_lord": 44,
-        "david": 99,
-        "michal": 463
+        "david": 396,
+        "michal": 166
       },
       "segments": [
         {
@@ -837,7 +837,7 @@
           "text": "But David said to Michal,"
         },
         {
-          "speaker": "michal",
+          "speaker": "david",
           "chapter": 6,
           "verses": "21-22",
           "quoted": true,
@@ -1121,9 +1121,9 @@
         "narrator": 2106,
         "wise_woman_of_tekoa": 89,
         "joab": 26,
-        "uriah": 532,
-        "david": 22,
-        "messenger": 940
+        "uriah": 498,
+        "david": 244,
+        "messenger": 752
       },
       "segments": [
         {
@@ -1239,7 +1239,7 @@
           "text": "David said to Uriah,"
         },
         {
-          "speaker": "uriah",
+          "speaker": "david",
           "chapter": 11,
           "verses": "12",
           "quoted": true,
@@ -1295,7 +1295,7 @@
           "text": "Then David told the messenger,"
         },
         {
-          "speaker": "messenger",
+          "speaker": "david",
           "chapter": 11,
           "verses": "25",
           "quoted": true,
@@ -1491,9 +1491,9 @@
       "characters": {
         "total": 5306,
         "narrator": 3194,
-        "amnon": 264,
+        "amnon": 333,
         "jonadab": 593,
-        "tamar": 578,
+        "tamar": 509,
         "absalom": 347,
         "david": 254,
         "watchman": 76
@@ -1591,7 +1591,7 @@
           "text": "said Amnon. And everyone went out. Then Amnon said to Tamar,"
         },
         {
-          "speaker": "tamar",
+          "speaker": "amnon",
           "chapter": 13,
           "verses": "10",
           "quoted": true,
@@ -2190,10 +2190,10 @@
         "narrator": 2798,
         "absalom": 606,
         "messenger": 49,
-        "servants": 219,
+        "servants": 57,
         "ittai": 517,
         "zadok": 458,
-        "david": 624
+        "david": 786
       },
       "segments": [
         {
@@ -2302,7 +2302,7 @@
           "text": "And David said to all the servants with him in Jerusalem,"
         },
         {
-          "speaker": "servants",
+          "speaker": "david",
           "chapter": 15,
           "verses": "14",
           "quoted": true,
@@ -2447,8 +2447,8 @@
         "narrator": 1618,
         "ziba": 484,
         "shimei": 286,
-        "abishai": 344,
-        "david": 140,
+        "abishai": 85,
+        "david": 399,
         "absalom": 152,
         "hushai": 249,
         "ahithophel": 210
@@ -2574,7 +2574,7 @@
           "text": "Then David said to Abishai and to all his servants,"
         },
         {
-          "speaker": "abishai",
+          "speaker": "david",
           "chapter": 16,
           "verses": "11-12",
           "quoted": true,
@@ -2675,16 +2675,18 @@
         "hushai",
         "woman_at_bahurim",
         "ahimaaz",
-        "israelites"
+        "israelites",
+        "ahithophel"
       ],
       "characters": {
         "total": 4430,
         "narrator": 2255,
-        "absalom": 596,
+        "absalom": 226,
         "hushai": 1352,
         "woman_at_bahurim": 65,
         "ahimaaz": 90,
-        "israelites": 72
+        "israelites": 72,
+        "ahithophel": 370
       },
       "segments": [
         {
@@ -2695,7 +2697,7 @@
           "text": "Furthermore, Ahithophel said to Absalom,"
         },
         {
-          "speaker": "absalom",
+          "speaker": "ahithophel",
           "chapter": 17,
           "verses": "1-3",
           "quoted": true,
@@ -3637,8 +3639,8 @@
         "total": 2620,
         "narrator": 2019,
         "the_lord": 89,
-        "gibeonites": 236,
-        "david": 276
+        "gibeonites": 139,
+        "david": 373
       },
       "segments": [
         {
@@ -3663,7 +3665,7 @@
           "text": "At this, David summoned the Gibeonites and spoke to them. (Now the Gibeonites were not Israelites, but a remnant of the Amorites. The Israelites had taken an oath concerning them, but in his zeal for Israel and Judah, Saul had sought to kill them.) So David asked the Gibeonites,"
         },
         {
-          "speaker": "gibeonites",
+          "speaker": "david",
           "chapter": 21,
           "verses": "3",
           "quoted": true,
@@ -3751,9 +3753,9 @@
       "characters": {
         "total": 4069,
         "narrator": 2320,
-        "david": 412,
+        "david": 555,
         "joab": 281,
-        "gad": 595,
+        "gad": 452,
         "the_lord": 31,
         "israelites": 151,
         "servants": 45,
@@ -3852,7 +3854,7 @@
           "text": "David answered Gad,"
         },
         {
-          "speaker": "gad",
+          "speaker": "david",
           "chapter": 24,
           "verses": "14",
           "quoted": true,

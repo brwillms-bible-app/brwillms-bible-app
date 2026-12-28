@@ -2271,17 +2271,17 @@
       "speakers": [
         "narrator",
         "elisha",
-        "shunammite_woman",
         "officer",
-        "hazael"
+        "hazael",
+        "gehazi"
       ],
       "characters": {
         "total": 4644,
         "narrator": 3495,
         "elisha": 803,
-        "shunammite_woman": 81,
         "officer": 117,
-        "hazael": 148
+        "hazael": 148,
+        "gehazi": 81
       },
       "segments": [
         {
@@ -2320,7 +2320,7 @@
           "text": "And Gehazi was telling the king how Elisha had brought the dead back to life. Just then the woman whose son Elisha had revived came to appeal to the king for her house and her land. So Gehazi said,"
         },
         {
-          "speaker": "shunammite_woman",
+          "speaker": "gehazi",
           "chapter": 8,
           "verses": "5",
           "quoted": true,
@@ -2496,7 +2496,6 @@
         "narrator",
         "elisha",
         "jehu",
-        "hazael",
         "jehoram",
         "watchman",
         "king",
@@ -2507,8 +2506,7 @@
         "total": 5760,
         "narrator": 2797,
         "elisha": 424,
-        "jehu": 2010,
-        "hazael": 113,
+        "jehu": 2123,
         "jehoram": 75,
         "watchman": 189,
         "king": 53,
@@ -2664,7 +2662,7 @@
           "text": "Thus Jehu son of Jehoshaphat, the son of Nimshi, conspired against Joram. (Now Joram and all Israel had been defending Ramoth-gilead against Hazael king of Aram, but King Joram had returned to Jezreel to recover from the wounds he had suffered at the hands of the Arameans in the battle against Hazael their king.) So Jehu said,"
         },
         {
-          "speaker": "hazael",
+          "speaker": "jehu",
           "chapter": 9,
           "verses": "15",
           "quoted": true,
@@ -3575,16 +3573,16 @@
       "passage": "2 Kings 14:1-29",
       "speakers": [
         "narrator",
-        "speaker_male",
         "jehu",
-        "amaziah"
+        "amaziah",
+        "the_lord"
       ],
       "characters": {
         "total": 4460,
         "narrator": 3944,
-        "speaker_male": 141,
         "jehu": 31,
-        "amaziah": 344
+        "amaziah": 344,
+        "the_lord": 141
       },
       "segments": [
         {
@@ -3595,7 +3593,7 @@
           "text": "In the second year of the reign of Jehoash son of Jehoahaz over Israel, Amaziah son of Joash became king of Judah. He was twenty-five years old when he became king, and he reigned in Jerusalem twenty-nine years. His mother’s name was Jehoaddan; she was from Jerusalem. And he did what was right in the eyes of the LORD, but not as his father David had done. He did everything as his father Joash had done. Nevertheless, the high places were not taken away, and the people continued sacrificing and burning incense on the high places. As soon as the kingdom was firmly in his grasp, Amaziah executed the servants who had murdered his father the king. Yet he did not put the sons of the murderers to death, but acted according to what is written in the Book of the Law of Moses, where the LORD commanded:"
         },
         {
-          "speaker": "speaker_male",
+          "speaker": "the_lord",
           "chapter": 14,
           "verses": "6",
           "quoted": true,
@@ -4051,8 +4049,8 @@
       "characters": {
         "total": 3219,
         "narrator": 1478,
-        "hezekiah": 1544,
-        "isaiah": 197
+        "hezekiah": 1182,
+        "isaiah": 559
       },
       "segments": [
         {
@@ -4105,7 +4103,7 @@
           "text": "Then Isaiah said,"
         },
         {
-          "speaker": "hezekiah",
+          "speaker": "isaiah",
           "chapter": 20,
           "verses": "7",
           "quoted": true,
@@ -4217,7 +4215,7 @@
           "text": "Then Isaiah said to Hezekiah,"
         },
         {
-          "speaker": "hezekiah",
+          "speaker": "isaiah",
           "chapter": 20,
           "verses": "16-18",
           "quoted": true,
@@ -4266,13 +4264,15 @@
       "speakers": [
         "narrator",
         "speaker_male",
-        "servants"
+        "servants",
+        "the_lord"
       ],
       "characters": {
         "total": 3780,
         "narrator": 2566,
         "speaker_male": 32,
-        "servants": 1182
+        "servants": 334,
+        "the_lord": 848
       },
       "segments": [
         {
@@ -4311,7 +4311,7 @@
           "text": "But the people did not listen and Manasseh led them astray, so that they did greater evil than the nations that the LORD had destroyed before the Israelites. And the LORD spoke through His servants the prophets, saying,"
         },
         {
-          "speaker": "servants",
+          "speaker": "the_lord",
           "chapter": 21,
           "verses": "11-15",
           "quoted": true,

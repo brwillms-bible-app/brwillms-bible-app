@@ -136,7 +136,9 @@ REF_CORE = re.compile(
     r"(?!\w)",
     re.IGNORECASE,
 )
-COMMA_REF = re.compile(r"^\s*,\s*(?:(\d+)\s*:\s*)?(\d+)")
+COMMA_REF = re.compile(
+    r"^\s*,\s*(?:(\d+)\s*:\s*)?(\d+)(?:\s*[-–—]\s*(?:(\d+)\s*:\s*)?(\d+))?"
+)
 
 OPEN_Q = "\u201c"
 CLOSE_Q = "\u201d"
@@ -325,8 +327,11 @@ def nfc(s: str) -> str:
 def words_only(s: str) -> str:
     s = nfc(s)
     s = s.replace("\u201c", "").replace("\u201d", "").replace("\u2018", "").replace("\u2019", "'")
+    # Dashes separate words in BSB ("LORD—I", "potter”—this"); treat them as spaces so a
+    # segment join that adds a space beside an em dash is not a wording difference.
+    s = re.sub(r"[—–‒―]", " ", s)
     s = s.translate(PUNCT_TABLE).replace("'", "")
-    return re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"\s+", " ", s).strip().lower()
 
 
 def classify_diff(app: str, official: str) -> str | None:
@@ -341,11 +346,40 @@ def classify_diff(app: str, official: str) -> str | None:
     return "wording"
 
 
+ELLIPSIS_SPLIT = re.compile(r"\s*(?:…|\.{3})\s*")
+
+
 def is_substring_match(fragment: str, haystack: str) -> str | None:
     """None if fragment appears in haystack (exact or punctuation-only). Else severity."""
     frag, hay = nfc(fragment).strip(), nfc(haystack)
     if not frag:
         return "wording"
+    if ELLIPSIS_SPLIT.search(frag):
+        parts = [p for p in ELLIPSIS_SPLIT.split(frag) if words_only(p)]
+        if len(parts) > 1:
+            # Each piece between ellipses must appear, in order, in the passage.
+            results = []
+            pos_exact = 0
+            pos_words = 0
+            hw = words_only(hay)
+            worst = None
+            for part in parts:
+                p = part.strip()
+                i = hay.find(p, pos_exact)
+                if i != -1:
+                    pos_exact = i + len(p)
+                    results.append(None)
+                    continue
+                pw = words_only(p)
+                j = hw.find(pw, pos_words)
+                if pw and j != -1:
+                    pos_words = j + len(pw)
+                    results.append("punctuation")
+                    continue
+                results.append("wording")
+            if "wording" in results:
+                return "wording"
+            return "punctuation" if "punctuation" in results else None
     if frag in hay:
         return None
     fw, hw = words_only(frag), words_only(hay)
@@ -367,7 +401,32 @@ def _chapter_end(bible: Bible, book: str, chapter: int) -> int:
 
 
 def parse_reference(raw: str, bible: Bible) -> ParsedRef:
-    """Parse a structured reference field (passage, passageRef, firstAppearance, votd ref)."""
+    """Parse a structured reference field (passage, passageRef, firstAppearance, votd ref).
+
+    Semicolon-separated multi-references ("1 Chronicles 11:6; 19:13; 21:3") are parsed
+    part by part; a later part without a book name inherits the book of the part before it.
+    """
+    text = (raw or "").strip()
+    if ";" in text:
+        parts = [p.strip() for p in text.split(";") if p.strip()]
+        if len(parts) > 1:
+            ranges: list[VerseRange] = []
+            book: str | None = None
+            for part in parts:
+                if book and not REF_CORE.match(part) and re.match(r"^\d", part):
+                    part = f"{book} {part}"
+                parsed = _parse_reference_single(part, bible)
+                if not parsed.ok:
+                    return ParsedRef(ranges + parsed.ranges, raw, False, parsed.error)
+                ranges.extend(parsed.ranges)
+                if parsed.ranges:
+                    book = parsed.ranges[-1].book
+            return ParsedRef(ranges, raw, True)
+    return _parse_reference_single(text, bible)
+
+
+def _parse_reference_single(raw: str, bible: Bible) -> ParsedRef:
+    """Parse one reference (no semicolons)."""
     text = (raw or "").strip()
     if not text:
         return ParsedRef([], raw, False, "empty reference")
@@ -422,16 +481,35 @@ def parse_reference(raw: str, bible: Bible) -> ParsedRef:
 
     rest = text[m.end():]
     cur_ch = ranges[-1].end_chapter
+    # "Psalms 50, 73-83" / "Jeremiah 1, 7, 18, 32": a reference with no colon lists whole
+    # chapters, so comma-separated numbers are chapters, never verses of the first chapter.
+    chapter_list = start_vs is None and not single_chapter
     while True:
         cm = COMMA_REF.match(rest)
         if not cm:
             break
+        if chapter_list and not cm.group(1):
+            ch_a = int(cm.group(2))
+            ch_b = int(cm.group(4)) if cm.group(4) and not cm.group(3) else ch_a
+            if ch_b < ch_a:
+                return ParsedRef(ranges, raw, False, "chapter range ends before it starts")
+            for ch in range(ch_a, ch_b + 1):
+                last = _chapter_end(bible, book, ch)
+                if last == 0:
+                    return ParsedRef(ranges, raw, False, f"{book} has no chapter {ch} in official BSB")
+                ranges.append(VerseRange(book, ch, 1, ch, last))
+            cur_ch = ch_b
+            rest = rest[cm.end():]
+            continue
         if cm.group(1):
             cur_ch = int(cm.group(1))
-            vs = int(cm.group(2))
+        vs = int(cm.group(2))
+        if cm.group(4):
+            end_ch = int(cm.group(3)) if cm.group(3) else cur_ch
+            ranges.append(VerseRange(book, cur_ch, vs, end_ch, int(cm.group(4))))
+            cur_ch = end_ch
         else:
-            vs = int(cm.group(2))
-        ranges.append(VerseRange(book, cur_ch, vs, cur_ch, vs))
+            ranges.append(VerseRange(book, cur_ch, vs, cur_ch, vs))
         rest = rest[cm.end():]
 
     for rng in ranges:
@@ -473,11 +551,26 @@ REF_CORE_PROSE = re.compile(
 )
 
 
+# Early Christian writings cited by church father, e.g. "Polycarp of Smyrna, Letter to the
+# Philippians 7:1" or "Ignatius, Ephesians 1". These are not Bible references.
+PATRISTIC_BEFORE = re.compile(
+    r'(?:Polycarp|Ignatius|Clement)[^"]{0,80}?(?:Letter|Epistle|Epistles|letters)?\s*(?:to\s+the\s+)?$',
+    re.IGNORECASE,
+)
+
+
+def _is_patristic_citation(text: str, start: int) -> bool:
+    before = text[max(0, start - 120):start]
+    return bool(PATRISTIC_BEFORE.search(before))
+
+
 def extract_references(text: str, bible: Bible) -> list[ParsedRef]:
     found: list[ParsedRef] = []
     used: set[tuple[int, int]] = set()
     for m in REF_CORE_PROSE.finditer(text or ""):
         if m.group(2) is None:
+            continue
+        if _is_patristic_citation(text, m.start()):
             continue
         span = (m.start(), m.end())
         if any(span[0] < u1 and span[1] > u0 for u0, u1 in used):
@@ -585,6 +678,12 @@ def parse_verse_token(token: str) -> list[int]:
 
 
 GOSPELS = {"Matthew", "Mark", "Luke", "John"}
+NEW_TESTAMENT = {
+    "Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians",
+    "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians",
+    "1 Timothy", "2 Timothy", "Titus", "Philemon", "Hebrews", "James", "1 Peter", "2 Peter",
+    "1 John", "2 John", "3 John", "Jude", "Revelation",
+}
 
 COMMON_SPEAKER_NAMES: dict[str, str] = {
     "jesus": "jesus", "the lord jesus": "jesus", "christ": "jesus",
@@ -652,12 +751,31 @@ def expected_speaker_before(official: str, quote_at: int, aliases: dict[str, str
     prefix = prefix.strip()
     if not prefix or not re.search(r"[,:]$", prefix):
         return None
+    # "presented him to Samuel, who said," — the relative pronoun points back to the nearest name.
     last = None
     for m in ATTRIB_BEFORE.finditer(prefix):
         last = m
+    rel = RELATIVE_SPEAKER.search(prefix)
+    # Only correct a name the old heuristic already picked (e.g. "Jesse ... Samuel, who said");
+    # a relative clause the checker previously left unattributed stays unattributed.
+    if rel and last:
+        _LAST_ATTRIB_CLAUSE[0] = prefix
+        return resolve_attrib_name(rel.group("name"), aliases, book)
     if not last:
         return None
-    return resolve_attrib_name(last.group("name"), aliases, book)
+    name = last.group("name")
+    # "the man of God said" / "the angel of the LORD said": God/LORD inside a title is not the speaker.
+    if norm_id(name) in {"god", "the_lord", "lord", "the_lord_god"} and TITLE_BEFORE_DIVINE.search(prefix[:last.start("name")]):
+        return None
+    _LAST_ATTRIB_CLAUSE[0] = prefix
+    return resolve_attrib_name(name, aliases, book)
+
+
+RELATIVE_SPEAKER = re.compile(
+    r"(?P<name>[A-Z][\w’'-]+(?:\s+[A-Z][\w’'-]+){0,2})\s*,\s*(?:who|which)\s+(?:also\s+)?" + SAY_VERBS + r"\s*[,:]\s*$",
+)
+TITLE_BEFORE_DIVINE = re.compile(r"(?:man|woman|angel|servant|prophet|son|messenger)\s+of\s+(?:the\s+)?$", re.IGNORECASE)
+_LAST_ATTRIB_CLAUSE: list[str] = [""]
 
 
 def speakers_compatible(assigned: str, expected: str, book: str) -> bool:
@@ -694,7 +812,7 @@ def speakers_compatible(assigned: str, expected: str, book: str) -> bool:
     ]
     for p in pairs:
         if a in p and e in p:
-            if p == frozenset({"jesus", "the_lord"}) and book not in GOSPELS:
+            if p == frozenset({"jesus", "the_lord"}) and book not in NEW_TESTAMENT:
                 return False
             return True
     return False
@@ -1333,6 +1451,7 @@ class Checker:
                             expected and is_named_person(expected)
                             and not speakers_compatible(speaker, expected, book)
                             and not self.group_subject_includes(hay, idx, speaker, expected)
+                            and not self.clause_names_speaker(speaker, expected, book, aliases, f"{book} {ch}")
                         ):
                             serious = {norm_id(speaker), norm_id(expected)} & {"jesus", "the_lord", "god"}
                             if serious or (norm_id(expected) not in {"crowd", "people", "them", "they"}):
@@ -1377,6 +1496,44 @@ class Checker:
         if " and " not in prefix or "," not in prefix:
             return False
         return norm_id(expected) in {norm_id(w) for w in re.findall(r"[A-Z][\w'-]+", prefix)}
+
+    def clause_names_speaker(self, speaker: str, expected: str, book: str, aliases: dict[str, str], where: str) -> bool:
+        """Co-speakers and disambiguated names.
+
+        - Compound subjects ("Peter and John replied", "Paul and Barnabas answered", "Peter, James,
+          John, and Andrew asked"): any named co-speaker, or a group label such as 'disciples', fits.
+        - "John" in Acts is John the apostle, not John the Baptist; "Simon" in Acts 8 is Simon the
+          sorcerer, not Simon Peter.
+        """
+        clause = _LAST_ATTRIB_CLAUSE[0] or ""
+        sid = norm_id(speaker)
+        names = re.findall(r"[A-Z][\w’'-]+", clause)
+        compound = (" and " in clause) or (clause.count(",") >= 1 and " and " in clause)
+        if book == "Acts" and expected == "john_baptist" and re.search(r"\bJohn\b", clause) and "Baptist" not in clause:
+            if sid in {"john", "john_apostle", "beloved_disciple", "peter", "disciples", "the_disciples", "apostles"}:
+                return True
+        m = re.search(r"Acts (\d+)", where)
+        if book == "Acts" and m and m.group(1) == "8" and expected == "peter" and re.search(r"\bSimon\b", clause) and "Peter" not in clause:
+            if sid in {"simon", "simon_magus", "simon_the_sorcerer"}:
+                return True
+        if not compound:
+            return False
+        resolved = set()
+        for n in names:
+            r = resolve_attrib_name(n, aliases, book)
+            if r:
+                resolved.add(norm_id(r))
+            resolved.add(norm_id(n))
+        if sid in resolved:
+            return True
+        # group labels for a compound subject
+        if re.search(r"(^|_)(disciples|apostles|companions|brothers)(_|$)", sid):
+            return True
+        # assigned id lists several people: peter_and_john
+        parts = [x for x in sid.split("_") if x and x != "and"]
+        if any(part in resolved for part in parts) and "and" in sid.split("_"):
+            return True
+        return False
 
     def check_trivia_file(self, path: Path, data: Any) -> None:
         """Quiz files, checked string by string (never on the serialized blob, where a BSB quote that
@@ -1660,6 +1817,9 @@ class Checker:
                     hint = book_from_filename(path.name) or ""
                     self.check_free_text_refs(blob, hint, rel_path, "json")
                     for m in CURLY_SPAN.finditer(blob):
+                        # Archaeological inscription titles (Tel Dan Stele "House of David") are not Scripture quotes.
+                        if name == "in-history.json" and words_only(m.group(1)) == "house of david":
+                            continue
                         self.compare_fragment(m.group(1), [], hint, rel_path, "json")
         self.check_versification_table()
         self.check_reading_plan()

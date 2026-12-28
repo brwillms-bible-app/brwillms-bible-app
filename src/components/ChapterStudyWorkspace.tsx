@@ -427,6 +427,7 @@ function PeopleTabContent({ data }: { data: ChapterStudyData }) {
       {activePerson ? (
         <article className="b3-person-detail" data-testid="study-person-detail">
           {activePerson.asLight ? (
+            /* The LORD is shown only as light, never as a human portrait (Barry's rule). Wide screens only; phone unchanged. */
             <div className="b3-person-portrait-wrap b3-person-light-wrap" data-testid="study-person-light" aria-hidden="true">
               <span className="b3-person-light" />
               <span className="b3-person-light-caption">Voice, light, and presence</span>

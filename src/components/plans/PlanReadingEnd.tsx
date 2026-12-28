@@ -79,6 +79,7 @@ export function PlanReadingEnd(location: ReadingLocation & { chapterHref?: strin
   const [nextLabel, setNextLabel] = useState("Keep reading");
   const [nextIsChapter, setNextIsChapter] = useState(false);
   const marked = useRef(false);
+  const barRef = useRef<HTMLDivElement | null>(null);
   const locationRef = useRef(location);
   locationRef.current = location;
 
@@ -208,6 +209,37 @@ export function PlanReadingEnd(location: ReadingLocation & { chapterHref?: strin
     return () => observer.disconnect();
   }, [day, location.sceneId, location.book, location.chapter]);
 
+  // Wide chapter reader (>= 1200px): line the fixed "Done with …" bar up with the Scripture column
+  // so its button sits compactly under the reading column instead of stretching across the screen.
+  useEffect(() => {
+    const bar = barRef.current;
+    if (!bar || !day) return;
+    const wide = window.matchMedia("(min-width: 1200px)");
+    const place = () => {
+      const col = bar.closest(".b3-study-center");
+      if (!wide.matches || !col || !bar.closest(".chapter-page")) {
+        bar.style.removeProperty("--plan-end-left");
+        bar.style.removeProperty("--plan-end-width");
+        return;
+      }
+      const rect = col.getBoundingClientRect();
+      bar.style.setProperty("--plan-end-left", `${Math.round(rect.left)}px`);
+      bar.style.setProperty("--plan-end-width", `${Math.round(rect.width)}px`);
+    };
+    place();
+    const observer = typeof ResizeObserver !== "undefined" ? new ResizeObserver(place) : null;
+    observer?.observe(document.documentElement);
+    const col = bar.closest(".b3-study-center");
+    if (col) observer?.observe(col);
+    window.addEventListener("resize", place);
+    wide.addEventListener("change", place);
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("resize", place);
+      wide.removeEventListener("change", place);
+    };
+  }, [day, done]);
+
   if (!day || !planId) return null;
 
   const chapterDayOnScene = Boolean(day.passages.every((item) => !item.sceneId) && location.sceneId);
@@ -220,6 +252,7 @@ export function PlanReadingEnd(location: ReadingLocation & { chapterHref?: strin
 
   return (
     <div
+      ref={barRef}
       className={`plan-reading-end${location.sceneId ? "" : " is-sticky"}`}
       data-testid="plan-reading-end"
       data-plan-day={day.day}

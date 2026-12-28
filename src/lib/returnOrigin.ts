@@ -8,7 +8,8 @@
  *   album                My Album (/collection)
  *   album:<tab>          a My Album tab (cards, favorites, family-tree, explore)
  *   timeline             Timeline (/timeline)
- *   timeline:<book>      a book timeline (/timeline?book=<book>)
+ *   timeline:<book>      a book's place on the Timeline: its hub Timeline group (/book/<book>#timeline).
+ *                        (The standalone /timeline?book=<book> page was retired; old links redirect there.)
  *   plans                Reading plans (/plans)
  *   plan:<id>            a reading plan (/plans/<id>)
  *   maps                 Maps (/maps)
@@ -183,7 +184,7 @@ function resolveOriginBase(
   }
   if (kind === "timeline" && SLUG.test(rest) && getRawBookIndex(rest)) {
     const name = bookName(rest) ?? rest;
-    return { href: `/timeline?book=${encodeURIComponent(rest)}`, label: `${name} timeline`, origin: "timeline" };
+    return { href: `/book/${rest}#timeline`, label: `${name} timeline`, origin: "timeline" };
   }
   if (kind === "plan") {
     const plan = SLUG.test(rest) ? getReadingPlan(rest) : undefined;

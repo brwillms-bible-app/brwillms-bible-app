@@ -82,6 +82,7 @@ Every item below must be green before asking Barry to approve a production deplo
 - [ ] **First-Visit & Product Experience Gate:** Every enabled product feature has a current row in the per-feature sign-off ledger in [`docs/product-feature-dod.md`](product-feature-dod.md), and the First-Visit 60-Second Smoke Test passes on a fresh session (empty `localStorage` or incognito): 1-tap narrated audio, visible art without expanding a collapsed button, a clean "Learn about Jesus" / onboarding path, and the 988/911 crisis-handler test if the feeling-finder is live. No UI change may break the first-visit experience.
 - [ ] **Worktree hygiene clean:** No finished book audio, art, or fixes are stranded in side worktrees; merged worktrees are pruned.
 - [ ] **Private preview verified on Barry's phone:** Fresh private preview deployed with direct `?_vercel_share=` deep links to each change, checked by Barry on his phone.
+- [ ] **Changelog updated:** [`CHANGELOG.md`](../CHANGELOG.md) at the repo root has a new dated entry for this release (what readers will notice, the release commit, and its backup tag), and anything listed under **Unreleased** that ships in this release is moved into that entry.
 - [ ] **Backup tag pushed:** Non-deploying GitHub backup tag pushed for the exact release commit.
 - [ ] **Explicit production approval:** Barry gives an explicit go-ahead to deploy to `https://brwillms-bible-app.vercel.app`.
 

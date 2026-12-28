@@ -13,7 +13,9 @@ export function FloatingBack({ href, label }: { href: string; label: string }) {
 
   useEffect(() => {
     const anchors = Array.from(document.querySelectorAll<HTMLElement>("[data-back-anchor]"));
-    const anchor = anchors[anchors.length - 1];
+    // Watch the Back button that is actually shown: pages with separate phone (<1200px) and wide layouts
+    // render two, and the hidden one never intersects, so the floating pill would never appear.
+    const anchor = anchors.find((a) => a.getClientRects().length > 0) ?? anchors[anchors.length - 1];
     if (!anchor) return;
     if (typeof IntersectionObserver === "undefined") {
       const onScroll = () => setVisible(anchor.getBoundingClientRect().bottom < 0 && window.scrollY > 480);

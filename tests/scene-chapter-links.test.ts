@@ -39,7 +39,7 @@ describe("scene page: Read <Book> <chapter> + separate Timeline link", () => {
     expect(html).toContain('data-testid="scene-read-chapter"');
     expect(html).toMatch(/<a[^>]*data-testid="scene-read-chapter" href="\/book\/john\/2#v1"/);
     expect(html).toContain(">Read John 2</span>");
-    expect(html).toMatch(/<a[^>]*data-testid="scene-timeline-link" href="\/timeline\?book=john"/);
+    expect(html).toMatch(/<a[^>]*data-testid="scene-timeline-link" href="\/timeline\?book=john&amp;view=whole#you-are-here"/);
     expect(html).toContain(">Timeline<");
   });
 
@@ -78,7 +78,7 @@ describe("chapter page keeps the verse-aware View the scene chip, no duplicate c
     const genesis = await renderChapter("genesis", 1);
     expect(count(genesis, 'data-testid="scene-chip-slot"')).toBe(0);
     expect(count(html, 'data-testid="chapter-timeline-link"')).toBe(1);
-    expect(html).toMatch(/<a[^>]*data-testid="chapter-timeline-link"[^>]* href="\/timeline\?book=john"/);
+    expect(html).toMatch(/<a[^>]*data-testid="chapter-timeline-link"[^>]* href="\/timeline\?book=john&amp;view=whole#you-are-here"/);
     // No reading-mode switcher and no reverse "Read" link on chapter pages.
     expect(html).not.toContain('data-testid="scene-read-chapter"');
     expect(html).not.toContain('data-testid="reading-mode-switcher"');

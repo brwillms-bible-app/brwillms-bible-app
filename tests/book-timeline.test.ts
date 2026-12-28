@@ -193,7 +193,16 @@ describe("book timeline card data", () => {
     const css = src("src/app/friday-fixes.css");
     expect(css).toMatch(/\.btl-card \{[^}]*height: 96px;[^}]*max-height: 104px;/);
     const whole = src("src/components/timeline/BibleTimelineView.tsx");
-    expect(whole).toContain("bookTimelineHref(hereSlug)");
+    // Retired standalone page (Dec 28, 2026): the whole-Bible "You are here" Back goes to the hub Timeline group.
+    expect(whole).not.toContain("bookTimelineHref(hereSlug)");
+    expect(whole).toContain("`/book/${hereSlug}#timeline`");
+    const page = src("src/app/timeline/page.tsx");
+    expect(page).toContain("redirect(`/book/${book.slug}");
+    expect(page).toContain("#timeline`);");
+    const hub = src("src/components/book/landing/HubBookTimeline.tsx");
+    expect(hub).toContain("<BookTimelineEras");
+    expect(src("src/components/book/landing/BookLanding.tsx")).toContain("<HubBookTimeline slug={book.slug} />");
+    expect(src("src/lib/readingEscapeLinks.ts")).toContain("bookTimelineWholeHref(slug)");
     expect(whole).toContain("You are here");
     expect(whole).toContain("const openProps = isHere ? { open: true } : {};");
     const map = src("src/components/book/JourneyOverviewMap.tsx");

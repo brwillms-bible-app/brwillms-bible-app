@@ -28,6 +28,7 @@ import "./bundle1-ux.css";
 import "./bundle2-bigscreen.css";
 import "./dashboard-redesign.css";
 import "./phone-production-scope.css";
+import "./wide-left-panel.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";

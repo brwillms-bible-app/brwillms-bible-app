@@ -6,6 +6,7 @@ import { MapPanel } from "@/components/MapPanel";
 import { ChapterStudyProvider, useChapterStudy, type StudyTabId } from "@/components/ChapterStudyContext";
 import type { ChapterStudyData, StudyPerson } from "@/lib/chapterStudyData";
 import { artSrcSet } from "@/lib/artSrcSet";
+import "@/app/wide-left-panel.css";
 
 const STUDY_TABS: readonly { id: StudyTabId; label: string }[] = [
   { id: "art", label: "Art" },
@@ -62,7 +63,7 @@ function StudyTopBar({
   );
 }
 
-function StudyLeftRail({ data }: { data: ChapterStudyData }) {
+function StudyLeftRail({ data, back }: { data: ChapterStudyData; back?: ReactNode }) {
   const { activeSceneId, selectScene, focusMode } = useChapterStudy();
   const chapters = useMemo(
     () => chapterWindow(data.chapter, data.lastChapter, 30),
@@ -81,6 +82,7 @@ function StudyLeftRail({ data }: { data: ChapterStudyData }) {
 
   return (
     <aside className="b3-study-left" aria-label="Chapter and scene navigation" data-testid="chapter-left-rail">
+      {back ? <div className="wide-reader-back">{back}</div> : null}
       <div className="b3-rail-card">
         <div className="b3-rail-head">
           <h2 className="b3-rail-title">Chapters</h2>
@@ -145,7 +147,72 @@ function StudyLeftRail({ data }: { data: ChapterStudyData }) {
           </ol>
         </div>
       ) : null}
+
+      <WideStudySwitcher />
+
+      <nav className="wide-reader-prevnext" aria-label="Previous and next chapter" data-testid="wide-reader-prevnext">
+        {data.chapter > 1 ? (
+          <Link href={data.baseHref + "/" + (data.chapter - 1) + data.fromSuffix} className="wide-reader-step">
+            ← Previous: {data.bookName} {data.chapter - 1}
+          </Link>
+        ) : (
+          <Link href={data.baseHref} className="wide-reader-step">
+            ← {data.bookName} overview
+          </Link>
+        )}
+        {data.chapter < data.lastChapter ? (
+          <Link href={data.baseHref + "/" + (data.chapter + 1) + data.fromSuffix} className="wide-reader-step">
+            Next: {data.bookName} {data.chapter + 1} →
+          </Link>
+        ) : null}
+      </nav>
     </aside>
+  );
+}
+
+const WIDE_STUDY_HASHES: readonly StudyTabId[] = ["art", "map", "people", "history", "quiz"];
+
+/** Wide / ultra-wide (>= 1200px): the one study-view switcher, moved here from the right panel's tab row. */
+function WideStudySwitcher() {
+  const { activeTab, setActiveTab } = useChapterStudy();
+  useEffect(() => {
+    const fromHash = () => {
+      if (!window.matchMedia("(min-width: 1200px)").matches) return;
+      const key = window.location.hash.replace(/^#/, "") as StudyTabId;
+      if (WIDE_STUDY_HASHES.includes(key)) setActiveTab(key);
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    return () => window.removeEventListener("hashchange", fromHash);
+  }, [setActiveTab]);
+  const pick = (tab: StudyTabId) => {
+    setActiveTab(tab);
+    if (window.location.hash !== "#" + tab) window.history.replaceState(null, "", "#" + tab);
+  };
+  return (
+    <div className="b3-rail-card wide-reader-views" data-testid="wide-reader-views">
+      <div className="b3-rail-head">
+        <h2 className="b3-rail-title">Study views</h2>
+      </div>
+      <ul className="wide-hub-switch" role="list">
+        {STUDY_TABS.map((tab) => {
+          const active = activeTab === tab.id;
+          return (
+            <li key={tab.id}>
+              <button
+                type="button"
+                className={"wide-hub-switch-btn wide-reader-view-btn" + (active ? " is-active" : "")}
+                aria-current={active ? "true" : undefined}
+                onClick={() => pick(tab.id)}
+                data-testid={"wide-reader-view-" + tab.id}
+              >
+                <span className="wide-hub-switch-label">{tab.label}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   );
 }
 
@@ -340,7 +407,18 @@ function PeopleTabContent({ data }: { data: ChapterStudyData }) {
               onClick={() => selectPerson(person.id)}
               aria-pressed={isSelected}
             >
-              {person.name}
+              {/* Wide screens show each person as a portrait tile (hidden below 1200px). The LORD is shown only as light. */}
+              <span className={"wide-person-tile-art" + (person.asLight ? " is-light" : "")} aria-hidden="true">
+                {person.asLight ? (
+                  <span className="wide-person-light" />
+                ) : person.portrait ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={person.portrait.src} alt="" loading="lazy" decoding="async" style={{ objectPosition: person.portrait.objectPosition }} />
+                ) : (
+                  <span className="wide-person-initial">{person.name.slice(0, 1)}</span>
+                )}
+              </span>
+              <span className="wide-person-tile-name">{person.name}</span>
             </button>
           );
         })}
@@ -348,7 +426,12 @@ function PeopleTabContent({ data }: { data: ChapterStudyData }) {
 
       {activePerson ? (
         <article className="b3-person-detail" data-testid="study-person-detail">
-          {activePerson.portrait ? (
+          {activePerson.asLight ? (
+            <div className="b3-person-portrait-wrap b3-person-light-wrap" data-testid="study-person-light" aria-hidden="true">
+              <span className="b3-person-light" />
+              <span className="b3-person-light-caption">Voice, light, and presence</span>
+            </div>
+          ) : activePerson.portrait ? (
             <div className="b3-person-portrait-wrap">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -667,7 +750,7 @@ export function ChapterStudyWorkspace({
         />
         <PhoneCompanionBarAndSheet data={data} />
         <div className="b3-study-shell">
-          <StudyLeftRail data={data} />
+          <StudyLeftRail data={data} back={back} />
           <div className="b3-study-center">{children}</div>
           <StudyRightRail data={data} />
         </div>

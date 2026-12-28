@@ -1,0 +1,871 @@
+/*
+ * Wide / ultra-wide left control panel for Book Hubs and the Chapter Reader (Barry approved, Dec 28, 2026).
+ * Everything that changes layout lives inside min-width: 1200px. Below 1200px the new panel pieces are hidden
+ * and every existing layout is untouched.
+ */
+.wide-hub-panel,
+.wide-hub-promises,
+.wide-reader-back,
+.wide-reader-views,
+.wide-reader-prevnext {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  /* ======================= Book Hubs ======================= */
+  :root main:has(.book-landing) {
+    max-width: min(96vw, 1800px);
+  }
+  :root .book-landing {
+    max-width: none;
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    column-gap: 28px;
+    row-gap: 16px;
+    align-items: start;
+  }
+  :root .book-landing > .section-header,
+  :root .book-landing > [data-testid="read-only-badge"],
+  :root .book-landing > .landing-tagline {
+    grid-column: 1 / -1;
+  }
+  :root .book-landing > .wide-hub-panel {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  :root .book-landing > .landing-top {
+    display: none;
+  }
+  :root .book-landing > .landing-checklist,
+  :root .book-landing > .wide-hub-promises,
+  :root .book-landing > .landing-about,
+  :root .book-landing > .hub-discuss {
+    grid-column: 2;
+    grid-row: 3;
+    min-width: 0;
+  }
+  :root .book-landing > .landing-doors-wrap {
+    display: none;
+  }
+
+  /* Left panel */
+  .wide-hub-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: sticky;
+    top: 76px;
+    max-height: calc(100vh - 92px);
+    overflow-y: auto;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--card);
+  }
+  .wide-hub-back .back-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    width: 100%;
+    box-sizing: border-box;
+    font-weight: 700;
+  }
+  .wide-hub-panel-title {
+    margin: 4px 4px 0;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .wide-hub-switch {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .wide-hub-switch-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 46px;
+    padding: 8px 12px 8px 14px;
+    border-radius: 12px;
+    border: 1.5px solid transparent;
+    border-left: 5px solid transparent;
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-sizing: border-box;
+  }
+  .wide-hub-switch-btn:hover {
+    background: var(--soft);
+  }
+  .wide-hub-switch-btn:focus-visible {
+    outline: 3px solid var(--focus, #2f6f6a);
+    outline-offset: 2px;
+  }
+  .wide-hub-switch-btn.is-active {
+    background: var(--soft, #f2e2c1);
+    border-color: var(--accent2, #274f4c);
+    border-left-color: var(--accent2, #274f4c);
+    font-weight: 800;
+  }
+  .wide-hub-switch-btn.is-active .wide-hub-switch-label::before {
+    content: "▸ ";
+  }
+  .wide-hub-switch-count {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  html[data-theme="night"] .wide-hub-switch-btn.is-active {
+    background: rgba(124, 198, 191, 0.18);
+    border-color: #8fd0c9;
+    border-left-color: #8fd0c9;
+  }
+
+  .wide-hub-art { margin: 0; }
+  .wide-hub-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  .wide-hub-book {
+    margin: 0;
+    font-family: var(--serif, inherit);
+    font-size: 1.35rem;
+    font-weight: 800;
+  }
+  .wide-hub-panel .landing-read-note { display: none; }
+  .wide-hub-panel .landing-read-btn {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+  }
+  /* Book painting and Read button sit in the left column above the switch list, smaller than before. */
+  :root .book-landing > .landing-top-unused {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--card);
+    position: sticky;
+    top: 76px;
+  }
+  :root .book-landing > .landing-top .landing-art {
+    margin: 0;
+  }
+  :root .book-landing > .landing-top .landing-art img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  :root .book-landing > .landing-top .landing-orientation {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+  :root .book-landing > .landing-top .landing-read-note {
+    display: none;
+  }
+  /* The page-level Back steps aside on wide hubs; the panel's Back (same destination) sits at the top of the left column. */
+  main:has(.book-landing) > .back-btn {
+    display: none;
+  }
+
+  /* Right canvas: one view at a time. */
+  :root .book-landing > .landing-checklist > h2,
+  :root .book-landing > .landing-checklist > p {
+    display: none;
+  }
+  :root .book-landing .landing-groups {
+    display: block;
+    margin: 0;
+  }
+  :root .book-landing .landing-groups > .landing-group {
+    display: none;
+    border: 0;
+    background: transparent;
+    padding: 0;
+  }
+  :root .book-landing[data-wide-view="chapters"] .landing-groups > #landing-group-chapters,
+  :root .book-landing[data-wide-view="scenes"] .landing-groups > #landing-group-scenes,
+  :root .book-landing[data-wide-view="people"] .landing-groups > #landing-group-people,
+  :root .book-landing[data-wide-view="maps"] .landing-groups > #landing-group-maps,
+  :root .book-landing[data-wide-view="timeline"] .landing-groups > #landing-group-timeline,
+  :root .book-landing[data-wide-view="quiz"] .landing-groups > #landing-group-quiz,
+  :root .book-landing[data-wide-view="commandments"] .landing-groups > #landing-group-commandments {
+    display: block;
+  }
+  /* Short books: Painted Scenes sit beneath the few chapter tiles so the canvas is not left blank. */
+  :root .book-landing[data-wide-view="chapters"][data-wide-short="true"] .landing-groups > #landing-group-scenes {
+    display: block;
+    margin-top: 24px;
+  }
+  :root .book-landing .landing-group > .landing-group-head {
+    cursor: default;
+    min-height: 48px;
+  }
+  :root .book-landing .landing-group .landing-group-chevron {
+    display: none;
+  }
+  :root .book-landing .landing-group-body {
+    max-height: none;
+    overflow: visible;
+  }
+  :root .book-landing > .landing-about,
+  :root .book-landing > .hub-discuss,
+  :root .book-landing > .wide-hub-promises {
+    display: none;
+  }
+  :root .book-landing[data-wide-view="about"] > .landing-about {
+    display: block;
+  }
+  :root .book-landing[data-wide-view="about"] > .landing-checklist,
+  :root .book-landing[data-wide-view="deeper"] > .landing-checklist,
+  :root .book-landing[data-wide-view="promises"] > .landing-checklist {
+    display: none;
+  }
+  :root .book-landing[data-wide-view="deeper"] > .hub-discuss {
+    display: block;
+  }
+  :root .book-landing[data-wide-view="promises"] > .wide-hub-promises {
+    display: block;
+  }
+  :root .book-landing[data-wide-view="about"] .landing-about-body,
+  :root .book-landing[data-wide-view="deeper"] .hub-discuss,
+  :root .book-landing .landing-quiz-line {
+    max-width: 75ch;
+  }
+  :root .book-landing[data-wide-view="deeper"] .hub-discuss #hub-discuss-body {
+    max-width: none;
+  }
+  :root .book-landing[data-wide-view="deeper"] .hub-discuss p,
+  :root .book-landing[data-wide-view="deeper"] .hub-discuss li {
+    max-width: 75ch;
+  }
+
+  /* Chapters grid */
+  :root .book-landing .landing-chapter-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+    gap: 12px;
+  }
+  /* Painted scenes grid */
+  :root .book-landing .landing-scenes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+  }
+  :root .book-landing .landing-scene-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  :root .book-landing .landing-scene-link img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  /* People portrait tiles */
+  :root .book-landing .landing-people {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 14px;
+  }
+  :root .book-landing .landing-person-link {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 44px;
+  }
+  :root .book-landing .landing-person-link .landing-portrait {
+    width: 112px;
+    height: 140px;
+    border-radius: 14px;
+  }
+  :root .book-landing .landing-person-chevron {
+    display: none;
+  }
+  :root .book-landing .landing-other-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 10px;
+  }
+
+  /* Promises */
+  .wide-promise-cards {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 14px;
+  }
+  .wide-promise-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--card);
+  }
+  .wide-promise-title {
+    font-weight: 800;
+    font-size: 1.05rem;
+  }
+  .wide-promise-ref {
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+
+  /* Maps: one at a time, chooser on top, legend + In History to the right of the map. */
+  .wide-map-chooser {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 14px;
+  }
+  .wide-map-choice {
+    min-height: 44px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1.5px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .wide-map-choice.is-active {
+    background: var(--soft, #f2e2c1);
+    border-color: var(--accent2, #274f4c);
+    border-width: 2.5px;
+    font-weight: 800;
+  }
+  .wide-map-choice.is-active::before {
+    content: "✓ ";
+  }
+  :root .book-landing .book-media.is-bare .book-media-item[hidden],
+  :root .book-landing .hub-map[hidden] {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1680px) {
+  :root main:has(.book-landing) {
+    max-width: min(96vw, 2400px);
+  }
+  :root .book-landing {
+    grid-template-columns: 320px minmax(0, 1fr);
+    column-gap: 32px;
+  }
+  :root .book-landing .landing-chapter-cards {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}
+
+@media (min-width: 2200px) {
+  :root main:has(.book-landing) {
+    max-width: min(95vw, 3300px);
+  }
+  :root .book-landing {
+    grid-template-columns: 360px minmax(0, 1fr);
+    column-gap: 40px;
+  }
+  :root .book-landing .landing-chapter-cards {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+  }
+  :root .book-landing .landing-scenes {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+}
+
+/* Phone and tablet (< 1200px): the wide-only pieces added to shared components stay invisible. */
+.wide-person-tile-art {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  /* ===== Barry (Dec 28, 2026, 12:54 PM CT): no outer-page scrolling on wide / ultra-wide Book Hubs and Chapter Reader ===== */
+  html:has(.book-landing),
+  html:has(.chapter-page),
+  html:has(.chapter-page[data-reader="fixed"]) {
+    height: 100dvh !important;
+    overflow: hidden !important;
+    overflow-y: hidden !important;
+  }
+  body:has(.book-landing),
+  body:has(.chapter-page),
+  body:has(.chapter-page[data-reader="fixed"]) {
+    height: 100dvh !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column;
+  }
+  /* Flex column body: auto side margins would shrink main to its content, so give it the full width. */
+  html body:has(.book-landing) > main,
+  html body:has(.chapter-page) > main,
+  html body:has(.chapter-page[data-reader="fixed"]) > main {
+    width: 100% !important;
+    box-sizing: border-box;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column;
+    height: auto !important;
+    padding-top: 10px !important;
+    padding-bottom: 6px !important;
+  }
+  body:has(.book-landing) > .footer,
+  body:has(.chapter-page) > .footer {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 2px 16px 4px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px 18px;
+  }
+  body:has(.book-landing) > .footer p,
+  body:has(.chapter-page) > .footer p {
+    margin: 0;
+    font-size: 0.75rem;
+  }
+
+  /* Book hub fills the remaining height; the right canvas never scrolls the page. */
+  :root .book-landing {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    grid-template-rows: auto auto minmax(0, 1fr);
+    overflow: hidden;
+    row-gap: 10px;
+  }
+  :root .book-landing > .wide-hub-panel {
+    align-self: stretch;
+    position: static;
+    max-height: 100%;
+    overflow: hidden;
+    min-height: 0;
+  }
+  :root .book-landing > .landing-checklist,
+  :root .book-landing > .landing-about,
+  :root .book-landing > .hub-discuss,
+  :root .book-landing > .wide-hub-promises {
+    align-self: stretch;
+    min-height: 0;
+    max-height: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+  :root .book-landing > .landing-checklist > .landing-groups,
+  :root .book-landing .landing-groups > .landing-group,
+  :root .book-landing .landing-group-body {
+    min-height: 0;
+  }
+  :root .book-landing .landing-group-head {
+    padding-top: 0;
+    padding-bottom: 4px;
+  }
+  :root .book-landing .lcc {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  .wide-page-hidden {
+    display: none !important;
+  }
+  .wide-pager {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 12px;
+  }
+  .wide-pager button {
+    min-height: 44px;
+    padding: 6px 18px;
+    border-radius: 999px;
+    border: 1.5px solid var(--accent2, #274f4c);
+    background: var(--card);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .wide-pager button:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+  .wide-pager-label {
+    font-weight: 800;
+  }
+
+  /* ===== Chapter Reader ===== */
+  .wide-person-tile-name {
+    display: inline;
+  }
+  html body .chapter-page,
+  html body .chapter-page[data-reader="fixed"] {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    display: flex !important;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .chapter-page .b3-study-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .chapter-page .b3-study-topbar {
+    flex: 0 0 auto;
+  }
+  .chapter-page .b3-study-shell {
+    flex: 1 1 auto;
+    min-height: 0;
+    align-items: stretch !important;
+    grid-template-rows: minmax(0, 1fr);
+    overflow: hidden;
+  }
+  .chapter-page .b3-study-left {
+    position: static;
+    max-height: none;
+    min-height: 0;
+    overflow-y: auto;
+    gap: 10px;
+  }
+  .chapter-page .b3-study-right {
+    position: static;
+    max-height: none;
+    min-height: 0;
+  }
+  /* Only the center Scripture column scrolls. */
+  .chapter-page .b3-study-center {
+    min-height: 0;
+    max-height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    padding-right: 6px;
+  }
+  .chapter-page[data-reader="fixed"] .reader-scroll {
+    overflow: visible !important;
+    max-height: none !important;
+  }
+
+  .wide-reader-back {
+    display: block;
+  }
+  .wide-reader-back .back-btn {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+    font-weight: 700;
+  }
+  .wide-reader-views {
+    display: block;
+  }
+  .wide-reader-view-btn {
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    background: transparent;
+  }
+  .wide-reader-prevnext {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: auto;
+  }
+  .wide-reader-step {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 12px;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  /* One switcher: the right panel's tab row goes away on wide screens. */
+  .b3-study-right .b3-tab-bar {
+    display: none !important;
+  }
+  .b3-study-topbar > .back-btn {
+    display: none !important;
+  }
+
+  /* People as portrait tiles */
+  .b3-study-right .b3-people-pills {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+  }
+  .b3-study-right .b3-person-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 8px;
+    border-radius: 14px;
+    min-height: 44px;
+  }
+  .b3-study-right .wide-person-tile-art {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 7;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--soft);
+  }
+  .b3-study-right .wide-person-tile-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .b3-study-right .wide-person-tile-art.is-light {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 50% 42%, #fff8dc 0%, #f3dfa0 35%, #d9b75e 70%, #8a6a2a 100%);
+  }
+  .wide-person-light {
+    display: block;
+    width: 46%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffffff 0%, #fff4c2 35%, rgba(255, 236, 170, 0) 75%);
+  }
+  .wide-person-initial {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    font-size: 2rem;
+    font-weight: 800;
+  }
+  .b3-person-light-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: radial-gradient(circle at 50% 42%, #fff8dc 0%, #f3dfa0 28%, #d9b75e 55%, #8a6a2a 100%);
+    border-color: #c9a24a;
+  }
+  .b3-person-light {
+    display: block;
+    width: 46%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffffff 0%, #fff4c2 35%, rgba(255, 236, 170, 0.55) 60%, rgba(255, 236, 170, 0) 75%);
+  }
+  .b3-person-light-caption {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #4a3510;
+  }
+
+  /* Reader Map: map on the left, place detail + legend + In History on the right. */
+  .b3-study-right .b3-map-pane .card.map {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(240px, 1fr);
+    gap: 12px 16px;
+    align-items: start;
+  }
+  .b3-study-right .b3-map-pane .card.map > h3 {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+  .b3-study-right .b3-map-pane .card.map .map-rail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+  }
+  .b3-study-right .b3-map-pane .card.map > .map-frame,
+  .b3-study-right .b3-map-pane .card.map > .map-with-detail {
+    grid-column: 1;
+    grid-row: 2 / span 4;
+  }
+  .b3-study-right .b3-map-pane .card.map .map-frame {
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    width: 100%;
+  }
+  .b3-study-right .b3-map-pane .card.map > .map-rail-left,
+  .b3-study-right .b3-map-pane .card.map > .map-rail-legend,
+  .b3-study-right .b3-map-pane .card.map > .map-rail-right {
+    grid-column: 2;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1439px) {
+  /* Narrower wide screens: the right canvas can be tight, so map details may sit below the map, never as a popup. */
+  .b3-study-right .b3-map-pane .card.map {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .b3-study-right .b3-map-pane .card.map > .map-frame,
+  .b3-study-right .b3-map-pane .card.map > .map-with-detail,
+  .b3-study-right .b3-map-pane .card.map > .map-rail-left,
+  .b3-study-right .b3-map-pane .card.map > .map-rail-legend,
+  .b3-study-right .b3-map-pane .card.map > .map-rail-right {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+@media (min-width: 1200px) {
+  .chapter-page .b3-study-shell {
+    grid-template-columns: 270px minmax(0, 1fr) minmax(340px, 1fr) !important;
+  }
+}
+@media (min-width: 1680px) {
+  .chapter-page .b3-study-shell {
+    grid-template-columns: 320px minmax(0, 80ch) minmax(420px, 1fr) !important;
+  }
+}
+@media (min-width: 2200px) {
+  .chapter-page .b3-study-shell {
+    grid-template-columns: 360px minmax(68ch, 84ch) minmax(600px, 1fr) !important;
+  }
+}
+
+/* Chapter cards on wide screens (1200-2199px): same painted card as ultra-wide, filling its grid cell. */
+@media (min-width: 1200px) {
+  :root .book-landing .landing-chapter-cards > li { min-width: 0; }
+  :root .book-landing .lcc {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    box-sizing: border-box;
+    overflow: hidden;
+    border: 1px solid var(--border-strong, var(--border));
+    border-radius: 10px;
+    background: var(--card);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  :root .book-landing .lcc-art { object-fit: cover; }
+  :root .book-landing .lcc-badge {
+    position: absolute; top: 6px; left: 6px; display: inline-flex; align-items: center; gap: 3px; min-width: 26px; height: 26px;
+    box-sizing: border-box; padding: 0 8px; justify-content: center; border-radius: 13px; background: var(--card); color: var(--ink);
+    font-weight: 800; font-size: 0.85rem;
+  }
+  :root .book-landing .lcc.no-art .lcc-badge { font-size: 1.3rem; }
+  :root .book-landing .lcc.is-done { outline: 2px solid var(--accent2, #274f4c); }
+  :root .book-landing .lcc.is-here { outline: 3px solid #c9a24a; }
+  /* Left panel must show every switch item without scrolling: compact art and rows on shorter wide screens. */
+  .wide-hub-panel { gap: 6px; padding: 10px; }
+  .wide-hub-switch { gap: 2px; }
+  .wide-hub-switch-btn { min-height: 44px; padding-top: 4px; padding-bottom: 4px; }
+}
+@media (min-width: 1200px) and (max-height: 980px) {
+  .wide-hub-panel .wide-hub-art img { aspect-ratio: 21 / 9; max-height: 110px; }
+  .wide-hub-panel .wide-hub-book { font-size: 1.15rem; }
+  .wide-hub-back .back-btn { min-height: 44px; }
+}
+
+@media (min-width: 1200px) and (max-height: 980px) {
+  .wide-hub-panel .wide-hub-art { display: none; }
+  .wide-hub-panel { overflow-y: auto; }
+}
+
+@media (min-width: 1200px) {
+  /* The play-bar Back rule hides top Back buttons; the wide left panel keeps its own labeled Back. */
+  html body .wide-reader-back a.back-btn,
+  html body .wide-reader-back a.back-btn[data-back-anchor] {
+    display: inline-flex !important;
+  }
+  .chapter-page .b3-study-left .b3-rail-card { padding: 10px; }
+  .chapter-page .b3-study-left .b3-ch-pill { min-height: 34px; }
+  .chapter-page .b3-study-left .wide-hub-switch-btn { min-height: 44px; }
+}
+@media (min-width: 1200px) and (max-height: 980px) {
+  .chapter-page .b3-study-left { gap: 8px; }
+  .chapter-page .b3-study-left .b3-rail-head { margin-bottom: 6px; }
+}
+
+@media (min-width: 1200px) and (max-height: 980px) {
+  /* 1440x900: fit the whole reader left panel, including Previous / Next, without internal scrolling. */
+  .chapter-page .b3-study-left { gap: 6px; overflow-y: auto; }
+  .chapter-page .b3-study-left .b3-rail-card { padding: 6px 8px; }
+  .chapter-page .b3-study-left .b3-chapter-grid { gap: 4px; }
+  .chapter-page .b3-study-left .b3-ch-pill { min-height: 28px; padding-top: 2px; padding-bottom: 2px; }
+  .chapter-page .b3-study-left .b3-scene-btn { padding-top: 4px; padding-bottom: 4px; }
+  .chapter-page .b3-study-left .wide-hub-switch-btn { min-height: 40px; padding-top: 2px; padding-bottom: 2px; }
+  .chapter-page .b3-study-left .wide-reader-step { min-height: 40px; }
+  .chapter-page .b3-study-left .wide-reader-prevnext { gap: 4px; }
+  .wide-reader-back a.back-btn { min-height: 40px; }
+  .wide-hub-panel .wide-hub-switch-btn { min-height: 40px; }
+}
+
+@media (min-width: 1200px) {
+  /* Short books (Jude, Ruth): the testament pill costs a row; the book name already sits in the left panel. */
+  :root .book-landing[data-wide-short="true"] > .pill { display: none; }
+  /* Short books show Painted Scenes under the few chapter tiles: compact tiles so every scene fits on one row or two, no pager over the cards. */
+  :root .book-landing[data-wide-short="true"][data-wide-view="chapters"] .landing-scenes {
+    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+    gap: 10px;
+  }
+  :root .book-landing[data-wide-short="true"][data-wide-view="chapters"] #landing-group-scenes {
+    margin-top: 12px;
+  }
+  :root .book-landing[data-wide-short="true"] .landing-scene-link .landing-row-title { font-size: 0.85rem; }
+}
+
+@media (min-width: 1200px) and (max-height: 980px) {
+  /* Reader left panel at 1440x900: Previous / Next side by side, study views in two columns, so the whole panel fits without scrolling. */
+  .chapter-page .b3-study-left .wide-reader-prevnext { flex-direction: row; }
+  .chapter-page .b3-study-left .wide-reader-step { flex: 1 1 0; min-height: 44px; justify-content: center; text-align: center; padding: 4px 6px; font-size: 0.9rem; }
+  .chapter-page .b3-study-left .wide-hub-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+  .chapter-page .b3-study-left .wide-hub-switch-btn { min-height: 44px; }
+  .chapter-page .b3-study-left .b3-chapter-grid { grid-template-columns: repeat(8, minmax(0, 1fr)) !important; }
+  .chapter-page .b3-study-left .b3-ch-pill { min-height: 32px; }
+  .wide-reader-back a.back-btn { min-height: 44px; }
+  .wide-hub-panel .wide-hub-switch-btn { min-height: 40px; }
+}
+
+@media (min-width: 1200px) {
+  /* Read-only books (Jude, Psalms): keep the badge, but on the header row so it does not push the left panel down and clip Go Deeper. */
+  :root main:has(.book-landing) { position: relative; }
+  :root .book-landing > .pill[data-testid="read-only-badge"] {
+    position: absolute;
+    top: 104px;
+    right: 24px;
+    margin-top: 0 !important;
+    z-index: 2;
+  }
+}

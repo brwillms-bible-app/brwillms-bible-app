@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { artSrcSet } from "@/lib/artSrcSet";
 import { useEffect, useState, type ReactNode } from "react";
 import { HomeContinueCard, useContinueChoice } from "@/components/ContinueCard";
 import { HomeVerseCard } from "@/components/HomeVerseCard";
@@ -97,14 +98,24 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
           <MeetJesusContinueCard sceneId={playlist.currentId} verse={playlist.verse} />
         </div>
       ) : continueChoice.kind === "start" ? (
-        <div className="b3-home-start-box" data-testid="home-hero">
-          <p className="b3-home-lead">
-            Open any chapter in the Study Dashboard—read Scripture beside live paintings, interactive maps,
-            people, historical witnesses, and quick quizzes.
-          </p>
-          <div className="b3-home-cta-row">
+        <div className="home-continue b3-home-begin" data-testid="home-hero">
+          <section className="home-resume" aria-labelledby="home-begin-title">
+            <p className="home-resume-eyebrow">Begin here</p>
+            <div className="home-resume-place">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className="home-resume-thumb" src="/art/john-water-into-wine.webp" srcSet={artSrcSet("/art/john-water-into-wine.webp")} sizes="(max-width: 640px) 100vw, 480px" alt="" loading="eager" decoding="async" />
+              <div className="home-resume-text">
+                <h2 id="home-begin-title" className="home-resume-title">Water into Wine</h2>
+                <p className="home-resume-passage">John 2:1-12</p>
+              </div>
+            </div>
+            <Link href={homeStoryTarget("water-into-wine")?.href ?? "/book/john/2?from=home#v1"} className="hub-btn primary home-resume-btn" data-testid="home-begin-cta">
+              Begin
+            </Link>
+          </section>
+          <div className="b3-home-cta-row b3-home-continue-secondary">
             {meetJesusDone || inPlaylist ? null : (
-              <Link href={homeStoryTarget("water-into-wine")?.href ?? "/book/john/2?from=home#v1"} className="b3-btn-primary">
+              <Link href={homeStoryTarget("water-into-wine")?.href ?? "/book/john/2?from=home#v1"} className="b3-btn-secondary">
                 Meet Jesus
               </Link>
             )}

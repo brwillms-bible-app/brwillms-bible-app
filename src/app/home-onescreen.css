@@ -2315,11 +2315,11 @@ html body .b3-home-feelings .b3-home-card-head > .b3-home-eyebrow {
     align-items: center !important;
     gap: 4px 6px !important;
   }
-  html body .b3-home-daily .home-resume {
+  html body .b3-home-daily .home-continue .home-resume {
     display: contents !important;
   }
-  html body .b3-home-daily .home-resume-eyebrow,
-  html body .b3-home-daily .home-resume-place {
+  html body .b3-home-daily .home-continue .home-resume-eyebrow,
+  html body .b3-home-daily .home-continue .home-resume-place {
     flex: 1 0 100%;
   }
   html body .b3-home-daily .home-resume-btn,
@@ -2354,3 +2354,519 @@ html body .b3-home-feelings .b3-home-card-head > .b3-home-eyebrow {
   }
 }
 
+
+/* Combined wide Home polish (Barry, Dec 28, 2026, 11:22 PM). Wide only. */
+@media (min-width: 1200px) {
+  html body .b3-home-dashboard .b3-home-heading,
+  html body .b3-home-dashboard .home-votd-kicker,
+  html body .b3-home-story .b3-home-story-head .b3-home-eyebrow {
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif !important;
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: #7a5a22 !important;
+    margin: 0 !important;
+    padding: 0 0 6px !important;
+    border-bottom: 1px solid rgba(166, 132, 62, 0.45) !important;
+    border-left: 0 !important;
+    width: 100%;
+    display: block !important;
+  }
+  html body .b3-home-dashboard .b3-home-card-head,
+  html body .b3-home-votd-card .home-votd-kicker {
+    width: 100%;
+    margin: 0 0 8px !important;
+  }
+
+  html body .b3-home-votd-card .b3-home-votd-wrap,
+  html body .b3-home-votd-card .home-votd {
+    justify-content: flex-start !important;
+    gap: 6px !important;
+  }
+  html body .b3-home-votd-card .home-votd-text {
+    font-family: "Cormorant Garamond", "Palatino Linotype", Palatino, Georgia, serif !important;
+    font-size: clamp(1.08rem, 2.1vh, 1.28rem) !important;
+    line-height: 1.32 !important;
+  }
+  html body .b3-home-votd-card .home-votd-actions {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 8px 12px !important;
+    margin-top: 4px !important;
+  }
+
+  html body .b3-home-explore .b3-home-shortcuts {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: auto !important;
+    flex: 1 1 auto !important;
+  }
+  html body .b3-home-explore .b3-shortcut-pill {
+    width: auto !important;
+    flex: 0 0 auto !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    white-space: nowrap !important;
+  }
+  html body .b3-explore-icon {
+    width: 15px;
+    height: 15px;
+    flex: 0 0 auto;
+  }
+
+  html body .b3-home-story {
+    grid-template-rows: auto minmax(0, 1fr) auto auto !important;
+    justify-items: stretch !important;
+    padding-left: 0 !important;
+    padding-right: 12px !important;
+    align-content: stretch !important;
+  }
+  html body .b3-home-story .b3-home-story-head {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+    justify-self: stretch !important;
+    align-self: start !important;
+    width: 100%;
+    padding: 8px 0 0 !important;
+  }
+  html body .b3-home-story .b3-home-story-head > div {
+    width: 100%;
+  }
+  html body .b3-home-story .b3-home-stage {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    width: min(100%, calc((100cqh - 148px) * 16 / 9)) !important;
+    max-height: calc(100cqh - 148px) !important;
+  }
+  html body .b3-home-story .b3-home-scene-caption {
+    grid-column: 1 / 3 !important;
+    grid-row: 3 !important;
+    justify-self: start !important;
+  }
+  html body .b3-home-story .b3-home-story-actions {
+    grid-column: 3 / -1 !important;
+    grid-row: 3 !important;
+    justify-self: end !important;
+  }
+  html body .b3-home-story .b3-home-scene-picker {
+    grid-column: 1 / -1 !important;
+    grid-row: 4 !important;
+    flex-wrap: nowrap !important;
+    max-height: none !important;
+    gap: 4px !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    font-size: 12px !important;
+    min-height: 30px !important;
+    white-space: nowrap !important;
+  }
+  html body .b3-home-story .b3-home-scene-thumb {
+    display: none !important;
+  }
+
+  html body .b3-home-daily .b3-home-begin,
+  html body .b3-home-daily .home-continue {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1200px) {
+  html body .b3-home-explore .b3-home-card-head,
+  html body .b3-home-goto .b3-home-card-head {
+    width: auto !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+  }
+  html body .b3-home-explore .b3-home-card-head .b3-home-heading,
+  html body .b3-home-goto .b3-home-card-head .b3-home-heading {
+    width: auto !important;
+    border-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  html body .b3-home-explore,
+  html body .b3-home-goto {
+    border-bottom: 1px solid rgba(166, 132, 62, 0.28);
+  }
+  html body .b3-home-daily .b3-home-begin {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+  }
+  html body .b3-home-daily .b3-home-continue-secondary {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+  }
+}
+@media (min-width: 1200px) and (max-height: 700px) {
+  html body .b3-home-daily .b3-home-begin .home-resume-thumb {
+    width: 72px !important;
+    height: 40px !important;
+    object-fit: cover;
+  }
+  html body .b3-home-daily .b3-home-begin {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  html body .b3-home-daily .b3-home-begin .home-resume {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1499px) {
+  html body .b3-home-story .b3-home-scene-picker {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+}
+@media (min-width: 1200px) {
+  html body .b3-home-story .b3-home-scene-picker {
+    padding-bottom: 2px;
+  }
+  html body .b3-home-daily .b3-home-begin .home-resume-eyebrow {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  html body .b3-home-story {
+    padding-bottom: 8px !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1599px) {
+  html body .b3-home-cc {
+    grid-template-columns: minmax(0, 1fr) minmax(700px, 54%) !important;
+  }
+  html body .b3-home-daily .b3-home-heading {
+    white-space: normal !important;
+  }
+  html body .b3-home-votd-card .home-votd-actions {
+    flex-wrap: nowrap !important;
+  }
+  html body .b3-home-votd-card .favorite-btn {
+    min-width: 0 !important;
+  }
+}
+
+/* Short wide: keep Begin and the secondary row inside the Start card. */
+@media (min-width: 1200px) and (max-height: 700px) {
+  html body .b3-home-daily .b3-home-begin .home-resume {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) auto !important;
+    grid-template-areas:
+      "eyebrow eyebrow eyebrow"
+      "place place begin" !important;
+    align-items: center !important;
+    column-gap: 10px !important;
+    row-gap: 2px !important;
+    padding: 6px 10px !important;
+  }
+  html body .b3-home-daily .b3-home-begin .home-resume-eyebrow { grid-area: eyebrow; }
+  html body .b3-home-daily .b3-home-begin .home-resume-place { grid-area: place; }
+  html body .b3-home-daily .b3-home-begin .home-resume-btn {
+    grid-area: begin;
+    width: auto !important;
+    min-width: 72px;
+    align-self: center !important;
+  }
+  html body .b3-home-daily .b3-home-begin .b3-home-continue-secondary {
+    margin-top: 4px !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  html body .b3-home-votd-card .home-votd-actions a,
+  html body .b3-home-votd-card .home-votd-actions button,
+  html body .b3-home-votd-card .home-votd-actions .favorite-btn-label {
+    white-space: nowrap !important;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1599px) {
+  html body .b3-home-explore .b3-shortcut-pill {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    font-size: 12px !important;
+    gap: 4px !important;
+  }
+  html body .b3-home-explore .b3-home-shortcuts {
+    gap: 5px !important;
+  }
+  html body .b3-home-votd-card .home-votd-actions {
+    gap: 6px !important;
+  }
+  html body .b3-home-votd-card .favorite-btn {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  html body .b3-home-votd-card .favorite-btn-label {
+    min-width: 0 !important;
+  }
+}
+
+/* Fresh Begin uses the same short-wide arrangement as the returning Continue card. */
+@media (min-width: 1200px) and (max-height: 820px) {
+  html body .b3-home-daily .home-continue {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 4px 6px !important;
+  }
+  html body .b3-home-daily .home-continue .home-resume {
+    display: contents !important;
+  }
+  html body .b3-home-daily .home-continue .home-resume-eyebrow,
+  html body .b3-home-daily .home-continue .home-resume-place {
+    flex: 1 0 100%;
+  }
+  html body .b3-home-daily .b3-home-begin .home-resume-thumb {
+    width: 64px !important;
+    height: 36px !important;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+}
+@media (min-width: 1200px) and (max-height: 820px) {
+  html body .b3-home-daily .home-continue .b3-home-continue-secondary {
+    flex: 1 0 100% !important;
+    width: 100% !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  html body .b3-home-votd-card .home-votd-actions > * {
+    flex: 0 0 auto !important;
+    flex-shrink: 0 !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1599px) {
+  html body .b3-home-votd-card .home-votd-actions a,
+  html body .b3-home-votd-card .home-votd-actions button {
+    font-size: 13px !important;
+  }
+  html body .b3-home-votd-card .favorite-btn {
+    min-width: 0 !important;
+    width: auto !important;
+  }
+}
+
+@media (min-width: 1200px) and (max-height: 700px) {
+  html body .b3-home-daily .home-continue .b3-home-continue-secondary a {
+    min-height: 28px !important;
+    height: 28px !important;
+  }
+  html body .b3-home-daily {
+    overflow: visible !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  html body .b3-home-story .b3-home-scene-caption {
+    font-size: 13px !important;
+    max-width: 46% !important;
+  }
+  html body .b3-home-story .b3-home-story-actions {
+    gap: 4px !important;
+  }
+  html body .b3-home-story .b3-home-story-actions a,
+  html body .b3-home-story .b3-home-story-actions button {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    font-size: 12px !important;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+  html body .b3-home-story {
+    grid-template-rows: auto minmax(0, 1fr) auto auto auto !important;
+  }
+  html body .b3-home-story .b3-home-scene-caption {
+    grid-column: 1 / -1 !important;
+    grid-row: 3 !important;
+    max-width: none !important;
+    width: 100% !important;
+    justify-self: start !important;
+    white-space: nowrap !important;
+  }
+  html body .b3-home-story .b3-home-story-actions {
+    grid-column: 1 / -1 !important;
+    grid-row: 4 !important;
+    justify-self: start !important;
+  }
+  html body .b3-home-story .b3-home-scene-picker {
+    grid-row: 5 !important;
+  }
+}
+
+@media (min-width: 1200px) and (max-height: 700px) {
+  html body .b3-home-daily .home-continue {
+    gap: 2px 6px !important;
+  }
+  html body .b3-home-daily .home-continue .home-resume-place {
+    min-height: 0 !important;
+  }
+  html body .b3-home-daily .home-continue .b3-home-continue-secondary {
+    margin-top: 0 !important;
+  }
+  html body .b3-home-daily .home-continue .b3-home-continue-secondary a {
+    min-height: 26px !important;
+    height: 26px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  html body .b3-home-daily .home-continue .home-resume-btn {
+    min-height: 28px !important;
+    height: 28px !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) and (max-height: 740px) {
+  html body .b3-home-daily .home-continue .b3-home-continue-secondary a {
+    min-height: 26px !important;
+    height: 26px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    font-size: 12px !important;
+  }
+  html body .b3-home-daily .home-continue .home-resume-btn {
+    min-height: 28px !important;
+    height: 28px !important;
+  }
+  html body .b3-home-daily .home-continue {
+    gap: 2px 6px !important;
+  }
+  html body .b3-home-daily .b3-home-card-head {
+    margin-bottom: 4px !important;
+  }
+}
+@media (min-width: 1200px) {
+  html body .b3-home-votd-card .b3-home-votd-wrap {
+    margin-top: 0 !important;
+  }
+  html body .b3-home-story .b3-home-story-head {
+    padding-top: 10px !important;
+  }
+  html body .b3-home-explore .b3-home-card-head .b3-home-heading,
+  html body .b3-home-goto .b3-home-card-head .b3-home-heading {
+    border-bottom: 1px solid rgba(166, 132, 62, 0.45) !important;
+    padding-bottom: 6px !important;
+    width: 100% !important;
+  }
+  html body .b3-home-explore .b3-home-card-head,
+  html body .b3-home-goto .b3-home-card-head {
+    width: auto !important;
+    flex: 0 0 auto !important;
+  }
+}
+@media (min-width: 1200px) and (max-height: 700px) {
+  html body .b3-home-story .b3-home-story-head {
+    padding-top: 8px !important;
+  }
+}
+@media (min-width: 1200px) {
+  html body .b3-home-story .b3-home-story-head {
+    padding-top: 6px !important;
+  }
+}
+@media (min-width: 1200px) and (max-height: 700px) {
+  html body .b3-home-story .b3-home-story-head {
+    padding-top: 4px !important;
+  }
+}
+@media (min-width: 1600px) and (max-width: 2039px) {
+  html body .b3-home-votd-card .home-votd-actions {
+    gap: 6px 8px !important;
+  }
+  html body .b3-home-votd-card .favorite-btn {
+    min-width: 9.1rem !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  html body .b3-home-votd-card .favorite-btn-label {
+    min-width: 0 !important;
+  }
+}
+
+
+/* Narrow wide: fit lead-in, quote, and actions inside the feelings card without clipping. */
+@media (min-width: 1200px) and (max-width: 1499px) {
+  html body .b3-home-feelings .b3-feeling-preview {
+    justify-content: flex-start !important;
+    padding: 4px 12px 4px !important;
+    gap: 2px !important;
+  }
+  html body .b3-home-feelings .b3-feeling-lead {
+    line-height: 1.2 !important;
+    margin: 0 !important;
+  }
+  html body .b3-home-feelings .b3-feeling-quote {
+    line-height: 1.22 !important;
+    margin: 0 !important;
+  }
+  html body .b3-home-feelings .b3-feeling-preview .b3-home-cta-row {
+    margin-top: 2px !important;
+  }
+  html body .b3-home-feelings .b3-feeling-preview .b3-home-cta-row > * {
+    min-height: 28px !important;
+    height: 28px !important;
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1359px) {
+  html body .b3-home-goto,
+  html body .b3-home-explore {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+  }
+  html body .b3-home-feelings .b3-oym-band {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+  }
+  html body .b3-home-feelings .b3-feeling-quote {
+    font-size: 15px !important;
+    line-height: 1.18 !important;
+  }
+  html body .b3-home-feelings .b3-feeling-lead {
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1359px) {
+  html body .b3-home-feelings .b3-feeling-preview {
+    padding-bottom: 2px !important;
+  }
+  html body .b3-home-feelings .b3-feeling-preview .b3-home-cta-row > * {
+    min-height: 24px !important;
+    height: 24px !important;
+  }
+}
+@media (min-width: 1360px) and (max-width: 1499px) {
+  html body .b3-home-goto,
+  html body .b3-home-explore {
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1499px) {
+  html body .b3-home-feelings .b3-feeling-preview {
+    overflow: visible !important;
+  }
+  html body .b3-home-feelings {
+    padding-bottom: 2px !important;
+  }
+}

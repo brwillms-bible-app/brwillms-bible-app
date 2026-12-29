@@ -446,12 +446,12 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
             <h2 className="b3-home-heading">Explore</h2>
           </div>
           <nav className="b3-home-shortcuts" aria-label="Explore workspaces" data-testid="home-quick-links">
-            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps">Maps</Link>
-            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans">Reading plans</Link>
-            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes">Quizzes</Link>
-            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link">Timeline</Link>
-            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album">My Album</Link>
-            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress">Progress</Link>
+            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/></svg>Maps</Link>
+            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 0-3 3V4Zm3 4h8M8 12h8" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>Reading plans</Link>
+            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>Quizzes</Link>
+            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M7 12V8m5 4v5m5-5V8" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/><circle cx="7" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="17" cy="12" r="1.6" fill="currentColor"/></svg>Timeline</Link>
+            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="m7 16 3.5-4 2.5 3 2-2.5L18 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/></svg>My Album</Link>
+            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V10m7 9V5m7 14v-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>Progress</Link>
           </nav>
         </section>
         </div>

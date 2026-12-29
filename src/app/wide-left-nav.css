@@ -928,3 +928,158 @@ html[data-theme="night"] body .hts-story-text span { color: #cdbf9f; }
   html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) select { width: 100% !important; min-width: 0 !important; }
 }
 
+
+/* ---- Dec 29 review fixes ---- */
+
+/* Hub chapter tiles: the ordered-list numbers showed as clipped "1." "0." fragments beside the tiles. */
+@media (min-width: 1200px) {
+  :root .book-landing .landing-chapter-cards,
+  :root .book-landing .landing-chapter-cards > li { list-style: none !important; }
+  :root .book-landing .landing-chapter-cards { padding-left: 0 !important; }
+  /* Progress text sat flush against the Start/Continue pill. */
+  :root .book-landing .landing-head-extra { gap: 14px !important; }
+  :root .book-landing .lhe-continue { margin-left: 14px !important; }
+}
+
+/* Laptops (landscape, under 1800 wide): the painting floated mid-column with blank bands above and below.
+   Anchor it under the heading and turn the story pills into painted story tiles that fill the space below. */
+@media (min-width: 1200px) and (max-width: 1799px) and (orientation: landscape) {
+  html body .b3-home-cc .b3-home-story,
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done) .b3-home-story {
+    grid-template-rows: auto auto auto auto minmax(0, 1fr) !important;
+    align-content: start !important;
+    row-gap: 8px !important;
+  }
+  html body .b3-home-story .b3-home-stage {
+    align-self: start !important;
+    justify-self: center !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+  html body .b3-home-story .b3-home-scene-picker {
+    align-self: stretch !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: minmax(0, 1fr) !important;
+    gap: 8px 10px !important;
+    align-content: stretch !important;
+    min-height: 0 !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    padding: 4px 8px 4px 4px !important;
+    min-height: 0 !important;
+    height: auto !important;
+    align-self: stretch !important;
+    border-radius: 10px !important;
+    border: 1.5px solid #1b5e58 !important;
+    background: #f7f1e4 !important;
+    color: #1c2b28 !important;
+    text-align: left !important;
+    overflow: hidden !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip .b3-home-scene-thumb {
+    display: block !important;
+    width: 42% !important;
+    max-width: 118px !important;
+    height: auto !important;
+    flex: 0 0 auto !important;
+    aspect-ratio: 16 / 9 !important;
+    object-fit: cover !important;
+    border-radius: 7px !important;
+    border: 2px solid transparent !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip.is-active {
+    background: #cfe6e1 !important;
+    border-color: #1b5e58 !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip.is-active .b3-home-scene-thumb { border-color: #1f666a !important; }
+  html body .b3-home-story .b3-home-scene-chip .b3-home-scene-chip-label {
+    font-size: 13px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+    text-align: left !important;
+    color: #1c2b28 !important;
+    opacity: 1 !important;
+    font-weight: 650 !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip.is-active .b3-home-scene-chip-label { font-weight: 700 !important; color: #123c38 !important; }
+  html[data-theme="night"] body .b3-home-story .b3-home-scene-chip {
+    background: #1a2c2a !important;
+    border-color: #7ec8be !important;
+    color: #e6f5f2 !important;
+  }
+  html[data-theme="night"] body .b3-home-story .b3-home-scene-chip .b3-home-scene-chip-label { color: #e6f5f2 !important; }
+  html[data-theme="night"] body .b3-home-story .b3-home-scene-chip.is-active { background: #1d3b37 !important; }
+}
+
+
+/* Begin / Continue card on laptops: keep the title on one line by stacking the button under the text. */
+@media (min-width: 1200px) and (max-width: 1599px) and (orientation: landscape) {
+  html body .hw-resume {
+    grid-template-columns: auto minmax(0, 1fr) !important;
+    grid-template-areas: "thumb text" "thumb cta" !important;
+    align-items: center !important;
+    row-gap: 6px !important;
+  }
+  html body .hw-resume > .hw-thumb, html body .hw-resume > .hw-badge { grid-area: thumb !important; }
+  html body .hw-resume > .hw-resume-text { grid-area: text !important; }
+  html body .hw-resume > .hw-cta { grid-area: cta !important; justify-self: start !important; }
+  html body .hw-title { white-space: nowrap !important; }
+  html body .hw-meta { white-space: nowrap !important; }
+}
+
+/* Wide screens: the Walk-through card was half empty under the Begin card. Let the Begin card fill it. */
+@media (min-width: 1800px) and (orientation: landscape) {
+  html body .b3-home-daily .hw-start-slot { flex: 1 1 auto !important; display: flex !important; flex-direction: column !important; }
+  html body .b3-home-daily .hw-start { flex: 1 1 auto !important; }
+  html body .b3-home-daily .hw-resume { flex: 1 1 auto !important; }
+  html body .b3-home-daily .hw-resume {
+    align-items: center !important;
+    grid-template-columns: auto minmax(0, 1fr) auto !important;
+    column-gap: 16px !important;
+  }
+  html body .b3-home-daily .hw-thumb { width: clamp(96px, 8vw, 180px) !important; height: auto !important; aspect-ratio: 16 / 9 !important; object-fit: cover !important; }
+  html body .b3-home-daily .hw-title { font-size: clamp(18px, 1.15vw, 28px) !important; white-space: nowrap !important; }
+  html body .b3-home-daily .hw-meta { white-space: nowrap !important; }
+}
+
+
+/* 1920-wide laptops: the Begin button covered "Water into Wine". Stack the button under the text. */
+@media (min-width: 1800px) and (max-width: 1999px) and (orientation: landscape) {
+  html body .b3-home-daily .hw-resume {
+    grid-template-columns: auto minmax(0, 1fr) !important;
+    grid-template-areas: "thumb text" "thumb cta" !important;
+    align-items: center !important;
+    row-gap: 6px !important;
+  }
+  html body .b3-home-daily .hw-resume > .hw-thumb,
+  html body .b3-home-daily .hw-resume > .hw-badge { grid-area: thumb !important; }
+  html body .b3-home-daily .hw-resume > .hw-resume-text { grid-area: text !important; }
+  html body .b3-home-daily .hw-resume > .hw-cta { grid-area: cta !important; justify-self: start !important; }
+  html body .b3-home-daily .hw-title { white-space: nowrap !important; font-size: 20px !important; }
+}
+
+/* Finished Meet Jesus: the three next-step pills were clipped on laptop widths. Stack them so each label is fully visible. */
+@media (min-width: 1200px) and (max-width: 1799px) and (orientation: landscape) {
+  html body .hw-choices {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 6px !important;
+  }
+  html body .hw-choice {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+  html body .hw-choice-btn {
+    white-space: nowrap !important;
+    overflow: visible !important;
+    max-width: none !important;
+    flex: 0 0 auto !important;
+  }
+}

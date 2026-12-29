@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { artSrcSet } from "@/lib/artSrcSet";
 import { homePaintingStrip } from "@/lib/meetJesusRail";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
@@ -118,9 +118,10 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
 
   const previewChapters = useMemo(() => {
     const total = selectedBook.chapters;
-    const cap = Math.min(total, 24);
-    return Array.from({ length: cap }, (_, i) => i + 1);
+    return Array.from({ length: total }, (_, i) => i + 1);
   }, [selectedBook]);
+  const bookListRef = useRef<HTMLDivElement>(null);
+  const chapterGridRef = useRef<HTMLDivElement>(null);
 
   const { ready: planReady, todayReading } = useReadingPlan();
   const planActive =
@@ -134,6 +135,104 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
   const feelingPassageHref = feelingPassage
     ? `/book/${feelingPassage.book.toLowerCase().replace(/^psalm$/, "psalms").replace(/\s+/g, "-")}/${feelingPassage.chapter}?from=home`
     : "/on-your-mind";
+
+
+  useEffect(() => {
+    const snapBooks = () => {
+      const list = bookListRef.current;
+      if (!list) return;
+      if (window.innerWidth < 1200) {
+        list.style.maxHeight = "";
+        return;
+      }
+      list.style.maxHeight = "";
+      const cssMax = getComputedStyle(list).maxHeight;
+      const cap = cssMax.endsWith("px") ? parseFloat(cssMax) : Infinity;
+      const pills = [...list.querySelectorAll<HTMLElement>(".b3-picker-book-pill")];
+      if (!pills.length) return;
+      const box = list.getBoundingClientRect();
+      const card = list.closest(".b3-home-picker");
+      const cardLimit = card ? card.getBoundingClientRect().bottom - 8 : box.bottom;
+      const limit = Math.min(box.top + cap, cardLimit, box.bottom + 0.5);
+      let lastFullBottom = box.top;
+      let sliced = false;
+      for (const pill of pills) {
+        const r = pill.getBoundingClientRect();
+        if (r.bottom <= limit + 0.5) lastFullBottom = Math.max(lastFullBottom, r.bottom);
+        else if (r.top < limit - 0.5) sliced = true;
+      }
+      if (sliced) {
+        const pad = parseFloat(getComputedStyle(list).paddingBottom) || 0;
+        list.style.maxHeight = Math.max(0, lastFullBottom - box.top + pad) + "px";
+      }
+    };
+    const snapChapters = () => {
+      const grid = chapterGridRef.current;
+      if (!grid) return;
+      const pills = [...grid.querySelectorAll<HTMLElement>(".b3-picker-ch-pill")];
+      const more = grid.querySelector<HTMLElement>(".b3-picker-ch-more");
+      pills.forEach((el) => { el.hidden = false; el.style.display = ""; });
+      if (more) { more.hidden = false; more.style.display = ""; more.style.display = ""; }
+      if (window.innerWidth < 1200) return;
+      const card = grid.closest(".b3-home-picker");
+      if (!card) return;
+      const preview = grid.parentElement;
+      const previewLimit = preview ? preview.getBoundingClientRect().bottom - 4 : Infinity;
+      const limit = Math.min(card.getBoundingClientRect().bottom - 8, previewLimit);
+      const hidden: HTMLElement[] = [];
+      for (const pill of pills) {
+        const r = pill.getBoundingClientRect();
+        if (r.bottom > limit + 0.5) {
+          pill.hidden = true; pill.style.display = "none";
+          hidden.push(pill);
+        }
+      }
+      const visible = pills.filter((el) => !el.hidden);
+      if (visible.length) {
+        const lastTop = Math.max(...visible.map((el) => el.getBoundingClientRect().top));
+        const row = pills.filter((el) => Math.abs(el.getBoundingClientRect().top - lastTop) < 2 || (el.hidden && false));
+      }
+      const shownNow = pills.filter((el) => !el.hidden);
+      if (shownNow.length && shownNow.length < pills.length) {
+        const tops = shownNow.map((el) => Math.round(el.offsetTop));
+        const lastTop = Math.max(...tops);
+        const rowMembers = pills.filter((el) => Math.round(el.offsetTop) === lastTop || (!el.hidden && Math.round(el.offsetTop) === lastTop));
+        if (rowMembers.some((el) => el.hidden)) {
+          for (const el of pills) {
+            if (!el.hidden && Math.round(el.offsetTop) === lastTop) {
+              el.hidden = true;
+              el.style.display = "none";
+            }
+          }
+        }
+      }
+      if (more) {
+        const total = selectedBook.chapters;
+        const shown = pills.filter((el) => !el.hidden).length;
+        if (shown < total) {
+          more.hidden = false; more.style.display = "";
+          more.textContent = "+" + (total - shown) + " more";
+          const mr = more.getBoundingClientRect();
+          if (mr.bottom > limit + 0.5 && shown > 0) {
+            const last = pills.filter((el) => !el.hidden).pop();
+            if (last) { last.hidden = true; last.style.display = "none"; }
+            const shown2 = pills.filter((el) => !el.hidden).length;
+            more.textContent = "+" + (total - shown2) + " more";
+          }
+        } else {
+          more.hidden = true; more.style.display = "none";
+        }
+      }
+    };
+    const run = () => { snapBooks(); snapChapters(); snapBooks(); };
+    run();
+    const ro = new ResizeObserver(run);
+    if (bookListRef.current) ro.observe(bookListRef.current);
+    const picker = document.querySelector(".b3-home-picker");
+    if (picker) ro.observe(picker);
+    window.addEventListener("resize", run);
+    return () => { ro.disconnect(); window.removeEventListener("resize", run); };
+  }, [selectedBook, filteredBooks, testament, query]);
 
   return (
     <div className="b3-home-cc" data-testid="home-command-center">
@@ -303,7 +402,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
           </div>
 
           <div className="b3-picker-split">
-            <div className="b3-picker-book-list" role="listbox" aria-label="Bible books">
+            <div className="b3-picker-book-list" role="listbox" aria-label="Bible books" ref={bookListRef}>
               {filteredBooks.map((b) => {
                 const isSelected = b.slug === selectedBook.slug;
                 return (
@@ -335,7 +434,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                 </Link>
               </div>
               <p className="b3-picker-preview-desc">{selectedBook.synopsis}</p>
-              <div className="b3-picker-ch-grid" aria-label={selectedBook.name + " chapters"}>
+              <div className="b3-picker-ch-grid" aria-label={selectedBook.name + " chapters"} ref={chapterGridRef}>
                 {previewChapters.map((c) => (
                   <Link
                     key={c}
@@ -345,11 +444,9 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                     {c}
                   </Link>
                 ))}
-                {selectedBook.chapters > 24 ? (
-                  <Link href={"/book/" + selectedBook.slug} className="b3-picker-ch-more">
-                    +{selectedBook.chapters - 24} more
-                  </Link>
-                ) : null}
+                <Link href={"/book/" + selectedBook.slug} className="b3-picker-ch-more" hidden>
+                  +more
+                </Link>
               </div>
             </div>
           </div>
@@ -389,6 +486,18 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                 <footer>— {feelingPassage.reference}</footer>
               </blockquote>
               <p className="b3-feeling-reflection">{activeFeeling.reflection}</p>
+              {activeFeeling.passages.length > 1 ? (
+                <ul className="b3-feeling-more">
+                  {activeFeeling.passages.slice(1).map((passage) => (
+                    <li key={passage.reference}>
+                      <Link href={"/book/" + passage.book.toLowerCase().replace(/^psalm$/, "psalms").replace(/\s+/g, "-") + "/" + passage.chapter + "?from=home"}>
+                        {passage.reference}
+                      </Link>
+                      <span>{passage.verses.map((v) => v.text).join(" ")}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
               <div className="b3-home-cta-row">
                 <Link href={feelingPassageHref} className="b3-btn-secondary">
                   Read in context

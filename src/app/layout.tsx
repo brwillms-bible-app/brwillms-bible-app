@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond } from "next/font/google";
 import Link from "next/link";
 import { MainNav } from "@/components/MainNav";
+import { WideLeftBar } from "@/components/WideLeftBar";
 import "./globals.css";
 import "./friday-fixes.css";
 import "./resume-option-b.css";
@@ -31,6 +32,8 @@ import "./phone-production-scope.css";
 import "./wide-left-panel.css";
 import "./expand-mark.css";
 import "./home-onescreen.css";
+import "./wide-left-nav.css";
+import "./button-colors.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";
@@ -106,6 +109,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <WalkingThroughProvider>
         <VerseJumpProvider built={builtBookSlugs()}>
         <BookSwitcherHost groups={bookGroups}>
+        <WideLeftBar />
         <header className="topbar">
           <div className="brand">
             <Link href="/" className="logo" aria-label="Emmaus, Your Journey with God">

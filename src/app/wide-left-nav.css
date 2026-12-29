@@ -1,0 +1,930 @@
+/* Wide-screen left navigation bar (Barry approved, Dec 29, 2026).
+   Only applies at >= 1200px. Phone (< 768px) and tablet (768-1199px) keep the original top bar. */
+.wide-left-nav,
+.wln-overlay-root {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --wln-w: 196px;
+    --wln-compact-w: 56px;
+    --wln-bg: #2b241c;
+    --wln-active: #1f554e;
+  }
+  html[data-theme="night"] {
+    --wln-bg: #12100d;
+    --wln-active: #2a6a61;
+  }
+
+  .wide-left-nav {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    width: var(--wln-w);
+    box-sizing: border-box;
+    padding: 14px 11px 10px;
+    gap: 6px;
+    background: var(--wln-bg);
+    color: #f6efe2;
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+    overflow: hidden;
+  }
+
+  /* Hide the top bar on wide screens, but keep the Settings panel available. */
+  html body > header.topbar,
+  html body header.topbar {
+    position: absolute !important;
+    top: 0;
+    right: 0;
+    width: 0 !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  html body header.topbar > .brand,
+  html body header.topbar > nav,
+  html body header.topbar .settings-gear {
+    display: none !important;
+  }
+  html body header.topbar .settings-menu {
+    position: fixed;
+    left: calc(var(--wln-w) + 8px);
+    bottom: 12px;
+    z-index: 90;
+  }
+  html body header.topbar .settings-panel {
+    position: fixed !important;
+    top: auto !important;
+    bottom: 16px !important;
+    left: calc(var(--wln-w) + 12px) !important;
+    right: auto !important;
+  }
+  html[data-wln="compact"] body header.topbar .settings-panel {
+    left: calc(var(--wln-compact-w) + 12px) !important;
+  }
+  /* Settings already offers Reading plans and Progress; the left bar is their one global entry. */
+  html body header.topbar [data-testid="settings-reading-plans"],
+  html body header.topbar [data-testid="settings-progress"] {
+    display: none !important;
+  }
+
+  html body {
+    padding-left: var(--wln-w) !important;
+  }
+  html[data-wln="compact"] body {
+    padding-left: var(--wln-compact-w) !important;
+  }
+
+  .wln-brand { padding: 0 8px 6px; }
+  .wln-brand-link { display: block; color: inherit; text-decoration: none; }
+  .wln-brand-name {
+    display: block;
+    font-family: var(--font-emmaus-display), Georgia, serif;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.05;
+  }
+  .wln-brand-sub {
+    display: block;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 12px;
+    color: #d6cbb7;
+    margin-top: 2px;
+  }
+  .wln-groups {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    gap: 4px;
+  }
+  .wln-group { display: flex; flex-direction: column; gap: 2px; }
+  .wln-group-label {
+    margin: 0;
+    padding: 2px 10px 1px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #bcae95;
+  }
+  .wln-sep { height: 1px; background: rgba(255, 255, 255, 0.12); margin: 2px 4px; }
+  .wln-spacer { flex: 1 1 auto; min-height: 0; }
+
+  .wide-left-nav .wln-item,
+  .wln-overlay .wln-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 6px 10px;
+    min-height: 32px;
+    border: 0;
+    border-left: 3px solid transparent;
+    border-radius: 9px;
+    background: transparent;
+    color: #efe7d8;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: left;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .wide-left-nav .wln-item:hover,
+  .wln-overlay .wln-item:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+  .wide-left-nav .wln-item.is-active,
+  .wln-overlay .wln-item.is-active {
+    background: var(--wln-active);
+    border-left-color: #dab662;
+    color: #fff;
+  }
+  .wide-left-nav .wln-item:focus-visible,
+  .wln-overlay .wln-item:focus-visible,
+  .wln-brand-link:focus-visible,
+  .wln-toggle:focus-visible {
+    outline: 2px solid #f0cf7a;
+    outline-offset: 2px;
+  }
+  .wln-ic { flex: 0 0 auto; width: 19px; height: 19px; }
+  .wln-lbl { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .wln-badge {
+    margin-left: auto;
+    font-size: 12px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.13);
+    color: #ede2cc;
+    padding: 1px 7px;
+    border-radius: 99px;
+  }
+
+  /* Books trigger reuses the header switcher button. */
+  .wide-left-nav .wln-books .book-switch-text,
+  .wln-overlay .wln-books .book-switch-text {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .wide-left-nav .wln-books .book-switch-chevron,
+  .wln-overlay .wln-books .book-switch-chevron { display: none !important; }
+  .wide-left-nav .wln-jump svg,
+  .wln-overlay .wln-jump svg { width: 19px; height: 19px; flex: 0 0 auto; }
+
+  /* Short wide screens: tighten the bar so every item fits without scrolling. */
+  @media (max-height: 760px) {
+    .wide-left-nav { padding: 8px 9px 6px; gap: 3px; }
+    .wln-brand { padding-bottom: 2px; }
+    .wln-brand-name { font-size: 22px; }
+    .wide-left-nav .wln-item, .wln-overlay .wln-item { padding-top: 4px; padding-bottom: 4px; min-height: 28px; font-size: 13px; }
+    .wln-group { gap: 1px; }
+  }
+
+  /* ---------- Collapsed icon rail on book hubs and chapter readers ---------- */
+  .wide-left-nav.is-compact {
+    width: var(--wln-compact-w);
+    padding: 8px 5px;
+    gap: 3px;
+  }
+  .is-compact .wln-brand { padding: 0 0 4px; text-align: center; }
+  .is-compact .wln-brand-name { font-size: 20px; }
+  .is-compact .wln-brand-sub,
+  .is-compact .wln-lbl,
+  .is-compact .wln-badge,
+  .is-compact .wln-group-label { display: none; }
+  .is-compact .wln-group { gap: 1px; }
+  .wide-left-nav.is-compact .wln-item { justify-content: center; padding: 6px 0; gap: 0; }
+  .is-compact .wln-books .book-switch-text { justify-content: center; gap: 0; flex: 0 0 auto; }
+  .is-compact .wln-jump span { display: none; }
+
+  /* Text tooltips on hover/focus for the icon rail. */
+  .is-compact [data-tip]::after {
+    content: attr(data-tip);
+    position: absolute;
+    left: calc(100% + 8px);
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 95;
+    padding: 4px 9px;
+    border-radius: 7px;
+    background: #1f1a14;
+    color: #fbf4e1;
+    border: 1px solid rgba(218, 182, 98, 0.5);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.12s;
+  }
+  .is-compact .wln-item,
+  .is-compact .wln-brand-link { position: relative; }
+  .is-compact { overflow: visible; }
+  .is-compact [data-tip]:hover::after,
+  .is-compact [data-tip]:focus-visible::after { opacity: 1; }
+
+  .wln-toggle {
+    display: flex;
+    justify-content: center;
+    margin: 4px auto 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 50%;
+  }
+  .wln-toggle .expand-mark {
+    width: 32px;
+    height: 32px;
+    border-color: #d6c39a;
+    color: #f3e6c8;
+    background: transparent;
+    font-size: 20px;
+  }
+
+  /* ---------- Expanded overlay ---------- */
+  .wln-overlay-root { display: block; position: fixed; inset: 0; z-index: 80; }
+  .wln-scrim { position: absolute; inset: 0; background: rgba(20, 16, 12, 0.55); }
+  .wln-overlay {
+    position: absolute;
+    inset: 0 auto 0 0;
+    display: flex;
+    flex-direction: column;
+    width: 248px;
+    box-sizing: border-box;
+    padding: 14px 11px 10px;
+    gap: 6px;
+    background: var(--wln-bg);
+    color: #f6efe2;
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 8px 0 24px rgba(0, 0, 0, 0.35);
+  }
+  .wln-overlay .wln-toggle { align-self: flex-start; margin-left: 10px; }
+}
+
+/* ---------- Wide Home reader states and mode-aware band ---------- */
+@media (min-width: 1200px) {
+  html body .hw-legacy-slot { display: none !important; }
+  html body .b3-home-daily .b3-home-cta-row.b3-home-continue-secondary { display: none !important; }
+
+  html body .hw-start { display: flex; flex-direction: column; gap: 6px; min-height: 0; }
+  html body .hw-resume {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border: 1px solid rgba(154, 116, 40, 0.35);
+    border-radius: 12px;
+    background: rgba(255, 252, 244, 0.75);
+  }
+  html body .hw-thumb { width: 84px; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 8px; background: #e9dcc0; }
+  html body .hw-badge {
+    width: 48px;
+    min-height: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #efe3c7;
+    color: #1d554f;
+    font-size: 12px;
+    line-height: 1.1;
+  }
+  html body .hw-badge b { font: 700 22px Georgia, serif; }
+  html body .hw-resume-text { min-width: 0; }
+  html body .hw-eyebrow { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #654a10; }
+  html body .hw-title { margin: 0; font-family: Georgia, serif; font-size: 18px; font-weight: 700; line-height: 1.15; }
+  html body .hw-meta { margin: 0; font-size: 13px; color: #665845; }
+  html body .hw-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: #b5542f;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  html body .hw-foot { display: flex; justify-content: space-between; gap: 8px; margin: 0; font-size: 12px; color: #665845; }
+  html body .hw-link { font-size: 13px; font-weight: 600; color: #1d554f; text-decoration: underline; white-space: nowrap; }
+
+  html body .hw-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  html body .hw-choice { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+  html body .hw-choice-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1.5px solid #1d554f;
+    color: #1d554f;
+    background: #fbf6e9;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  html body .hw-choice:first-child .hw-choice-btn { background: #1d554f; color: #fff; }
+  html body .hw-choice-desc { font-size: 12px; color: #665845; line-height: 1.2; }
+
+  html body .hw-band { grid-column: 1 / -1; grid-row: 3; display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+  html body .b3-home-goto { grid-row: 4 !important; }
+  html body .hw-band-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  html body .hw-band-title { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #654a10; }
+  html body .hw-band-note { font-size: 12px; color: #665845; }
+  html body .hw-band-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  html body .hw-plan {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 10px;
+    border: 1px solid rgba(90, 72, 48, 0.2);
+    border-radius: 10px;
+    background: rgba(255, 252, 244, 0.7);
+    min-width: 0;
+  }
+  html body .hw-plan-name { margin: 0; font-size: 14px; font-weight: 700; }
+  html body .hw-plan-meta { margin: 0; font-size: 12px; color: #665845; }
+  html body .hw-small-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 30px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    border: 1.5px solid #1d554f;
+    color: #1d554f;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  html body .hw-band-split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px; }
+  html body .hw-band-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  html body .hw-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  html body .hw-chip {
+    display: inline-flex;
+    gap: 5px;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #1d554f;
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  html body .hw-saved { margin: 0; display: flex; flex-direction: column; font-size: 13px; min-width: 0; }
+  html body .hw-saved-quote { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-style: italic; }
+  html body .hw-saved-ref { font-size: 12px; color: #665845; }
+
+  /* Meet Jesus heading: darker gold for >= 4.5:1 contrast. */
+  html body .b3-home-story .b3-home-story-head .b3-home-eyebrow { color: #654a10 !important; }
+  html body .b3-home-story-progress { font-size: 12px; color: #665845; white-space: nowrap; }
+  html body .b3-home-story .b3-home-scene-caption { display: flex !important; gap: 8px; align-items: baseline; }
+
+  html[data-theme="night"] body .hw-resume,
+  html[data-theme="night"] body .hw-plan { background: rgba(255, 255, 255, 0.04); border-color: rgba(230, 210, 170, 0.2); }
+  html[data-theme="night"] body .hw-eyebrow,
+  html[data-theme="night"] body .hw-band-title,
+  html[data-theme="night"] body .b3-home-story .b3-home-story-head .b3-home-eyebrow { color: #e2c27a !important; }
+  html[data-theme="night"] body .hw-meta,
+  html[data-theme="night"] body .hw-foot,
+  html[data-theme="night"] body .hw-choice-desc,
+  html[data-theme="night"] body .hw-plan-meta,
+  html[data-theme="night"] body .hw-band-note,
+  html[data-theme="night"] body .hw-saved-ref,
+  html[data-theme="night"] body .b3-home-story-progress { color: #cdbf9f; }
+  html[data-theme="night"] body .hw-badge { background: #3a3226; color: #e2c27a; }
+  html[data-theme="night"] body .hw-choice-btn,
+  html[data-theme="night"] body .hw-small-btn { background: transparent; color: #e8dcc0; border-color: #cdbf9f; }
+  html[data-theme="night"] body .hw-link { color: #e2c27a; }
+  html[data-theme="night"] body .hw-title,
+  html[data-theme="night"] body .hw-plan-name { color: #f3ead8; }
+
+  /* Finished Meet Jesus: keep the painting column (Empty Tomb). */
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done) .b3-home-story { display: grid !important; }
+}
+
+/* Finished Meet Jesus keeps the same two-column Home as every other state (Empty Tomb painting on the left). */
+@media (min-width: 1200px) {
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done),
+  html[data-mj-home="done"] body .b3-home-cc {
+    grid-template-columns: auto minmax(0, 1fr) !important;
+  }
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done) .b3-home-dashboard,
+  html[data-mj-home="done"] body .b3-home-cc .b3-home-dashboard {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    display: grid !important;
+  }
+  html body .b3-home-cc .b3-home-dashboard > .b3-home-feelings,
+  html[data-mj-home="done"] body .b3-home-cc .b3-home-feelings {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+  }
+  html body .b3-home-cc .b3-home-dashboard > .hw-band { grid-column: 1 / -1 !important; grid-row: 3 !important; }
+  html body .b3-home-cc .b3-home-dashboard > .b3-home-goto { grid-column: 1 / -1 !important; grid-row: 4 !important; }
+  html body .b3-home-dashboard > .b3-home-card.hw-band-split {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) !important;
+  }
+}
+
+/* Painting grows into the height freed by removing the top bar; stays true 16:9. */
+@media (min-width: 1200px) {
+  html body .b3-home-cc { container-type: inline-size; }
+  html body .b3-home-story {
+    width: min(56cqw, calc((100dvh - 215px) * 16 / 9 + 12px)) !important;
+    max-width: none !important;
+  }
+  html body .b3-home-story .b3-home-stage {
+    width: min(100%, calc((100cqh - 130px) * 16 / 9)) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+    align-self: center !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1599px) {
+  html body .b3-home-cc { grid-template-columns: minmax(0, 1fr) minmax(560px, 56%) !important; }
+  html body .b3-home-story { width: auto !important; }
+}
+
+/* Laptop and short wide screens: keep the story pills and Go to a verse inside the screen, above the footer. */
+@media (min-width: 1200px) and (max-width: 1919px) {
+  html body .b3-home-cc { padding-bottom: 0 !important; }
+  html body .b3-home-story .b3-home-scene-picker {
+    position: static !important;
+    grid-column: 1 / -1 !important;
+    grid-row: 5 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+    overflow: visible !important;
+  }
+  html body .b3-home-story {
+    display: grid !important;
+    grid-template-rows: auto minmax(0, 1fr) auto auto auto !important;
+    overflow: hidden !important;
+  }
+  html body .b3-home-story .b3-home-story-actions { grid-row: 4 !important; }
+}
+@media (min-width: 1200px) {
+  html body .b3-home-goto .b3-goto-row { flex-wrap: nowrap !important; min-width: 0 !important; }
+  html body .b3-home-goto .b3-goto-field { flex: 1 1 0 !important; min-width: 0 !important; }
+  html body .b3-home-goto .b3-goto-field select { width: 100% !important; min-width: 0 !important; }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) { flex: 1.2 1 0 !important; min-width: 0 !important; width: auto !important; }
+  html body .b3-home-goto .b3-goto-go { flex: 0 0 auto !important; }
+  /* Footer stays clear of the left bar. */
+  html body > footer.footer { margin-left: 0 !important; }
+}
+
+/* Tall wide screens (>=1800 x >=1000): the old thumbnail-card labels were absolutely placed,
+   which collapsed the story pills once they became text pills. Keep them as readable text pills. */
+@media (min-width: 1800px) and (min-height: 1000px) {
+  html body .b3-home-story .b3-home-scene-picker {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    width: max-content !important;
+    gap: 4px !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    height: 28px !important;
+    min-height: 28px !important;
+    padding: 0 10px !important;
+    border-radius: 999px !important;
+    overflow: visible !important;
+  }
+  html body .b3-home-story .b3-home-scene-thumb { display: none !important; }
+  html body .b3-home-story .b3-home-scene-chip-label {
+    position: static !important;
+    display: inline !important;
+    width: auto !important;
+    padding: 0 !important;
+    background: none !important;
+    color: inherit !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+    line-height: 1.2 !important;
+  }
+}
+
+/* Short ultra-wide (Barry's 2048x640): the absolutely placed pill row sat on top of the footer.
+   Reserve room under the dashboard so the pills sit fully above the footer. */
+@media (min-width: 1920px) and (max-height: 820px) {
+  html body .b3-home-cc { padding-bottom: 40px !important; }
+  html body .b3-home-story .b3-home-scene-picker { bottom: 8px !important; }
+}
+
+/* Tall wide screens: the story column is narrower than the seven story pills, so let the pill row
+   run along the bottom of the whole dashboard, the same way it does on short ultra-wide screens. */
+@media (min-width: 1800px) and (min-height: 821px) {
+  html body .b3-home-cc { position: relative !important; padding-bottom: 40px !important; }
+  html body .b3-home-story { position: static !important; overflow: visible !important; }
+  html body .b3-home-story .b3-home-scene-picker {
+    position: absolute !important;
+    left: 0 !important;
+    right: auto !important;
+    bottom: 4px !important;
+    width: max-content !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+}
+
+/* Finished Meet Jesus on laptops: the story column sized to its content and collapsed to a sliver.
+   Give it the same share of the row as the other reader states. */
+@media (min-width: 1200px) and (max-width: 1599px) {
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done),
+  html[data-mj-home="done"] body .b3-home-cc {
+    grid-template-columns: minmax(0, 1fr) minmax(560px, 56%) !important;
+  }
+}
+
+/* Laptops under 1440: the right column ran past the right edge of the screen.
+   Let it shrink to the space left beside the painting, and let feeling pills wrap. */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  html body .b3-home-cc,
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done),
+  html[data-mj-home="done"] body .b3-home-cc {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 56%) !important;
+  }
+  html body .b3-home-dashboard,
+  html body .b3-home-dashboard > * { min-width: 0 !important; max-width: 100% !important; }
+  html body .b3-home-feelings .b3-feeling-chips,
+  html body .b3-home-feelings [class*="feeling"] { flex-wrap: wrap; }
+}
+
+/* Narrow wide screens (laptops under 1440, and 1200-wide portrait monitors):
+   verse-of-the-day actions wrap so Share stays inside the card;
+   the feelings actions stay under the verse instead of wrapping into a side column;
+   the verse picker in Go to a verse keeps a readable width. */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  html body .b3-home-votd-card .home-votd-actions {
+    flex-wrap: wrap !important;
+    row-gap: 6px !important;
+  }
+  html body .b3-home-feelings .b3-feeling-preview {
+    flex-wrap: nowrap !important;
+  }
+  html body .b3-home-feelings .b3-home-cta-row {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+  html body .b3-home-goto .b3-goto-row { flex-wrap: wrap !important; row-gap: 6px !important; }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) {
+    flex: 1 1 120px !important;
+    min-width: 120px !important;
+  }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) select {
+    width: 100% !important;
+    min-width: 120px !important;
+  }
+}
+
+/* Minimum text size: labels stay at least 12px on wide screens. */
+@media (min-width: 1200px) {
+  html body .b3-feeling-quote cite,
+  html body .b3-feeling-quote footer,
+  html body .b3-home-feelings .b3-feeling-ref {
+    font-size: 12px !important;
+  }
+}
+
+/* Rotated / portrait wide monitors (1200px and wider, taller than wide):
+   the side-by-side dashboard stretched into tall empty cards and squeezed the right column.
+   Put the painting across the top at its true 16:9, and the cards full width beneath it. */
+@media (min-width: 1200px) and (orientation: portrait) {
+  html body .b3-home-cc,
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done),
+  html[data-mj-home="done"] body .b3-home-cc {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto auto !important;
+    align-content: start !important;
+    row-gap: 14px !important;
+  }
+  html body .b3-home-cc .b3-home-story,
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done) .b3-home-story {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: max-content !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: auto auto auto auto !important;
+    align-items: center !important;
+    overflow: visible !important;
+    position: static !important;
+  }
+  html body .b3-home-story .b3-home-story-head { grid-column: 1 / -1 !important; grid-row: 1 !important; }
+  html body .b3-home-story .b3-home-stage {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    width: min(100%, calc((100dvh - 760px) * 16 / 9)) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    justify-self: center !important;
+  }
+  html body .b3-home-story .b3-home-scene-caption { grid-column: 1 !important; grid-row: 3 !important; justify-self: start !important; }
+  html body .b3-home-story .b3-home-story-actions { grid-column: 2 !important; grid-row: 3 !important; justify-self: end !important; }
+  html body .b3-home-story .b3-home-scene-picker {
+    position: static !important;
+    grid-column: 1 / -1 !important;
+    grid-row: 4 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+  }
+  html body .b3-home-cc .b3-home-dashboard,
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done) .b3-home-dashboard,
+  html[data-mj-home="done"] body .b3-home-cc .b3-home-dashboard {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    width: 100% !important;
+    height: auto !important;
+    align-content: start !important;
+    grid-template-rows: auto auto auto auto !important;
+  }
+}
+
+@media (min-width: 1200px) and (orientation: portrait) {
+  html body .b3-home-story .b3-home-stage { min-height: auto !important; align-self: center !important; }
+}
+@media (min-width: 1200px) and (orientation: portrait) {
+  html body .b3-home-cc .b3-home-story,
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done) .b3-home-story {
+    height: calc(min(100cqw, (100dvh - 760px) * 16 / 9) * 9 / 16 + 150px) !important;
+    grid-template-rows: auto minmax(0, 1fr) auto auto !important;
+  }
+  html body .b3-home-story .b3-home-stage {
+    height: auto !important;
+    max-height: 100% !important;
+    width: auto !important;
+    max-width: 100% !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+}
+
+/* Short laptops (1200-1439 wide, landscape, up to 820 tall):
+   the verse-of-the-day buttons spilled out of their card over the feelings card,
+   and the feelings actions were clipped at the bottom of their card.
+   Tighten the verse card spacing and hide the secondary lead-in line so both fit. */
+@media (min-width: 1200px) and (max-width: 1439px) and (orientation: landscape) and (max-height: 820px) {
+  html body .b3-home-feelings .b3-feeling-lead { display: none !important; }
+  html body .b3-home-votd-card .home-votd-kicker { margin-bottom: 2px !important; }
+  html body .b3-home-votd-card .home-votd-ref { margin-top: 0 !important; margin-bottom: 2px !important; }
+  html body .b3-home-votd-card .home-votd-text { margin-bottom: 2px !important; }
+  html body .b3-home-votd-card .home-votd-actions { margin-top: 2px !important; row-gap: 4px !important; }
+}
+
+/* ---------- Tall rotated monitors (wide tier, portrait, tall): fill the empty lower area with real content ---------- */
+.home-tall-shelf { display: none; }
+
+@media (min-width: 1200px) and (orientation: portrait) and (min-height: 1800px) {
+  html body .b3-home-cc,
+  html body .b3-home-cc:has(> .b3-home-row-top.is-meet-jesus-done),
+  html[data-mj-home="done"] body .b3-home-cc {
+    grid-template-rows: auto auto minmax(0, 1fr) !important;
+    align-content: stretch !important;
+    height: 100% !important;
+  }
+  html body .home-tall-shelf {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 14px;
+    min-height: 0;
+    padding-bottom: 6px;
+  }
+  html body .hts-gallery { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px 14px; }
+  html body .hts-gallery-grid {
+    list-style: none; margin: 0; padding: 0;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 12px;
+  }
+  html body .hts-gallery-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; }
+  html body .hts-gallery-grid > li { grid-column: auto; min-width: 0; }
+  html body .hts-paint { display: grid; gap: 2px; color: inherit; text-decoration: none; min-width: 0; }
+  html body .hts-paint img {
+    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+    border-radius: 10px; background: #e9dcc0;
+  }
+  html body .hts-paint strong { font-family: Georgia, serif; font-size: 16px; line-height: 1.2; margin-top: 4px; }
+  html body .hts-paint span { font-size: 13px; color: #665845; }
+  html body .hts-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; min-height: 0; }
+  html body .hts-card { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; min-height: 0; min-width: 0; }
+  html body .hts-subhead { margin-top: 8px; padding-top: 10px; border-top: 1px solid rgba(90, 72, 48, 0.18); }
+  html body .hts-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  html body .hts-chips .hw-chip { font-size: 15px; padding: 8px 14px; }
+  html body .hts-big { margin: 0; font-family: Georgia, serif; font-size: 24px; font-weight: 700; line-height: 1.15; }
+  html body .hts-meta { margin: 0; font-size: 14px; color: #665845; }
+  html body .hts-hint { margin-top: auto; }
+  html body .hts-meter { height: 12px; border-radius: 999px; background: #eadfc6; overflow: hidden; }
+  html body .hts-meter > span { display: block; height: 100%; background: #1d554f; border-radius: 999px; }
+  html body .hts-cta { align-self: flex-start; margin-top: auto; }
+  html body .hts-plans { display: grid; gap: 8px; }
+  html body .hts-plans .hw-plan { padding: 10px 12px; }
+  html body .hts-plans .hw-plan-name { font-size: 16px; }
+  html body .hts-plans .hw-plan-meta { font-size: 13px; }
+  html body .hts-explore { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  html body .hts-explore-link {
+    display: flex; align-items: center; justify-content: center; min-height: 42px; border-radius: 10px;
+    border: 1.5px solid #1d554f; color: #1d554f; font-size: 15px; font-weight: 700; text-decoration: none;
+  }
+  html body .hts-stories { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; flex: 1 1 auto; grid-auto-rows: minmax(0, 1fr); }
+  html body .hts-stories > li { min-height: 0; display: flex; }
+  html body .hts-story {
+    flex: 1 1 auto; display: grid; grid-template-columns: 28px auto minmax(0, 1fr) auto; align-items: center; gap: 10px;
+    padding: 4px 10px 4px 6px; border-radius: 10px; border: 1px solid rgba(90, 72, 48, 0.18); color: inherit; text-decoration: none;
+  }
+  html body .hts-story.is-next { border-color: #b5542f; background: rgba(181, 84, 47, 0.07); }
+  html body .hts-story-num { font-weight: 800; text-align: center; color: #1d554f; font-size: 14px; }
+  html body .hts-story img { display: block; height: 100%; max-height: 64px; width: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  html body .hts-story-text { display: flex; flex-direction: column; min-width: 0; }
+  html body .hts-story-text strong { font-size: 15px; }
+  html body .hts-story-text span { font-size: 13px; color: #665845; }
+  html body .hts-story-state { font-size: 13px; font-weight: 700; color: #654a10; }
+
+  /* Modestly larger type on tall rotated monitors (Scripture text is not reduced anywhere). */
+  html body .b3-home-cc .hw-title { font-size: 20px; }
+  html body .b3-home-cc .b3-home-heading { font-size: 17px; }
+}
+
+html[data-theme="night"] body .hts-paint span,
+html[data-theme="night"] body .hts-meta,
+html[data-theme="night"] body .hts-story-text span { color: #cdbf9f; }
+
+/* Footer fine print: at least 12px on wide screens. */
+@media (min-width: 1200px) {
+  html body > .footer .fineprint,
+  html body > .footer .fineprint a { font-size: 12px !important; }
+}
+
+
+@media (min-width: 1200px) and (orientation: portrait) and (min-height: 2200px) {
+  html body .hts-gallery-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px 16px; }
+  html body .hts-gallery-grid > li { grid-column: span 3; }
+  html body .hts-gallery-grid > li:nth-child(n + 5) { grid-column: span 4; }
+  html body .hts-paint strong { font-size: 19px; }
+  html body .hts-paint span { font-size: 14px; }
+}
+
+@media (min-width: 1200px) and (orientation: portrait) and (min-height: 1800px) {
+  html body .hts-books { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; flex: 1 1 auto; min-height: 0; align-content: start; }
+  html body .hts-book { display: flex; flex-direction: column; gap: 2px; min-width: 0; color: inherit; text-decoration: none; }
+  html body .hts-book img, html body .hts-book-blank { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 9px; background: #e9dcc0; }
+  html body .hts-book strong { font-family: Georgia, serif; font-size: 16px; margin-top: 3px; }
+  html body .hts-book span { font-size: 13px; color: #665845; }
+  html body .hts-card .hts-album { margin-top: 4px; }
+}
+
+@media (min-width: 1200px) and (orientation: portrait) and (min-height: 1800px) {
+  html body .hts-books { grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: stretch; grid-auto-rows: minmax(0, 1fr); }
+  html body .hts-book { justify-content: flex-start; }
+  html body .hts-book { overflow: hidden; }
+  html body .hts-book img, html body .hts-book-blank { flex: 0 1 auto; min-height: 0; }
+}
+
+/* Book hubs on tall rotated monitors: larger chapter tiles, and painted scenes fill the space below short books. */
+.hub-tall-scenes { display: none; }
+@media (min-width: 1200px) and (orientation: portrait) and (min-height: 1500px) {
+  :root .book-landing .landing-checklist[data-chapter-band="short"] .landing-chapter-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+  :root .book-landing .landing-checklist[data-chapter-band="medium"] .landing-chapter-cards {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+  :root .book-landing .landing-checklist[data-chapter-band="short"] .lcc-badge,
+  :root .book-landing .landing-checklist[data-chapter-band="medium"] .lcc-badge { font-size: 1rem; min-width: 32px; height: 32px; border-radius: 16px; }
+  :root .book-landing .landing-checklist .hub-tall-scenes,
+  :root .book-landing .landing-checklist .hub-tall-scenes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(90, 72, 48, 0.2);
+  }
+  .hub-tall-scenes-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .hub-tall-scenes-title { margin: 0; font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #654a10; }
+  .hub-tall-scenes-all { font-size: 14px; font-weight: 600; color: #1d554f; text-decoration: underline; }
+  .hub-tall-scenes-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .hub-tall-scene { display: grid; gap: 2px; color: inherit; text-decoration: none; }
+  .hub-tall-scene img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #e9dcc0; }
+  .hub-tall-scene strong { font-family: Georgia, serif; font-size: 16px; line-height: 1.2; margin-top: 4px; }
+  .hub-tall-scene span { font-size: 13px; color: #665845; }
+}
+@media (min-width: 1200px) and (orientation: portrait) and (min-height: 2200px) {
+  :root .book-landing .landing-checklist[data-chapter-band="medium"] .hub-tall-scenes-grid > li:nth-child(n + 5) { display: list-item; }
+}
+
+/* Portrait tablets (768-1199px): painted scenes wrap so every thumbnail is whole, and tall tablets use the lower room. */
+.home-tablet-fill { display: none; }
+@media (min-width: 768px) and (max-width: 1199px) {
+  .home-phone-prod .home-paint-strip-row {
+    grid-auto-flow: row !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    grid-auto-columns: auto !important;
+    overflow: visible !important;
+  }
+  .home-phone-prod .home-paint-strip-card img { aspect-ratio: 16 / 9; object-fit: cover; }
+}
+@media (min-width: 1000px) and (max-width: 1199px) {
+  .home-phone-prod .home-paint-strip-row { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+}
+@media (min-width: 768px) and (max-width: 1199px) and (min-height: 1100px) {
+  .home-tablet-fill {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 22px;
+  }
+  .htf-card { display: flex; flex-direction: column; gap: 12px; padding: 16px 18px; border: 1px solid rgba(90, 72, 48, 0.22); border-radius: 14px; background: rgba(255, 252, 244, 0.7); }
+  .htf-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .htf-title { margin: 0; font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #654a10; }
+  .htf-link { font-size: 14px; font-weight: 600; color: #1d554f; }
+  .htf-plans, .htf-explore { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .htf-plans > li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border: 1px solid rgba(90, 72, 48, 0.18); border-radius: 10px; }
+  .htf-plans strong, .htf-explore strong { display: block; font-size: 17px; }
+  .htf-plans span, .htf-explore span { display: block; font-size: 14px; color: #665845; }
+  .htf-btn { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 16px; border-radius: 999px; border: 1.5px solid #1d554f; color: #1d554f; font-weight: 700; font-size: 15px; text-decoration: none; }
+  .htf-explore { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .htf-explore-link { display: block; padding: 10px 12px; border: 1.5px solid #1d554f; border-radius: 10px; background: #e3efec; color: #143f3a; text-decoration: none; min-height: 44px; }
+}
+
+@media (min-width: 1200px) and (orientation: portrait) and (min-height: 1800px) {
+  html body .hts-stories { gap: 4px; }
+  html body .hts-story { padding: 3px 10px 3px 6px; }
+  html body .hts-story img { max-height: 40px; }
+  html body .hts-card-stories { overflow: hidden; }
+}
+
+
+/* Wide Home polish (council visual pass): prevent right-edge clipping on 1440/1920 and pill bottom clip on 2560x880. */
+@media (min-width: 1200px) {
+  html body .b3-home-cc .b3-home-heading { white-space: normal !important; }
+  html body .b3-home-votd-card .home-votd-actions { flex-wrap: wrap !important; row-gap: 4px !important; }
+  html body .b3-home-cc .b3-goto-row { flex-wrap: nowrap; }
+  html body .b3-home-cc .b3-goto-row .b3-goto-field { min-width: 0 !important; flex: 1 1 0 !important; }
+  html body .b3-home-cc .b3-goto-row .b3-goto-field select { width: 100% !important; min-width: 0 !important; }
+  html body .b3-home-cc .b3-goto-row .b3-goto-go { flex: 0 0 auto !important; }
+}
+@media (min-width: 1200px) and (max-width: 1680px) {
+  html body .b3-home-cc .b3-goto-row { flex-wrap: wrap !important; row-gap: 6px !important; }
+}
+@media (min-width: 1800px) and (min-height: 821px) {
+  html body .b3-home-cc { padding-bottom: 48px !important; overflow: visible !important; }
+  html body .b3-home-story .b3-home-scene-picker {
+    bottom: 10px !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+}
+
+
+/* Fix Verse select width specificity override on 1440-1999px so it never overlaps Go. */
+@media (min-width: 1200px) and (max-width: 1999px) {
+  html body .b3-home-goto .b3-goto-row { flex-wrap: wrap !important; row-gap: 6px !important; }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Book"]) { flex: 1 1 120px !important; min-width: 100px !important; }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Chapter"]) { flex: 0 1 92px !important; min-width: 82px !important; }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Chapter"]) select { width: 100% !important; min-width: 0 !important; }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) { flex: 1 1 130px !important; min-width: 120px !important; }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) select { width: 100% !important; min-width: 0 !important; }
+}
+

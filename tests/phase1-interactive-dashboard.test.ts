@@ -95,6 +95,9 @@ describe("Phase 1 Interactive Dashboard Redesign (B1–B4, B8–B12)", () => {
     expect(html).toContain('data-testid="home-book-picker"');
     expect(html).toContain('data-testid="home-book-filter"');
     expect(html).toContain('data-testid="home-feeling-preview"');
-    expect(html).toContain('data-testid="home-quick-links"');
+    // Dec 29 left-bar build (Barry approved): the wide Home Explore row is replaced by the left bar
+    // and the mode-aware band, so Home now renders the wide start card and band instead of quick links.
+    expect(html).toContain('data-testid="home-start-new"');
+    expect(html).toContain('hw-band');
   });
 });

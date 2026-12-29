@@ -311,7 +311,7 @@ export function LandingChecklist({
     : groupProgress(0, 0, "Quiz coming", "Quiz coming");
 
   return (
-    <section className="landing-checklist" id="in-this-book" aria-labelledby="landing-checklist-heading" data-testid="landing-checklist">
+    <section className="landing-checklist" id="in-this-book" aria-labelledby="landing-checklist-heading" data-testid="landing-checklist" data-chapter-band={chapters.length <= 28 ? "short" : chapters.length <= 72 ? "medium" : "long"}>
       <h2 id="landing-checklist-heading" className="landing-h2">In this book</h2>
       <p className="landing-lede" data-testid="landing-open-line">Everything is open. You can pick any path first.</p>
       <p className="landing-fine">
@@ -342,7 +342,29 @@ export function LandingChecklist({
           }
         >
           {wide ? (
+            <>
             <LandingChapterCards slug={slug} bookName={bookName} chapters={chapters} doneKeys={progress.completedChapterKeys} savedChapter={savedChapter} />
+            {scenes.some((sc) => sc.thumbnail) ? (
+              <div className="hub-tall-scenes" data-testid="hub-tall-scenes">
+                <div className="hub-tall-scenes-head">
+                  <h3 className="hub-tall-scenes-title">Painted Scenes in {bookName}</h3>
+                  <a href="#scenes" className="hub-tall-scenes-all">All {scenes.length} scenes →</a>
+                </div>
+                <ul className="hub-tall-scenes-grid">
+                  {scenes.filter((sc) => sc.thumbnail).slice(0, 12).map((sc) => (
+                    <li key={sc.id}>
+                      <Link href={`/scene/${sc.id}`} className="hub-tall-scene">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={sc.thumbnail ?? ""} srcSet={artSrcSet(sc.thumbnail ?? "")} sizes="320px" alt={"Illustration: " + sc.title} loading="lazy" decoding="async" />
+                        <strong>{sc.title}</strong>
+                        <span>{sc.reference}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+            </>
           ) : (
           <ol className="landing-chapters">
             {chapters.map((c) => (

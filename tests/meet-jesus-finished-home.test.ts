@@ -118,7 +118,11 @@ describe("Meet Jesus progress on Home (Barry, Dec 21, 2026)", () => {
     const phone = src("src/components/HomeStoryFocus.tsx");
     expect(phone).toContain("meetJesusDone || inPlaylist ? null : (");
     const cc = src("src/components/HomeCommandCenter.tsx");
-    expect(cc).toContain("activeScene && !mj.allDone");
+    // Dec 29 left-bar build (Barry approved): on wide screens the finished Meet Jesus state keeps the
+    // painting column and shows the Empty Tomb, so the story column renders whenever a stage scene exists.
+    // Phones still hide the finished block (asserted on HomeStoryFocus above).
+    expect(cc).toContain(") : stageScene ? (");
+    expect(cc).toContain("is-meet-jesus-done");
     expect(src("src/components/HomeFirstVisitHero.tsx")).toContain("if (mj.allDone) return null;");
     expect(src("src/components/HomePaintingStrip.tsx")).toContain("mj.allDone) return null;");
     expect(src("src/app/phone-production-scope.css")).toContain('html[data-mj-home="done"] .home-hero');

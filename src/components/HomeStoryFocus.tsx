@@ -18,6 +18,7 @@ import { HomeCommandCenter } from "@/components/HomeCommandCenter";
 import { HomeQuickLinks } from "@/components/HomeQuickLinks";
 import { HomeFirstVisitHero } from "@/components/HomeFirstVisitHero";
 import { HomePaintingStrip } from "@/components/HomePaintingStrip";
+import { HomeTabletTallFill } from "@/components/HomeTabletTallFill";
 import { useFirstVisit } from "@/components/HomeQuickLinks";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 import { homeStoryTarget } from "@/lib/homeStoryReader";
@@ -214,6 +215,7 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
           <HomeQuickLinks />
           {showFirstVisitChoice ? <FirstVisitChoice /> : null}
           <HomeVerseCard />
+          <HomeTabletTallFill />
         </div>
         {/* Wide & ultra-wide (>= 1200px): the live Home Command Center. */}
         <div className="home-wide-dash" data-testid="home-wide-dash">

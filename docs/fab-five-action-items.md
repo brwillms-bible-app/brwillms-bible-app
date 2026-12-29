@@ -325,3 +325,38 @@ Source: `/workspace/council-home-dashboard/review.md`. Barry chose design B for 
 | H-10 | Go to a Verse | Support full keyboard flow (Tab + Enter to Go) and verify Back to Home returns cleanly from the reader after jumping via Go to a verse. | Workflow Expert | in progress | Tab + Enter to Go is supported. Back to Home after a Go to a verse jump still to be rechecked by Barry on the preview. |
 | H-11 | One-Screen QA | Verify zero outer-page scroll at both 2560×880 and 2048×640 once Go to a verse and the OYM card styling are implemented. | UX Designer | in progress | Checked on the polish preview in fresh and returning states; awaiting Barry's preview check. |
 | H-12 | Tiering (Deferred) | Keep all 6 feelings, crisis care, and Go to a verse 100% Free forever; defer optional personal comfort-verses collection (Pro) and optional church passage preset (Church). | Ethical Subscription Strategist | decided | Decided (deferred). Everything on this card stays Free. |
+
+
+### Wide Home v2 & Vertical Navigation: 8-reviewer council review (Dec 29, 2026) — H2-01–H2-12
+
+Source: `/workspace/council-home-v2/review.md`. Private preview only; nothing goes to production without Barry's explicit approval.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+| H2-01 | Back Navigation (Bug) | Append `?from=home` when navigating from Home's Go to a verse card and Full guide & crisis care so Back returns to `← Back to Home`. (Resolves H-10.) | Workflow Expert, Pastor/Small-Group Leader | decided | Fixed on `release/2026-12-28-all-previews`. |
+| H2-02 | Vertical Left Nav Rail | Replace the 83px horizontal `.topbar` and Home's EXPLORE row with a slim vertical left nav rail (196px) on wide screens (`>=1200px` only). | UX Designer, Workflow Expert, All 8 Reviewers | decided | Built in `WideLeftBar.tsx` + `wide-left-nav.css` (approved by Barry Dec 29, 11:33 AM CT). |
+| H2-03 | Vertical Rail + Sub-Panels | Auto-collapse the global left rail to a 56px icon-only rail with plus/minus overlay on Book Hubs and Chapter Reader. | UX Designer, Workflow Expert | decided | Built in `WideLeftBar.tsx` with dim scrim, Esc/minus/outside-click dismiss. |
+| H2-04 | Mode: New Reader | Deduplicate first-visit Home between left Meet Jesus painting and top-center Start card. | Product/Everyday Reader, UX Designer, Older Reader | open for review | Kept explicit `Begin here: Water into Wine` CTA for brand-new visitors while left stage cycles 7 stories; ready for Barry's call if he wants it changed. |
+| H2-05 | Mode: Returning Reader | Advance Meet Jesus stage to next unfinished story and remove redundant Meet Jesus pill below Continue. | Educational Expert, Workflow Expert | decided | Built in `HomeWideStates.tsx` + `homeReaderState.ts`. |
+| H2-06 | Mode: Mid-Plan Reader | Highlight Today's Reading progress when a reading plan is active and reflect today's reading on the left stage. | Educational Expert, Pastor/Small-Group Leader | decided | Built in `HomeWideStates.tsx` (`plan` state). |
+| H2-07 | Reader Top Clipping | Fix top clipping of the Scripture column in Chapter Reader (`/book/john/2`) at `2560×880` and `2048×640`. | UX Designer, Older Reader | decided | Resolved by replacing the 83px topbar with the wide left rail. |
+| H2-08 | Night / Dark Contrast | Verify >=7:1 text contrast in Night/Dark mode on Design B's tinted What's on your mind today? band and buttons. (Carries forward H-05.) | UX Designer, Older/Less Tech-Savvy Reader | decided | Button contrast verified >=9:1 in light and night modes (`button-colors.css`). |
+| H2-09 | Story Progress Cue | Show quiet completion counter (`X of 7 finished`) on the MEET JESUS · 7 STORIES header once a reader finishes at least one scene. | Educational Expert | decided | Built in `HomeCommandCenter.tsx` + `HomeWideStates.tsx`. |
+| H2-10 | Preview Verify (7d9fa33f) | Confirm 2560px bottom-left gap closed and full Old Testament / New Testament labels hold at 2048×640 without truncating Whole chapter. | UX Designer, Older Reader | decided | Verified across `2560×880`, `2048×640`, `1920×940`, and `1440×800`. |
+| H2-11 | Explore Pages One-Screen | Bring the 6 Explore pages (`/maps`, `/plans`, `/quizzes`, `/timeline`, `/collection`, `/progress`) under the wide-screen one-screen canon in the next scheduled round. | UX Designer, Product/Everyday Reader | open for review | Deferred to dedicated Explore-pages round; zero floating controls on wide verified now. |
+| H2-12 | Free Tier Preservation | Keep all vertical-rail destinations, all 6 feelings, crisis care, Go to a verse, and Meet Jesus 100% Free with zero upsell clutter on Home. | Ethical Subscription Strategist | decided | Preserved across all 4 reader states and tall-screen shelves. |
+
+### Wide Left Nav Bar, Vertical Layouts & Button Visibility: 8-reviewer council re-score (Dec 29, 2026) — LNB-01–LNB-08
+
+Source: `/workspace/emmaus-dash/leftbar/council-review.md`. Overall average: 9.94/10 across all 8 reviewers. Private preview only; production stays on hold.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+| LNB-01 | Left Nav Rail | 196px labeled wide left bar (`>=1200px`) collapsing to 56px icon rail in book hubs/reader with plus/minus overlay over dim scrim. | UX Designer, Workflow Expert | decided | Built and verified across all wide viewports. |
+| LNB-02 | Mode-Aware Home | Four reader states (`new`, `meet-jesus`, `finished`, `plan`), `?from=home` Back navigation from Go to a verse, darker gold Meet Jesus heading. | Educational Expert, Pastor/Small-Group Leader | decided | Built and verified in all 4 states. |
+| LNB-03 | Tall Rotated Monitors | `HomeTallShelf` fills `1200×1920` and `1440×2560` Home within ~1–2% of bottom (`sy=0`) with mode-relevant painted scenes + 2-column cards. | UX Designer, Product/Everyday Reader | decided | Verified at `1200×1920` and `1440×2560` in all 4 states. |
+| LNB-04 | Tall Book Hubs | Enlarge chapter tiles and display 12 painted scenes below chapters on tall portrait hubs (`John`, `Genesis`, `Psalms`). | UX Designer, Educational Expert | decided | Verified on `John`, `Genesis`, and `Psalms` at `1200×1920` and `1440×2560`. |
+| LNB-05 | Portrait Tablets | `HomeTabletTallFill` adds Reading Plans + Explore Emmaus side-by-side; Painted scenes wrap into whole 16:9 thumbnails with no cut-off edge card. | Product/Everyday Reader, Older Reader | decided | Verified at `1080×1920`, `1024×1366`, `834×1194`. |
+| LNB-06 | Button Visibility | App-wide teal button treatment (`button-colors.css`): solid teal Back buttons, tinted teal secondary/outline buttons, AA contrast in light/night, gold focus ring, >=13px control text including phone speed chips. | Barry Williams, Older Reader, UX Designer | decided | Verified via automated contrast + font-size audit and before/after visual inspection. |
+| LNB-07 | Zero Floating on Wide | Hide `.floating-back` at `>=1200px` (no floating/sticky nav buttons on wide); keep floating Back pill on phone and tablet only. | Barry Williams, Workflow Expert | decided | Verified across `2560×880`, `1440×900`, `1200×1920`, `1024×1366`, `390×844`. |
+| LNB-08 | Wide Home Polish | Fixed `1440×800` / `1920×940` Verse select overlap with `Go`, heading/`Share` right-edge clipping, and `2560×880` story-pill bottom clip. | UX Designer, Older Reader | decided | Visually verified zero overlap and zero clipping across all 7 wide landscape viewports. |

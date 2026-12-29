@@ -1,0 +1,129 @@
+/* Button visibility (Barry, Dec 29, 2026 12:56 PM): secondary and outline buttons get a tinted teal fill,
+   a teal border and dark text; Back buttons are solid teal with white text. Sizes are unchanged. */
+
+:root {
+  --btn-teal: #1b5e58;
+  --btn-teal-hover: #144842;
+  --btn-tint: #cfe6e1;
+  --btn-tint-hover: #b6d9d2;
+  --btn-tint-border: #1b5e58;
+  --btn-tint-ink: #123c38;
+  --btn-focus: #b8860b;
+}
+html[data-theme="night"] {
+  --btn-teal: #2a756d;
+  --btn-teal-hover: #348a80;
+  --btn-tint: #1d3b37;
+  --btn-tint-hover: #27504a;
+  --btn-tint-border: #7ec8be;
+  --btn-tint-ink: #e6f5f2;
+  --btn-focus: #e0b84a;
+}
+
+/* Secondary / outline buttons */
+.b3-action-pill,
+.b3-inline-action,
+.wide-reader-view-btn:not(.is-active),
+.wide-reader-step,
+.story-step-btn,
+.b3-pager-btn,
+.escape-link,
+.reader-bar-play,
+.reader-bar-speed:not(.is-active):not([aria-pressed="true"]),
+.hub-btn.secondary,
+.hub-btn.art-expand,
+.playback-speed-chip:not(.is-active):not([aria-pressed="true"]),
+.hw-small-btn,
+.htf-btn,
+.hts-explore-link,
+.htf-explore-link,
+.rail-footer-link,
+.landing-door,
+.plan-b2-preview-btn {
+  background: var(--btn-tint) !important;
+  border: 1.5px solid var(--btn-tint-border) !important;
+  color: var(--btn-tint-ink) !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.b3-action-pill:hover,
+.b3-inline-action:hover,
+.wide-reader-view-btn:not(.is-active):hover,
+.wide-reader-step:hover,
+.story-step-btn:hover,
+.b3-pager-btn:hover,
+.escape-link:hover,
+.reader-bar-play:hover,
+.reader-bar-speed:not(.is-active):not([aria-pressed="true"]):hover,
+.hub-btn.secondary:hover,
+.hub-btn.art-expand:hover,
+.playback-speed-chip:not(.is-active):not([aria-pressed="true"]):hover,
+.hw-small-btn:hover,
+.htf-btn:hover,
+.hts-explore-link:hover,
+.htf-explore-link:hover,
+.rail-footer-link:hover,
+.landing-door:hover,
+.plan-b2-preview-btn:hover {
+  background: var(--btn-tint-hover) !important;
+  box-shadow: inset 0 0 0 1px var(--btn-tint-border);
+}
+
+/* Back buttons: solid teal */
+.back-btn,
+.reader-bar-back,
+.floating-back,
+.story-step-phone-back {
+  background: var(--btn-teal) !important;
+  border: 1.5px solid var(--btn-teal) !important;
+  color: #ffffff !important;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+.back-btn *,
+.reader-bar-back *,
+.floating-back *,
+.story-step-phone-back * { color: #ffffff !important; }
+.back-btn:hover,
+.reader-bar-back:hover,
+.floating-back:hover,
+.story-step-phone-back:hover {
+  background: var(--btn-teal-hover) !important;
+  border-color: var(--btn-teal-hover) !important;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--btn-teal) 35%, transparent);
+}
+
+/* Focus */
+.b3-action-pill:focus-visible,
+.b3-inline-action:focus-visible,
+.wide-reader-view-btn:focus-visible,
+.wide-reader-step:focus-visible,
+.story-step-btn:focus-visible,
+.b3-pager-btn:focus-visible,
+.escape-link:focus-visible,
+.reader-bar-play:focus-visible,
+.reader-bar-speed:focus-visible,
+.hub-btn:focus-visible,
+.playback-speed-chip:focus-visible,
+.hw-small-btn:focus-visible,
+.htf-btn:focus-visible,
+.hts-explore-link:focus-visible,
+.htf-explore-link:focus-visible,
+.rail-footer-link:focus-visible,
+.landing-door:focus-visible,
+.plan-b2-preview-btn:focus-visible,
+.back-btn:focus-visible,
+.reader-bar-back:focus-visible,
+.floating-back:focus-visible,
+.story-step-phone-back:focus-visible {
+  outline: 3px solid var(--btn-focus) !important;
+  outline-offset: 2px;
+}
+
+/* Wide screens (>=1200px): nothing floats. The floating back pill stays on phone and tablet only.
+   The left bar (Home, Books) stays in view, and each page keeps its own in-page Back button. */
+@media (min-width: 1200px) {
+  .floating-back { display: none !important; }
+}
+
+/* Control text never below 13px. */
+html body .reader-bar .reader-bar-speed,
+.playback-speed-chip { font-size: max(13px, 0.8rem) !important; }

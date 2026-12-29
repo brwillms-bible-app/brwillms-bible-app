@@ -19,6 +19,9 @@ import { useReadingPlan } from "@/components/plans/useReadingPlan";
 import { FALLBACK_FIRST_SCENE, type ActiveBook } from "@/lib/activeBook";
 import { BookSwitcherTrigger } from "@/components/book/BookSwitcher";
 import { jumpBooks, jumpHref } from "@/lib/verseJump";
+import { HomeWideBand, HomeWideStartCard, useHomeWideView } from "@/components/HomeWideStates";
+import { HomeTallShelf } from "@/components/HomeTallShelf";
+import { withReadFrom } from "@/lib/readBack";
 
 interface PickerBook {
   slug: string;
@@ -69,6 +72,7 @@ const FEATURED_FEELING_IDS = [
 
 export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: ActiveBook; dailySlot?: ReactNode; progressSlot?: ReactNode }) {
   const allScenes = useMemo(() => homePaintingStrip(), []);
+  const wideView = useHomeWideView();
   const mj = useMeetJesusHome();
   const playlist = useMeetJesusPlaylist();
   const inPlaylist = playlist.started && !playlist.allDone;
@@ -263,10 +267,20 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
     return () => { ro.disconnect(); window.removeEventListener("resize", run); };
   }, [selectedBook, filteredBooks, testament, query]);
 
+  // Wide left-bar Home (Barry, Dec 29, 2026): the main painting follows the reader state.
+  const stageScene = (() => {
+    if (pickedSceneId) return activeScene;
+    if (wideView.state === "plan") return null;
+    if (wideView.state === "finished") return allScenes.find((s) => s.id === "the-empty-tomb") ?? activeScene;
+    if (wideView.state === "new") return allScenes.find((s) => s.id === "the-woman-at-the-well") ?? activeScene;
+    return allScenes.find((s) => s.id === wideView.currentStoryId) ?? activeScene;
+  })();
+  const planStage = wideView.state === "plan" && !pickedSceneId ? wideView.plan : null;
+
   return (
-    <div className="b3-home-cc" data-testid="home-command-center">
+    <div className="b3-home-cc" data-testid="home-command-center" data-reader-state={wideView.state}>
       {/* Row 1: Daily Workspace + Interactive Painted Story Switcher */}
-      <section className={"b3-home-row-top" + (mj.allDone ? " is-meet-jesus-done" : "") + (mj.allDone ? " is-story-away" : "") + (inPlaylist ? " is-playlist-started" : "")} aria-label="Daily workspace">
+      <section className={"b3-home-row-top" + (mj.allDone ? " is-meet-jesus-done" : "") + (inPlaylist ? " is-playlist-started" : "")} aria-label="Daily workspace">
         {/* Left: Continue Reading / Today's Plan + Verse of the Day */}
         <div className="b3-home-dashboard">
         <div className="b3-home-card b3-home-daily">
@@ -275,7 +289,8 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
             <h2 className="b3-home-heading">Walk through Scripture at your own pace</h2>
           </div>
 
-          {dailySlot ?? (
+          <div className="hw-start-slot"><HomeWideStartCard view={wideView} /></div>
+          <div className="hw-legacy-slot">{dailySlot ?? (
             <>
               <ContinueListeningBar />
               {planActive ? (
@@ -326,6 +341,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                 <Link href="/plans" className="b3-btn-secondary">Start a Reading Plan</Link>
               </>
             )}
+          </div>
           </div>
         </div>
 
@@ -405,7 +421,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
             e.preventDefault();
             if (!gotoBook || !gotoChapter) return;
             const verse = gotoVerse ? Number(gotoVerse) : null;
-            window.location.assign(jumpHref(gotoBook, Number(gotoChapter), verse));
+            window.location.assign(withReadFrom(jumpHref(gotoBook, Number(gotoChapter), verse), "home"));
           }}>
             <div className="b3-goto-toggle" role="group" aria-label="Testament">
               <button type="button" className={"b3-picker-tab" + (gotoTestament === "ot" ? " is-active" : "")} aria-pressed={gotoTestament === "ot"} onClick={() => { setGotoTestament("ot"); setGotoSlug(""); setGotoChapter(""); setGotoVerse(""); }}><span className="b3-goto-full">Old Testament</span><span className="b3-goto-short">OT</span></button>
@@ -441,61 +457,75 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
             </button>
           </form>
         </section>
-        <section className="b3-home-card b3-home-explore" aria-label="Explore">
-          <div className="b3-home-card-head">
-            <h2 className="b3-home-heading">Explore</h2>
-          </div>
-          <nav className="b3-home-shortcuts" aria-label="Explore workspaces" data-testid="home-quick-links">
-            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/></svg>Maps</Link>
-            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 0-3 3V4Zm3 4h8M8 12h8" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>Reading plans</Link>
-            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.4-1.4 1-1.4 1.9M12 17h.01" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>Quizzes</Link>
-            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M7 12V8m5 4v5m5-5V8" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/><circle cx="7" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="17" cy="12" r="1.6" fill="currentColor"/></svg>Timeline</Link>
-            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="m7 16 3.5-4 2.5 3 2-2.5L18 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/></svg>My Album</Link>
-            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress"><svg className="b3-explore-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V10m7 9V5m7 14v-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>Progress</Link>
-          </nav>
-        </section>
+        <HomeWideBand view={wideView} />
         </div>
 
         {/* Right: Live Interactive Painted Story Switcher */}
-        {activeScene && !mj.allDone ? (
+        {planStage ? (
+          <div className="b3-home-card b3-home-story hw-plan-stage" data-testid="home-painting-strip" data-plan-stage="true">
+            <div className="b3-home-card-head b3-home-story-head">
+              <div>
+                <span className="b3-home-eyebrow">{planStage.eyebrow}</span>
+              </div>
+              <span className="b3-home-story-progress">{planStage.progress}</span>
+            </div>
+            <div className="b3-home-stage">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={planStage.image} srcSet={artSrcSet(planStage.image)} sizes="(min-width: 1200px) 1280px, 94vw" alt={"Illustration: " + planStage.title} className="b3-home-stage-img" />
+            </div>
+            <p className="b3-home-scene-caption"><strong>{planStage.title}</strong><span className="b3-home-scene-caption-ref">{planStage.passage}</span></p>
+            <div className="b3-home-cta-row b3-home-story-actions">
+              <Link href={planStage.href} className="b3-btn-primary">Read &amp; Listen</Link>
+              <Link href={planStage.planHref} className="b3-btn-secondary">View plan →</Link>
+            </div>
+            <div className="b3-home-scene-picker hw-plan-pills" aria-label="Days in this plan">
+              {planStage.pills.map((pill) => (
+                <Link key={pill.label + pill.href} href={pill.href} className={"b3-home-scene-chip" + (pill.current ? " is-active" : "")}>
+                  <span className="b3-home-scene-chip-label">{pill.done ? "✓ " : ""}{pill.label}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        ) : stageScene ? (
           <div className="b3-home-card b3-home-story" data-testid="home-painting-strip">
             <div className="b3-home-card-head b3-home-story-head">
               <div>
                 <span className="b3-home-eyebrow">Meet Jesus · 7 stories</span>
-                <h2 className="b3-home-heading">{activeScene.title}</h2>
+                <h2 className="b3-home-heading">{stageScene.title}</h2>
               </div>
-              <span className="b3-home-story-ref">{activeScene.passage}</span>
+              <span className="b3-home-story-ref">{stageScene.passage}</span>
+              {wideView.state !== "new" ? <span className="b3-home-story-progress">{wideView.state === "finished" ? "7 of 7 finished" : wideView.doneCount + " of 7 finished"}</span> : null}
             </div>
 
             <div className="b3-home-stage">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={activeScene.image}
-                srcSet={artSrcSet(activeScene.image)}
+                src={stageScene.image}
+                srcSet={artSrcSet(stageScene.image)}
                 sizes="(min-width: 1200px) 1280px, 94vw"
-                alt={"Illustration: " + activeScene.title}
+                alt={"Illustration: " + stageScene.title}
                 className="b3-home-stage-img"
               />
             </div>
 
-            <p className="b3-home-scene-caption"><strong>{activeScene.title}</strong><span className="b3-home-scene-caption-ref">{activeScene.passage}</span></p>
+            <p className="b3-home-scene-caption"><strong>{stageScene.title}</strong><span className="b3-home-scene-caption-ref">{stageScene.passage}</span></p>
 
             <div className="b3-home-cta-row b3-home-story-actions">
               <Link
-                href={homeStoryTarget(activeScene.id)?.href ?? "/scene/" + activeScene.id + "?from=home"}
+                href={homeStoryTarget(stageScene.id)?.href ?? "/scene/" + stageScene.id + "?from=home"}
                 className="b3-btn-primary"
-                data-testid={"home-strip-" + activeScene.id}
+                data-testid={"home-strip-" + stageScene.id}
               >
                 Read &amp; Listen
               </Link>
-              <Link href={homeStoryTarget(activeScene.id)?.href ?? "/scene/" + activeScene.id + "?from=home"} className="b3-btn-secondary">
+              <Link href={homeStoryTarget(stageScene.id)?.href ?? "/scene/" + stageScene.id + "?from=home"} className="b3-btn-secondary">
                 All 7 scenes →
               </Link>
             </div>
 
             <div className="b3-home-scene-picker" role="tablist" aria-label="Choose a painted story">
               {scenes.map((scene, idx) => {
-                const isSelected = idx === activeSceneIdx;
+                const isSelected = scene.id === stageScene.id;
                 return (
                   <button
                     key={scene.id}
@@ -518,6 +548,8 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
           </div>
         ) : null}
       </section>
+
+      <HomeTallShelf view={wideView} />
 
       {/* Row 2: Live Book & Chapter Picker + Interactive "What's on your mind?" */}
       <section className="b3-home-row-mid" aria-label="Bible launcher and guided help">

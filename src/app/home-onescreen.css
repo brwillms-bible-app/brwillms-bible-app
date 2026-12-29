@@ -2870,3 +2870,120 @@ html body .b3-home-feelings .b3-home-card-head > .b3-home-eyebrow {
     padding-bottom: 2px !important;
   }
 }
+
+
+/* Dec 29 follow-up: painting edges match the title, Whole chapter stays readable,
+   and the seven story pills stay on one line down to 1280. Wide screens only. */
+@media (min-width: 1600px) {
+  html body .b3-home-cc {
+    container-type: inline-size;
+    grid-template-columns: auto minmax(0, 1fr) !important;
+  }
+  html body .b3-home-story {
+    width: min(54cqw, calc((100dvh - 332px) * 16 / 9 + 12px)) !important;
+    overflow: visible !important;
+  }
+  html body .b3-home-story .b3-home-stage {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    justify-self: stretch !important;
+  }
+  html body .b3-home-story .b3-home-stage-img {
+    object-fit: contain !important;
+  }
+  html body .b3-home-goto,
+  html body .b3-home-explore {
+    margin-left: max(0px, calc(54cqw - min(54cqw, calc((100dvh - 332px) * 16 / 9 + 12px)))) !important;
+  }
+}
+@media (min-width: 1600px) and (max-height: 700px) {
+  html body .b3-home-story {
+    width: min(54cqw, calc((100dvh - 312px) * 16 / 9 + 12px)) !important;
+  }
+  html body .b3-home-goto,
+  html body .b3-home-explore {
+    margin-left: max(0px, calc(54cqw - min(54cqw, calc((100dvh - 312px) * 16 / 9 + 12px)))) !important;
+  }
+}
+@media (min-width: 1920px) {
+  html body .b3-home-story .b3-home-scene-picker {
+    width: max-content !important;
+    max-width: none !important;
+    overflow: visible !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    gap: 3px !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip {
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1919px) {
+  html body .b3-home-cc {
+    position: relative !important;
+    padding-bottom: 32px !important;
+  }
+  html body .b3-home-story {
+    overflow: visible !important;
+    position: static !important;
+  }
+  html body .b3-home-story .b3-home-scene-picker {
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 6px !important;
+    width: auto !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    gap: 4px !important;
+    align-items: center !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip {
+    min-height: 26px !important;
+    height: 26px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    font-size: 12px !important;
+  }
+  html body:has(.home) > main {
+    padding-top: 6px !important;
+    padding-bottom: 2px !important;
+  }
+  html body:has(.home) footer.footer {
+    padding-top: 1px !important;
+    padding-bottom: 1px !important;
+    margin-bottom: 0 !important;
+  }
+  html body:has(.home) .footer-copyright a {
+    min-height: 20px !important;
+  }
+}
+@media (min-width: 1200px) {
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) {
+    flex: 0 0 150px !important;
+    min-width: 150px !important;
+  }
+  html body .b3-home-goto .b3-goto-field:has(select[aria-label="Verse"]) select {
+    width: 150px !important;
+    min-width: 150px !important;
+  }
+}
+@media (min-width: 1500px) and (max-width: 2299px) {
+  html body .b3-goto-short {
+    display: inline !important;
+  }
+  html body .b3-goto-full {
+    display: none !important;
+  }
+}
+
+
+/* Keep Save to favorites the same width after it changes to Saved, including 1280-1599. */
+@media (min-width: 1200px) and (max-width: 1599px) {
+  html body .b3-home-votd-card .favorite-btn {
+    min-width: 157px !important;
+  }
+}

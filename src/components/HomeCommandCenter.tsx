@@ -72,7 +72,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
   const playlist = useMeetJesusPlaylist();
   const inPlaylist = playlist.started && !playlist.allDone;
   // Meet Jesus progress (Barry, Dec 21, 2026): unfinished stories lead; once all seven are finished the
-  // "Meet Jesus · 7 Painted Stories" card goes away and the daily workspace takes the row.
+  // "Meet Jesus · 7 stories" card goes away and the daily workspace takes the row.
   const scenes = useMemo(() => {
     if (mj.untouched) return allScenes;
     const done = new Set(mj.doneIds);
@@ -326,7 +326,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
           <div className="b3-home-card b3-home-story" data-testid="home-painting-strip">
             <div className="b3-home-card-head b3-home-story-head">
               <div>
-                <span className="b3-home-eyebrow">Meet Jesus · 7 Painted Stories</span>
+                <span className="b3-home-eyebrow">Meet Jesus · 7 stories</span>
                 <h2 className="b3-home-heading">{activeScene.title}</h2>
               </div>
               <span className="b3-home-story-ref">{activeScene.passage}</span>
@@ -337,13 +337,13 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
               <img
                 src={activeScene.image}
                 srcSet={artSrcSet(activeScene.image)}
-                sizes="(min-width: 1200px) 640px, 94vw"
+                sizes="(min-width: 1200px) 1280px, 94vw"
                 alt={"Illustration: " + activeScene.title}
                 className="b3-home-stage-img"
               />
             </div>
 
-            <p className="b3-home-scene-caption">{MEET_JESUS_STEPS.find((step) => step.id === activeScene.id)?.line ?? activeScene.passage}</p>
+            <p className="b3-home-scene-caption"><strong>{activeScene.title}</strong><span className="b3-home-scene-caption-ref">{activeScene.passage}</span></p>
 
             <div className="b3-home-cta-row b3-home-story-actions">
               <Link
@@ -405,6 +405,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                 type="button"
                 role="tab"
                 aria-selected={testament === "ot" && !query.trim() && !(tallWide && !testamentPicked)}
+                aria-pressed={testament === "ot" && !query.trim() && !(tallWide && !testamentPicked)}
                 className={"b3-picker-tab" + (testament === "ot" && !query.trim() && !(tallWide && !testamentPicked) ? " is-active" : "")}
                 onClick={() => {
                   setTestament("ot");
@@ -418,6 +419,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                 type="button"
                 role="tab"
                 aria-selected={testament === "nt" && !query.trim() && !(tallWide && !testamentPicked)}
+                aria-pressed={testament === "nt" && !query.trim() && !(tallWide && !testamentPicked)}
                 className={"b3-picker-tab" + (testament === "nt" && !query.trim() && !(tallWide && !testamentPicked) ? " is-active" : "")}
                 onClick={() => {
                   setTestament("nt");
@@ -493,7 +495,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
         {/* Right: Interactive "What's on your mind?" + Workspace Shortcuts */}
         <div className="b3-home-card b3-home-feelings">
           <div className="b3-home-card-head">
-            <span className="b3-home-eyebrow">Pastoral Guide</span>
+            <span className="b3-home-eyebrow">What's on your mind today</span>
             <h2 className="b3-home-heading">What&apos;s on your mind today?</h2>
           </div>
 

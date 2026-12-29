@@ -8,6 +8,14 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 Private preview only. Nothing below is on live production, and production stays on hold.
 
+- **Short wide Home fits without clipping.** At Barry's 2048×730 and 2048×760 view, the daily buttons, Verse of the Day with Read in context, What's on your mind today, and the Meet Jesus scene chips stay inside their cards. The page does not scroll at those heights. Below about 660px tall, Home scrolls instead of slicing cards.
+- **What's on your mind today.** The Home feelings card no longer says Pastoral Guide.
+- **Meet Jesus header.** On wide screens the header reads "Meet Jesus · 7 stories", and the scene title appears once, under the painting, with its reference.
+- **Smaller wide headings.** Wide Home card headings use a shared smaller scale (about 28px page titles).
+- **Meet Jesus painting frame.** The Home painting has a thin frame and space above and below it, still 16:9 and uncropped, and loads the 1280px painting on wide screens.
+- **New Cana painting.** Water into Wine now uses the scattered-oil-lamps painting. The Mary, moment, and Cana vignettes were re-cropped from it. Scene and card IDs are unchanged.
+- **Old Testament and New Testament buttons.** In Jump into any chapter, both buttons clear the book filter and switch the book pills, and the chosen testament is marked pressed.
+
 - **Wide Home fills the screen.** On wide screens the three Home columns stretch down to a thin footer. The book pills in Jump into any chapter stop on a whole row, and the rest stay behind All 66 list. On tall wide screens the book list shows more whole rows, all of Genesis's chapters stay visible, and What's on your mind shows the full passage plus its other key verse.
 - **Wide Home polish.** The left quick links stay fully visible at 1920×960, including My Album and Progress, in three columns. The Genesis chapter numbers stay inside Jump into any chapter. On tall wide screens the quick links sit at the bottom of the left column so the column bottoms line up.
 - **Wide Home fits on one screen.** At 1920×960 and 3440×1300, Home keeps the daily reading on the left, Jump into any chapter with "What's on your mind?" under it in the center, and Meet Jesus on the right. The quick links sit at the bottom of the left column, and the footer is one thin line. The page does not scroll past the screen.

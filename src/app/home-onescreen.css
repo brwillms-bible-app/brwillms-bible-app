@@ -1121,3 +1121,204 @@ html body .b3-picker-ch-more[hidden] {
     margin-top: 0;
   }
 }
+
+/* Short wide screens (Barry's ~21:9 monitor, Dec 28, 2026): compact so nothing is sliced.
+   Feelings card sizes to its content; the book list gets the leftover room and shows whole rows. */
+@media (min-width: 1200px) and (max-height: 900px) {
+  html body .b3-home-feelings {
+    flex: 0 0 auto !important;
+    min-height: 0 !important;
+    overflow: hidden;
+  }
+  html body .b3-home-picker {
+    flex: 1 1 auto !important;
+    min-height: 0;
+    overflow: hidden;
+  }
+  html body .b3-home-picker .b3-picker-split {
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+  html body .b3-home-picker .b3-picker-book-list {
+    min-height: 78px;
+    height: 100%;
+    overflow-y: auto;
+    align-content: flex-start;
+  }
+  html body .b3-home-feelings .b3-feeling-reflection,
+  html body .b3-home-feelings .b3-feeling-more,
+  html body .b3-home-feelings .b3-feeling-lead {
+    display: none !important;
+  }
+  html body .b3-home-feelings .b3-feeling-quote {
+    -webkit-line-clamp: 2;
+  }
+  html body .b3-home-feelings .b3-feeling-preview {
+    padding: 8px 12px;
+    gap: 4px;
+  }
+  html body .b3-home-feelings .b3-feeling-chip {
+    min-height: 32px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+  }
+  html body .b3-home-feelings .b3-home-cta-row {
+    margin-top: 4px;
+  }
+  html body .b3-home-feelings .b3-home-cta-row .b3-btn-secondary {
+    min-height: 34px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+  }
+  /* Painting shrinks to leave room for the actions and both rows of scene chips, staying 16:9. */
+  html body .b3-home-story .b3-home-stage {
+    width: min(100%, calc((100dvh - 400px) * 16 / 9)) !important;
+    margin-left: auto;
+    margin-right: auto;
+    aspect-ratio: 16 / 9;
+    height: auto !important;
+  }
+  html body .b3-home-story .b3-home-scene-picker {
+    flex: 0 0 auto;
+  }
+  html body .b3-home-daily {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+  html body .b3-home-daily .b3-home-shortcuts {
+    margin-top: 8px;
+  }
+  html body .b3-home-daily .b3-shortcut-pill {
+    min-height: 34px;
+  }
+}
+
+/* Too short to fit cleanly: let the page scroll instead of slicing cards. */
+@media (min-width: 1200px) and (max-height: 659px) {
+  html:has(.home),
+  html body:has(.home) {
+    height: auto !important;
+    min-height: 100dvh;
+    overflow: auto !important;
+  }
+  html body:has(.home) > main,
+  html body:has(.home) .home,
+  html body:has(.home) .home-story-focus,
+  html body:has(.home) .home-top,
+  html body:has(.home) .home-wide-dash {
+    height: auto !important;
+    flex: 0 0 auto;
+  }
+  html body .b3-home-cc {
+    height: auto !important;
+    max-height: none !important;
+    align-items: start;
+  }
+  html body .b3-home-daily,
+  html body .b3-home-story,
+  html body .b3-home-picker,
+  html body .b3-home-feelings,
+  html body .b3-home-center-stack {
+    overflow: visible !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+  html body .b3-home-center-stack {
+    align-self: stretch;
+  }
+  html body .b3-home-story .b3-home-stage {
+    width: 100% !important;
+  }
+  html body:has(.home) > .footer {
+    margin-top: 8px !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
+
+
+/* Meet Jesus painting: breathing room and a subtle frame (Barry, Dec 28, 2026). */
+@media (min-width: 1200px) {
+  html body .b3-home-story .b3-home-stage {
+    margin-top: 14px;
+    margin-bottom: 14px;
+    border: 1px solid rgba(39, 79, 76, 0.38);
+    border-radius: 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: rgba(255, 252, 244, 0.6);
+  }
+  html body .b3-home-story .b3-home-stage-img {
+    object-fit: contain;
+    aspect-ratio: 16 / 9;
+  }
+  html[data-theme="night"] body .b3-home-story .b3-home-stage {
+    border-color: rgba(255, 255, 255, 0.28);
+  }
+}
+@media (min-width: 1200px) and (max-height: 900px) {
+  html body .b3-home-story .b3-home-stage {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    width: min(100%, calc((100dvh - 430px) * 16 / 9)) !important;
+  }
+}
+
+
+@media (min-width: 1200px) and (max-height: 720px) {
+  html body .b3-home-daily .b3-shortcut-pill {
+    min-height: 32px;
+  }
+  html body .b3-home-daily .b3-home-shortcuts {
+    gap: 6px;
+    margin-top: 6px;
+  }
+}
+
+
+/* Shared wide-tier heading scale (Barry, Dec 28, 2026). Later pages can use these variables. */
+@media (min-width: 1200px) {
+  :root {
+    --wide-page-title: 28px;
+    --wide-section-title: 20px;
+    --wide-heading-gap: 4px;
+  }
+  html body .b3-home-heading {
+    font-size: min(1.35rem, var(--wide-page-title));
+    line-height: 1.15;
+    margin-top: var(--wide-heading-gap);
+    margin-bottom: var(--wide-heading-gap);
+  }
+}
+
+
+/* Meet Jesus header trimmed; scene title appears once, under the painting, with its reference. */
+@media (min-width: 1200px) {
+  html body .b3-home-story .b3-home-story-head .b3-home-heading,
+  html body .b3-home-story .b3-home-story-ref {
+    display: none;
+  }
+  html body .b3-home-story .b3-home-scene-caption {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 8px;
+    margin: 8px 0 0;
+    line-height: 1.25;
+    font-size: 0.95rem;
+  }
+  html body .b3-home-story .b3-home-scene-caption-ref {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  html body .b3-home-story .b3-home-stage {
+    margin-top: 12px;
+    margin-bottom: 0;
+  }
+}
+/* The feelings card heading already says "What's on your mind today?"; drop the repeated eyebrow. */
+html body .b3-home-feelings .b3-home-card-head > .b3-home-eyebrow {
+  display: none;
+}
+

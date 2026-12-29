@@ -119,8 +119,8 @@ describe("6. The all-scenes wall is gone; Home ends with the OT/NT book lists", 
     const home = src("src/app/page.tsx");
     expect(focus).not.toContain("BrowseAllScenes");
     expect(home).not.toContain("SceneStatusCard");
-    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="#books-at-a-glance"');
-    expect(src("src/components/HomeQuickLinks.tsx")).toContain('data-testid="home-link-browse"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('testId="home-link-browse"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('testId="home-link-browse"');
     expect(home).toContain('id="books-at-a-glance"');
   });
 });

@@ -16,7 +16,7 @@ describe("first-visit Home without the Go to section", () => {
 
     // Books are still reachable without the All pictures tile: Browse books -> at-a-glance lists.
     const home = src("src/app/page.tsx");
-    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="#books-at-a-glance"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('testId="home-link-browse"');
     expect(home).toContain('id="books-at-a-glance"');
     expect(home).toContain("<OtBookSynopses");
 

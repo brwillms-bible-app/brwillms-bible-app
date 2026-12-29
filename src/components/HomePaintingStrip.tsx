@@ -45,6 +45,9 @@ export function HomePaintingStrip() {
               />
               <strong>{scene.title}</strong>
               <span>{scene.passage}</span>
+              {done.has(scene.id) ? (
+                <span className="home-paint-strip-done" aria-label="Finished">✓</span>
+              ) : null}
             </Link>
           </li>
         ))}

@@ -8,6 +8,16 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 Private preview only. Nothing below is on live production, and production stays on hold.
 
+- **Wide Home fits on one screen.** At 1920×960 and 3440×1300, Home keeps the daily reading on the left, Jump into any chapter with "What's on your mind?" under it in the center, and Meet Jesus on the right. The quick links sit at the bottom of the left column, and the footer is one thin line. The page does not scroll past the screen.
+- **One book list on wide Home.** From 1200px up, the repeated Old and New Testament at-a-glance lists are hidden. Phone still shows them.
+- **Browse books opens the Books menu.** On phone, Browse books opens the header Books list at the top instead of jumping down to collapsed at-a-glance rows.
+- **Settings label.** The header gear now shows the word Settings.
+- **Home pills are solid buttons.** Home shortcut, feeling, scene, and book pills use the same solid fill as Continue, in light and dark mode.
+- **"What's on your mind?" stays on one line.** The phone pill uses slightly smaller text so it matches the other pills.
+- **Finished painted scenes are marked.** A small quiet check sits in the corner of a finished scene tile. Unfinished scenes stay first, with no extra rows.
+- **Follow along stays clear of play.** On phone scenes, Follow along sits beside the floating play button and above the bottom Back pill. Both keep a 44px tap target.
+- **Home opens at the top.** Home starts at the top of the page, including when the reader comes back with the browser Back or Forward button.
+
 - **Focus view pops the text forward.** On wide screens (1200px and up), Focus view no longer removes the side panels. The reading pane widens, lifts slightly, and uses larger type, while the left and right panels stay in place and fade back. Tapping a faded panel, or the Study view | Focus view switch, returns to Study view. The hint reads "Focus view: Bring the text forward". Phone and tablet are unchanged.
 - **One plus/minus circle for expandable sections.** Scene headings, Old and New Testament at-a-glance sections, book hub sections, Go Deeper, My Album shelves, map legend, cross references, progress sections, "More from this scene", On your mind, About this book, overview accordions, and "In plain words" now use the same plus/minus circle: plus when closed, minus when open. Dropdown menus that open a list keep their caret.
 - **The LORD is not listed among the people.** "The LORD", "God", and "God the Father" no longer appear in People or Cast lists, collectible-card people lists, My Album portraits, chapter People, or scene and book Who chips. James, Brother of the Lord, Abraham, the angel of the LORD, and similar people stay. The shared LORD card record stays in the registry so card ids and unlocks are unchanged. His presence stays in the paintings and the text.

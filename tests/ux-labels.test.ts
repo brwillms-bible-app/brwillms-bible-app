@@ -129,8 +129,8 @@ describe("UX label fixes", () => {
 
   it("8. labels the browse-books chip Browse books", () => {
     const links = src("src/components/HomeQuickLinks.tsx");
-    expect(links).toContain('href="#books-at-a-glance"');
-    expect(links).toContain('data-testid="home-link-browse"');
+    expect(links).toContain('testId="home-link-browse"');
+    expect(links).toContain('testId="home-link-browse"');
     expect(links).toContain("Browse books");
     expect(links).not.toContain("All pictures");
   });

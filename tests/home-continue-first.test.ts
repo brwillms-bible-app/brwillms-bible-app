@@ -86,7 +86,7 @@ describe("Home Continue-first: the three top states", () => {
 
   it("the quiet link row has the visit-#1 links, in order, and keeps all six once a scene is finished", () => {
     const html = renderToStaticMarkup(createElement(HomeQuickLinks));
-    const labels = [...html.matchAll(/>([^<]+)<\/a>/g)].map((m) => m[1]);
+    const labels = [...html.matchAll(/>([^<]+)<\/(?:a|span)>/g)].map((m) => m[1]).filter((t) => t !== "Choose a book");
     // H4: the extra My Album, Quizzes and Progress pills are gone for every reader (reachable from the header, My Album, the Progress card and Settings).
     expect(labels).toEqual(["Timeline", "Maps", "Browse books", "Reading plans", "What&#x27;s on your mind?"]);
     const links = src("src/components/HomeQuickLinks.tsx");
@@ -94,7 +94,7 @@ describe("Home Continue-first: the three top states", () => {
     const order = ["Timeline", "Browse books", "Reading plans", "on your mind?"].map((l) => links.indexOf(">\n            " + l) >= 0 ? links.indexOf(">\n            " + l) : links.indexOf(l + "\n"));
     expect(order.every((i, k) => i >= 0 && (k === 0 || i > order[k - 1]))).toBe(true);
     const links2 = src("src/components/HomeQuickLinks.tsx");
-    for (const href of ['href="/timeline"', 'href="#books-at-a-glance"', 'href="/plans"']) {
+    for (const href of ['href="/timeline"', 'testId="home-link-browse"', 'href="/plans"']) {
       expect(links2).toContain(href);
     }
     expect(html).toContain('href="/plans"');

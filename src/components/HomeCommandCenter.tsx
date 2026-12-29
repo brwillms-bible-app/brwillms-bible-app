@@ -179,6 +179,14 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
             </>
           )}
           {progressSlot ? <div className="b3-home-progress-slot">{progressSlot}</div> : null}
+          <nav className="b3-home-shortcuts" aria-label="Explore workspaces" data-testid="home-quick-links">
+            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps">Maps</Link>
+            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans">Reading plans</Link>
+            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes">Quizzes</Link>
+            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link">Timeline</Link>
+            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album">My Album</Link>
+            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress">Progress</Link>
+          </nav>
         </div>
 
         {/* Right: Live Interactive Painted Story Switcher */}
@@ -230,6 +238,9 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                     data-testid={"home-story-pick-" + scene.id}
                   >
                     {scene.title}
+                    {mj.doneIds.includes(scene.id) ? (
+                      <span className="home-paint-strip-done" aria-label="Finished">✓</span>
+                    ) : null}
                   </button>
                 );
               })}
@@ -238,8 +249,9 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
         ) : null}
       </section>
 
-      {/* Row 2: Live Book & Chapter Picker + Interactive "What's on your mind?" & Shortcuts */}
+      {/* Row 2: Live Book & Chapter Picker + Interactive "What's on your mind?" */}
       <section className="b3-home-row-mid" aria-label="Bible launcher and guided help">
+        <div className="b3-home-center-stack">
         {/* Left: Live Book & Chapter Picker */}
         <div className="b3-home-card b3-home-picker" data-testid="home-book-picker">
           <div className="b3-home-card-head b3-home-picker-head">
@@ -388,26 +400,8 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
             </div>
           ) : null}
 
-          <nav className="b3-home-shortcuts" aria-label="Explore workspaces" data-testid="home-quick-links">
-            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps">
-              Maps
-            </Link>
-            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans">
-              Reading plans
-            </Link>
-            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes">
-              Quizzes
-            </Link>
-            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link">
-              Timeline
-            </Link>
-            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album">
-              My Album
-            </Link>
-            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress">
-              Progress
-            </Link>
-          </nav>
+
+        </div>
         </div>
       </section>
     </div>

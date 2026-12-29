@@ -30,7 +30,7 @@ export function useFirstVisit(): boolean {
  * linked from My Album, and Progress is linked from the Progress card and Settings.
  *
  * A quiet row of places to go from Home. Plain chips, each at least 44px tall, none of them
- * competing with the one rust Continue button. "Browse books" scrolls to the Old and New Testament "at a glance" book lists near the bottom of Home.
+ * competing with the one rust Continue button. "Browse books" opens the header Books menu.
  */
 export function HomeQuickLinks() {
   return (
@@ -53,9 +53,9 @@ export function HomeQuickLinks() {
         </li>
         <li>
           {/* A native same-page hash link, so the App Router does not swallow the first iPhone tap. */}
-          <a href="#books-at-a-glance" data-testid="home-link-browse">
+          <BookSwitcherTrigger bookName={null} className="home-quick-browse-btn" testId="home-link-browse">
             Browse books
-          </a>
+          </BookSwitcherTrigger>
         </li>
         <li>
           <Link href="/plans" data-testid="home-link-plans">

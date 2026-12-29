@@ -1,3 +1,4 @@
+import { HomeScrollTop } from "@/components/HomeScrollTop";
 import { HomeStoryFocus } from "@/components/HomeStoryFocus";
 import { OtBookSynopses } from "@/components/OtBookSynopses";
 import { NtBookSynopses } from "@/components/NtBookSynopses";
@@ -7,6 +8,7 @@ import { DEFAULT_PALETTE } from "@/lib/palette";
 export default function Home() {
   return (
     <div className="home">
+      <HomeScrollTop />
       <SetPalette palette={DEFAULT_PALETTE} />
       {/* One quiet heading for screen readers; the top bar already carries the Emmaus name. */}
       <h1 className="sr-only">Emmaus, Your Journey with God</h1>

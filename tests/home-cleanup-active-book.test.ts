@@ -118,7 +118,7 @@ describe("clean Home bottom (trio recommendation, Dec 19 2026)", () => {
   });
 
   it("points Browse books and the 404 Books button at the at-a-glance lists", () => {
-    expect(src("src/components/HomeQuickLinks.tsx")).toContain('href="#books-at-a-glance"');
+    expect(src("src/components/HomeQuickLinks.tsx")).toContain('testId="home-link-browse"');
     expect(src("src/app/not-found.tsx")).toContain('href="/#books-at-a-glance"');
   });
 

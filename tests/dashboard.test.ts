@@ -166,7 +166,7 @@ describe("home dashboard wiring", () => {
     expect(src("src/lib/navSections.ts")).toContain("/collection");
     expect(links).toContain('href="/timeline"');
     expect(links).toContain('href="/plans"');
-    expect(links).toContain('href="#books-at-a-glance"');
+    expect(links).toContain('testId="home-link-browse"');
     expect(dash).not.toContain('href="/quizzes"');
   });
 

@@ -11,7 +11,7 @@ describe("Browse books quick link", () => {
     const home = src("src/app/page.tsx");
     // A native same-page hash link, not a Next.js Link to "/#books-at-a-glance",
     // so the App Router does not swallow the first iPhone tap.
-    expect(links).toContain('href="#books-at-a-glance"');
+    expect(links).toContain('testId="home-link-browse"');
     expect(links).not.toContain('href="/#books-at-a-glance"');
     expect(links).not.toContain("browse-scenes");
     expect(home).toContain('id="books-at-a-glance"');

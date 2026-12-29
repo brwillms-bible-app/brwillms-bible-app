@@ -27,7 +27,7 @@ import { readBackTarget, readFromSuffix } from "@/lib/readBack";
 import { endOfBookForChapter } from "@/lib/endOfBook";
 import { ChapterTimelineLink } from "@/components/ReadingEscapeLinks";
 import { isRailParam } from "@/lib/meetJesusRail";
-import { chapterStudyScenes, inlineSceneHeadings, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
+import { chapterStudyScenes, inlineSceneHeadingsEnabled, parseInlineSceneStyle } from "@/lib/inlineSceneHeadings";
 import { ChapterStudyWorkspace } from "@/components/ChapterStudyWorkspace";
 import { buildChapterStudyData } from "@/lib/chapterStudyData";
 
@@ -80,7 +80,9 @@ export default async function ChapterPage({
   const fromSuffix = readFromSuffix(from);
   const endOfBook = endOfBookForChapter(book.slug, n, book.lastChapter, book.name);
   const readerDash = chapterAudio && chapterAudioSrc ? chapterReaderDashData(book.slug, n) : null;
-  const inlineScenes = inlineSceneHeadings(book.slug, n, book.counts[n]);
+  // Scene headings for every book with built scenes. Books outside the original 8 show them only on
+  // tablet and wide screens (CSS), so the phone reader stays exactly as it was.
+  const inlineScenes = chapterStudyScenes(book.slug, n, book.counts[n]);
   const studyScenes = chapterStudyScenes(book.slug, n, book.counts[n]);
   const studyData = buildChapterStudyData({
     slug: book.slug,
@@ -96,7 +98,7 @@ export default async function ChapterPage({
   });
 
   return (
-    <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-testid="chapter-page" data-chapter={n} data-book={book.slug} data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}>
+    <div className={`chapter-page${chapterHasBuiltScene(book.slug, n) ? "" : " is-plain-reading"}`} data-scene-headings={inlineSceneHeadingsEnabled(book.slug) ? "all" : "wide"} data-testid="chapter-page" data-chapter={n} data-book={book.slug} data-reader={chapterAudio && chapterAudioSrc ? "fixed" : undefined}>
       <SetPalette palette={paletteForBookSlug(book.slug)} />
       <VerseJumpHighlight />
       <RecordLastScene bookSlug={book.slug} chapter={n} />

@@ -79,6 +79,14 @@ function StudyLeftRail({ data, back }: { data: ChapterStudyData; back?: ReactNod
     <aside className="b3-study-left" aria-label="Chapter and scene navigation" data-testid="chapter-left-rail">
       <div className="b3-rail-body" inert={focusMode || undefined}>
       {back ? <div className="wide-reader-back">{back}</div> : null}
+      <p className="reader-left-title" data-testid="reader-left-title">
+        <b>
+          {data.bookName} {data.chapter}
+        </b>
+        <span>
+          Ch. {data.chapter} of {data.lastChapter}
+        </span>
+      </p>
       <div className="b3-rail-card">
         <div className="b3-rail-head">
           <h2 className="b3-rail-title">Chapters</h2>
@@ -146,19 +154,43 @@ function StudyLeftRail({ data, back }: { data: ChapterStudyData; back?: ReactNod
 
       <WideStudySwitcher />
 
+      {data.about ? (
+        <section className="reader-about" data-testid="reader-about" aria-labelledby="reader-about-title">
+          <h2 id="reader-about-title" className="reader-fill-label">
+            About {data.bookName} {data.chapter}
+          </h2>
+          <p className="reader-about-text">{data.about.text}</p>
+          <dl className="reader-about-meta">
+            <dt>Scenes</dt>
+            <dd>
+              {data.about.sceneCount} painted scene{data.about.sceneCount === 1 ? "" : "s"}
+            </dd>
+            {data.about.people.length > 0 ? (
+              <>
+                <dt>Key people</dt>
+                <dd>{data.about.people.join(" · ")}</dd>
+              </>
+            ) : null}
+          </dl>
+        </section>
+      ) : null}
+
+      <LaterInBook data={data} />
+      <LeftPanelFit />
+
       <nav className="wide-reader-prevnext" aria-label="Previous and next chapter" data-testid="wide-reader-prevnext">
         {data.chapter > 1 ? (
           <Link href={data.baseHref + "/" + (data.chapter - 1) + data.fromSuffix} className="wide-reader-step">
-            ← Previous: {data.bookName} {data.chapter - 1}
+            ← {data.bookName} {data.chapter - 1}
           </Link>
         ) : (
           <Link href={data.baseHref} className="wide-reader-step">
-            ← {data.bookName} overview
+            ← {data.bookName}
           </Link>
         )}
         {data.chapter < data.lastChapter ? (
           <Link href={data.baseHref + "/" + (data.chapter + 1) + data.fromSuffix} className="wide-reader-step">
-            Next: {data.bookName} {data.chapter + 1} →
+            {data.bookName} {data.chapter + 1} →
           </Link>
         ) : null}
       </nav>
@@ -175,6 +207,122 @@ function StudyLeftRail({ data, back }: { data: ChapterStudyData; back?: ReactNod
         </button>
       ) : null}
     </aside>
+  );
+}
+
+
+/**
+ * Wide reader left panel: "Later in <Book>" scene cards that fill the space under the chapter
+ * controls on tall / rotated monitors. Scenes already listed under Coming up are left out.
+ */
+function itemsObserve(list: HTMLOListElement, ro: ResizeObserver) {
+  list.querySelectorAll("li").forEach((el) => ro.observe(el));
+}
+
+function LaterInBook({ data }: { data: ChapterStudyData }) {
+  const { activeSceneId } = useChapterStudy();
+  const listRef = useRef<HTMLOListElement>(null);
+  const [hidden, setHidden] = useState<string[]>([]);
+  const idx = Math.max(0, data.scenes.findIndex((s) => s.id === activeSceneId));
+  const after = [
+    ...data.scenes.slice(idx + 1).map((s) => ({
+      id: s.id,
+      title: s.title,
+      rangeLabel: s.rangeLabel,
+      thumbnail: s.thumbnail,
+      chapter: data.chapter,
+      verse: s.beforeVerse,
+    })),
+    ...data.laterScenes,
+  ];
+  // Coming up (rotated monitors) shows the next three scenes after the active one.
+  const comingUp = new Set(after.slice(0, 3).map((s) => s.id));
+  const pool = after.filter((s) => !comingUp.has(s.id));
+  const key = pool.map((s) => s.id).join("|");
+  useEffect(() => {
+    const list = listRef.current;
+    if (!list) return;
+    const fit = () => {
+      const sectionEl = list.closest(".reader-later") as HTMLElement | null;
+      sectionEl?.style.removeProperty("display");
+      const items = Array.from(list.children) as HTMLElement[];
+      items.forEach((el) => el.classList.remove("is-fit-hidden"));
+      const box = list.getBoundingClientRect();
+      const nav = list.closest(".b3-study-left")?.querySelector(".wide-reader-prevnext");
+      const left = list.closest(".b3-study-left");
+      const limit = Math.min(
+        box.bottom,
+        nav ? nav.getBoundingClientRect().top - 6 : box.bottom,
+        left ? left.getBoundingClientRect().bottom : box.bottom,
+      );
+      const next: string[] = [];
+      for (const el of items) {
+        if (el.getBoundingClientRect().bottom > limit + 1) {
+          el.classList.add("is-fit-hidden");
+          next.push(el.dataset.sceneId ?? "");
+        }
+      }
+      setHidden((prev) => (prev.join("|") === next.join("|") ? prev : next));
+      const section = list.closest(".reader-later") as HTMLElement | null;
+      const listBox = list.getBoundingClientRect();
+      for (const el of items) {
+        if (el.classList.contains("is-fit-hidden")) continue;
+        const r = el.getBoundingClientRect();
+        if (r.height > 0 && (r.bottom > listBox.bottom + 1 || r.bottom > limit + 1 || list.clientHeight + 1 < r.height)) {
+          el.classList.add("is-fit-hidden");
+        }
+      }
+      const shown = items.filter((el) => !el.classList.contains("is-fit-hidden") && el.getBoundingClientRect().height > 20);
+      if (section) {
+        if (shown.length === 0 || list.clientHeight < 48) section.style.setProperty("display", "none", "important");
+        else section.style.removeProperty("display");
+      }
+    };
+    fit();
+    const raf = requestAnimationFrame(fit);
+    const t1 = window.setTimeout(fit, 120);
+    const t2 = window.setTimeout(fit, 500);
+    const ro = new ResizeObserver(fit);
+    ro.observe(list);
+    if (list.parentElement) ro.observe(list.parentElement);
+    list.querySelectorAll("img").forEach((img) => {
+      if (img.complete) fit();
+      else img.addEventListener("load", fit);
+    });
+    itemsObserve(list, ro);
+    window.addEventListener("resize", fit);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+      ro.disconnect();
+      window.removeEventListener("resize", fit);
+    };
+  }, [key]);
+  if (pool.length === 0) return null;
+  return (
+    <section className="reader-later" data-testid="reader-later" aria-label={"Later in " + data.bookName}>
+      <h2 className="reader-fill-label">Later in {data.bookName}</h2>
+      <ol className="reader-later-list" ref={listRef}>
+        {pool.map((s) => (
+          <li key={s.id} data-scene-id={s.id} hidden={hidden.includes(s.id) || undefined}>
+            <Link
+              href={data.baseHref + "/" + s.chapter + data.fromSuffix + "#v" + s.verse}
+              className="reader-later-card"
+            >
+              <span className="reader-later-art">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={s.thumbnail} srcSet={artSrcSet(s.thumbnail)} sizes="240px" alt="" loading="lazy" decoding="async" />
+              </span>
+              <span className="reader-later-copy">
+                <b>{s.title}</b>
+                <small>{s.rangeLabel}</small>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }
 
@@ -349,6 +497,14 @@ function ArtTabContent({ data }: { data: ChapterStudyData }) {
           </div>
         ) : null}
 
+        {activeScene.keyVerse ? (
+          <div className="reader-key-verse" data-testid="reader-key-verse">
+            <strong className="b3-note-label">Key verse</strong>
+            <small>{activeScene.keyVerse.ref}</small>
+            <p>{activeScene.keyVerse.text}</p>
+          </div>
+        ) : null}
+
         <div className="b3-pane-actions">
           <a href={"#v" + activeScene.beforeVerse} className="b3-action-pill">
             Jump to v. {activeScene.beforeVerse}
@@ -358,9 +514,107 @@ function ArtTabContent({ data }: { data: ChapterStudyData }) {
           </Link>
         </div>
       </div>
+      <ComingUp
+        data={data}
+        activeIdx={activeIdx}
+        nextInChapter={nextScene}
+      />
     </div>
   );
 }
+
+
+/**
+ * Scene panel filler. Landscape wide: the next scene in this chapter (or the next scene in the
+ * book). Rotated / portrait-tall monitors: a "Coming up" strip of the next three scenes.
+ */
+function ComingUp({
+  data,
+  activeIdx,
+  nextInChapter,
+}: {
+  data: ChapterStudyData;
+  activeIdx: number;
+  nextInChapter: InlineSceneHeadingLike | null;
+}) {
+  const { selectScene } = useChapterStudy();
+  type Card = { id: string; title: string; rangeLabel: string; thumbnail: string; chapter: number; verse: number };
+  const after: Card[] = [
+    ...data.scenes.slice(activeIdx + 1).map((s) => ({
+      id: s.id,
+      title: s.title,
+      rangeLabel: s.rangeLabel,
+      thumbnail: s.thumbnail,
+      chapter: data.chapter,
+      verse: s.beforeVerse,
+    })),
+    ...data.laterScenes,
+  ];
+  if (after.length === 0) return null;
+  const landscape: Card | null = nextInChapter
+    ? {
+        id: nextInChapter.id,
+        title: nextInChapter.title,
+        rangeLabel: nextInChapter.rangeLabel,
+        thumbnail: nextInChapter.thumbnail,
+        chapter: data.chapter,
+        verse: nextInChapter.beforeVerse,
+      }
+    : after[0];
+  const landscapeLabel = nextInChapter ? "Next scene in this chapter" : "Next in " + data.bookName;
+  const open = (card: Card) => {
+    if (card.chapter === data.chapter) {
+      selectScene(card.id, { openTab: "art" });
+      const el = document.getElementById("v" + card.verse);
+      const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      el?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    }
+  };
+  const cardBody = (card: Card) => (
+    <>
+      <span className="reader-up-art">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={card.thumbnail} srcSet={artSrcSet(card.thumbnail)} sizes="280px" alt="" loading="lazy" decoding="async" />
+      </span>
+      <span className="reader-up-copy">
+        <b>{card.title}</b>
+        <small>{card.rangeLabel}</small>
+      </span>
+    </>
+  );
+  const wrap = (card: Card, cls: string) =>
+    card.chapter === data.chapter ? (
+      <button type="button" className={cls} onClick={() => open(card)} data-scene-id={card.id}>
+        {cardBody(card)}
+      </button>
+    ) : (
+      <Link href={data.baseHref + "/" + card.chapter + data.fromSuffix + "#v" + card.verse} className={cls} data-scene-id={card.id}>
+        {cardBody(card)}
+      </Link>
+    );
+  return (
+    <div className="reader-coming" data-testid="reader-coming">
+      {landscape ? (
+        <div className="reader-next-landscape">
+          <h4 className="reader-fill-label">{landscapeLabel}</h4>
+          {wrap(landscape, "reader-next-card")}
+        </div>
+      ) : null}
+      <div className="reader-coming-tall">
+        <h4 className="reader-fill-label">Coming up</h4>
+        <div className="reader-coming-list">
+          {after.slice(0, 3).map((card) => (
+            <div key={card.id} className="reader-coming-item">
+              {wrap(card, "reader-up-card")}
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+type InlineSceneHeadingLike = ChapterStudyData["scenes"][number];
 
 function MapTabContent({ data }: { data: ChapterStudyData }) {
   if (!data.map || !data.mapId) {
@@ -958,4 +1212,35 @@ export function ChapterStudyWorkspace({
       </div>
     </ChapterStudyProvider>
   );
+}
+
+
+/** Hide the left About block when it would push Previous/Next or the study views past the panel bottom. */
+function LeftPanelFit() {
+  useEffect(() => {
+    const left = document.querySelector(".chapter-page .b3-study-left");
+    if (!left) return;
+    const about = left.querySelector(".reader-about") as HTMLElement | null;
+    const fit = () => {
+      if (!about) return;
+      about.style.removeProperty("display");
+      const limit = left.getBoundingClientRect().bottom + 1;
+      const nav = left.querySelector(".wide-reader-prevnext");
+      const views = left.querySelector(".wide-reader-views");
+      const overflow =
+        (nav && nav.getBoundingClientRect().bottom > limit) ||
+        (views && views.getBoundingClientRect().bottom > limit);
+      if (overflow) about.style.setProperty("display", "none", "important");
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(left);
+    window.addEventListener("resize", fit);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", fit);
+      about?.style.removeProperty("display");
+    };
+  });
+  return null;
 }

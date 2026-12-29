@@ -368,3 +368,20 @@ Source: `/workspace/emmaus-dash/leftbar/council-review.md`. Overall average: 9.9
 | LNB-13 | Crisis-care control | Made “Full guide & crisis care →” a rounded tinted-teal pill matching Read in context; no hover/focus underline on button-styled controls app-wide. | Barry Williams, UX Designer | decided | Hover and focus text-decoration none in light and night at 1280×720. |
 | LNB-14 | John 2 right scene panel | Blank space below the painting and scene details at 2560×880. Not changed; scene-card redesign is out of scope. | UX Designer | open for review | Noted, not fixed. |
 | LNB-15 | Ultra-wide Home gaps | At 3440×1300 the painting leaves space above the caption, and What’s on your mind has open space. | UX Designer | open for review | Noted. |
+
+
+### Reader scene cards: 8-reviewer council (Dec 29, 2026) — RSC-01–RSC-08
+
+Source: `/workspace/emmaus-dash/scenes-build/council-review.md`. Overall average: 9.0/10. Commit 393141aa. Private preview only; production stays on hold.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+| RSC-01 | Wide scene panel | Inline plus/minus scene headings and a right scene panel with 16:9 painting, summary, Why it matters, People/Places, key verse, and next-scene card. | UX Designer, Educational Expert | decided | Built from existing scene definitions. |
+| RSC-02 | Left Later cards | Later in <Book> cards fill spare left-panel space and do not repeat the next scene already shown on the right. | UX Designer, Product/Everyday Reader | decided | Cards that do not fit are hidden, including clipped slivers. |
+| RSC-03 | Portrait tablet Scripture | Scripture scroll height was 0 at 1024×1366 and 834×1194. | Older Reader, UX Designer | decided | Full-width tablet Scripture; measured height 916 at 1024×1366 and 749 at 834×1194. |
+| RSC-04 | Short wide next scene | Philemon 1 at 2048×640 clipped the next-scene card at the footer. | UX Designer | decided | Next-scene card bottom is above the footer after the short-wide row fix. |
+| RSC-05 | Psalm bottom nav | Psalms 23 at 2560×880 showed duplicate Previous/Next over the footer. | Workflow Expert, Older Reader | decided | Center chapter nav hidden at >=1200px; phone and tablet keep it. |
+| RSC-06 | Night Later card | Night mode Later card title was too faint on the cream card. | Older Reader | decided | Dark text on the cream Later card in night mode. |
+| RSC-07 | Painting size | Wide paintings are 16:9 but smaller than the mockup full-panel paintings, especially 1280×720. | UX Designer | open for review | Height-limited so details and the next-scene card stay on screen. |
+| RSC-08 | Revelation details | Revelation 1 at 2560×880 crowds the people line at the footer, and Jump to verse / Full scene view are below the visible details. | Older Reader, UX Designer | open for review | Details scroll inside the panel. |
+| LNB-14 | John 2 right scene panel | Blank space below the painting at 2560×880. | UX Designer | decided | Addressed by the next-scene / Coming up card in this scene-card build. |

@@ -34,6 +34,7 @@ import "./expand-mark.css";
 import "./home-onescreen.css";
 import "./wide-left-nav.css";
 import "./button-colors.css";
+import "./reader-scene-cards.css";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";

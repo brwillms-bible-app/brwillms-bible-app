@@ -118,3 +118,8 @@ export function useChapterStudy() {
   }
   return ctx;
 }
+
+/** Same as useChapterStudy, but null outside the chapter study workspace (scene pages, rails). */
+export function useChapterStudyOptional(): ChapterStudyContextValue | null {
+  return useContext(ChapterStudyContext);
+}

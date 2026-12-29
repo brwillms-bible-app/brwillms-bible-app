@@ -3,6 +3,7 @@ import { isHiddenSceneId } from "@/lib/hiddenScenes";
 import { parseReference } from "@/lib/bible/reference";
 import { sceneTeaching } from "@/lib/sceneTeaching";
 import { getScene } from "@/lib/content";
+import { bsbBookChapter } from "@/lib/scripture/bsbGenesis";
 
 export const INLINE_SCENE_STYLES = ["editorial", "minimal", "expand"] as const;
 export type InlineSceneStyle = (typeof INLINE_SCENE_STYLES)[number];
@@ -41,6 +42,8 @@ export interface InlineSceneHeading {
   who?: string[];
   /** Where, from the scene teaching data. */
   where?: string[];
+  /** First verse of the scene in this chapter, exact BSB, for the wide scene panel's Key verse. */
+  keyVerse?: { ref: string; text: string };
 }
 
 export function inlineSceneHeadingsEnabled(slug: string): boolean {
@@ -82,6 +85,12 @@ export function chapterStudyScenes(slug: string, chapter: number, lastVerse?: nu
       rangeLabel: prettyRange(entry.reference),
       thumbnail: entry.thumbnail ?? getScene(entry.id)?.image ?? `/art/${slug}-${entry.id}.webp`,
       ...(continued ? { continuedFrom: chapter - 1 } : {}),
+      ...(() => {
+        const kvChapter = startsHere ? p.startChapter : chapter;
+        const kvVerse = startsHere ? p.startVerse : 1;
+        const v = bsbBookChapter(book.name, kvChapter)?.find((x) => x.verse === kvVerse);
+        return v ? { keyVerse: { ref: `${book.name} ${kvChapter}:${kvVerse}`, text: v.text } } : {};
+      })(),
     });
   }
   return out.sort((a, b) => a.beforeVerse - b.beforeVerse);

@@ -7,7 +7,7 @@ import { createPortal } from "react-dom";
 import { artSrcSet } from "@/lib/artSrcSet";
 import { trapTabKey } from "@/lib/unlockReveal";
 import type { InlineSceneHeading, InlineSceneStyle } from "@/lib/inlineSceneHeadings";
-import { STUDY_SCENE_SELECT_EVENT } from "@/components/ChapterStudyContext";
+import { STUDY_SCENE_SELECT_EVENT, useChapterStudyOptional } from "@/components/ChapterStudyContext";
 
 /**
  * Inline scene subheadings prototype (all 8 built books), three trio directions selectable with ?style=:
@@ -350,7 +350,12 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
     },
     [collapseExpanded],
   );
-  const active = current >= heading.from && current <= heading.to;
+  const readingActive = current >= heading.from && current <= heading.to;
+  const study = useChapterStudyOptional();
+  const shownInPanel = Boolean(study && study.activeSceneId === heading.id);
+  // Wide (>= 1200px): the heading of the scene shown in the right panel carries the minus circle.
+  const wideShown = shownInPanel;
+  const active = readingActive;
   const continued = heading.continuedFrom !== undefined;
   const style = state.style;
   const label = continued
@@ -365,7 +370,8 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
         (continued ? " is-continued" : "") +
         (active ? " is-active-scene" : "") +
         (heading.beforeVerse === 1 ? " is-first" : "") +
-        (expanded ? " is-expanded" : "")
+        (expanded ? " is-expanded" : "") +
+        (wideShown ? " is-shown-in-panel" : "")
       }
       data-testid="inline-scene-heading"
       data-style={style}
@@ -466,7 +472,16 @@ export function InlineSceneHeadingItem({ heading, state }: { heading: InlineScen
                 <span className="jis-exp-range">{heading.rangeLabel}</span>
               </span>
             </span>
-            <ExpandMark expanded={expanded} />
+            {wideShown ? (
+              <span className="jis-in-panel" aria-hidden="true">
+                In panel
+              </span>
+            ) : null}
+            <ExpandMark expanded={expanded} className="jis-mark-phone" />
+            <span className={"expand-mark jis-mark-wide" + (wideShown ? " is-open" : "")} aria-hidden="true">
+              <span className="expand-mark-plus">+</span>
+              <span className="expand-mark-minus">−</span>
+            </span>
           </button>
           {expanded ? (
             <div className="jis-exp-panel" id={panelId} data-testid="inline-scene-expanded" onClick={onPanelClick}>

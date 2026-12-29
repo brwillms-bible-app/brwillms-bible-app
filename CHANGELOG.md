@@ -8,6 +8,7 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 Private preview only. Nothing below is on live production, and production stays on hold.
 
+- **Wide Home polish.** The left quick links stay fully visible at 1920×960, including My Album and Progress, in three columns. The Genesis chapter numbers stay inside Jump into any chapter. On tall wide screens the quick links sit at the bottom of the left column so the column bottoms line up.
 - **Wide Home fits on one screen.** At 1920×960 and 3440×1300, Home keeps the daily reading on the left, Jump into any chapter with "What's on your mind?" under it in the center, and Meet Jesus on the right. The quick links sit at the bottom of the left column, and the footer is one thin line. The page does not scroll past the screen.
 - **One book list on wide Home.** From 1200px up, the repeated Old and New Testament at-a-glance lists are hidden. Phone still shows them.
 - **Browse books opens the Books menu.** On phone, Browse books opens the header Books list at the top instead of jumping down to collapsed at-a-glance rows.

@@ -8,6 +8,10 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 Private preview only. Nothing below is on live production, and production stays on hold.
 
+- **Wide Home, one screen.** On wide screens the Jump into any chapter card and its Genesis chapter panel are gone. What's on your mind today fills the middle column. The left column drops the Your Daily Workspace label, keeps "Walk through Scripture at your own pace" on one line, and puts Meet Jesus and Start a Reading Plan on one row, with Verse of the Day and the quick links under them. The page does not scroll at 2048×640 or 2560×880.
+- **Books menu chapter and verse picker.** On wide screens, choosing a book in the header Books menu opens a compact chapter grid, then a verse grid, and goes to that verse. Phone still opens the book.
+- **Quieter wide Home structure.** Thin dividers between the columns, a rule under section labels, slightly stronger card borders, and a small gold accent beside Verse of the Day, What's on your mind today, and Meet Jesus. Wide buttons are a notch smaller, still at least 32px tall.
+
 - **Short wide Home fits without clipping.** At Barry's 2048×730 and 2048×760 view, the daily buttons, Verse of the Day with Read in context, What's on your mind today, and the Meet Jesus scene chips stay inside their cards. The page does not scroll at those heights. Below about 660px tall, Home scrolls instead of slicing cards.
 - **What's on your mind today.** The Home feelings card no longer says Pastoral Guide.
 - **Meet Jesus header.** On wide screens the header reads "Meet Jesus · 7 stories", and the scene title appears once, under the painting, with its reference.

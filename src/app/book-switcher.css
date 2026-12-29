@@ -229,3 +229,5 @@ a.book-pick-item { cursor: pointer; }
   .book-picker-body { padding-left: 0; padding-right: 0; margin-left: 12px; margin-right: 12px; }
   .book-pick-item { padding: 8px 9px; font-size: 0.93rem; }
 }
+
+button.book-pick-item { cursor: pointer; font-family: inherit; text-align: left; }

@@ -22,6 +22,7 @@ import {
 } from "react";
 import { readRecentBooks, recordRecentBook } from "@/lib/recentBooks";
 import { VerseJumpTrigger } from "@/components/VerseJump";
+import { jumpBooks, jumpHref, type JumpBook } from "@/lib/verseJump";
 import {
   SWITCHER_TESTAMENTS,
   bookSwitcherLabel,
@@ -137,11 +138,14 @@ function BookRow({
   book,
   current,
   onNavigate,
+  onPick,
   testId,
 }: {
   book: SwitcherBook;
   current: boolean;
   onNavigate: (slug: string) => void;
+  /** Wide screens: choose the book, then show its chapters and verses in this dialog. */
+  onPick?: (book: SwitcherBook) => void;
   testId: string;
 }) {
   const href = switcherHref(book);
@@ -166,7 +170,17 @@ function BookRow({
         aria-current={current ? "page" : undefined}
         data-testid={testId}
         data-built="true"
-        onClick={() => onNavigate(book.slug)}
+        onNavigate={(event) => {
+          if (onPick && window.matchMedia("(min-width: 1200px)").matches) {
+            event.preventDefault();
+          }
+        }}
+        onClick={() => {
+          onNavigate(book.slug);
+          if (onPick && window.matchMedia("(min-width: 1200px)").matches) {
+            onPick(book);
+          }
+        }}
       >
         <span className="book-pick-name">{book.name}</span>
         {current ? (
@@ -201,6 +215,11 @@ export function BookPicker({
     initialTestament ?? testamentOfSlug(groups, currentSlug) ?? "Old Testament",
   );
   const [recent, setRecent] = useState<string[]>(recentIds ?? []);
+  const [picked, setPicked] = useState<SwitcherBook | null>(null);
+  const [pickedChapter, setPickedChapter] = useState<number | null>(null);
+  const pickedJump: JumpBook | undefined = picked
+    ? jumpBooks(picked.built ? [picked.slug] : []).find((b) => b.slug === picked.slug)
+    : undefined;
   const dialogRef = useRef<HTMLDivElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
   const dragStart = useRef<number | null>(null);
@@ -305,6 +324,20 @@ export function BookPicker({
         data-testid="book-picker"
         data-testament={testament}
         onKeyDown={onKeyDown}
+        onClickCapture={(event) => {
+          if (!window.matchMedia("(min-width: 1200px)").matches) return;
+          const link = (event.target as HTMLElement).closest("a.book-pick-item");
+          if (!link) return;
+          const id = link.getAttribute("data-testid") || "";
+          const slug = id.replace(/^book-(pick|recent)-/, "");
+          const book = groups.flatMap((g) => g.books).find((b) => b.slug === slug);
+          if (!book || !book.built) return;
+          event.preventDefault();
+          event.stopPropagation();
+          navigate(book.slug);
+          setPicked(book);
+          setPickedChapter(null);
+        }}
         onTouchStart={onTouchStart}
         onTouchMove={onTouchMove}
         onTouchEnd={onTouchEnd}
@@ -353,6 +386,82 @@ export function BookPicker({
           })}
         </div>
 
+        {picked && pickedJump ? (
+          <div className="book-picker-chapters" data-testid="book-picker-chapters">
+            <div className="book-picker-step-head">
+              <button
+                type="button"
+                className="book-picker-back"
+                onClick={() => {
+                  if (pickedChapter != null) setPickedChapter(null);
+                  else setPicked(null);
+                }}
+              >
+                {pickedChapter != null ? "Chapters" : "All books"}
+              </button>
+              <h3 className="book-picker-step-title">
+                {pickedChapter != null
+                  ? `${picked.name} ${pickedJump.chapterVerses.length === 1 ? "" : pickedChapter}`.trim()
+                  : picked.name}
+              </h3>
+              {pickedChapter != null ? (
+                <button
+                  type="button"
+                  className="book-picker-open-chapter"
+                  onClick={() => {
+                    onClose(false);
+                    window.location.assign(jumpHref(pickedJump, pickedChapter));
+                  }}
+                >
+                  Open chapter
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  className="book-picker-open-chapter"
+                  onClick={() => {
+                    onClose(false);
+                    window.location.assign(jumpHref(pickedJump, 1));
+                  }}
+                >
+                  Open book
+                </button>
+              )}
+            </div>
+            {pickedChapter == null ? (
+              <ul className="book-picker-number-grid" aria-label={`${picked.name} chapters`}>
+                {pickedJump.chapterVerses.map((_, i) => (
+                  <li key={i}>
+                    <button
+                      type="button"
+                      className="book-picker-number"
+                      onClick={() => setPickedChapter(i + 1)}
+                    >
+                      {i + 1}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <ul className="book-picker-number-grid" aria-label={`${picked.name} ${pickedChapter} verses`}>
+                {Array.from({ length: pickedJump.chapterVerses[pickedChapter - 1] ?? 0 }, (_, i) => (
+                  <li key={i}>
+                    <button
+                      type="button"
+                      className="book-picker-number"
+                      onClick={() => {
+                        onClose(false);
+                        window.location.assign(jumpHref(pickedJump, pickedChapter, i + 1));
+                      }}
+                    >
+                      {i + 1}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ) : (
         <div className="book-picker-body" ref={bodyRef}>
           <div className="book-picker-columns">
             {SWITCHER_TESTAMENTS.map((t) => {
@@ -383,6 +492,10 @@ export function BookPicker({
                             book={b}
                             current={false}
                             onNavigate={navigate}
+                            onPick={(book) => {
+                              setPicked(book);
+                              setPickedChapter(null);
+                            }}
                             testId={`book-recent-${b.slug}`}
                           />
                         ))}
@@ -399,6 +512,10 @@ export function BookPicker({
                             book={b}
                             current={b.slug === currentSlug}
                             onNavigate={navigate}
+                            onPick={(book) => {
+                              setPicked(book);
+                              setPickedChapter(null);
+                            }}
                             testId={`book-pick-${b.slug}`}
                           />
                         ))}
@@ -410,6 +527,7 @@ export function BookPicker({
             })}
           </div>
         </div>
+        )}
       </div>
     </div>
   );

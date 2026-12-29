@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { artSrcSet } from "@/lib/artSrcSet";
-import { homePaintingStrip } from "@/lib/meetJesusRail";
+import { homePaintingStrip, MEET_JESUS_STEPS } from "@/lib/meetJesusRail";
 import { useMeetJesusHome } from "@/components/useMeetJesusHome";
 import { homeStoryTarget } from "@/lib/homeStoryReader";
 import { useMeetJesusPlaylist } from "@/components/useMeetJesusPlaylist";
@@ -84,6 +84,8 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
   const activeScene = scenes[activeSceneIdx] ?? scenes[0];
 
   const [testament, setTestament] = useState<"ot" | "nt">("ot");
+  const [testamentPicked, setTestamentPicked] = useState(false);
+  const [tallWide, setTallWide] = useState(false);
   const [query, setQuery] = useState("");
   const [selectedSlug, setSelectedSlug] = useState<string>("genesis");
 
@@ -108,8 +110,17 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
           (q.includes("canticles") && b.slug === "song-of-solomon"),
       );
     }
+    if (tallWide && !testamentPicked) return ALL_PICKER_BOOKS;
     return ALL_PICKER_BOOKS.filter((b) => b.testament === testament);
-  }, [query, testament]);
+  }, [query, testament, tallWide, testamentPicked]);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1800px) and (min-height: 1000px)");
+    const sync = () => setTallWide(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
 
   const selectedBook =
     ALL_PICKER_BOOKS.find((b) => b.slug === selectedSlug) ??
@@ -286,6 +297,28 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
             <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album">My Album</Link>
             <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress">Progress</Link>
           </nav>
+          <div className="b3-home-today-fill" data-testid="home-today-fill">
+            {planActive && todayReading.plan ? (
+              <>
+                <span className="b3-home-eyebrow">{todayReading.kind === "keep-reading" ? "Keep reading" : "Today's reading"}</span>
+                <p className="b3-home-today-fill-title">{todayReading.day?.title ?? todayReading.plan.title}</p>
+                <p>{todayReading.plan.title}{todayReading.dayNumber != null ? " · Day " + todayReading.dayNumber : ""}{todayReading.total ? " · " + todayReading.completedCount + " of " + todayReading.total + " done" : ""}</p>
+                <Link href="/plans" className="b3-btn-secondary">Open today's reading</Link>
+              </>
+            ) : (
+              <>
+                <span className="b3-home-eyebrow">Begin here</span>
+                <p>No reading plan yet. Start with one of these, or choose a plan.</p>
+                <div className="b3-home-today-fill-links">
+                  <Link href="/book/genesis/1?from=home"><strong>Genesis 1</strong><span>In the beginning</span></Link>
+                  <Link href="/book/psalms/23?from=home"><strong>Psalm 23</strong><span>The Lord is my shepherd</span></Link>
+                  <Link href="/book/john/1?from=home"><strong>John 1</strong><span>The Word became flesh</span></Link>
+                  <Link href="/book/ruth/1?from=home"><strong>Ruth 1</strong><span>Where you go, I will go</span></Link>
+                </div>
+                <Link href="/plans" className="b3-btn-secondary">Start a Reading Plan</Link>
+              </>
+            )}
+          </div>
         </div>
 
         {/* Right: Live Interactive Painted Story Switcher */}
@@ -309,6 +342,8 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                 className="b3-home-stage-img"
               />
             </div>
+
+            <p className="b3-home-scene-caption">{MEET_JESUS_STEPS.find((step) => step.id === activeScene.id)?.line ?? activeScene.passage}</p>
 
             <div className="b3-home-cta-row b3-home-story-actions">
               <Link
@@ -336,7 +371,8 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                     onClick={() => setActiveSceneIdx(idx)}
                     data-testid={"home-story-pick-" + scene.id}
                   >
-                    {scene.title}
+                    <img src={scene.image} alt="" className="b3-home-scene-thumb" />
+                    <span className="b3-home-scene-chip-label">{scene.title}</span>
                     {mj.doneIds.includes(scene.id) ? (
                       <span className="home-paint-strip-done" aria-label="Finished">✓</span>
                     ) : null}
@@ -368,10 +404,11 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
               <button
                 type="button"
                 role="tab"
-                aria-selected={testament === "ot" && !query.trim()}
-                className={"b3-picker-tab" + (testament === "ot" && !query.trim() ? " is-active" : "")}
+                aria-selected={testament === "ot" && !query.trim() && !(tallWide && !testamentPicked)}
+                className={"b3-picker-tab" + (testament === "ot" && !query.trim() && !(tallWide && !testamentPicked) ? " is-active" : "")}
                 onClick={() => {
                   setTestament("ot");
+                  setTestamentPicked(true);
                   setQuery("");
                 }}
               >
@@ -380,10 +417,11 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
               <button
                 type="button"
                 role="tab"
-                aria-selected={testament === "nt" && !query.trim()}
-                className={"b3-picker-tab" + (testament === "nt" && !query.trim() ? " is-active" : "")}
+                aria-selected={testament === "nt" && !query.trim() && !(tallWide && !testamentPicked)}
+                className={"b3-picker-tab" + (testament === "nt" && !query.trim() && !(tallWide && !testamentPicked) ? " is-active" : "")}
                 onClick={() => {
                   setTestament("nt");
+                  setTestamentPicked(true);
                   setQuery("");
                 }}
               >

@@ -857,3 +857,267 @@ html body .b3-picker-ch-more[hidden] {
     padding-bottom: 2px;
   }
 }
+
+/* Book pills keep their natural height. Extra room shows more whole rows, never stretched pills. */
+@media (min-width: 1200px) {
+  html body .b3-home-picker .b3-picker-book-list {
+    align-content: flex-start;
+    align-items: flex-start;
+  }
+  html body .b3-home-picker .b3-picker-book-pill {
+    align-self: flex-start;
+    flex: 0 0 auto;
+    height: auto;
+    min-height: 36px;
+    max-height: 36px;
+  }
+  html body .b3-home-today-fill,
+  html body .b3-home-scene-caption,
+  html body .b3-home-scene-thumb {
+    display: none;
+  }
+}
+
+/* 1920-class wide screens: quick links sit directly under the verse card. */
+@media (min-width: 1200px) {
+  html body .b3-home-daily .b3-home-shortcuts {
+    margin-top: 14px;
+  }
+}
+
+@media (min-width: 1800px) and (min-height: 1000px) {
+  html body .b3-home-today-fill {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 14px 16px;
+    border: 1px solid rgba(39, 79, 76, 0.18);
+    border-radius: 14px;
+    background: rgba(255, 252, 244, 0.7);
+  }
+  html body .b3-home-today-fill p {
+    margin: 0;
+    line-height: 1.4;
+  }
+  html[data-theme="night"] body .b3-home-today-fill {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.12);
+  }
+  html body .b3-home-scene-caption {
+    display: block;
+    margin: 8px 0 0;
+    line-height: 1.4;
+  }
+  html body .b3-home-story .b3-home-scene-picker {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    align-content: start;
+    flex: 1 1 auto;
+  }
+  html body .b3-home-story .b3-home-scene-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    background: transparent !important;
+    border: 1px solid rgba(39, 79, 76, 0.25) !important;
+    color: inherit !important;
+  }
+  html body .b3-home-story .b3-home-scene-thumb {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  html body .b3-home-story .b3-home-scene-chip-label {
+    display: block;
+    padding: 6px 8px 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: left;
+    color: inherit;
+  }
+  html[data-theme="night"] body .b3-home-story .b3-home-scene-chip {
+    border-color: rgba(255, 255, 255, 0.16) !important;
+  }
+  html body .b3-home-story .b3-home-scene-chip.is-active {
+    outline: 2px solid #274f4c;
+    outline-offset: 1px;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1000px) {
+  html body .b3-home-story .b3-home-scene-chip {
+    border-radius: 12px !important;
+    overflow: hidden;
+  }
+  html body .b3-home-story .b3-home-scene-chip-label {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1000px) and (max-height: 1160px) {
+  html body .b3-home-today-fill {
+    margin-top: 10px;
+    padding: 8px 12px;
+    gap: 4px;
+  }
+  html body .b3-home-today-fill p {
+    font-size: 0.86rem;
+  }
+}
+@media (min-width: 1200px) {
+  html body .b3-home-story .b3-home-stage {
+    flex: 0 0 auto;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    max-height: none !important;
+  }
+  html body .b3-home-story .b3-home-stage-img {
+    object-fit: contain;
+    max-height: none !important;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1000px) {
+  html body .b3-home-story .b3-home-scene-picker {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    align-content: end;
+  }
+  html body .b3-home-story .b3-home-scene-chip-label {
+    font-size: 0.72rem;
+    padding: 4px 4px 6px;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1000px) {
+  html body .b3-home-story .b3-home-scene-picker {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    align-content: start;
+  }
+  html body .b3-home-story .b3-home-scene-chip {
+    position: relative;
+  }
+  html body .b3-home-story .b3-home-scene-chip-label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 14px 6px 5px;
+    font-size: 0.74rem;
+    line-height: 1.15;
+    color: #fff !important;
+    background: linear-gradient(transparent, rgba(20, 16, 10, 0.78));
+    text-align: left;
+  }
+}
+
+/* Close the verse-to-quick-links gap: an empty progress slot must not reserve space. */
+@media (min-width: 1200px) {
+  html body .b3-home-daily .b3-home-progress-slot:has([data-has-progress="false"]) {
+    display: none;
+  }
+  html body .b3-home-daily .b3-home-shortcuts {
+    margin-top: 12px;
+  }
+}
+
+/* Tall ultra-wide: show the full intro line, and give the left column a useful Begin here card. */
+@media (min-width: 1800px) and (min-height: 1000px) {
+  html body .b3-home-daily .b3-home-lead {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
+  html body .b3-home-today-fill-title {
+    margin: 0;
+    font-weight: 700;
+  }
+  html body .b3-home-today-fill-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  html body .b3-home-today-fill-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(39, 79, 76, 0.28);
+    font-weight: 700;
+    text-decoration: none;
+    color: inherit;
+  }
+  html body .b3-home-story .b3-home-scene-thumb {
+    object-fit: contain;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1170px) {
+  html body .b3-home-today-fill {
+    margin-top: auto;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1000px) {
+  html body .b3-home-today-fill {
+    align-self: stretch;
+    width: auto;
+  }
+  html body .b3-home-today-fill-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    width: 100%;
+  }
+  html body .b3-home-today-fill-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    min-height: 36px;
+    padding: 6px 12px;
+    border-radius: 10px;
+  }
+  html body .b3-home-today-fill-links a span {
+    font-weight: 500;
+    opacity: 0.8;
+    font-size: 0.86rem;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1170px) {
+  html body .b3-home-today-fill {
+    margin-top: 14px;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1000px) and (max-height: 1160px) {
+  html body .b3-home-today-fill-links a:nth-child(n+3) {
+    display: none;
+  }
+  html body .b3-home-today-fill {
+    padding: 8px 12px;
+  }
+}
+@media (min-width: 1800px) and (min-height: 1000px) and (max-height: 1160px) {
+  html body .b3-home-today-fill > p {
+    display: none;
+  }
+  html body .b3-home-today-fill .b3-btn-secondary {
+    min-height: 34px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+  }
+}
+@media (min-width: 1200px) {
+  html body .b3-home-daily .b3-home-shortcuts {
+    margin-top: 0;
+  }
+}

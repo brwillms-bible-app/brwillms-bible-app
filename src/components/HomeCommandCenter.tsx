@@ -18,6 +18,7 @@ import { TodayReadingCard } from "@/components/plans/TodayReadingCard";
 import { useReadingPlan } from "@/components/plans/useReadingPlan";
 import { FALLBACK_FIRST_SCENE, type ActiveBook } from "@/lib/activeBook";
 import { BookSwitcherTrigger } from "@/components/book/BookSwitcher";
+import { jumpBooks, jumpHref } from "@/lib/verseJump";
 
 interface PickerBook {
   slug: string;
@@ -88,6 +89,23 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
   const [tallWide, setTallWide] = useState(false);
   const [query, setQuery] = useState("");
   const [selectedSlug, setSelectedSlug] = useState<string>("genesis");
+  const gotoBooks = useMemo(() => jumpBooks([...OT_BOOKS.map((b) => b.slug), ...NT_BOOKS.map((b) => b.slug)]), []);
+  const [gotoTestament, setGotoTestament] = useState<"ot" | "nt">("ot");
+  const [gotoSlug, setGotoSlug] = useState("");
+  const [gotoChapter, setGotoChapter] = useState("");
+  const [gotoVerse, setGotoVerse] = useState("");
+  const [gotoWideLabels, setGotoWideLabels] = useState(true);
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1500px)");
+    const sync = () => setGotoWideLabels(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
+  const gotoChoices = gotoBooks.filter((b) => (gotoTestament === "ot" ? b.number <= 39 : b.number > 39));
+  const gotoBook = gotoChoices.find((b) => b.slug === gotoSlug);
+  const gotoChapterCount = gotoBook?.chapterVerses.length ?? 0;
+  const gotoVerseCount = gotoBook && gotoChapter ? (gotoBook.chapterVerses[Number(gotoChapter) - 1] ?? 0) : 0;
 
   const featuredFeelings = useMemo(() => {
     const picked = FEATURED_FEELING_IDS.map((id) => FEELING_STATES.find((s) => s.id === id)).filter(
@@ -250,6 +268,7 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
       {/* Row 1: Daily Workspace + Interactive Painted Story Switcher */}
       <section className={"b3-home-row-top" + (mj.allDone ? " is-meet-jesus-done" : "") + (mj.allDone ? " is-story-away" : "") + (inPlaylist ? " is-playlist-started" : "")} aria-label="Daily workspace">
         {/* Left: Continue Reading / Today's Plan + Verse of the Day */}
+        <div className="b3-home-dashboard">
         <div className="b3-home-card b3-home-daily">
           <div className="b3-home-card-head">
             <span className="b3-home-eyebrow">Your Daily Workspace</span>
@@ -283,20 +302,9 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
                   </div>
                 </div>
               )}
-              <div className="b3-home-votd-wrap">
-                <HomeVerseCard />
-              </div>
             </>
           )}
           {progressSlot ? <div className="b3-home-progress-slot">{progressSlot}</div> : null}
-          <nav className="b3-home-shortcuts" aria-label="Explore workspaces" data-testid="home-quick-links">
-            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps">Maps</Link>
-            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans">Reading plans</Link>
-            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes">Quizzes</Link>
-            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link">Timeline</Link>
-            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album">My Album</Link>
-            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress">Progress</Link>
-          </nav>
           <div className="b3-home-today-fill" data-testid="home-today-fill">
             {planActive && todayReading.plan ? (
               <>
@@ -319,6 +327,133 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
               </>
             )}
           </div>
+        </div>
+
+        <div className="b3-home-card b3-home-votd-card">
+          <div className="b3-home-votd-wrap">
+            <HomeVerseCard />
+          </div>
+        </div>
+        {/* Right: Interactive "What's on your mind?" + Workspace Shortcuts */}
+        <div className="b3-home-card b3-home-feelings">
+          <div className="b3-oym-band">
+          <div className="b3-home-card-head">
+            <span className="b3-home-eyebrow">What's on your mind today</span>
+            <h2 className="b3-home-heading">What&apos;s on your mind today?</h2>
+          </div>
+
+          <div className="b3-feeling-chips" role="tablist" aria-label="Choose how you feel">
+            {featuredFeelings.map((state) => {
+              const isSelected = state.id === activeFeeling?.id;
+              return (
+                <button
+                  key={state.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  className={"b3-feeling-chip" + (isSelected ? " is-active" : "")}
+                  onClick={() => setActiveFeelingId(state.id)}
+                  data-testid={"home-feeling-" + state.id}
+                >
+                  {state.label}
+                </button>
+              );
+            })}
+          </div>
+          </div>
+
+          {activeFeeling && feelingPassage ? (
+            <div className="b3-feeling-preview" data-testid="home-feeling-preview">
+              <p className="b3-feeling-lead ff-leadin">{feelingPassage.leadIn}</p>
+              <div className="b3-oym-rule" aria-hidden="true"></div>
+              <blockquote className="b3-feeling-quote">
+                &ldquo;{feelingPassage.verses.map((v) => v.text).join(" ")}&rdquo;
+                <footer>— {feelingPassage.reference}</footer>
+              </blockquote>
+              <p className="b3-feeling-reflection">{activeFeeling.reflection}</p>
+              {activeFeeling.passages.length > 1 ? (
+                <ul className="b3-feeling-more">
+                  {activeFeeling.passages.slice(1).map((passage) => (
+                    <li key={passage.reference}>
+                      <Link href={"/book/" + passage.book.toLowerCase().replace(/^psalm$/, "psalms").replace(/\s+/g, "-") + "/" + passage.chapter + "?from=home"}>
+                        {passage.reference}
+                      </Link>
+                      <span>{passage.verses.map((v) => v.text).join(" ")}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              <div className="b3-oym-rule" aria-hidden="true"></div>
+              <div className="b3-home-cta-row">
+                <Link href={feelingPassageHref} className="b3-btn-secondary">
+                  Read in context
+                </Link>
+                <Link href="/on-your-mind" className="b3-inline-action" data-testid="home-link-on-your-mind">
+                  Full guide &amp; crisis care →
+                </Link>
+              </div>
+            </div>
+          ) : null}
+
+
+        </div>
+        <section className="b3-home-card b3-home-goto" aria-label="Go to a verse">
+          <div className="b3-home-card-head">
+            <h2 className="b3-home-heading">Go to a verse</h2>
+          </div>
+          <form className="b3-goto-row" onSubmit={(e) => {
+            e.preventDefault();
+            if (!gotoBook || !gotoChapter) return;
+            const verse = gotoVerse ? Number(gotoVerse) : null;
+            window.location.assign(jumpHref(gotoBook, Number(gotoChapter), verse));
+          }}>
+            <div className="b3-goto-toggle" role="group" aria-label="Testament">
+              <button type="button" className={"b3-picker-tab" + (gotoTestament === "ot" ? " is-active" : "")} aria-pressed={gotoTestament === "ot"} onClick={() => { setGotoTestament("ot"); setGotoSlug(""); setGotoChapter(""); setGotoVerse(""); }}><span className="b3-goto-full">Old Testament</span><span className="b3-goto-short">OT</span></button>
+              <button type="button" className={"b3-picker-tab" + (gotoTestament === "nt" ? " is-active" : "")} aria-pressed={gotoTestament === "nt"} onClick={() => { setGotoTestament("nt"); setGotoSlug(""); setGotoChapter(""); setGotoVerse(""); }}><span className="b3-goto-full">New Testament</span><span className="b3-goto-short">NT</span></button>
+            </div>
+            <label className="b3-goto-field">
+              <span>Book</span>
+              <select aria-label="Book" value={gotoSlug} onChange={(e) => { setGotoSlug(e.target.value); setGotoChapter(""); setGotoVerse(""); }}>
+                <option value="">Book</option>
+                {gotoChoices.map((b) => <option key={b.slug} value={b.slug}>{b.name}</option>)}
+              </select>
+            </label>
+            <label className="b3-goto-field">
+              <span>Chapter</span>
+              <select aria-label="Chapter" value={gotoChapter} disabled={!gotoBook} onChange={(e) => { setGotoChapter(e.target.value); setGotoVerse(""); }}>
+                <option value="">Chapter</option>
+                {Array.from({ length: gotoChapterCount }, (_, i) => <option key={i + 1} value={String(i + 1)}>{(gotoWideLabels ? "Chapter " : "Ch. ") + (i + 1)}</option>)}
+              </select>
+            </label>
+            <label className="b3-goto-field">
+              <span>Verse</span>
+              <select aria-label="Verse" value={gotoVerse} disabled={!gotoChapter} onChange={(e) => setGotoVerse(e.target.value)}>
+                <option value="">Whole chapter</option>
+                {Array.from({ length: gotoVerseCount }, (_, i) => <option key={i + 1} value={String(i + 1)}>{(gotoWideLabels ? "Verse " : "Vs. ") + (i + 1)}</option>)}
+              </select>
+            </label>
+            <button
+              type="submit"
+              className="b3-btn-primary b3-goto-go"
+              disabled={!gotoBook || !gotoChapter}
+            >
+              Go
+            </button>
+          </form>
+        </section>
+        <section className="b3-home-card b3-home-explore" aria-label="Explore">
+          <div className="b3-home-card-head">
+            <h2 className="b3-home-heading">Explore</h2>
+          </div>
+          <nav className="b3-home-shortcuts" aria-label="Explore workspaces" data-testid="home-quick-links">
+            <Link href="/maps" className="b3-shortcut-pill" data-testid="home-link-maps">Maps</Link>
+            <Link href="/plans" className="b3-shortcut-pill" data-testid="home-link-plans">Reading plans</Link>
+            <Link href="/quizzes" className="b3-shortcut-pill" data-testid="home-link-quizzes">Quizzes</Link>
+            <Link href="/timeline" className="b3-shortcut-pill" data-testid="home-timeline-link">Timeline</Link>
+            <Link href="/collection" className="b3-shortcut-pill" data-testid="home-link-album">My Album</Link>
+            <Link href="/progress" className="b3-shortcut-pill" data-testid="home-link-progress">Progress</Link>
+          </nav>
+        </section>
         </div>
 
         {/* Right: Live Interactive Painted Story Switcher */}
@@ -492,65 +627,6 @@ export function HomeCommandCenter({ book, dailySlot, progressSlot }: { book: Act
           </div>
         </div>
 
-        {/* Right: Interactive "What's on your mind?" + Workspace Shortcuts */}
-        <div className="b3-home-card b3-home-feelings">
-          <div className="b3-home-card-head">
-            <span className="b3-home-eyebrow">What's on your mind today</span>
-            <h2 className="b3-home-heading">What&apos;s on your mind today?</h2>
-          </div>
-
-          <div className="b3-feeling-chips" role="tablist" aria-label="Choose how you feel">
-            {featuredFeelings.map((state) => {
-              const isSelected = state.id === activeFeeling?.id;
-              return (
-                <button
-                  key={state.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isSelected}
-                  className={"b3-feeling-chip" + (isSelected ? " is-active" : "")}
-                  onClick={() => setActiveFeelingId(state.id)}
-                  data-testid={"home-feeling-" + state.id}
-                >
-                  {state.label}
-                </button>
-              );
-            })}
-          </div>
-
-          {activeFeeling && feelingPassage ? (
-            <div className="b3-feeling-preview" data-testid="home-feeling-preview">
-              <p className="b3-feeling-lead">{feelingPassage.leadIn}</p>
-              <blockquote className="b3-feeling-quote">
-                &ldquo;{feelingPassage.verses.map((v) => v.text).join(" ")}&rdquo;
-                <footer>— {feelingPassage.reference}</footer>
-              </blockquote>
-              <p className="b3-feeling-reflection">{activeFeeling.reflection}</p>
-              {activeFeeling.passages.length > 1 ? (
-                <ul className="b3-feeling-more">
-                  {activeFeeling.passages.slice(1).map((passage) => (
-                    <li key={passage.reference}>
-                      <Link href={"/book/" + passage.book.toLowerCase().replace(/^psalm$/, "psalms").replace(/\s+/g, "-") + "/" + passage.chapter + "?from=home"}>
-                        {passage.reference}
-                      </Link>
-                      <span>{passage.verses.map((v) => v.text).join(" ")}</span>
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-              <div className="b3-home-cta-row">
-                <Link href={feelingPassageHref} className="b3-btn-secondary">
-                  Read in context
-                </Link>
-                <Link href="/on-your-mind" className="b3-inline-action" data-testid="home-link-on-your-mind">
-                  Full guide &amp; crisis care →
-                </Link>
-              </div>
-            </div>
-          ) : null}
-
-
-        </div>
         </div>
       </section>
     </div>

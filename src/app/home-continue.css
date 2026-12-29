@@ -172,3 +172,15 @@ html[data-theme="night"] .home-top .plan-choice .hub-btn.primary { background: #
 @media (min-width: 900px) {
   .home-quick-links a[data-testid="home-link-on-your-mind"] { white-space: nowrap; }
 }
+
+/* Keep Save to favorites the same size after it becomes Saved (Barry, Dec 28, 2026). */
+.home-votd .favorite-btn {
+  min-width: 11.6rem;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+.home-votd .favorite-btn-label {
+  display: inline-block;
+  min-width: 8.4rem;
+  text-align: center;
+}

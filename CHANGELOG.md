@@ -8,6 +8,8 @@ Keeping this file current is a standing step in the Production Release Checklist
 
 Private preview only. Nothing below is on live production, and production stays on hold.
 
+- **Wide Home dashboard.** On wide screens Home is a painting stage beside a dashboard: Start and Verse of the Day on the first row, What's on your mind today across the next row, then Go to a verse, then Explore. What's on your mind uses the warm tinted band, with the pastoral lead-in above a centered italic verse between thin gold rules, and Read in context plus Full guide & crisis care below. Go to a verse has Old Testament / New Testament, Book, Chapter, and Verse, with Whole chapter as the first verse choice. The Water into Wine painting is the pour-fix Cana painting. Private preview only.
+
 - **Wide Home, one screen.** On wide screens the Jump into any chapter card and its Genesis chapter panel are gone. What's on your mind today fills the middle column. The left column drops the Your Daily Workspace label, keeps "Walk through Scripture at your own pace" on one line, and puts Meet Jesus and Start a Reading Plan on one row, with Verse of the Day and the quick links under them. The page does not scroll at 2048×640 or 2560×880.
 - **Books menu chapter and verse picker.** On wide screens, choosing a book in the header Books menu opens a compact chapter grid, then a verse grid, and goes to that verse. Phone still opens the book.
 - **Quieter wide Home structure.** Thin dividers between the columns, a rule under section labels, slightly stronger card borders, and a small gold accent beside Verse of the Day, What's on your mind today, and Meet Jesus. Wide buttons are a notch smaller, still at least 32px tall.

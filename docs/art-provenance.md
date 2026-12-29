@@ -584,3 +584,19 @@ Replaced in place, with scene and card IDs unchanged:
 | `public/art/vignettes/char-mary.webp` (+ `-phone.webp`) | 857×1200 (phone 480×672) | 5:7 crop, horizontal focus 0.93 |
 
 `scripts/crop-john-vignettes.cjs` still points at legacy `.jpg` sources, so the three Water into Wine crops were regenerated with the same crop math (full height, width = 720 × 5/7) from the new WebP source. The Mary crop at 0.93 is already against the right edge of the painting. Mary's head is fully visible. Jesus remains in the left of that portrait because the 5:7 window is wide relative to her position. Private preview only; not live.
+
+## Cana wedding repaint, pour fix (2026-12-28, preview only)
+
+Barry noted that the far-left servant in the scattered-lamps Cana painting was pouring outside the jar. The replacement source is `/workspace/cana-jars/final-pour-fix.png` (1280×720, native). The earlier scattered-lamps files were not reused.
+
+Replaced in place, with scene and card IDs unchanged:
+
+| File | Size | Source |
+| --- | --- | --- |
+| `public/art/john-water-into-wine.webp` | 1280×720 | `final-pour-fix.png` |
+| `public/art/john-water-into-wine-phone.webp` | 640×360 | same, resized |
+| `public/art/vignettes/moment-water-to-wine.webp` (+ `-phone.webp`) | 857×1200 (phone 480×672) | 5:7 crop, horizontal focus 0.4 |
+| `public/art/vignettes/place-cana.webp` (+ `-phone.webp`) | 857×1200 (phone 480×672) | 5:7 crop, horizontal focus 0.5 |
+| `public/art/vignettes/char-mary.webp` (+ `-phone.webp`) | 857×1200 (phone 480×672) | 5:7 crop, horizontal focus 0.93 |
+
+The Mary crop stays against the right edge. Mary's head and veil are fully visible. Private preview only; not live.

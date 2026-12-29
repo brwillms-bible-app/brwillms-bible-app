@@ -120,6 +120,14 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
           ) : (
             <HomeContinueCard fallback={book.firstScene} />
           )}
+          <div className="b3-home-cta-row b3-home-continue-secondary">
+            <Link href={homeStoryTarget("water-into-wine")?.href ?? "/book/john/2?from=home#v1"} className="b3-btn-secondary">
+              Meet Jesus
+            </Link>
+            <Link href="/plans" className="b3-btn-secondary">
+              Start a Reading Plan
+            </Link>
+          </div>
         </div>
       ) : book.hasScenes || book.hasChapterReader || readHref ? (
         <div className="home-active-head">
@@ -136,9 +144,6 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
         </div>
       ) : null}
       {showFirstVisitChoice ? <FirstVisitChoice /> : null}
-      <div className="b3-home-votd-wrap">
-        <HomeVerseCard />
-      </div>
     </>
   );
 

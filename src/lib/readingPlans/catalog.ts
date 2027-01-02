@@ -51,7 +51,6 @@ export function bookProgressLabel(day: ReadingDay): string {
   return passages.map((passage) => passage.label).join(" · ");
 }
 
-/** Home and plan CTA, e.g. "Read John 1". Uses the chapter name, not the scene title. */
 // The full reading for a plan day, e.g. "Genesis 1–4". Used by the wide Home card.
 export function planDayReadingLabel(day: ReadingDay): string {
   const passages = day.passages;
@@ -70,6 +69,7 @@ export function planDayReadingLabel(day: ReadingDay): string {
   return groups.map((g) => (g.first === g.last ? g.label : g.label + "–" + g.last)).join(" · ");
 }
 
+/** Home and plan CTA, e.g. "Read John 1". Uses the chapter name, not the scene title. */
 export function readButtonLabel(day: ReadingDay): string {
   const passage = day.passages[0];
   if (!passage) return "Read";

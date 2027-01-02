@@ -298,7 +298,7 @@ html[data-theme="night"] .gd-page-btn:disabled { background: #3d5a56; border-col
   :root .book-landing .hub-discuss.gd .gd-pane .gd-pager { margin-top: 6px; }
   :root .book-landing .hub-discuss.gd .gd-pane .gd-page-btn { box-sizing: border-box; height: 44px; }
 }
-@media (min-width: 1200px) and (max-height: 760px) {
+@media (min-width: 1200px) and (max-height: 820px) {
   /* The selected section on the left names the content; keep the duplicate heading for screen readers only. */
   :root .book-landing .hub-discuss.gd .gd-pane .gd-pane-title {
     position: absolute;
@@ -340,7 +340,7 @@ html[data-theme="night"] .gd-page-btn:disabled { background: #3d5a56; border-col
   :root .book-landing[data-wide-view="deeper"] > .wide-hub-panel,
   :root .book-landing[data-wide-view="deeper"] > .hub-discuss.gd { margin-top: 6px; }
 }
-@media (min-width: 1200px) and (max-height: 760px) {
+@media (min-width: 1200px) and (max-height: 820px) {
   /* Recover the extra tagline space so short wide screens keep the same number of questions. */
   :root .book-landing[data-wide-view="deeper"] > .hub-hero-band .section-header-eyebrow { margin-bottom: 2px; }
   :root .book-landing[data-wide-view="deeper"] > .hub-hero-band .section-header-subtitle { margin-top: 2px; }

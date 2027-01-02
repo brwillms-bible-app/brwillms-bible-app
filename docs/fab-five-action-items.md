@@ -615,3 +615,61 @@ Checked at all 10 sizes (390×844, 820×1180, 1024×768, 1280×720, 1366×768, 1
 | BN6 | Workflow Expert | 9.4 | `/topics`, `/quizzes`, `/timeline`, `/scene/[id]` (all sizes): `/topics` was missing from `originForLocation`/`honoursFrom`/`resolveReturnOrigin`; `SubjectGuideWorkspace` `replaceState` stripped `?from=`; `/quizzes` and `/timeline` mounted duplicate `<FloatingBack>` pills; `ReturnOriginKeeper` did not exempt `.story-step-phone-back`. | decided | Added `/topics` origin support, preserved `window.location.search` on topic switch, passed `floating={false}` on wide-only back buttons, exempted all bottom/phone back selectors in `ReturnOriginKeeper`, and added an automated Vitest gate scanning every `src/app/**/page.tsx`. |
 | BN7 | Educational Expert | 9.2 | Quizzes night mode (`390×844`–`1080×1920` phone/tablet): outer `.quiz-hub` container in night mode still uses a lighter warm gray surface than the dark inner cards (pre-existing Quizzes hub night styling, outside back-nav scope). | open for review | Back pills themselves are crisp high-contrast teal on every size/theme; logged outer `.quiz-hub` night container polish for the next hub styling pass. |
 | BN8 | Older / Less Tech-Savvy Reader | 9.3 | Phone & tablet (`390×844`, `820×1180`, `1024×768`, `1080×1920`, light & night): Back button must stay unmistakable, never disappear or change color on scroll, and never duplicate at `scrollY=0`. | decided | Verified top and scrolled contact sheets across all 10 sizes in light and night: single solid teal pill at top, exact same solid teal pill at bottom-left only after top Back scrolls away, and `FloatingBack` re-binds on resize/rotation. |
+
+## 2027-01-02 — My Album and Progress redesign (branch `preview/album-progress-20270102`)
+
+### My Album (`/collection`): council on the phone-first mockup
+
+Mockups: `/workspace/emmaus-qa/album-progress-20270102/mockup/album-phone.png` (390x844) and `mockup/album-wide.png` (2048x640). Mockup scores:
+
+- **Biblical/Pastoral SME — 8.8.** ALM-01: the mockup cards were plain brown blocks; the build must keep the real card art, names and "how to unlock" lines so the album still teaches who each person is.
+- **UX Designer — 8.2.** ALM-02: phone had many small pills in three loose rows; the mockup's 2-column sections and 3-column filters fix that, but every control must be at least 44px. ALM-03: wide mockup put filters in the left panel, good, but the book list must be real buttons, not a dropdown.
+- **Product/Everyday Reader — 8.4.** ALM-04: wide mockup showed placeholder "Card 3" tiles; the build must show real cards and page through them without outer scroll.
+- **Pastor/Small-Group Leader — 8.7.** ALM-05: removing the Family Tree tab must not lose the family tree; old `?tab=family-tree` links must still land somewhere sensible.
+- **Ethical Subscription Strategist — 9.2.** ALM-06: no pricing, lock or plan wording changes proposed; locked cards must keep their plain "Unlock" hint.
+- **Workflow Expert — 8.3.** ALM-07: wide layout must fit one screen at 2048x640 with a Back pill at the top and a pager, no outer scroll.
+- **Educational Expert — 8.6.** ALM-08: the progress summary ("N / 986 in your album") must stay visible on phone and wide.
+- **Older / Less Tech-Savvy Reader — 8.1.** ALM-09: buttons must be filled and clearly labeled, and expand/collapse must use plus/minus circles only.
+
+### My Album: council on the build
+
+Checked at all 10 sizes in light and night (contact sheets `final-album-sheet-light.png`, `final-album-sheet-night.png`). Outer-page overflow at 1280x720, 1366x768, 1920x940, 2048x640, 2560x880 and 3440x1440: 0, light and night. Scores after fixes:
+
+- **Biblical/Pastoral SME — 9.2.** ALM-01 fixed: cards keep their art, names, short description and unlock line. Family members' trees now appear on the character card ("Family tree" plus/minus) and under Explore > Genealogy.
+- **UX Designer — 9.1.** ALM-02 fixed: phone sections are a 2x2 grid (Cards, Favorite verses, Explore, Quizzes) and filters a 3x2 grid, all 44px or taller and aligned. ALM-03 fixed: wide left panel lists books as filled buttons with counts. ALM-10 fixed: on Favorite verses and Explore the wide left panel was a tall empty frame; it now hugs its content.
+- **Product/Everyday Reader — 9.0.** ALM-04 fixed: the wide grid shows real cards, paged with Previous / Page N of M / Next. ALM-11 open, minor: on phone the open Genesis shelf lists all its cards, so the page is long (about 12,700px with every shelf open). Not changed because phone is meant to scroll and collapsing shelves is the reader's choice; the book picker and Collapse all shorten it.
+- **Pastor/Small-Group Leader — 9.1.** ALM-05 fixed: `/collection?tab=family-tree` opens Explore > Genealogy with the interactive family tree, and character cards carry their own tree.
+- **Ethical Subscription Strategist — 9.2.** ALM-06: no pricing or plan wording changed; locked cards still say "Unlock" with the way to earn them.
+- **Workflow Expert — 9.0.** ALM-07 fixed: wide screens have Back, title and About in one compact row, left control panel, paged grid, no outer scroll at every wide size including 2048x640.
+- **Educational Expert — 9.1.** ALM-08 fixed: the "0 / 986 in your album" summary with its bar is at the top on phone and in the left panel on wide.
+- **Older / Less Tech-Savvy Reader — 9.1.** ALM-09 fixed: section, filter and book buttons are filled when selected and clearly outlined otherwise; book shelves and the card family tree open with plus/minus circles.
+
+### Progress (`/progress`): council on the phone-first mockup
+
+Mockups: `mockup/progress-phone.png` (390x844) and `mockup/progress-wide.png` (2048x640). Mockup scores:
+
+- **Biblical/Pastoral SME — 8.9.** PRG-01: section names (Law, History, Poetry and Wisdom, Major/Minor Prophets, Gospels, Paul's Letters, General Letters, Prophecy) must stay as they are.
+- **UX Designer — 8.2.** PRG-02: wide mockup tiles were stretched with empty insides; use compact rows that fill the height instead. PRG-03: backup controls must leave the main screen but stay easy to find.
+- **Product/Everyday Reader — 8.4.** PRG-04: the long explanation on the Whole Bible card should move behind a small info toggle.
+- **Pastor/Small-Group Leader — 8.7.** PRG-05: OT and NT totals must stay visible side by side on wide.
+- **Ethical Subscription Strategist — 9.2.** PRG-06: backup stays free and needs no account.
+- **Workflow Expert — 8.2.** PRG-07: wide must use the full width and fit one screen at 2048x640.
+- **Educational Expert — 8.6.** PRG-08: per-book chapter counts must stay readable when a section opens.
+- **Older / Less Tech-Savvy Reader — 8.0.** PRG-09: the backup link must say in words what it does; the mockup phone did not show it.
+
+### Progress: council on the build
+
+Checked at all 10 sizes in light and night (contact sheets `final-progress-sheet-light.png`, `final-progress-sheet-night.png`, backup page `final-backup-sheet-light.png`, `final-backup-sheet-night.png`). Outer-page overflow on Progress at every size 1280 wide and up: 0, light and night, including with the info panel open and with all books shown. Scores after fixes:
+
+- **Biblical/Pastoral SME — 9.2.** PRG-01: all section names and counts unchanged.
+- **UX Designer — 9.0.** PRG-02 fixed: compact framed section rows; laptops (1280, 1366) use two columns per testament, tall wide screens stretch one column of rows to fill the panels, and 3440x1440 starts with sections open. PRG-10 fixed: on laptops the two-column section titles overlapped their counts; titles and counts now stack. PRG-11 open, minor: at 1280x720 and 1366x768 the closed section tiles leave some empty space at the bottom of each testament panel. Left as is because stretching them made the tiles tall and sparse.
+- **Product/Everyday Reader — 9.1.** PRG-04 fixed: the explanation is behind a plus/minus circle beside "The whole Bible".
+- **Pastor/Small-Group Leader — 9.1.** PRG-05 fixed: OT and NT sit side by side with their totals.
+- **Ethical Subscription Strategist — 9.2.** PRG-06: backup is still free with no account, now on `/settings/backup`.
+- **Workflow Expert — 9.0.** PRG-07 fixed: full-width layout, no outer scroll on wide. PRG-03 fixed: backup, sync code and move-to-another-device are on `/settings/backup`, linked from Progress and from the Settings menu; old `/progress#restore=...` links redirect there with the code kept. PRG-12 fixed: the backup page was a narrow column that scrolled on wide screens and had outlined buttons; the two steps now sit side by side, wide screens do not scroll, and the buttons are filled.
+- **Educational Expert — 9.0.** PRG-08 fixed: opened sections span the testament width and list books with chapter counts; the list scrolls inside the panel. PRG-13 open, minor: with "Show all books" on short wide screens (2048x640) only the first sections are visible and the rest are reached by scrolling inside the testament panel.
+- **Older / Less Tech-Savvy Reader — 9.1.** PRG-09 fixed: a full-width brown "Backup & move to another device →" button on phone, and the same words in the top row on wide. Sections open with plus/minus circles.
+
+### Quizzes hub, night mode
+
+- **BN7 (Workflow Expert) — fixed.** On phone and tablet (<1200) the outer `.quiz-hub` panel in night mode was rgb(34, 28, 22), lighter than its cards; it now matches the dark page rgb(14, 11, 8) at 390x844, 820x1180, 1024x768 and 1080x1920. Wide screens are unchanged.

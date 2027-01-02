@@ -1,4 +1,5 @@
 import { ExpandMark } from "@/components/ExpandMark";
+import { TimelineListFinder } from "@/components/timeline/TimelineListFinder";
 import { artSrcSet } from "@/lib/artSrcSet";
 import Link from "next/link";
 import { BackButton } from "@/components/BackButton";
@@ -249,16 +250,16 @@ export function BibleTimelineView({
             </SectionHeader>
           </>
         )}
-        <details className="timeline-era-jump" data-testid="timeline-era-jump">
-          <summary className="timeline-era-jump-label">Jump to an era <ExpandMark /></summary>
-          <nav className="timeline-era-jump-pills" aria-label="Jump to an era">
+        <div className="timeline-list-finder pt-list-finder" data-testid="timeline-list-finder">
+          <TimelineListFinder />
+          <nav className="timeline-era-jump-pills" aria-label="Jump to an era" data-testid="timeline-era-jump">
             {eras.map(({ period }, i) => (
               <a key={period.id} href={`#timeline-era-${period.id}`} className="timeline-era-jump-pill">
                 <span className="timeline-era-jump-num">{i + 1}</span> {period.label}
               </a>
             ))}
           </nav>
-        </details>
+        </div>
         <ol className="bible-timeline">{prodEraPanels}</ol>
         {!embedded ? (
           <div className="timeline-related-after" data-testid="timeline-related-after">

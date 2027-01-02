@@ -1015,3 +1015,202 @@
     background: transparent !important;
   }
 }
+
+/* Phone and tablet shared long-list pattern (Jan 1, 2027):
+   search box, a row of jump pills, and sections that open with plus/minus circles.
+   The main thing stays first: the map picture, then the list below the legend. */
+@media (max-width: 1199px) {
+  html body main .maps-page .ws-mobile-picker-bar,
+  html body main .topic-page .ws-mobile-picker-bar { display: none !important; }
+
+  html body main .maps-page .ws-grid-2col,
+  html body main .topic-page .ws-grid-3col {
+    display: flex !important;
+    flex-direction: column;
+    gap: 16px;
+  }
+  html body main .maps-page .ws-grid-2col > .ws-stage { order: 1; }
+  html body main .maps-page .ws-grid-2col > .ws-rail { order: 2; }
+  html body main .topic-page .ws-grid-3col > .ws-topics-main { order: 1; }
+  html body main .topic-page .ws-grid-3col > .ws-context-pane { order: 2; }
+  html body main .topic-page .ws-grid-3col > .ws-topics-rail { order: 3; }
+
+  html body main .maps-page .ws-rail,
+  html body main .topic-page .ws-topics-rail {
+    display: flex !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  html body main .pt-list-group {
+    border: 1px solid rgba(90, 70, 50, 0.18);
+    border-radius: 12px;
+    background: var(--surface, #fbf6ea);
+    padding: 0 10px;
+  }
+  html body main .pt-list-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 48px;
+    margin: 0;
+    cursor: pointer;
+    list-style: none;
+    font-size: 14px;
+  }
+  html body main .pt-list-summary::-webkit-details-marker { display: none; }
+  html body main .pt-list-summary-end {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  html body main .pt-list-group[open] { padding-bottom: 10px; }
+  html[data-theme="night"] body main .pt-list-group {
+    background: #241d15;
+    border-color: #4a3d2c;
+  }
+
+  html body main .pt-jump-pills,
+  html body main .maps-page .ws-filter-pills {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+  html body main .pt-jump-pills .ws-filter-pill,
+  html body main .maps-page .ws-filter-pill {
+    flex: none;
+    min-height: 44px;
+    font-size: 14px;
+  }
+}
+
+/* Wide keeps the book and subject groups open, without the phone plus/minus rows. */
+@media (min-width: 1200px) {
+  html body main details.pt-list-group:not([open])::details-content {
+    content-visibility: visible !important;
+  }
+  html body main .pt-list-summary {
+    pointer-events: none;
+    list-style: none;
+  }
+  html body main .pt-list-summary::-webkit-details-marker { display: none; }
+  html body main .pt-list-summary .expand-mark { display: none; }
+  html body main .topic-page .pt-jump-pills { display: none !important; }
+}
+
+/* Nested map books sit inside the testament section. */
+@media (max-width: 1199px) {
+  html body main .pt-list-nest {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 0 4px 8px;
+  }
+  html body main .maps-page .ws-filter-pill:not(.is-active),
+  html body main .topic-page .pt-jump-pills .ws-filter-pill {
+    background: #1f5f5a !important;
+    border-color: #1f5f5a !important;
+    color: #fff !important;
+  }
+  html body main .maps-page .ws-filter-pill.is-active {
+    background: #8a4b2f !important;
+    border-color: #8a4b2f !important;
+    color: #fff !important;
+  }
+  html[data-theme="night"] body main .maps-page .ws-filter-pill:not(.is-active),
+  html[data-theme="night"] body main .topic-page .pt-jump-pills .ws-filter-pill {
+    background: #2f7d76 !important;
+    border-color: #2f7d76 !important;
+    color: #fff !important;
+  }
+  html body main .topic-page .pt-jump-pills {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+}
+@media (min-width: 1200px) {
+  html body main .pt-list-testament {
+    display: contents;
+  }
+  html body main .pt-list-testament > .pt-list-summary {
+    display: none !important;
+  }
+  html body main .pt-list-testament:not([open])::details-content {
+    content-visibility: visible !important;
+    display: contents;
+  }
+  html body main .pt-list-nest { display: contents; }
+}
+
+/* Quizzes and Timeline use the same phone/tablet list pattern. */
+@media (max-width: 1199px) {
+  .quiz-hub-finder,
+  .timeline-list-finder {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .quiz-hub-finder .ws-search-input,
+  .timeline-list-search .ws-search-input {
+    width: 100%;
+    min-height: 44px;
+    font-size: 16px;
+  }
+  .quiz-hub-section { margin-top: 4px; }
+  .quiz-hub-section .quiz-hub-list { margin-top: 8px; }
+  .timeline-era-jump-pills {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .timeline-era-jump-pill { flex: none; }
+}
+
+/* Timeline search: era rows use display:grid, which overrides the hidden attribute. */
+@media (max-width: 1199px) {
+  .timeline-phone-prod .bible-era[hidden],
+  .timeline-phone-prod details.bible-era-book[hidden] { display: none !important; }
+}
+
+/* Subject Guide phone/tablet: the subject comes first, with a filled jump to the subject finder below. */
+.pt-browse-subjects { display: none; }
+@media (max-width: 1199px) {
+  .topic-page .pt-browse-subjects {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin: 8px 0 12px;
+    padding: 8px 16px;
+    border: 2px solid #1f5f5a;
+    border-radius: 999px;
+    background: #1f5f5a;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  html[data-theme="night"] .topic-page .pt-browse-subjects {
+    background: #2f7d76;
+    border-color: #2f7d76;
+    color: #fff;
+  }
+  .topic-page .ws-topics-rail { scroll-margin-top: 12px; }
+}
+
+/* Tablet: the shared list uses the full width instead of a narrow left column. */
+@media (max-width: 1199px) {
+  html body main .maps-page .ws-grid-2col,
+  html body main .topic-page .ws-grid-3col { align-items: stretch; }
+  html body main .maps-page .ws-rail,
+  html body main .topic-page .ws-topics-rail {
+    width: 100% !important;
+    max-width: none !important;
+    align-self: stretch;
+  }
+}

@@ -6,6 +6,7 @@ import { AlbumMapPopup } from "@/components/collection/AlbumMapPopup";
 import { resolveReturnOrigin } from "@/lib/returnOrigin";
 import { useEffect, useMemo, useState } from "react";
 import { MapPanel } from "@/components/MapPanel";
+import { ExpandMark } from "@/components/ExpandMark";
 import { NationsMap } from "@/components/scene/NationsMap";
 import { albumMapsByBook, type AlbumMapEntry } from "@/lib/albumMedia";
 import { bookNumberForSlug } from "@/lib/bookSections";
@@ -116,6 +117,11 @@ function MapsWorkspace() {
   const selectMap = (item: AlbumMapEntry) => {
     setSelectedId(item.id);
     setMobileListOpen(false);
+    if (typeof window !== "undefined" && window.matchMedia("(max-width: 1199px)").matches) {
+      window.requestAnimationFrame(() => {
+        document.querySelector('[data-testid="maps-live-stage"]')?.scrollIntoView({ block: "start" });
+      });
+    }
     if (typeof window !== "undefined") {
       const url = new URL(window.location.href);
       url.searchParams.set("map", item.id);
@@ -195,12 +201,32 @@ function MapsWorkspace() {
             {filteredBooks.length === 0 ? (
               <p className="ws-empty">No maps match “{query}”.</p>
             ) : (
-              filteredBooks.map((book) => (
-                <div key={book.slug} className="ws-rail-group" id={"maps-book-" + book.slug}>
-                  <h2 className="ws-rail-group-title">
+              ([
+                ["ot", "Old Testament", (slug: string) => (bookNumberForSlug(slug) ?? 0) < 40],
+                ["nt", "New Testament", (slug: string) => (bookNumberForSlug(slug) ?? 0) >= 40],
+              ] as const).map(([tid, label, keep]) => {
+                const groupBooks = filteredBooks.filter((book) => keep(book.slug));
+                if (groupBooks.length === 0) return null;
+                const opened = Boolean(query.trim() || filter !== "all");
+                return (
+              <details key={tid + (opened ? "-match" : "")} className="ws-rail-group pt-list-group pt-list-testament" id={"maps-testament-" + tid} open={opened ? true : undefined}>
+                <summary className="ws-rail-group-title pt-list-summary">
+                  <span>{label}</span>
+                  <span className="pt-list-summary-end">
+                    <span className="ws-rail-count">{groupBooks.length}</span>
+                    <ExpandMark />
+                  </span>
+                </summary>
+                <div className="pt-list-nest">
+              {groupBooks.map((book) => (
+                <details key={book.slug + (query.trim() || filter !== "all" ? "-match" : "")} className="ws-rail-group pt-list-group" id={"maps-book-" + book.slug} open={query.trim() || filter !== "all" ? true : undefined}>
+                  <summary className="ws-rail-group-title pt-list-summary">
                     <span>{book.name}</span>
-                    <span className="ws-rail-count">{book.maps.length}</span>
-                  </h2>
+                    <span className="pt-list-summary-end">
+                      <span className="ws-rail-count">{book.maps.length}</span>
+                      <ExpandMark />
+                    </span>
+                  </summary>
                   <ul className="ws-rail-items">
                     {book.maps.map((item) => {
                       const isActive = active?.id === item.id;
@@ -220,8 +246,12 @@ function MapsWorkspace() {
                       );
                     })}
                   </ul>
+                </details>
+              ))}
                 </div>
-              ))
+              </details>
+                );
+              })
             )}
           </div>
         </aside>

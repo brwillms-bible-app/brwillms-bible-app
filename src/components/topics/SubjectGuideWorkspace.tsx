@@ -11,6 +11,7 @@ import {
 } from "@/lib/topics/types";
 import type { TopicNote } from "@/lib/topics/notes";
 import { TopicNoteMarker } from "@/components/topics/TopicNoteMarker";
+import { ExpandMark } from "@/components/ExpandMark";
 import type { ChapterContextData } from "@/lib/scripture/chapterContext";
 
 function firstVerseOf(topic: ResolvedTopicDetail): ResolvedTopicVerse | undefined {
@@ -229,6 +230,22 @@ export function SubjectGuideWorkspace({
               onChange={(e) => setSearchQuery(e.target.value)}
               data-testid="topics-search-input"
             />
+            <div className="ws-filter-pills pt-jump-pills" role="group" aria-label="Jump to a subject group" data-testid="topics-jump-pills">
+              {FEATURED_SUBJECT_GROUPS.map((group) => (
+                <button
+                  key={group.id}
+                  type="button"
+                  className="ws-filter-pill"
+                  onClick={() => {
+                    const el = document.getElementById("topic-group-" + group.id);
+                    if (el instanceof HTMLDetailsElement) el.open = true;
+                    el?.scrollIntoView({ block: "nearest" });
+                  }}
+                >
+                  {group.heading}
+                </button>
+              ))}
+            </div>
           </div>
 
           <div className="ws-rail-list">
@@ -259,10 +276,11 @@ export function SubjectGuideWorkspace({
               </div>
             ) : (
               FEATURED_SUBJECT_GROUPS.map((group) => (
-                <div key={group.id} className="ws-rail-group">
-                  <h2 className="ws-rail-group-title">
+                <details key={group.id} className="ws-rail-group pt-list-group" id={"topic-group-" + group.id}>
+                  <summary className="ws-rail-group-title pt-list-summary">
                     <span>{group.heading}</span>
-                  </h2>
+                    <ExpandMark />
+                  </summary>
                   <ul className="ws-rail-items">
                     {group.slugs.map((s) => {
                       const label = CHIP_LABEL_BY_SLUG.get(s) ?? s;
@@ -282,7 +300,7 @@ export function SubjectGuideWorkspace({
                       );
                     })}
                   </ul>
-                </div>
+                </details>
               ))
             )}
           </div>
@@ -315,6 +333,20 @@ export function SubjectGuideWorkspace({
               Key Scripture passages for {topic.title}. Tap any verse to read its full chapter in place.
             </p>
           )}
+
+          <button
+            type="button"
+            className="pt-browse-subjects"
+            data-testid="topics-browse-jump"
+            onClick={() => {
+              const rail = document.querySelector(".topic-page .ws-topics-rail");
+              rail?.scrollIntoView({ block: "start" });
+              const input = document.getElementById("topics-rail-search");
+              if (input instanceof HTMLInputElement) input.focus({ preventScroll: true });
+            }}
+          >
+            Browse or search subjects
+          </button>
 
           {topic.seeAlso.length > 0 ? (
             <div className="ws-related-row" aria-label="Related subjects">

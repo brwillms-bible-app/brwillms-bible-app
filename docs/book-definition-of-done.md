@@ -66,6 +66,28 @@ The standard for calling an Emmaus book production-ready, and the workflow that 
 - **Autonomous gap-filling.** For each book, work through its gap list in order (text, quiz, checkpoints, timeline and maps, character selection, art, audio, latest-build UI parity, accuracy audit, QA), following the standing rules: cast audit and speaker check before recording, level normalization before export, media standard, and art rules. Re-run the check after each fix. Stop a book only when the gate passes (`--strict` exits 0 for that book) or when a step needs Barry: ElevenLabs credits below 5,000, new library voices, a new book, or the Leviticus, Numbers and Deuteronomy recording go.
 - **Release.** Passing the gate makes a book ready for a private preview. Previews can go out per change. A live production deploy still needs Barry's explicit OK every time, and before any production push every book readers can open must have its quiz. Backups go to GitHub as non-deploying tags.
 
+## Screen and review standard
+
+Barry, January 1, 2027. This standard applies to every build, mockup, and review.
+
+1. **Ten sizes, light and night, with a contact sheet.** Every build, mockup and review is checked and shown at 390x844, 820x1180, 1024x768, 1280x720, 1366x768, 1920x940, 2048x640, 2560x880, 3440x1440 and 1080x1920, in light mode plus night mode, with a contact sheet covering every size.
+2. **Eight reviewers, listed separately.** Every council review lists all 8 reviewers separately, each with their own score and specific problems (page, device, issue). Every point is logged in `docs/fab-five-action-items.md`, and anything not fully fixed is called out with the reason.
+3. **Phone-first.** New pages are designed phone-first.
+
+### Assembly line
+
+Every item moves through these stations in order, and the item at the front finishes before a new one starts:
+
+1. Phone-first plan and mockup
+2. Council review of the mockup
+3. Build
+4. Self-check at all 10 sizes in light and night
+5. Per-reviewer council, with fixes until each reviewer gives 9+
+6. Gates: tsc, vitest, build, strict checks
+7. Private preview plus the Drive doc link
+8. Barry's review
+9. Production Release Checklist and Barry's explicit go
+
 ## Production release checklist
 
 Every item below must be green before asking Barry to approve a production deploy. If any item is red, hold the release and fix it first.
@@ -83,6 +105,7 @@ Every item below must be green before asking Barry to approve a production deplo
 - [ ] **First-Visit & Product Experience Gate:** Every enabled product feature has a current row in the per-feature sign-off ledger in [`docs/product-feature-dod.md`](product-feature-dod.md), and the First-Visit 60-Second Smoke Test passes on a fresh session (empty `localStorage` or incognito): 1-tap narrated audio, visible art without expanding a collapsed button, a clean "Learn about Jesus" / onboarding path, and the 988/911 crisis-handler test if the feeling-finder is live. No UI change may break the first-visit experience.
 - [ ] **Worktree hygiene clean:** No finished book audio, art, or fixes are stranded in side worktrees; merged worktrees are pruned.
 - [ ] **Private preview verified on Barry's phone:** Fresh private preview deployed with direct `?_vercel_share=` deep links to each change, checked by Barry on his phone.
+- [ ] **Screen and review standard:** The build was checked and shown at 390x844, 820x1180, 1024x768, 1280x720, 1366x768, 1920x940, 2048x640, 2560x880, 3440x1440 and 1080x1920, in light mode plus night mode, with a contact sheet covering every size. The council review lists all 8 reviewers separately, each with their own score and specific problems (page, device, issue); every point is logged in [`docs/fab-five-action-items.md`](fab-five-action-items.md), and anything not fully fixed is called out with the reason. New pages were designed phone-first. The item moved through the Assembly line stations in order (see [Screen and review standard](#screen-and-review-standard)).
 - [ ] **Changelog updated:** [`CHANGELOG.md`](../CHANGELOG.md) at the repo root has a new dated entry for this release (what readers will notice, the release commit, and its backup tag), and anything listed under **Unreleased** that ships in this release is moved into that entry.
 - [ ] **Backup tag pushed:** Non-deploying GitHub backup tag pushed for the exact release commit.
 - [ ] **Explicit production approval:** Barry gives an explicit go-ahead to deploy to `https://brwillms-bible-app.vercel.app`.

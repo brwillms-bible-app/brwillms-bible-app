@@ -2,9 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionHeader } from "@/components/SectionHeader";
 import { QuizzesWorkspace } from "@/components/quizzes/QuizzesWorkspace";
-import { QuizHubScore } from "@/components/quizzes/QuizHubScore";
+import { QuizHubPhoneList } from "@/components/quizzes/QuizHubPhoneList";
 import { listQuizHubEntries } from "@/lib/quizHub";
-import { bookNumberForSlug } from "@/lib/bookSections";
 import { PageBack } from "@/components/PageBack";
 import "./quizzes.css";
 
@@ -33,32 +32,7 @@ export default function QuizzesPage() {
           }
         />
         {count > 0 ? (
-          <nav className="quiz-hub-jump" aria-label="Jump to a testament" data-testid="quiz-hub-jump">
-            <a href="#quiz-ot" className="quiz-hub-jump-pill">Old Testament</a>
-            <a href="#quiz-nt" className="quiz-hub-jump-pill">New Testament</a>
-          </nav>
-        ) : null}
-        {count > 0 ? (
-          <ul className="quiz-hub-list" data-testid="quiz-hub-list">
-            {quizzes.map((quiz) => {
-              const firstNt = quizzes.find((q) => (bookNumberForSlug(q.slug) ?? 0) >= 40)?.slug;
-              const anchor = quiz.slug === quizzes[0]?.slug ? "quiz-ot" : quiz.slug === firstNt ? "quiz-nt" : undefined;
-              return (
-              <li key={quiz.slug} id={anchor} className="card quiz-hub-card" data-testid={`quiz-hub-card-${quiz.slug}`}>
-                <h2 className="quiz-hub-book">{quiz.book}</h2>
-                <p className="quiz-hub-meta">
-                  {quiz.questions} {quiz.questions === 1 ? "question" : "questions"}
-                </p>
-                <QuizHubScore slug={quiz.slug} />
-                <div className="quiz-hub-actions">
-                  <Link href={quiz.href} className="hub-btn secondary quiz-hub-open" data-testid={`quiz-hub-open-${quiz.slug}`}>
-                    Open the {quiz.book} quiz
-                  </Link>
-                </div>
-              </li>
-              );
-            })}
-          </ul>
+          <QuizHubPhoneList quizzes={quizzes} />
         ) : (
           <p data-testid="quiz-hub-empty">No book quizzes are ready yet.</p>
         )}

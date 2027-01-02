@@ -461,3 +461,55 @@ Outer-page scroll: every page except Quizzes has document overflow 0 at all 8 wi
 | EOS-19 | Subject Guide | 1280×720: the key-verse credits and the Scripture source line wrap onto several lines above the footer. | Older / Less Tech-Savvy Reader | open for review | Text stays at or above the minimum sizes. The credits are required. |
 | EOS-20 | All six pages | Wide: Back is solid teal, plus/minus circles are used, and the map legend sits to the right of the map with place pills visible. | Older / Less Tech-Savvy Reader | decided | Checked in the wide screenshots. |
 | EOS-21 | Changelog | Record changelog status here instead of editing EditorBot's change log. | — | decided | CHANGELOG.md Unreleased gets an Explore pages bullet. `/workspace/editor_package/notes/emmaus_app_change_log.md` was not edited. |
+
+### Explore pages, phone and tablet fixes, logo, and shared list pattern: 8-reviewer council (Jan 1, 2027) — EPT-23–EPT-40
+
+Scope: logo plus What's on your mind, Plans, Timeline, Quizzes, Subject Guide and Maps at 390x844, 820x1180, 1024x768, 1280x720, 1366x768, 1920x940, 2048x640, 2560x880, 3440x1440 and 1080x1920, light and night. Contact sheets: `/workspace/emmaus-round2/contact/contact-*.png`. Each reviewer is listed separately. Private preview only; production stays on hold.
+
+Scores: Biblical/Pastoral SME 9.0 · UX Designer 8.8 · Product/Everyday Reader 9.0 · Pastor/Small-Group Leader 9.0 · Ethical Subscription Strategist 9.2 · Workflow Expert 8.8 · Educational Expert 9.0 · Older / Less Tech-Savvy Reader 8.8. Average 9.0.
+
+Earlier open items EPT-03, EPT-04, EPT-05, EPT-06, EPT-07, EPT-08, EPT-12, EPT-15, EPT-16, EPT-17, EPT-20 and EPT-21 were rechecked against this build.
+
+Each reviewer, separately:
+
+- **Biblical/Pastoral SME — 9.0.** EPT-23: phone and tablet crisis care keeps 988 and 911 on the first screen, and the feeling groups now start on that screen. EPT-03 recheck: Subject Guide now has search, group pills and plus/minus sections, reached by “Browse or search subjects”. EPT-24: the subject finder sits below the long verse list, so it is not on the first screen; the jump button is the way there.
+- **UX Designer — 8.8.** EPT-04 recheck: Maps on phone, 820 and 1024 shows the map picture first, legend below, then the short shared list. EPT-05 recheck: the crisis placeholder reads in full. EPT-25: Timeline search and era pills sit above the first era. The first era is still on the first screen (phone y≈468 of 844). Left above the eras so a later era can be reached without scrolling the whole list. EPT-26: phone Prev/Next on Maps stay outlined rather than filled.
+- **Product/Everyday Reader — 9.0.** EPT-07 recheck: the first plan card and Start this plan are on the first phone screen. EPT-08 and EPT-12 recheck: phone Quizzes uses two columns, search, Old/New pills, and a New Testament section that opens from the pill. EPT-27: quiz “Open the … quiz” buttons are tinted teal, lighter than the solid Back button, but readable.
+- **Pastor/Small-Group Leader — 9.0.** EPT-06 recheck: My Album and Progress are after the eras. EPT-20 recheck: era pills jump to a later era; the last pill lands on Early church. EPT-28: timeline book rows still use plus/minus circles.
+- **Ethical Subscription Strategist — 9.2.** EPT-13 recheck: Plans still say every plan is free. EPT-29: night mode on the shared lists, filled pills and the logo is readable at the phone and tablet sizes.
+- **Workflow Expert — 8.8.** EPT-15 and EPT-17 recheck: Maps and Subject Guide share search, jump pills and plus/minus sections. EPT-16 recheck: the duplicate bottom back links on Subject Guide stay hidden below 1200px. EPT-30: 1080x1920 is below the 1200px wide breakpoint, so it uses the tablet layout and the page scrolls. That is expected for this width, not a wide one-screen failure. EPT-31: ultra-wide 3440x1440 Plans, Quizzes and crisis care still leave a large empty lower area. Pre-existing wide layout, not changed in this phone/tablet round.
+- **Educational Expert — 9.0.** EPT-32: quiz cards still show question count, “Not taken yet”, and Open. EPT-33: timeline search for “ruth” shows only Ruth, opened, under Conquest and judges. EPT-34: map list is grouped Old Testament then New Testament, with book rows inside.
+- **Older / Less Tech-Savvy Reader — 8.8.** EPT-21 recheck: feeling groups are visible sooner on phone. EPT-35: jump pills and Back are filled and easy to see. EPT-36: the floating Back pill can cover the lower-left of a card after scrolling. It is the existing phone floating control. EPT-37: the development “N” badge overlaps the lower left in local screenshots only; it is not in the preview.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+| EPT-03 | Subject Guide | No subject search or list on phone/tablet. | Biblical/Pastoral SME | decided | Shared finder added below the subject, plus a filled Browse or search subjects button near the top. |
+| EPT-04 | Maps | Phone/tablet opened as a long text list with no map picture. | UX Designer | decided | Map picture first, legend below, shared list underneath. |
+| EPT-05 | Crisis care | Placeholder cut off. | UX Designer | decided | Placeholder shortened to “What's on your mind, or a subject…”. |
+| EPT-06 | Timeline | My Album and Progress sat above the eras. | UX Designer | decided | Moved after the era list. |
+| EPT-07 | Plans | First plan card only partly on the first phone screen. | Product/Everyday Reader | decided | First plan card and Start this plan are on the first screen. |
+| EPT-08 | Quizzes | One card per row on phone. | Product/Everyday Reader | decided | Two columns on phone. |
+| EPT-12 | Quizzes | Long scroll to a New Testament book. | Pastor/Small-Group Leader | decided | New Testament pill opens that section and scrolls to Matthew. |
+| EPT-15 | Subject Guide | Unrelated subjects hard to reach. | Workflow Expert | decided | Same fix as EPT-03. |
+| EPT-16 | Subject Guide | Duplicate bottom back links. | Workflow Expert | decided | Hidden below 1200px. |
+| EPT-17 | Maps | No search or book jump. | Workflow Expert | decided | Search and All / Old T. / New T. / Journeys pills. |
+| EPT-20 | Timeline | No jump to a later era. | Educational Expert | decided | Visible era pill row. |
+| EPT-21 | Crisis care | Feeling groups started at the bottom edge. | Older / Less Tech-Savvy Reader | decided | Feeling groups moved above the search on phone. |
+| EPT-23 | Crisis care | 988/911 and feeling groups on the first phone screen. | Biblical/Pastoral SME | decided | Confirmed at 390 light and night. |
+| EPT-24 | Subject Guide | Finder is below the verse list. | Biblical/Pastoral SME | open for review | Kept below so the subject stays first. The top button jumps to the finder. |
+| EPT-25 | Timeline | Search and era pills are above the first era. | UX Designer | open for review | First era remains on the first screen. Kept above so later eras are reachable early. |
+| EPT-26 | Maps | Prev/Next stay outlined. | UX Designer | open for review | Readable, with a visible border. Not changed in this round. |
+| EPT-27 | Quizzes | Open buttons are tinted, not solid. | Product/Everyday Reader | open for review | Contrast is readable in light and night. |
+| EPT-28 | Timeline | Book rows use plus/minus circles. | Pastor/Small-Group Leader | decided | Confirmed. |
+| EPT-29 | Night mode | Shared lists and logo readable at night. | Ethical Subscription Strategist | decided | Checked night shots. |
+| EPT-30 | 1080x1920 | Tablet layout scrolls. | Workflow Expert | decided | Width is under 1200px, so the scrollable tablet layout is the intended one. |
+| EPT-31 | Ultra-wide | Empty lower area on Plans, Quizzes and crisis care at 3440x1440. | Workflow Expert | open for review | Pre-existing wide spacing. Not part of the phone/tablet fix. |
+| EPT-32 | Quizzes | Cards remain clear. | Educational Expert | decided | Confirmed. |
+| EPT-33 | Timeline | Search filters to the matching book. | Educational Expert | decided | Hidden rows needed display:none because era rows are grid. |
+| EPT-34 | Maps | Testament sections contain book rows. | Educational Expert | decided | Confirmed. |
+| EPT-35 | Controls | Filled pills and Back. | Older / Less Tech-Savvy Reader | decided | Map journey chips and related subject pills were filled teal on phone and tablet. |
+| EPT-36 | Floating Back | Covers lower-left content after scroll. | Older / Less Tech-Savvy Reader | open for review | Existing phone control, not introduced here. |
+| EPT-37 | Dev badge | Local “N” badge overlaps screenshots. | Older / Less Tech-Savvy Reader | decided | Not present on the preview. |
+| EPT-38 | Logo | Walkers-apart mark at 40 / 38 / 46 / rail 25, light and night. | — | decided | Close-ups in `/workspace/emmaus-logo-round/`. |
+| EPT-39 | Standard | Screen and review standard and assembly line added to the definition of done and checklist. | — | decided | Mentioned in CHANGELOG. |
+| EPT-40 | Merge | Skipped-verses branch merged for preview. Conflicted Samuel scene ranges kept the skipped-verses side, which avoids stretching a scene across unrelated chapters. | — | decided | Strict completeness and speaker checks passed. |

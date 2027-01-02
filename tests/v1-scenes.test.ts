@@ -101,11 +101,11 @@ describe("Emmaus v1: Garden of Eden, The Fall, East of Eden scenes", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const four = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 4), listening });
     expect([four.scenesDone, four.scenesTotal, four.cardsTotal]).toEqual([4, V1_SCENE_IDS.length, albumCardCounts([]).total]);
-    expect(four.cardsEarned).toBe(17);
+    expect(four.cardsEarned).toBe(16);
     const garden = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 5), listening });
-    expect([garden.scenesDone, garden.cardsEarned]).toEqual([5, 21]);
+    expect([garden.scenesDone, garden.cardsEarned]).toEqual([5, 20]);
     const v1 = dashboardStats({ completedSceneIds: V1_SCENE_IDS.slice(0, 7), listening });
-    expect([v1.scenesDone, v1.cardsEarned]).toEqual([7, 26]);
+    expect([v1.scenesDone, v1.cardsEarned]).toEqual([7, 25]);
   });
 
   it("has a reflection prompt for each new scene", () => {

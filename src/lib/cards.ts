@@ -1,3 +1,4 @@
+import { isGodOrLordPerson } from "@/lib/divinePeople";
 import genesisCards from "@/data/cards/genesis.json";
 import johnCards from "@/data/cards/john.json";
 import lukeCards from "@/data/cards/luke.json";
@@ -449,14 +450,19 @@ export function collectionCounts(
 return { earned, collectible, comingSoon, total: cards.length };
 }
 
-/** Album header and Home progress share this count over every visible card. */
+/** Cards actually displayed in My Album (excludes divine-only entries like The LORD). */
+export function albumVisibleCards(bookId: string): CollectionCard[] {
+  return visibleCardsForBook(bookId).filter((card) => !isGodOrLordPerson(card.characterId ?? card.id, card.title));
+}
+
+/** Album header and Home progress share this count over every visible album card. */
 export function albumCardCounts(completedSceneIds: readonly string[]): {
   earned: number;
   collectible: number;
   comingSoon: number;
   total: number;
 } {
-  return collectionCounts(visibleCardsForBook("all"), completedSceneIds, scenesForBook("all"));
+  return collectionCounts(albumVisibleCards("all"), completedSceneIds, scenesForBook("all"));
 }
 
 export function preferCollectionBook<T extends { slug: string }>(groups: T[], slug?: string | null): T[] {

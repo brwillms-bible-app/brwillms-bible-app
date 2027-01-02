@@ -1,7 +1,6 @@
 "use client";
 
 import { ExpandMark } from "@/components/ExpandMark";
-import { isGodOrLordPerson } from "@/lib/divinePeople";
 
 import Link from "next/link";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
@@ -14,7 +13,7 @@ import {
   sceneForCard,
   scenesForBook,
   unlockSceneIdFor,
-  visibleCardsForBook,
+  albumVisibleCards,
   type CollectionCard,
 } from "@/lib/cards";
 import { useCollectionProgress } from "./useCollectionProgress";
@@ -170,7 +169,7 @@ export function CollectionClient({ bookId = "all" }: { bookId?: string }) {
   const rawTab = searchParams.get("tab");
   const exploreView = rawTab === "family-tree" && !searchParams.get("view") ? "genealogy" : exploreViewFromSearch(searchParams.get("view"));
   const { completedSceneIds, ready, reset, recordCompletedScenes, showDevTools, revealDemo } = useCollectionProgress(bookId);
-  const cards = useMemo(() => visibleCardsForBook(bookId).filter((card) => !isGodOrLordPerson(card.characterId ?? card.id, card.title)), [bookId]);
+  const cards = useMemo(() => albumVisibleCards(bookId), [bookId]);
   const scenes = useMemo(() => scenesForBook(bookId), [bookId]);
   const [preferredBook, setPreferredBook] = useState<string | undefined>(undefined);
   const bookGroups = useMemo(() => preferCollectionBook(groupCardsByBook(cards), preferredBook), [cards, preferredBook]);

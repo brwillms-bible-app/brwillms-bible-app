@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { V1_SCENE_IDS } from "@/lib/v1Scope";
 import { resolveContinueChoice } from "@/lib/continueProgress";
-import { albumCardCounts, collectionCounts, visibleCardsForBook } from "@/lib/cards";
+import { albumCardCounts, albumVisibleCards, collectionCounts } from "@/lib/cards";
 import {
   dashboardStats,
   dayPartForHour,
@@ -77,10 +77,10 @@ describe("dashboard stats", () => {
     const all = dashboardStats({ completedSceneIds: [...V1_SCENE_IDS], listening: emptySummary });
     expect(all.scenesDone).toBe(V1_SCENE_IDS.length);
     // Matches My Collection: cards whose scene is still "coming-soon" in the book index are not earnable yet.
-    const collectible = collectionCounts(visibleCardsForBook("genesis"), [...V1_SCENE_IDS]).earned;
+    const collectible = collectionCounts(albumVisibleCards("genesis"), [...V1_SCENE_IDS]).earned;
     expect(all.cardsEarned).toBe(collectible);
     expect(all.cardsEarned).toBeGreaterThan(0);
-    expect(all.cardsEarned).toBe(visibleCardsForBook("genesis").length);
+    expect(all.cardsEarned).toBe(albumVisibleCards("genesis").length);
   });
 
   it("ignores scenes outside v1 and earns cards per finished scene", () => {

@@ -149,7 +149,7 @@ describe("Genesis 26–36 scenes", () => {
   it("computes dashboard totals from data when Genesis 1–50 is complete", () => {
     const listening = { scenesHeard: 0, minutes: 0, totalSeconds: 0 } as Parameters<typeof dashboardStats>[0]["listening"];
     const all = dashboardStats({ completedSceneIds: [...V1_SCENE_IDS], listening });
-    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 93, albumCardCounts([]).total]);
+    expect([all.scenesDone, all.scenesTotal, all.cardsEarned, all.cardsTotal]).toEqual([V1_SCENE_IDS.length, V1_SCENE_IDS.length, 92, albumCardCounts([]).total]);
   });
 
   it("has a reflection prompt and a draft discussion prompt for each scene", () => {

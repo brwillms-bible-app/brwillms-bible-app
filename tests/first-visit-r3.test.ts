@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { albumCardCounts, preferCollectionBook } from "@/lib/cards";
+import { albumCardCounts, albumVisibleCards, groupCardsByBook, preferCollectionBook } from "@/lib/cards";
 import { dashboardStats, hasDashboardProgress } from "@/lib/dashboard";
 import {
   EMPTY_READING_PLAN_STATE,
@@ -102,6 +102,8 @@ describe("5. Album numbers agree, and shelves prefer the current book", () => {
     const stats = dashboardStats({ completedSceneIds: [], listening: emptyListening });
     expect(stats.cardsTotal).toBe(none.total);
     expect(none.total).toBeGreaterThan(91);
+    const groupedTotal = groupCardsByBook(albumVisibleCards("all")).reduce((n, g) => n + g.cards.length, 0);
+    expect(none.total).toBe(groupedTotal);
     expect(src("src/components/collection/CollectionClient.tsx")).toContain("albumCardCounts");
     expect(src("src/lib/dashboard.ts")).toContain("albumCardCounts");
     const groups = preferCollectionBook(

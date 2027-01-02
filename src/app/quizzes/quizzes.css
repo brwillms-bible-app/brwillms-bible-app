@@ -68,3 +68,8 @@
   font-weight: 800;
   text-decoration: none;
 }
+
+/* Night mode, phone and tablet: the Quizzes hub outer panel was a lighter warm gray than its dark cards */
+@media (max-width: 1199px) {
+  html[data-theme="night"] body .quiz-hub.card { background: #0e0b08; }
+}

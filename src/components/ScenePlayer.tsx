@@ -718,15 +718,7 @@ export function ScenePlayer({
         {hasNotesTab ? (
           <div className="scene-pane scene-pane-notes" data-testid="scene-pane-notes">
             {afterReading}
-            {data && objective ? (
-              <section className="card objective" data-testid="objective">
-                <div className="bulb">💡</div>
-                <div>
-                  <h3>{objective.title}</h3>
-                  <p>{objective.text}</p>
-                </div>
-              </section>
-            ) : null}
+
             {completionSlot}
             {endOfBookSlot}
           </div>
@@ -738,11 +730,20 @@ export function ScenePlayer({
         ) : null}
         {hasMapTab ? (
           <div className="scene-pane scene-pane-map" data-testid="scene-pane-map">
-            {route ? (
-              <div className="side-by-side result one-col">
-                <RouteMapCard route={route} journeyRouteId={mapRouteId} journeyFile={journeyFile} bookSlug={bookSlug} />
+            {(route || (data && objective)) && (
+              <div className={`side-by-side result${route && data && objective ? "" : " one-col"}`}>
+                {route && <RouteMapCard route={route} journeyRouteId={mapRouteId} journeyFile={journeyFile} bookSlug={bookSlug} />}
+                {data && objective && (
+                  <section className="card objective" data-testid="objective">
+                    <div className="bulb">💡</div>
+                    <div>
+                      <h3>{objective.title}</h3>
+                      <p>{objective.text}</p>
+                    </div>
+                  </section>
+                )}
               </div>
-            ) : null}
+            )}
             {visualSlot}
             {mapSlot}
           </div>

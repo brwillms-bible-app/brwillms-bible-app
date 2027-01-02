@@ -5583,7 +5583,20 @@
           "cardId": "char-mary-matthew"
         }
       ],
-      "disambiguation": "Mary, Mother of Jesus. Distinct from: Mary Magdalene; Mary of Bethany (sister of Martha & Lazarus)."
+      "disambiguation": "Mary, Mother of Jesus. Distinct from: Mary Magdalene; Mary of Bethany (sister of Martha & Lazarus).",
+      "variants": [
+        {
+          "variantId": "young-mary-annunciation",
+          "stage": "Young Mary at the annunciation",
+          "books": [
+            "luke"
+          ],
+          "portrait": {
+            "desktop": "/art/vignettes/luke/char-mary-luke.webp",
+            "phone": "/art/vignettes/luke/char-mary-luke-phone.webp"
+          }
+        }
+      ]
     },
     {
       "canonicalId": "mary-of-bethany",

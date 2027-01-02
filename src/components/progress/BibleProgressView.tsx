@@ -4,7 +4,7 @@ import { ExpandMark } from "@/components/ExpandMark";
 
 import "@/app/bible-progress.css";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   bookStatus,
   chaptersLabel,
@@ -127,6 +127,16 @@ export function BibleProgressView({ structure }: { structure: ProgressStructure 
   // Every section starts closed, so the page stays compact on every screen.
   const [chosenKeys, setChosenKeys] = useState<ReadonlySet<string> | null>(null);
   const [infoOpen, setInfoOpen] = useState(false);
+  // Very tall wide screens have room for every book, so start with all sections open there
+  // (until the reader chooses) instead of leaving the lower half of the panels empty.
+  const [tallRoom, setTallRoom] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1800px) and (min-height: 1100px)");
+    const update = () => setTallRoom(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
   if (!progress) {
     return (
       <p className="muted" data-testid="bible-progress-loading">
@@ -135,7 +145,7 @@ export function BibleProgressView({ structure }: { structure: ProgressStructure 
     );
   }
   const allKeys = progress.testaments.flatMap((t) => t.sections.map((s) => s.key));
-  const openKeys: ReadonlySet<string> = chosenKeys ?? new Set<string>();
+  const openKeys: ReadonlySet<string> = chosenKeys ?? (tallRoom ? new Set(allKeys) : new Set<string>());
   const setOpenKeys = setChosenKeys;
   const allOpen = allKeys.every((k) => openKeys.has(k));
   const toggle = (key: string) =>

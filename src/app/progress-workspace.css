@@ -216,3 +216,32 @@ html[data-theme="night"] body .bible-progress-page .bp-expand { background: #2f8
   .bible-progress-page .bp-sections:has(> .bp-section[data-open="true"]) { grid-auto-rows: max-content; align-content: start; }
   .bible-progress-page .bp-section[data-open="true"] { overflow: hidden; }
 }
+
+/* Laptops: back to two columns so all five sections fit, with the count under the title so nothing overlaps */
+@media (min-width: 1200px) and (max-width: 1799px) {
+  .bible-progress-page .bp-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(max-content, auto); align-content: start; }
+  .bible-progress-page .bp-section-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "title chev" "figure chev" "meter meter" "meta meta";
+    row-gap: 2px;
+    padding: 4px 8px;
+  }
+  .bible-progress-page .bp-section-figure { justify-self: start; }
+  .bible-progress-page .bp-section-title { white-space: normal; }
+}
+
+/* Wide screens with some height: one column of section rows per testament, stretched to fill the panel */
+@media (min-width: 1800px) and (min-height: 820px) {
+  .bible-progress-page .bp-sections { grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(max-content, 1fr); align-content: stretch; }
+  .bible-progress-page .bp-sections > .bp-section { align-self: stretch; }
+  .bible-progress-page .bp-section-head {
+    grid-template-columns: minmax(220px, 1.2fr) minmax(200px, 2fr) auto auto;
+    grid-template-areas: "title meter figure chev" "meta meter figure chev";
+    column-gap: 24px;
+  }
+}
+/* Very tall wide screens: books laid out in more columns so every book fits when sections are open */
+@media (min-width: 1800px) and (min-height: 1100px) {
+  .bible-progress-page .bp-testament:first-child .bp-books { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .bible-progress-page .bp-testament:last-child .bp-books { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

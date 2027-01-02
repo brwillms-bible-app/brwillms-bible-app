@@ -187,3 +187,16 @@ html body .b3-home-story .b3-home-story-actions a.b3-btn-secondary {
     object-position: center center !important;
   }
 }
+
+/* Samuel art preview (Jan 2, 2027): on scenes with no Listen button, the "coming later" note shares the row
+   with "View image". Once the button was back in normal flow it shrank and broke into "View" / "image".
+   Keep the button on one line at its natural width and let the note wrap beside it. */
+.art-controls .art-expand {
+  white-space: nowrap;
+  flex: 0 0 auto;
+  min-width: max-content;
+}
+.art-controls .scene-text-only-note {
+  flex: 1 1 10rem;
+  min-width: 0;
+}

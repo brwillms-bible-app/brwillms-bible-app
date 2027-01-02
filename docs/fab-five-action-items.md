@@ -689,3 +689,46 @@ Checked at all 10 sizes in light and night (contact sheets `final-progress-sheet
 | HBP-6 | Workflow Expert | 9.4 | Wide one-screen canon (`1280×720`–`3440×1440`), Back navigation freshness. | decided | Programmatically verified 0px outer scroll across all wide sizes on Home (plan), All-Books, My Album, and Progress; 0px inner scroll on All-Books at all 6 wide sizes + `1080×1920`; added `pageshow`/`focus` listeners to `useReadingPlan`. |
 | HBP-7 | Educational Expert | 9.3 | Plan progress cues on Home; collapsible canonical groups in All-Books. | decided | Added `ExpandMark` plus/minus circles to every All-Books section group plus `Collapse all / Expand all` control and denser multi-column `Show all books` grid on Progress. |
 | HBP-8 | Older / Less Tech-Savvy Reader | 9.2 | Phone gutter, button contrast, minimum 13px text; minor wrap on `1280×720` Progress NT Paul's Letters meta (`"13 books · all open"`). | open for review | Solid filled teal buttons, Framed Parchment borders, >=13px book names and 16px phone gutter verified. Minor 2-line wrap on `1280×720` NT Paul's Letters sub-label is readable and unclipped; logged for optional future micro-polish. |
+
+## 2027-01-02 — Go Deeper + polish (branch `preview/go-deeper-20270102`)
+
+### Council on the phone-first mockup
+
+Recorded after the interrupted run resumed, from the saved mockups. 1 Samuel at 390×844 and 2048×640: `/workspace/emmaus-qa/go-deeper-20270102/mockup/`.
+
+| # | Reviewer | Score | Page / Device / Issue | Status | Resolution |
+|---|---|---:|---|---|---|
+| GDM-1 | Biblical / Pastoral SME | 9.0 | 1 Samuel Go Deeper, 390×844: the shortened phone mockup omitted the note that these prompts are for talking about the story, not a quiz. Keep every question and its Scripture reference. | decided | Original note retained; all prompts and references remain reachable through paging. |
+| GDM-2 | UX Designer | 8.0 | 1 Samuel Go Deeper, 390×844 and 2048×640: section titles ran into their counts ("What we learn in 1 Samuel4 points"). | decided | Titles and counts are separate stacked lines; "Questions about the whole book" shortened to "Whole-book questions". |
+| GDM-3 | Product / Everyday Reader | 8.5 | 1 Samuel Go Deeper, 2048×640: the simplified mockup left out Back from the left panel. Home and Progress polish still needed checking. | decided | Real hub navigation and Back retained; Home and Progress polish checked separately at all 10 sizes in light and night. |
+| GDM-4 | Pastor / Small-Group Leader | 8.8 | 1 Samuel Go Deeper, 390×844: a group leader needs to move through scene questions in story order and open the matching scene. | decided | Scene questions sorted in story order and linked to built scenes; tablet shows four questions in two columns. |
+| GDM-5 | Ethical Subscription Strategist | 9.3 | Book hubs, 390×844 and 2048×640: hiding questions behind sections or pages must not turn existing free content into a locked feature. | decided | No subscription, lock, or upsell changes. |
+| GDM-6 | Workflow Expert | 8.4 | 1 Samuel Go Deeper, 2048×640: the mockup showed six simplified questions; real question lengths vary and long questions could overflow or become unreachable. | decided | Each wide page is measured from the real questions and chooses the column count needing the fewest pages. |
+| GDM-7 | Educational Expert | 9.0 | 1 Samuel Go Deeper, 390×844: learning points, whole-book questions, and scene questions need distinct labels; books without one of these groups should not show an empty section. | decided | Only sections with content are shown. Every question is in one section. |
+| GDM-8 | Older / Less Tech-Savvy Reader | 8.5 | 1 Samuel Go Deeper, 390×844: the disabled Previous button was faint, and readers need a clear end to the page. | decided | Previous and Next are filled, labeled buttons of at least 44px; disabled Previous is a darker filled button. "End of {book}" closes the phone and tablet page. |
+
+### Council on the build
+
+Checked on a production build for 1 Samuel, Genesis, Psalms, John, and Jude at all 10 sizes, light and night. Contact sheets: `/workspace/emmaus-qa/go-deeper-20270102/contact-{book}-{light,night}.png`. Final scores are after fixes.
+
+| # | Reviewer | Score | Page / Device / Issue | Status | Resolution |
+|---|---|---:|---|---|---|
+| GDB-1 | Biblical / Pastoral SME | 9.2 | Genesis Go Deeper, 2048×640: two questions sharing the id `q-the-flood` displayed clipped and mismatched. Ephesians and Ezekiel have no discussion prompts. | decided | Fixed with unique keys based on question id and position (a9e65d36). Missing Ephesians and Ezekiel content remains open under GDB-9. |
+| GDB-2 | UX Designer | 9.0 | Jude and 1 Samuel Go Deeper, 3440×1440 (and other wide sizes): the book subtitle overlapped the tagline. Jude's four questions leave a large empty pane at 3440×1440. | decided | Subtitle and tagline now sit on separate lines in the Go Deeper view (2f49dd9f). Short-book empty space remains minor; see GDB-10. Phone Home quick buttons now share one shape. |
+| GDB-3 | Product / Everyday Reader | 9.1 | Wide Home, 2048×640: "Continue your plan" showed only "Genesis 1" for Day 1. Closed Go Deeper on the 390×844 phone is about 116px taller than before because of the new frame and end line. | decided | Full day range now shows, e.g. "Day 1 of 365 · Genesis 1–4". Closed-page increase remains minor; see GDB-11. Long opened pages are far shorter. |
+| GDB-4 | Pastor / Small-Group Leader | 9.2 | 1 Samuel Go Deeper, 2048×640: an early build showed only three questions, and before this work most wide-screen questions were hidden with no pager. The pager also overlapped questions in an early build. | decided | Measured pagination and a separate pager; 2048×640 shows four 1 Samuel scene questions on the first page. Tall screens now show more than 16 questions when they fit. |
+| GDB-5 | Ethical Subscription Strategist | 9.4 | Home, Progress, and all book hubs, all sizes: confirm the compact layout and polish add no paywall or upgrade prompts. | decided | No pricing, access, or subscription changes. Free and existing content remain available as before. |
+| GDB-6 | Workflow Expert | 9.1 | 1 Samuel Go Deeper, 390×844 and 2048×640: opening a scene and using "Back to 1 Samuel" returned to the default hub instead of Go Deeper. At 1366×768 Jude's Go Deeper entry was cut off at the bottom of the left panel. At 2048×640, revealing the active left-panel entry hid Back. | decided | Scene links from Go Deeper now return to `#deeper` (d50344b1), verified on phone and wide. Short wide screens, including the 1366×768 laptop where Jude's last navigation entry was cut off, show left-panel navigation in two columns with Back and Go Deeper visible. |
+| GDB-7 | Educational Expert | 9.2 | Progress, 1280×720: New Testament "Paul's Letters" sub-label "13 books · all open" wrapped onto two lines. Go Deeper labeled whole-book questions "Book-level prompt". 1 Samuel Go Deeper sections close independently. | decided | Progress label is one line at 12.8px. Whole-book questions are labeled with the book name. One Go Deeper section opens at a time; questions keep their original wording and Scripture references, and learning points stay first. |
+| GDB-8 | Older / Less Tech-Savvy Reader | 9.1 | 1 Samuel Go Deeper, 390×844, light and night: controls must be clearly labeled and use plus/minus circles; Genesis has 76 questions, which still requires paging. | decided | Filled Show/Hide, Previous, and Next buttons; shared plus/minus circles; visible counts; phone text stays at or above minimum sizes. Paging is the tradeoff for removing the endless list. |
+
+### Remaining items
+
+| # | Reviewer | Page / Device / Issue | Status | Reason |
+|---|---|---|---|---|
+| GDB-9 | Biblical / Pastoral SME; Pastor / Small-Group Leader | Ephesians and Ezekiel hubs, all sizes: no discussion prompts, so wide hubs have no Go Deeper entry for these books. | open for review | Pre-existing missing content. Writing new discussion questions is outside this layout change; the approved empty-state wording is still pending Barry's approval. |
+| GDB-10 | UX Designer | Jude Go Deeper, 3440×1440: large empty area below the four whole-book questions. | open for review | Minor. Jude has only four questions. Stretching the cards would create sparse cards, and showing several sections at once would break the one-open-section rule. |
+| GDB-11 | Product / Everyday Reader; Older / Less Tech-Savvy Reader | 390×844 phone hubs: the closed page is about 116px taller than before, and a few already-short books are slightly taller when Go Deeper opens (for example 2 Peter 3606 → 3737px). | decided | Minor cost of the framed card, separate section controls, and the end line. Every book's phone page now stays at or below about 4,200px. |
+| GDB-12 | UX Designer | Book hub views other than Go Deeper (for example Jude Chapters), wide sizes: the subtitle and tagline still overlap. | open for review | Pre-existing header issue. The fix was limited to the Go Deeper view under review to avoid changing the other wide views in this release; it can be extended to all hub views separately. |
+
+HBP-8 from the previous review (Progress, 1280×720, Paul's Letters sub-label wrapping) is now **decided**: fixed by this change.

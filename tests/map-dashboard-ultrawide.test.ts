@@ -77,9 +77,10 @@ describe("Wide-screen map framing (Barry, Dec 21, 2026: 'Should it be that zoome
   });
 });
 
-describe("High-contrast Back buttons (Barry, Dec 21, 2026)", () => {
-  it("gives the floating Back button and Close map dashboard a deep teal fill with cream text", () => {
-    expect(css).toMatch(/\.floating-back,\s*\.maps-page > \.back-btn \{[^}]*background: #274f4c;[^}]*color: #fbf4e1;/);
+describe("High-contrast Back buttons (Barry, Dec 21, 2026; unified Jan 2, 2027)", () => {
+  it("gives the floating Back button (via button-colors.css) and Close map dashboard a deep teal fill with light text", () => {
+    const btnCss = readFileSync("src/app/button-colors.css", "utf8");
+    expect(btnCss).toMatch(/\.back-btn,\s*\.reader-bar-back,\s*\.floating-back,\s*\.story-step-phone-back \{[^}]*background: var\(--btn-teal\)[^}]*color: #ffffff/);
     expect(css).toMatch(/\.hub-map\.is-map-dashboard \.map-dashboard-close \{[^}]*background: #274f4c;/);
   });
 });

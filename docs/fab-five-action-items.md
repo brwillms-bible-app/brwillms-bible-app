@@ -550,3 +550,38 @@ Each reviewer, separately:
 | EPT-47 | Quizzes | Cards stay clear. | Educational Expert | decided | Confirmed. |
 | EPT-48 | Buttons | Filled controls. | Older / Less Tech-Savvy Reader | decided | Confirmed on the checked pages. |
 | EPT-49 | Text size | Laptop Home "Read & Listen" and "All 7 scenes" were 12px at 1280x720 and 1366x768. | Self-check | decided | Raised to 13px. Logo tagline stays 12px, which meets the label minimum. Verse-number superscripts stay 14px. |
+
+### Samuel scenes and new art (next release): 8-reviewer council (Jan 2, 2027) — SAR-01–SAR-13
+
+Scope: branch preview/samuel-art-20270102, private preview only. New dedicated 1–2 Samuel scenes and the 12 approved Samuel paintings, 15 portrait repaints (young Mary for Luke), and 31 scene repaints. Checked at 390x844, 820x1180, 1024x768, 1280x720, 1366x768, 1920x940, 2048x640, 2560x880, 3440x1440 and 1080x1920, light and night, on the 1 Samuel and 2 Samuel book hubs, Saul's Rash Oath, The Capture of Rabbah, War with the Ammonites and Arameans, Luke's Mary person page, The Aaronic Blessing and Daniel's Four Beasts. Contact sheets: /workspace/samuel-art-wire/contact/contact-*.jpg. Self-check log: /workspace/samuel-art-wire/shots.log and /workspace/samuel-art-wire/shots/report.json.
+
+Scores before fixes in this round: Biblical/Pastoral SME 9.0 · UX Designer 8.6 · Product/Everyday Reader 8.8 · Pastor/Small-Group Leader 9.0 · Ethical Subscription Strategist 9.2 · Workflow Expert 8.7 · Educational Expert 9.0 · Older / Less Tech-Savvy Reader 8.6.
+
+Scores after fixes: Biblical/Pastoral SME 9.2 · UX Designer 9.1 · Product/Everyday Reader 9.0 · Pastor/Small-Group Leader 9.1 · Ethical Subscription Strategist 9.2 · Workflow Expert 8.9 · Educational Expert 9.1 · Older / Less Tech-Savvy Reader 9.1.
+
+Each reviewer, separately:
+
+- **Biblical/Pastoral SME — 9.2.** SAR-01: 1 Samuel (31 scenes) and 2 Samuel (28 scenes) each cover every verse once, with no overlaps; strict completeness passes. SAR-02: the new scene notes match the text. No God is shown as a human, including the Daniel 7 repaint (light and wheels), and no Narrator is in the cast lists. SAR-03 remains open: The Philistine Giants (2 Samuel 21:15-22) pins Gibeah on the kingdom-borders map, but the passage names Gob and Gath, which are not on that map. Existing 2 Samuel maps are full at three pins each.
+- **UX Designer — 9.1.** SAR-04 fixed: on scenes without Listen, "View image" sat on top of the narration note on phone and tablet; it now sits below the painting. SAR-05 fixed: after that change the button broke into "View" / "image" on phone; it now stays on one line. SAR-06 fixed: at 1024x768 the scene painting was 910x313 and cropped top and bottom; it is now uncropped 16:9, light and night. SAR-13: Luke's Mary portrait is small at every size, and the person page uses a narrow centered column at 1920x940 and wider.
+- **Product/Everyday Reader — 9.0.** SAR-07: the new scenes appear in order in the hub and Prev/Next. SAR-08 remains open: of the 12 Samuel scenes given approved paintings, only three have narration (The Capture of Rabbah, David's Last Words, The Philistine Giants). The other nine say narration is coming later, and the hubs say "Read only · Audio coming soon." Not done because recording them would take the ElevenLabs balance below the 5,000-credit reserve (5,863 left).
+- **Pastor/Small-Group Leader — 9.1.** SAR-09: scene order follows the chapters, and each new scene has its synopsis, why it matters, and Scripture for group reading. 2 Samuel 21:15-22 has the map mismatch in SAR-03, which could mislead a group; the scene notes themselves name Gob and Gath.
+- **Ethical Subscription Strategist — 9.2.** SAR-10: no paywall, price or upsell changed. Free, Pro and Church readers see the new art and scenes the same way; no new purchase was made to finish the narration.
+- **Workflow Expert — 8.9.** SAR-11 remains open, carried from EPT-46: the scene reader still scrolls the outer page on wide screens (about 1694px at 1280x720, 1441px at 2560x880, 881px at 3440x1440 for Saul's Rash Oath, light and night). At 1024x768 the uncropped painting starts low on the first screen. Not fixed here because fitting the scene reader on one screen is a reader layout change outside this art round. The book hubs fit on one screen at the wide sizes, though they leave empty space below the tiles at 1920x940 and wider. This is why the score stays under 9.
+- **Educational Expert — 9.1.** SAR-02 recheck: each former gap now has its own scene with study notes, so a reader meets every passage in order. Minor: the seven new scenes' maps are limited to places already on the book's maps (SAR-03).
+- **Older / Less Tech-Savvy Reader — 9.1.** SAR-05 recheck: "View image" is a clear filled button with the words on one line. SAR-12 fixed: the hub "Orientation" label and the person-page "In Luke" label were 11.52px, and the hub door labels (Listen, Learn, Look) and "Coming" tag were 11.52px or 12px inside links; they are now 12px and 13px. Back, Prev/Next and Listen stay filled.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+| SAR-01 | Samuel coverage | Gaps and overlaps in 1–2 Samuel scenes. | Biblical/Pastoral SME | decided | Seven new scenes, one combined scene split, neighbors trimmed. 0 missing, 0 overlaps. |
+| SAR-02 | Accuracy | New scene notes and art must match the text; no human depiction of God; no Narrator in casts. | Biblical/Pastoral SME, Educational Expert | decided | Checked. Daniel 7 repaint shows light and wheels. |
+| SAR-03 | Map | The Philistine Giants pins Gibeah; the passage names Gob and Gath, which are not on the kingdom-borders map. | Biblical/Pastoral SME, Pastor/Small-Group Leader, Educational Expert | open for review | Needs a dedicated map or another change to the 2 Samuel maps, each of which already has three pins. Left for review. |
+| SAR-04 | Scene controls | "View image" overlapped the narration note on scenes without Listen. | UX Designer | decided | Button returned to normal flow under the painting. |
+| SAR-05 | Scene controls | "View image" broke onto two lines on phone after SAR-04. | UX Designer, Older / Less Tech-Savvy Reader | decided | Button keeps one line at its natural width; the note wraps beside it. |
+| SAR-06 | Painting crop | At 1024x768 the scene painting was cropped top and bottom. | UX Designer, Workflow Expert | decided | Frame sized from the height cap; true 16:9, uncropped. |
+| SAR-07 | Navigation | New scenes must appear in chapter order. | Product/Everyday Reader | decided | Hub grids and Prev/Next checked. |
+| SAR-08 | Narration | Nine of the 12 Samuel scenes with approved new art have no narration yet. | Product/Everyday Reader | open for review | Credit floor: 5,863 credits left, 5,000 must stay in reserve. Needs Barry's decision on more credits. |
+| SAR-09 | Group reading | Scene order and notes for groups. | Pastor/Small-Group Leader | decided | Confirmed. |
+| SAR-10 | Subscription | No pricing change. | Ethical Subscription Strategist | decided | Confirmed. |
+| SAR-11 | Scene reader | Outer page scrolls on wide screens (EPT-46); wide hubs and person page leave empty space. | Workflow Expert | open for review | Pre-existing shared layouts, outside this art round. |
+| SAR-12 | Text size | Hub and person-page labels under the 12px/13px minimums. | Older / Less Tech-Savvy Reader | decided | Raised to 12px labels and 13px door labels. |
+| SAR-13 | Person page | Luke's Mary portrait is 106x134, and the person page stays a narrow centered column on wide screens. | UX Designer | open for review | Pre-existing shared person-page layout, outside this art round. |

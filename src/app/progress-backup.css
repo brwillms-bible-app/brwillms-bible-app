@@ -106,3 +106,21 @@
 .pb-review-table th, .pb-review-table td { padding: 6px 6px; border-bottom: 1px solid var(--card-border); text-align: right; }
 .pb-review-table th[scope="row"], .pb-review-table th:first-child { text-align: left; }
 .pb-review-table thead th { font-size: 0.8rem; }
+
+/* Backup page (Jan 2, 2027): filled secondary buttons everywhere; wide screens use the width with the two steps side by side and no outer scroll. */
+.pb-panel .pb-btn:not(.is-primary) { background: #164e49; border-color: #164e49; color: #fffaf0; }
+.pb-panel .pb-btn:not(.is-primary):hover { background: #1d645d; }
+html[data-theme="night"] .pb-panel .pb-btn:not(.is-primary) { background: #2f8279; border-color: #2f8279; color: #fffaf0; }
+.pb-panel .pb-btn.is-primary { background: #f2c46b; border-color: #8a5a1c; color: #2b1d0c; }
+html[data-theme="night"] .pb-panel .pb-btn.is-primary { background: #d9a94f; border-color: #e8c27a; color: #1a120a; }
+@media (min-width: 1200px) {
+  html:has(.backup-settings-page), html:has(.backup-settings-page) body { height: 100dvh !important; max-height: 100dvh !important; overflow: hidden !important; }
+  html:has(.backup-settings-page) body { display: flex !important; flex-direction: column !important; }
+  html:has(.backup-settings-page) main { flex: 1 1 auto; min-height: 0; max-width: none !important; width: 100%; display: flex; flex-direction: column; overflow: hidden; padding-top: 6px !important; padding-bottom: 4px !important; box-sizing: border-box; }
+  html:has(.backup-settings-page) footer { flex: none; padding-top: 2px !important; padding-bottom: 2px !important; margin: 0 !important; }
+  .backup-settings-page { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 8px 16px; align-items: start; width: 100%; box-sizing: border-box; }
+  .backup-settings-page > .pb-panel { grid-column: 1 / -1; margin: 0; width: 100%; max-width: none; box-sizing: border-box; min-height: 0; max-height: 100%; overflow: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 28px; align-content: start; }
+  .backup-settings-page .pb-title, .backup-settings-page .pb-lead { grid-column: 1 / -1; }
+  .backup-settings-page .pb-block { margin-top: 6px; }
+  .backup-settings-page .pb-preview, .backup-settings-page .pb-status, .backup-settings-page .pb-done { grid-column: 1 / -1; }
+}

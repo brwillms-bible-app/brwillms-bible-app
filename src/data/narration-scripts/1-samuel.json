@@ -2309,7 +2309,7 @@
     },
     {
       "sceneId": "1-samuel-jonathans-bold-attack",
-      "passage": "1 Samuel 14:1-52",
+      "passage": "1 Samuel 14:1-23",
       "speakers": [
         "narrator",
         "saul",
@@ -2484,7 +2484,28 @@
           "verses": "20-23",
           "quoted": false,
           "text": "Then Saul and all his troops assembled and marched to the battle, and they found the Philistines in total confusion, with each man wielding the sword against his neighbor. And the Hebrews who had previously gone up into the surrounding camps to join the Philistines now went over to the Israelites who were with Saul and Jonathan. When all the Israelites who had been hiding in the hill country of Ephraim heard that the Philistines were fleeing, they also joined the battle in close pursuit. So the LORD saved Israel that day, and the battle moved on beyond Beth-aven."
-        },
+        }
+      ]
+    },
+    {
+      "sceneId": "1-samuel-sauls-rash-oath",
+      "passage": "1 Samuel 14:24-52",
+      "speakers": [
+        "narrator",
+        "saul",
+        "david",
+        "jonathan",
+        "the_lord"
+      ],
+      "characters": {
+        "total": 4548,
+        "narrator": 2520,
+        "saul": 1411,
+        "david": 173,
+        "jonathan": 362,
+        "the_lord": 82
+      },
+      "segments": [
         {
           "speaker": "narrator",
           "chapter": 14,
@@ -6126,22 +6147,20 @@
       ]
     },
     {
-      "sceneId": "1-samuel-david-at-ziklag",
-      "passage": "1 Samuel 29:1-30:31",
+      "sceneId": "1-samuel-the-philistines-send-david-back",
+      "passage": "1 Samuel 29:1-11",
       "speakers": [
         "narrator",
-        "david",
-        "the_lord",
-        "egyptian",
-        "israelites"
+        "philistines",
+        "achish",
+        "david"
       ],
       "characters": {
-        "total": 4092,
-        "narrator": 2996,
-        "david": 789,
-        "the_lord": 70,
-        "egyptian": 213,
-        "israelites": 24
+        "total": 1979,
+        "narrator": 574,
+        "philistines": 25,
+        "achish": 814,
+        "david": 566
       },
       "segments": [
         {
@@ -6241,7 +6260,28 @@
           "verses": "11",
           "quoted": false,
           "text": "So David and his men got up early in the morning to return to the land of the Philistines. And the Philistines went up to Jezreel."
-        },
+        }
+      ]
+    },
+    {
+      "sceneId": "1-samuel-david-at-ziklag",
+      "passage": "1 Samuel 30:1-31",
+      "speakers": [
+        "narrator",
+        "david",
+        "the_lord",
+        "egyptian",
+        "israelites"
+      ],
+      "characters": {
+        "total": 4092,
+        "narrator": 2996,
+        "david": 789,
+        "the_lord": 70,
+        "egyptian": 213,
+        "israelites": 24
+      },
+      "segments": [
         {
           "speaker": "narrator",
           "chapter": 30,

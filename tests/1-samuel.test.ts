@@ -37,12 +37,12 @@ describe("1 Samuel non-audio Definition of Done", () => {
   const mapsFile = readJson<MapsFile>("src/data/maps/1-samuel.json");
   const cardsFile = readJson<CardsFile>("src/data/cards/1-samuel.json");
 
-  it("keeps textOnly=true and enabled=false while audio is held, with 31 BSB chapters and 29 scenes", () => {
+  it("keeps textOnly=true and enabled=false while audio is held, with 31 BSB chapters and 31 scenes", () => {
     expect(bsb.chapters).toHaveLength(31);
     expect(book.enabled).toBe(true);
     expect(book.textOnly).toBe(true);
-    expect(book.scenes).toHaveLength(29);
-    expect(otScenes.scenes).toHaveLength(29);
+    expect(book.scenes).toHaveLength(31);
+    expect(otScenes.scenes).toHaveLength(31);
     expect(book.timelineSections).toHaveLength(6);
     expect(book.timelineSections[0].fromSceneId).toBe(book.scenes[0].id);
     expect(book.discussions.length).toBeGreaterThanOrEqual(28);
@@ -55,7 +55,7 @@ describe("1 Samuel non-audio Definition of Done", () => {
     expect(book.glance.keyVerse.text).toBe(v7);
   });
 
-  it("wires 4 maps (strictly 2-3 focus labels each) and 2 routes across all 29 scenes", () => {
+  it("wires 4 maps (strictly 2-3 focus labels each) and 2 routes across all 31 scenes", () => {
     expect(book.overviewMapIds).toHaveLength(4);
     expect(book.overviewRouteIds).toHaveLength(2);
     for (const id of book.overviewMapIds) {
@@ -145,18 +145,18 @@ describe("1 Samuel non-audio Definition of Done", () => {
     }
   });
 
-  it("includes a complete speaker-tagged narration script for all 29 scenes", () => {
+  it("includes a complete speaker-tagged narration script for all 31 scenes", () => {
     const script = readJson<{ translation: string; scenes: { sceneId: string; segments: { speaker: string; text: string }[] }[] }>(
       "src/data/narration-scripts/1-samuel.json",
     );
     expect(script.translation).toBe("BSB");
-    expect(script.scenes).toHaveLength(29);
+    expect(script.scenes).toHaveLength(31);
     const scriptIds = new Set(script.scenes.map((s) => s.sceneId));
     for (const s of book.scenes) expect(scriptIds.has(s.id), s.id).toBe(true);
     for (const s of script.scenes) expect(s.segments.length, s.sceneId).toBeGreaterThan(0);
   });
 
-  it("tags all 29 scenes with ambient soundscapes and wires verified In History entries", () => {
+  it("tags all 31 scenes with ambient soundscapes and wires verified In History entries", () => {
     for (const s of book.scenes) {
       expect(SCENE_AMBIENT_TYPE[s.id], s.id).toBeTruthy();
     }

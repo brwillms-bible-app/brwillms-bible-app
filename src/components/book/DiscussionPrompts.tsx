@@ -312,11 +312,11 @@ function DiscussionPromptsList({
     }
   };
 
-  const renderPrompt = (p: DiscussionPrompt) => {
+  const renderPrompt = (p: DiscussionPrompt, index: number) => {
     const scene = p.sceneId ? sceneById.get(p.sceneId) : undefined;
     const isBook = p.scope === "book" || !p.sceneId;
     return (
-      <blockquote key={p.id} className="discuss-prompt">
+      <blockquote key={p.id + "-" + (start + index)} className="discuss-prompt">
         <p>{p.prompt}</p>
         <footer>
           {isBook ? (

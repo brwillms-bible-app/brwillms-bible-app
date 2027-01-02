@@ -152,3 +152,7 @@ html body .in-history-badge { font-size: 12px !important; }
 html body .b3-home-scene-chip-label,
 html body a.b3-btn-primary,
 html body a.b3-btn-secondary { font-size: 13px !important; }
+html body .b3-home-daily .b3-home-cta-row a.b3-btn-primary,
+html body .b3-home-daily .b3-home-cta-row a.b3-btn-secondary {
+  font-size: 13px !important;
+}

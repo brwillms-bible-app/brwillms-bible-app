@@ -245,6 +245,8 @@ function DiscussionPromptsList({
         if (candidate > 1 && colW < 340) continue;
         temp.style.width = colW + "px";
         const heights = Array.from(temp.children).map((c) => Math.ceil((c as HTMLElement).getBoundingClientRect().height));
+        // Tall, large screens show as many readable questions as fit; others keep a moderate page length.
+        const pageLimit = window.innerHeight >= 1000 ? 40 : 16;
         const pack = (space: number): number[] => {
           const out = [0];
           let used = 0;
@@ -253,7 +255,7 @@ function DiscussionPromptsList({
             const last = Math.min(heights.length, i + candidate);
             const row = Math.max(...heights.slice(i, last));
             const need = row + (inPage > 0 ? gap : 0);
-            if (inPage > 0 && (used + need > space || inPage + (last - i) > 16)) {
+            if (inPage > 0 && (used + need > space || inPage + (last - i) > pageLimit)) {
               out.push(i);
               used = row;
               inPage = last - i;

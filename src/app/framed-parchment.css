@@ -143,3 +143,9 @@ html body .in-history-badge { font-size: 12px !important; }
 html body .bible-era-scene .muted,
 html body .ws-era-art-meta,
 html body .ws-era-art-meta span { font-size: 13px !important; }
+html body .b3-goto-go,
+html body a.b3-btn-secondary,
+html body a.b3-btn-primary,
+html body .b3-btn-primary.b3-goto-go { font-size: 13px !important; }
+html body .map-popup-history-badge,
+html body .in-history-badge { font-size: 12px !important; }

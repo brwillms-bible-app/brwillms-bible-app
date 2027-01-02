@@ -160,3 +160,11 @@ html body .b3-home-story .b3-home-story-actions a.b3-btn-primary,
 html body .b3-home-story .b3-home-story-actions a.b3-btn-secondary {
   font-size: 13px !important;
 }
+
+/* Samuel art preview (Jan 2, 2027): keep the scene "View image" button in normal flow under the painting.
+   globals.css positions .art-expand absolutely, which dropped it on top of the "Narration ... coming later" note. */
+.art-controls .art-expand {
+  position: static;
+  top: auto;
+  right: auto;
+}

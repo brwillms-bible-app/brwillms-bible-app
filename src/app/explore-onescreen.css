@@ -1327,18 +1327,23 @@ html body .quizzes-phone-prod .quiz-hub-open:hover {
   .timeline-era-jump-pill { min-height: 44px; }
 }
 
-/* EPT-36: once the floating Back is showing, phone and tablet pages scroll inside the body
-   and keep a bottom strip clear, so the pill sits below the content instead of over it. */
+/* EPT-36: while the floating Back is showing, an opaque bottom strip covers the lower edge
+   so the pill sits on the strip instead of over content. The page keeps scrolling on the
+   document, so showing the pill does not reset the scroll position. */
 @media (max-width: 1199px) {
-  html:has(.floating-back.is-visible) {
-    height: 100dvh;
-    overflow: hidden;
+  body:has(.floating-back) {
+    padding-bottom: 76px;
   }
-  html:has(.floating-back.is-visible) body {
-    height: calc(100dvh - 76px);
-    overflow-y: auto;
-    padding-bottom: 12px;
-    box-sizing: border-box;
+  body:has(.floating-back.is-visible)::after {
+    content: "";
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 72px;
+    background: var(--fp-page, #e3cfa4);
+    z-index: 45;
+    pointer-events: none;
   }
 }
 

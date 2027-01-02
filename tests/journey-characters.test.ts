@@ -69,7 +69,7 @@ describe("Journey character cards are scoped to the open book", () => {
     const collection = visibleCardsForBook("genesis");
     expect(collection.some((item) => item.id === "char-adam")).toBe(true);
     expect(mixed.some((item) => item.id === "char-moses-test")).toBe(true);
-    expect(src("src/components/collection/CollectionClient.tsx")).toContain("visibleCardsForBook(bookId)");
+    expect(src("src/components/collection/CollectionClient.tsx")).toContain("albumVisibleCards(bookId)");
     expect(src("src/components/collection/CollectionClient.tsx")).not.toContain("characterCardsForJourney");
     expect(src("src/components/book/CastList.tsx")).toContain("characterCardsForJourney(bookId)");
     expect(src("src/components/book/CastList.tsx")).toContain("No characters for this book yet.");

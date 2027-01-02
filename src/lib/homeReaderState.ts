@@ -8,11 +8,12 @@ export type HomeReaderState = "new" | "meet-jesus" | "finished" | "plan";
 
 export function homeReaderState(input: {
   planActive: boolean;
+  planFinished?: boolean;
   meetJesusStarted: boolean;
   meetJesusAllDone: boolean;
 }): HomeReaderState {
   if (input.planActive) return "plan";
-  if (input.meetJesusAllDone) return "finished";
+  if (input.planFinished || input.meetJesusAllDone) return "finished";
   if (input.meetJesusStarted) return "meet-jesus";
   return "new";
 }

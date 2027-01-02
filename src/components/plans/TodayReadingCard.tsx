@@ -46,7 +46,7 @@ export function TodayReadingCard() {
 
   return (
     <div className="plan-today" data-testid="today-reading" data-today-kind={todayReading.kind} data-plan={plan.id}>
-      <p className="plan-today-kicker">{todayReading.kind === "keep-reading" ? "Keep reading" : "Today's reading"}</p>
+      <p className="plan-today-kicker">{todayReading.kind === "keep-reading" ? "Keep reading" : "Today's reading"} · {plan.title} · Day {todayReading.dayNumber} of {todayReading.total}</p>
       <h2 className="plan-today-title">{day.title}</h2>
       {day.summary ? <p className="plan-today-summary">{day.summary}</p> : null}
       <p className="plan-today-meta" data-testid="today-book-progress">

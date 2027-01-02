@@ -171,8 +171,8 @@ export function HomeStoryFocus({ children }: { children?: ReactNode }) {
       <div className="home-top">
         {/* Phone & narrow screens (< 1200px): the calm production Home (Barry, Dec 21, 2026). */}
         <div className="home-phone-prod" data-testid="home-phone-prod">
-          {inPlaylist ? null : <HomeFirstVisitHero />}
-          {inPlaylist ? null : <HomePaintingStrip />}
+          {inPlaylist || planActive ? null : <HomeFirstVisitHero />}
+          {inPlaylist || planActive ? null : <HomePaintingStrip />}
           <ContinueListeningBar />
           {planActive ? (
             <div className="home-continue" data-testid="home-today">

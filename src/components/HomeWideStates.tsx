@@ -65,11 +65,13 @@ function bookDisplay(id: string): string {
 export function useHomeWideView(): HomeWideView {
   const playlist = useMeetJesusPlaylist();
   const mj = useMeetJesusHome();
-  const { ready, todayReading } = useReadingPlan();
+  const { ready, state: planState, todayReading } = useReadingPlan();
   const planActive =
     ready && (todayReading.kind === "today" || todayReading.kind === "keep-reading");
+  const planFinished = ready && todayReading.kind === "finished";
   const state = homeReaderState({
     planActive,
+    planFinished,
     meetJesusStarted: playlist.started,
     meetJesusAllDone: playlist.allDone || mj.allDone,
   });
@@ -82,11 +84,7 @@ export function useHomeWideView(): HomeWideView {
   if (planActive && todayReading.plan && todayReading.day && todayReading.dayNumber != null) {
     const p = todayReading.plan;
     const day = todayReading.day;
-    const passage = firstIncompletePassage(
-      { version: 1, path: "plan", planId: p.id, startedOn: null, completedByPlan: {}, completedChaptersByPlan: {} },
-      p,
-      day,
-    ) ?? day.passages[0];
+    const passage = firstIncompletePassage(planState, p, day) ?? day.passages[0];
     const resolved = resolveReadingHref(passage);
     const href = withReadFrom(
       planDayCtaHref({ day, dayNumber: todayReading.dayNumber, kind: todayReading.kind, passage }),

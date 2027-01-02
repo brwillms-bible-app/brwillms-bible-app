@@ -168,3 +168,22 @@ html body .b3-home-story .b3-home-story-actions a.b3-btn-secondary {
   top: auto;
   right: auto;
 }
+
+/* Samuel art preview (Jan 2, 2027): on mid-width landscape screens (861-1279px, e.g. 1024x768) the scene
+   painting was stretched to the full column while capped at 42vh, and object-fit: cover sliced the top and
+   bottom off the 16:9 painting. Size the frame from the height cap so the painting stays true 16:9, uncropped. */
+@media (min-width: 861px) and (max-width: 1279px) and (min-aspect-ratio: 3/4) {
+  html body .scene-page .scene-layout .art-frame {
+    width: min(100%, calc(42vh * 16 / 9)) !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  html body .scene-page .scene-layout .art-frame img {
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+}

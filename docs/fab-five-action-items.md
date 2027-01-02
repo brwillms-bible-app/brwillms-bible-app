@@ -732,3 +732,20 @@ Checked on a production build for 1 Samuel, Genesis, Psalms, John, and Jude at a
 | GDB-12 | UX Designer | Book hub views other than Go Deeper (for example Jude Chapters), wide sizes: the subtitle and tagline still overlap. | open for review | Pre-existing header issue. The fix was limited to the Go Deeper view under review to avoid changing the other wide views in this release; it can be extended to all hub views separately. |
 
 HBP-8 from the previous review (Progress, 1280×720, Paul's Letters sub-label wrapping) is now **decided**: fixed by this change.
+
+## 2027-01-02 — Offline mode (branch `preview/offline-20270102`)
+
+### Council on the phone-first mockup
+
+Mockups: Settings Offline & storage, book hub "Saved for offline", offline fallback and offline Scripture reader, at 390x844 and 2048x640.
+
+| # | Reviewer | Score | Page / Device / Issue | Status | Resolution |
+|---|---|---:|---|---|---|
+| OFM-1 | Biblical / Pastoral SME | 8.6 | Offline Scripture reader, 390x844: the mockup cut the chapter off with "..." and the verse number ran into the text. Scripture shown offline must be complete and clearly numbered. | decided | The reader shows the whole chapter, with verse numbers set apart as superscripts and 16px+ text. |
+| OFM-2 | UX Designer | 8.5 | Settings, 390x844 and 2048x640: the links used "›" chevrons. Wide book hub, 2048x640: "Saved for offline" landed beside the footer, away from the book title. Wide Settings leaves a large empty area below the cards. | decided | Links are plain filled rows with no chevrons. The mark sits directly under the tagline in the left panel on wide hubs. The wide cards stretch to share the width evenly. |
+| OFM-3 | Product / Everyday Reader | 8.7 | Settings Offline & storage, 390x844: "Genesis 1–4 · Plan ahead" mixed a plan reading into the saved books list, and it was unclear whether narration was saved. | decided | Saved books list books only, each saying "Pictures", "Pictures and narration" or "Saving…". Plan-ahead days are one separate line. |
+| OFM-4 | Pastor / Small-Group Leader | 8.8 | Offline fallback, 390x844: a leader showing a passage to a group offline needs to reach the text directly, and "Read Scripture" must open a real page. | decided | Chapter links open the offline Scripture text. The fallback offers the saved books and Home. |
+| OFM-5 | Ethical Subscription Strategist | 9.3 | All offline screens: offline saving must not become a paid or nagging feature. | decided | No pricing, locks or prompts. Persistent storage is requested silently once after a book is opened. |
+| OFM-6 | Workflow Expert | 8.6 | Settings, 2048x640: /settings did not exist, so the Offline section needs a clear way in from the Settings gear and a Back path to the exact previous page. | decided | New /settings page linked from the Settings gear, with PageBack to the previous page. |
+| OFM-7 | Educational Expert | 8.8 | Settings, 390x844: "limited or metered data" is jargon, and readers may not know what gets removed. | decided | Plain wording: "Also save pictures and narration when my connection saves data". The note says removing downloads frees space and keeps progress, notes and settings. |
+| OFM-8 | Older / Less Tech-Savvy Reader | 8.5 | Settings, 390x844: the checkbox was small, "Remove downloads" had no confirmation, and "2.1 GB available" may worry readers. | decided | A large toggle row of at least 44px. Remove downloads asks "Remove saved pictures and narration?" with Remove and Keep buttons. Space is shown simply as "Space used: 46 MB". |

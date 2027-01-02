@@ -163,11 +163,51 @@
       ]
     },
     {
+      "id": "ezekiel-mountains-of-israel-and-the-end",
+      "title": "The Mountains of Israel and the End Has Come",
+      "reference": "Ezekiel 6:1-7:27",
+      "canonicalRef": "EZK.6.1-EZK.7.27",
+      "order": 4,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-mountains-of-israel-and-the-end.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "ezekiel-the-shaved-hair",
+      "title": "The Shaved Hair and the Fate of Jerusalem",
+      "reference": "Ezekiel 5:1-17",
+      "canonicalRef": "EZK.5.1-EZK.5.17",
+      "order": 5,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-the-shaved-hair.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Chebar Canal",
+        "Tel-abib"
+      ]
+    },
+    {
       "id": "ezekiel-visions-of-temple-idolatry",
       "title": "Visions of Idolatry in the Temple",
       "reference": "Ezekiel 8:1-18",
       "canonicalRef": "EZK.8.1-EZK.8.18",
-      "order": 4,
+      "order": 6,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -184,11 +224,31 @@
       ]
     },
     {
+      "id": "ezekiel-marked-for-judgment",
+      "title": "The Mark on the Foreheads and the Judgment of the City",
+      "reference": "Ezekiel 9:1-11",
+      "canonicalRef": "EZK.9.1-EZK.9.11",
+      "order": 7,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-marked-for-judgment.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
       "id": "ezekiel-glory-departs-the-temple",
       "title": "The Glory Departs the Temple",
       "reference": "Ezekiel 10:1-11:25",
       "canonicalRef": "EZK.10.1-EZK.11.25",
-      "order": 5,
+      "order": 8,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -211,7 +271,7 @@
       "title": "Baggage of Exile and Whitewashed Walls",
       "reference": "Ezekiel 12:1-13:16",
       "canonicalRef": "EZK.12.1-EZK.13.16",
-      "order": 6,
+      "order": 9,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -230,11 +290,91 @@
       ]
     },
     {
+      "id": "ezekiel-unfaithful-jerusalem",
+      "title": "Jerusalem, the Unfaithful Bride",
+      "reference": "Ezekiel 16:1-63",
+      "canonicalRef": "EZK.16.1-EZK.16.63",
+      "order": 10,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-unfaithful-jerusalem.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "ezekiel-the-useless-vine",
+      "title": "The Useless Wood of the Vine",
+      "reference": "Ezekiel 15:1-8",
+      "canonicalRef": "EZK.15.1-EZK.15.8",
+      "order": 11,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-the-useless-vine.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "ezekiel-elders-and-their-idols",
+      "title": "The Elders and the Idols in Their Hearts",
+      "reference": "Ezekiel 14:1-23",
+      "canonicalRef": "EZK.14.1-EZK.14.23",
+      "order": 12,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-elders-and-their-idols.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "ezekiel-false-prophetesses",
+      "title": "The False Prophetesses and Their Magic Charms",
+      "reference": "Ezekiel 13:17-23",
+      "canonicalRef": "EZK.13.17-EZK.13.23",
+      "order": 13,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-false-prophetesses.webp",
+      "status": "built",
+      "palette": "clay",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
       "id": "ezekiel-two-eagles-and-cedar",
       "title": "The Two Eagles and the Cedar Sprig",
       "reference": "Ezekiel 17:1-24",
       "canonicalRef": "EZK.17.1-EZK.17.24",
-      "order": 7,
+      "order": 14,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -257,7 +397,7 @@
       "title": "Each Person's Own Responsibility",
       "reference": "Ezekiel 18:1-32",
       "canonicalRef": "EZK.18.1-EZK.18.32",
-      "order": 8,
+      "order": 15,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -274,11 +414,111 @@
       ]
     },
     {
+      "id": "ezekiel-oholah-and-oholibah",
+      "title": "Oholah and Oholibah, the Two Sisters",
+      "reference": "Ezekiel 23:1-49",
+      "canonicalRef": "EZK.23.1-EZK.23.49",
+      "order": 16,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-oholah-and-oholibah.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "ezekiel-the-bloody-city",
+      "title": "Jerusalem, the Bloody City, and No One to Stand in the Gap",
+      "reference": "Ezekiel 22:1-31",
+      "canonicalRef": "EZK.22.1-EZK.22.31",
+      "order": 17,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-the-bloody-city.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Temple Mount"
+      ]
+    },
+    {
+      "id": "ezekiel-the-sword-of-the-lord",
+      "title": "The Sword of the LORD at the Crossroads",
+      "reference": "Ezekiel 21:1-32",
+      "canonicalRef": "EZK.21.1-EZK.21.32",
+      "order": 18,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-the-sword-of-the-lord.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "ezekiel-israels-rebellion-remembered",
+      "title": "Israel's Rebellion Remembered in the Wilderness",
+      "reference": "Ezekiel 20:1-49",
+      "canonicalRef": "EZK.20.1-EZK.20.49",
+      "order": 19,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-israels-rebellion-remembered.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "ezekiel-lament-for-the-princes",
+      "title": "A Lament for the Princes of Israel",
+      "reference": "Ezekiel 19:1-14",
+      "canonicalRef": "EZK.19.1-EZK.19.14",
+      "order": 20,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-lament-for-the-princes.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
       "id": "ezekiel-sign-of-ezekiels-wife",
       "title": "The Siege Begins and a Silent Grief",
       "reference": "Ezekiel 24:1-27",
       "canonicalRef": "EZK.24.1-EZK.24.27",
-      "order": 9,
+      "order": 21,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -296,11 +536,71 @@
       ]
     },
     {
+      "id": "ezekiel-lament-over-tyre-the-ship",
+      "title": "Lament over Tyre, the Beautiful Ship",
+      "reference": "Ezekiel 27:1-36",
+      "canonicalRef": "EZK.27.1-EZK.27.36",
+      "order": 22,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-lament-over-tyre-the-ship.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Tyre",
+        "Sidon"
+      ]
+    },
+    {
+      "id": "ezekiel-tyre-will-fall",
+      "title": "Tyre, the Gate of the Nations, Will Fall",
+      "reference": "Ezekiel 26:1-21",
+      "canonicalRef": "EZK.26.1-EZK.26.21",
+      "order": 23,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-tyre-will-fall.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Tyre",
+        "Sidon"
+      ]
+    },
+    {
+      "id": "ezekiel-oracles-against-the-neighbors",
+      "title": "Oracles against Ammon, Moab, Edom, and Philistia",
+      "reference": "Ezekiel 25:1-17",
+      "canonicalRef": "EZK.25.1-EZK.25.17",
+      "order": 24,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-oracles-against-the-neighbors.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-chebar-and-babylonia",
+      "places": [
+        "Tel-abib",
+        "Babylon"
+      ]
+    },
+    {
       "id": "ezekiel-lament-over-tyre",
       "title": "Lament Over the King of Tyre",
       "reference": "Ezekiel 28:1-19",
       "canonicalRef": "EZK.28.1-EZK.28.19",
-      "order": 10,
+      "order": 25,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -317,11 +617,31 @@
       ]
     },
     {
+      "id": "ezekiel-sidon-and-israel-gathered",
+      "title": "Sidon Judged and Israel Gathered in Safety",
+      "reference": "Ezekiel 28:20-26",
+      "canonicalRef": "EZK.28.20-EZK.28.26",
+      "order": 26,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-sidon-and-israel-gathered.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Sidon",
+        "Tyre"
+      ]
+    },
+    {
       "id": "ezekiel-oracle-against-egypt",
       "title": "The Great Monster of the Nile",
       "reference": "Ezekiel 29:1-21",
       "canonicalRef": "EZK.29.1-EZK.29.21",
-      "order": 11,
+      "order": 27,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -339,11 +659,71 @@
       ]
     },
     {
+      "id": "ezekiel-lament-for-pharaoh",
+      "title": "A Lament for Pharaoh and Egypt in the Pit",
+      "reference": "Ezekiel 32:1-32",
+      "canonicalRef": "EZK.32.1-EZK.32.32",
+      "order": 28,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-lament-for-pharaoh.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Memphis",
+        "Syene"
+      ]
+    },
+    {
+      "id": "ezekiel-egypt-the-great-cedar",
+      "title": "Pharaoh Compared to a Great Cedar",
+      "reference": "Ezekiel 31:1-18",
+      "canonicalRef": "EZK.31.1-EZK.31.18",
+      "order": 29,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-egypt-the-great-cedar.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Memphis",
+        "Syene"
+      ]
+    },
+    {
+      "id": "ezekiel-day-of-the-lord-against-egypt",
+      "title": "The Day of the LORD against Egypt",
+      "reference": "Ezekiel 30:1-26",
+      "canonicalRef": "EZK.30.1-EZK.30.26",
+      "order": 30,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-day-of-the-lord-against-egypt.webp",
+      "status": "built",
+      "palette": "sand",
+      "mapId": "ezekiel-nations-tyre-and-egypt",
+      "places": [
+        "Memphis",
+        "Syene"
+      ]
+    },
+    {
       "id": "ezekiel-watchman-and-fall-of-jerusalem",
       "title": "The Watchman Renewed and Jerusalem Falls",
       "reference": "Ezekiel 33:1-33",
       "canonicalRef": "EZK.33.1-EZK.33.33",
-      "order": 12,
+      "order": 31,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -365,7 +745,7 @@
       "title": "False Shepherds and the True Shepherd",
       "reference": "Ezekiel 34:1-31",
       "canonicalRef": "EZK.34.1-EZK.34.31",
-      "order": 13,
+      "order": 32,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -382,11 +762,51 @@
       ]
     },
     {
+      "id": "ezekiel-mountains-of-israel-restored",
+      "title": "The Mountains of Israel Restored",
+      "reference": "Ezekiel 36:1-15",
+      "canonicalRef": "EZK.36.1-EZK.36.15",
+      "order": 33,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-mountains-of-israel-restored.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Mount of Olives"
+      ]
+    },
+    {
+      "id": "ezekiel-mount-seir",
+      "title": "Prophecy against Mount Seir",
+      "reference": "Ezekiel 35:1-15",
+      "canonicalRef": "EZK.35.1-EZK.35.15",
+      "order": 34,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-mount-seir.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Jerusalem",
+        "Mount of Olives"
+      ]
+    },
+    {
       "id": "ezekiel-new-heart-and-new-spirit",
       "title": "A New Heart and a New Spirit",
       "reference": "Ezekiel 36:16-38",
       "canonicalRef": "EZK.36.16-EZK.36.38",
-      "order": 14,
+      "order": 35,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -407,7 +827,7 @@
       "title": "The Valley of Dry Bones",
       "reference": "Ezekiel 37:1-28",
       "canonicalRef": "EZK.37.1-EZK.37.28",
-      "order": 15,
+      "order": 36,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -425,9 +845,9 @@
     {
       "id": "ezekiel-gog-of-magog",
       "title": "The Battle Against Gog of Magog",
-      "reference": "Ezekiel 38:1-23",
-      "canonicalRef": "EZK.38.1-EZK.38.23",
-      "order": 16,
+      "reference": "Ezekiel 38:1-39:29",
+      "canonicalRef": "EZK.38.1-EZK.39.29",
+      "order": 37,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -443,11 +863,51 @@
       ]
     },
     {
+      "id": "ezekiel-inner-temple-and-chambers",
+      "title": "The Inner Temple and the Priests' Chambers",
+      "reference": "Ezekiel 41:1-42:20",
+      "canonicalRef": "EZK.41.1-EZK.42.20",
+      "order": 38,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-inner-temple-and-chambers.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "ezekiel-vision-of-the-new-temple",
+      "title": "The Man with the Measuring Reed",
+      "reference": "Ezekiel 40:1-49",
+      "canonicalRef": "EZK.40.1-EZK.40.49",
+      "order": 39,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-vision-of-the-new-temple.webp",
+      "status": "built",
+      "palette": "ember",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Temple Mount",
+        "Jerusalem"
+      ]
+    },
+    {
       "id": "ezekiel-glory-returns-to-the-temple",
       "title": "The Glory Returns to the Temple",
       "reference": "Ezekiel 43:1-12",
       "canonicalRef": "EZK.43.1-EZK.43.12",
-      "order": 17,
+      "order": 40,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -465,11 +925,51 @@
       ]
     },
     {
+      "id": "ezekiel-holy-portion-and-the-prince",
+      "title": "The Holy Portion, the Prince, and the Feasts",
+      "reference": "Ezekiel 45:1-46:24",
+      "canonicalRef": "EZK.45.1-EZK.46.24",
+      "order": 41,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-holy-portion-and-the-prince.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Temple Mount",
+        "Mount of Olives"
+      ]
+    },
+    {
+      "id": "ezekiel-altar-and-the-shut-gate",
+      "title": "The Altar, the Shut Gate, and the Priests",
+      "reference": "Ezekiel 43:13-44:31",
+      "canonicalRef": "EZK.43.13-EZK.44.31",
+      "order": 42,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-altar-and-the-shut-gate.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-jerusalem-temple-and-valleys",
+      "places": [
+        "Temple Mount",
+        "Mount of Olives"
+      ]
+    },
+    {
       "id": "ezekiel-river-of-life-and-lord-is-there",
       "title": "The Healing River from the Temple",
       "reference": "Ezekiel 47:1-12",
       "canonicalRef": "EZK.47.1-EZK.47.12",
-      "order": 18,
+      "order": 43,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -484,6 +984,26 @@
         "Jerusalem",
         "En-gedi",
         "Dead Sea"
+      ]
+    },
+    {
+      "id": "ezekiel-division-of-the-land",
+      "title": "The Division of the Land and 'The LORD Is There'",
+      "reference": "Ezekiel 47:13-48:35",
+      "canonicalRef": "EZK.47.13-EZK.48.35",
+      "order": 44,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "ezekiel"
+      ],
+      "thumbnail": "/art/ezekiel/ezekiel-division-of-the-land.webp",
+      "status": "built",
+      "palette": "lapis",
+      "mapId": "ezekiel-healing-river-to-dead-sea",
+      "places": [
+        "Jerusalem",
+        "En-gedi"
       ]
     }
   ],

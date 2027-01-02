@@ -267,6 +267,39 @@ const AREAS = [
 function area() { return { gaps: [], notes: [], manual: [] }; }
 function done(a) { a.status = a.gaps.length ? "GAP" : a.manual.length ? "MANUAL" : "PASS"; return a; }
 
+// Verse-to-scene coverage against the bundled BSB text.
+function verseCoverage(slug, name, scenes) {
+  const bsb = loadBsb(slug);
+  if (!bsb.size) return null;
+  const all = [];
+  for (const ch of [...bsb.keys()].sort((a, b) => a - b)) for (const v of bsb.get(ch)) all.push([ch, v.verse]);
+  const covered = new Set();
+  const unparsed = [];
+  for (const s of scenes) {
+    if (s.status !== "built") continue;
+    const ref = parseRef(s.reference);
+    if (!ref) { unparsed.push(s.id); continue; }
+    for (const [ch, v] of all) {
+      const k = ch * 100000 + v;
+      if (k >= key(ref.sc, ref.sv) && k <= key(ref.ec, ref.ev)) covered.add(ch + ":" + v);
+    }
+  }
+  const missing = all.filter(([ch, v]) => !covered.has(ch + ":" + v));
+  return { total: all.length, missing, unparsed };
+}
+function formatVerseRanges(missing) {
+  const out = [];
+  let start = null, prev = null;
+  const label = ([c, v]) => c + ":" + v;
+  const flush = () => { if (start) out.push(label(start) === label(prev) ? label(start) : label(start) + "-" + label(prev)); };
+  for (const cur of missing) {
+    if (prev && ((cur[0] === prev[0] && cur[1] === prev[1] + 1) || (cur[0] === prev[0] + 1 && cur[1] === 1))) { prev = cur; continue; }
+    flush(); start = cur; prev = cur;
+  }
+  flush();
+  return out;
+}
+
 function checkBook(b) {
   const slug = b.slug, idx = b.index, name = b.name;
   const scenes = [...(idx.scenes || [])].sort((x, y) => (x.order || 0) - (y.order || 0));
@@ -361,7 +394,18 @@ function checkBook(b) {
     const orders = scenes.map((s) => s.order);
     if (new Set(orders).size !== orders.length) a.gaps.push("duplicate scene order values");
     if (sceneIds.size !== scenes.length) a.gaps.push("duplicate scene ids");
-    a.summary = scenes.length + " scenes";
+    // 100% verse-to-scene coverage (Barry, Dec 28, 2026): every chapter and verse of the book must belong
+    // to a dedicated built scene. Any unassigned verse is a gap, so --strict fails.
+    const cov = verseCoverage(slug, name, scenes);
+    if (cov) {
+      if (cov.unparsed.length) a.gaps.push(cov.unparsed.length + " scene(s) with a reference that cannot be read: " + cov.unparsed.slice(0, 6).join(", "));
+      if (cov.missing.length) {
+        a.gaps.push(cov.missing.length + " of " + cov.total + " verse(s) are not in any built scene: " + formatVerseRanges(cov.missing).slice(0, 12).join("; ") + (cov.missing.length && formatVerseRanges(cov.missing).length > 12 ? "; ..." : ""));
+      }
+      a.summary = scenes.length + " scenes, " + (cov.total - cov.missing.length) + "/" + cov.total + " verses covered";
+    } else {
+      a.summary = scenes.length + " scenes";
+    }
     res.scenes = done(a);
   }
 

@@ -94,11 +94,71 @@
       ]
     },
     {
+      "id": "isaiah-song-of-the-vineyard",
+      "title": "The Song of the Vineyard and the Six Woes",
+      "reference": "Isaiah 5:1-30",
+      "canonicalRef": "ISA.5.1-ISA.5.30",
+      "order": 2,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-song-of-the-vineyard.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-judgment-on-jerusalem-and-the-branch",
+      "title": "Judgment on Jerusalem's Leaders and the Branch of the LORD",
+      "reference": "Isaiah 3:1-4:6",
+      "canonicalRef": "ISA.3.1-ISA.4.6",
+      "order": 3,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-judgment-on-jerusalem-and-the-branch.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-faithful-city-and-mountain-of-the-lord",
+      "title": "The Faithful City and the Mountain of the LORD",
+      "reference": "Isaiah 1:21-2:22",
+      "canonicalRef": "ISA.1.21-ISA.2.22",
+      "order": 4,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-faithful-city-and-mountain-of-the-lord.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
       "id": "isaiah-here-am-i-send-me",
       "title": "Holy, Holy, Holy: Here Am I, Send Me",
       "reference": "Isaiah 6:1-13",
       "canonicalRef": "ISA.6.1-ISA.6.13",
-      "order": 2,
+      "order": 5,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -117,9 +177,9 @@
     {
       "id": "isaiah-sign-of-immanuel",
       "title": "The Sign of Immanuel at the Upper Pool",
-      "reference": "Isaiah 7:1-17",
-      "canonicalRef": "ISA.7.1-ISA.7.17",
-      "order": 3,
+      "reference": "Isaiah 7:1-25",
+      "canonicalRef": "ISA.7.1-ISA.7.25",
+      "order": 6,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -136,11 +196,31 @@
       ]
     },
     {
+      "id": "isaiah-maher-shalal-hash-baz",
+      "title": "Maher-shalal-hash-baz and the Waters of Shiloah",
+      "reference": "Isaiah 8:1-22",
+      "canonicalRef": "ISA.8.1-ISA.8.22",
+      "order": 7,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-maher-shalal-hash-baz.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Upper Pool Conduit"
+      ]
+    },
+    {
       "id": "isaiah-unto-us-a-child-is-born",
       "title": "Unto Us a Child Is Born",
       "reference": "Isaiah 9:1-7",
       "canonicalRef": "ISA.9.1-ISA.9.7",
-      "order": 4,
+      "order": 8,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -156,11 +236,51 @@
       ]
     },
     {
+      "id": "isaiah-assyria-the-rod",
+      "title": "Assyria, the Rod of My Anger, and the Remnant",
+      "reference": "Isaiah 10:5-34",
+      "canonicalRef": "ISA.10.5-ISA.10.34",
+      "order": 9,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-assyria-the-rod.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Jerusalem",
+        "Galilee"
+      ]
+    },
+    {
+      "id": "isaiah-outstretched-hand-against-israel",
+      "title": "The LORD's Outstretched Hand against Israel",
+      "reference": "Isaiah 9:8-10:4",
+      "canonicalRef": "ISA.9.8-ISA.10.4",
+      "order": 10,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-outstretched-hand-against-israel.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Galilee",
+        "Jerusalem"
+      ]
+    },
+    {
       "id": "isaiah-shoot-from-the-stump-of-jesse",
       "title": "A Shoot from the Stump of Jesse",
       "reference": "Isaiah 11:1-10",
       "canonicalRef": "ISA.11.1-ISA.11.10",
-      "order": 5,
+      "order": 11,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -176,11 +296,51 @@
       ]
     },
     {
+      "id": "isaiah-burden-against-babylon",
+      "title": "The Burden against Babylon",
+      "reference": "Isaiah 13:1-22",
+      "canonicalRef": "ISA.13.1-ISA.13.22",
+      "order": 12,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-burden-against-babylon.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-remnant-gathered-and-song-of-salvation",
+      "title": "The Remnant Gathered and the Song of Salvation",
+      "reference": "Isaiah 11:11-12:6",
+      "canonicalRef": "ISA.11.11-ISA.12.6",
+      "order": 13,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-remnant-gathered-and-song-of-salvation.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Bethlehem"
+      ]
+    },
+    {
       "id": "isaiah-fall-of-babylon-and-morning-star",
       "title": "The Fall of Babylon's Pride",
-      "reference": "Isaiah 14:3-23",
-      "canonicalRef": "ISA.14.3-ISA.14.23",
-      "order": 6,
+      "reference": "Isaiah 14:1-23",
+      "canonicalRef": "ISA.14.1-ISA.14.23",
+      "order": 14,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -196,11 +356,172 @@
       ]
     },
     {
+      "id": "isaiah-the-lord-lays-waste-the-earth",
+      "title": "The LORD Lays Waste the Earth",
+      "reference": "Isaiah 24:1-23",
+      "canonicalRef": "ISA.24.1-ISA.24.23",
+      "order": 15,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-the-lord-lays-waste-the-earth.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-burden-against-tyre",
+      "title": "The Burden against Tyre",
+      "reference": "Isaiah 23:1-18",
+      "canonicalRef": "ISA.23.1-ISA.23.18",
+      "order": 16,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-burden-against-tyre.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-valley-of-vision",
+      "title": "The Burden against the Valley of Vision",
+      "reference": "Isaiah 22:1-25",
+      "canonicalRef": "ISA.22.1-ISA.22.25",
+      "order": 17,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah",
+        "eliakim"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-valley-of-vision.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "isaiah-fallen-is-babylon-dumah-arabia",
+      "title": "The Fall of Babylon, Dumah, and Arabia",
+      "reference": "Isaiah 21:1-17",
+      "canonicalRef": "ISA.21.1-ISA.21.17",
+      "order": 18,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-fallen-is-babylon-dumah-arabia.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-egypt-and-isaiahs-sign",
+      "title": "The Burden against Egypt and Isaiah's Sign",
+      "reference": "Isaiah 19:1-20:6",
+      "canonicalRef": "ISA.19.1-ISA.20.6",
+      "order": 19,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-egypt-and-isaiahs-sign.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "isaiah-damascus-and-cush",
+      "title": "The Burden against Damascus and a Message to Cush",
+      "reference": "Isaiah 17:1-18:7",
+      "canonicalRef": "ISA.17.1-ISA.18.7",
+      "order": 20,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-damascus-and-cush.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Damascus",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "isaiah-burden-against-moab",
+      "title": "The Burden against Moab",
+      "reference": "Isaiah 15:1-16:14",
+      "canonicalRef": "ISA.15.1-ISA.16.14",
+      "order": 21,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-burden-against-moab.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-assyria-broken-and-philistia",
+      "title": "Assyria Broken and the Burden against Philistia",
+      "reference": "Isaiah 14:24-32",
+      "canonicalRef": "ISA.14.24-ISA.14.32",
+      "order": 22,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-assyria-broken-and-philistia.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Mount Zion",
+        "Jerusalem"
+      ]
+    },
+    {
       "id": "isaiah-feast-and-death-swallowed-up",
       "title": "Death Swallowed Up Forever",
-      "reference": "Isaiah 25:1-9",
-      "canonicalRef": "ISA.25.1-ISA.25.9",
-      "order": 7,
+      "reference": "Isaiah 25:1-12",
+      "canonicalRef": "ISA.25.1-ISA.25.12",
+      "order": 23,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -218,9 +539,9 @@
     {
       "id": "isaiah-perfect-peace-in-the-rock",
       "title": "Kept in Perfect Peace",
-      "reference": "Isaiah 26:1-12",
-      "canonicalRef": "ISA.26.1-ISA.26.12",
-      "order": 8,
+      "reference": "Isaiah 26:1-21",
+      "canonicalRef": "ISA.26.1-ISA.26.21",
+      "order": 24,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -236,11 +557,51 @@
       ]
     },
     {
+      "id": "isaiah-woe-to-ephraims-drunkards",
+      "title": "Woe to Ephraim's Drunkards",
+      "reference": "Isaiah 28:1-13",
+      "canonicalRef": "ISA.28.1-ISA.28.13",
+      "order": 25,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-woe-to-ephraims-drunkards.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-leviathan-and-the-fruitful-vineyard",
+      "title": "Leviathan Punished and the LORD's Fruitful Vineyard",
+      "reference": "Isaiah 27:1-13",
+      "canonicalRef": "ISA.27.1-ISA.27.13",
+      "order": 26,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-leviathan-and-the-fruitful-vineyard.webp",
+      "status": "built",
+      "palette": "indigo",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
       "id": "isaiah-precious-cornerstone-in-zion",
       "title": "A Precious Cornerstone in Zion",
-      "reference": "Isaiah 28:14-22",
-      "canonicalRef": "ISA.28.14-ISA.28.22",
-      "order": 9,
+      "reference": "Isaiah 28:14-29",
+      "canonicalRef": "ISA.28.14-ISA.28.29",
+      "order": 27,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -257,11 +618,91 @@
       ]
     },
     {
+      "id": "isaiah-woe-to-the-destroyer-and-judgment-on-nations",
+      "title": "Woe to the Destroyer, and Judgment on the Nations",
+      "reference": "Isaiah 33:1-34:17",
+      "canonicalRef": "ISA.33.1-ISA.34.17",
+      "order": 28,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-woe-to-the-destroyer-and-judgment-on-nations.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-egypt-for-help-and-the-righteous-king",
+      "title": "Woe to Those Who Rely on Horses",
+      "reference": "Isaiah 31:1-32:20",
+      "canonicalRef": "ISA.31.1-ISA.32.20",
+      "order": 29,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-egypt-for-help-and-the-righteous-king.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-woe-to-the-rebellious-children",
+      "title": "Woe to the Rebellious Children Who Go Down to Egypt",
+      "reference": "Isaiah 30:1-33",
+      "canonicalRef": "ISA.30.1-ISA.30.33",
+      "order": 30,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-woe-to-the-rebellious-children.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-woe-to-ariel",
+      "title": "Woe to Ariel, the City Where David Camped",
+      "reference": "Isaiah 29:1-24",
+      "canonicalRef": "ISA.29.1-ISA.29.24",
+      "order": 31,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-woe-to-ariel.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
       "id": "isaiah-highway-of-holiness",
       "title": "The Desert Blooms and the Highway of Holiness",
       "reference": "Isaiah 35:1-10",
       "canonicalRef": "ISA.35.1-ISA.35.10",
-      "order": 10,
+      "order": 32,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -279,9 +720,9 @@
     {
       "id": "isaiah-sennacheribs-siege-and-hezekiahs-prayer",
       "title": "Sennacherib's Threat and Hezekiah's Prayer",
-      "reference": "Isaiah 37:14-38",
-      "canonicalRef": "ISA.37.14-ISA.37.38",
-      "order": 11,
+      "reference": "Isaiah 36:1-37:38",
+      "canonicalRef": "ISA.36.1-ISA.37.38",
+      "order": 33,
       "era": "Divided Kingdom",
       "timelineId": "divided-kingdom",
       "castIds": [
@@ -302,11 +743,53 @@
       ]
     },
     {
+      "id": "isaiah-envoys-from-babylon",
+      "title": "Envoys from Babylon and the Treasures Shown",
+      "reference": "Isaiah 39:1-8",
+      "canonicalRef": "ISA.39.1-ISA.39.8",
+      "order": 34,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-envoys-from-babylon.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "isaiah-hezekiahs-illness-and-song",
+      "title": "Hezekiah's Illness and Song of Thanksgiving",
+      "reference": "Isaiah 38:1-22",
+      "canonicalRef": "ISA.38.1-ISA.38.22",
+      "order": 35,
+      "era": "Divided Kingdom",
+      "timelineId": "divided-kingdom",
+      "castIds": [
+        "hezekiah",
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-hezekiahs-illness-and-song.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-lachish-and-assyrian-invasion",
+      "places": [
+        "Jerusalem",
+        "Lachish"
+      ]
+    },
+    {
       "id": "isaiah-comfort-and-wings-like-eagles",
       "title": "Comfort My People and Wings Like Eagles",
       "reference": "Isaiah 40:1-31",
       "canonicalRef": "ISA.40.1-ISA.40.31",
-      "order": 12,
+      "order": 36,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -322,11 +805,92 @@
       ]
     },
     {
+      "id": "isaiah-first-and-the-last",
+      "title": "I Am the First and the Last",
+      "reference": "Isaiah 44:1-28",
+      "canonicalRef": "ISA.44.1-ISA.44.28",
+      "order": 37,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah",
+        "cyrus"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-first-and-the-last.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-fear-not-i-have-redeemed-you",
+      "title": "Fear Not, for I Have Redeemed You",
+      "reference": "Isaiah 43:1-28",
+      "canonicalRef": "ISA.43.1-ISA.43.28",
+      "order": 38,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-fear-not-i-have-redeemed-you.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-here-is-my-servant",
+      "title": "Here Is My Servant",
+      "reference": "Isaiah 42:1-25",
+      "canonicalRef": "ISA.42.1-ISA.42.25",
+      "order": 39,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-here-is-my-servant.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
+      "id": "isaiah-do-not-fear-i-am-with-you",
+      "title": "Do Not Fear, for I Am with You",
+      "reference": "Isaiah 41:1-29",
+      "canonicalRef": "ISA.41.1-ISA.41.29",
+      "order": 40,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-do-not-fear-i-am-with-you.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Jerusalem"
+      ]
+    },
+    {
       "id": "isaiah-cyrus-and-no-other-god",
       "title": "Cyrus Named and the Only Savior",
-      "reference": "Isaiah 45:1-13",
-      "canonicalRef": "ISA.45.1-ISA.45.13",
-      "order": 13,
+      "reference": "Isaiah 45:1-25",
+      "canonicalRef": "ISA.45.1-ISA.45.25",
+      "order": 41,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -344,11 +908,131 @@
       ]
     },
     {
+      "id": "isaiah-awake-awake-o-zion",
+      "title": "Listen, You Who Pursue Righteousness: Awake, O Zion",
+      "reference": "Isaiah 51:1-52:12",
+      "canonicalRef": "ISA.51.1-ISA.52.12",
+      "order": 42,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-awake-awake-o-zion.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "isaiah-the-obedient-servant",
+      "title": "The Obedient Servant",
+      "reference": "Isaiah 50:1-11",
+      "canonicalRef": "ISA.50.1-ISA.50.11",
+      "order": 43,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-the-obedient-servant.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "isaiah-servant-and-zion-remembered",
+      "title": "The Servant's Call and Zion Remembered",
+      "reference": "Isaiah 49:1-26",
+      "canonicalRef": "ISA.49.1-ISA.49.26",
+      "order": 44,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-servant-and-zion-remembered.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Jerusalem",
+        "Babylon"
+      ]
+    },
+    {
+      "id": "isaiah-come-out-of-babylon",
+      "title": "Listen, Stubborn Israel: Leave Babylon",
+      "reference": "Isaiah 48:1-22",
+      "canonicalRef": "ISA.48.1-ISA.48.22",
+      "order": 45,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-come-out-of-babylon.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Pasargadae"
+      ]
+    },
+    {
+      "id": "isaiah-daughter-of-babylon",
+      "title": "Go Down, Sit in the Dust, Daughter of Babylon",
+      "reference": "Isaiah 47:1-15",
+      "canonicalRef": "ISA.47.1-ISA.47.15",
+      "order": 46,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-daughter-of-babylon.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Pasargadae"
+      ]
+    },
+    {
+      "id": "isaiah-bel-bows-down",
+      "title": "Bel Bows Down and Nebo Cowers",
+      "reference": "Isaiah 46:1-13",
+      "canonicalRef": "ISA.46.1-ISA.46.13",
+      "order": 47,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-bel-bows-down.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-judah-israel-and-empires",
+      "places": [
+        "Babylon",
+        "Pasargadae"
+      ]
+    },
+    {
       "id": "isaiah-the-suffering-servant",
       "title": "The Suffering Servant",
       "reference": "Isaiah 52:13-53:12",
       "canonicalRef": "ISA.52.13-ISA.53.12",
-      "order": 14,
+      "order": 48,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -364,11 +1048,31 @@
       ]
     },
     {
+      "id": "isaiah-sing-o-barren-woman",
+      "title": "Sing, O Barren Woman",
+      "reference": "Isaiah 54:1-17",
+      "canonicalRef": "ISA.54.1-ISA.54.17",
+      "order": 49,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-sing-o-barren-woman.webp",
+      "status": "built",
+      "palette": "dusk",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
       "id": "isaiah-come-all-who-are-thirsty",
       "title": "Come, All Who Are Thirsty",
       "reference": "Isaiah 55:1-13",
       "canonicalRef": "ISA.55.1-ISA.55.13",
-      "order": 15,
+      "order": 50,
       "era": "Exile",
       "timelineId": "exile",
       "castIds": [
@@ -384,11 +1088,91 @@
       ]
     },
     {
+      "id": "isaiah-arise-shine",
+      "title": "Arise, Shine, for Your Light Has Come",
+      "reference": "Isaiah 60:1-22",
+      "canonicalRef": "ISA.60.1-ISA.60.22",
+      "order": 51,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-arise-shine.webp",
+      "status": "built",
+      "palette": "sea",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-sin-separates-and-the-redeemer-comes",
+      "title": "Sin Separates, and the Redeemer Comes to Zion",
+      "reference": "Isaiah 59:1-21",
+      "canonicalRef": "ISA.59.1-ISA.59.21",
+      "order": 52,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-sin-separates-and-the-redeemer-comes.webp",
+      "status": "built",
+      "palette": "sea",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-true-fasting",
+      "title": "The Fast the LORD Chooses",
+      "reference": "Isaiah 58:1-14",
+      "canonicalRef": "ISA.58.1-ISA.58.14",
+      "order": 53,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-true-fasting.webp",
+      "status": "built",
+      "palette": "sea",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-salvation-for-the-foreigner",
+      "title": "Salvation for the Foreigner and the Humble",
+      "reference": "Isaiah 56:1-57:21",
+      "canonicalRef": "ISA.56.1-ISA.57.21",
+      "order": 54,
+      "era": "Exile",
+      "timelineId": "exile",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-salvation-for-the-foreigner.webp",
+      "status": "built",
+      "palette": "sea",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
       "id": "isaiah-spirit-of-the-sovereign-lord",
       "title": "Good News to the Poor",
       "reference": "Isaiah 61:1-11",
       "canonicalRef": "ISA.61.1-ISA.61.11",
-      "order": 16,
+      "order": 55,
       "era": "Return",
       "timelineId": "return",
       "castIds": [
@@ -404,17 +1188,97 @@
       ]
     },
     {
+      "id": "isaiah-i-revealed-myself",
+      "title": "I Revealed Myself to Those Who Did Not Ask",
+      "reference": "Isaiah 65:1-16",
+      "canonicalRef": "ISA.65.1-ISA.65.16",
+      "order": 56,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-i-revealed-myself.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-who-is-this-from-edom",
+      "title": "Who Is This Coming from Edom? A Prayer to Rend the Heavens",
+      "reference": "Isaiah 63:1-64:12",
+      "canonicalRef": "ISA.63.1-ISA.64.12",
+      "order": 57,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-who-is-this-from-edom.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-zions-new-name",
+      "title": "Zion's New Name and the Watchmen on the Walls",
+      "reference": "Isaiah 62:1-12",
+      "canonicalRef": "ISA.62.1-ISA.62.12",
+      "order": 58,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-zions-new-name.webp",
+      "status": "built",
+      "palette": "olive",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
       "id": "isaiah-new-heavens-and-new-earth",
       "title": "New Heavens and a New Earth",
       "reference": "Isaiah 65:17-25",
       "canonicalRef": "ISA.65.17-ISA.65.25",
-      "order": 17,
+      "order": 59,
       "era": "Return",
       "timelineId": "return",
       "castIds": [
         "isaiah"
       ],
       "thumbnail": "/art/isaiah/isaiah-new-heavens-and-new-earth.webp",
+      "status": "built",
+      "palette": "amber",
+      "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",
+      "places": [
+        "Jerusalem",
+        "Mount Zion"
+      ]
+    },
+    {
+      "id": "isaiah-heaven-is-my-throne",
+      "title": "Heaven Is My Throne, and the Final Gathering",
+      "reference": "Isaiah 66:1-24",
+      "canonicalRef": "ISA.66.1-ISA.66.24",
+      "order": 60,
+      "era": "Return",
+      "timelineId": "return",
+      "castIds": [
+        "isaiah"
+      ],
+      "thumbnail": "/art/isaiah/isaiah-heaven-is-my-throne.webp",
       "status": "built",
       "palette": "amber",
       "mapId": "isaiah-jerusalem-and-hezekiahs-tunnel",

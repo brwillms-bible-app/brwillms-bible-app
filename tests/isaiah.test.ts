@@ -28,9 +28,9 @@ describe("Isaiah non-audio Definition of Done", () => {
     expect(bsb.chapters[65].verses[23].text).toContain("their fire will never be quenched");
   });
 
-  it("organizes 17 curated landmark scenes across the 5 sweeping arcs of Isaiah", () => {
+  it("organizes 60 curated landmark scenes across the 5 sweeping arcs of Isaiah", () => {
     expect(book.timelineSections).toHaveLength(5);
-    expect(book.scenes).toHaveLength(17);
+    expect(book.scenes).toHaveLength(60);
     expect(book.timelineSections[0].fromSceneId).toBe(book.scenes[0].id);
   });
 
@@ -85,7 +85,7 @@ describe("Isaiah non-audio Definition of Done", () => {
     }
     expect(checkpointsOf(trivia!)).toHaveLength(5);
 
-    expect(scriptsFile.scenes).toHaveLength(17);
+    expect(scriptsFile.scenes).toHaveLength(60);
     for (const sc of scriptsFile.scenes) {
       expect(sc.segments.length).toBeGreaterThan(0);
     }

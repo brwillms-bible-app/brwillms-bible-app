@@ -140,10 +140,19 @@ function DiscussionPromptsList({
       return;
     }
     const stacked = window.matchMedia("(max-width: 1199px)");
-    const sync = () => setOpen(!stacked.matches);
+    const deepLink = ["#deeper", "#go-deeper", "#hub-discuss"].includes(window.location.hash);
+    const sync = () => setOpen(!stacked.matches || deepLink);
     sync();
+    let timer: number | undefined;
+    if (deepLink && stacked.matches) {
+      setActive((prev) => (prev === "auto" && prompts.some((p) => p.sceneId && p.scope !== "book") ? "scenes" : prev));
+      timer = window.setTimeout(() => document.getElementById("hub-discuss")?.scrollIntoView({ block: "start" }), 80);
+    }
     stacked.addEventListener("change", sync);
-    return () => stacked.removeEventListener("change", sync);
+    return () => {
+      stacked.removeEventListener("change", sync);
+      if (timer !== undefined) window.clearTimeout(timer);
+    };
   }, [embedded, startClosed]);
 
   // Prompts per page: 3 on phones, 4 on tablets. Wide screens measure the pane and pack each page to fit.

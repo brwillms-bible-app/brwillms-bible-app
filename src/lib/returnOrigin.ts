@@ -198,6 +198,13 @@ function resolveOriginBase(
   if (kind === "topic" && SLUG.test(rest)) {
     return { href: `/topics/${rest}`, label: topicTitle(rest), origin: "topic" };
   }
+  if (kind === "book" && rest.endsWith(":deeper")) {
+    const slug = rest.slice(0, -":deeper".length);
+    if (SLUG.test(slug) && hasBookPage(slug)) {
+      return { href: "/book/" + slug + "#deeper", label: bookName(slug) ?? slug, origin: "book" };
+    }
+    return undefined;
+  }
   if (kind === "book" && SLUG.test(rest) && hasBookPage(rest)) {
     return { href: `/book/${rest}`, label: bookName(rest) ?? rest, origin: "book" };
   }

@@ -85,12 +85,21 @@ export function ReturnOriginKeeper() {
         a.dataset.returnOrigHref = raw;
       }
 
-      const next = computeReturnOriginHref(raw, {
+      let next = computeReturnOriginHref(raw, {
         pathname: window.location.pathname,
         search: window.location.search,
         origin: window.location.origin,
       });
       if (!next) return null;
+      // Scene links in Go Deeper return to that same book hub view.
+      if (a.closest(".hub-discuss.gd .discuss-prompt")) {
+        const book = /^\/book\/([^/]+)\/?$/.exec(window.location.pathname);
+        const url = new URL(next, window.location.origin);
+        if (book && url.searchParams.get(FROM_PARAM) === "book:" + book[1]) {
+          url.searchParams.set(FROM_PARAM, "book:" + book[1] + ":deeper");
+          next = url.pathname + url.search + url.hash;
+        }
+      }
       a.setAttribute("href", next);
       return next;
     };

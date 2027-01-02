@@ -513,3 +513,40 @@ Each reviewer, separately:
 | EPT-38 | Logo | Walkers-apart mark at 40 / 38 / 46 / rail 25, light and night. | — | decided | Close-ups in `/workspace/emmaus-logo-round/`. |
 | EPT-39 | Standard | Screen and review standard and assembly line added to the definition of done and checklist. | — | decided | Mentioned in CHANGELOG. |
 | EPT-40 | Merge | Skipped-verses branch merged for preview. Conflicted Samuel scene ranges kept the skipped-verses side, which avoids stretching a scene across unrelated chapters. | — | decided | Strict completeness and speaker checks passed. |
+
+### Explore round 3 and Framed Parchment style A: 8-reviewer council (Jan 2, 2027) — EPT-24–EPT-36 recheck, EPT-41–EPT-48
+
+Scope: round 3 Explore fixes (EPT-24, EPT-25, EPT-26, EPT-27, EPT-31, EPT-36) plus Barry's style A, Framed Parchment, on Home, Maps, Timeline, Quizzes, Subject Guide, Plans, What's on your mind and the scene reader, at 390x844, 820x1180, 1024x768, 1280x720, 1366x768, 1920x940, 2048x640, 2560x880, 3440x1440 and 1080x1920, light and night. Contact sheets: `/workspace/emmaus-round3/contact/contact-*.png`. Self-check log: `/workspace/emmaus-round3/check/log10.txt` (rerun after the laptop button fix) and `/workspace/emmaus-round3/check/log9-full.txt`. Floating Back confirmation: `/workspace/emmaus-round3/check/fb-confirm-timeline-390.png` and `/workspace/emmaus-round3/check/fb-confirm.txt`. Before/after style shots: `/workspace/emmaus-round3/style/`. Private preview only; production stays on hold.
+
+Scores before this round (previous council): Biblical/Pastoral SME 9.0 · UX Designer 8.8 · Product/Everyday Reader 9.0 · Pastor/Small-Group Leader 9.0 · Ethical Subscription Strategist 9.2 · Workflow Expert 8.8 · Educational Expert 9.0 · Older / Less Tech-Savvy Reader 8.8.
+
+Scores after this round: Biblical/Pastoral SME 9.2 · UX Designer 9.1 · Product/Everyday Reader 9.2 · Pastor/Small-Group Leader 9.1 · Ethical Subscription Strategist 9.2 · Workflow Expert 8.9 · Educational Expert 9.1 · Older / Less Tech-Savvy Reader 9.1.
+
+Each reviewer, separately:
+
+- **Biblical/Pastoral SME — 9.2.** EPT-24 fixed: on phone and tablet the Subject Guide search and group pills now sit above the key verses, so the finder is on the first screen. EPT-41: crisis care still keeps 988 and 911 visible, and the night Home "What's on your mind" panel is now dark instead of cream.
+- **UX Designer — 9.1.** EPT-25 fixed: Timeline search and era pills are compact, and the first era (Primeval story) is on the first phone screen. EPT-26 fixed: Maps Prev/Next are solid teal with white text. EPT-42: Style A gives cards and the map a clear brown frame, and the map no longer blends into the page. Layout is unchanged.
+- **Product/Everyday Reader — 9.2.** EPT-27 fixed: quiz "Open the … quiz" buttons are solid teal. EPT-43: phone Settings Close and the S/M/L text-size buttons are solid, not faint outlines.
+- **Pastor/Small-Group Leader — 9.1.** EPT-44: Timeline book rows still use the shared plus/minus circle. Era pills stay reachable. No new navigation problem on the checked sizes.
+- **Ethical Subscription Strategist — 9.2.** EPT-45: Plans still present the plans as free. Night mode keeps the framed cards readable. No paywall or upsell was added.
+- **Workflow Expert — 8.9.** EPT-31 fixed: at 3440x1440, Plans, Quizzes and crisis care fill the lower area and the page does not scroll. Explore pages at every wide size from 1280 up have no outer scroll, light and night. EPT-46 remains: the scene reader still scrolls the outer page on wide screens (about 1910px at 1280x720, 1441px at 2560x880, 881px at 3440x1440, light and night). Not fixed here because Style A said to leave the layout unchanged, and fitting the scene page on one screen is a reader layout change outside this Explore and style round. That is why this score stays under 9.
+- **Educational Expert — 9.1.** EPT-47: quiz cards still show the question count, "Not taken yet", and a clear Open button. Subject groups still open with plus/minus circles. The finder is now above the verses on phone.
+- **Older / Less Tech-Savvy Reader — 9.1.** EPT-36 fixed: after scrolling on phone and tablet, the floating Back pill sits on an opaque strip at the bottom, and the page keeps its scroll position. Content stops above the strip instead of running under the pill. Checked on Maps, Plans, Quizzes, Subject Guide and Timeline at 390 and 820, light and night. EPT-48: Back, Prev/Next, Open and Settings buttons are filled and easy to see.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+| EPT-24 | Subject Guide | Finder sat below the verse list on phone/tablet. | Biblical/Pastoral SME | decided | Search and group pills now come before the verses below 1200px. |
+| EPT-25 | Timeline | Search and era pills pushed the first era down. | UX Designer | decided | Header, search and pills compacted. First era is on the first phone screen. |
+| EPT-26 | Maps | Prev/Next were outlined. | UX Designer | decided | Solid teal, white text. |
+| EPT-27 | Quizzes | Open buttons were tinted. | Product/Everyday Reader | decided | Solid teal. |
+| EPT-31 | Ultra-wide | Empty lower area on Plans, Quizzes and crisis care at 3440x1440. | Workflow Expert | decided | Cards and panels fill the height. No outer scroll. |
+| EPT-36 | Floating Back | Pill covered lower-left content after scroll. | Older / Less Tech-Savvy Reader | decided | Bottom padding plus an opaque fixed strip under the pill. Scroll position is kept. |
+| EPT-41 | Night Home | "What's on your mind" stayed cream at night. | Biblical/Pastoral SME | decided | Panel and band use the night card colours. |
+| EPT-42 | Style A | App looked gray and washed out, with weak borders. | UX Designer | decided | Framed Parchment applied through shared colours. Layout unchanged. |
+| EPT-43 | Settings | Phone and tablet Settings buttons were faint outlines. | Product/Everyday Reader | decided | Close and S/M/L are solid. |
+| EPT-44 | Timeline | Plus/minus circles on book rows. | Pastor/Small-Group Leader | decided | Confirmed. |
+| EPT-45 | Plans | Plans remain free. | Ethical Subscription Strategist | decided | Confirmed. |
+| EPT-46 | Scene reader | Outer page still scrolls on wide screens. | Workflow Expert | open for review | Pre-existing reader layout. Style A required the layout to stay unchanged. Left for a later reader layout item. |
+| EPT-47 | Quizzes | Cards stay clear. | Educational Expert | decided | Confirmed. |
+| EPT-48 | Buttons | Filled controls. | Older / Less Tech-Savvy Reader | decided | Confirmed on the checked pages. |
+| EPT-49 | Text size | Laptop Home "Read & Listen" and "All 7 scenes" were 12px at 1280x720 and 1366x768. | Self-check | decided | Raised to 13px. Logo tagline stays 12px, which meets the label minimum. Verse-number superscripts stay 14px. |

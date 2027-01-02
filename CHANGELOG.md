@@ -4,6 +4,16 @@ A plain-language record of what changed in Emmaus for readers, newest first. Eac
 
 Keeping this file current is a standing step in the Production Release Checklist (`docs/book-definition-of-done.md`): every production release gets a new dated entry here before Barry is asked to approve it.
 
+## Unreleased — Offline mode (2027-01-02)
+
+Private preview only, on branch `preview/offline-20270102`. Nothing here is on live production.
+
+- **Emmaus works offline**: after the first online visit, the app and all Scripture text (Berean Standard Bible) are available without internet.
+- **Books saved automatically**: opening a book saves its pages, phone-size pictures and narration in the background. Reading plans save today and the next three days; frequent readers get more saved ahead.
+- **Limits on storage and data**: saved pictures and narration use up to 150 MB, or 300 MB for frequent readers, within the browser's available space. Older books are removed first. Automatic picture and narration downloads wait on data-saving or mobile connections unless the reader opts in.
+- **Offline & storage**: a new Settings page shows space used and saved books, with Remove downloads. Book pages show a quiet "Saved for offline" mark. Removing downloads keeps Scripture, progress, notes and settings.
+- **Offline messages**: a page that isn't saved shows a friendly message with a way back. Unsaved chapters and scenes open the Scripture text.
+
 ## Unreleased — Go Deeper + polish (2027-01-02)
 
 Private preview only, on branch `preview/go-deeper-20270102`. Nothing here is on live production.

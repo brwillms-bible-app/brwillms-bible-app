@@ -30,3 +30,10 @@ Branch `preview/offline-20270102`, from `preview/go-deeper-20270102` @ a922b6a6.
 - **Offline fallback** and **offline Scripture reader**.
 
 Mockups: `/workspace/emmaus-qa/offline-20270102/mockup/mockup-{settings,hub,fallback,reader}-{390x844,2048x640}.png`.
+
+## Final implementation notes
+
+- Reading plans save only the chapters, scenes, phone-size art and narration for today and the next 3 days (7 for frequent readers), not every whole book.
+- After 40 page views, a frequent reader also gets nearby chapters and the start of the next book saved ahead.
+- The worker script URL includes the build id. Essential offline files and Scripture are stored with the versioned app shell, so removing downloads does not remove them.
+- Run `node scripts/qa/offline-check.mjs [base-url]` against a production build to check offline behavior.

@@ -93,6 +93,23 @@ async function ready(page) {
   const st = await page.goto(BASE + "/settings", { waitUntil: "load" }).catch(() => null);
   await page.waitForTimeout(1500);
   log("Offline: Settings Offline & storage loads", !!st && (await page.locator('[data-testid="offline-storage"]').count()) > 0 && /Offline/.test(await page.locator('[data-testid="offline-online-state"]').innerText()), "status " + st?.status());
+  const deployedAssets = await page.evaluate(async () => {
+    const assets = [];
+    for (const name of await caches.keys()) {
+      if (name.startsWith("emmaus-shell-")) assets.push(...(await (await caches.open(name)).keys()).map((k) => new URL(k.url).pathname));
+    }
+    const pre = { assets };
+    const picks = [
+      pre.assets.find((u) => u.includes("/app/scene/") && u.endsWith(".js")),
+      pre.assets.find((u) => u.includes("/app/settings/page") && u.endsWith(".js")),
+      pre.assets.find((u) => u.endsWith(".css")),
+    ].filter(Boolean);
+    return await Promise.all(picks.map(async (u) => {
+      try { const r = await fetch(u + "?dpl=dpl_offline_check", { cache: "no-store" }); return { u, status: r.status }; }
+      catch (e) { return { u, status: 0 }; }
+    }));
+  });
+  log("Offline: static files with Vercel deployment query load", deployedAssets.length === 3 && deployedAssets.every((a) => a.status === 200), JSON.stringify(deployedAssets));
   // In-app client navigation while offline.
   const mediaPaths = await page.evaluate(async () => (await (await caches.open("emmaus-offline-media")).keys()).map((k) => new URL(k.url).pathname));
   const fullArt = mediaPaths.filter((p) => p.startsWith("/art/") && !p.endsWith("-phone.webp"));

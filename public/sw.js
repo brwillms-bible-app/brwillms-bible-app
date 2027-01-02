@@ -341,11 +341,16 @@ self.addEventListener("fetch", (event) => {
     event.respondWith((async () => {
       const v = await version();
       const shell = await caches.open(shellName(v));
-      const hit = await shell.match(request);
+      // Vercel appends ?dpl=<deployment> to static files; precache stores them by path.
+      const hit = (await shell.match(url.pathname)) || (await shell.match(request));
       if (hit) return hit;
-      const r = await fetch(request);
-      if (r.ok) event.waitUntil(shell.put(request, r.clone()).catch(() => {}));
-      return r;
+      try {
+        const r = await fetch(request);
+        if (r.ok) event.waitUntil(shell.put(url.pathname, r.clone()).catch(() => {}));
+        return r;
+      } catch (e) {
+        return Response.error();
+      }
     })());
     return;
   }

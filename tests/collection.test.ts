@@ -271,12 +271,13 @@ describe("collection wiring", () => {
     const client = fs.readFileSync(path.join(root, "src/components/collection/CollectionClient.tsx"), "utf8");
     const countAt = client.indexOf('data-testid="collection-count"');
     expect(countAt).toBeGreaterThan(-1);
-    const cardsGuard = client.lastIndexOf('{section === "cards" ? (', countAt);
-    expect(cardsGuard).toBeGreaterThan(-1);
-    expect(client.slice(cardsGuard, countAt)).not.toContain(") : null}");
+        // Redesign (Jan 2, 2027): the one progress summary sits in the album control panel.
+    const summaryAt = client.indexOf('className="album-summary"');
+    expect(summaryAt).toBeGreaterThan(-1);
+    expect(summaryAt).toBeLessThan(countAt);
     expect(client.indexOf('data-testid="collection-count"', countAt + 1)).toBe(-1);
     const favAt = client.indexOf('data-testid="collection-panel-favorites"');
-    const treeAt = client.indexOf('data-testid="collection-panel-family-tree"');
+    const treeAt = client.indexOf('data-testid="collection-panel-explore"');
     expect(favAt).toBeGreaterThan(countAt);
     expect(treeAt).toBeGreaterThan(favAt);
     const favoritesPanel = client.slice(favAt, treeAt);

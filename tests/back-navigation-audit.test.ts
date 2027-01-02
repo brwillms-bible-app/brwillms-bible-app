@@ -98,7 +98,9 @@ describe("back-navigation audit: every internal page resolves its ?from= origin"
       const text = src(p);
       const hasDirectBack = text.includes("<PageBack") || text.includes("<BackButton");
       // /timeline delegates its BackButton to BibleTimelineView / BookTimelineView with originBack.
-      const delegatesBack = p === "src/app/timeline/page.tsx" && text.includes("originBack=") && src("src/components/timeline/BibleTimelineView.tsx").includes("<BackButton");
+      // /collection renders its PageBack inside CollectionClient so it can sit in the compact album header.
+      const delegatesAlbum = p === "src/app/collection/page.tsx" && text.includes("<CollectionClient") && src("src/components/collection/CollectionClient.tsx").includes("<PageBack");
+      const delegatesBack = delegatesAlbum || (p === "src/app/timeline/page.tsx" && text.includes("originBack=") && src("src/components/timeline/BibleTimelineView.tsx").includes("<BackButton"));
       if (!hasDirectBack && !delegatesBack) {
         missing.push(p);
       }

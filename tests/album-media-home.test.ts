@@ -31,7 +31,7 @@ describe("My Album as the media home (version A)", () => {
     const client = read("src/components/collection/CollectionClient.tsx");
     expect(client).toContain('{ id: "cards", label: "Cards" }');
     expect(client).toContain('{ id: "favorites", label: "Favorite verses" }');
-    expect(client).toContain('{ id: "family-tree", label: "Family Tree" }');
+    expect(client).not.toContain('{ id: "family-tree", label: "Family Tree" }');
     expect(client).toContain('{ id: "explore", label: "Explore" }');
     expect(client).toContain("<CollectionExplore");
     expect(client).toContain('params.set("tab", "explore")');
@@ -96,7 +96,8 @@ describe("My Album as the media home (version A)", () => {
     expect(scenes.every((scene) => scene.image && scene.href.startsWith("/scene/"))).toBe(true);
     const explore = read("src/components/collection/CollectionExplore.tsx");
     expect(explore).toContain('data-testid="album-open-family-tree"');
-    expect(explore).toContain("Open the Family Tree");
+    expect(explore).toContain("Family Tree");
+    expect(explore).toContain("<CollectionFamilyTree");
   });
 
   it("keeps the standalone timeline page and points it back to My Album", () => {

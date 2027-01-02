@@ -132,7 +132,7 @@ describe("collection book sections", () => {
     const client = fs.readFileSync(path.join(root, "src/components/collection/CollectionClient.tsx"), "utf8");
     const hub = fs.readFileSync(path.join(root, "src/components/book/BookHubClient.tsx"), "utf8");
     expect(client).toContain("groupCardsByBook");
-    expect(client).toContain("collection-book-${group.slug}");
+    expect(client).toContain('headingId={"collection-book-" + group.slug}');
     expect(client).not.toContain("groupCardsByEra");
     expect(client).not.toContain('title="Character cards"');
     expect(hub).toContain("scopeLabelForBook(book.slug)");

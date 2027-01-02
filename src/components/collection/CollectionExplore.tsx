@@ -10,6 +10,8 @@ import { CardSilhouette } from "@/components/collection/CardFrontArt";
 import { albumProfileHref } from "@/lib/personLinks";
 import "@/app/person-links.css";
 import { BibleTimelineView } from "@/components/timeline/BibleTimelineView";
+import { CollectionFamilyTree } from "@/components/collection/CollectionFamilyTree";
+import { ExpandMark } from "@/components/ExpandMark";
 import {
   ALBUM_EXPLORE_VIEWS,
   albumGenealogyScenes,
@@ -260,7 +262,7 @@ function AlbumPortraits({ completedSceneIds }: { completedSceneIds: readonly str
   );
 }
 
-function AlbumGenealogy({ onOpenFamilyTree }: { onOpenFamilyTree: () => void }) {
+function AlbumGenealogy({ completedSceneIds }: { completedSceneIds: readonly string[] }) {
   const scenes = useMemo(() => albumGenealogyScenes(), []);
 
   return (
@@ -269,13 +271,15 @@ function AlbumGenealogy({ onOpenFamilyTree }: { onOpenFamilyTree: () => void }) 
         Genealogy
       </h2>
       <p className="muted">
-        The family-line paintings from Genesis, shown in full below their titles. The interactive family tree stays next door in its own Album tab.
+        The family-line paintings from Genesis, shown in full below their titles. The interactive family tree is below, and each family member&apos;s character card shows it too.
       </p>
-      <p>
-        <button type="button" className="hub-btn secondary" data-testid="album-open-family-tree" onClick={onOpenFamilyTree}>
-          Open the Family Tree
-        </button>
-      </p>
+      <details className="album-genealogy-tree" data-testid="album-genealogy-tree">
+        <summary className="album-card-family-toggle" data-testid="album-open-family-tree">
+          <span>Family Tree</span>
+          <ExpandMark />
+        </summary>
+        <CollectionFamilyTree completedSceneIds={completedSceneIds} />
+      </details>
       <ul className="album-genealogy-list">
         {scenes.map((scene) => (
           <li key={scene.id} className="album-genealogy-item" data-testid={`album-genealogy-${scene.id}`}>
@@ -379,7 +383,7 @@ export function CollectionExplore({
         </div>
       ) : null}
       {view === "portraits" ? <AlbumPortraits completedSceneIds={completedSceneIds} /> : null}
-      {view === "genealogy" ? <AlbumGenealogy onOpenFamilyTree={onOpenFamilyTree} /> : null}
+      {view === "genealogy" ? <AlbumGenealogy completedSceneIds={completedSceneIds} /> : null}
     </div>
   );
 }

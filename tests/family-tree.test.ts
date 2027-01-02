@@ -125,7 +125,10 @@ describe("Genesis family tree lineage", () => {
     const client = src("src/components/collection/CollectionClient.tsx");
     const component = src("src/components/collection/CollectionFamilyTree.tsx");
     expect(client).toContain("CollectionFamilyTree");
-    expect(client).toContain('id: "family-tree"');
+        // Family Tree tab removed (Jan 2, 2027): the tree lives on family members' character cards and in Explore > Genealogy.
+    expect(client).not.toContain('id: "family-tree"');
+    expect(client).toContain('data-testid="card-detail-family"');
+    expect(src("src/components/collection/CollectionExplore.tsx")).toContain("<CollectionFamilyTree");
     expect(client).toContain("CollectionFamilyTree");
     expect(component).toContain('role="tree"');
     expect(component).toContain('role="treeitem"');

@@ -171,7 +171,7 @@ describe("My Album wiring", () => {
     expect(client).toContain("Expand all");
     expect(client).toContain("Collapse all");
     expect(client).toContain('data-testid="collection-book-picker"');
-    expect(client).toContain("Choose a book…");
+    expect(client).toContain('<option value="">All books</option>');
     expect(client).toContain("collapseAllShelves()");
     expect(client).toContain("expandAllShelves()");
     expect(client).toContain("filterCardsByAlbumType(group.cards, typeFilter)");

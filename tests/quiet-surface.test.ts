@@ -62,7 +62,7 @@ describe("GB-73 album header collapse", () => {
   it("collapses the album introduction behind a compact toggle", () => {
     const hero = src("src/components/collection/CollectionHero.tsx");
     const page = src("src/app/collection/page.tsx");
-    expect(page).toContain("<CollectionHero");
+    expect(page + src("src/components/collection/CollectionClient.tsx")).toContain("<CollectionHero");
     expect(hero).toContain("My Album");
     expect(hero).toContain("collection-hero-toggle");
     expect(hero).toContain("aria-expanded={open}");

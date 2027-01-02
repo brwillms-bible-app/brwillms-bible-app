@@ -73,8 +73,9 @@ describe("links to /quizzes", () => {
   });
 
   it("My Album (/collection) links to Quizzes", () => {
-    const album = renderToStaticMarkup(createElement(CollectionPage));
-    expect(album).toMatch(/<a[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/a>/);
+        // The Quizzes link now lives in the album's Sections grid, rendered by the client component.
+    const album = src("src/components/collection/CollectionClient.tsx");
+    expect(album).toMatch(/<Link[^>]*href="\/quizzes"[^>]*>\s*Quizzes\s*<\/Link>/);
   });
 
   it("on a fresh install (visit #1) the empty-room chips are hidden and the onward links stay", () => {

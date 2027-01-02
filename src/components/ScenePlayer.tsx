@@ -101,6 +101,12 @@ interface Props {
   intro?: React.ReactNode;
   /** Shown right after the reading ("Why it matters", recap). */
   afterReading?: React.ReactNode;
+  /** Additional scene sections (placed in tabs on wide screens, kept in flow on phone/tablet). */
+  visualSlot?: React.ReactNode;
+  completionSlot?: React.ReactNode;
+  quizSlot?: React.ReactNode;
+  mapSlot?: React.ReactNode;
+  endOfBookSlot?: React.ReactNode;
 }
 
 /**
@@ -136,8 +142,14 @@ export function ScenePlayer({
   chapter,
   intro,
   afterReading,
+  visualSlot,
+  completionSlot,
+  quizSlot,
+  mapSlot,
+  endOfBookSlot,
 }: Props) {
   const [state, setState] = useState<State>({ status: "idle" });
+  const [wideTab, setWideTab] = useState<"scripture" | "notes" | "map" | "quiz">("scripture");
   const [playing, setPlaying] = useState(false);
   const [speechError, setSpeechError] = useState<string | null>(null);
   const [speechVerses, setSpeechVerses] = useState<{ number: number; text: string }[] | null>(null);
@@ -465,9 +477,14 @@ export function ScenePlayer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [speechManifest, verses, segments]);
 
+  const hasNotesTab = Boolean(afterReading || completionSlot || endOfBookSlot || (data && objective));
+  const hasMapTab = Boolean(mapSlot || route || visualSlot);
+  const hasQuizTab = Boolean(quizSlot);
+
   return (
     <div className="player" ref={playerRef}>
       <div className="stage">
+        <div className="scene-art-col">
         <div className="art-frame-wrap">
         {/* Nothing is drawn over the painting: the art is a plain picture; controls sit below it. */}
         {image ? (
@@ -532,7 +549,57 @@ export function ScenePlayer({
           />
         ) : null}
 
-        <div className="scripture card" data-testid="scripture">
+        </div>
+        <div className="scene-reader-col" data-wide-tab={wideTab}>
+          <div className="scene-wide-tabs" role="tablist" aria-label="Scene study panels" data-testid="scene-wide-tabs">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={wideTab === "scripture"}
+              className={`scene-wide-tab${wideTab === "scripture" ? " is-active" : ""}`}
+              onClick={() => setWideTab("scripture")}
+              data-testid="scene-tab-scripture"
+            >
+              Scripture
+            </button>
+            {hasNotesTab ? (
+              <button
+                type="button"
+                role="tab"
+                aria-selected={wideTab === "notes"}
+                className={`scene-wide-tab${wideTab === "notes" ? " is-active" : ""}`}
+                onClick={() => setWideTab("notes")}
+                data-testid="scene-tab-notes"
+              >
+                Notes &amp; Recap
+              </button>
+            ) : null}
+            {hasMapTab ? (
+              <button
+                type="button"
+                role="tab"
+                aria-selected={wideTab === "map"}
+                className={`scene-wide-tab${wideTab === "map" ? " is-active" : ""}`}
+                onClick={() => setWideTab("map")}
+                data-testid="scene-tab-map"
+              >
+                Map
+              </button>
+            ) : null}
+            {hasQuizTab ? (
+              <button
+                type="button"
+                role="tab"
+                aria-selected={wideTab === "quiz"}
+                className={`scene-wide-tab${wideTab === "quiz" ? " is-active" : ""}`}
+                onClick={() => setWideTab("quiz")}
+                data-testid="scene-tab-quiz"
+              >
+                Quiz
+              </button>
+            ) : null}
+          </div>
+          <div className="scripture card" data-testid="scripture">
           <h2 className="sr-only">Reading: {data?.reference ?? passage}</h2>
           {settings.ambientSounds && ambientType && !listenHidden ? (
             <p className="fineprint" data-testid="ambient-status" data-ambient-type={ambientType} data-ambient-unlocked={ambientUnlocked ? "true" : "false"}>
@@ -588,7 +655,7 @@ export function ScenePlayer({
           )}
           {state.status === "error" && <div className="banner error">{state.message}</div>}
           {data?.stub && <span className="pill stub">STUB · {data.provider.name}</span>}
-          <div className={showSpeakerPassage ? "scripture-passage-scroll" : undefined}>
+          <div className={showSpeakerPassage ? "scripture-passage-scroll scene-verses-scroll" : "scene-verses-scroll"}>
             {showSpeakerPassage && laidOut ? (
               <SyncedSpeechPassage
                 verses={laidOut}
@@ -648,25 +715,40 @@ export function ScenePlayer({
             data?.provider.attribution && <p className="fineprint">{data.provider.attribution}</p>
           )}
         </div>
-        {afterReading}
-      </div>
-
-      {/* Journey map + description are scene content, not gated on Start Story.
-          The objective card still appears only after the passage has loaded. */}
-      {(route || (data && objective)) && (
-        <div className={`side-by-side result${route && data && objective ? "" : " one-col"}`}>
-          {route && <RouteMapCard route={route} journeyRouteId={mapRouteId} journeyFile={journeyFile} bookSlug={bookSlug} />}
-          {data && objective && (
-            <section className="card objective" data-testid="objective">
-              <div className="bulb">💡</div>
-              <div>
-                <h3>{objective.title}</h3>
-                <p>{objective.text}</p>
+        {hasNotesTab ? (
+          <div className="scene-pane scene-pane-notes" data-testid="scene-pane-notes">
+            {afterReading}
+            {data && objective ? (
+              <section className="card objective" data-testid="objective">
+                <div className="bulb">💡</div>
+                <div>
+                  <h3>{objective.title}</h3>
+                  <p>{objective.text}</p>
+                </div>
+              </section>
+            ) : null}
+            {completionSlot}
+            {endOfBookSlot}
+          </div>
+        ) : null}
+        {hasQuizTab ? (
+          <div className="scene-pane scene-pane-quiz" data-testid="scene-pane-quiz">
+            {quizSlot}
+          </div>
+        ) : null}
+        {hasMapTab ? (
+          <div className="scene-pane scene-pane-map" data-testid="scene-pane-map">
+            {route ? (
+              <div className="side-by-side result one-col">
+                <RouteMapCard route={route} journeyRouteId={mapRouteId} journeyFile={journeyFile} bookSlug={bookSlug} />
               </div>
-            </section>
-          )}
+            ) : null}
+            {visualSlot}
+            {mapSlot}
+          </div>
+        ) : null}
         </div>
-      )}
+      </div>
     </div>
   );
 }

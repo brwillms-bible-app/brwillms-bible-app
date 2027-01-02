@@ -38,6 +38,7 @@ import "./reader-scene-cards.css";
 import "./explore-onescreen.css";
 import "./emmaus-mark.css";
 import "./framed-parchment.css";
+import "./scene-onescreen.css";
 import { EmmausMark } from "@/components/EmmausMark";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";

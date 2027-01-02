@@ -255,28 +255,40 @@ export default async function ScenePage({
             ) : undefined
           }
           chapter={chapterNum}
+          visualSlot={
+            scene?.visual ? (
+              <div className="scene-visual">
+                {scene.visual === "family-tree" ? (
+                  <FamilyTree
+                    tree={
+                      (
+                        {
+                          "shem-line": "shem-line",
+                          "jacobs-twelve-sons": "jacobs-sons",
+                          "esaus-line": "esaus-line",
+                          "adam-to-noah": "adam-to-noah",
+                        } as Record<string, TreeKind>
+                      )[scene.id] ?? "adam-to-noah"
+                    }
+                  />
+                ) : (
+                  <NationsMap bookSlug={bookSlug} />
+                )}
+              </div>
+            ) : undefined
+          }
+          completionSlot={!inRail ? <SceneCompletion sceneId={scene!.id} sceneTitle={scene!.title} bookId={bookSlug} /> : undefined}
+          quizSlot={!inRail ? <TriviaSectionCard sceneId={scene!.id} /> : undefined}
+          mapSlot={
+            !inRail && scene!.mapId && scene!.mapId !== "table-of-nations" ? (
+              <div className="side-by-side">
+                <MapPanel map={maps[scene!.mapId]} mapId={scene!.mapId} listenSrc={staticMapFile(scene!.mapId)} preferredPlaces={preferredPlacesForScene(id)} bookSlug={mapBookSlug} />
+              </div>
+            ) : undefined
+          }
+          endOfBookSlot={!inRail && endOfBook ? <EndOfBookCard data={endOfBook} /> : undefined}
         />
       )}
-      {!isPreview && scene?.visual ? (
-        <div className="scene-visual">
-          {scene.visual === "family-tree" ? (
-            <FamilyTree
-              tree={
-                (
-                  {
-                    "shem-line": "shem-line",
-                    "jacobs-twelve-sons": "jacobs-sons",
-                    "esaus-line": "esaus-line",
-                    "adam-to-noah": "adam-to-noah",
-                  } as Record<string, TreeKind>
-                )[scene.id] ?? "adam-to-noah"
-              }
-            />
-          ) : (
-            <NationsMap bookSlug={bookSlug} />
-          )}
-        </div>
-      ) : null}
       {inRail ? <MeetJesusAudioNext sceneId={id} autoplay={railAutoplay} /> : null}
       {/* "Listen to this scene" links (for example from /on-your-mind) arrive with ?play=1. */}
       {!inRail ? <ScenePlayOnArrival /> : null}
@@ -291,20 +303,9 @@ export default async function ScenePage({
           </div>
         </MeetJesusMore>
       ) : null}
-      {!isPreview && scene && !inRail && (
-        <>
-          <SceneCompletion sceneId={scene.id} sceneTitle={scene.title} bookId={bookSlug} />
-          <TriviaSectionCard sceneId={scene.id} />
-          <div className="side-by-side">
-            {scene.mapId && scene.mapId !== "table-of-nations" ? (
-              <MapPanel map={maps[scene.mapId]} mapId={scene.mapId} listenSrc={staticMapFile(scene.mapId)} preferredPlaces={preferredPlacesForScene(id)} bookSlug={mapBookSlug} />
-            ) : null}
-          </div>
-        </>
-      )}
       </div>
       {inRail ? <MeetJesusRailFooter sceneId={id} chapterHref={chapterHrefForScene(id)} /> : <SceneBottomLinks sceneId={id} prev={prev} next={next} />}
-      {endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
+      {inRail && endOfBook ? <EndOfBookCard data={endOfBook} /> : null}
 
     </div>
   );

@@ -1,0 +1,513 @@
+/* ==========================================================================
+   Scene Reader One-Screen Canon + Phone Bottom Back Fix (Jan 2, 2027)
+   - Phones (<=860px): bottom Back pill inside .story-step-nav appears ONLY
+     after the top Back button scrolls out of view (no duplicate Back at top).
+   - Tablets (768-1199px) & vertical 1080x1920: phone-like scrollable layout.
+   - Wide & ultra-wide (>=1200px): fixed 100dvh viewport shell with no outer
+     scroll, compact 1-row header, true 16:9 uncropped painting + controls +
+     synopsis on the left, and tabbed reader panel (internally scrolling
+     Scripture, Notes & Recap, Map, Quiz) on the right.
+   ========================================================================== */
+
+/* Default (<1200px): keep phone and tablet flow completely untouched. */
+.scene-art-col,
+.scene-reader-col,
+.scene-pane {
+  display: contents;
+}
+.scene-wide-tabs {
+  display: none;
+}
+
+/* Phone fix: hide the bottom Back pill inside .story-step-nav until the top
+   Back button has scrolled out of view (.is-visible added by ScenePhoneBack). */
+@media (max-width: 860px) {
+  .scene-page .story-step-nav .story-step-phone-back:not(.is-visible) {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   Wide & Ultra-Wide One-Screen Scene Reader (>= 1200px)
+   ========================================================================== */
+@media (min-width: 1200px) {
+  /* Fixed viewport shell (matches explore-onescreen.css). */
+  html:has(main .scene-page) {
+    height: 100dvh;
+    overflow: hidden;
+  }
+  html:has(main .scene-page) body {
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  html body main:has(> .scene-page) {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 8px 18px 4px !important;
+    box-sizing: border-box;
+  }
+
+  /* Compact 1-line footer keeping dataset credits only in the footer. */
+  html:has(main .scene-page) body > footer.footer {
+    flex: 0 0 auto;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 18px;
+    margin: 0 !important;
+    padding: 2px 16px 4px !important;
+    max-width: none !important;
+    border-top-width: 1px;
+  }
+  html:has(main .scene-page) body > footer.footer .fineprint {
+    margin: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  html:has(main .scene-page) body > footer.footer .footer-copyright a {
+    min-height: 0;
+  }
+
+  /* Hide redundant bottom links & floating back on wide one-screen shell. */
+  html body .scene-page > .scene-bottom-links,
+  html body .scene-page .floating-back {
+    display: none !important;
+  }
+
+  /* Scene page grid: compact 1-row top bar + full-height 2-column stage. */
+  html body main > .scene-page {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 8px 10px;
+    width: 100%;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+  }
+
+  /* ---------- Row 1, Col 1: Compact Scene Header ---------- */
+  html body main > .scene-page > .scene-head {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    gap: 10px !important;
+    min-width: 0;
+    max-width: none !important;
+    width: 100%;
+    margin: 0 !important;
+    padding: 6px 12px !important;
+    background: var(--fp-card, #fffaf0) !important;
+    border: 2px solid var(--fp-border, #7a5a2e) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px var(--fp-shadow, rgba(92, 64, 30, 0.14)) !important;
+    box-sizing: border-box;
+  }
+  html body main > .scene-page > .scene-head > .back-btn {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    min-height: 36px !important;
+    padding: 5px 13px !important;
+    font-size: 13px !important;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  html body main > .scene-page > .scene-head > .section-header {
+    flex: 0 1 auto;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body main > .scene-page > .scene-head .section-header-title {
+    margin: 0 !important;
+    font-size: clamp(18px, 1.35vw, 24px) !important;
+    line-height: 1.15 !important;
+    color: var(--fp-heading, #2a1f15) !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  html body main > .scene-page > .scene-head > .scene-ref {
+    flex: 0 0 auto;
+    margin: 0 !important;
+    font-size: 13.5px !important;
+    font-weight: 700;
+    color: var(--muted, #5a4834) !important;
+    white-space: nowrap;
+  }
+  html body main > .scene-page > .scene-head > .escape-links-scene {
+    margin: 0 0 0 auto !important;
+    flex: 0 0 auto;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    gap: 6px !important;
+  }
+  html body main > .scene-page > .scene-head .escape-link {
+    min-height: 36px !important;
+    padding: 5px 11px !important;
+    font-size: 13px !important;
+    white-space: nowrap;
+  }
+  html body main > .scene-page > .scene-head > .scene-mood-line,
+  html body main > .scene-page > .scene-head > .bsb-text-note {
+    display: none;
+  }
+
+  /* ---------- Row 1, Col 2: Compact Previous / Next Nav ---------- */
+  html body main > .scene-page > .scene-pin-nav {
+    grid-column: 2;
+    grid-row: 1;
+    position: static !important;
+    margin: 0 !important;
+    padding: 6px 10px !important;
+    max-width: none !important;
+    background: var(--fp-card, #fffaf0) !important;
+    border: 2px solid var(--fp-border, #7a5a2e) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px var(--fp-shadow, rgba(92, 64, 30, 0.14)) !important;
+    display: flex !important;
+    align-items: center !important;
+    box-sizing: border-box;
+  }
+  html body main > .scene-page > .scene-pin-nav .story-step-row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 6px !important;
+    margin: 0 !important;
+    width: auto !important;
+  }
+  html body main > .scene-page > .scene-pin-nav .story-step-forward {
+    margin: 0 !important;
+  }
+  html body main > .scene-page > .scene-pin-nav .story-step-btn {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    min-width: 0 !important;
+    max-width: 210px !important;
+    min-height: 36px !important;
+    padding: 5px 12px !important;
+    border-radius: 999px !important;
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap;
+  }
+  html body main > .scene-page > .scene-pin-nav .story-step-next {
+    flex-direction: row-reverse !important;
+  }
+  html body main > .scene-page > .scene-pin-nav .story-step-eyebrow {
+    display: none !important;
+  }
+  html body main > .scene-page > .scene-pin-nav .story-step-arrow {
+    font-size: 14px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+  }
+  html body main > .scene-page > .scene-pin-nav .story-step-label {
+    font-size: 13px !important;
+    font-weight: 800;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 150px;
+  }
+
+  /* Tighter laptops (1200-1480px): keep prev/next concise so title stays clear. */
+  @media (max-width: 1480px) {
+    html body main > .scene-page > .scene-pin-nav .story-step-label {
+      max-width: 100px;
+    }
+    html body main > .scene-page > .scene-head {
+      gap: 7px !important;
+      padding: 6px 10px !important;
+    }
+    html body main > .scene-page > .scene-head .escape-link {
+      padding: 5px 9px !important;
+    }
+  }
+
+  /* ---------- Row 2: 2-Column Workspace Stage ---------- */
+  html body main > .scene-page > .scene-layout {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-height: 0;
+    overflow: hidden;
+    display: grid !important;
+    grid-template-columns: minmax(380px, 44%) minmax(0, 1fr) !important;
+    grid-template-rows: minmax(0, 1fr) !important;
+    gap: 14px !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+  }
+  html body main > .scene-page > .scene-layout > .player,
+  html body main > .scene-page > .scene-layout > .player > .stage {
+    display: contents !important;
+  }
+
+  /* Left Column: True 16:9 Painting + Controls + Synopsis */
+  html body main > .scene-page .scene-art-col {
+    grid-column: 1;
+    grid-row: 1;
+    min-height: 0;
+    overflow: hidden;
+    display: flex !important;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--fp-card, #fffaf0);
+    border: 2px solid var(--fp-border, #7a5a2e);
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 3px 10px var(--fp-shadow, rgba(92, 64, 30, 0.14));
+    box-sizing: border-box;
+  }
+  html body main > .scene-page .scene-art-col > .art-frame-wrap {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 0;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: static !important;
+  }
+  /* True 16:9 uncropped painting sized so controls + synopsis ALWAYS fit even at 2048x640. */
+  html body main > .scene-page .scene-art-col .art-frame {
+    box-sizing: border-box;
+    flex: 0 0 auto;
+    width: min(100%, calc(max(180px, 100dvh - 250px) * 16 / 9)) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    aspect-ratio: 16 / 9 !important;
+    margin: 0 auto !important;
+    border: 2px solid var(--fp-border, #7a5a2e) !important;
+    border-radius: 10px !important;
+    overflow: hidden;
+  }
+  html body main > .scene-page .scene-art-col .art-frame img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+  html body main > .scene-page .scene-art-col .art-controls {
+    flex: 0 0 auto;
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html body main > .scene-page .scene-art-col .art-controls .hub-btn {
+    min-height: 38px !important;
+    padding: 6px 16px !important;
+    font-size: 13.5px !important;
+  }
+  html body main > .scene-page .scene-art-col .scene-text-only-note {
+    margin: 0 !important;
+    font-size: 13px !important;
+    line-height: 1.35;
+  }
+  html body main > .scene-page .scene-art-col .scene-synopsis {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    margin: 0 !important;
+    padding: 8px 12px !important;
+    background: var(--fp-card-inner, #fffdf6);
+    border: 1.5px solid var(--fp-border-inner, #a07c42);
+    border-radius: 10px;
+    font-size: 14.5px !important;
+    line-height: 1.48 !important;
+  }
+  html body main > .scene-page .scene-art-col .scene-synopsis p {
+    margin: 0;
+  }
+
+  /* Right Column: Tabs + Internally Scrolling Scripture / Notes / Map / Quiz */
+  html body main > .scene-page .scene-reader-col {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 0;
+    overflow: hidden;
+    display: flex !important;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--fp-card, #fffaf0);
+    border: 2px solid var(--fp-border, #7a5a2e);
+    border-radius: 14px;
+    padding: 10px 16px 12px;
+    box-shadow: 0 3px 10px var(--fp-shadow, rgba(92, 64, 30, 0.14));
+    box-sizing: border-box;
+  }
+
+  /* Tab Bar */
+  html body main > .scene-page .scene-wide-tabs {
+    flex: 0 0 auto;
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid var(--fp-border-inner, #a07c42);
+  }
+  html body main > .scene-page .scene-wide-tab {
+    min-height: 36px;
+    padding: 5px 15px;
+    border-radius: 999px;
+    border: 2px solid var(--soft-border, #2f6f6a);
+    background: var(--soft, #d9ece8);
+    color: var(--ink, #153c38);
+    font: inherit;
+    font-size: 13px !important;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none !important;
+  }
+  html body main > .scene-page .scene-wide-tab:hover {
+    filter: brightness(0.96);
+    text-decoration: none !important;
+  }
+  html body main > .scene-page .scene-wide-tab.is-active {
+    background: var(--btn-teal, #164e49) !important;
+    border-color: var(--btn-teal, #164e49) !important;
+    color: #ffffff !important;
+  }
+  html[data-theme="night"] body main > .scene-page .scene-wide-tab {
+    background: #233a37;
+    border-color: #4f9e95;
+    color: #e8f5f3;
+  }
+  html[data-theme="night"] body main > .scene-page .scene-wide-tab.is-active {
+    background: var(--btn-teal, #2f8279) !important;
+    border-color: #6bc4ba !important;
+    color: #ffffff !important;
+  }
+
+  /* Tab Switching */
+  html body main > .scene-page .scene-reader-col[data-wide-tab="scripture"] .scene-pane,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="notes"] .scripture,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="notes"] .scene-pane-map,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="notes"] .scene-pane-quiz,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="map"] .scripture,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="map"] .scene-pane-notes,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="map"] .scene-pane-quiz,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="quiz"] .scripture,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="quiz"] .scene-pane-notes,
+  html body main > .scene-page .scene-reader-col[data-wide-tab="quiz"] .scene-pane-map {
+    display: none !important;
+  }
+
+  /* Scripture Pane: pinned audio bar + internally scrolling verses (min 16px) */
+  html body main > .scene-page .scene-reader-col > .scripture.card {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    max-width: none !important;
+    width: 100% !important;
+  }
+  html body main > .scene-page .scene-reader-col > .scripture.card > .speech-controls,
+  html body main > .scene-page .scene-reader-col > .scripture.card > audio,
+  html body main > .scene-page .scene-reader-col > .scripture.card > .fineprint[data-testid="ambient-status"] {
+    flex: 0 0 auto;
+    margin: 0 !important;
+  }
+  html body main > .scene-page .scene-reader-col > .scripture.card > .fineprint[data-testid="ambient-status"] {
+    font-size: 12.5px !important;
+    line-height: 1.3;
+  }
+  html body main > .scene-page .scene-verses-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto !important;
+    max-height: none !important;
+    padding: 4px 14px 14px 4px;
+    scrollbar-gutter: stable;
+  }
+  html body main > .scene-page .scene-verses-scroll .verses,
+  html body main > .scene-page .scene-verses-scroll .speech-verses {
+    font-size: clamp(16.5px, 1.05vw, 19px) !important;
+    line-height: 1.65 !important;
+    max-width: 72ch;
+    margin: 0 auto;
+  }
+  html body main > .scene-page .scene-verses-scroll .verses li,
+  html body main > .scene-page .scene-verses-scroll .speech-verses li {
+    font-size: inherit !important;
+  }
+  html body main > .scene-page .scene-reader-col > .scripture.card > .fineprint:last-child,
+  html body main > .scene-page .scene-reader-col > .scripture.card > .esv-notice {
+    flex: 0 0 auto;
+    margin: 2px 0 0 !important;
+    font-size: 12px !important;
+  }
+
+  /* Secondary Panes (Notes & Recap, Map, Quiz): internal scroll inside the right card */
+  html body main > .scene-page .scene-pane {
+    display: flex !important;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 4px 10px 14px 2px;
+    scrollbar-gutter: stable;
+  }
+  html body main > .scene-page .scene-pane .card.map {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(210px, 1fr);
+    gap: 14px;
+    align-items: start;
+  }
+  html body main > .scene-page .scene-pane .card.map .map-frame {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 4 / 3 !important;
+    height: auto !important;
+  }
+
+  /* Ultra-wide >= 2400px: slightly more room for the large painting while keeping text comfortable. */
+  @media (min-width: 2400px) {
+    html body main > .scene-page > .scene-layout {
+      grid-template-columns: minmax(520px, 46%) minmax(0, 1fr) !important;
+      gap: 18px !important;
+    }
+    html body main > .scene-page .scene-art-col .art-frame {
+      width: min(100%, calc(max(220px, 100dvh - 280px) * 16 / 9)) !important;
+    }
+  }
+}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ScenePhoneBack } from "@/components/ScenePhoneBack";
 
 export interface StoryStepLink {
   href: string;
@@ -39,11 +40,7 @@ export function StoryStepNav({
 }) {
   return (
     <nav className={["story-step-nav", className].filter(Boolean).join(" ")} aria-label={ariaLabel} data-testid={testId}>
-      {phoneBack ? (
-        <Link href={phoneBack.href} className="story-step-phone-back" data-testid="scene-bottom-back">
-          <span aria-hidden="true">←</span> {phoneBack.label}
-        </Link>
-      ) : null}
+      {phoneBack ? <ScenePhoneBack href={phoneBack.href} label={phoneBack.label} /> : null}
       {prev || next ? (
       <div className={`story-step-row${prev && next ? "" : " is-single"}`}>
         {prev ? (

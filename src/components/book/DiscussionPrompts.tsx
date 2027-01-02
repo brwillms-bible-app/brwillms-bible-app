@@ -256,7 +256,7 @@ function DiscussionPromptsList({
           return out;
         };
         let candidateStarts = pack(available);
-        if (candidateStarts.length > 1) candidateStarts = pack(available - 56);
+        if (candidateStarts.length > 1) candidateStarts = pack(available - 50);
         if (starts.length === 0 || candidateStarts.length < starts.length) {
           cols = candidate;
           starts = candidateStarts;
@@ -281,32 +281,6 @@ function DiscussionPromptsList({
     // The list is derived from prompts and scenes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wide, open, wideCurrent, prompts, scenes, bookName]);
-
-  // Short wide screens: bring the selected Go Deeper entry into view inside the left panel only.
-  useEffect(() => {
-    if (!wide || embedded) return;
-    const reveal = () => {
-      const root = document.querySelector<HTMLElement>(".book-landing");
-      if (!root || root.getAttribute("data-wide-view") !== "deeper") return;
-      const panel = root.querySelector<HTMLElement>(".wide-hub-panel");
-      const active = panel?.querySelector<HTMLElement>(".wide-hub-switch-btn.is-active");
-      if (!panel || !active) return;
-      const pr = panel.getBoundingClientRect();
-      const ar = active.getBoundingClientRect();
-      if (ar.bottom > pr.bottom - 4) panel.scrollTop += ar.bottom - pr.bottom + 12;
-      else if (ar.top < pr.top) panel.scrollTop -= pr.top - ar.top + 8;
-    };
-    const root = document.querySelector<HTMLElement>(".book-landing");
-    const timer = window.setTimeout(reveal, 50);
-    const observer = new MutationObserver(reveal);
-    if (root) observer.observe(root, { attributes: true, attributeFilter: ["data-wide-view"] });
-    window.addEventListener("resize", reveal);
-    return () => {
-      window.clearTimeout(timer);
-      observer.disconnect();
-      window.removeEventListener("resize", reveal);
-    };
-  }, [wide, embedded]);
 
   const useMeasured = wide && measured !== null && measured.key === wideCurrent;
   const pageStarts: number[] = [];

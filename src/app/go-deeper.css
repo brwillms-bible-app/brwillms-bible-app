@@ -293,3 +293,41 @@ html[data-theme="night"] .gd-page-btn:disabled { background: #3d5a56; border-col
   /* Keep the active Go Deeper entry reachable in the left panel on short wide screens. */
   :root .book-landing > .wide-hub-panel { overflow-y: auto; }
 }
+
+@media (min-width: 1200px) {
+  :root .book-landing .hub-discuss.gd .gd-pane .gd-pager { margin-top: 6px; }
+  :root .book-landing .hub-discuss.gd .gd-pane .gd-page-btn { box-sizing: border-box; height: 44px; }
+}
+@media (min-width: 1200px) and (max-height: 760px) {
+  /* The selected section on the left names the content; keep the duplicate heading for screen readers only. */
+  :root .book-landing .hub-discuss.gd .gd-pane .gd-pane-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  /* Short wide screens: show every left-panel entry, including Back, in two columns. */
+  :root .book-landing[data-wide-view="deeper"] > .wide-hub-panel { gap: 4px; padding: 8px; }
+  :root .book-landing[data-wide-view="deeper"] > .wide-hub-panel > .wide-hub-book,
+  :root .book-landing[data-wide-view="deeper"] > .wide-hub-panel > .wide-hub-panel-title { display: none; }
+  :root .book-landing[data-wide-view="deeper"] > .wide-hub-panel .wide-hub-switch {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+  :root .book-landing[data-wide-view="deeper"] > .wide-hub-panel .wide-hub-switch-btn {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0;
+    min-height: 44px;
+    padding: 4px 6px 4px 8px;
+    border-left-width: 3px;
+    font-size: 13px;
+    line-height: 1.2;
+  }
+  :root .book-landing[data-wide-view="deeper"] > .wide-hub-panel .wide-hub-switch-count { display: none; }
+}

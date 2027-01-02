@@ -1,0 +1,218 @@
+/* Progress redesign (Jan 2, 2027): compact summary, explanation behind a plus/minus toggle,
+   backup moved to /settings/backup, wide one-screen workspace with OT and NT side by side. */
+
+.bible-progress-page .bp-hero-titlerow { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.bible-progress-page .bp-hero-titlerow .bp-hero-title { margin: 0; }
+.bible-progress-page .bp-info-toggle {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+.bible-progress-page .bp-info-toggle:focus-visible { outline: 3px solid var(--focus, #164e49); outline-offset: 2px; }
+.bible-progress-page .bp-how-panel[hidden] { display: none; }
+.bible-progress-page .bp-how-panel { margin-top: 8px; padding: 8px 12px; border: 2px solid #7a5a2e; border-radius: 12px; background: #f3e7cc; }
+.bible-progress-page .bp-how-panel .bp-how { margin: 0; color: #3b2f25; font-size: 14px; }
+html[data-theme="night"] .bible-progress-page .bp-how-panel { background: #1c1611; border-color: #9a7c4c; }
+html[data-theme="night"] .bible-progress-page .bp-how-panel .bp-how { color: #f0e4cc; }
+
+/* Framed Parchment borders */
+html body .bible-progress-page .bp-hero,
+html body .bible-progress-page .bp-testament { border: 2px solid #7a5a2e; background: #fffaf0; }
+html body .bible-progress-page .bp-section { border: 2px solid #7a5a2e; background: #f3e7cc; }
+html[data-theme="night"] body .bible-progress-page .bp-hero,
+html[data-theme="night"] body .bible-progress-page .bp-testament { border-color: #9a7c4c; background: #261e17; }
+html[data-theme="night"] body .bible-progress-page .bp-section { border-color: #9a7c4c; background: #1c1611; }
+
+.bible-progress-page .bp-toolbar { margin: 10px 0; }
+.bible-progress-page .bp-backup-link,
+.bible-progress-page .bp-expand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 15px;
+  text-decoration: none;
+  border: 2px solid #6b4413;
+  background: #8a5a1c;
+  color: #fff;
+}
+.bible-progress-page .bp-backup-link:hover { background: #6b4413; color: #fff; text-decoration: none; }
+html body .bible-progress-page .bp-expand { border-color: #103b37; background: #164e49; color: #fff; }
+html body .bible-progress-page .bp-expand:hover { background: #103b37; }
+html[data-theme="night"] .bible-progress-page .bp-backup-link { background: #a8742c; border-color: #c8954a; color: #1a120a; }
+html[data-theme="night"] body .bible-progress-page .bp-expand { background: #2f8279; border-color: #4aa399; color: #fff; }
+
+.backup-settings-page { max-width: 900px; margin: 0 auto; }
+
+/* Phone: calmer, tighter hero */
+@media (max-width: 767px) {
+  .bible-progress-page .bp-hero { padding: 10px 14px; }
+  .bible-progress-page .bp-big { font-size: 2.1rem; }
+  .bible-progress-page .bp-hero-figure { margin-bottom: 8px; }
+  .bible-progress-page .bp-legend { margin-top: 8px; gap: 4px; font-size: 13px; }
+  .bible-progress-page .bp-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .bible-progress-page .bp-backup-link { padding: 0 10px; font-size: 14px; }
+}
+
+/* Wide (>=1200): one screen, full width */
+@media (min-width: 1200px) {
+  html:has(.bible-progress-page),
+  html:has(.bible-progress-page) body { height: 100dvh !important; max-height: 100dvh !important; overflow: hidden !important; }
+  html:has(.bible-progress-page) body { display: flex; flex-direction: column; }
+  html:has(.bible-progress-page) main {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-width: none !important;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding-top: 6px !important;
+    padding-bottom: 4px !important;
+  }
+  html:has(.bible-progress-page) footer { flex: none; padding-top: 2px !important; padding-bottom: 2px !important; margin: 0 !important; }
+  .bible-progress-page {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-width: none !important;
+    display: grid;
+    grid-template-columns: auto auto minmax(0, 1fr) auto auto;
+    grid-template-rows: auto auto minmax(0, 1fr);
+    grid-template-areas:
+      "back title . backup expand"
+      "hero hero hero hero hero"
+      "view view view view view";
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 8px;
+  }
+  .bible-progress-page > .back-btn, .bible-progress-page > :has(> .back-btn) { grid-area: back; margin: 0; }
+  .bible-progress-page > .section-header, .bible-progress-page > header { grid-area: title; margin: 0 !important; padding: 0 !important; }
+  .bible-progress-page .section-header p, .bible-progress-page .section-subtitle { display: none; }
+  .bible-progress-page .section-header h1, .bible-progress-page h1 { margin: 0; font-size: 1.6rem; }
+  .bible-progress-page .bp-page { display: contents; }
+  .bible-progress-page .bp-toolbar { display: contents; }
+  .bible-progress-page .bp-backup-link { grid-area: backup; }
+  .bible-progress-page .bp-expand { grid-area: expand; }
+
+  .bible-progress-page .bp-hero {
+    grid-area: hero;
+    display: grid;
+    grid-template-columns: auto auto minmax(160px, 1fr) auto;
+    grid-template-areas: "title figure meter pct" "title legend legend info";
+    align-items: center;
+    column-gap: 16px;
+    row-gap: 4px;
+    padding: 6px 14px;
+    position: relative;
+  }
+  .bible-progress-page .bp-hero-titlerow { grid-area: title; }
+  .bible-progress-page .bp-hero-titlerow { gap: 8px; }
+  .bible-progress-page .bp-hero-title { font-size: 1.25rem; white-space: nowrap; }
+  .bible-progress-page .bp-hero-figure { grid-area: figure; margin: 0; flex-wrap: nowrap; white-space: nowrap; }
+  .bible-progress-page .bp-hero-figure .bp-pct { display: none; }
+  .bible-progress-page .bp-big { font-size: 1.9rem; }
+  .bible-progress-page .bp-hero > .bp-meter { grid-area: meter; height: 16px; }
+  .bible-progress-page .bp-hero::after { content: none; }
+  .bible-progress-page .bp-legend { grid-area: legend; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; }
+  .bible-progress-page .bp-how-panel {
+    position: absolute;
+    right: 12px;
+    top: calc(100% + 4px);
+    z-index: 20;
+    max-width: 520px;
+    margin: 0;
+    box-shadow: 0 6px 18px #0003;
+  }
+
+  .bible-progress-page .bp-testaments {
+    grid-area: view;
+    min-height: 0;
+    height: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 12px;
+    align-items: stretch;
+  }
+  .bible-progress-page .bp-testament {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 8px 12px;
+    overflow: hidden;
+  }
+  .bible-progress-page .bp-testament-head h2 { font-size: 1.3rem; }
+  .bible-progress-page .bp-testament-meta { display: none; }
+  .bible-progress-page .bp-testament > .bp-meter { margin-top: 4px; }
+  .bible-progress-page .bp-sections {
+    flex: 1 1 auto;
+    min-height: 0;
+    margin-top: 8px;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(0, 1fr);
+    gap: 8px;
+    align-content: stretch;
+    overflow-y: auto;
+    column-count: auto !important;
+  }
+  .bible-progress-page .bp-section { margin: 0; display: flex; flex-direction: column; min-height: 0; }
+  .bible-progress-page .bp-section-head { flex: 1 1 auto; min-height: 44px; padding: 6px 10px; align-content: center; }
+  .bible-progress-page .bp-section[data-open="true"] { grid-column: 1 / -1; }
+  .bible-progress-page .bp-section[data-open="true"] .bp-section-head { flex: none; }
+  .bible-progress-page .bp-books { overflow-y: auto; min-height: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1200px) {
+  html body main > .bible-progress-page { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; max-width: none !important; }
+  html body:has(.bible-progress-page) footer {
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2px 18px;
+    max-width: none !important;
+  }
+  html body:has(.bible-progress-page) footer > * { margin: 0 !important; height: auto !important; }
+  /* Wide: the info toggle sits at the right end of the summary strip */
+  .bible-progress-page .bp-hero { grid-template-columns: auto auto minmax(160px, 1fr) auto auto; grid-template-areas: "title figure meter pct info" "title legend legend legend info"; }
+  .bible-progress-page .bp-hero-figure .bp-pct { display: inline; margin-left: 8px; font-size: 1.3rem; }
+
+}
+
+/* Tall wide screens: keep section cards compact instead of stretching them into empty boxes */
+@media (min-width: 1200px) {
+  .bible-progress-page .bp-sections { grid-auto-rows: minmax(76px, auto); align-content: start; }
+  .bible-progress-page .bp-section-head { align-content: center; }
+}
+
+@media (max-width: 767px) {
+  .bible-progress-page .bp-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .bible-progress-page .bp-backup-link, .bible-progress-page .bp-expand { width: 100%; }
+}
+
+/* Laptops: two section columns leave the New Testament titles only a few pixels, so use one column of compact rows */
+@media (min-width: 1200px) and (max-width: 1799px) {
+  .bible-progress-page .bp-sections { grid-template-columns: minmax(0, 1fr); grid-auto-rows: minmax(max-content, 1fr); align-content: stretch; }
+  .bible-progress-page .bp-section-head {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas: "title figure chev" "meter meter chev" "meta meta chev";
+  }
+  .bible-progress-page .bp-section-title { white-space: nowrap; }
+}
+/* Open sections size to their books; the testament list scrolls inside itself */
+@media (min-width: 1200px) {
+  .bible-progress-page .bp-sections:has(> .bp-section[data-open="true"]) { grid-auto-rows: max-content; align-content: start; }
+  .bible-progress-page .bp-section[data-open="true"] { overflow: hidden; }
+}

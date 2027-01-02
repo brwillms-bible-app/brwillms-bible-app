@@ -3,8 +3,8 @@ import { PageBack } from "@/components/PageBack";
 import { homeFallback } from "@/lib/returnOrigin";
 import { SectionHeader } from "@/components/SectionHeader";
 import { BibleProgressView } from "@/components/progress/BibleProgressView";
-import { ProgressBackup } from "@/components/progress/ProgressBackup";
-import "@/app/progress-backup.css";
+import { ProgressRestoreRedirect } from "@/components/progress/ProgressRestoreRedirect";
+import "@/app/progress-workspace.css";
 import { buildProgressStructure } from "@/lib/bibleProgressStructure";
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export default function ProgressPage() {
       <PageBack fallback={homeFallback()} selfPath="/progress" />
       <SectionHeader title="Progress" subtitle="All 66 books, overall and by section" />
       <BibleProgressView structure={buildProgressStructure()} />
-      <ProgressBackup />
+      <ProgressRestoreRedirect />
     </div>
   );
 }

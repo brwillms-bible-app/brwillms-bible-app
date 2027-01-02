@@ -319,6 +319,9 @@ export function SettingsMenu() {
             <Link href="/progress" className="hub-btn secondary settings-reset" data-testid="settings-progress" onClick={() => setOpen(false)}>
               Progress
             </Link>
+            <Link href="/settings/backup" className="hub-btn secondary settings-reset" data-testid="settings-backup" onClick={() => setOpen(false)}>
+              Backup &amp; move to another device
+            </Link>
           </div>
 
           <div className="settings-reset-group">

@@ -252,8 +252,13 @@ html[data-theme="night"] body .bible-progress-page .bp-expand { background: #2f8
     column-gap: 24px;
   }
 }
-/* Very tall wide screens: books laid out in more columns so every book fits when sections are open */
-@media (min-width: 1800px) and (min-height: 1100px) {
-  .bible-progress-page .bp-testament:first-child .bp-books { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .bible-progress-page .bp-testament:last-child .bp-books { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* Wide screens: compact multi-column books grid when sections / "Show all books" are open */
+@media (min-width: 1200px) and (max-width: 1799px) {
+  .bible-progress-page .bp-books { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 6px; }
+  .bible-progress-page .bp-book { padding: 4px 7px; font-size: 13px; }
+}
+@media (min-width: 1800px) {
+  .bible-progress-page .bp-testament:first-child .bp-books { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px 8px; }
+  .bible-progress-page .bp-testament:last-child .bp-books { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 8px; }
+  .bible-progress-page .bp-book { padding: 4px 8px; font-size: 13px; }
 }

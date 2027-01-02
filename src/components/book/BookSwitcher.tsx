@@ -22,6 +22,7 @@ import {
 } from "react";
 import { readRecentBooks, recordRecentBook } from "@/lib/recentBooks";
 import { VerseJumpTrigger } from "@/components/VerseJump";
+import { ExpandMark } from "@/components/ExpandMark";
 import { jumpBooks, jumpHref, type JumpBook } from "@/lib/verseJump";
 import {
   SWITCHER_TESTAMENTS,
@@ -217,6 +218,20 @@ export function BookPicker({
   const [recent, setRecent] = useState<string[]>(recentIds ?? []);
   const [picked, setPicked] = useState<SwitcherBook | null>(null);
   const [pickedChapter, setPickedChapter] = useState<number | null>(null);
+  const [collapsedGroups, setCollapsedGroups] = useState<ReadonlySet<string>>(() => new Set());
+  const allGroupLabels = useMemo(() => groups.map((g) => g.label), [groups]);
+  const allCollapsed = allGroupLabels.length > 0 && allGroupLabels.every((l) => collapsedGroups.has(l));
+  const toggleGroup = (label: string) => {
+    setCollapsedGroups((prev) => {
+      const next = new Set(prev);
+      if (next.has(label)) next.delete(label);
+      else next.add(label);
+      return next;
+    });
+  };
+  const toggleAllGroups = () => {
+    setCollapsedGroups(allCollapsed ? new Set() : new Set(allGroupLabels));
+  };
   const pickedJump: JumpBook | undefined = picked
     ? jumpBooks(picked.built ? [picked.slug] : []).find((b) => b.slug === picked.slug)
     : undefined;
@@ -348,19 +363,30 @@ export function BookPicker({
             Books
             {currentName ? <span className="book-picker-here"> · now in {currentName}</span> : null}
           </h2>
-          <button
-            type="button"
-            className="book-picker-close"
-            onClick={() => onClose(true)}
-            aria-label="Close book list"
-            data-testid="book-picker-close"
-          >
-            <span aria-hidden="true">✕</span>
-          </button>
+          <div className="book-picker-head-actions">
+            {/* Fast jump: typed reference, Book -> Chapter -> Verse taps, or keyword search. */}
+            <VerseJumpTrigger className="verse-jump-switcher" label="Jump to a verse or search" />
+            {!picked ? (
+              <button
+                type="button"
+                className="book-picker-toggle-all"
+                onClick={toggleAllGroups}
+                data-testid="book-picker-toggle-all"
+              >
+                {allCollapsed ? "Expand all" : "Collapse all"}
+              </button>
+            ) : null}
+            <button
+              type="button"
+              className="book-picker-close"
+              onClick={() => onClose(true)}
+              aria-label="Close book list"
+              data-testid="book-picker-close"
+            >
+              <span aria-hidden="true">✕</span>
+            </button>
+          </div>
         </div>
-
-        {/* Fast jump: typed reference, Book -> Chapter -> Verse taps, or keyword search. */}
-        <VerseJumpTrigger className="verse-jump-switcher" label="Jump to a verse or search" />
 
         <div className="book-picker-tabs" role="tablist" aria-label="Testament" data-testid="book-picker-tabs">
           {SWITCHER_TESTAMENTS.map((t) => {
@@ -502,26 +528,45 @@ export function BookPicker({
                       </ul>
                     </section>
                   ) : null}
-                  {groupsForTestament(groups, t).map((group) => (
-                    <section key={group.label} aria-label={group.label} className="book-picker-group">
-                      <h4 className="book-picker-section">{group.section}</h4>
-                      <ul className="book-pick-grid">
-                        {group.books.map((b) => (
-                          <BookRow
-                            key={b.slug}
-                            book={b}
-                            current={b.slug === currentSlug}
-                            onNavigate={navigate}
-                            onPick={(book) => {
-                              setPicked(book);
-                              setPickedChapter(null);
-                            }}
-                            testId={`book-pick-${b.slug}`}
-                          />
-                        ))}
-                      </ul>
-                    </section>
-                  ))}
+                  {groupsForTestament(groups, t).map((group) => {
+                    const isCollapsed = collapsedGroups.has(group.label);
+                    const groupId = "book-picker-grp-" + group.label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+                    return (
+                      <section key={group.label} aria-label={group.label} className="book-picker-group" data-collapsed={isCollapsed ? "true" : "false"}>
+                        <h4 className="book-picker-section">
+                          <button
+                            type="button"
+                            className="book-picker-section-toggle"
+                            aria-expanded={!isCollapsed}
+                            aria-controls={groupId}
+                            onClick={() => toggleGroup(group.label)}
+                            data-testid={groupId + "-toggle"}
+                          >
+                            <span className="book-picker-section-name">
+                              {group.section}
+                              <span className="book-picker-section-count"> ({group.books.length})</span>
+                            </span>
+                            <ExpandMark expanded={!isCollapsed} />
+                          </button>
+                        </h4>
+                        <ul id={groupId} className="book-pick-grid" hidden={isCollapsed}>
+                          {group.books.map((b) => (
+                            <BookRow
+                              key={b.slug}
+                              book={b}
+                              current={b.slug === currentSlug}
+                              onNavigate={navigate}
+                              onPick={(book) => {
+                                setPicked(book);
+                                setPickedChapter(null);
+                              }}
+                              testId={`book-pick-${b.slug}`}
+                            />
+                          ))}
+                        </ul>
+                      </section>
+                    );
+                  })}
                 </div>
               );
             })}

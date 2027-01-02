@@ -136,8 +136,14 @@ export function BookLanding({
           Read only · Audio coming soon
         </p>
       ) : null}
-      {book.glance?.tagline ? <p className="landing-tagline">{book.glance.tagline}</p> : null}
-      <SavedOfflineMark slug={book.slug} />
+      {book.glance?.tagline ? (
+        <p className="landing-tagline">
+          {book.glance.tagline}
+          <SavedOfflineMark slug={book.slug} />
+        </p>
+      ) : (
+        <SavedOfflineMark slug={book.slug} />
+      )}
 
       <section className="landing-top" aria-label={`${book.name} at a glance`}>
         {featured ? (

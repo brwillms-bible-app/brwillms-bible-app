@@ -46,3 +46,11 @@ html[data-theme="night"] .saved-offline .saved-offline-dot { background: #2a756d
 @media (min-width: 1200px) {
   .settings-grid { grid-template-columns: minmax(280px, 1fr) minmax(0, 1.6fr); align-items: start; }
 }
+.landing-tagline .saved-offline { display: flex; width: fit-content; margin-top: 4px; }
+[hidden] { }
+@media (min-width: 1200px) {
+  html:has(.settings-page) footer { flex: none; padding-top: 2px !important; padding-bottom: 2px !important; margin: 0 !important; }
+  html:has(.settings-page) footer .fineprint { margin: 0 !important; }
+  .settings-page .settings-grid { align-items: stretch; }
+  .offline-books { max-height: 34vh; overflow-y: auto; }
+}

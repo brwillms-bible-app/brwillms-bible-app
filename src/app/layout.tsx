@@ -36,6 +36,8 @@ import "./wide-left-nav.css";
 import "./button-colors.css";
 import "./reader-scene-cards.css";
 import "./explore-onescreen.css";
+import "./emmaus-mark.css";
+import { EmmausMark } from "@/components/EmmausMark";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";
 import { ApplySettings } from "@/components/ApplySettings";
@@ -115,8 +117,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="topbar">
           <div className="brand">
             <Link href="/" className="logo" aria-label="Emmaus, Your Journey with God">
-              <span className="logo-name">Emmaus</span>
-              <span className="logo-tagline">Your Journey with God</span>
+              <EmmausMark kind="topbar" />
+              <span className="emmaus-logo-text">
+                <span className="logo-name">Emmaus</span>
+                <span className="logo-tagline">Your Journey with God</span>
+              </span>
             </Link>
             <HeaderWalkingThrough />
           </div>

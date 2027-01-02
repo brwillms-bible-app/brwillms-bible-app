@@ -6,6 +6,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import { BookSwitcherTrigger } from "@/components/book/BookSwitcher";
 import { VerseJumpTrigger } from "@/components/VerseJump";
 import { ExpandMark } from "@/components/ExpandMark";
+import { EmmausMark } from "@/components/EmmausMark";
 import { useAppSettings } from "@/components/useAppSettings";
 import { writeAppSettings } from "@/lib/appSettings";
 import { OPEN_SETTINGS_EVENT } from "@/lib/settingsEvents";
@@ -56,7 +57,8 @@ function RailBody({ active, compact, onNavigate, toggle }: { active: string | nu
     <>
       <div className="wln-brand">
         <Link href="/" className="wln-brand-link" aria-label="Emmaus, Your Journey with God" onClick={onNavigate} data-tip="Emmaus">
-          <span className="wln-brand-name">{compact ? "E" : "Emmaus"}</span>
+          <EmmausMark kind={compact ? "rail" : "bar"} />
+          {compact ? null : <span className="wln-brand-name">Emmaus</span>}
           <span className="wln-brand-sub">Your Journey with God</span>
         </Link>
       </div>

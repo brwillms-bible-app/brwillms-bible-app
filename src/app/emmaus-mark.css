@@ -1,0 +1,44 @@
+/* Walkers-apart Emmaus mark. Private preview. Same assets in light and night. */
+.emmaus-mark-slot { display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.emmaus-mark-slot picture { display: block; width: 100%; height: 100%; }
+.emmaus-mark-slot img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+/* Wide left bar: 40px mark to the left of the Emmaus wordmark. */
+@media (min-width: 1200px) {
+  html[data-wln="full"] .wide-left-nav .wln-brand-link,
+  .wln-overlay .wln-brand-link {
+    display: grid !important;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 7px;
+    align-items: center;
+  }
+  html[data-wln="full"] .wln-brand-link > .emmaus-mark-bar,
+  .wln-overlay .wln-brand-link > .emmaus-mark-bar {
+    grid-row: 1 / span 2;
+    grid-column: 1;
+    width: 40px;
+    height: 40px;
+  }
+  html[data-wln="full"] .wln-brand-link > .wln-brand-name,
+  .wln-overlay .wln-brand-link > .wln-brand-name { grid-column: 2; grid-row: 1; }
+  html[data-wln="full"] .wln-brand-link > .wln-brand-sub,
+  .wln-overlay .wln-brand-link > .wln-brand-sub { grid-column: 2; grid-row: 2; white-space: nowrap; }
+
+  /* Collapsed icon rail: the mark replaces the letter E, about 25px tall. */
+  html[data-wln="compact"] .wide-left-nav.is-compact .wln-brand-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+  html[data-wln="compact"] .wide-left-nav.is-compact .emmaus-mark-rail { width: 36px; height: 25px; }
+}
+
+/* Phone and tablet top bar: mark to the left of the wordmark and tagline. */
+.topbar .logo { flex-direction: row !important; align-items: center !important; gap: 8px; }
+.topbar .emmaus-logo-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; }
+.topbar .emmaus-mark-topbar { width: 46px; height: 46px; }
+@media (max-width: 767px) {
+  .topbar .emmaus-mark-topbar { width: 38px; height: 38px; }
+  .topbar .logo { gap: 7px; }
+}

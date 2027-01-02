@@ -212,8 +212,9 @@ html[data-theme="night"] .b3-picker-tab {
   align-items: center;
   justify-content: center;
   width: 100%;
-  min-height: 44px;
-  border-radius: 999px;
+  min-height: 48px;
+  /* Same rounded rectangle as Timeline, Reading plans and What's on your mind (polish, Jan 2, 2027). */
+  border-radius: 12px;
   font: inherit;
   font-weight: 700;
   cursor: pointer;

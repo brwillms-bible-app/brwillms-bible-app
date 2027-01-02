@@ -233,6 +233,8 @@ export function BookLanding({
       </details>
 
       <DiscussionPrompts prompts={book.discussions} scenes={scenes} objectives={intro.objectives} bookName={book.name} collapseAbove={12} />
+
+      <p className="landing-end" data-testid="landing-end">End of {book.name}</p>
     </div>
   );
 }

@@ -277,8 +277,14 @@ export default async function ScenePage({
               </div>
             ) : undefined
           }
-          completionSlot={!inRail ? <SceneCompletion sceneId={scene!.id} sceneTitle={scene!.title} bookId={bookSlug} /> : undefined}
-          quizSlot={!inRail ? <TriviaSectionCard sceneId={scene!.id} /> : undefined}
+          completionSlot={
+            !inRail ? (
+              <>
+                <SceneCompletion sceneId={scene!.id} sceneTitle={scene!.title} bookId={bookSlug} />
+                <TriviaSectionCard sceneId={scene!.id} />
+              </>
+            ) : undefined
+          }
           mapSlot={
             !inRail && scene!.mapId && scene!.mapId !== "table-of-nations" ? (
               <div className="side-by-side">

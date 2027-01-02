@@ -199,13 +199,11 @@ function DiscussionPromptsList({
         titleH = title.getBoundingClientRect().height + parseFloat(ts.marginTop) + parseFloat(ts.marginBottom);
       }
       // Laptops keep one or two readable columns; wider panes use the extra width.
-      const cols = width >= 2000 ? 4 : width >= 1150 ? 3 : width >= 700 ? 2 : 1;
       const gap = 8;
-      const colW = (width - gap * (cols - 1)) / cols;
+      const maxCols = width >= 2000 ? 4 : width >= 1150 ? 3 : width >= 700 ? 2 : 1;
       const temp = document.createElement("div");
       temp.className = "gd-measure";
       temp.setAttribute("aria-hidden", "true");
-      temp.style.width = colW + "px";
       for (const item of items) {
         const card = document.createElement("blockquote");
         card.className = "discuss-prompt";
@@ -229,31 +227,42 @@ function DiscussionPromptsList({
         temp.appendChild(card);
       }
       pane.appendChild(temp);
-      const heights = Array.from(temp.children).map((c) => Math.ceil((c as HTMLElement).getBoundingClientRect().height));
-      temp.remove();
-
-      const pack = (available: number): number[] => {
-        const starts = [0];
-        let used = 0;
-        let inPage = 0;
-        for (let i = 0; i < heights.length; i += cols) {
-          const last = Math.min(heights.length, i + cols);
-          const row = Math.max(...heights.slice(i, last));
-          const need = row + (inPage > 0 ? gap : 0);
-          if (inPage > 0 && used + need > available) {
-            starts.push(i);
-            used = row;
-            inPage = last - i;
-          } else {
-            used += need;
-            inPage += last - i;
-          }
-        }
-        return starts;
-      };
       const available = height - titleH - 4;
-      let starts = pack(available);
-      if (starts.length > 1) starts = pack(available - 56);
+      // Try each readable column count and keep the one that needs the fewest pages.
+      let cols = maxCols;
+      let starts: number[] = [];
+      for (let candidate = maxCols; candidate >= 1; candidate--) {
+        const colW = (width - gap * (candidate - 1)) / candidate;
+        if (candidate > 1 && colW < 340) continue;
+        temp.style.width = colW + "px";
+        const heights = Array.from(temp.children).map((c) => Math.ceil((c as HTMLElement).getBoundingClientRect().height));
+        const pack = (space: number): number[] => {
+          const out = [0];
+          let used = 0;
+          let inPage = 0;
+          for (let i = 0; i < heights.length; i += candidate) {
+            const last = Math.min(heights.length, i + candidate);
+            const row = Math.max(...heights.slice(i, last));
+            const need = row + (inPage > 0 ? gap : 0);
+            if (inPage > 0 && (used + need > space || inPage + (last - i) > 16)) {
+              out.push(i);
+              used = row;
+              inPage = last - i;
+            } else {
+              used += need;
+              inPage += last - i;
+            }
+          }
+          return out;
+        };
+        let candidateStarts = pack(available);
+        if (candidateStarts.length > 1) candidateStarts = pack(available - 56);
+        if (starts.length === 0 || candidateStarts.length < starts.length) {
+          cols = candidate;
+          starts = candidateStarts;
+        }
+      }
+      temp.remove();
       setMeasured((prev) =>
         prev && prev.key === key && prev.cols === cols && prev.starts.join(",") === starts.join(",")
           ? prev
@@ -272,6 +281,32 @@ function DiscussionPromptsList({
     // The list is derived from prompts and scenes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wide, open, wideCurrent, prompts, scenes, bookName]);
+
+  // Short wide screens: bring the selected Go Deeper entry into view inside the left panel only.
+  useEffect(() => {
+    if (!wide || embedded) return;
+    const reveal = () => {
+      const root = document.querySelector<HTMLElement>(".book-landing");
+      if (!root || root.getAttribute("data-wide-view") !== "deeper") return;
+      const panel = root.querySelector<HTMLElement>(".wide-hub-panel");
+      const active = panel?.querySelector<HTMLElement>(".wide-hub-switch-btn.is-active");
+      if (!panel || !active) return;
+      const pr = panel.getBoundingClientRect();
+      const ar = active.getBoundingClientRect();
+      if (ar.bottom > pr.bottom - 4) panel.scrollTop += ar.bottom - pr.bottom + 12;
+      else if (ar.top < pr.top) panel.scrollTop -= pr.top - ar.top + 8;
+    };
+    const root = document.querySelector<HTMLElement>(".book-landing");
+    const timer = window.setTimeout(reveal, 50);
+    const observer = new MutationObserver(reveal);
+    if (root) observer.observe(root, { attributes: true, attributeFilter: ["data-wide-view"] });
+    window.addEventListener("resize", reveal);
+    return () => {
+      window.clearTimeout(timer);
+      observer.disconnect();
+      window.removeEventListener("resize", reveal);
+    };
+  }, [wide, embedded]);
 
   const useMeasured = wide && measured !== null && measured.key === wideCurrent;
   const pageStarts: number[] = [];

@@ -63,7 +63,10 @@ describe("no visible draft labels in the public UI", () => {
 
   it("keeps a calm intro and drops every visible draft label in Go Deeper", () => {
     expect(discuss).toContain("These short prompts are for talking about the story. They are not a quiz.");
-    expect(discuss).toContain("Book-level prompt");
+    // Whole-book questions are labeled with the book's own name.
+    expect(discuss).toContain("bookName
+          ) : scene ? (");
+    expect(discuss).toContain("footer.append(document.createTextNode(bookName));");
     expect(discuss).not.toMatch(/Draft content/);
     expect(discuss).not.toMatch(/first draft/i);
     expect(discuss).not.toMatch(/draft-pill/);

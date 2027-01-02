@@ -31,14 +31,20 @@ export function TriviaQuiz({
   set,
   challenge,
   bookHref,
+  backHref,
+  backLabel,
   introExtra,
 }: {
   set: TriviaSet;
   challenge: ChallengeScore | null;
   bookHref: string;
+  backHref?: string;
+  backLabel?: string;
   /** Optional extra block shown under the intro only (Genesis: finished-section practice). */
   introExtra?: React.ReactNode;
 }) {
+  const resolvedBackHref = backHref ?? bookHref;
+  const resolvedBackLabel = backLabel ?? `Back to ${set.book}`;
   const total = set.questions.length;
   const [record, setRecord] = useState<TriviaBookRecord>({});
   const [kind, setKind] = useState<TriviaAttemptKind>(challenge ? "challenge" : "before");
@@ -87,6 +93,8 @@ export function TriviaQuiz({
           challenge={challenge}
           record={record}
           bookHref={bookHref}
+          backHref={resolvedBackHref}
+          backLabel={resolvedBackLabel}
           headingRef={headingRef}
           onStart={() => begin(kind)}
           onStartAfter={() => begin("after")}
@@ -111,6 +119,8 @@ export function TriviaQuiz({
           record={record}
           challenge={challenge}
           bookHref={bookHref}
+          backHref={resolvedBackHref}
+          backLabel={resolvedBackLabel}
           headingRef={headingRef}
           onRetake={() => begin("after")}
         />
@@ -131,6 +141,8 @@ export function TriviaIntro({
   challenge,
   record,
   bookHref,
+  backHref,
+  backLabel,
   headingRef,
   onStart,
   onStartAfter,
@@ -140,6 +152,8 @@ export function TriviaIntro({
   challenge: ChallengeScore | null;
   record: TriviaBookRecord;
   bookHref: string;
+  backHref?: string;
+  backLabel?: string;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   onStart: () => void;
   onStartAfter: () => void;
@@ -179,8 +193,8 @@ export function TriviaIntro({
         <button type="button" className="trivia-btn trivia-btn-primary" onClick={onStart} data-testid="trivia-start">
           {kind === "after" ? (record.after ? "Retake the quiz" : "Start the after-reading quiz") : "Start the quiz"}
         </button>
-        <Link href={bookHref} className="trivia-btn trivia-btn-ghost" data-testid="trivia-skip">
-          {kind === "before" ? "Skip, go to the story" : `Back to ${set.book}`}
+        <Link href={kind === "before" ? bookHref : (backHref ?? bookHref)} className="trivia-btn trivia-btn-ghost" data-testid="trivia-skip" data-back-link={kind === "before" ? undefined : ""}>
+          {kind === "before" ? "Skip, go to the story" : (backLabel ?? `Back to ${set.book}`)}
         </Link>
       </div>
       {kind === "before" && (
@@ -310,6 +324,8 @@ export function TriviaResults({
   record,
   challenge,
   bookHref,
+  backHref,
+  backLabel,
   headingRef,
   onRetake,
 }: {
@@ -319,6 +335,8 @@ export function TriviaResults({
   record: TriviaBookRecord;
   challenge: ChallengeScore | null;
   bookHref: string;
+  backHref?: string;
+  backLabel?: string;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   onRetake: () => void;
 }) {
@@ -420,8 +438,8 @@ export function TriviaResults({
       </div>
 
       <div className="trivia-actions">
-        <Link href={bookHref} className="trivia-btn trivia-btn-primary">
-          {kind === "before" ? `Start reading ${set.book}` : `Back to ${set.book}`}
+        <Link href={kind === "before" ? bookHref : (backHref ?? bookHref)} className="trivia-btn trivia-btn-primary" data-back-link={kind === "before" ? undefined : ""}>
+          {kind === "before" ? `Start reading ${set.book}` : (backLabel ?? `Back to ${set.book}`)}
         </Link>
         {kind === "after" && (
           <button type="button" className="trivia-btn trivia-btn-ghost" onClick={onRetake} data-testid="trivia-retake">

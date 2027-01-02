@@ -31,11 +31,17 @@ export function TriviaCheckpointQuiz({
   set,
   checkpoint,
   bookHref,
+  backHref,
+  backLabel,
 }: {
   set: TriviaSet;
   checkpoint: TriviaCheckpoint;
   bookHref: string;
+  backHref?: string;
+  backLabel?: string;
 }) {
+  const resolvedBackHref = backHref ?? bookHref;
+  const resolvedBackLabel = backLabel ?? `Back to ${set.book}`;
   const cpSet = useMemo(() => checkpointAsSet(set, checkpoint), [set, checkpoint]);
   const total = cpSet.questions.length;
   const [record, setRecord] = useState<TriviaBookRecord>({});
@@ -97,8 +103,8 @@ export function TriviaCheckpointQuiz({
             <button type="button" className="trivia-btn trivia-btn-primary" onClick={begin} data-testid="trivia-start">
               {sectionRecord?.best ? "Practice again" : "Start practice"}
             </button>
-            <Link href={bookHref} className="trivia-btn trivia-btn-ghost" data-testid="trivia-skip">
-              Back to {set.book}
+            <Link href={resolvedBackHref} className="trivia-btn trivia-btn-ghost" data-testid="trivia-skip" data-back-link="">
+              {resolvedBackLabel}
             </Link>
           </div>
         </section>
@@ -129,8 +135,8 @@ export function TriviaCheckpointQuiz({
             Practice is not part of your book score or Challenge a Friend, so nothing here changes your before and after results.
           </p>
           <div className="trivia-actions">
-            <Link href={bookHref} className="trivia-btn trivia-btn-primary">
-              Back to {set.book}
+            <Link href={resolvedBackHref} className="trivia-btn trivia-btn-primary" data-back-link="">
+              {resolvedBackLabel}
             </Link>
             <button type="button" className="trivia-btn trivia-btn-ghost" onClick={begin} data-testid="trivia-retake">
               Practice again, reshuffled

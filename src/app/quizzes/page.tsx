@@ -45,7 +45,7 @@ export default function QuizzesPage() {
 
       {/* Wide & ultra-wide (>= 1200px): the live master-detail Quizzes workspace. */}
     <div className="card prose quiz-hub ws-page-wrap wide-dash-only quizzes-wide-dash" data-testid="quiz-hub-workspace">
-      <PageBack selfPath="/quizzes" />
+      <PageBack selfPath="/quizzes" floating={false} />
       <SectionHeader
         as="div"
         title="Quizzes"

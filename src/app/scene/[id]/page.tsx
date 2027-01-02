@@ -292,6 +292,10 @@ export default async function ScenePage({
               </div>
             ) : undefined
           }
+          bsbNotesSlot={(() => {
+            const bsbNotes = bsbTextNotesForPassage(passage);
+            return bsbNotes.length > 0 ? <div className="scene-wide-bsb-notes"><BsbTextNotes notes={bsbNotes} /></div> : undefined;
+          })()}
           endOfBookSlot={!inRail && endOfBook ? <EndOfBookCard data={endOfBook} /> : undefined}
         />
       )}

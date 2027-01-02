@@ -106,6 +106,7 @@ interface Props {
   completionSlot?: React.ReactNode;
   quizSlot?: React.ReactNode;
   mapSlot?: React.ReactNode;
+  bsbNotesSlot?: React.ReactNode;
   endOfBookSlot?: React.ReactNode;
 }
 
@@ -146,6 +147,7 @@ export function ScenePlayer({
   completionSlot,
   quizSlot,
   mapSlot,
+  bsbNotesSlot,
   endOfBookSlot,
 }: Props) {
   const [state, setState] = useState<State>({ status: "idle" });
@@ -477,7 +479,7 @@ export function ScenePlayer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [speechManifest, verses, segments]);
 
-  const hasNotesTab = Boolean(afterReading || completionSlot || endOfBookSlot || (data && objective));
+  const hasNotesTab = Boolean(afterReading || bsbNotesSlot || completionSlot || endOfBookSlot || (data && objective));
   const hasMapTab = Boolean(mapSlot || route || visualSlot);
   const hasQuizTab = Boolean(quizSlot);
 
@@ -717,6 +719,7 @@ export function ScenePlayer({
         </div>
         {hasNotesTab ? (
           <div className="scene-pane scene-pane-notes" data-testid="scene-pane-notes">
+            {bsbNotesSlot}
             {afterReading}
 
             {completionSlot}

@@ -170,6 +170,8 @@ function resolveOriginBase(
       return { href: "/meet-jesus", label: "Meet Jesus", origin: "meet-jesus" };
     case "on-your-mind":
       return { href: "/on-your-mind", label: "What's on your mind today?", origin: "on-your-mind" };
+    case "topics":
+      return { href: "/topics", label: "Subject guide", origin: "topics" };
     case "commandments":
       return { href: "/ten-commandments", label: "The Ten Commandments", origin: "commandments" };
   }

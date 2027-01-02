@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { TopicBottomBack } from "@/components/topics/TopicBottomBack";
 import { TopicNoteMarker } from "@/components/topics/TopicNoteMarker";
 import { getTopicDetail } from "@/lib/topics/naves";
 import type { ResolvedTopicVerse } from "@/lib/topics/types";
@@ -172,12 +173,7 @@ export function TopicProductionBody({ topic }: { topic: NonNullable<ReturnType<t
       </p>
 
       <div className="topic-nav-links">
-        <Link href="/on-your-mind" className="meet-jesus-intro-home">
-          ← What&apos;s on your mind today?
-        </Link>
-        <Link href="/" className="meet-jesus-intro-home">
-          ← Back to Home
-        </Link>
+        <TopicBottomBack />
       </div>
     </div>
   );

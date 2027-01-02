@@ -129,7 +129,7 @@ export function SubjectGuideWorkspace({
       const next = (await res.json()) as ResolvedTopicDetail;
       setTopic(next);
       if (typeof window !== "undefined") {
-        window.history.replaceState(window.history.state, "", "/topics/" + next.slug);
+        window.history.replaceState(window.history.state, "", "/topics/" + next.slug + window.location.search);
       }
       const nextFirst = firstVerseOf(next);
       if (nextFirst) {

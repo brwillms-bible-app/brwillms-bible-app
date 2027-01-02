@@ -12,23 +12,42 @@ export function FloatingBack({ href, label }: { href: string; label: string }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const anchors = Array.from(document.querySelectorAll<HTMLElement>("[data-back-anchor]"));
-    // Watch the Back button that is actually shown: pages with separate phone (<1200px) and wide layouts
-    // render two, and the hidden one never intersects, so the floating pill would never appear.
-    const anchor = anchors.find((a) => a.getClientRects().length > 0) ?? anchors[anchors.length - 1];
-    if (!anchor) return;
-    if (typeof IntersectionObserver === "undefined") {
-      const onScroll = () => setVisible(anchor.getBoundingClientRect().bottom < 0 && window.scrollY > 480);
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-      return () => window.removeEventListener("scroll", onScroll);
-    }
-    const observer = new IntersectionObserver(
-      ([entry]) => setVisible(!entry.isIntersecting && entry.boundingClientRect.bottom < 0),
-      { threshold: 0 },
-    );
-    observer.observe(anchor);
-    return () => observer.disconnect();
+    let observer: IntersectionObserver | null = null;
+    let scrollHandler: (() => void) | null = null;
+
+    const bind = () => {
+      observer?.disconnect();
+      observer = null;
+      if (scrollHandler) {
+        window.removeEventListener("scroll", scrollHandler);
+        scrollHandler = null;
+      }
+      const anchors = Array.from(document.querySelectorAll<HTMLElement>("[data-back-anchor]"));
+      const anchor = anchors.find((a) => a.getClientRects().length > 0) ?? anchors[anchors.length - 1];
+      if (!anchor) {
+        setVisible(false);
+        return;
+      }
+      if (typeof IntersectionObserver === "undefined") {
+        scrollHandler = () => setVisible(anchor.getBoundingClientRect().bottom < 0 && window.scrollY > 480);
+        window.addEventListener("scroll", scrollHandler, { passive: true });
+        scrollHandler();
+        return;
+      }
+      observer = new IntersectionObserver(
+        ([entry]) => setVisible(!entry.isIntersecting && entry.boundingClientRect.bottom < 0),
+        { threshold: 0 },
+      );
+      observer.observe(anchor);
+    };
+
+    bind();
+    window.addEventListener("resize", bind, { passive: true });
+    return () => {
+      window.removeEventListener("resize", bind);
+      observer?.disconnect();
+      if (scrollHandler) window.removeEventListener("scroll", scrollHandler);
+    };
   }, [href]);
 
   return (

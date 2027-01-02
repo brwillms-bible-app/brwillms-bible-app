@@ -36,7 +36,7 @@ export default function TenCommandmentsPage() {
           Open the scene The Ten Commandments
         </Link>
         <Link href="/collection" className="hub-link">My Album</Link>
-        <Link href="/book/exodus" className="hub-link">Back to Exodus</Link>
+        <Link href="/book/exodus" className="hub-link">Open Exodus</Link>
       </p>
     </div>
   );

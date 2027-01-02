@@ -290,11 +290,11 @@ export function BibleTimelineView({
       ) : (
         <>
           {originBack ? (
-            <BackButton href={originBack.href} label={originBack.label} />
+            <BackButton href={originBack.href} label={originBack.label} floating={false} />
           ) : hereSlug ? (
-            <BackButton href={`/book/${hereSlug}#timeline`} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" />
+            <BackButton href={`/book/${hereSlug}#timeline`} label={hereLabel ?? "Book timeline"} testId="timeline-whole-back" floating={false} />
           ) : (
-            <BackButton href="/" label="Home" />
+            <BackButton href="/" label="Home" floating={false} />
           )}
           <SectionHeader title="Timeline">
             <p className="muted">From creation to the early church, in story order.</p>

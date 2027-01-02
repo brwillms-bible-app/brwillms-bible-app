@@ -192,7 +192,7 @@
   .album-map-popup .album-map-popup-read .hub-link { font-size: 16.5px; }
   .maps-page .album-map-item strong { font-size: 17.5px; }
   .maps-page .album-map-item .muted { font-size: 15.5px; }
-  .maps-page .back-btn { font-size: 16.5px; }
+  /* .maps-page .back-btn uses the unified back-button style in button-colors.css */
 }
 
 /* ---------- Standalone /maps popup becomes the Map Dashboard (widescreen + ultra-wide) ---------- */
@@ -281,25 +281,7 @@
   }
 }
 
-/* Back buttons stand out from the parchment background (Barry, Dec 21, 2026: "the back button is the same
-   color as the background and that might make it hard to see"). Deep teal fill, warm cream text, soft shadow. */
-.floating-back,
-.maps-page > .back-btn {
-  background: #274f4c;
-  border-color: #1d3d3a;
-  color: #fbf4e1;
-  box-shadow: 0 6px 18px rgba(20, 30, 28, 0.35), 0 0 0 2px rgba(251, 244, 225, 0.9);
-}
-.floating-back:hover,
-.maps-page > .back-btn:hover { background: #1f4340; filter: none; }
-.floating-back:focus-visible { outline: 3px solid #d4a017; outline-offset: 2px; }
-html[data-theme="night"] .floating-back,
-html[data-theme="night"] .maps-page > .back-btn {
-  background: #8fd0c9;
-  border-color: #b8e6e0;
-  color: #14211f;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6), 0 0 0 2px rgba(20, 30, 28, 0.9);
-}
+/* Back buttons (.back-btn, .floating-back, .reader-bar-back, .story-step-phone-back) are unified in button-colors.css. */
 @media (min-width: 1200px) {
   .hub-map.is-map-dashboard .map-dashboard-close {
     background: #274f4c;

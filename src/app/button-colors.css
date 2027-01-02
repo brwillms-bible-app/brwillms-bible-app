@@ -68,15 +68,26 @@ html[data-theme="night"] {
   box-shadow: inset 0 0 0 1px var(--btn-tint-border);
 }
 
-/* Back buttons: solid teal */
+/* Back buttons: ONE consistent high-contrast filled pill style at every scroll position (top & scrolled, light & night). */
 .back-btn,
 .reader-bar-back,
 .floating-back,
 .story-step-phone-back {
   background: var(--btn-teal) !important;
-  border: 1.5px solid var(--btn-teal) !important;
+  border: 2px solid #0f3834 !important;
   color: #ffffff !important;
-  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+  font-weight: 800 !important;
+  box-shadow: 0 3px 10px rgba(15, 56, 52, 0.28) !important;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, opacity 180ms ease-out, transform 180ms ease-out;
+}
+html[data-theme="night"] .back-btn,
+html[data-theme="night"] .reader-bar-back,
+html[data-theme="night"] .floating-back,
+html[data-theme="night"] .story-step-phone-back {
+  background: var(--btn-teal) !important;
+  border: 2px solid #7ec8be !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55) !important;
 }
 .back-btn *,
 .reader-bar-back *,
@@ -87,8 +98,15 @@ html[data-theme="night"] {
 .floating-back:hover,
 .story-step-phone-back:hover {
   background: var(--btn-teal-hover) !important;
-  border-color: var(--btn-teal-hover) !important;
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--btn-teal) 35%, transparent);
+  border-color: #0b2b28 !important;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--btn-teal) 40%, transparent) !important;
+}
+html[data-theme="night"] .back-btn:hover,
+html[data-theme="night"] .reader-bar-back:hover,
+html[data-theme="night"] .floating-back:hover,
+html[data-theme="night"] .story-step-phone-back:hover {
+  background: var(--btn-teal-hover) !important;
+  border-color: #b8e6e0 !important;
 }
 
 /* Focus */

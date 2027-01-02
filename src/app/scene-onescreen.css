@@ -19,6 +19,9 @@
   display: none;
 }
 
+/* Wide-screen BSB text notes live in Notes & Recap (>=1200px); phone/tablet show them in .scene-head. */
+.scene-wide-bsb-notes { display: none; }
+
 /* Phone fix: hide the bottom Back pill inside .story-step-nav until the top
    Back button has scrolled out of view (.is-visible added by ScenePhoneBack). */
 @media (max-width: 860px) {
@@ -181,6 +184,10 @@
   html body main > .scene-page > .scene-head > .scene-mood-line,
   html body main > .scene-page > .scene-head > .bsb-text-note {
     display: none;
+  }
+  html body main > .scene-page .scene-wide-bsb-notes {
+    display: block;
+    margin-bottom: 10px;
   }
 
   /* ---------- Row 1, Col 2: Compact Previous / Next Nav ---------- */

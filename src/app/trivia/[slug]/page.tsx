@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BackButton } from "@/components/BackButton";
+import { BackButton, backButtonText } from "@/components/BackButton";
 import { pageBackTarget, bookFallback } from "@/lib/returnOrigin";
 import { notFound } from "next/navigation";
 import { SetPalette } from "@/components/SetPalette";
@@ -59,12 +59,14 @@ export default async function TriviaPage({
         <span aria-current="page">Quiz</span>
       </nav>
       {section ? (
-        <TriviaCheckpointQuiz set={set} checkpoint={section} bookHref={bookHref} />
+        <TriviaCheckpointQuiz set={set} checkpoint={section} bookHref={bookHref} backHref={triviaBack.href} backLabel={backButtonText(triviaBack.label)} />
       ) : (
         <TriviaQuiz
           set={set}
           challenge={challenge}
           bookHref={bookHref}
+          backHref={triviaBack.href}
+          backLabel={backButtonText(triviaBack.label)}
           introExtra={checkpointsOf(set).length > 0 && !challenge ? <TriviaSectionPractice set={set} /> : undefined}
         />
       )}

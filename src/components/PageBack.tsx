@@ -7,12 +7,12 @@ import { homeFallback, pageBackTarget, type BackTarget } from "@/lib/returnOrigi
 
 export type PageSearchParams = Promise<Record<string, string | string[] | undefined>>;
 
-function PageBackInner({ fallback, selfPath }: { fallback: BackTarget; selfPath?: string }) {
+function PageBackInner({ fallback, selfPath, floating }: { fallback: BackTarget; selfPath?: string; floating: boolean }) {
   const params = useSearchParams();
   const pathname = usePathname();
   const query = { from: params?.get("from") ?? undefined, via: params?.get("via") ?? undefined };
   const back = pageBackTarget(query, fallback, selfPath ?? pathname ?? undefined);
-  return <BackButton href={back.href} label={back.label} />;
+  return <BackButton href={back.href} label={back.label} floating={floating} />;
 }
 
 /**
@@ -20,11 +20,11 @@ function PageBackInner({ fallback, selfPath }: { fallback: BackTarget; selfPath?
  * Goes to the ?from= origin when it is valid, otherwise to the page's natural parent (default Home).
  * Client-side so pages can stay synchronous (no added request-time rendering).
  */
-export function PageBack({ fallback, selfPath }: { query?: unknown; fallback?: BackTarget; selfPath?: string }) {
+export function PageBack({ fallback, selfPath, floating = true }: { query?: unknown; fallback?: BackTarget; selfPath?: string; floating?: boolean }) {
   const fb = fallback ?? homeFallback();
   return (
     <Suspense fallback={<BackButton href={fb.href} label={fb.label} floating={false} />}>
-      <PageBackInner fallback={fb} selfPath={selfPath} />
+      <PageBackInner fallback={fb} selfPath={selfPath} floating={floating} />
     </Suspense>
   );
 }

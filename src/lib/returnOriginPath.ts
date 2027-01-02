@@ -69,6 +69,7 @@ export function originForLocation(pathname: string, search?: string | null): str
   if (path === "/copyright") return "copyright";
   if (path === "/meet-jesus") return "meet-jesus";
   if (path === "/on-your-mind") return "on-your-mind";
+  if (path === "/topics") return "topics";
   m = /^\/topics\/([^/]+)$/.exec(path);
   if (m) return `topic:${m[1]}`;
   if (path === "/ten-commandments") return "commandments";
@@ -89,7 +90,7 @@ export function honoursFrom(href: string): boolean {
   const path = href.split(/[?#]/)[0].replace(/\/+$/, "") || "/";
   if (path === "/") return false;
   return (
-    /^\/(?:collection|timeline|plans|maps|quizzes|progress|copyright|meet-jesus|on-your-mind|ten-commandments)$/.test(path) ||
+    /^\/(?:collection|timeline|plans|maps|quizzes|progress|copyright|meet-jesus|on-your-mind|ten-commandments|topics)$/.test(path) ||
     /^\/(?:plans|trivia|topics|book|scene)\/[^/]+$/.test(path) ||
     /^\/(?:book|read)\/[^/]+\/\d+$/.test(path) ||
     /^\/person\/[^/]+\/[^/]+$/.test(path)

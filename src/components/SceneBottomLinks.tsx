@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import { MEET_JESUS_INTRO_HREF, meetJesusPosition } from "@/lib/meetJesusRail";
+import { backButtonText } from "@/components/BackButton";
 import { resolveReturnOrigin } from "@/lib/returnOrigin";
 
 interface Step {
@@ -16,8 +17,8 @@ function SceneBottomBackLink({ sceneId }: { sceneId: string }) {
   const origin = resolveReturnOrigin(params?.get("from") ?? undefined, params?.get("via") ?? undefined);
   if (origin) {
     return (
-      <Link href={origin.href} className="rail-footer-link" data-testid="scene-bottom-origin">
-        ← {origin.label}
+      <Link href={origin.href} className="rail-footer-link" data-testid="scene-bottom-origin" data-back-link="">
+        ← {backButtonText(origin.label)}
       </Link>
     );
   }

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
+import { backButtonText } from "@/components/BackButton";
 import { resolveReturnOrigin } from "@/lib/returnOrigin";
 
 function TopicBottomBackInner() {
@@ -10,8 +11,8 @@ function TopicBottomBackInner() {
   const origin = resolveReturnOrigin(params?.get("from") ?? undefined, params?.get("via") ?? undefined);
   if (origin) {
     return (
-      <Link href={origin.href} className="meet-jesus-intro-home" data-testid="topic-bottom-back">
-        ← {origin.label}
+      <Link href={origin.href} className="meet-jesus-intro-home" data-testid="topic-bottom-back" data-back-link="">
+        ← {backButtonText(origin.label)}
       </Link>
     );
   }

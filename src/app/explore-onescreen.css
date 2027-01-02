@@ -1,0 +1,856 @@
+/* ==========================================================================
+   Explore pages one-screen pass (Barry approved plan, Jan 1, 2027).
+   Wide & ultra-wide (>= 1200px) only, including rotated 1200x1920.
+   Crisis care, See all plans, Timeline, Quizzes, Subject Guide, Maps fit on one
+   screen with no outer-page scroll; only lists and text panels scroll inside.
+   Phone and tablet (< 1200px) are untouched.
+   ========================================================================== */
+
+@media (min-width: 1200px) {
+  /* ---------- Shared viewport shell ---------- */
+  html:has(main .on-your-mind),
+  html:has(main .plans-page-wrap),
+  html:has(main .timeline-page),
+  html:has(main .quizzes-wide-dash),
+  html:has(main .topic-page),
+  html:has(main .maps-page) {
+    height: 100dvh;
+    overflow: hidden;
+  }
+  html:has(main .on-your-mind) body,
+  html:has(main .plans-page-wrap) body,
+  html:has(main .timeline-page) body,
+  html:has(main .quizzes-wide-dash) body,
+  html:has(main .topic-page) body,
+  html:has(main .maps-page) body {
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  html body main:has(> .on-your-mind),
+  html body main:has(> .plans-page-wrap),
+  html body main:has(> .timeline-page),
+  html body main:has(> .quizzes-wide-dash),
+  html body main:has(> .topic-page),
+  html body main:has(> .maps-page) {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 10px 20px 6px !important;
+    box-sizing: border-box;
+  }
+
+  /* Footer credits kept, as one compact line. */
+  html:has(main .on-your-mind) body > footer.footer,
+  html:has(main .plans-page-wrap) body > footer.footer,
+  html:has(main .timeline-page) body > footer.footer,
+  html:has(main .quizzes-wide-dash) body > footer.footer,
+  html:has(main .topic-page) body > footer.footer,
+  html:has(main .maps-page) body > footer.footer {
+    flex: 0 0 auto;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 18px;
+    margin: 0 !important;
+    padding: 2px 16px 4px !important;
+    max-width: none !important;
+    border-top-width: 1px;
+  }
+  html:has(main .on-your-mind) body > footer.footer .fineprint,
+  html:has(main .plans-page-wrap) body > footer.footer .fineprint,
+  html:has(main .timeline-page) body > footer.footer .fineprint,
+  html:has(main .quizzes-wide-dash) body > footer.footer .fineprint,
+  html:has(main .topic-page) body > footer.footer .fineprint,
+  html:has(main .maps-page) body > footer.footer .fineprint {
+    margin: 0 !important;
+    font-size: 12px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  html:has(main .on-your-mind) body > footer.footer .footer-copyright a,
+  html:has(main .plans-page-wrap) body > footer.footer .footer-copyright a,
+  html:has(main .timeline-page) body > footer.footer .footer-copyright a,
+  html:has(main .quizzes-wide-dash) body > footer.footer .footer-copyright a,
+  html:has(main .topic-page) body > footer.footer .footer-copyright a,
+  html:has(main .maps-page) body > footer.footer .footer-copyright a {
+    min-height: 0;
+  }
+
+  /* Compact Back button inside the one-row header. */
+  html body main .eos-back-slot > .back-btn,
+  html body main .on-your-mind > .back-btn,
+  html body main .plans-page-wrap > .back-btn,
+  html body main .timeline-wide-dash > .back-btn,
+  html body main .quizzes-wide-dash > .back-btn,
+  html body main .topic-page > .back-btn,
+  html body main .maps-page > .back-btn {
+    margin: 0 !important;
+    align-self: center;
+    white-space: nowrap;
+  }
+}
+
+/* ==========================================================================
+   1. Crisis care (/on-your-mind)
+   ========================================================================== */
+@media (min-width: 1200px) {
+  html body main > .on-your-mind {
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr);
+    column-gap: 16px;
+    row-gap: 8px;
+    align-items: center;
+  }
+  html body main .on-your-mind > .back-btn { grid-column: 1; grid-row: 1; }
+  html body main .on-your-mind > .home-hero-eyebrow { display: none; }
+  html body main .on-your-mind > .ff-title {
+    grid-column: 2; grid-row: 1;
+    font-size: 28px;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+  html body main .on-your-mind > .ff-intro { display: none; }
+  html body main .on-your-mind > .ff-b2-split { display: contents; }
+
+  /* Search sits inline at the right end of the header row. */
+  html body main .on-your-mind .ff-form {
+    grid-column: 3; grid-row: 1;
+    justify-self: end;
+    width: min(640px, 100%);
+    display: block;
+  }
+  html body main .on-your-mind .ff-form .ff-label {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+
+  /* Crisis strip: full width, 988 and 911 side by side, always visible. */
+  html body main .on-your-mind .ff-support {
+    grid-column: 1 / -1; grid-row: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 6px 12px !important;
+    margin: 0 !important;
+  }
+  html body main .on-your-mind .ff-support .ff-support-copy { margin: 0; font-size: 14px; }
+  html body main .on-your-mind .ff-support .ff-crisis-strip {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 0;
+  }
+  html body main .on-your-mind .ff-support .ff-crisis-pill { white-space: nowrap; }
+
+  html body main .on-your-mind .ff-browse {
+    grid-column: 1 / 3; grid-row: 3;
+    width: 440px;
+    align-self: stretch;
+    min-height: 0;
+    overflow-y: auto;
+    margin: 0 !important;
+  }
+  html body main .on-your-mind .ff-results {
+    grid-column: 3; grid-row: 3;
+    align-self: stretch;
+    min-height: 0;
+    overflow-y: auto;
+    position: static !important;
+    margin: 0 !important;
+  }
+}
+
+/* ==========================================================================
+   2. See all plans (/plans)
+   ========================================================================== */
+@media (min-width: 1200px) {
+  html body main > .plans-page-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid !important;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    column-gap: 16px;
+    row-gap: 10px;
+    align-items: center;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  html body main .plans-page-wrap > .back-btn { grid-column: 1; grid-row: 1; }
+  html body main .plans-page-wrap > .plan-page { display: contents; }
+  html body main .plans-page-wrap .plan-page-head {
+    grid-column: 2; grid-row: 1;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0;
+  }
+  html body main .plans-page-wrap .plan-page-head .section-header-bar { margin: 0 !important; padding: 0 !important; }
+  html body main .plans-page-wrap .plan-page-head .home-hero-eyebrow,
+  html body main .plans-page-wrap .plan-page-head .plan-page-lead { display: none; }
+  html body main .plans-page-wrap .plan-page-head h1 {
+    font-size: 28px !important;
+    line-height: 1.1 !important;
+    margin: 0 !important;
+    white-space: nowrap;
+  }
+  html body main .plans-page-wrap .plan-category-bar {
+    grid-column: 3; grid-row: 1;
+    justify-self: end;
+    margin: 0 !important;
+  }
+
+  html body main .plans-page-wrap .plan-page-head .section-header-eyebrow { display: none; }
+  html body main .plans-page-wrap .plan-category-bar { flex-wrap: nowrap; }
+  html body main .plans-page-wrap .plan-category-chip { white-space: nowrap; }
+
+  /* Body: Meet Jesus strip on top, plan cards grid left, schedule panel right, Explore strip bottom-left. */
+  html body main .plans-page-wrap > .plan-page > .plan-card-meet-jesus {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex !important;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 16px !important;
+    margin: 0 !important;
+    min-height: 0;
+  }
+  html body main .plans-page-wrap .plan-card-meet-jesus .plan-card-top { flex: 0 0 auto; margin: 0; }
+  html body main .plans-page-wrap .plan-card-meet-jesus .plan-card-desc {
+    flex: 1 1 auto; margin: 0; font-size: 15px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  html body main .plans-page-wrap .plan-card-meet-jesus .plan-card-actions { flex: 0 0 auto; margin: 0; }
+  html body main .plans-page-wrap .plan-active-banner { grid-column: 1 / -1; grid-row: 2; }
+
+  html body main .plans-page-wrap .plans-b2-split {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    align-self: stretch;
+    min-height: 0;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.5fr) minmax(340px, 1fr) !important;
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: 10px 16px !important;
+    margin: 0 !important;
+  }
+  html body main .plans-page-wrap .plans-b2-split { align-items: stretch !important; }
+  html body main .plans-page-wrap .plans-b2-left {
+    grid-column: 1;
+    grid-row: 1;
+    min-height: 0;
+    height: 100%;
+    max-height: 100%;
+    align-self: stretch !important;
+    overflow-y: auto;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-category-groups {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: max-content;
+    gap: 10px !important;
+    align-content: start;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-category-section,
+  html body main .plans-page-wrap .plans-b2-left .plan-card-list-compact {
+    display: contents !important;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-category-head { display: none; }
+  html body main .plans-page-wrap .plans-b2-left .plan-card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 14px !important;
+    margin: 0 !important;
+    min-height: 0;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card h3 { font-size: 18px; margin: 0 0 2px; }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-desc {
+    margin: 0 0 2px; font-size: 14px; line-height: 1.3;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-length { margin: 0 0 6px; font-size: 13px; }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-actions {
+    margin-top: auto !important;
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-actions > * {
+    white-space: nowrap; min-height: 36px; padding: 4px 12px !important; font-size: 14px !important;
+    flex: 0 0 auto;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-actions .plan-b2-preview-btn {
+    border: 1.5px solid var(--btn-teal-border, #2f6f6a) !important;
+    border-radius: 999px;
+    padding: 4px 12px !important;
+  }
+  html body main .plans-page-wrap .plans-b2-right {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    position: static !important;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 14px 16px !important;
+  }
+  html body main .plans-page-wrap .plans-b2-right .plans-b2-schedule-head { padding-bottom: 10px; margin-bottom: 10px; }
+  html body main .plans-page-wrap > .plan-page > .plan-explore-block {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+  html body main .plans-page-wrap .plans-b2-split > .plan-explore-block,
+  html body main .plans-page-wrap .plan-explore-block {
+    margin: 0 !important;
+    padding: 6px 14px !important;
+  }
+}
+
+@media (min-width: 1800px) {
+  html body main .plans-page-wrap .plans-b2-left .plan-category-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1799px) {
+  html body main .plans-page-wrap .plans-b2-left .plan-card { padding: 8px 12px !important; }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-desc { -webkit-line-clamp: 1; }
+}
+@media (min-width: 1200px) and (max-height: 760px) {
+  html body main .plans-page-wrap .plans-b2-left .plan-card-desc { display: none; }
+  html body main .plans-page-wrap .plans-b2-left .plan-card { padding: 6px 12px !important; }
+  html body main .plans-page-wrap .plans-b2-left .plan-category-groups { gap: 8px !important; }
+}
+
+/* ==========================================================================
+   3. Timeline (/timeline)
+   ========================================================================== */
+@media (min-width: 1200px) {
+  html body main > .timeline-page {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  html body main .timeline-page > .timeline-wide-dash {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid !important;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 16px;
+    row-gap: 8px;
+    align-items: center;
+  }
+  html body main .timeline-wide-dash > .back-btn { grid-column: 1; grid-row: 1; }
+  html body main .timeline-wide-dash > .section-header {
+    grid-column: 2 / -1; grid-row: 1;
+    display: flex; align-items: baseline; gap: 14px;
+    margin: 0 !important; padding: 0 !important;
+  }
+  html body main .timeline-wide-dash > .section-header .section-header-bar { margin: 0 !important; padding: 0 !important; }
+  html body main .timeline-wide-dash > .section-header h1 { font-size: 28px !important; line-height: 1.1 !important; margin: 0 !important; }
+  html body main .timeline-wide-dash > .section-header p.muted { margin: 0 !important; font-size: 15px; }
+  html body main .timeline-wide-dash > .ws-timeline {
+    grid-column: 1 / -1; grid-row: 2;
+    align-self: stretch;
+    min-height: 0;
+    display: flex;
+  }
+  html body main .timeline-wide-dash > .ws-timeline-foot { display: none !important; }
+  html body main .timeline-wide-dash .ws-timeline > .ws-grid {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  html body main .timeline-wide-dash .ws-timeline-rail {
+    position: static !important;
+    max-height: none !important;
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+  }
+  html body main .timeline-wide-dash .ws-timeline-stage {
+    min-height: 0;
+    height: 100%;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr);
+    grid-template-rows: auto auto auto minmax(120px, 1fr);
+    gap: 8px 14px !important;
+    overflow: hidden;
+    align-content: stretch;
+  }
+  html body main .timeline-wide-dash .ws-timeline-stage > .ws-stage-bar { grid-column: 1 / -1; grid-row: 1; margin: 0 !important; }
+  html body main .timeline-wide-dash .ws-timeline-stage > .ws-era-caption { grid-column: 1 / -1; grid-row: 2; margin: 0 !important; }
+  html body main .timeline-wide-dash .ws-era-art-strip {
+    grid-column: 1 / -1; grid-row: 3;
+    min-height: 0;
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px !important;
+    align-items: start;
+    align-content: start;
+    margin: 0 !important;
+  }
+  html body main .timeline-wide-dash .ws-era-art-card {
+    display: flex !important;
+    flex-direction: column;
+    min-height: 0;
+    height: auto !important;
+    align-self: start;
+  }
+  html body main .timeline-wide-dash .ws-era-art-card img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+    object-fit: contain !important;
+    flex: 0 1 auto;
+  }
+  html body main .timeline-wide-dash .ws-era-books-wrap {
+    grid-column: 1; grid-row: 4;
+    min-height: 0;
+    overflow-y: auto;
+    margin: 0 !important;
+  }
+  html body main .timeline-wide-dash .ws-era-context-grid { display: contents !important; }
+  html body main .timeline-wide-dash .ws-era-context-grid > [data-testid="timeline-era-maps"] {
+    grid-column: 2; grid-row: 4; min-height: 0; overflow-y: auto;
+  }
+  html body main .timeline-wide-dash .ws-era-context-grid > [data-testid="timeline-era-history"] {
+    grid-column: 3; grid-row: 4; min-height: 0; overflow-y: auto;
+  }
+}
+
+/* ==========================================================================
+   4. Quizzes (/quizzes)
+   ========================================================================== */
+@media (min-width: 1200px) {
+  html body main > .quizzes-wide-dash {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid !important;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 16px;
+    row-gap: 8px;
+    align-items: center;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  html body main .quizzes-wide-dash > .back-btn { grid-column: 1; grid-row: 1; }
+  html body main .quizzes-wide-dash > .section-header {
+    grid-column: 2 / -1; grid-row: 1;
+    display: flex; align-items: baseline; gap: 14px;
+    margin: 0 !important; padding: 0 !important;
+  }
+  html body main .quizzes-wide-dash > .section-header .section-header-bar,
+  html body main .quizzes-wide-dash > .section-header .section-header-copy {
+    display: flex; align-items: baseline; gap: 14px;
+    margin: 0 !important; padding: 0 !important;
+  }
+  html body main .quizzes-wide-dash > .section-header h1 { font-size: 28px !important; line-height: 1.1 !important; margin: 0 !important; }
+  html body main .quizzes-wide-dash > .section-header .section-header-lede,
+  html body main .quizzes-wide-dash > .section-header p { margin: 0 !important; font-size: 15px; }
+  html body main .quizzes-wide-dash > .quiz-hub-more,
+  html body main .quizzes-wide-dash > .quiz-hub-foot { display: none !important; }
+  html body main .quizzes-wide-dash > .ws-quizzes {
+    grid-column: 1 / -1; grid-row: 2;
+    align-self: stretch;
+    min-height: 0;
+    display: flex;
+  }
+  html body main .quizzes-wide-dash .ws-quizzes > .ws-grid {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  html body main .quizzes-wide-dash .ws-rail {
+    position: static !important;
+    max-height: none !important;
+    height: 100% !important;
+    min-height: 0;
+    overflow: hidden;
+  }
+  html body main .quizzes-wide-dash .ws-rail .ws-quiz-rail-list,
+  html body main .quizzes-wide-dash .ws-rail .ws-rail-items {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+  }
+  html body main .quizzes-wide-dash .ws-quiz-stage {
+    min-height: 0;
+    height: 100%;
+    display: flex !important;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  html body main .quizzes-wide-dash .ws-quiz-stage > .ws-stage-bar { flex: 0 0 auto; }
+  html body main .quizzes-wide-dash .ws-quiz-card {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  html body main .quizzes-wide-dash .ws-quiz-options {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px 14px !important;
+  }
+  html body main .quizzes-wide-dash .ws-quiz-session-strip { margin-top: auto; }
+}
+
+/* ==========================================================================
+   5. Subject Guide (/topics)
+   ========================================================================== */
+@media (min-width: 1200px) {
+  html body main > .topic-page {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid !important;
+    grid-template-columns: 280px minmax(0, 1.45fr) minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    column-gap: 14px;
+    row-gap: 8px;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+  html body main .topic-page > .back-btn { grid-column: 1; grid-row: 1; justify-self: start; align-self: center; }
+  html body main .topic-page > .topics-wide-dash,
+  html body main .topic-page .topics-wide-dash > .ws-shell,
+  html body main .topic-page .ws-topics > .ws-grid { display: contents !important; }
+  html body main .topic-page .ws-topics-rail {
+    grid-column: 1; grid-row: 2;
+    position: static !important;
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  html body main .topic-page .ws-topics-rail .ws-rail-list {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+  }
+  html body main .topic-page .ws-topics-main {
+    grid-column: 2; grid-row: 1 / 3;
+    min-height: 0;
+    height: 100%;
+    display: flex !important;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  html body main .topic-page .ws-topics-main > .ws-topic-header { flex: 0 0 auto; display: flex; align-items: baseline; gap: 12px; min-height: 44px; }
+  html body main .topic-page .ws-topics-main .home-hero-eyebrow { margin: 0 !important; font-size: 13px; }
+  html body main .topic-page .ws-topics-main .topic-title { font-size: 28px !important; line-height: 1.1 !important; margin: 0 !important; }
+  html body main .topic-page .ws-topics-main > .topic-summary,
+  html body main .topic-page .ws-topics-main > .ws-related-row { flex: 0 0 auto; }
+  html body main .topic-page .ws-topics-main > .topic-start-here {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex !important;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  html body main .topic-page .topic-start-here > .topic-verse-list {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    align-content: start;
+    grid-auto-rows: max-content !important;
+    grid-template-rows: none !important;
+  }
+  html body main .topic-page .topic-verse-list > .ws-topic-verse { height: auto !important; overflow: visible; }
+  html body main .topic-page .topic-verse-text { font-size: 16px !important; }
+  html body main .topic-page .ws-context-pane {
+    grid-column: 3; grid-row: 1 / 3;
+    position: static !important;
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 0;
+    overflow: hidden;
+    display: flex !important;
+    flex-direction: column;
+  }
+  html body main .topic-page .ws-context-pane .ws-context-verses {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+  }
+  html body main .topic-page .ws-context-verses .ws-chapter-list { width: 100% !important; max-width: none !important; }
+  html body main .topic-page .ws-context-verses { font-size: 16px; }
+  /* Dataset credits stay reachable as one compact line (kept in the HTML attribution block). */
+  html body main .topic-page .topic-attribution {
+    grid-column: 1 / -1; grid-row: 3;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
+  }
+  html body main .topic-page .topic-nav-links { display: none !important; }
+
+  /* Narrow wide screens: two columns, subject list stays reachable via a header button? keep rail narrower */
+  @media (max-width: 1399px) {
+    html body main > .topic-page { grid-template-columns: 230px minmax(0, 1.4fr) minmax(0, 1fr); }
+  }
+}
+
+/* ==========================================================================
+   6. Maps (/maps)
+   ========================================================================== */
+@media (min-width: 1200px) {
+  html body main > .maps-page {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid !important;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 16px;
+    row-gap: 8px;
+    align-items: center;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+  html body main .maps-page > .back-btn { grid-column: 1; grid-row: 1; }
+  html body main .maps-page > .maps-wide-dash,
+  html body main .maps-page .maps-wide-dash > .ws-shell { display: contents !important; }
+  html body main .maps-page .ws-maps > .ws-header,
+  html body main .maps-page .ws-shell > .ws-header {
+    grid-column: 2 / -1; grid-row: 1;
+    margin: 0 !important; padding: 0 !important;
+    display: flex; align-items: baseline; gap: 14px;
+  }
+  html body main .maps-page .ws-header .ws-title { font-size: 28px !important; line-height: 1.1 !important; margin: 0 !important; }
+  html body main .maps-page .ws-header .ws-lede { margin: 0 0 0 auto !important; font-size: 14px; }
+  html body main .maps-page .ws-grid-2col {
+    grid-column: 1 / -1; grid-row: 2;
+    align-self: stretch;
+    min-height: 0;
+    height: 100%;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  html body main .maps-page .ws-grid-2col > .ws-rail {
+    position: static !important;
+    height: 100% !important;
+    max-height: none !important;
+    min-height: 0;
+    overflow: hidden;
+  }
+  html body main .maps-page .ws-rail .ws-rail-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+  html body main .maps-page .ws-grid-2col > :not(.ws-rail) {
+    min-height: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  html body main .maps-page .ws-sibling-tabs {
+    flex: 0 0 auto;
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+  }
+  html body main .maps-page .ws-map-host {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  html body main .maps-page .ws-map-host > .card.map {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;
+    grid-template-rows: auto auto minmax(0, auto) auto minmax(0, 1fr) !important;
+    align-items: stretch !important;
+    overflow: hidden;
+  }
+  html body main .maps-page .ws-map-host > .card.map .map-with-detail > .map-frame {
+    height: 100% !important;
+    min-height: 0 !important;
+  }
+  html body main .maps-page .ws-map-host .map-frame .map-canvas { height: 100% !important; }
+  html body main .maps-page .ws-map-host > .card.map > .map-rail-right {
+    min-height: 0;
+    overflow-y: auto;
+  }
+  html body main .maps-page .ws-map-host > .card.map > .map-rail-legend { min-height: 0; overflow-y: auto; }
+}
+
+@media (min-width: 1200px) {
+  html body main .maps-page .ws-sibling-tabs { display: none !important; }
+  /* Chips wrap onto a second line instead of being cut off on narrow wide screens and portrait monitors. */
+  html body main .maps-page .map-layer-chips { flex-wrap: wrap !important; overflow-x: visible !important; row-gap: 6px; }
+}
+
+/* Right column scrolls as one: the card scrolls vertically while the map stays pinned. */
+@media (min-width: 1200px) {
+  html body main .maps-page .ws-map-host > .card.map {
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    grid-template-rows: auto auto auto auto auto auto !important;
+    align-content: start;
+  }
+  html body main .maps-page .ws-map-host > .card.map > .map-rail-left { position: sticky; top: 0; z-index: 3; background: var(--card, #f6efe0); }
+  html body main .maps-page .ws-map-host > .card.map .map-with-detail > .map-frame {
+    position: sticky !important;
+    top: var(--map-chips-h, 52px);
+    height: calc(100dvh - 250px) !important;
+    align-self: start;
+  }
+  html body main .maps-page .ws-map-host > .card.map > .map-rail-right,
+  html body main .maps-page .ws-map-host > .card.map > .map-rail-legend { overflow: visible !important; }
+}
+/* Paintings keep their true 16:9 frame, uncropped. */
+@media (min-width: 1200px) {
+  html body main .on-your-mind .ff-scene img,
+  html body main .on-your-mind img[src*="/art/"] {
+    aspect-ratio: 16 / 9 !important;
+    height: auto !important;
+    width: 128px !important;
+    object-fit: contain !important;
+  }
+  html body main .timeline-page .bible-era-scene img {
+    aspect-ratio: 16 / 9 !important;
+    width: 64px !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1279px) {
+  html body main .plans-page-wrap .plan-page-head h1 { white-space: normal; font-size: 24px !important; max-width: 11em; }
+}
+@media (min-width: 1200px) {
+  html body main .topic-page > .back-btn {
+    white-space: normal;
+    max-width: 100%;
+    justify-self: stretch;
+    text-align: left;
+    line-height: 1.15;
+    font-size: 14px;
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+  }
+  html body main .topic-page .topic-attribution {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+}
+
+/* Night mode: cream pills/buttons kept light text, so labels vanished. */
+@media (min-width: 1200px) {
+  html[data-theme="night"] body main .maps-page .ws-filter-pill:not(.is-active),
+  html[data-theme="night"] body main .maps-page .ws-action-link,
+  html[data-theme="night"] body main .topic-page .ws-related-pill,
+  html[data-theme="night"] body main .topic-page .ws-action-link,
+  html[data-theme="night"] body main .timeline-page .ws-step-btn,
+  html[data-theme="night"] body main .quizzes-wide-dash .ws-action-link {
+    background: #2a2219 !important;
+    color: #f3ead8 !important;
+    border-color: #6b5a42 !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  html[data-theme="night"] body main .quizzes-wide-dash .ws-rail-controls { background: transparent !important; }
+  html[data-theme="night"] body main .quizzes-wide-dash .ws-filter-pill:not(.is-active) {
+    background: #2a2219 !important; color: #f3ead8 !important; border-color: #6b5a42 !important;
+  }
+}
+
+/* Minimum text sizes on wide screens: labels 12px, controls 13px, Scripture 16px. */
+@media (min-width: 1200px) {
+  html body main .on-your-mind sup.ff-verse-num,
+  html body main .topic-page sup.ws-verse-num { font-size: 12px !important; }
+  html body main .topic-page .ws-chapter-verse { font-size: 16px !important; }
+  html body main .topic-page .topic-attribution,
+  html body main .topic-page .topic-attribution a { font-size: 13px !important; }
+  html body > footer.footer .footer-copyright,
+  html body > footer.footer .footer-copyright a,
+  html body > footer.footer .fineprint a { font-size: 13px !important; }
+  html body main .maps-page .map-place-pill .map-label { font-size: 12px !important; }
+  html body main .maps-page .map-popup-history-badge,
+  html body main .maps-page .in-history-badge { font-size: 12px !important; }
+}
+
+/* Plans on very wide screens: two columns of cards fill the height better than three. */
+@media (min-width: 1800px) {
+  html body main .plans-page-wrap .plans-b2-left .plan-category-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Quizzes: one "Read <book>" link only (the session strip keeps it). */
+@media (min-width: 1200px) {
+  html body main .quizzes-wide-dash .ws-stage-actions > .ws-action-link { display: none !important; }
+}
+
+/* Night mode: cream rails behind search/filters and cream scene captions hid light text. */
+@media (min-width: 1200px) {
+  html[data-theme="night"] body main .maps-page .ws-rail-controls,
+  html[data-theme="night"] body main .topic-page .ws-rail-controls {
+    background: transparent !important;
+  }
+  html[data-theme="night"] body main .timeline-page .ws-era-art-card {
+    background: #241d15 !important;
+    border-color: #4a3d2c !important;
+  }
+}
+
+/* Phone and tablet crisis care: keep 988 and 911 on the first screen, and give the two calls a clear filled color. */
+@media (max-width: 1199px) {
+  html body main .ff.ff-b2-split > .ff-support { order: -1; margin-top: 0; margin-bottom: 14px; }
+  html body main .ff.ff-b2-split > .ff-support .ff-crisis-pill {
+    background: #1f5f5a !important;
+    border-color: #1f5f5a !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+  }
+  html[data-theme="night"] body main .ff.ff-b2-split > .ff-support .ff-crisis-pill {
+    background: #2f7d76 !important;
+    border-color: #8fd0c9 !important;
+    color: #ffffff !important;
+  }
+}
+
+/* Wide crisis care: the 988 and 911 calls get the same filled teal as on phone and tablet. */
+@media (min-width: 1200px) {
+  html body main .on-your-mind .ff-support .ff-crisis-pill {
+    background: #1f5f5a !important;
+    border-color: #1f5f5a !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+  }
+  html[data-theme="night"] body main .on-your-mind .ff-support .ff-crisis-pill {
+    background: #2f7d76 !important;
+    border-color: #8fd0c9 !important;
+    color: #ffffff !important;
+  }
+}

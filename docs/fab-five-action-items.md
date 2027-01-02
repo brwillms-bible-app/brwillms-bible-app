@@ -343,7 +343,7 @@ Source: `/workspace/council-home-v2/review.md`. Private preview only; nothing go
 | H2-08 | Night / Dark Contrast | Verify >=7:1 text contrast in Night/Dark mode on Design B's tinted What's on your mind today? band and buttons. (Carries forward H-05.) | UX Designer, Older/Less Tech-Savvy Reader | decided | Button contrast verified >=9:1 in light and night modes (`button-colors.css`). |
 | H2-09 | Story Progress Cue | Show quiet completion counter (`X of 7 finished`) on the MEET JESUS · 7 STORIES header once a reader finishes at least one scene. | Educational Expert | decided | Built in `HomeCommandCenter.tsx` + `HomeWideStates.tsx`. |
 | H2-10 | Preview Verify (7d9fa33f) | Confirm 2560px bottom-left gap closed and full Old Testament / New Testament labels hold at 2048×640 without truncating Whole chapter. | UX Designer, Older Reader | decided | Verified across `2560×880`, `2048×640`, `1920×940`, and `1440×800`. |
-| H2-11 | Explore Pages One-Screen | Bring the 6 Explore pages (`/maps`, `/plans`, `/quizzes`, `/timeline`, `/collection`, `/progress`) under the wide-screen one-screen canon in the next scheduled round. | UX Designer, Product/Everyday Reader | open for review | Deferred to dedicated Explore-pages round; zero floating controls on wide verified now. |
+| H2-11 | Explore Pages One-Screen | Bring the 6 Explore pages (`/maps`, `/plans`, `/quizzes`, `/timeline`, `/collection`, `/progress`) under the wide-screen one-screen canon in the next scheduled round. | UX Designer, Product/Everyday Reader | decided | Addressed Jan 1, 2027 for crisis care, Plans, Timeline, Quizzes, Subject Guide and Maps on wide screens. See EOS items below. `/collection` and `/progress` were not in this round. |
 | H2-12 | Free Tier Preservation | Keep all vertical-rail destinations, all 6 feelings, crisis care, Go to a verse, and Meet Jesus 100% Free with zero upsell clutter on Home. | Ethical Subscription Strategist | decided | Preserved across all 4 reader states and tall-screen shelves. |
 
 ### Wide Left Nav Bar, Vertical Layouts & Button Visibility: 8-reviewer council re-score (Dec 29, 2026) — LNB-01–LNB-08
@@ -385,3 +385,79 @@ Source: `/workspace/emmaus-dash/scenes-build/council-review.md`. Overall average
 | RSC-07 | Painting size | Wide paintings are 16:9 but smaller than the mockup full-panel paintings, especially 1280×720. | UX Designer | open for review | Height-limited so details and the next-scene card stay on screen. |
 | RSC-08 | Revelation details | Revelation 1 at 2560×880 crowds the people line at the footer, and Jump to verse / Full scene view are below the visible details. | Older Reader, UX Designer | open for review | Details scroll inside the panel. |
 | LNB-14 | John 2 right scene panel | Blank space below the painting at 2560×880. | UX Designer | decided | Addressed by the next-scene / Coming up card in this scene-card build. |
+
+### Explore pages, phone and tablet: 8-reviewer council (Jan 1, 2027) — EPT-01–EPT-22
+
+Scope: What's on your mind (`/on-your-mind`), Plans (`/plans`), Timeline (`/timeline`), Quizzes (`/quizzes`), Subject Guide (`/topics`), Maps (`/maps`) at phone 390×844 (light and night), tablet portrait 820×1180, and tablet landscape 1024×768. Screenshots: `/workspace/emmaus-onescreen/phone-tablet/`. Each reviewer is listed separately. Private preview only; production stays on hold.
+
+Scores: Biblical/Pastoral SME 8.0 · UX Designer 7.0 · Product/Everyday Reader 7.5 · Pastor/Small-Group Leader 7.5 · Ethical Subscription Strategist 8.5 · Workflow Expert 6.5 · Educational Expert 7.5 · Older / Less Tech-Savvy Reader 7.0. Average 7.4.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+
+Each reviewer, separately:
+
+- **Biblical/Pastoral SME — 8.0.** EPT-01: phone 390 and landscape tablet 1024, 988 and 911 were below the first screen (fixed). EPT-02: phone and both tablets, the 988 and 911 buttons were pale outlines (fixed, filled teal). EPT-03: Subject Guide on phone, 820 and 1024 has no subject search or subject list.
+- **UX Designer — 7.0.** EPT-04: Maps on phone, 820 and 1024 opens as a text list with no map picture, and the phone list is about 44,700px tall. EPT-05: phone 390 crisis search placeholder is cut off. EPT-06: Timeline on phone, 820 and 1024 puts My Album and Progress lines above the eras.
+- **Product/Everyday Reader — 7.5.** EPT-07: phone 390 Plans, the first plan card is only partly visible on the first screen. EPT-08: phone 390 Quizzes shows one card per row, about 14,100px tall. EPT-09: Subject Guide Back label is long but clear (kept).
+- **Pastor/Small-Group Leader — 7.5.** EPT-10: Timeline on phone and tablets is in story order with plus/minus circles (good). EPT-11: phone and landscape tablet crisis help required scrolling (fixed with EPT-01). EPT-12: phone Quizzes takes a long scroll to reach a New Testament book.
+- **Ethical Subscription Strategist — 8.5.** EPT-13: Plans on phone and tablets say every plan is free, with no upsell. EPT-14: night mode on phone and tablet portrait is readable.
+- **Workflow Expert — 6.5.** EPT-15: Subject Guide on phone, 820 and 1024 cannot reach unrelated subjects. EPT-16: Subject Guide on 820 and 1024 repeats back links at the bottom. EPT-17: Maps on phone and tablets has no search or jump by book.
+- **Educational Expert — 7.5.** EPT-18: Subject Guide key verses are readable with Read in chapter. EPT-19: quiz cards on phone and tablets are clear. EPT-20: Timeline on phone and tablets has no jump to a later era.
+- **Older / Less Tech-Savvy Reader — 7.0.** EPT-21: phone crisis, after the 988 move the feeling groups start at the bottom edge of the first screen. EPT-22: Back buttons are solid teal, plus/minus circles are consistent, no text under 12px, no sideways scroll.
+
+| EPT-01 | Crisis care | Phone 390 and landscape tablet 1024: 988 and 911 sat below the first screen (phone y≈1021, landscape y≈815). | Biblical/Pastoral SME | decided | Fixed below 1200px: the support note now sits under the intro, above the search. 988/911 are on the first screen at 390, 820 and 1024, light and night. Wide unchanged. |
+| EPT-02 | Crisis care | Phone and both tablets: the 988 and 911 buttons were pale outlined pills, easy to miss. | Biblical/Pastoral SME | decided | Filled teal with white text below 1200px, light and night. |
+| EPT-03 | Subject Guide | Phone, 820 and 1024: the Grace page has no subject search and no subject list. The only way to another subject is the three Related subjects chips at the bottom. | Biblical/Pastoral SME | open for review | The subject rail and “Browse subjects” button live in the wide layout, which is hidden below 1200px. Not a quick fix. |
+| EPT-04 | Maps | Phone, 820 and 1024: Maps opens as a text list of map names. No map picture is on the first screen, and the phone list is about 44,700px tall. | UX Designer | open for review | Existing phone/tablet catalog. Needs a picker or thumbnails; not quick. |
+| EPT-05 | Crisis care | Phone 390: the search placeholder is cut off (“…or search any Bi”). | UX Designer | open for review | Input is 350px wide at 16px. Shortening the placeholder needs a markup change; text was not shrunk. |
+| EPT-06 | Timeline | Phone, 820 and 1024: “See this Timeline in My Album: My Album” and “Track your reading: Progress” sit above the eras and push the timeline down. On phone the My Album link wraps onto its own line. | UX Designer | open for review | Left as is; moving them is a layout change for Barry to decide. |
+| EPT-07 | Plans | Phone 390: the intro, Meet Jesus card and filter chips fill the first screen, so the first plan card is only partly visible. | Product/Everyday Reader | open for review | Acceptable on a scrollable phone; noted. |
+| EPT-08 | Quizzes | Phone 390: quiz books are one card per row, so the list is about 14,100px tall. Tablets use two columns. | Product/Everyday Reader | open for review | A compact phone row would shorten it. Not changed. |
+| EPT-09 | Subject Guide | Phone and tablets: Back reads “Back to What's on your mind today?”, which is long but clear. | Product/Everyday Reader | decided | Kept; it names the exact previous page. |
+| EPT-10 | Timeline | Phone, 820 and 1024: eras are in story order, plus/minus circles are used, and each book row says how many scenes it holds. Good for a group walking the story. | Pastor/Small-Group Leader | decided | No change. |
+| EPT-11 | Crisis care | Phone and landscape tablet: a person in crisis had to scroll to find 988/911. | Pastor/Small-Group Leader | decided | Same fix as EPT-01. |
+| EPT-12 | Quizzes | Phone: one quiz per row means a lot of scrolling to reach a New Testament book. | Pastor/Small-Group Leader | open for review | Same as EPT-08. |
+| EPT-13 | Plans | Phone, 820 and 1024: the page says every plan is free, with no streaks and no catch-up guilt. No upsell appears. | Ethical Subscription Strategist | decided | No change. |
+| EPT-14 | All six pages | Night mode on phone and tablet portrait is readable, and buttons keep their color. | Ethical Subscription Strategist | decided | Checked night shots at 390 and 820. |
+| EPT-15 | Subject Guide | Phone, 820 and 1024: choosing a different subject takes scrolling to Related subjects, and unrelated subjects cannot be reached from this page at all. | Workflow Expert | open for review | Same root cause as EPT-03. |
+| EPT-16 | Subject Guide | 820 and 1024: the bottom of the page repeats “← What's on your mind today?” and “← Back to Home” under the credits, duplicating the Back button at the top. | Workflow Expert | open for review | Duplicate links. Left for review because phone was meant to stay as it was. |
+| EPT-17 | Maps | Phone, 820 and 1024: opening a map takes finding it in a long list, with no search or jump by book. | Workflow Expert | open for review | Same as EPT-04. |
+| EPT-18 | Subject Guide | Phone and tablets: key verses are readable, each with “Read in chapter”, and the note says to tap a verse to read it in its full chapter. | Educational Expert | decided | No change. |
+| EPT-19 | Quizzes | Phone, 820 and 1024: each book card shows question count, “Not taken yet”, and a clear “Open the … quiz” button. | Educational Expert | decided | No change. |
+| EPT-20 | Timeline | Phone and tablets: the long list of book rows has no jump to a later era, so reaching the early church means scrolling thousands of pixels. | Educational Expert | open for review | An era jump control would help. Not quick. |
+| EPT-21 | Crisis care | Phone: after the 988/911 move, the feeling groups start at the bottom edge of the first screen. | Older / Less Tech-Savvy Reader | open for review | Trade-off accepted so crisis help is visible first. |
+| EPT-22 | All six pages | Back buttons are solid teal and easy to see; plus/minus circles are consistent; no text under 12px was found; no sideways scrolling. | Older / Less Tech-Savvy Reader | decided | Checked in the screenshots and metrics. |
+| EPT-23 | Dev screenshots | The Next.js dev “N” badge overlaps content at the lower left of local screenshots. | — | decided | Dev-only overlay; it is not in the preview build. |
+
+### Explore pages, wide screens: 8-reviewer council (Jan 1, 2027) — EOS-01–EOS-20
+
+Scope: What's on your mind (`/on-your-mind`), Plans (`/plans`), Timeline (`/timeline`), Quizzes (`/quizzes`), Subject Guide (`/topics`), Maps (`/maps`) at 2560×880, 2048×640, 1920×940, 1440×800, 1366×768, 1280×720, 3440×1300 and portrait 1200×1920, light, plus night at 2560×880, 1440×800 and 2048×640. Screenshots: `/workspace/emmaus-onescreen/after/`. Each reviewer is listed separately. One review round plus one fix round. Private preview only; production stays on hold.
+
+Scores: Biblical/Pastoral SME 8.0 · UX Designer 7.5 · Product/Everyday Reader 8.0 · Pastor/Small-Group Leader 8.0 · Ethical Subscription Strategist 8.5 · Workflow Expert 7.5 · Educational Expert 8.0 · Older / Less Tech-Savvy Reader 7.5. Average 7.9.
+
+Outer-page scroll: every page except Quizzes has document overflow 0 at all 8 wide sizes, light and night. Quizzes reports a document height of 4377px, but wheel, End, PageDown, Space and Tab leave `scrollY`, `documentElement.scrollTop` and `body.scrollTop` at 0 at 2560×880, 1440×800 and 1280×720. The book list scrolls inside its rail. Not a user-visible page scroll.
+
+| ID | Category | Item / Watch-Out | Raised By | Status | Notes |
+|---|---|---|---|---|---|
+| EOS-01 | Crisis care | Wide screens: 988 and 911 were pale outlined pills, easy to miss next to the search. | Biblical/Pastoral SME | decided | Fix round: filled teal with white text at >=1200px, light and night. Re-shot at all 8 wide sizes. Still visible in the header band. |
+| EOS-02 | Crisis care | 3440×1300 and portrait 1200×1920: the three feeling groups and the results card sit at the top, leaving a large empty area below. | Biblical/Pastoral SME | open for review | Stretching the feeling cards looked worse and was reverted. Content itself is complete and readable. |
+| EOS-03 | Subject Guide | Wide: key verses and the full chapter context sit side by side, and Scripture stays readable. | Biblical/Pastoral SME | decided | No change. |
+| EOS-04 | Plans | 2560×880: a band of empty space sits between the plan cards and the Explore on my own row, and the day-by-day schedule panel is empty below the day cards. | UX Designer | open for review | All 7 plans are visible. Not a scroll problem. |
+| EOS-05 | Plans | 1440×800, 1366×768, 1280×720 and 2048×640: the last plan, Start with John, is partly below the bottom of the left plan list. | UX Designer | open for review | The list scrolls inside its panel; the page itself does not scroll. |
+| EOS-06 | Timeline | Portrait 1200×1920: the four scene paintings are small, titles wrap, and the Books, Maps and History panels stretch down with empty interiors. | UX Designer | open for review | Page fits one screen. Paintings stay 16:9. |
+| EOS-07 | Maps | Portrait 1200×1920: the map is a tall narrow strip with a lot of ocean, and the legend text is a long column. | UX Designer | open for review | An aspect-ratio experiment collapsed the map and was reverted. Legend stays to the right. |
+| EOS-08 | Subject Guide | 1440×800 and 1280×720: Back wraps onto two lines (“Back to What's on your mind today?”). | UX Designer | open for review | Kept the full label because it names the previous page. |
+| EOS-09 | Plans | 2560×880: all 7 plans, Meet Jesus and the schedule are on one screen in two columns. | Product/Everyday Reader | decided | No change. |
+| EOS-10 | Quizzes | Wide: the question card has empty space under the three answers. | Product/Everyday Reader | decided | Inherent to a short question. Score and Read/Skip stay at the bottom of the card. |
+| EOS-11 | Timeline | 2560×880 and 2048×640: eras, four 16:9 paintings, books, maps and history are on one screen. | Pastor/Small-Group Leader | decided | No change. |
+| EOS-12 | Timeline | 1440×800: the last era, Early church, is clipped at the bottom of the era rail. | Pastor/Small-Group Leader | open for review | The rail scrolls inside itself. |
+| EOS-13 | Plans | Wide: plans are presented as free reading, with no upsell on the page. | Ethical Subscription Strategist | decided | No change. |
+| EOS-14 | All six pages | Night mode at 2560×880, 1440×800 and 2048×640 is readable, including the filled crisis buttons. | Ethical Subscription Strategist | decided | Checked night shots. |
+| EOS-15 | Maps | 1280×720, 1366×768, 1440×800 and portrait 1200×1920: later map chips were cut off by a single scrolling row. | Workflow Expert | decided | Fix round: chips wrap onto a second line. All five chips are readable. |
+| EOS-16 | Quizzes | Wide: the document height is about 4377px even though the page looks locked. | Workflow Expert | decided | Wheel and keyboard do not move the page. The rail scrolls to Revelation. No fix required. |
+| EOS-17 | Quizzes | Wide: the duplicate top “Read Genesis” link is gone, and the book list, search and Old/New filters are in the left rail. | Educational Expert | decided | No change. |
+| EOS-18 | Timeline | 2048×640 and 1280×720: the lower Books, Maps and History panels are cut at the footer and continue inside the panel. | Educational Expert | open for review | Internal scroll only. |
+| EOS-19 | Subject Guide | 1280×720: the key-verse credits and the Scripture source line wrap onto several lines above the footer. | Older / Less Tech-Savvy Reader | open for review | Text stays at or above the minimum sizes. The credits are required. |
+| EOS-20 | All six pages | Wide: Back is solid teal, plus/minus circles are used, and the map legend sits to the right of the map with place pills visible. | Older / Less Tech-Savvy Reader | decided | Checked in the wide screenshots. |
+| EOS-21 | Changelog | Record changelog status here instead of editing EditorBot's change log. | — | decided | CHANGELOG.md Unreleased gets an Explore pages bullet. `/workspace/editor_package/notes/emmaus_app_change_log.md` was not edited. |

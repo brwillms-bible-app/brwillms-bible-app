@@ -3,7 +3,7 @@
 import { ExpandMark } from "@/components/ExpandMark";
 
 import Link from "next/link";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState, type MouseEvent } from "react";
 import type { BookSceneEntry, DiscussionPrompt } from "@/lib/books";
 
 /** Empty-state copy is pending Barry's approval. Swap only this helper. */
@@ -101,7 +101,9 @@ function DiscussionPromptsList({
   // Phone and tablet start closed; wide shows the Go Deeper view open in its canvas.
   const [open, setOpen] = useState(embedded);
   const [active, setActive] = useState<SectionId | "none" | "auto">("auto");
-  const [page, setPage] = useState(0);
+  const [cursor, setCursor] = useState(0);
+  const [measured, setMeasured] = useState<{ key: SectionId; cols: number; starts: number[] } | null>(null);
+  const paneRef = useRef<HTMLDivElement>(null);
   const [perPage, setPerPage] = useState(3);
   const [wide, setWide] = useState(false);
   const revealOnOpen = useRef(false);
@@ -122,6 +124,11 @@ function DiscussionPromptsList({
     }
   }, [open]);
   const toggleOpen = () => {
+    // On wide screens the left panel chooses the Go Deeper view; its heading always stays open.
+    if (!embedded && window.matchMedia("(min-width: 1200px)").matches) {
+      setOpen(true);
+      return;
+    }
     setOpen((v) => {
       if (!v) revealOnOpen.current = true;
       return !v;
@@ -139,18 +146,14 @@ function DiscussionPromptsList({
     return () => stacked.removeEventListener("change", sync);
   }, [embedded, startClosed]);
 
-  // Prompts per page: 3 on phones, 4 on tablets, and on wide as many as fit the canvas height.
+  // Prompts per page: 3 on phones, 4 on tablets. Wide screens measure the pane and pack each page to fit.
   const bodyRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const compute = () => {
       const w = window.innerWidth;
-      const h = window.innerHeight;
       setWide(w >= 1200);
       if (w < 768) return setPerPage(3);
       if (w < 1200) return setPerPage(4);
-      const cols = w >= 2200 ? 3 : w >= 1600 ? 2 : 1;
-      const rows = h >= 1300 ? 4 : h >= 860 ? 3 : 2;
-      setPerPage(cols * rows);
     };
     compute();
     window.addEventListener("resize", compute);
@@ -168,27 +171,137 @@ function DiscussionPromptsList({
   const sections: { id: SectionId; title: string; meta: string }[] = [];
   if (objectives.length > 0) sections.push({ id: "learn", title: `What we learn in ${bookName}`, meta: plural(objectives.length, "point", "points") });
   if (bookLevel.length > 0)
-    sections.push({ id: "book", title: "Questions about the whole book", meta: plural(bookLevel.length, "question", "questions") });
+    sections.push({ id: "book", title: "Whole-book questions", meta: plural(bookLevel.length, "question", "questions") });
   if (perScene.length > 0)
     sections.push({ id: "scenes", title: "Questions for each scene", meta: `${plural(perScene.length, "question", "questions")}, in story order` });
   const first = sections[0]?.id ?? null;
   const chosen: SectionId | null =
     active === "auto" ? first : active === "none" ? null : sections.some((s) => s.id === active) ? active : first;
-  const wideCurrent: SectionId | null = chosen ?? first;
-
+  const wideCurrent: SectionId | null = chosen;
   const list = wideCurrent === "scenes" ? perScene : wideCurrent === "book" ? bookLevel : [];
-  const pages = Math.max(1, Math.ceil(list.length / perPage));
-  const safePage = Math.min(page, pages - 1);
-  const start = safePage * perPage;
-  const shown = list.slice(start, start + perPage);
 
-  const pick = (id: SectionId, wideView: boolean) => {
-    // Wide always shows one group in the right pane, so a tap there only switches groups.
-    setActive(!wideView && chosen === id ? "none" : id);
-    setPage(0);
+  useLayoutEffect(() => {
+    if (!wide || !open || !wideCurrent) return;
+    const pane = paneRef.current;
+    if (!pane) return;
+    const key = wideCurrent;
+    const items = key === "scenes" ? perScene : key === "book" ? bookLevel : [];
+    const measure = () => {
+      if (!pane.isConnected) return;
+      const ps = getComputedStyle(pane);
+      const width = pane.clientWidth - parseFloat(ps.paddingLeft) - parseFloat(ps.paddingRight);
+      const height = pane.clientHeight - parseFloat(ps.paddingTop) - parseFloat(ps.paddingBottom);
+      if (width <= 0 || height <= 0) return;
+      const title = pane.querySelector<HTMLElement>(".gd-pane-title");
+      let titleH = 0;
+      if (title) {
+        const ts = getComputedStyle(title);
+        titleH = title.getBoundingClientRect().height + parseFloat(ts.marginTop) + parseFloat(ts.marginBottom);
+      }
+      // Laptops keep one or two readable columns; wider panes use the extra width.
+      const cols = width >= 2000 ? 4 : width >= 1150 ? 3 : width >= 700 ? 2 : 1;
+      const gap = 8;
+      const colW = (width - gap * (cols - 1)) / cols;
+      const temp = document.createElement("div");
+      temp.className = "gd-measure";
+      temp.setAttribute("aria-hidden", "true");
+      temp.style.width = colW + "px";
+      for (const item of items) {
+        const card = document.createElement("blockquote");
+        card.className = "discuss-prompt";
+        const text = document.createElement("p");
+        text.textContent = item.prompt;
+        const footer = document.createElement("footer");
+        const scene = item.sceneId ? sceneById.get(item.sceneId) : undefined;
+        if (item.scope === "book" || !item.sceneId) {
+          footer.append(document.createTextNode(bookName));
+        } else if (scene) {
+          if (scene.status === "built") {
+            const link = document.createElement("a");
+            link.href = "#";
+            link.textContent = scene.title;
+            footer.append(link, document.createTextNode(" · " + scene.reference));
+          } else {
+            footer.append(document.createTextNode(scene.title + " (" + scene.reference + ") · coming soon"));
+          }
+        }
+        card.append(text, footer);
+        temp.appendChild(card);
+      }
+      pane.appendChild(temp);
+      const heights = Array.from(temp.children).map((c) => Math.ceil((c as HTMLElement).getBoundingClientRect().height));
+      temp.remove();
+
+      const pack = (available: number): number[] => {
+        const starts = [0];
+        let used = 0;
+        let inPage = 0;
+        for (let i = 0; i < heights.length; i += cols) {
+          const last = Math.min(heights.length, i + cols);
+          const row = Math.max(...heights.slice(i, last));
+          const need = row + (inPage > 0 ? gap : 0);
+          if (inPage > 0 && used + need > available) {
+            starts.push(i);
+            used = row;
+            inPage = last - i;
+          } else {
+            used += need;
+            inPage += last - i;
+          }
+        }
+        return starts;
+      };
+      const available = height - titleH - 4;
+      let starts = pack(available);
+      if (starts.length > 1) starts = pack(available - 56);
+      setMeasured((prev) =>
+        prev && prev.key === key && prev.cols === cols && prev.starts.join(",") === starts.join(",")
+          ? prev
+          : { key, cols, starts },
+      );
+    };
+    measure();
+    const observer = new ResizeObserver(() => measure());
+    observer.observe(pane);
+    window.addEventListener("resize", measure);
+    document.fonts?.ready.then(measure);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", measure);
+    };
+    // The list is derived from prompts and scenes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wide, open, wideCurrent, prompts, scenes, bookName]);
+
+  const useMeasured = wide && measured !== null && measured.key === wideCurrent;
+  const pageStarts: number[] = [];
+  if (useMeasured && measured) pageStarts.push(...measured.starts);
+  else for (let i = 0; i < Math.max(1, list.length); i += perPage) pageStarts.push(i);
+  if (pageStarts.length === 0) pageStarts.push(0);
+  let safePage = 0;
+  for (let i = 0; i < pageStarts.length; i++) if (pageStarts[i] <= cursor) safePage = i;
+  const pages = pageStarts.length;
+  const start = pageStarts[safePage];
+  const end = safePage + 1 < pages ? pageStarts[safePage + 1] : list.length;
+  const shown = list.slice(start, end);
+
+  const pick = (id: SectionId) => {
+    setActive(chosen === id ? "none" : id);
+    setCursor(0);
   };
 
-  const total = prompts.length + objectives.length;
+  const turnPage = (e: MouseEvent<HTMLButtonElement>, next: number) => {
+    const section = e.currentTarget.closest<HTMLElement>(".gd-section");
+    setCursor(pageStarts[next] ?? 0);
+    if (!wide && section) {
+      requestAnimationFrame(() => {
+        if (section.getBoundingClientRect().top < 0) {
+          const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          section.scrollIntoView({ block: "start", behavior: reduce ? "auto" : "smooth" });
+        }
+      });
+    }
+  };
 
   const renderPrompt = (p: DiscussionPrompt) => {
     const scene = p.sceneId ? sceneById.get(p.sceneId) : undefined;
@@ -198,7 +311,7 @@ function DiscussionPromptsList({
         <p>{p.prompt}</p>
         <footer>
           {isBook ? (
-            "Book-level prompt"
+            bookName
           ) : scene ? (
             scene.status === "built" ? (
               <>
@@ -220,13 +333,13 @@ function DiscussionPromptsList({
   const pager =
     pages > 1 ? (
       <div className="gd-pager" data-testid="gd-pager">
-        <button type="button" className="gd-page-btn" disabled={safePage === 0} onClick={() => setPage(safePage - 1)} data-testid="gd-prev">
+        <button type="button" className="gd-page-btn" disabled={safePage === 0} onClick={(e) => turnPage(e, safePage - 1)} data-testid="gd-prev">
           Previous
         </button>
         <span className="gd-page-label" aria-live="polite">
-          {start + 1}–{Math.min(start + perPage, list.length)} of {list.length}
+          {start + 1 === end ? String(start + 1) : (start + 1) + "–" + end} of {list.length}
         </span>
-        <button type="button" className="gd-page-btn" disabled={safePage >= pages - 1} onClick={() => setPage(safePage + 1)} data-testid="gd-next">
+        <button type="button" className="gd-page-btn" disabled={safePage >= pages - 1} onClick={(e) => turnPage(e, safePage + 1)} data-testid="gd-next">
           Next
         </button>
       </div>
@@ -241,7 +354,7 @@ function DiscussionPromptsList({
       </ul>
     ) : (
       <>
-        <div className="gd-prompts" data-count={shown.length}>
+        <div className="gd-prompts" data-count={shown.length} style={useMeasured && measured ? { gridTemplateColumns: "repeat(" + measured.cols + ", minmax(0, 1fr))" } : undefined}>
           {shown.map(renderPrompt)}
         </div>
         {pager}
@@ -278,7 +391,7 @@ function DiscussionPromptsList({
         )}
       </div>
       {!open && !embedded ? (
-        <p className="gd-closed-meta">{plural(total, "question or point", "questions and points")} for talking about the story.</p>
+        <p className="gd-closed-meta">{plural(prompts.length, "question", "questions")} for talking about the story.</p>
       ) : null}
       {open && (
         <div id="hub-discuss-body" className="gd-body" ref={bodyRef}>
@@ -286,7 +399,7 @@ function DiscussionPromptsList({
           <div className="gd-layout">
             <div className="gd-sections" role="list">
               {sections.map((s) => {
-                const isOpen = wide ? wideCurrent === s.id : chosen === s.id;
+                const isOpen = chosen === s.id;
                 const panelId = `${uid}-gd-${s.id}`;
                 return (
                   <div key={s.id} className={`gd-section${isOpen ? " is-open" : ""}`} role="listitem" data-testid={`gd-section-${s.id}`}>
@@ -294,8 +407,8 @@ function DiscussionPromptsList({
                       type="button"
                       className="gd-section-toggle"
                       aria-expanded={isOpen}
-                      aria-controls={panelId}
-                      onClick={() => pick(s.id, wide)}
+                      aria-controls={isOpen ? (wide ? uid + "-gd-pane" : panelId) : undefined}
+                      onClick={() => pick(s.id)}
                     >
                       <span className="gd-section-text">
                         <span className="gd-section-title">{s.title}</span>
@@ -303,7 +416,7 @@ function DiscussionPromptsList({
                       </span>
                       <ExpandMark expanded={isOpen} />
                     </button>
-                    {isOpen ? (
+                    {isOpen && !wide ? (
                       <div id={panelId} className="gd-section-body gd-inline">
                         {sectionBody(s.id)}
                       </div>
@@ -312,14 +425,14 @@ function DiscussionPromptsList({
                 );
               })}
             </div>
-            <div className="gd-pane" data-testid="gd-pane">
-              {wideCurrent ? (
+            <div className="gd-pane" id={wide ? uid + "-gd-pane" : undefined} data-testid="gd-pane" ref={paneRef}>
+              {!wide ? null : wideCurrent ? (
                 <>
                   <h3 className="gd-pane-title">{sections.find((s) => s.id === wideCurrent)?.title}</h3>
                   {sectionBody(wideCurrent)}
                 </>
               ) : (
-                <p className="muted">Choose a group to read its questions.</p>
+                <p className="muted">Choose a section on the left to read it.</p>
               )}
             </div>
           </div>

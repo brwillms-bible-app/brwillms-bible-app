@@ -12,6 +12,7 @@ import {
   choosePlan,
   firstIncompletePassage,
   planDayCtaHref,
+  planDayReadingLabel,
   resolveReadingHref,
 } from "@/lib/readingPlans";
 import { withReadFrom } from "@/lib/readBack";
@@ -123,7 +124,7 @@ export function useHomeWideView(): HomeWideView {
     continueHref = href;
     continueTitle = p.title;
     // Show the whole day's reading (e.g. "Genesis 1–4"), the same range the phone Today card shows as its title.
-    continueMeta = "Day " + todayReading.dayNumber + " of " + todayReading.total + " · " + (day.title || passage.label);
+    continueMeta = "Day " + todayReading.dayNumber + " of " + todayReading.total + " · " + (planDayReadingLabel(day) || passage.label);
   }
 
   const currentStoryId = playlist.currentId ?? mj.nextId ?? "water-into-wine";

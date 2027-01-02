@@ -229,3 +229,67 @@ html[data-theme="night"] .gd-page-btn:disabled { background: #3d5a56; border-col
 @media (min-width: 1200px) and (max-width: 1799px) {
   .bible-progress-page .bp-section-meta { white-space: nowrap; font-size: max(12px, 0.8rem); }
 }
+
+/* Measured wide pages: temporary hidden measuring grid, removed in the same layout pass. */
+.gd-measure {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+  left: 0;
+  top: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.gd-measure > .discuss-prompt { box-sizing: border-box; }
+
+/* Compact closed card on phone and tablet. */
+.hub-discuss.gd:not(.is-open) .discuss-head-toggle { min-height: 48px; }
+.hub-discuss.gd .gd-closed-meta { margin-top: -2px; margin-bottom: 2px; font-size: .9rem; }
+.gd-section { scroll-margin-top: 12px; }
+.gd-page-btn:hover:not(:disabled),
+.hub-discuss.gd .discuss-head-toggle:hover .discuss-toggle { text-decoration: none; }
+.gd-page-btn:hover:not(:disabled) { background: var(--btn-teal-hover, #103b37); }
+.gd-page-btn:focus-visible { outline: 3px solid var(--focus, #a5502e); outline-offset: 2px; }
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hub-discuss.gd .gd-inline .gd-prompts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1200px) {
+}
+
+@media (min-width: 1200px) {
+  :root .book-landing .hub-discuss.gd .gd-pane { position: relative; }
+
+  /* Wide: heading and explanation share one row to leave room for the questions. */
+  :root .book-landing[data-wide-view="deeper"] > .hub-discuss.gd {
+    position: relative;
+    padding: 8px 14px 12px;
+  }
+  :root .book-landing .hub-discuss.gd .discuss-head {
+    display: flex;
+    align-items: baseline;
+  }
+  :root .book-landing .hub-discuss.gd .discuss-head-toggle {
+    width: auto;
+    min-height: 36px;
+  }
+  :root .book-landing .hub-discuss.gd .discuss-head-toggle h2 { font-size: 1.3rem; }
+  :root .book-landing .hub-discuss.gd .gd-lede {
+    position: absolute;
+    top: 16px;
+    left: 140px;
+    right: 16px;
+    margin: 0;
+  }
+  :root .book-landing .hub-discuss.gd .gd-layout { margin-top: 6px; }
+  :root .book-landing .hub-discuss.gd .gd-pane .discuss-prompt { padding: 8px 12px; box-sizing: border-box; }
+  :root .book-landing .hub-discuss.gd .gd-pane .gd-measure .discuss-prompt { width: 100%; }
+  :root .book-landing .hub-discuss.gd .gd-section-toggle { min-height: 52px; }
+  :root .book-landing .hub-discuss.gd .gd-pane .gd-pager { justify-content: flex-start; }
+  :root .book-landing .hub-discuss.gd .gd-pane .gd-page-label { min-width: 100px; text-align: center; }
+
+  /* Keep the active Go Deeper entry reachable in the left panel on short wide screens. */
+  :root .book-landing > .wide-hub-panel { overflow-y: auto; }
+}

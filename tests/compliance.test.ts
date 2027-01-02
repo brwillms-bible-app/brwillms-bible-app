@@ -70,6 +70,8 @@ describe("compliance guards", () => {
       path.join(root, "src/lib/trivia.ts"),
       // Backup & move to another device (v1.1): reads and restores the same device-only saved items above.
       path.join(root, "src/lib/progressBackup.ts"),
+      // Offline mode: registers the service worker and keeps only a usage flag on the device.
+      path.join(root, "src/components/offline/OfflineKeeper.tsx"),
       // Ultra-wide shelf expand/collapse, remembered for this session only (UX finding 16). Uses sessionStorage, see below.
       path.join(root, "src/lib/shelfShowAll.ts"),
     ]);
@@ -83,7 +85,8 @@ describe("compliance guards", () => {
       }
       expect(code, f).not.toMatch(/localStorage|sessionStorage|indexedDB|caches\.open|serviceWorker/);
     }
-    expect(fs.readdirSync(path.join(root, "public")).some((f) => /sw\.js|service-worker/.test(f))).toBe(false);
+    // Offline mode (approved Jan 1, 2027) ships public/sw.js; it must never cache ESV responses.
+    expect(fs.readFileSync(path.join(root, "public/sw.js"), "utf8")).toContain("/api/esv");
   });
 
   it("client components never touch the key or server ESV modules", () => {

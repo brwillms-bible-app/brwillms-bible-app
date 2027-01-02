@@ -13,3 +13,8 @@ public/vendor/
 # Python bytecode caches
 __pycache__/
 *.pyc
+
+# Generated offline data (built by prebuild/postbuild)
+public/offline/scripture.json
+public/offline/books.json
+public/offline/precache.json

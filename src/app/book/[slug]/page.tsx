@@ -15,6 +15,7 @@ import { BookLanding } from "@/components/book/landing/BookLanding";
 import { hasLandingPage } from "@/lib/bookLanding";
 import { PageBack } from "@/components/PageBack";
 import { homeFallback } from "@/lib/returnOrigin";
+import { SavedOfflineMark } from "@/components/offline/SavedOfflineMark";
 
 export const revalidate = 3600;
 
@@ -69,6 +70,7 @@ export default async function BookPage({ params }: { params: Promise<{ slug: str
         <div className="hub-hero-body">
           <BookGlance glance={book.glance} bookSlug={book.slug} intro={intro} />
           <p className="hub-focus">{intro.focus}</p>
+          <SavedOfflineMark slug={book.slug} />
           {hasTrivia(book.slug) && <TriviaEntry slug={book.slug} />}
           <BookIntroCard name={book.name} intro={intro} />
         </div>

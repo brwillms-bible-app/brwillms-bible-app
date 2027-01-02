@@ -27,6 +27,7 @@ import { WideHubPanel, WidePromisesView, type HubPanelItem } from "./WideHubPane
 import { visibleCardsForBook } from "@/lib/cards";
 import "@/app/book-landing.css";
 import "@/app/wide-left-panel.css";
+import { SavedOfflineMark } from "@/components/offline/SavedOfflineMark";
 
 function plural(n: number, one: string, many: string): string {
   return `${n} ${n === 1 ? one : many}`;
@@ -136,6 +137,7 @@ export function BookLanding({
         </p>
       ) : null}
       {book.glance?.tagline ? <p className="landing-tagline">{book.glance.tagline}</p> : null}
+      <SavedOfflineMark slug={book.slug} />
 
       <section className="landing-top" aria-label={`${book.name} at a glance`}>
         {featured ? (

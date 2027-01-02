@@ -38,6 +38,7 @@ import "./reader-scene-cards.css";
 import "./explore-onescreen.css";
 import "./emmaus-mark.css";
 import "./framed-parchment.css";
+import "./offline.css";
 import "./go-deeper.css";
 import "./scene-onescreen.css";
 import { EmmausMark } from "@/components/EmmausMark";
@@ -55,6 +56,7 @@ import { BookSwitcherHost, HeaderWalkingThrough, WalkingThroughProvider } from "
 import { builtBookSlugs, switcherGroups } from "@/lib/bookSwitcher";
 import { VerseJumpProvider, VerseJumpTrigger } from "@/components/VerseJump";
 import { getActiveProvider } from "@/lib/scripture/registry";
+import { OfflineKeeper } from "@/components/offline/OfflineKeeper";
 
 const displaySerif = Cormorant_Garamond({
   weight: "600",
@@ -106,6 +108,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <AnalyticsRoot />
         <ReturnOriginKeeper />
+        <OfflineKeeper />
         <ResumeLaunch />
         {/* Home: hide a finished Meet Jesus block before first paint (Barry, Dec 21, 2026). */}
         <script dangerouslySetInnerHTML={{ __html: meetJesusBootScript() }} />

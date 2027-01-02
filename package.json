@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "Picture Bible Adventures — non-commercial illustrated audio-visual Bible (ESV API, live only)",
   "scripts": {
-    "predev": "node scripts/copy-maplibre-worker.mjs",
+    "predev": "node scripts/copy-maplibre-worker.mjs && node scripts/build-offline-assets.mjs",
     "dev": "next dev -p 3000",
-    "prebuild": "node scripts/copy-maplibre-worker.mjs",
+    "prebuild": "node scripts/copy-maplibre-worker.mjs && node scripts/build-offline-assets.mjs",
+    "postbuild": "node scripts/build-offline-precache.mjs",
     "build": "next build",
     "start": "next start",
     "test": "vitest run",

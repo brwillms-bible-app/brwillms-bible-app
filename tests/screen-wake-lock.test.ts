@@ -142,6 +142,7 @@ describe("screen wake lock", () => {
     expect(player).toContain("wakeLock.acquire()");
     expect(player).toContain("setSpeechPlaying(true)");
     expect(player).toContain("passageListen.onPlay(e); wakeLock.acquire()");
-    expect(fs.readdirSync(path.join(root, "public")).some((f) => /sw\.js|service-worker/.test(f))).toBe(false);
+    // Offline mode (approved Jan 1, 2027) ships public/sw.js; it must never cache ESV responses.
+    expect(fs.readFileSync(path.join(root, "public/sw.js"), "utf8")).toContain("/api/esv");
   });
 });

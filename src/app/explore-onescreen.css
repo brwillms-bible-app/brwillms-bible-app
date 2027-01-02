@@ -1240,3 +1240,241 @@
     color: #fff !important;
   }
 }
+
+/* Round 3 (Jan 1, 2027): open council items EPT-24, 25, 26, 27, 31, 36.
+   Colors use the shared button variables so a later style direction can recolor them. */
+
+/* EPT-26: Maps Prev/Next are solid filled buttons. */
+html body .map-place-detail-step {
+  background: var(--btn-teal, #1b5e58) !important;
+  border-color: var(--btn-teal, #1b5e58) !important;
+  color: #fff !important;
+}
+html body .map-place-detail-step:hover {
+  background: var(--btn-teal-hover, #144842) !important;
+  border-color: var(--btn-teal-hover, #144842) !important;
+}
+
+/* EPT-27: quiz Open buttons are solid, not tinted. */
+html body .quiz-hub .quiz-hub-open,
+html body .quizzes-phone-prod .quiz-hub-open {
+  background: var(--btn-teal, #1b5e58) !important;
+  border: 1.5px solid var(--btn-teal, #1b5e58) !important;
+  color: #fff !important;
+}
+html body .quiz-hub .quiz-hub-open:hover,
+html body .quizzes-phone-prod .quiz-hub-open:hover {
+  background: var(--btn-teal-hover, #144842) !important;
+  border-color: var(--btn-teal-hover, #144842) !important;
+}
+
+/* EPT-24: phone and tablet Subject Guide puts the subject finder above the verses.
+   The subject title and summary stay first. The jump button is no longer needed. */
+@media (max-width: 1199px) {
+  html body main .topic-page .ws-topics-main { display: contents !important; }
+  html body main .topic-page .ws-topics-main > .ws-topic-header { order: 1; }
+  html body main .topic-page .ws-topics-main > .topic-summary { order: 2; }
+  html body main .topic-page .ws-topics-main > .ws-related-row { order: 3; }
+  html body main .topic-page .ws-grid-3col > .ws-topics-rail { order: 4; }
+  html body main .topic-page .ws-topics-main > .topic-start-here { order: 5; }
+  html body main .topic-page .ws-topics-main > .topic-index-title { order: 6; }
+  html body main .topic-page .ws-topics-main > .topic-subtopics { order: 7; }
+  html body main .topic-page .ws-topics-main > .topic-notes { order: 8; }
+  html body main .topic-page .ws-grid-3col > .ws-context-pane { order: 9; }
+  html body main .topic-page .pt-browse-subjects { display: none !important; }
+
+  html body main .topic-page .ws-topics-main > .ws-topic-header,
+  html body main .topic-page .ws-topics-main > .topic-summary,
+  html body main .topic-page .ws-topics-main > .ws-related-row {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding-left: 14px;
+    padding-right: 14px;
+    background: var(--bg, #fffdf8);
+    border-left: 1px solid var(--line, rgba(90, 70, 50, 0.16));
+    border-right: 1px solid var(--line, rgba(90, 70, 50, 0.16));
+  }
+  html body main .topic-page .ws-topics-main > .ws-topic-header {
+    padding-top: 14px;
+    border-top: 1px solid var(--line, rgba(90, 70, 50, 0.16));
+    border-radius: 12px 12px 0 0;
+  }
+  html body main .topic-page .ws-topics-main > .ws-related-row {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line, rgba(90, 70, 50, 0.16));
+    border-radius: 0 0 12px 12px;
+  }
+  html body main .topic-page .ws-grid-3col { gap: 12px; }
+  html body main .topic-page .ws-topics-main > .ws-topic-header,
+  html body main .topic-page .ws-topics-main > .topic-summary { margin-bottom: -12px; }
+  html body main .topic-page .ws-topics-main > .topic-start-here,
+  html body main .topic-page .ws-topics-main > .topic-subtopics,
+  html body main .topic-page .ws-topics-main > .topic-notes {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* EPT-25: keep Timeline search and era pills, but compact them so the first era sits higher. */
+@media (max-width: 1199px) {
+  .timeline-phone-prod .section-header-bar { margin-bottom: 4px !important; }
+  .timeline-phone-prod .section-header p,
+  .timeline-phone-prod .muted { margin-top: 2px; margin-bottom: 6px; }
+  .timeline-phone-prod .back-btn { margin-bottom: 6px; }
+  .timeline-list-finder { gap: 6px !important; margin-bottom: 8px; }
+  .timeline-list-search .ws-search-input { min-height: 44px; }
+  .timeline-era-jump-pill { min-height: 44px; }
+}
+
+/* EPT-36: once the floating Back is showing, phone and tablet pages scroll inside the body
+   and keep a bottom strip clear, so the pill sits below the content instead of over it. */
+@media (max-width: 1199px) {
+  html:has(.floating-back.is-visible) {
+    height: 100dvh;
+    overflow: hidden;
+  }
+  html:has(.floating-back.is-visible) body {
+    height: calc(100dvh - 76px);
+    overflow-y: auto;
+    padding-bottom: 12px;
+    box-sizing: border-box;
+  }
+}
+
+/* EPT-31: ultra-wide tall screens use the lower area on Plans, Quizzes and crisis care. */
+@media (min-width: 2200px) and (min-height: 1000px) {
+  html body main .plans-page-wrap .plans-b2-left .plan-category-groups {
+    grid-auto-rows: 1fr;
+    align-content: stretch;
+    height: 100%;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card {
+    justify-content: center;
+    padding: 18px 20px !important;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card h3 { font-size: 24px; }
+
+  html body main .quizzes-wide-dash .ws-quiz-card {
+    justify-content: center;
+    gap: 22px;
+  }
+  html body main .quizzes-wide-dash .ws-quiz-session-strip { margin-top: 12px; }
+  html body main .quizzes-wide-dash .ws-quiz-question { font-size: 34px; line-height: 1.25; }
+  html body main .quizzes-wide-dash .ws-quiz-option {
+    min-height: 96px;
+    font-size: 24px;
+    align-items: center;
+    padding: 18px 22px;
+  }
+
+  html body main .on-your-mind .ff-browse {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  html body main .on-your-mind .ff-browse > .ff-tabs { flex: 0 0 auto; }
+  html body main .on-your-mind .ff-browse > .ff-groups {
+    flex: 1 1 auto;
+    align-content: stretch;
+    grid-auto-rows: 1fr;
+  }
+  html body main .on-your-mind .ff-acc { display: flex; flex-direction: column; }
+  html body main .on-your-mind .ff-acc-toggle { flex: 1 1 auto; min-height: 96px; }
+  html body main .on-your-mind .ff-results .ff-quote { font-size: 26px; line-height: 1.45; }
+  html body main .on-your-mind .ff-results .ff-leadin { font-size: 20px; }
+}
+
+@media (min-width: 2200px) and (min-height: 1000px) {
+  html body main .on-your-mind .ff-b2-default-preview {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  html body main .on-your-mind .ff-b2-default-preview > .ff-card {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 28px 32px;
+  }
+  html body main .on-your-mind .ff-b2-default-preview .ff-quote { font-size: 28px; line-height: 1.45; }
+  html body main .on-your-mind .ff-b2-default-preview .ff-leadin { font-size: 22px; }
+}
+@media (min-width: 2200px) and (min-height: 1000px) {
+  html body main .quizzes-wide-dash .ws-quiz-card { max-width: none; width: 100%; }
+  html body main .quizzes-wide-dash .ws-quiz-options { width: 100%; }
+}
+
+/* EPT-31 follow-up: stretch the inner content so the ultra-wide lower area is used. */
+@media (min-width: 2200px) and (min-height: 1000px) {
+  html body main .plans-page-wrap .plans-b2-right {
+    display: flex;
+    flex-direction: column;
+  }
+  html body main .plans-page-wrap .plans-b2-right .plans-b2-day-grid {
+    flex: 1 1 auto;
+    grid-auto-rows: 1fr;
+    align-content: stretch;
+  }
+  html body main .plans-page-wrap .plans-b2-right .plans-b2-day-card,
+  html body main .plans-page-wrap .plans-b2-right .plans-b2-day-link {
+    height: 100%;
+  }
+  html body main .plans-page-wrap .plans-b2-right .plans-b2-day-link {
+    justify-content: center;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-compact {
+    justify-content: center;
+  }
+
+  html body main .quizzes-wide-dash .ws-quiz-card {
+    display: flex;
+    flex-direction: column;
+  }
+  html body main .quizzes-wide-dash .ws-quiz-options {
+    flex: 1 1 auto;
+    grid-auto-rows: 1fr;
+    align-content: stretch;
+  }
+  html body main .quizzes-wide-dash .ws-quiz-option {
+    height: 100%;
+    min-height: 140px;
+  }
+
+  html body main .on-your-mind .ff-b2-default-preview > .ff-card {
+    justify-content: space-evenly;
+    gap: 28px;
+  }
+  html body main .on-your-mind .ff-b2-default-preview .ff-quote { font-size: 36px; line-height: 1.4; }
+  html body main .on-your-mind .ff-b2-default-preview .ff-leadin { font-size: 26px; }
+  html body main .on-your-mind .ff-b2-default-preview .ff-card-title { font-size: 40px; }
+  html body main .on-your-mind .ff-b2-default-preview .ff-scene { min-height: 160px; }
+  html body main .on-your-mind .ff-b2-default-preview .ff-scene img { height: 128px; width: auto; }
+}
+@media (min-width: 2200px) and (min-height: 1000px) {
+  html body main .plans-page-wrap .plans-b2-left .plan-card-compact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+  }
+  html body main .plans-page-wrap .plans-b2-right .plans-b2-day-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+  }
+  html body main .plans-page-wrap .plans-b2-right .plans-b2-day-title { font-size: 22px; }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-compact h3,
+  html body main .plans-page-wrap .plans-b2-left .plan-card-compact h2 { font-size: 26px; }
+}
+@media (min-width: 2200px) and (min-height: 1000px) {
+  html body main .plans-page-wrap .plans-b2-left .plan-card-compact .plan-card-actions {
+    margin-top: 8px !important;
+  }
+  html body main .plans-page-wrap .plans-b2-left .plan-card-compact .plan-card-desc {
+    flex: 0 0 auto;
+  }
+}

@@ -37,6 +37,7 @@ import "./button-colors.css";
 import "./reader-scene-cards.css";
 import "./explore-onescreen.css";
 import "./emmaus-mark.css";
+import "./framed-parchment.css";
 import { EmmausMark } from "@/components/EmmausMark";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { ResetToast } from "@/components/ResetToast";

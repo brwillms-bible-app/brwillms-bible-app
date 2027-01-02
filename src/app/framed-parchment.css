@@ -1,0 +1,145 @@
+/* Style direction A, Framed Parchment (Barry, Jan 1, 2027 10:49 PM).
+   Color, borders, frames and shadows only. Layout is unchanged.
+   Shared variables let later palette work recolor this without rewriting selectors. */
+
+:root {
+  --fp-page: #e3cfa4;
+  --fp-card: #fffaf0;
+  --fp-card-inner: #fffdf6;
+  --fp-stage: #f3e7cc;
+  --fp-border: #7a5a2e;
+  --fp-border-inner: #a07c42;
+  --fp-map: #6b4c22;
+  --fp-heading: #2a1f15;
+  --fp-shadow: rgba(92, 64, 30, 0.14);
+  --btn-teal: #164e49;
+  --btn-teal-hover: #103b37;
+}
+html[data-theme="night"] {
+  --fp-page: #0e0b08;
+  --fp-card: #261e17;
+  --fp-card-inner: #2e251c;
+  --fp-stage: #261e17;
+  --fp-border: #9a7c4c;
+  --fp-border-inner: #9a7c4c;
+  --fp-map: #c2a36a;
+  --fp-heading: #f6ecda;
+  --fp-shadow: rgba(0, 0, 0, 0.5);
+  --btn-teal: #2f8279;
+  --btn-teal-hover: #3a968c;
+}
+
+html, html body {
+  background-color: var(--fp-page) !important;
+  background-image: none !important;
+}
+
+html :is(
+  .b3-home-card, .b3-home-stage, .hw-resume, .hw-plan, .b3-feeling-preview,
+  .home-hero, .home-votd, .ot-books, .htf-card, .painted-scene, .home-scene-card,
+  .ws-rail, .ws-stage, .map-place-detail, .in-history-box, .in-history-item, .hub-map-legend, .map-legend-toggle, .album-map-item,
+  .b3-rail-card, .scripture-text, .b3-study-right, .b3-art-frame, .b3-note-box,
+  .plan-card, .scene-card, .timeline-scene-card, .quiz-hub-card, .pt-list-group
+) {
+  background-color: var(--fp-card) !important;
+  border: 2px solid var(--fp-border) !important;
+  box-shadow: 0 3px 0 var(--fp-shadow), 0 8px 18px var(--fp-shadow) !important;
+}
+
+html :is(.b3-feeling-preview, .hw-resume, .hw-plan, .in-history-item) {
+  background-color: var(--fp-card-inner) !important;
+  border-color: var(--fp-border-inner) !important;
+}
+html:not([data-theme="night"]) .ws-stage { background-color: var(--fp-stage) !important; }
+
+html .map-frame {
+  border: 3px solid var(--fp-map) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 0 5px var(--fp-card), 0 0 0 7px var(--fp-border), 0 10px 22px rgba(92, 64, 30, 0.22) !important;
+  overflow: hidden;
+}
+
+html :is(
+  .b3-home-card h2, .b3-home-card h3, .ws-rail h2, .ws-stage h1, .ws-stage h2,
+  .b3-rail-card h2, .b3-rail-card h3, .b3-study-right h2, .home-hero h1, .home-votd h2,
+  .map-place-detail h2, .map-place-detail h3
+) { color: var(--fp-heading) !important; }
+
+/* Night Home "What's on your mind" panel stayed cream. */
+html[data-theme="night"] .b3-feeling-preview {
+  background-image: none !important;
+  background-color: var(--fp-card-inner) !important;
+}
+html[data-theme="night"] :is(.b3-feeling-quote, .b3-feeling-quote *, .b3-feeling-preview p) {
+  color: #f1e6d2 !important;
+}
+
+/* Phone and tablet Settings: solid buttons, not faint outlines. */
+@media (max-width: 1199px) {
+  html body .settings-gear {
+    background: var(--btn-teal) !important;
+    border: 2px solid var(--btn-teal) !important;
+    color: #fff !important;
+  }
+  html body .settings-gear * { color: #fff !important; }
+  html body .settings-size label:not(.is-selected) {
+    background: var(--btn-teal) !important;
+    border-color: var(--btn-teal) !important;
+    color: #fff !important;
+  }
+  html body .settings-size label.is-selected {
+    background: #8a4b2f !important;
+    border-color: #8a4b2f !important;
+    color: #fff !important;
+  }
+}
+
+html[data-theme="night"] body .b3-home-feelings {
+  background: var(--fp-card) !important;
+  background-color: var(--fp-card) !important;
+  background-image: none !important;
+  border: 2px solid var(--fp-border) !important;
+  color: #f1e6d2 !important;
+}
+@media (max-width: 1199px) {
+  html body .settings-close-top,
+  html body .settings-panel .settings-close {
+    background: var(--btn-teal) !important;
+    border-color: var(--btn-teal) !important;
+    color: #fff !important;
+  }
+}
+html[data-theme="night"] body .b3-home-feelings .b3-oym-band {
+  background: var(--fp-card) !important;
+  background-image: none !important;
+  color: #f1e6d2 !important;
+}
+html[data-theme="night"] body .b3-home-feelings .b3-oym-band * { color: #f1e6d2; }
+
+/* Minimum text sizes: 12px labels, 13px controls. Verse numbers stay superscripts. */
+html body .story-step-eyebrow { font-size: 12px !important; }
+html body .logo-tagline,
+html body .wln-brand-sub { font-size: 12px !important; }
+html body .settings-gear-label,
+html body a[href*="copyright"],
+html body .ws-verse-context-cue,
+html body .quiz-hub-score,
+html body .plans-b2-day-num,
+html body .ws-rail-count,
+html body .b3-feeling-chip,
+html body .timeline-era-jump-num,
+html body .b3-goto-full,
+html body .b3-goto-go,
+html body .b3-inline-action,
+html body .b3-btn-secondary,
+html body .story-step-label,
+html body .ws-rail-item-sub {
+  font-size: 13px !important;
+}
+html body .b3-home-feelings .b3-feeling-chip { font-size: 13px !important; }
+html body .story-step .story-step-eyebrow,
+html body .story-step-eyebrow { font-size: 13px !important; }
+html body .in-history-badge { font-size: 12px !important; }
+html body .bible-era-scene .muted,
+html body .ws-era-art-meta,
+html body .ws-era-art-meta span { font-size: 13px !important; }

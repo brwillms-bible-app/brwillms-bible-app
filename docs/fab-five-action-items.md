@@ -673,3 +673,19 @@ Checked at all 10 sizes in light and night (contact sheets `final-progress-sheet
 ### Quizzes hub, night mode
 
 - **BN7 (Workflow Expert) — fixed.** On phone and tablet (<1200) the outer `.quiz-hub` panel in night mode was rgb(34, 28, 22), lighter than its cards; it now matches the dark page rgb(14, 11, 8) at 390x844, 820x1180, 1024x768 and 1080x1920. Wide screens are unchanged.
+
+
+## 2027-01-02 — Home plan fix, All-Books one-screen view & polish (branch `preview/home-books-polish-20270102`)
+
+### Mockup & Final 8-Reviewer Council (10 sizes, light & night)
+
+| # | Reviewer | Score | Page / Device / Issue | Status | Notes |
+|---|---|---|---|---|---|
+| HBP-1 | Biblical / Pastoral SME | 9.4 | My Album & Home counts (all sizes); Home plan multi-passage days; All-Books canonical sections. | decided | Excluded `char-the_lord` from `albumCardCounts` via shared `albumVisibleCards` so Home & My Album agree on 985 cards; passed live `planState` to `firstIncompletePassage`; preserved all 10 canonical sections with book counts in All-Books. |
+| HBP-2 | UX Designer | 9.3 | Phone (`390×844`) flush-to-edge gutter; Progress (`1280×720`, `1366×768`) bottom void & NT `+` clipping; All-Books (`2048×640`) bottom 106px overflow. | decided | Fixed `phone-production-scope.css` (`padding: 16px !important`); switched laptop Progress to 1-col horizontal rows with `minmax(105px, 1.05fr) minmax(56px, 0.9fr) auto auto`; compacted wide All-Books header & `ExpandMark` circles so all 66 books fit with 0px overflow at `1280×720`–`3440×1440`. |
+| HBP-3 | Product / Everyday Reader | 9.4 | Phone & wide Home after picking a reading plan (`bible-in-a-year`); All-Books scrolling. | decided | Hid `HomeFirstVisitHero` & `HomePaintingStrip` whenever `planActive` is true; added plan title & day to `TodayReadingCard` kicker; handled `planFinished` so finishing a plan never drops back to `"new"`. |
+| HBP-4 | Pastor / Small-Group Leader | 9.3 | Shared reading plan continuity on Home; fast 66-book lookup in All-Books. | decided | Home leads immediately with Day N reading on phone and wide (with painting stage on wide); all 66 books visible in one glance on wide light & night. |
+| HBP-5 | Ethical Subscription Strategist | 9.4 | All routes & sizes. | decided | Zero upsells, paywalls, or friction added across Home, My Album, Progress, or All-Books. |
+| HBP-6 | Workflow Expert | 9.4 | Wide one-screen canon (`1280×720`–`3440×1440`), Back navigation freshness. | decided | Programmatically verified 0px outer scroll across all wide sizes on Home (plan), All-Books, My Album, and Progress; 0px inner scroll on All-Books at all 6 wide sizes + `1080×1920`; added `pageshow`/`focus` listeners to `useReadingPlan`. |
+| HBP-7 | Educational Expert | 9.3 | Plan progress cues on Home; collapsible canonical groups in All-Books. | decided | Added `ExpandMark` plus/minus circles to every All-Books section group plus `Collapse all / Expand all` control and denser multi-column `Show all books` grid on Progress. |
+| HBP-8 | Older / Less Tech-Savvy Reader | 9.2 | Phone gutter, button contrast, minimum 13px text; minor wrap on `1280×720` Progress NT Paul's Letters meta (`"13 books · all open"`). | open for review | Solid filled teal buttons, Framed Parchment borders, >=13px book names and 16px phone gutter verified. Minor 2-line wrap on `1280×720` NT Paul's Letters sub-label is readable and unclipped; logged for optional future micro-polish. |

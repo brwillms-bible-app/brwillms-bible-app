@@ -435,3 +435,38 @@ html[data-theme="night"] .book-pick-item:hover {
   .book-pick-grid { grid-template-columns: repeat(auto-fill, minmax(122px, 1fr)); gap: 5px 6px; }
   .book-pick-item { min-height: 31px; padding: 4px 9px; font-size: 13px; }
 }
+
+@media (min-width: 1200px) {
+  .book-picker-section-toggle .expand-mark {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    font-size: 14px;
+  }
+  .book-pick-item {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 1200px) and (max-height: 760px) {
+  .book-picker { max-height: 96dvh; }
+  .book-picker-head { padding: 5px 12px 5px 16px; }
+  .book-picker-title { font-size: 1.18rem; }
+  .book-picker-head-actions .verse-jump-switcher,
+  .book-picker-toggle-all { min-height: 32px; padding: 2px 10px; font-size: 13px; }
+  .book-picker-close { width: 32px; height: 32px; }
+  .book-picker-body { padding: 5px 14px 8px; }
+  .book-picker-testament { margin: 0 0 4px; padding-bottom: 2px; font-size: 1.05rem; }
+  .book-picker-group { margin-top: 4px; padding: 4px 7px 5px; border-radius: 8px; }
+  .book-picker-group > .book-picker-section { margin: 0 0 3px; }
+  .book-picker-section-toggle { min-height: 22px; font-size: 12px; }
+  .book-picker-section-toggle .expand-mark { width: 22px; height: 22px; min-width: 22px; min-height: 22px; font-size: 13px; }
+  .book-pick-grid { grid-template-columns: repeat(auto-fill, minmax(126px, 1fr)); gap: 4px 5px; }
+  .book-pick-item { min-height: 26px; padding: 3px 7px; font-size: 13px; }
+}
+
+@media (min-width: 1200px) and (max-width: 1499px) and (max-height: 760px) {
+  .book-pick-grid { grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: 3px 4px; }
+  .book-pick-item { min-height: 25px; padding: 2px 5px; font-size: 13px; white-space: normal; }
+}

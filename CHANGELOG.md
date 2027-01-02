@@ -4,6 +4,13 @@ A plain-language record of what changed in Emmaus for readers, newest first. Eac
 
 Keeping this file current is a standing step in the Production Release Checklist (`docs/book-definition-of-done.md`): every production release gets a new dated entry here before Barry is asked to approve it.
 
+## Unreleased — Home plan fix, All-Books one-screen view & polish (2027-01-02)
+- **Phone side gutter**: fixed a `padding: revert !important` rule that collapsed `<main>` padding to 0px on phones; every phone page now has a consistent 16px side gutter.
+- **My Album count agreement**: excluded `char-the_lord` consistently via `albumVisibleCards` so both the left summary panel (`0 / 985 in your album`) and grid header (`0 of 985 · All cards`) agree on 985 cards.
+- **Progress on laptops (1280×720, 1366×768)**: stacked the 5 closed section rows cleanly in 1 column with the per-testament summary line so both Old and New Testament panels fill evenly without sparse tiles or empty bottom space.
+- **Home after picking a reading plan**: choosing a reading plan now counts as started on both phone and wide Home — phone hides the Meet Jesus hero and painting strip and leads with Today's reading (with plan name and day), wide passes live plan progress to `firstIncompletePassage`, and finishing a plan never falls back to the new-reader state.
+- **All-Books one-screen view**: redesigned the Books picker with Framed Parchment styling, a compact single-row top bar (Jump, Collapse/Expand all, filled Close), Old and New Testament side by side, plus/minus circle (`ExpandMark`) expand/collapse on every canonical section group, and a compact multi-column grid fitting all 66 books on one screen with zero outer or inner scroll across wide sizes (1280×720 through 3440×1440) and vertical 1080×1920, plus tighter multi-column book grids for Progress "Show all books".
+
 ## [Unreleased]
 
 Private preview only. Nothing below is on live production, and production stays on hold.
@@ -118,62 +125,3 @@ Tag: `release-2026-12-22-home-wide-maps-a2hs` (Barry's go-live, Dec 22, 2026).
 
 - Wide and ultra-wide Home: pop-up at-a-glance lists line up, art keeps its full 16:9 shape without cropping, and one Progress card sits in the left half beside a larger painting.
 - Wide and ultra-wide Maps: the map is slightly smaller and the place legend sits to the right of the map, so readers no longer scroll down to see it.
-- Add to Home Screen now lives only in the settings gear, not on Home.
-- Home for readers who have started shows one Continue card; readers who have not started still see Meet Jesus; a "What's next" card appears after finishing.
-- Home Listen opens the chapter reader with the moving highlight; Home shows one story card and no Meet Jesus button.
-- Home council fixes H1–H4, and a Back button in the chapter play bar.
-
-## [2026-12-21] Meet Jesus steps aside once finished — `d607f9cd`
-
-Tag: `release-2026-12-21-meet-jesus-finished`.
-
-- On Home, the Meet Jesus card steps aside once a reader has finished it.
-
-## [2026-12-21] Character portraits and dashboard polish — `4c36395b`
-
-Tag: `release-2026-12-21-portraits-and-dashboard-polish`.
-
-- 27 approved character portraits wired across 9 books; no portraits left pending.
-- D-series fixes from the 8-member dashboard review.
-
-## [2026-12-21] Wide dashboards and art fixes — `19cee1e9`
-
-Tag: `release-2026-12-21-wide-dashboards-and-art-fixes`.
-
-- Interactive dashboards (Study, Home, Maps, Quizzes, Timeline, Subject Guide) on wide and ultra-wide screens (1200px and wider). Phones below 1200px keep the production layout.
-- Fixed 76 scenes that span more than one chapter, reused 20 portraits where the same person appears, cleaned up 23 minor roles, and hardened the completeness gate.
-- Big-screen bundles: multi-column dashboards and three-rail readers; ease of use, navigation, back-navigation, tap targets, and consistent naming across all 66 books.
-
-## [2026-12-21] Verse of the Day links and wide-screen Maps — `ad4a8112`
-
-Tag: `release-2026-12-21-ultrawide-maps-and-context`.
-
-- Verse of the Day "Read in context" opens inside Emmaus for every book, never on an outside site.
-- Widescreen and ultra-wide Maps: a smaller inline map with side rails, a full Map Dashboard, closer framing of the Genesis overview, and bigger, high-contrast Back and Close buttons.
-
-## [2026-12-20] All 66 books — `b7dc52b1`
-
-Tag: `release-2026-12-20-all-66-books`.
-
-- Every book of the Bible can be opened. Books without narration show "Read only · Audio coming soon".
-- Home lists all 27 New Testament books in grouped sections, matching the Old Testament.
-- App-wide back navigation: a clear Back button at the top of every internal page, returning to the exact previous page.
-- Maps standard: place pills always visible, tapped place details in a card below the map, a place pre-selected on load, and a Prev / counter / Next bar at the top of the detail card.
-- Tablet layout tuning, and Meet Jesus phone polish.
-
-## [2026-12-19] Eight-book release — `810f7dab`
-
-Tag: `release-2026-12-19-8-books`.
-
-- Inline scene headings inside the chapter reader, rolled out to all 8 built books; the expanded scene panel sits in its own card, separate from the Scripture.
-- Leviticus and Deuteronomy narration recorded; Genesis 1–12 re-recorded; Jesus's lines in John and Luke re-recorded with a calmer, warmer delivery. Audio rebuilt as clean single-encode files.
-- "In History" notes: 38 verified outside historical witnesses and archaeological finds across the 8 books.
-- Fast verse jump and search; Meet Jesus 7-scene playlist.
-- Promise cards for Joshua and Luke.
-- Floating play/pause on desktop scene pages.
-
-## [2026-12-12] Earlier release — `0437f272`
-
-Tag: `release-2026-12-12`.
-
-- Quizzes, unified reader, person pages, and wide-screen header work from the Dec 12 bundle. Galilee and Judea map narration re-recorded with the current Luke wording.

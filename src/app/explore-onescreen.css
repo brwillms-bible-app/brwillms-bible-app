@@ -854,3 +854,164 @@
     color: #ffffff !important;
   }
 }
+
+/* Phone and tablet Maps (Jan 1, 2027): show the live map instead of the long text list. */
+@media (max-width: 1199px) {
+  html body main .maps-page .maps-phone-prod { display: none !important; }
+  html body main .maps-page .maps-wide-dash { display: block !important; }
+}
+
+/* Phone and tablet Subject Guide (Jan 1, 2027): subject search and browse, no duplicate back links. */
+@media (max-width: 1199px) {
+  html body main .topic-page .topics-phone-prod { display: none !important; }
+  html body main .topic-page .topics-wide-dash { display: block !important; }
+  html body main .topic-page .topic-nav-links { display: none !important; }
+}
+
+/* Phone crisis care: feeling groups come right after the 988/911 note, before the search. */
+@media (max-width: 767px) {
+  html body main .ff.ff-b2-split > .ff-browse { order: 0; margin-top: 4px; }
+  html body main .ff.ff-b2-split > .ff-form { order: 1; }
+  html body main .ff.ff-b2-split > .ff-results { order: 2; }
+  html body main .on-your-mind .ff-intro { margin-bottom: 0; }
+  html body main .ff.ff-b2-split > .ff-support { margin-bottom: 8px; }
+}
+
+/* Timeline on phone and tablet: era jump, and My Album / Progress after the eras. */
+@media (max-width: 1199px) {
+  .timeline-era-jump { margin: 4px 0 16px; }
+  .timeline-era-jump-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 44px;
+    margin: 0 0 8px;
+    padding: 6px 12px;
+    border-radius: 12px;
+    background: #1f5f5a;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+  }
+  .timeline-era-jump-label::-webkit-details-marker { display: none; }
+  .timeline-era-jump-label .expand-mark { color: #fff; border-color: #fff; }
+  html[data-theme="night"] .timeline-era-jump-label { background: #2f7d76; }
+  .timeline-era-jump-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .timeline-era-jump-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #1f5f5a;
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+  }
+  .timeline-era-jump-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.2);
+    font-size: 12px;
+  }
+  html[data-theme="night"] .timeline-era-jump-pill { background: #2f7d76; color: #fff !important; }
+  .timeline-related-after { margin-top: 18px; }
+  .timeline-phone-prod .bible-era { scroll-margin-top: 12px; }
+}
+@media (min-width: 1200px) {
+  .timeline-era-jump { display: none; }
+}
+
+/* Phone Quizzes: two compact columns and Old/New Testament jumps. */
+@media (max-width: 719px) {
+  .quizzes-phone-prod .quiz-hub-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .quizzes-phone-prod .quiz-hub-card {
+    gap: 4px;
+    padding: 10px 10px 12px;
+  }
+  .quizzes-phone-prod .quiz-hub-book { font-size: 1.15rem; }
+  .quizzes-phone-prod .quiz-hub-meta,
+  .quizzes-phone-prod .quiz-hub-score { font-size: 13px; }
+  .quizzes-phone-prod .quiz-hub-open {
+    width: 100%;
+    padding: 8px 6px;
+    font-size: 14px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.2;
+  }
+}
+@media (max-width: 1199px) {
+  .quiz-hub-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+  .quiz-hub-jump-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #1f5f5a;
+    color: #fff !important;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none !important;
+  }
+  html[data-theme="night"] .quiz-hub-jump-pill { background: #2f7d76; }
+  .quizzes-phone-prod .quiz-hub-card { scroll-margin-top: 12px; }
+}
+
+/* Phone Plans: tighten the top so the first plan card is on the first screen. */
+@media (max-width: 767px) {
+  html body main .plans-page-wrap .plan-page-head { margin-bottom: 10px; }
+  html body main .plans-page-wrap .plan-page-head .section-header-title { font-size: 26px; line-height: 1.15; margin-bottom: 4px; }
+  html body main .plans-page-wrap .plan-page-lead { margin-top: 4px; font-size: 16px; line-height: 1.35; }
+  html body main .plans-page-wrap .plan-card-meet-jesus { padding-top: 10px; padding-bottom: 10px; margin-bottom: 8px; }
+  html body main .plans-page-wrap .plan-card-meet-jesus .plan-card-desc { margin: 2px 0 6px; }
+  html body main .plans-page-wrap .plan-category-bar { margin-top: 8px; margin-bottom: 10px; gap: 6px; }
+  html body main .plans-page-wrap .plan-category-head { margin-bottom: 6px; }
+  html body main .plans-page-wrap .plan-category-desc { display: none; }
+}
+
+/* Wide Quizzes: keep the hidden rail links inside their rows so the document is not thousands of pixels tall. */
+@media (min-width: 1200px) {
+  html body main .quizzes-wide-dash .ws-quiz-rail-list > li { position: relative; }
+}
+
+/* Phone and tablet Maps: place pills at least 12px, matching wide. */
+@media (max-width: 1199px) {
+  html body main .maps-page .map-place-pill .map-label { font-size: 12px !important; }
+}
+
+/* Phone and tablet Subject Guide: verse numbers at least 12px. */
+@media (max-width: 1199px) {
+  html body main .topic-page sup.ws-verse-num { font-size: 12px !important; }
+}
+
+/* Phone and tablet night mode: the map and Subject Guide now use the wide workspace,
+   whose cream pills kept light text, so labels vanished. Match the wide night colors. */
+@media (max-width: 1199px) {
+  html[data-theme="night"] body main .maps-page .ws-filter-pill:not(.is-active),
+  html[data-theme="night"] body main .maps-page .ws-action-link,
+  html[data-theme="night"] body main .topic-page .ws-related-pill,
+  html[data-theme="night"] body main .topic-page .ws-action-link {
+    background: #2a2219 !important;
+    color: #f3ead8 !important;
+    border-color: #6b5a42 !important;
+  }
+  html[data-theme="night"] body main .maps-page .ws-rail-controls,
+  html[data-theme="night"] body main .topic-page .ws-rail-controls {
+    background: transparent !important;
+  }
+}

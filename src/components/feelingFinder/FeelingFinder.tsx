@@ -336,7 +336,7 @@ export function FeelingFinder({
               setSelectedId(null);
               setActiveTopic(null);
             }}
-            placeholder="Tell us what's on your mind, or search any Bible subject…"
+            placeholder="What's on your mind, or a subject…"
             autoComplete="off"
             enterKeyHint="search"
             data-testid="ff-input"

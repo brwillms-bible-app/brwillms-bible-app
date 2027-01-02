@@ -158,7 +158,7 @@ export function BibleTimelineView({
   // Production timeline list (phone & narrow screens < 1200px): every era in story order, as on live production.
   let prodAnchored = false;
   const prodEraPanels = eras.map(({ period, books }, i) => (
-    <li key={period.id} className={`bible-era${books.length ? "" : " is-empty"}`} data-testid={`era-${period.id}`}>
+    <li key={period.id} id={`timeline-era-${period.id}`} className={`bible-era${books.length ? "" : " is-empty"}`} data-testid={`era-${period.id}`}>
       <div className="bible-era-marker" aria-hidden="true">{i + 1}</div>
       <div className="bible-era-body">
         {embedded ? <h3>{period.label}</h3> : <h2>{period.label}</h2>}
@@ -246,22 +246,36 @@ export function BibleTimelineView({
               <p className="muted">
                 From creation to the early church. Eras are in story order; dates are approximate and left out on purpose.
               </p>
-              <p className="timeline-related-link" data-testid="timeline-album-row">
-                <span className="timeline-related-lead">See this Timeline in My Album:</span>{" "}
-                <Link href="/collection?tab=explore&view=timeline" className="hub-link" data-testid="timeline-album-link">
-                  My Album
-                </Link>
-              </p>
-              <p className="timeline-related-link" data-testid="timeline-progress-row">
-                <span className="timeline-related-lead">Track your reading:</span>{" "}
-                <Link href="/progress" className="hub-link" data-testid="timeline-progress-link">
-                  Progress
-                </Link>
-              </p>
             </SectionHeader>
           </>
         )}
+        <details className="timeline-era-jump" data-testid="timeline-era-jump">
+          <summary className="timeline-era-jump-label">Jump to an era <ExpandMark /></summary>
+          <nav className="timeline-era-jump-pills" aria-label="Jump to an era">
+            {eras.map(({ period }, i) => (
+              <a key={period.id} href={`#timeline-era-${period.id}`} className="timeline-era-jump-pill">
+                <span className="timeline-era-jump-num">{i + 1}</span> {period.label}
+              </a>
+            ))}
+          </nav>
+        </details>
         <ol className="bible-timeline">{prodEraPanels}</ol>
+        {!embedded ? (
+          <div className="timeline-related-after" data-testid="timeline-related-after">
+            <p className="timeline-related-link" data-testid="timeline-album-row">
+              <span className="timeline-related-lead">See this Timeline in My Album:</span>{" "}
+              <Link href="/collection?tab=explore&view=timeline" className="hub-link" data-testid="timeline-album-link">
+                My Album
+              </Link>
+            </p>
+            <p className="timeline-related-link" data-testid="timeline-progress-row">
+              <span className="timeline-related-lead">Track your reading:</span>{" "}
+              <Link href="/progress" className="hub-link" data-testid="timeline-progress-link">
+                Progress
+              </Link>
+            </p>
+          </div>
+        ) : null}
       </div>
       {/* Wide & ultra-wide (>= 1200px): the live era-rail Timeline workspace. */}
       <div className="wide-dash-only timeline-wide-dash">

@@ -1,87 +1,122 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { readReadingPlan, resolveTodayReading } from "@/lib/readingPlans/progress";
-import { getReadingDay } from "@/lib/readingPlans/catalog";
-import { bookSlug } from "@/lib/readingPlans/catalog";
+import { readReadingPlan, resolveTodayReading, READING_PLAN_EVENT } from "@/lib/readingPlans/progress";
+import { getReadingDay, bookSlug } from "@/lib/readingPlans/catalog";
+import { askOffline, offlineWorker } from "@/components/offline/offlineClient";
 
-type ConnectionHint = { saveData?: boolean; effectiveType?: string };
+type ConnectionHint = { saveData?: boolean; effectiveType?: string; type?: string };
 
 function connectionHint(): ConnectionHint {
   const c = (navigator as Navigator & { connection?: ConnectionHint }).connection;
-  return c ? { saveData: !!c.saveData, effectiveType: c.effectiveType } : {};
+  return c ? { saveData: !!c.saveData, effectiveType: c.effectiveType, type: c.type } : {};
 }
 
-function send(message: Record<string, unknown>) {
-  const sw = navigator.serviceWorker?.controller;
-  if (sw) sw.postMessage(message);
-}
-
-let manifestPromise: Promise<{ books: Record<string, { name: string; pages: string[]; scenes: string[]; sceneIds: string[] }>; sceneBook: Record<string, string> }> | null = null;
+type Manifest = {
+  books: Record<string, { name: string }>;
+  sceneBook: Record<string, string>;
+  scenes?: Record<string, { slug: string; chapter: number }>;
+};
+let manifestPromise: Promise<Manifest> | null = null;
 function manifest() {
-  if (!manifestPromise) manifestPromise = fetch("/offline/books.json").then((r) => r.json());
+  if (!manifestPromise) {
+    manifestPromise = fetch("/offline/books.json").then((r) => r.json()).catch((e) => {
+      manifestPromise = null;
+      throw e;
+    });
+  }
   return manifestPromise;
 }
 
-function slugForPath(pathname: string, sceneBook: Record<string, string>): string | null {
-  let m = /^\/book\/([a-z0-9-]+)(?:\/\d+)?\/?$/.exec(pathname);
-  if (m) return m[1];
-  m = /^\/read\/([a-z0-9-]+)/.exec(pathname);
-  if (m) return m[1];
-  m = /^\/scene\/([^/]+)/.exec(pathname);
-  if (m) return sceneBook[decodeURIComponent(m[1])] ?? null;
-  m = /^\/quizzes?\/([a-z0-9-]+)/.exec(pathname);
-  if (m) return m[1];
+function locationBook(pathname: string, m: Manifest): { slug: string; chapter?: number } | null {
+  let match = /^\/(?:book|read)\/([a-z0-9-]+)(?:\/(\d+))?\/?$/.exec(pathname);
+  if (match) return { slug: match[1] === "psalm" ? "psalms" : match[1], chapter: match[2] ? Number(match[2]) : undefined };
+  match = /^\/scene\/([^/]+)/.exec(pathname);
+  if (match) {
+    let id = match[1];
+    try { id = decodeURIComponent(id); } catch { /* keep original */ }
+    const slug = m.sceneBook[id];
+    return slug ? { slug, chapter: m.scenes?.[id]?.chapter } : null;
+  }
   return null;
 }
 
-async function planAhead() {
-  try {
-    const state = readReadingPlan();
-    if (state.path !== "plan") return;
-    const today = resolveTodayReading(state);
-    if (!today.plan || !today.dayNumber) return;
-    const status = await new Promise<{ heavy?: boolean } | null>((resolve) => {
-      const sw = navigator.serviceWorker.controller;
-      if (!sw) return resolve(null);
-      const ch = new MessageChannel();
-      ch.port1.onmessage = (e) => resolve(e.data);
-      sw.postMessage({ type: "STATUS" }, [ch.port2]);
-      window.setTimeout(() => resolve(null), 3000);
-    });
-    const heavy = !!status?.heavy;
-    const daysAhead = heavy ? 7 : 3;
-    const m = await manifest();
-    const books = new Set<string>();
-    const pages = new Set<string>();
-    for (let d = today.dayNumber; d <= today.dayNumber + daysAhead; d++) {
-      const day = getReadingDay(today.plan, d);
-      if (!day) break;
-      const passages = [...day.passages, ...(day.side ? [day.side] : [])];
-      for (const p of passages) {
-        const slug = bookSlug(p.book) === "psalm" ? "psalms" : bookSlug(p.book);
-        const b = m.books[slug];
-        if (!b) continue;
-        books.add(slug);
-        pages.add(`/book/${slug}/${p.chapter}`);
-        if (p.sceneId) pages.add(`/scene/${p.sceneId}`);
-      }
-    }
-    send({ type: "PLAN_AHEAD", books: [...books], pages: [...pages], connection: connectionHint() });
-  } catch {
-    /* Plan prefetch is best effort. */
+async function checkForUpdate() {
+  if (!navigator.onLine) {
+    const existing = await navigator.serviceWorker.getRegistration("/");
+    if (!existing) await navigator.serviceWorker.register("/sw.js", { scope: "/", updateViaCache: "none" });
+    return;
   }
+  try {
+    const r = await fetch("/offline/precache.json", { cache: "no-store" });
+    if (!r.ok) throw new Error("No offline manifest");
+    const pre = (await r.json()) as { version: string };
+    const url = "/sw.js?v=" + encodeURIComponent(pre.version);
+    const existing = await navigator.serviceWorker.getRegistration("/");
+    const current = existing?.active || existing?.installing || existing?.waiting;
+    if (existing && current && new URL(current.scriptURL).search === new URL(url, location.origin).search) {
+      await existing.update();
+    } else {
+      await navigator.serviceWorker.register(url, { scope: "/", updateViaCache: "none" });
+    }
+  } catch {
+    const existing = await navigator.serviceWorker.getRegistration("/");
+    if (!existing) await navigator.serviceWorker.register("/sw.js", { scope: "/", updateViaCache: "none" }).catch(() => {});
+  }
+}
+
+async function planAhead(sw: ServiceWorker, paused: boolean, heavy: boolean) {
+  if (paused) return;
+  const state = readReadingPlan();
+  const connection = connectionHint();
+  if (state.path !== "plan") {
+    sw.postMessage({ type: "PLAN_AHEAD", chapters: [], days: 0, connection });
+    return;
+  }
+  const today = resolveTodayReading(state);
+  if (!today.plan || !today.dayNumber) {
+    sw.postMessage({ type: "PLAN_AHEAD", chapters: [], days: 0, connection });
+    return;
+  }
+  const daysAhead = heavy ? 7 : 3;
+  const m = await manifest();
+  const chapters: { slug: string; chapter: number; sceneId?: string }[] = [];
+  let days = 0;
+  for (let d = today.dayNumber; d <= today.dayNumber + daysAhead; d++) {
+    const day = getReadingDay(today.plan, d);
+    if (!day) break;
+    days++;
+    for (const p of [...day.passages, ...(day.side ? [day.side] : [])]) {
+      const raw = bookSlug(p.book);
+      const slug = raw === "psalm" ? "psalms" : raw;
+      if (m.books[slug]) chapters.push({ slug, chapter: p.chapter, ...(p.sceneId ? { sceneId: p.sceneId } : {}) });
+    }
+  }
+  sw.postMessage({ type: "PLAN_AHEAD", chapters, days, connection });
 }
 
 /** Registers the offline service worker and quietly saves the opened book, plan-ahead days and usage. */
 export function OfflineKeeper() {
   const pathname = usePathname();
+  const [planChange, setPlanChange] = useState(0);
 
   useEffect(() => {
-    if (!("serviceWorker" in navigator)) return;
-    if (process.env.NODE_ENV !== "production") return;
-    navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {});
+    if (!("serviceWorker" in navigator) || process.env.NODE_ENV !== "production") return;
+    void checkForUpdate().catch(() => {});
+    const online = () => void checkForUpdate().catch(() => {});
+    const visible = () => {
+      if (document.visibilityState === "visible") void checkForUpdate().catch(() => {});
+    };
+    const plan = () => setPlanChange((n) => n + 1);
+    window.addEventListener("online", online);
+    document.addEventListener("visibilitychange", visible);
+    window.addEventListener(READING_PLAN_EVENT, plan);
+    return () => {
+      window.removeEventListener("online", online);
+      document.removeEventListener("visibilitychange", visible);
+      window.removeEventListener(READING_PLAN_EVENT, plan);
+    };
   }, []);
 
   useEffect(() => {
@@ -89,30 +124,37 @@ export function OfflineKeeper() {
     let cancelled = false;
     const run = async () => {
       try {
-        await navigator.serviceWorker.ready;
-        if (cancelled) return;
-        send({ type: "VIEW" });
+        const sw = await offlineWorker();
+        if (!sw || cancelled) return;
+        sw.postMessage({ type: "VIEW" });
+        if (!navigator.onLine) return;
         const m = await manifest();
-        const slug = slugForPath(pathname || "/", m.sceneBook);
-        if (slug && m.books[slug]) {
-          send({ type: "SAVE_BOOK", slug, connection: connectionHint() });
-          // Ask once, politely, after the reader has opened a book.
-          try {
-            if (navigator.storage?.persist && !(await navigator.storage.persisted())) {
-              await navigator.storage.persist();
-            }
-          } catch {}
+        const loc = locationBook(pathname || "/", m);
+        if (loc && m.books[loc.slug]) {
+          sw.postMessage({ type: "SAVE_BOOK", slug: loc.slug, connection: connectionHint() });
         }
-        await planAhead();
-      } catch {}
+        const status = await askOffline<{ heavy?: boolean; paused?: boolean; persistedAsked?: boolean; books?: Record<string, unknown> }>({ type: "STATUS" });
+        // Ask once, quietly, after the reader has opened a book.
+        if (loc && m.books[loc.slug] && status && !status.persistedAsked) {
+          sw.postMessage({ type: "PERSIST_ASKED" });
+          try {
+            if (navigator.storage?.persist && !(await navigator.storage.persisted())) await navigator.storage.persist();
+          } catch { /* storage persistence is optional */ }
+        }
+        sw.postMessage({ type: "REFRESH" });
+        const paused = !!status?.paused && !(loc && m.books[loc.slug]);
+        await planAhead(sw, paused, !!status?.heavy);
+        if (!paused && status?.heavy && loc && m.books[loc.slug]) {
+          sw.postMessage({ type: "HEAVY_AHEAD", slug: loc.slug, chapter: loc.chapter || 1, connection: connectionHint() });
+        }
+      } catch { /* offline saving is best effort */ }
     };
-    const idle = (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }).requestIdleCallback;
-    if (idle) idle(() => void run(), { timeout: 4000 });
-    else window.setTimeout(() => void run(), 1500);
+    const timer = window.setTimeout(() => void run(), 800);
     return () => {
       cancelled = true;
+      window.clearTimeout(timer);
     };
-  }, [pathname]);
+  }, [pathname, planChange]);
 
   return null;
 }

@@ -3,6 +3,7 @@
 //  - public/offline/books.json     : for each book, its pages, phone-size art and narration files.
 // Generated files are not committed.
 import fs from "node:fs";
+import crypto from "node:crypto";
 import path from "node:path";
 
 const root = process.cwd();
@@ -36,7 +37,8 @@ const exists = (p) => fs.existsSync(path.join(root, "public", p));
 const phoneOf = (src) => {
   if (!src || !src.startsWith("/art/") || !src.endsWith(".webp")) return null;
   const phone = src.endsWith("-phone.webp") ? src : src.replace(/\.webp$/, "-phone.webp");
-  return exists(phone) ? phone : exists(src) ? src : null;
+  if (exists(phone)) return phone;
+  return exists(src) && fs.statSync(path.join(root, "public", src)).size <= 100 * 1024 ? src : null;
 };
 const audio = JSON.parse(fs.readFileSync(path.join(root, "src", "data", "audio.json"), "utf8"));
 const audioByBook = new Map();
@@ -90,6 +92,57 @@ for (const b of scripture.books) {
   for (let c = 1; c <= b.chapters.length; c++) pages.push(`/book/${b.slug}/${c}`);
   manifest.books[b.slug] = { name: b.name, chapters: b.chapters.length, pages, scenes: [], sceneIds: [], art: [], audio: [] };
 }
+// Per-chapter selection for reading-plan prefetch and heavy readers.
+manifest.order = scripture.books.map((b) => b.slug);
+manifest.scenes = {};
+const chaptersOf = (passage) => {
+  const m = /\s+(\d+)(?::(\d+))?(?:\s*[-–]\s*(?:(\d+):)?(\d+))?/.exec(" " + (passage || "").replace(/^.+?\s+(?=\d)/, ""));
+  if (!m) return null;
+  const start = Number(m[1]);
+  const end = m[3] ? Number(m[3]) : start;
+  return { start, end: Math.max(start, end), verse: Number(m[2] || 1) };
+};
+for (const slug of Object.keys(manifest.books)) {
+  const b = manifest.books[slug];
+  b.byChapter = {};
+  for (let c = 1; c <= b.chapters; c++) b.byChapter[c] = { pages: [`/book/${slug}/${c}`], scenes: [], art: [], audio: [] };
+}
+const addTo = (b, passage, kind, url) => {
+  const r = chaptersOf(passage);
+  if (!b || !r || !url) return;
+  for (let c = r.start; c <= r.end; c++) {
+    const ch = b.byChapter[c];
+    if (ch && !ch[kind].includes(url)) ch[kind].push(url);
+  }
+};
+for (const file of fs.readdirSync(booksDir).filter((f) => f.endsWith(".json"))) {
+  const book = JSON.parse(fs.readFileSync(path.join(booksDir, file), "utf8"));
+  const b = manifest.books[book.slug];
+  for (const sc of book.scenes || []) {
+    if (sc.status && sc.status !== "built") continue;
+    const r = chaptersOf(sc.reference);
+    if (r) manifest.scenes[sc.id] = { slug: book.slug, chapter: r.start, verse: r.verse };
+    addTo(b, sc.reference, "scenes", `/scene/${sc.id}`);
+    addTo(b, sc.reference, "art", phoneOf(sc.thumbnail));
+  }
+}
+for (const e of [...(audio.entries || []), ...(audio.chapters || [])]) {
+  if (!e.file || !e.passage || !exists(e.file)) continue;
+  const name = e.passage.replace(/\s+\d.*$/, "");
+  const b = Object.values(manifest.books).find((x) => x.name === name);
+  addTo(b, e.passage, "audio", e.file);
+}
+// Content fingerprints let a new release replace only the media that changed.
+manifest.fingerprints = {};
+for (const b of Object.values(manifest.books)) {
+  for (const u of [...b.art, ...b.audio]) {
+    if (manifest.fingerprints[u]) continue;
+    manifest.sizes = manifest.sizes || {};
+    manifest.sizes[u] = fs.statSync(path.join(root, "public", u)).size;
+    manifest.fingerprints[u] = crypto.createHash("sha1").update(fs.readFileSync(path.join(root, "public", u))).digest("hex").slice(0, 12);
+  }
+}
+
 fs.writeFileSync(path.join(out, "books.json"), JSON.stringify(manifest));
 const size = (f) => (fs.statSync(path.join(out, f)).size / 1048576).toFixed(2);
 console.log(`offline: scripture.json ${size("scripture.json")} MB, books.json ${size("books.json")} MB, ${Object.keys(manifest.books).length} books`);

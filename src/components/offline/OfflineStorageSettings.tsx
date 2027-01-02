@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { askOffline } from "@/components/offline/offlineClient";
 
 type BookEntry = { name?: string; status?: string; bytes?: number; audio?: number; art?: number; reason?: string; lastUsed?: number };
 type Status = {
@@ -10,20 +11,14 @@ type Status = {
   meteredOptIn?: boolean;
   estimate?: { usage?: number; quota?: number } | null;
   version?: string;
+  bookNames?: Record<string, string>;
+  budget?: number;
+  plan?: { complete?: boolean; days?: number };
+  paused?: boolean;
 };
 
 function ask(message: Record<string, unknown>): Promise<Status | null> {
-  return new Promise((resolve) => {
-    const sw = navigator.serviceWorker?.controller;
-    if (!sw) return resolve(null);
-    const ch = new MessageChannel();
-    const timer = window.setTimeout(() => resolve(null), 4000);
-    ch.port1.onmessage = (e) => {
-      window.clearTimeout(timer);
-      resolve(e.data as Status);
-    };
-    sw.postMessage(message, [ch.port2]);
-  });
+  return askOffline<Status>(message, message.type === "REMOVE_DOWNLOADS" ? 120000 : 15000);
 }
 
 function mb(bytes: number | undefined) {
@@ -65,7 +60,7 @@ export function OfflineStorageSettings() {
     void refresh();
     const onMsg = () => void refresh();
     navigator.serviceWorker?.addEventListener("message", onMsg);
-    const t = window.setInterval(() => void refresh(), 4000);
+    const t = window.setInterval(() => void refresh(), 8000);
     return () => {
       window.removeEventListener("online", on);
       window.removeEventListener("offline", off);
@@ -77,12 +72,12 @@ export function OfflineStorageSettings() {
   const saved = Object.entries(status?.books ?? {})
     .filter(([, b]) => b.status && b.status !== "removed")
     .sort((a, b) => (b[1].lastUsed ?? 0) - (a[1].lastUsed ?? 0));
-  const planNames = (status?.planBooks ?? []).map((s) => status?.books?.[s]?.name ?? s);
+  const planNames = (status?.planBooks ?? []).map((slug) => status?.bookNames?.[slug] ?? status?.books?.[slug]?.name ?? slug);
 
   const remove = async () => {
-    await ask({ type: "REMOVE_DOWNLOADS" });
+    const result = await ask({ type: "REMOVE_DOWNLOADS" });
     setConfirming(false);
-    setNote("Saved pictures and narration were removed. Your progress, notes and settings are still here.");
+    setNote(result ? "Downloads were removed. The app, Scripture text, your progress, notes and settings are still here." : "Could not confirm the removal. Please try again.");
     await refresh();
   };
 
@@ -103,7 +98,7 @@ export function OfflineStorageSettings() {
       ) : (
         <>
           <p className="offline-space" data-testid="offline-space">
-            <strong>Space used by Emmaus:</strong> {status?.estimate?.usage != null ? mb(status.estimate.usage) : "checking…"}
+            <strong>Space used by Emmaus:</strong> {status?.estimate?.usage != null ? mb(status.estimate.usage) : "checking…"} <span className="offline-detail">(includes the app and all Scripture)</span>
           </p>
           <h3 className="offline-subtitle">Saved books</h3>
           {saved.length === 0 ? (
@@ -119,9 +114,9 @@ export function OfflineStorageSettings() {
             </ul>
           )}
           {planNames.length > 0 ? (
-            <p className="offline-note" data-testid="offline-plan-ahead">Your reading plan is also saving the next few days: {planNames.join(", ")}.</p>
+            <p className="offline-note" data-testid="offline-plan-ahead">{status?.plan?.complete ? "Saved for your upcoming reading plan days" : "Upcoming reading plan days"}: {planNames.join(", ")}.</p>
           ) : null}
-          {status?.heavy ? <p className="offline-note" data-testid="offline-heavy">You read a lot, so Emmaus keeps a little more saved ahead.</p> : null}
+          {status?.heavy ? <p className="offline-note" data-testid="offline-heavy">Emmaus is saving a few extra readings ahead for you.</p> : null}
           <label className="offline-toggle">
             <input
               type="checkbox"
@@ -129,7 +124,7 @@ export function OfflineStorageSettings() {
               onChange={(e) => void toggleMetered(e.currentTarget.checked)}
               data-testid="offline-metered-opt-in"
             />
-            <span>Also save pictures and narration when my connection saves data</span>
+            <span>Also download pictures and narration on mobile data or when saving data</span>
           </label>
           {!confirming ? (
             <div className="offline-actions">
@@ -146,7 +141,7 @@ export function OfflineStorageSettings() {
               </div>
             </div>
           )}
-          <p className="offline-note">Removing downloads frees space. Your progress, notes and settings stay.</p>
+          <p className="offline-note">Removing downloads frees space. Scripture text, your progress, notes and settings stay.{status?.paused ? " Automatic downloads resume when you open a book." : ""}</p>
           <p className="offline-status" role="status" aria-live="polite">{note}</p>
         </>
       )}

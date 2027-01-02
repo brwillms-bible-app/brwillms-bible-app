@@ -47,10 +47,38 @@ html[data-theme="night"] .saved-offline .saved-offline-dot { background: #2a756d
   .settings-grid { grid-template-columns: minmax(280px, 1fr) minmax(0, 1.6fr); align-items: start; }
 }
 .landing-tagline .saved-offline { display: flex; width: fit-content; margin-top: 4px; }
-[hidden] { }
 @media (min-width: 1200px) {
   html:has(.settings-page) footer { flex: none; padding-top: 2px !important; padding-bottom: 2px !important; margin: 0 !important; }
   html:has(.settings-page) footer .fineprint { margin: 0 !important; }
   .settings-page .settings-grid { align-items: stretch; }
   .offline-books { max-height: 34vh; overflow-y: auto; }
+}
+
+.saved-offline { display: flex; width: fit-content; }
+.offline-detail { font-size: 0.9rem; }
+.offline-pill { color: var(--fp-heading, #2a1f15); }
+@media (max-width: 1199px) {
+  .settings-page [data-testid="offline-storage"] { order: -1; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .settings-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .offline-books { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .settings-page { max-width: 1600px; display: flex; flex-direction: column; width: 100%; }
+  .settings-grid { grid-template-columns: minmax(280px, 1fr) minmax(0, 2fr); }
+  .settings-page .settings-grid { align-items: stretch; }
+  html:has(.settings-page), html:has(.settings-page) body { height: 100dvh; max-height: 100dvh; overflow: hidden; }
+  html:has(.settings-page) body { display: flex; flex-direction: column; }
+  html:has(.settings-page) main { flex: 1 1 auto; min-height: 0; max-width: none !important; width: 100%; overflow: hidden; padding-top: 6px; padding-bottom: 4px; box-sizing: border-box; }
+  html:has(.settings-page) footer { margin-top: auto !important; display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; }
+  .settings-page .back-btn { align-self: flex-start; }
+  [data-testid="offline-storage"] .offline-toggle { margin-top: 6px; }
+  .offline-books { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+}
+@media (min-width: 1200px) and (max-height: 740px) {
+  .settings-page .offline-card { padding: 10px 16px; }
+  .settings-page .offline-lead { margin-bottom: 4px; }
+  .settings-page .offline-subtitle { margin: 6px 0 4px; }
+  .settings-page .offline-books { max-height: 22vh; }
 }

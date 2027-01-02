@@ -80,7 +80,7 @@ describe("compliance guards", () => {
     for (const f of srcFiles) {
       const code = fs.readFileSync(f, "utf8");
       // Offline mode (approved Jan 1, 2027): the offline keeper registers the service worker and reads its status.
-      if (f === path.join(root, "src/components/offline/OfflineKeeper.tsx") || f === path.join(root, "src/components/offline/OfflineStorageSettings.tsx") || f === path.join(root, "src/components/offline/SavedOfflineMark.tsx")) {
+      if (f === path.join(root, "src/components/offline/OfflineKeeper.tsx") || f === path.join(root, "src/components/offline/OfflineStorageSettings.tsx") || f === path.join(root, "src/components/offline/SavedOfflineMark.tsx") || f === path.join(root, "src/components/offline/offlineClient.ts")) {
         expect(code, f).not.toMatch(/sessionStorage|indexedDB|caches\.open|localStorage/);
         continue;
       }

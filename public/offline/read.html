@@ -63,7 +63,7 @@
       <a class="btn" id="prev" href="#">← Previous chapter</a>
       <a class="btn" id="next" href="#">Next chapter →</a>
     </div>
-    <p class="note" id="note">Pictures, notes and narration for this chapter load when you're back online, or if the book was saved.</p>
+    <p class="note" id="note">Pictures, notes and narration for this chapter will be available when you are back online.</p>
   </section>
 </main>
 <footer>Scripture source: Berean Standard Bible. Berean Standard Bible (BSB) — public domain. BereanBible.com</footer>
@@ -88,6 +88,14 @@
   var route = routeFrom(location.pathname);
   var q = new URLSearchParams(location.search);
   if (!route && q.get("book")) route = { slug: q.get("book"), chapter: Number(q.get("chapter") || 1) };
+  var scene = /^\/scene\/([^/]+)\/?$/.exec(location.pathname);
+  if (!route && scene) {
+    try {
+      var bm = await (await fetch("/offline/books.json")).json();
+      var sc = bm.scenes && bm.scenes[decodeURIComponent(scene[1])];
+      if (sc) route = { slug: sc.slug, chapter: sc.chapter };
+    } catch (e) {}
+  }
   var data;
   try { data = await (await fetch("/offline/scripture.json")).json(); } catch (e) {
     document.getElementById("verses").textContent = "The Scripture text isn't saved on this device yet. Open Emmaus once while online.";

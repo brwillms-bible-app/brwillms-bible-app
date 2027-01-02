@@ -200,3 +200,16 @@ html body .b3-home-story .b3-home-story-actions a.b3-btn-secondary {
   flex: 1 1 10rem;
   min-width: 0;
 }
+
+/* Samuel art preview (Jan 2, 2027): small uppercase labels on the book hub and person pages were 11.52px,
+   under the 12px label minimum. Raise them to 12px. */
+.landing-orientation-kicker,
+.person-kicker {
+  font-size: 12px !important;
+}
+/* The door kickers (Listen, Learn, Look) and the "Coming" tag sit inside the hub's door links, so they
+   follow the 13px control minimum. */
+.landing-door-kicker,
+.landing-coming-tag {
+  font-size: 13px !important;
+}

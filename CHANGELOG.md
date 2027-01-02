@@ -4,6 +4,18 @@ A plain-language record of what changed in Emmaus for readers, newest first. Eac
 
 Keeping this file current is a standing step in the Production Release Checklist (`docs/book-definition-of-done.md`): every production release gets a new dated entry here before Barry is asked to approve it.
 
+## Unreleased — Go Deeper + polish (2027-01-02)
+
+Private preview only, on branch `preview/go-deeper-20270102`. Nothing here is on live production.
+
+- **Shorter Go Deeper on every book hub**: Go Deeper is a framed card, closed by default on phones and tablets. Opening it shows labeled sections for what we learn, whole-book questions, and questions for each scene, with one section open at a time. Controls use the shared plus/minus circle.
+- **Paged discussion questions**: phones show 3 questions per page and tablets 4, with Previous and Next buttons and a count. Wide screens place the sections beside the questions and fit each page to the screen, so every question can be reached.
+- **Clear end of the book page**: phone and tablet book hubs end with "End of {book}". Opening a scene from Go Deeper and tapping Back returns to Go Deeper.
+- **Wide book header**: separated the book subtitle and tagline in the Go Deeper view.
+- **Home plan range**: the wide "Continue your plan" card shows the whole day's reading, such as "Genesis 1–4", matching the phone.
+- **Progress**: at laptop sizes, the New Testament "Paul's Letters" label "13 books · all open" stays on one line.
+- **Phone Home buttons**: Browse books now has the same rounded shape and height as Timeline, Reading plans, and What's on your mind.
+
 ## Unreleased — Home plan fix, All-Books one-screen view & polish (2027-01-02)
 - **Phone side gutter**: fixed a `padding: revert !important` rule that collapsed `<main>` padding to 0px on phones; every phone page now has a consistent 16px side gutter.
 - **My Album count agreement**: excluded `char-the_lord` consistently via `albumVisibleCards` so both the left summary panel (`0 / 985 in your album`) and grid header (`0 of 985 · All cards`) agree on 985 cards.

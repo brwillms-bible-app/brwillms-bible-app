@@ -410,3 +410,8 @@ html body .album-ws .trade-card-front .trade-card-unlock-hint { font-size: 12px;
 /* Card detail dialog scrolls inside itself (wide screens lock outer scroll) */
 html body .album-ws .card-detail-panel { max-height: calc(100dvh - 40px); overflow-y: auto; }
 html body .album-ws .card-detail-panel:has(.album-card-family[open]) { max-width: 960px; width: min(960px, 100%); }
+
+/* Wide: on Favorite verses and Explore the left panel has no filters or book list, so it hugs its content instead of leaving a tall empty frame. */
+@media (min-width: 1200px) {
+  .album-ws .album-controls:not(:has(> .collection-filters)) { align-self: start; }
+}
